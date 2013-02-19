@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/19006 E. , 2013/2679 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibi nedeniyle düzenlenen ödeme emrine davalı borçlu tarafından itiraz edilmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması ve tahliye isteminde bulunmuştur. Mahkemece itirazın kaldırılması isteminin kısmen kabulüne ve tahliyeye karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+1-Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre davalının alacağa yönelik temyiz itirazları yerinde değildir.
+2-Davalının tahliyeye yönelik temyiz itirazlarına gelince; davacı alacaklı davalı borçlunun 2012 yılı Şubat, Mart, Nisan ayları kira bedeli toplamı 900 TL'yi ödemediğinden bahisle davalı hakkında 20.04.2012 tarihinde icra takibi yapmış, 13 nolu ihtarlı ödeme emri davalıya 10.05.2012 tarihinde tebliğ edilmiş ve ödeme emrinde ödeme süresi olarak otuz gün süre verilmiştir. Davacı, İİK.nun 269/1.maddesinin göndermesiyle uygulanması gereken Borçlar Kanunu'nun 260.maddesinde öngörülen 30 günlük süreyi beklemeden 04.06.2012 tarihinde tahliye isteminde bulunmuştur. Ödeme süresi dolmadan ve temerrüt gerçekleşmeden tahliye istenemez. Bu nedenle tahliye isteminin reddine karar verilmesi gerekirken, yazılı şekilde tahliyeye karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda 1 nolu bentte yazılı nedenlerle alacağa ilişkin karar kısmının ONANMASINA, 2 nolu bentte yazılı nedenlerle davalının temyiz itirazlarının kabulü ile kararın tahliyeye ilişkin kısmının BOZULMASINA ve onanan kısım için aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 19.02.2013 tarihinde oybirliğiyle karar verildi.
