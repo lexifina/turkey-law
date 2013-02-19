@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/433 E. , 2013/1119 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... 4. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...'in İİK'nun 337/a, TCK'nun 52/1-a maddeleri gereğince 1.800,00 TL adli para cezası ile cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanık ...'e "Yeşilbahçe Mahallesi Portakal Çiçeği Bulvarı No:3/6 Merkez/..." adresine doğrudan Tebligat Kanununun 35. maddesine göre 26.05.2012 tarihinde tebligat yapılmış ise de, dosyada mevcut 12.04.2012 tarihli zabıta tutanağına göre sanığın bu adresten tebligat tarihinden önceki bir tarihte taşındığı bildirildiği gibi, aynı adrese daha önceden olağan usullere göre yapılmış bir tebligatın da bulunmadığı, kaldı ki UYAP sistemi üzerinden incelenen nüfus kayıt bilgilerine göre bu adresin sanığın mernis adresinin olmaması nedeniyle kararın Tebligat Kanunu'nun 35. maddesine göre yapılan tebliğinin usulüne uygun olmadığı anlaşılmış olup; mahkeme kararının Tebligat Kanununda 6099 sayılı Yasa ile yapılan değişiklikler de dikkate alınarak, adı geçen sanığa yöntemine uygun şekilde tebliği ile temyiz süresinin beklenilmesi, anılan eksiklik giderildikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın Yargıtay C. Başsavcılığına tevdiine, 19.02.2013 gününde oybirliğiyle karar verildi.
