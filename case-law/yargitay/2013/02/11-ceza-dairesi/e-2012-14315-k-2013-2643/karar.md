@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/14315 E. , 2013/2643 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumyet, 31.01.2012 tarihli temyiz isteminin reddine ilişkin ek karar
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5252 sayılı Türk Ceza Kanunun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca suç tarihinde yürürlükte bulunan 765 sayılı Yasa ile sonradan yürürlüğe giren 5237 sayılı Yasanın ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe yasanın belirlenmesi gerektiği ve temel cezanın alt sınırdan tayini durumunda 765 sayılı TCK’nun 342/1 ve 5237 sayılı TCK’nun 204/1. maddeleri uyarınca hükmolunacak cezalar eşit ise de 5237 sayılı TCK’nun 53. maddesinde düzenlenen hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanan hak yoksunluğuna ilişkin güvenlik tedbirlerinin 765 sayılı Kanunda bulunmaması nedeniyle 5237 sayılı TCK’nun aleyhe olduğu gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “ve lehine olan 5237 sayılı TCK’nun 204/1” “TCK’nun 51 ve 62” ibarelerinin çıkartılıp yerlerine sırasıyla “765 sayılı TCK’nun 342/1”, “647 sayılı Yasanın 6 ve 765 sayılı TCK’nun 59” ibareleri eklenmek, TCK’nun 53. maddesinin uygulanmasına ilişkin bölüm tümden çıkarılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.02.2013 gününde oybirliğiyle karar verildi.
