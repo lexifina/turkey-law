@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/354 E. , 2013/1505 K.
+
+"İçtihat Metni"Aralarında evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... Çocuk Mahkemesinden verilen 21.06.2010 gün ve 2010/155 Esas, 2010/341 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar hakkında aralarında evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan hükmolunan cezaların miktar ve türüne göre, 5219 sayılı Kanunun 3-B maddesi ile değişik 1412 sayılı CMUK.nın 305/1. maddesi gereğince temyizi mümkün olmadığından, sanıklar müdafiin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 19.02.2013 tarihinde oybirliğiyle karar verildi.
