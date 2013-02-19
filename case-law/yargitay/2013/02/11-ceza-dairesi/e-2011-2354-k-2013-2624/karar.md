@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2011/2354 E. , 2013/2624 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK'nun 204/1 ve 53/1. maddelerine göre 4 yıl hapis cezası, hak yoksunluğu
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5237 sayılı Türk Ceza Kanunu'nun Anayasa Komisyonu gerekçesinde de belirtildiği üzere adı geçen kanunun 61. maddesi ile cezanın belirlenmesinde izlenmesi gereken yöntem açık ve denetime imkân tanıyacak bir biçimde ortaya konmuştur. Buna göre, somut olayda ilgili suç tanımında belirlenen cezanın alt ve üst sınırı arasında ceza tayin edilirken, cezanın belirlenmesine ilişkin madde hükmünde gösterilen ölçütler dikkate alınacaktır. Bu düzenleme ile soyut gerekçelerle cezanın alt veya üst sınırdan belirlenmesi şeklindeki yanlış uygulamanın önüne geçilmek amaçlanmıştır.
+Bu açıklamalar ışığı altında bir suçtan dolayı TCK'nun 61. maddesi gereğince temel ceza belirlenirken söz konusu maddenin 1. fıkrasında yedi bent halinde sayılan hususlar göz önünde bulundurularak ve somut gerekçeler tek tek belirtilmek suretiyle ilgili kanun maddesindeki cezanın alt ve üst sınırları arasında takdir hakkı kullanılacak, ayrıca bu temel ceza belirlenirken aynı kanunun 3. maddesinin 1. fıkrasındaki "Suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur." şeklindeki hüküm de gözetilecektir
+Buna göre; sanık hakkında hükmolunacak temel ceza TCK'nun 61. maddesinde belirtilen hususlar göz önünde bulundurularak ve somut gerekçeler belirtilmek suretiyle belirlenmesi gerekirken, hukuki dayanaktan yoksun, genel ve soyut olan sanığın amaç ve saiki, kişiliği, tehlike ve zararın ağırlığı ile sosyal durumuna göre denilmek suretiyle temel cezanın alt sınırdan uzaklaşılarak belirlenmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 19.02.2013 gününde oybirliği ile karar verildi.
