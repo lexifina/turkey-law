@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/13330 E. , 2013/3684 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 223/2-e maddesi gereğince beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bursa Kültür ve Tabiat Varlıkları Koruma Bölge Kurulu'nun 16.01.1993 tarih ve 2916 sayılı kararıyla, 1. derece doğal sit alanı olarak tescil ve ilan edilen alanda yer alan, Sakarya İli, Merkez İlçesi, Poyrazlar Gölü, Gölağzı Mevkii, 4 pafta, 728 parselde, sanığın kaçak inşaat yaptığına dair, Adapazarı Merkez Belediyesi Yapı Kontrol Müdürlüğü görevlilerince, suç tarihinde inşaat seviye zaptı tanzim edildiği, dosya içerisinde mevcut, çevre ve inşaat mühendislerinin 17.11.2008 tarihli bilirkişi raporuna göre, suça konu yapının, 2 katlı, betonarme, 3 oda, 1 salon, tuvalet, mutfaktan oluştuğu, boyalı ve sıvalı, çatısız, soba ile ısıtılan yapı olduğu, üst katın mesken olarak, alt katın kahvehane olarak kullanıldığı bildirildiği, 29.12.2008 tarihli ek bilirkişi raporunda ise, Taşınmazın sahibinin, inşaata 1984 yılında başlayıp, yapıyı 1987 yılında bitirdiğini beyan ettiği, yapının gözlemsel tespitinde eski bir yapı olduğunun anlaşıldığı, ancak kesin olarak hangi yılda yapıldığının anlaşılmadığının belirtildiği anlaşılmış olup,
+Suça konu yerde yeniden, gerekirse başka bir inşaat mühendisi ile keşif yapılarak, inşai müdahale kapsamında kalan yapıların eskime durumları, kullanılan malzemelerin yıpranma özellikleri de dikkate alınarak suç tarihinin tereddüte yer bırakmayacak şekilde tespiti ve sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 19.02.2013 tarihinde oybirliğiyle karar verildi.
