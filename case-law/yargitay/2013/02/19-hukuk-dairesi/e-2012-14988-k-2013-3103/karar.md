@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/14988 E. , 2013/3103 K.
+
+"İçtihat Metni"Davacı ...ile davalılar ... ve Arkadaşları aralarındaki itirazın iptali davası hakkında Diyarbakır 3. Asliye Hukuk Mahkemesinden verilen 13.12.2011 gün ve 394-1227 sayılı hükmün davalılar tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Dairemizin 14.05.2012 tarih ve 2012/6288 Esas 2012/7875 karar sayılı ilamında kararı temyiz eden davalılardan nispi temyiz harcının alınması için geri çevirme kararı verilmiş ise de mahkemece sadece bir kısım davalılar vekiline tebligat yapılıp kendini ayrı bir vekil marifetiyle temsil ettiren ... yönünden ihtarat yapılmadan dosyanın iade edildiği görülmekle bu kez Harçlar Kanunu’na göre eksik nispi temyiz harcını yatırması için davalı ... vekiline de ihtarat yapılarak HUMK.nun 434/3.maddesi gereğince işlem yapıldıktan sonra sonucuna göre dosyanın Dairemize gönderilmek üzere yeniden mahkemesine GERİ ÇEVRİLMESİNE, 19.02.2013 gününde oybirliğiyle karar verildi.
