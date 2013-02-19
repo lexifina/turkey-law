@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/20836 E. , 2013/1542 K.
+
+"İçtihat Metni"
+
+Aralarında resmî evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan beraatine dair ...Sulh Ceza Mahkemesinden verilen 28.05.2007 gün ve 2007/24 Esas, 2007/38 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ...'ın dini nikah yaptırdığı Kamil Candan ile hükümden sonra 13.01.2009 tarihinde resmen evlendikleri Ulusal Yargı Ağı (UYAP) sisteminden alınan nüfus kayıt örneğinden anlaşılmakla, 5237 sayılı TCK.nın 230/5. maddesinin 2. cümlesi gereğince medeni nikah yapıldığında kamu davası ve hükmedilen ceza bütün sonuçlarıyla ortadan kalkacağı anlaşıldığından, 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususta karar verilmesi yeniden yargılamayı gerektirmediğinden, sanık hakkında açılan kamu davasının aynı Kanunun 322 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca DÜŞMESİNE, 19.02.2013 tarihinde oybirliğiyle karar verildi.
