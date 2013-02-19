@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/582 E. , 2013/1136 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Doğanbaba Köyü çalışma alanında bulunan 182 ada 105 ve 185 ada 45 parsel sayılı 824,71 ve 672,22 metrekare yüzölçümündeki taşınmazlar, sit alanı içinde kalmaları nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak, çekişmeli taşınmazların tespitlerinin iptali ile adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne,182 ada 105 ve 185 ada 45 parsel sayılı taşınmazların kadastro tespitlerinin iptali ile davacı ... adına tapuya tescillerine, taşınmazların 1 ve 2. derece doğal sit alanı içinde kaldığının beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 19.02.2013 gününde oybirliği ile karar verildi.
