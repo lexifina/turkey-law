@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2012/28507 E. , 2013/4978 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Van İcra Hukuk Mahkemesi
+TARİHİ : 07/08/2012
+NUMARASI : 2012/71-2012/121
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla takibe karşı borçlunun, dayanak senedin kambiyo vasfı bulunmadığını ve tahrifat yapıldığını belirterek takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, bilirkişi incelemesi yapılması için gerekli masrafın verilen kesin sürede yatırılmadığı gerekçesi ile dava şartı yokluğundan istemin usulden reddine karar verildiği anlaşılmaktadır.
+7201 Sayılı Tebligat Kanunu'nun 17. maddesine göre, belli bir yerde devamlı olarak meslek veya sanatını icra edenler, o yerde bulunmadıkları takdirde, tebliğ, aynı yerdeki daimi memur veya müstahdemlerinden birine yapılır. Bu maddede belirtilen şahıslara, muhatap adına tebligatın yapılabilmesi için, tebligatın yapılacağı sırada muhatabın orada bulunmaması gerekir. Muhatap, o adreste olmakla beraber sadece tebliğin yapılacağı anda orada bulunmuyor ise, tebligat, 17.madde hükmü uyarınca yapılır. Ancak, 7201 Sayılı Kanun'un 17.maddesi ve yönetmelikte yazılı olduğu üzere muhatabın tebliğ sırasında orada bulunmadığı saptanmadan anılan maddeye göre tebligat yapılamaz.
+Somut olayda, borçlu adına çıkarılan, bilirkişi ücretinin verilen kesin sürede yatırılmasına dair ihtarlı tebligatın, Tebligat Kanununun 17.maddesine aykırı şekilde, muhatabın tebliğ sırasında orada bulunmadığına dair bir meşruhat yazılmaksızın, “sekreteri ......” şerhi ile tebliğ edildiği, ayrıca, Hukuk Genel Kurulu’nun 08/10/2008 tarih ve 2008/12-536 E.- 2008/574 K.sayılı kararında belirtildiği üzere, Tebligat Kanununun 23/9.maddesi gereğince tebliğ memurunun adı ve soyadının tebliğ mazbatasında bulunması zorunlu olduğu halde bu zorunluluğa da uyulmadığı görülmektedir.
+O halde, mahkemece, masrafın verilen kesin sürede yatırılmasına ilişkin ihtarlı tebligat usulüne uygun tebliğ edilmediği halde dava şartı yokluğundan istemin reddine karar verilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/02/2013 gününde oybirliğiyle karar verildi.
