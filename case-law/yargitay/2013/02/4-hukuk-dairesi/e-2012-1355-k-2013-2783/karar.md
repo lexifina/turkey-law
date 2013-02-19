@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2012/1355 E. , 2013/2783 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vd. vekili Avukat ... tarafından, davalı ... vdl. aleyhine 14/06/2007 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 25/10/2011 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılar vekili, duruşmasız olarak da davacılar vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 12/02/2013 duruşma günü için yapılan tebligat üzerine taraflardan kimsenin gelmediği görüldü, davacılar vekili Avukat ...'ın mazeret dilekçesi gönderdiği görüldü. Alındı, okundu mazeret yerinde görülmedi. Dosyasına kondu. Açık duruşmaya devam olundu, süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten sonra dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 24,30 TL'sinin davacılara, 4.141,00 TL'sinin de temyiz eden davalılara yükletilmesine, peşin alınan harçların bundan mahsubuna 19/02/2013 gününde oybirliğiyle karar verildi.
