@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/655 E. , 2013/2655 K.
+
+"İçtihat Metni" ... adına Av.... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av.... Altan arasındaki dava hakkında ... 3. İş Mahkemesi tarafından verilen 04.11.2011 tarih 2010/699-2011/541 sayılı hükmün temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Dosya içeriğinde yer alan Sosyal Güvenlik Kurumu tarafından gönderilen “2009/034253 ve 2009/048509” takip nolu ödeme emirlerinin davacılara hangi tarihte tebliğ edildiği ve iş bu davanın süresinde açılıp açılmadığı denetlenemediğinden, dava konusu “2009/034253 ve 2009/048509” sayılı ödeme emirlerinin tebligat suretlerinin getirtilip dava dosyasına eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 19.02.2013 gününde oybirliğiyle karar verildi.
