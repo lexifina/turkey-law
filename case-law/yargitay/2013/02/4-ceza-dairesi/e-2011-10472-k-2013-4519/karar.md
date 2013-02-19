@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2011/10472 E. , 2013/4519 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Düşme
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+İddianamedeki anlatıma, sanığın ikrarına ve dosya kapsamına göre sanığa isnat edilen eylemin, TCK'nın 106/1-1. cümlesi kapsamında değerlendirilmesi gerektiği ve buna göre de takibinin şikayete tabi olmadığı ve uzlaşma hükümlerinin uygulanamayacağı gözetilmeden, "müşteki ve sanığın uzlaşması" biçimindeki yasal olmayan gerekçe ile düşme kararı verilmesi,
+Kanuna aykırı ve O yer Cumhuriyet Savcısının temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 19.02.2013 tarihinde oybirliğiyle karar verildi.
