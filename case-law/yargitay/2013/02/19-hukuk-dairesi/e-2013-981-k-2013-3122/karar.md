@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2013/981 E. , 2013/3122 K.
+
+"İçtihat Metni"Davacı ... Hizt. Ltd. Şti. vek. Av. ... ile davalılar 1- ... Nak. Tek. Teks. Oto Dökme Gaz ve Petrol Ür. Paz. Tic. ve San. Ltd. Şti. vek. Av. ... 2- ... 3- ... Tur. Rest. İşlt. San. Tic. Ltd. Şti. 4- ... aralarındaki menfi tespit davası hakkında Bursa 4. Sulh Hukuk Mahkemesinden verilen 12.05.2010 gün ve 2014-773 sayılı hükmün davacı vekili ile davalılardan ..., ... Tur. Rest. İşlt. San. Tic. Şti. vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Davacı vekillerinin 24.11.2009 havale tarihli dilekçesinde, dava açılmasından sonra davalı ... Tur. Rest. İşlt. San. Tic. Ltd. Şti. tarafından Bursa 6. İcra Müdürlüğünün 2009/18194 sayılı icra takip dosyası ile müvekkili aleyhine icra takibine başlandığını ileri sürdüğünden, heyetçe incelenmesine gerek görülen Bursa 6. İcra Müdürlüğünün 2009/18194 esas sayılı icra takip dosyasının aslı ya da onaylı örneklerinin eklenmesinden sonra, temyiz incelemesi yapılması için gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 19.02.2013 gününde oybirliğiyle karar verildi.
