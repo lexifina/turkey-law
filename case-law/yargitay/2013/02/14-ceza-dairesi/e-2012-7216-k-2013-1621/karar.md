@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/7216 E. , 2013/1621 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve başkalarına ait kimlik bilgilerini kullanma suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair ... 2. Asliye Ceza Mahkemesinden verilen 21.02.2011 gün ve 2008/255 Esas, 2011/124 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın yokluğunda verilen ve 17.03.2011 tarihinde usulüne uygun şekilde kendisine tebliğ edilen hükümleri, 1412 sayılı CMUK.nın 310/1. maddesinde öngörülen bir haftalık kanuni süreden sonra 01.04.2011 havale tarihli dilekçe ile temyiz etmiş olduğu anlaşılmakla temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 20.02.2013 tarihinde oybirliğiyle karar verildi.
