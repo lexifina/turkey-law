@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/1650 E. , 2013/1615 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair ... 15. Asliye Ceza Mahkemesinden verilen 28.07.2011 gün ve 2008/1126 Esas, 2011/448 Karar sayılı hükmün Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının, 28.07.2011 günlü hükmü CMUK.nın 310. maddesinde yer alan bir aylık süre içinde temyiz etmesi gerektiği halde, Kanunda yazılı süreden sonra 19.10.2011 tarihinde temyiz ettiği anlaşılmakla temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 20.02.2013 tarihinde oybirliğiyle karar verildi.
