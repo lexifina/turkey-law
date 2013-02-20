@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2012/23621 E. , 2013/2657 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın görev yönünden reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacı vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece; idari yargının görevli olduğundan bahisle, dava dilekçesinin görev yönünden reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+Dosya kapsamında, dava konusu taşınmazın imar durumuna ilişkin belgeye rastlanılmamıştır.
+Mahkemece, öncelikle imar durumuna ilişkin belge getirtilip dava konusu taşınmazın 1/1000 ölçekli imar planında kamu hizmetine özgülenip özgülenmediği ve planın kesinleşme tarihi araştırılarak, kamuya özgülendiğinin tespiti halinde planın kesinleşme tarihinden itibaren 5 yıl süresince kamulaştırılmamış ise imar planında kamu hizmetine özgülenmiş olan taşınmaza fiilen el atılmamış olsa dahi 3194 sayılı İmar Kanununun 10. maddesinin amir hükmü uyarınca 1/1000 ölçekli uygulama imar planının kesinleştiği tarihten itibaren 5 yıl içerisinde davalı belediyece ayrılma amacına uygun olarak kamulaştırma görevinin yerine getirilmemesi ve malikin mülkiyet hakkının süresi belirsiz şekilde kısıtlanması nedeniyle taşınmaz bedelinin ödenmesi gerektiğini vurgulayan HGK'nun 15.12.2010 gün ve 2010/5-662/651 sayılı kararı ile Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 16.05.1956 gün ve 1-6 sayılı kararı gözetilerek, taşınmazın aynına ilişkin davaya bakmanın Adli Yargının görevi dahilinde olduğu kabul edilip, idarenin de sorumluluğu belirlendikten sonra işin esasına girilerek sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Doğru görülmemiştir.
+Davacılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, karar düzeltme yolu kapalı olmak üzere 20.02.2013 gününde oybirliğiyle karar verildi.
