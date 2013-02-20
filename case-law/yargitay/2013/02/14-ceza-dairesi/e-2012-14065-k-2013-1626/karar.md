@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/14065 E. , 2013/1626 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 1. Asliye Ceza Mahkemesinden verilen 09.03.2012 gün ve 2011/1636 Esas, 2012/449 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, hükmün ve temyizin kapsamına, Yargıtay Kanununun 14. maddesine ve Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 sayılı kararına göre temyiz incelemesini yapma görevi Yüksek 13. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.02.2013 tarihinde oybirliğiyle karar verildi.
