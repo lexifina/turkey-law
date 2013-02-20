@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/3470 E. , 2013/2963 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 07/06/2011 tarih ve 2008/91-2011/154 sayılı kararın Yargıtayca incelenmesi davalılar vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin “AQUA BRA” ve “AQUA FORM” ibareli tescilli markalarının bulunduğunu, davalı şirketin ise “AQUA PERLA” ibaresinin tescili için davalı kuruma başvurduğunu, müvekkili tarafından yapılan itirazın davalı kurum tarafından nihai olarak reddedildiğini, müvekkiline ait markalar ile davalıya ait başvurunun ayırt edilemeyecek derecede benzer olduğunu ileri sürerek, ... ... kararın iptaline ve davalı adına tescilli markanın hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, davanın reddini savunmuş, diğer davalı davaya cevap vermemiş ve duruşmalara katılmamıştır.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacıya ait markalar ile davalı şirkete ait başvurunun 556 sayılı Kanun Hükmünde Kararname’nin 8/1-b maddesi gereğince benzeri oldukları ve aralarında iltibas ihtimalinin bulunduğu gerekçesiyle, davanın kısmen kabulü ile ... ...’nun 2007-M-7015 sayılı kararının .../... ve .../5 alt gruplar haricindeki sınıflar yönünden iptaline ve davalı adına tescilli markanın aynı sınıflar yönünden hükümsüzlüğüne karar verilmiştir.
+Kararı, ayrı ayrı davalılar vekilleri temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalılar vekillerinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekillerinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 05,90 TL temyiz ilam harcının temyiz eden davalılardan ayrı ayrı alınmasına, 20.02.2013 tarihinde oybirliğiyle karar verildi.
