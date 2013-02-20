@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2013/1184 E. , 2013/2974 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... .... Asliye Hukuk Mahkemesi’nce verilen 02/07/2012 tarih ve 2012/71-2012/71 sayılı kararın Yargıtayca incelenmesi itiraz eden vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava HUMK'nun 3494 sayılı kanunla değişik 348/1 maddesi hükmü gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddiyle tetkikatın evrak üzerinde yapılmasına karar verildikten, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati haciz kararına itiraz eden vekili, müvekkili tarafından keşide edildiği öne sürülen bonoya ilişkin olarak bono lehdarı tarafından yapılan talep üzerine mahkemece müvekkili hakkında ihtiyati haciz kararı verildiğini ancak karara konu bononun müvekkilinden tehdit yoluyla alındığını ve bononun keşide tarihinin sonradan tanzim edildiğini ileri sürerek, ihtiyati haciz kararına itiraz etmiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, ihtiyati hacze itiraz sebeplerinin kanunda sınırlı olarak sayıldığı ve itiraz edenin itirazlarının bu kapsamda yer almadığı gerekçesiyle itirazın reddine karar verilmiştir.
+Kararı, itiraz eden vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, itiraz eden vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, itiraz eden vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,... TL temyiz ilam harcının temyiz edenden alınmasına, 20.02.2013 tarihinde oybirliğiyle karar verildi.
