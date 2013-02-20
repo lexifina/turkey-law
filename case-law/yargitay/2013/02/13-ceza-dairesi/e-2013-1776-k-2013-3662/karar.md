@@ -1,0 +1,7 @@
+(Kapatılan)13. Ceza Dairesi 2013/1776 E. , 2013/3662 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ... hakkında yapılan duruşma sonunda; mahkumiyetine ilişkin İzmir 29. Asliye Ceza Mahkemesince verilen 29.01.2008 tarih ve 2007/91 E, 2008/14 K sayılı hükmün sanık temyizi üzerine Dairemizin 19.12.2012 tarih ve 2011/25226 E, 2012/27590 K. sayılı ilamı ile onanması yolundaki kararına karşı, Yargıtay Cumhuriyet Başsavcılığı’nın 14.01.2013 tarih ve 6-2008/134385 sayılı yazısı ile verilen kararın kaldırılarak hükmün ölüm nedeniyle düşmesi yönünde Dairemize itiraz talebinde bulunulması ve itirazla ilgili yeniden değerlendirme yapılmak üzerine dosya 14.01.2013 gününde Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+TÜRK MİLLETİ ADINA
+Yargıtay Cumhuriyet Başsavcılığının 14.01.2013 tarih ve 6-2008/134385 sayılı itiraz istemi yerinde görülmüş olduğundan Dairemizin 19.12.2012 tarih ve 2011/25226 E, 2012/27590 K sayılı kararı kaldırılarak yeniden yapılan incelemede;
+Dosyada mevcut 08.01.2013 tarihli nüfus kayıt örneğine göre sanığın hükümden sonra 31.07.2011 tarihinde öldüğünün anlaşılması,
+Bozmayı gerektirmiş, sanık ...'nın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle itiraz gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak 5237 sayılı TCK’nın 64/1. maddesi gereği sanık hakkındaki kamu davasının DÜŞMESİNE, 20.02.2013 tarihinde oybirliğiyle karar verildi.
