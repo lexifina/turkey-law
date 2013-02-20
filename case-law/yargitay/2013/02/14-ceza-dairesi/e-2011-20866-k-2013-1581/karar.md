@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/20866 E. , 2013/1581 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Sulh Ceza Mahkemesinden verilen 22.09.2008 gün ve 2008/54 Esas, 2008/557 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Mağdur sayısınca çocuğun kaçırılması ve alıkonulması suçunun oluşacağı gözetilmeden tek suçtan hüküm kurulması,
+Kabule göre de;
+Daha önce kasıtlı bir suçtan mahkûm olmaması, kişiliği ve davranışları nedeniyle pişmanlık duyduğu ve cezanın ertelenmesi halinde yeniden suç işlemeyeceği hususunda olumlu kanaate varıldığı değerlendirilerek hapis cezası ertelenen sanık hakkında, Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 03.02.2009 gün ve 2008/11-250 Esas, 2009/13 sayılı Kararında, hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararın maddi zarar olduğu, manevi zararı kapsamadığının belirtilmesi karşısında kanunda öngörülen diğer şartlar değerlendirilerek bir karar verilmesi yerine, mağdurenin maddi nitelik taşımayan zararını karşılamadığı ve müdahilin halen şikâyetçi olması gerekçesi ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sanığın ceza miktarı itibarıyla kazanılmış hakkı saklı kalmak kaydıyla 5320 sayılı Kanunun 8/1. maddesi gözetilerek hükmün CMUK.nın 321 ve 326. maddeleri uyarınca BOZULMASINA, 20.02.2013 tarihinde oybirliğiyle karar verildi.
