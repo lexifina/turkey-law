@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/7241 E. , 2013/1294 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava; muhdesat aidiyetinin tespiti istemine ilişkindir.
+Davanın kapsamı, nitelik ve içeriği dikkate alındığında yerel mahkemece oluşturulan 21.06.2012 gün, 2011/28-2012/257 E.K. sayılı kısa kararla gerekçeli kararın çelişkili olduğu dosya kapsamı ile belirlenmiştir. Konuya ilişkin 10.4.1992 gün ve 7/4 sayılı Yargıtay İçtihadı Birleştirme Kararına göre kısa kararla gerekçeli kararın çelişkili olmasının başlı başına bozma sebebi sayılacağı, öte yandan yerel mahkemece bozmadan sonra önceki kararla bağlı olmaksızın çelişkiyi (tenakuzu) gidermek kaydı ile vicdani kanaatine göre hüküm oluşturulacağı vurgulanmıştır. Bu olgular dikkate alındığında kısa kararla uyumlu olmak üzere (çelişkisiz) gerekçeli kararın oluşturulması zorunludur. Davacı ...’ın temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenlerine göre de sair yönlerin şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde davacı tarafa iadesine, 20.02.2013 gününde oybirliği ile karar verildi.
