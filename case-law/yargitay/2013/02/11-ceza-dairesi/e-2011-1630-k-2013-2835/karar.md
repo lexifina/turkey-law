@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/1630 E. , 2013/2835 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmemek
+HÜKÜM : Beraat
+
+Gerekçeli karar başlığında eksik olarak yazılan suç tarihinin, defter ve belgeleri ibraz için yapılan tebligattan itibaren 15. günden sonraki tarih olan 20.04.2006 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Defter ve belgeleri gizlemek suçunun oluşabilmesi için, "varlığı noter tasdik kayıtları veya sair suretlerle sabit..." olan defter ve belgelerin, saklama zorunluluğu olan 5 yıllık süre içerisinde usulüne uygun olarak yapılan tebligata rağmen vergi incelemesi için yetkili memura ibraz edilmemesinin yeterli olduğu cihetle; 26.05.2006 tarih ve VDENR-2006-1282/13 sayılı Vergi Suçu Raporunda mükellefin tarh dosyasında noterlik bilgi formuna rastlanılmadığı, belge basımına ve defter tasdikine ilişkin herhangi bir bilgi bulunmadığının bildirilmiş olması dikkate alınarak tarh dosyasında ibrazı istenen defter ve belgelerin varlığını kanıtlayan belge basım izni, bilgi formu, noter tasdik formu gibi her hangi bir belge bulunup bulunmadığının araştırılması, gerekirse incelemeyi yapan vergi denetmeninden bu husus sorulduktan sonra, sanığın, defter ve belgeleri bulamadığından ibraz edemeyeceğini beyan etmesi şeklindeki savunmasının da 213 sayılı VUK.nun 13. maddesinde belirtilen mücbir sebeplere veya kastı kaldıran diğer nedenlerden birine dayanmadığından, defter ve belgelerin saklama ve ibraz etme zorunluluğunu ortadan kaldırmayacağı hususu da dikkate alınarak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik soruşturmayla yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUY.nun 321. maddesi uyarınca BOZULMASINA, 20.02.2013 gününde oybirliği ile karar verildi.
