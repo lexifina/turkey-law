@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/3735 E. , 2013/2877 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK.nun 204/1, 53/1. mad uyarınca 3 yıl hp, hak yoksunluğu.
+
+Sanık ...'in beraat eden ve temyize gelmeyen sanık ...'un sahibi bulunduğu araca sahte muayene işlemini de içeren Motorlu Araç Trafik Belgesi ve Motorlu Araç Tescil Belgesi tanzim ederek verdiğinden bahisle açılan davada, sanığın suçlamayı kabul etmediği, araç sahibi sanığın ise LPG tescili için gerekli işlemlerin yapılması için bu tür işleri yaptığını öğrendiği sanık ...'e aracını ve evraklarını verdiğini, 04.08.2006 tarihinde tescil ve muayene işlemleri yapılmış halde teslim aldığını ve daha sonra aracı şikayetçiye satıp tescil işlemleri sırasında, belgelerin sahte olduğunun söylenmesi üzerine haberdar olduğunu, fotoğraftan sanığı teşhis ettiğini belirtmesi karşısında, 04.08.2006 tarihinde yapılan tescil işlemlerine ilişkin belgelerin varlığının ilgili kurumdan sorulup istenmesi, suça konu belgelerin üzerindeki yazı ve rakamların sanık veya araç sahibinin eli ürünü olup olmadığı hususunda bilirkişi incelemesi yaptırılarak sonucuna göre tüm deliller toplanıp sanığın hukuki durumunun tayin ve takdiri gerekirken araç sahibinin vergi borcu olmadığı ve sanığın benzer suçlar işlediği gerekçesiyle eksik incelemeye dayanarak yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 20.02.2013 gününde oybirliğiyle karar verildi.
