@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/5318 E. , 2013/1416 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi davacı tarafça istenilmiş olup, temyiz isteminin süresinde olduğu anlaşılmakla;dosya incelendi.Gereği görüşüldü:
+Dava, haksız fiilden bir başka deyişle haksız hacizden kaynaklanan tazminat alacağının tahsili istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine, özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere, davacı tarafın zarar kalemlerini dava dilekçesinde açıklamasına ve delillerini bu yönde hasretmesine, bunlardan nakliye hizmeti satın alımına ilişkin zarar isteminin ise nedensellik bağı yönünden kanıtlanamamış olmasına göre davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin ödenen harcın mahsubu ile eksik ödenen 5,90 TL harcın davacı taraftan alınmasına, 21.02.2013 gününde oybirliği ile karar verildi.
