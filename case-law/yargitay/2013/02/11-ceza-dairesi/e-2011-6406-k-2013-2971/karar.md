@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/6406 E. , 2013/2971 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı Yasanın 204/1, 62, 53/1. maddeleri gereğince 1 yıl 8 ay hapis cezası, güvenlik tedbiri, hükmün açıklanmasının geri bırakılmasına yer olmadığına dair karar..
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Suçun işleniş biçimi, fiilin diğer özellikleri gerekçe gösterilerek alt sınırdan ceza tayini ve sanığın “duruşma tutanaklarına yansıyan tutumu” gerekçe gösterilerek 5237 sayılı TCK’nun 62/1. maddesi gereğince cezadan indirim yapıldığı halde, adli sicil kaydındaki tek hükümlülüğün ise 3167 sayılı Yasanın 13/1. maddesine ilişkin olduğu, 20.12.2009 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı Çek Kanunu ile 3167 sayılı Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanunun yürürlükten kaldırılarak 3167 sayılı Kanunun 13/1. maddesinde düzenlenen çek defterini geri vermeme fiilinin suç olmaktan çıkarılmış olması da gözetilerek talimatla savunması alınan ve talimat duruşma tutanağına olumsuz kişiliğine ilişkin bir tespit yapılmayan sanık hakkında, "kişilik özellikleri ile duruşmadaki tutum ve davranışları" şeklindeki soyut ifadeler dayanak gösterilerek "yeniden suç işlemeyeceği hususunda olumlu vicdani kanaat oluşmadığı" şeklindeki gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilerek hükümde çelişki yaratılması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 21.02. 2013 gününde oybirliğiyle karar verildi.
