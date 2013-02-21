@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/477 E. , 2013/2202 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, itirazın iptali istenilmiştir. Mahkemece davanın yetkisizlik nedeniyle reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu sitenin birden fazla parsel üzerinde kurulu olup olmadığı, kurulu ise diğer parsellerin ada ve parsel numarası tarafların açıklamalarına başvurulmak suretiyle düzenlenecek tutanakla tespit edilip sözü edilen sitenin üzerinde kurulduğu parsel ya da parsellerde kat mülkiyeti veya kat irtifakı kurulup kurulmadığı, birden fazla parselde kurulu ise 5711 Sayılı Yasa ile değişik 634 Sayılı Kat Mülkiyeti Yasası hükümlerine göre toplu yapı yönetimine geçilip geçilmediği, geçilmiş ise tarihi, 5711 Sayılı Yasa ile değişik Kat Mülkiyeti Yasasının 66 ve 67. maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantıları sağlanmak suretiyle irtibatlandırılıp irtibatlandırılmadığı sorularak buna ilişkin bağımsız bölüm maliklerini de gösterir tapu kayıtlarının ve toplu yapı yönetim planı örneğinin, toplu yapı kurulmamış ise ilgili ada ve parsellere ait yönetim planı örneklerinin ve tapu kayıtlarının ilgili tapu müdürlüğünden getirtilip dosya içerisine konulmasından,
+2-Davacı vekili Av.... 18.12.2012 tarihli temyize cevap dilekçesinde kararın bozulması talebinde bulunduğundan dilekçesinin temyiz dilekçesi niteliğinde olup olmadığı açıklattırılarak, temyiz dilekçesi ise temyiz defterine kayıt yapılıp yapılmadığı ve temyiz harcının alınıp alınmadığı araştırılarak, bunlara ilişkin bilgi ve belgelerin dosyaya getirtilmesi, süresi içinde temyiz defterine kayıt yapılmış ancak harç alınmamış ise HUMK nun 434. maddesinin 3.fıkrası hükmü uyarınca gerekli tebligat yapılarak harcın süresinde tamamlanması ve belgesinin dosyaya konulmasından,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 21.02.2013 gününde oybirliğiyle karar verildi.
