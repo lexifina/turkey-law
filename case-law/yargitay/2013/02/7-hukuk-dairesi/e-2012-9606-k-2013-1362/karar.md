@@ -1,0 +1,6 @@
+(Kapatılan) 7. Hukuk Dairesi 2012/9606 E. , 2013/1362 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 4.10.2011 gün ......... E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı ... ve paydaşları ile katılan davacı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+1-Hukuk Usulü Muhakemeleri Kanununun 3l56 sayılı Kanunla değişik 442/2. maddesi hükmünce karar düzeltme yoluna başvurma süresi l5 gündür. Karar düzeltme isteyene ilamın tebliğ edildiği 3.2.2012 gün ile karar düzeltme dilekçesinin mahkemeye verildiği 2.3.2012 gün arasında yasada öngörülen l5 günlük süre geçmiştir. Bu itibarla katılan davacı ...'ın karar düzeltme isteğinin süre yönünden REDDİNE, peşin alınan harcın istek halinde katılan davacıya iadesine,
+2-Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442. maddesi hükmünce 219 TL para cezasının davacı ... ve paydaşlarından alınmasına, ret harcı peşin alındığından yeniden alınmasına yer olmadığına, 21.2.2013 gününde oybirliği ile karar verildi.
