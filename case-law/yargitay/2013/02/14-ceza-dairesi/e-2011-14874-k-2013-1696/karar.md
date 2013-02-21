@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14874 E. , 2013/1696 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçu ve kasten yaralama suçlarından sanıklar ... ve ...'ün yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair ... 4. Asliye Ceza Mahkemesinden verilen 09.11.2007 gün ve 2007/480 Esas, 2007/725 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar hakkında 5237 sayılı TCK.nın 53/1. maddesinin a, c, d ve e fıkraları uygulanmamış ise de; ceza mahkûmiyetinin kanuni sonucu olarak anılan fıkra ve bentlerin infaz aşamasında nazara alınması mümkün görüldüğünden bu husus bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 21.02.2013 tarihinde oybirliğiyle karar verildi.
