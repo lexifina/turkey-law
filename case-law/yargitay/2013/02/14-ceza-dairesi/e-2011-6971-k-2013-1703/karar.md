@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/6971 E. , 2013/1703 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair ... 3. Asliye Ceza Mahkemesinden verilen 08.05.2008 gün ve 2006/879 Esas, 2008/279 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan ... ve Çocuk Esirgeme Kurumu (SHÇEK) vekili ve mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Kamu davasına usulen katılıp, müdahil sıfatını almayan mağdure vekilinin hükmü temyize hakkı bulunmadığından, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca reddiyle, incelemenin katılan SHÇEK vekili temyiz istemiyle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 21.02.2013 tarihinde oybirliğiyle karar verildi.
