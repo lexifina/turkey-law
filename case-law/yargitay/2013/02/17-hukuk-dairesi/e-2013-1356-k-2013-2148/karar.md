@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2013/1356 E. , 2013/2148 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davada ... Asliye Hukuk ve Gaziantep 2. Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dava, tapu iptali ve tescil istemine ilişkindir.
+... Asliye Hukuk Mahkemesince, tapu kaydında düzeltim davasının çekişmesiz yargı işi olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+Gaziantep 2. Sulh Hukuk Mahkemesi(Yavuzeli adliyesi kapandığından) ise, davanın tapu iptali ve tescil mahiyetinde olduğunu belirterek, görevsizlik yönünde hüküm kurmuştur.
+Tapu kayıtlarında kimlik bilgilerinin düzeltilmesi davalarında Tapu Sicil Tüzüğünün 25. maddesinde belirtilen ve kütükte bulunması zorunlu olan kimlik bilgilerinden tapu malikinin adı ile soyadı, baba adındaki yanlışlıkların düzeltilmesi istenebilir. Kanunda çekişmesiz yargı işlerinin neler olduğu düzenlenmiştir. 6100 sayılı Hukuk Muhakemeleri Kanununun 382/1 maddesinde "Çekişmesiz yargı, hukukun, mahkemelerce, aşağıdaki üç ölçütten birine veya birkaçına göre bu yargıya giren işlere uygulanmasıdır..." hükmü ile "ilgililer arasında uyuşmazlık olmayan haller, ilgililerin ileri sürebileceği herhangi bir hakkın bulunmadığı haller ve hakimin re’sen harekete geçtiği haller ... " olmak üzere çekişmesiz yargının genel çerçevesi belirlenerek, mümkün olduğunca çekişmesiz yargı işleri sayılarak belirtilmiştir. Ancak bu sayma sınırlı olmadığından yasa maddesinde sayılmayan fakat çekişmesiz yargı ölçütlerini taşıyan diğer işlerin de çekişmesiz yargı işi olarak kabulü gerekir. Yani, 382. maddede sayılmamakla beraber çekişmesiz yargının ölçütlerinden birini veya birkaçını taşıyan bir iş de çekişmesiz yargı işi olarak değerlendirilmelidir.
+Olayları açıklamak taraflara, hukuki nitelendirme hâkime aittir. (HMK. md.33, 1086 sayılı HUMK. md.76)
+Somut olayda ise davacı vekili, davaya konu taşınmazın müvekkiline ait olmasına ve bu taşınmazın 24.12.1999 tarihinde satın alınmasına rağmen, davacının bir tarihte kimliğini kaybettikten sonra yenilediği nüfus cüzdanına sehven kendisi ile aynı adı taşıyan 1952 doğumlu olan ... isimli şahsın kimlik bilgilerinin işlendiğini, nüfus cüzdanındaki kimlik bilgilerinin hatalı olması nedeniyle de satışta da bu kişinin bilgileri ile kayıt yapıldığını belirterek, davcının baba ve anne adı ile doğum tarihi ve yerinin düzeltilmesini talep etmiştir. Niteliği ile ileri sürülüş itibariyle uyuşmazlık, çekişmesiz yargı işlerinden sayılan ve Tapu Sicili Tüzüğü'nün cevaz verdiği kadarıyla tapu kayıtlarında kimlik bilgilerinin düzeltilmesine ilişkin davalardan olmayıp, 1952 doğumlu ve nüfus kaydına göre hayatta olduğu anlaşılan kayıt Maliki ...'e yöneltilmesi gereken ve çekişmeli olarak görülecek tapu iptali ve tescil davası niteliğindedir.
+Bu durumda, 6100 sayılı HMK.nun yürürlüğe girmesinden sonra açılan davanın HMK.'nın 2. maddesi uyarınca Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ:Yukarıda açıklanan nedenlerle; 6100 Sayılı HMK.'nın 21. ve 22. maddeleri gereğince (Yavuzeli Adliyesinin kapatılması nedeniyle) Gaziantep Asliye Hukuk Mahkemesi'nin YARGI YERİ OLARAK BELİRLENMESİNE, 21.02.2013 gününde oybirliğiyle karar verildi.
