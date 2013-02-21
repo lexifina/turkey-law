@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2012/12458 E. , 2013/1646 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü, 223 ada 3 parsel sayılı 401,76 m² yüzölçümündeki taşınmaz; çay bahçesi niteliğiyle ... adına, 223 ada 5 parsel sayılı 617,65 m² yüzölçümündeki taşınmaz; çay bahçesi niteliğiyle ... ve ... adlarına, 223 ada 1 parsel sayılı 129,50 m² yüzölçümündeki taşınmaz; çay bahçesi niteliğiyle ... adına, 223 ada 6 parsel sayılı 931,78 m² yüzölçümündeki taşınmaz; çay bahçesi niteliğiyle ... adına, 223 ada 4 parsel sayılı 607,69 m² yüzölçümündeki taşınmaz; çay bahçesi niteliğiyle ... adına, 223 ada 2 parsel sayılı 798,79 m² yüzölçümündeki taşınmaz; çay bahçesi niteliğiyle ... adına tesbit görmüştür. Davacı ... Yönetimi, taşınmazların orman sayılan yerlerden olduğu iddiasıyla ayrı ayrı dava açmıştır. Mahkemece, Orman Yönetimi tarafından ayrı ayrı açılan davalar birleştirilerek yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tesbit gibi tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tesbitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 3402 sayılı Kanunun 5304 sayılı Kanunla değişik hükümlerine göre yapılan orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine 21/02/2013 gününde oy birliği ile karar verildi.
