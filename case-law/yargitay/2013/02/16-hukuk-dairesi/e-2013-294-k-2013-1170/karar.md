@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/294 E. , 2013/1170 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Sevindik Kasabası çalışma alanında bulunan 199 ada 30, 210 ada 48, 112 parsel sayılı 7.073,41, 27.004,21, 5.550,51 metrekare yüzölçümündeki taşınmazlar tevzii çalışmaları sonucu oluşan tapu kayıtları nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ... ve ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli 210 ada 112 sayılı parsel ile 210 ada 48 sayılı parselin fen bilirkişi raporunda (B) harfi ile gösterilen bölümünün davacı ... adına, 199 ada 30 sayılı parselin fen bilirkişisi raporunda (B) harfi ile gösterilen bölümünün davacı ... adına, 199 ada 30 ve 210 ada 48 sayılı parselin geriye kalan bölümlerinin davalı Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.02.2013 gününde oybirliği ile karar verildi.
