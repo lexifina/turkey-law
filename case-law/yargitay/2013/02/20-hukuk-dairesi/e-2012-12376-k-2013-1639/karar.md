@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/12376 E. , 2013/1639 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı dava dilekçesi ile; Kahramanmaraş Orman Bölge Müdürlüğü'nce ...Köyünde 6831 sayılı Orman Kanunun 3302 sayılı Kanunla değişik 2/B maddesine göre yapılan çalışmalar neticesinde 131 ada 191 ve 192 parsel sayılı taşınmazların orman sınırı dışına çıkarıldığını, oysa; bu taşınmazların fiilî olarak orman olduğunu, 2000 tarihli memleket haritasının da bu yerin orman olduğunu teyit ettiğini, açıklanan sebeplerle; çekişmeli taşınmazların 6831 sayılı Orman Kanunun 3302 sayılı Kanunla değişik 2/B maddesi gereği orman sınırı dışına çıkarılma işleminin iptalini ve taşınmazların orman vasfı ile Hazine adına tescili istemiyle dava açmıştır. Mahkemece, davanın kabulü ile dava konusu taşınmazların orman sınırı dışına çıkarılma işleminin iptaline, dava konusu taşınmazların orman olduğunun tesbitine karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 6 aylık askı ilân süresi içinde açılan 2/B uygulamasına itiraz niteliğindedir.
+Dava konusu taşınmazın bulunduğu yerde 25.12.2009 tarihinde 6 ay süre ile ilân edilen ve dava nedeniyle kesinleşmeyen orman kadastrosu ve 2/B uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada da çekişmeli taşınmazların 31.12.1981 tarihinden önce bilim ve fen bakımından orman niteliğini yitirmediği ve 2/B madde koşullarını taşımayan yerlerden olduğu anlaşıldığına, yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 21/02/2013
+gününde oy birliği ile karar verildi.
