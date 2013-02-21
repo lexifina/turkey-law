@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2012/9963 E. , 2013/1590 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 445 ada 1 parsel sayılı 4574 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle kagir ev ve tarla niteliği ile davalı adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın kesinleşen orman tahdit sınırları içinde orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemenin davanın kısmen kabulüne ve dava konusu parselin (A) ile işaretli 2941 m2'lik kısmının orman vasfı ile Hazine adına, (B) ile gösterilen 1632 m2'lik kısmının davalı adına tapuya tesciline dair verdiği karar, davacı ... Yönetimi ve davalı ...'in temyizi üzerine, 20. Hukuk Dairesinin 18.06.2009 gün ve 2009/8114 - 9829 sayılı kararı ile bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; “mahkemece yapılan araştırma ve inceleme hükme yeterli değildir. Şöyle ki; bir örneği dosyada bulunan tahdit haritası ile bilirkişiler tarafından düzenlenen krokiler birbiri ile çelişkili olup, mahkemece bu yön üzerinde durularak çelişki giderilmemiştir. Tahdit haritası ile çelişen krokiye dayanılarak hüküm kurulamayacağı ” gereğine değinilmiştir.
+Mahkemece bozma kararına uyulduktan sonra davanın reddine, 445 ada 2 parselin tespit gibi davalı adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... Yönetimi vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 30.06.1973 tarihinde ilân edilip kesinleşen orman kadastrosu bulunmaktadır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince uzman orman bilirkişi tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın orman kadastrosu dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 21/02/2013 gününde oy birliği ile karar verildi.
