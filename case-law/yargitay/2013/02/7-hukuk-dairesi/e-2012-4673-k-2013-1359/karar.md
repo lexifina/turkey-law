@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/4673 E. , 2013/1359 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün sair temyiz itirazlarının REDDİNE ve BOZULMASINA ilişkin olarak daireden verilen 15.11.2011 gün ve 2011/5001-2011/6867 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı-davalı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Temyiz aşamasında birleşen dosya davacısı ...17.07.2012 tarihli dilekçesi ile davadan feragat etmiş olup, feragatının yerel mahkemece değerlendireceği kuşkusuzdur. Öte yandan karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 219,00 TL para cezasının ve peşin alınan red harcının mahsubu ile geriye kalan 6,55 TL harcın karar düzeltme isteğinde bulunan davacı-davalı ...'den alınmasına, 21.02.2013 gününde oybirliği ile karar verildi.
