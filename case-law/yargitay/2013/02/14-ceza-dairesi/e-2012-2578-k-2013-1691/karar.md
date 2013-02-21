@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/2578 E. , 2013/1691 K.
+
+"İçtihat Metni"
+
+Aralarında resmî evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanıklar ... ve ...'nın yapılan yargılamaları sonunda; atılı suçtan makûmiyetlerine dair ... Sulh Ceza Mahkemesinden verilen 25.01.2011 gün ve 2010/32 Esas, 2011/10 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... müdafii ve sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıkların hükümden sonra 13.03.2012 tarihinde resmen evlendikleri Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla temin edilen nüfus kayıt örneğinden anlaşılmakla, 5237 sayılı TCK.nın 230/5. maddesinin 2. cümlesi gereğince medeni nikâh yapıldığında kamu davası ve hükmedilen ceza bütün sonuçlarıyla ortadan kalkacağı anlaşıldığından, 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükümlerin CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususta karar verilmesi yeniden yargılamayı gerektirmediğinden, sanıklar hakkında açılan kamu davalarının aynı Kanunun 322 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca DÜŞMESİNE, 21.02.2013 tarihinde oybirliğiyle karar verildi.
