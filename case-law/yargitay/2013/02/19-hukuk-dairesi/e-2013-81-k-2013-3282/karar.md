@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2013/81 E. , 2013/3282 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalılar 1- ... Tekstil Madencilik İnş. Gıda Nak. ve Tic. Ltd. Şti. vek. Av. ... 2- ... Gıda Ltd. Şti. 3- ... Gıda A.Ş. aralarındaki menfi tespit davası hakkında Nazilli 1. Asliye Hukuk Mahkemesinden verilen 16.02.2011 gün ve 11-18 sayılı hükmün davalılardan ... Tekstil Madencilik İnş. Gıda Nak. ve Tic. Ltd. Şti. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Heyetçe incelenmesine gerek görülen takibe dayanak bonoların temlik edildiğine dair evrakın, bonoların protesto belgesinin bir suretinin eklenerek gönderilmesi için dosyanın mahalline geri çevrilmesine karar verilmiş ise de protesto belgesinin 05/12/2012 tarihinde icra müdürlüğüne yazılan yazı ile istendiği, ancak 10/12/2012 tarihli yazı cevabının ekinde ve dosya kapsamında bulunmadığı anlaşıldığından bu eksikliğin giderilerek dosyanın yeniden gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 21.02.2013 gününde oybirliğiyle karar verildi.
