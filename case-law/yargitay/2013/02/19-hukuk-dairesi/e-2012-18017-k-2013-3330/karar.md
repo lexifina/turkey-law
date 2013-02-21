@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/18017 E. , 2013/3330 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile davalı arasında var olan ticari ilişki çerçevesinde davalıya mal satılıp teslim edildiğini, davalının bakiye 10.632,85.TL borcunu ödememesi üzerine başlatılan icra takibine davalı tarafça kısmen itiraz edildiğini belirterek itirazın iptaline, takibin devamına ve icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, yetki itirazında bulunmuş, ayrıca davacı tarafça karşılıksız olduğu iddia edilen 7.000.TL bedelli çekin davacıya ödendiğini, ancak davacı tarafça iade edilmediğini , bu çeke ilişkin davacının müracaat hakkının olmadığını belirterek davanın reddini istemiştir.
+Mahkemece iddia, cevap ve toplanan deliller doğrultusunda taraflar arasında ticari ilişki olduğu, davalı tarafından borca karşılık olmak üzere verilen çekin karşılıksız çıktığının icra dosyasında bulunan çek sureti ile sabit olduğu, davacının usulüne uygun tutulan ve birbirini teyit eden defterlerine göre davalıdan 10.632,85.-TL alacaklı olduğu, davalının ticari defterlerini incelemeye sunmayarak davacının usulüne uygun defterlerinde aleyhine kayıtları kabul etmiş sayılması gerektiği, davalı için başlatılan kambiyo senetlerine mahsus takipte tekerrür olmamak kaydıyla davacının ilamsız icra takibinde haklı olduğu gerekçesiyle davanın kabulüne karar verilmiş hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 21.02.2013 gününde oybirliğiyle karar verildi.
