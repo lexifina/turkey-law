@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/1279 E. , 2013/1197 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Hacıhalil Köyü çalışma alanında bulunan temyiz konusu 131 ada 53 parsel sayılı 12914.29 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ..., 131 ada 54 parsel sayılı 5870.59 metrekare yüzölçümündeki taşınmaz da aynı nedenle davalı ... adına tespit edilmiştir. Davacı ..., tapu kaydına dayanarak dava açmıştır. Yargılama sırasında ... 131 ada 54 parsel için, davalı ... ise 131 ada 53 parsel sayılı taşınmaz için paya yönelik olarak ve kazandırıcı zamanaşımı zilyetliğine dayanarak davaya katılmışlardır. Mahkemece yapılan yargılama sonunda davacı ...'nın çekişmeli taşınmazlara yönelik davasının reddine, müdahil davacıların davasının kabulüne, çekişmeli taşınmazların tespitinin iptali ile 131 ada 53 parsel sayılı taşınmazın 1/2'şer paylarla davalı ... ile katılan davalı ... adına, 131 ada 54 parsel sayılı taşınmazın katılan davacı ... adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.02.2013 gününde oybirliği ile karar verildi.
