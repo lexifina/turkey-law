@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/6307 E. , 2013/2968 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nun 204/1, 62, 53. maddeleri gereğince 1 yıl 8 ay hapis cezası
+
+Suç tarihinde devriye görevini ifa eden kolluk görevlileri tarafından yapılan kontrol sırasında sanığın görevlilere ibraz ettiği üzerinde kendi fotoğrafının yapıştırıldığı “...” adına düzenlenmiş sürücü belgesinde yapılan incelemede sahte olduğunun anlaşıldığından bahisle açılan kamu davasında; İzmir Kriminal Polis Laboratuarı tarafından düzenlenen ve soğuk mühür olup olmadığı yönünde herhangi bir bilgiye yer verilmeyen 20.09.2007 tarih 2007/3650 numaralı raporda, suça konu sürücü belgesinin iki kat lamine ile kaplı, alttaki lamine kaplamanın kısmen kırık mevcut fotoğraf kenarlarının düzensiz kesilmiş olduğu ve fotoğraf yuvasına uyum sağlamadığı, belgedeki mevcut fotoğrafın bulunduğu bölüme sonradan tahrifen yerleştirildiği belirlenmesine göre, sanığın sahte sürücü belgesinin aldatma kabiliyeti olduğu yönündeki savunmasının mahkemeyi bağlamayacağı cihetiyle; belgelerde yapılan sahteciliğin aldatma yeteneği bulunup bulunmadığının takdir ve tayini hakime ait olup, suça konu sahte olduğu iddia olunan sürücü belgesinin duruşmaya getirtilip mahkemece incelenip özellikleri zapta geçirilmeden ve denetime olanak sağlayacak şekilde, dosya içerisinde de bulundurulmadan eksik inceleme ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 21.02.2013 gününde oybirliği ile karar verildi.
