@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2012/3486 E. , 2013/1316 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırmaya teşebbüs
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanıkların suç tarihinde ... Çocuk Hastalıkları Hastanesinde yapılacak olan 24 aylık 34 kişiyle koruma ve güvenlik hizmetleri işi ihalesine katılmak için DGS isimli Özel güvenlik şirketi adına ihale evraklarıyla birlikte hastaneye geldikleri, aynı ihaleye girmek maksadıyla çalıştıkları Zirve Güvenlik Koruma Hizmetleri şirketini temsile yetkili mağdurların da geldikleri hastanede ihale dosyasını satın alma komisyonuna ibraz edecekleri sırada, sanıkların mağdurların kollarından çekiştirerek odaya girmelerine engel oldukları, sanık ...'nin mağdurlara hitaben “Bu ihaleye teklif vermeyin, gelin sizinle tatlı tatlı anlaşalım, bize problem çıkartmayın, yoksa sizin canınızı yakarız, eğer bu ihaleye girecek olursanız sizin kafanıza sıkarız.” dediği, Zirve Güvenlik Koruma Hizmetleri şirketinin Kamu İhale Kanunun 10. maddesi ve ihale şartnamesine göre bilanço ve eşdeğer nitelikteki belgeyi ihale evrakına eklemediği ve böylece ihaleye katılma yeterliğini taşımadığından dolayı teklifinin geçersiz sayıldığı eylemde, sanıkların cebir ve tehdit kullanarak ihaleye fesat karıştırmaya teşebbüs suçunu işlediklerinden bahisle mahkümiyet kararı verilmiş ise de; mağdurların yetkilisi olduğu şirketin ihaleye katılma yeterliğine sahip olmadığından 5237 sayılı TCK'nın 235/2-c maddesinde düzenlenen suçun yasal unsurlarının oluşmadığı anlaşılmakla sanıkların eylemlerinin tehdit ve kasten yaralama suçlarını oluşturacağı gözetilmeden suç vasfında hataya düşülerek yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanıklar müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 21/02/2013 tarihinde oybirliğiyle karar verildi.
