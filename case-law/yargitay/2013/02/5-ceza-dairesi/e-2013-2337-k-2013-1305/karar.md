@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2013/2337 E. , 2013/1305 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanık ... hakkında yapılan yargılama sonunda; atılı suçtan mahkümiyetine dair, ... 1. Ağır Ceza Mahkemesinden verilen 03/03/2009 gün, 2008/349 Esas, 2009/94 Karar sayılı hükmün sanık müdafiin ve katılan vekilinin temyizi üzerine, Dairemizin 13/12/2012 gün ve 2011/2011 Esas, 2012/13002 Karar sayılı ilamı ile düzeltilerek onama yönündeki kararına karşı Yargıtay Cumhuriyet Başsavcılığının 06/02/2013 gün ve 2009/278330 sayılı yazısı ile itiraz isteminde bulunulması üzerine dosya Daireye verilmekle incelendi;
+UYAP'tan alınan nüfus kayıt örneğine göre sanığın 10/06/2011 tarihinde öldüğü anlaşıldığından Yargıtay C.Başsavcılığının itirazı yerinde görülmekle İTİRAZIN KABULÜNE, Dairemizin 13/12/2012 gün ve 2011/2011 Esas, 2012/13002 Karar sayılı düzelterek onama kararının KALDIRILMASINA karar verildikten sonra gereği düşünüldü:
+Sanık ...’in hükümden sonra 10/06/2011 tarihinde öldüğü UYAP sisteminden temin edilen nüfus kaydından anlaşıldığından, 5237 sayılı TCK'nın 64 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca bir karar verilmesi lüzumu,
+Bozmayı gerektirmiş, sanık müdafiin ve katılan vekilinin temyiz tarihi itibariyle itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322, 5237 sayılı TCK'nın 64/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca açılan kamu davasının sanığın ölümü sebebiyle DÜŞMESİNE, 21/02/2013 tarihinde oybirliğiyle karar verildi.
