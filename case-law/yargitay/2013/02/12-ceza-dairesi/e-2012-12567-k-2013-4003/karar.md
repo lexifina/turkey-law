@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2012/12567 E. , 2013/4003 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme, suç üstlenme
+Hüküm : Sanık ... hakkında;TCK'nın 85/1, 62, 51/1-3, 53/6,63. maddeleri uyarınca mahkumiyet,
+Sanık ... hakkında;TCK'nın 270/1, 62, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet.
+
+Taksirle öldürme suçundan sanık ...'ün; suç üstlenmeden sanık ...'nun mahkumiyetine ilişkin hükümler, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ... Kaymakmakoğlu hakkında verilen hükmün incelenmesinde;
+Anayasa Mahkemesinin 07.10.2009 gün ve 27369 sayılı Resmi Gazete'de yayınlanıp, yayımından itibaren bir yıl sonra 07.10.2010 tarihinde yürürlüğe giren, 23.07.2009 gün ve 2006/65 Esas, 2009/114 karar sayılı iptal hükmünün yürürlüğe girdiği tarihe kadar 5237 sayılı TCK'nın 50 ve 52. maddeleri ve 765 sayılı TCK hükümleri uyarınca doğrudan hükmedilip, başkaca hak mahrumiyeti içermeyen 2000 TL'ye kadar (2000 TL. Dahil) adli para cezalarına ilişkin mahkumiyet hükümleri 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı Kanunun 305. maddesi gereğince kesin nitelikte olup, 07.10.2010 ila 6217 sayılı Kanunun yürürlüğe girdiği 14.04.2011 tarihine kadar ise mahkumiyet hükümlerinin hiçbir istisna öngörülmeksizin temyizinin mümkün olduğu, 14.04.2011 ve sonrasında ise, doğrudan hükmedilen 3000 TL’ye kadar (3000 TL. Dahil) para cezalarının 5320 sayılı Kanunun Geçici 2. maddesi uyarınca kesin nitelikte olduğu,10.02.2010 tarihinde verilen 500 TL'den ibaret mahkumiyet hükmüne karşı suç niteliğine ilişkin de herhangi bir temyiz istemi bulunmadığından katılanlar vekilinin temyiz isteminin 1412 sayılı CMUK'un 317. maddesi uyarınca isteme uygun olarak REDDİNE,
+Sanık ... hakkındaki verilen hükme yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin eksik incelemeye ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Kendilerini vekille temsil ettiren katılanlar lehine vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının sonuna "Katılanlar kendilerini vekille temsil ettirdiklerinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümleri uyarınca 1000 TL maktu vekalet ücretinin sanık ...'ten alınarak katılanlara verilmesine'' cümlesinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 21/02/2013 tarihinde oybirliğiyle karar verildi.
