@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2012/848 E. , 2013/2981 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı .... Müdürlüğü vekili Avukat .... tarafından, davalı ... aleyhine 10/07/2007 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 27/09/2011 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiil nedeni ile maddi tazminat istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya kapsamından; davanın, davalı ... çalışanlarının, Belediye hizmetini yürütmek gayesi ile yapmış oldukları haksız eylemler nedeni ile davacı kurumun uğramış olduğu zararın tazminine yönelik olduğu anlaşılmaktadır. Davalı ... bir kamu tüzel kişisidir. Kamusal kurallar çerçevesinde faaliyet göstermekte olan belediyenin eylem ve işlemleri de kamusal niteliktedir ve kamu hizmeti kavramı çerçevesindedir. Davada ileri sürülüş ve olayın gerçekleşme biçimine göre, davanın anılan davalıya yöneltilmesinin nedeni de hizmet kusurudur. Kamu hizmetinin görülmesi sırasında ve hizmet kusurundan doğan zararların gideriminde idari yargı görevlidir. (2577 sayılı İYUY. m.2) Mahkemece, yargı yolu bakımından görevsizlik kararı verilmesi gerekirken bu yön üzerinde durulmadan işin esası incelenerek yazılı şekilde karar verilmiş olması bozmayı gerektirmiştir.
+SONUÇ : Temyiz edilen kararın yukarıda açıklanan nedenle davalı yararına BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 21/02/2013 gününde oybirliğiyle karar verildi.
