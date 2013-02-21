@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2012/28919 E. , 2013/5428 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Muğla İcra Hukuk Mahkemesi
+TARİHİ : 18/09/2012
+NUMARASI : 2012/26-2012/252
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK'nun 82/12. maddesi gereğince, borçlunun "haline münasip" evi haczedilemez. Bir meskenin borçlunun haline uygun olup olmadığı adı geçenin haciz anındaki sosyal durumuna ve borçlu ile ailesinin ihtiyaçlarına göre belirlenir. Buradaki "aile" terimi, geniş anlamda olup, borçlu ile birlikte aynı çatı altında yaşayan, bakmakla yükümlü olduğu kişileri kapsar. Mahkemece, borçlunun sözü edilenlerle birlikte barınması için zorunlu olan haline münasip meskeni temin etmesi için gerekli bedeli bilirkişilere tespit ettirildikten sonra, haczedilen yerin kıymeti bundan fazla ise, satılmasına karar verilmeli ve satış bedelinden yukarıda nitelikleri belirtilen mesken için gerekli olan miktar borçluya bırakılmalı, kalanı alacaklıya ödenmelidir.
+Bu kıstasları aşan nitelik ve evsaftaki yerlerle, makul ölçüleri geçen oda ve salonu kapsayan ve ikamet için zorunlu öğeleri içeren bir meskenin dışındaki yerler, maddede öngörülen amaca aykırıdır. Borçlunun görev ve sıfatı kendisini yukarıda belirlenenden daha görkemli bir meskende ikamet etmesini gerektirmez.
+Somut olayda bilirkişi tarafından dosyaya sunulan 19.06.2012 havale tarihli raporda iseborçlunun ailesi ile birlikte barınması için zorunlu olan haline münasip bir evi daha mütevazi semtlerde kaç liraya alabileceği ve haczedilen taşınmazla arasında değer farkının olup olmayacağı hususunda herhangi bir araştırmanın yapılmadığı bu nedenle hükme esas alınan bu raporun yukarıdaki açıklamalara ve yasanın amacına uygun düşmediği görülmektedir. Borçlunun Muğla'nın daha mütevazı semtlerinde haline münasip evi alabileceği değerin yukarıdaki kurallara göre belirlenmesi ve sonucuna göre karar verilmesi gerekirken, mahkemece eksik inceleme ve hatalı değerlendirme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21.02.2013 gününde oybirliğiyle karar verildi.
