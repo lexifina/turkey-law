@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/17469 E. , 2013/3277 K.
+
+"İçtihat Metni"Davacılar 1- ... Dış Tic. Gemi İşl. Ltd. Şti. 2- ...Denizcilik Nak. Tic. Ltd. Şti. vek. Av. ... Haldenbilen ile davalılar 1-... Vana San. ve Tic. A.Ş vek. Av. ... 2- ... Marine Devison ... Gözetim Ltd. Şti. vek. Av.... arasında görülen dava hakkında Kadıköy 4. Asliye Ticaret Mahkemesinden verilen 17.02.2011 gün ve 884-68 sayılı hükmün onanmasına ilişkin Dairemizin 18.01.2012 gün ve 8858-338 sayılı ilamına karşı davalılar vekilleri tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dairemizin onama ilamının davacılar vekili vefat ettiğinden davacı ... Denizcilik Nak. Tic. Ltd. Şti.'ye tebliğine dair belgeye dosyada rastlanılmadığından, adı geçene ilam tebliğ edilmişse tebliğ belgesinin dosyaya konulması, ya da kayıtlar üzerinde inceleme yapılarak tebliğ tarihinin saptanıp bildirilmesi, aksi hâlde ilamın ... Denizcilij Nak. Tic. Ltd. Şti.'ye usulen tebliği ile temyiz süresi beklendikten sonra Dairemize geri çevrilmesi için dosyanın yerel mahkemesine İADESİNE, 21.02.2013 gününde oybirlğiyle karar verildi.
