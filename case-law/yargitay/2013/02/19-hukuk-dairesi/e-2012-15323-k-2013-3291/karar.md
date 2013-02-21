@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/15323 E. , 2013/3291 K.
+
+"İçtihat Metni"Davacı ... Orman Ürünleri İnş. San. ve Tic. Ltd. Şti. vek. Av. ... ile davalılar 1) ... Mak. Tic. ve San. AŞ. vek. Av. ... 2) ... Çimento San. AŞ. vek. Av. ... 3) ... Paz. İnş. Tic. ve San. Ltd. Şti. Arasında görülen dava hakkında İzmir 5. Asliye Ticaret Mahkemesinden verilen 24.12.2010 gün ve 188-680 sayılı hükmün bozulmasına ilişkin Dairemizin 11.07.2012 gün ve 4575-11521 sayılı ilamına karşı davalılardan ... Çimento San. AŞ. vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalılardan ... Çimento San. AŞ. vekilinin karar düzeltme isteminin REDDİNE, 6.55.-TL harç ve takdiren 219.00.-TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 21.02.2013 gününde oybirliğiyle karar verildi.
