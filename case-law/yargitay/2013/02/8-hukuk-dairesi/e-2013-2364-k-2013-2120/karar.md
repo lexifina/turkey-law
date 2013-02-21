@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2013/2364 E. , 2013/2120 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapusuz taşınmaz tescili
+
+KARAR
+
+Davada, ...... İdaresi taraf olup, 6831 sayılı Kanunun 2/B maddesi uyarınca ...... dışına çıkarılan taşınmazın imar, ihya ve kazanmayı sağlayan zilyetlik nedeni ile tescil isteğinde bulunulduğuna ve dava konusu taşınmazın ...... sayılan yerlerden olup olmadığı hususunda ...... Mühendisi Bilirkişi aracılığı ile inceleme yapılarak hüküm kurulduğuna göre, Yargıtay Başkanlar Kurulu'nun 10.01.2013 tarih ve 1 sayılı Kararı ile hazırlanıp 26.01.2013 tarih 28540 sayılı ...... Gazete'de yayımlanarak yürürlüğe giren Hukuk Dairelerine ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yüksek Yargıtay (20.) Hukuk Dairesi'ne ait olmakla, gereği için dosyanın anılan Daire Başkanlığı'na GÖNDERİLMESİNE, 21.02.2013 tarihinde oybirliğiyle karar verildi.
