@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/30511 E. , 2013/2919 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanıklara yüklenen ''2001 takvim yılında sahte fatura düzenlemek'' suçunun tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen dava zamanaşımının, 31.12.2001 olan suç tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden, yargılamaya devamla yazılı şekilde karar verilmesi yasaya aykırı, ''2002 ve 2003 takvim yıllarında sahte fatura düzenlemek'' suçlarının tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan aynı Yasanın 102/4. maddesinde öngörülen dava zamanaşımının, yüklenen suçların tarihi olan 2002, 2003 ve 2004 tarihlerinden hüküm tarihine kadar gerçekleştiği anlaşılmış olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321 maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince istem gibi DÜŞÜRÜLMESİNE, 21.02.2013 gününde oybirliğiyle karar verildi.
