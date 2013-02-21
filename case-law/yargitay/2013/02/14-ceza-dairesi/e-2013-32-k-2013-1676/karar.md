@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/32 E. , 2013/1676 K.
+
+"İçtihat Metni"Basit kasten yaralama ve kumar oynanması için yer ve imkan sağlama suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair ... 3. Asliye Ceza Mahkemesinden verilen 10.05.2011 gün ve 2010/521 Esas, 2011/213 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevke ve hükmün içeriğine, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 3. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.02.2013 tarihinde oybirliğiyle karar verildi.
