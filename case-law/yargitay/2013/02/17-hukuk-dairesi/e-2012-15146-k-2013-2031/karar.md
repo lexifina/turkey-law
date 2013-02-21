@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2012/15146 E. , 2013/2031 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Hükmüne uyulan Yargıtay bozma ilamında özetle; 2006/5373-16525 ve 5427 sayılı takip dosyaları yönünden alacaklı vekiline aciz belgesi sunması için uygun bir süre verilmesi, sunulduğu takdirde ... Esas sayılı takip dosyasına konu 20.5.2006 keşide tarihli çeke ilişkin temel ilişki konusunda borcun doğum tarihinin saptanması yönünden sunulacak deliller toplanarak sonucuna göre karar verilmesi, ... Esas sayılı takip dosyasındaki borç 10.4.2006 keşide tarihli çeke dayalı olup borcun doğum tarihi aksi iddia ve ispatlanamadığına göre 10.4.2006 tarihi olarak kabul edilmesi, iptali istenen temlik işlemi ise 2.5.2006 tarihli olup borcun doğumundan sonra yapılmış olması, dava ön şartı olarak icra takibinin yapıldığı tarih değil; borcun doğduğu tarihin esas alınması, anılan takibin kesinleştiği, 28.9.2006 tarihli haciz tutanağının İİK 105.madde anlamında geçici aciz belgesi niteliği taşıdığı gözönüne alınarak taraf delillerinin toplanması ve İİK 277 ve devamı maddeleri gereğince davanın esasına girilerek sonucuna göre karar verilmesi gereğine değinilmiştir. Mahkemece bozmaya uyulduktan sonra 2006/5373-16525 ve 5427 sayılı takip dosyalarında aciz belgesinin ibraz edilmemesi, 2006/12094 sayılı takip dosyasında takibin zamanaşımına uğraması nedeniyle davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve kararda yazılı diğer gerekçelere göre davacı vekilinin temyiz itirazlarının reddi ile hükmün ONANMASINA ve aşağıda dökümü yazılı 5,90 TL kalan onama harcının temyiz eden davacıdan alınmasına 21.2.2013 gününde oybirliğiyle karar verildi.
