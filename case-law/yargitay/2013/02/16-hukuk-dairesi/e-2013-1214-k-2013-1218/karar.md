@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/1214 E. , 2013/1218 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Gebeş Köyü çalışma alanında bulunan 106 ada 22 parsel sayılı 657,79 metrekare yüzölçümündeki taşınmaz, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle iştirak halinde olmak üzere davalı ... ve arkadaşları adına tespit edilmiştir. Davacı Hazine, taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğunu ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 106 ada 22 parsel sayılı taşınmazın davalılar adına yapılan kadastro tespitinin iptali ile davacı Hazine adına tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve 3402 sayılı Kadastro Kanunu'nun l4.maddesinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleşmediği mahallinde yapılan keşif, uygulama, dinlenen yerel bilirkişi ve tanık sözleri ile saptandığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Harç peşin alındığından yeniden alınmasına yer olmadığına, 22.02.2013 gününde oybirliği ile karar verildi.
