@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2012/6072 E. , 2013/1223 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kadastro sırasında Bekdemirler Köyü çalışma alanında bulunan 145 ada 9, 24, 25, 146 ada 4, 147 ada 6, 157 ada 3, 161 ada 8, 13, 176 ada 42, 43, 93, 109 ve 322 parsel sayılı 408.06, 1711.91, 1791.86, 2188.94, 117.41, 121.12, 257.99, 721.26, 3048.15, 1749.91, 1821.38, 1024.82 ve 2187.16 metrekare yüzölçümündeki taşınmazlar irsen intikal, taksim, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle tarafların ortak murisi ...'nın bir kısım mirasçıları adına miras payları oranında tespit edilmiştir. Davacı ... ve müşterekleri, davalıların paylarının kendi murisleri ...tarafından satın alındığı iddiasıyla taşınmazların ...mirasçıları adına tesciline karar verilmesi istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 147 ada 6 parsel sayılı taşınmazın davacı ... adına, 145 ada 9 ve 24, 146 ada 4, 176 ada 43, 93 ve 322 parsel sayılı taşınmazların 240/1200 payının davalı ..., 960/1200 payının davacı ... adına, 145 ada 25, 157 ada 3, 161 ada 8 ve 13, 176 ada 42 ve 109 parsel sayılı taşınmazların 240/1200 payının davalı ..., 960/1200 payının davacı ... adına tesciline karar verilmiş; hüküm, davacı ... ve davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 22.02.2013 gününde oybirliği ile karar verildi.
