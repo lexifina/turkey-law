@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/14170 E. , 2013/4168 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 22/3, 62, 53/6.maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanık müdafinin, sanığın mahkumiyet kararının toplanan delillere uygun düşmediğine, sanığın pişmanlığının dikkate alınmadığına, katılanlar vekilinin, bilinçli taksir nedeniyle alt sınırdan artırım yapılmasının hukuka aykırı olduğuna ilişkin temyiz itirazlarının reddine,ancak;
+Sanığın 199 promil alkollü şekilde, meskun mahal, bölünmüş, tek yönlü, açık, gece, aydınlatma bulunan, asfalt, 7 m. genişliğinde, kuru, hafif viraj, eğimsiz yolda seyir halinde iken hızlı da olması nedeniyle direksiyon hakimiyetini kaybederek orta refüjdeki 3 adet ağaca ve elektrik direğine ağaçlarında yerinden sökülmesine neden olacak şiddetle çarparak bir kişinin ölümüne neden olduğu olayda, temel ceza belirlenirken suçun işleniş şekli, meydana gelen zararın ağırlığı, failin taksire dayalı kusurunun yoğunluğu da nazara alınmak suretiyle, adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği gözetilmeden, ölenin de alkollü olup, alkollü olduğunu bildiği sanığın kullandığı araçta kendi istek ve iradesiyle bulunması şeklindeki yasal olmayan, sanığın kişiliği, sanığın ekonomik ve sosyal durumu, suçun işlenme özellikleri, taksirin yoğunluğu şeklindeki kanundaki cümlelerin tekrarı ve dosya içeriği ile uygun olmayan gerekçeler ile sanık hakkında alt sınırdan ceza tayini,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 22.02.2013 tarihinde oybirliğiyle karar verildi.
