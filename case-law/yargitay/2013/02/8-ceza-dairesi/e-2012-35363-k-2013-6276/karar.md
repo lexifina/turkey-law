@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2012/35363 E. , 2013/6276 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 22.03.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair (ADANA) 9. Asliye Ceza Mahkemesinin 06.09.2012 gün, 2009/1239 esas, 2010/330 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+1-Sanıktan ele geçirilen adli emanette kayıtlı tabancanın Adana Kriminal Polis Laboratuvarı Müdürlüğünden alınan 08.01.2007 tarihli ekspertiz raporundan, 10.03.2006 tarihli başka bir olayda da kullanıldığının anlaşılması karşısında; 6136 sayılı Yasaya aykırılık suçunun kesintisiz suçlardan olduğu ve hukuki kesintiyi oluşturan iddianamenin düzenlendiği tarihe kadar gerçekleştirilen eylemlerin tek suç, bu tarihten sonra gerçekleştirilen eylemlerin ise ayrı bir suçu oluşturacağı gözetilerek mükerrer cezalandırılmanın önlenmesi açısından sanık hakkında anılan olaydan dolayı 6136 sayılı Yasaya aykırılık suçundan dava açılıp açılmadığı ve açılmış ise iddianame tarihi saptanıp, gerekirse davalar birleştirildikten sonra sonucuna göre hukuki durumunun tayin ve takdiri gerekirken, eksik araştırmayla yazılı biçimde mahkumiyet hükmü kurulması,
+2Kabul ve uygulamaya göre de; suç tarihi itibari ile sanık hakkında tayin edilen ... adli para cezasının 5252 sayılı Yasanın 4, 5/2. madde ve fıkraları uyarınca 450 TL'den fazla olamayacağı gözetilmeden, fazla adli para cezası tayin edilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 22.02.2013 gününde oybirliğiyle karar verildi.
