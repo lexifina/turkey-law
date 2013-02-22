@@ -1,0 +1,12 @@
+14. Hukuk Dairesi 2013/764 E. , 2013/2563 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 10.11.2011 gününde verilen dilekçe ile tapu kaydında kimlik bilgilerinin düzeltilmesi istenmesi üzerine yapılan duruşma sonunda; mahkemenin görevsizliğine dair verilen 13.09.2012 günlü hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, tapu kaydında hatalı yazılan kimlik bilgilerinin düzeltilmesi istemine ilişkindir.
+Mahkemece, görevsizlik kararı verilmiştir.
+Hükmü, davacı temyiz etmiştir.
+1- Dava, 6100 sayılı HMK'nun yürürlüğe girmesinden sonra 10.11.2011 tarihinde asliye hukuk mahkemesinde açılmıştır. Tapu kayıtlarında kimlik bilgilerinin düzeltilmesi davaları 6100 sayılı HMK'nun 382. maddesinde belirtilen çekişmesiz yargı işlerinden sayıldığından ve sulh hukuk mahkemeleri görevli olduğundan davacı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2- 6100 sayılı HMK'nun 331/2. maddesinde “Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya başka mahkemede devam edilmesi halinde yargılama giderine o mahkeme hükmeder. Görevsizlik, yetkisizlik ve gönderme kararından sonra davaya bir başka mahkemede devam edilmemiş ise talep üzerine davanın açıldığı mahkeme dosya üzerinden bu durumu tespit ile davacıyı yargılama giderini ödemeye mahkum eder” biçiminde düzenleme yapılmıştır. Bu durumda görevsizlik kararı veren mahkemenin bu kararla birlikte yargılama giderlerinden olan vekalet ücretine de hükmetmesi doğru değil ise de bu husus kararın bozulmasını ve yeniden yargılamayı gerektirmediğinden HUMK'nun 438/VII maddesi gereğince hükmün aşağıdaki şekilde düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda (1). bentte yazılı nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, (2). bent gereğince kabulü ile; hüküm sonucunun 5. bendindeki, "Davalı kurum kendisini bir vekil ile temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret tarifesince belirlenen 1.200 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine" cümlesinin hükümden çıkarılmasına, hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 22.02.2013 tarihinde oybirliği ile karar verildi.
