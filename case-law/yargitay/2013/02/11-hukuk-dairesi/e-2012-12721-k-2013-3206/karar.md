@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2012/12721 E. , 2013/3206 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... .... Asliye Hukuk Mahkemesi’nce verilen 03/05/2012 gün ve 2010/588-2012/351 sayılı hükmün duruşmalı olarak Yargıtayca incelenmesi davalılar ... Gıda San. ve ... vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen karar, davalılar ... ve ... Gıda San. ve Tic. A.Ş. vekilince temyiz edilmiş ise de, dosyanın incelenmesinde gerekçeli kararın aleyhine hüküm kurulan davalı ...'e tebliğ edildiğine ilişkin tebliğ mazbatasının dosyada bulunmadığı anlaşılmıştır. Bu durumda dosyanın temyizen incelenebilmesi için öncelikle mahkeme kararı anılan davalıya tebliğ edilmişse tebliğ mazbatasının dosyaya eklenmesi, şayet tebligat yapılmamışsa mahkeme kararının Tebligat Yasası hükümlerine uygun olarak anılan davalıya tebliği ile buna ilişkin tebligat parçasının dosyaya konulması ve yasal temyiz süresinin dolmasının beklenmesi, ayrıca mürafaa gününün taraflara tebliği için gerekli ...,00 TL posta pulunun da eklendikten sonra dosyanın temyiz incelemesi yapılmak üzere gönderilmesi gerektiğinden anılan eksikliklerin giderilmesini teminen dosyanın mahal mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 22.02.2013 tarihinde oybirliğiyle karar verildi.
