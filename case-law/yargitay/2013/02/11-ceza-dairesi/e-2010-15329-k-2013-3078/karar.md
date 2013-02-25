@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/15329 E. , 2013/3078 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik, sahte oluşturulan kredi kartını kullanmak suretiyle haksız yarar sağlamak
+HÜKÜM : Mahkumiyet
+
+Sanıkların yasal şartları oluşmayan duruşmalı inceleme istemlerinin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 318. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 318. maddesi uyarınca reddine karar verilip incelenerek gereği görüşüldü:
+Gerekçeli karar başlığına "dolandırıcılık, sahtecilik" olarak eksik yazılan suç adının "nitelikli dolandırıcılık, resmi belgede sahtecilik, sahte oluşturulan kredi kartını kullanmak suretiyle haksız yarar sağlamak" şeklinde mahallinde düzeltilmesi olanaklı görülmüş, birlikte hareket eden sanıkların, ............... adına düzenlenmiş nüfus cüzdanlarına, sanık ...'in fotoğrafını yapıştırmak ve bu isimler adına vergi kimlik numarası kartı ile ücret bordrosu düzenlemek suretiyle yakalandıkları tarihe kadar kullanmaları eylemlerinin, iki ayrı "zincirleme şekilde işlenen resmi belgede sahtecilik" suçunu oluşturduğu gözetilmeden, yazılı şekilde hüküm kurulması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Hükmolunan hapis cezası miktarı ve suç tarihinden önce kasıtlı suçtan mahkumiyetleri bulunması nedeniyle haklarında 5271 sayılı CMK'nun 231/5. maddesinin uygulanma koşulları bulunmayan sanıklar hakkında toplanan deliller karar yerinde incelenip, yüklenen suçların sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş ve incelenen dosya içeriğine göre verilen hükümlerde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık ... ile müdafiinin, lehe hükümlerin uygulanmadığına, sanık ...'nın ise, yüklenen suçları işlemediğine, mahkumiyetine yeter delil bulunmadığına, daha önceki sabıkalarına dayanarak hüküm kurulduğuna ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA, 25.02.2013 gününde oybirliğiyle karar verildi.
