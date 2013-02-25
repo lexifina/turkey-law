@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2011/19474 E. , 2013/3328 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni Kötüye Kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Apartman yöneticisi olan sanığın, aidatları uygun tutmayarak kendi adına açılan hesaba yatırmak ve fon almak suretiyle uhdesine geçirdiğinin iddia edildiği soruşturmada; Cumhuriyet savcılığı tarafından alınan 27.02.2006 tarihli bilirkişi raporunda banka hesabında olması gereken siteye ait 7.265,68 TL'nin sanık üzerinde bulunduğunun tespit edildiği, kovuşturma aşamasında düzenlenen 27.02.2008 tarihli bilirkişi raporunda ise; sanığın uhdesinde yalnızca 227,39 TL kaldığının tespit edildiği olayda; Kat Mülkiyeti Kanununun 35/j maddesine göre; yöneticinin görevleri arasında; "topladığı paraları ve avansları yatırmak ve gerektiğinde almak üzere muteber bir bankada kendi adına ve fakat anagayrimenkulün yönetici sıfatı gösterilmek suretiyle, hesap açtırılması" sayılması karşısında; sanığın site adına topladığı aidat paralarını yatırdığı hesabın yönetici sıfatıyla ve sadece site aidatlarının yatırılması amacıyla açılıp açılmadığı, bu hususta kat maliklerinden yetki alıp alınmadığı, fon gelirleri miktarı ve bu miktarın sanık tarafından şahsi işlerde kullanılıp kullanılmadığı araştırılmadan eksik inceleme ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 25.02.2013 tarihinde oybirliğiyle karar verildi.
