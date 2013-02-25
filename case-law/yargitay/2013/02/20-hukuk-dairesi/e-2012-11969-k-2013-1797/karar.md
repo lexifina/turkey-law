@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2012/11969 E. , 2013/1797 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 101 ada 1 parsel sayılı 1391 hektar 825,90 m² yüzölçümündeki taşınmaz, orman niteliği ile Hazine adına tespit edilmiştir. Davacıların, zilyetlik iddiasıyla ayrı ayrı açtıkları davalar birleştirilmiştir. Mahkemece, davacıların davalarının reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu, 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. maddesi hükmüne göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın 6831 sayılı Kanunun 17/2. madde hükmüne göre orman içi açıklık niteliğinde orman sayılan yerlerden olduğu ve bu tür yerlerin 15.07.2004 günlü Resmî Gazete’de yayımlanan Orman Kadastro Yönetmeliğinin 26. maddesi gereğince orman olarak sınırlandırılmasının zorunlu olduğu belirlenerek ... biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ne var ki; kadastro hâkiminin sicil oluşturma görevi bulunmasına rağmen, davalı taşınmaz için sicil oluşturacak şekilde hüküm kurulmaması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasına; “Dava konusu ... Köyü 101 ada 1 sayılı parselin tesbit gibi tesciline” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.’nun 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, temyiz harcının istek halinde iadesine 25/02/2013 günü oy birliği ile karar verildi.
