@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/2223 E. , 2013/3109 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... 12. İş Mahkemesinden verilen 23.11.2011 günlü ve 2009/1061-2011/763 sayılı hükmün, taraflar avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+11.01.2012 tarihli temyiz isteminin reddi kararının davalı avukatına tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla, tebliğ edilmiş ise tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, 25.02.2013 gününde oybirliğiyle karar verildi.
