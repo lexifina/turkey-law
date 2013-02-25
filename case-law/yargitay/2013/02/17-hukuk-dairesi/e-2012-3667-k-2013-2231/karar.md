@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2012/3667 E. , 2013/2231 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkilinin 17/07/2010 tarihinde meydana gelen trafik kazasında yolcu olarak bulunan eşi olan desteğinin vefat ettiğini, trafik sigortası bulunmayan araç sürücüsünün kazada tam kusurlu bulunduğunu, davalı sigorta şirketine yapılan başvuru ile temerrüde düştüğünü ileri sürerek, şimdilik 8.000,00 TL, ıslah ile 37.135 TL destekten yoksun kalma tazminatının 16/08/2010 temerrüt tarihinden itibaren ticari avans faizi ile birlikte davalıdan tahsilini talep ve dava edilmiştir.
+Davalı vekili, aracın kaza tarihinde ZMMS poliçesinin bulunduğunu, hatır taşıması olduğunu, müteveffanın sürücünün alkollü olduğunu bilerek araca binmesi nedeniyle müterafik kusuru bulunduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, toplanan delillere dayanılarak, sürücü ... 'ın kazada tam kusurlu bulunduğu, kaza tarihini kapsar şekilde ... adına ZMSS poliçesi düzenlenmiş ise de aracın ... tarihli noter belgesi ile satılmış olduğu ve poliçenin 28/02/2010 tarihinde geçersiz hale geldiği gerekçesiyle 37.135,00 TL tazminatın 16.08.2010 temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı vekili temyiz etmiştir.
+Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
+Karayolları Trafik Kanunu’nun 94. maddesinde “Sigortalı aracı işletenlerin değişmesi halinde, devreden kişi 15 gün içinde sigortacıya durumu bildirmek zorundadır. Sigortacı sigorta sözleşmesini durumun kendisine tebliği tarihinden itibaren on beş gün içinde feshedebilir. Sigorta fesih tarihinden on beş gün sonrasına kadar geçerlidir.” hükmüne
+yer verilmiştir. Somut olayda davalı vekili, kaza tarihinde kazaya karışan aracın zorunlu mali mesuliyet sigortası ile sigortalı olduğunu savunmuş, mahkemece sigortalı aracın kazadan 5 ay önce aracın mülkiyetinin el değiştirmesi nedeniyle Karayolları Motorlu Araçlar Mali Sorumluluk Sigorta Poliçesi genel şartlarının C. 4.maddesi uyarınca, işletenin değiştiği tarihten itibaren 10 gün geçtikten sonra sigorta poliçesinin geçersiz hale geldiği, aracın kaza tarihinde geçerli trafik sigorta poliçesinin mevcut olmadığı, bu halde davalının sorumluluğu bulunduğu gerekçesiyle davanın kabulüne karar vermiştir.
+Ancak, mahkemece aracın mülkiyet değişikliğinin KTK’nin 94. maddesi uyarınca sigortacıya bildirilip bildirilmediği, anılan madde gereğince fesih sürecinin gerçekleşip, gerçekleşmediği araştırılarak, ZMMS sigortacısına usulüne uygun bildirim yapılmadığı halde aracın önceki sahibi tarafından yaptırılan zorunlu mali mesuliyet sigortası sözleşme hükümlerinin geçerli olacağı hususu gözetilmek suretiyle, buna göre karar vermek gerekirken yazılı olduğu biçimde hüküm kurulması doğru görülmemiştir.
+2)Bozma neden ve şekline göre davalı vekilinin diğer temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA, 2 numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 25.2.2013 gününde oybirliğiyle karar verildi.
