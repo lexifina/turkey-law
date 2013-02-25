@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2011/21756 E. , 2013/7317 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık ... hakkında hakaret suçu nedeniyle kurulan hükme yönelik temyiz itirazları üzerine yapılan incelemede,
+Hükmün açıklanmasının geri bırakılması kararı, CMK'nin 231/12. maddesine göre itiraza tabi olduğundan, temyiz dilekçesinin itiraz dilekçesi olarak merciince değerlendirilmesi için dosyanın incelenmeden mahalline İADESİNE.
+2) Sanık ... hakkında yaralama suçu nedeniyle kurulan hükme yönelik temyiz itirazları üzerine yapılan incelemede,
+Yerinde görülmeyen diğer itirazların reddine, ancak;
+a) Sanığın eylemi nedeniyle katılanda hem kemik kırığı hem hayati tehlike meydana gelmiş olup, iki ağırlatıcı nedenin varlığı dikkate alınarak temel cezanın tayininde teşdit uygulanması ve sanığın ağır netice olan hayati tehlike nedeniyle cezalandırılması gerekirken, sanığa verilen cezanın ayrıca kemik kırığı nedeniyle TCK'nin 87/3. maddesi gereğince arttırılması suretiyle sanık hakkında fazla ceza tayini,
+b) Katılanın sanığa hakaret etmesi nedeniyle haksız takrik indiriminin fazla yapılması ve dayanılan yasa maddesinin gösterilmemesi,
+Bozmayı gerektirmiş, sanık müdafii ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, 25.02.2013 gününde oybirliğiyle karar verildi.
