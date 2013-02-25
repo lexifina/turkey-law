@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2011/12700 E. , 2013/4331 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 5149 sayılı kanuna muhalefet
+HÜKÜM : Sanığın beraatine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihinde yürürlükte bulunan 5149 sayılı Kanunun 11.maddesinde "Spor alanlarında; her türlü silah, kesici veya delici alet, sis bombası, ses bombası veya maytap gibi patlayıcı, parlayıcı, yanıcı, yakıcı maddeler ile taş, metal gibi fırlatılabilecek veya yaralayıcı nitelikte sert cisim veya tehlike arz edebilecek veya müsabaka düzenini bozabilecek diğer maddeler ile alkollü içecekler ve çevreyi kirletecek nitelikte konfeti ve benzeri cisimler bulundurulamaz ve satılamaz.
+Yukarıdaki fıkrada yer alan madde ve cisimlerin, spor müsabakalarının yapıldığı alanlara ve bu alanlardaki kapalı mekanlara sokulması, saklanması ve bu alanlar içerisinde taşınması veya kullanılması yasaktır." hükmü mevcut olup, yaptırımı içeren aynı kanunun 18.maddesinde de "Spor müsabakalarının yapıldığı kapalı veya açık alanlara 11 inci maddede sayılan her türlü silah, kesici ve delici alet, sis veya ses bombasını sokan kişiler, fiil daha ağır cezayı gerektiren bir suç oluşturmadığı takdirde üç aydan bir yıla kadar hapis veya adli para cezası ile cezalandırılır. Ayrıca, altı aydan bir yıla kadar müsabakaları seyirden men edilir.." hükmü yer almaktadır. Bu düzenlemeler karşısında, dosya kapsamına göre spor müsabakasının yapıldığı kapalı alana, yaralama fiilinde kullanıldığı bıçağı, bulundurduğu sabit olduğundan ve yaralama fiilinden bağımsız bir suç olan 5149 sayılı Kanunun 18.maddesi uyarınca mahkumiyetine karar verilmesi gerekirken, yerinde görülmeyen gerekçeyle beraatine karar verilmesi,
+Yasaya aykırı, yerel Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 25.02.2013 gününde oybirliğiyle karar verildi.
