@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/1225 E. , 2013/3082 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Sanığın, 765 sayılı Yasanın 339/1, 59/2. maddelerine göre 2 yıl 6 ay hapis cezası ile cezalandırılmasına
+
+İlçe Jandarma Komutanlığı trafik timinde görevli olan sanık hakkında, Torun Gıda sahibi ...'un, ehliyetsiz olarak yakaladıkları kızına işlem yapmayıp, bunun yerine ...'a başka bir suçtan ceza kestikleri iddiasıyla açılan kamu davasında, yüklenen eylemin sanığın adli görevi kapsamında olmayıp, idari görevine ilişkin bulunduğu, bu itibarla 4483 sayılı Yasa hükümleri uyarınca soruşturma iznine tabi olduğu cihetle, dosya içinde bulunan Ereğli Kaymakamlığı İdare Kurulunun 28.09.2004 tarih ve 30 sayılı kararı ile, trafik cezaları mevzuatında, tanzim edilen ceza tutanaklarının değiştirilmesi ile ilgili bir hüküm olmadığı halde, görev yaptıkları sırada ceza makbuzlarında düzeltme yaparak daha önce kesilen ceza miktarlarını değiştirdikleri iddiası ile ilgili olarak soruşturma izni verilmiş olması ve sanığın "resmi belgede sahtecilik" suçundan mahkumiyetine konu olan eyleminden dolayı verilmiş bir soruşturma izninin bulunmaması karşısında, 4483 sayılı Yasa hükümleri uyarınca dava şartı olarak "soruşturma izni" alınması ve oluşacak duruma göre sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden eksik soruşturma sonucu yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 25.02.2013 gününde oybirliği ile karar verildi.
