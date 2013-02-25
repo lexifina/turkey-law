@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/9906 E. , 2013/1754 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'ün yapılan yargılaması sonunda; şikâyetten vazgeçme nedeniyle kamu davasının düşürülmesine dair ... 1. Sulh Mahkemesinden verilen 27.01.2009 gün ve 2007/867 Esas, 2009/48 Karar sayılı hükmün Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamı ile Resmî Gazete'nin 18.02.2012 gün ve 28202 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 sayılı Kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.02.2013 tarihinde oybirliğiyle karar verildi.
