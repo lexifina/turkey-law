@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2013/613 E. , 2013/1291 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dava konusu 126 ada 14 parsel sayılı taşınmazın dava konusu olduğu ... Asliye Hukuk Mahkemesi'nin 1983/237 Esas, 1990/66 Karar sayılı dava dosyasının, ... Kadastro Mahkemesinin 2005/1 Esas, 2008/3 Karar sayılı dava dosyasının içerisine konularak Yargıtay 7. Hukuk Dairesine gönderildiği bildirilmişse de; sözü edilen dosyaya konu kararın, 7. Hukuk Dairesinin 2011/2007 Esas, 2011/3920 Karar sayılı 08.06.2011 tarihli ilamı ile karar düzeltme istemi reddedilerek kesinleştiği ve dosyanın iade edildiği anlaşılmıştır. Aranan dava dosyasının bu dosya içerisinde Tapu Müdürlüğüne gönderilmiş olma ihtimali nedeniyle, ... Asliye Hukuk Mahkemesinin 1983/237 Esas, 1990/66 Karar sayılı dava dosyasının Tapu Müdürlüğü'nden de araştırılarak, bulunduğunda dosya içine konulması, bulunamaması halinde kesinleşme şerhli mahkeme ilamının dosyasına konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 25.02.2013 gününde oybirliği ile karar verildi.
