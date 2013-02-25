@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/8674 E. , 2013/1795 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçlarından (üç mağdura yönelik) sanık ...'in yapılan yargılaması sonunda; atılı suçlardan beraatine dair ... 6. Asliye Ceza Mahkemesinden verilen 19.09.2008 gün ve 2008/165 Esas, 2008/1252 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan ... ve Çocuk Esirgeme Kurumu (SHÇEK) vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan katılan ... ve Çocuk Esirgeme Kurumu (SHÇEK) vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 25.02.2013 tarihinde oybirliğiyle karar verildi.
