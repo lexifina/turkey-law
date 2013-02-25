@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2012/3785 E. , 2013/3266 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... Asliye Hukuk Mahkemesi’nce verilen 01...2011 gün ve 2008/160-2011/581 sayılı hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava dosyası davalı ... vekilinin istemi üzerine temyiz incelemesi için Dairemiz’e gönderilmiştir. Dosyanın incelenmesinde, davanın davalılar ... ve Berkay Eğitim ve Öğretim Ltd. Şti. yönünden kabulüne karar verildiği anlaşılmıştır. Ancak, yargılama sırasında dava dilekçesi, davalı şirkete, "Sınav Dershanesi /..." adresine gönderilerek tebliğ edilmiş, mahkeme kararı da aynı şekilde davalı şirkete gönderilmiş, fakat şirket el değiştirdiğinden bu tebligat yapılamamış, akabinde mahkemece aynı adrese Tebligat Kanunu'nun 35. maddesine göre tebligat yapılmıştır. Ancak davalı şirkete gönderilen ve ekinde mahkeme kararı bulunan tebligatta davalının açık adresinin yer almaması nedeniyle yapılan tebligat geçersizdir. Bu nedenle davalı şirketin geçerli adresinin tespit edilerek, gerekçeli kararın bu adrese usulüne uygun olarak tebliğ edilmesinden sonra dosyanın Dairemiz’e gönderilmek üzere mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan eksik hususların tamamlanması için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, ....02.2013 tarihinde oybirliğiyle karar verildi.
