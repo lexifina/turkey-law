@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2012/17541 E. , 2013/3448 K.
+
+"İçtihat Metni"Davacı .... vek. Av. ... ile davalı ... San. ve Tic. Ltd. Şti. vek. Av. ... aralarındaki menfi tespit davası hakkında Fatih 1. Asliye Hukuk Mahkemesinden verilen 01.07.2011 gün ve 546-284 sayılı hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmiştir. Belli günde davacı asil ... ve vek. Av. ... ile davalı vek. Av. ...'in gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Heyetçe incelenmesine gerek görülen Fatih 2. İcra Müdürlüğü'nün 2006/7146 sayılı, Fatih 2. İcra Müdürlüğü'nün 2006/9880 sayılı, İstanbul 6. İcra Müdürlüğü'nün 2006/17406 sayılı,İstanbul 6. İcra Müdürlüğü'nün 2006/21549 sayılı takip dosyalarının eklenerek birlikte gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 25.02.2013 gününde oybirliğiyle karar verildi.
