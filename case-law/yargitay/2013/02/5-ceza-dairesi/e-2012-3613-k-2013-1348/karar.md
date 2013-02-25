@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2012/3613 E. , 2013/1348 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme, görevli memura hakaret
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+Anayasa Mahkemesi'nin 07/10/2009 tarih ve 27369 sayılı Resmi Gazete'de yayımlanan 23/07/2009 gün ve 2006/65 Esas, 2009/114 sayılı; iki milyar liraya kadar (iki milyar dahil) para cezalarına dair hükümlerin temyiz olunamayacağına ilişkin 1412 sayılı CMUK'nın 305. maddesinin 3842 ve 5219 sayılı Yasalar ile değişik (1) numaralı bendinin Anayasa'ya aykırı olması nedeniyle iptaline ilişkin kararı 07/10/2010 tarihi itibariyle yürürlüğe girmiş olmakla birlikte, Ceza Genel Kurulunun Dairemizce de benimsenen 21/06/2005 gün ve 61/82 sayılı Kararında vurgulandığı üzere, hükmün temyiz edilebilir olup olmadığını belirleme bakımından hüküm tarihindeki yasal düzenlemenin dikkate alınması gerektiğinden, hüküm tarihinde yürürlükte bulunan CMUK'nın 305/1. maddesi gereğince görevli memura direnme suçundan verilen cezanın miktarına göre kesin olan hükmün temyizi kabil olmadığından sanık müdafiin söz konusu hükme yönelik temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 317. maddesi uyarınca REDDİNE, görevli memura hakaret suçundan verilen mahkümiyet hükmüne yönelik temyiz itirazlarıyla sınırlı inceleme yapılmasına karar verildikten sonra gereği düşünüldü:
+Anayasa'nın 141, 5271 sayılı CMK'nın 34, 230 ve 289/1-g maddeleri uyarınca mahkeme kararlarının; herkesi tatmin edecek, Yargıtay denetimine olanak verecek biçimde olması, Yargıtay'ın gerekçelerde tutarlılık denetimi yapması ve bu açılardan mantıksal ve hukuksal bütünlüğünün sağlanması için kararın dayandığı tüm verilerin ve değerlendirmelerin açık olarak gerekçeye yansıtılması ilkelerine uyulması gerektiği halde yeterli gerekçe gösterilmeden yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan esası incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 25/02/2013 tarihinde oybirliğiyle karar verildi.
