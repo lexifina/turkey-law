@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/11294 E. , 2013/1817 K.
+
+"İçtihat Metni"Reşit mağdureyi zorla kaçırıp alıkoymaya teşebbüs suçundan sanık ...'un bozma üzerine yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 3. Ağır Ceza Mahkemesinden verilen 09.10.2008 gün ve 2008/315 Esas, 2008/365 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Tayin olunan cezanın miktarına göre sanık müdafiin duruşmalı inceleme talebinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 318. maddesi uyarınca reddiyle, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 25.02.2013 tarihinde oybirliğiyle karar verildi.
