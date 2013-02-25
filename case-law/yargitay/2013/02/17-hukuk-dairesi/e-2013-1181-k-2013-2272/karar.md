@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2013/1181 E. , 2013/2272 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında, Hakem Heyetince verilen 26/11/2012 gün ... Esas ve 2012/1357 sayılı Karara ilişkin ...Asliye Ticaret Mahkemesince, Hakem Heyeti kararının temyiz edilemeyeceğine ilişkin 25/12/2012 tarihli ... sayılı ek kararının davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkili şirkete ait, davalıya kasko sigortalı aracın tek taraflı kaza sonucu hasarlandığını, davalı ... şirketinin, araç sürücüsünün alkollü olmasını gerekçe göstererek hasar bedelini ödemediğini belirterek 84.000,00 TL'nin davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, sigortalı araç sürücüsünün kaza anında 0.55 promil alkollü olduğunu, bu nedenle hasarın teminat dışı olduğunu ileri sürerek talebin reddini savunmuştur.
+Hakem Heyetince, iddia, savunma ve toplanan delillere göre; talebin kısmen kabulü ile 50.000,59 TL tazminatın davalı ... AŞ'den alınarak davacıya verilmesine karar verilmiş; davalı vekilinin temyiz talebi, Kadıköy 2. Asliye Ticaret Mahkemesi'nin 25/12/2012 tarihli 2012/1629-2012/1322 sayılı ek kararı ile reddedilmiş, ek karar davalı vekili tarafından temyiz edilmiştir.
+Mahkemece 25/12/2012 tarihli ek karar ile 6100 sayılı HMK'nın 439/1 maddesi gereğince Hakem kararlarına karşı yalnızca iptal davası açılabileceği gerekçesiyle davalı tarafın iptal davası açma hakkı saklı kalmak kaydıyla temyiz talebinin reddine karar verilmiş ise de; bu karar usul ve yasaya uygun değildir. Şöyle ki, 14.06.2007 tarihinde 26552 Sayılı Resmi Gazetede yayımlanan ve aynı tarihte yürürlüğe giren 5684 sayılı Sigortacılık Kanunu’nun 30. maddesinin 12. fıkrasında, “Uyuşmazlığa düşen taraflar arasında açık ve yazılı şekilde yapılması gereken sözleşme ile daha yüksek bir tutar belirlenmemişse hakemin verdiği kırk bin Türk Lirasına
+kadar olan kararlar her iki taraf için kesindir. Kırk bin Türk Lirasının üzerindeki kararlar için temyize gidilebilir” hükmü mevcuttur. Her ne kadar 6100 sayılı HMK'nın 439. maddesinin 1. bendinde Hakem kararına karşı yalnızca iptal davası açılabileceğine ilişkin düzenleme mevcutsa da sigorta sözleşmesinden doğan uyuşmazlıkların çözümlenmesine yönelik olarak sigorta tahkim sistemi ile ilgili usûl ve esasları düzenleyen özel kanun niteliğindeki 5684 sayılı Sigortacılık Kanunu'nun uygulama önceliği olduğu gözetildiğinde davalı vekilinin temyiz talebinin reddine karar verilmesi doğru görülmediğinden Kadıköy 2. Asliye Ticaret Mahkemesi'nin 25/12/2012 tarihli 2012/1629-2012/1322 sayılı ek kararının ortadan kaldırılması gerekmiştir.
+2-Esasına yönelik yapılan incelemede ise,
+Dosya içerisindeki bilgi ve belgelere, komisyon kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 3.370,09 TL kalan onama harcının temyiz eden davalıdan alınmasına 25.2.2013 gününde oybirliğiyle karar verildi.
