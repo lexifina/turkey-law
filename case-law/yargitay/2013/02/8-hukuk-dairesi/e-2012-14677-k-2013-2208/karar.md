@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2012/14677 E. , 2013/2208 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+
+... 46. Asliye Ticaret Mahkemesi'nin 2011/437 E., 2012/121 K., ... ilamın da hüküm altına alınan alacağın tahsili amacıyla borçlu ... aleyhinde takip başlatıldığı, borçlunun 2577 ... İdari Yargılama Usulü 28. maddesi gereğince alacaklının İdareye ödeme için başvurmadan takip yapamayacağından bahisle takibin iptalini talep ettiği, Mahkemece anılan Yasa hükmüne göre ödeme için İdareye başvurulmadan takibe başlandığından istemin kabulü ile takibin iptaline karar verildiği görülmektedir.
+2577 ... İdari Yargılama Usulü 28. maddesi 1. bendinde; ''Danıştay, Bölge İdare Mahkemeleri, İdare ve Vergi Mahkemeleri'nin esasa ve yürütmenin durdurulmasına ilişkin kararlarının icaplarına göre İdare, gecikmeksizin işlem tesis etmeye veya eylemde bulunmaya mecburdur. Bu süre hiçbir şekilde kararın İdare'ye tebliğinden başlayarak otuz günü geçemez. Ancak, haciz veya ihtiyati haciz uygulamaları ile ilgili davalarda verilen kararlar hakkında, bu kararların kesinleşmesinden sonra idarece işlem tesis edilir.'' 2. bendin de 02.07.2012 tarihinde yürülüğü giren değişik hükmünde ise; ''Konusu belli bir miktar paranın ödenmesini gerektiren davalarda hükmedilen miktar ile her türlü davalarda hükmedilen vekalet ücreti ve yargılama giderleri, davacının veya vekilinin davalı İdare'ye yazılı şekilde bildireceği banka hesap numarasına, bu bildirim tarihinden itibaren, birinci fıkrada belirtilen usul ve esaslar çerçevesinde yatırılır. Birinci fıkrada belirtilen süreler içinde ödeme yapılmaması halinde, genel hükümler dairesinde infaz ve icra olunur.'' düzenlemeleri mevcuttur.
+Bu durumda Mahkemece takip konusu ilamın Adli Yargı Mahkemesi'ne ait olduğu ve İdari Yargılama Usulü Kanunun bu ilamın icrasında uygulanamayacağı nazara alınarak şikayetin reddine karar verilmesi yerine yazılı gerekçeyle istemin kabulü ile takibin iptali yönüde hüküm kurulması isabetsizdir.
+Davalı vekilinin temyiz isteminin kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle 6100 ... HMK'nun Geçici 3. maddesi yollamasıyla 1086 ... HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine 25.02.2013 gününde oy birliğiyle karar verildi.
