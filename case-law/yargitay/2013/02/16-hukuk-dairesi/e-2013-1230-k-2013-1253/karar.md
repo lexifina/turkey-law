@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/1230 E. , 2013/1253 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 219 ada 2 parsel sayılı 161,77 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı, taşınmazın ve üzerindeki 6 katlı binanın 25 yıldan beri ..., ..., ... ve ...'ın müşterek fiili kullanımında olduğu şerhi verilerek davalı Hazine adına tespit ve tescil edilmiştir. Davacı ..., taşınmaz üzerinde bulunan binanın 7 kapı numaralı dairesinin kendi zilyetliğinde bulunduğu iddiasına dayanarak, taşınmazın beyanlar hanesinde davalılarla birlikte adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesinde bulunan, taşınmazın tasarrufçularına, davacı ... kızı ...’in adının da eklenmesine, tasarrufçu şerhinin bu şekilde düzeltilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 25.02.2013 gününde oybirliği ile karar verildi.
