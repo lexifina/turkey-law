@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/575 E. , 2013/3060 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanık ...'ın, sanık ...'yı, yanında çalışmadığı halde ... plaka sayılı öğrenci servisinde çalışıyormuş gibi işe giriş bildirgesi düzenlediğinin, sanık ...'in de emekli olabilmek için belgeyi kullandığının iddia olunması, Sosyal Güvenlik Kurumunun cevabi yazısında işe giriş bildirgesinin müdürlüklerine teslim edildiğinin gelen evrak kaydından tespit edildiğinin belirtilmesi, sanık ...'in 27.09.2006 tarihli SSK müfettişine "emekli olabilmek amacıyla ...'ın kendisini sigortalı olarak gösterdiğini öğrenci taşıma işinde hiçbir zaman çalışmadığını, 04.07.2007 günlü sorgusunda ise servis aracında şoför olarak çalıştığını beyan etmesi karşısında gerçeğin kuşkuya yer bırakmayacak biçimde belirlenebilmesi bakımından, işe giriş bildirgesinin varlığı, unsurları ve kullanılmasına ilişkin bir uyuşmazlığın bulunmaması nedeniyle belge aslının temin edilememesinin sonuca etkili olmadığı cihetle, ifadeler arasındaki çelişki giderilip, eylemlerinin sübutu halinde düzenlenen sigortalı işe giriş bildirgelerinin özel belge niteliğinde olduğu da dikkate alınarak sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerekirken eksik soruşturma sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 25.02.2013 gününde oybirliği ile karar verildi.
