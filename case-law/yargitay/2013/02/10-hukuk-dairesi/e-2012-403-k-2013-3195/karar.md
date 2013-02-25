@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2012/403 E. , 2013/3195 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava yersiz ödeme nedeniyle 14.980,48 TL alacağın davalılardan tahsili istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmün, davacı Kurum tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davada, somutlaşan olayda; davacı Kurum, muris sigortalının 26.08.2001 tarihinde ölümü üzerine murisin hak sahiplerine 29.04.2002 tarihli talebe istinaden 01.05.2002 tarihi itibariyle ölüm aylığı bağlandığını, ancak, Türkiye-... Sosyal Güvenlik Sözleşmesine göre, muris sigortalının yurt dışında geçen hizmetleri toplamı üzerinden bu kez ölüm tarihini takip eden aybaşı olan 01.09.2001 tarihi itibariyle sözleşme aylığı bağlanarak, sadece Türkiye- deki hizmetleri dikkate alınarak bağlanan müstakil yaşlılık aylığının başlangıç tarihi itibariyle iptal edildiğini, hak sahiplerine ödenen ölüm aylığından, sözleşme aylığında ödenecek miktarın mahsup edildiğini, bu mahsup işleminden sonra Kurumun 14.980, 48 TL daha alacağının bulunduğunu ileri sürerek, bu miktarın, davalılardan tahsilini istemiş, mahkemece Kurum tarafından davalılar adına tahakkuk ettirilen yersiz ödeme tutarında davalıların davacı Kuruma prim borçlarının bulunmadığı kanaati ile, davanın reddine karar verilmiş ise de; mahkemece, mükerrer ödeme olup olmadığının tespiti açısından, Kurum tarafından ölüm aylığı ve sözleşmeli aylık dosyalarının her birinde hangi tarihlerde ve hangi miktarda ödeme yapıldığı ve gerçekten, mükerrer ödeme yapılıp yapılmadığının, yapılmış ise, miktarlarının belirlenip, buna göre alacağın tespiti ile, varılacak sonuca göre bir karar verilmesi gerekirken, yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 25.02.2013 gününde oybirliği ile karar verildi.
