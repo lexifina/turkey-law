@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2012/5523 E. , 2013/7230 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Temyiz isteminin reddine dair,
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Dava konusu eylemin iddianamede belirlenen yasal niteliğine, uygulaması öngörülen yasa maddelerine göre, mahkemece kurulan hükme yönelik temyiz itirazlarının incelenmesi Yargıtay Büyük Genel Kurulunun 09.02.2012 tarih 2012/1 sayılı kararı uyarınca Yüksek 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE ve dosyanın ilgili daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.02.2013 gününde oybirliğiyle karar verildi.
