@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2012/13939 E. , 2013/4293 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/2, 62/1, 51/1, 63. maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+UYAP'tan alınan güncellenmiş nüfus kayıt örneğinden sanığın hükümden sonra 13/10/2010 tarihinde öldüğü anlaşılmakla, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca bu sebeple BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak sanığın ölmesi nedeniyle hakkında açılan kamu davasının 5237 sayılı TCK'nın 64. maddesi uyarınca DÜŞMESİNE, 25/02/2013 tarihinde oybirliğiyle karar verildi.
