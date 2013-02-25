@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/7739 E. , 2013/1544 K.
+
+"İçtihat Metni"
+492 Sayılı Harçlar Kanunu hükümlerine göre yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemler yapılamaz. Harcın hiç yatırılmamış veya eksik yatırılmış olması halinde mahkemece ilgilisine harcın tamamlattırılması, müteakip işlemlerin daha sonra yapılması gerekir.
+Temyiz işleminin harca tabi olduğu, hükmü katılma yolu ile temyiz eden ve yargı harçlarından muaf olmayan davalı ... ve arkadaşlarının da temyiz harçlarını yatırması gerektiği kuşkusuzdur. Ne var ki, adı geçen davalıların temyiz harçlarını yatırdığını kanıtlamaya yarar harç makbuzu dosya içinde bulunmamaktadır.
+Hal böyle olunca davalı taraf temyiz harcını yatırmış ise buna ilişkin harç makbuzunun dosya içine konulması, harç yatırılmamış ise davalı tarafa meşruhatlı davetiye gönderilerek HUMK'un 434/3 maddesi uyarınca 7 günlük süre içinde temyiz harcının yatırılmasının ve harç makbuzunun dosya içine konulmasının sağlanması, harcın yatırılmaması halinde durumun belgelendirilmesi ve HUMK'un 434/3. maddesi uyarınca işlem yapılacağının da gözönünde bulundurulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 25.02.2013 gününde oybirliği ile karar verildi.
