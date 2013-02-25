@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/19047 E. , 2013/3108 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... ve Tic. A.Ş. adına Av. ... 2-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... 6. İş Mahkemesinden verilen 19.06.2012 günlü ve 2011/1314-2012/422 sayılı hükmün, davalılardan ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün davalı ...Ş. avukatına tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla, tebliğ edilmiş ise tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, 25.02.2013 gününde oybirliğiyle karar verildi.
