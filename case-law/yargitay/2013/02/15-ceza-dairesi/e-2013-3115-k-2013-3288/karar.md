@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2013/3115 E. , 2013/3288 K.
+
+"İçtihat Metni"
+Güveni kötüye kullanma suçundan sanık ...'nin, 765 sayılı Türk Ceza Kanunu'nun 510 ve 522.maddeleri uyarınca 1 yıl 3 ay hapis cezası ile cezalandırılmasına, cezasının 647 sayılı Cezaların İnfazı Hakkında Kanun'un 6.maddesi gereğince ertelenmesine dair İstanbul 9.Asliye Ceza Mahkemesinin 24/03/2010 tarihli ve 2010/3 esas, 2010/157 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 28/12/2012 gün ve 2012/18977/73992 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 28/01/2013 gün ve 2013/8303 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, sanığın hükümden önce 08/12/2007 tarihinde vefat ettiği anlaşıldığından 5237 sayılı Türk Ceza Kanununun 64.maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunduğunun gözetilmemesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309.maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden; İstanbul 9.Asliye Ceza Mahkemesi’nin 24/03/2010 gün ve 2010/3 esas 2010/157 sayılı kararının CMK’nın 309.maddesi uyarınca BOZULMASINA, aynı Kanun’un 309.maddesinin 4.fıkrasının (d) bendinin verdiği yetkiye dayanılarak, sanık hakkında açılan davanın, sanığın hükümden önce, 08/12/2007 tarihinde ölmüş olması nedeniyle 5237 sayılı TCK’nın 64 ve 5271 sayılı CMK’nın 223/8.maddeleri uyarınca DÜŞMESİNE, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25/02/2013 gününde oybirliğiyle karar verildi.
