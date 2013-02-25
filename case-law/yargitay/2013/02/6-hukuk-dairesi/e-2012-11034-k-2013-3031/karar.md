@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/11034 E. , 2013/3031 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Eşya alacağı
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı eşya alacağı davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kişisel eşyanın aynen iadesi veya bedelinin tahsili istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmesi üzerine hüküm davacı vekilince temyiz edilmiştir.
+4787 Sayılı Aile Mahkemelerinin Kuruluş Görev ve Yargılama usullerine dair Kanunun 4.maddesinde 4721 Sayılı Türk Medeni Kanunun ikinci kitabından üçüncü kısım hariç olmak üzere (TMK.118-395 md.) kaynaklanan bütün davaların Aile Mahkemesinde bakılacağı ve geçici 1. maddesi ile de daha önce açılan davaların da Aile Mahkemelerine devri gerektiği hükme bağlanmıştır.
+Kişisel eşyanın iadesi Türk Medeni Kanunun 226. maddesinde düzenlenmiş olup, davanın bu madde hükümlerine göre çözümlenmesi icap eder. Söz konusu madde Türk Medeni Kanununun 2. kitabında yer aldığından, davanın bağımsız Aile Mahkemesi bulunan yerlerde bağımsız Aile Mahkemesinde, bağımsız Aile Mahkemesi bulunmayan yerlerde ise Hakimler ve Savcılar Yüksek Kurulunca belirlenen Asliye Hukuk Mahkemesi'nde, Aile Mahkemesi sıfatı ile görülüp karara bağlanması gerekmektedir. Mahkemelerin görevi kamu düzenini ilgilendirdiğinden davanın Aile Mahkemesi sıfatı ile görülüp sonuçlandırılması gerekirken Asliye Hukuk Mahkemesi sıfatı ile görülüp sonuçlandırılması doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 25.02.2013 tarihinde oybirliğiyle karar verildi.
