@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/1268 E. , 2013/1777 K.
+
+"İçtihat Metni"Terk suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan beraatine dair ... Sulh Ceza Mahkemesinden verilen 28.07.2010 gün ve 2009/109 Esas, 2010/94 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdur vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, temyizin kapsamına, Resmî Gazete'nin 26.01.2013 gün ve 28540 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.02.2013 tarihinde oybirliğiyle karar verildi.
