@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/22636 E. , 2013/1917 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...’un yapılan yargılaması sonunda; atılı suçtan beraatine dair ... 1. Sulh Ceza Mahkemesinden verilen 20.03.2009 gün ve 2007/333 Esas, 2009/175 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan ... ve Çocuk Esirgeme Kurumu (SHÇEK) vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükmü usul ve kanuna uygun olduğundan, katılan ... ve Çocuk Esirgeme Kurumu (SHÇEK) vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 26.02.2013 tarihinde oybirliğiyle karar verildi.
