@@ -1,0 +1,13 @@
+(Kapatılan)19. Hukuk Dairesi 2013/810 E. , 2013/3600 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davacının dava dışı ... ile yapılan sözleşme kapsamında teminat amaçlı bono verdiğini, bononun bedel kısmının daha sonra doldurularak icra takibi yapıldığını belirterek icra takibine konu bono nedeniyle davacının borçlu olmadığının tespitine, bononun iptaline ve % 40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı ... , bonoyu borçtan ötürü ...'dan aldığını, ödenmediği için icra takibi yaptığını, sözleşmeye tanık olmadığını belirterek davanın reddine karar verilmesini istemiştir.
+Davalı ..., sözleşmeye göre davacının sorumlu olduğu vergi, elektrik, su, SGK vergi, ceza ve primlerin ödemediğini, Şefika Ongun'un talimatı ile ödenmeyen paralar için senedi doldurup ...'e ciro ederek verdiğini, sözleşmeye aykırı senet düzenlenmediğini belirterek davanın reddine karar verilmesini istemiştir.
+Mahkemece, toplanan delillere göre, davacı borçlunun ödeme emrine itiraz etmediği, takibin kesinleştiği, davacı borçlunun menfi tespit davası açmasında hukuki yararın olmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava icra takibinden sonra açılan menfi tespit davasıdır. İcra takibinin kesinleşmiş olması borçlunun İİK'nun 72.maddesine göre menfi tespit davası açmasına engel değildir. Başka bir anlatımla icra takibine itiraz etmemiş olan borçlunun menfi tespit davası açmasında hukuki yararı bulunduğunun kabulü gerekir. Yargıtay'ın uygulaması da bu yöndedir. ( Yargıtay 19 HD 17/05/2004 T.2003/8950-5704 sayılı kararı, M.Oskay-C.Koçak-A.Değnekli-A.Doğan İİK şerhi 2.cilt 1672-1673 sayfa; Yargıtay 13 HD 24/11/1986 T. 4796-5742 sayılı kararı-YKD 1987/7 s. 1048-1049-B.Kuru, Menfi Tespit Davası ve İstirdat Davası Ankara 2003, sayfa 37-38; Yargıtay 15 HD 27/10/1978, 2036-2071 (Yasa 1979/2 s.250) B.Kuru Menfi Tespit Davası ve İstirdat Davası, Ankara 2003 ayf 39-40)
+Kaldı ki somut olayda davacı borçluya gönderilen kambiyo senetlerine özgü ödeme emri tebliğ edilememiş ve böylece davacı açısından takibin kesinleştiğine dair bilgi ve belgeye rastlanılmamıştır. Mahkemece bu yönler gözetilmeksizin somut olaya uygun düşmeyen gerekçelerle yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 26.02.2013 gününde oybirliğiyle karar verildi.
