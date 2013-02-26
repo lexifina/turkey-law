@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/7939 E. , 2013/3586 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... ile davalı vek. Av. ... gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Dava, taraflar arasında barter işlem protokolüyle yapılan taşınmaz satış sözleşmesinin davalı tarafından ifa edilmediği iddiasına dayalı alacak istemine ilişkindir.
+Davalı vekili, davacının ... Barter AŞ. hesabındaki bakiyesinin hâlâ eksi (-) durumda olmasından dolayı sözleşmenin 2. maddesi uyarınca tapu devir işlemlerinin müvekkili tarafından gerçekleştirilmediğini, 222,000 USD bedelli ... çekinin imzalanıp verilmesinin ancak alışverişin yapıldığını belgeleyeceğini, ancak borcun müvekkiline ödendiği anlamına gelmeyeceğini, alıcının hesap bakiyesinin yeterli olmaması durumunda davacının borcunu ödemiş sayılmayacağını belirterek davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, sözleşme kapsamında 222,000 USD'nun davacının hesabından düşülerek ... İnternational AŞ. Hesabına geçtiğinin defter kayıtlarından anlaşıldığı gerekçesiyle davanın kabulüne karar verilmiş, hükmü davalı vekili temyiz etmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 990,00 TL. duruşma vekalet ücretinin davalıdan alınarak davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 26.02.2013 gününde oybirliğiyle karar verildi.
