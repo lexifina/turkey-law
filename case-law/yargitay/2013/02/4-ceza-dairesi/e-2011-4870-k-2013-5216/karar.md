@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2011/4870 E. , 2013/5216 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Genel güvenliğin kasten tehlikeye sokulması, 6136 sayılı Kanuna muhalefet
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine, temyiz dilekçesi içeriğine göre, tehdit suçundan temyiz yoluna başvurulmadığı kabul edilerek dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanığa yükletilen genel güvenliğin kasten tehlikeye sokulması ve 6136 sayılı Kanuna aykırılık eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemlerin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunlarda öngörülen suç tiplerine uyduğu,
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 06.07.2010 tarih ve 8- 51/162 sayılı kararında belirtildiği üzere; sanığın, mağdur ...'ın işyerine doğru tabancayla ateş ateş etme eyleminin hukuki anlamda tek fiil olduğu ve tek fiil ile hem silahlı tehdit hem de genel güvenliği tehlikeye sokma suçunun meydana geldiği, 5237 sayılı TCK'nın 44. maddesi gereğince daha ağır cezayı gerektiren 5237 sayılı TCK'nın 106/2-a maddesinde tanımlanan silahlı tehdit suçundan cezalandırılması ile yetinilmesi gerekirken, “sanığın eyleminin ayrıca silah ile tehdit suçunu oluşturmadığı ve eylemin kül halinde genel güvenliği tehlikeye sokmak suçunun içinde eridiği” biçimindeki yasal ve yerinde olmayan gerekçeyle tehdit suçundan dolayı hüküm kurulmasına yer olmadığına dair karar verilmiş ise de aleyhe temyiz olmadığından bozma yapılamayacağı anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak,
+5237 sayılı TCK'nın 53/1-(c) bendinde yer alan hak yoksunluğunun süresi ve kapsamı açısından anılan Kanun maddesinin 3. fıkrası hükmünün gözetilmemesi,
+Kanuna aykırı, sanık ...'ın temyiz iddiaları bu nedenle yerinde ise de, bu aykırılık, yeniden duruşma yapılmasına gerek olmaksızın düzeltilebilir nitelikte bir yanılgı olduğundan, temyiz edilen kararın açıklanan noktasının tebliğnameye uygun olarak, 5237 sayılı TCK'nın 53/1-(c) bendinde yer alan hak yoksunluğunun sanığın kendi altsoyu üzerindekilerle sınırlı olmak üzere koşullu salıverilme tarihine kadar uygulanması biçiminde DÜZELTİLMESİ ve başkaca yönleri Kanuna uygun bulunan hükümlerin, bu bağlamda ONANMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 26/02/2013 tarihinde oybirliğiyle karar verildi.
