@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2012/17534 E. , 2013/3094 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının reddine dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi davacılar vekili tarafından verilen dilekçe ile istenilmiş olmakla duruşma için belirlenen 26.02.2013 günü temyiz eden davacılar vekili Av....'nın yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden aleyhine temyiz olunan davalı idare vekilinin yokluğunda duruşmaya başlanarak davacılar vekilinin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, davaya bakmanın idari yargının görevi dahilinde olduğu kabul edilerek, dava dilekçesinin görev yönünden reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelerden; davacıların 2389 parsel sayılı taşınmazdaki toplam 3841 m²'lik hissesinin 3194 sayılı İmar Kanununun 18. maddesi uyarınca düzenlemeye alınarak, 1142 m² İmar Düzenleme Ortaklık Payı kesildiği, davacılara imar parsellerinden 1767 m² hisse verilmesinden sonra, 932 m²'lik payın ise ... Belediye Encümeninin 18.06.1991 tarihli kararına istinaden bedelsiz olarak tapudan terkin edildiği anlaşılmıştır.
+Bu durumda; davacıların imar uygulaması sırasında İmar Düzenleme Ortaklık Payı dışında kalan 932 m²'lik hissesinin herhangi bir karşılık verilmeksizin, bedelsiz olarak tapudan terkinine ilişkin işlemin, 3194 sayılı İmar Kanununun 17/son maddesi hükmü ve 11.02.1959 gün ve 17/15 sayılı İçtihadı Birleştirme Kararı uyarınca, davaya bakmanın adli yargının görevi dahilinde olduğu gözetilerek, işin esasına girilip talep hakkında bir karar verilmesi gerekirken, yasal olmayan gerekçelerle dava dilekçesinin görev yönünden reddine karar verilmesi,
+Doğru görülmemiştir.
+Davacılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle HUMK’nun 428.maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davacılar yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 990,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, karar düzeltme yolu kapalı olmak üzere 26.02.2013 gününde oybirliğiyle karar verildi.
