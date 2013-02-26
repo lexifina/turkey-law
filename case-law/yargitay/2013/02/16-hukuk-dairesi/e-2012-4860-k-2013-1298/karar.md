@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2012/4860 E. , 2013/1298 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 28.12.2001 tarihli geri çevirme kararı ile çekişmeli 594, 595, 598, 599, 600, 730, 731 ve 732 parsel sayılı taşınmazların bulunduğu yerde yapılan Toprak Tevzi çalışmaları sırasında, belirtilen parsellerin 28 ada 2 sayılı tevzi parseli içinde kaldıkları anlaşıldığından 28 ada 2 sayılı tevzi parseline ait belirtmelik tutanakları, tablendikatif ve eklerinin dairesinden getirtilerek dosya içine konulması, bulunmaması halinde bulunmama nedeninin açıklığa kavuşturulması istenildiği halde, tevzi haritasının gönderilmesi ile yetinilmiş, belirtmelik tutanağı ve tablendikatif getirtilmemiştir. Bu nedenle 28 ada 2 sayılı tevzi parseline ait belirtmelik tutanağı, tablendikatif ve eklerinin dairesinden getirtilerek dosya içine konulması, bulunamamaları halinde bulunmama nedenlerinin açıklığa kavuşturulması, geri çevirme kararı gereğinin bir daha geri çevirmeye meydan vermeyecek şekilde titizlikle yerine getirilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 26.02.2013 gününde oybirliği ile karar verildi.
