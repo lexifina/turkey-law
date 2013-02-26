@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/14639 E. , 2013/2643 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Tebligat Yasasının 4829 Sayılı Yasa ile değişik 28.maddesinde, adresi meçhul olanlara tebligatın ilanen yapılacağı, tebliği çıkaran merciin muhatabın adresini resmi veya hususi müesseselerle dairelerden gerekli gördüklerine soracağı ve zabıta vasıtasıyla tahkik ve tespit ettireceği; Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 48. maddesinde ise kendisine tebligat yapılamayan, tebliğ memuru tarafından adresi tespit edilemeyen, adres kayıt sisteminde de yerleşim yeri adresi bulunmayan kişinin adresinin tespiti için tebligatı çıkaran merci tarafından adres araştırması yapılacağı, tebligatı çıkaran merciin muhatabın adresini öncelikle resmi veya özel kurum ve dairelerden bunlardan sonuç alınamadığı takdirde kolluk vasıtasıyla araştırılacağı ve tespit ettirileceği, yapılan araştırmalara rağmen adresin tespit edilememesi halinde adresin meçhul sayılacağı hükme bağlanmış olup, bu düzenlemeler karşısında davalıların adresi yeterince araştırılmadan ve ilanen tebligatın başvurulacak son çare olduğu hükmü dikkate alınmadan, ayrıca ... tarafından 24.01.2006 tarihli dilekçede adres bildirilmiş olmasına rağmen, davalılar ... ve ...'a mahkeme kararının ilan yoluyla tebliğ işlemini geçerli kabul etmek mümkün değildir. Açıklanan nedenlerle, mahkeme kararı ve davacının temyiz dilekçesinin adı geçen davalılara usulünce tebliğ edilerek temyiz ve cevap sürelerinin beklenmesinden,
+2-Bilirkişi kurulu tarafından münavebeye alınan buğday, buğday samanı, arpa ve arpa samanının kuru şartlarda 2005 yılı itibarıyla dekar başına ortalama verimini, üretim giderleri çizelgesini (tüm harcama kalemlerini açıklayan) ve kilogram başına toptan satış fiyatlarını gösterir veri cetvelinin gıda, tarım ve hayvancılık ilçe müdürlüğünden getirtilerek dosyaya konulmasından,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 26.02.2013 gününde oybirliğiyle karar verildi.
