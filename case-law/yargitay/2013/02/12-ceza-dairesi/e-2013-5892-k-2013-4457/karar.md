@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/5892 E. , 2013/4457 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 1) Sanık ... hakkında: 765 sayılı TCK’nın 455/1-son, 647 sayılı Kanunun 6. maddeleri gereğince mahkumiyet,
+2) Sanıklar ... ve ... haklarında beraat
+
+Taksirle öldürme suçundan sanık ...’nin mahkûmiyetine, sanıklar ... ve ... beraatlerine ilişkin hükümler sanıklar müdafileri tarafından temyiz edilmekle ve 06.05.2001 tarihli temyiz isteminin reddine ilişkin kararda sanıklar ... ve ... müdafinin 24.03.2011 ve 06.05.2011 havale tarihli temyiz istemine ilişkin her iki dilekçesinin değerlendirilerek temyiz isteminin reddine karar verildiği, bu kararın usulüne uygun olarak sanıklar müdafine tebliğine rağmen temyiz isteminde bulunulmadığı anlaşılmakla sanık ... hakkında kurulan mahkumiyet hükmü ile sınırlı olarak yapılan inceleme sonunda gereği düşünüldü:
+Sanık ...'ye isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 765 sayılı TCK’nın 455/1. maddesinde yaptırıma bağlanmış olup, anılan suç aynı Kanunun 102/4. maddesi uyarınca 5 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 104/2. maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 08.10.2003 tarihinden itibaren 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımı inceleme tarihinden önce gerçekleşmiş olmakla, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 765 sayılı TCK’nın 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince kamu davasının isteme uygun olarak DÜŞMESİNE, 26.02.2013 tarihinde oybirliği ile karar verildi.
