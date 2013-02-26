@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2012/3525 E. , 2013/3307 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Davacı, icra takibine yapılan itirazın iptali ile takibin devamına ve icra inkar tazminatına hükmedilmesine karar verilmesini istemiştir.
+Mahkeme, ilâmında belirtildiği şekilde isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava; haksız olarak çekilen ölüm aylıklarının fer'ileriyle birlikte tahsili için borçlu aleyhine girişilen icra takibine, borçlunun vaki itirazının iptali ile, icra takibinin devamı ve borçlunun icra inkar tazminatı ile sorumlu tutulması istemine ilişkin olup, takip konusu asıl alacağın likit, yani, belirgin olması, başka bir anlatımla, ölenin hesabından haksız yere çekilen aylıklar için herhangi bir hesaplamaya gerek olmaksızın yalnız başına borç miktarını bilebilecek durumda olması karşısında, borçlunun, takibe konu asıl alacak üzerinden hesaplanacak icra inkar tazminatı ile sorumlu tutulmasına karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde icra inkar tazminatına yönelik istemin reddine karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi, yeniden yargılama yapılmasını gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ:Temyiz edilen hükmün üçüncü paragrafında yazılı “İcra inkar tazminatı talebinin reddine” cümlesi silinerek, yerine, “Takibe konu asıl alacak üzerinden %40 oranında hesaplanan 12.205,15-TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine” cümlesinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, 26.02.2013 gününde oybirliğiyle karar verildi.
