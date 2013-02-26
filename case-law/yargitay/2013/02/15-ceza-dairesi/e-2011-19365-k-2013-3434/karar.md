@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2011/19365 E. , 2013/3434 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet Nedeniyle Güveni Kötüye Kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi,failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın, müştekinin işyerinde şoför olarak işe başladığı, kalacak yeri bulunmadığını belirttiği, bunun üzerine müştekinin, kamyonda ya da restaurantta kalabileceğini söylediği, kamyonun anahtarını sanığa verdiği, ertesi gün olduğunda ...plaka sayılı kamyonun park edilen yerde olmadığının görüldüğü, aracın yaklaşık olarak bir ay sonra İstanbul ilinde terk edilmiş, jantları alınmış ve hasarlı olarak bulunduğu, sanık, kum götürmek üzere yola çıktıktan sonra alkollü olarak araç kullanması nedeniyle aracın bağlandığını belirttiği, müştekinin, bu iddiaları doğrulamadığı, işçi olarak çalışan sanığın kendisine teslim edilen araca yönelik olarak hizmet nedeniyle güveni kötüye kullanmak suçunu işlediğinin iddia edildiği olayda, resmi olarak trafik tarafından bağlanan aracın otoparklara çekileceği dikkate alınarak sanık savunmasının yerinde olmadığı, müştekinin da, aracı bir yere göndermediğini belirttiği, böylece sanığın, şoförlüğünü yaptığı aracı kaçırıp götürdüğü anlaşıldığından, mahkumiyete yönelik mahkemenin kararında bir isabetsizlik bulunmamıştır.
+Dosya içerisindeki adli sicil kaydına göre tekerrüre esas mahkumiyeti bulunan sanık hakkında 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmemesi, aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazlarının reddiyle hükmün ONANMASINA, 26/02/2013 gününde oybirliğiyle karar verildi.
