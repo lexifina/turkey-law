@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/9748 E. , 2013/1888 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 2. Asliye Ceza Mahkemesinden verilen 13.03.2008 gün ve 2007/446 Esas, 2008/135 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yokluklarında verilen hükmün katılanlar ... ve ...'e tebliğ edildiğine dair belge dosyada bulunmadığından varsa eklenmesi, aksi halde gerekçeli kararın adı geçenlere tebliği ile alındı belgesinin ve verildiği taktirde temyiz ve cevap dilekçeleri dosya içerisine konulduktan sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.02.2013 tarihinde oybirliğiyle karar verildi.
