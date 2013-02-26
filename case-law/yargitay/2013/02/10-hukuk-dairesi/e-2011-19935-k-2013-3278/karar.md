@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/19935 E. , 2013/3278 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... Tic. A.Ş. adına Av. ... 2-... Tic. Ltd. Şti. arasındaki dava hakkında ... 5. İş Mahkemesinden verilen 30.06.2011 günlü ve 2010/305-2011/454 sayılı hükmün, davacı ve davalılardan ... Tic. A.Ş. avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+İş kazası sonucu Kurum tarafından yapılan soruşturma neticesinde düzenlenen müfettiş raporu ile sigortalıya gelir bağlanmasına ilişkin gelir bağlama kararı davacı Kurumdan celbedilerek eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum ile davalı ... Tic. A.Ş. vekillerinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 26.02.2013gününde oybirliğiyle karar verildi.
