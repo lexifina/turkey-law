@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2012/20132 E. , 2013/2994 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK(TÜKETİCİ) MAHKEMESİ
+
+Dava dilekçesinde 313.169,00 TL alacağın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne dair verilen hükmün temyiz incelemesinin duruşmalı olarak yapılması davalılar vekili tarafından istenilmekle; taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalılar vek.Av. ... geldi. Davacılar ve vekilleri gelmedi. Gelen vekilin sözlü açıklamaları dinlendikten sonra işin incelenerek karara bağlanması için 26.02.2013 gününe bırakılması uygun görüldüğünden, belli günde dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü.
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 16.742,00 TL bakiye temyiz harcının temyiz edene yükletilmesine, 26.02.2013 tarihinde oybirliğiyle karar verildi.
