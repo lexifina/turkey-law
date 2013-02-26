@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5516 E. , 2013/1320 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden taraftan gelen olmadı. Aleyhine temyiz istenilen ... vekili Avukat ... geldi. Gelen tarafın yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+5602 sayılı Yasa uyarınca yapılan kadastro sırasında Bahçe Köyü 565 parsel sayılı 108,750 metrekare yüzölçümündeki taşınmaz tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu ...adına tespit edilmiştir. Davacı ... temsilcisi tutanağa itiraz yoluyla tapu kaydı ve tespit dayanağı tapu kaydının çekişmeli taşınmaza uymadığı iddasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli parselin davacı ... adına tesciline karar verilmiş; hüküm, davalı ... vekili ile davalılar ... Karalar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 990.00 TL vekalet ücretinin temyiz eden davalılardan alınarak, duruşmada kendisini vekil ile temsil ettiren davacı Hazineye verilmesine, 26.02.2013 gününde oybirliği ile karar verildi.
