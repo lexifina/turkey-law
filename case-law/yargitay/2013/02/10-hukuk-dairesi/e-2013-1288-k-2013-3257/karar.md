@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/1288 E. , 2013/3257 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... 2-... adına Av. ... Özgün 3-... Sig. A.Ş. adına Av. ... 4-... ... İl Müd. adına Av. ... arasındaki dava hakkında ... İş Mahkemesinden verilen 05.10.2012 günlü ve 2012/83-2012/296 sayılı hükmün, davalı ... Müd. ile ... ve ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabî hükmün, aleyhine hüküm kurulan ... Sigorta A.Ş. vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesince) Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 26.02.2013 gününde oybirliğiyle karar verildi.
