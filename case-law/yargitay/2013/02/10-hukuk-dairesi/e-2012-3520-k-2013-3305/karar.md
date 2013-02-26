@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/3520 E. , 2013/3305 K.
+
+"İçtihat Metni"... adına Av.... ile ... arasında görülmekte olan dava hakkında ... 12. İş Mahkemesi tarafından verilen 17.10.2011 günlü ve 2008/838-2011/790 sayılı hükmün temyizen incelenmesi davacı ... Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün davalı ...'a tebliğinde yalnızca gazete ilanıyla tebliğ yapılmış olduğu anlaşılmaktadır.
+Mahkemece, gıyabi hükmün; öncelikle, davalı ...'a 6099 sayılı Yasa ile değişik 7201 sayılı Tebligat Kanununun 10. maddesi gereği, adres kayıt sistemindeki adresine tebliğ edilerek, davalının adres kayıt sisteminde kayıtlı adreslerinin bulunmaması halinde ise mahkeme gazete ilanının ilan tahtasına asılması yoluyla da ilan edilmesi gerekmekte olup, 7201 sayılı Yasanın 29. maddesinde belirtilen bu husus yerine getirilerek noksan kalan bu askı ilanının yapılması, bunu gösterir tutanak düzenlenmesi, Tebligat Nizamnamesinin 47 ve 49. maddelerinde öngörülen süreler geçtikten, dosyanın Yargıtay incelemesine gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 26.02.2013 gününde oy birliğiyle karar verildi.
