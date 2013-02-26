@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/7259 E. , 2013/1713 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 19.02.2013 günü belirlenen saatte temyiz eden ....İl Müdürlüğü vekili Av. ... geldi. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü:
+Dava, elektrik aboneliği sözleşmesinden kaynaklanan ve istenen miktarda borçlu olmadığının tespiti ile ödenen bedelin istirdadı istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine ve özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre davalı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile kararın ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davalı taraftan, alınmasına, 26.02.2013 gününde oybirliği ile karar verildi.
