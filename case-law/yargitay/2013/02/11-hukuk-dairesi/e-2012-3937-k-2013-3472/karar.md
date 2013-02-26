@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/3937 E. , 2013/3472 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 4. Asliye Hukuk Mahkemesi’nce verilen 22.09.2011 tarih ve 2010/167-2011/403 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının, müvekkilinden para tahsil ettiğini, geri vermediğini, tahsili için yabancı mahkemede açılan alacak davanın kabul edildiğini ileri sürerek, Federal ... Cumhuriyet...Asliye Hukuk Mahkemesi'nin 5 O 1249/06 numaralı kararın tenfizine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, toplanan kanıtlar ve tüm dosya kapsamına göre, davaya dayanak mahkeme kararının davalı tarafa usulüne uygun olarak ... vasıtası ile tebliğ edilmediği, bu kapsamda MÖHUK 53. maddesinde belirtilen şekilde kesinleşmiş bir kararın bulunmadığı gerekçesi ile davanın REDDİNE karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, yabancı mahkeme kararının tenfizi istemine ilişkin olup, mahkemece, tenfizi istenilen kararın Türkiye ile ... arasında 28.04.1972 tarihinde yürürlüğe giren 1965 tarihli Adli Yardımlaşmaya İlişkin Lahey Sözleşmesi hükümleri kapsamında, ... vasıtası ile tebliğ edilmediği, dolayısı ile kararın usulünce kesinleşmediği, kesinleşmeyen yabancı mahkeme kararının tenfizinin mümkün bulunmadığı gerekçesiyle yazılı şekilde hüküm tesis edilmiştir.
+Oysa, davaya konu ... ... Asliye Hukuk Mahkemesi'nin yapmış olduğu yargılamada davalıyı ...'da bulunan vekili Av. ...ın temsil ettiği ve kararın ....2008 tarihinde adı geçen vekile tebliğ edildiği ve mahkeme karar başlığında da bu vekilin adının yazılı olduğu dosya içindeki karar tercümesinden anlaşılmaktadır. Bu durumda tenfizi istenen mahkeme kararı usulüne uygun olarak davalının ...'daki vekiline tebliğ edilmiş ve süresinde yasal yollara başvurulmadan kesinleşmiş bulunmasına göre, mahkemece tenfize konu kararın kesinleşmediği gerekçesi ile davanın reddine karar verilmesi doğru olmamıştır.
+SONUÇ: Yukarıdaki bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz eden davacıya iadesine, ....02.2013 tarihinde oybirliğiyle karar verildi.
