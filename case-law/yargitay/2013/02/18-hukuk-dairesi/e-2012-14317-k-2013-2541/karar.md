@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/14317 E. , 2013/2541 K.
+
+"İçtihat Metni" MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, itirazın iptali ve icra inkar tazminatı istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Oda üyesinin ödemede geciktiği günler için ödemekle yükümlü bulunduğu gecikme tazminatının başlangıç gününün açıkça saptanmış olması gerekir. Dava konusu üyelik aidatını oluşturan Oda yönetim kurulu kararının kendisine tebliğ edildiği ya da başka bir biçimde borcunu öğrendiği tarih, bu da yoksa hakkında açılan icra takibi nedeniyle ödeme emrinin tebliğ edildiği tarih esas alınmalıdır. Mahkemece, yukarıdaki esaslar dikkate alınarak davalının aidat borcunu öğrendiği günün açıkça belirlenmesi, icra takibinden önce öğrenmediği saptandığında gecikme tazminatının ödeme emrinin tebliğinden itibaren başlatılması gerekirken, bu konuda yeterli inceleme ve araştırma yapılmadan borcun ait olduğu aydan itibaren gecikme tazminatının hesaplanıp buna göre hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 26.02.2013 gününde oybirliğiyle karar verildi.
