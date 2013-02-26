@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/1623 E. , 2013/1907 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...’ün yapılan yargılaması sonunda; atılı suçtan beraatine dair ... 5. Asliye Ceza Mahkemesinden verilen 13.09.2011 gün ve 2011/274 Esas, 2011/342 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Suç tarihinde nüfus kayıt örneğine göre 17 yaş içerisinde bulunan mağdurenin soruşturma ve kovuşturma aşamasındaki beyanlarında sanıktan şikâyetçi olmadığı halde, mağdure vekilinin talebi üzerine kanuna aykırı olarak verilen katılma kararı hükmü temyiz hakkı vermeyeceğinden, mağdure vekilinin temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 26.02.2013 tarihinde oybirliğiyle karar verildi.
