@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2012/12483 E. , 2013/1940 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, dava dilekçesi ile ... Köyünde 5304 sayılı Kanun ile değişik 3402 sayılı Kanun hükümlerine göre yapılan kadastro çalışmalarında orman alanlarının kısmî ilâna çıkartıldığını, ... Köyü sınırları içinde bulunan, dilekçeye ekli paftada (D11) nolu işaretli alanın orman sayılan yerlerden olduğu halde orman sınırları dışında bırakıldığını ileri sürerek, bu alanın orman niteliğiyle Hazine adına tescilini istemiştir. Dava konusu taşınmazlar, kadastro müdürlüğünce davalı olarak tespit edilerek tutanakları mahkemeye gönderildikten sonra yapılan yargılama sonunda mahkemece; davanın kabulü ile çekişmeli 366 ada 1 nolu parselin (1B) ile gösterilen, 366 ada 2 nolu parselin (2B) ile gösterilen bölümlerinin orman sayılan yerlerden olduğu gerekçesiyle orman niteliği ile Hazine adına tesciline, 366 ada 1 nolu parselin (1A) ile gösterilen bölümünün ... adına, 366 ada 2 nolu parselin (2A) ile gösterilen bölümünün ... adına tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından taşınmazın davaya konu edilmeyen (1A) ve (2A) ile gösterilen bölümlere yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu, 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. maddesi hükümlerine göre yapılmış, çekişmeli taşınmazlar orman sınırları dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve taleple bağlı kalınarak hüküm kurulduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 26/02/2013 gününde oybirliği ile karar verildi.
