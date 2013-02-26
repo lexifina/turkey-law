@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/15834 E. , 2013/3129 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun resmi belgede sahteciliği
+HÜKÜM : Beraat
+
+Sanıklardan ...'in gerekçeli karar başlığında yanlış yazılan soyadının nüfus kayıt örneğine göre mahallinde düzeltilmesi mümkün görülmüştür.
+Sanıklardan ...'in 07.01.2006 tarihinde hükümden önce vefat ettiği gözetilmeden yazılı şekilde hüküm kurulması, yasaya aykırı,
+UYAP sisteminden alınan güncellenmiş nüfus kayıt örneğinden sanık ...'ın 31.12.2008 tarihinde vefat ettiği anlaşıldığından, kamu davasının 5237 sayılı TCK.nun 64. maddesi uyarınca düşürülmesinde zorunluluk bulunması,
+Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında ise, 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanıklara yüklenen “memurun resmi belgede sahteciliği” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/3. maddesinde öngörülen asli zamanaşımının, kesici son işlem olan sorgularının yapıldığı 08.11.2001, 21.09.2001, 20.12.2001, 31.01.2002 ve 04.01.2003 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılanlar vekilinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar ... ve ... hakkındaki kamu davasının 5237 sayılı TCK.nun 64. maddesi, diğer sanıklar hakkındaki kamu davasının ise gerçekleşen asli zamanaşımı nedeniyle 765 sayılı TCK’nun 102/3 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 26.02.2013 gününde oybirliği ile karar verildi.
