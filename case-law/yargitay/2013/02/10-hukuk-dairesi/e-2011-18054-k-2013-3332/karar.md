@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2011/18054 E. , 2013/3332 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı ...Ş. avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere göre aşağıdaki bent dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-2918 sayılı Karayolları Trafik Kanununun 98, 99 ve 108. maddeleri ile 03.05.1997 gün ve 22978 sayılı Resmi Gazetede yayımlanan Karayolları Trafik Garanti Fonu Yönetmeliğinin 12, 13 ve 14. maddelerinde yazılı şekilde sigorta şirketine başvurulduğu halde gerekli ödeme yapılmamışsa başvuru tarihinden itibaren 8 işgünü geçtikten sonra sigorta şirketinin temerrüde düştüğünün kabulü gerekir. Gerekli belgeler ibraz edilmemişse sigorta şirketinin temerrüdünden bahsedilemez. Somut olayda da, sigorta şirketi yönünden, faiz başlangıcı olarak dava tarihinin esas alınması gerektiği gözetilmeksizin, onay ve ödeme tarihinden itibaren faize karar verilmiş olması,
+Bununla birlikte Davalı ... Şirketinin, zorunlu mali mesuliyet sigortası kapsamında Kurumun rücu alacağından sorumluluğu; poliçede yazılı sorumluluk limiti ile sınırlı olmasına, bu bağlamda ilam harcı, avukatlık parası ve yargılama giderlerinden yükümlüğünün de poliçe limitiyle orantılı bulunmasına karşın, aksinin kabulü ile davalı ... şirketinin poliçe limitini aşar biçimde yargılama giderlerinden sorumluluğuna hükmedilmiş olması; usûl ve yasaya aykırı olup, bozma nedenleridir.
+Ne var ki; bu aykırılıkların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi gereği, Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hüküm fıkrasının birinci paragrafında yazılı “poliçe limiti ile sınırlı” sözcüklerinden sonra gelmek üzere, “ve dava tarihinden itibaren hesaplanacak yasal faiz ile sorumlu” sözcüklerinin yazılmasına, 2., 3. ve 4. paragrafında “davalılardan” sözcüğünden sonra gelmek üzere “(davalı ... şirketinin police limitiyle orantılı olarak sorumlu olmak üzere)” sözcüklerinin eklenmesine ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalı ... şirketinden alınmasına, 26.02.2013 gününde oybirliğiyle karar verildi.
