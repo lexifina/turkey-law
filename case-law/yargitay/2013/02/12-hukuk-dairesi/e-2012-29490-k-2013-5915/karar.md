@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2012/29490 E. , 2013/5915 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Tavşanlı İcra Hukuk Mahkemesi
+TARİHİ : 24/09/2012
+NUMARASI : 2012/76-2012/148
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+65 Yaşını Doldurmuş Muhtaç, Güçsüz ve Kimsesiz Türk Vatandaşlarına Aylık Bağlanması Hakkındaki 2022 Sayılı Kanuna göre bağlanmış aylıklar, bu kanunun salt başlığındaki anlatımla dahi belirgin amacı nedeniyle İİK.nun 82. maddesinin 1. fıkrasının 10. bendinde yazılı maaşlar niteliğindedir. Sözcüklere dar ve sınırlı bir anlam vererek, devletin ve aracı olarak görevlendirilen T.C Emekli Sandığı'nın bir "Muavenet sandığı veya cemiyet" niteliğinde olmadıklarına ve bu nedenle bu aylıkların İİK.nun 82/1-10. bendi kapsamına giremeyeceğini düşünmek amaçsal yorum önceliği ilkesi ile bağdaşmaz. Önemli olan, bu aylığı hangi kuruluşun bağladığı değil, niçin bağladığıdır. Karar tarihi itibarı ile bu aylıklar için, benzeri yasaların aksine, 2022 sayılı Yasada özel bir haczedilmezlik kuralının öngörülmemiş olması, aksinin öngörüldüğüne değil, aynı doğrultuda bir genel hükmün varlığına bağlanmalıdır.
+Kaldıki Dairenin bu yöndeki görüşü, karar tarihinden sonra 3294 sayılı Sosyal Yardımlaşma ve Dayanışmayı Teşvik Kanununda 6353 sayılı kanun ile yapılan değişiklik ile eklenen Ek Madde 2 ile “65 Yaşını Doldurmuş Muhtaç, Güçsüz ve Kimsesiz Türk Vatandaşlarına Aylık Bağlanması Hakkında Kanun gereğince verilen yaşlılık ve özürlü aylıkları, kişinin rızası olsa bile haczedilemez, başkasına devir ve temlik edilemez” hükmü getirilerek yasal mevzuatta da açıkça belirtilmiştir. O halde mahkemece borçlunun 2022 sayılı Kanuna göre bağlanmış aylığı üzerine konulan haczin kaldırılmasına karar verilmesi gerekirken istemin tümden reddi isabetsizdir.
+SONUÇ : Borçlu temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26/02/2013 gününde oybirliğiyle karar verildi.
