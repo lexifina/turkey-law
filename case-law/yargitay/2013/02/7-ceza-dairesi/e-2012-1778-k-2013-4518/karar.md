@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2012/1778 E. , 2013/4518 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5187 sayılı kanuna muhalefet
+HÜKÜM : Süresinde davanın açılmaması nedeniyle düşürülmesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç ve karar tarihi itibariyle yürürlükte bulunan 5187 sayılı Basın Yasasının 26. maddesinde "Basılmış eserler yoluyla işlenen veya bu kanunda öngörülen diğer suçlarla ilgili ceza davalarının günlük süreli yayınlar yönünden iki ay, diğer basılmış eserler yönünden dört ay içinde açılması zorunludur. Bu süreler basılmış eserlerin Cumhuriyet Başsavcılığına teslim edildiği tarihten başlar. Basılmış eserlerin Cumhuriyet Başsavcılığına teslim edilmemesi halinde yukarıdaki sürelerin başlama tarihi, suçu oluşturan fiilin Cumhuriyet Başsavcılığı tarafından öğrenildiği tarihtir."
+5271 sayılı CMK.nun 175/1. maddesinde "İddianamenin kabulüyle,kamu davası açılmış olur ve kovuşturma evresi başlar" düzenlemesi ile birlikte aynı yasanın 174.maddesinde; Mahkeme tarafından,iddianamenin ve soruşturma evrakının verildiği tarihten itibaren onbeş gün içinde iddianamenin iade veya kabulüne karar verileceği, anılan maddenin 3.fıkrasında 15 gün içinde iade edilmeyen iddianamenin kabul edilmiş sayılacağı öngörülmüştür.
+Dosya kapsamına göre; günlük süreli yayınlarda hak düşürücü nitelikte olan iki aylık sürenin,Cumhuriyet Başsavcılığına teslimine ilişkin belge bulunmaması nedeniyle, Eyüp Cumhuriyet Başsavcılığına şikayette bulunulan 29.01.2009 tarihinde başladığı, mahkemeye sevk edildiği 20.03.2009 tarihinden sonra 16.04.2009 tarihinde iddianamenin kabulüne karar verilmişse de iddianamenin mahkemeye sevkinden itibaren 15 gün sonunda kabul edilmiş sayılacağından asıl kabul tarihinin 05.04.2009 olduğu iki aylık sürenin bu tarihten önce sona erdiğinin anlaşılması karşısında, katılanlar vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.09.2013 tarihinde karar verildi.
