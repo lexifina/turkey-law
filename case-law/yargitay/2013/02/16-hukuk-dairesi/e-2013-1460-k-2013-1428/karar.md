@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/1460 E. , 2013/1428 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Ortayazı Köyü 109 ada 42 parsel sayılı 14.356,30 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı Rıfat Özkaya adına; aynı sebepler nedeniyle, 109 ada 43 parsel sayılı 3.612,83 m2 yüzölçümündeki taşınmaz davalı ... adına, 109 ada 44 parsel sayılı 443,51 m2 yüzölçümündeki taşınmaz ise davalı ... adına tespit edilmiştir. Davacı Hazine taşınmazların kaçak ve yitik kişilerden kaldığı, 1936 yılı umumi tahririnde Hazine adına kayıtlı bulunduğu ve devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların mera olarak sınırlandırılmasına ve mera özel siciline yazılmasına karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.02.2013 gününde oybirliği ile karar verildi.
