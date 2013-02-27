@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2010/6571 E. , 2013/4844 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1072 sayılı yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-) Dava konusu elkonulan kağıt parçalama makinesinin emniyet kumar masası uzmanı, makine mühendisi ve hukukçudan oluşan üç kişilik bilirkişi heyetine incelettirilerek 1072 sayılı yasa kapsamına giren, rulet, tilt, langırt veya benzeri baht ve talihe bağlı veya maharet isteyen, otomatik, yarı otomatik el veya ayakla kullanılan oyun alet veya makineleri ile benzerlerinden olup olmadığı tespit edildikten sonra oluşacak sonuca göre karar verilmesi gerekirken, yetersiz bilirkişi raporu esas alınarak karar verilmesi,
+2-) Olaya suç tarihinde yürürlükte bulunan 1072 sayılı Kanun ile suç tarihinden sonra 08.02.2008 tarih ve 26781 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5728 sayılı Yasa ile değişik 1072 sayılı Kanunun ilgili bütün hükümleri uygulanarak elde edilecek sonuçların birbiriyle karşılaştırılması ve karar yerinde tartışılması suretiyle lehe olan yasanın belirlenmesi ve sonucuna göre hüküm kurulması gerekirken, bu husus tartışılmadan yazılı şekilde hüküm tesisi,
+3-) 5728 sayılı Kanunun 325.maddesiyle 1072 sayılı Kanunun 2.maddesi yeniden düzenlenmiş olup, yeni düzenlemede işyerinin kapatılması cezasına yer verilmediği düşünülmeden, suçun işlendiği yer olan ... Caddesi ... Spor Derneğinin 5253 sayılı Dernekler Kanununun 2/b maddesine göre derneğin yönetim faaliyetlerinin yürütüldüğü yerleşim yeri olması ve bu yönüyle iş yeri olarak değerlendirilemeyeceğinden, derneğin faaliyetten men ve kapatılmasının 4721 sayılı Türk Medeni Kanununun 89. ve devamı maddelerine tabi olduğu halde, 1072 sayılı kanunun 2/2 maddesi uyarınca söz konusu derneğin bir daha açılmamak üzere kapatılmasına karar verilmesi,
+Yasaya aykırı, sanık ... müdafii ve sanık ...’in temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte olan 1412 sayılı CMUK.nun 321.maddesi uyarınca hükmün BOZULMASINA, 27.02.2013 günü oybirliğiyle karar verildi.
