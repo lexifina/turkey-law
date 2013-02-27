@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2013/2219 E. , 2013/3449 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 21/09/2011 gününde verilen dilekçe ile alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 22/11/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava; hızlı tren yolu projesi kapsamındaki "yer altı geçidi"nin yapımı sırasında davacı ... Belediyesinin sorumluluk sahasında bulunan .... Caddesine verilen zararın tahsili istemine ilişkindir.
+Yerel mahkemece, zarar kanıtlanamadığından davanın reddine dair verilen karar, davacı tarafından temyiz edilmiştir.
+Davanın, davalı....'nın hızlı tren yolu yapımı sırasında gerekli güvenlik önlemini almamak ve gerekli denetim yapmamak hukuksal nedenine dayandırıldığı anlaşılmaktadır. Yol yapımı kapsamında hızlı Tren yolu yapımı, iyileştirilmesi ve bu kapsamdaki işlerin denetlenmesi ...nın kamu hizmeti kapsamındaki görevleri arasında olup, bu görevin hiç veya gereği gibi yerine getirilmemesi hizmet kusuru niteliğindedir. İdare'nin işlemi ya da eylemi nedeni ile doğan zararlardan dolayı; İdari Yargılama Usulü Yasası'nın 2/1 -b maddesi gereğince İdare'ye karşı, idari yargı yerinde tam yargı davası açılması gerekir. Görev sorunu, açıkça veya hiç ileri sürülmese de kendiliğinden dikkate alınır. Yerel mahkemece anılan davalı yönünden yargı yolu bakımından dava dilekçesinin reddine karar verilmesi gerekirken yazılı gerekçe ile karar verilmiş olması doğru değildir. Bu nedenle kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle kararın BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 27/02/2013 gününde oybirliğiyle karar verildi.
