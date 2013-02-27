@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2013/2920 E. , 2013/3236 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava, haksız fiilden kaynaklanan manevi tazminat istemine ilişkindir..
+Davanın bu niteliğine göre inceleme görevi Yargıtay 4.Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 4.Hukuk Dairesine gönderilmesine, 27.02.2013 gününde oybirliğiyle karar verildi.
