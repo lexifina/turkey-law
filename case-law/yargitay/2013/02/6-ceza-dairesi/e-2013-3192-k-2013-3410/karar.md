@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2013/3192 E. , 2013/3410 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+DAVA : Kanun dışı yakalanan veya tutuklanan kişilere tazminat verilmesi
+UYGULAMA : Davanın kısmen kabul, kısmen reddi ile 1.175,24 TL maddi, 2.500 TL manevi tazminatın davalıdan alınarak davacıya verilmesi, 2.000 TL vekalet ücretinin davalı hazineden alınarak davacıya verilmesine
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+2797 sayılı Yargıtay Yasası’nın 6110 sayılı Yasa’nın 8. maddesi ile değişik 14. maddesi ile Yargıtay Ceza Dairelerinin iş bölümüne ilişkin Resmî Gazetede yayımlanan Yargıtay Büyük Genel Kurulu kararına göre belirlenen Yargıtay 12. Ceza Dairesinin görev alanına ve anılan kararın ortak hükümlere ilişkin 6. maddesine göre, 5271 sayılı CMK.nın 141-144. maddelerinde düzenlenen koruma tedbirlerinden kaynaklanan tazminat davalarının incelenmesi Yüksek 12. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın incelenmek üzere adı geçen Daireye sunulması için Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 27/02/2013 tarihinde oybirliğiyle karar verildi.
