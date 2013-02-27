@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/10273 E. , 2013/3214 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Sanığın TCK.nun 204/1, 62, 53. maddeleri gereği 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve belli hakları kullanmaktan yoksun bırakılmasına dair.
+
+Sanığın, aracının muayenesini Boyabat'ta bu işle uğraşan birine ücret karşılığında yaptırdığını, aracını ve ruhsatını bu kişiye teslim ettiğini, şahsın, iki saat sonra gel aracını al dediğini, iki saat sonra gittiğinde aracının muayenesinin yapılmış olduğunu gördüğünü savunması, müdafiinin, 09.04.2009 tarihli dilekçesiyle müvekkilinin muayene işlemlerini Boyabat'ta Sıla Trafik Müşavirliği adlı işyerinde sahibi ...'ya yaptırdığını, adı geçen hakkında bu suç nedeniyle dava açıldığından dosyasının celp edilip incelenmesi gerektiğini beyan etmesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, ... hakkında dava açılıp açılmadığı araştırılıp, açıldığının ve birleştirilmelerinin mümkün olmadıklarının anlaşılması halinde dava dosyasının getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına aktarılıp toplanan tüm delillerin birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini yerine, eksik inceleme ile yazılı şekilde mahkümiyetine hükmolunması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 27.02.2013 gününde oybirliğiyle karar verildi.
