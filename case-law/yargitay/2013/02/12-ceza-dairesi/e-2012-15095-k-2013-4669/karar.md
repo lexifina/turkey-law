@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2012/15095 E. , 2013/4669 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç :Taksirle Yaralama
+Hüküm :TCK'nın 89/1, 89/2-b, 52/2-4. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin takdiri indirime, sair nedenlere ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1.) Olay günü gündüz saat 17:00 sularında açık havada, meskun mahal dışında, bölünmüş, tek yönlü, 10,5 metre genişliğindeki yüzeyi kuru, asfalt kaplama, görüşe engel cismin bulunmadığı, hafif eğimli ve hafif virajlı yolda idaresindeki kamyonla seyir halinde bulunan sanığın, ışık kontrollü 4 yönlü kavşakta kırmızı ışıkta bekleyen katılanın idaresindeki kamyona, aksi kanıtlanmayan savunmasına göre, fren yapmasına rağmen aracın frenlerinin boşalması nedeniyle duramayarak arkadan çarptığı ve katılanın nitelikli şekilde yaralandığı olayda; iki sınır arasında temel ceza belirlenirken, cezanın alt ve üst sınırını oluşturan ceza miktarları, suçun işleniş biçimi, kusur durumu, meydana gelen zarar ve tehlikenin ağırlığının dikkate alınması esas olup, dava konusu olayda, maddede öngörülen cezanın alt sınırı da nazara alınmak suretiyle, adalet, hakkaniyet ve nasafet kurallarına uygun bir cezaya hükmedilmesi gerektiği gözetilmeden asgari haddin çok üzerinde temel ceza tayin edilerek teşdidin derecesinde yanılgıya düşülmek suretiyle sanık hakkında fazla ceza tayini,
+2.) 5271 sayılı CMK’nın 5728 sayılı Kanun’un 562. maddesiyle değişik 231. maddesindeki “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin sanık hakkında uygulanıp uygulanmayacağı konusunda olumlu veya olumsuz bir karar verilmemesi,
+3.) Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saik" gerekçeye dayanılmayacağının gözetilmemesi,
+4.) Suçun işlendiği zaman diliminin gerekçeli başlığında gösterilmemesi suretiyle CMK'nın 223/2-c maddesine aykırı davranılması,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 27.02.2013 tarihinde oybirliğiyle karar verildi.
