@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/13336 E. , 2013/4595 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 223/2-e maddesi gereğince beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulu'nun 14.07.1978 tarih ve 10538 sayılı kararıyla taşınmaz kültür varlığı olarak tescil edilen, İstanbul İli, Beyoğlu İlçesi, 458 ada, 24 parselde bulunan taşınmaza, izinsiz uygulamalar yapıldığına dair, İstanbul 2 Numaralı kültür ve Tabiat Varlıkları Koruma Kurulu tarafından suç duyurusunda bulunulması üzerine, sanık ile hakkında hükmün açıklanmasının geri bırakılması kararı verilen ve temyize gelmeyen sanık ... hakkında kamu davası açıldığı, dosya içerisinde mevcut inşaat mühendisi bilirkişinin raporuna göre, taşınmazın, 01.06.2007 tarihi itibariyle ...'ya kiralandığı, binanın dışında çerçevelerin PVC ile değiştirildiği, dış cephesinin OSB ile kaplandığı, balkon ilave edildiği, dış cephesinin boyandığı, binada yapılan inşai faaliyetlerin kafeterya amaçlı iskan edildiği bildirilmiş ise de, sanıkların savunmalarından ve dosya kapsamından, söz konusu izinsiz uygulamaların temyize gelmeyen sanık ... tarafından yapıldığı, sanığın suçu işlediğine ilişkin dosya kapsamında bir delil bulunmadığı anlaşılmakla,
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğine ilişkin delil bulunmadığı, sanığın suçu işlediğine dair kesin delil elde edilemediği gerekçeleri gösterilerek, mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik incelemeye dayalı beraat kararı verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 27.02.2013 tarihinde oybirliğiyle karar verildi.
