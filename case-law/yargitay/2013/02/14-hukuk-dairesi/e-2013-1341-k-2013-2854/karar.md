@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2013/1341 E. , 2013/2854 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 06.10.2010 gününde verilen dilekçe ile geçit hakkı istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 23.03.2012 günlü hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı, 294 ada 50 parsel sayılı taşınmazı yararına, davalılara ait 294 ada 45, 46 ve 51 parsel sayılı taşınmazlar üzerinden geçit hakkı kurulmasını istemiştir.
+Davalılar ... ve ... vekili davanın reddini savunmuş, diğer davalılar davaya cevap vermemişlerdir.
+Mahkemece, 294 ada 50 parsel sayılı taşınmaz lehine, 294 ada 45, 46, 51 parsel sayılı taşınmazlar üzerinden geçit hakkı kurulmasına karar verilmiştir.
+Hükmü, davalılar ... ve ... vekili temyiz etmiştir.
+Dava, Türk Medeni Kanununun 747. maddesi gereğince geçit hakkı kurulması isteğine ilişkindir.
+Bu tür davalar ülkemizde arazi düzenlenmesinin sağlıklı bir yapıya kavuşmamış olması ve her taşınmazın yol ihtiyacına cevap verilmemesi nedeniyle zorunlu olarak açılmaktadır, Geçit hakkı verilmesiyle genel yola bağlantısı olmayan veya yolu bulunsa bile bu yol ile ihtiyacı karşılanamayan taşınmazın genel yolla kesintisiz bağlantısı sağlanır. Uygulama ve doktrinde genellikle bunlardan ilkine “mutlak geçit ihtiyacı” veya “geçit yoksunluğu”, ikincisine de “nispi geçit ihtiyacı” ya da “geçit yetersizliği” denilmektedir.
+Türk Medeni Kanununun 747/2 maddesi gereğince geçit isteği, önceki mülkiyet ve yol durumuna göre en uygun komşuya, bu şekilde ihtiyacın karşılanmaması halinde geçit tesisinden en az zarar görecek olana yöneltilmelidir. Zira geçit hakkı taşınmaz mülkiyetini sınırlayan bir irtifak hakkı
+olmakla birlikte, özünü komşuluk hukukundan alır. Bunun doğal sonucu olarak yol saptanırken komşuluk hukuku ilkeleri gözetilmelidir. Geçit ihtiyacının nedeni, taşınmazın niteliği ile bu ihtiyacın nasıl ve hangi araçlarla karşılanacağı davacının sübjektif arzularına göre değil, objektif esaslara uygun olarak belirlenmeli, taşınmaz mülkiyetinin sınırlandırılması konusunda genel bir ilke olan fedakârlığın denkleştirilmesi prensibi dikkatten kaçırılmamalıdır.
+Bu ilkeler ışığında somut olaya bakıldığında; dosya içerisinde bulunan 18.11.2011 tarihli fen ve ziraat bilirkişisinin raporu ekindeki kroki incelendiğinde, dava konusu 50 parsel sayılı taşınmazın batı tarafında bulunan kadastral yolun lehine geçit istenen davacı parseline daha yakın mesafede olduğu görülmektedir. Bilirkişi raporunda bu alternatifle ilgili bir değerlendirme yapılmamıştır. Bu durumda mahkemece mahallinde uzman bilirkişiler eşliğinde yeniden keşif yapılarak fedakarlığın denkleştirilmesi ilkesi gereği, lehine geçit istenen 50 parsel sayılı taşınmazın batısında bulunan yola 97, 140 ve 87 parsel sayılı taşınmazlar üzerinden ulaşılıp ulaşılamayacağı araştırılmalı, uygun görülmediği takdirde diğer alternatifler üzerinden geçit kurulup kurulamayacağı da değerlendirilerek sonucuna göre bir karar verilmelidir.
+Mahkemece, eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde yatırana iadesine, 27.02.2013 tarihinde oybirliği ile karar verildi.
