@@ -1,0 +1,6 @@
+3. Ceza Dairesi 2013/5590 E. , 2013/7911 K.
+
+"İçtihat Metni"Yargıtay Cumhuriyet Başsavcılığı'nın 18.2.2013 tarih ve 2012/... sayılı yazılarıyla Dairemizin 19/12/2012 ... 2012/...- 2012/... sayılı ilamın sonuç kısmında, mahkeme adı ... 2. Sulh Ceza Mahkemesinin 07.07.2009 tarihli ve 2008... Esas, 2009/974 sayılı karar olduğu halde, yerinde ... 1. Asliye Ceza Mahkemesinin 12.03.2008 ... ve 2007/97 Esas,2008/74 sayılı kararının yazıldığından bahisle 5320 sayılı Yasanın 8/1. maddesi gereğince yazıma ilişkin maddi hatanın düzeltilmesi talep edilmiş olmakla;
+Gereği görüşülüp düşünüldü;
+Dairemizin 19/12/2012 ... 2012/38084- 2012/44537 sayılı ilamın sonuç kısmında, mahkeme adı ... 2. Sulh Ceza Mahkemesinin 07.07.2009 tarihli ve 2008/863 Esas, 2009/974 sayılı karar olduğu halde, yerine ... ... 1. Asliye Ceza Mahkemesinin 12.03.2008 ... ve 2007/97 esas,2008/74 sayılı kararının yazılı olduğundan,
+Yargıtay Cumhuriyet Başsavcılığının düzletme talebi yerinde görülerek anılan Dairemizin kararındaki, ... ''... 1.Asliye Ceza Mahkemesinin 12.03.2008 ... ve 2007/97 Esas, 2008/74 sayılı'' olarak yazılan mahkeme adının ''... 2. Sulh Ceza Mahkemesinin 07.07.2009 tarihli ve 2008/863 Esas, 2009/974 sayılı karar'' olarak DÜZELTİLMESİNE, 27.02.2013 gününde oybirliğiyle karar verildi.
