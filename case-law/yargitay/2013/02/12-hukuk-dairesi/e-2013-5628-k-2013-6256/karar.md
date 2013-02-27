@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/5628 E. , 2013/6256 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İzmir 3. İcra Hukuk Mahkemesi
+TARİHİ : 20/12/2012
+NUMARASI : 2012/809-2012/937
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Takip dayanağı çekin keşide yeri ve muhatap bankanın bulunduğu yer Akhisar olup, borçluya ödeme emrinin Akhisar'da tebliğ edildiği görülmektedir. Çeke dayalı kambiyo takibi, borçluların ikametgâhının bulunduğu yerdeki genel yetkili icra dairesinde (HMK. 6.md.), muhatap bankanın bulunduğu yer ödeme yeri sayıldığından, buradaki icra dairesinde (HMK. 10.md.) ve ayrıca çekin keşide edildiği yerdeki icra dairesinde yapılabilir.
+HMK.nun 19/2. maddesi uyarınca birden fazla yetkili icra dairesi varsa, borçlu yetki itirazında seçtiği icra dairesini bildirmelidir. Aksi takdirde yetki itirazı dikkate alınmaz. HGK.nun 22.09.1976 gün ve 10/1957-2554 sayılı ve 25.12.1987 tarih ve 1987/506-1103 sayılı kararlarında da benimsendiği gibi, anılan hükümde yetki itirazında bulunana birden fazla yetkili mahkemeyi (icra dairesini) gösterme olanağı yasaklanmamıştır. Yetkili olmaları koşulu ile birden çok yetkili mahkeme (icra dairesi) belirtilmiş olsa dahi, yetkili yeri bildirme yükümlülüğü yerine getirilmiş olur. Ancak,borçlu bu yerlerden birini tercih etmelidir.
+Somut olayda, borçlu vekilinin itiraz dilekçesinde, Antalya veya Akhisar icra dairelerinin yetkili olduğunu beyan etmekle yetindiği, tercih hakkını kullanarak hangi icra dairesini seçtiğini bildirmediğine göre ortada geçerli bir yetki itirazının varlığından sözedilemez. O halde mahkemece, açıklanan bu gerekçeyle yetki itirazının reddine karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsiz ise de, sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ :Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 438. maddeleri uyarınca (ONANMASINA), 24,30 TL onama harcı peşin alındığından başkaca harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27/02/2013 günündeoybirliğiyle karar verildi.
