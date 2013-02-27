@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2012/17585 E. , 2013/3396 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... . aleyhine 05/07/2007 gününde verilen dilekçe ile rucüen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 22/11/2007 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle yaralanan dava dışı görevliye 2330 sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkında Yasa gereğince ödenen nakdi tazminatın, haksız eylem sorumlusu olan davalıdan alınması istemine ilişkindir. Yerel mahkemece istem kabul edilmiş; karar, davalı tarafından temyiz olunmuştur.
+Davacının nakdi tazminat ödemesini gerektiren haksız eylem 16/12/2004 günü gerçekleşmiş, davacı idare ise daha sonra alınan Nakdi Tazminat Komisyonu kararı ile 2330 sayılı Yasa gereğince yaralanan dava dışı görevliye nakdi tazminat ödemiştir.
+Haksız eylem nedeniyle oluşan zarar olay gününde gerçekleşmiş olduğundan, haksız eylem sorumlusunun sorumlu tutulacağı tazminat tutarı da olay günündeki verilere göre belirlenmelidir. 2330 sayılı Yasa'nın 3. maddesinde yaralanan görevliye ödenecek tazminatın karar günündeki en yüksek devlet memuru aylığı esas alınarak hesaplanacağı belirtilmekte ise de, buna göre hesaplanıp ödenen nakdi tazminatın tamamı haksız eylem sorumlusuna rücu edilemez. Davacı idarenin, haksız eylem sorumlusundan kaynaklanmayan nedenlerle daha geç nakdi tazminat ödemesi, bu yüzden artan tazminat tutarından haksız eylem sorumlusunun sorumlu tutulmasını gerektirmez.
+Yerel mahkemece açıklanan olgular gözetilerek, adı geçen davalının sorumluluğunun olay günündeki verilere ve bu bağlamda olay günündeki katsayılara göre belirlenmesi gerekirken, karar gününde yürürlükte bulunan katsayılara göre hesaplanan tutar üzerinden istemin kabul edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 27/02/2013 gününde oybirliğiyle karar verildi.
