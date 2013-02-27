@@ -1,0 +1,10 @@
+(Kapatılan)14. Ceza Dairesi 2011/15154 E. , 2013/1970 K.
+
+"İçtihat Metni"
+
+Hürriyeti tahdit (iki kez) suçundan sanık ...'ün yapılan yargılaması sonunda; eylemi kişiyi hürriyetinden yoksun kılma suçu kabul edilerek (iki kez) mahkûmiyetine dair ... Ağır Ceza Mahkemesinden verilen 09.04.2007 gün ve 2005/135 Esas, 2007/124 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Karar başlığında mağdure ...ün baba adının İbrahim yerine İsmet olarak ve doğum tarihinin 1982 yerine 1986 şeklinde yazılması mahallinde düzeltilmesi mümkün yazım hatası kabul edilmiştir.
+Sanık hakkında mağdure...'e yönelik işlediği kişiyi hürriyetinden yoksun kılma suçundan kurulan mahkûmiyet hükmünün incelenmesinde,
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikat yapılmış bulunduğundan sanık müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan mahkûmiyet hükmünün ONANMASINA,
+Sanık hakkında mağdure Heknur'a karşı işlediği kişiyi hürriyetinden yoksun kılma suçundan kurulan mahkûmiyet hükmünün temyiz incelemesine gelince,
+Oluşa uygun kabule göre sanığın işlediği kişiyi hürriyetinden yoksun kılma suçunun suç tarihine göre zamanaşımı süresi bakımından lehe olan ve 765 sayılı TCK.nın 179/1. maddesinde düzenlenen hürriyeti tahdit suçunu oluşturup öngörülen cezasının üst sınırı itibarıyla aynı Kanunun 102/4. maddesinde düzenlenen 5 yıllık asli dava zamanaşımı süresine tâbi bulunduğu ve karar tarihi olan 09.04.2007'den inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından 5237 sayılı TCK.nın 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1. ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca bu suçtan açılan davanın zamanaşımı nedeniyle DÜŞMESİNE, 27.02.2013 tarihinde oybirliğiyle karar verildi.
