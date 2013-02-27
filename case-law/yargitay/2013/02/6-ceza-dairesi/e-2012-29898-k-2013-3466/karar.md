@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2012/29898 E. , 2013/3466 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+İddianamedeki nitelendirmeye, sevk ve uygulama maddelerine, temyizin kapsamına, tebliğname tarihine, Yargıtay Kanunu'nun 14. maddesi ile Başkanlar Kurulu kararına göre, işin incelenmesi Yüksek 15. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın incelenmek üzere adı geçen Daireye sunulması için Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 27.02.2013 tarihinde oybirliğiyle karar verildi.
