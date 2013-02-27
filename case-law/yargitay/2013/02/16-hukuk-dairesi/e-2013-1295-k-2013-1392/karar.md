@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/1295 E. , 2013/1392 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Yüksekören Köyü çalışma alanında bulunan 884 parsel sayılı 273800 metrekare yüzölçümündeki taşınmaz, dava dışı 223 sayılı parsele revizyon gören vergi kaydının kayıt miktar fazlası olarak Hazine adına tespit edilmiştir. Davalı ... ve arkadaşlarının itirazı Kadastro Komisyonunca kabul edilerek taşınmazın davalılar adına tesciline karar verilmiştir. Davacı Hazine, kayıt miktar fazlasının zilyetlikle iktisap edilemeyeceğini ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davacı Hazinenin davasının reddine ve çekişmeli 884 parsel sayılı taşınmaza yönelik ... Kadastro Müdürlüğü Komisyonunun verdiği 541 no.lu 12.10.1987 tarihli kararının aynen geçerli sayılmasına ve dava konusu taşınmazın komisyon kararı uyarınca tapuya tescil olunmasına, ... Kadastro Müdürlüğünün 541 nolu 12.10.1987 tarihli komisyon kararının mahkeme hükmünün eki sayılmasına karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.02.2013 gününde oybirliği ile karar verildi.
