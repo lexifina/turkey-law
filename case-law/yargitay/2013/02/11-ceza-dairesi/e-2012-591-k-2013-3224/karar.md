@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/591 E. , 2013/3224 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1,43/1,62,53,58,63 maddeleri gereğince sanığın 2 yıl 1 ay hapis cezası ile cezalandırılmasına.Mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına.
+Yapılan duruşmaya toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+
+1- Sanıkta aynı anda ele geçirilen suça konu belgelerin farklı tarihlerde düzenlendiklerine dair kesin bir delil bulunmaması nedeniyle, eylemin kül halinde 5237 sayılı TCK.nun 204/1. maddesindeki “sahte resmi belgeleri kullanmak” suçunu oluşturacağı, ancak birden çok sahte belgenin düzenlenmesi/kullanılması olgusunun aynı kanunun 61. maddesi uyarınca temel cezanın belirlenmesi sırasında nazara alınabileceği gözetilmeden, yazılı şekilde uygulama yapılması,
+2-Sanık hakkında hüküm kurulurken hapis cezasına mahkumiyetin kanuni sonucu olarak 5237 sayılı TCK’nun 53/3. maddesi uyarınca, aynı maddenin 1. fıkrasının (c) bendinde yer alan sanığın kendi alt soyu üzerindeki haklardan şartla tahliye tarihine kadar 1. fıkrada yazılı diğer haklardan ise hapis cezasının infazının tamamlanıncaya kadar yoksun bırakılması gerektiğinin gözetilmemesi, yasaya aykırı,
+3-Sanık hakkında tekerrüre esas alınan 3167 sayılı Kanunun 16/1. maddesi uyarınca verilen mahkumiyetine ilişkin eyleminin 31.01.2012 tarih ve 28193 sayılı Resmi Gazete'de yayımlanarak 03.02.2012 tarihinde yürürlüğe giren 6273 sayılı Çek Kanununda değişiklik yapılmasına dair Kanun gereğince idari yaptırıma dönüştüğü, tekerrür hükümleri yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ceza miktarı yönünden kazanılmış hakkın saklı tutulmasına, 27.02.2013 gününde oybirliğiyle karar verildi.
