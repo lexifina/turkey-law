@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2012/26744 E. , 2013/4715 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalılar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı banka, davalı ... ile 03.07.2007 tarihli tüketici kredisi sözleşmesi imzaladıklarını, davalı ...'ün bu sözleşmede kefil sıfatıyla yer aldığını, borcun süresinde ödenmemesi nedeniyle davalılar hakkında icra takibi başlattıklarını, davalıların takibe haksız yere itiraz ettiklerini ileri sürerek, itirazın iptali ile takibin devamına, % 40 icra inkar tazminatının davalılardan tahsiline karar verilmesini istemiştir.
+Davalılar, davaya cevap vermemişlerdir.
+Mahkemece, bilirkişi raporu esas alınmak suretiyle davanın kısmen kabulüne karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar.
+Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı Yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut uyuşmazlık, tüketici davacılar ile davalı arasındaki tüketici kredisi sözleşmesinden kaynaklanmakta olup, taraflar arasındaki ilişkinin 4077 sayılı Yasa kapsamında kaldığı anlaşılmaktadır.
+4077 sayılı Yasanın 23.maddesinde bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağı öngörülmüştür. Taraflar arasındaki uyuşmazlık davacı banka ile davalı tüketici arasındaki 03.07.2007 tarihli tüketici kredisi sözleşmesinden kaynaklandığına göre davaya bakmaya Tüketici Mahkemesi görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak da söz konusu olmaz. Bu durumda mahkemece ayrı bir tüketici mahkemesi var ise görevsizlik kararı verilmesi yok ise ara kararıyla davaya tüketici mahkemesi sıfatıyla bakılmasına karar verilmesi gerekirken, yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davalı ...'ün sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Temyiz edilen kararın (1) no’lu bentte açıklanan nedenlerle BOZULMASINA, (2) no’lu bent gereğince davalının diğer temyiz itirazlarının incelenmesine yer olmadığına, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 27.2.2013 gününde oybirliğiyle karar verildi.
