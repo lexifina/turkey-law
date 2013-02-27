@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/3251 E. , 2013/3230 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : CMK'nun 223/2-e maddesi uyarınca sanığın beraatine ilişkin.
+
+Katılan ...’ın aşamalarda suça konu çeki ticari ilişki içerisinde bulunduğu sanık ...'dan ciro yaptırmadan aldığını ileri sürmesi, ekspertiz ve bilirkişi raporları ile suça konu çekin ön yüzünde bulunan yazı, rakam ve imzalar ile birinci ciranta yazı ve imzalarının sanık, katılan ve şikayetçilere ait olmadığının saptanmış olması ve sanığın katılan ile arasında çek yaprağına konu olacak bir ticari ilişkinin bulunmadığını savunmuş olması karşısında; gerçeğin kuşkuya yer bırakmayacak biçimde belirlenebilmesi amacıyla iddia doğrultusunda araştırma yapılmadan, katılan ... ile sanık arasında çek düzenleme tarihinde ticari bir ilişkinin bulunup bulunmadığı, katılanın suç tarihinde çeke konu miktar kadar satım yapabilecek mali güce sahip olup olmadığı, ticari ilişkinin defter, belge, fatura, irsaliye yada alış verişi kanıtlamaya yarayan kayıtlarla desteklenip desteklenmediği araştırılıp,katılanın soruşturma aşamasında isimlerini bildirdiği İsmet Varlı ile Burcu İnce’de tanık sıfatıyla dinlenerek, hakkında suç duyurusunda bulunulan katılan ... ile ilgili iddianame düzenlettirilip dosyalar birleştirilip belgeler birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik inceleme ve yazılı gerekçeyle beraat kararı verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 27.02.2013 gününde oybirliğiyle karar verildi.
