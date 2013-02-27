@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/15813 E. , 2013/1976 K.
+
+"İçtihat Metni"
+
+Hürriyeti tahdit (iki kez) suçundan sanıklar ..., ... ve ...'nin (Koçyiğit) yapılan yargılamaları sonunda; sanıklar ....'ün atılı suçtan (iki kez) ve sanık ...'nin ise kişiyi hürriyetinden yoksun kılma suçundan (iki kez) mahkûmiyetlerine dair Ilgın Asliye Ceza Mahkemesinden verilen 08.04.2009 gün ve 2005/187 Esas, 2009/70 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar Vehbi ile Gülgün ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında kurulan mahkûmiyet hükümlerinin incelenmesinde;
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanık ...'nin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan mahkûmiyet hükümlerinin ONANMASINA,
+Sanıklar ... haklarında kurulan mahkûmiyet hükümlerinin temyiz incelemesine gelince;
+Oluşa uygun kabule göre, sanıkların işledikleri hürriyeti tahdit suçunun 765 sayılı TCK.nın 179/1. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanunun 102/4 ve 104/2. maddelerine göre 7 yıl 6 aylık asli ilave dava zamanaşımına tâbi bulunduğu ve suç tarihi olan 24.11.2001'den inceleme tarihine kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nın 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükümlerin CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Kanunun 322/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca davaların zamanaşımı nedeniyle DÜŞMESİNE, 27.02.2013 tarihinde oybirliğiyle karar verildi.
