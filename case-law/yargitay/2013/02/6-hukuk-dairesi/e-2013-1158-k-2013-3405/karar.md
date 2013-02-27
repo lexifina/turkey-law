@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/1158 E. , 2013/3405 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı, kira alacağının tahsili için başlattığı icra takibine davalı-borçlu tarafından itiraz edilmesi üzerine, icra mahkemesine başvurarak temerrüt nedeniyle kiralananın tahliyesini, ıslahla da itirazın kaldırılmasını istemiş, mahkemece davanın reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+6100 Sayılı HMK.nun 176. maddesi "Taraflardan her biri yapmış olduğu usul işlemlerini kısmen veya tamamen ıslah edebilir." hükmüne yer verilmiştir. Bu durumda bir davada sadece usul işlemleri ıslah edilebilecek olup, ıslahla yeni bir dava açılamaz ve istemde bulunulamaz.
+Olayımıza gelince; Davacı vekili 03.10,2012 tarihli dava dilekçesinde borçlunun aleyhine yapılan takibe itiraz etmediğini belirterek temerrüt nedeniyle tahliye davası açtıktan sonra 15.10.2012 tarihli dilekçesiyle davasını itirazın kaldırılması ve tahliye olarak ıslah ettiklerini bildirmiştir. Davacı vekili başlangıçta itirazın kaldırılması isteminde bulunmadığı halde yeni bir dava niteliğinde olan itirazın kaldırılması isteminde bulunmuştur. Bu şekilde yapılan ıslah HMK.'ya göre geçerli ve usulüne uygun bir ıslah olarak kabul edilemez. Bu durumda mahkemece usulüne uygun bir ıslah bulunmadığından süresinde yapılan itirazın kaldırılması istenmeden tahliye davası açılamayacağından davanın bu gerekçe ile reddine karar verilmesi gerekirken, Ağustos 2012 ay kirasının ödendiği, diğer aylar yönünden muacceliyet koşulunun gerçekleşmediği gerekçesiyle yazılı şekilde red kararı verilmesi doğru değildir.
+Kararın bu nedenle bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 27.02.2013 tarihinde oybirliğiyle karar verildi.
