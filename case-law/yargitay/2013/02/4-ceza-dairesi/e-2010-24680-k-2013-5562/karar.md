@@ -1,0 +1,23 @@
+4. Ceza Dairesi 2010/24680 E. , 2013/5562 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Sanığın katılanı birden fazla kez aradığının ileşitim tespit tutanakları ile tespit edilmesine karşın TCK'nın 43. maddesinin uygulanıp uygulanmayacağının tartışılmaması,
+2-Sanığın adli sicil kaydında yer alan ilamın silinme koşullarının oluşması, yargılama sürecinde duyduğu pişmanlık ve tekrar suç işlemeyeceği kanaati oluştuğu gerekçeleriyle hükmolunan hapis cezası ertelenmiş olmasına karşın, "ceza miktarı" biçimindeki yasal olmayan gerekçe ile CMK'nın 231. maddesinin uygulanmaması,
+3-Hükme esas alınan sanığa ait nüfus kayıt örneği ile adli sicil kaydının imzasız olması,
+4-09.04.2007 tarihli tensip zaptının katip tarafından imzalanmayarak CMK'nın 219/1. maddesine uyulmaması,
+Kanuna aykırı ve O Yer Cumhuriyet Savcısının temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 27.02.2013 tarihinde oyçokluğuyla karar verildi.
+
+KARŞIOY:
+Sanık hakkında hüküm kurulurken cezanın alt sınırdan takdir edilmesine karşın, erteli ceza bakımından gerekçe gösterilmeden, hükmolunan cezadan fazla süreyle denetim süresine karar verilmiştir.
+TCY’nın 51 nci maddesinin üçüncü fıkrası gereğince, erteleme kararı verilince, sanık hakkında bir yıl ile üç yıl arasında bir sürenin denetim süresi olarak uygulanması gerekmektedir. Somut olayımızda sanığa 6 ay hapis cezası hükmolunmuş, ancak gerekçe gösterilmeksizin doğrudan 2 yıllık deneme süresi uygulanmıştır. Gerekçesiz ve takdire dayandırılmayan bu uygulama, kişiselleştirmede çelişki yarattığından, yasaya aykırıdır.
+Şöyle ki; bütün mahkemelerin her türlü kararlarının gerekçeli olacağına ilişkin emredici kurallar (Anayasa, m.141/3; Avrupa İnsan Hakları Sözleşmesine ilişkin Avrupa İnsan Hakları Mahkemesi kararları; 5271 sayılı CYY, m. 34/1 ve 230) ile mahkeme kararlarının gerekçeli olup olmama yönlerinden temyiz incelemesi yapılması zorunluluğu ve mahkeme kararlarının gerekçesiz olmasının kesin bozma nedeni olduğuna ilişkin yasa düzenlemesi karşısında (5271 sayılı CYY, m. 289/1-g ve halen yürürlükte olan 1412 sayılı CYY’nın 308/7 nci maddesi), erteli cezayla ilgili olarak hükmolunan ceza süresi dikkate alınarak, 6 ay yerine, gerekçe gösterilmeksizin doğrudan 2 yıl olarak belirlenmesi, anayasa, AİHS ve CYY'na aykırıdır.
+Belirtilen amir hükümler karşısında, denetim süresinin belirlenmesinde, TCY'nın 51 nci maddesinin 3 ncü fıkrasında, bu konuda, gerekçe gösterilir denmesinin aranmasına gerek yoktur. Çünkü yasa koyucu, örneğin, ceza miktarı kadar veya tek bir rakkamla 3 yıl gibi bir rakkama yer vermeyip, 1 ila 3 yıl arasında bir deneme süresi kabul etmekle, yargıca takdir yetkisi bırakmıştır. Yargıç bu takdir yetkisini kullanırken, diğer tüm kararlarında olduğu gibi, burada da gerekçe göstererek bir deneme süresi belirlemek zorundadır. Yasa koyucu yargıca bu konuda, Anayasa ve AİHS hükümleri karşısında, gerekçe göstermene gerek yoktur diyemezdi. Eğer yasa koyucu böyle bir şeyi düşünseydi, tek bir rakama yer verirdi. Maddede 1 ila 3 yıl arası bir deneme süresinin öngörülmesi karşısında, anayasa, AİHS ve yasanın yukarıda belirttiğimiz düzenlemeleri nedeniyle, yargıcın mutlaka gerekçe göstererek bir deneme süresi belirlemesi gerekir. Bu nedenle, yasa koyucunun kabul ettiği 1 ila 3 yıl arasında bir deneme süresinin belirlenmesinde, "maddede gerekçe göstererek" şeklinde açık bir düzenleme olmasına gerek yoktur. Mahkemelerin her türlü kararlarının gerekçeli olacağına ilişkin düzenleme, denetim sürelerinin belirlenmesinde de dikkate alınmalıdır. Aksinin kabulü, gerekçesiz, somut dosya ve olaylarla ilgili olmayan ve sanığın şahsi durumunu dikkate almayan kararlar verilmesine sebebiyet verir. Bu ise, hukuk devletinin istikrar ve ... ilkesiyle çelişir.
+Evrensel bir ilke olan, mahkeme kararlarının gerekçeli olacağına ilişkin düzenlemelerin esas mahkemesince TCY'nın 51 nci maddesinin 3 ncü fıkrası bakımından da dikkate alınması ve yasa yolu incelemesinde de bu hususun bozma nedeni yapılması gerekmektedir.
+Bu nedenlerle, yerel mahkeme kararının bu noktadan da bozulması görüşüyle yüksek çoğunluğun kararına iştirak edilmemiştir.
