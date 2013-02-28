@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2012/12388 E. , 2013/2015 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılar Orman ve Su İşleri Bakanlığı, Hazine ile Orman Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Çekişmeli taşınmazlara komşu 2, 10, 9, 8, 7, 6, 5, 4, 47 ve 87 parsel sayılı taşınmazlara ilişkin kadastro tesbit tutanak örnekleri ile dayanakları, itirazlı olanlara ilişkin dava dosyalarının kesinleşenlere ait tapu kayıtlarının, tapu kayıtları mahkeme kararı sonucu oluşmuş ise ilgili dava dosyalarının,
+2) Davalı gerçek kişinin dayandığı 462 sıra nolu tapu kaydının ilk oluştuğu günden itibaren sıra izler biçimde tüm geldi ve gittileri ile birlikte ve varsa krokileri ve 462 sıra nolu tapu kaydı ile 249 nolu vergi kaydı revizyon görmüş iseler, revizyon kayıtları ve revizyon gördüğü taşınmazların tutanak örneklerinin, şayet dayanak tapu kayıtları tescil ile oluşmuşsa, varsa dayanak tescil dosya asıllarının, tescil dosyasının bulunamaması halinde tapu müdürlüğünde bulunan evrakı müsbitesinin içindeki tescil ilâmı ile varsa tescil krokisinin tapu müdürlüğünden sorularak,
+3) Çekişmeli taşınmazların bulunduğu yeri kapsayan en eski tarihli memleket haritası ve dayanağı hava fotoğrafı bulunduğu yerden getirildikten sonra dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek orijinal-renkli (renkli fotokopi) memleket haritasının (1/5000 ve 1/10000 ölçekli olarak ayrı ayrı) ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte hava fotoğrafı ve haritalar üzerinde gösterecekleri müşterek imzalı rapor kendilerinden alınarak,
+bu dosya içine konulması; ayrıca, dava dosyasının hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.’nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 28/02/2013 günü oy birliği ile karar verildi.
