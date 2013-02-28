@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/2690 E. , 2013/3362 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlamak
+HÜKÜM : TCK'nun 245/1, 62, 52, 53. maddeleri gereğince 2 yıl 6 ay hapis cezası, güvenlik tedbiri uygulaması, 1.500 YTL a.p.c.
+
+Katılanın kredi kartı bilgilerini ele geçiren sanığın bu bilgilerle internet üzerinden MyTel isimli şirketten alışveriş yaptığının iddia olunması, sanığın tüm aşamalarda işyerinde birden fazla bilgisayar olduğunu, internete kablosuz sistemle bağlandığını, mevcut ağdan diğer işyerlerinin de faydalandığını, suça konu kredi kartı bilgileriyle alışveriş yapmadığını savunması, katılanın ise, Elmalı ilçesi Ziraat Bankası Şubesinde işlem yapmakta iken kartı şubede unuttuğunu, ertesi gün kartı aldığını, sonrasında olayın meydana geldiğini, sanığa ait işyerinden alışveriş yapmadığını beyan etmesi karşısında gerçeğin kuşkuya yer bırakmayacak şekilde belirlenebilmesi bakımından, MyTel şirketinden suça konu alışverişin kim ya da kimler tarafından yapıldığının, mal veya hizmetin kime ve nereye sağlandığının sorulması, alışverişe ilişkin faturaların anılan firmadan temin edilmesi sonrasında tüm deliller birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik incelemeyle yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 28.02.2013 gününde oybirliği ile karar verildi.
