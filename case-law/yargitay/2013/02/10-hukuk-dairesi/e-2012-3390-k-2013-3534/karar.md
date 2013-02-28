@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/3390 E. , 2013/3534 K.
+
+"İçtihat Metni"Davacı Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile davalılar ... Mak. Ltd. Şti. Adına Av. ... ve ... Mak. İnş. Gıda Tur. Tek. San. Tic. Ltd. Şti.'nin aralarındaki dava hakkında ... 6. İş Mahkemesinden verilen 14.12.2011 günlü ve 2011/125-2011/923 sayılı hükmün, davacı ve davalı .... Ltd. Şti. Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Sigortalının 01.12.2011 tarihinde kontrol muayenesi öngürüldüğünden, kontrol muayenesi sonucu iş göremezlik oranı ve bağlanan gelirin ilk peşin değerinde bir değişme olup olmadığı Kuruma sorularak gelen belgeler dosya içine konulduktan ve temyiz süresinin geçirildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 28.02.2013 gününde oybirliğiyle karar verildi.
