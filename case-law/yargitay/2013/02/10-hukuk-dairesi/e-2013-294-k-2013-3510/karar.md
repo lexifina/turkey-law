@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2013/294 E. , 2013/3510 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ölüm aylığının kesilmesi yönündeki Kurum işleminin iptali ve kesilme tarihi itibarıyla aylığın yeniden bağlanarak yasal faiziyle birlikte ödenmesi istemine ilişkindir.
+Mahkemece, uyulan bozma ilamı sonrasında davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemece yapılan yargılama sonunda verilen ilk hüküm, Dairemizce yapılan temyiz denetimi üzerine bozulmuş olup, anılan 08.12.2011 gün ve 14284/17487 sayılı ilama uyulmasına karşın bozma gereklerinin tam anlamıyla yerine getirilmediği belirgindir. Bu bakımdan; davacı ile boşandığı eşinin fiili beraberliğinin ortaya konulmasına ilişkin olarak yargılamada ortaya çıkan çelişki ve belirsizliğin giderilmesi için, Kurtuluş Mahallesi yönünden dava konusu döneme ilişkin olarak yeniden geniş kapsamlı Emniyet Müdürlüğü araştırması yapılmalı, anılan mahallede görev yapan tüm muhtar ve azaların tanık sıfatıyla bilgi ve görgülerine başvurulmalı, davacı ile boşandığı eşinin kayıtlı yerleşim yerlerinin 31.05.2010 tarihine kadar aynı oluşu ve 14.03.2012 ile 12.05.2012 tarihli araştırma tutanaklarının içerikleri dikkate alınmalı, böylelikle “boşanılan eşle eylemli olarak birlikte yaşama” olgusunun gerçekleşip gerçekleşmediği, toplanan kanıtlar ışığı altında değerlendirildikten sonra elde edilecek sonuca göre hüküm kurulmalıdır.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece eksik inceleme ve araştırma sonucu istemin aynen karar altına alınması isabetsiz olduğu gibi, kabule göre, 07.06.2010 – 16.06.2011 döneminde evli olan davacıya anılan dönemde aylık bağlanamayacağı göz önünde bulundurulmaksızın hüküm kurulması da usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 28.02.2013 gününde oybirliğiyle karar verildi.
