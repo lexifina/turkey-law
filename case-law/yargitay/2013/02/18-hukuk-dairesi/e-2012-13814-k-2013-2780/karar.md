@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/13814 E. , 2013/2780 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, üyelikten çıkarma kararının iptali ile ... Taksi durağında hak sahibi olduğunun tespiti istenilmiştir. Mahkemece yargı yolunun idari yargı olması nedeniyle görevsizlik kararı verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, Bandırma Şöförler ve Otomobilciler Odası kaydının silinmesine dair işlemin iptali ile, üyeliğinin devam ettiğinin tespitine karar verilmesini istemiştir. Mahkemece, davacının bütün talepleri yönünden dava dilekçesinin yargı yolu bakımından reddine karar verilmiştir.
+1-Davacının, Bandırma Şöförler ve Otomobilciler Odası kaydının silinmesine dair işlemin iptaline ilişkin talebi yönünden,
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve yasaya uygun olan hükmün ONANMASINA,
+2-Davacının, “Bandırma Şöförler ve Otomobilciler Odası üyeliğinin devam ettiğinin tespiti” ile ”Bandırma 42 nolu Çiçek Taksi Durağı”nda hak sahibi olduğunun tespiti talebi yönünden ise;
+Uyuşmazlık Mahkemesinin 07.07.2008 tarihli 2007/304 E -2008/184 K sayılı kararında "...idari dava türleri arasında sayılmayan tespit davasının, yorum yoluyla idari yargının görevine müstakil bir dava olarak dahil edilmesine hukuken olanak bulunmadığından, idari yargı yerinde, idare hukuku alanını ilgilendiren bir hukuki ilişkinin varlığının ancak açılmış bulunan bir idari davaya bağlı olarak delil kapsamında saptanabileceği açıktır..." denilmiştir. Yasa gereği idari yargının görev alanı idarenin eylem ve işlemlerinden kaynaklanan davalarda söz konusudur. Bu açıklamalar ışığında, davacının talebinin “Bandırma Şoförler ve Otomobilciler Odası üyeliğinin devam ettiğinin tespiti” ile ”Bandırma 42 nolu ... Taksi Durağı”nda hak sahibi olduğunun tespiti istemine yönelik olduğu gözetildiğinde, davanın adli yargı yerinde görülmesi gerektiği kuşkusuzdur.
+Mahkemece davacının üyeliğinin tespiti istemi yönünden dava dosyasının diğer taleplerden tefrik edilerek ayrı bir esasa kayıt yapılıp işin esasına girilerek bir karar verilmesi gerekirken yasa metinlerini yanlış yorumlayarak ve idari yargı davaları arasında yer almayan tespit talebi yönünden, yargı yolu bakımından görevsizlik kararı verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 28.02.2013 gününde oybirliğiyle karar verildi.
