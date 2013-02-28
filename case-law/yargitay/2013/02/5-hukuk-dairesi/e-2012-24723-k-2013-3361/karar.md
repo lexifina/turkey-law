@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2012/24723 E. , 2013/3361 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın ... yönünden husumetten reddine, ... yönünden kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalılardan ... vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece ... hakkındaki davanın husumet nedeniyle reddine, ... aleyhine açılan davanın kabulüne karar verilmiş; hüküm, davalı ... vekilince temyiz edilmiştir.
+Mahallinde yapılan keşif sonucu, taşınmazın dava tarihindeki değerinin biçilmesi doğru olduğu gibi, 01.05.2000 tarihli 1/1000 ölçekli İmar Planı kapsamında “Sosyal Kültürel Tesis Alanı” olarak, yargılama aşamasında yapılan plan değişikliği ile, “Sosyal Kültürel Tesis Alanı” olarak korunduğu, bu itibarla ilk planlandığı 2000 tarihinden itibaren sürekli kamuya özgülenen alanda kaldığı anlaşılmış ancak taşınmaza fiilen el atılmamış ise de; Yargıtay Hukuk Genel Kurulunun benzer konudaki 15.12.2010 gün ve 2010/5-662/651 sayılı kararı da gözetilerek; imar planında “Sosyal Kültürel Tesis Alanı” olarak ayrılan taşınmaza fiilen el atılmamış olsa dahi 3194 sayılı İmar Kanununun 10. maddesinin amir hükmü uyarınca 1/1000 ölçekli imar planının kesinleştiği tarihten itibaren 5 yıl içerisinde davalı idarece ayrılma amacına uygun olarak kamulaştırma görevinin yerine getirilmemesi ve malikin mülkiyet hakkının süresi belirsiz şekilde kısıtlanması nedeniyle taşınmaz bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı ... vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı kalan onama harcının alınmasına, peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 28.02.2013 gününde oybirliğiyle karar verildi.
