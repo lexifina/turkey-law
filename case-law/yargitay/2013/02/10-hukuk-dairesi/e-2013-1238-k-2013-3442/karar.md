@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2013/1238 E. , 2013/3442 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ... rant sigortasına giriş tarihinin, Türkiye’de sigorta başlangıcı olarak tespiti istemine ilişkindir.
+Mahkeme, ilamında belirtildiği şekilde isteğin kabulüne karar vermiştir.
+Hükmün, davalı Kurum Avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+01.09.2011 tarihinden itibaren 5510 sayılı Yasanın 4/I-a madde kapsamında sigortalı olan davacı, 11.11.2011 günlü talep ve 23.12.2011 günlü ödemeyle ...’da geçen 16.06.1983-30.12.1984 tarihleri arası 555 günlük yurt dışı çalışmalarını, 3201 sayılı Yasaya göre ve 5510 sayılı Yasanın 4/I-a maddesinde öngörülen sigortalılık niteliğinde borçlanmıştır.
+Davacı, ... rant sigortasına giriş tarihi olan 16.06.1983 tarihinin, sigorta başlangıcı olarak tespitini istemiş ; Mahkemece, istem gibi davanın kabulüne karar verilmiştir.
+Dava dosyası içerisinde yer alan 10.05.2011 tarihli tercümeli ... Mercii yazısı ile, eki aynı tarihli tercümesiz sigorta durumunu gösterir belgede; davacının, ... primlerini 17.01.1987 tarihli kararla iade alarak yurt dışı çalışmalarını tasfiye ettiği belirtilmektedir.
+Prim iadesi suretiyle tasfiye edilen yurt dışı hizmetlerindeki anılan tasfiye edilme hali, söz konusu yurt dışı sürelerinin, 3201 sayılı Yasa uyarınca borçlandırılarak, sigortalının sosyal güvenliği bakımından değerlendirilmesinde, aksine bir düzenleme bulunmadığından engel değildir.
+Ancak tasfiye edilen yurt dışı hizmetlerin, sigortalılık başlangıcında esas alınıp alınamayacağı konusuna gelince;
+Türkiye Cumhuriyeti ile ... Federal Cumhuriyeti arasında aktedilen Sosyal Güvenlik Sözleşmesinin, konuya ilişkin 29.maddesinin 4.bent hükmü, bir kimsenin ... sigortasına girmeden önce, ... rant sigortasına girmiş bulunması halinde, rant sigortasına giriş tarihinin, ... sigortasına giriş tarihi olarak kabul edileceğini belirtmekle birlikte, anılan hükmün uygulanabilirliği, her iki ülke mevzuatına göre dikkate alınabilecek bir sigortalılık süresinin bulunması halinde mümkündür.
+Sigortalı hizmetlerin tasfiye edilmesi halinde, tasfiyeye uğramış hizmetlerin sosyal sigorta hukuku açısından geçerliliğini yitirmiş sayılması ve artık her iki ülke mevzuatına göre nazara alınabilecek bir sigortalılık süresi kalmayacağından, Türkiye Cumhuriyeti ile ... Federal Cumhuriyeti arasında aktedilen Sosyal Güvenlik Sözleşmesinin, konuya ilişkin 29.maddesinin 4.bent hükmü uyarınca, rant sigortasına giriş tarihinin, Türkiye’de sigorta başlangıcı olarak sayılması mümkün olmayacaktır. Kuşkusuz bu halde sigorta başlangıcı, 3201 sayılı Yasanın 5.madde hükmü çerçevesinde belirlenmesi gerekecektir.
+Şu halde, yapılması gereken iş; 3201 sayılı Yasa kapsamında borçlanmaya konu yapılan ve rant sigortasına giriş tarihini de kapsayan 16.06.1983-30.12.1984 tarihleri arası yurt dışı hizmetlerin, tasfiye edilip edilmediği usulünce yapılacak araştırma ile belirlenmeli; tasfiye edildiğinin anlaşılması halinde, sigorta başlangıç tarihine yönelik davacı istemi, yukarıdaki ilkeler çerçevesinde yeniden yapılacak değerlendirme ile, varılacak sonuca göre karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular dikkate alınmaksızın, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 28.02.2013 gününde oy birliğiyle karar verildi.
