@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/13156 E. , 2013/3331 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi evrakta sahtecilik, mühürde sahtecilik
+HÜKÜM : Sanığın, 5237 sayılı Yasanın 204/1 ve 53. maddelerine göre 2 yıl hapis cezası ile cezalandırılmasına.
+5237 sayılı Yasanın 202/2 ve 53. maddelerine göre 1 yıl hapis cezası ile cezalandırılmasına.
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Resmi evrakta sahtecilik suçlarının konusunu oluşturan belgenin, taşınabilen bir şey üzerine yazılıp da hukuki hüküm ifade eden bir olayı kanıtlamaya yarayan yazı olduğu, 5237 sayılı TCK’nun 204. maddesinin gerekçesinde de belirtildiği üzere, belgenin varlığının kabulü için yazılı kağıdın bulunmasının zorunlu olmadığı, bir metal levha üzerine yazı yazılması halinde de diğer unsurların varlığı durumunda, belgeden söz edilebileceği, bu bakımdan araç plakalarının da resmi belge olarak kabulü gerekeceğinin vurgulanması karşısında, sahte plaka oluşturulması ve bu plakanın bilerek kullanılması fiillerinin 5237 sayılı TCK’nun 204/1. maddesine uyan suçu oluşturduğu ve aynı araca ilişkin olup aynı zamanda ele geçirilen sahte trafik tescil belgeleri ve araç plakasını kullanması fiilinin sanığın savunmasının aksine bir delil de bulunmaması halinde bir bütün olarak tek bir resmi belgede sahtecilik suçunu oluşturacağı, sanığın güttüğü amaç ve saik, suç konusunun önemi, kastın yoğunluğu ve sahte belge çeşitliliği dikkate alınarak temel cezanın alt sınırdan uzaklaşarak tayin ve tespitinin gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 28.02.2013 gününde oybirliği ile karar verildi.
