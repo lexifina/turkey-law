@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/11941 E. , 2013/3363 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1. maddesince 3 yıl hapis cezası. Ayrıca TCK.nun 53/1, 58 ve 63. maddesi
+
+Tekerrüre esas sabıkası nedeniyle sanık hakkında TCK'nun 58/7. maddesi gereğince mükerrirlere özgü infaz rejiminin uygulanmasına karar veren mahkemenin aynı madde gereğince cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar vermemesi isabetsizliği karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanığın Mehmet Sarıyar adına düzenlenmiş sahte sürücü belgesini kullanmak suretiyle resmi belgede sahtecilik suçunu işlediğinin iddia olunması, sanığın, yerde bulduğu sürücü belgesindeki fotoğrafı çıkarıp kendi fotoğrafını yapıştırdığını savunması, soruşturma aşamasında alınan bilirkişi raporunda, sahteciliğin orijinal belgedeki fotoğrafın değiştirilmesi suretiyle gerçekleştirildiğinin ve kandırma yeteneğine haiz olduğunun belirtilmesine rağmen belgedeki fotoğraf üzerinde soğuk mühür izinin bulunup bulunmadığından bahsedilmemesi karşısında; belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri mahkemeye ait olduğu cihetle, emanette kayıtlı sürücü belgesinin getirtilip incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması, gerekçeli kararda aldatma kabiliyetine haiz olup olmadığının tartışılması ve denetime olanak verecek şekilde dosya arasında bulundurulması gerektiği gözetilmeden yetersiz bilirkişi raporuna dayanarak yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 28.02.2013 gününde oybirliğiyle karar verildi.
