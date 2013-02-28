@@ -1,0 +1,7 @@
+(Kapatılan)15. Ceza Dairesi 2013/2163 E. , 2013/3753 K.
+
+"İçtihat Metni"
+Hizmet Nedeni İle Güveni Kötüye Kullanma suçundan sanıklar ... ve ... hakkında beraatlerine dair Bursa 1.Asliye Ceza Mahkemesinin 03.03.2009 tarih, 2005/1311 esas, 2009/201 karar sayılı hükmü aleyhine vaki temyiz istemi üzerine ret talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 10.08.2011 gün ve 2009/152960 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 27.12.2012 gün ve 2011/65742 Esas 2012/46613 Karar sayılı kararıyla hükmün sanık ... ... yönünden Onamasına, sanık ... yönünden Bozulmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99.maddesiyle değişik 5271 Sayılı CMK.nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine Dosya incelenerek gereği düşünüldü..
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 27.12.2012 gün ve 2011/65742 Esas 2012/46613 Kara sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 28.02.2013 tarihinde oybirliğiyle karar verildi.
