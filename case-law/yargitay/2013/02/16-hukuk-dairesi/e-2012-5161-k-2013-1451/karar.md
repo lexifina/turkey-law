@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2012/5161 E. , 2013/1451 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacılar ... ve paydaşları vekili 15.06.2009 havale tarihli dava dilekçesinde; müvekkillerine ait eski tapu kaydı kapsamında kalan taşınmazın kadastro sırasında tescil harici bırakıldığını, tapu maliklerinden ... tarafından açılan dava sonunda taşınmazın 3/16 payının ..., 13/16 payının ise diğer tapu kayıt maliklerinin davada taraf olmaması nedeni ile davalı ... adına tesciline karar verildiğini ileri sürerek ... adına tesciline karar verilen 13/16 payın iptali ile payları oranında tapu kayıt malikleri ve mirasçıları adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, 256 ada 1 parsel numarası ile tapuya tescil edilen taşınmazın tapu kaydında ... adına kayıtlı olan 13/16 payın iptali ile davacılar adına payları oranında tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.02.2013 gününde oybirliği ile karar verildi.
