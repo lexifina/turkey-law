@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/21364 E. , 2013/3401 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+Sahte olduğu iddia olunan faturaları düzenleyen ve kullanan şirketler hakkında karşıt inceleme yapılıp yapılmadığı araştırılıp, yapılmış ise haklarında düzenlenen vergi inceleme ve sair raporların onaylı suretleri getirtilerek incelenmesi, kamu davası açılıp açılmadığının sorulması, açıldığının tespiti halinde dava dosyasının intikalinin sağlanarak ayrıntılı özetinin tutanağa geçirilmesi ve bu davayı ilgilendiren bilgi ve belgelerin onaylı örneklerinin alınarak dosyaya konulması, gerektiğinde faturaları kullanan ve düzenleyen şirket yetkilileri veya kişiler dinlenerek sözü edilen faturaları hangi hukuki ilişkiye dayanarak aldıkları veya düzenledikleri ve sanıkları tanıyıp tanımadıkları saptanarak, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden satıcı ile alıcı arasında mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedelinin ödendiğine dair ticari teamüle uygun, kanıtlama yeterliliği olan şirket banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler olup olmadığı karşılaştırmalı inceleme yaptırılarak araştırılıp toplanan tüm deliller birlikte değerlendirilerek sonucuna göre sanıkların hukuki durumunun takdir ve tayini gerekirken, eksik inceleme sonucu yazılı şekilde beraatlerine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 28.02.2013 gününde oybirliğiyle karar verildi.
