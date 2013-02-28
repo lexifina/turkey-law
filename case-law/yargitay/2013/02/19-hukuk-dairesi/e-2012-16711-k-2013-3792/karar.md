@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/16711 E. , 2013/3792 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile dava dışı ... Çivi Ltd. Şti. arasında akdedilen genel nakdi ve gayri nakdi kredi sözleşmesinin davalı tarafından müşterek borçlu ve müteselsil kefil sıfatıyla imzalandığını, kredi borcunun ödenmemesi üzerine alacağın tahsili için başlatılan icra takibinin davalının haksız itirazı sonucu durduğunu belirterek itirazın iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin ikametgahı Beydağ Asliye Hukuk Mahkemesinin yetkili olduğunu, sözleşmenin 40.000 TL için imzalandığını ve bunun da tamamen ödendiğini, ancak müvekkilinin rızası ve talebi dışında asıl borçlu şirketin sonradan kredi kullandığını, müvekkilinin bilgisi dışında kullanılan bu kredilerden müvekkilinin sorumlu olmayacağını bildirerek davanın reddini istemiştir.
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davacının talebinde kısmen haklı olduğu gerekçesiyle davanın kısmen kabulüne davalının itirazının kısmen iptaliyle takibin 40.000 TL asıl alacak 2.179.94 TL işlemiş faiz ve BSMV olmak üzere toplam 42.179.94 TL üzerinden devamına, davalının %40 oranında icra inkar tazminatıyla sorumluluğuna, fazlaya ait davacı isteminin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, fazla yatırılan peşin harcın istek halinde davacıya iadesine, 28.02.2013 gününde oybirliğiyle karar verildi.
