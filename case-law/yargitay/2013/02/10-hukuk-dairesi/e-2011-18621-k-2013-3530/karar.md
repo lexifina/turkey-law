@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/18621 E. , 2013/3530 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ... 4. İş Mahkemesince verilen 12.10.2011 tarih ve 2011/161 Esas ve 2011/712 Karar sayılı hükmün temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava dilekçesine ekli olan ve davacıya birikmiş aylıkların ödendiği sırada ödeme karşılığı düzenlenen dekont sureti de eklenerek, söz konusu dekonta fazlaya ilişkin hakların saklı tutulmasına ilişkin şerh düşülüp düşülmediğinin tespiti bakımından dekontun onaylı bir suretinin Kurumdan celbedilerek dosya içine konularak gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 28.02.2013 gününde oybirliğiyle karar verildi.
