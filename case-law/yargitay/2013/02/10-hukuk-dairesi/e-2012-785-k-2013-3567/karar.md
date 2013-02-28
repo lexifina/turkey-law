@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/785 E. , 2013/3567 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-...... ... San. ve Tic. A.Ş. adına Av. ..., 2-..., 3-... ve 4-... arasındaki dava hakkında, ... 4. İş Mahkemesi tarafından verilen 22.9.2011 günlü ve 2007/650-2011/842 sayılı hükmün temyizen incelenmesi davacı Kurum ve davalılardan ... ... ... Fabrikası San. ve Tic. A.Ş. vekilleri tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Mahkemece gerekçeli kararın, 7201 sayılı Tebligat Kanunu’nun 6099 sayılı Kanunun 3. maddesi ile eklenmiş 10/2. fıkrası gereği, davalılar ..., ... ve ...’un mernis adreslerine tebliğ edilmesi ve tebliğ mazbatasının da iş bu dosyaya eklenmesinden sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 28.02.2013 gününde oybirliğiyle karar verildi.
