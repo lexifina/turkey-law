@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/2940 E. , 2013/3558 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... İş Mahkemesince verilen 20.12.2012 tarih ve 2012/355 Esas ve 2012/592 Karar sayılı hükmün temyizen incelenmesi, davalı avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+...A.Ş.'ye ait 2004/9-2008/7. ay arasındaki dönemde yönetim kurulu üyelerinin görev dağılımını gösterir tüm yönetim kurulu kararlarının tespiti bakımından karar defteri ilgili şirketten ve varsa görev dağılımına ilişkin kararlar ile buna ilişkin imza sirküleri ticaret sicil memurluğundan celbedilerek dosya içine konulduktan sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 28.02.2013 gününde oybirliğiyle karar verildi.
