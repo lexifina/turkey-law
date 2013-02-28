@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/3474 E. , 2013/3582 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... Başkanlığı adına Av. ... 2-... arasındaki dava hakkında, ... 3. İş Mahkemesi tarafından verilen 17.08.2011 günlü ve 2009/927-2011/643 sayılı hükmün temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Dairemizce daha önceden davalısına gerekçeli kararı tebliğ edilmeyen iş bu dosyada geri çevirme sonrasında gerçek kişi olan davalıya tebligatın hatalı olarak Tebligat Kanununun 35. maddesine göre yapılması karşısında, Mahkemece gerekçeli kararın, 7201 sayılı Tebligat Kanunu’nun 6099 Sayılı Kanunun 3. maddesi ile eklenmiş 10/2. fıkrası gereği, davalı işveren ...’ın mernis adresine tebliğ edilmesi ve tebliğ mazbatasının da iş bu dosyaya eklenmesinden sonra gönderilmek üzere, dosyanın yeniden mahalline GERİ ÇEVRİLMESİNE, 28.02.2013 gününde oybirliğiyle karar verildi.
