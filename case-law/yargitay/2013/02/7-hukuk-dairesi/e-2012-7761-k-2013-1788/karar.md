@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/7761 E. , 2013/1788 K.
+
+"İçtihat Metni" Katılan davacılar ... ve ... vekili Avukat ... ’ya mahkeme hükmünün tebliğini içeren belgeler dosyada bulunmamaktadır. Adı geçen vekile mahkeme hükmü tebliğ edilmiş ise tebliğ belgelerinin getirtilerek dosyaya konulması, aksi halde mahkeme hükmünün adı geçen vekil Avukat ... ’ya 7201 sayılı Tebligat Kanunu ve Tüzüğü uyarınca yöntemine uygun şekilde tebliği, temyiz süresinin beklenilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 28.02.2013 tarihinde oybirliği ile karar verildi.
