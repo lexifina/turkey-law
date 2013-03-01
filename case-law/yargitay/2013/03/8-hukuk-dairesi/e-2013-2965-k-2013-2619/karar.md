@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2013/2965 E. , 2013/2619 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+K A R A R
+Davada; davacı ... temsilcisi taşınmazın mer’a niteliğinde olduğunu ileri sürdüğüne, Mahkemece uyuşmazlık bu şekilde nitelindirilerek çözüme kavuşturulduğuna göre, Yargıtay Başkanlar Kurulu'nun 26.01.2012 tarih ve 1 sayılı Kararı ile hazırlanıp, Yargıtay Büyük Genel Kurulu'nun 09.02.2012 tarih 1 sayılı Kararı ile aynen kabul edilen ve 18.02.2012 tarih 28540 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Hukuk Dairelerine ilişkin işbölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yüksek Yargıtay (14.) Hukuk Dairesi'ne ait olmakla gereği için dosyanın anılan Daire Başkanlığı'na GÖNDERİLMESİNE, 01.03.2013 tarihinde oybirliğiyle karar verildi.
