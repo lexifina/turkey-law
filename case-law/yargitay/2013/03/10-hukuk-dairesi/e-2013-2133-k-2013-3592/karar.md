@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2013/2133 E. , 2013/3592 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, 17.07.1989 tarihinin sigortalılık başlangıç tarihi olarak tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+506 sayılı Kanunun 60/G maddesi; malullük, yaşlılık ve ölüm sigortaları uygulanmasına 18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık sürelerinin 18 yaşını doldurdukları tarihte başlamış kabul edileceği, ancak, bu tarihten önceki sürelerin prim ödeme gün sayısına dahil edileceği hükmünü içermekte olup, aynı Kanunun Geçici 54. maddesi kapsamında 01.04.1981 tarihinden önce malullük, yaşlılık ve ölüm sigortalarına tescili bulunmayan ve 21.06.1972 doğumlu olan davacı sigortalının; sigortalılık başlangıcı olarak 18 yaşını ikmal ettiği 21.06.1990 tarihinin esas alınması gerektiğinin, karar yerinde gösterilmemiş olması, usul ve yaşaya aykırı olup, bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hüküm fıkrasının sigortalılık süresine ilişkin birinci bendinde yazılı cümle silinerek, "Davanın kabulü ile, davacının, 17.07.1989 tarihinde 1 gün sigortalı olarak çalıştığının; 506 sayılı Yasanın 60/G maddesi gereğince, malullük, yaşlılık ve ölüm sigortalarına esas olmak üzere sigortalılık başlangıcı olarak; 18 yaşını ikmal ettiği 21.06.1990 tarihinin esas alınmasına ve tespitine, karar verilen 1 günlük sürenin prim ödeme gün sayısına dahil edilmesi gerektiğinin tespitine" sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 01.03.2013 gününde oybirliğiyle karar verildi.
