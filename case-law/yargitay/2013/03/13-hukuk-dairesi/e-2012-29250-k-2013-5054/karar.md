@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2012/29250 E. , 2013/5054 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı dava dilekçesinin görev yönünden reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalıya satılan araç nedeniyle engelli olan davalıdan ÖTV alınmadığını, ancak Vergi Dairesinin yazısı üzerine hem ÖTV'yi hemde vergi Ziyal Cezasını kendilerinin ödediğini, 13.272.88 TL.nin tahsili için yapılan icra takibine davalının itiraz ettiğini ileri sürerek, itirazın iptaline karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, genel mahkemelerin görevli olduğu gerekçesiyle dava dilekçesinin reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. 4077 sayılı yasanın 23. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Somut olay değerlendirildiğinde davacı satıcı ile davalı tüketici arasında araç satımından kaynaklanan bir uyuşmazlık bulunduğu anlaşılmaktadır. Bu durumda davaya bakmaya Tüketici Mahkemesi görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak sözkonusu olmaz. Bu durumda davada görevli olan Tüketici Mahkemesinin görevsizlik kararı vermesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davacının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ : Birinci bentte açıklanan nedenlerle temyiz edilen kararın davacı yararına BOZULMASINA, ikinci bentte açıklanan nedenlerle davacının diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan 21.15 TL temyiz harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 4.3.2013 gününde oybirliğiyle karar verildi.
