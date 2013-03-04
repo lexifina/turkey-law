@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2012/9382 E. , 2013/1993 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı-davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 881 ada 2 parsel sayılı 34.631,76 m2 yüzölçümündeki taşınmaz bağışlamaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı-davacı ... adına; 884 ada 24, 744 ada 23, 872 ada 4 ve 881 ada 59 parsel sayılı sırasıyla 22.160,44 m2, 15.438,75 m2, 43.819,63 m2 ve 11.380,51 m2 yüzölçümündeki taşınmazlar ise 4753 sayılı Yasa uyarınca oluşturulan tapu kayıtlarına dayanılarak davacı-davalı Hazine adına tespit edilmiştir. Davacı-davalı Hazine tapu kaydına dayanarak, dava konusu 881 ada 2 parsel sayılı taşınmaza yönelik, davalı-davacı ... ise miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava konusu 884 ada 24, 744 ada 23, 872 ada 4 ve 881 ada 59 parsel sayılı taşınmazlara yönelik ayrı ayrı dava açmışlardır. Yargılama sırasında davalı-davacı ... vergi kayıtlarına da dayanmıştır. Mahkemece dava dosyaları birleştirilmek suretiyle ve araştırmaya ilişkin bozma ilamına uyularak yapılan yargılama sonunda davacı-davalı Hazine'nin davasının reddine, davalı-davacı ...’in davasının kabulüne, dava konusu taşınmazların davalı-davacı ... adına tapuya tesciline karar verilmiş; hüküm, davacı-davalı Hazine tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kapsamı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına göre mahkemece
+
+2012/9382-2013/1993 S.2
+
+oluşturulan hükümde bir isabetsizlik bulunmadığından davacı-davalı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 04.03.2013 gününde oybirliği ile karar verildi.
