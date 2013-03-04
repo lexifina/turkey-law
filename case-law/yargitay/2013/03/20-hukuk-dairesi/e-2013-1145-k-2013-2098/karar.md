@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2013/1145 E. , 2013/2098 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı ... Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Dosyada Orman Yönetiminin temyiz dilekçesi bulunmadığından, temyiz dilekçesinin bulunup temin edilerek,
+2) 1964 yılında sınırlandırılması yapılan Pınarca Serisi Devlet Ormanına ait "özellikle 56 (LVI) no ile sınırlandırılmış ormana ait" işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin ve Çerkezköy Devlet Ormanına 56 (LVI) ait orman sınır noktaları görünecek şekilde orman tahdit haritasının istenerek,
+3) Yöreye ait en eski tarihli renkli memleket haritasının istenerek,
+4) Dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) memleket haritasının (1960 ve 1987 tarihli renkli memleket haritaları ve 1956 ve 1986 tarihli hava fotoğrafları üzerinde ayrı ayrı 1/25.0000 ve 1/10.000 ölçekli olarak LVI nolu ormanın tamamı görünecek şekilde) ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte haritalar üzerinde gösterecekleri müşterek imzalı rapor kendilerinden alınarak,
+5) Dava dosyasının, raporları hükme dayanak yapılan orman ve fen bilirkişilerine verilerek; kesinleşmiş orman kadastrosu, varsa aplikasyon ve 2/B madde haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, 2184 ilâ 2192 sayılı orman tahdit sınır (OTS) noktaları arasında kalan tüm parseller görülecek biçimde dava konusu taşınmazın ve komşu taşınmazların orman kadastrosu ve aplikasyon hattına göre konumu, orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle kendilerinden müşterek imzalı krokili ek rapor alınarak,
+6) Dava konusu GMK Paşa Mahallesi, 1296 ada 5 parsele ait tapu kaydının ilk oluştuğu günden itibaren tüm gittikleri ile birlikte ve kadastro tutanak örneğininin istenerek,
+7) Davalı ... Yönetimine kararın hangi tarihte tebliğ edildiği ve temyiz tarihi kayıtlarının incelenerek gerekli belgelerin,
+dosyaya konulması; ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 04/03/2013 günü oy birliği ile karar verildi.
