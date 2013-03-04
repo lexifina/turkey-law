@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/4275 E. , 2013/3467 K.
+
+"İçtihat Metni"
+
+Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan duruşma sonunda; mahkumiyetine ilişkin İzmir 8. Asliye Ceza Mahkemesince verilen 14.07.2008 tarihli hükmün Dairemizin 21.01.2013 gün ve 2010/14227– 2013/993 esas-karar sayılı ilamı ile onanmasına ilişkin kararına karşı Yargıtay Cumhuriyet Başsavcılığı'nın 06.02.2013 gün ve 2008/274837 sayılı yazısı ile 6352 sayılı Kanun'un 99. maddesi ile değişik 5271 sayılı CMK'nun 308. maddesi uyarınca süresinde itirazda bulunulması üzerine dosya yeniden okunarak gereği görüşülüp düşünüldü:
+1) Yargıtay Cumhuriyet Başsavcılığı'nın itirazı yerinde olduğundan kabulü ile Dairemizin 21.01.2013 gün ve 2010/14227– 2013/993 esas-karar sayılı ONAMA İLAMININ KALDIRILMASINA,
+2) 03.03.2013 günü UYAP kanalı ile mernis üzerinden alınan güncellenmiş nüfus kayıt örneğinden sanığın, hükümden sonra 28.02.2009 tarihinde vefat ettiği anlaşıldığından 5237 sayılı TCK'nun 64/1 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanığın vefat etmesi nedeniyle hakkında açılan kamu davasının 5237 sayılı TCK'nun 64/1 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 04.03.2013 gününde oybirliğiyle karar verildi.
