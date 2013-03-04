@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2013/3126 E. , 2013/3788 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek eyleminden kabahatli ... ... Elektrik Paz. San. Tic. Ltd. Şti hakkında, çek düzenleme ve çek hesabı açma yasağı uygulanmasına dair Adana 2. Sulh Ceza Mahkemesinin 07/03/2012 tarihli ve 2010/706 esas, 2012/870 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 14/01/2013 gün ve 2012/611/3442 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 25/01/2013 gün ve 2013/19672 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Sanık ... ... hakkında Adana Cumhuriyet Başsavcılığınca düzenlenen 08/03/2010 tarihli iddianamede, karşılıksız çek düzenleme suçundan 5941 sayılı Kanun'un 5/1. maddesi gereğince cezalandırılmasının talep edildiği halde, iddianamede gösterilen sanık hakkında hüküm kurulmamış olmasının, mahallinde zamanaşımı süresi içerisinde mahkemesince verilecek kararla giderilebilecek bir eksiklik olduğu düşünülerek yapılan incelemede,
+Dosya kapsamına göre; ... Mersin Mezitli Şubesine ait 23/11/2009 keşide tarihli ve 6.000,00 Türk lirası bedelli çekin karşılığı olmadığından bahisle sanık ... ... hakkında 5941 sayılı Çek Kanunu'nun 5/1. maddesi uyarınca cezalandırılması istemiyle dava açılmış olması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu'nun "Hüküm, ancak iddianamede unsurları gösterilen suça ilişkin fiil ve fail hakkında verilir." şeklindeki 225/1. maddesine aykırı olarak, hakkında dava ve talep bulunmayan ... ... Elektrik Paz. San. Tic. Ltd. Şti hakkında idarî yaptırım karan verilmesinde
+isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Adana 2. Sulh Ceza Mahkemesi”nin 07/03/2012 tarih 2010/706 esas, 2012/870 karar sayılı hükmünün 5271 sayılı CMK”nın 309. maddesi gereğince BOZULMASINA, aynı kanun”un 309. maddesinin 4. (d) bendinin verdiği yetkiye dayanılarak, ... ... Elektrik Pazarlama Sanayi Ticaret Ltd. Şirketi hakkında verilen çek düzenleme ve çek hesabı açma yasağının KALDIRILMASINA, mahalline gönderilmek üzere dosyanın Yargıtay C. Başsavcılığına TEVDİİNE, 04/03/2013 tarihinde oy birliğiyle karar verildi.
