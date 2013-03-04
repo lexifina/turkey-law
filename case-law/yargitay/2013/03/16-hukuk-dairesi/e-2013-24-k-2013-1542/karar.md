@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2013/24 E. , 2013/1542 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın reddine ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ..., ..., ..., ..., ... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içeriğine, mahkeme kararında belirtilip, Yargıtay ilamında benimsenen gerektirici sebeplere; davacı taraf, kayıt malikleri arasında yapılan paylaşma sonucu dava konusu taşınmaz kendisine isabet eden ...'nin çocuksuz ölümü ile kendilerinin de mirasçu olduğunu, ... terekesinin paylaşılmadığını ileri sürerek miras paylarının adlarına tescilini talep etmiş ise de; kayıt maliklerinin ölüm tarihi ve taşınmazlardaki fiili kullanım dikkate alındığında çok uzun süreden beri ( ortalama insan ömrünü aşan süre ile) kullanımın, mirasçılar arasında taksim yapıldığına karine oluşturmasına ve bu karinenin aksini kanıtlama yükümlülüğü iddiada bulunan davacı tarafa ait olup, iddianın kanıtlanamamasına göre Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanun'un 442. maddesi uyarınca 219.00 TL para cezası ile 50.45 TL red harcının karar düzeltme isteğinde bulunanlardan alınmasına, 04.03.2013 gününde oybirliği ile karar verildi.
