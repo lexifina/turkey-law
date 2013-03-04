@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2013/2089 E. , 2013/3162 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı ... Asliye Hukuk Hakimliğinden verilen 16.06.2009 gün ve 2006/15 esas 2009/38 karar sayılı hükmün onanmasına ilişkin olan 30.10.2012 gün ve 7728-10848 sayılı kararın düzeltilmesi süresinde davalı vekili tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Dava, bağıştan rücu hukuksal nedenine dayalı tapu iptal ve tescil isteğine ilişkin olup, mahkemece davalı idarenin kayden malik olduğu 145 ada 26 parsel sayılı taşınmazın, bir yıl içinde kapalı spor salonu yapılması amacıyla 15.03.1991 tarihinde davalıya bağışlandığı, ancak davalının taşınmazı bağışlama amacına uygun olarak kullanmadığı gerekçesiyle davanın kabulüne karar verilmiş olmasında bir isabetsizlik yoktur. Davalının bu yöne değinen itirazları yerinde değildir. Reddine.
+Davalının öteki itirazlarına gelince; davada harca esas değer 131.919,00.-TL olduğuna göre davacı lehine bu değer üzerinden ve avukatlık asgari ücret tarifesi hükümleri de gözetilerek avukatlık parasına hükmedilmesi gerektiği açıktır. Harca esas olan dava değeri dikkate alınmadan yazılı olduğu şekilde yüksek vekalet ücreti takdiri doğru değil ise de, anılan bu yanılgı yeniden yargılama yapılmasını gerekli kılmadığından, hükmün 2. bendinin hüküm fıkrasından çıkarılarak, yerine karar tarihinde yürürlükte olan avukatlık asgari ücret tarifesi de gözetilerek “Yürürlükteki avukatlık ücret tarifesi uyarınca hesap edilen 11.315,14.-TL ücreti vekaletin davalıdan alınarak davacıya verilmesine” cümlesinin yazılmasına, hükmün bu şekilde düzeltilmesine,
+Değinilen bu hususlar karar düzeltme istemi üzerine bu kez yapılan inceleme ile anlaşıldığından davalının karar düzeltme isteğinin 12.01.2011 tarihinde kabul edilen ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nun geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 440. maddesi gereğince kabulüne, Dairenin 30.10.2012 tarih, 7728-11848 esas-karar sayılı onama kararının ortadan kaldırılmasına, yerel mahkemenin 16/06/2009 tarih, 2006/15 E, 2009/38 K. sayılı kararının 6100 sayılı H.M.K.'nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nın 436/2. (6100 sayılı HMK'nun 370/2. md.) maddesi uyarınca hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, alınan peşin harcın temyiz edene geri verilmesine, 04.03.2013 tarihinde oybirliğiyle karar verildi..
