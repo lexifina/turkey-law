@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2012/14971 E. , 2013/2652 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İcra Hukuk) Mahkemesi
+DAVA TÜRÜ : Takibin taliki veya iptali
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+K A R A R
+HMK'nun 120. maddesinde; davacının, yargılama harçları ile her yıl ... Bakanlığı'nca çıkarılacak gider avansı tarifesinde belirlenecek olan tutarı, dava açarken mahkeme veznesine yatırmak zorunda olduğu, avansın yeterli olmadığının dava sırasında anlaşılması halinde, Mahkemece, bu eksikliğin tamamlanması için davacıya iki haftalık kesin süre verileceği, yine aynı yasanın 114/g maddesinde gider avansı yatırılmasının dava şartları arasında sayıldığı ve 115. maddesi gereğince de; Mahkemenin, dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştıracağı, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için kesin süre verileceği, bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddedeceği düzenlenmiştir.
+Somut olayda, Mahkemece yukarıdaki yasal düzenlemeler gereğince borçluya eksik gider avansının tamamlanması için tensip zabtıyla kesin süre verildiği, ancak borçlu vekiline gönderilen tebligat parçası incelendiğinde duruşma günü, saati ve yeri bildirildiği halde bu ihtarı içeren tensip zaptının tebligata eklenmediği anlaşılmaktadır.
+Bu durumda Mahkemece borçluya usulüne uygun olarak gider avansını yatırması için süre verilmediği nazara alınarak, bu eksiklik giderilip oluşacak sonucuna göre bir karar verilmesi yerine yazılı şekilde davanın usulden reddine hükmedilmesi isabetsizdir.
+SONUÇ: Borçlu vekilinin temyiz isteminin kabulü ile mahkeme kararının yukarıda yazılı nedenlerle 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK nun 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK. nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3.maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine 04.03.2013 tarihinde oybirliğiyle karar verildi.
