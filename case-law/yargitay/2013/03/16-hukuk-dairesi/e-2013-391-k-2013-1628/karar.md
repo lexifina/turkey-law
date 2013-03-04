@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/391 E. , 2013/1628 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Mahmut Şevket Paşa Köyü çalışma alanında bulunan 122 ada 12 parsel sayılı 1.481,84 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın tamamının ... Orman İşletme Müdürlüğünün yazısına istinaden eylemli orman olduğu şerhi verilerek Hazine adına tespit edilmiştir. Davacı ..., taşınmazın kendi kullanımında olduğunu ileri sürerek beyanlar hanesinden eylemli orman şerhinin kaldırılarak kendi adına zilyetlik şerhi verilmesi talebi ile Hazine ve Orman İdaresi ile ... ve arkadaşları aleyhine dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, dava konusu taşınmazın tespit gibi tesciline, davalılar ..., ... ve ... hakkında açılan davanın husumetten reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 04.03.2013 gününde oybirliği ile karar verildi.
