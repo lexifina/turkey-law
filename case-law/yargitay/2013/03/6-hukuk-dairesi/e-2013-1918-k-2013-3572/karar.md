@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/1918 E. , 2013/3572 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, 14 adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece, satış suretiyle ortaklığın giderilmesine karar vermiş, hüküm davalı tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına, taşınmazların aynen taksiminin mümkün olmadığının anlaşılmasına göre, hükmün esasına ilişkin temyiz itirazları yerinde değildir.
+Ancak, 492 Sayılı Harçlar Yasasının mükerrer 138.maddesinin sonuna eklenen fıkra ve 31.12.2009 günlü Resmi Gazete'de yayımlanan Harçlar Yasasının Genel Tebliğinin 1 sayılı tarifesi gereğince taşınmazların satış bedeli üzerinden (binde 9,9) nispi karar harcı, alınmasına karar verilmesi gerekirken binde 9 oranında harç alınmasına karar verilmesi doğru değil ise de, bu yanlışlığın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, hükmün harçla ilgili kısmının çıkartılarak yerine "(binde 9,9) oranındaki harcın payları oranında paydaşlara aidiyetine” ibaresinin eklenmesine ve hükmün bu şekliyle 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 438/son maddesi gereğince değiştirilerek ve düzeltilerek ONANMASINA ve taşınmazların satış bedelinden payına düşecek paranın %011.38 oranında hesaplanacak onama harcından peşin alınan 18.40.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 04.03.2013 tarihinde oybirliğiyle karar verildi.
