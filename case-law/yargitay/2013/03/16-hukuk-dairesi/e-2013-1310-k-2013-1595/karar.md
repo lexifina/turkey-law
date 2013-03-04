@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2013/1310 E. , 2013/1595 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ(MÜSTEMİR YETKİLİ)
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ :
+Kullanım kadastrosu sırasında Kısık Köyü çalışma alanında bulunan 120 ada 14 parsel sayılı 12234.69 metrekare yüzölçümünde, tarla vasıflı taşınmaz beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. Kullanıcısı Kısık Köyü Tüzel Kişiliğidir" şerhi verilerek Hazine adına tespit edilmiştir. Davacı ..., taşınmaz üzerinde adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve 120 ada 14 parsel sayılı taşınmazın fen bilirkişi rapor ve krokisinde (E) harfi ile gösterilen bölümünün tarla niteliği ile Hazine adına tesciline, bu kısım hakkında kadastro tutanağının beyanlar hanesine yazılan "kullanıcısı Kısıkköyü Tüzel Kişiliği'dir" şerhinin iptaline, beyanlar hanesine "kullanıcısı ... oğlu ...'dır" şerhinin yazılmasına, aynı krokide taşınmazın (F) harfi ile gösterilen bölümünün tarla niteliği ile hazine adına tesciline bu kısım hakkında kadastro tutanağının beyanlar hanesine yazılan "kullanıcısı Kısıkköyü Tüzel Kişiliği'dir" şerhinin iptaline, beyanlar hanesine "kullanıcısı ... oğlu ...'dır" şerhinin yazılmasına, aynı krokide taşınmazın (A), (B), (C) ve (D) harfi ile gösterilen bölümlerinin ifrazı ile son parsel numarası verilerek Hazine adına tespit gibi tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+04.03.2013 gününde oybirliği ile karar verildi.
