@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2013/1378 E. , 2013/1608 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Iğdır Köyü çalışma alanında bulunan 1279, 1281 parsel sayılı 264.81, 23660.48 metrekare yüzölçümünde, orman vasıflı taşınmazlar beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır." Şerhi verilmek suretiyle Hazine adına tespit edilmiştir. Davacı ..., taşınmazlar üzerinde adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Yargılama sırasında ..., çekişmeli 1279 parsel sayılı taşınmaz yönünden adına zilyetlik şerhi verilmesi istemi ile davaya katılmıştır. Mahkemece yargılama sonunda, davacı ...'in 1281 parsel sayılı taşınmaza yönelik davasının kabulü ile 1281 parsel sayılı taşınmazın tutanağının niteliği kısmındaki orman ibaresinin iptali ve karışık meyve bahçesi niteliği ile beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkartılmıştır. Karışık meyve bahçesi ... oğlu ...'in kullanımındadır" şerhi yazılarak Hazine adına tesciline, müdahil davacı ...'nın 1279 parsel sayılı taşınmaza yönelik davasının kabulü ile 1279 parsel sayılı taşınmazın tutanağının niteliği kısmındaki orman ibaresinin iptali ve narenciye bahçesi niteliği ile beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkartılmıştır. Narenciye bahçesi Ali oğlu ...'nın kullanımındadır" ibaresi yazılarak Hazine adına tesciline karar verilmiş, hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 04.03.2013 gününde oybirliği ile karar verildi.
