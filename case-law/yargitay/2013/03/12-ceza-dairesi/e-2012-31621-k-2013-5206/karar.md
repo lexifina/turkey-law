@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/31621 E. , 2013/5206 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 524,70 TL maddi, 750 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine .
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Davacı lehine gözaltı ve tutuklu kaldığı dönemde geçerli olan net asgari ücret üzerinden hesaplanan miktarın maddi tazminat olarak ödenmesi ve hesaplamada hafta sonu, dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağı dikkate alınmamış ise de; brüt asgari ücret üzerinden hesaplama yapıldığından ve sonuç itibariyle fazla miktarda maddi tazminata hükmedildiğinden bu husus temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Davacı vekilinin 08/02/2010 havale tarihli ıslah talebi ve Ceza Genel Kurulunun Dairemizce de benimsenen 20.09.2005 gün, 2005/1-88 Esas ve 2005/98 sayılı kararında da belirtildiği üzere; davayı vekil ile takip eden davacı lehine karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesinin 13/4. maddesi ve tarifenin üçüncü kısmı gereğince, ikinci kısmın ikinci bölümünün onuncu sırasındaki ücretten az olmamak üzere vekalet ücretine hükmedilmesi gerekirken, davacı yararına karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesinde belirlenen maktu vekalet ücretinin altında kalacak şekilde vekalet ücreti tayini,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan,
+hükmün 3. bendi hükümden çıkartılarak yerine ''Kendisini vekille temsil ettiren davacı lehine karar tarihi itibariyle geçerli Avukatlık Asgari Ücret Tarifesine göre belirlenmiş olan "2.000'' TL maktu vekalet ücretinin davalıdan alınarak davacıya verilmesine" ibaresinin yazılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 04.03.2013 tarihinde oybirliğiyle karar verildi.
