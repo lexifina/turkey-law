@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2013/3135 E. , 2013/3797 K.
+
+"İçtihat Metni"
+Mala zarar verme suçundan sanık ...'ün 5237 sayılı Türk Ceza Kanunu'nun 151/1, 62 ve 52/2. maddeleri uyarınca 2.000,00 Türk lirası adlî para cezası ile cezalandırılmasına dair Bartın Asliye Ceza Mahkemesinin 19/09/2012 tarihli ve 2012/413 esas, 2012/643 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 24/12/2012 gün ve 2012/18719/73192 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 23.01.2013 gün ve 2013/4281 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, katılan sanık ... hakkında üzerine atılı mala zarar verme suçundan kamu davası açılmasına karsın, yapılan yargılamada tanıklar ...'ın beyanlarına göre katılan sanık...'ın... plakalı aracına zarar verenin katılan sanık ... olduğunun anlaşılması karcısında sanık hakkında yazılı şekilde karar verilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden Bartın Asliye Ceza Mahkemesinin 19.09.2012 tarih ve 2012/413 esas 2012/643 sayılı kararının CMK'nun 309. maddesinin 4. fıkrasının (d) bendi uyarınca BOZULMASINA, sanığın atılı suçtan aynı Yasanın 223/2-b maddesi gereğince BERAATİNE ve hükmolunan cezanın çektirilmemesine, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 04.03.2013 gününde oybirliğiyle karar verildi.
