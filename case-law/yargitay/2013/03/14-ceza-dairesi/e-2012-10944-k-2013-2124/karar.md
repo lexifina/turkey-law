@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2012/10944 E. , 2013/2124 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'nin yapılan yargılaması sonunda; atılı suçtan beraatine dair Samsun 2. Sulh Ceza Mahkemesinden verilen 09.09.2008 gün ve 2008/120 Esas, 2008/577 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıktan şikâyetçi olan müştekiye CMK.nın 238/2. maddesi uyarınca davaya katılmak isteyip istemedikleri sorulmamış ise de;
+CMK.nın 260/1. maddesine göre katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolunun açık olduğu, suçtan zarar gören mağdure vekilinin de sanığın cezalandırılmasını isteyip mahkemece verilen hükmü temyiz ederek açıkça katılma iradesini ortaya koyduğu, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 19.10.2010 gün ve 2010/9-149 Esas, 2010/205 sayılı Kararında da belirtildiği üzere müştekinin katılan sıfatını alabilecek surette suçtan zarar gördüğü konusunda araştırma yapmayı gerektirecek bir tereddüt bulunmadığı görülmekle, CMK.nın 237/2. maddesi uyarınca suçtan zarar gören müşteki ...'nın davaya katılmasına karar verilerek, katılanın temyizi üzerine yapılan incelemede;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükmü usul ve kanuna uygun olduğundan, katılanın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 04.03.2013 tarihinde oybirliğiyle karar verildi.
