@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/515 E. , 2013/1642 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Ortaoba Köyü çalışma alanında bulunan 120 ada 167 parsel sayılı 936,69 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve ...'ın kullanımında olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacılar ..., ... ve ... taşınmazın mevkisinin yanlış yazıldığı iddiasıyla dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine, dava konusu taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, peşin alınan harcın mahsuu ile kalan 3,15 TL harcın davacılardan alınmasına, 04.03.2013 gününde oybirliği ile karar verildi.
