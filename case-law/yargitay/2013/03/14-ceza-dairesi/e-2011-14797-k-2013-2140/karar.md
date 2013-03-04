@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/14797 E. , 2013/2140 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ..., ... ve ...'un yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Marmaris 1. Asliye Ceza Mahkemesinden verilen 24.07.2007 gün ve 2006/239 Esas, 2007/1628 Karar sayılı hükümlerin Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+5237 sayılı TCK.nın 62. maddesinde yer alan takdiri indirim nedenleri sınırlı bir biçimde sayılmadığı gibi, anılan maddenin ikinci fıkrasında takdiri indirim nedenlerinin varlığı halinde kararda gösterileceğinin düzenlenmiş bulunması karşısında, mahkemenin "hiç bir neden bulunmadığından sanıklar hakkında takdiri indirim maddesinin uygulanmasına takdiren yer olmadığına" dair gerekçesinde isabetsizlik görülmediğinden tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 04.03.2013 tarihinde oybirliğiyle karar verildi.
