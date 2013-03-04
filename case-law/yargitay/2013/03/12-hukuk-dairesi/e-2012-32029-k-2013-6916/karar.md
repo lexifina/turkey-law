@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2012/32029 E. , 2013/6916 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Gölbaşı(Ankara) Sulh Hukuk Mahkemesi
+TARİHİ : 17/10/2012
+NUMARASI : 2012/717-2012/757
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK'nun 128. maddesi yalnız tapu siciline mukayyet veya resmi senede müstenit olan mükellefiyetlerin listesini icra memurunun düzenleyerek tebliğ etmesi gerekeceğini saptamıştır. Taşınmazdaki haciz şerhi icra takibi ile ilgili bir işlem olduğu cihetle hacizler, mükellefiyet olarak kabul edilemez ancak satıştan sonra bu yasanın 140. maddesi gereğince düzenlenecek sıra cetvelinde nazarı itibara alınır (12 H.D. 22.06.1978 tarih, 5779/5887- Prof. Dr. Baki Kuru İcra İflas Hukuku Cilt 2. Sayfa 1291).
+İİK 134/1, TMK 705 ve BK 231. maddeleri gereğince cebri icrada mülkiyet ihale ile, alıcısına intikal eder. İİK'nun 135/1, 144/4, 125. maddelerine göre de aynı yasanın 134/son fıkrası gereği ihalenin kesinleşmesi koşulu ile icra müdürlüğünce tapuya tescil yazısı yazılır.
+Somut olayda şikayetçi K.M izale-i şuuyu sonucu yapılan satışta taşınmazın tamamını satın alan hissedarlardandır. Şikayetinde ihalenin yapılmasından sonra ihale bedelinin tarafından ödendiğini, süresi içinde ihalenin feshi davası açılmamakla ihalenin kesinleştiğini, taşınmazın adlarına İİK'nun 144. maddesi gereği üzerindeki şerhlerden ari olarak tescili için tapu sicil müdürlüğüne yazı yazılması taleplerine cevap verilmeyerek dosyanın sulh hukuk mahkemesine gönderildiğini, belirtip, bir hakkın sebepsiz sürüncemede bırakılması sebebi ile tapu sicil müdürlüğüne ilgili yazının yazılmasını istemiştir. Mahkemece açıklanan ilkeler doğrultusunda değerlendirme yapılıp taşınmazların hacizlerden ari olarak tescili gerektiği yönünde şikayetin kabulüne karar verilmesi gerekirken yazılı gerekçe ile talebin reddine dair hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04/03/2013 gününde oybirliğiyle karar verildi
