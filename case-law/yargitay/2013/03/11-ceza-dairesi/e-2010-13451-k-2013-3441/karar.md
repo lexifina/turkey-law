@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/13451 E. , 2013/3441 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi evrakta sahtecilik
+HÜKÜM : 765 sayılı TCY'nın 342/1, 80, 59. maddeleri uyarınca 2 yıl 5 ay 5 gün hapis cezası (Her iki sanık için)
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık ... müdafinin ve sanık ... ...'ın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1-Farklı gerçek kişiler ... ve ... adına düzenlenen sahte bonolar nedeniyle gerçek kişi sayısınca resmi belgede sahtecilik suçu oluşacağı gözetilmeyerek yazılı şekilde zincirleme suç hükümleri uygulanması suretiyle eksik ceza tayini,
+2- Uygulamaya göre de; sanıklar hakkında “resmi evrakta sahtecilik” suçunda uygulanan 765 sayılı TCK'nun 342/1. maddesinde öngörülen ceza 2 yıldan 8 yıla kadar ağır hapis cezası olup, 5237 sayılı TCK' nun 204/1. maddesinde 2 yıldan 5 yıla kadar hapis cezası olarak sanıklar lehine düzenleme yapıldığı, 765 sayılı TCK'nun 29. maddesinde yer alan ölçütlerin 5237 sayılı TCK'nun 61. maddesinde bu suçla ilgili olarak değişmediği, mahkemece 765 sayılı Yasa uygulanırken 2 yıldan 8 yıla kadar olan alt ve üst sınır ceza içinden 2 yıl 6 ay tercih edildiği, 5237 sayılı Yasa ile üst sınırın aşağı çekilmesi nedeniyle yasa koyucunun lehe yaptığı düzenleme de gözetilerek, 5237 sayılı TCK. nun 204/1. maddesi ile tayin edilecek cezanın 765 sayılı TCK. nun 342/1. maddesi gereğince tayin edilen 2 yıl 6 ay hapis cezasından daha az olması gerektiği gözetilmeden 765 sayılı Yasanın sanık lehine olduğu kabul edilip yazılı şekilde uygulama yapılması,
+Yasaya aykırı, sanık ... müdafiinin ve sanık ... ...'ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, sanıkların kazanılmış haklarının saklı tutulmasına, 04.03.2013 gününde oybirliğiyle karar verildi.
