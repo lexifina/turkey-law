@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2013/3136 E. , 2013/3783 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek düzenleme suçundan sanık ...'ın, 5941 sayılı Çek Kanunu'nun 6273 sayılı Kanun ile değişik 5. maddesi uyarınca çek düzenleme ve çek hesabı açmaktan yasaklanmasına dair Kırıkkale 2. Sulh Ceza Mahkemesinin 06/02/2012 tarihli ve 2011/41 esas, 2012/148 sayılı kararına karşı yapılan itirazın reddine dair Kırıkkale 1. Asliye Ceza Mahkemesinin 03/03/2012 tarihli 2012/15 değişik is sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 27/12/2012 gün ve 2012/18935/73747 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 23/01/2013 gün ve 2013/4293 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+5941 sayılı Çek Kanunu'nun 6273 sayılı Kanun ile değişik 5/1.maddesi uyarınca, çek hesabı sahibi gerçek veya tüzel kişi hakkında çek düzenleme ve çek hesabı açma yasağı kararı verilebileceği, dosya kapsamına göre de, sanığın çek hesabı sahibi imaj ... Tanıtım Bilişim Sanayii ve Ticaret Anonim şirketini temsile yetkili kim olduğu nazara alındığında, sanık hakkında çek düzenleme ve çek hesabı açma yasağı kararı verilemeyeceği gözetilmeksizin itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309.maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Kırıkkale 1. Asliye Ceza Mahkemesi'nin 03.03.2012 tarih 2012/15 D. İş sayılı hükmünün 5271 sayılı CMK'nın 309.maddesi gereğince BOZULMASINA, aynı kanun'un 309.maddesinin 4. (d) bendinin verdiği yetkiye dayanılarak, sanık ... hakkında verilen çek düzenleme ve çek hesabı açma yasağının KALDIRILMASINA, mahalline gönderilmek üzere dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 04.03.2013 tarihinde oybirliğiyle karar verildi.
