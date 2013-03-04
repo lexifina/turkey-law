@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2011/19761 E. , 2013/3835 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında hükmolunan ceza miktarı itibariyle, sanık müdafiinin duruşmalı inceleme talebinin, 5320 sayılı Kanun’un 8/1.maddesine istinaden uygulanması gereken CMUK'un 318.maddesi uyarınca reddine karar verilerek yapılan incelemede;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; sanık ...’in, katılanların şirketinde pazarlama elemanı olarak çalıştığı, müşterilerden topladığı nakit para, çek, senet gibi değerleri şirkete iade etmeyerek kullandığı anlaşıldığından, eyleminin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Sanığın aynı suç işleme kararı çerçevesinde, aynı mağdura yönelik olarak eylemlerini değişik zamanlarda gerçekleştirmiş olması karşısında; hakkında TCK.nın 43. maddesinde yer alan zincirleme suç hükümlerinin uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Hapis cezasının alt sınırdan tayin edilmesine rağmen, adli para cezasının belirlenmesi sırasında, yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeye dayanarak tam gün sayısının asgari hadden uzaklaşılması suretiyle sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun’un 8.maddesine istinaden uygulanması gereken CMUK'un 321.maddesi gereğince BOZULMASINA; ancak, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükümde yer alan adli para cezalarına ilişkin bölümlerinin çıkarılarak yerine, sanığın 5237 sayılı TCK'nın 155/2.maddesi gereğince 5 gün adli para cezası ile cezalandırılmasına, aynı kanunun 52.maddesi uyarınca verilen 5 gün adli para cezasının günlüğü, mahkemenin takdirine bağlı kalınarak 30,00 TL 'den çevrilmek üzere, sonuç olarak 150,00 TL adli para cezası ile cezalandırılmasına” yazılmak suretiyle sair yönleri usul ve kanuna uygun hükmün DÜZELTİLEREK ONANMASINA, 04.03.2013 gününde oybirliğiyle karar verildi.
