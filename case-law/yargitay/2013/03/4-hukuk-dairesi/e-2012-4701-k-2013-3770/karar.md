@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2012/4701 E. , 2013/3770 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ... Dağıtım AŞ. ve diğeri aleyhine 25/05/2009 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalı ... yönünden mahkemenin görevsizliğine, davalı ... ... Dağıtım AŞ. yönünden ise davanın kısmen kabulüne dair verilen 13/12/2011 günlü kararın Yargıtay’ca incelenmesi davalı ... ... Dağıtım AŞ. vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince:
+Dava, maddi tazminat istemine ilişkin olup mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davalı ... ... Dağıtım AŞ. tarafından temyiz edilmiştir.
+Yargılama giderleri arasında bulunan vekalet ücreti, haklılık durumuna göre vekille temsil edilen taraf yararına hesap ve takdir edilir. Mahkemece, davanın kısmen kabulüne karar verilmesine rağmen kendisini vekille temsil eden davalı ... ... Dağıtım AŞ. lehine vekalet ücretine hükmedilmemiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de, belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438 maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm kısmına 6. bent olarak "Davalı ... ... Dağıtım AŞ. kendisini bir vekille temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesi'nin 12. maddesi uyarınca 550,00 TL vekalet ücretinin davacıdan alınarak davalı ... ... Dağıtım AŞ.'ye verilmesine" ibaresinin eklenmesine, öteki temyiz itirazlarının ilk bentteki nedenle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 04/03/2013 gününde oybirliğiyle karar verildi.
