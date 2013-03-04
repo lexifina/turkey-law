@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/14645 E. , 2013/2147 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ..., ..., ..., ..., ..., ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan sanık ...'ın beraatine, diğer sanıkların ise mahkûmiyetlerine dair İzmir 5. Ağır Ceza Mahkemesinden verilen 11.04.2008 gün ve 2007/63 Esas, 2008/87 Karar sayılı hükümlerin Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı ve sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükmü temyiz eden O Yer Cumhuriyet Savcısının 15.04.2008 tarihli dilekçesi ile sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan beraat hükmünü temyiz ettiği, ancak tebliğnamede bu sanık hakkında kurulan hükme ilişkin bir görüş bildirilmediği anlaşıldığından, bu noksanlığın ek tebliğname düzenlenerek tamamlanmasından sonra Dairemize iade edilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.03.2013 tarihinde oybirliğiyle karar verildi.
