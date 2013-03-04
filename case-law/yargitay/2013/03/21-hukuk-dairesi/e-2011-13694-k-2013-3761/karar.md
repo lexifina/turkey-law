@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2011/13694 E. , 2013/3761 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+Yargıtay 21. Hukuk Dairesinin İş Bölümü alanı, 9.2.2011 gün ve 6110 sayılı Yasanın 8.maddesi ile değişik 2797 sayılı Yargıtay Kanununun 14.maddesi gereğince Yargıtay Büyük Genel Kurulunun 12.05.2011 gün ve 2011/1 sayılı kararı ile belirlenmiştir.
+İnceleme konusu karar, Yargıtay 10.Hukuk Dairesinin bozma ilamına uyularak verilen kararın temyizine ilişkin olup, 30.1.1995 gün ve 1995-15 sayılı protokol gereğince Yargıtay 10. Hukuk Dairesinin işbölümü alanı içine girmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının Yargıtay 10. Hukuk Dairesine GÖNDERİLMESİNE, 04.03.2013 gününde oybirliğiyle karar verildi.
