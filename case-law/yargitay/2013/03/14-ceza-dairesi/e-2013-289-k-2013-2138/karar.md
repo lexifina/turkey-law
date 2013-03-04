@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/289 E. , 2013/2138 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanıklar ..., ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Konya 3. Sulh Ceza Mahkemesinden verilen 04.03.2011 gün ve 2008/728 Esas, 2011/205 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi mağdureler vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dava konusu suçta korunan hukuki yarar, aile hukukundan kaynaklanan velâyet hakkı ile ilgili bulunup, temyiz hakkının mağdurelerin yurtta barınmaları nedeniyle usulüne uygun olarak duruşmalara çağrılıp da gelmeyen Sosyal Hizmetler ve Çocuk Esirgeme Kurumu (SHÇEK) vekiline ait olduğu, mağdureler vekilinin ise hükmü temyiz etme hakkı bulunmadığının anlaşılması karşısında, vâki temyiz isteğinin 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK.nın 317. maddesi uyarınca REDDİNE, 04.03.2013 tarihinde oybirliğiyle karar verildi.
