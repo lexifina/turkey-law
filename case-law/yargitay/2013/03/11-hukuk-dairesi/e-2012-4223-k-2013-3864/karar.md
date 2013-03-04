@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/4223 E. , 2013/3864 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 21. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 27.12.2011 tarih ve 2010/468-2011/466 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının sorumluluğunda bulunan rögarın aşırı yağan yağmur nedeniyle tıkanması sonucu taşan suların müvekkili tarafından sel ve su basması rizikolarına karşı teminat altına alınan iş yerine dolduğunu, hasar bedelinin müvekkili tarafından sigortalısına ödendiğini, talep edilmesine rağmen davalı tarafından hasar bedelinin ödenmediğini ileri sürerek 10.030,00 TL’nin temerrüt faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, sigortalı binanın atık su tesisatının suyun geri gelmesine engel olacak şekilde yapılmadığını savunarak davanın reddini istemiştir.
+Mahkemece, 16.07.2008 tarihinde sigortalı işyerinde atıksu tesisatının geri tepmeyi engelleyici şekilde yapılmadığı, bu nedenle davalıya atfedilecek kusurun bulunmadığı gerekçesiyle davanın reddine dair karar Dairemizin 23.03.2010 tarih 2008/12008 E.- 2010/3175 sayılı kararı ile bozulmuş, mahkemece, bozmaya uyularak alınan raporlar ve tüm dosya kapsamına göre, hasarın davalı sorumluluğunda olan kanalın yetersiz olması ya da bakım eksikliği nedeniyle tıkanması sonucu oluştuğu, kusurun davalıya ait olduğu, davacının talep edebileceği hasar bedelinin 10.030,00 TL olduğu gerekçesiyle, davanın kabulüne karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 107,80 TL temyiz ilam harcının temyiz edenden alınmasına, 04.03.2013 tarihinde oybirliğiyle karar verildi.
