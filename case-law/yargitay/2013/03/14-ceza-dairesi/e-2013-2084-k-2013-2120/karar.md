@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/2084 E. , 2013/2120 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'nun bozma üzerine yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair İstanbul 20. Ağır Ceza Mahkemesinden verilen 13.10.2011 gün ve 2010/147 Esas, 2011/233 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, Yargıtay Büyük Genel Kurulunun 21.01.2013 tarih ve 2013/1 sayılı Kararının "Yargıtay Ceza Daireleri İşbölümüne ilişkin Ortak Hükümler" kısmının 2. maddesi ile Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi önceki mahkûmiyet hükümleri incelenerek onanmış sanıklarda olduğu gibi Yargıtay 6. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.03.2013 tarihinde oybirliğiyle karar verildi.
