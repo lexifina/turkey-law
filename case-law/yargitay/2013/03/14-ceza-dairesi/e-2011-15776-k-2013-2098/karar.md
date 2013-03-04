@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15776 E. , 2013/2098 K.
+
+"İçtihat Metni"
+Efrada suimuamele, hürriyeti tahdit ve görevi kötüye kullanma suçlarından sanıklar ... ve ...'nın yapılan yargılamaları sonunda; atılı suçlardan beraatlerine dair İzmir 7. Ağır Ceza Mahkemesinden verilen 28.09.2006 gün ve 2005/261 Esas, 2006/201 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi mağdur vekili tarafından istenilmiş olup;
+Dosya içeriğine göre dava evrakının Yargıtay Cumhuriyet Başsavcılığının 04.02.2009 tarihli, 2007/34165 numaralı tebliğnamesi ile Yargıtay 4. Ceza Dairesine, Yargıtay 4. Ceza Dairesinin 30.03.2011 gün ve 2009/4551 Esas, 2011/4169 Karar sayılı görevsizlik ilamı ile Yargıtay 8. Ceza Dairesine gönderildiği, Yargıtay 8. Ceza Dairesinin görevsizlik kararı niteliği taşımayan 25.07.2011 tarihli ve Başkan imzalı yazısı ile de dosyanın Daireye gönderildiği anlaşılmakla;
+İddianame içeriğine, 25.05.2005 tarihli görevsizlik kararına, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 8. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.03.2013 tarihinde oybirliğiyle karar verildi.
