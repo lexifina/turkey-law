@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/6164 E. , 2013/3437 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+Kazanılmış hakka konu olamayacağından hapis cezasına mahkumiyetin doğal sonucu olarak 5237 sayılı TCK'nun 53. maddesindeki hak yoksunluklarının ve mükerrir olan sanık hakkında 5237 sayılı TCK.nun 58/6. maddesinin uygulanmasını gerektiren ve tekerrüre esas alınan ilam ya da ilamların gerekçeli kararda ve hüküm fıkrasında gösterilmemesi; ayrıntıları Yargıtay Ceza Genel Kurulunun 21.01.2013 gün 2012/1431 Esas ve 2013/18 Karar sayılı kararında da açıklandığı üzere bozma nedeni sayılmayacağından sanığın adli sicil kaydında yer alan ilamlarından en ağır cezayı gerektiren ilamın 5275 sayılı Yasa'nın 108/2. maddesi uyarınca infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında 5237 sayılı TCK.nun 58/7. maddesi gereğince "mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" karar verilmesi ile yetinilmesi gerekirken, infazda duraksamaya, karışıklığa neden olacak ve infaz yetkisini kısıtlayacak şekilde denetimli serbestlik tedbirinin süresinin de belirlenmesi,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin hüküm fıkrasında yer alan “ cezasının 5237 sayılı Yasanın 51/3. maddesi gereğince 3 yıl denetim süresinin belirlenmesine” ibareleri çıkatılıp yerine “ cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” ibareleri yazılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04.03.2013 gününde oybirliğiyle karar verildi.
