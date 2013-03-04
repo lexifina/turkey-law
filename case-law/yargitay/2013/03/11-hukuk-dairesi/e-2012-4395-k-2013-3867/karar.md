@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/4395 E. , 2013/3867 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye Ticaret Mahkemesi’nce verilen 29.11.2011 tarih ve 2011/194-2011/510 sayılı kararın Yargıtayca incelenmesi davacılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacılar vekili, davalı bankanın müvekkile şirket adına swift mesajı ile gelen ihracat bedelini yanlış hesaba geçerek ödeme yaptığını, bankanın kusurlu olduğunu ileri sürerek 9.907,45 EURO paranın dava tarihinden itibaren işleyecek en yüksek euro mevduat faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, müvekkili bankanın kendisine ulaşan havale talimatı doğrultusunda mevzuata ve usulüne uygun bir şekilde havale işlemini gerçekleştirdiğini, davacı tarafın havaleyi gerçekleştiren amir ya da amir bankasından havale talimatının düzeltilmesini talep etmediği gibi müvekkili bankaya havalenin ödenmesini engelleyici mahkemece verilmiş bir tedbir kararı da getirmediğini savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma bilirkişi raporları ve tüm dosya kapsamına göre, havale amirinin ödemeyi durdurmaya yönelik herhangi bir talimatının olmaması veya mahkemeden temin edilmiş herhangi bir tedbir kararının da ibraz edilmemesi nedeni ile gelen havalenin ödenmesi hususunda davalı bankaya izafe edilebilecek herhangi bir kusurun bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı davacılar vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacılar vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,15 TL temyiz ilam harcının temyiz edenden alınmasına, 04.03.2013 tarihinde oybirliğiyle karar verildi.
