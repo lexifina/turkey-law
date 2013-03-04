@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/1294 E. , 2013/1543 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğünce 3402 sayılı Yasa'nın 41. maddesine göre re'sen yapılan düzeltme işlemi sonucu verilen kararla ... Köyü çalışma alanında ve ... adına tapuda kayıtlı bulunan 216 parsel sayılı 15450 metrekare yüzölçümündeki taşınmazın yüzölçümü 6895.65 metrekare, ... adına tapuda kayıtlı bulunan 215 parsel sayılı 12890 metrekare yüzölçümündeki taşınmazın yüzölçümü 11470.76 metrekare, ... adına tapuda kayıtlı bulunan 220 parsel sayılı 7300 metrekare yüzölçümündeki taşınmazın yüzölçümü 7618.51 metrekare olarak düzeltilmiştir. Davacı ..., mülkiyet değişikliği yaratıldığını ileri sürerek yapılan düzeltme işleminin iptali istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye karar harcının davacı taraftan alınmasına, 04.03.2013 gününde oybirliği ile karar verildi.
