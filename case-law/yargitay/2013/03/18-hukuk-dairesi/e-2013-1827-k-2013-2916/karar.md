@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/1827 E. , 2013/2916 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili dava dilekçesinde, boyler taktırmak ve balkonu cam ile kapatmak sureti ile yapılan müdahalenin men'i ile eski hale getirilmesine karar verilmesini istemiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava dilekçesinde, boyler taktırmak ve balkonu cam ile kapatmak sureti ile yapılan müdahalenin önlenmesine karar verilmesi istenilmiş, mahkemece davanın reddine karar verilmiş, sair itirazlar reddedilerek mahkeme kararı sadece mimari projeye aykırı olarak balkonun cam bölme ile katlanabilir şekilde monte edilen bir sistemle kapatılması yönünden verilen red kararının yerinde olmadığı gerekçesi ile bozulmuştur. Bu durum karşısında mahkemece boyler ile ilgili kararın kesinleştiği dikkate alınarak bozma sonrası kurulan hüküm fıkrasında taktırıldığı iddia edilen boyler yönünden sübut bulmayan davanın reddine karar verilmesi gerekirken, infazda tereddüt uyandıracak şekilde davacının davasının kabulüne şeklinde karar verilmesi doğru değil ise de, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden mahkeme kararının hüküm fıkrasının birinci bendinden sonra gelecek şekilde “Davalı tarafından, boyler sistemi taktırılmak suretiyle yapıldığı iddia edilen projeye aykırılık yönünden davanın reddine" ibaresinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 04.03.2013 gününde oybirliğiyle karar verildi.
