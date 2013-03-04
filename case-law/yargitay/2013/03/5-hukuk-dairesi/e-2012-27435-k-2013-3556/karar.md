@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2012/27435 E. , 2013/3556 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekilleri yönünden verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+Bilirkişi Kurulu raporunda yaş ve cinsleri yazılı ağaçların değerlendirme tarihi olan 2011 yılı maktu değerlerinin il Tarım Müdürlüğünden sorularak,
+Alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 04.03.2013 gününde oybirliğiyle karar verildi.
