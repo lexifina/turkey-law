@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2012/8243 E. , 2013/1541 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi süresinde duruşmalı olarak istenmiştir. Yargıtay duruşması için gerekli tebligat giderlerinin ödenmemesi nedeniyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Söylemez Köyü çalışma alanında bulunan 307, 308, 309, 310, 311, 312, 313, 314, 315 ve 316 parsel sayılı 2265875, 35500, 660000, 1647375, 5500, 4250, 3648000, 74500, 4000 ve 1500 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malik haneleri açık bırakılmak suretiyle tesbit edilmiştir. Davacı ... ... tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan elatmanın önlenmesi davası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda davanın kısmen kabulü ile çekişme konusu 313 sayılı parselin tamamı 3648000 pay kabul edilerek 113280 payın payları oranında tapu malikleri davacılar ...adlarına, 3534720 payın Hazine adına tesciline, 307, 308, 309, 310, 311, 312, 314, 315 ve 316 sayılı parsellerin Hazine adına tesciline karar verilmiş; hüküm davacı ... mirasçısı ... vekili ve davalı ... mirasçısı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 04.03.2013 gününde oybirliği ile karar verildi.
