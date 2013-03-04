@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/1695 E. , 2013/3769 K.
+
+"İçtihat Metni"
+... adına Av. ... 1-... ve Sanatkarlar Kredi ve Kefalet Koop. Birlikleri Merkez Birliği adına Av. ... 2-... 3-... İnş. San. ve Tic. Ltd. Şti. adlarına Av. ... aralarındaki dava hakkında ... . İş Mahkemesinden verilen 25.10.2011 günlü ve 2010/138-2011/704 sayılı hükmün, temyizen incelenmesi davacı Kurum ve davalılardan ... İnş. San. ve Tic. Ltd. Şti. ile ... Avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılar ... ve ... İnş. San Tic. Ltd. Şti. vekillerine Mahkemenin 10.01.2012 tarihli temyizin reddine ilişkin ek kararın tebliğine ilişkin belgenin dosya içerisinde bulunmaması nedeniyle, ek kararın davalılar vekiline yöntemince tebliğ edilerek ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi yollamasıyla Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 04.03.2013 gününde oybirliğiyle karar verildi.
