@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2011/19720 E. , 2013/3934 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni Kötüye Kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık müdafiinin, 05.02.2008 tarihli karara karşı 04.06.2008 gününde eski hale getirme talebinde ve 13.06.2008 tarihinde temyiz isteminde bulunduğu anlaşılmakla, 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken CMUK'un 311.maddesi hükmüne göre eski hale getirme talebi ile birlikte temyiz isteminde bulunulmuş olması halinde bu talebi inceleme merciinin Yargıtay'ın ilgili dairesi olması karşısında, Beyoğlu 5. Asliye Ceza Mahkemesi'nin eski hale getirme talebinin kabulüne ilişkin verdiği 05.06.2008 günlü ek kararın hukuki değerden yoksun bulunduğu kabul edilip bu karar kaldırılmak suretiyle yapılan incelemede,
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; şikayetçinin otomobilini otoparkta görevli olan sanıklara teslim ettiği, sabaha karşı aracını almak için geldiğinde aracın yerinde bulunamadığı, görevli olan sanıkların aracı sahte otopark fişi karşılığında başkasına teslim ettikleri iddia edilen olayda; sanıkların otopark görevlileri olup şikayetçinin aracını sahte fiş ile teslim alan şahıs yada şahıslarla bağlantısı bulunmadığı, araç da kendilerinin veya başkalarının yararına olarak zilyetliğinin devri amacı dışında tasarrufta bulunduklarına ilişkin mahkumiyetlerine yeterli her türlü şüpheden uzak kesin ve inandırıcı delil elde edilemediği anlaşıldığından, üzerlerine atılı suçtan beraatleri yerine yazılı şekilde mahkumiyetlerine karar verilmesi,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 05.03.2013 gününde oybirliğiyle karar verildi.
