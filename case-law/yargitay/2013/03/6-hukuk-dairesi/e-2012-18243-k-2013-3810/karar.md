@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/18243 E. , 2013/3810 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Önalım
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı önalım davasına dair kararın temyiz incelemesi duruşmalı olarak davalı ve davacı tarafından süresi içinde istenilmekle gün tayin edilerek taraflara gönderilen davetiyelerin tebliğ edilmesi üzerine belli günde davacı vekili gelmedi. Davalı ... vekili Av. ... geldi. Hazır bulunanların sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava,önalım hakkının kullanılması nedeniyle davalı adına kayıtlı payın iptali ile davacı adına tescili istemine ilişkindir. Mahkemece davanın kabulüne karar verilmesi üzerine hüküm davacı ve davalı vekillerince temyiz edilmiştir.
+1-Davalı vekili 17.1.2013 tarihli dilekçesi ile temyizden feragat ettiklerini bildirmiş olup davalı vekilinin temyiz isteminin feragat nedeniyle REDDİNE,
+2-Davacı vekilinin temyiz istemi yerel mahkemece 04.12.2012 tarihli ek karar ile HUMK'nun 432. maddesi(1086 sayılı HMK'nun 344.maddesi) gereğince verilen kesin sürede temyiz harç ve masraflarının yatırılmaması nedeniyle temyiz edilmemiş sayılmasına karar verildiği,bu ek kararının davacı vekilince süresi içinde temyiz edildiği anlaşılmakla yerel mahkemece 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.'nun 432/4.maddesi(1086 sayılı HMK'nun 346.maddesi) gereğince temyiz edilmemiş sayılmasına ilişkin kararda bir usulsüzlük bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun kararın ONANMASINA,istek halinde peşin alınan temyiz harcının temyiz eden davalıya iadesine ve aşağıda yazılı temyiz giderinin temyiz eden davacıdan alınmasına 05/03/2013 tarihinde oybirliğiyle karar verildi.
