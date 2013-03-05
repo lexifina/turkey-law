@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/308 E. , 2013/3558 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanmak
+HÜKÜM : 5237 sayılı TCK 257/1, 43/1. maddeleri uyarınca ayrı ayrı 3 yıl hapis cezası
+
+SS Beyaz Zambak Konut Yapı Kooperatifi yönetim kurulu başkan ve üyesi olan sanıkların, 27.06.2004 tarihinde yapılan olağan genel kurulunda görüşülmeyen 7. maddeyi, görüşülüp karara bağlanmış gibi sonradan tutanağa ekleyip, divan başkanı ve katip üye olan müştekilerin yerine sahte imza atılmak suretiyle, 27.06.2004 tarihli olağan genel kurul toplantı tutanağı üzerinde sahtecilik yaptıkları iddiasından ibaret olayda; 1163 sayılı Kooperatifler Kanununun 62/son maddesindeki “yönetim kurulu üyeleri ve kooperatif memurları, kendi kusurlarından ileri gelen zararlardan sorumludurlar. Bunların suç teşkil eden fiil ve hareketlerinden ve özellikle kooperatifin para ve malları bilanço, tutanak, rapor ve başka evrak, defter ve belgeleri üzerinde işledikleri suçlardan dolayı kamu görevlisi gibi cezalandırılır. hükmü karşısında, sanıkların eylemlerinin sübutu halinde suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 339/1 (5237 sayılı TCK.nun 204/2.) maddesindeki “kamu görevlisinin resmi belgede sahteciliği” suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirmesinin, üst dereceli ağır ceza mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, duruşmaya devamla yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılanlar vekili ile sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, 5320 sayılı Kanunun 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 05.03.2013 gününde oybirliğiyle karar verildi.
