@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/11185 E. , 2013/5244 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 89/2-b, 62/1, 52/2. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre, sanığın yönetimindeki otomobil ile, gündüz vakti, yerleşim yerinde, iki yönlü yolda seyir ederken, gidiş istikametine göre yolun sağ tarafındaki yaya kaldırımından inerek, duran kamyonun tam arkasından, karşıdan karşıya geçmek için taşıt yoluna giren 68 yaşlarındaki ...'nın sol baldırına, aracının sağ ön kısmıyla, frenli vaziyette çarptığı olayda; yol genişliği, duran kamyonun kapladığı alan, yayanın yola giriş şekli, aracın hasarlı kısımları, çarpma noktası, zeminde tespit edilen fren izinin uzunluğu, kaza saati ve mahal koşullarına göre, olayın gelişimi içerisinde sanığın kazayı önlemek bakımından alabileceği tedbirlerin bulunup bulunmadığının tespiti ve kusur durumunun şüpheye yer bırakmayacak biçimde belirlenebilmesi amacıyla, Adli Tıp Kurumu Trafik İhtisas Dairesi, karayolları trafik fen heyeti veya üniversitelerin konu ile ilgili bölümlerinde uzman öğretim görevlilerinden oluşturulacak bilirkişi kurulu aracılığıyla yeniden inceleme yaptırılıp, alınacak rapordan sonra sanığın hukuki durumunun takdir ve tayini gerekirken, soruşturma aşamasında trafik polisi tarafından hazırlanan ve soyut gerekçelere dayalı olarak sanığa kusur izafe eden 06.11.2008 tarihli yetersiz bilirkişi raporuna itibarla, eksik incelemeyle, yazılı şekilde, sanık hakkında mahkumiyet hükmü kurulması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 05.03.2013 tarihinde oybirliğiyle karar verildi.
