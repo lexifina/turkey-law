@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2011/19867 E. , 2013/3910 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet Nedeniyle Güveni Kötüye Kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılan ve eşinin, çalışmak için ve bulundukları yerden bir süre uzaklaşmak amacıyla Bodrum'a gitmeye karar verdikleri, sanığın kömür ticaratiyle uğraşırken katılanlarla tanıştığı, katılanların, Bodrum'a giderken eşyalarını, sanığın kömür deposuna kira karşılığı koydukları, bir süre sonra, sanığın kendisine teslim edilen motorsiklet, bozdolabı, televizyon, VCD ve bazı özel eşyaların sanık tarafından satıldığını belirterek şikayetçi oldukları, böylece sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediklerinin iddia edildiği olayda, katılan ...'nin araç satışı için kendi isteğiyle sanığa vekaletname verdiği, aracı satın alacak kişiyi bizzat arayarak pazarlık yaptığı, sanığa, aracı satmasını, borçlarını kapatmasını söylediği, diğer eşyaların da tanıkların ifade ettiği şekilde, katılan ...'nin bilgi ve rızası dışında satıldığı, borçların kapatılmasından sonra katılanların bilgisi dahilinde, katılan ...'nin babası tarafından gelip götürüldüğü dikkate alınarak, eşyaların rıza dışı elden çıkarılmamış olması, bu nedenle suçun unsurlarının oluşmaması karşısında, bu gerekçeye dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın temyiz itirazlarının reddiyle hükmün ONANMASINA, 05/03/2013 gününde oybirliğiyle karar verildi.
