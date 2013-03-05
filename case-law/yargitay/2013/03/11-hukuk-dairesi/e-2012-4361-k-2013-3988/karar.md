@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/4361 E. , 2013/3988 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 4. FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 02.03.2011 tarih ve 2008/65-2011/78 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı Ş.. P..'ın tescil başvurusunda bulunduğu 2007/00980 sıra numaralı "halı sıkma makinesi" başlıklı tasarım başvurusuna müvekkilinin itirazının reddedildiğini, tescili istenen tasarımın müvekkiline ait 2003/02173 sayılı endüstriyel tasarım ve ..., ... sayılı faydalı modelleri ile ayırt edilemeyecek derecede benzer olduğunu ileri sürerek, TPE YİDK'nın 10.01.2008 tarih 2008-T-29 sayılı kararının iptali ile 2007/00980 sayılı endüstriyel tasarımın hükümsüzlüğünün tespiti ile sicilden terkini talep ve dava etmiştir.
+Davalı TPE vekili, başvuru konusu tasarımın özgün ve orijinal, genel izlenim olarak farklı olduğunu savunarak, davanın reddini istemiştir.
+Davalı Ş.. P.., kendisine ait dava konusu 2007/00980 tescil sayılı tasarımının 554 sayılı KHK’nın aradığı yeni olma ve ayırt edici niteliğe sahip olma şartlarının mevcut olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece iddia, savunma ve tüm kanıtlara göre, davalı Ş.. P.. adına kayıtlı 2007/00980 sayılı endüstriyel tasarımın bilgilenmiş kullanıcı gözüyle yenilik ve ayırt edicilik unsurlarına sahip olduğu, 554 sayılı KHK uyarınca davacı C.. D.. adına kayıtlı 2003/02173 sayılı endüstriyel tasarım ve ... sayılı faydalı model ve ... sayılı faydalı modeller ile ayniyet veya benzerlik taşımadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,15 TL temyiz ilam harcının temyiz edenden alınmasına, 05.03.2013 tarihinde oybirliğiyle karar verildi.
