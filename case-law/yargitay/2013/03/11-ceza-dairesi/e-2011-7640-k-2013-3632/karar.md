@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/7640 E. , 2013/3632 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nun 204/1, 62/1, 51/1, 51/3, 54. maddeleri uyarınca 1 yıl 8 ay hapis cezası, erteleme, 3 yıl süreyle denetime tabi tutulmasına ve müsadereye dair.
+
+1- İzmir Kriminal Polis Laboratuvarınca düzenlenen dosyada mevcut ekspertiz raporunda, suça konu motorlu araç trafik belgesi üzerinde yapılan tahrifatların dikkati çekecek nitelikte bulgular içerdiğinden iğfal kabiliyetini haiz olmadığının tespit edilmesi ve gerekçeli kararda tahrifatların dikkati çekecek nitelikte bulunduğu, iğfal kabiliyetine haiz olmadıkları, sanığın savunması, tanık anlatımı, tutulan tutanaklar ve ekspertiz raporları ile dosya kapsamından anlaşıldığının kabul edilmesine rağmen; belgede sahtecilik suçlarında aldatma kabiliyetinin suçun unsuru olması nedeniyle yüklenen suçtan beraatine karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+2- Dosya arasında bulunan 31.07.2007 tarihli İzmir Kriminal Polis Laboratuvarı ekspertiz raporunda; 45 VH 030 sayılı plakanın orjinal olduğunun belirtilmesi karşısında; plakanın sahibine iadesi yerine dosyada delil olarak saklanmasına; suça konu araç tescil belgesinin ise dosyada delil olarak saklanması yerine müsaderesine hükmolunması,
+3- Kabule göre de; 5237 sayılı TCK'nun 51/7. maddesinde "hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hâkimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin" belirtilmesi karşısında; mahkemece "denetim süresi içinde kasıtlı bir suç işlemesi halinde sanığın ertelenen cezasının kısmen veya tamamen infaz kurumunda çektirilmesine" karar verilerek infazı kısıtlayacak şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 05.03.2013 gününde oybirliği ile karar verildi.
