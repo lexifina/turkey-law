@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/8100 E. , 2013/2181 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan beraatine dair Adana 3. Asliye Ceza Mahkemesinden verilen 07.05.2010 gün ve 2009/539 Esas, 2010/653 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla alınan nüfus kayıt örneğine göre sanığın hükümden sonra 21.08.2011 tarihinde öldüğü anlaşıldığından, sanık hakkındaki kamu davasının 5237 sayılı TCK.nın 64. maddesi uyarınca düşmesine karar verilmesi lüzumu,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususta yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, sanık hakkındaki kamu davasının 5237 sayılı TCK.nın 64 ve CMK.nın 223/8. maddeleri uyarınca DÜŞMESİNE, 05.03.2013 tarihinde oybirliğiyle karar verildi.
