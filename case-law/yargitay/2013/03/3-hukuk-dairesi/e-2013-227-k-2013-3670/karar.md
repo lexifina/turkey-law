@@ -1,0 +1,18 @@
+3. Hukuk Dairesi 2013/227 E. , 2013/3670 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 18.800 TL alacağın yasal faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulü cihetine gidilmiş, hüküm taraflarca temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davacı vekili dilekçesinde, davalının 01.01.1993 tarihinden itibaren yetim aylığı almakta iken, 01.10.1985 tarihinden itibaren Bağ-Kur’dan aylık aldığının tespit edildiğini, bunun üzerine idari karar ile muhtaçlık halinin kaldırılmasına karar verildiğini beyan ederek 01.02.2003–30.10.2006 tarihleri arası yersiz ödenen 18.800 TL. alacağın yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Dava konusu uyuşmazlık, davacı idare tarafından davalıya yapılan ödemenin sebepsiz zenginleşme kuralları gereğince, geri alınıp alınamayacağı noktasında toplanmaktadır.
+Borçlar Kanunu’nun konuya ilişkin 61 ve ardından gelen maddelerindeki düzenlemelere göre, sebepsiz zenginleşme; geçerli olmayan veya tahakkuk etmemiş, yahut varlığı sona ermiş bir nedene ya da borçlu olunmayan şeyin hataen verilmesine dayalı olarak gerçekleşebilir.
+Somut olayda; davalının, çocuğundan dolayı yetim aylığı almakta iken, SGK.’dan da aylık aldığının tespit edilmesi üzerine, 5534 sayılı Kanun gereğince, ödenen yetim aylığının, haksız olduğu gerekçesi ile iadesi istenilmektedir.
+Her ne kadar 5434 sayılı Kanunun 121/2. md. göre "Herhangi bir nedenle sandık tarafından ilgililere istihkaklarından fazla veya yersiz olarak yapılan ödemelerin, bu hatalı işlemlerin düzeltildiği tarihten geriye doğru hesap edilecek 5 yıllık tutarları tahsil edilir. Tahsilin ne şekilde yapılacağı yönetmelikle düzenlenir" hükmüne yer verilmiş ise de, 5754 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanunun 92/3.maddesi gereğince 2022 sayılı Kanuna eklenen geçici bir madde gereğince "Bu Kanun kapsamındaki kişilere bu maddenin yürürlüğe girdiği tarihe kadar yersiz ödenen ve geri alınması gereken aylıklar ile bunlardan doğan ceza ve faizler terkin edilmiştir. İlgililer hakkında herhangi bir idari ve icrai takibat yapılamaz" hususu düzenlenmiştir.
+Dava konusu olayda, 01.02.2003-30.10.2006 tarihleri arası davalıya 2022 sayılı Kanun gereği yersiz olarak ödenen aylıkların iadesi istenmektedir.
+5754 sayılı Kanunun 93.maddesi ç bendi gereğince de, aynı Kanunun 92/3.maddesinin, 08.05.2008 tarihinde yürürlüğe gireceği anlaşılmaktadır. Bu kapsamda 08.05.2008 tarihinden önceki yersiz ödenen aylıkların geri alınmasının affa uğrayacağı açıktır.
+Öyle ise, mahkemece; yukarıdaki ilke ve esaslar gözetilerek dava konusu edilen alacağın 5754 sayılı Kanunun 92/3.maddesi kapsamında kalıp kalmadığı hususu araştırılıp gerekirse bu konuda uzman bilirkişiden rapor alınarak, eğer bu kanun kapsamında alacağın affa uğradığı sabit ise davanın reddine karar verilmesi, aksi takdirde oluşacak sonuca göre kabulüne karar verilmesi gerekirken, eksik inceleme ile yanılgılı değerlendirme sonucu yazılı şekilde hüküm tesisi doğru görülmemiş, bozmayı gerektirmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 05.03.2013 tarihinde oybirliğiyle karar verildi.
