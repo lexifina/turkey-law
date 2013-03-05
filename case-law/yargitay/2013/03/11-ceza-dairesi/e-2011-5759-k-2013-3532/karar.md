@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/5759 E. , 2013/3532 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, iftira
+HÜKÜM : Her iki suçtan mahkumiyet
+
+Şikayetçi ...’in, ...kimlik bilgilerini kullanan sanığın gerçekte ... olduğunu ısrarla beyan etmesi üzerine getirtilen her iki şahsa ait fotoğraflı suç kayıtlarının incelenmesiyle sanığın gerçek kimliğinin tespit edildiği ve bu nedenle iftiradan dönmenin söz konusu olmadığı gözetilmeden TCK’nun 269. maddesinin uygulanması suretiyle eksik ceza tayini isabetsizliği karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanığın adli sicil kaydında yer alan ve daha ağır bir cezayı içeren İstanbul 14. Ağır Ceza Mahkemesi’nin 2001/280 esas, 2002/236 karar sayılı ilamı yerine silinme koşullarının oluştuğu anlaşılan Bakırköy 7. Asliye Ceza Mahkemesi’nin 2007/716 esas, 2008/95 karar sayılı hükümlülüğünün tekerrür uygulamasına esas alınması,
+Yasasa aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “Bakırköy 7. Asliye Ceza Mahkemesinin 18/02/2008 gün ve 2007/716 esas, 2008/95 karar sayılı 50.000 YTL. adli para cezası ile cezalandırılmasına ilişkin ilamın 17.06.2008 tarihinde kesinleştiği böylece” ibaresi çıkarılıp yerine “İstanbul 14. Ağır Ceza Mahkemesi’nin 11.06.2007 gün, 280-236 sayılı ilamının” ibaresi eklenmek ve aynı paragrafın sonuna “sanığın kazanılmış hakkı gözetilerek 5275 sayılı Yasanın 108/2. maddesi uyarınca infaza eklenecek süre yönünden Bakırköy 7. Asliye Ceza Mahkemesinin 18/02/2008 gün ve 2007/716 esas, 2008/95 karar sayılı ilamıyla hükmolunan 50.000 YTL. adli para cezasının dikkate alınmasına” ibaresi ilave edilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.03.2013 gününde oybirliğiyle karar verildi.
