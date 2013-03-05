@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2013/1531 E. , 2013/3982 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Davalıların haksız eylemi sonucu ölen sigortalının hak sahiplerine bağlanan peşin değerli aylık ve ödenen cenaze yardımının 1479 sayılı Yasanın 63. maddesi uyarınca tazmini davasının yapılan yargılaması sonunda; ilâmda yazılı nedenlerle davanın kabulüne ilişkin hükmün süresi içinde temyizen incelenmesi taraflarca istenilmesi ve davalılarca duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 05.03.2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı ... geldi. Başka kimse gelmedi. Duruşmaya başlanarak , hazır bulunan davalının sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalılardan alınmasına, 05.03.2013 gününde oybirliğiyle karar verildi.
