@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/5976 E. , 2013/5255 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Sanıklar haklarında 2863 sayılı Kanunun 74/1-2.cümle, 5237 sayılı TCK'nın 62, 53, 54 maddeleri uyarınca mahkumiyet ve müsadere
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hüküm, sanıklar ... ve ... müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafinin, sanıkların üzerine atılı suçu işlediklerine dair kesin ve inandırıcı delil bulunmadığına, eksik araştırmaya dayalı olarak mahkumiyet kararı verildiğine ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Suç tarihinde yapılan ihbar üzerine sanıklar ... ve ...'nın temyize gelmeyen sanıklar ... ve ... ile birlikte, 2863 sayılı Kanunun 6. maddesi kapsamında korunması gerekli taşınmaz kültür ve tabiat varlığı niteliğini haiz bulunmayan, sit alanı olarak tespit ve tescil kaydı olmayan Karaisalı ilçesi, Etekli köyü, Tereli yaylası, Keçikale mevkiinde, emanette kayıtlı iki adet dedektör ve bir adet çapa ile üç ayrı noktada 20-25 cm derinliğinde, 80-100 cm genişliğinde izinsiz kazı yaptıkları sırada suçüstü yakalandıkları, sanıkların savunmalarında üzerlerine atılı suçu işlediklerini tevil yollu ikrar ettikleri anlaşılmış olup, sanıkların define elde etmeye müsait bir aşamaya gelmeyen 20-25 cm derinliğinde çukurlar açmak suretiyle icrai hareketleri henüz tamamlayamadıkları ve eylemin teşebbüs aşamasında kaldığı gözetilmeksizin, suçun tamamlandığının kabulü ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanıklar müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 05/03/2013 tarihinde oybirliğiyle karar verildi.
