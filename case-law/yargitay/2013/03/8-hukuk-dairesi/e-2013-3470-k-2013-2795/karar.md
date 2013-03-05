@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2013/3470 E. , 2013/2795 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Zilliyetliğin tesbiti
+
+KARAR
+Davacılar vekili, imarın 8631 ada 1 sayılı parselin öncesi olan 701 sayılı parselde tapu tahsis belgesine dayalı olarak vekil edenlerine yer verildiğini, buna ilişkin tapu tahsis belgesi bulunduğunu açıklayarak vekil edenlerinin taşınmaz üzerindeki zilyetliğinin tespitine karar verilmesini istemiştir.
+Yerel Mahkeme de 05.12.2012 tarihli kararının hüküm fıkrasına yaptığı gerekçede," davacıların murisi ...'e dava konusu taşınmazın (önceki 25 pafta 701 parsel) üzerinde bulunan bir kat yığma mesken nitelikli gecekondu nedeniyle 24.07.1986 tarihli tapu tahsis belgesi verildiğini, davacıların yine aynı taşınmaz üzerindeki bir kat yığma mesken nitelikli gecekonduları için 05.02.1987 tarihli tapu tahsis belgesini aldıklarını, ... Sulh Hukuk Mahkemesi'nin 2006/548-1996 Esas ve Karar sayılı veraset belgesine göre davacılar ... ve ...'ın murisi ...'in mirasçıları olduğu belirlendiğine, davacıların halen imarın 8631 ada 1 sayılı parseli üzerinde bulunan mesken de ikamet ettikleri anlaşıldığına göre davacıların taşınmaz üzerindeki zilyetliklerinin tespitine karar verildiği, nitelendirmenin tapu tahsis belgesine göre yapıldığı ve tapu tahsis belgelerinin hükme gerekçe yapıldığı anlaşıldığından tapu tahsis belgelerinden kaynaklanan şahsi hakka dayalı olarak davacılar tarafından zilyetliklerinin tespitine karar verilmesini istediklerine ve Mahkemece de bu şekilde dava nitelendirildiğine göre, hükme yöneltilen temyiz itirazlarını önceleme görevi Yargıtay (14.) Hukuk Dairesine ait olmakla dosyanın anılan Daire Başkanlığı'na GÖNDERİLMESİNE, 05.03.2013 tarihinde oybirliğiyle karar verildi.
