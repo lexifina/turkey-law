@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2012/32520 E. , 2013/7307 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Hendek İcra Hukuk Mahkemesi
+TARİHİ : 12/09/2012
+NUMARASI : 2012/36-2012/84
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu hakkında ipoteğin paraya çevrilmesi yoluyla yapılan takipte, taşınmaz 2. dereceden ipotek alacağına mahsuben alacaklı tarafından satın alınmış, icra müdürlüğünce alacaklıya 1. dereceden ipotek alacaklısının alacağı olan 128.960 TL. yi yatırması için 10 gün süre verilmiş, alacaklı tarafından anılan müdürlük kararının yanlış olduğu, 1. dereceden ipotek alacaklısının alacağının 476,04 TL limit ipoteği olduğu, bu miktardaki parayı yatırmakla yükümlü oldukları ileri sürülerek icra mahkemesine başvurulduğu, mahkemece müdürlük kararının yerinde olduğu gerekçesiyle istemin reddine karar verildiği görülmektedir.
+3. kişi P.l O.i A.. lehine 1.dereceden tesis edilen 25.3.1991 tarihli ipotek akit tablosunun incelenmesinde; ipoteğin limit ipoteği olduğu ve 476.040.000 TL üst limit ipoteği olarak birinci derece ipotek tesis edildiği anlaşılmaktadır.
+31.01.2004 tarihinde yürürlüğe giren 5083 Sayılı Kanun'la, 01.01.2005 tarihinden geçerli olmak üzere Türk Lirasından altı sıfır atılmış bulunmaktadır. Somut olayda taşınmaz üzerindeki 1. dereceden ipoteğin tesis tarihi, anılan yasanın yürürlüğünden önce olup, ipoteğin limit ipoteği olduğu da gözönüne alındığında icra müdürlüğünce talep edilebilecek miktar, limit miktarı olan "476.040.000" TL'den altı sıfır atılmak suretiyle bulunan "476,04" TL olmaktadır. Bir başka ifadeyle alacaklının icra dosyasına yatırmakla yükümlü olduğu miktar "476,04" TL'dir.
+O halde mahkemece, 3. kişi Petrol Ofisi A.Ş. lehine tesis edilen ipoteğin limit ipoteği olduğu gözetilerek yukarıda açıklanan ilkeler doğrultusunda alacaklının şikayetinin kabulüne karar verilmesi gerekirken yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir. SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 05.03.2013 gününde oybirliğiyle karar verildi
