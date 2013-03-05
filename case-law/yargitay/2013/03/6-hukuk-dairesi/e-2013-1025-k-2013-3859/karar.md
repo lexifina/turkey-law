@@ -1,0 +1,14 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/1025 E. , 2013/3859 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, onbir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalılardan ... tarafından temyiz edilmiştir.
+1-Dava konusu ..., ..., ..., ..., ..., ... parsel nolu taşınmazlar hakkında verilen hükme yönelik temyiz itirazları yerinde değildir.
+2-Dava konusu ..., ..., ..., ..., ... No'lu parsel sayılı taşınmazlar hakkında verilen hükme yönelik temyiz itirazlarına gelince;
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HUMK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince; Dava konusu taşınmazlarda tapu maliki ... mirasçılarından ..., ... mirasçılarından ..., ... mirasçılarından ... ile ... mirasçılarından ... ile ...’e dava dilekçesinin tebliğ edildiğine dair belgeye dosya içerisinde rastlanılmamıştır. Taraf teşkili sağlanmadan savunma hakkı kısıtlanarak hüküm kurulamaz. Adı geçenler sağ ise kendilerinin, ölü ise mirasçıları belirlenerek dava dilekçesi eklenmek sureti ile duruşma gününü bildirir davetiyenin yöntemine uygun şekilde tebliğinin sağlanması, bu şekilde taraf teşkili yapıldıktan sonra işin esası hakkında karar verilmesi gerekirken, taraf teşkili sağlanmadan yargılamaya devam edilerek yazılı şekilde satış kararı verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıdaki 1 No'lu bentte açıklanan nedenlerle ..., ..., ..., ..., ..., ... nolu parsel sayılı taşınmazlar hakkındaki temyiz itirazlarının reddi ile hükmün ONANMASINA, 2 No'lu bentte açıklanan nedenlerle diğer parseller hakkındaki davalının temyiz itirazlarının kabulü ile hükmün ..., ..., ..., ..., ... nolu parsellere hasren BOZULMASINA ve onanan kısım için taşınmaz malın satış bedelinden payına düşecek paranın %011.38 oranında hesaplanacak onama harcından peşin alınan 21.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 05/03/2013 tarihinde oybirliğiyle karar verildi.
