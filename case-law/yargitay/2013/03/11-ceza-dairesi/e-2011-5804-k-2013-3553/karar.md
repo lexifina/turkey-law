@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/5804 E. , 2013/3553 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık müdafiinin, 04.09.2007 tarihinde verilen ve süresinde temyiz edilen hükümden sonra 29.01.2008 tarihli dilekçe ile soruşturma aşamasında el konulan ve 3.Sulh Ceza Mahkemesince 2007/972 Değ. İş sayı ile onanmasına karar verilen “el koyma” işlemine konu tıbbi ilaç, araç ve gereçler üzerindeki onama kararı kaldırılarak, bahsi geçen eşyaların kendilerine aynen iadesi, bunun mümkün olmaması halinde rayiç bedellerinin yasal faizi ile birlikte ödenmesi talebinde bulunduğu, mahkemece 30.01.2008 tarihinde dosya üzerinden yapılan inceleme sonunda talebin reddine karar verildiği, itiraz üzerine inceleme yapan Kayseri 1. Ağır Ceza Mahkemesince itirazın kabulüne karar verildiği, mahkemece 5271 sayılı CMK.nun 257. maddesine göre duruşma açılarak yapılan inceleme sonunda 30.12.2008 tarihinde talebin reddine karar verildiği, sanık müdafii tarafından bu kararın da süresi içerisinde temyiz edildiği, Yargıtay Cumuriyet Başsavcılığının 12.04.2011 gün, 2009/115388 sayılı tebliğnamesinde, 30.12.2008 günlü müsadere yargılaması sonunda verilen karara yönelik temyizi yönünden her hangi bir görüşe yer verilmediği anlaşılmakla, sanık müdafiinin 30.12.2008 tarihli temyiz istemi ile ilgili ek tebliğname düzenlenmesi amacıyla dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.03.2013 gününde oybirliğiyle karar verildi.
