@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/11007 E. , 2013/2231 K.
+
+"İçtihat Metni"
+Kötü muamele suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Aksaray 1. Sulh Ceza Mahkemesinden verilen 12.04.2011 gün ve 2010/232 Esas, 2011/219 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya içeriğine göre, sanığın kötü muamele suçunu oluşturacak eylemlere ilişkin kanıtın bulunmaması karşısında, sanığın tevilli ikrarı, mağdurenin anlatımının içeriği ve tanık beyanıyla kanıtlanan, sanığın resmî nikahlı eşi olan mağdureye sövmek suretiyle onur, şeref ve saygınlığına saldırmaktan ibaret eyleminin 5237 sayılı TCK.nın 125. maddesine uyan hakaret suçunu oluşturduğu ve açılan kamu davasının şikâyetten vazgeçme nedeniyle düşürülmesine karar verilmesi gerektiği gözetilmeden suç vasfında yanılgıya düşülerek kötü muamele suçundan aynı Kanunun 232/1. maddesi uyarınca mahkûmiyet hükmü kurulması,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321 maddesi uyarınca BOZULMASINA, 05.03.2013 tarihinde oybirliğiyle karar verildi.
