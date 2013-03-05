@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2011/19066 E. , 2013/3907 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet Nedeniyle Güveni Kötüye Kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın satış temsilcisi olarak çalıştığı firma adına müşterilerden tahsil ettiği paraları şirket muhasebesine teslim etmeyip uhdesinde tutması şeklinde gelişen olayda, mahkemenin "hizmet nedeniyle güveni kötüye kullanma" suçunun oluştuğuna yönelik kabulünde bir isabetsizlik görülmemiş olup; sanığın farklı müşterilerden farklı zamanlarda yaptığı tahsilatları kullanmış olması karşısında, hakkında 5237 sayılı TCK.nun 43/1 maddesinde düzenlenen zincirleme suç hükümlerinin uygulanmaması hususu, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin olunduğu halde ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye düşülmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1.bendindeki 600 gün karşılığı adli para cezası yerine 5 gün karşılığı adli para cezası ile cezalandırılmasına, 2.bendindeki 500 gün karşılığı adli para cezası yerine 4 gün karşılığı adli para cezası ile cezalandırılmasına, 5.bendindeki 10.000,00 TL adli para cezası yerine 80.00-TL adli para cezasıyla cezalandırılmasına, ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.03.2013 tarihinde oybirliğiyle karar verildi.
