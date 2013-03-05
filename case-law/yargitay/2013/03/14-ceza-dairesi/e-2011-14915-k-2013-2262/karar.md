@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/14915 E. , 2013/2262 K.
+
+"İçtihat Metni"
+Hürriyeti tahdit suçundan sanıklar ... ve ...'nun yapılan yargılamaları sonunda, kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair Ankara 3. Ağır Ceza Mahkemesinden verilen 18.09.2009 gün ve 2009/217 Esas, 2009/275 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Soruşturma başlamadan mağdurun serbest bırakılmaması nedeniyle TCK.nın 110. maddesinin uygulanamayacağının gözetilmemesi; bu kabule göre de, sanıklar hakkında, 5237 sayılı Kanunun 109/2, 3-b, f maddeleri gereğince belirlenen 6 yıl hapis cezasından sonra aynı Kanunun 110/1. maddesi uyarınca 2/3. oranında indirim yapılması suretiyle 2 yıl hapis cezasına hükmedilmesi gerekirken 1 yıl 4 ay hapis cezası verilmesi suretiyle eksik ceza tayini, karşı temyiz olmadığından bozma sebebi yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 05.03.2013 tarihinde oybirliğiyle karar verildi.
