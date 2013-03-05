@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/5754 E. , 2013/3537 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : TCK.nun 204/2, 43, 62, 53/1. mad uyarınca 3 yıl 1 ay 15 gün hp, hak yoksunluğu, vekalet ücreti.
+
+Yasal koşulları bulunmadığı gibi, sanık müdafiinin süresinden sonra vaki duruşmalı inceleme isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 318. maddesi uyarınca reddine karar verilip incelenerek gereği görüşüldü;
+1-Belgede sahtecilik suçlarında kast, zarar vermek bilinç ve iradesi olup, posta dağıtıcısı olarak görev yapan sanığın, Alanya 2. Sulh Hukuk Mahkemesi'nin 2007/507 esas sayılı dosyasından, aynı adres bilgilerini taşıyan ve aynı soyadlı kişiler adına çıkarılmış suça konu tebligatları, adlarına tebligat çıkarılan şahısları araştırıp tebliğ etmek yerine bizzat tebliğ edildi şerhi verip muhatapları tanıyan mahalle bakkalına teslim etmek eyleminde, tebligat muhataplarına zarar vermek bilinç ve iradesi ile hareket etmediği anlaşıldığından sanığın sahte belge düzenleme kastının bulunmadığının kabulü gerektiği ve sübut bulan eyleminin görevi kötüye kullanmak suçunu oluşturduğu gözetilmeden, suç vasfının tayininde yanılgı sonucu sahtecilik suçundan mahkûmiyetine hükmolunması,
+2-Kabule göre de; 5237 sayılı TCK'nun 43/1. maddesinde 765 sayılı TCK'nun 80. maddesinden farklı olarak "değişik zamanlarda" denilmesi nedeniyle aynı anda işlenen eylemlerde zincirleme suça ilişkin hükümlerin uygulanma olanağının bulunmadığı, suça konu tebligatlarda yer alan 31.05.2007 tarihli “bizzat tebliğ edilmiştir” şerhinin farklı zamanlarda düzenlendiğine dair delil bulunmaması karşısında, somut olayda uygulama yeri bulunmadığı halde 5237 sayılı Kanun'un 43/1. maddesiyle artırım yapılarak sanık hakkında fazla cezaya hükmolunması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 05.03.2013 gününde oybirliğiyle karar verildi.
