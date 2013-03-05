@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2012/5009 E. , 2013/3829 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... (İtfaiye Müdürlüğüne izafeten) vdl. aleyhine 22/11/2005 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 20/07/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının, davalılardan ... ve ...'ya yönelik temyiz itirazları reddedilmelidir.
+2-Davacının ...'ne yönelik temyiz itirazlarına gelince;
+Dava, haksız fiil nedeniyle uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Mahkemece davanın, davalı ... yönünden reddine, manevi tazminat isteminin reddine ve davalılar ... ve ... yönünden maddi tazminat isteminin kısmen kabulüne karar verilmiş, hüküm; davacı tarafından temyiz edilmiştir.
+Davacı, davalılardan ... ve ...'ya ait evde bulunan yanar vaziyetteki katı yakıt sobasının baca kurumlarını tutuşturması neticesinde kendisine ait dairenin bacasından oda dahiline düşen kıvılcımlar nedeni ile yangın çıktığını, yangın öncesinde bacanın itfaiye görevlilerince temizlendiğini, yangının çıkmasında davalı Belediyenin de sorumluluğu bulunduğunu ileri sürerek dava açtığından, istemin hizmet kusuruna dayandığı sonucuna varılmaktadır.
+Hizmet kusurundan doğan zararlardan dolayı İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince idareye karşı, idari yargı yerinde tam yargı davası açılması gerekir. Görev konusu kamu düzenine ilişkin olup ileri sürülmese bile yargılamanın her aşamasında mahkemelerce kendiliğinden gözetilir.
+Yerel mahkemece açıklanan yönler gözetilerek, davalılardan ... yönünden yargı yolu bakımından mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine karar verilmesi gerekirken yerinde olmayan yazılı gerekçe ile işin esasının incelenmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) numaralı bentte gösterilen nedenle BOZULMASINA, davacının davalılardan ... ve ...'ya yönelik temyiz itirazlarının (1) numaralı bentte gösterilen nedenlerle reddine; bozma nedenine göre davacının ...'ne yönelik diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 05/03/2013 gününde oybirliğiyle karar verildi.
