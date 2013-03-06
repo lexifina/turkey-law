@@ -1,0 +1,12 @@
+(Kapatılan)13. Ceza Dairesi 2011/35402 E. , 2013/5170 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın, restoran içindeki sandalyede asılı bulunan müştekinin çantasını çaldığının anlaşılması karşısında: eylemin 5237 sayılı TCY’nın 142. maddesinin 1. fıkrasının (b) bendine uyan suçu oluşturduğu gözetilmeden aynı Yasanın 141/1. maddesiyle yazılı biçimde uygulama yapılması karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı hakkındaki Yasanın 108/2. maddesi uyarınca tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın, tekerrüre olan ilamların en ağırının olması gerektiğinin anlaşılması karşısında; Marmaris Asliye Mahkemesi'nin 27.12.2001 gün ve 1999/567 esas, 2001/1560 karar sayılı ilamı ile dolandırıcılık suçundan verilen 1 yıl, 11 ay 3 gün yerine, sanığın daha az cezaya mahkum edildiği İzmir 18.Asliye Ceza Mahkemesinin 2004/1/15 esas, 2005/11298 karar sayılı ilamının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında TCK'nın 58. maddesinin uygulanmasına ilişkin bölüm çıkarılarak yerine; ''Marmaris Asliye Mahkemesi'nin 27.12.2001 gün ve 1999/567 esas, 2001/1560 karar sayılı ilamı ile dolandırıcılık suçundan verilen 1 yıl, 11 ay 3 gün hapis cezası dikkate alınarak, sanık hakkında hükmolunan cezanın, 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” cümleleri yazılmak suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, cezanın infazı sırasında tekerrür nedeni ile eklenecek miktar açısından sanığın kazanılmış hakkının korunmasına, 06.03.2013 tarihinde oybirliği ile karar verildi.
