@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/3130 E. , 2013/4231 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... .... Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen .../12/2011 tarih ve 2010/271-2011/781 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, dava dışı ... İnş. Tic. ve San. A.Ş.'nin hisselerinin müvekkiline devri konusunda davalılarla 1996 yılında protokol imzaladığını, bu sözleşmenin .... maddesi uyarınca devir öncesi döneme ait borçlardan davalıların sorumlu olduğunun hüküm altına alındığını, 1999 yılında müvekkilinin de benzer şekilde taahhütte bulunarak hissesini dava dışı üçüncü kişilere devrettiğini, ancak daha sonra şirketin 16.05.1993 ile 26.03.1996 tarihleri arasındaki dönemde ödenmeyen su borcunun bulunduğunun ortaya çıktığını, bu borç nedeniyle dava dışı şirket aleyhine başlatılan icra dosyasına 14.860, TL yatırmak zorunda kalındığını, bu ödemeden sözleşme gereği payları oranında davalıların sorumlu olduklarını ileri sürerek, şimdilik 7.500,00 TL'nın davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekili, müvekkillerinin borçlu olmadığını ve borcun dava dışı şirket tarafından ödendiğini savunarak, davanın reddini istemiştir.
+Mahkemece, Dairemiz bozma ilamına uyularak, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, dava konusu su borcunun dava dışı ...San. A.Ş. tarafından ödendiğini, davacının dava açmada hukuki yararı bulunmadığından davanın reddine karar verilmiştir.
+Kararı davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,... TL temyiz ilam harcının temyiz edenden alınmasına, 06/03/2013 tarihinde oybirliğiyle karar verildi.
