@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2011/19575 E. , 2013/4040 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında 21.07.2006 olarak gösterilen suç tarihinin en son avans ödemesinin yapıldığı 17.08.2005 olarak mahallince düzeltilmesi mümkün görülmüştür.
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; katılan şirkette genel müdür olarak çalışan sanığın, 02.01.2005 ile 17.08.2005 tarihleri arasında şirketten 21.122,25 TL avans çektiği, bu paranın 9.915,53 TL' lik kısmını harcama ve avans iadesi olarak belgelendirdiği, geriye kalan 11.206,72 TL'nin 23.08.2005 tarihi itibariyle hak edip de alamadığı, 2.400 TL'lik maaş alacağı da hesaptan mahsup edildikten sonra 8.806,72 TL değerindeki nakit avansının uhdesinde kaldığı, ayrıca şirket demirbaşına kayıtlı Daikin marka klimayı evine taktırdığı şeklindeki eyleminin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğuna yönelik mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Sanığın, eylemi teselsül ettiği halde hükmolunan cezasının zincirleme suç hükümlerine göre artırılması gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin olunduğu halde, ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye düşülmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, bu sebepten dolayı 5320 sayılı Yasa’nın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümde yer alan hapis cezası yanında tayin olunan adli gün birim cezasının "5 gün" olarak belirlenmesi, 62.maddenin uygulanması nedeniyle 1/6 oranında indirim yapılması sonucunda "4 gün" olarak bulunan birim gün cezasının günlüğü 20,00 TL’den çevrilmek üzere "80 TL'ye" düşürülmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06.03.2013 tarihinde oy birliğiyle karar verildi.
