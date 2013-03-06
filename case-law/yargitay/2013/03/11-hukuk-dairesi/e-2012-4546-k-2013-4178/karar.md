@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/4546 E. , 2013/4178 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce bozmaya uyularak verilen 21.12.2011 tarih ve 2011/357-2011/440 sayılı kararın Yargıtayca incelenmesi taraf vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin “...” ve “... meyveli + şekil” ibareli markalarının bulunduğunu, davalı şirketin “...” ibareli marka başvurusuna ... nezdinde yapılan itirazın Yeniden İnceleme ve Değerlendirme Kurulu tarafından reddedildiğini, oysa davalının başvurusunu yaptığı markanın müvekkiline ait marka ile iltibasa neden olacak şekilde benzer olduğunu ileri sürerek, ... Yeniden İnceleme ve Değerlendirme Kurulu’nun 2007-M–4010 sayılı kararının iptalini ve davalı adına tescil edilen markanın hükümsüzlüğünü talep ve dava etmiştir.
+Davalılar vekilleri, ayrı ayrı davanın reddini istemişlerdir.
+Mahkemenin, davanın kısmen kabülüne ilişkin kararı Daire'mizin 15.02.2011 gün ve 2011/1696 sayılı kararı ile bozulmuş, mahkemece bozmaya uyulduktan sonra, bozma kararı doğrultusunda davanın kısmen kabulüne, ... YİDK’nun 05.09.2007 tarih ve 2007-M-4010 sayılı kararının 30. sınıfta yer alan “...” için kısmen iptaline, anılan emtialar bakımından davalı şirkete ait markanın hükümsüzlüğünün tespiti ile markalar sicilinden terkinine, fazlaya ilişkin istemin reddine karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,15 TL temyiz ilam harcının temyiz eden taraflardan ayrı ayrı alınmasına, 06.03.2013 tarihinde oybirliğiyle karar verildi.
