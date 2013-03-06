@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2012/5314 E. , 2013/1312 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı yüklenici vekili, müvekkilinin davalı arsa sahibi ile imzaladığı ....03.2002 tarihli arsa payı karşılığı inşaat sözleşmesi gereğince müvekkilinin tüm edimlerini yerine getirmesine rağmen müvekkiline ait olan taşınmazların tapularının verilmediğini ileri sürerek, sözleşme gereğince verilmesi gereken bağımsız bölümlerin davalı adına olan tapu kayıtlarının iptali ile müvekkili adına tesciline ve sözleşme gereğince ....500 USD ifaya ekli cezai şart alacağının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı yüklenicinin edimlerini tam olarak yerine getirmediğini, eksik ve kusurlu işlerin bulunduğunu savunarak, davanın reddine karar verilmesini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, davacı kooperatifin yaptığı inşaatların sözleşme şartlarına uygun olduğu, bazı küçük eksiklikler dışında imalat eksikliği bulunmadığı, dairelerde ikamet edildiği, arsa sahibinin tapu kayıtlarının devri borcunu ifa etmediği, eksiklik nedeniyle davacının cezai şart alacağını talep edemeyeceği gerekçesiyle tapu iptal ve tescil talebinin kabulü ile cezai şart talebinin reddine karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmiştir.
+Yüklenici arsa payı karşılığı inşaat sözleşme gereğince kendisine düştüğünü ileri sürdüğü tüm bağımsız bölümlerin adına tescilini istemiş olmakla, bu husus dava konusu taşınmazın tüm arsa maliklerinin menfaatini ilgilendirdiğinden 130 ada ... no’lu parselde paydaş olan diğer maliklerin aleyhine dava açması için davacı kooperatife süre verilerek, açılacak davanın bu dava ile birleştirilmek suretiyle tarafların iddia ve beyanları doğrultusunda inceleme yapılarak karar verilmesi gerekirken bu hususun dikkate alınmaması yerinde görülmemiş olup, kararın bozulması gerekmiştir.
+...)Bozma nedenine göre davalı vekilinin diğer, davacı vekilinin tüm temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, hükmün BOZULMASINA, (...) numaralı bentte açıklanan nedenlerle, tarafların diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin harçların istek halinde iadesine, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere 06.03.2013 tarihinde oybirliğiyle karar verildi.
