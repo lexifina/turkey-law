@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/11998 E. , 2013/5382 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Beraat
+Tebliğname Düşünce : Onama
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın olay günü aracıyla meskun mahalde gündüz saatlerinde tek yönlü ışıklı kavşakta yeşil ışıkta geçtiği sırada, yan taraftan kırmızı ışık ihlali yaparak geçmek isteyen bisiklet sürücüsünün, sanığın aracına çarpması neticesinde basit şekilde yaralandığı olayla ilgili yapılan yargılama sonunda yüklenen suç açısından failin taksirinin bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 06.03.2013 tarihinde oybirliğiyle karar verildi.
