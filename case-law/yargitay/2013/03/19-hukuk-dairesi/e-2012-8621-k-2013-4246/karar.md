@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/8621 E. , 2013/4246 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... davalılardan Yeni Ortadoğu Oto. Tic. AŞ. vek. Av. ...'nun gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Dava, sözleşmenin haksız feshi nedeniyle uğranılan maddi-manevi tazminat istemine ilişkindir.
+Davalılar vekilleri davanın reddini istemiştir.
+Mahkemece, toplanan deliler ve bilirkişi raporuna göre; taraflar arasındaki sözleşmenin, sözleşme hükümleri gözetilerek ve özellikle 34/2 maddesi gereği feshedilmiş olduğu ve aynı hüküm çerçevesinde bozucu şartın gerçekleşmiş bulunduğu sözleşmenin bu hükmü çerçevesinde sona ermesi karşısında tazminat isteminin yerinde görülmediği gibi, davacı şirket ile davalı Yeni Ortadoğu Oto. Tic. AŞ. arasında imzalanan sözleşmenin 34/2. maddesi hükmü çerçevesinde bozucu şartın gerçekleşmiş olduğundan tazminat istenemeyeceği, davalıların kendi istekleri ile feshi dürüstlük kuralına aykırı bir şekilde gerçekleştirmedikleri, davacının davalıların danışıklı ve muvazaalı işlemlerle davacının zararına sebep olduklarını ispatlayamadığı, feshin saklı olduğu gerekçeleriyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davalılar yararına takdir edilen 990,00 TL. duruşma vekalet ücretinin davacıdan alınarak davalılara ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 06.03.2013 gününde oybirliğiyle karar verildi.
