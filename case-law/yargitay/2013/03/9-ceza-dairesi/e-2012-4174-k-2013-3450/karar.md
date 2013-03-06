@@ -1,0 +1,14 @@
+9. Ceza Dairesi 2012/4174 E. , 2013/3450 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç :Silahlı terör örgütüne üye olma, silahlı terör örgütünün propagandasını yapma
+Hüküm :1- Sanık ... hakkında; 3713 sayılı Kanunun 7/2, TCK'nın 62, 53/1-2-3, 63. maddeleri uyarınca mahkumiyet
+2- Sanıklar ..., ..., ... hakkında; Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında suç tarihinin "29.02.2004, 01.05.2004, 26.10.2004, 02.10.2004" yerine "26.10.2004 tarihi ve öncesi" yazılması mahallinde giderilebilir yazım hatası olarak kabul edilmiştir.
+1- Sanık ... hakkında kurulan hükme yönelik temyiz incelemesinde;
+Sanığa atılı silahlı terör örgütünün propagandasını yapma suçu için 3713 sayılı Kanunun 7/2. maddesinde öngörülen cezanın süresi itibariyle, suç tarihinde yürürlükte olan 765 sayılı TCK'nın 102/4 ve 104/2. maddelerinde belirlenen zamanaşımının suç ve inceleme tarihleri arasında gerçekleştiği anlaşıldığından hükmün BOZULMASINA, CMUK'nın 322. maddesine istinaden sanık hakkındaki davanın zamanaşımı nedeniyle DÜŞMESİNE,
+2- Sanıklar ..., ..., ... hakkında kurulan hükme yönelik temyize gelince;
+Sanık ...'in DHKP-C terör örgütüne müzahir şahıslar tarafından gerçekleştirilen 29.02.2004 ve 02.10.2004 tarihli korsan gösterilere katılarak DHKP/C örgütü lehine slogan attığına dair video çözüm, fotoğraf teşhis ve tespit tutanağı, bilirkişi raporu, DHKP/C'nın Alibeyköy yapılanması içinde yer aldığına ilişkin İstanbul 2 Nolu Devlet Güvenlik Mahkemesinin 31.03.2004 tarihli ve 2004/191 sayılı kararı ile 01.04.2004 tarihinde Ekmek ve Adalet Dergisinde yapılan aramada ele geçen 20.02.2004 ve 01.02.2004 tarihli örgütsel dökümanların içeriği, sanık ...'un 02.10.2004 tarihli korsan gösteriye katılarak DHKP/C örgütü lehine slogan attığına dair video çözüm, fotoğraf teşhis ve tespit tutanağı, bilirkişi raporu, DHKP/C'nin Bahçelievler yapılanmasında yer aldığına ilişkin Kabil Şahin'in kolluk beyanı, fotoğraftan teşhis tutanağı, sanık ...'ün, 02.10.2004 tarihli korsan gösteriye katılarak DHKP/C örgütü heline slogan attığına dair video çözüm, fotoğraf teşhis ve tespit tutanağı, bilirkişi raporu, DHKP/C'nin Bağcılar yapılanmasında yer aldığına ilişkin tanık ...'ün kolluk ve İstanbul 2 Nolu Devlet Güvenlik Mahkemesi Yedek Hakimliği tarafından alınan beyanları, fotoğraftan teşhis tutanağı ve tüm dosya kapsamına göre sanıkları sübut bulan ve çeşitlilik, süreklilik, yoğunluk gösteren eylem ve faaliyetlerinin TCK'nın 314/2. maddesi kapsamında silahlı örgüte üye olma suçunu oluşturacağı hukuki durumlarının buna göre takdir ve tayini gerektiği gözetilmeden yazılı gerekçe ile beraatlerine karar verilmesi,
+Kanuna aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı BOZULMASINA, 06.03.2013 tarihinde oybirliğiyle karar verildi.
