@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/4989 E. , 2013/4154 K.
+
+"İçtihat Metni"MAHKEMESİ : ... ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 29/12/2011 tarih ve 2011/249-2011/238 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline ait iş yerinin davalı nezdinde ticari paket sigorta poliçesi ile sigorta örtüsü altına alındığını, 31.05.2007 tarihinde meydana gelen yangında işyerinin hasar gördüğünü, ... C.Başsavcılığı’nca yürütülen soruşturma çerçevesinde alınan raporda müvekkilinin kusurunun bulunmadığının bildirildiğini, sigorta şirketine yapılan başvurunun sonuçsuz kaldığını ileri sürerek, 78 kalem şeklinde bildirilen zarar için fazlaya ilişkin haklar saklı kalmak kaydı ile 40.000,00 TL’nın yangın tarihinden itibaren işleyecek en yüksek banka mevduat faizi ile tahsilini talep ve dava etmiştir.
+Davalı vekili, işyerinde iki ayrı bölgede birbirine benzemeyen yangın çıktığını, yangının çıkış nedeni şüpheli olup teminat dışı olduğunu, çıkış nedeninin davacı tarafça ispatı gerektiğini savunarak, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama ve dosya kapsamına göre, hasarın poliçe teminatı kapsamında olduğu, demirbaş, dekorasyon, bina hasarına ilişkin kısımların bozma ilamı ile kesinleştiği gerekçesiyle, davanın kısmen kabulüne, 27.153,86 TL’nin davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.833,65 TL temyiz ilam harcının temyiz edenden alınmasına, 06.03.2013 tarihinde oybirliğiyle karar verildi.
