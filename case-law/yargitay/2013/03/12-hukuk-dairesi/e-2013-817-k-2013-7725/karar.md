@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/817 E. , 2013/7725 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 8. İcra Hukuk Mahkemesi
+TARİHİ : 28/12/2011
+NUMARASI : 2011/443-2011/1715
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 19.10.2012 tarih, 11983/30378 sayılı daire ilamının müddeti içinde tashihen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İ.İ.K.'nun 94/1.maddesinde açıkça; " Anonim şirketlerde paylar için pay senedi veya pay ilmuhaberi çıkarılmamışsa, borçlunun şirketteki payı icra dairesi tarafından şirkete tebliğ olunarak haczedilir ... " hükmü getirilmiş bulunmaktadır .
+Anonim şirketlerde hisse senedi çıkarılması zorunluluğu yoktur. Hisse senedi çıkarılmış ise, bu hisse senetleri İ.İ.K.'nun menkul mallarla ilgili haciz ve muhafaza hükümlerini düzenleyen 88.maddesi uyarınca icra müdürlüğünce haczedilebilir ve muhafaza altına alınır. Hisse senedi çıkarılmamış ise, borçlunun 3. kişi nezdinde bulunan ve henüz kıymetli evraka bağlanmamış hisse hakları İ.İ.K.'nun 94.maddesi gereğince icra müdürlüğü tarafından mahalline bizzat gidilerek ve pay defterine işlenmek suretiyle haciz işlemi yapılabilir. Haciz keyfiyeti de borçlunun hissesini elinde bulunduran üçüncü şahıslara ihbar edilir. Anonim ve Hisseli Komandit Şirketlerin henüz kıymetli evrak niteliğinde senede bağlanmamış hisselerinin haczinde, İ. İ. K. 'nun 94.maddesi doğrultusunda yapılan tebliğden sonra, şirket idaresi itirazda bulunmamış veya itiraz reddedilmiş ise hisselerin borçlu adına ve hesabına şirket nezdinde ve mamelekinde bulunduğu kesinleşir.
+O halde mahkemece, gerektiğinde tarafların ticari defterleri üzerinde bilirkişi incelemesi yaptırılarak yukarıda açıklanan kurallar dairesinde değerlendirme yapılarak oluşacak sonuca göre bir karar verilmesi gerekirken, şikayet konusu olmayan ...... Ltd. Şti. yönünden inceleme yapılarak yazılı şekilde hüküm tesisi isabetsiz olup, hükmün bu nedenle bozulması gerekirken Dairemizce onandığı anlaşılmakla şikayetçinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Şikayetçinin karar düzeltme isteminin kabulü ile Dairemizin 19.1 0.2012 tarih ve 2012/11983-30378 sayılı onama kararının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), 06.03.2013 gününde oybirliğiyle karar verildi.
