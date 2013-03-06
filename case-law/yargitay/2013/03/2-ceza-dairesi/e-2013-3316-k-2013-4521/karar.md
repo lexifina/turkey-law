@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2013/3316 E. , 2013/4521 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+Sanık ...'ün, 24.06.2008 tarihli temyiz istemi nedeniyle Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 20.11.2010 tarihli tebliğnamenin sonuç kısmında görüş bildirilmemesi nedeniyle dairemizin 01.10.2012 gün ve 2010/38111, 2012/42441 sayılı kararı ile ek tebliğname düzenlenmesi için dosyanın iade edilmesinden sonra, 15.10.2012 günlü ek tebliğname ile dosyanın yeniden dairemize gönderildiği ve dairemizce temyiz incelemesi yapılıp, 19.11.2012 gün ve 2012/25956-46228 sayılı ilam ile hükmün bozulmasına karar verilerek incelemenin sonuçlandırıldığı, dosyanın mahkemesine iadesi üzerine, UYAP'ta kayıtlı bulunan ve fiziki olarak dosyaya eklenmeyen 19.11.2012 tarihli bozma ilamımızın yerel mahkemece görüntülenemediği ve görüntülenen 01.10.2012 tarihli kararımız doğrultusunda, ek tebliğname düzenlenmesi için Yargıtay Cumhuriyet Başsavcılığına gönderilmesi gereken dosyanın sehven mahkemeye iade edildiği gerekçesiyle Başsavcılığa iade edildiği, Yargıtay Cumhuriyet Başsavcılığınca da, 19.11.2012 tarihli bozma ilamı UYAP'ta kayıtlı olmasına rağmen, 31.01.2013 tarihli ek tebliğname ile görüş bildirilerek, dosyanın yeniden dairemize gönderildiği belirlenmekle, 19.11.2012 tarihinde temyiz incelemesi sonuçlandırılmış bulunan dosyanın yerel mahkemeye iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 06.03.2013 tarihinde oybirliğiyle karar verildi.
