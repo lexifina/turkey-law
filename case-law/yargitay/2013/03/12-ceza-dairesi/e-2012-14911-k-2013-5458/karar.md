@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/14911 E. , 2013/5458 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Uygulama : TCK' nın 89/1, 89/2 -b, 62/1, 52, 52/4, 53/6.maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+15.03.2008 günü saat 16:40 sıralarında, meskun mahal içi, 8 m genişliğinde, çift yönlü, aracın seyir yönüne göre çıkış eğimli, görüşü açık yolda yönetimindeki oto ile olay mahallinde kırmızı ışıkta durmakta olan sanığın, trafik ışığı yeşile dönünce tekrar rampa yukarı harekete geçeceği esnada aracını geriye kaydırması sonucu, 25 metre ilerdeki trafik ışıklı kavşak yerine sanığın aracının arka tarafından sağdan sola yolun karşısına geçmek isteyen 73 yaşındaki katılan yayaya çarparak, katılanın 5. derece kemik kırığı ile yaralandığı olayda, gerekçeli kararda “3 kişilik heyet olması nedeniyle mahkemece benimsenen Adli Tıp Trafik İhtisas Dairesi Başkanlığınca düzenlenen rapora göre kazanın oluşunda sanığın asli oranda mağdurun da tali oranda kusurlu olduğu” nun kabul edildiği belirtildiği halde, sanık hakkındaki temel cezanın alt sınırdan tayin edilmiş olması, aleyhe temyiz olmadığından bozma nedeni yapılmamış olup;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre,sanığın kusursuz olduğuna ve hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine ilişkin, yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Temel cezanın tayini sırasında taksirli suçlarda uygulama yeri bulunmuyan “suç sebep ve saiki ” kriterine yer verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmekle, hükmün bu nedenle, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1. bendinde yer alan “ suç sebep ve saiki ” ibaresinin hükümden çıkartılmasına, usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 06/03/2013 tarihinde oy birliğiyle karar verildi.
