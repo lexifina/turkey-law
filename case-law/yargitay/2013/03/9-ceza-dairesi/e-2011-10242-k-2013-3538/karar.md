@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2011/10242 E. , 2013/3538 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Mala zarar verme
+Hüküm : TCK’nın 151/1, 31/3, 62/1, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+
+Sanığın CMUK'nın 310. maddesinde öngörülen süreden sonra olan temyiz talebinin anılan Kanunun 317. maddesi gereğince REDDİNE, 06.03.2013 tarihinde oybirliğiyle karar verildi.
