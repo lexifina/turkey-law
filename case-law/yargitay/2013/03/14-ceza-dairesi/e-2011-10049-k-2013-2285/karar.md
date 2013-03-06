@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/10049 E. , 2013/2285 K.
+
+"İçtihat Metni"
+Çocuğun soy bağını değiştirme suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Korgan Asliye Ceza Mahkemesinden verilen 26.09.2008 gün ve 2008/20 Esas, 2008/96 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın adli sicil kaydında belirtilen ve onaylı sureti dosya içerisinde bulunan Korgan Sulh Ceza Mahkemesinin 16.05.2007 tarih, 2006/127 Esas, 2007/33 Karar sayılı ilamıyla yaralama suçundan 220.00 TL adli para cezası ile cezalandırıldığı, anılan ilamın davaya konu soy bağını değiştirme suçunun işlendiği 13.10.2006 tarihinden sonra 26.06.2007 tarihinde kesinleştiği gözetilmeden, sanığın daha önce kasıtlı suçtan mahkum olduğu gerekçesiyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca hükmün BOZULMASINA, 06.03.2013 tarihinde oybirliğiyle karar verildi.
