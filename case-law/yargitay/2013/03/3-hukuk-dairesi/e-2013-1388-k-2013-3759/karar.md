@@ -1,0 +1,15 @@
+3. Hukuk Dairesi 2013/1388 E. , 2013/3759 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 11.000 TL alacağın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulü cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davacı dilekçesinde; dava konusu ... ilçesi, ... köyü köy içi mevkii ... ada 11 parsel sayılı taşınmazı 23.000 TL bedelle satın aldığını, davalının satış sırasında taşınmazı 1600 m2 olarak belirttiğini, taşınmazı 17.05.2011 tarihinde tapuda devrini aldığında taşınmazın 812,16 m2 olduğunu öğrendiğini, davalıya fazladan ödediği 11.000 TL bedeli geri vermesi için süre verdiğini, ancak davalının buna yaklaşmadığını, davalının başkasına ait olan kısmı da kendi yeri gibi göstererek sattığını belirterek, davalıya fazladan ödediği 11.000 TL bedelin tahsilini talep ve dava etmiştir.
+Davalı vekili dilekçesinde; davacının davalıdan taşınmazı 2011 Mayıs ayında resmen devralmış ise de taşınmazın tüm müştemilatı ile birlikte 2008 yılı Nisan ayında davacıya teslim edildiğini, taşınmazın o tarihten bu yana davacının zilyetliğinde olduğunu, fiili hakimiyetin 2008 Nisan ayında başladığını ve halen devam ettiğini, davacı taleplerinin zamanaşımına uğradığını, tapu sicilinin aleni olup herkese açık olduğunu, hiç kimsenin kendi kusuruna dayanarak hak iddia edemeyeceğini belirterek davanın reddini savunmuştur.
+Mahkemece; davanın hukuki sebebinin hile olduğu kabul edilerek, davalının sözleşme sürecindeki davranışları nedeniyle davacı tarafından yapılan ödeme nedeniyle davalının sebepsiz zenginleştiğinin anlaşıldığı gerekçesi ile davanın kısmen kabulü ile 9.883,16 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+818 sayılı Borçlar Kanunu'nun 215. maddesinde "Hilafına mukavele mevcut değil ise, satılan gayrimenkul bayi senedinde yazılı olan ölçü miktarını ihtiva etmediği takdirde; bayi, noksanını müşteriye tazmin etmekle mükelleftir. Satılan gayrimenkul resmi bir mesahaya müsteniden sicilde yazılı olan ölçü miktarını ihtiva etmediği takdirde, bayi, tahsisen taahhüt altına girmemiş ise tazmin ile mükellef değildir.''
+Somut olayda dava konusu taşınmazın tapuda 812.16 m2 olup, tapuda yüzölçümü resmi bir mesaha dayanmaktadır. Bu durumda az yukarıda açıklanan BK 215/2 (TBK 244) md. gereğince satıcı tahsisen taahhüt altına girmemiş ise, yüzölçümü eksikliğinden dolayı tazmin ile yükümlü değildir. Anılan kanun maddesi gözardı edilerek yazılı şekilde davanın kabulüne karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 06.03.2013 tarihinde oybirliğiyle karar verildi.
