@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/14836 E. , 2013/5443 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/3-b, 62, 52/2, 52/4. maddelerigereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+16 yaşındaki katılanın sanığın tarlasında işçi olarak mısır koçanlarını topladığı ve topladığı koçanları mısır slaj makinesine atttığı sırada sağ kolunu makineye kaptırması neticesinde hayati tehlike geçirmesine, vücudunda hayat fonksiyonlarını ağır (5.) derecede etkileyecek sağ humerus açık kırığının oluşmasına ve şahsın %80 oranında vücut genel çalışma gücünü kaybetmesine ve organlarından birinin işlevinin yitirilmesine neden olacak şekilde sağ kolunun kopmasına sebep olur şekilde ağır yaralanması şeklinde gerçekleşen olayda, mahkemece hükme esas alınan ve oluşa uygun görülen bilirkişi heyet raporuna göre asli kusurlu olan sanık hakkında iki sınır arasında temel ceza belirlenirken, suçun işleniş şekli, sanığın taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt sınırı nazara alınmak suretiyle alt sınırdan daha fazla uzaklaşılarak adalete ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği gözetilmeden teşdidin derecesinde yanılgıya düşülmek suretiyle sanık hakkında eksik ceza tayini, temyiz edenin sıfatına göre bozma nedeni yapılmamış olup;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin eleştirilen husus dışında kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeyle karar verildiği ve hükmün açıklanmasının geri bırakılması gerektiğine ilişkin, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 06/03/2013 tarihinde oybirliğiyle karar verildi.
