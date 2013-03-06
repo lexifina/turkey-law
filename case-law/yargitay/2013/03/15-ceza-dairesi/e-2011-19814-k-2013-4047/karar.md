@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2011/19814 E. , 2013/4047 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet Nedeniyle Güveni Kötüye Kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Serbest muhasebeci olan ve katılanın muhasebe işlemlerini yürüten sanığın, geçici vergi ödemesi olarak kendisine verilen paraları ilgili kuruma yatırmayarak özel işlerinde kullanması ve katılan tarafından noterden çekilen ihtarname ile azledilmesine rağmen 2003, 2004, 2005, 2006 yıllarına ait defter ve belgelerini iade etmemesi şeklindeki eyleminin 5237 sayılı TCK' nın 155/2. maddesindeki hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin olunduğu halde, ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye düşülmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, bu sebepten dolayı 5320 sayılı Yasa’nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK' un 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümde yer alan hapis cezası yanında tayin olunan adli gün birim cezasının "5 gün" olarak belirlenmesi, 62. maddenin uygulanması nedeniyle 1/6 oranında indirim yapılması sonucunda "4 gün" olarak bulunan birim gün cezasının günlüğü 20,00 TL’den çevrilmek üzere "80 TL' ye" düşürülmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06.03.2013 tarihinde oy birliğiyle karar verildi.
