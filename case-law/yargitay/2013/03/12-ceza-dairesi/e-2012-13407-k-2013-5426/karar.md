@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/13407 E. , 2013/5426 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 65/b, 5237 sayılı TCK'nın 62, 51/1-3maddeleri gereğince mahkumiyet, ertelenme
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Adana Kültür ve Tabiat Varlıkları Koruma Kurulu'nun, 14.10.1993 tarih ve 1550 sayılı kararıyla 1. derece arkeolojik sit alanı olarak tescil ve ilan edilen yerde bulunan, Adana İli, Yüreğir İlçesi, Yakapınar Beldesi, Eski Misis Mahallesi, 3 paftada bulunan yerde, jandarma görevlilerinin, suç tarihinde, sanığın ev inşaatı yaptığı, inşaatın halen devam ettiğine dair tutanak tutulması üzerine sanık hakkında kamu davası açıldığı, yargılama aşamasında 06.04.2009 tarihinde suça konu yerde keşif yapıldığı, dosya içerisinde mevcut arkeolog bilirkişinin raporuna göre, söz konusu yerin 1. derece arkeolojik sit alanı içinde yer aldığını, 1. derece arkeolojik sit alanlarında her türlü müdahalenin yasak olduğunu, 1. derece arkeolojik sit sınırları içinde kalan söz konusu alanda inşai ve fiziki müdahale yapılarak arkeolojik dokuya zarar verildiğinin belirtildiği, yine dosya içerisinde mevcut inşaat mühendisi bilirkişinin raporuna göre, dava konu yerde, 3 odalı, mutfak ve banyolu, Amerikan kaplama ahşap kapılı ve PVC pencereli basit temel hatılı üzerine briketten yapılmış, içi ve dışı sıvalı, boyalı, tek katlı, beton tabliyeli yapının keşif tarihi tibariyle 1 yıllık olduğunun bildirildiği anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, eksik incelemeye dayalı mahkumiyet kararı verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 06.03.2013 tarihinde oybirliğiyle karar verildi.
