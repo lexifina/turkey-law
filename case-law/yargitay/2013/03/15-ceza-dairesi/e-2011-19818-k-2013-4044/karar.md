@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2011/19818 E. , 2013/4044 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni Kötüye Kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Serbest Muhasebecilerin 3568 sayılı Serbest Muhasebeci ve Mali Müşavirlik Kanununun 2/A maddesinde belirtilen görevleri arasında vergi borcunu yatırmak gibi bir görevinin olmadığı, ayrıca Türkiye Serbest Muhasebeciler Mali Müşavirler ve Yeminli Mali Müşavirler Odaları Birliğinin Mecburi Meslek Kararlarına ilişkin 26.01.1996 tarihli Resmi Gazetede yayımlanan 1996/1 sayılı genelgesinin 1.maddesinde yer alan "meslek mensupları, müşteri adına üçüncü kişilere ödeme yapmak üzere her ne isim altında olursa olsun mali değerler alamazlar" şeklindeki hükmüne göre;
+Serbest muhasebeci olan ve katılanın muhasebe işlemlerini yürüten sanığın, 2003-2005 yılları arasında, katılan tarafından vergi borçlarının ödenmesi için kendisine verilen paraları ilgili kuruma yatırmayarak özel işlerinde kullanması şeklindeki eyleminin güveni kötüye kullanma suçunun oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Dosya içindeki makbuz örneklerinin incelenmesinde; katılan tarafından sanığa 25.03.2003 ile 26.09.2005 tarihleri arasında ödeme yapıldığının ve sanığın bir suç işleme kararının icrası kapsamında, değişik zamanlarda katılana karşı aynı suçu birden fazla işlediğinin anlaşılması karşısında, suç tarihinin sanığa ödeme yapıldığına ilişkin son makbuz tarihi olan 26.09.2005'ten sonrası olduğu gözetilmeden, o tarihte yürürlükte bulunmayan 765 sayılı TCK'nın 508/1, 80/1 ve 59.maddelerinin uygulanması suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, aynı yasanın 326/son maddesi gereğince kazanılmış hakkın gözetilmesine, 06.03.2013 tarihinde oy birliğiyle karar verildi.
