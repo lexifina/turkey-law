@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/14900 E. , 2013/5444 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/1-a, 52/2, 52/4. 53/6.maddeleri gereğince mahkumiyet, sürücübelgesinin geri alınması.
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay gecesi saat 00:30 sıralarında meskun mahalde, aydınlatması bulunan tek yönlü, 7 metre genişliğindeki yolda, yönetimindeki otoyla seyir halinde olan sanığın, olay yeri olan ışık kontrollü kavşağa yaklaşırken, önünde aynı yöne seyreden ve kavşaktaki trafik ışıklarının yeşilden kırmızıya dönmek üzere fasılalı yanmakta olması nedeniyle yavaşlayan katılan sürücü ...'in yönetimindeki otonun arka kısmına, aracının ön kısmı ile çarpması sonucu katılanların birinin üst dişlerinde 4 adet kesici diş parsiyel kırığına yol açacak, diğer ikisinin basit tıbbi müdahale ile giderilebilecek şekilde yaralanmalarına neden olması şeklinde gerçekleşen olayda, mahkemece hükme esas alınan ve oluşa uygun görülen Adli Tıp raporuna göre tam kusurlu olan sanık hakkında iki sınır arasında temel ceza belirlenirken, suçun işleniş şekli, sanığın taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt sınırı nazara alınmak suretiyle alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi, temyiz edenin sıfatına göre bozma nedeni yapılmamış olup;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin eleştirilen husus dışında kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, savunmalarının dikkate almadığına ve hükmün açıklanmasının geri bırakılması gerektiğine ilişkin, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 06/03/2013 tarihinde oybirliğiyle karar verildi.
