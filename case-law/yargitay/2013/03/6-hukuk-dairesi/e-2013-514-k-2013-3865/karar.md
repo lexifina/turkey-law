@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/514 E. , 2013/3865 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağı nedeniyle tahliye istekli olarak başlatmış olduğu icra takibi nedeniyle düzenlenen ödeme emrine borçlu tarafından itiraz edilmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması, takibin devamı,icra tazminatı ve tahliye isteminde bulunmuştur.Mahkemece itirazın 1816 tl üzerinden kaldırılmasına ve kiralananın tahliyesine karar verilmesi üzerine karar davalı tarafından temyiz edilmiştir.
+1-Dosya kapsamına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları delillere, temyiz olunan kararda yazılı gerekçelere göre, davalı borçlunun alacağa ilişkin temyiz itirazları yerinde değildir.
+2-Davalının tahliyeye yönelik temyiz itirazlarına gelince;
+Takibin dayanağı icra dosyasında bulunan Örnek 13 ödeme emri davalıya 14.6.2012 tarihinde tebliğ edilmiştir. İ.İ.K.nun 269/1.maddesinin göndermesi ile uygulanması gereken Türk Borçlar Kanunu'nun 315/2. maddesinde yer alan yasal ödeme süresi olan 30 günlük süre dolmadan icra mahkemesinden tahliye isteminde bulunulamaz. Davalı borçluya tanınan otuz günlük ödeme süresinin son günü 14.07.2012 tarihi cumartesi günü olup, resmi tatil günü olduğundan yasal otuz günlük ödeme süresi HMK.nun 162. maddesi uyarınca tatili takip eden ilk iş günü olan 16.07.2012 günü çalışma saati sonunda bitmektedir.Bu durumda 16.07.2012 tarihinde açılan dava henüz ödeme süresi dolmadan açıldığından mahkemece, tahliye istemin reddine karar verilmesi gerekirken, yazılı gerekçe ile davanın kabulüne karar verilmesi doğru olmadığından kararın bozulması gerekmiştir
+SONUÇ;Yukarıda 1 nolu bentte açıklanan nedenlerle kararın alacağa ilişkin kısmının ONANMASINA 2 nolu bentte açıklanan nedenlerle kararın tahliyeye ilişkin kısmının 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca BOZULMASINA ve onanan kısım için aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 06.03.2013 tarihinde oybirliğiyle karar verildi.
