@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2011/19479 E. , 2013/4182 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Yeşil kart hamili sanık ...'nin, halasının gelini olduğunu söylediği ve hamile olan diğer sanık ...'ya doğum için hastaneye yatacağı aşamada yeşil kartını verip kullanmasını sağlayarak birlikte haksız yarar sağladıkları, böylece "nitelikli dolandırıcılık" suçunu işledikleri iddia olunan somut olayda;
+Sanık ...'nın eşinin tarım sigortalılığı bulunsa da primi düşük olduğundan bazı teşhis-tedavi-ilaç giderlerini karşılamadığı savunması nazara alındığında; Sağlık Bakanlığının 11.5.2000 tarihli Resmi Gazete'de yayımlanan Acil Sağlık Hizmetleri Yönetmeliğinin 37. maddesindeki "yataklı tedavi kuruluşları, acil sağlık hizmetlerinin bedelini hizmet sundukları kişinin ödeme imkânları çerçevesinde tahsil ederler" hükmü ve T.C. Başbakanlığının 2008/13 sayılı Genelgesinin 1, 7, 9. maddeleri hükümleri yanında 11.3.2008 tarihli duruşmada incelenen suça konu yeşil kartla "fotoğrafın zımbalı bulunup, koparılma-ekleme olmadığı, kurum mührü ve tasdik imzasıyla uyumlu olup ...'ye ait olduğu" belirlenmekle hastane görevlilerini ilk bakışta-kolaylıkla aldatabilecek bir niteliğin bulunmadığı, anılan kartın yüklenen suçun hile unsuru olarak kullanılamayacağı, bu nedenlerle atılı suçun yasal unsurları itibariyle oluşmadığı, sanıkların beraatlerine karar verilmesi gerekirken yazılı biçimde mahkumiyetlerine hükmolunması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 7.3.2013 tarihinde oybirliğiyle karar verildi.
