@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1701 E. , 2013/1623 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu madde satın almak suçundan sanık ...'in yapılan yargılanması sırasında; Iğdır Ağır Ceza Mahkemesiyle Iğdır 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Iğdır Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Iğdır 1. Sulh Ceza Mahkemesinin 12/06/2012 gün ve 2009/282 E. 2012/633 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2013 tarihinde oybirliğiyle karar verildi.
