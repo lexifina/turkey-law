@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/2167 E. , 2013/4250 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... .... Asliye Hukuk (Fikri ve Sınai Haklar Hukuk Mahkemesi Sıfatıyla) Mahkemesi’nce verilen .../03/2011 gün ve 2010/535-2011/155 sayılı kararı bozan Daire’nin 01/.../2012 gün ve 2011/8666-2012/14713 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili üniversiteye ait ... ile Halep mutfak kültürünün tanınması, karşılaştırılması ve tanıtılması projesi kapsamında “...-Halep Mutfak Kültürü ve Yemekleri, Benzerlikleri ve Farklılıkları” adlı kitabın bastırıldığını, davalının da “Annemin Halep Yemekleri” adı altında kitap bastırdığını, ancak bu kitabın müvekkili kitabıyla neredeyse aynı yazıldığını, davalının bu eyleminin müvekkilinin fikri ve sınai hakkına tecavüz niteliğinde olduğunu ileri sürerek, davalının tecavüzünün önlenmesini, mevcut kitapların toplatılarak imhasını talep ve dava etmiştir.
+Davalıya tebligat yapılmamıştır.
+Mahkemece davacı tarafından çıkartılan kitap ile davalı kitabın karşılaştırılması sonucu 24 adet tarifin veya emsal kelimeler ile fotoğrafları birebir kullanmak sureti ile davacı kurum tarafından çıkartılan kitap ile benzerlik arz ettiği gerekçesiyle, davalının eyleminin menine, davalıya ait kitabın davacıya ait iş yerinde ve bulunabilecek yerlerden toplatılmasına dair verilen karar davalı vekili tarafından temyizi üzerine Dairemizin 01/.../2012 tarihli kararı ile bozulmuştur.
+Davacı vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, davacı harçtan ve cezadan muaf olduğundan harç ve ceza alınmasına mahal olmadığına, 07/03/2013 tarihinde oybirliğiyle karar verildi.
