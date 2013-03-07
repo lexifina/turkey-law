@@ -1,0 +1,10 @@
+23. Hukuk Dairesi 2013/444 E. , 2013/1363 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+- K A R A R -
+
+Temyiz dilekçesinin verilme usulü HUMK'nın 434.maddesinde açıklanmış olup, buna göre harca tabi ise temyiz dilekçesinin temyiz defterine kayıt ettirilip, temyiz harcının yatırılmış olması gerekmektedir. Temyiz defterine kayıt ettirilip,harcı alınmayan temyiz dilekçeleri bakımından çözüm getiren ....05.1985 gün ve 1984/... Esas,1985/... Karar sayılı ... İçtihadı Birleştirme Kararında,harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da HUMK`nun 434/.... maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin, temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Dava, davacılar tarafından kooperatif üyeliği nedeniyle yatırılan aidatların tahsili istemine ilişkin olup, 03.04.2012 tarihinde yürürlüğe giren Hukuk Muhakemeleri Kanunu Yönetmeliği'nin 48. maddesi uyarınca davacılar arasında zorunlu dava arkadaşlığı bulunmadığından, her davacı için ayrı ayrı temyiz harcı alınması gerekmektedir. Hükmü temyiz eden davacılar vekili tarafından davacılardan birisi için temyiz harcının yatırıldığı, anlaşılmış diğer davacılar için temyiz harcının yatırıldığına dair bilgi ve belgeye rastlanmamıştır.
+Bu itibarla, her bir davacı için ayrı ayrı temyiz harcı yatırılmışsa buna ilişkin belgenin dosya içerisine konulması, yatırılmamışsa hangi davacı için temyiz harcının yatırılmadığı hususunda davacılar vekilinden yazılı açıklama alındıktan sonra, harcı yatırılmadığı belirlenen davacılar yönünden temyiz harcının yatırılması için davacılar vekiline HUMK`nın 434/.... maddesi uyarınca muhtıra çıkarılması, sonucuna göre gerektiğinde aynı hüküm uyarınca mahkemece bir karar verilmesi ve temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 07.03.2013 tarihinde oybirliğiyle karar verildi.
