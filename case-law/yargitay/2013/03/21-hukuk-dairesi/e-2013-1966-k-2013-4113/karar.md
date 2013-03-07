@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2013/1966 E. , 2013/4113 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+Dava, ölüm aylığının geç bağlanması nedeniyle oluşan faiz alacağının tahsili istemine ilişkin olup mahkemece davanın kabulüne karar verildiği, Hükmün Dairemizce 25.6.2012 gün ve 2010/12776 Esas ve 2012/12040 Karar sayılı ilamı ile davacının faiz hakkını saklı tutup tutmadığının Kurum ve ödemenin yapıldığı banka kayıtlarından araştırılması gerekçesiyle bozulduğu, Mahkemece davacının dosya ekinde bulunan Yozgat İş Mahkemesinin 2006/120 Esas 2006/321 K dosya içinde bulunan 30.1.2006 tarihli ihtarname ile faiz alacağını saklı tuttuğu gerekçesiyle önceki kararda direnildiği ne var ki direnme gerekçesine dayanak yapılan ihtarnamenin davacı tarafından değil o dosyanın davacısı davacının annesi ... tarafından kendi adına çekilen ihtarname olduğu görülmekle 05/07/2012 gün ve 6352 sayılı Yasa ile 5521 sayılı Yasaya eklenen geçici 2.maddesi uyarınca yapılan incelemeye uyarınca Dairemiz bozma ilamı gerekçesindeki açıklamalar gözetildiğinde mahkemenin direnme kararı yerinde görülmediğinden talebin 10 gün içinde Yargıtay Hukuk Genel Kuruluna iletilmesi gerektiği anlaşılmıştır.
+SONUÇ: Yukarıda yazılı nedenle Yargıtay incelemesine konu olan karar eski hükümde direnmeye ilişkin olup direnme Dairemizce yerinde görülmediğinden dava dosyasının Yargıtay Hukuk Genel Kurulu’na sunulmak üzere Yargıtay Birinci Başkanlığına GÖNDERİLMESİNE, 07/03/2013 gününde oybirliğiyle karar verildi.
