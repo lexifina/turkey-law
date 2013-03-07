@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20843 E. , 2013/2370 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan beraatine dair Bilecik Sulh Ceza Mahkemesinden verilen 13.03.2008 gün ve 2007/223 Esas, 2008/71 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı ve katılanlar vekilleri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Katılan ... vekilinin 19.03.2008 havale tarihli süre tutum dilekçesinde verilen kararı temyiz ettiği, ancak tebliğnamede bu temyiz hakkında görüşe yer verilmediği anlaşılmakla bu hususda ek tebliğname düzenlenmek üzere incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.03.2013 tarihinde oybirliğiyle karar verildi.
