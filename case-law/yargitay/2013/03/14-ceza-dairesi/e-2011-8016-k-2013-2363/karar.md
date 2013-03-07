@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/8016 E. , 2013/2363 K.
+
+"İçtihat Metni"Cebir, tehdit veya hile kullanarak kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Kocaeli 2. Ağır Ceza Mahkemesinden verilen 30.05.2008 gün ve 2007/147 Esas, 2008/169 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... müdafii ve sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Koşulları oluşmadığı halde, TCK.nın 110. maddesi uyarınca sanıkların cezalarından indirim yapılarak eksik ceza tayini karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanık ... müdafii ve sanık ...'nın yerinde görülmeyen temyiz itirazlarının reddiyle eleştiri dışında usul ve kanuna uygun olan hükümlerin ONANMASINA, 07.03.2013 tarihinde oybirliğiyle karar verildi.
