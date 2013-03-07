@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2013/313 E. , 2013/4313 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı, davalının kendisi aleyhine bonoya dayalı takip başlattığını, davalıdan 2011 yılı 3.ayında aldığı 2.500 TL.nakit para karşılığında dava konusu bonoyu açık olarak davalıya verdiğini, ancak davalının bononun bedel hanesine 5.750 TL.yazarak takibe geçtiğini belirterek bonodaki meblağ yönünden davalıya borçlu olmadığının tespitine, davalıya borçlu oldukları 2.500 TL.nin hüküm altına alınmasına, takipte istenen ticari faiz ve işlemiş faiz meblağlarının iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı iddialarının hukuki dayanaktan uzak olduğunu, davacının iddialarını ispatlaması gerektiğini bildirerek davanın reddini istemiştir.
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davacının iddialarını yazılı belge ile ispat edemediği, yemin deliline de dayanmadığı, ancak faiz konusunda davacının kısmen haklı olduğu gerekçeleriyle, asıl alacak yönünden davanın reddine, faiz yönünden kısmen kabulüne, takibe konu 5.750 TL.bedelli bono nedeniyle davacının davalıya 5.750 TL.asıl alacak ve 897.84 TL.işlemiş faiz ve yıllık % 17.75 oranını aşmamak kaydı ile değişen oranlarda faiz borcu bulunduğunun tespitine, fazlaya dair istemin reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davacının 26.03.2012 tarihli dava dilekçesinde yemin deliline dayanmadığından yemin teklifinin mahkemece kabul edilmemesinde bir isabetsizlik bulunmamasına göre, davacının yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 07.03.2013 gününde oybirliğiyle karar verildi.
