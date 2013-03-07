@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/14910 E. , 2013/2339 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma, kasten yaralama ve hakaret suçlarından sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Söğüt Asliye Ceza Mahkemesinden verilen 13.05.2009 gün ve 2008/117 Esas, 2009/73 Karar sayılı hükümlerin sanık ... ve müdafii ile sanıklar ... ve ... tarafından süresi içinde Yargıtayca incelenmesi istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya içeriğine göre, katılanın herhangi bir maddi zararı söz konusu edilmemiş olmakla birlikte, CMK.nın 231. maddesinin uygulanmaması nedeni olarak ''sanıkların yeniden suç işlemeyeceği hususunda olumlu kanaat oluşmadığı''na da dayanıldığından, tebliğnamedeki bu hususa ilişkin bozma isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık ... ve müdafii ile sanıklar ... ve ...'ın yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 07.03.2013 tarihinde oybirliğiyle karar verildi.
