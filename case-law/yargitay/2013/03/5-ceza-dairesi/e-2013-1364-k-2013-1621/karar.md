@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1364 E. , 2013/1621 K.
+
+"İçtihat Metni"Kasten öldürmeye teşebbüs suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Bartın Asliye Ceza Mahkemesiyle Bartın Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bartın Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bartın Ağır Ceza Mahkemesinin 29/08/2012 gün ve 2012/160 E. 2012/147 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2013 tarihinde oybirliğiyle karar verildi.
