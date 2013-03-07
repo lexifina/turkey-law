@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2011/19727 E. , 2013/4170 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet Nedeniyle Güveni Kötüye Kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılan ...'nin Bolu acenteliğini yapan sanığın katılan şirket adına sigorta işlemleri sonucu tahsil ettiği toplam 51.582,12 TL'lik bedelin 41.820,94 TL'sini katılan şirkete ödediği ancak 9.761,18 TL'lik kısmını ise ödemediği, akabinde ödenmeyen miktarın katılan şirket tarafından İzmir 6.Noterliğinin 17.09.2007 tarih ve 11491 sayılı ihtarnamesi ile talep edildiği halde sanığın suça konu parayı katılan şirkete vermeyip uhdesinde tutmaya devam etmesinden ibaret eyleminde; sanık savunmasında, ödemeleri her ayın ilk çarşamba günü şirketin Bolu'ya gelen yetkilisine elden senetle ödediğini ve poliçelerin dip koçanlarını teslim ettiğini, gelen şahsın miktarları hesapladığını, herhangi bir ödeme yapılmaması durumunda bilgisayar sisteminin kapatılarak poliçe kesmenin engellendiğini beyan etmesi karşısında, bu hususun katılan şirket yetkililerinin dinlenilerek araştırılması ve sanığın 25.000,00 TL'lik teminat senedinin ellerinde bulunup bulunmadığı, bunun tahsil edilebilir olup olmadığı ve acenta sözleşmesinin iptal edilip edilmediğinin de araştırılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini yerine eksik incelemeyle yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 07.03.2013 gününde oybirliği ile karar verildi.
