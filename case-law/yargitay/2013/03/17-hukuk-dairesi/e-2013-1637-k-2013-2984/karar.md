@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2013/1637 E. , 2013/2984 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Taraflar arasındaki davada Gaziantep 2. İdare Mahkemesi ile Kilis Asliye Hukuk (İş) Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dava, davacı tarafından ödenen stent bedelinin sağlık sigortası kapsamında davalıdan tahsiline ilişkindir.
+Dosya kapsamından, konu hakkında davacı tarafından Gaziantep 2. İdare Mahkemesinde dava açıldığı, 31.05.2010 gün, 2009/1294 esas ve 2010/565 karar sayılı mahkeme kararı ile davanın yargı yolu nedeniyle görevden reddine karar verildiği, iş bu kararın da itiraz üzerine Bölge idare mahkemesinin onama kararı ile kesinleştiği, daha sonra davacı vekilince bu kez Kilis Asliye Hukuk (İş) Mahkemesi'ne aynı istem ile dava açıldığı, Mahkemece davanın esasına ilişkin verilen kararın, yargı yolu nedeniyle görevsizlik kararı verilmek üzere Yargıtay 10. Hukuk Dairesi Başkanlığı'nın 12.10.2012 tarihli kararı ile bozulduğu, mahkemece bozma kararına uyulduktan sonra görevsizlik kararı verilerek bu kararın da temyiz edilmeksizin kesinleştiği anlaşılmaktadır.
+2247 Sayılı Uyuşmazlık Mahkemesi Kanunu 14.maddesi; "Olumsuz görev uyuşmazlığının bulunduğunun ileri sürülebilmesi için adli, idari veya askeri yargı mercilerinden en az ikisinin tarafları, konusu ve sebebi aynı olan davada kendilerini görevsiz görmeleri ve bu yolda verdikleri kararların kesin veya kesinleşmiş olması gerekir. "15.maddesi ise (Değişik madde: 21/01/1982 - 2592/4 md.; Değişik madde: 23/07/2008-5791 S.K./6.mad)Olumsuz görev uyuşmazlıklarında dava dosyaları, son görevsizlik kararını veren yargı merciince, bu kararın kesinleşmesinden sonra, ceza davalarında doğrudan doğruya diğer davalarda ise taraflardan birinin istemi üzerine, ilk görevsizlik kararını veren yargı merciine ait dava dosyası da temin edilerek Uyuşmazlık Mahkemesine gönderilir ve görevli yargı merciinin belirlenmesi istenir." şeklindedir.
+Somut olayda, olumsuz görev uyuşmazlığının İdari yargı ile adli yargı ilk derece mahkemeleri arasında olduğu, yukarıda anılan kanun maddeleri gereğince olumsuz görev uyuşmazlığının çözümünde Uyuşmazlık Mahkemesinin görevli olduğu ve Kilis Asliye Hukuk (İş) Mahkemesince ilk görevsizlik kararını veren Gaziantep 2. İdare Mahkemesi'ne ait dava dosyası da temin edilerek görev uyuşmazlığının çözümü için dosyanın Uyuşmazlık Mahkemesine gönderilmesi gerekirken, yargı yeri belirlenmesi için Daire'ye gönderilmesi yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle; yargı yeri belirleme koşulları bulunmayan dosyanın mahalline GÖNDERİLMESİNE, 07.03.2013 gününde oybirliğiyle karar verildi.
