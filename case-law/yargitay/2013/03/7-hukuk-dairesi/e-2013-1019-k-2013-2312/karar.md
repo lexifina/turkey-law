@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/1019 E. , 2013/2312 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 29.12.2010 gün ve 2010/4086-2010/7620 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı ... ve ... terekesi kayyumu ve davacılar ... ve paydaşları ve katılan davacı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442. maddesi hükmünce 219 TL para cezasının davacı ... ve ... terekesi kayyumu ve davacılar ... ve paydaşları ile katılan davacı ...'den ayrı ayrı alınmasına, peşin alınan ret harcının mahsubu ile geriye kalan 12.25 TL harcın davacı ... ve ... terekesi kayyumu ve davacılar ... ve paydaşları ile katılan davacı ...'den ayrı ayrı alınmasına, 7.3.2013 gününde oybirliği ile karar verildi.
