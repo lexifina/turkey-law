@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/1686 E. , 2013/1617 K.
+
+"İçtihat Metni"Tehdit ve yaralama suçlarından sanık ...'nin yapılan yargılanması sırasında; Dinar Asliye Ceza Mahkemesiyle Dinar Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Dinar Ağır Ceza Mahkemesinin itiraz üzerine verdiği 23/11/2012 gün ve 2012/235 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Dinar Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Dinar Asliye Ceza Mahkemesinin 04/10/2012 gün ve 2012/59 E. 2012/287 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2013 tarihinde oybirliğiyle karar verildi.
