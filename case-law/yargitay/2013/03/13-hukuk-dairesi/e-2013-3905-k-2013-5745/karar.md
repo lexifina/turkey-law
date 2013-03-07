@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2013/3905 E. , 2013/5745 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca duruşmalı olarak temyiz edilmiş isede dava miktar yönünden bu isteğin reddiyle incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, avukat olduğunu, davalı ile 27.5.2011 tarihinde yazılı avukatlık ücret sözleşmesi düzenlediklerini, kısa bir süre sonra davalının kendisini tek taraflı olarak azlettiğini, hak kazandığı vekalet ücretinin tahsili için başlattığı icra takibine davalının itiraz ettiğini ileri sürerek, davalının icra takibine vaki itirazının iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı, davanın reddi ile kötüniyet tazminatına hükmedilmesini talep etmiştir.
+Mahkemece, davanın reddine, asıl alacak üzerinden %20 oranında hesaplanacak kötüniyet tazminatının davacıdan alınarak davalıya verilmesine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Alacaklı tarafından açılan itirazın iptali davasında İİK.nun 72.maddesi uyarınca icra takibinde bulunan alacaklı aleyhine tazminata hükmedilebilmesi için alacaklının takibinde haksız olmasının yanı sıra kötüniyetli bulunması da şarttır. Diğer bir değişle davacı alacaklının icra takibinde haksız olması tazminata hükmedilebilmesi için yeterli olmayıp ayrıca kötüniyetli bulunması gerekir. Somut olay değerlendirildiğinde davacının kötüniyeti ispat edilmediğinden davalı lehine asıl alacak üzerinden %20 oranında kötüniyet tazminatına hükmedilmesi usul ve yasaya aykırı olup bozmayı gerektirir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK.nun 438/7 maddesi gereğince hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davacının ikinci bendin kapsamı dışında kalan sair temyiz itirazlarının reddine, ikinci bent gereğince kararın “Hüküm” başlıklı bölümünde bulunan “Asıl alacak üzerinden %20(2.873,00TL) oranında hesaplanacak icra inkar tazminatının davacıdan alınıp,davalıya verilmesine,” söz ve rakamlarının karar metninden çıkartılarak yerine aynen “Davalının kötüniyet tazminatı talebinin koşulları oluşmadığından reddine “ sözlerinin yazılmasına,kararın DÜZELTİLMİŞ bu şekliyle ONANMASINA, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 7.3.2013 gününde oybirliğiyle karar verildi.
