@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/720 E. , 2013/3976 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, kesinleşen takip nedeniyle tahliye istemine ilişkindir. Mahkemece, davanın kabulü ile davalının kiralanandan tahliyesine karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+Davaya dayanak yapılan ve karara esas alınan 01.02.2011 başlangıç tarihli ve bir yıl süreli yazılı kira bedeli sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşmede yıllık kira 5.940,00 TL olup peşin ödeneceği kararlaştırılmıştır. Davacı tarafından 23.12.2011 tarihinde başlatılan icra takibinde hangi döneme ait olduğu belirtilmeksizin ödenmeyen bakiye 3.900,00 TL kira alacağının tahsili istenilmiştir. Davalı kiracı icra takibine itiraz etmemiş, duruşmalara da katılmamıştır.
+Mahkemece her ne kadar borcun ödenmediğinden bahisle tahliyeye karar verilmiş ise de, temyiz dilekçesine ekli ödeme belgelerinin incelenmesinde takip tarihinden önce ve ödeme emri tebliğinden itibaren 30 günlük ödeme süresi içerisinde davacı vekilinin hesabına toplam 7.550,00 TL ödeme yapılmış olduğu anlaşılmaktadır. Takibe konu borcun ödenmiş olması borcu sona erdiren sebeplerden olduğundan, mahkemece davacı tarafa, takibe konu edilen borcun hangi döneme ait olduğunun açıklattırılarak, sunulan ödeme belgelerine göre takibe konu borcun ödenmiş olup olmadığı üzerinde durulup, sonucuna göre karar verilmesi gerektiğinden kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 07/03/2013 tarihinde oybirliğiyle karar verildi.
