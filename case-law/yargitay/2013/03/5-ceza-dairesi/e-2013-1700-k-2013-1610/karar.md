@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1700 E. , 2013/1610 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ...'nin yapılan yargılanması sırasında; Beykoz 2. Asliye Ceza Mahkemesiyle Bakırköy 29. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Beykoz 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 29. Asliye Ceza Mahkemesinin 27/06/2012 gün ve 2012/574 E. 2012/915 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2013 tarihinde oybirliğiyle karar verildi.
