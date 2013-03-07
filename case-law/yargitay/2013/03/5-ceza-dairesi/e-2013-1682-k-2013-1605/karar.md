@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1682 E. , 2013/1605 K.
+
+"İçtihat Metni"Zimmet suçundan sanık ...'ın yapılan yargılanması sırasında; Ankara 2. Ağır Ceza Mahkemesiyle Bursa 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 2. Ağır Ceza Mahkemesinin 10/07/2012 gün ve 2012/189 E. 2012/243 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2013 tarihinde oybirliğiyle karar verildi.
