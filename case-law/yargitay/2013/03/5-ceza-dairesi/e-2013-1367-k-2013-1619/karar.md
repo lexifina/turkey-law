@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1367 E. , 2013/1619 K.
+
+"İçtihat Metni"1086 sayılı Kanuna muhalefet suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Anamur Asliye Hukuk Mahkemesiyle ... arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Anamur Asliye Hukuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Anamur Sulh Ceza Mahkemesinin 22/11/2011 gün ve 2011/167 E. 2011/421 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2013 tarihinde oybirliğiyle karar verildi.
