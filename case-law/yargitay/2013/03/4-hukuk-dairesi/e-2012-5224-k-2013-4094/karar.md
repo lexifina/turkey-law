@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2012/5224 E. , 2013/4094 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 15/07/2011 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 20/02/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili ile davalı tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazına gelince:
+Dava, haksız eyleme dayalı manevi tazmini istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Davacı dava dilekçesinde; tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte tahsili isteminde bulunmuştur. Mahkemece, hükmedilen tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmiştir. Olay haksız eylemden kaynaklandığı için tazminata olay tarihinden itibaren faiz uygulanması gerekir. Ne var ki; belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden 6100 sayılı HMK'nın geçici 3. maddesi uyarınca uygulanmasına devam olunan Hukuk Usulü Muhakemeleri Yasası'nın 438/7 maddesi uyarınca kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle; hükmün 2. bendindeki "...dava açılış tarihinden itibaren..." ifadesinin çıkarılarak yerine; "olay tarihinden itibaren" ifadesinin yazılmasına, davalının tüm, davacının diğer temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna, temyiz eden davacıdan peşin alınan harcın istek halinde geri verilmesine 07/03/2013 gününde oybirliğiyle karar verildi.
