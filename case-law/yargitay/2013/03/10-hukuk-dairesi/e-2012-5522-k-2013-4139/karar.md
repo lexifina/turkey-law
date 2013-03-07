@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2012/5522 E. , 2013/4139 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rucüan tazminat istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davalı ... Plastik ve Tekstil San. ve Tic. A.Ş. yönünden davanın reddine, diğer davalı yönünden ise kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6100 Sayılı Hukuk Muhakemeleri Kanunu’nun “Hükmün Kapsamı” başlıklı 297. maddesinin b bendinde (Hukuk Usulü Muhakemeleri Kanunu'nun 388. maddesinde) tanımlanan unsurları taşıması ve “tarafların ve davaya katılanların kimlikleri" ni kapsaması gerektiği yönündeki hükmünün, kararın yazımında dikkate alınmayarak, asıl davalı "..." olduğu halde, hükmün, "..." yönünden kurulması, gerekçeli karar başlığında, "..."ın, ayrıca davalı olarak gösterilmiş olması; davalı ... Plastik ve Tekstil San. ve Tic. A.Ş.'nin ünvanının hüküm fıkrasında yanlış yazılması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlıkların giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün (1) numaralı bendinde yer alan "laksan" sözcüğünün silinerek, yerine, "... Plastik ve Tekstil San. ve Tic. A.Ş." sözcüklerinin yazılmasına, (2) numaralı bendinde yer alan "eksioğlu" sözcüğünün silinerek, yerine, "..." sözcüklerinin yazılmasına,
+Hükmün (2) numaralı bendinden sonra gelen;
+(1), (2) ve (3) numaralı paragraflarında yer alan "davalından" sözcüklerinin silinerek, yerine, "davalı ...'den" sözcüklerinin yazılmasına, (5) ve (6) numaralı paragraflarında yer alan "..." sözcüklerinin silinerek, yerine, "...'den" sözcüklerinin yazılmasına, (7) numaralı paragrafında yer alan "laksan tarafına" sözcüklerinin silinerek, yerine, "... Plastik ve Tekstil San. ve Tic. A.Ş.'ye" sözcüklerinin yazılmasına, (9) numaralı paragrafında yer alan "..." sözcüğünün silinerek, yerine, "...'den" sözcüklerinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, 07.03.2013 gününde oybirliği ile karar verildi.
