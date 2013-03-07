@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/1005 E. , 2013/3273 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, inşaat projesindeki daire numaralarının tapu kaydındaki numaraya göre tespiti istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, anataşınmazda her blokta 16 daire olmak üzere A ve B blokların bulunduğunu, inşaat projesindeki numaralarla tapudaki numaraların birbirini tutmadığını, tapudaki numaraların doğru olduğu konusunda tüm bağımsız bölüm maliklerinin hemfikir olduğunu bildirerek, inşaat projesinde yazılı daire numaralarının tapu kaydındaki numaraya göre tespitini istemiştir. Mahkemece, taşınmazın tapu müdürlüğünde yer alan mimari projesinde (A) blok olarak gösterilen kesimlerin fiiliyatta (B) blok, (B) blok olarak gösterilen kesimlerin fiiliyatta (A) blok olduklarının ve bu şekilde kullanıldıklarının tespitine karar verilmiştir.
+Dosya içerisindeki bilgi ve belgelerden ve özellikle tapu kaydının incelenmesinden davanın aynı zamanda bağımsız bölüm maliki olan yönetici tarafından tapu müdürlüğüne karşı açıldığı, davanın açılması için yöneticiye yetki verildiği anlaşılmakta ise de, anagayrimenkulde 32 adet bağımsız bölümün olduğu, verilecek kararın tüm bağımsız bölüm maliklerinin hukukunu etkileyeceği dikkate alınarak anataşınmazdaki bağımsız bölüm maliklerinin tamamının davaya katılımı sağlanıp tarafların delilleri toplanarak sonucuna göre karar vermek gerekirken sadece tapu müdürlüğüne karşı açılan davaya bakılarak karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 07.03.2013 gününde oybirliğiyle karar verildi.
