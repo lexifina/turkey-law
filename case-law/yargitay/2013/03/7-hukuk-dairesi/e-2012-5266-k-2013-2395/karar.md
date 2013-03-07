@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/5266 E. , 2013/2395 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ile davacı tarafından duruşmalı olarak istenilmekle, duruşma için tebliğ edilen 26.02.2013 günü belirlenen saatte temyiz eden davacı ... Örme ve Teks. San. Tic. Ltd. Şti. vekili Av. ... geldi. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü:
+Dava, tahakkuk eden elektrik faturası miktarınca borçlu olmadığının tespiti istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından tarafların yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin ödenen harçların mahsubu ile geriye kalan 3,15 TL harcın davacıdan, 198,32 TL harcın davalıdan alınmasına, Yargıtay duruşmasında kendisini vekille temsil ettiren davacı yararına takdir ve tespit olunan 990,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine, 07.03.2013 gününde oybirliği ile karar verildi.
