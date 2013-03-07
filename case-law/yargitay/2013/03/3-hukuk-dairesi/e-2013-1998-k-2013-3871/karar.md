@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2013/1998 E. , 2013/3871 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava, basın yoluyla işlenen kişilik haklarına saldırıdan kaynaklanan manevi tazminat istemine ilişkindir.
+Davanın bu niteliğine göre inceleme görevi Yargıtay 4.Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 4.Hukuk Dairesine gönderilmesine, 07.03.2013 gününde oybirliğiyle karar verildi.
