@@ -1,0 +1,20 @@
+(Kapatılan)21. Hukuk Dairesi 2012/14149 E. , 2013/4218 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme, ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün, davacı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, iş kazası nedeniyle davacının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Dava nitelikçe Sosyal Güvenlik Kurumu tarafından karşılanmayan zararın ödetilmesine ilişkindir. Bu nitelikteki davalarda (tazminat davaları) öncelikle haksız zenginleşmeyi ve mükerrer ödemeyi önlemek için Kurum tarafından sigortalıya bağlanan gelirin peşin sermaye değerinin tazminattan düşülmesi gerektiği Yargıtayın oturmuş ve yerleşmiş görüşlerindendir. Diğer yandan, sigortalıya bağlanacak gelir ve hükmedilecek tazminatın miktarını doğrudan etkilemesi nedeniyle, işçide oluşan meslekte güç kayıp oranının hiçbir kuşku ve duraksamaya yer vermeksizin kesin olarak saptanması gerekir.
+5510 sayılı Yasanın 13. maddesinde; iş kazasının 4 ncü maddenin birinci fıkrasının (a) bendi ile 5 nci madde kapsamında bulunan sigortalılar bakımından bunları çalıştıran işveren tarafından, o yer yetkili kolluk kuvvetlerine derhal ve Kuruma en geç kazadan sonraki üç işgünü içinde iş kazası ve meslek hastalığı bildirgesi ile doğrudan ya da taahhütlü posta ile bildirilmesinin zorunlu olduğu, iş kazasının işverenin kontrolü dışındaki yerlerde meydana gelmesi halinde iş kazasının öğrenildiği tarihten başlayacağı, Kuruma bildirilen olayın iş kazası sayılıp sayılmayacağı hakkında bir karara varılabilmesi için gerektiğinde, Kurumun denetim ve kontrol ile yetkilendirilen memurları tarafından veya Bakanlık İş Müfettişleri vasıtasıyla soruşturma yapılabileceği bildirilmiştir.
+Öte yandan, 5510 sayılı Yasa’nın 18 nci maddesinde Kurumca yetkilendirilen hekim veya sağlık kurullarından istirahat raporu alınmış olması şartıyla; iş kazası nedeniyle iş göremezliğe uğrayan sigortalıya her gün için geçici iş göremezlik ödeneği verileceği, 19 ncu maddesinde iş kazası sonucu oluşan hastalık ve özürler nedeniyle Kurumca yetkilendirilen sağlık hizmeti sunucularının sağlık kurulları tarafından verilen raporlara istinaden Kurum Sağlık Kurulunca meslekte kazanma gücü en az %10 oranında azalmış bulunduğu tespit edilen sigortalıya sürekli iş göremezlik geliri bağlanacağı bildirilmiştir.
+Somut olayda iş kazası olduğu iddia olunan olayın davacı sigortalı tarafından Sosyal Güvenlik Kurumuna bildirildiği, ancak kurum tarafından iş kazası olarak kabul edilmediği ve gelir bağlanmadığı anlaşılmaktadır. Kurumca sigortalıya gelir bağlanabilmesi için öncelikle zararlandırıcı olayın iş kazası niteliğinde olup olmadığının tespiti ön sorundur. İş kazasının tespiti ile ilgili ihtilaf Sosyal Güvenlik Kurumunun hak alanını doğrudan ilgilendirmekte olup tazminat davasında Kurum taraf değildir.
+Yapılacak iş; davacıya Sosyal Güvenlik Kurumuna ve hak alanını etkileyeceğinden işveren aleyhine “iş kazasının tespiti” davası açması için önel vermek, tespit davasını bu dava için bekletici sorun yaparak çıkacak sonuca göre, olayın iş kazası olduğunun tespit edilmesi halinde davacıya Kuruma müracaat ederek sürekli iş göremezlik oranının belirlenmesi giderek iş kazası sigorta kolundan sürekli iş göremezlik geliri bağlanması için önel vermek ve çıkacak sonuca göre işin esasını inceleyerek bir karar vermekten ibarettir.
+Mahkemece bu maddi ve hukuki olgular nazara alınmaksızın ... şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 07/03/2013 gününde oybirliğiyle karar verildi.
