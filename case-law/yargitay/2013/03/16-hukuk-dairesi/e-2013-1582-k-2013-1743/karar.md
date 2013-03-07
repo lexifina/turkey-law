@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/1582 E. , 2013/1743 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Ulugeçit Köyü çalışma alanında bulunan, 127 ada 15 parsel sayılı 598.05 metrekare yüzölçümündeki taşınmaz, davalı Ulugeçit Köyü Tüzel Kişiliği adına, 127 ada 18 parsel sayılı 1845 metrekare yüzölçümündeki taşınmaz eşit paylarla davalılar ... ve ... adlarına kazandırıcı zamanaşımı zilyetliği nedeniyle tespit edilmiştir. Davacılar ... ve ..., 127 ada 15 parsel sayılı taşınmazın tamamı ile 127 ada 18 parsel sayılı taşınmazın bir bölümünün kendilerine ait olduğu iddiasına dayanarak dava açmışlar; yargılama sırasında tapu kaydına dayanmışlardır. Yargılama sırasında Hazine, çekişmeli taşınmazların Hazineye ait olduğu iddiasıyla davaya katılmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 127 ada 15 ve 18 parsel sayılı taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz karar harcının temyiz edenden alınmasına, 07.03.2013 gününde oybirliği ile karar verildi.
