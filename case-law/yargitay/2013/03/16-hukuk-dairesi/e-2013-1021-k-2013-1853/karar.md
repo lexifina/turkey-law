@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/1021 E. , 2013/1853 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Adalı Mahallesi çalışma alanında bulunan 266 ada 4 parsel sayılı 1.326,62 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmaz ile üzerindeki fabrika binasının ... kullanımında olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı ..., ...’un kullanım şerhinin kaldırılarak kendi adına kullanım şerhi verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın Hazine yönünden husumet yokluğu nedeniyle reddine, esas yönünden kabulüne ve ...’un beyanlar hanesindeki isminin iptali ile davacının isminin şerh verilmesine karar verilmiş; hüküm, Hazine tarafından temyiz edilmiştir.
+Dava, 3402 sayılı yasaya 5831 sayılı Yasa'nın 8. maddesi ile eklenen Ek 4. maddesine göre yapılan kullanım kadastrosuna itiraza ilişkindir. Kural olarak kadastro davaları, lehine tespit ya da Kadastro Komisyonlarınca adlarına tescile karar verilen gerçek veya tüzel kişiye karşı açılır. Dava 3402 sayılı Yasa'nın Ek 4. maddesine göre yapılan kullanım kadastrosuna itiraz niteliğinde bulunduğundan husumetin taşınmazın tespit maliki olan Hazineye ve beyanlar hanesinde ismi yazılı kişilere yöneltilmesi zorunludur. Yukarıda açıklanan nedenlerle Hazine yönünden davanın husumet yokluğu nedeniyle reddine karar verilmesi isabetsiz olup, temyiz itirazları açıklanan nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer hususların incelenmesine yer olmadığına, 08.03.2013 tarihinde oybirliği ile karar verildi.
