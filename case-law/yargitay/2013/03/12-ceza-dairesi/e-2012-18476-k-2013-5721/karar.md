@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/18476 E. , 2013/5721 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatine ilişkin hüküm, müşteki vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılma isteminde bulunmasına rağmen, bu konuda herhangi bir karar verilmeyen Kültür ve Turizm Bakanlığı'nın, 5271 sayılı CMK'nın 260. maddesi uyarınca katılma istemi hakkında karar verilmeyenler sıfatıyla hükmü temyiz hakkının bulunduğu, suçtan doğrudan zarar gördüğü anlaşılan ve hükmü temyiz etmek suretiyle katılma iradesini ortaya koyan Kültür ve Turizm Bakanlığı'nın 5271 sayılı CMK'nın 237/2. maddesi uyarınca davaya katılmasına karar verilerek yapılan incelemede;
+Sanıklara isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 2863 sayılı Kanunun 74. maddesinde yaptırıma bağlanmış olup, anılan suç 5237 sayılı TCK’nın 7/2 maddesi yollamasıyla lehe neticeler doğuran (mülga) 765 sayılı TCK'nın 102/4 maddesi uyarınca 5 yıllık zamanaşımına tabidir. Dava zamanaşımını kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 104/2 maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan Mayıs 2003 tarihinden itibaren 765 sayılı TCK’nın 102/4 ve 104/2 maddelerinde öngörülen 7 yıl 6 aylık zamanaşımı inceleme tarihinden önce gerçekleşmiş ve 5271 sayılı CMK'nın 223/9 maddesindeki şartların da oluşmadığı anlaşılmakla, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 765 sayılı TCK’nın 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince kamu davasının isteme uygun olarak DÜŞMESİNE, 08.03.2013 tarihinde oybirliğiyle karar verildi.
