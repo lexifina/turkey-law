@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/18483 E. , 2013/5715 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Sanık ... hakkında; beraatSanık ... hakkında; 2863 sayılı Kanunun 65/b, 5237 sayılı TCK'nın 62, 52, 51, 53 maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanık ...'un beraatine, sanık ...'un mahkumiyetine ilişkin hükümler, sanık ... müdafii ile katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ... hakkında, yol kenarındaki antik duvarın bir bölümünü kaldırarak yol açtığı ve asfaltın kenarından itibaren 4x5 metrakarelik bölüme beton harçla kayrak taşı döşediği iddiasıyla kamu davası açılmış ise de, sanık ...'in savunmasında dava konusu yerde beton harçla kayrak döşeme işini kendisinin yaptığını, keşif sırasında dinlenen tanıklar ... ve ...'ın da sanık ...'in savunmalarını destekleyen beyanları karşısında atılı suçtan beraatine karar verilmesinde isabetsizlik bulunmadığı,
+Sanık ...'un ise İzmir II Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 20.12.1989 gün ve 1055 sayılı kararı ile tescil edilen 1. derece arkeolojik ve 3. derece doğal sit alanında kalan, Herakleia antik kenti içindeki Athena tapınağının 200 metre batısında bulunan taşınmazda, doğal kaya üzerine bungalov tipi ahşap yapı yapmak ve tesisin içerisine ... girmesi için yol açmak suretiyle inşai ve fiziki müdahalede bulunduğu anlaşılmakla,
+Sanık ... hakkında yapılan yargılama sonunda atılı suçun sanık tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, sanık ... hakkında yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanık müdafinin sanığın beraat etmesi gerektiğine, katılan vekilinin ise ertelemeye ve beraate ilişkin temyiz itirazlarının reddiyle, sanık ... hakkındaki beraat, sanık ... hakkındaki mahkumiyet hükümlerinin isteme uygun olarak ONANMASINA, 08.03.2013 tarihinde oybirliğiyle karar verildi.
