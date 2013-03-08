@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/16 E. , 2013/5718 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Davanın reddi
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında açılan kamu davasının reddine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında 10/04/2006 tarihli iddianame ile koruma amaçlı imar planı kapsamında yer alan taşınmaz üzerine izin almaksızın inşaat yaptığı iddiasıyla kamu davası açıldığı, yapılan yargılama sonucunda Bartın Asliye Ceza Mahkemesi'nin 16/11/2006 tarihli kararı ile sanığın beraatine hükmedildiği, anılan kararın katılan vekili tarafından temyizi üzerine Yargıtay 7. Ceza Dairesi'nin 14/10/2010 tarihli ilamı ile sanık hakkındaki beraat hükmünün bozulmasına karar verildiği,
+Sanığın aynı taşınmaz üzerinde gerçekleştirdiği aynı eyleme ilişkin olarak 22/06/2006 tarihli iddianame ile de kamu davası açıldığı, Bartın Ağır Ceza Mahkemesince 02/11/2006 tarihli karar ile, sanık hakkında aynı eylem nedeniyle mükerrer dava açıldığı gerekçesiyle davanın reddine hükmedildiği, anılan kararın katılan vekili tarafından temyizi üzerine Yargıtay 7. Ceza Dairesi'nin 21/09/2010 tarihli ilamı ile, davanın Asliye Ceza Mahkemesi'nin görev alanına girdiği gerekçesiyle red kararının bozulmasına karar verildiği, sözü edilen bozma ilamına istinaden Bartın Ağır Ceza Mahkemesince 30/12/2010 tarihli görevsizlik kararı ile dosyanın Bartın Asliye Ceza Mahkemesi'ne gönderdiği,
+Yargıtay'ın bozma ilamı ile Bartın Ağır Ceza Mahkemesi'nin görevsizlik kararı ile aynı taşınmaz üzerindeki aynı eyleme ilişkin olarak Bartın Asliye Ceza Mahkemesi'nde görülen iki ayrı davanın adı geçen mahkemenin 10/02/2011 tarihli kararı ile birleştirildiği anlaşılmakla, mahkemece, 22/06/2006 tarihli iddianame ile sanık hakkında açılan kamu davasının, mükerrer dava olduğu gerekçesiyle reddine karar verilmesinde isabetsizlik görülmemekle,
+Yapılan yargılama sonunda sanık hakkında açılan kamu davasının, aynı eylem nedeniyle önceden açılmış bir dava bulunduğu gerekçe gösterilerek mahkemece reddine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin, eksik inceleme ile karar verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, kamu davasının reddine ilişkin hükmün isteme uygun olarak ONANMASINA, 08/03/2013 tarihinde oybirliğiyle karar verildi.
