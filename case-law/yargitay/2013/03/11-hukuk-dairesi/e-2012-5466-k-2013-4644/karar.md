@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/5466 E. , 2013/4644 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi’nce verilen 04.05.2011 tarih ve 2011/113-2011/200 sayılı kararın Yargıtayca incelenmesi davalı tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı asıl borçlunun kullanmış olduğu kredi borcuna kefil olduğunu, bu suretle 5.687,50 TL dava dışı bankaya ödeme yaptığını, aynı zamanda diğer kefil ...'in de davalı asıl borçlunun borcuna karşılık 5.687,50 TL ödeme yaptığını, dava dışı diğer kefil ... ile yaptıkları temlik sözleşmesi uyarınca alacağı temlik aldığını ileri sürerek kendi alacağıyla ilgili birlikte toplam 11.375,00 TL alacağın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı, kredi kullanımının kendi iradesi dışında olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamı uyarınca davacının ve dava dışı ...'in, davalının, T.C. ... Bankası ... Şubesi'nden aldığı kredinin kefilleri oldukları, davalı asıl borçlunun borcu ödememesi nedeni ile davacının ve dava dışı ...'in kefil oldukları borcu T.C. ... Bankası ... Şubesi'ne ödedikleri, davacının, dava dışı ...' in ödediği miktar ile ilgili alacağı 25.02.2011 tarihli temlik sözleşmesi ile devraldığı, banka kayıtlarına göre davalının kredi borcu nedeni ile kefiller tarafından ödenen miktarın 11.375,00 TL olduğu gerekçesiyle, davanın kabulüne karar verilmiştir.
+Kararı, davalı temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalının tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalının bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 578,00 TL temyiz ilam harcının temyiz edenden alınmasına, 11.03.2013 tarihinde oybirliğiyle karar verildi.
