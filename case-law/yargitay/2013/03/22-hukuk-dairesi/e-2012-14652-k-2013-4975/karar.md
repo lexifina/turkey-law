@@ -1,0 +1,21 @@
+22. Hukuk Dairesi 2012/14652 E. , 2013/4975 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+...
+
+DAVA : Davacı, yıllık izin ücreti alacağının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dava, davacının davalıya ait işyerinde iş sözleşmesiyle çalıştığı sürelerde kullandırılmayan yıllık izin karşılığı ücretler alacaklarının tahsili istemine ilişkindir.
+Davalı işveren, istemin zamanaşımına uğradığını ve davacının mevsimlik işçi statüsünde çalıştığını bu nedenle yıllık izin hakkının doğmayacağını savunmuştur.
+Mahkemece işin süreklilik arzetmesi, sözleşmenin her yıl askıya alındığına ve mevsiminde işçinin geri çağrıldığına dair bir belgenin bulunmadığı, her yıl belirli sürelerde ara verilmediğinden kayıtlarda mevsimlik işçi olarak yazılı olsa da davacı işçinin çalışmasının mevsimlik nitelikte olmadığı bu nedenle yıllık izin haklarının her yıl verilmesi gerektiği yönünde hesap yapan bilirkişi raporuna göre davanın kabulüne karar verilmiştir.
+Uyuşmazlık davalı işyerinde yapılan işin mevsimlik iş olup olmadığı noktasında toplanmaktadır.
+Çalışmanın sadece yılın belirli bir döneminde yoğunlaştığı işyerlerinde yapılan işler mevsimlik iş olarak tanımlanabilir. Sözkonusu dönemler işin niteliğine göre uzun veya kısa olabilir. Her zaman aynı miktarda işçi çalıştırmaya elverişli olmayan ve işyerinde yürütülen faaliyetin niteliğine göre işçilerin her yıl belirli sürelerde yoğun olarak çalıştıkları ve fakat yılın diğer döneminde işçilerin iş sözleşmelerinin ertesi yılın faaliyet dönemi başına kadar ara vermeyi gerektiren işler mevsimlik iş olarak değerlendirilebilir.
+4857 sayılı İş Kanunu'nun 53/3. maddesi uyarınca, mevsimlik işlerde yıllık ücretli izinlere ilişkin hükümler uygulanmaz. Bir başka anlatımla, mevsimlik işçi, 4857 sayılı Kanun'un yıllık ücretli izin hükümlerine dayanarak, yıllık ücretli izin kullanma veya buna dayanarak ücret alacağı isteminde bulunamaz. Hemen belirtmek gerekir ki, 4857 sayılı Kanun'un 53/3. maddesinde ki kural, nispi emredici kural olup, işçi lehine bireysel iş sözleşmesi ya da toplu iş sözleşmesi ile yıllık ücretli izne ilişkin hükümler düzenlenebilir ve mevsimlik işçiler için yıllık izin hakkı tanınabilir.
+Somut olayda dosya içerisinde bazı yıllarda mevsimlik işçilerin sözleşmelerinin askıya alındığına dair işyeri yazıların dosyaya ibraz edildiği, hizmet cetveline göre de davacının genelde Ağustos-Eylül aylarında işe girdiği bazı yıllarda Şubat-Nisan aylarında bazı yıllarda da diğer yılın Ağustos ayına kadar çalışmasının devam görülmektedir. Davacının sözü edilen çalışmalarının, Çukobirlik Genel Müdürlüğü işyerinde geçtiği gözetildiğinde, mevsim koşullarına, göre belli dönemlerde daha fazla iş gücüne ihtiyaç doğması da kaçınılmazdır. Dosya içeriğine göre, davacının yıllık çalışmaları genelde 193 gün ile 358 gün civarında değişmiştir. Davacı işçinin davalı işyerinde geçen çalışmalarında yılda onbir ayın üstünde çalıştığı süreler bakımından işçinin dinlenme hakkının varlığını gerektirmektedir. 4857 sayılı Kanun'un 53. maddesinde mevsimlik işlerde yıllık izin hakkının doğmayacağı belirtilmiş ise de yılın ne kadar bölümünde çalışılma halinde mevsimlik iş sayılacağı yönünde bir düzenlemeye yer verilmemiştir. Öyle ki yılın tamamına yakın bir bölümünde çalışılma halinde Anayasal temeli olan dinlenme hakkının tanınmasının gerekeceği açıktır. (HGK 03.11.2011 gün 2011/9-596 esas 2011/8725 karar)
+O halde davacının onbir ay ve üzerinde çalışmasının bulunduğu yıllar bakımından yıllık izin hakkının doğduğu, onbir ayın altında çalışmaların geçtiği yıllar açısından ise yıllık izin hakkının bulunmadığı dikkate alınarak izin alacaklarının hesaplanması gerekirken, yanılgılı değerlendirme ile mevsime bağlı olmadığı gerekçesi ile çalışılan tüm yıllar için izin ücreti alacağının hüküm altına alınması bozma nedenidir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının ilgiliye iadesine, 11.03.2013 gününde oybirliğiyle karar verildi.
