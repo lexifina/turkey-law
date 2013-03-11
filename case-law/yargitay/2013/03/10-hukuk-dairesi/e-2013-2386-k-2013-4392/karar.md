@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/2386 E. , 2013/4392 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-... Yapı Mlz.İnş.San. ve Tic.Ltd.Şti. adına Av. ... 3-... 4-... İnş.Taah.San. ve Tic.Ltd.Şti. 5-... İnş.San. ve Tic.Ltd.Şti. 6-... Tur İnş.Ltd.Şti. 7-... Plan.Danışmanlık İnş.Taah.San. ve Tic.Ltd.Şti. 8-... 9-... aralarındaki dava hakkında ... . İş Mahkemesinden verilen 27.12.2012 günlü ve 2008/512-2012/1683 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün SGK. Başkanlığı haricindeki davalılara tebliğ edildiğine ilişkin tebliğ belgelerinin dosyasında bulunmadığı anlaşılmakla, tebliğ edilmiş ise tebliğ belgelerinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, 11.03.2013 gününde oybirliğiyle karar verildi.
