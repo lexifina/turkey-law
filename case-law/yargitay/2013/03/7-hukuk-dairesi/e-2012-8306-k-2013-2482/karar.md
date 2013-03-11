@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/8306 E. , 2013/2482 K.
+
+"İçtihat Metni"
+1- Mahkemece hakkında hüküm kurulan 217 ada 2,239 ada 64,27,24,18,258 ada 5,282 ada 16 ve 227 ada 4 parsel sayılı taşınmazlara ait kadastro tutanak asıllarına dosyada rastlanmamıştır. Buna göre 217 ada 2,239 ada 64,27,24,18,258 ada 5,282 ada 16 ve 227 ada 4 parsel sayılı taşınmazların tutanak aslı ve dayanağı belgelerin Kadastro Mahkemesinin 2011/6 esas sayılı dosyasında davalı olduğuna dair şerh verdirildikten sonra Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, adı geçen taşınmazların mahkemenin başka dosyasında davalı oldukları belirlendiği takdirde dava dosyalarının mahkemesinden, dosyalar devredilmiş ise bulunduğu yerden,
+2- Temyiz edilen dava dosyasının safahatinde tefrik edilip birleştiği belirtilen 2006/905,2006/673 ve 2006/1097 esas sayılı dava dosyalarının mahkemesinden,dosyalar hakkında hüküm verilip kesinleşme nedeni ile devredilmiş ise dosya asıllarının devredildiği yerden,
+3-Mahkemenin hükmünde yer verilen Asliye Hukuk Mahkemesi'nin 2006/19 esas sayılı dava dosyasının mahkemesinden getirtilerek dosyaya konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE,11.03.2013 gününde oybirliği ile karar verildi.
