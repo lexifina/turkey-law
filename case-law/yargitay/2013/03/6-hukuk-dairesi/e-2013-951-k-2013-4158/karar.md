@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/951 E. , 2013/4158 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, ödenmeyen kira alacağının tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir Mahkemece, davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili dava dilekçesinde davacıya ait kiralananda 15/09/2010 başlangıç tarihli yıllık 31.000 TL kira bedeli ile sözlü kira sözleşmesi gereğince kiracı olan davalının, 2011-2012 yılına ait 31.000 TL kira bedelini ödemediği için alacağın tahsili amacıyla başlatılan icra takibine itiraz ettiğini bildirerek itirazının iptali ile takibin devamına, % 40 icra tazminatının tahsilini istemiştir. Davalı davanın reddini savunmuştur.
+Davacı vekili, davada sözlü kira sözleşmesine dayanmıştır. Davalı kira miktarı ve kira sözleşmesinin süresine karşı çıkmıştır. Bu durumda davacı iddia ettiği kira parasının miktarını ve davalı da kira bedelini ödediğini kanıtlamak zorundadır. HMK 200. maddesine göre kira alacağı miktarını tanıkla kanıtlama olanağı yoktur. Davacı dava dilekçesinde "her türlü yasal delile" dayandığından bunun içinde yemin delilinin de bulunduğunun kabulü gerekir. Mahkemece davacıya kira miktarı yönünden davalıya yemin teklif etme hakkı olduğunun hatırlatılması ve sonucuna göre alacak hakkında bir karar verilmesi gerekirken, yazılı şekilde karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 11.03.2013 tarihinde oybirliğiyle karar verildi.
