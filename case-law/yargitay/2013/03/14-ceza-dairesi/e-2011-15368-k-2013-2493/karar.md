@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/15368 E. , 2013/2493 K.
+
+"İçtihat Metni"Hürriyeti tahdit (iki kez) suçundan sanıklar ... ve ...'un yapılan yargılamaları sonunda; kişiyi hürriyetinden yoksun kılma (iki kez) suçundan mahkûmiyetlerine dair Edirne 2. Ağır Ceza Mahkemesinden verilen 26.12.2007 gün ve 2005/292 Esas, 2007/255 Karar sayılı hükümlerin Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan yerinde görülmeyen sanıklar müdafilerinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 11.03.2013 tarihinde oybirliğiyle karar verildi.
