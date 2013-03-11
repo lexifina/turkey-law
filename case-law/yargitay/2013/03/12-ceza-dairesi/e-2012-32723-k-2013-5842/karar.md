@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/32723 E. , 2013/5842 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK 89/1, 89/3-b maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki otobüsün fren sisteminde meydana gelen arızanın tamiri için kontağı kapatıp, el frenini çekerek iniş eğimli yolun solunda park ettiği otobüsteki arızayı gidermek için sanık ...'ı çağırarak tamire başlandığı sırada iniş eğimli yolda ivme kazanan otobüsün ön kesimi ile önünde çöp almak adına duraklayan çöp kamyonunun arkasında bulunan temizlik işçisi katılan ... ’a çarparak kamyonun arka tarafına sıkıştırması neticesi katılanın organlarından birinin işlevinin sürekli olarak yitirilmesine neden olacak nitelikte yaralandığı olayda, iki sınır arasında temel ceza belirlenirken suçun işleniş şekli, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt sınırı, sanığın asli ve tam kusurlu oluşu nazara alınmak suretiyle, adalet, hakkaniyet kurallarına uygun bir cezaya hükmedilerek asgari hadden daha fazla uzaklaşılması gerektiği gözetilmeden teşdidin derecesinde yanılgıya düşülerek eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik inceleme yapıldığına, kusur durumuna, para cezasına çevirmemeye, CMK 231 madde hükümlerinin uygulanmamasına, eylemle zarar arasında illiyet bağı bulunmadığı, beraatine karar verilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 11.03.2013 tarihinde oybirliğiyle karar verildi.
