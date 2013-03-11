@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/9927 E. , 2013/2435 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'un yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Siverek 1. Asliye Ceza Mahkemesinden verilen 26.06.2008 gün ve 2007/35 Esas, 2008/206 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurenin aşamalardaki istikrarlı beyanları, sanık ...'ın soruşturma sırasında alınan savunması ve tüm dosya kapsamına göre, sanıkların mağdureyi iştirak halinde cinsel amaçla kaçırdıkları, ayrıca TCK.nın 61/1. maddesinde belirtilen şekilde evli olan sanıkların berdel amaçlı davranışları ve suçu işleniş biçimi gerekçe gösterilmek suretiyle temel cezanın alt sınırından uzaklaşılmış olması sebebiyle, tebliğnamedeki bu hususta bozma isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 11.03.2013 tarihinde oybirliğiyle karar verildi.
