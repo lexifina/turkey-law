@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/1821 E. , 2013/3417 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... vd. aralarındaki kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili davasına dair ... Asliye Hukuk Mahkemesinden verilen 25.10.2010 günlü ve 2008/275-2010/634 sayılı hükmün onanması hakkında Dairece verilen 10.09.2012 günlü ve 2012/7766-2012/9135 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Y A R G I T A Y K A R A R I
+1-Davalılardan ...'a Yargıtay ilamı ve davacının karar düzeltme dilekçesi Tebligat Yasası'nın 35.maddesi uyarınca tebliğ edilmiştir.
+Tebligat Yasası'nın 35.maddesi uyarınca tebligat yapılabilmesi muhatabın daha önce aynı adresine yöntemine uygun bir tebligat yapılabilmesi koşuluna bağlıdır. Adı geçen davalıya daha önce aynı adresine usulüne uygun bir tebligat yapılmadığından ve bu durumda Yargıtay ilamı ve karar düzeltme dilekçesinin yöntemine uygun tebliğinden söz edilemeyeceğinden mahkemece adı geçen davalının tebligata yarar açık adresi sıkı bir şekilde araştırılarak Yargıtay ilamının ve karar düzeltme dilekçesinin Tebligat Yasası ve Yönetmelik hükümlerine uygun bir şekilde tebliğinin sağlanarak, karar düzeltme süresinin beklenmesinden,
+2-Davalılardan ...'in mirasçılarından ...'e Yargıtay ilamı ve karar düzeltme dilekçesi tebliğ edilmiş ise buna ilişkin belgelerin dosya içerisine konulması, tebliğ edilmemiş ise gerekli tebligat yapılarak karar düzeltme süresinin beklenmesinden,
+Sonra karar düzeltme incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 11.03.2013 gününde oybirliğiyle karar verildi.
