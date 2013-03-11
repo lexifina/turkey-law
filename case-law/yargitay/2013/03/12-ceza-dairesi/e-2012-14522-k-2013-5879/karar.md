@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/14522 E. , 2013/5879 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 53/1-2-3-6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53/6 maddesi uyarınca bir meslek ve sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkumiyet halinde üç aydan az ve üç yıldan fazla olmamak üzere meslek ve sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceği bu kapsamda olayda asli kusurlu olan ve üç yıl hapis cezasına mahkum edilen sanık hakkında takdir edilen üç yıl minibüs sürücülüğü mesleğinin yasaklaması kararında bir isabetsizlik bulunmadığından tebliğnamedeki (1) nolu bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin delil olmadığına, cezanın fazla olup, lehe indirim nedenlerinin uygulanmadığına ilişkin, yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saiki" gerekçesine dayanılamayacağının gözetilmemesi;
+2-Taksirli suçlarda, TCK'nın 53/1. maddesinde belirtilen hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olmakla, hüküm fıkrasının birinci paragrafından “failin güttüğü amaç ve saiki” ibaresi ile hak yoksunluğuna ilişkin 4-5 ve 6. paragrafların hükümden tümüyle çıkartılarak hüküm fıkrasının hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA,11.03.2013 tarihinde oybirliğiyle karar verildi.
