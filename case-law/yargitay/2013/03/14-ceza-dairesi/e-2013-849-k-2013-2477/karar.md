@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/849 E. , 2013/2477 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve tehdit suçlarından sanıklar ... ve ... ile iftira suçundan sanık ...'ın yapılan yargılamaları sonunda; sanıklar ... ve ...'in atılı suçlardan beraatlerine, sanık ... hakkında ceza verilmesine yer olmadığına dair dair Konya 8. Asliye Ceza Mahkemesinden verilen 24.11.2009 gün ve 2009/782 Esas, 2009/1242 Karar sayılı hükümlere karşı vâki temyiz isteminin reddine dair aynı Mahkemece verilen 03.02.2010 tarihli aynı sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi müşteki sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ve Yüksek 9. Ceza Dairesinden görevsizlik kararı ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan, müşteki sanığın yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 11.03.2013 tarihinde oybirliğiyle karar verildi.
