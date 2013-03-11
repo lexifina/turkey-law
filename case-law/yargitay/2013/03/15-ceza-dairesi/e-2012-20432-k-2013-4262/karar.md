@@ -1,0 +1,16 @@
+(Kapatılan)15. Ceza Dairesi 2012/20432 E. , 2013/4262 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, Mala Zarar Verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Mala zarar verme suçundan kurulan hükme ilişkin yapılan temyiz incelemesinde;
+Mala zarar verme suçu; başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanığın hırsızlık amacıyla ... Bankasına ait ... cihazına zarar vermesi şeklinde gelişen eyleminin mala zarar verme suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafii ve katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2- Hırsızlık suçundan kurulan hükme ilişkin yapılan temyiz incelemesinde;
+Hırsızlık suçunda; menkul bir malın, sahibinin rızası dışında alınması, mal üzerinde mağdurun zilyetliğine son verilmesi, mağdurun suç konusu eşya üzerindeki zilyetlikten ... tasarruf haklarını kullanmasının olanaksız hale gelmesi söz konusudur.
+Somut olayda; sanığın, saat 21:00 sıralarında Tavşanlı İlçesi Tunçbilek Beldesinde ... müessesesi servis alanı içinde işci maaşlarının ödenmesi amacıyla kurulu bulunan ... bankasına ait iki adet ... cihazının oksijen kaynağıyla kasa kapaklarını kesip çekmecelerinde bulunan 453.320,00 TL parayı alması şeklindeki eyleminin hırsızlık suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafii ve katılan vekilinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında hırsızlık suçundan TCY’nın 142/1-b maddesi nedeniyle 5 yıl, gece nedeniyle 143. madde ile yapılan 1/6 oranındaki artırım sonucu 5 yıl 10 ay yerine 6 yıl 8 ay hapis cezasına hükmedilmek suretiyle fazla ceza tayini, bozmayı gerektirmiş, katılan vekili ile sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 Sayılı Yasanın 8/1.maddesi aracılığıyla 1412 sayılı CMUK’nun 322.maddesinin verdiği yetkiye dayanılarak sanık hakkında hırsızlık suçundan hükmedilen netice cezanın 5 yıl 10 aya indirilmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11.03.2013 tarihinde oybirliğiyle karar verildi.
