@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/2640 E. , 2013/3573 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, ortak alana müdahalenin men'i ve kal'i istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Tarafların beyanlarına başvurulup dava konusu sitenin birden fazla parselde kurulu olup olmadığı, kurulu ise bu parsellerin numaraları belirlenerek 5711 sayılı Yasayla değişik 634 Sayılı Kat Mülkiyeti Yasası hükümlerine göre toplu yapı yönetimine geçilip geçilmediği, geçilmiş ise tarihi, aynı yasanın 66 ve 67. maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantıları sağlanmak suretiyle irtibatlandırılıp irtibatlandırılmadığı ilgili tapu müdürlüğünden sorularak ve ilgili belgelerle toplu yapı yönetim planının (toplu yapı yoksa parsellere ait en son onaylı yönetim planlarının) dava konusu taşınmazın tüm bağımsız bölümlerini de gösterir şekilde tapu kaydı, bütün parsellerin maliklerinin düzenlemiş olduğu veyahut davacı ve davalı tarafın imzalarını taşıyan siteye ait sözleşme veya yönetim planı şeklinde bir belgenin bulunup bulunmadığının ve davalıya ait dava konusu bağımsız bölümü gösteren tapu kayıtlarının ve yönetim planının tapu müdürlüğünden sorularak alınacak cevap yazıları ile belgelerin dosyaya konulmasından,
+2-Dosya içerisinde gerekçeli karar ve temyiz dilekçesi tebliğ edilen davalı vekili Av....'na davalının vermiş olduğu vekaletname bulunmamaktadır. Davalının Avukat ...'na vermiş olduğu vekaletnamenin temin edilmesi, temin edilemiyorsa ya da vekaletnamesi yoksa, mahkeme kararının davalıya tebliğ edilerek temyiz sürelerinin beklenmesinden,
+3-Dava konusu sitenin kat mülkiyetine esas olan projesinin ve çevre düzenleme planının ilgili belediye imar müdürlüğünden getirtilmesinden,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 11.03.2013 gününde oybirliğiyle karar verildi.
