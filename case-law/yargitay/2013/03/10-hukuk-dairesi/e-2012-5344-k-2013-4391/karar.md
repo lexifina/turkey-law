@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/5344 E. , 2013/4391 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... adına Av. ... 2-... Tekstil İmalat ihr.San. ve Tic.Ltd.Şti. adına Av. ... 3-... Tekstil San.Tic.Ltd.Şti. 4-Tasfiye Halinde ... Yemek ve Gıda San.Tic.Ltd.Şti. aralarındaki dava hakkında ... . İş Mahkemesinden verilen 26.05.2011 günlü ve 2007/1671-2011/354 sayılı hükmün, davacı ve davalılardan ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün davalı Tasfiye Halinde ... Yemek ve Gıda Tic. ve San. Ltd. Şti. tasfiye memuruna tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla, tebliğ edilmiş ise tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, 11.03.2013 gününde oybirliğiyle karar verildi.
