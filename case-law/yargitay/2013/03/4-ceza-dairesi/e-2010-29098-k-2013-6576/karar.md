@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2010/29098 E. , 2013/6576 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-5237 sayılı TCK'nın 50. maddesi uyarınca sanığa verilen kısa süreli hapis cezasının kişiliğine, sosyal ve ekonomik durumuna, yargılama sırasında duyduğu pişmanlığa ve suçun işlenmesindeki özelliklere göre seçenek yaptırımlara çevrilip çevrilmeyeceğinin, 51. maddeye göre yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda mahkemede oluşan kanaate göre cezasının ertelenip ertelenmeyeceğinin, 62. maddeye göre geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri gibi hususlar değerlendirilerek takdiri indirim uygulanıp uygulanmayacağının tartışılmaması,
+2-5271 sayılı CMK'nın 5728 sayılı Kanun ile değişik 231/5. maddesi uyarınca, mahkemece hükmolunan iki yıl veya daha az süreli hapis veya adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için; sanığın, daha önce kasıtlı bir suçtan mahkumiyetinin bulunmaması, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması, suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi ve nihayet sanığın kabulü gerekmektedir. Önceki hükümlülük kararının yargılamaya konu suçtan sonra kesinleşmiş veya silinme koşullarının gerçekleşmiş olması, hükmün açıklanmasının geri bırakılmasının uygulanmasına engel oluşturmamaktadır. Maddenin 6/c fıkrasında belirtilen zarar kavramı ise, Yargıtay Ceza Genel Kurulu'nun 03.02.2009 tarih ve 11-250/13 sayılı kararında da kabul edildiği gibi belirlenebilir, ölçülebilir, somut maddi zarar olup manevi nitelikteki zararı kapsamamaktadır.
+İncelenen dosyada, sabıka kaydındaki eski mahkumiyet kararlarının silinme koşulları oluşan sanığa yükletilen tehdit ve hakaret suçunun mağdurunun, ne şekilde maddi nitelikte bir zararının olduğu açıklanmadan, ve anılan maddede belirtilen yasal ölçütlere göre değerlendirme yapılmadan, "şartları oluşmadığından" şeklindeki yasal olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı ve sanık ...'ün temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 11/03/2013 tarihinde oybirliğiyle karar verildi.
