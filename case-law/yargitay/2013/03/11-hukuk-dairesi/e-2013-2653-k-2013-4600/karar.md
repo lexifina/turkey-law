@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/2653 E. , 2013/4600 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... .... Asliye Ticaret Mahkemesi’nce verilen 04/09/2012 tarih ve 2012/403-2012/400 sayılı kararın Yargıtayca incelenmesi karşı taraflar (borçlular) vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati hacze itiraz eden borçlular vekili, ihtiyati hacze konu senedin kredi sözleşmesinin teminatı olarak ve vade tarihleri boş olarak verilmiş teminat senedi olup, hesap kat edilmeden ve muaccel bir alacak olmaksızın itiraz eden müvekkilleri aleyhine ihtiyati haciz kararı verilmesinin usul ve yasaya aykırı olduğunu ileri sürerek ihtiyati haciz kararının kaldırılmasına karar verilmesini talep etmiştir.
+Alacaklı vekili, ihtiyati haciz kararına dayanak teşkil eden bononun kambiyo vasfını haiz kıymetli evrak niteliğinde olup bunun sonradan doldurulduğu yönündeki iddiaların gerçekle bir ilgisi bulunmadığını, bononun vade tarihi itibariyle ödenmediği için borcun muaccel hale geldiğini savunarak itirazın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, karara dayanak alınan senedin kambiyo senedi unsurlarına sahip olarak tanzim ve vade tarihlerinin bulunduğu, bunun dışındaki itirazların İİK'nın 265. maddesinde sayılan itiraz sebeplerinden olmadığı gerekçesiyle ihtiyati hacze itirazın reddine karar verilmiştir.
+Kararı ihtiyati haciz kararına itiraz eden vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, karşı taraflar (borçlular) vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, karşı taraflar (borçlular) vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,... TL temyiz ilam harcının temyiz edenlerden alınmasına, 11/03/2013 tarihinde oybirliğiyle karar verildi.
