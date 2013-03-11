@@ -1,0 +1,10 @@
+(Kapatılan)13. Ceza Dairesi 2011/25737 E. , 2013/5708 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ...'ın suç tarihinden önce kasıtlı suçtan hükümlülüğü bulunmamakta ise de, 5237 sayılı Yasanın 39/1. maddesi ile hatalı uygulama yapılmaması suretiyle cezanın 2 yılın altında belirlenmesi karşısında; sanığın sabit kabul edilen eylemi nedeniyle hükmün açıklanmasının geri bırakılması kapsamı dışında kalan bir cezanın hükmolunması gerekirken, yanılgılı uygulama sonucu hükmün açıklanmasının geri bırakılması kurumunun uygulanabilme sınırı içerisine giren bir cezanın verilmesi halinde, hükmün açıklanmasının geri bırakılmasına karar verilemeyeceğini aksi halin, sanığın; önceki yanılgılı uygulama sebebiyle ortaya çıkacak sonuçtan ikinci kez yararlandırılmasının sağlanmasına, hakkaniyete aykırı sonuçlar doğmasına, adalet ve eşitlik ilkelerinin zedelenmesine yol açacağını belirten Yargıtay Ceza Genel Kurulu'nun 04.03.2008 gün ve 2008/6-47 esas-2008/43 sayılı kararı gereğince, sanık hakkında hükmün açıklanmasının geri bırakılması hükümlerinin uygulanma olanağı bulunmadığı anlaşılmakla yapılan incelemede;
+Tüm dosya kapsamı ile oluşa uygun kabule göre, sanıkların birlikte aldıkları ortak suç işleme kararı kapsamında, sanık ...'ın da suça doğrudan katıldığı düşünülmeden, hakkında 5237 sayılı TCK'nın 37/1. maddesi yerine 39/1. maddesi uyarınca uygulama yapılması aleyhe temyiz olmadığından, sanıklar hakkında 5237 sayılı TCK'nın 53. maddesi uygulanmamış ise de infaz aşamasında gözetilmesi mümkün olduğundan bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanıklar ... ve ... müdafiilerinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 11/03/2013 tarihinde oybirliği ile karar verildi.
