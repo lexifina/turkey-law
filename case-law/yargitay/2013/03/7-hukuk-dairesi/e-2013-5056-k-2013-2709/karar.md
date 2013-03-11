@@ -1,0 +1,26 @@
+7. Hukuk Dairesi 2013/5056 E. , 2013/2709 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İş sözleşmesinin geçerli neden olmadan davalı işveren tarafından feshedildiğini belirten davacı işçi, feshin geçersizliğine ve işe iadesine karar verilmesini talep etmiştir.
+Davalı vekili davacının iş yerinde sürekli problem çıkardığını, şirketi zarara uğrattığını ileri sürerek davanın reddini talep etmiştir.
+Mahkemece davanın kabulüne, davacının işe iadesine, davacının yasal süre içinde başvurusuna rağmen davalı işverence süresi içinde işe başlatılmaması halinde ödenmesi gereken tazminat miktarının davacının kıdemi, fesih nedeni dikkate alınarak takdiren davacının 8 aylık brüt ücreti tutarında ve davacı işçinin işe iadesi için işverene süresi içinde müracaatı halinde hak kazanılacak olan ve kararın kesinleşmesine kadar en çok 4 aya kadar ücret ve diğer haklarının davalıdan tahsilinin gerektiğine karar verilmiştir.
+4857 sayılı İş Kanunu'nun 19. maddesi uyarınca aynı yasanın 18. maddesi kapsamında kalan işçinin iş sözleşmesinin geçerli nedenle feshetmek isteyen işveren, fesih bildirimini yazılı olarak yapmak ve fesih sebebini açık ve kesin bir şekilde belirtmek zorundadır. Yazılı fesih bildiriminin de, fesih sebebini açık ve kesin bir şekilde içermesi zorunludur. Sadece fesih bildiriminin değil fesih sebeplerinin de yazılı olması ve işverence fesih bildirimi ile gerekçelerini kapsayacak şekilde altının imzalanması gerekir. İşveren, fesih bildiriminde gösterdiği fesih sebebi ile bağlıdır. İşe iade davasındaki savunmasında ilaveten başka bir sebep ../..
+2013/5056-2013/2709 S.2
+
+ileri süremeyeceği gibi bu sebepten farklı bir sebebe dayanamaz.
+Ayrıca 4857 sayılı İş Kanunu’nun 21. maddesi uyarınca, mahkemece feshin geçersizliğine karar verildiğinde, işçinin başvurusu üzerine işveren tarafından bir ay içinde işe başlatılmaz ise, işçiye ödenmek üzere en az 4, en çok 8 aylık ücreti tutarında tazminatın belirlenmesi gerekir. Yerleşik yargı uygulaması gereği, iş güvencesi niteliğindeki bu tazminat işçinin kıdemi, fesih sebebi gibi olgular dikkate alınarak belirlenmelidir. Maddenin alt ve üst sınırları aşılamaz. Üst sınırın aşılmasının tek istisnası 2821 sayılı Sendikalar Kanunu’nun 31. maddesindeki sendikal nedenle yapılan fesihlerdir. Bu maddede sendikal neden halinde işe başlatmama tazminatının işçinin en az bir yıllık ücreti tutarında belirleneceği açıklanmıştır. Yıllık ücretli izinle ilgili 53. maddedeki kıdem sürelerini dikkate alarak 6 ay ile 5 yıl arasında kıdemi olan işçi için 4, 5 yıl ile 15 yıl arasında kıdemi olan işçi için 5, 15 yıldan fazla kıdemi olan işçi için 6 aylık ücreti tutarında işe başlatmama tazminatın belirlenmesini öngörmekte, fesih sebebine göre bu miktarlarda azami sınır 8 aya kadar da çıkmaktadır. İşletme gerekleri ile fesihte emeklilik nedeninin gösterilmesi ve davacının emekliliğe hak kazanması halinde işe başlatmama tazminatı alt sınırdan belirlenmektedir.
+Dosya içeriğine göre davalı işverenin davacı işçinin iş sözleşmesini 4857 sayılı İş Kanunu’nun 18. maddesi uyarınca feshettiği, ancak fesih bildirimin yazılı yapmasına rağmen fesih sebebini açık kesin olarak belirtmediği anlaşılmaktadır. Davacının işe iade edilmesine ilişkin karar yerinde ise de davacının kıdemi gözönüne alındığında, davacının yasal süre içinde başvurusuna rağmen davalı işverence süresi içinde işe başlatılmaması halinde ödenmesi gereken tazminat miktarının davacının 6 aylık brüt ücreti tutarında belirlenmesi gerekirken 8 aylık brüt ücreti tutarında belirlenmesi hatalıdır.
+Yukarıda açıklanan sebeplerle 4857 sayılı Kanun'un 20/3 maddesi gereğince mahkemece verilen kararın bozularak ortadan kaldırılması ve Dairemizce aşağıda yazılı hükmün kurulması gerekmiştir.
+HÜKÜM: Yukarda açıklanan gerekçe ile;
+1.Mahkemenin kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2.Feshin GEÇERSİZLİĞİNE ve davacının İŞE İADESİNE, 3.Davacının yasal süre içinde başvurusuna rağmen davalı işverence süresi içinde işe başlatılmaması ../..
+2013/5056-2013/2709 S.3
+
+halinde ödenmesi gereken tazminat miktarının davacının kıdemi, fesih nedeni dikkate alınarak takdiren davacının 6 aylık brüt ücreti tutarında BELİRLENMESİNE,
+4.Davacı işçinin işe iadesi için işverene süresi içinde müracaatı halinde hak kazanılacak olan ve kararın kesinleşmesine kadar en çok 4 aya kadar ücret ve diğer haklarının davalıdan tahsilinin GEREKTİĞİNE,
+5.Alınması gereken 24.30 TL harçtan davacı tarafından peşin yatırılan 18.40 TL harcın tenzili ile bakiye 5,90 TL harç giderinin davalıdan tahsili ile Hazine'ye gelir kaydına,
+6.Davacının yapmış olduğu 36,80 TL harç gideri ile 70,00 TL yargılama giderinin davalıdan tahsili ile davacıya verilmesine, davalının yaptığı yargılama giderinin üzerinde bırakılmasına,
+7.Karar tarihinde yürürlükte bulunan AAÜT'ne göre 1.320-TL avukatlık ücretinin davalıdan alınarak davacıya verilmesine,
+8.Dosyada bulunan kullanılmayan gider avanslarının talep halinde ilgilisine iadesine,
+9-Peşin alınan temyiz harcının isteği halinde ilgilisine iadesine, 11.03.2013 gününde oybirliği ile KESİN olarak karar verildi.
