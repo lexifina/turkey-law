@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2012/2114 E. , 2013/1732 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, evrakta sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Mahkümiyet, beraet, zamanaşımı nedeniyle düşme
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+2797 sayılı Yargıtay Yasasının 14. maddesinde, "Daireler arasındaki iş bölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir." hükmü yer almaktadır. Ayrıca "Tavsif"in ve buna bağlı olarak görevli dairenin neye göre belirleneceğine ilişkin Ceza Daireleri Başkanlar Kurulunun 15/07/2009 gün, 2009/7-7,
+15/07/2009 gün 2009/8-8, 25/12/2009 gün ve 2009/13-13 sayılı ve benzeri kararlarında da belirtildiği üzere, iddianamedeki anlatım ile sevk maddeleri arasında uyumsuzluk bulunması ve sevk maddelerinin yanılgı sonucu belirlenmesi durumunda görevli dairenin yanlış belirlenmiş sevk maddelerine göre değil, vasfı iddianame metninden açıkça saptanabilen suça göre belirlenmesi gerekmektedir.
+İddianame içeriğine göre özetle "... Bankası ... şubesinde görev yapan ..., kredilerden sorumlu şef yardımcısı ..., şef ... ve gişe memuru ...'ün sahte evraklar düzenlemek suretiyle zimmet suçunu" işledikleri iddia edilmiş ve sevk maddesi olarak 765 sayılı TCK'nın 202/1-3-son, 219/3. maddeleri gösterilmiş ise de, niteleme ve anlatımın bankaya karşı işlenen zimmet suçu olduğu, Yargıtay Kanunu'nun 14. maddesi ve yukarıda açıklanan Ceza Daireleri Başkanlar Kurulu kararlarında ortaya konan ilkeler doğrultusunda, tesis edilen hükmün incelemesini yapmakla görevli dairenin belirlenmesinde, yanlış gösterilen sevk maddelerinin değil vasfı iddianame metninde açıkça anlatılan bankaya yönelik zimmet suçunun dikkate alınması gerektiği ve bu durumda temyiz inceleme görevinin Yüksek 7. Ceza Dairesine ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 11/03/2013 tarihinde oybirliği ile karar verildi.
