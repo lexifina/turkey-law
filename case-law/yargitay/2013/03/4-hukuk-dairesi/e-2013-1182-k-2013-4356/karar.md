@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/1182 E. , 2013/4356 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vd. vekili Avukat... tarafından, davalı ... Bakanlığı aleyhine 18/11/2011 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; mahkemenin görevsizliğine dair verilen 05/11/2012 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacıların diğer temyiz itirazlarına gelince; dava, hatalı tedavi sonucu oluşan maluliyet nedeniyle maddi ve manevi tazminat istemlerine ilişkindir. Mahkemece, yargı yolu bakımından görevsizlik kararı verilmiş; hüküm, davacılar tarafından temyiz olunmuştur.
+Mahkemece, davalı yararına maktu ve nispi avukatlık ücretleri takdir edilmiştir. Dava, 18/11/2011 tarihinde açılmış olup; dava tarihi itibariyle yürürlükte bulunan 6100 sayılı HMK'nun 3. maddesi uyarınca mahkeme görevli bulunmaktadır.Yargılama aşamasında, Anayasa Mahkemesi'nin 16/02/2012 gün ve 2011/35-2012/23 sayılı kararı ile anılan madde iptal edilmiş ve iptal kararı 19/05/2012 tarih ve 28297 sayılı Resmi Gazete'de yayımlanmıştır. İptal kararı sonrasında, Yasama Organı tarafından bir düzenleme yapılmamış olup; görev konusunun re'sen gözönünde tutulması; ancak, dava tarihinde görevli yargı yerinde açılan davada; davalıların, avukatlık ücreti ile sorumlu tutulmamaları gerekir. Karar, açıklanan nedenle de yerinde görülmemiştir. Ancak, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden; kararın, HUMK'nun 438. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle hüküm bölümünün 5. fıkrasının çıkartılarak yerine: "Davalı yararına avukatlık ücreti takdirine yer olmadığına" biçimindeki sözcük dizisinin yazılmasına; öteki temyiz itirazlarının ise (1) sayılı bentte açıklanan nedenlerle reddine ve kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 11/03/2013 gününde oybirliğiyle karar verildi.
