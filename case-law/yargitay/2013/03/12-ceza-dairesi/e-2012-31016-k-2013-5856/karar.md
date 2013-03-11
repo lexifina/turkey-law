@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/31016 E. , 2013/5856 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5237 sayılı TCK'nın 179/2, 62, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet.
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan Tokat 1. Sulh Ceza Mahkemesi’nin 14.5.2008 tarih ve 2007/787 E. 2008/545 K. sayılı, 26.06.2008 tarihinde kesinleşmiş bulunan ilamı ile hakkında hükmün açıklanmasının geri bırakılması kararı verilip, 5 yıl denetim süresi belirlenen sanığın denetim süresi içinde işlediği kasıtlı suç nedeniyle Tokat 1. Sulh Ceza Mahkemesi’nin 23.3.2010 tarih ve 2009/1967 E. 2010/442 K sayılı ilamı ile mahkumiyetine karar verildiği ve bu hükmün 24.05.2010 tarihinde kesinleştiği, CMK’nın 231/11. maddesi gereğince yapılan ihbar üzerine duruşma açılarak 26.06.2008 gün ve 2007/787-2008/545 sayılı hükmün açıklanması ile yetinilmesi gerekirken, 5271 sayılı CMK'nın 231. maddesinin 11. fıkrası uyarınca ancak, kendisine yüklenen yükümlülükleri yerine getiremeyen sanık hakkında durumunun değerlendirilerek, kısmi infaz veya koşulların varlığı halinde TCK'nın 50 ve 51. maddelerinin uygulanması suretiyle yeni bir mahkumiyet hükmü kurulabileceği gözetilmeksizin, yeniden suç işleyen sanık hakkında kurulan hükümdeki hapis cezasının, adli para cezasına çevrilmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanığın, hakkında erteleme kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle eleştiri dışında usul ve kanuna uygun hükmün isteme uygun olarak ONANMASINA, 11/03/2013 tarihinde oybirliğiyle karar verildi.
