@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/1234 E. , 2013/3621 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Davalılardan ...'e tebligat mazbatasının üzerine mernis adresi olduğu da yazılarak tebliğe çıkarılan gerekçeli karar ve temyiz dilekçesi, davalı ...'a temyiz dilekçesi Tebligat Yasası'nın 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri gözetilerek Tebligat Yasası'nın 21.maddesi gereğince tebliğ edilmiş ise de; tebligat yapılan adresin adı geçen davalıların adres kayıt sistemindeki adresi olduğuna dair belgesi dosyada bulunmamaktadır. Nüfus Müdürlüğünden adı geçen davalıların adresi sorulup belgesinin dosya içerisine konulması, bildirilen adres tebligat yapılan adres ise başkaca bir işlem yapılmadan, farklı bir adres ise o adrese gerekçeli karar ve temyiz dilekçesinin tebliğe çıkarılıp tebliğinin sağlanması veya davalıların nüfus müdürlüğünde kayıtlı adresi yoksa tebligata yarar açık adresinin ilgili kurum ve zabıtadan araştırılarak gerekçeli karar ve temyiz dilekçesinin yöntemince tebliği sağlanıp temyiz ve cevap sürelerinin beklenmesinden,
+2-Bilirkişi kurulu tarafından münavebeye alınan çerezlik kabak ve domatesin sulu şartlarda 2011 yılı itibarıyla dekar başına ortalama verim, ayrıntılı üretim giderleri çizelgesi (tüm harcama kalemlerini açıklayan) ve kilogram başına toptan satış fiyatlarını gösterir biçimde veri cetvelinin gıda, tarım ve hayvancılık ilçe müdürlüğünden getirtilerek dosya içerisine konulmasından,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 11.03.2013 gününde oybirliğiyle karar verildi.
