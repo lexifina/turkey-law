@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2012/6653 E. , 2013/4468 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... adına Av. ... 2-... - ... Tekstil adına Av. ... arasındaki dava hakkında ... . İş Mahkemesinden verilen 23.09.2011 günlü ve 2004/2552-2011/760 sayılı hükmün, davalılardan SGK Başkanlığı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+7201 sayılı Tebligat Kanununun 12 ve 13 üncü maddelerine göre, tüzel kişilere tebligat yetkili temsilcilerine, bunlar birden fazla ise yalnız birine yapılır. Tebliğ yapılacak bu kişiler herhangi bir sebeple mutat iş saatlerinde iş yerinde bulunmadıkları veya o sırada evrakı bizzat alamayacakları bir halde oldukları takdirde, bu durum belirtilerek, tebliğ orada hazır bulunan memur veya müstahdemlerinden birisine yapılır.
+Davalılardan ... / ... Tekstil vekilinin vekaletten çekildiği, vekaletten çekilme kararının yöntemince davalıya tebliğ edilmediği görülmüştür.
+Gıyabi hükmün ve vekaletten çekilme kararının, davalı şirketin tescilli adresinin tespit edilerek tespit edilen adresine yukarıda belirtilen şekilde usulünce tebliği ile 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra; gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 11.03.2013 gününde oybirliğiyle karar verildi.
