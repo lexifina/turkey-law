@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2012/3309 E. , 2013/1729 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Rüşvet almak ve rüşvet vermek, edimin ifasına fesat karıştırma, 3628 sayılı Yasaya muhalefet etmek.
+HÜKÜM : Beraet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+3628 sayılı Kanunun 17 ve 18. maddeleri ile CMK'nın 237/1. maddeleri gereğince sanıklar haklarında açılan ihaleye fesat karıştırmak ve 3628 sayılı Yasaya muhalefet suçlarından zarar gören ve kovuşturma aşamasında 22/04/2010 tarihli celsede verilen ara karar uyarınca iddianame ve duruşma gününü içeren tebligatın Karayolları Genel Müdürlüğüne 10/05/2010 tarihinde tebliğ edildiği halde, usulüne uygun şekilde başvurarak katılan sıfatını kazanmaması nedeniyle artık hükmü temyiz etmeye hakkı bulunmayan bu kuruma hükmün tebliği üzerine Hazine vekilince ... adına yapılan temyiz isteminin,
+CMK'nın 237. maddesine göre suçtan doğrudan zarar görmeyen müşteki ... Taş Kırma Kireç İnş.Taah.San. ve Tic.Ltd.Şti'nin sanıklar haklarında ihaleye fesat karıştırmak ve 3628 sayılı Yasaya muhalefet suçlarından açılan kamu davasına katılma olanağı olmaması, mahkemece 04/03/2009 tarihli celsede verilen şirket yetkilisi ...'ın katılma isteminin reddine dair kararın usul ve kanuna uygun bulunması nedeniyle kararı temyiz edemeyeceğinden ... Taş Kırma Kireç İnş.Taah.San.ve Tic.Ltd.Şti.vekilinin temyiz isteminin,
+Sanıklar ..., ..., ... ve ... ile ... müdafiilerinin, temyize cevap niteliğinde olan ve temyiz aşamasında merciince değerlendirilmesi zorunlu bulunan 08/07/2009 tarihli dilekçeleri üzerine mahkemece verilen “müşteki ... vekili Av. ...'nın temyiz talebinin reddine ilişkin taleplerinin 5271 sayılı CMK'nın 260. maddesi gereğince reddine” dair 22/07/2010 gün ve 2008/221 Esas, 2010/208 sayılı Ek Karar “yok hükmünde” olduğundan sanık ... müdafiin bu karara karşı yaptığı temyiz isteminin, 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK'nın 317. maddesi uyarınca ayrı ayrı REDDİNE, 11/03/2013 tarihinde oybirliğiyle karar verildi.
