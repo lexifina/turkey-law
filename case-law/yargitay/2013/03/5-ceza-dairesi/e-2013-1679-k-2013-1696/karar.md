@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1679 E. , 2013/1696 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; Yozgat Ağır Ceza Mahkemesiyle Yerköy Asliye Ceza Mahkemesi arasında oluşan olumsuz zımni görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Yozgat Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yerköy Asliye Ceza Mahkemesinin 20/09/2012 gün ve 2011/160 E. 2012/222 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/03/2013 tarihinde oybirliğiyle karar verildi.
