@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1248 E. , 2013/1705 K.
+
+"İçtihat Metni"Bandrolsüz bir eseri satma, dağıtma ve ticari amaçla satın alma suçundan sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Silivri 1. Asliye Ceza Mahkemesiyle ... 2. Fikri ve Sınai Haklar Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Silivri 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Fikri ve Sınai Haklar Ceza Mahkemesinin 07/01/2009 gün ve 2008/156 E. 2009/2 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/03/2013 tarihinde oybirliğiyle karar verildi.
