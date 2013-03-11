@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2011/4808 E. , 2013/6025 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 4389 sayılı Kanuna aykırılık
+HÜKÜM : Hükümlülüğe
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ...'nın katılan ...nin genel merkezinde şoför olarak görev yapmasının yanında, banka araçlarının OGS işlemleri için yetkili ve görevli kılındığı, adına açılan hesaba katılan banka tarafından avans olarak para yatırıldığı, yatırılan bu paralardan ihtiyaç duyuldukça bankaya hizmet veren motorlu araçların OGS bedellerini hazırlanan listeye göre ilgili bankaya paraları yatırdığı ve aldığı dekontları diğer sanık ... ...'a teslim ettiği, sanık ...'in ise hesap kapatma evraklarını hazırlayarak üst birimlere tevdi etmekle görevlendirildiği ve sanık ...'nın yatırdığı OGS bedelleri ile ilgili hesap kapatma belgelerinde dekontları iki kez kullandığını fark etmesine rağmen bu durumu saklayarak üst birimlere bildirmeyip ...'dan para aldığı iddiasıyla açılan kamu davasında, sanık ... ...'ın aşamalardaki savunmalarında, üzerine atılı suçu kabul etmeyerek diğer sanık ...'yı suçlayıcı beyanlarda bulunduğu ve sanık ...'nın da sanık ... ...'ın ifadelerini kabul etmediğini beyan ettiği anlaşılmakla, aralarında menfaat çatışması bulunduğu gözetilmeden CMK'nun 152. maddesi ve 1136 sayılı Avukatlık Yasasının 38/b maddesi hükümlerine aykırı olarak her iki sanığa da aynı müdafiinin tayin edilerek savunma haklarının kısıtlanması suretiyle yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıklar müdafiinin ve sanık ... ... ile katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün sair yönleri incelenmeksizin 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca istem gibi BOZULMASINA, 11/03/2013 günü oybirliğiyle karar verildi.
