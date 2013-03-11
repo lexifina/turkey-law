@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/3572 E. , 2013/1683 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve sahtecilik suçlarından sanık ...'nın yapılan yargılanması sırasında; Mersin 4. Ağır Ceza Mahkemesiyle Mersin 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 11. Asliye Ceza Mahkemesinin 15/11/2012 gün ve 2012/622 E. 2012/716 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/03/2013 tarihinde oybirliğiyle karar verildi.
