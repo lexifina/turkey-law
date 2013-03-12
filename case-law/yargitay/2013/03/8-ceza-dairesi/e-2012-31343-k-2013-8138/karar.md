@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2012/31343 E. , 2013/8138 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 19.12.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair (KONYA) 4. Asliye Ceza Mahkemesinin 19.04.2011 gün, 2011/42 esas, 2011/160 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Deneme süresi içerisinde kasıtlı bir suç işlenmesi nedeniyle açıklanması geri bırakılan hükmün açıklanması sırasında, CMK.nun 231. maddesine aykırı olarak hapis cezasının adli para cezasına çevrilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçun unsurları oluşmadığına yönelik yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+CMK.nun 231/11. madde ve fıkrası uyarınca açıklanmasının geri bırakılmasına karar verilen hükmün açıklanmasına karar verilirken; infaza olanak verecek biçimde suça konu tabanca ve eklerinin müsaderesine karar verilmesi gerekirken, ortadan kalkan önceki karardan bahisle yazılı biçimde karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün müsadereye ilişkin bölümü çıkarılarak, yerine “Adli Emanettin 2008/1204 sırasına kayıtlı tabanca, şarjör ve mermilerin müsaderesine” yazılmak suretiyle hükmün (DÜZELTİLEREK ONANMASINA), 12.03.2013 gününde oybirliğiyle karar verildi.
