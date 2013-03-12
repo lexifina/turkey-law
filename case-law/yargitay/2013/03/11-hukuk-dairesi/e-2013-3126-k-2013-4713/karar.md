@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2013/3126 E. , 2013/4713 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ...Asliye Hukuk Mahkemesi’nce verilen 27.09.2012 tarih ve 2012/315-2012/315 D.İş sayılı kararın Yargıtayca incelenmesi ihtiyati haciz isteyen (alacaklı) vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati haciz isteyen alacaklı vekili, genel kredi sözleşmesi gereği kullandırılan kredinin vadesinde ödenmemesi sebebiyle kredi hesabının kat edildiğini, borcun ödenmediğini belirterek ....260,89 TL üzerinden İİK m.257 gereğince ihtiyati haciz kararı verilmesini talep etmiştir.
+Mahkemece, yapılan incelemede, talebin dayanağı olan belgenin tüketici kredisi olduğu, 4077 sayılı yasanın .... maddesi koşullarının sağlandığına ilişkin herhangi bir belge ibraz edilmediği ve kefiller yönünden kefaletin, adi kefalet niteliğinde olduğu gerekçesi ile talebin reddine karar verilmiştir.
+Kararı, ihtiyati haciz isteyen alacaklı vekili temyiz etmiştir.
+Talep, banka genel kredi sözleşmesine dayalı ihtiyati haciz istemine ilişkin olup, mahkemece yukarıda açıklanan gerekçelerle talebin reddine karar verilmiştir. Ancak, dosyaya ibraz edilen 03.08.2011 tarihli genel kredi sözleşmesinin mahkemece, tüketici kredisi sözleşmesi olduğu dosya kapsamından anlaşılamamakta, buna ilişkin dosyada herhangi bir bilgi ve belge bulunmamaktadır. Bu kapsamda, tüketici sözleşmesi olduğunun kabulüne dair dayanakları gösterilmeksizin, yazılı gerekçeler ile talebin reddine karar verilmesi doğru görülmemiş, kararın ihtiyati haciz isteyen alacaklı yararına bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati haciz isteyen alacaklı vekilinin temyiz itirazlarının kabulü ile kararın ihtiyati haciz isteyen alacaklı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 12.03.2013 tarihinde oybirliğiyle karar verildi.
