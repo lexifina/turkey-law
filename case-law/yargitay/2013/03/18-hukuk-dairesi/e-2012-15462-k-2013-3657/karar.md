@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2012/15462 E. , 2013/3657 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise bir kısım davalı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davacı vekili Av.... geldi. Bir kısım davalılar adına gelen olmadı. Gelen vekilin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Yargıtay uygulamalarına göre, dikkate alınması gereken özel bir neden veya yanlış bulunmadığı takdirde ciddi istatistiki bilgilere dayandığı bilinen gıda, tarım ve hayvancılık müdürlüğü ortalama verilerinin (dekar başına verim, üretim gideri ve toptan satış fiyatı) değerlendirmeye esas alınması gerekir. Şu kadar ki, üretim giderlerinin içerisine tarla kirası, masrafların faiz karşılığı ve genel idari giderler dahil edilmemelidir.
+Somut olayda ise; bilirkişi raporunda, resmi veri listesindeki üretim giderlerini oluşturan unsurlar arasında yer alan bilinmeyen masraflar, tarım kredi faizi ve idarecilik masrafları düşülmeden hesaplama yapılmıştır. Böylece, üretim giderlerini yüksek almak suretiyle taşınmazın net gelirini düşük bulan bilirkişi kurulu raporunun hükme esas alınması,
+2-Bilirkişi kurulu raporunda münavebeye alınan anasonun sulu şartlarda değerlendirme tarihi (2011 yılı) itibarıyla dekar başına ortalama verim ve üretim gideri ile kg başına ortalama satış fiyatlarının gıda, tarım ve hayvancılık ilçe müdürlüğünden getirtilip rapordaki verilerin buna göre denetlenmesi gerektiğinin düşünülmemiş olması,
+3-Davacı idare harçtan muaf olup, dosyada alınmış ya da alınacak harç bulunmadığı halde harç alınması şeklinde hüküm kurulmuş olması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davacı yararına takdir edilen 990,00 TL vekalet ücretinin davalıdan alınarak davacı tarafa verilmesine, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 12.03.2013 gününde oybirliğiyle karar verildi.
