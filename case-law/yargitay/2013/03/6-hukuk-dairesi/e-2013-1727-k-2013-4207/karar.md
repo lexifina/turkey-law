@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/1727 E. , 2013/4207 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, 5 parsel No'lu taşınmazın paydaşlığının giderilmesine ilişkindir. Mahkemece, taşınmazın satışı suretiyle paydaşlığın giderilmesine karar verilmesi üzerine, hüküm davalı ... vekili tarafından vekalet ücretine yönelik olarak temyiz edilmiştir.
+Paydaşlığın giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup, sonuçta kazanan veya kaybeden taraftan söz edilemeyeceğinden, yargılama giderleri ve vekalet ücretinin taraflara payları oranında yükletilmesi gerekir.
+Olayımıza gelince; dava konusu edilen 5 No'lu parselin paydaşlığın giderilmesine yönelik davada, davalı ... Belediyesi kendisini vekille temsil ettirdiğine göre adı geçen davalı yararına da vekalet ücreti takdir edilmesi gerekirken, yazılı şekilde sadece davacı yararına vekalet ücreti verilmesi doğru değil ise de, bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasında yarar görülmediğinden davacı için takdir edilen vekalet ücreti de nazara alınarak hüküm fıkrasından vekalet ücretine ilişkin kısmın çıkarılarak yerine “davada kendisini vekille temsil ettiren davacı ve davalı ... yararına takdir edilen 825'er TL maktu vekalet ücretinin payları oranında paydaşlardan alınmasına” ibaresi eklenmesi suretiyle hükmün 6100 Sayılı HMK'na 6217 Sayılı Kanun ile eklenen geçici 3. madde hükmü gözetilerek HMUK’nun 438. maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekliyle ONANMASINA ve istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 12.03.2013 tarihinde oybirliğiyle karar verildi.
