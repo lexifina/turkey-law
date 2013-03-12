@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2012/18116 E. , 2013/4231 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtay’ca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş davalılar vekili de temyiz dilekçesinde duruşma isteminde bulunulmuş olmakla duruşma için belirlenen 12.03.2013 günü temyiz eden davacı idare vekili Av. ...'ün yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalılar vekilinin yokluğunda duruşmaya başlanarak davacı idare vekilinin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan raporlar geçersizdir. Şöyle ki;
+1) Değerlendirme tarihi itibariyle dava konusu taşınmazın Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından re’sen belirlenen emlak vergisine esas olan m² değeri 229,00.-TL., emsal taşınmazın ise 305,00.-TL. olduğu halde, davaya konu taşınmazın emsalden 3,8 kat gibi daha büyük bir oranda değersiz kabul edilmesi suretiyle bedel tespit eden raporlar inandırıcı ve hüküm kurmaya yeterli değildir.
+Bu nedenle taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi ve bu emsallere göre değer biçilmesi için yeniden oluşturulacak bilirkişi kuruluyla keşif yapılarak sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2) 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti davalarında, aynı yasanın 25/son maddesi uyarınca mülkiyet idareye tescille geçeceğinden kamulaştırılan ağaçların değerinden enkaz bedelinin indirilmeyeceği düşünülmeden, enkaz bedeli düşülmek suretiyle eksik bedele hükmedilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle HUMK’nun 428.maddesi gereğince BOZULMASINA, temyiz eden davacı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 990,00-TL vekalet ücretinin karşı tarafa yükletilmesine, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 12.03.2013 gününde oybirliğiyle karar verildi.
