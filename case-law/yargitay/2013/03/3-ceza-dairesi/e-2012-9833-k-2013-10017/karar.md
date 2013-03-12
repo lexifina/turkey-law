@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2012/9833 E. , 2013/10017 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Mahkemenin katılanın zararını belirleme yükümlülüğü olmadığı gibi, zararın giderildiğine dair dosyada bilgi ve belge bulunmadığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün isteme aykırı ONANMASINA, 12.03.2013 gününde oybirliğiyle karar verildi.
