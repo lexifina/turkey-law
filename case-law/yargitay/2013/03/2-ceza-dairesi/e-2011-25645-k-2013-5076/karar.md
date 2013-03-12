@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2011/25645 E. , 2013/5076 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5187 sayılı Basın Yasasının 26.maddesi uyarınca “Basılmış eserler yoluyla işlenen veya bu Kanunda öngörülen diğer suçlarla ilgili ceza davalarının günlük süreli yayınlar yönünden iki ay, diğer basılmış eserler yönünden dört ay içinde açılması zorunludur.” ve CMK.nın 175/1.maddesinde “İddianamenin kabulüyle, kamu davası açılmış olur ve kovuşturma evresi başlar.” hükümlerinin öngörülmesi karşısında;
+Sanık hakkında haftalık süreli yayın yapan Reyhanlı gazetesinin 27.07.2006 tarihli nüshasında yazılan yazı nedeniyle dava açıldığı ve süreli yayının şikayet tarihinden önce savcılığa teslim edildiğine dair dosya içerisinde bir bilgi bulunmadığı ancak haftalık süreli yayınlarda hak düşürücü nitelikte olan 4 aylık sürenin, katılan tarafın şikayet dilekçesini verdiği ve Cumhuriyet savcısının suçtan haberdar olduğu 28.07.2006 günü başlayacağı, iddianamenin ise 01.02.2007 tarihinde kabul edilmesi ve kamu davasının da bu tarihte açılmış sayılacağının kabulünün gerektiği, bu nedenle davanın kovuşturma koşulu olan 4 aylık süre içinde açılmadığının anlaşılması karşısında; 5271 sayılı Ceza Muhakemesi Kanununun 223/8 maddesi gereğince sanık hakkındaki davanın düşürülmesine karar verilmesi gerektiği gözetilmeyerek, yargılamaya devamla yazılı şekilde hüküm kurulması, bozmayı gerektirdiğinden sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, aynı Kanunun 322. maddesine göre bu husus yeniden yargılamayı gerektirmediğinden, 5187 sayılı Basın Yasasının 26 ve 5271 sayılı CMK.nun 223/8 maddeleri uyarınca sanık hakkında açılan kamu davasının, DÜŞÜRÜLMESİNE, 12.03.2013 tarihinde oybirliğiyle karar verildi.
