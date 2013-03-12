@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2012/16656 E. , 2013/4233 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeni ile uğranılan zararın, 4721 sayılı T.M.K.'nun 1007. maddesi uyarınca tazmini davasının kısmen kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtay’ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş, temyiz eden davalı idare vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla duruşma için belirlenen 12.03.2013 günü temyiz eden davacı vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalı idare vekilinin yokluğunda duruşmaya başlanarak taraf vekillerinin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeni ile uğranılan zararın, 4721 sayılı T.M.K.'nun 1007. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelerden; dava konusu edilen, ... ili, ... ilçesi, ... Belediyesi, ... mevkiinde bulunan ve davacıların satın alma yolu ile iktisap ettikleri taşınmazların tapu kayıtlarının, ... Asliye Hukuk Mahkemesinin kesinleşen 27.02.2003 gün 2002/208-2003/14 sayılı kararı ile kıyı kenar çizgisinde kaldığından bahisle iptali üzerine, davacılar tarafından tazminat istemli iş bu davanın açıldığı anlaşılmıştır.
+Bilirkişi incelemesi yaptırılmıştır. Arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak değer biçilmesi yöntem olarak doğrudur. Ancak;
+1-Dairemizin yerleşik uygulamalarına göre; 4721 sayılı T.M.K.'nun 1007. maddesinden kaynaklanan tazminat davalarında değerlendirmenin dava tarihi itibariyle yapılması gerekir. Bu nedenle, dava tarihine göre değerlendirme yapan 22.02.2011 günlü rapora göre hüküm kurulması gerekirken, tapu kayıtlarının iptal edildiği tarihi değerlendirme tarihi kabul etmek suretiyle düşük bedele hükmedilmesi,
+2- 4721 sayılı TMK.'nun 1007. maddesinde "Tapu sicilinin tutulmasından doğan bütün zararlardan Devlet sorumludur. Devlet zararın doğmasında kusuru bulunan görevlilere rücu eder." hükmü yer almakta olup, tapu sicilinin tutulması nedeniyle zarara uğrayan kişinin bütün zararlarından Devlet sorumludur. Tapu kaydının iptali nedeniyle, tapu sahibinin oluşan gerçek zararı neyse, tazminatın miktarı da o kadar olmalıdır. Gerçek zarar, tapu kaydının iptali nedeniyle, kayıt malikinin malvarlığında meydana gelen azalmadır. Tazminat miktarı, zarar verici eylem gerçekleşmemiş olsaydı, zarar görenin malvarlığı ne durumda olacak idiyse, aynı durumun tesis edilebileceği miktar olmalıdır. (Yargıtay Hukuk Genel Kurulunun 05.03.2003 gün ve 2003/19-152-2003/125 sayılı kararı, 29.09.2010 gün ve 2010/14-386-2010/427 sayılı kararı, 15.12.2010 gün ve 2010/13-618-2010/668 sayılı kararı)
+TMK.nun 1007. maddesinde düzenlenen sorumluluk, objektif (kusursuz) sorumluluk türlerinden birisi olup, Borçlar Kanununun 41 ve devam eden maddelerinde düzenlenen haksız fiil sorumluluğu ile de ilgisi yoktur.
+Bu durumda, mahkemece, davacının gerçek zarar miktarına hükmolunması gerektiği düşünülmeden, yasal olmayan gerekçelerle tazminat miktarından % 10 oranında indirim yapılması,
+3-Davalı idare harçtan muaf kabul edildiğine göre, davacı tarafça yatırılan harçların iadesi yerine, yargılama giderlerine dahil edilmek suretiyle, davalı idare aleyhine harca hükmedilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle HUMK’nun 428.maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, taraflara karşılıklı olarak Avukatlık Asgari Ücret Tarifesi gereğince 990,00-TL vekalet ücretinin davalıdan alınarak davacıya, 990,00-TL vekalet ücretinin de davacıdan alınarak davalıya verilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 12.03.2013 gününde oybirliğiyle karar verildi.
