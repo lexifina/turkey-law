@@ -1,0 +1,7 @@
+9. Hukuk Dairesi 2010/48433 E. , 2013/8670 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA :Taraflar arasındaki, kıdem tazminatı, ihbar tazminatı, fazla mesai, yıllık izin, genel tatil, prim alacağının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi taraflar avukatlarınca istenilmesi ve davalı avukatıncada duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 12.03.2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı Asil ... adına Avukat ... ile karşı taraf adına Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan davalı asil ile taraf avukatlarının sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, iki tarafın yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, davacı yararına takdir edilen 990.00 TL.duruşma avukatlık parasının davalıya, aşağıda yazılı temyiz giderinin 7.15 TL.sinin davacıya arta kalanın davalıya yükletilmesine, 12.03.2013 gününde oybirliğiyle karar verildi.
