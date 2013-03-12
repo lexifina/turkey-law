@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2012/27631 E. , 2013/6120 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalıdan 8.11.2010 tarihli araç satış sözleşmesi ile 2.el ... ... marka bir araç satın aldığını, aracı servise götürdüğünde daha önce bir kaza geçirip pert olduğunu öğrendiğini, araç satılırken bu durumun kendisine söylenmediğini ve aracı normal fiyatından satın aldığını, fazlaya ilişkin hakları saklı kalmak kaydıyla 8.500,00 TL değer kaybının davalıdan tahsilini istemiştir.
+Davalı, davanın reddini savunmuşlardır.
+Mahkemece, davanın kısmen kabulü ile 6.000,00 TL alacağın davalıdan alınarak davacıya verilmesine karar verilmiş, verilen karar davalı tarafından temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1.maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2.maddesinde "Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar." hükmüne yer verilmiştir. Yasanın 3.maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Somut olayda uyuşmazlık 2.el araç satışından kaynaklanmakta olup davacının 4077 sayılı yasa kapsamında tüketici olmadığı anlaşılmaktadır. Bu duruma göre uyuşmazlığın çözümü genel mahkemelerin görevi içerisindedir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Mahkemece, davaya genel mahkeme sıfatıyla bakılıp karar verilmesi gerekirken, tüketici mahkemesi sıfatıyla işin esasına girilerek hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+2-Bozma nedenine göre davalının diğer temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan kararın BOZULMASINA, ikinci bentte açıklanan nedenle davalının temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan 90.00 TL temyiz harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 12.3.2013 gününde oybirliğiyle karar verildi.
