@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/13415 E. , 2013/2599 K.
+
+"İçtihat Metni"
+Hürriyeti tahdit ve 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanuna muhalefet etme suçlarından hükümlü ... hakkında 5237 sayılı TCK.nın uygulanıp uygulanamayacağı ile ilgili olarak Aydın 2. Ağır Ceza Mahkemesinden verilen 18.01.2010 gün ve 2009/329 Esas, 2010/6 sayılı Kararların süresi içinde Yargıtayca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle hükümlü hakkında 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanuna Muhalefet etme suçundan uyarlama yapılarak cezasının yeniden belirlenmesine dair karar ile hürriyeti tahdit suçundan 5237 sayılı TCK lehe kabul edilip buna göre hükümlünün cezasının yeniden belirlenmesine dair karar usul ve kanuna uygun olduğundan yerinde görülmeyen hükümlü müdafiin temyiz itirazlarının reddiyle kararların ONANMASINA, 12.03.2013 tarihinde oybirliğiyle karar verildi.
