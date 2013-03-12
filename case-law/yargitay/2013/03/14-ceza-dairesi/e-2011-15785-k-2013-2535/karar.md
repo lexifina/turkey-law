@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/15785 E. , 2013/2535 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan sanıklar ..., ..., ..., ..., ... ve ...'ın yapılan yargılamaları sonunda; 5237 sayılı TCK hükümlerinin lehe olduğu kabul edilerek kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair Kütahya 1. Ağır Ceza Mahkemesinden verilen 15.09.2009 gün ve 2001/35 Esas, 2009/207 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Müştekinin “...” olan adının gerekçeli kararda “...” olarak gösterilmiş olması mahallinde düzeltilebilir yazım hatası kabul edilmiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 12.03.2013 tarihinde oybirliğiyle karar verildi.
