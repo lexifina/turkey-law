@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/2069 E. , 2013/2597 K.
+
+"İçtihat Metni"
+Aralarında resmî evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanıklar ... ve ...'nın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Akyazı Sulh Ceza Mahkemesinden verilen 15.06.2010 gün ve 2010/7 Esas, 2010/449 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+21.07.2004 günlü Resmî Gazete'de yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 3/B maddesi ile değişik 1412 sayılı CMUK.nın 305/1-3. maddesi gereğince 2.000,00 TL'ye kadar olan para cezaları kesin nitelikte olup, aralarında resmî evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan verilen tür ve miktarı itibarıyla kesin olan ceza hükümlerinin temyizi mümkün bulunmadığından, sanıkların temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 12.03.2013 tarihinde oybirliğiyle karar verildi.
