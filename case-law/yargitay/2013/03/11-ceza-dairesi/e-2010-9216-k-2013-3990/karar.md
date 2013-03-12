@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2010/9216 E. , 2013/3990 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, suç eşyasını satın almak
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılmasına yer olmadığına,
+
+I-Sanığın 'suç eşyasını satın almak' suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Tekerrüre esas sabıkası bulunan sanık hakkında, 5237 TCK 'nun 58/7. maddesi gereğince mükerrirler hakkındaki infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmemesi isabetsizliği aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı ve azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, hükmün açıklanmasının geri bırakılmama nedenleri gösterilmiş, incelenen dosyaya göre verilen hükümde eleştirilen husus dışında bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II-Sanığın 'resmi belgede sahtecilik' suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesine gelince;
+Tekerrüre esas sabıkası bulunan sanık hakkında, 5237 TCK 'nun 58/7. maddesi gereğince mükerrirler hakkındaki infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmemesi isabetsizliği aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1-Aynı araca ait suça konu sahte plaka ve motorlu araç trafik- tescil belgelerini farklı zamanlarda düzenleyip kullandığına ilişkin delil bulunmayan sanık hakkında 5237 sayılı TCK'nun 43/1. maddesinde 'değişik zamanlarda' denilmesi karşısında aynı anda birden fazla sahte belgenin ele geçmesi nedeniyle zincirleme suç hükümlerinin uygulanamayacağı gözetilmeden yazılı şekilde hüküm kurulması,
+2-Suça konu sahte plakalar ile motorlu araç trafik ve tescil belgelerinin dosyada delil olarak saklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, resmi belgede sahtecilik suçundan kurulan hüküm fıkrasından zincirleme suça ilişkin 43. maddenin uygulandığı 1-b bendinin çıkartılarak netice cezanın 2 yıl hapis olarak belirlenmesi ve hüküm fıkrasına 'suça konu sahte plakalar ile motorlu araç trafik ve tescil belgelerinin dosyada delil olarak saklanmasına' ibaresinin eklenmesi suretiyle eleştirilen husus dışında sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12.03.2013 gününde oybirliğiyle karar verildi.
