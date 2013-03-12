@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/2458 E. , 2013/4784 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi’nce verilen 08.06.2010 gün ve 2009/312-2010/144 sayılı kararı onayan Daire’nin 22.....2012 gün ve 2011/10168-2012/16770 sayılı kararı aleyhinde dahili davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01.01.2012 tarihinden sonra karar düzeltme sınırı ....300 TL'ye yükseltilmiştir. 22.....2012 tarihinde temyiz incelemesi yapılan davada, mahkemece, davanın kısmne kabulü ile davacı ... için 905,47 TL, davacı Yusuf için 4.270,97 TL destekten yoksun kalma tazminatın, davacı ... için ....500,00 TL, davacı Yusuf için 1.500,00 TL manevi tazminatın davalılardan ve dahili davalıldan tahsiline karar verilmiştir. Karar düzeltme istemine konu miktar, ....300 TL'nın altında olup, dahili davalı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dahili davalı vekilinin karar düzeltme dilekçesinin miktar yönünden REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 12.03.2013 tarihinde oybirliğiyle karar verildi.
