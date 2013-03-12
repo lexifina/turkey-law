@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2012/5360 E. , 2013/1768 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi (Üsküdar 1. Sulh Ceza Mahkemesi)
+SUÇ : Özel işaret ve kıyafetleri usulsüz kullanma, 6136 sayılı Kanuna muhalefet etme
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın yokluğunda verilen kararın, tebliğ amacı ile duruşmada beyan ettiği adresine tebliğe çıkartıldığı, bila tebliğ iadesi üzerine 7201 sayılı Tebligat Kanununun 35. maddesi uyarınca sanığın bilinen en son adresine tebligat çıkartılarak 28/04/2005 tarihinde tebliğin yapıldığı ve kararın 05/05/2008 tarihinde kesinleştirilerek infaza verilmesi sonrasında, sanığın 16/02/2009 tarihli dilekçesi ile karar tarihinde Kara Kuvvetleri Komutanlığı ... Kolordu ... Askeri Ceza ve Tutukevinde bulunduğunu, kararın kendisine tebliğ edilmediğini belirterek mağduriyetinin giderilmesini talep etmesi üzerine, mahkemece ... İlamat ve İnfaz Bürosu'na yazılan 10/06/2009 tarihli müzekkere ile infaz evraklarının işlemsiz iadesi istenerek dosyanın temyiz incelemesi yapılması amacıyla Dairemize gönderildiği anlaşılmış ise de; Kara Kuvvetleri Komutanlığı ... Kolordu ... Askeri Ceza ve Tutukevi Müdürlüğünün 04/05/2009 tarihli cevabi yazılarından sanığın tebligatın yapıldığı 25/04/2008 tarihinde söz konusu cezaevinde bulunmadığının bildirildiği, yokluğunda verilen ve mahkemeye bildirdiği en son adresine 7201 sayılı Tebligat Kanununun 35. maddesi uyarınca 25/04/2008 günü tebliğ edilen hükmü, yasal süre geçtikten sonra 16/02/2009 tarihinde temyiz ettiği anlaşıldığından ve eski hale getirme nedenleri de yerinde görülmediğinden sanığın temyiz isteminin CMUK'nın 317. maddesi gereğince REDDİNE, 12/03/2013 tarihinde oybirliğiyle karar verildi.
