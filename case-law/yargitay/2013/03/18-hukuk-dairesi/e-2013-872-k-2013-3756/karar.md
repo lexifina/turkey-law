@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/872 E. , 2013/3756 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Dava dilekçesinde, muarazanın men'i ile davalı kooperatif uhdesinde bulunan site işletme yönetimi ile ilgili tüm evrak, belge, bilgi, demirbaş ile toplanan ve davalı kooperatif kasa ve banka hesaplarında bulunan tüm aidat paralarının iadesi ve zeminaltı otopark işletme sözleşmesinin feshine ve davacı kooperatife aynen iadesine karar verilmesi istenilmiştir. Mahkemece görevsizlik nedeni ile dava dilekçesinin reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava, birden fazla parsel üzerinde kurulu ve Kat Mülkiyeti Yasası hükümleri gereğince toplu yapı yönetimine geçilmemiş sitede, yönetime ait defterlerin ve aidat paralarının davacı yeni yönetime teslimine, otopark işletme sözleşmesinin feshine karar verilmesi istemine ilişkin olduğundan; mahkemece, davaya genel hükümler çerçevesinde asliye hukuk mahkemesinde bakılmak üzere görevsizlik kararı verilmesi gerekirken, Kat Mülkiyeti Yasası hükümlerinden kaynaklandığı gerekçesiyle sulh hukuk mahkemesinde bakılmak üzere görevsizlik kararı verilmesi doğru değil ise de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm fıkrasının 2. satırında yer alan "...Sulh Hukuk Mahkemelerine gönderilmesine" ibaresinin metinden çıkartılarak yerine "... Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine" ibaresinin yazılmak suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 12.03.2013 gününde oybirliğiyle karar verildi.
