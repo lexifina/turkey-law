@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2011/12185 E. , 2013/5091 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 2565 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülüğüne
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+İddianamedeki sevk ve nitelendirmeye, hükmün konusuna ve Yargıtay Kanununun 14.maddesi ile Yargıtay Büyük Genel Kurulunun 09.02.2012 tarih ve 2012/1 sayılı kararına göre temyiz inceleme görevi Yargıtay Yüksek 9.Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın anılan daireye sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.03.2013 günü oybirliğiyle karar verildi.
