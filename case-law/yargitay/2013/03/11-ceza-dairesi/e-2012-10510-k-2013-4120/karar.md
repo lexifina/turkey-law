@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/10510 E. , 2013/4120 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 765 sayılı TCK'nun 342/1, 80, 59/2. maddeleri uyarınca 1 yıl 11 ay 10 gün hapis cezası
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Suça konu üç adet bononun sanık tarafından alışveriş karşılığında aynı anda ...'a verilmesinden ibaret olayda, suç tarihinde yürürlükte bulunan 765 Sayılı TCK.nun 80.maddesinin koşulları oluşmakta ise de, farklı bir düzenleme getiren 5237 Sayılı TCK.nun 43. maddesinin uygulanabilmesi için “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” gerektiği, aksi halde suçun, aynı anda bir kişiye karşı birden fazla işlenmesi halinde teselsülün gerçekleşmediğinin kabulü gerektiği gözetilmeden 5237 sayılı Yasa yerine, 765 sayılı Yasa uygulanarak yazılı şekilde fazla ceza tayini,
+Yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 Sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı Yasanın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından 765 ve 647 sayılı Yasanın uygulanmasına ilişkin ibareler ile zincirleme suç nedeniyle artırım yapılmasına dair 2. bendin çıkartılarak, "765 sayılı Yasanın 342/1." maddesi yerine "5237 sayılı Yasanın 204/1." ve "765 sayılı Yasanın 59/2. maddesi yerine, "5237 sayılı Yasanın 62/1." ibarelerinin eklenip sonuç hapis cezasının 1 yıl 8 aya indirilip, 647 sayılı Yasanın 6. maddesinin yerine de, "5237 sayılı Yasanın 51." ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.03.2013 gününde oybirliğiyle karar verildi.
