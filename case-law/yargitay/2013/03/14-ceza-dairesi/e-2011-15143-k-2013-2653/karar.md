@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/15143 E. , 2013/2653 K.
+
+"İçtihat Metni"Tehdit (mağdureler ... ve ...'e karşı ikişer kez), 6136 sayılı Ateşli Silahlar ve Bıçaklar İle Diğer Aletler Hakkında Kanuna muhalefet suçlarından sanık ...'ın yapılan yargılaması sonunda; mağdure ...'a yönelik tehdit eylemi kişiyi hürriyetinden yoksun kılma kabul edilerek her üç suçtan mahkûmiyetine dair Eskişehir 3. Asliye Ceza Mahkemesinden verilen 26.09.2007 gün ve 2006/130 Esas, 2007/624 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazlarının reddine;
+Ancak;
+Mahkemece nihai hükmün kurulduğu 26.09.2007 tarihli duruşmada hazır bulunan sanık müdafiin esasa ilişkin son savunmasında sanık hakkında lehe olan tüm hükümlerin uygulanmasını talep etmesine karşın mahkemece mahkûmiyet hükümleri kurulurken lehe hükümlerin uygulanıp uygulanmayacağının tartışmasız bırakılması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 13.03.2013 tarihinde oybirliğiyle karar verildi.
