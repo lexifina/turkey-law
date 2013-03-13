@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/2655 E. , 2013/4437 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, davacı alacaklı tarafından, davalı borçlu hakkında, kira alacağının tahsili için tahliye istekli olarak başlatılan icra takibine vaki itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece, davanın kısmen kabulüne, itirazın kaldırılmasına ve tahliyeye karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Davacı alacaklı vekili tarafından, davalı borçlular aleyhine, 09.04.2012 tarihinde haciz ve tahliye istekli olarak yapılan icra takibinde, 01.03.2012 başlangıç tarihli ve 1 yıl süreli kira sözleşmesine dayanılarak, aylık 850,00-TL den olmak üzere, ödenmeyen 2012 nisan ayı kira bedeli ile 2013 şubat ayına kadar muaccel olan kira alacağının tahsili ve kiralananın tahliyesi istenmiştir. Ödeme emri borçlu kiracıya 17.5.2012 tarihinde, borçlu kefile ise 7.5.2012 tarihinde tebliğ edilmiştir. Borçlular vekili 2.5.2012 tarihinde borca itiraz etmiştir.
+İcra takibi ile borca itiraz üzerine icra mahkemesinde açılan itirazın kaldırılması davası, birbirini tamamlayan ve bütünlük arz eden takip hukuku işlemleridir. Tebligat Kanunu'nun 11.maddesine göre, vekille takip edilen işlerde tebligatın vekile yapılması zorunludur. Ödeme emrinin borçlulara tebliği üzerine borca itiraz, borçlular vekili tarafından yapılmıştır. Bu durumda, dava dilekçesinin vekile tebliğ edilerek, usulüne uygun olarak taraf teşkili sağlandıktan sonra işin esasının incelenmesi gerekirken, asillere tebligat yapılmak suretiyle, taraf teşkili sağlanmadan, davalı borçluların savunma hakkı kısıtlanmak suretiyle karar verilmesi usul ve kanuna aykırıdır.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 13.03.2013 tarihinde oybirliğiyle karar verildi.
