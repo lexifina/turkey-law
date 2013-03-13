@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2012/32801 E. , 2013/9107 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Adana 5. İcra Hukuk Mahkemesi
+TARİHİ : 13/11/2012
+NUMARASI : 2012/406-2012/710
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+6100 Sayılı HMK'nun 294. maddesi gereğince hükmün tefhimi, her halde hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur. Aynı kanunun 297/2. maddesine göre hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.
+Yine aynı Kanunun 298/2. maddesinde; gerekçeli kararın tefhim edilen hüküm sonucuna aykırı olamayacağı düzenlenmiştir. Esasen kısa kararı yazıp tefhim etmekle davadan elini çekmiş olan hakimin artık bu kararını değiştirmesine yasal olanak da yoktur. Kısa kararla gerekçeli kararın birbirinden farklı olması, yargılamanın aleniyeti ve kararların alenen tefhim olunmasına ilişkin Anayasanın 141.maddesi ile HMK'nun yukarıda değinilen emredici nitelikteki maddelerine de aykırı bir durum yaratır. Ayrıca bu husus kamu düzeni ile ilgili olup, re'sen gözetilmesi yasa ile hakime yüklenmiş bir görevdir.
+Somut olayda; imzaya itirazın kabulünün ardından, para cezasına ilişkin olarak “10.000,00 TL para cezasının davalıdan tahsiline” şeklinde karar verilmesine karşın, gerekçeli kararda para cezasına ilişkin olarak “10.000,00 TL'nin %10'u oranında para cezasının davalıdan tahsiline” karar verilerek kısa karar ile gerekçeli karar arasında çelişki meydana getirilmiştir. 10.4.1992 tarih ve 1991/7 esas, 1992/4 karar sayılı Yargıtay İçtihadı Birleştirme Kararına göre kısa kararla gerekçeli kararın çelişkili olması bozma nedeni olup, bu durumda mahkemece, anılan İçtihadı Birleştirme Kararında da belirtildiği gibi, bozmadan önce verilen kararla bağlı olmaksızın aradaki çelişkiyi giderecek şekilde yeniden karar verilebilmesi için hükmün bozulması gerekmiştir.
+SONUÇ : Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca re'sen (BOZULMASINA), bozma nedenine göre alacaklının temyiz itirazlarının şimdilik incelenmesine yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13/03/2013 gününde oybirliğiyle karar verildi.
