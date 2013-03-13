@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1346 E. , 2013/1822 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 2. Ağır Ceza Mahkemesiyle ... 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 14. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 2. Ağır Ceza Mahkemesinin 12/07/2012 gün ve 2012/335 E. 2012/186 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2013 tarihinde oybirliğiyle karar verildi.
