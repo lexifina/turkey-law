@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/15005 E. , 2013/2601 K.
+
+"İçtihat Metni"Aile hukukundan kaynaklanan yükümlülüğün ihlali suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan beraatine ve şikâyetten vazgeçme nedeniyle kamu davasının düşürülmesine dair Sarıoğlan Sulh Ceza Mahkemesinden verilen 12.05.2011 gün ve 2010/113 Esas, 2011/109 Karar sayılı hükmün Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının hükmün CMUK.nın 310. maddesine göre kanuni bir aylık süreden sonra 14.06.2011 havale tarihli dilekçeyle temyiz ettiğinden, süresi içinde yapılmayan temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 13.03.2013 tarihinde oybirliğiyle karar verildi.
