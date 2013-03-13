@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/3364 E. , 2013/4959 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... 5. Asliye Ticaret Mahkemesi’nce verilen .../12/2012 gün ve 2012/544-2012/544 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava davalı şirketin fesih ve tasfiyesi, olmadığı takdirde şirketten çıkmaya izin ve çıkma payının ödenmesi istemlerine ilişkin olup davacı yan davalı şirketin mevcut gayrimenkullerinin .... kişilere devir ve temlikinin önlenmesi yolunda ihtiyati tedbir kararı verilmesini talep etmiş, mahkemece iş bu talep .../12/2012 tarihli kararla reddedilmiş, bilahare davacı asil aynı yoldaki tedbir talebini .../1/2013 tarihli dilekçesiyle yinelemiş olup davacı yanın da bu dilekçeye istinaden verildiğini ileri sürdüğü .../1/2013 tarihli ihtiyati tedbir talebinin reddine dair kararın temyizi talebinde bulunduğu dosya kapsamıyla anlaşılmaktadır. Ancak mahkemece gönderilen dosya fotokopileri arasında temyize konu .../1/2013 tarihli mahkeme kararı bulunmamakta olup bu yolda bir karar mevcut ise HMK' nın 393/son maddesi uyarınca bu karar ve bu kararın tebliğine ilişkin belgelerin onaylı örnekleri eklenmek ve iade edilmek üzere dava dosyasının yerel mahkemeye geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının yerel mahkemeye GERİ ÇEVRİLMESİNE, .../03/2013 tarihinde oybirliğiyle karar verildi.
