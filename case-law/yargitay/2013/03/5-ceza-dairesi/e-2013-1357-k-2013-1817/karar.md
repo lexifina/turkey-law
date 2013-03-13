@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1357 E. , 2013/1817 K.
+
+"İçtihat Metni"Özel belgede sahtecilik ve güveni kötüye kullanma suçlarından sanık ...'nün yapılan yargılanması sırasında; İstanbul 19. Ağır Ceza Mahkemesiyle İstanbul 20. Asliye Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 19. Ağır Ceza Mahkemesinin 02/10/2012 gün ve 2012/359 E. 2012/217 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2013 tarihinde oybirliğiyle karar verildi.
