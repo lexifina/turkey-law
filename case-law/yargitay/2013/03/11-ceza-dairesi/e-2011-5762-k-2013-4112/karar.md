@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/5762 E. , 2013/4112 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+Sanık hakkında defter ve belgeleri ibraz etmeme suçu nedeniyle açılan davada, sanığın savunmasında suça konu 2002 ve 2003 takvim yıllarına ait defterlerin Kadıköy 1. Asliye Ticaret Mahkemesinde bulunduğunu belirtmiş ise de Vergi Suç raporu ekindeki mahkemenin cevabında defterlerin incelendikten sonra iade edildiğini bildirilmesi, 2004 takvim yılına ait defterlerle ilgili olarak bir bilgiye yer verilmemesi ve benzer suçtan aynı mahkemenin 2007/354 esas sayılı dosyasıyla yargılandığını savunması karşısında; öncelikle anılan dava dosyasının celp edilerek, derdest olması halinde davaların mükerrer olup olmadığının belirlenmesi ve denetime olanak sağlanması bakımından ilgili dava dosyasının aslı ya da onaylı sureti dosyaya getirtilip mükerrer dava olup olmadığı değerlendirilerek mükerrer olmadığının anlaşılması halinde defter ve belgelerin ibrazlarından kaçınılması ve 213 sayılı Vergi Usul Kanununun 13. maddesinde gösterilen mücbir sebeplere veya kastı kaldıran diğer nedenlere dayanmadan defter ve belgeleri ibraz etmeyerek gizlemesi nedeniyle sübuta eren suçtan mahkumiyetine karar verilmesi gerektiği gözetilmeden, yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 13.03.2013 gününde oybirliğiyle karar verildi.
