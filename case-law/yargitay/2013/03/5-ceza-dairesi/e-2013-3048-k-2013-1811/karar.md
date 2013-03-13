@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/3048 E. , 2013/1811 K.
+
+"İçtihat Metni"İhtiyati tedbir kararına muhalefet suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Ayvalık Asliye Hukuk Mahkemesiyle Ayvalık Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ayvalık Asliye Hukuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ayvalık Sulh Ceza Mahkemesinin 09/05/2012 gün ve 2011/890 Esas 2012/445 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2013 tarihinde oybirliğiyle karar verildi.
