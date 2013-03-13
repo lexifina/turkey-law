@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1334 E. , 2013/1832 K.
+
+"İçtihat Metni"Güveni kötüye kullanmak, sahtecilik ve dolandırıcılık suçlarından sanık ...'ın yapılan yargılanması sırasında; ... 16. Ağır Ceza Mahkemesiyle Büyükçekmece 1. Asliye Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 16. Ağır Ceza Mahkemesinin 08/10/2012 gün ve 2012/248 Esas, 2012/57 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2013 tarihinde oybirliğiyle karar verildi.
