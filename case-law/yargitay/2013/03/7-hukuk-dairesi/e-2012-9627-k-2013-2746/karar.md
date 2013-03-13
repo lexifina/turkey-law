@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2012/9627 E. , 2013/2746 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Mahkemece bozma kararına uyulmuştur. Kural olarak bozma kararına uyulmakla orada belirtilen biçimde işlem yapılması yolunda lehine bozma yapılan taraf yararına kazanılmış hak aynı doğrultuda işlem yapılması yolunda yerel mahkeme için zorunluluk doğar. Öte yandan bozma dışında kalan yönler ise kesinleşir. Mahkemece bozma kararına uyulduğu halde gerekleri tam olarak yerine getirilmemiştir. Harç ve diğer giderlerin davalıdan alınmasına karar verildiği halde, kendisini vekil ile temsil ettiren davalı yararına vekâlet ücretine hükmedilmemiştir.
+O halde hükmüne uyulan bozma kararı çerçevesinde araştırma, soruşturma ve uygulama yapılmalı, bundan sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna uygun bir karar verilmelidir. Mahkemece bozma kararına uyulduğu halde gerekleri tümü ile yerine getirilmeden yazılı şekilde hüküm kurulması isabetsiz olduğu gibi, hakkında açılmış bir dava bulunmadığı halde ...’in adının karar başlığında gösterilmiş olması dahi isabetsiz, davacı ...’ın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde davacıya iadesine, 13.03.2013 gününde oybirliği ile karar verildi.
