@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1327 E. , 2013/1815 K.
+
+"İçtihat Metni"Dolandırıcılık ve özel belgede sahtecilik suçlarından sanık ...'in yapılan yargılanması sırasında; ... Ağır Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 26/04/2012 gün ve 2011/212 E. 2012/322 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2013 tarihinde oybirliğiyle karar verildi.
