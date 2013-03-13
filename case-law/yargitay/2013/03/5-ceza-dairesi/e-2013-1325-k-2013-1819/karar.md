@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1325 E. , 2013/1819 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Ankara 5. Asliye Ceza Mahkemesiyle Ankara 5. Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 5. Asliye Ceza Mahkemesinin 18/06/2012 gün ve 2012/923 Esas, 2012/911 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2013 tarihinde oybirliğiyle karar verildi.
