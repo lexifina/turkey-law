@@ -1,0 +1,7 @@
+3. Ceza Dairesi 2012/38075 E. , 2013/10359 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+
+Dairemizin 22.05.2012 tarih ve 2010/10925 esas, 2012/20733 karar sayılı bozma kararına karşı Yargıtay Cumhuriyet Başsavcılığı tarafından 13.08.2012 tarih 2009/3-155218 sayılı itiraznamesi ile; sanığın kasten yaralama suçundan verilen hükmün bozulmasına karar verildiği ancak 6136 sayılı kanuna muhalefet suçu ile ilgili her hangi bir hüküm verilmediğinden yeniden incelenerek hükmün onanması talebiyle dosyanın dairemize gönderilmesinden sonra dairemizin 10.10.2012 tarih ve 2012/28745-33937 sayılı kararı ile “itirazın kabulüne, önceki karara ek olarak 6136 sayılı Kanuna muhalefet suçu yönünden hükmün onanmasına” karar verildiği ancak ilamın (2). bentinde “dairemizin 22.05.2012 tarih ve 2010/10925 esas, 2012/20733 sayılı kararına ek olarak” cümlesinin yazılması gerekirken sehven ilgisi olmayan esas-karar numaralarının yazıldığı anlaşılmakla;
+Yargıtay Cumhuriyet Başsavcılığının 2009/155218 sayılı yazısı ile 5320 sayılı Kanunun 8/1. maddesi uyarınca yazıma ilişkin maddi hatanın düzeltilmesine ilişkin talebi yerinde görüldüğünden 10.10.2012 tarih ve 2012/28745 esas sayılı kararın 2. satırına “22.05.2012 tarih ve 2010/10925 esas, 2012/20733 sayılı kararın” ibaresi eklenmesi suretiyle dairemiz kararının DÜZELTİLMESİNE, 13.03.2013 gününde oy birliğiyle karar verildi.
