@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1692 E. , 2013/1836 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ...'nın yapılan yargılanması sırasında; Denizli 1. Ağır Ceza Mahkemesiyle, Denizli 8. Asliye Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 1. Ağır Ceza Mahkemesinin 15/10/2012 gün ve 2012/234 Esas, 2012/252 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2013 tarihinde oybirliğiyle karar verildi.
