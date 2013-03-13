@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1662 E. , 2013/1831 K.
+
+"İçtihat Metni"Hırsızlık, mala zarar verme, konut dokunulmazlığını ihlal etme ve dolandırıcılık suçlarından sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Büyükçekmece 1. Asliye Ceza Mahkemesiyle, ... 16. Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 16. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Büyükçekmece 1. Asliye Ceza Mahkemesinin 06/02/2012 gün ve 2010/850 Esas, 2012/243 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2013 tarihinde oybirliğiyle karar verildi.
