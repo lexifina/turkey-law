@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/14630 E. , 2013/2602 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçuna sürüklenen çocuk ...'ın yapılan yargılaması sonunda; atılı suçtan beraatine dair Konya 1. Çocuk Mahkemesinden verilen 09.05.2011 gün ve 2010/802 Esas, 2011/307 Karar sayılı hükmün ve 08.06.2011 gün ve aynı sayılı temyiz isteminin reddine dair Ek Kararın Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü;
+23.02.2011 tarihinde beyanı alınan ve 16 yaşı içerisinde bulunan mağdurenin sanıktan şikâyetçi olmadığını ve kamu davasına katılmak istemediğini beyan ettiği anlaşılmakla hükmü temyiz ... bulunmayan mağdure vekilinin temyiz itirazlarının reddiyle usul ve kanuna uygun olan temyiz isteminin reddine dair Ek Kararın ONANMASINA, 13.03.2013 tarihinde oybirliğiyle karar verildi.
