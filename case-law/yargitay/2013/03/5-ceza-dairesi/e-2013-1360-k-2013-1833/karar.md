@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1360 E. , 2013/1833 K.
+
+"İçtihat Metni"Elektrik hırsızlığı suçundan sanık ...'nın yapılan yargılanması sırasında; İstanbul 31. Asliye Ceza Mahkemesiyle Büyükçekmece 3. Asliye Ceza Mahkemesi arasındaki olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 31. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Büyükçekmece 3. Asliye Ceza Mahkemesinin 16/12/2011 gün ve 2011/342 Esas, 2011/1863 Karar sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2013 tarihinde oybirliğiyle karar verildi.
