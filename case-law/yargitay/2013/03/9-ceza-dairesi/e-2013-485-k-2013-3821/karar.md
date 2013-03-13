@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2013/485 E. , 2013/3821 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Başkalarına ait kimlik veya kimlik bilgilerini kullanma
+Hüküm : TCK'nın 268. maddesi yollamasıyla TCK'nın 267/1, 62, 53/1, 58/6. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirinin ne şekilde uygulanacağı, süresi ve bu konuda karar verecek mercii, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanunun 108. maddesinde düzenlenmiş olup aynı maddenin 5. fıkrası ile de tekerrür dolayısıyla belirlenen denetim süresinde koşullu salıverilmeye ilişkin hükümlerin uygulanacağı hükme bağlanmıştır. Bu nedenlerle denetimli serbestlik süresinin infaz aşamasında 5275 sayılı Kanun hükümleri uyarınca tayin ve tespiti gerektiği gözetilmeden, infazı kısıtlar biçimde "1 yıl süre ile" denetimli serbestlik tedbiri uygulanmasına ve denetim süresinde sanığa rehberlik edecek bir sosyal hizmet uzmanı görevlendirilmesine karar verilmesi,
+Kanuna aykırı olup hükmün bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan hüküm fıkrasının TCK'nın 58. maddesinin uygulanması ile ilgili bölümünden “ Cezanın infazının tamamlanmasından sonra başlamak ve 1 yıl denetim süresi belirlenmesine, denetim süresinde sanığa rehberlik edecek bir sosyal
+hizmet uzmanı görevlendirilmesine, sosyal hizmet uzmanının 3 aylık sürelerle rapor düzenleyerek Mahkememize ibraz etmesine, sanığa denetim süresi içerisinde herhangi bir yükümlülük yüklenmesine yer olmadığına” ibaresinin çıkartılarak yerine “Tekerrüre esas teşkil eden sabıkası nedeniyle sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nın 58/6. maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra başlamak üzere sanık hakkında denetimli serbestlik tedbiri uygulanmasına” ibaresinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.03.2013 tarihinde oybirliğiyle karar verildi.
