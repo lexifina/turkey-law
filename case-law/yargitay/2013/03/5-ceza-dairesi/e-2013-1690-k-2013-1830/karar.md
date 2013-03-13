@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1690 E. , 2013/1830 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasında itiraz eden ... İnş.Müh.Kum.Çak.San. Tic.Ltd.Şti'nin itirazının incelenmesi sırasında; Dinar Sulh Ceza Mahkemesiyle, Sandıklı Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, idari para cezasına konu olayın niteliğine ve Dinar Sulh Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Sandıklı Sulh Ceza Mahkemesinin 27/02/2012 gün ve 2012/3 D. İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2013 tarihinde oybirliğiyle karar verildi.
