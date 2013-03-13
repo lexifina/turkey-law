@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2013/56 E. , 2013/6242 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat, alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca duruşmalı olarak temyiz edilmiş ise de duruşma pulu alındığına dair bilgi ve belge olmadığınan bu isteğin reddiyle incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, ... Noterli'ğinin 15.06.2005 tarihli araç satış sözleşmesiyle ... marka aracı davalıdan 34.562,00 TL ya satın aldığını, aracı ... Trafik Tescil Müdürlüğü kayıtlarına güvenerek satın aldığı halde, sahte belgeler kullanılmak suretiyle tescil işlemlerinin yaptırıldığı gerekçesiyle emniyet birimlerince araca el konulduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL maddi kaybının dava tarihinden itibaren işleyecek TC Merkez Bankası Reeskont işlemlerinde uygulanacak faizi ile davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, taleple bağlı kalınarak davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2-Davacı, davalıdan satın adlığı aracın emniyet görevlilerince el konulması nedeniyle zarara uğradığını ileri sürerek şimdilik 10.000,00 TL nın tahsili için eldeki davayı açmıştır. Davacı ile davalı arasında Borçlar Kanununun 189. ve devamı maddelerinde düzenlenen zapta karşı tekeffül hükümleri uygulanmalıdır. Borçlar Kanununun 192. maddesi uyarınca aracın tamamen zaptolunması halinde satım münfesih addolunur ve alıcı satıcıdan bu madde uyarınca belirtilen taleplerde bulunabilir. Aracın halen davacının elinde olup olmadığı, başka bir deyişle aracın zaptolunup olunmadığı anlaşılamamaktadır. Mahkemece, öncelikle aracın zaptedilip edilmediği, davacının elinde olup olmadığı araştırılmalı, zaptedildiğinin anlaşılması halinde Borçlar Kanununun az yukarıda belirtilen maddeleri gözetilerek satımın feshi ile bilirkişi marifetiyle alacağın belirlenerek davacı talebi ile bağlı kalınmak suretiyle karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle davalının diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenle temyiz olunan kararın davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 13.03.2013 gününde oybirliğiyle karar verildi.
