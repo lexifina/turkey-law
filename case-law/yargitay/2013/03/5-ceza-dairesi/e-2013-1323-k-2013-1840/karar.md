@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1323 E. , 2013/1840 K.
+
+"İçtihat Metni"İdari para cezasına itiraz davasında itiraz eden ...'in itirazının incelenmesi sırasında; ... 5. Sulh Ceza Mahkemesiyle, İstanbul 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, idari para cezasına konu olayın niteliğine ve ... 5. Sulh Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 3. Sulh Ceza Mahkemesinin 31/10/2011 gün ve 2011/807 D. İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2013 tarihinde oybirliğiyle karar verildi.
