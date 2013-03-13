@@ -1,0 +1,15 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/11640 E. , 2013/4432 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tazminat
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tazminat davasına dair karar, davalılar ve davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, hor kullanma tazminatı, eski hale getirme bedeli ve tamirat süresince yoksun kalınan kiranın kaybı istemlerine ilişkindir. Mahkemece, davacının hor kullanma tazminatı ve tamirat süresince yoksun kalınan kira kaybı isteminde haklı olduğundan, eski hale getirme bedeli yönünden ise sözleşmede kiralananın eski hale getirilerek teslim edileceğine dair hüküm bulunmadığından, eski hale getirme bedeli talep edilemeyeceğinden davanın kısmen kabulü ile 2.126,00 TL'sı hor kullanma tazminatı 3000,00 TL kira kira kaybı olmak üzere toplam 5.126,00-TL'nın davalılardan tahsiline karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+1. Dosya kapsamına, toplanan delillere, bozma gereklerine uygun şekilde karar verilmiş olmasına, delillerin takdirinde de bir isabetsizlik bulunmamasına ve daha önceki bozma kararında kira sözleşmesinin sözlü olmasına rağmen yazılı olduğunun belirtilmesinin maddi hatadan kaynaklanmasına göre, davacının tüm, davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde değildir.
+2. Davalının tamirat süresince oluşacak kira kaybı nedeniyle hükmedilen tazminata yönelik temyiz itirazlarına gelince; Davacı tarafından hor kullanma tazminatı ve eski hale getirme tazminatına yönelik açılan davada mahkemece dairemiz bozma ilamı doğrultusunda davacının eski hale getirme bedelini talep edemeyeceğinden bahisle masraflardan hangilerinin hor kullanmaya hangilerinin eski hale getirilmesine yönelik olduğuna ilişkin 14.07.2011 tarihli bilirkişi raporu alınmış, bilirkişi raporunda hor kullanmadan kaynaklanan zararları ve eski hale getirme niteliğinde olan işler ile bedellerini belirledikten sonra, hor kullanmadan kaynaklanan zararlar nedeniyle kira kaybının 15 gün, eski hale getirilme işleri nedeniyle kira kaybının 5 gün olduğuna ilişkin kanaatini bildirmiştir. Mahkemece bilirkişi raporu hüküm vermeye yeterli görülerek hükme esas alınmıştır. Davalı sadece hor kullanmadan kaynaklanan zararlardan sorumlu olduğuna göre, kira kaybı yönünden de hor kullanmadan kaynaklanan zararların tamiratı süresince oluşacak kira kaybından sorumluluğuna karar verilmesi gerekir. Mahkemece tamirat süresince oluşan kira kaybının hesabında, bilirkişi raporunda, hor kullanma nedeniyle zararların giderilmesi ve kiralananın eski haline getirilmesi için gerekli süre olduğu belirtilen 20 gün üzerinden kira kaybına hükmedilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+./..
+
+SONUÇ: Yukarıda (2) No'lu bentte açıklanan nedenler ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 13/03/2013 tarihinde oybirliğiyle karar verildi.
+
+İA/AY/GBC
