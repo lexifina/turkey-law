@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/11454 E. , 2013/6147 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç :Taksirle Yaralama
+Hüküm :TCK'nın 89/1, 89/2-b, 62, 52/2-4. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Oluşa ve dosya kapsamına göre, olay günü yol verme meselesi nedeniyle sanık ile aralarında tartışma yaşanan ve sanığın, idaresindeki otomobille katılanın yanından geçerken el kol hareketleri yapması nedeniyle sanığın seyir güzergahına başka bir yoldan çıkarak sanığı beklemeye koyulan katılanın, sanığa ait aracın geldiğini görerek aracından indiği ve kaplamaya girerek sanığa durması yönünde eliyle işaret ettiği, ancak dosyada mevcut tanık beyanlarına göre sanığın aracını durdurmayarak katılana çarpmak suretiyle yoluna devam ettiği ve katılanın olay sebebiyle yaşamsal tehlike geçirecek, basit tıbbi müdahale ile giderilemeyecek, hayat fonksiyonlarına etkisi orta 3 derecede kemik kırığı oluşacak şekilde yaralanması ile sonuçlanan olayda, suçun subutu halinde eyleminin kasten yaralama suçunu oluşturup oluşturmayacağının ve delilleri değerlendirme yetkisinin 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 11. maddesi hükmüne göre Asliye Ceza Mahkemesine ait olduğu da gözetilerek, görevsizlik kararı verilmesi gerektiği gözetilmeden, suç vasfında yanılgıya düşülerek yargılamaya devamla yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanık müdafii ile katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 13.03.2013 tarihinde oybirliğiyle karar verildi.
