@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/961 E. , 2013/9247 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Muğla İcra Hukuk Mahkemesi
+TARİHİ : 08/05/2012
+NUMARASI : 2011/160-2012/130
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını/bozulmasını mutazammın 06.11.2012 tarih, 2012/22044E.-31736K. sayılı daire ilamının müddeti içinde tashihen tetkiki davalı S.E.O tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Muğla İcra Hukuk Mahkemesi'nin 08.05.2012 tarih ve 2011/160E.-2012 130K. sayılı ihalenin feshi talebinin reddine ilişkin verilen kararın temyiz incelemesi neticesinde; Dairemizce,
+1-) İhalenin feshi isteminin reddi yönünden, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının onanmasına,
+2-) Mahkemece borçlunun fesat iddiasına ilişkin olarak ihalenin feshi istemi ret edilmiş olduğundan, İİK.nun 134/2.maddesi uyarınca ihalenin feshi talebinin reddine karar verilmesi halinde mahkeme davacıyı feshi istenilen ihale bedelinin yüzde onu oranında para cezasına mahkum eder. Yasanın bu hükmü emredici nitelikte olup kamu düzenine ilişkin bulunduğundan mahkemece re’sen uygulanmalıdır. Hukuk Genel Kurulu'nun 06.10.2004 tarih ve 2004/1-433 Esas sayılı kararında da benimsendiği üzere kamu düzenine aykırılıkta aleyhe bozma ilkesi nazara alınamayacağından, mahkemece ihalenin feshi istemi reddedilen davacı aleyhine para cezasına hükmedilmesi gerekirken, bu hususun gözardı edilerek olumlu ya da olumsuz bir karar verilmemesi yasaya aykırı bulunduğundan bu nedenle bozulmasına karar verilmiş ise de, mahkemece, hüküm fıkrasının 5 nolu bendinde "12.100 TL idari para cezasının davacı N.E.Ç 'den hazine lehine tahsiline" karar verilmiş olduğu, para cezası yönünden mahkeme kararının bozulmasının maddi hataya müstenit olduğu anlaşılmakla davalının karar düzeltme talebinin kabulü gerekmiştir.
+SONUÇ : Davalı S.E. O 'nın karar düzeltme talebinin kabulü ile Dairemizin 06.11.2012 tarih ve 2012/22044E.-2012/ 31736K. sayılı onama/bozma kararının, mahkeme kararının para cezası yönünden bozulmasına dair (2) nolu bendinin kaldırılmasına, mahkeme kararının yukarıdaki nedenle para cezası yönünden de İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (ONANMASINA), 14/03/2013 gününde oybirliğiyle karar verildi.
