@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2012/18650 E. , 2013/5341 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Soruşturma evresi için tayin edilen müdafiinin görevinin soruşturma evresiyle sınırlı olup, bu görevin kamu davası açılmasıyla sona ereceği, ayrıntıları Ceza Genel Kurulunun 18.3.2008 tarih ve 9-7-56 sayılı kararında açıklandığı üzere ve kovuşturma evresinde kendisine zorunlu müdafii atandığından sanığın haberdar edilmediği durumlarda zorunlu müdafiye yapılan tefhim ve tebliğlerin kendisine bağlanan hukuki sonuçları doğurmayacağı, bu durumda zorunlu müdafii sanığın lehine gibi görünen bazı işlemleri yapmış olsa da, örneğin temyiz dilekçesi vermiş olsa dahi hükmün sanığın kendisine de tebliğ edilmesi ve sanık tarafından temyiz dilekçesi vermesi halinde temyiz isteminin kabul edilmesi gerektiği gözetildiğinde; sanığın kendisine müdafii atandığından haberi olmadığı, 12.5.2009 tarihli oturumdaki sorgusunda, “savunmasını bizzat kendisinin yapacağını belirttiği” sanığın yokluğunda verilen 7.7.2009 tarihli kararın soruşturma evresinde atanan zorunlu müdafii Av. ...’ e tebliğ edildiğinin ve adı geçen müdafii tarafından, temyiz edildiğinin anlaşılması karşısında, 7.7.2009 tarihli mahkumiyet kararının bilinen en son adresinde yöntemine uygun şekilde sanığa tebliği ile müdafiinin temyizine onayı olup olmadığını bildirmesi, bu konuda beyanda bulunmadığı takdirde temyizi reddetmiş sayılacağı hususunun tebligat belgesinde açıklanması temyize onay vermesi veya temyiz dilekçesi sunması halinde dosyasına eklendikten sonra incelenmek üzere dairemize gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 14.03.2013 tarihinde oybirliğiyle karar verildi.
