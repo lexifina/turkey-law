@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "9. Ceza Dairesi",
+  "chamber_as_listed": "9. Ceza Dairesi",
+  "esas_no": "2012/11032",
+  "karar_no": "2013/3934",
+  "decision_date": "2013-03-14",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=1143746500",
+  "source_id": "1143746500",
+  "source_sha256": "776de6970ab73d761fd215a3c4f9b69796bddc331a98a0c9eef23c75b4e86522",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:1143746500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
