@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2012/18477 E. , 2013/4707 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu Malına Zarar Verme, Geceleyin İşyeri Dokunulmazlığının İhlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanık ...'un, saat 00.05 sıralarında ... üzerinde bulunan ... ana hizmet binasının dış kapısının cam bölmesini kırarak binaya girdiği ve binanın ikinci katında emniyet güçlerince yakalandığı olayda, mahkemenin kamu malına zarar verme ve geceleyin işyeri dokunulmazlığının ihlali suçlarının oluştuğuna ilişkin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, Ancak;
+Mükerrir olan sanık hakkında 5237 sayılı TCK’nın 58/7.maddesi gereğince "mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" karar verilmesi ile yetinilmesi gerekirken, 1 yıl süreli olmak üzere denetimli serbestlik tedbirine de hükmedilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkralarında yer alan "cezanın infazından sonra takdiren ceza ve güvenlik tedbirlerinin infazı hakkındaki kanunun 108/4.maddesi gereğince 1 yıl süre ile" ibarelerinin çıkartılması suretiyle hükümlerin ayrı ayrı DÜZELTİLEREK ONANMASINA, 14.3.2013 tarihinde oybirliğiyle karar verildi.
