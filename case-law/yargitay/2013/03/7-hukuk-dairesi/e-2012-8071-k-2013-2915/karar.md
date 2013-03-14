@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/8071 E. , 2013/2915 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay’ca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 5.3.2013 günü belirlenen saatte temyiz eden davacı ... Gömlek San. Tic. A.Ş. Vekili Av. ... ve karşı taraftan davalı Gediz Elektrik Dağıtım A.Ş. Vekili Av. ... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan maddi tazminat istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre, davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin ödenen harcın mahsubu ile geriye kalan 3,15 TL harcın davacıdan alınmasına, Yargıtay duruşmasında kendisini vekille temsil ettiren davalı yararına takdir ve tespit olunan 990 TL vekalet ücretinin davacıdan alınarak karşı tarafa verilmesine, 14.03.2013 gününde oybirliği ile karar verildi.
