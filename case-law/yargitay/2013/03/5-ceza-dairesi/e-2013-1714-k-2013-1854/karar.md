@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1714 E. , 2013/1854 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Büyükçekmece 2. Asliye Ceza Mahkemesiyle İstanbul 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 8. Asliye Ceza Mahkemesinin 19/04/2012 gün ve 2012/825 E. 2012/606 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2013 tarihinde oybirliğiyle karar verildi.
