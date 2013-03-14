@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1998 E. , 2013/1876 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Çanakkale Ağır Ceza Mahkemesiyle Çanakkale 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çanakkale 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çanakkale Ağır Ceza Mahkemesinin 24/08/2010 gün ve 2010/409 E. 2010/259 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2013 tarihinde oybirliğiyle karar verildi.
