@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1727 E. , 2013/1874 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'un yapılan yargılanması sırasında; Ankara 10. Ağır Ceza Mahkemesiyle Ankara 15. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 15. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 10. Ağır Ceza Mahkemesinin 01/11/2011 gün ve 2011/317 E. 2011/360 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2013 tarihinde oybirliğiyle karar verildi.
