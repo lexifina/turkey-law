@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2013/1014 E. , 2013/4803 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Davacı, 4.7.1998-15.7.2003 tarihleri arasında davalı işveren nezdinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme, ilâmında belirtildiği şekilde davanın kısmen kabulüne karar vermiştir.
+Hükmün, davalı kurum vekili ve davalı işveren vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilinin ve davalı işveren vekilinin sair temyiz itirazlarının reddi gerekir.
+2-Mülga 506 sayılı Kanunun 60. maddesinin “G” bendinin, “Bu maddenin uygulanmasında; 18 yaşından önce Malullük, Yaşlılık ve Ölüm Sigortalarına tabi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak, bu tarihten önceki süreler için ödenen Malullük, Yaşlılık ve Ölüm Sigortaları primleri, prim ödeme gün sayılarının hesabına dahil edilir” düzenlemesi karşısında; aynı Yasanın Geçici 54. maddesi uyarınca 01.04.1981 tarihinden önce malullük, yaşlılık ve ölüm sigortalarına tescili bulunmayan davacı sigortalının; 18 yaşını ikmal ettiği tarihten önceye ilişkin tespite konu sigortalılığının bu çevrede değerlendirilmesi gereğinin hükümde belirtilmemiş olması,usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu aykırılıkların düzeltilmesi yeniden yargılamayı gerektirmediğinden hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri
+Kanunu'nun geçici 3. Maddesi gereğince halen yürürlükte bulunan 1080 sayılı Hukuk Usulü Muhakemeleri Kanununun 438’inci maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının süre tespitine ilişkin (1) numaralı bendinin devamına, “davacının 24.1.2001 tarihinde 18 yaşını ikmal etmiş olması nedeniyle, kabulüne karar verilen süreden 24.01.2001 öncesi için ödenen malüllük, yaşlılık ve ölüm sigortaları primleri, prim ödeme gün sayısının hesabına dahil edilmesine, 18 yaşın ikmal edildiği 24.01.2001 tarihinden sonraki dönemdeki çalışmanın sigortalı hizmet olarak kabulüne, sigortalılık başlangıcının 24.01.2001 olarak tespitine cümlesinin eklenmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalı şirketten alınmasına, 14.03.2013 gününde oybirliğiyle karar verildi.
