@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/29075 E. , 2013/4150 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : 765 sayılı TCK'nun 342/1, 59, 647 sayılı yasanın 6. maddeleri gereğince 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve ertelenmesine ilişkin
+
+Suça konu 05.09.2001 tarihli “sermayenin ödendiğinin tespitine ait mali müşavirlik raporu” başlığını taşıyan belgenin, kamu görevlisi tarafından görevi gereği düzenlenen belgelerden olmaması nedeniyle özel belge niteliğinde olduğu gözetilmeden resmi belge kabulü ile yazılı şekilde hüküm kurulması;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen değişen suç vasfına göre “özel belgede sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ... müdafiinin ve sanık ...'nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 14.03.2013 gününde oybirliği ile karar verildi.
