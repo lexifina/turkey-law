@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/2003 E. , 2013/1860 K.
+
+"İçtihat Metni"Ruhsatsız silah bulundurma ve öldürmeye teşebbüs suçlarından sanık ...'in yapılan yargılanması sırasında; Pozantı Asliye Ceza Mahkemesiyle Tarsus Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Tarsus Ağır Ceza Mahkemesinin itiraz üzerine verdiği 18/05/2012 gün ve 2012/1073 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Pozantı Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tarsus Ağır Ceza Mahkemesinin 18/05/2012 gün ve 2012/1073 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2013 tarihinde oybirliğiyle karar verildi.
