@@ -1,0 +1,33 @@
+14. Hukuk Dairesi 2013/1846 E. , 2013/3790 K.
+İNANÇ SÖZLEŞMESİNE DAYALI TAPU İPTALİ VE TESCİL
+İNANÇ SÖZLEŞMESİNİN İFA EDİLEBİLİRLİĞİ
+TARIM ARAZİLERİNİN İFRAZI ŞARTLARI
+İNANÇ SÖZLEŞMESİNİN ŞARTLARI VE İSPAT KÜLFETİ
+
+HUKUK MUHAKEMELERİ KANUNU (HMK) (6100) Madde 188
+
+HUKUK MUHAKEMELERİ KANUNU (HMK) (6100) Madde 202
+
+HUKUK MUHAKEMELERİ KANUNU (HMK) (6100) Madde 225
+
+TOPRAK KORUMA VE ARAZİ KULLANIMI KANUNU (5403) Madde 8
+
+"İçtihat Metni"Davacı vekili tarafından, davalı aleyhine 21.06.2010 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 29.05.2012 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+Dava, inanç sözleşmesine dayalı tapu iptali ve tescil isteğine ilişkindir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı vekili temyiz etmiştir.
+İnançlı işlemler, inananın teminat oluşturmak veya yönetilmek üzere mal varlığı kapsamındaki bir şey veya hakkını, inanılana devretmesi ve inanılanın da inanç anlaşmasındaki koşullara uygun olarak inanç konusu şeyi kullanmasını, amaç gerçekleştiğinde ise belirlenen şekilde inanana iade etmesini içeren işlemlerdir.
+İnançlı bir işlem ile inanan, sahibi olduğu bir mülkiyet veya alacak hakkını inanılana kazandırıcı bir işlemle devretmekte ancak borçlandırıcı bir sözleşme ile de onu bazı yükümlülükler altına sokmaktadır.
+İnançlı işlemin taraflarını, inanan ve inanılan oluşturur. Bir hakkı ya da nesneyi, güvendiği bir kişiye inançlı olarak devreden kimseye “inanan” adı verilir. Devredilen hak veya nesneyi, kendisine ait bir hak olarak kendi yararına, doğrudan doğruya ve dolaylı olarak kullanan kişiye de “inanılan” denir. İnananın, inanılana inançlı olarak kazandırdığı hak ya da nesne ise “inanç konusu şey” olarak nitelenir. İnançlı bir işlemde, kazandırıcı işlemin tarafları ile borç doğuran anlaşmanın tarafları aynıdır.
+İnançlı işlemde inanılan, hakkını kullanırken kararlaştırılan koşullara uymayı, amaç gerçekleşince veya süre dolunca hak veya nesneyi tekrar inanana (veya onun gösterdiği üçüncü kişiye) devretmeyi yüklenmektedir. İnançlı işlem, kazandırmayı yapan kişiye yani inanana belirli şartlar gerçekleşince, kazandırmanın iadesini isteme hakkı sağlayan bir sözleşmedir. Bu yükümlülüğün yerine getirilmemesi halinde bunun dava yoluyla hükmen yerine getirilmesi istenebilir.
+İnanç sözleşmesi, 05.02.1947 tarihli ve 20/6 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca ancak, yazılı delille kanıtlanabilir. Bu yazılı delil, tarafların getirecekleri ve onların imzalarını taşıyan bir belge olmalıdır.
+Açıklanan nitelikte bir yazılı delil bulunmasa da, yanlar arasındaki uyuşmazlığın tümünü kanıtlamaya yeterli sayılmamakla beraber bunun vukuuna delalet edecek karşı tarafın elinden çıkmış (inanılan tarafından el ile yazılmış fakat imzalanmamış olan bir senet veya mektup, daktilo veya bilgisayarla yazılmış olmakla birlikte inanılanın parafını taşıyan belge, usulüne uygun onanmamış parmak izli veya mühürlü senetler gibi) “delil başlangıcı” niteliğinde bir belge varsa 6100 sayılı HMK’nın 202. Maddesi uyarınca inanç sözleşmesi “tanık” dahil her türlü delille ispat edilebilir.
+Yazılı delil veya “delil başlangıcı” yoksa inanç sözleşmesinin ikrar (HMK m.188) yemin (HMK m.225 vd) gibi kesin delillerle de ispat edilmesi olanaklıdır. Davacının yemin deliline dayanması halinde mahkemenin davacıya bu hakkını hatırlatması gerekir.
+Bu ilkeler ışığında somut olaya gelince; dosya içerisindeki 28.02.2006 tarihli “SÖZLEŞME” başlıklı belge ile dava konusu payın satın alındığı tarihte her ikisi adına pay tescilinin mümkün olmaması sebebiyle yarısının Nalan Alpüren'e ait olduğunu kabul eden davalı adına tescil yapıldığı, yine davalı tarafından bu yerin ileride satılması halinde yarı hisseye tekabül eden satış bedelinin de davacıya ait olduğu taahhüt edilerek, sözleşmenin davacı ve davalı tarafından imzalandığı anlaşılmıştır.
+Davaya konu olayda, Dairemizin yukarıda açıklanan ilkelerinde ifade edildiği şekilde bir inanç sözleşmesinin mevcut olduğu anlaşılmaktadır. Bu inanç sözleşmesi gereğince tapu iptali ve tescile karar verilebilmesi için davacının adına tescilini istediği payın ana taşınmazdan ifrazının da mümkün olması gerekir. Ancak; 5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanununun 5578 sayılı Kanunla değişik 8. maddesi ile; Tarım arazileri, doğal özellikleri ve ülke tarımındaki önemine göre, nitelikleri mutlak tarım arazileri, özel ürün arazileri, dikili tarım arazileri ve marjinal tarım arazileri olarak sınıflandırılmış; belirlenen parsel büyüklüğünün mutlak tarım arazileri ve özel ürün arazilerinde 2 hektar, dikili tarım arazilerinde 0,5 hektar, örtü altı tarımı yapılan arazilerde 0,3 hektar ve marjinal tarım arazilerinde 2 hektardan küçük olamayacağı, tarım arazilerinin bu büyüklüklerin altında ifraz edilemeyeceği, bölünemeyeceği veya küçük parsellere ayrılamayacağı, kural olarak tarım arazilerinin, belirlenen büyüklükteki parsellerden daha küçük parçalara bölünemeyeceği, bölünemez büyüklükteki tarım arazilerinin mirasa konu olmaları ve üzerlerinde her ne şekilde gerçekleşmiş olursa olsun birlikte mülkiyetin mevcut olması durumunda, bu arazilerin ifraz edilemeyeceği, payların üçüncü şahıslara satılamayacağı, devredilemeyeceği veya rehnedilemeyeceği hüküm altına alınmıştır.
+Bu nedenle; yukarıda belirtilen bölünemez büyüklükteki tarım arazilerinde oluşmuş hisselerin üçüncü şahıslara satılması devredilmesi yasaklanmakta olup bölünemez büyüklükte ve birlikte mülkiyetin söz konusu olduğu tarım arazilerinin, paydaşlarının veya iştirakçilerinin tamamının birlikte katılımı ile üçüncü kişiye satışı yapılabilir, devredilebilir.
+Mahkemece, 28.02.2006 tarihli inanç sözleşmesine konu taşınmazın belirlenen tarımsal niteliğinin Tarım ve Köyişleri Bakanlığı İl veya İlçe Müdürlüğünden sorulup görüşü alındıktan sonra tescilin mümkün olup olmadığı belirlenerek sonucuna göre bir karar verilmesi gerekir. 28.02.2006 tarihli sözleşmeye konu payın arazinin büyüklüğü itibariyle belirlenen tarımsal niteliğine göre satışının mümkün olmadığının anlaşılması halinde tapu iptali ve tescil davasının reddi, aksi halde kabul kararı verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde iadesine, 14.03.2013 tarihinde oybirliği ile karar verildi.
