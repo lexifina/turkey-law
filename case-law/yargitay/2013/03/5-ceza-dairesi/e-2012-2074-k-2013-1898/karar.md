@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2012/2074 E. , 2013/1898 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+Yargıtay Ceza Genel Kurulunun 12/02/2008 günlü 2007/9-230 Esas ve 2008/23 sayılı Kararı uyarınca tayin olunan ceza miktarı ile istemin süresinden sonra vaki olduğu nazara alınarak sanık ... müdafiin duruşmalı inceleme talebinin REDDİYLE, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 20/09/2011 günlü 2011/5-104 Esas, 2011/183 Karar sayılı kararında belirtildiği üzere TCK'nın 53/5. maddesinin uygulanmaması kazanılmış hak niteliğinde olup aleyhe bozma yasağına konu olacağından suçun 5237 sayılı Yasanın 53/1-a maddesindeki yetkinin kötüye kullanılması suretiyle işlenmesine rağmen sanık hakkında aynı Yasanın 53/5. maddesinin uygulanmaması karşı temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Suç tarihlerinde ... Elektrik Dağıtım Müessesesi merkez ambar şefi olarak görev yapan sanık ...'in kendisine gönderilen talep fişlerine ekleme ve tahrifat yaparak koruma ve gözetiminde bulunan malzemeleri ambardan gerekenden fazla çıkarmak ve Kuruma bağlı diğer işletmelere teslim etmemek suretiyle 23.219,66 lirayı zimmetine geçirdiği sanık savunmaları, tanık beyanları, bilirkişi raporu ve tüm dosya kapsamından anlaşılmakla, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 16/12/2008 gün ve 2008/146-235 sayılı Kararına göre mağdurun belli olması ve maddi menfaatin suçun mağduruna iade edilebileceği durumlarda, 5237 sayılı TCK'nın 55/2. maddesi uyarınca zimmetin maddi konusunu oluşturan değerlerin karşılığının müsaderesine karar verilemeyeceğinin gözetilmemesi,
+Kanuna aykırı ve sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihetin yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki "Sanık ...’in zimmetine geçirdiği 23.219,00 TL 'nin TCK Nun 55/1-4 maddesi gereğince kazanç müsaderesi olarak kendisinden tahsili ile ilgili kuruma ödenmesine" şeklindeki cümlenin çıkartılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 14/03/2013 tarihinde oybirliğiyle karar verildi.
