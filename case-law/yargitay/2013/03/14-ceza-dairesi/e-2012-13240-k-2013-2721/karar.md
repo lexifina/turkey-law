@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/13240 E. , 2013/2721 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ün bozma üzerine yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Tunceli Asliye Ceza Mahkemesinden verilen 24.09.2010 gün ve 2010/29 Esas, 2010/38 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık müdafiin 11.03.2013 havale tarihli dilekçesiyle temyiz talebinden feragat ettiği anlaşıldığından, CMK.nın 266. maddesine uygun olan vazgeçme nedeniyle temyiz davasının talep koşulunun gerçekleşmediği anlaşıldığından, incelenmeyen dosyanın mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.03.2013 tarihinde oybirliğiyle karar verildi.
