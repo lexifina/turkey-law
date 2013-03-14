@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2013/4388 E. , 2013/4204 K.
+
+"İçtihat Metni"
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 04/01/2013 gün ve 2012/110/807 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 28/01/2013 gün ve KYB.2013/13963 sayılı ihbarname ile;
+Şirketin iflâsını istememek suçundan sanık ...'nun, 2004 sayılı İcra ve İflâs Kanununun 345/a maddesi gereğince 10 gün hapis cezası ile cezalandırılmasına dair Buldan İcra Ceza Mahkemesinin 29/07/2011 tarihli ve 2010/149 esas, 2011/100 sayılı değişik iş sayılı kararını kapsayan dosyanın incelenmesinde;
+Suç tarihinden önce hapis cezasına mahkûm edilmediğinin anlaşılması karşısında, sanık hakkında tayin olunan 10 gün hapis cezasının 5237 sayılı Kanun'un 50/3. maddesi uyarınca aynı maddenin 1. fıkrasındaki tedbirlerden birine çevrilmesi gerektiğinin gözetilmemesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istenilmiş olmakla Dairemize gönderilen dosya incelenerek gereği görüşüldü:
+Buldan İcra Ceza Mahkemesinin 29/07/2011 gün ve 2010/149 esas ve 2011/100 sayılı kararı ile sanığın İİK'nun 345/a maddesi uyarınca 10 gün hapis cezasıyla cezalandırılmasına karar verildiği ve adli sicil kaydına göre suç tarihinden önce hapis cezasına mahkum edilmediği anlaşılmakla, sanık hakkında takdir olunan cezanın CMK'nun 50/1. maddesindeki tedbirlerden birine çevrilmesi gerekmekte ise de, dosya kapsamından;
+Borçlu şirketin aktif ve pasif durumunun bilirkişi vasıtasıyla belirlenerek sonucuna göre şirketin iflasının istenmesi şartlarının bulunup bulunmadığının tespitinden sonra sanığın hukuki durumunun değerlendirilmesinin gerekmesi karşısında bu konuda da kanun yararına bozma yoluna gidilip gidilmeyeceğinin takdir ve ifası için dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 14.03.2013 gününde oybirliğiyle karar verildi.
