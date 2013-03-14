@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/15178 E. , 2013/6339 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık savunmasında, orta şeritte seyrederken katılanın sol şeritte seyrettiğini, katılanın sollama yaparken kullandığı aracının sağ arka kısmı ile kendisinin kullandığı kamyonun sol ön tarafına dokunduğunu ve direksiyon hakimiyetini kaybeden katılanın yol dışında kalarak istinat duvarına çarptığını, yanındaki tanık ... ise beyanında; orta şeritte seyrederken, katılanın ise sol şeritte seyrettiğini, katılanın sollama yaparken kullandığı aracın arka sağ kısmı ile sanığın kullandığı kamyonun sol ön burnuna dokunduğunu, katılanlar ise kendilerinin orta şeritte seyrederken yolun sağında seyreden kamyonu geçtikleri sırada kamyonun birden manevra yaparak içinde bulundukları aracın sağ arka tarafından dokunduğunu ifade ettikleri, kaza tespit tutanağı içeriğine göre de çarpma noktasının ensol şerit ile orta şerit çizgisi birleşim noktasında işaretlendiği, kamyonun sol ön lastik jant kısmının, otomobilin ise sağ arka çamurluk kısmına çarpıldığının belirlenmesi karşısında, sanığın kusuru hususunda tereddüt hasıl olduğundan, Adli Tıp Kurumu Başkanlığı Trafik İhtisas Dairesi, İTÜ veya Karayolları Genel Müdürlüğü görevlileri arasından seçilecek bir heyetten rapor alınarak, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik araştırma ile yazılı şekilde hüküm tesisi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 14/03/2013 tarihinde oybirliğiyle karar verildi.
