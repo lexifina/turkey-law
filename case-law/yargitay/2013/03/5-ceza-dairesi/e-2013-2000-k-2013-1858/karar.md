@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/2000 E. , 2013/1858 K.
+
+"İçtihat Metni"5682 sayılı Pasaport Kanununa aykırılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Özalp Sulh Ceza Mahkemesiyle Tatvan Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Özalp Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tatvan Sulh Ceza Mahkemesinin 23/04/2010 gün ve 2010/164 E. 2010/130 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2013 tarihinde oybirliğiyle karar verildi.
