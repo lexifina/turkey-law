@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/666 E. , 2013/1850 K.
+
+"İçtihat Metni"Bozulmuş veya değiştirilmiş gıda veya ilaç ticareti suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Körfez 1. Asliye Ceza Mahkemesiyle Göynük Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Körfez 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Göynük Asliye Ceza Mahkemesinin 13/04/2012 gün ve 2012/18 E. 2012/22 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2013 tarihinde oybirliğiyle karar verildi.
