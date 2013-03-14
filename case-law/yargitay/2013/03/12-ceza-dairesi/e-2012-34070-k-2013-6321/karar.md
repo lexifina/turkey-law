@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/34070 E. , 2013/6321 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Her iki sanık hakkında; 5271 sayılı CMK'nın 223/2-b-dmaddeleri uyarınca Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gayrı Menkul Eski Eserler ve Anıtlar Yüksek Kurulu'nun 25/06/1983 tarih ve 15185 sayılı kararı ile korunması gerekli kültür varlığı olarak tescilli olup, İstanbul I Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 12/07/1995 tarih ve 6848 sayılı kararı ile belirlenen kentsel ve tarihi sit alanı içerisinde kalan, mülkiyeti Vakıflar Genel Müdürlüğü'ne ait IV. Vakıf Han'da, sanıklar tarafından, aynı Kurul'un 22/06/2005 tarih ve 877 sayılı kararı ile onaylı restitüsyon projesine aykırı faaliyetler gerçekleştirildiği iddia edilmiş ise de, İstanbul IV Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'nun 26/12/2008 tarih ve 2580 sayılı kararı ile tadilat projesi onaylanan tescilli kültür varlığına iskan izni verilmesinde sakınca bulunmadığına dair aynı Kurul'un 22/07/2009 tarih ve 3083 sayılı kararı karşısında, mahkemece sanıkların atılı suçtan beraatlerine karar verilmesinde isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda yüklenen suçun sanıklar tarafından işlenmediğinin sabit olduğu, suça konu taşınmazın tadilat projesine uygun hale getirildiği ve bu yere iskan izni verildiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, tadilat projesine aykırı çalışmalar yapılmak suretiyle 2863 sayılı Kanuna aykırı hareket edildiğine, daha sonra projenin uygun bulunmasının işlenmiş suçu ortadan kaldırmayacağına ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 14/03/2013 tarihinde oybirliğiyle karar verildi.
