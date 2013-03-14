@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1999 E. , 2013/1870 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'ın yapılan yargılanması sırasında, Beyoğlu 1. Ağır (İstanbul 18. Ağır) Ceza Mahkemesiyle İstanbul 1. Ağır Ceza Mahkemesi arasındaki olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beyoğlu 1. Ağır (İstanbul 18. Ağır) Ceza Mahkemesinin 13/08/2010 gün ve 2010/242 E. 2010/280 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2013 tarihinde oybirliğiyle karar verildi.
