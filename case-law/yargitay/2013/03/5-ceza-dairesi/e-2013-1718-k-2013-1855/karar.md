@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1718 E. , 2013/1855 K.
+
+"İçtihat Metni"Hükümlü ve tutuklunun kaçması suçundan yapılan disiplin soruşturması nedeniyle verilen cezanın onanması için yapılan yargılama sırasında; ... İnfaz Hakimliğiyle ... ve ... İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ... İnfaz Hakimliğinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen Nazilli İnfaz Hakimliğinin 18/10/2012 gün ve 2012/1224 E. 2012/1224 Ek K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2013 tarihinde oybirliğiyle karar verildi.
