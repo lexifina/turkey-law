@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/2018 E. , 2013/1862 K.
+
+"İçtihat Metni"Kaçakçılığa konu eşyayı bu özelliğini bilerek ticari amaçla saklamak suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Van 1. Asliye Ceza Mahkemesiyle Baykan Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Baykan Asliye Ceza Mahkemesinin 11/11/2010 gün ve 2010/90 E. 2010/113 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2013 tarihinde oybirliğiyle karar verildi.
