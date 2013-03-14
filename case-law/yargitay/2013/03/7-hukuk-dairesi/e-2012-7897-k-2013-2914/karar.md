@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/7897 E. , 2013/2914 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 05.03.2013 günü belirlenen saatte temyiz eden davalı ... ve ... Tük.Mal.San.A.Ş. vekili Av. ... geldi. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü:
+Dava, haksız şikayet nedeniyle manevi tazminat istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere ve şikayetin haksız olduğunun sabit bulunmasına göre davacı ve davalı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davacıdan alınmasına, peşin alınan harcın mahsubu ile geriye kalan 1.813,13 TL harcın davalıdan alınmasına, Yargıtay duruşmasında kendisini vekille temsil ettiren davalı taraf yararına vekalet ücreti takdirine yer olmadığına, 14.03.2013 gününde oybirliği ile karar verildi.
