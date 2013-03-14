@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/3848 E. , 2013/2908 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, abonelik sözleşmesinden kaynaklanan ve kaçak elektrik kullanıldığı gerekçesiyle tahsil edilen bedelin istirdatı istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine, özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere, davacının açılan kamu davasında delil yetersizliğinden beraat etmesine ve sayaca müdahalenin kaçak elektrik tutanağı ile belirlenmiş olmasına göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmayıp davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin ödenen harcın mahsubu ile eksik ödenen 3,15 TL harcın davacıdan alınmasına, 14.03.2013 gününde oybirliği ile karar verildi.
