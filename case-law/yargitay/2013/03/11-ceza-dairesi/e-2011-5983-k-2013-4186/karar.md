@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/5983 E. , 2013/4186 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+Nakliyecilik işi yapan sanığın 2005 takvim yılı hesaplarının incelenmesi sonucu düzenlenen 29.02.2008 tarihli Vergi Suçu Raporu ve aynı tarihli Vergi İnceleme Raporunda; Seyidler Petrol Ltd. Şirketinden verilme bir adet fatura üzerinde tahrifat yapıldığının ve yine bu şirket tarafından verilmiş gibi bir adet sahte fatura düzenlendiği ile KDV beyannameleri tetkikinde bu faturaların tamamının motorin alımlarıyla ilgisinin olmadığı, 10.12.2005 takvim döneminde hasılatın diğer dönemlere göre düşük olmasına rağmen, indirilecek KDV tutarında diğer dönemlere nispeten önemli bir artış göründüğünün, bu veriler karşısında sanığın amacının vergi matrahını azaltma ve yersiz KDV indirimi yapma olduğunun belirlenmesi karşısında öncelikle Gelir Müdürlüğünden Seyidler Petrol Ltd. Şirketi hakkında vergi suçu raporu düzenlenip düzenlenmediği sorulup, düzenlenmiş olması halinde ilgili vergi raporları ile bu şirket yetkilisi hakkında açılmış bir dava olup olmadığı sorulup varsa dosyanın aslı yada onaylı örneğinin getirtilmesinden sonra, dosyanın kül halinde ve bütün ekleriyle bilirkişiye teslimi ile karşılıklı inceleme yaptırılarak, sonucuna göre hüküm kurulması gerekirken eksik soruşturma sonucu yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 14.03.2013 gününde oybirliği ile karar verildi.
