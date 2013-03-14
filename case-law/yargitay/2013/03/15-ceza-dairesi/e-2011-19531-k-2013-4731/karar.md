@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2011/19531 E. , 2013/4731 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi,failin kendisine verilen malı,veriliş gayesinin dışında,zilyedi olduğu malda malikmiş gibi satması,rehnetmesi tüketmesi,değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda;sanık ...’ün genel müdür olarak çalıştığı ... firmasında bulunan yarı mamûl durumdaki bazı parçaları eksik numune olarak üretilen yemek odası takımını firmanın ortaklarının bilgisi olmaksızın bir takım eklemeler yaparak firmada tadilatını yaptırıp, yine firmada yaptırdığı bir çalışma masasını bu takıma ekleyerek bir büro takımı haline getirip daha önceden tanıdığı avukatlık yapan ...’a bedel almaksızın verdiği iddia ve kabul edilmiş ise de,sanığın suça konu mobilyaları Ekim 2005 tarihinde adı geçen şahsa vermesine rağmen,işten ayrılıp katılan şirkete alacakları için 27.05.2012 tarihinde ihbarname çektikten sonra hakkında suç duyurusunda bulunulması, ayrıca tanıklar ... ...'nun ifadeleri doğrultusunda; sanığın dava konusu çalışma masası ve takımını katılan ...'ın bilgisi dahilinde iki üç gün süreyle ... yerinde tadilat yaptırdıktan sonra O'nun izniyle işyeri dışına çıkarttığı şeklindeki savunmasının aksine mahkumiyetine yeterli her türlü şüpheden uzak kesin ve inandırıcı delil elde edilmediği halde beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı yasanın 8.maddesi uyarınca uygulanması gereken CMUK'un 321.maddesi gereğince BOZULMASINA, 14.03.2013 gününde oybirliğiyle karar verildi.
