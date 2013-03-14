@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1711 E. , 2013/1866 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ...'in yapılan yargılanması sırasında; Uşak Ağır Ceza Mahkemesiyle Bolu Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bolu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uşak Ağır Ceza Mahkemesinin 28/06/2012 gün ve 2012/130 E. 2012/230 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2013 tarihinde oybirliğiyle karar verildi.
