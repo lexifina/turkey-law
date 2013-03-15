@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/14091 E. , 2013/2802 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair İpsala Sulh Ceza Mahkemesinden verilen 12.05.2011 günlü ve 2011/77 Esas, 2011/132 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık, suç tarihinde 4 yaşında olan kızı ...'i kaçırıp alıkoyduğu halde, 5237 sayılı TCK.nın 234/2. maddesine göre cezada artırım yapılmaması aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 15.03.2013 tarihinde oybirliğiyle karar verildi.
