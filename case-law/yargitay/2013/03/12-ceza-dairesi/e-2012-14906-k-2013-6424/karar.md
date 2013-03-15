@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/14906 E. , 2013/6424 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/2.b, 62/1, 51/1-3-7-8, 53/6.maddeleri gereğince mahkumiyet, erteleme, sürücübelgesinin geri alınması.
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+23.09.2008 günü saat 10.45 sıralarında, 7 m genişliğinde, çift yönlü, şerit çizgileri mevcut, her iki tarafında banket bulunan, dik eğimli, korkuluksuz sert virajlı, meskûn mahal dışı yolda yönetimindeki cezaevi ring aracı statüsündeki otobüs ile seyir halinde olan sanığın, “kaygan yol” ve “Tehlikeli viraj” levhaları ile “50 km/saat” hız tahdit levhaları mevcut olmasına rağmen olay mahalli olan eğimli ve sert viraja kontrolsüz yanaşıp, virajı alamaması sonucu karşı yol bölümüne geçip, şerit ihlali yaparak karşı yönden seyirle gelen tanık sürücü Ali Sevim yönetimindeki açık kasa kamyonet ile onun şeridi içinde çarpışması sonucu resmi otobüsün savrularak sağ banket üzerine yan yatması ile kamyonette yolcu olarak bulunan katılan ...'ın vücudunda femur başı kemik kırığı oluşacak şekilde yaralanması şeklinde gerçekleşen olayda tam kusurlu olduğu dosya kapsamında aldırılan ve oluşa uygun görülen tüm bilirkişi raporlarıyla sabit olduğu halde, sanık hakkında temel cezanın tayininde alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi suretiyle sanık hakkındaki eksik ceza tayini,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmekle, hükmün bu sebeple, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca tebliğnamedeki isteme aykırı olarak BOZULMASINA, 15/03/2013 tarihinde oy birliğiyle karar verildi.
