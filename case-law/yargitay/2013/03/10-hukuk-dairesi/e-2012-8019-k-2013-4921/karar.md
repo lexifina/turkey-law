@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2012/8019 E. , 2013/4921 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, sürekli iş göremezlik geliri bağlanması gerektiğinin tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanaklarından olan 506 sayılı Kanunun 3279 sayılı Kanunla değişik 99’uncu maddesinin 1’inci fıkrası uyarıca; belli bir süre (beş yıl) talep edilmeyen iş kazalarıyla meslek hastalıkları ve ölüm sigortası haklarının zamanaşımına uğrayacağı öngörülmüş, ancak yeniden bu haklara kavuşmak isteyen sigortalı için mutlaka Kuruma yazılı olarak başvuru koşulu getirilmiştir
+Davalı Kurum tarafından davacının 10.01.1996 tarihinde geçirdiği kazanın iş kazası kabul edilmemesi üzerine, zamanaşımı süresinin geçmesinden sonraki bir tarih olan 10.08.2005 tarihinde açtığı dava sonucunda ... . İş Mahkemesinin 24.09.2007 gün 1165/659 sayılı ilamı ile olayın iş kazası olduğunun tespitine karar verilerek kesinleştiğinin ve davacının %100 sürekli iş göremezlik durumuna girdiğine ilişkin 13.08.1997 tarihli SSK Tepecik Hastanesi raporu esas alınmak suretiyle davalı Kurum tarafından 01.10.2008 tarihinden itibaren sürekli iş göremezlik geliri bağlandığının anlaşılması karşısında; davacının olayın iş kazası olduğunu tespitine ilişkin açtığı 10.08.2005 tarihli dava, aynı zamanda iş kazası ve meslek hastalıkları sigorta kollarından yardıma hak kazandığının tespiti amacını güttüğünden, anılan dava dilekçesinin gelir tahsis talebi niteliğinde olduğunun kabulü ile takip eden aybaşından itibaren sürekli iş göremezlik geliri bağlanmasına yönelik mahkeme kararı usul ve yasaya uygun olup, onanması gerekir.
+SONUÇ: Taraf vekillerinin temyiz itirazlarının reddi ile mahkeme kararının ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 15.03.2013 gününde oybirliğiyle karar verildi.
