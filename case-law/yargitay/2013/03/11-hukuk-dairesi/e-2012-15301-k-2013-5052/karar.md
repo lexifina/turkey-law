@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2012/15301 E. , 2013/5052 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasındaki ...'nin 67 ve 68. maddesi kapsamındaki rücuan maddi-manevi tazminat davasına ilişkin olarak mahkemece verilen yukarıda tarih ve numarası yazılı olup davanın kısmen kabulüne dair hükmün Yargıtayca incelenmesi davalı ve katılma yoluyla davacı vekili tarafından istenilmekle dosya Dairemize intikal etmiş olup mümeyyiz davalı ile davacı vekilinin Daire Başkanlığımıza sundukları 07.03.2013 tarihli dilekçeleri ile temyiz istemlerinden feragat ettiklerini ayrı ayrı bildirdikleri gözlenmiş olmakla dosya re'sen ele alındı, içindeki kağıtlar okundu, gereği görüşülüp düşünüldü:
+Feragat, HMK'nın 307. maddesi uyarınca istemde bulunanın talep sonucundan vazgeçmesidir. Davalı ...'ın ve davacı vekilinin 07.03.2013 tarihli dilekçeleri temyiz talebinden vazgeçme mahiyetinde ve sonuç doğurucu niteliktedir. Bu itibarla, davalının temyiz istemi ile davacı vekilinin katılma yolu ile temyiz istemlerinin feragat nedeniyle ayrı ayrı reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı ...'ın temyiz istemi ile davacı vekilinin katılma yolu ile temyiz isteminin HUMK'nın 432/4. maddesi uyarınca REDDİNE, aşağıda yazılı bakiye 03,... TL temyiz ilam harcının temyiz eden davalı ...'dan alınmasına, aşağıda yazılı bakiye 165,80 TL temyiz ilam harcının temyiz eden davacı ...Tic. Ltd. Şti.'den iadesine, ....03.2013 tarihinde oybirliğiyle karar verildi.
