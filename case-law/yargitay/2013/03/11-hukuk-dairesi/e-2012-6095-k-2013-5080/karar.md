@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/6095 E. , 2013/5080 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Sulh Hukuk Mahkemesi’nce verilen 06/12/2011 tarih ve 2009/61-2011/1757 sayılı kararın Yargıtayca incelenmesi davalı banka vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı nezdinde bulunan hesabından, ....06.2007 tarihinde müvekkilinin bilgisi ve talimatı dışında, toplam 1.900.00 TL'nin dava dışı ...’ın hesabına havale edildiğini, davalı bankanın objektif özen yükümlülüğünü yerine getirmediğini ileri sürerek, 1.900.00 TL'nin ....06.2007 tarihinden itibaren faizi ile davalıdan tahsilini talep ve dava etmiştir.
+Davalı banka vekili, davacının uğradığını iddia ettiği zarara kendi kusurlu davranışı ile sebebiyet verdiğini, gizliliği temin edilmesi gereken şifrenin banka dahil olmak üzere üçüncü şahıslar tarafından bilinmesinin mümkün olmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve benimsenen bilirkişi raporuna göre, dava konusu olayda davacının bir kusurunun bulunmadığı, bir güven kurumu olan davalı bankanın internet bankacılığı bakımından objektif özen borcunun gereği olarak en yüksek güvenlik önlemlerini almakla yükümlü bulunduğu, somut olayın davalı bankanın bu sorumluluklarını yerine getirmemesinden kaynaklandığı gerekçesiyle, davanın kabulü ile 1.900,00 TL alacağın ....06.2007 tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davalı banka vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı banka vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı banka vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 16,80 TL temyiz ilam harcının temyiz edenden alınmasına, .../03/2013 tarihinde oybirliğiyle karar verildi.
