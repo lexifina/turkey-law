@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/14451 E. , 2013/2797 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkan sağlanması suçundan sanık ...'nin yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair İskenderun 1. Sulh Ceza Mahkemesinden verilen 24.11.2010 gün ve 2010/995 Esas, 2010/1116 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 15.03.2013 tarihinde oybirliğiyle karar verildi.
