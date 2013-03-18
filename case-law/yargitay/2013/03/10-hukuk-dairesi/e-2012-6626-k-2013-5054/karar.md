@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2012/6626 E. , 2013/5054 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, işkazası sonucu vefat eden sigortalının hak sahiplerine bağlanan gelirlerin 506 sayılı Yasanın 26. maddesi gereğince rücuan tahsili istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmü, davalılar ... İnş. San. Tic. Ltd. Şti. vekili ve ...'un temyiz etmeleri üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı ...'un temyiz itirazlarının reddi gerekir.
+Davalı ... İnş. San. Tic. Ltd. Şti. vekilinin temyiz itirazlarına gelince;
+Davanın yasal dayanağını oluşturan 506 sayılı Yasanın 26/1. maddesi, “...işverenin kastı veya işçilerin sağlığını koruma ve iş güvenliği ile ilgili mevzuatı hükümlerine aykırı hareketi veya suç sayılabilir bir hareketi” ile iş kazasının oluşumuna etkide bulunmasını sorumluluğun koşulu olarak öngörmüştür.
+506 sayılı Kanunun kusur sorumluluğunu esas alan 26. maddesine dayanan rücu davalarında kusurun belirlenmesinde zararlandırıcı sigorta olayının ne şekilde oluştuğunun dosya içeriğindeki tüm deliller takdir olunarak belirlenmesi ve kabul edilen maddi olgular doğrultusunda işçi sağlığı ve iş güvenliği mevzuatı açısından uzman sayılacak kişilerden oluşturulacak bilirkişi heyetinden kusur oran ve aidiyeti konusunda rapor alınması gereklidir. Olaya dair hükme esas alınan kusur raporunda, anılan mevzuat karşısında somut olarak işverenin kusurlu eyleminin ne olduğu hususu ortaya konmamış, hangi kusurlu eylemi ile, sonuç arasında bir illiyet bağının mevcut olduğu netleştirilmemiştir.
+Bu çerçevede mahkemece, öncelikle, ...'un tam olarak hangi işi/işleri yaptığı, çalışmaya başladığı tarihten itibaren ve özellikle olay günü ne
+sürelerde hangi işlerde çalıştırıldığı belirlendikten sonra, dava konusu ile işçi sağlığı ve işgüvenliği konularında uzman bilirkişi kurulundan, 506 sayılı Yasanın 26, (olay tarihi itibariyle yürürlükte olan) 4857 sayılı Yasanın 77 ile İşçi Sağlığı ve İş Güvenliği Tüzüğünün 2 ve diğer maddelerine uygun olarak, iş güvenliği mevzuatına göre hangi önlemlerin alınması gerekeceği, bu önlemlerin işverence alınıp, alınmadığı ve alınmış önlemlere ...'un uyup uymadığı ve dayanağı mevzuat hükümleri ayrıntılarıyla irdelenip somut ifadelerin kullanıldığı rapor alındıktan sonra yapılacak değerlendirme sonucuna göre karar verilmesi gerekirken, eksik inceleme ve yazılı değerlendirme sonucu yazılı şekilde karar verimiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Kuşkusuz, hükmü temyiz etmeyen davalılar yönünden davacı Kurum lehine oluşan usulü kazanılmış hak durumu bozma üzerine yürütülecek yargılamada gözönünde bulundurulmalıdır.
+O hâlde, davalı ... İnş. San. Tic. Ltd. Şti. vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ... İnş. San. Tic. Ltd. Şti. ve ...'a iadesine, 18.03.2013 gününde oybirliğiyle karar verildi.
