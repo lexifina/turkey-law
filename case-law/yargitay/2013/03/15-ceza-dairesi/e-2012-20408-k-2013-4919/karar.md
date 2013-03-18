@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/20408 E. , 2013/4919 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala Zarar Verme, Görevi Yaptırmamak İç in Direnme, Hakaret
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanıkların alkol muayenesi için Bafra Devlet Hastanesi'ne götürülürken, hastane içerisinde ve akabinde karakol içerisinde, görevli polis memurlarına sinkaflı sözlerle görevlerinden dolayı hakaret ettikleri, işlemler sırasında taşkınlık yapıp "üç beş ay yatar çıkarız, sonrasında sizinle görüşeceğiz" şeklinde sözler de sarf edip görevlerini yaptırmamak için direndikleri, karakol içerisinde sanık ...'un kafasını kapı camına vurduğu, arbede sırasında sanık ...' koridordaki Atatürk büstünün altında bulunan sunta kalorifer korkuluklarını kırdığının iddia edildiği davada;
+İddianame içeriği ve müşteki polis memurlarının ifadelerine göre; sanıkların, mağdurları polis memurları Dündar Ergin ve Yusuf Kara olan hakaret olayı nedeniyle karakola getirildiklerinde kamu malına da zarar verdikleri ve bu olay ile ilgili Bafra Cumhuriyet Başsavcılığı'nın 2007/65 sayılı soruşturma dosyasının olduğu, sanıkların bu olay nedeniyle alkol muayenesi için hastaneye götürülmelerinden sonraki fiilerinin dava konusu edilmesi, her iki soruşturma dosyasının birbiriyle bağlantılı olması, aynı mağdura yönelik işlenen suçlar bulunması karşısında; bahse konu soruşturma dosyasının akıbeti araştırılarak kamu davası açılmış ise karara bağlanıp bağlanmadığı, kararın kesinleşip kesinleşmediği tespit edilip, kesinleşmişse onaylı bir suretinin dosyaya eklenmesi, kesinleşmemişse bu dava ile birleştirilerek sanıkların hukuki durumlarının takdir ve tayini yerine yazılı şekilde eksik inceleme ile mahkumiyet hükmü kurulması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 18.03.2013 tarihinde oybirliğiyle karar verildi.
