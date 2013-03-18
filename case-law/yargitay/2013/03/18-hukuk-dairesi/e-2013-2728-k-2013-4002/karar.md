@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/2728 E. , 2013/4002 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı vekili dava dilekçesinde, itirazın iptali ile takibin devamına karar verilmesini istemiş, mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Dava konusu ... Sanayi Odası 1. (...) Organize Sanayi Sitesi'nin kaç adet parsel üzerinde kurulu olduğu belirlenerek bu parsel veya parseller üzerinde 5711 Sayılı Yasayla değişik 634 Sayılı Kat Mülkiyeti Yasası hükümlerine göre toplu yapı yönetimine geçilip geçilmediği, geçilmiş ise tarihi, aynı yasanın 66. ve 67. maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantıları sağlanmak suretiyle irtibatlandırılıp irtibatlandırılmadığı tarafların beyanlarına da başvurularak tapu müdürlüğünden sorulup buna göre ilgili belgelerle toplu yapı yönetim planının (toplu yapı yoksa parsellere ait en son onaylı yönetim planlarının), davacı ve davalıya ait bağımsız bölümlerin tapu kaydını, bütün parsellerin maliklerinin düzenlemiş olduğu veyahut davacı ve davalı tarafın imzalarını taşıyan siteye ait sözleşme veya yönetim planının tapu müdürlüğünden ve ilgililerinden temini ile dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 18.03.2013 gününde oybirliğiyle karar verildi.
