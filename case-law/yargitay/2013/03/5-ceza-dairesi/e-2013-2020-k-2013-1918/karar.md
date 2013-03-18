@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/2020 E. , 2013/1918 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'nın yapılan yargılanması sırasında; İstanbul 35. Asliye Ceza Mahkemesiyle ... 29. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 35. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 29. Asliye Ceza Mahkemesinin 27/06/2012 gün ve 2012/578 E. 2012/917 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/03/2013 tarihinde oybirliğiyle karar verildi.
