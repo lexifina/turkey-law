@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/5317 E. , 2013/5161 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... .... Asliye Ticaret Mahkemesi’nce verilen 16.03.2011 tarih ve 2009/344-2011/102 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, ... ... Sağlık Hizmetleri ve Tic. A.Ş'nin kurucu hissedarı olan müvekkiline ait 25.000 adet A ve 916.600 adet B grubu hisseye tekabül eden toplam 941.600 TL değerinde nama yazılı hisse ilmühaberlerinin gabin ve haksız metotlarla asıl davada davalı bulunan yabancı şirket ve temsilcilerinin eline geçtiğini, davalıların kötüniyetli olup 01.03.2007 tarihli hisse devrine ait ödeme taahhüdünü ihlal ettiklerinden müvekkilinin haklı nedenlerle sözleşmeden rücu ettiğini ileri sürerek, anılan hisse ilmühaberlerinin aynen iadesine, müvekkilinin hissedarlığının devam ettiğinin tespitine, asıl davada davalı bulunan yabacı şirketin, yapmış olduğu alt devirlerin, genel kurullarının ve sermaye artırım işlemlerinin iptaline, pay defterinin düzeltilmesine, şirket yönetiminin kayyum heyetine devrine karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, uyuşmazlığa dayanak yapılan 01/03/2007 tarihli hisse satış sözleşmesinin davacı ile ayrılan dava davalısı ... arasında imzalanmış olması nedeniyle bu davanın davalılarına husumet yöneltilemeyeceği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 05,90 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 18.03.2013 tarihinde oybirliğiyle karar verildi.
