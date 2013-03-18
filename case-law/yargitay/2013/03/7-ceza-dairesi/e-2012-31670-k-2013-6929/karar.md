@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2012/31670 E. , 2013/6929 K.
+
+"İçtihat Metni"
+2918 sayılı Karayolları Trafik Kanununun 61/1-B maddesine aykırılık sebebiyle 34 FY 9127 plakalı araç hakkında İzmir İl Emniyet Müdürlüğü Adnan Menderes Havalimanı Şube Müdürlüğü Trafik Büro Amirliğince düzenlenen 26.03.2012 tarihli ve 992760 sayılı trafik idari para cezası karar tutanağı ile uygulanan 72 Türk lirası idari para cezasına yönelik başvurunun reddine dair İzmir 17. Sulh Ceza Mahkemesinin 05.06.2012 tarihli ve 2012/283 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 03.12.2012 gün ve 67892 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 17.12.2012 gün ve KYB. 2012-304619 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre; İzmir Valiliği İl Emniyet Müdürlüğünün kendisini vekille temsil ettirmediği gözetilmeden idare lehine vekalet ücretine hekmedilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden İzmir 17. Sulh Ceza Mahkemesinin 05.06.2012 gün ve 2012/283 Değişik İş sayılı kararının CMK.nun 309/3 maddesi uyarınca BOZULMASINA, hükümden vekalet ücreti ile ilgili 3. Fıkranın çıkarılmasına, 18.03.2013 gününde oybirliğiyle karar verildi.
