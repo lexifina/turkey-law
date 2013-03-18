@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1722 E. , 2013/1934 K.
+
+"İçtihat Metni"Kasten öldürmeye teşebbüs suçundan sanık ...'un yapılan yargılanması sırasında; Mardin 1. Ağır Ceza Mahkemesiyle Savur Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Savur Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mardin 1. Ağır Ceza Mahkemesinin 30/04/2012 gün ve 2012/92 E. 2012/89 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/03/2013 tarihinde oybirliğiyle karar verildi.
