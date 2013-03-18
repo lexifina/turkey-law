@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2012/6758 E. , 2013/3786 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapusuz taşınmaz tescili
+
+KARAR
+1- Davacı vekili, Yerel Mahkeme hükmünü temyiz etmiş ise de; temyiz başvuru ve temyiz karar harcının yatırıldığına ilişkin herhangi bir tahsilat ya da para makbuzu dosya arasında bulunmamaktadır. Bu nedenle hükmü temyiz eden davacı vekiline temyiz karar harcını yatırmış ise buna ait tahsilat, saymanlık ya da para makbuzunun bulunarak dosya arasına konulması, hiç temyiz karar harcı yatırılmamış ise HMK'nun 366. maddesi yollamasıyla aynı Kanunun 344. (HUMK'nun m. 434/3. fıkrası) maddesi gereğince temyiz karar harcını yatırması için adına muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz karar harcının tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde istenen temyiz başvuru ve temyiz karar harcı tamamlanmadığı taktirde Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenilmesi, bu konuda 10.05.1965 tarih, 1965/1 Esas, 1965/1 Karar ve 25.01.1985 tarih 5/1 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararları'nın kapsamlarının gözönünde bulundurulması,
+2- Davalı ...'na (vekiline değil) hükmün ve davacı vekilinin temyiz dilekçelerinin 7201 sayılı Tebligat Kanunu hükümleri uyarınca yöntemine uygun biçimde tebliğ edilerek temyiz ve temyize cevap sürelerinin beklenilmesi, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın Yerel Mahkemeye İADESİNE, 18.03.2013 tarihinde oybirliğiyle karar verildi.
