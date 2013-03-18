@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2011/26209 E. , 2013/5474 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2008/238149
+MAHKEMESİ : Burdur Sulh Ceza Mahkemesi
+TARİHİ : 12/06/2008
+NUMARASI : 2007/679 (E) ve 2008/418 (K)
+SUÇ : Hakaret
+
+Dosya incelenerek gereği düşünüldü;
+Dosya kapsamına göre diğer temyiz sebepleri yerinde görülmemiştir. Ancak;
+1-Ceza yasasında, hapis cezası ile adli para cezasının seçenekli yaptırım olarak öngörüldüğü durumlarda mahkemece, öncelikle hapis ya da adli para cezasının neden seçildiğine ilişkin yasal ve yeterli gerekçe gösterilmeli, daha sonra ise seçilen cezanın alt ve üst sınırları arasında yasal ve yeterli gerekçe gösterilerek temel ceza belirlenmelidir.
+Somut olayda sanığa yüklenen suç kamu görevlisine karşı görevinden dolayı hakaret suçu olup, hakaret suçunun düzenlendiği 5237 sayılı TCK.nun 125/1 maddesinde, hapis ve adli para cezası biçimindeki seçenekli yaptırım, aynı maddenin 3-a fıkrasında yer alan görevliye hakaret suçunu da kapsadığı halde, kamu görevlisine karşı görevinden dolayı hakaret suçundan, yasada öngörülen seçenekli yaptırımlardan, adli para cezasının değil de hapis cezasının seçilmesinde yasal ve yeterli gerekçe gösterilmeyip, sırf hapis cezasının neden alt sınırdan tayin edildiğine ilişkin gerekçe gösterilmesi,
+2- 5237 sayılı TCK.nun 125/3-a maddesi uyarınca görevli memura hakaret suçundan ceza tayin edilirken seçenek cezalardan hapis cezasının tercih edilmesi karşısında aynı Kanunun 50/2.maddesi gereğince bu cezanın artık adli para cezasına çevrilemeyeceğinin gözetilmemesi,
+3- Yargıtay Ceza Genel Kurulu’nun 03.02.2009 tarih ve 2008/11-250 Esas- 2009/13 Karar sayılı kararında da kabul edildiği gibi, hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararda, mahkemece kanaat verici basit bir araştırma ile belirlenecek maddi zararların esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği, olayda katılanın maddi tazminat talebi bulunmadığı gibi, dosya içerisindeki bilgi ve belgelerin incelenmesinde sanığa atılı hakaret suçundan doğan herhangi bir maddi zararın bulunmadığı ve adli sicil kaydına göre sabıkasız olduğu anlaşılan sanık hakkında, 5271 Sayılı CYY.nın 231.maddesinin 6.fıkrasının (b) bendinde belirtilen “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi ve Yargıtay denetimine elverişli olacak şekilde takdirin gerekçelerinin kararda gösterilmesi gerekirken, “katılanın maddi ve manevi zararının karşılanmadığı” biçimindeki yasal ve yeterli olmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK.nun 321. maddesi gereğince istem gibi BOZULMASINA ve bozma sonrası kurulacak hükümde, 1412 Sayılı CMUK.nun 326/son maddesinin gözetilmesine, 18/03/2013 tarihinde oybirliğiyle karar verildi.
