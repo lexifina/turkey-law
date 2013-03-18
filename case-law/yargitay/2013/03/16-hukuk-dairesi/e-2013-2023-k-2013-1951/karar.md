@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/2023 E. , 2013/1951 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 102 ada 20 parsel sayılı 403.30 metrekare yüzölçümünde, bahçe vasıflı taşınmaz beyanlar hanesine "6831 sayılı Yasa'nm 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. İş bu taşınmaz bahçe olarak 20 yıldan beri Mehemet oğlu ...'un kullanımındadır" şerhi verilerek Hazine adına tespit edilmiştir. Davacı ..., taşınmaz üzerinde adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli 102 ada 20 nolu parsel sayılı taşınmazın 2/B vasfıyla Hazine adına tesciline ve beyanlar hanesinde ... adına yazılan şerhin "İş bu taşınmaz bahçe olarak 15 yıldan beri ... oğlu ...'ın fiili kullanımındadır." şeklinde düzeltilmesine karar verilmiş; hüküm, Davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 18.03.2013 gününde oybirliği ile karar verildi.
