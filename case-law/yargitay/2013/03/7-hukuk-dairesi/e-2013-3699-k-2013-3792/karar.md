@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/3699 E. , 2013/3792 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle mahkemece, iş akdinin yazılı olarak feshedilmediği, fesih sebebinin açık ve net bir şekilde bildirilmediği gerekçesiyle davanın reddine karar verilmiş olması, temyiz aşamasında dosyaya sunulan yazılı fesih bildirimine dair belge karşısında hatalı ise de, yazılı fesih bildirimin yanı sıra feshin geçerli nedenle ve usulüne uygun yapıldığının kabulü için davacının mutlaka yazılı savunmasının alınması gerekmekte olup davacının yazılı savunmasının alınmadığının anlaşılmasına göre davalı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle sonucu bakımından doğru olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz edene yükletilmesine, 18.03.2013 gününde oybirliğiyle KESİN olarak karar verildi.
