@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1314 E. , 2013/1911 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve eziyet suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Aydın 2. Ağır Ceza Mahkemesiyle Çine Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çine Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Aydın 2. Ağır Ceza Mahkemesinin 28/09/2012 gün ve 2012/371 E. 2012/281 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/03/2013 tarihinde oybirliğiyle karar verildi.
