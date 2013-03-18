@@ -1,0 +1,19 @@
+9. Ceza Dairesi 2011/11914 E. , 2013/4132 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, 2911 sayılı Kanuna muhalefet, Devletin egemenlik alametlerini aşağılama
+Hüküm : 1- TCK'nın 314/3 ve 220/6. maddeleri yollaması ile 314/2, 31/3, 62/1, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet
+2- 2911 sayılı Kanunun 23/b. maddesi yollaması ile 33/c, TCK'nın 31/3, 62/1, 51/1-3-6-7. maddeleri uyarınca mahkumiyet, erteleme
+3- TCK'nın 300/1, 31/3, 62/1, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Suç tarihinin gerekçeli karar başlığına 14.07.2008 yerine 12.07.2008 olarak yazılması mahallinde düzeltilmesi mümkün maddi hata kabul edilmiştir.
+1- Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan kurulan hükme yönelik incelemede;
+Terör örgütü adına işlenen suçun tarihi de dikkate alınarak; hükümden sonra yürürlüğe giren 6008 sayılı Kanunun 3. maddesiyle ekli 2911 sayılı Kanunun 34/A maddesinde yer alan “kanuna aykırı toplantı ve gösteri yürüyüşlerine katılarak direnme suçunu veya katıldıkları toplantı ve gösteri yürüyüşleri sırasında propaganda suçunu işleyen çocuklar hakkında bu suçlara bağlı olarak ayrıca 3713 sayılı Terörle Mücadele Kanununun 2. maddesinin ikinci fıkrası hükmü uygulanmaz” şeklindeki düzenleme nazara alınarak sanığın hukuki durumunun yeniden takdir ve tayininde zorunluluk bulunması,
+2- Sanık hakkında 2911 sayılı Kanuna muhalefet suçundan kurulan hükme yönelik yapılan incelemede;
+Hükümden sonra 25.07.2010 tarihinde yürürlüğe giren 6008 sayılı “Terörle Mücadele Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun”un ilgili maddeleriyle 2911 sayılı Kanunda yapılan değişiklikler karşısında; sanığa atılı eylemin 6008 sayılı Kanunla değişik 2911 sayılı Kanunun 32/1 ve 33/1 ile anılan Kanunun 32/2. maddesi delaletiyle TCK'nın 265. maddelerine uyacağı,
+Buna göre; sanığa atılı 2911 sayılı Kanunun 32/1 ve 33/1. maddelerine aykırılık suçunun tarihi, işlenme yöntemi ve temel şekli itibariyle gerektirdiği cezanın sürelerine göre, hükümden sonra 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Kanunun geçici 1 ve 2. maddeleri kapsamında kaldığı; sanığın kastı da dikkate alındığında TCK'nın 265. maddesine uyan görevi yaptırmamak için direnme suçunun 6352 sayılı Kanunun geçici 1. maddesi kapsamında düşünce ve kanaat açıklaması niteliğinde olmadığı nazara alınıp, hükümden sonra yürürlüğe giren 6352 sayılı Kanunun 105/2-b maddesiyle 3713 sayılı Kanunun 13. maddesinin yürürlükten kaldırılmış olması nedeniyle; sanığın hukuki durumunun yeniden takdir ve tayininde zorunluluk bulunması,
+3- Devletin egemenlik alametlerini aşağılama suçundan kurulan hükme yönelik temyize gelince;
+Sanığın iddia ve kabul edilen, okul bahçesindeki Türk bayrağının yerine PKK terör örgütünü simgeleyen bayrağı asmaktan ibaret eyleminin bir bütün halinde silahlı terör örgütünün propagandasını yapma suçunu oluşturduğu ve sanığa yüklenen suçun tarihi, işlenme yöntemi ve temel şekli itibariyle gerektirdiği cezasının süresine göre; hükümden sonra 05.07.2012 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6352 sayılı Kanunun geçici 1. maddesi kapsamında kaldığı ve anılan maddenin birinci fıkrasının "b" bendinde yer alan "kovuşturma evresinde, kovuşturmanın ertelenmesine karar verilir" şeklindeki düzenleme karşısında; hukuki durumunun yeniden takdir ve tayininin gerekmesi,
+3- Hükümden sonra yürürlüğe giren 6008 sayılı Kanunun 8. maddesi ile CMK'nın 250. maddesine eklenen 4. fıkra hükmü ile 6352 sayılı Kanunun 75. maddesiyle değişik 3713 sayılı Kanunun 10. maddesinin usul ve görev hususuna ilişkin son fıkra hükmünün gözetilmesinde zorunluluk bulunması;
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı BOZULMASINA, 18.03.2013 tarihinde oybirliğiyle karar verildi.
