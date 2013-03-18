@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/6623 E. , 2013/5064 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... Mam. San. Tic. A.Ş. adına Av. ... 2-... Mam. San. Tic. Ltd. Şti. Eski Ünvanı ... Tel Malülleri San. Dış Tic. A.Ş. aralarındaki dava hakkında ... . İş Mahkemesinden verilen 30.09.2011 günlü ve 2008/113-2011/780 sayılı hükmün, davacı Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, davalı ... Mamulleri Sanayi ve Dış Ticaret Ltd. Şti.'ne (Eski ünvanı ... Tel Mamulleri San. ve Tic. Ltd. Şti.) yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan, 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme uyarınca), Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 18.03.2013 gününde oybirliğiyle karar verildi.
