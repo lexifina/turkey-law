@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2012/6697 E. , 2013/3788 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+KARAR
+Davacı vekili, taşınmazın öncesinde Temmuz 1973 tarih 7 sıra numarası ile tapuya kayıtlı iken, o yer Sulh Hukuk Mahkemesi'nin 1971/257 Esas ve 1972/168 Karar sayılı kararı ile taşınmaz üzerideki ortaklığın satış yoluyla giderilmesine karar verildiğini, yapılan ihale sonucu vekil edinin taşınmazın mülkiyetini iktisap ettiğini ve adına 23.10.1974 tarih ve 10 sıra numarası ile tapu kaydının oluştuğunu ve 29.04.1974 tarihli dilekçesi ile dava konusu taşınmazda nizalı bölümün anılan tapu kaydının kapsamında kaldığını açıklayarak iptal ve tescil isteğinde bulunduğuna; Mahkemece, dava konusu taşınmazın o yer Sulh Hukuk Mahkemesi'nin 1971/257 Esas ve 1972/168 Karar sayılı dosyası ile satışa konu yer kapsamında kaldığı kabul edilerek hüküm kurulduğuna ve uyuşmazlıkta kadastro öncesi hukuksal nedenlere dayanıldığına göre; Yargıtay Başkanlar Kurulu'nun 10.01.2013 tarih ve 1 sayılı Kararı ile hazırlanıp Yargıtay Büyük Genel Kurulu'nun 21.01.2013 tarih ve 1 sayılı Kararı ile aynen kabul edilen ve 26.01.2013 tarih 28540 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Hukuk Dairelerine ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yüksek Yargıtay (16.) Hukuk Dairesi'ne ait olmakla, gereği için dosyanın anılan Daire Başkanlığı'na GÖRDERİLMESİNE, 18.03.2013 tarihinde oybirliğiyle karar verildi.
