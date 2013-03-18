@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/7938 E. , 2013/4295 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmemek
+HÜKÜM : Beraat
+
+213 sayılı Yasanın 253. maddesine göre tuttuğu defter ve belgeleri ait olduğu yılı takip eden takvim yılından başlamak üzere 5 yıl süre ile muhafaza etmek mecburiyetinde bulunan sanığın; mahkemece alınan 05.06.2008 tarihli savunmasında vergi dairesine bildirdiği adreste ehil olmayan yeğeni ...'e yapılan tebligatın eline geçmediğini yapılan tebligatın usulsüz olduğunu savunmasına rağmen, soruşturma aşamasında alınan 25.02.2008 tarihli ifadesinde işlettiği marketini kapattığını kendisine 2003 yılı defter ve belgelerinin incelenmesi için vergi dairesinden tebligat geldiğini, ancak defter ve belgelerini götüremediğini defterlerinin muhasebecisinde olduğunu, belgeleri muhasebecisinin götüreceğini kendisine söylediğini beyan etmesine göre; 213 sayılı Kanunun 139/1. madde ve fıkrasındaki incelemenin “işi terk” nedeniyle işyerinde yapılması zorunluluğu bulunmadığı gibi defter ve belge ibrazı istemini içeren ve mahkemece usulsüz olduğu kabul edilen 12.06.2007 tarihli yazıdan haberdar olduğu anlaşılan ve savunması 213 sayılı Vergi Usul Kanununun 13. maddesinde gösterilen mücbir sebeplere veya kastı kaldıran diğer nedenlere dayanmayan sanığa yüklenen suçun tüm unsurları itibarıyla oluşup sübuta erdiği ve cezalandırılmasına karar verilmesi gerektiği gözetilmeden yazılı gerekçelerle beraatine dair hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 18.03.2013 gününde oybirliğiyle karar verildi.
