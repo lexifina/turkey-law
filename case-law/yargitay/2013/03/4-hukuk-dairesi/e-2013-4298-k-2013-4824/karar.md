@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2013/4298 E. , 2013/4824 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Dosya içeriğine, temyizin kapsamına, uyuşmazlığın taraflar arasında tanzim olunan bono nedeniyle menfi tespit istemine ilişkin bulunmasına göre, temyiz inceleme görevi Yargıtay Yasası’nın 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 19. Hukuk Dairesine aittir.
+SONUÇ: Açıklanan nedenlerle, temyiz itirazlarının incelenmesi için dosyanın Yargıtay 19. Hukuk Dairesi Başkanlığına gönderilmesine 18/03/2013 gününde oybirliğiyle karar verildi.
