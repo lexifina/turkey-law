@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/2967 E. , 2013/4612 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Tebligat Kanununun 20-21 ve Tüzüğün 28.maddesine göre muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmaz iseler tebliğ memurunun adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti, zabıta amir ve memurlarından tahkik ederek beyanlarını tebliğ tutanağına yazıp imzalatması, imzadan çekinmeleri halinde de bu durumu yazıp imzalaması gerekir.
+Öte yandan Tebligat Kanununun 21.maddesinin birinci fıkrasından sonra gelmek üzere bir fıkra ilave edilmesine ilişkin 6099 sayılı Kanun 19.01.2011 tarihinde yürürlüğe girmiş olup maddeye ilave edilen bu fıkra hükmüne göre gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına teslim edeceği ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştıracağı, ihbarnamenin kapıya yapıştırıldığı tarihin tebliğ tarihi sayılacağı öngörülmüştür.
+Olayımıza gelince; gerekçeli kararın davalı ... adresine çıkarılan tebliği komşu sıfatıyla davacı ...'na haber verilmesi nedeniyle tebliğ usule uygun değildir. Bu nedenle hükmün usule uygun tebliğ edilerek, temyiz süresinin beklenmesinden sonra dosyanın gönderilmesi için mahalli mahkemesine GERİ ÇEVRİLMESİNE, 18.03.2013 tarihinde oybirliğiyle karar verildi.
