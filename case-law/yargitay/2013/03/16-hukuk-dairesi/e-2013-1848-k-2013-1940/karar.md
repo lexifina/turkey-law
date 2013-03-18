@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/1848 E. , 2013/1940 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Yasa'nın 22/a maddesi uyarınca yapılan uygulama kadastrosu sırasında Kesirven Köyü çalışma alanında ve Hazine adına tapuda kayıtlı bulunan eski 1926 parsel sayılı 800 metrekare yüzölçümündeki taşınmaz 119 ada 67 parsel numarasıyla ve 750.09 metrekare olarak tespit edilmiştir. Davacı Hazine eksikliğin komşu 119 ada 68 parsel sayılı taşınmazlardan kaynaklandığı iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulü ile çekişmeli 119 ada 68 parsel sayılı taşınmazdan 16.11.2012 tarihli bilirkişi raporunun ekinde krokide (A) harfi ile gösterilen 27.10 m2'lik kısmın ayrılarak davacıya ait 119 ada 67 parsel sayılı taşınmaza eklenmesine, 119 ada 67 parselin 777.19 m2, 119 ada 68 parselin 3778.49 m2 olarak tespit ve tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 18.03.2013 gününde oybirliği ile karar verildi.
