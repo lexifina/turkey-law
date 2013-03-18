@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1724 E. , 2013/1928 K.
+
+"İçtihat Metni"Hırsızlık ve haksız arama suçlarından sanık ...'un yapılan yargılanması sırasında; Van 2. Ağır Ceza Mahkemesiyle Özalp 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Van 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Özalp 1. Asliye Ceza Mahkemesinin 05/04/2012 gün ve 2010/71 E. 2012/6 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/03/2013 tarihinde oybirliğiyle karar verildi.
