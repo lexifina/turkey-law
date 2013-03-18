@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1996 E. , 2013/1910 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'un yapılan yargılanması sırasında; Kayseri 2. Ağır Ceza Mahkemesiyle Kayseri 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, CMK'nın 225/1. maddesi hükmüne, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 1. Asliye Ceza Mahkemesinin 26/07/2010 gün ve 2010/149 E. 2010/611 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/03/2013 tarihinde oybirliğiyle karar verildi.
