@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/19288 E. , 2013/2833 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından sanıklar ..., ... ve ...'nın yapılan yargılamaları sonunda; tüm sanıkların kişiyi hürriyetinden yoksun kılma suçundan beraatlerine, sanık ...'ın kasten yaralama suçundan mahkûmiyetine dair Milas 1. Asliye Ceza Mahkemesinden verilen 09.03.2007 gün ve 2006/636 Esas, 2007/110 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan ... vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Temyiz dilekçesinin içeriğine göre; katılan ... vekilinin yalnızca sanık Hasan Yunus hakkında kasten yaralama suçundan kurulan mahkûmiyet hükmünü temyiz ettiğinin anlaşılması karşısında, incelemenin kasten yaralama suçundan kurulan mahkûmiyet hükmü ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+21.07.2004 gün ve 25529 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 5219/3-B sayılı Kanun ile değişik CMUK.nın 305. maddesi uyarınca tür ve miktar itibarıyla kesin olan hükmün temyizi kâbil olmadığından sanığın temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 18.03.2013 tarihinde oybirliğiyle karar verildi.
