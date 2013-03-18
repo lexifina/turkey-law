@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1719 E. , 2013/1919 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ...'ün yapılan yargılanması sırasında; Ankara 7. Ağır Ceza Mahkemesiyle İstanbul 18. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 18. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 7. Ağır Ceza Mahkemesinin 15/10/2012 gün ve 2012/273 E. 2012/295 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/03/2013 tarihinde oybirliğiyle karar verildi.
