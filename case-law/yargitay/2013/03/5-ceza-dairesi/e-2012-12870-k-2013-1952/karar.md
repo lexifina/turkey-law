@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2012/12870 E. , 2013/1952 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma
+HÜKÜM : Mahkümiyet, beraet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+29/10/2008 günlü iddianame ile sanık ... hakkında TCK'nın 235/2-d delaletiyle 235/1, 53, 58. maddeleri gereğince ihaleye fesat karıştırmak suçundan kamu davası açılıp bu suçtan beraet hükmü kurulduğu ve katılan hazine vekilinin belirtilen hükmü de temyiz etmesine karşın, Yargıtay C.Başsavcılığının 10/10/2012 tarihli tebliğnamesinde bu hususta görüş bildirilmediği ve tebliğnamenin temyiz edenler kısmında ihaleye fesat karıştırma suçundan hakkında mahkümiyet hükmü kurulan sanık ... müdafiinin gösterilmediği,
+Hükmün, 25/01/2011 tarihli müddeti muhafaza dilekçesi ile duruşma savcısı ... (...) tarafından temyiz edilip, gerekçeli kararın tebliği talep edilmiş olmasına rağmen, C.Savcısı ... (...) tarafından verilen 25/04/2011 tarihli dilekçe ile sanıklar lehine temyizden vazgeçildiği bildirilmiş bulunması karşısında, süresinde temyiz talebinde bulunan ... (...)'ya temyiz hakkını kullanabilmesi için hükmün tebliğ edildiğine ilişkin bilgi ve belgeye rastlanmadığı anlaşıldığından, hükmün süresinde temyiz talebinde bulunan ... (...)'ya tebliğ edildiğini gösteren bilgi ve belgeler var ise dosyasına eklenmesi, aksi halde, anılan tebligat noksanlığının giderilerek alınacak tebligat parçası ile verildiği takdirde ayrıntılı temyiz dilekçesi eklendikten ve temyiz vaki olursa bu hususta ve ayrıca temyiz edenler kısmında ihaleye fesat karıştırma suçundan hakkında mahkümiyet hükmü kurulan sanık ... müdafiinin temyizi de gösterilmek suretiyle, tebliğnamede görüş bildirilmeyen sanık ... hakkında ek tebliğname düzenlendikten sonra iadesi için incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 18/03/2013 tarihinde oybirliğiyle karar verildi.
