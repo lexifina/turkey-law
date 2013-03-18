@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/2431 E. , 2013/4133 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Davalılardan ...'a evrakının üzerine mernis adresi olduğu da yazılarak çıkarılan gerekçeli karar ve temyiz dilekçesi 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri gözetilerek Tebligat Yasası'nın 21. maddesi gereğince tebliğ edilmiş ise de; tebliğ yapılan adresin adı geçen davalının adres kayıt sistemindeki adresi olduğuna dair belgesi dosyada bulunmadığından, nüfus müdürlüğünden davalının adresi sorulup belgesinin dosyaya konularak bildirilen adres tebligat yapılan adres ise başkaca bir işlem yapılmadan, farklı ise oraya, davalının nüfus müdürlüğünde kayıtlı adresi yoksa tebligata yarar açık adresinin ilgili kurum ve zabıtadan araştırılarak gerekçeli karar ve temyiz dilekçesinin,
+2-Davalılardan ...'a tebliğ için çıkartılan gerekçeli kararın annesine, ...'a çıkartılan gerekçeli karar tebliğinin kardeşine tebliğ edilmiş ise de; Tebligat Yasasının 16. maddesine göre, kendisine tebliğ yapılacak şahıs adresinde bulunmazsa, tebliğin kendisi ile aynı konutta oturan kişilere veya hizmetçilerinden birine yapılacağından adı geçen davalılar ile tebligatı alanların aynı konutta oturdukları tebligat mazbatasında yazılmadığı için yapılan işlem geçerli değildir. Bu nedenle adı geçen davalılara gerekçeli kararın,
+Yöntemince tebliği ile temyiz ve cevap sürelerinin beklenmesinden sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 18.03.2013 gününde oybirliğiyle karar verildi.
