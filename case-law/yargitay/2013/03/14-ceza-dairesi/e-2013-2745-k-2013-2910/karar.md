@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/2745 E. , 2013/2910 K.
+
+"İçtihat Metni"Aralarında resmî evlenme olmaksızın evlenmenin dinsel törenini yapma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair karara yönelik temyiz isteminin kesin olduğundan bahisle reddine ilişkin Bulanık Sulh Ceza Mahkemesinden verilen 15.09.2010 gün ve 2010/203 Esas, 2010/426 sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 19.03.2013 tarihinde oybirliğiyle karar verildi.
