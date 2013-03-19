@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/33617 E. , 2013/6713 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 65/b; TCK'nın 62, 51/1-3. maddeleri gereğince mahkumiyet.
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde yürürlükte bulunan 2863 sayılı Kanunun 5728 sayılı Kanun ile değişmeden önceki 65/b maddesinde, “iki yıldan beş yıla kadar hapis ve beş milyar liradan on milyar liraya kadar adli para cezası” yaptırımının öngörüldüğü, karar tarihinden önce yürürlüğe giren 5728 sayılı Kanun değişikliği ile hapis cezası süresi aynı kalmakla birlikte adli para cezasının azami haddinin beş bin gün olarak belirlendiği, 5237 sayılı TCK'nın 52/1 maddesi uyarınca adli para cezasının beş günden az ve kanunda aksine hüküm bulunmayan hallerde yedi yüz otuz günden fazla olamayacağı hususu ile sanık hakkındaki cezanın teşdiden tayin edildiğine dair bir gerekçe bulunmadığı da dikkate alındığında, 2863 sayılı Kanunun 5728 sayılı Kanun ile değişik 65/b maddesinin sanık lehine olduğu gözetilmeksizin, suç ve karar tarihinde yürürlükte olmayan 14/07/2004 kabul tarihli, 5226 sayılı Kanunun 14. maddesi ile değişik 65/b maddesinin uygulanması ve bu şekilde lehe kanun karşılaştırmasında hata yapılmak suretiyle sanık hakkında eksik ceza tayini aleyhe temyiz bulunmaması nedeniyle bozma nedeni yapılmamıştır.
+Sanığın 2003 yılında 3. şahıstan satın aldığı tarihte tapunun beyanlar hanesinde sit alanı şerhi olan dava konusu yere, iki katlı bina ve yüzme havuzu yaparak sit alanı içinde olduğu belirlenen taşınmaza inşai ve fiziki müdahalede bulunduğu anlaşıldığından;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin zamanaşımına ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 12/03/2013 tarihinde oybirliğiyle karar verildi.
