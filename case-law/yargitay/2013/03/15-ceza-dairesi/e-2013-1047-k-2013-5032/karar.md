@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2013/1047 E. , 2013/5032 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala Zarar Verme, Kasten Yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesi'nin 23/07/2009 gün ve 2006/65 Esas, 2009/114 Karar sayılı iptal kararının yürürlüğe girdiği 07/10/2010 tarihinden 6217 sayılı Yasanın yürürlüğe girdiği 14.04.2011 tarihine kadar verilen tüm adli para cezaları miktara bakılmaksızın temyize tabi olduğundan, hükümlerin kesin olduğu gerekçesiyle reddine dair tebliğnamedeki düşünceye iştirak edilmeyerek yapılan incelemede;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanık ile katılan arasında kira borcundan dolayı yapılan tartışmanın kavgaya dönüştüğü, kavga sırasında birbirlerini yaraladıkları, sanık ...’in diğer katılana ait araca keser ile vurmak suretiyle zarar verdiğinin anlaşıldığı olayda mala zarar verme ve kasten yaralama suçunun oluştuğu yönündeki mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 19.03.2013 gününde oybirliğiyle karar verildi.
