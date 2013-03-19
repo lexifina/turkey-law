@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/31233 E. , 2013/6741 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 62, 50/1-a, 52/4, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, suçun işlendiği tarihin 05.05.2006 yerine sehven “24.07.2006”, mağdur ...'un isiminin “Siyaben” ve 10.01.2001 olan doğum tarihinin “2000” olarak yazılması, mahallinde düzeltilmesi mümkün yazım hataları; suçun işlendiği zaman diliminin gösterilmemesi, mahallinde ilavesi mümkün noksanlık kabul edilmiş, bu hususlar bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan diğer temyiz itirazlarının reddine; ancak,
+1- Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından TCK'nın 61/1. maddesinin (f) bendinde yer alan “failin kasta dayalı kusurunun ağırlığı” ve (g) bendinde yer alan “failin güttüğü amaç ve saiki” gerekçesine dayanılamayacağının gözetilmemesi,
+2- Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanığa hükmolunan hapis cezasının adli para cezasına çevrilmesine karar verilirken, sanık hakkında belirlenen tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine ve bir gün karşılığı olarak takdir edilen miktarın belirlenmesi sırasında uygulanan Kanun ve maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususların aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün II- A-1. bendinde yer alan “kast veya” ile “failin güttüğü amaç ve saiki, suç sebepleri ve saikleri” ibarelerinin hükümden çıkartılması; II- A-5. bendinde yer alan “günlüğü” ibaresinden önce gelmek üzere “350 gün karşılığı ve aynı Kanunun 52/2. maddesi gereğince” ibaresinin ilave edilmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.03.2013 tarihinde oybirliğiyle karar verildi.
