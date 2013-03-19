@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/11649 E. , 2013/4429 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık, görevi kötüye kullanmak
+HÜKÜM : ...'ın dolandırıcılık suçundan; beraatine, diğer suçlardan; mahkumiyetine
+Sanıklar hakkında tüm suçlardan; Mahkumiyet
+
+1-)Bingöl Defterdarlığı adına Hazine vekilinin, 21.12.2005 tarihli dilekçe ile sadece sanık ... hakkındaki hükümleri temyiz ettiği ancak, “resmi belgede sahtecilik” ve “dolandırıcılık” suçlarından adı geçen sanık hakkında Bingöl Ağır Ceza Mahkemesine 2002/146 esas, 2002/132 karar sayı ile açılıp, 03.12.2002 tarihinde birleştirilen dava yönünden, usulüne uygun olarak talepte bulunup, katılan sıfatını kazanmadığı anlaşılmakla, vaki temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi uyarınca REDDİNE,
+2-)Sanıklar ..., ... ve ... müdafilerinin mahkumiyet hükümlerine yönelik temyizleri üzerine yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; değişen suç vasfına göre sanıklara yüklenen “görevi kötüye kullanmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 25.12.1998 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUY.nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 19.03.2013 gününde oybirliğiyle karar verildi.
