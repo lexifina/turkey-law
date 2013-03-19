@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/14571 E. , 2013/6739 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 62, 51/1-3. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+Sanığın, yönetimindeki ticari yolcu minibüsüyle, ışık kontrollü kavşak mahallinde seyir halindeyken, yolun karşısına geçmeye çalışan 8 yaşlarındaki yayaya çarparak, onun yaralanmasına sebebiyet verdiği iddiasına konu olayda, sinyalizasyon sisteminin çalışma şekli, ışıkların yanma süresi ve sıralamasının olay gün ve saati itibariyle nasıl düzenlendiği Diyarbakır Büyükşehir Belediye Başkanlığından sorularak, sanık, mağdur ve tanıklar hazır olacak şekilde, mahallinde uzman bilirkişi marifetiyle keşif yapılıp, yayanın yola giriş şekli ve aracın seyir istikameti, çarpma noktası, çarpmanın ışık kontrollü yaya geçidi üzerinde mi dışında mı gerçekleştiği, özetle; olayın meydana geliş şekli kuşkuya yer bırakmayacak biçimde belirlendikten, tarafların kusur durumu ve derecesi saptandıktan sonra sanığın hukuki durumunun takdir ve tayini gerekirken, taraflar hazır edilmeden icra edilen 25.09.2009 tarihli keşfe binaen trafik polisi tarafından hazırlanan 07.12.2009 tarihli raporda yer alan, yayalara yanan kırmızı ışığa rağmen karşıdan karşıya geçen mağdura çarpan sanığın, kavşağa ve yaya geçitlerine yaklaşırken hızını azaltmadığından, KTK'nın 52/a maddesine “riayet etmemiş olabileceği” ve bu nedenle % 20 oranında kusurlu olduğu şeklindeki, soyut ve ihtimal içerir bilirkişi görüşüne itibarla, eksik incelemeyle, yazılı şekilde, sanık hakkında mahkumiyet hükmü kurulması,
+Kabul ve uygulamaya göre de :
+Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından TCK'nın 61/1. maddesinin (g) bendinde yer alan “failin güttüğü amaç ve saiki” gerekçesine dayanılamayacağının gözetilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 19.03.2013 tarihinde oybirliğiyle karar verildi.
