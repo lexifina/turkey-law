@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/8976 E. , 2013/2985 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ..., ... ve ...’ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Bingöl 1. Asliye Ceza Mahkemesinden verilen 05.11.2008 gün ve 2008/216 Esas, 2008/413 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar ..., ..., ..., ... ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya içeriğine göre sanıkların suçu cinsel amaçla işlediği anlaşıldığı halde cezalarında TCK.nın 109/5. maddesi ile artırım yapılmaması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıklar ..., ..., ..., ... ve sanık ... müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 19.03.2013 tarihinde oybirliğiyle karar verildi.
