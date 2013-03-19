@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2012/6551 E. , 2013/4977 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 04/04/2011 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 10/02/2012 günlü kararın Yargıtay’ca incelenmesi davacı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiilden kaynaklanan tazminat istemine ilişkindir. Yerel mahkemece açılan davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Davacı, idare tarafından taşınmazın bulunduğu bölgede arazi toplulaştırma çalışması yapıldığını ve mülkiyet hakkına son verildiğini ancak taşınmaz üzerinde kendisinin dikip yetiştirdiği kavak ağaçları bulunduğunu ve ağaçların izni olmadan davalılar tarafından kesildiğini beyanla, uğranılan zararın davalılardan tahsilini talep etmiştir.
+Davalılar, davacının iddiasının gerçeği yansıtmadığını beyanla, davanın reddini savunmuşlardır.
+Yerel mahkemece, davalıların halihazırda ağaçların üzerinde bulunduğu taşınmazların mülkiyetini ellerinde bulundurdukları gerekçesiyle açılan davanın reddine karar verilmiştir.
+Dosya kapsamından; davaya konu taşınmazın 240 kişilik hissedarları arasında davacının da olduğu, taşınmaz üzerinde 4278/4188161 oranında hissesi bulunduğu arazi toplulaştırma çalışmaları sonucu mülkiyet hakkını kaybettiği anlaşılmaktadır. Hukuk Genel Kurulu'nun 21/10/1972 gün ve 1970/80 esas sayılı kararında ayrıntılı olarak açıklandığı üzere, kavak ağacı belli bir süre arz üzerinde kaldıktan ve belli bir büyüme süresine geldikten sonra kesilecek ağaç türlerinden olduğundan menkul mal hükmündedir ve bu nedenle arzın mütemmim cüz'ü değildir. Ağaç sahibi her zaman dikip yetiştirdiği menkul hükmündeki kavak ağaçlarını söküp götürebilir. Bu durumda taşınmazın daha önceki malikleri arasında davacının bulunması da dikkate alınarak uyuşmazlık esastan değerlendirilip gerekirse tanıklar tekrar dinlenerek kavak ağaçlarının mülkiyet durumu etraflıca araştırıldıktan sonra, sonucuna göre karar verilmek üzere, usul ve yasaya aykırı kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 19/03/2013 gününde oybirliğiyle karar verildi.
