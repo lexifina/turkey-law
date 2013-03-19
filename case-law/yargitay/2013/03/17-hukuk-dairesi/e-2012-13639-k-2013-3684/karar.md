@@ -1,0 +1,36 @@
+17. Hukuk Dairesi 2012/13639 E. , 2013/3684 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... ile davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalı tarafa ait araç sürücülerinin kusurlu hareketi ile meydana gelen kazada davacıya sağlık sigortalı olan dava dışı ...’in tedavisi için davacının ödemek zorunda kaldığı 4.597,64 TL.yi ödeme tarihi olan 24.12.2010 tarihinden işleyecek faizi ile (davalı ... yönünden dava tarihinden itibaren işleyecek faizden sorumlu olarak ) davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalılar vekilleri, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kabulü ile, 4.597,41 TL.nin ödeme tarihi olan 24.10.2010 dan işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmiş, hüküm davalı bakanlık ile davalı ... vekilleri tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı bakanlık vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Davalı ... vekilinin temyizlerine gelince, dava, trafik kazasından kaynaklanan tedavi giderinin tahsili istemine ilişkindir.
+Yargılama sırasında yürürlüğe giren ve 2918 sayılı yasanın 98.maddesinde değişiklik yapan 6111 sayılı Yasanın 59. maddesinde, “trafik kazaları nedeniyle üniversitelere bağlı hastaneler ve diğer resmi ve özel sağlık kuruluşlarının sundukları sağlık hizmet bedellerinin kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın "Sosyal Güvenlik Kurumu tarafından karşılanacağı",
+Yasanın geçici 1.maddesi ile de "Bu Kanunun yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerinin Sosyal Güvenlik Kurumu tarafından karşılanacağı, sözkonusu sağlık hizmet bedelleri için bu Kanunun 59 uncu maddesine göre belirlenen tutarın %20'sinden fazla olmamak üzere belirlenecek tutarın üç yıl süreyle ayrıca aktarılmasıyla anılan dönem için ilgili sigorta şirketleri ve Güvence Hesabının yükümlülüklerinin sona ereceği" öngörülmüştür.
+2918 sayılı Karayolları Trafik Kanununun 91. maddesi ve Zorunlu Mali Sorumluluk Sigortası Genel Şartları A-1.maddesinde, sigortacı poliçede belirtilen aracın işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olmasından dolayı 2918 sayılı Karayolları Trafik Kanununa göre işletene düşen hukuki sorumluluğu zorunlu
+sigorta limitlerine kadar temin edeceği, düzenlenmiştir.. Karayolları Trafik Kanuna göre, zorunlu mali sorumluluk sigortası yaptırmak zorunludur.
+Sigorta poliçesinde belirtilen, motorlu aracın işletilmesinden kaynaklanan kaza nedeniyle sigorta şirketi zarar görenlerin tedavisi için ödenen giderleri zorunlu olarak teminat altına alır ,Sigorta şirketinin yasadan ve sözleşmeden doğan bu yükümlülüğü, 6111 sayılı Yasa ile getirilen düzenleme ile sona erdirilmiş bulunmaktadır.
+Yukarıda açıklanan yasal düzenlemelere göre, 2918 sayılı Yasanın 98.maddesinde belirtilen tedavi giderleri yönünden sorumluluk "Sosyal Güvenlik Kurumu'na" geçtiğinden eldeki davada yasal hasmın "Sosyal Güvenlik Kurumu" olması gerekir.
+Bu durumda mahkemece, "Sosyal Güvenlik Kurumu"nun davaya dahil edilmesi, tarafların delillerinin toplanması, davacı tarafından talep edilen tedavi giderlerinden 2918 sayılı Yasanın 98.maddesi kapsamında kalanların ve Sosyal Güvenlik Kurumunun sorumluluğuna esas olanların belirlenmesi, 2918 Sayılı Yasanın 98 maddesi kapsamında kalan tedavi giderleri yönünden Sosyal Güvenlik Kurumu'nun, yasa kapsamı dışında kalan giderlerden ise davalı ... şirketinin sorumlu tutulması gerekirken yazılı şekilde eksik inceleme ile hüküm kurulması doğru görülmemiştir.
+3-Bozma kapsamına göre davalı ... şirketinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı bakanlık vekilinin temyiz itirazlarının reddine,2 numaralı bentte açıklanan nedenle davalı ... vekilinin itirazlarının kabulü ile hükmün BOZULMASINA, 3 numaralı bentte açıklanan nedenlerle davalı ... vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca davalı ... Bakanlığından harç alınmamasına, peşin alınan harcın istek halinde temyiz eden davalı ... şirketine geri verilmesine 19.3.2013 gününde Üye ...&ın karşı oyu ve oyçokluğuyla karar verildi.
+
+(Karşı Oy)
+
+KARŞI OY
+
+2918 sayılı yasanın 98/1 maddesinde "motorlu araçların sebep oldukları kazalarda yaralanan kimselerin ilk yardım, muayene ve kontrol veya bu yaralanmadan ötürü ayakta, klinikte, hastane ve diğer yerlerdeki tedavi giderleri ile tedavinin gerektirdiği diğer giderleri aracın ZMSS'ni yapan sigortacının ZMSS sınırları kapsamında ödeyeceği öngörülmüş iken 25.2.2011 tarihli Resmi Gazetede yayınlanarak yürürlüğe giren 6111 sayılı yasanın 59.maddesi ile 2918 sayılı yasanın 98/1 maddesinde yapılan değişiklikle "trafik kazaları sebebiyle üniversitelere bağlı hastaneler ile diğer resmi ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedellerinin kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın SGK tarafından karşılanacağı" hükmü getirilmek suretiyle ZMSS'nin tedavi giderlerinden doğan sorumluluğu yasa ile SGK'a nakledilmiş,
+Yasanın 98/2 maddesinde sigorta şirktetlerince yazılan primlerin ve güvence hesabınca tahsil edilen katkı paylarının SGK'ya aktarılacağı, aktarım ile sigorta şirketlerinin ve güvence hesabının bu teminat kapsamındaki yükümlülüklerinin sona ereceği belirtilmiş,
+Yasanın 98/3 maddesinde sigorta şirketi ve güvence hesabı tarafından ödenecek meblağın süresinde ödenmemesi halinde 5510 sayılı yasanın 89/2 maddesinin uygulanarak ödenmeyen alacakların gecikme cezası ile birlikte icraen tahsil edileceği öngörülmüş,
+6111 sayılı yasanın geçici 1.maddesi ile de yasanın yürürlüğünden önce meydana gelen trafik kazaları nedeniyle sunulan sağlık bedellerinin SGK tarafından karşılanacağı, söz konusu sağlık hizmet bedelleri için kanunun 59.maddesine göre belirlenen tutarın %20'sinden fazla olmamak üzere belirlenecek tutarın 3 yıl süre ile ayrıca aktarılmasıyla anılan dönem için ilgili sigorta şirketi ve güvence hesabının yükümlülüklerinin sora ereceği vaz edilmiştir.
+Dava, 12.04.2011 tarihinde, 2918 sayılı yasanın 98 maddesinde yapılan değişiklikten sonra açılmış olup, yasada öngörülen tedavi giderleri yönünden sorumluluk artık Sosyal Güvenlik Kurumuna geçmiştir.
+Somut uyuşmazlıkta talep edilen tedavi giderleri de 2918 sayılı yasanın değişik 98 maddesinde sayılan tedavi giderlerinden bulunduğundan davanın Sosyal Güvenlik Kurumuna karşı açılması, davalı ... şirketine husumet yöneltilemeyeceğinden aleyhindeki davanın husumet yönünden reddi gerekmektedir.
+Yerel mahkeme kararının, davalı ... hakkındaki davanın husumet yönünden reddine karar verilmek üzere bozulması gerekirken, yazılı gerekçe ile mahkeme kararının bozulmasına ilişkin sayın çoğunluk görüşüne karşıyım.
+
+Karşı Oy ...
