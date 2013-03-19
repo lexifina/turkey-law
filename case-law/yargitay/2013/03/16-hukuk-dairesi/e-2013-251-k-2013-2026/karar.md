@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/251 E. , 2013/2026 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Göllü Köyü çalışma alanında bulunan 102 ada 6 parsel sayılı 187,27 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve taşınmazın ...nin 12 yıldır fiili kullanımında iken Kanlıca Orman İşletme Müdürlüğünün 30.06.2010 tarih, 5978 sayılı yazısına istinaden eylemli orman vasfında olduğu şerhi verilerek Hazine adına tespit edilmiştir. Davacı ... vekili, dava konusu taşınmazın tamamının eylemli orman olduğu iddiasına dayanarak kullanıcı şerhinin kaldırılması istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 19.03.2013 gününde oybirliği ile karar verildi.
