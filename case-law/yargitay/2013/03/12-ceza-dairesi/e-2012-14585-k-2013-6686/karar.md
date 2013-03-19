@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/14585 E. , 2013/6686 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Taksirle öldürme suçundan sanıkların beraatlerine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Mobil telefon operatörüne ait baz istasyonuna akım taşıyan hatta meydana gelen arızanın giderilmesi için, sanıkların yetkilisi olduğu ... Mühendislik. Ltd. Şti’den taşeron sıfatıyla iş alan firmanın çalışanı olan işçinin, olay günü dik kayalıklar üzerindeki uçurumlu arazide elektrik hatlarını kontrole giderken, kayalıklardan yaklaşık 130 metre aşağıya yuvarlanarak düşmesi şeklinde gerçekleşen olay sebebiyle mahallinde yapılan keşiften sonra iş güvenliği uzmanı tarafından düzenlenen 29.05.2009 tarihli raporda asıl işverenin “taşeron işçilerine yapmakta oldukları işte uymaları gerekli işçi sağlığı ve iş güvenliği tedbirleri hakkında gerekli eğitimi ve bilgiyi vermemesi nedeniyle” ölen işçiyle birlikte eşit oranda kusurlu olduğunun belirtildiği, 26.03.2010 tarihli iş güvenliği uzmanları tarafından düzenlenen raporda ise, bu olayda şirket yetkilileri tarafından alınabilecek bir önlem bulunmadığı, tüm kusurun kendi inisiyatifiyle hareket eden ölende olduğunun bildirildiğinin anlaşılması karşısında, İstanbul Teknik Üniversitesinin bu konuyla ilgili kürsüsünden seçilecek öğretim üyelerinden oluşacak bir bilirkişi heyetinden tekrar rapor alınarak, aradaki çelişki giderilerek olayda sorumluluğu bulunanların ve kusur oranlarının tespitinden sonra sanıkların hukuki durumlarının takdir ve tayini gerektiği gözetilmeden, eksik incelemeye dayanılarak beraatlerine karar verilmesi,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 19.03.2013 tarihinde oybirliği ile karar verildi.
