@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/18957 E. , 2013/6677 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 223/7 maddesi uyarınca davanın reddi
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında açılan kamu davasının reddine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Edirne ili, Merkez Yakutpaşa mahallesi, 681 ada, 41 parsel sayılı, Edirne Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 30/05/2002 tarih ve 7238 sayılı kararı ile 2. grup sivil mimarlık örneği olarak tescil edilen yapının tamamen yıkılarak, kalıntılarının temizlenerek, parselin otopark olarak işletildiğinin tespit edildiği ve akabinde Kurul tarafından sanık hakkında suç duyurusunda bulunulduğu, yapılan soruşturma neticesinde 23/12/2009 tarih ve 2009/4255 esas sayılı iddianame ile söz konusu davanın açıldığı, sanığın savunmasında aynı eyleme ilişkin olarak hakkında daha önce dava açıldığını beyan etmesi üzerine mahkemece Edirne 3. Asliye Ceza Mahkemesinin 2009/130 esas sayılı dava dosyasının celp edilerek incelenmesi sonucunda, davanın mükerrer olduğu gerekçesi ile reddine karar verildiği anlaşılmış olup, Edirne 3. Asliye Ceza Mahkemesinin 2009/130 esas sayılı dosyasının onaylı bir sureti dosya kapsamına alınarak her iki davanın konusunun, sanığa isnat edilen eylemlerin, yargılamalara dayanak teşkil eden tutanakların aynı olup olmadığı tereddüte yer vermeyecek şekilde belirlenerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeksizin eksik kovuşturmaya dayalı olarak yazılı şekilde karar verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 19/03/2013 tarihinde oybirliğiyle karar verildi.
