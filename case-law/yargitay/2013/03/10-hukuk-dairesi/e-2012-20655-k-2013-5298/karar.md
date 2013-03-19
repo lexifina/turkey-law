@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/20655 E. , 2013/5298 K.
+
+"İçtihat Metni"
+... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... . İş Mahkemesi tarafından verilen 25.11.2010 günlü ve 2009/632-2010/1167 sayılı hükmün temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+... . İş Mahkemesinin 2008/223 Esas, 2009/315 Karar sayılı dosyanın mahkemesinden celbi ile eklenmesinden sonra gönderilmek üzere dosyanın mahalline geri çevrildiği, ne var ki dosyanın Yargıtay incelemesinde olduğu gerekçesiyle ikmal edilmeden gönderildiği, sistemden yapılan kontrolde söz konusu dosyanın Yargıtay 21. Hukuk Dairesinin 2009/11681 E, 2010/9205 Karar ve 30.9.2010 tarihinde onanarak kesinleştiği anlaşılmakla, yeniden geri çevrilmesine mahal verilmeksizin, ... . İş Mahkemesinin 2008/223 Esas, 2009/315 Karar sayılı dosyanın mahkemesinden celbi ile eklenmesinden sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 19.03.2013 gününde oybirliğiyle karar verildi.
