@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2012/12957 E. , 2013/3896 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Aile Mah. Sıfatıyla)
+DAVA TÜRÜ : Katkı payı alacağı
+
+... ile ... aralarındaki katkı payı alacağı davasının kabulüne dair ... Asliye Hukuk Mahkemesi'nden verilen 18.07.2012 gün ve 58/353 sayılı hükmün Yargıtay'ca duruşmalı olarak incelenmesi davalı tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 19.03.2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davalı ... bizzat ve karşı taraftan davacı vekili Avukat ... geldiler. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+K A R A R
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu Dairesinde hüküm tesis edildiğine göre yerinde olmayan temyiz itirazlarının reddi ile Usul, Kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, Yargıtay duruşmasının yapıldığı tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümleri uyarınca 990,00 TL Avukatlık Ücreti'nin davalıdan alınarak Yargıtay duruşmasında Avukat marifetiyle temsil olunan davacıya verilmesine, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve HUMK'nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, ve aşağıda dökümü yazılı 1.913,30 TL peşin harcın onama harcına mahsubu ile kalan 7.366,06 TL'nin temyiz eden davalıdan alınmasına 19.03.2013 tarihinde oybirliğiyle karar verildi.
