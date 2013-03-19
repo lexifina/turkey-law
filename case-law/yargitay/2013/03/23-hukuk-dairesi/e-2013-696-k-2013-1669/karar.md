@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/696 E. , 2013/1669 K.
+
+"İçtihat Metni"MAHKEMESİ :... Hukuk Mahkemesi
+
+Taraflar arasında görülen sıra cetveline şikayetin sonucunda verilen hükmün onanmasına ilişkin Dairemizin ........2012 gün ve 2012/3967 Esas, 2012/6180 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi şikayetçi vekilince istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Şikayetçi vekili, borçluya ait taşınmaz hissesinin satışından sonra düzenlenen sıra cetvelinde ikinci sıraya alınan ... Varlık Yönetimi AŞ’nin alacaklı olduğu dosyadan konulan haczin icrai haciz değil, ihtiyati haciz olduğunu, gönderilen ilk ödeme emrinin ... Mahkemesi'nce iptali nedeniyle daha sonraki bir tarihte kesinleştiğini, tapu kaydında ihtiyati haciz tutarı olarak ....500,00 TL göründüğünü ve bu tutarı aşan kısmın adı geçene ödenemeyeceğini ileri sürerek, sıra cetvelinin iptali ile İİK’nın 268 inci maddesi uyarınca yeniden sıra cetveli düzenlenmesine karar verilmesini talep etmiştir.
+Şikayet olunan vekili, müvekkilinin alacaklı olduğu dosyadan konulan ihtiyati haczin itiraz süresinin geçmesi ile kesinleştiğini, tapudaki alacak tutarının ... müdürlüğünce belirlenmediğini ve satış tarihindeki hesaplamanın doğru olduğunu savunarak, şikayetin reddini istemiştir.
+... Mahkemesi'nce,şikâyetçinin takibinin ........2010 günü, şikâyet olunanın takibinin ise ........2009 günü kesinleştiği, ihtiyati haciz kararının ....500,00 TL üzerinden değil 40.500,00 TL üzerinden verildiği, ... .... ... Hukuk Mahkemesi’nin 2009/2291 Esas sayılı dosyasında takibe yönelik yapılan şikayetin reddedildiği, şikayet olunanın takibinin ve ihtiyati haczinin daha önce kesinleştiği ve sıra cetvelinin usul ve yasaya uygun bulunduğu gerekçesiyle şikayetin reddine dair verilen karar şikayetçi vekilinin karar düzeltme istemi üzerine Dairemizin ........2012 tarih 2012/3967 Esas, 2012/6180 Karar sayılı ilamıyla onanmıştır.
+Bu kez, şikayetçi vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, ... Mahkemesi kararında belirtilip ... ilamında benimsenen gerektirici sebeplere göre İİK’nın 366. maddesi ve HUMK’nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin karar düzeltme isteminin REDDİNE, ...,55 TL harç ve takdiren 219,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, ....03.2013 tarihinde oybirliğiyle karar verildi.
