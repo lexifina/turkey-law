@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2013/38 E. , 2013/4243 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Muhafaza görevini kötüye kullanma
+Hüküm : Beraat, temyiz isteminin reddi
+
+Dosya incelenerek gereği düşünüldü:
+
+Yasal süreden sonra yapılması nedeniyle temyiz talebinin reddine dair karar usul ve kanuna uygun bulunduğundan, katılan vekilinin anılan karara karşı yaptığı başvurunun reddiyle yerel mahkemenin redde ilişkin kararının ONANMASINA, 19.03.2013 tarihinde oybirliğiyle karar verildi.
