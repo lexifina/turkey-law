@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/3522 E. , 2013/4226 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Bilirkişi kurulunca değerlendirmeye esas alınan kirazın 2011 yılı itibarıyla sulu ve kuru şartlarda dekar başına ortalama verim, kilogram başına ortalama toptan satış fiyatı ve dekar başına ayrıntılı üretim gider çizelgesinin gıda, tarım ve hayvancılık ilçe müdürlüğünden getirtilip dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 19.03.2013 gününde oybirliğiyle karar verildi.
