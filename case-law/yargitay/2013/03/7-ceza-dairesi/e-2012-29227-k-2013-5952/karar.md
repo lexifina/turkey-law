@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2012/29227 E. , 2013/5952 K.
+
+"İçtihat Metni"
+2918 sayılı Karayolları Trafik Kanunu'nun 47/1-a maddesine aykırılıktan 67 EZ 837 plaka sayılı araç hakkında İstanbul C Bölgesi Trafik Ekipler Amirliğinin 28/12/2011 tarihli ve GE 235650 sayılı trafik ceza tutanağı ile uygulanan 140,00 Türk lirası idarî para cezasına yönelik itirazın reddine dair ZONGULDAK 3. Sulh Ceza Mahkemesinin 11/06/2012 tarihli ve 2012/37 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 01.11.2012 gün ve 61558 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 19.11.2012 gün ve KYB. 2012-282347 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre; ceza tutanağının İstanbul İli Üsküdar İlçesi hudutları içerisinde düzenlendiği ve bu haliyle yetkili mahkemenin Üsküdar Sulh Ceza Mahkemesi olduğunun gözetilmemesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Zonguldak 3.Sulh Ceza Mahkemesi'nin 13.01.2012 gün ve 2012/37 değişik iş sayılı kararının, CMK.nın 309. maddesi uyarınca aleyhe temyiz etmemek üzere BOZULMASINA, 19.03.2013 günü oybirliğiyle karar verildi.
