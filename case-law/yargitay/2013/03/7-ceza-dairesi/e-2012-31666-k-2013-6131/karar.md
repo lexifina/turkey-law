@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2012/31666 E. , 2013/6131 K.
+
+"İçtihat Metni"
+1618 sayılı Seyahat Acentalan ve Seyahat Acentaları Birliği Kanunu'na aykırılık suçundan sanık ...'in, anılan Kanun'un 6352 sayılı Kanunla değişik 30/1. maddesi gereğince 2.000,00 Türk lirası idarî para cezası ile cezalandırılmasına dair Antalya 6. Sulh Ceza Mahkemesinin 07/09/2012 tarihli ve 2011/843 esas, 2012/977 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 27.11.2012 gün ve 66983 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 14.12.2012 gün ve KYB. 2012-303889 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, eylem tarihinin 19/08/2009 olması karşısında, 5320 sayılı Kabahatler Kanunu'nun 20/2-c. maddesi gereğince 3 yıllık soruşturma zamanaşımı süresinin karar tarihi itibarıyla dolduğu cihetle, kabahatli hakkında idari para cezasına hükmedilemeyeceğinin gözetilmemesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Antalya 6. Sulh Ceza Mahkemesinin 07.09.2012 gün ve 2011/843 Esas, 2012/977karar sayılı kararının 5271 sayılı CMK.nın 309/4-d maddesi uyarınca BOZULMASINA, idari para cezasının kaldırılmasına 19.03.2013 günü oybirliğiyle karar verildi.
