@@ -1,0 +1,11 @@
+7. Hukuk Dairesi 2012/1894 E. , 2013/3858 K.
+
+"İçtihat Metni"
+1-Davalılar ..., Hasan'dan olma 1931 doğumlu ..., ...'dan olma 1933 doğumlu ..., ...'dan olma 1965 doğumlu ..., ...'den olma 1974 doğumlu ... (...) ile ... adlarına mahkeme hükmünün tebliğ edildiğine dair belgeye dosyada rastlanmamıştır. Buna göre öncelikle adı geçen davalılar adına mahkeme hükmü tebliğ edilmiş ise tebliğ gününün saptanarak bildirilmesi, tebliğ edilmemiş ise davalılar Hasan'dan olma 1931 doğumlu ..., ...'dan olma 1933 doğumlu ..., ...'dan olma 1965 doğumlu ..., ...'den olma 1974 doğumlu ... (...) ile ... adlarına 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenmesi,
+2-Dava konusu 112 ada 6 parsel sayılı taşınmazın tespitine esas alınan 12.08.1963 tarih 82 sayılı, 09.07.1971 tarih 16 sayılı, Kasım 1975 tarih 38 sayılı, 07.03.1979 tarih 125 sayılı ve 24.07.1985 tarih 17 sayılı tapu kayıtları ile 112 ada 7 parsel sayılı taşınmazın tespitine esas alınan 11.11.1975 tarih 37 sayılı tapu kayıtlarının ilk oluştuğu günden itibaren tüm tedavülleri ile birlikte varsa haritaları da açıkta pay kalmayacak şekilde eksiksiz olarak Tapu Kadastro Genel Müdürlüğü ve Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması,
+3-Dava konusu 112 ada 6 parsel sayılı taşınmazın tespitine esas alınan 12.08.1963 tarih 82 sayılı, 09.07.1971 tarih 16 sayılı, Kasım 1975 tarih 38 sayılı, 07.03.1979 tarih 125 sayılı ve 24.07.1985 tarih 17 sayılı tapu kayıtları ile 112 ada 7 parsel sayılı taşınmazın tespitine esas alınan 11.11.1975 tarih 37 sayılı tapu kayıtlarının revizyon görüp görmediğinin Tapu Sicil Müdürlüğünden sorulup saptanması, revizyon görmüş ise dava konusu taşınmaz ile revizyon gördüğü dava dışı taşınmazlara komşu taşınmazların tespit tutanakları
+
+./...
+2012/1894-3858 S.2
+
+varsa dayanakları kayıtların Tapu Sicil Müdürlüğünden, dava konusu taşınmaz ile revizyon gördüğü dava dışı taşınmazlara komşu taşınmazları bir arada gösterir geniş kapsamlı birleşik haritanın Kadastro Müdürlüğü'nden getirtilerek dosyaya konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 19.03.2013 gününde oybirliği ile karar verildi.
