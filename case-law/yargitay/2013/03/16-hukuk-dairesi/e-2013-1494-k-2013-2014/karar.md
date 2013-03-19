@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2013/1494 E. , 2013/2014 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı Hazine'nin delil olarak tutunduğu İ..öyü'ne ait 21.4.1977 tarih 17 sıra numaralı tapu kaydının kadastro çalışmalarında revizyon görüp görmediğinin ilgili makamlardan sorulması, revizyon gördüğünün anlaşılması halinde revizyon gördüğü parsellerin onaylı kadastro tespit tutanak örneklerinin getirtilmesi için dosya mahkemesine geri çevrilmiş ise de; söz konusu eksiklik giderilmeden, dosya yeniden gönderilmiştir. Malkemece davacı Hazine'nin delil olarak tutunduğu tapu kaydının kadastro çalışmalarında revizyon görüp görmediğinin ilgili makamdan sorulması, revizyon görmüşse revizyon gördüğü parsellerin onaylı kadastro tespit tutanak örneklerinin getirtilerek dosyasına konulması, yeni bir geri çevirmeye meydan vermemek açısından eksikliklerin giderilip giderilmediğinin yetkili hakim tarafından mutlaka denetlenmesi, eksikliklerin giderildiğinin tespit edilmesi halinde temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın 2. KEZ GERİ ÇEVRİLMESİNE 19.03.2013 gününde oybirliği ile karar verildi.
