@@ -1,0 +1,9 @@
+14. Hukuk Dairesi 2013/3449 E. , 2013/4039 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+K A R A R
+
+Dava, ecrimisil isteğine ilişkin olup, Yargıtay 3. Hukuk Dairesinin bozma ilamına uyularak karar verilmiştir.
+2797 sayılı Yargıtay Kanununun 14/son maddesi gereğince 01.02.2013 tarihinde yürürlüğe giren ve Yargıtay Büyük Genel Kurulunun Hukuk Dairelerinin iş bölümünü düzenleyen 21.01.2013 tarihli ve 2013/1 sayılı Kararı uyarınca, temyiz inceleme görevi Yargıtay 3. Hukuk Dairesine ait bulunmaktadır.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın ilgisi yönünden Yargıtay 3. Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 19.03.2013 tarihinde oybirliğiyle karar verildi.
