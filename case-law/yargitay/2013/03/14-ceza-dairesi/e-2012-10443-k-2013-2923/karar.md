@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/10443 E. , 2013/2923 K.
+
+"İçtihat Metni"
+Adam kaldırma suçundan müştekiler ... ve ...'a karşı sanıklar ..., ..., ..., ..., ... ve ...'ün bozma üzerine yapılan yargılamaları sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine dair Bursa 1. Ağır Ceza Mahkemesinden verilen 29.03.2011 gün ve 2009/138 Esas, 2011/83 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri ve sanık ...'ın vasisi tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianameni içeriğine, sevke, temyizin kapsamına ,sanıklar hakkında kurulan ilk hükümlerin Yargıtay 6. Ceza Dairesince işin esasına girilerek incelenmiş olmasına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yargıtay Yüksek 6. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.03.2013 tarihinde oybirliğiyle karar verildi.
