@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/2331 E. , 2013/10177 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 15. İcra Hukuk Mahkemesi
+TARİHİ : 11/10/2012
+NUMARASI : 2012/1244-2012/1267
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 134.maddesinin 2.fıkrasında; "...Talebin reddine karar verilmesi halinde icra mahkemesi davacıyı feshi istenilen ihale bedelinin yüzde onu oranında para cezasına mahkum eder. Ancak işin esasına girilmemesi nedeniyle talebin reddi halinde para cezasına hükmolunamaz" düzenlemesi getirilmiştir.
+Şikayete konu takip dosyasında, ihalenin 23.07.2012 tarihinde yapıldığı, satış ilanı kendisine tebliğ edilen borçlunun ihalenin feshine ilişkin şikayetini ise ihaleden itibaren 16.gün olan 09.08.2012 tarihinde yaptığı ve satış ilanı tebligatının usulsüzlüğüne ilişkin bir iddiasının da bulunmadığı görülmüştür. Bu durumda ihalenin feshi davası, İİK.nun 134/2. maddesi gereğince ihale tarihinden itibaren yasal yedi günlük sürede açılmadığından, şikayetin süre aşımından reddi ve işin esasına girilmemesi nedeniyle de para cezasına hükmedilmemesi gerekirken, mahkemece davanın 7 günlük yasal sürede açılmadığı belirlenmesine rağmen, işin esasının da incelenerek reddine karar verilmesi doğru değildir. Ancak istem reddedildiğinden mahkeme kararı sonuç itibarı ile doğru ise de bu durumda işin esası incelenmemiş olacağından şikayetçi borçlu aleyhine %10 para cezasına hükmedilemez. Mahkeme kararının bu nedenle bozulması gerekir ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması gerekmiştir.
+SONUÇ :Borçlunun temyiz itirazlarının kısmen kabulü ile İstanbul 15. İcra Mahkemesi'nin 11.10.2012 tarih ve 2012/1244-1267 sayılı kararının hüküm bölümünün (1) nolu bendindeki para cezasına ilişkin kısmının silinerek karar metninden çıkarılmasına, mahkeme kararının düzeltilmiş bu şekliyle İİK.'nun 366. ve HUMK.'nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/03/2013 gününde oybirliğiyle karar verildi.
