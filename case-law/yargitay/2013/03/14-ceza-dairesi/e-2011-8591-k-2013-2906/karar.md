@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/8591 E. , 2013/2906 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'ün yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Beyşehir Asliye Ceza Mahkemesinden verilen 14.11.2008 gün ve 2008/203 Esas, 2008/389 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri ve katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Tüm dosya içeriğine göre; sanıkların, mağdureyi zorla araca bindirerek 150 metre kadar götürdükten sonra tanık Mevlüt'ün bağırması üzerine eylemi sonlandırdıklarının anlaşılması karşısında, kişiyi hürriyetinden yoksun kılma suçunun tamamlandığı gözetilmeyerek, teşebbüs aşamasında kaldığından bahisle eksik ceza tayini,
+Kanuna aykırı, sanıklar müdafileri ve katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 19.03.2013 tarihinde oybirliğiyle karar verildi.
