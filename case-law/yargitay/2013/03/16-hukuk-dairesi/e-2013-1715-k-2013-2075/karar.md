@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/1715 E. , 2013/2075 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında 110 ada 774 parsel sayılı 1337,58 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın ...'ın kullanımında olduğu, 110 ada 775 parsel sayılı 1301 metrekare yüzölçümündeki taşınmaz ise beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın ... kullanımında olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacı ..., dava konusu taşınmazların kendi kullanımında olduğu iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, dava konusu taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacı mirasçısı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye karar harcının davalı taraftan alınmasına, 20.03.2013 gününde oybirliği ile karar verildi.
