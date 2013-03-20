@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/9434 E. , 2013/4566 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge gizlemek
+HÜKÜM : 213 sayılı Yasanın 359/a-2, TCK'nun 50/1-a. md. 7.300 TL a.p.c.,
+
+Katılma kararının verildiği 21.11.2008 tarihli duruşmada hazır olan sanığın verilen katılma kararına hazır bulundukları celse ile daha sonraki celselerde bir itiraz ileri sürmedikleri anlaşılmakla tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Dosyada mevcut 14.05.2008 gün 2008/720/7 nolu vergi inceleme raporu ve ekindeki ticaret sicili gazetesi kapsamından, sanığın ortağı ve yöneticisi olduğu Alpşahin Oto Gıda Tur. İnş. Ltd. Şti'ndeki tüm hisselerini suç tarihinden önce 08.01.2007'de Merdan Şahin ve Behçet Kudret Kahraman'a satıp devrettiği gibi aynı tarihte alınan ortaklar kurulu kararlarıyla sanığın şirket müdürlüğünden azledilip şirketin ünvanının Çağdaş Birleşim Oto Gıda Tur. İnş. Ltd. Şti olarak değiştirilip bu tarihten itibaren 10 yıllığına şirketi temsile yetkili müdür olarak Behçet Kudret Kahraman'ın seçildiği ve 08.01.2007 tarihinden itibaren sanığın şirketle hiçbir ilişkisinin kalmadığı anlaşılmakta ise de, sanığın 02.09.2008 günü Cumhuriyet Savcılığında alınan ifadesinde, Çağdaş Birleşim Oto Gıda Tur. İnş. Ltd. Şti'ndeki abisine ait hisseleri 2008 yılı şubat ayında devraldığını belirtmesi karşısında, suç tarihinde sanığın Çağdaş Birleşim Oto Gıda Tur. İnş. Ltd. Şti'nin yetkili temsilcisi olup olmadığı araştırılıp kesin olarak belirlendikten sonra hukuki durumunun takdir ve değerlendirilmesi gerektiği gözetilmeden eksik soruşturmayla yazılı şekilde mahkumiyet hükmü tesis edilmesi;
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 20.03.2013 gününde oybirliğiyle karar verildi.
