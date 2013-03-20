@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2013/806 E. , 2013/4167 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Hükümlünün kaçması
+Hüküm : TCK'nın 106/1, 62, 53/1, 58/6. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Hükümlünün kaçması suçundan temel cezanın tayini sırasında uygulanan kanun maddesinin TCK'nın 292/1. maddesi yerine anılan Kanunun 106/1. maddesi olarak yazılması mahallinde düzeltilebilir yazım hatası kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 20.03.2013 tarihinde oybirliğiyle karar verildi.
