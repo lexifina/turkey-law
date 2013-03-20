@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2012/3521 E. , 2013/2058 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme, hakaret
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın birden fazla polis memuruna karşı gerçekleştirdiği görevi yaptırmamak için direnme eylemi nedeniyle TCK'nın 43. maddesi uyarınca cezasının artırılmaması ve sanığa ait sabıka kaydının incelenmesinde, Adana 2. Ağır Ceza Mahkemesinin 20/06/2002 gün ve 2002/146 Esas, 2002/214 Karar sayılı ilamı ile sanığın yağma suçundan 12 yıl 6 ay ağır hapis ve silahlı yaralama suçundan 2 ay 6 gün hafif hapis cezasına ilişkin mahkümiyetlerinin bulunduğu, bu cezaların 10/04/2003 tarihinde kesinleştiği anlaşıldığına göre; sanık hakkında tekerrüre esas ilam nedeniyle TCK'nın 58/6. maddesinin uygulanmaması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Olay günü saat 01.00 sıralarında alkollü şekilde belediye binası önünden geçen sanığın, güvenlik görevlileri ile aralarında çıkan tartışmanın kavgaya dönüşmesi ile güvenlik kulübesinin camını kırıp kırık cam parçasıyla bir güvenlik görevlisini yaralaması ve kendisinin de yaralanması üzerine olay yerine intikal eden polis ekibi tarafından hakkında işlem yapılmak üzere polis merkezine götürüldüğü, burada tedavisi yaptırılmak üzere çağrılan ambulansa da zarar verdiği, tüm bu eylemleri nedeniyle hakkında işlem başlatılmak üzere üst araması yapılmak istendiğinde ise görevli polis memurları olan müştekiler ..., ... ve ...’a hitaben “buradan çıktığımda 3 tanenizin kellesini alacağım, ... hepinizin a… koyacağım, bana ... derler, sizin gibi polislere çok s… öptürdüm” şeklinde sözlerle tehdit ederek üst araması yaptırmamak üzere direnip ve hakaret etmek suretiyle atılı suçları işlediği anlaşılmakla,
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanığın temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 20/03/2013 tarihinde oybirliğiyle karar verildi.
