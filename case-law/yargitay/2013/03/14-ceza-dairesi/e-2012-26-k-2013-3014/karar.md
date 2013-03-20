@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/26 E. , 2013/3014 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair Alaşehir 1. Asliye Ceza Mahkemesinden verilen 11.05.2011 gün ve 2010/395 Esas, 2011/169 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+5271 sayılı CMK.nın 260/1. maddesine göre, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolunun açık olduğu, suçtan zarar gören ve 15 yaşını ikmal etmeyen mağdurenin zorunlu vekilinin 11.05.2011 günlü celsede davaya katılmak istediği ancak mahkemece bir karar verilmediği anlaşıldığından, 5271 sayılı CMK.nın 237/2. maddesi uyarınca suçtan zarar gören mağdur ...'in davaya katılmasına ve zorunlu vekil Av. Mehmet Güler'in katılan vekili olarak kabul edilmesine karar verilmekle yapılan incelemede gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükmü usul ve kanuna uygun olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 20.03.2013 tarihinde oybirliğiyle karar verildi.
