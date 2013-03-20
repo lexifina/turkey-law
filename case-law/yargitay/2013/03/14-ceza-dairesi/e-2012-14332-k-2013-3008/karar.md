@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/14332 E. , 2013/3008 K.
+
+"İçtihat Metni"
+Kumar oynanması için yer ve imkan sağlama suçundan sanık ...'nin yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 4. Sulh Ceza Mahkemesinden verilen 08.10.2010 gün ve 2009/868 Esas, 2010/951 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, Hakimler ve Savcılar Yüksek Kurulunun 30.11.2012 gün ve 2891 sayılı Kararı ile ... ilçesi adli teşkilatı kapatıldığından, dosyanın İstanbul Anadolu 15. Sulh Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.03.2013 tarihinde oybirliğiyle karar verildi.
