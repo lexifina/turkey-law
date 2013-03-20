@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/14439 E. , 2013/3009 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkan sağlama suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Kdz. Ereğli 1. Sulh Ceza Mahkemesinden verilen 01.02.2011 gün ve 2009/475 Esas, 2011/34 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yokluğunda verilip kendisine 07.04.2011 tarihinde usulüne uygun tebliğ edilen gerekçeli kararı CMUK.nın 310/1. maddesine öngörülen bir haftalık kanuni süreden sonra 15.04.2011 tarihinde temyiz eden sanığın temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 20.03.2013 tarihinde oybirliğiyle karar verildi.
