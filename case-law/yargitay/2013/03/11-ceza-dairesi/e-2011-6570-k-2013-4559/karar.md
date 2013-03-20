@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/6570 E. , 2013/4559 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet, temyiz isteminin reddi
+
+Yokluğunda verilen hükmün, sanığın başka bir suçtan İzmir Kapalı Cezaevinde hükümlü olarak bulunduğu sırada ikametgahı adresinde aynı çatı altında yaşayan babasına tebliğ edildiğine dair 01.05.2008 tarihli tebligat usulsüz olup, sanığın öğrenmekle yapmış olduğu 06.10.2008 günlü temyiz başvurusunun süresinde olduğu cihetle, mahkemenin 09.10.2008 gün ve 2004/557 Esas - 2008/170 sayılı temyiz isteminin reddine dair ek kararı kaldırılarak yapılan incelemede gereği görüşüldü:
+Sanığın 765 sayılı TCK'nun 81. maddesi kapsamında tekerrüre esas teşkil eder nitelikte sabıkalı olması nedeniyle, lehe yasa değerlendirmesinin buna göre yapılması gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebebin bulunmadığı takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş 5271 sayılı CMK'nun 231/5. maddesinin uygulanmama gerekçesi gösterilmiş ve incelenen dosyaya göre hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık ve müdafiinin, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 20.03.2013 gününde oybirliğiyle karar verildi.
