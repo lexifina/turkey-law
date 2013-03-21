@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/7819 E. , 2013/7110 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+
+Karşılıksız çek keşide etmek eyleminden kabahatli Ulaş Grup Demir Çelik inşaat ve Gıda San. Tic. A.Ş hakkında çek düzenleme ve çek hesabı açma yasağı uygulanmasına dair Adana 2. Sulh Ceza Mahkemesinin 07/03/2012 tarihli ve 2011/1308 esas, 2012/898 sayılı kararını kapsayan dosya incelendi.
+Sanık Mustafa Varol hakkında Adana Cumhuriyet Başsavcılığınca düzenlenen 16/06/2011 tarihli iddianamede, karşılıksız çek düzenleme suçundan 5941 sayılı Kanun'un 5/1. maddesi gereğince sanığın cezalandırılması talep edildiği halde, iddianamede gösterilen sanık hakkında hüküm kurulmamış olmasının, mahallinde zamanaşımı süresi içerisinde mahkemesince verilecek bir kararla giderilebilecek bir eksiklik olduğu düşünülerek yapılan incelemede,
+Dosya kapsamına göre; 5271 sayılı Ceza Muhakemesi Kanunu'nun 225/1. maddesi gereğince, hükmün ancak iddianamede unsurları gösterilen suça ilişkin fiil ve fail hakkında verilebileceği cihetle, çek hesabı sahibi tüzel kişi hakkında iddianamede bir talep olmaması karşısında, tüzel kişi hakkında mahkemece resen idarî yaptırım kararı verilemeyeceği cihetle, yazılı şekilde tüzel kişi hakkında yaptırım kararı verilmesinde isabet görülmediğinden bahisle,
+5271 sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 25/01/2013 gün ve B.03.0.CIG.0.00.00.04-105-01-9051-2012/1544/6632 sayılı yazılı istemlerine müsteniden ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine atfen düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Adana 2. Sulh Ceza Mahkemesi'nin 07/03/2012 tarihli ve 2011/1308 esas, 2012/898 sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.03.2013 tarihinde oybirliğiyle karar verildi.
