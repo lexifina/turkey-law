@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2012/25653 E. , 2013/5155 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün duruşmalı olarak Yargıtay'ca incelenmesi, davalı idare vekili yönünden verilen dilekçe ile istenilmiş ise de dosyada davetiye gideri bulunmadığından duruşma isteminin reddi ile incelemenin evrak üzerinde yapılmasına karar verilerek dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yapılmıştır. Alınan rapor ve yapılan inceleme hüküm kurmaya yeterli değildir. Şöyle ki;
+1) Dava konusu taşınmaz 23.219 m2 yüzölçümündedir. Bu büyüklükteki taşınmaza domates münavebesi esas alınarak değer biçilebilmesi için davacının dava konusu taşınmazda domates ürününü ekip hasat ettiğini toptancı halinden alınması gereken satış belgeleri ile ispat etmesi gerekir. Davacının taşınmazda domates ekip sattığı konusunda belge ibraz edilmemesi halinde bölgede ekimi yapılan yaygın münavebe ürünleri belirlenip İl Tarım Müdürlüğünden dekara ortalama verim miktarları ile değerlendirme tarihi olan 2011 yılı hasat zamanındaki toptan ortalama kg. satış fiyatı ve dekara düşen üretim masrafları da getirtilerek, buna göre değer biçilmesi için bilirkişi kurulundan ek rapor alınarak karar verilmesi gerektiği düşünülmeden, yetersiz bilirkişi raporuna göre hüküm kurulması,
+2) Dava konusu taşınmazın niteliği, geometrik durumu, yüzölçümü ve enerji nakil hattının güzergahı dikkate alınarak irtifak hakkı nedeniyle değer düşüklüğü oranının taşınmazın tüm değerinin % birini geçemeyeceği gözetilmeden daha yüksek oranda değer düşüklüğü tesbit eden rapora göre irtifak hakkı bedelinin fazla tesbiti,
+3) Hükme esas alınan bilirkişi kurulu raporunda, dava konusu taşınmazın irtifak hakkı kurulmasından önceki tüm değerinin tesbit edilmesi ve bundan sonra enerji nakil hattı nedeniyle taşınmazın tamamında meydana gelecek değer düşüklüğü oranı ile taşınmazın tüm değerinin çarpılması sonucu irtifak hakkı karşılığının hesaplanması ile yetinilmesi gerekirken, ayrıca izdüşümü alanı dışında kalan bölümde yeniden değer düşüklüğü olacağı kabul edilerek fazlaya hükmedilmesi,
+4) 5784 sayılı Kanunla değişik 4628 sayılı Elektrik Piyasası Kanununun 15/C maddesine göre, dava konusu taşınmazın irtifak hakkı tesis edilen bölümlerinin ... Genel Müdürlüğü adına tesciline karar verilmesi gerekirken, davalı idare adına tescili,
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 21.03.2013 gününde oybirliğiyle karar verildi.
