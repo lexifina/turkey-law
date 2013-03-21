@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/545 E. , 2013/2125 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Mehmet Akif Mahallesi çalışma alanında bulunan 164 ada 16 parsel sayılı 141,11 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı bahçe ve binanın ... oğlu ...’ın kullanımında olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı ..., adının tespit tutanağında ve tapu kaydında sehven "..." olarak yazıldığını belirterek "..." şeklinde düzeltilmesi için dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve davacının 164 ada 16 parsel sayılı taşınmazın tapu kaydının beyanlar hanesinde "..." olan adının "..." olarak düzeltilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,21.03.2013 gününde oybirliği ile karar verildi.
