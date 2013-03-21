@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/564 E. , 2013/2144 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Fatih Mahallesi çalışma alanında bulunan 102 ada 14 parsel sayılı 188,32 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı bahçenin ve üzerindeki iki katlı binanın ... oğlu ...'in kullanımında olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı ..., baba adı ve adının tespit tutanağında ve tapu kaydında sehven "... oğlu ..." olarak yazıldığını belirterek "...oğlu ..." şeklinde düzeltilmesi için dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve davacının 102 ada 14 parsel sayılı taşınmazdaki muhdesat bilgileri beyanlar kısmında "... evladı ..." olarak yazılan ismin düzeltilerek "...evladı ..." olarak beyanlar hanesine yazılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.03.2013 gününde oybirliği ile karar verildi.
