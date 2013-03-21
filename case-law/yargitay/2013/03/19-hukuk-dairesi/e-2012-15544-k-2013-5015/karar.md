@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/15544 E. , 2013/5015 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı, davalı tarafından aleyhine İstanbul 11. İcra Müdürlüğü'nün 2010/18749 E. sayılı dosyası ile kredi sözleşmesine kefaleti nedeniyle ilamsız takip yoluyla icra takibi yapıldığını, ancak takibe dayanak kredi sözleşmesinde kendisine atfen kefil sıfatı ile atılı imzanın kendisine ait olmadığını, kredi sözleşmesine kefaletin sahte nüfus cüzdanı ile gerçekleştirildiğini belirterek İstanbul 11. İcra Müdürlüğü'nün 2010/18749 E. sayılı dosyasından borçlu olmadığının tespiti ile lehine %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili personeli tarafından tüm işlemler sırasında gereken özenin gösterildiğini, kabul anlamına gelmemek kaydıyla sahte nüfus cüzdanı ile iddia edilen işlemin gerçekleştirilmesi sırasında müvekkiline atfedilebilecek bir kusur bulunmadığını bildirerek davanın reddini istemiştir.
+Mahkemece yapılan yargılama sonucunda toplanan delillere göre takibe dayanak sözleşme üzerindeki kefil sıfatıyla davacıya atfen atılan imzanın bu şahsın eli ürünü olmadığı gerekçesiyle davanın kabulü ile davacının İstanbul 11. İcra Müdürlüğü'nün 2010/18749 E. sayılı dosyasından dolayı borçlu olmadığının tespitine, nedenleri bulunmadığından kötüniyet tazminatına hükmolunmasına yer olmadığına karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 21.03.2013 gününde oybirliğiyle karar verildi.
