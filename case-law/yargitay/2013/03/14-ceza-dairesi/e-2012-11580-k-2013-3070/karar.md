@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/11580 E. , 2013/3070 K.
+
+"İçtihat Metni"Mesken masuniyetini ihlal suçundan hükümlü ... hakkında 5237 sayılı TCK.nın uygulanıp uygulanamayacağı ile ilgili olarak Kozan Ağır Ceza Mahkemesinden bozma üzerine verilen 18.05.2010 gün ve 2008/247 Esas, 2010/84 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle hükümlü hakkında 765 sayılı Türk Ceza Kanununa göre verilip kesinleşen hükümlerin lehe olduğuna dair karar usul ve kanuna uygun olduğundan hükümlü müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 21.03.2013 tarihinde oybirliğiyle karar verildi.
