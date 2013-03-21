@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/18176 E. , 2013/5017 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili tarafından davalı aleyhine faturaya dayalı olarak Karşıyaka 4. İcra Müdürlüğü'nün 2011/5180 E. sayılı dosyası ile başlatılan takibe davalının haksız itirazı ile takibin durduğunu belirterek itirazın iptaline, takibin devamına ve müvekkili lehine %40'dan aşağı olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, icra takibinin dayanağını teşkil eden faturaya konu emtianın müvekkili tarafından teslim alınmadığını bildirerek davanın reddi ile müvekkili lehine %40 kötüniyet tazminatına karar verilmesini istemiştir.
+Mahkemece yapılan yargılama sonucunda toplanan delillere göre davacının takibe dayanak faturaya konu emtianın davalı yana teslim edildiğini ispatlayamadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Yerel mahkemenin yargılamayı sonuçlandırdığı kısa kararda "1- Davanın reddine,2- Vekalet ücreti ve masrafın gerekçeli kararda gösterilmesine," denildiği halde, gerekçeli kararda "1-Davanın reddine,2- %40 kötü niyet tazminatı olan 2118,33 TL nin davacıdan alınarak davalıya verilmesine, " denilmiştir. Böylece tefhim edilen kısa karar ile gerekçeli karar arasında çelişki oluşturulmuştur. Bu hal, HUMK.nun 381/2. (HMK m.298/2) maddesine aykırılık teşkil ettiğinden, 10.4.1992 gün ve 1991/7 Esas, 1992/4 K sayılı Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu Kararı uyarınca bir hüküm kurulmak üzere kararın bozulması gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer yönlerin incelenmesine şimdilik yer olmadığına, peşin harcın istek halinde iadesine, 21.03.2013 gününde oybirliğiyle karar verildi.
