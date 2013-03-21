@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/549 E. , 2013/2129 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Ahmet Yesevi Mahallesi çalışma alanında bulunan 103 ada 10 parsel sayılı 251,04 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı bahçe ve üzerindeki dört katlı binanın ...’in kullanımında olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı ..., tespit tutanağında ve tapu kaydında soyadının sehven “..." olarak yazıldığını, davacı ... ise soyadının yazılmadığını belirterek dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve davacıların 103 ada 10 parsel sayılı taşınmazdaki muhdesat bilgileri beyanlar kısmındaki “...” olan kullanıcı adının “..., ...” olarak düzeltilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.03.2013 gününde oybirliği ile karar verildi.
