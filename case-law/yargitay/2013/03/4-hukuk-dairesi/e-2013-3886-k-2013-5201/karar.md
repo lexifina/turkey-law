@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2013/3886 E. , 2013/5201 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 11/04/2012 gününde verilen dilekçe ile hatalı tedavi nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; yargı yolu bakımından usulden reddine dair verilen 11/06/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazlarına gelince:
+Dava, sağlık hizmeti sırasında meydana gelen hatalı tedavi nedeniyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece yargı yolu yönünden davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Mahkemece, Anayasa Mahkemesinin 16/02/2012 tarih 2011/35 E-, 2012/23 sayılı kararıyla 6100 sayılı HMK'nın 3. maddesinin iptal edilmesi nedeniyle İdare Mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+Şu durumda, eldeki bu davanın, 01/10/2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 3. maddesine göre 11/04/2012 günü, adli yargı yerinde açıldığı ve bu madde hükmünün daha sonra Anayasa Mahkemesince iptal edilmesi sebebiyle mahkemenin görevsiz hale geldiği ve yargı yolunun caiz olmamasına davacı tarafça sebebiyet verilmediği gözetilmeksizin, davalı yararına vekalet ücreti takdir edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasasının 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının avukatlık ücreti takdirine ilişkin 3 nolu bendinin silinerek yerine "Anayasa Mahkemesince verilen iptal kararı, dava açıldıktan sonra yayınlandığından davalı yararına vekalet ücreti takdirine yer olmadığına" cümlesinin yazılmasına; diğer temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 21/03/2013 gününde oybirliğiyle karar verildi.
