@@ -1,0 +1,10 @@
+(Kapatılan)13. Ceza Dairesi 2013/5956 E. , 2013/7512 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ... hakkında yapılan duruşma sonunda; hırsızlık suçundan mahkumiyetine ilişkin Kahramanmaraş 1.Asliye Ceza Mahkemesince verilen 13.05.2008 tarih 2005/919 esas ve 2008/417 karar sayılı hükmün sanık müdafiince temyizi üzerine Yargıtay 13. Ceza Dairesi’nin 24.01.2013 tarih ve 2011/29352 E 2013/1353 K. sayılı ilamı ile hükmün onanması yolundaki kararına karşı, Yargıtay Cumhuriyet Başsavcılığı’nın 26.02.2013 tarih ve 6-2008/216490 sayılı yazısı ile verilen kararın bozulması yönünde Yargıtay Birinci Başkanlığına itiraz talebinde bulunulması ve Yargıtay Ceza Genel Kurulunun da 10.07.2012 tarih 2012/330-968 sayılı kararı ile 6352 sayılı Yasanın 99 ve 101.maddeleri uyarınca itirazla ilgili yeniden değerlendirme yapılmak üzerine dosya okunarak gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+
+Yargıtay C.Başsavcılığının 26.02.2013 tarih ve 6-2008/216490 sayılı itiraz istemi yerinde görülmüş olduğundan Dairemizin 24.01.2013 tarih ve 2011/29352 E 2013/1353 K. sayılı bozma kararı kaldırılarak yeniden yapılan incelemede;
+Dairemizce de benimsenen ve Yargıtay CGK'nın 05.03.2013 günlü, 2012/1-1560 esas ve 2013/81 karar sayılı ve aynı günlü 2013/8-131 esas ve 2013/75 karar sayılı içtihatlarında da belirtildiği üzere, temyiz incelemesinden önce sanığın ölmesi hâlinde, müsadereye tâbi eşya olsa bile 5237 sayılı TCK'nın 64. maddesi uyarınca, hükmün bozulmasıyla yetinilmesi, müteakip işlemlerin ise; mahkemesince yapılması gerekir.
+UYAP'tan alınan nüfus kaydına göre, sanığın 10.03.2012 tarihinde öldüğünün belirtilmiş olması karşısında 5271 sayılı CMK'nın 223/8 ve 5237 sayılı TCK'nın 64/1. maddeleri uyarınca sanığın öldüğünün anlaşılması hâlinde kamu davasının düşürülmesine karar verilmesinde zorunlululuk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle 1412 sayılı CMUK’un 321. maddesi uyarınca, tebliğnameye aykırı olarak BOZULMASINA, 21.03.2013 gününde oybirliğiyle karar verildi.
