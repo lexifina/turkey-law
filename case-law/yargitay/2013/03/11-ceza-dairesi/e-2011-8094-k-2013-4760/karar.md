@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/8094 E. , 2013/4760 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : TCKnun 267/1, TCKnun 269/1. maddesi uyarınca takdiren 5/4 oranında indirilerek 2 Ay 13 Gün Hapis, 53. maddeleri gereği belli hakları kullanmaktan yoksun bırakma
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+TCK'nun 268. maddesinde tanımlanan başkasına ait kimlik bilgilerinin kullanılması suçunun oluşması için; failin işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimlik bilgilerini kullanılması gerektiği, somut olayda, hakkında başka bir soruşturma bulunması nedeniyle yakalama kararı çıkarılan sanığın genel kimlik denetimi yapan kolluk görevlisine kardeşi ...'nın kimlik bilgilerini vermek suretiyle gerçeğe aykırı bildirimde bulunması ve bu yalan beyana dayanılarak resmi belge düzenlenmesi eyleminde, sanığın, başkasının kimliğini ya da kimlik bilgilerini kullanarak kendisini suçsuz, kimlik bilgilerini kullandığı kardeşi ...'yı ise işlemediği bir suçun faili olarak göstermediği cihetle, 5237 sayılı TCK'nun 268. maddesinde düzenlenen iftira suçunun unsurlarının bulunmadığı ancak eylemin memura yalan beyanda bulunmak suçunu oluşturacağı gözetilmeden yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına, 21.03.2013 gününde oybirliği ile karar verildi.
