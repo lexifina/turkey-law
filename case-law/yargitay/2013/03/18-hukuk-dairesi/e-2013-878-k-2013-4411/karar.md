@@ -1,0 +1,5 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/878 E. , 2013/4411 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... aralarındaki itirazın iptali davasına dair ... Sulh Hukuk Mahkemesinden verilen 01.06.2011 günlü ve 2011/54-2011/558 sayılı hükmün bozulması hakkında Dairece verilen 06.06.2012 günlü ve 2012/4565-7052 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Y A R G I T A Y K A R A R I
+HMK'nun 104. maddesinde (HUMK'nun 177. maddesi) adli tatile tabi olan dava ve işlerde bu Kanunun tayin ettiği sürelerin bitmesi tatil zamanına rastladığı takdirde tatilin bittiği günden itibaren yedi gün uzatılmış sayılacağı hükme bağlanmış olup; Yargıtay kararı davacı vekiline 13.07.2012 günü tebliğ edildiği dikkate alındığında karar düzeltme süresi 07.09.2012 tarihinde bittiğinden, HUMK nun 440. maddesi gereğince 15 günlük süresinde verilmeyen 13.09.2012 harç tarihli karar düzeltme dilekçesinin REDDİNE, peşin alınan karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 21.03.2013 gününde oybirliğiyle karar verildi.
