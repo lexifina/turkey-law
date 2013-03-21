@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2012/14082 E. , 2013/3031 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVALILAR : Hazine - Orman Yönetimi - ...
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ..., dava dilekçesinde; sınırlarını bildirdiği ... Mevkiinde bulunan taşınmazların tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğunu iddia ederek, Medenî Kanunun 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece; davanın kabulüne ve fen bilirkişi krokisinde gösterilen ve hükmen tapulama dışı bırakılan 4620,00 m² ile 5080 m²'lik taşınmazların davacı adına tapuya tescillerine karar verilmiş, hüküm davalılardan Orman Yönetimi ve Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmüne göre taşınmazların tesciline ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 1953 yılında yapılan tapulama çalışmaları sırasında dava konusu taşınmazlar tapulama harici bırakılmıştır. Bölgede 1969 yılında yapılarak kesinleşen orman kadastrosu ile 1992 yılında kesinleşen 2/B madde uygulamaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve dava konusu taşınmazların 1953 yılında yapılan tapulama çalışmalarında 829 ve 421 parsel numarası verilerek gerçek kişi adına tesbit edildiği, Orman Yönetiminin tespite itirazı sonucu, Tapulama Mahkemesince Tarım Bakanlığı’nın mütalâası üzerine başka araştırma yapılmadan 1967 yılında kesinleşen kararla orman olarak tapulama dışı bırakılmasına karar verildiği, bölgede daha sonra 1969 yılında yapılan orman kadastrosunda çekişmeli taşınmazlar orman sınırına bitişik olmasına karşın orman tahdidi dışında bırakıldığı, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların önceden beri orman sayılmayan yerlerden olduğu ve adına tescil kararı verilen kişi yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek, yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 21/03/2013 günü oy birliği ile karar verildi.
