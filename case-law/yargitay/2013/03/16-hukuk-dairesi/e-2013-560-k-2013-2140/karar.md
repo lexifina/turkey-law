@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/560 E. , 2013/2140 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucu Ahmet Yesevi Mahallesi çalışma alanında bulunan 135 ada 8 parsel sayılı 196,69 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı bahçe ve üzerindeki üç katlı binanın Vahad evladı ...’nın kullanımında olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı ..., tespit tutanağında ve tapu kaydında baba adı ile adının yanlış yazıldığını belirterek "Vahap oğlu ..." olarak düzeltilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve davacının 135 ada 8 parsel sayılı taşınmazın tapu kaydının beyanlar hanesinde “Vahad evladı Kazım” olarak yazılı bulunan baba adı ile adının “Vahap evladı ...” olarak düzeltilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.03.2013 gününde oybirliği ile karar verildi.
