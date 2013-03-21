@@ -1,0 +1,18 @@
+(Kapatılan)15. Ceza Dairesi 2011/20886 E. , 2013/5262 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık (Değişen Suç Vasfı Nedeni ile Hırsızlık)
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında dolandırıcılık suçundan kurulan mahkumiyet hükmüne yönelik yapılan incelemede;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır. Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Hırsızlık suçunda; menkul bir malın, sahibinin rızası dışında alınması, mal üzerinde mağdurun zilyetliğine son verilmesi, mağdurun suç konusu eşya üzerindeki zilyetlikten ... tasarruf haklarını kullanmasının olanaksız hale gelmesi söz konusudur.
+Somut olayda; ATM cihazından emekli maaşını çekmek için bekleyen katılanın tek başına işlemlerini gerçekleştirememesi üzerine orada bekleyen sanıktan yardım isteyerek kağıda yazılı şifre ve bankamatik kartını verdiği, kartı alıp ATM cihazına koyan ve şifreyi giren sanığın kartı iade ederek para olmadığını söylemesi üzerine katılanın bankaya girdiği, sanığın da aldığı 500 TL para ile olay yerinden uzaklaştığı olayda, eylemin hırsızlık suçunu oluşturduğu gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması,
+2-Kabule Göre de;
+Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 16.12.2008 gün 2008/5-146-235 sayılı kararında açıklandığı üzere; 5237 sayılı TCK.nun 55. maddesi gereğince "kazanç müsaderesinin" ancak suçun işlenmesi ile elde edilen veya suçun konusunu oluşturan ya da suçun işlenmesi için sağlanan maddi menfaatler ile bunların değerlendirilmesi veya dönüştürülmesi sonucu ortaya çıkan ekonomik kazançlar olduğu takdirde ve mağdura iade edilememesi halinde mümkün olup somut olayda suça konu paraya el konulmadığı ve müsadere koşullarının oluşmadığı gözetilmeden yazılı şekilde kazanç müsaderesine hükmolunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.un 321.maddesi uyarınca BOZULMASINA, 21/03/2013 tarihinde oybirliğiyle karar verildi.
