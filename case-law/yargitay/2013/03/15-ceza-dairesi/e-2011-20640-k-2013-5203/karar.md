@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2011/20640 E. , 2013/5203 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi,failin kendisine verilen malı,veriliş gayesinin dışında,zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi,değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılanın, adına tescilli olan aracına ait birtakım evrakın sanığın elinde olduğunu ileri sürüp, noterden keşide ettiği ihtarnameye rağmen süresinde evrakın iade edilmemesi şeklinde iddia olunan somut olayda;
+TCK'nın 155/1.maddesinde düzenlenen "güveni kötüye kullanma" suçunun soruşturma ve kovuşturmasının şikayete bağlı olduğu, katılana ait araca ilişkin bir takım evrakın geri istenmesine ilişkin ihtarnamenin 27.03.2007 tarihinde ... 2.Noterliğince çekildiği, verilen 7 günlük süreye rağmen ileri sürülen evrakın iade olunmadığı, konu ile ilgili olarak şikayet dilekçesinin TCK'nın 73, CMK'nın 39.maddelerine göre yasal altı aylık süre geçtikten çok sonra 12.12.2007 tarihinde verildiği, buna göre "şikayet-dava" şartının süre yönünden gerçekleşmediği dikkate alınarak kamu davasının düşürülmesine karar verilmesi gerekirken, yargılamaya devamla yazılı biçimde hüküm tesisi,
+Bozmayı gerektirmiş katılanın temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321.maddesi uyarınca hükmün BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322.maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında yer alan 1.paragrafın hükümden çıkartılarak yerine, "Sanık hakkında açılan soruşturulması ve kovuşturulması şikayete bağlı olan kamu davasının, şikayetin TCK'nın 73.maddesinde belirlenen yasal altı aylık süresi içinde yapılmaması, dava şartının gerçekleşmemesi nedeniyle CMK'nın 223/8.maddesi uyarınca DÜŞMESİNE" paragrafı yazılmak suretiyle hükmün DÜZELTİLEREK ONANMASINA, 21.03.2013 tarihinde oybirliğiyle karar verildi.
