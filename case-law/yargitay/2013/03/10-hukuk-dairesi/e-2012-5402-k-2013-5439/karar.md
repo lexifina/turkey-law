@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2012/5402 E. , 2013/5439 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, itirazın iptali istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, trafik kazası sonucu yaralanan sigortalı için yapılan tedavi giderinin davalısigorta şirketinden tahsili için yapılan icra takibine vaki itirazın iptali istemine ilişkindir.Mahkemece, 6111 sayılı Yasa uyarınca davanın reddine karar verilmiştir.
+Yargılama sırasında, 25.02.2011 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren, 13.02.2011 tarih 6111 sayılı Yasanın 59. maddesi ile 2918 sayılı Karayolları Trafik Kanununun 98. maddesi değiştirilmiş, anılan değişiklik ile trafik kazaları sebebiyle üniversitelere bağlı hastaneler ve diğer bütün resmî ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedelleri, kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın Sosyal Güvenlik Kurumu tarafından karşılanacağı esası getirilmiştir.6111 sayılı Yasa'nın, yayımı tarihinde yürürlüğe giren Geçici 1. maddesi ile de, bu Kanunun yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedelleri, yine Sosyal Güvenlik Kurumu tarafından karşılanacağı belirtilmiştir. Tedavi giderleri kapsamında, sigorta şirketinin, Güvence Hesabının, sürücünün ve işletenin, zorunlu olarak sigorta teminatına bağlanması nedeniyle yasadan ve sözleşmeden doğan yükümlülüğü, 13.02.2011 tarih ve 6111 sayılı Yasa'nın 59. maddesinin yürürlüğe girmesi ile, sona erdirilmiş bulunmaktadır.
+Ancak dava açıldığı tarihte yürürlükte bulunmayan yasal bir düzenleme uyarınca konusuz kalan dava hakkında karar verilmesine yer olmadığına karar vermek gerekirken, davanın reddine karar verilmesi isabetli bulunmamıştır.
+Ne var ki, bu aykırılığın düzeltilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla uygulanmakta olan mülga 1086 Sayılı Hukuk Usulü Muhakemeleri Kanununun 438’inci maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasındaki '' Davanın reddine'' ibaresinin silinerek, yerine, konusuz kalan dava hakkında karar verilmesine yer olmadığına'' yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 21.03.2013 günü oybirliğiyle karar verildi.
