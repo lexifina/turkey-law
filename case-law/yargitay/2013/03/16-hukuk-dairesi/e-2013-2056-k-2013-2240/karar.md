@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/2056 E. , 2013/2240 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Uçmakdere Köyü çalışma alanında bulunan 1338 ve 2613 parsel sayılı taşınmazlar, Sulh Hukuk Mahkemesinde dava konusu olduklarından söz edilerek ve yüzölçüm haneleri açık bırakılarak tapu kaydı nedeniyle eşit paylarla ... adlarına tespit edilmiştir. Davacılar tarafından, tespitten önce Sulh Hukuk Mahkemesinde, davalılara yönelik açılan mesaha tashihi davası, çekişmeli parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde, çekişmeli taşınmazlara ait kadastro tutanağı ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda, çekişmeli 1338 ve 2613 parsel sayılı taşınmazların sırasıyla 550,00 ve 416,12 metrekare yüzölçümlü olarak payları oranında tapu kayıt maliki davacı ve davalıların mirasçıları adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.03.2013 gününde oybirliği ile karar verildi.
