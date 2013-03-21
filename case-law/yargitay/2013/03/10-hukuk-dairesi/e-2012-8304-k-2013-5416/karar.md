@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2012/8304 E. , 2013/5416 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+
+Dava, sözleşmeli sağlık sunucusu hakkında tahakkuk ettirilen cezai şartın yasal faizi ile tahsili işlemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin sûresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Görev konusu kamu düzeni ile ilgili olup taraflarca ileri sürülmese bile Mahkeme tarafından yargılamanın her aşamasında re'sen ele alınması gereken bir husustur.
+İş Mahkemeleri, 5521 sayılı Kanun ile kurulmuş olan istisnai nitelikle özel mahkemelerdir. "Uyuşmazlıkların çözüm yeri" başlığını taşıyan; 506 sayılı Sosyal Sigortalar Kanunu'nun 134'üncü maddesinde, bu Kanunun uygulanmasından doğan uzlaşmazlıkların, yetkili iş mahkemelerinde veya bu davalara bakmakla görevli mahkemelerde görüleceği, 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun 01.10.2008 günü yürürlüğe giren 101'inci maddesinde de, bu Kanunda aksine hüküm bulunmayan durumlarda, bu Kanun hükümlerinin uygulanmasıyla ilgili ortaya çıkan uyuşmazlıkların iş mahkemelerinde görüleceği hüküm altına alınmıştır.
+Dosya kapsamına göre, sözleşmeli sağlık sunucusu tarafından gerçekte yapılmadığı halde 589,36 TL tutarındaki yersiz sağlık harcamasının Kuruma fatura edilmesine dayalı olarak, 2009 yılında sözleşmeli sağlık sunucuları ile yapılan sözleşmenin 5.1.1. maddesine dayalı olarak tahakkuk ettirilen cezai şartın tahsili istemine ilişkin olan davanın dayanağının anılan sözleşme hükümleri olduğu belirgindir. Sözleşme hükümlerine aykırılıktan doğan bu davanın yasal dayanağı Borçlar Kanunu olduğundan, davanın iş mahkemesinde değil, genel mahkemede görülmesi gerekir.
+Yukarıdaki açıklamalar ışığı altında yapılan değerlendirmeye göre; davalıya yönelik iş mahkemesine açılan ve görülen inceleme konusu davada, taraflar arasındaki hukuki uyuşmazlığın çözümünde 506, 1479, 2926 veya 5510 sayılı Kanunun uygulama yeri bulunmadığından, sözü edilen 134 ve 101'inci madde hükümlerine göre sınırlı yetki ile donatılmış iş mahkemeleri görevli değildir.
+Yukarıdaki açıklamalar ışığı altında yapılan değerlendirmeye göre; davalıya yönelik iş mahkemesine açılan ve görülen inceleme konusu davada mahkemenin görevsizlik kararı vererek, usul hükümlerine göre görevli mahkemeyi belirleme yoluna gitmesi gerekirken, yazılı şekilde derdestlik nedeniyle davanın reddine karar vermesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır,
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 21.03.2013 tarihinde oybirliğiyle karar verildi.
