@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/1760 E. , 2013/2307 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ... Sülek Köyü çalışma alanında bulunan ve kadastro sırasında haritasında yol olarak gösterilen taşınmaz bölümü hakkında, kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre sair temyiz itirazları yerinde değildir. Ne var ki kendisini vekille temsil ettiren her iki davalı için ayrı ayrı vekalet ücretine hükmedilmiştir. 21.12.2011 tarih, 28149 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Avukatlık Asgari Ücret Tarifesinin üçüncü maddesinin ikinci fıkrasında yer alan “Müteselsil sorumluluk da dahil olmak üzere, birden fazla davalı aleyhine açılan davanın reddinde, red sebebi ortak olan davalılar vekili lehine tek, red sebebi ayrı olan davalılar vekili lehine ise her red sebebi için ayrı ayrı avukatlık ücretine hükmolunur” şeklindeki düzenleme gereği her iki davalı için tek vekalet ücretine hükmedilmesi gerekirken, ayrı ayrı vekalet ücretine hükmedilmesi isabetsiz olup, davacının temyiz itirazları açıklanan nedenle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, peşin alınan temyiz karar harcının talep halinde davacı tarafa iadesine,
+22.03.2013 gününde oybirliğiyle karar verildi.
