@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2012/9365 E. , 2013/5574 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1) ... 2) ... 3) ... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden iş mahkemesi sıfatıyla verilen 18.01.2012 tarih ve 2010/2 Esas, 2012/11 Karar sayılı hükmün, davacı SGK Başkanlığı avukatı ve davalı ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine dava açılarak hüküm kurulan davalı ... adına diğer davalı ...'a tebliğ edildiği, 7201 sayılı Tebligat Kanununun 39. maddesinde; “ Bu kanun hükümlerine göre kendilerine tebliğ yapılması caiz olan kimselerin o davada hasım olarak alakaları varsa muhatap namına kendilerine tebliğ yapılamaz.” hükmü yer aldığı, bu nedenle gıyabi hüküm tebliğinin usulüne uygun olmadığı anlaşılmıştır.
+Gıyabi hükmün, aleyhine hüküm kurulan davalı ...'a yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 22.03.2013 gününde oybirliğiyle karar verildi.
