@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2012/9812 E. , 2013/2261 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dava konusu 109 ada 1 sayılı imar parselini oluşturan kayıtlardan 1607 sayılı sayfada kayıtlı parsel kaydı dosyada bulunmamaktadır. Öte yandan, anılan parselin dayanağı imar uygulamasının geriye dönüş cetveli hazırlanılarak davacının 154 sayılı parselinin kısmen düzenlemeye alınması suretiyle yeni bir imar uygulaması yapılmasına yönelik olarak alınan ... Belediye Başkanlığı'nın 21.08.2009 tarih ve 2009/554 sayılı Encümen Kararı'nın akıbeti araştırılmamıştır. Anılan Belediye Encümen Kararı gereği, ne gibi işlemler yapıldığı ve bu kararın sicile yansıtılıp yansıtılmadığı araştırılarak ilgili belgelerin ve ayrıca 154 sayılı parsel ile 109 ada 1 sayılı parselin ve 1607 sayılı sayfada kayıtlı parselin tedavüllü tapu kayıtlarının (geldi ve gitti kayıtları denetlenebilir biçimde kütük sayfalarının) temin edilerek dosyasına konulması, bu noksanlıklar tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 22.03.2013 gününde oybirliğiyle karar verildi.
