@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2013/1645 E. , 2013/5385 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Md. aleyhine 28/04/2010 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 26/09/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazlarına gelince:
+Dava, haksız eylem nedeniyle maddi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı ve davalı tarafından temyiz olunmuştur.
+Dava dilekçesinde, fazlaya ilişkin haklar saklı tutularak istemde bulunulmuş; bilirkişi raporundan sonra ise, ıslah dilekçesi verilmek suretiyle talep sonucu artırılmıştır.
+Davacının ıslah dilekçesinde ileri sürdüğü istem, yeni bir dava niteliğinde olmayıp dava dilekçesindeki istek sonucunun artırılması biçimindedir. Bu nedenle sadece dava dilekçesine karşı ileri sürülebilecek olan zamanaşımı itirazı ıslaha karşı ileri sürülemez. Islah, 01.10.2011 günü yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 176. ve devamı maddelerinde düzenleme altına alınmıştır. Anılan kanunun 177/1. maddesinde ıslahın, tahkikatın sona ermesine kadar yapılabileceği açıkça düzenlenmiştir. Şu durumda, ıslaha karşı zamanaşımı definde bulunulamaz. Zira ıslah, yeni bir dava olmayıp sadece dava dilekçesinde yapılan bir değişikliktir. Açıklanan yasal düzenleme karşısında; yerel mahkemece, ıslah ile artırılan bölümün zamanaşımı nedeniyle reddedilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle davacı yararına BOZULMASINA; davalının tüm, davacının öteki temyiz itirazlarının ise (1) sayılı bentte açıklanan nedenlerle reddine ve temyiz eden davacıdan peşin alınan harcın istek halinde geri verilmesine 25/03/2013 gününde oybirliğiyle karar verildi.
