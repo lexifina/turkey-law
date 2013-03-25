@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/2786 E. , 2013/2379 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Yavuzselim Mahallesi çalışma alanında bulunan 1679 ada 3 parsel sayılı 92.21 metrekare yüzölçümünde, bahçe vasıflı taşınmaz beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. İş bu taşınmaz bahçe olarak 20 yıldan beri ... oğlu ...'nun kullanımmdadır." şerhi verilerek Hazine adına tespit edilmiştir. Davacı ..., taşınmazın bir bölümünün orman içinde kaldığını ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda fen bilirkişi Taner Soylu'nun 20.01.2012 tarihli krokili raporunda yeşile taralı olarak gösterdiği bölüm yönünden açılan davada Mahkemenin görevsizliğine, davaya konu 1679 ada 3 parsel sayılı taşınmazın 2/B vasfı ile Hazine adına tesciline, beyanlar hanesinin aynen bırakılması karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 25.03.2013 gününde oybirliği ile karar verildi.
