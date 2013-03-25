@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/7000 E. , 2013/5744 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Sulh Hukuk Mahkemesi’nce verilen 22.11.2011 tarih ve 2008/1793-2011/2018 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı banka nezdindeki hesabından bilgisi ve rızası dışında internet bankacılığı yoluyla ....743,00 TL'nın üçüncü şahısların hesabına aktarılması nedeniyle müvekkilinin zarara uğradığını, davalı bankanın gerekli dikkat ve özeni göstermemesi nedeniyle zarardan sorumlu olduğunu ileri sürerek, ....593,00 TL'nın haksız işlem tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının kendi kusuruyla şifre ve parolasının üçüncü şahısların eline geçtiğini, müvekkili bankanın herhangi bir kusurunun bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve benimsenen bilirkişi raporuna göre, davacıya ait paranın, davalı bankaya karşı gerçekleştirilen sahtecilik işlemi ile davacı hesabından çekilerek başka hesaplara havale edildiği, bu durumun davalı bankayı aldığı mevduatı iade etme yükümlülüğünden kurtarmayacağı gibi, ispat yükü kendisinde olan davalı bankanın davacıya vermiş olduğu şifre ve parolanın davacının kusuru ile ele geçirildiğini de kanıtlayamadığı, tüm kusurun davalı bankada bulunduğu gerekçesiyle, ....593,00 TL'nin yasal faizi ile birlikte davalı bankadan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 192,00 TL temyiz ilam harcının temyiz edenden alınmasına, ....03.2013 tarihinde oybirliğiyle karar verildi.
