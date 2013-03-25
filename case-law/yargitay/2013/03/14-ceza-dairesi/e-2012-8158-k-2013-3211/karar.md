@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/8158 E. , 2013/3211 K.
+
+"İçtihat Metni"Yaralama ve çocuğun kaçırılması suçlarından sanık ... ile çocuğun kaçırılması suçundan sanık ...'in yapılan yargılamaları sonunda; atılı suçlardan beraatlerine dair Çorum 1. Sulh Ceza Mahkemesinden verilen 23.06.2011 gün ve 2011/327 Esas, 2011/957 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi müştekiler vekili tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Usulüne uygun çağrıldığı halde duruşmaya gelmeyen ve davaya katılma talebinde de bulunmayan müştekilerin hükmü temyiz hakkı olmadığından, müştekiler vekilinin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 25.03.2013 tarihinde oybirliğiyle karar verildi.
