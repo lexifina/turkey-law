@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/16129 E. , 2013/7359 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK 89/1, 22/3, 62, 51/1-3-5-7-8 maddeleri gereğincemahkumiyet, erteleme
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, Mahalli Cumhuriyet Savcısı tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık hakkında, karar tarihi itibariyle yürürlükte bulunan 5560 sayılı Kanunun 23. maddesi ile değişik 5271 sayılı CMK'nın 231. maddesindeki hükmün açıklanmasının geri bırakılmasına ilişkin düzenlemenin uygulanması konusunda olumlu ya da olumsuz bir karar verilmemiş ise de; dosya içeriğine göre, sanığın katılanın zararını gidermediği anlaşıldığından, iddianameyle talep edilmesine karşın TCK'nın 53/6. maddesi uyarınca sürücü belgesinin geri alınması konusunda olumlu veya olumsuz bir karar verilmemesi bu hususun mahkemenin takdirinde olması, takdirin bu yönde kullanıldığı kabul edildiğinden bozma konusu yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, Mahalli Cumhuriyet Savcısının yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında TCK'nın 89/1 maddesi uyarınca 3 ay hapis olarak belirlenen cezasından, bilinçli taksir nedeniyle TCK'nın 22/3 maddesi uyarınca yarı oranında arttırım yapılarak hesap hatası sonucu 4 ay 15 gün yerine 6 ay, buna bağlı olarak tayin edilen bu cezadan TCK'nın 62. maddesi gereğince 1/6 oranında indirim yapılarak 5 ay hapis cezasına hükmedilmek suretiyle sanığa fazla ceza tayini,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 2. bendindeki “6 Ay” ibaresinin “ 4 ay 15 gün”, 3.bendindeki “5 ay” ibaresinin “3 ay 22 gün” olarak değiştirilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 25.03.2013 tarihinde oybirliğiyle karar verildi.
