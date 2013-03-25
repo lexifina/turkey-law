@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2012/8886 E. , 2013/4205 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+KARAR
+Temyiz talebinden vazgeçilmiş sayılmasına ilişkin ek karar davacı tarafından temyiz edilmiştir. Temyiz karar harcı ile temyiz başvuru harcının yatırıldığına ilişkin dosya arasında herhangi bir tahsilât ya da para makbuzu bulunmamaktadır. Bu nedenle, hükmü temyiz eden ... temyiz karar harcı ile temyiz başvuru harcını yatırmış ise buna ait tahsilat, saymanlık ya da para makbuzunun ilgilisinden ya da merciinden istenerek dosya arasına konulması, temyiz karar harcı hiç yatırılmamış ise HMK'nun 366. maddesi yollamasıyla aynı Kanunun 344. (HUMK'nun m.434/3.fıkrası) maddesi gereğince temyiz karar harcını yatırması için adına muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz karar harcının tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde istenen temyiz harçlarının tamamlanmadığı taktirde Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenilmesi, bu konuda 25.01.1985 tarih ve 5/1 sayılı Yargıtay İçtihatları Birleştirme Kararı'nın kapsamının göz önünde bulundurulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın Yerel Mahkemeye İADESİNE, 25.03.2013
