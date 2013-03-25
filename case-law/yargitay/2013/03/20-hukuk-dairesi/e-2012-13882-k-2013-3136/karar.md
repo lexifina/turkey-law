@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2012/13882 E. , 2013/3136 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... Yönetimi, ... Köyünde 5304 sayılı Kanun ile değişik 3402 sayılı Kanun hükümlerine göre yapılan çalışmalarda 104 ada 1 sayılı parselin orman niteliği ile sınırlandırılıp, ... adına tesbit tutanağı düzenlenerek, 30 günlük kısmî ilâna çıkartıldığını, bu orman parseline bitişik ve ekli haritada gösterilen alanın da orman sayılan yerlerden olduğu halde, orman alanı dışında bırakıldığını ileri sürerek, bu alanın orman sınırları içine alınarak orman niteliği ile ... adına tapuya tescili istemiyle dava açmıştır. Davaya konu yer hakkında 104 ada 58 parsel numarası verilerek ve kadastro mahkemesinde orman kadastrosuna itiraz davasına konu olduklarından söz edilerek, malik hanesi açık bırakılıp, kadastro tesbit tutanağı düzenlenerek 3402 sayılı Kanunun 5. maddesi gereğince mahkemeye gönderilmiş, tesbit maliki de davaya dahil edilerek davaya devam edilmiş ve mahkemece açılan davanın reddine, dava konusu 104 ada 58 sayılı parselin tesbit gibi davalı ... adına tapuya tesciline karar verilmiş, hüküm, davacı ... Yönetimi ve davalı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna ve kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 25/03/2013 gününde oy birliği ile karar verildi.
