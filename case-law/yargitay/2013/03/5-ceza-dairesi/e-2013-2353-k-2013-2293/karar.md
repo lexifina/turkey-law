@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/2353 E. , 2013/2293 K.
+
+"İçtihat Metni"Yaralama suçundan sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Tokat Ağır Ceza Mahkemesiyle Tokat 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz zımni görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Tokat Ağır Ceza Mahkemesinin itiraz üzerine verdiği 23/12/2011 gün ve 2011/2102 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tokat 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tokat Ağır Ceza Mahkemesinin 23/12/2011 gün ve 2011/2102 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/03/2013 tarihinde oybirliğiyle karar verildi.
