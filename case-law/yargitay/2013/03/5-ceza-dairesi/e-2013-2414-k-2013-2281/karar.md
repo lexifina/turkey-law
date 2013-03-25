@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/2414 E. , 2013/2281 K.
+
+"İçtihat Metni"Yaralama ve hakaret suçlarından sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Isparta Ağır Ceza Mahkemesiyle Isparta 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Isparta Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Isparta 2. Asliye Ceza Mahkemesinin 16/10/2012 gün ve 2011/615 E, 2012/743 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/03/2013 tarihinde oybirliğiyle karar verildi.
