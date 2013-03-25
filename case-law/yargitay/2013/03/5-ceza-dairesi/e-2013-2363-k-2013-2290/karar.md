@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/2363 E. , 2013/2290 K.
+
+"İçtihat Metni"Kasten yaralama ve kişiyi hürriyetinden yoksun kılma suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Konya 4. Ağır Ceza Mahkemesiyle Konya 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Konya 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 4. Ağır Ceza Mahkemesinin 05/10/2012 gün ve 2012/163 E, 2012/29 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/03/2013 tarihinde oybirliğiyle karar verildi.
