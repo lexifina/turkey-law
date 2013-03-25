@@ -1,0 +1,13 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/1361 E. , 2013/5194 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, ödenmeyen kira parasının tahsiline yönelik olarak başlatılan icra takibine itirazın kaldırılması istemine ilişkindir. Mahkemece istemin kabulüne karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+6100 Sayılı HMK.nın hukuki dinlenilme başlıklı 27. maddesinde, "davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. Bu hak yargılama ile ilgili olarak; bilgi sahibi olunmasını, açıklama ve ispat hakkını, mahkemenin, açıklamaları dikkate alarak değerlendirmesini ve kararların somut ve açık olarak gerekçelendirilmesini içerir" hükmü düzenlenmiştir.
+Anılan madde gerekçesinde; "hukuki dinlenilme hakkı Anayasanın 36.maddesinde ve Avrupa İnsan Hakları Sözleşmesi'nin 6.maddesinde düzenlenen adil yargılanma hakkının en önemli unsurudur. Zira, insan onurunun yargılamadaki zorunlu sonucu olarak, yargılama süjelerinin, yargılamada şeklen yer almaları dışında, tam olarak bilgi sahibi olmaları, kendilerini ilgilendiren yargılama konusunda açıklama ve ispat haklarını tam ve eşit olarak kullanmaları ve yargı organlarının da bu açıklamaları dikkate alarak gereği gibi değerlendirme yapıp karar vermesi gereklidir. Bu çerçevede, öncelikle tarafların gerek yargı organlarınca gerekse karşı tarafça yapılan işlemler konusunda bilgilendirilmeleri zorunludur. Kişinin kendisinden habersiz yargılama yapılarak karar verilmesi, kural olarak mümkün değildir" denilmek suretiyle konuya açıklık getirilmiştir.
+Somut olayda; 21/3/2012 tarihli oturumda, bir sonraki oturum tarihi 12/6/2012 günü saat 10:00 olarak tayin edildiği halde, 12/6/2012 tarihinde saat 09:49’da davalı vekilinin yokluğunda duruşma yapılarak davanın kabulüne karar verilmiştir.
+Tarafların, yargılamayla ilgili açıklamada bu çerçevede iddia ve savunmada bulunma ve ispat etme hakkına sahip oldukları halde duruşmanın belirtilen saatten önce davalı vekilinin yokluğunda yapılarak davalının savunma hakkı kısıtlanmıştır.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 25.03.2013 tarihinde oybirliğiyle karar verildi.
