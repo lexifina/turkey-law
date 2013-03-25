@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/2410 E. , 2013/2216 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'nun yapılan yargılanması sırasında; Çumra Asliye Ceza Mahkemesiyle Antalya 13. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 13. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çumra Asliye Ceza Mahkemesinin 04/05/2012 gün ve 2012/131 E, 2012/112 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/03/2013 tarihinde oybirliğiyle karar verildi.
