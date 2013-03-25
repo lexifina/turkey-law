@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/2417 E. , 2013/2221 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve yalan tanıklık suçlarından sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kırklareli 2. Asliye Ceza Mahkemesiyle Kırklareli Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Kırklareli Ağır Ceza Mahkemesinin itiraz üzerine verdiği 23/11/2012 gün ve 2012/1426 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kırklareli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırklareli 2. Asliye Ceza Mahkemesinin 20/09/2012 gün ve 2012/271 E, 2012/340 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/03/2013 tarihinde oybirliğiyle karar verildi.
