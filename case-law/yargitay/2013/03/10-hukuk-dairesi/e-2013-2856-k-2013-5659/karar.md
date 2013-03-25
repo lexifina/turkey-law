@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2013/2856 E. , 2013/5659 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, 2926 sayılı Kanun kapsamında sigortalılık süresinin tespiti istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak hükümde belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemenin uyma kararı verdiği Dairemizin bozma ilamında ayrıntıları açıklandığı üzere; Tarım Bağ-Kur sigortalılığının yasal dayanağını oluşturan 2926 sayılı Kanunda, bildirimsiz kalan sigortalılar için 506 sayılı Kanunun 79 ve 5510 sayılı Kanunun 86. maddesinde öngörülen "hizmet tespiti" davasına koşut bir düzenlemeye yer verilmemiştir. Anılan düzenlemede, kayıt ve tescillerini yaptırmayan sigortalıların hak ve yükümlülüklerinin kayıt ve tescil edildikleri tarihi takiben başlayacağının hükme bağlanmış olması karşısında; kayıt ve tescil, yada tescil yerine geçen iradi prim ödemesi veya prim tevkifatı öncesine isabet eden tarımsal faaliyet ve buna dayalı "Tarım Bağ-Kur sigortalılığının tespiti" söz konusu olamayacaktır.
+Bu kapsamda, teslim ettiği ürün bedellerinden yapılan prim tevkifatları nedeniyle 01.04.1995 – 31.12.1996 tarihleri arasında davacının 2926 sayılı Kanun kapsamında sigortalı olduğunun tespitine karar verilmesi isabetli ise de; ... Ekicileri Kooperatifi üyeliğinin anılan nitelikte sigortalılığı başlatmasının mümkün olmadığı ve HGK.nun 14.02.2007 gün, 2007/21-73-71 sayılı ve 14.03.2012 gün, 2011/10-804-152 sayılı kararlarında değinildiği üzere makul kabul edilebilecek bir süre içerisinde tarımsal faaliyetin başlayıp kesintisiz şekilde ispatının yapılamamış olduğu gözetildiğinde 16.04.2001 – 01.09.2008 tarihleri arasında davacının 29226 sayılı Kanun kapsamında sigortalı olarak kabul edilmesinin mümkün bulunmadığı gözetilmeksizin yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı Kurum avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 25.03.2013 gününde oybirliğiyle karar verildi.
