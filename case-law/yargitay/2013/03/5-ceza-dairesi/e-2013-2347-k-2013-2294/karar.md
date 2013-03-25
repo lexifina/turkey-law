@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/2347 E. , 2013/2294 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Osmaniye 1. Ağır Ceza Mahkemesiyle Bahçe Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Osmaniye 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bahçe Asliye Ceza Mahkemesinin 15/06/2010 gün ve 2010/28 E, 2010/75 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/03/2013 tarihinde oybirliğiyle karar verildi.
