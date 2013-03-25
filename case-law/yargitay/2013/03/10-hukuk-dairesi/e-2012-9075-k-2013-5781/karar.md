@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2012/9075 E. , 2013/5781 K.
+
+"İçtihat Metni"....
+Dava, 09.03.2004 tarihinde meydana gelen iş kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan peşin değerli gelirlerin davalıdan rücuan tazmini istemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemece, hüküm altına alınan miktara göre, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 12. maddesinin “Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirlenir. Belirlenen bu ücret Tarifenin ikinci kısmının ikinci bölümüne göre tespit edilen ücretten az olamaz.” hükmü gözetilerek, davacı lehine vekalet ücreti takdir edilmiş ise de; Danıştay İdari Dava Daireleri Kurulunun 2011/321 sayılı 30.06.2011 tarihli kararı ile, anılan hükmün “Belirlenen bu ücret Tarifenin ikinci kısmının ikinci bölümüne göre tespit edilen ücretten az olamaz.” kısmının yürütmesinin durdurulmasına karar verilmiş olup, karar tarihi itibariyle Avukatlık Asgari Ücret Tarifesinin ilgili bölümünün yürütmesinin durdurulduğu gözetilerek, davacı lehine, hüküm altına alınan tutar nazara alınarak nispi vekalet ücreti takdiri gerekirken, hatalı değerlendirme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 5. satırındaki “1100” rakamının silinerek yerine “1763,23” rakamının yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 25.03.2013 gününde oybirliğiyle karar verildi.
+
+....
