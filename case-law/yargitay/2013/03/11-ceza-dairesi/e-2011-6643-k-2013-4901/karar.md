@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/6643 E. , 2013/4901 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahte nüfus cüzdanı çıkarıp kullanmak, nitelikli dolandırıcılık
+HÜKÜM : Mahkemenin 30.12.2008 tarih ve 2007/262-2008/429 karar nolu kararı ile: Beraat
+Mahkemenin 30.12.2008 tarih ve 2007/262-2008/429 ek kararı ile: Suç delillerinin dosyada delil olarak saklanmasına ilişkin
+
+Mahkemece; 22.07.2008 tarihli celsede ifadesi alınan ve hakkında açılan kamu davasındaki sanık ...'ın suçu işleyenin kendisi olmadığını beyan ettiği görülmüş olmakla, ekli celse ve iddianame sureti de nazara alınarak kimlik bilgileri uyan Gebze İstasyon Mahallesi 1478 Sokak No: 10'da suç tarihinde eşi ... ile birlikte oturan şahsın, (sahte olduğu şüphelenilen ... kimliğini kullanmakta) araştırılarak gerçek kimliğinin tespiti ile bulunduğunda hakkında gereğinin takdir ve ifası için Gebze Cumhuriyet Başsavcılığına yazılan 22.07.2008 tarihli müzekkerenin kolluk araştırması ile birlikte mahkemeye iade edildiği görülmekle, müzekkerenin gereğinin yerine getirilip getirilmediğinin ilgili Başsavcılıktan sorulması, müzekkere gereğince soruşturmaya başlanılmamışsa, aynı konuda tekrar Gebze Cumhuriyet Başsavcılığına mahkemece müzekkere yazılması mümkün görülmüştür.
+30.12.2008 tarih ve 2007/262 esas, 2008/429 sayılı asıl kararla; sanığın üzerine atılı suçu işlemediği, aynı tarih ve sayılı ek karar ile de; adli emanette kayıtlı belgelerin, suçtan elde edilen eşyalar olup delil niteliği taşıdıkları cihetle dosyada delil olarak saklanmasına karar verilmesi gerektiği, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan Yapı ve Kredi Bankası A.Ş. vekilinin asıl karar ile ek karara yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, asıl karar ve ek kararın istem gibi ONANMASINA, 25.03.2013 gününde oybirliğiyle karar verildi.
