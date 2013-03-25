@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2012/23231 E. , 2013/5023 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Asıl davada; 30.000 TL ecrimisilin, birleşen dava da ise 40.000 TL tazminatın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece asıl ve birleşen davanın reddine dair verilen hükmün temyiz incelemesinin duruşmalı olarak yapılması davacı vekili tarafından istenilmekle; taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davacı vek.Av. ... geldi. Aleyhine temyiz olunan davalılardan ...Balıkçılık ve Denizcilik Tic. Ltd. Şti. vek.Av. ... geldi. Gelen vekillerin sözlü açıklamaları dinlendikten sonra işin incelenerek karara bağlanması için 25.03.2013 gününe bırakılması uygun görüldüğünden, belli günde dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü.
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil edilen davalı ... Balıkçılık ve Denizcilik Tic. Ltd. Şti. için duruşma tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre takdir edilen 990 TL vekalet ücretinin davacıdan alınıp davalı ...ne verilmesine, 3,15 TL bakiye temyiz harcının temyiz edene yükletilmesine, 25.03.2013 tarihinde oybirliğiyle karar verildi.
