@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/8250 E. , 2013/4918 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK.nun 342/1 ve 59/2. maddeleri gereğince 1 yıl 8 ay hapis cezasının 5237 sayılı TCK.nun 51 maddesi gereğince ertelenmesine. Ayrıca TCK.nun 51/3 maddesi.
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1-) Suç tarihinde yürürlükte bulunan 765 sayılı Türk Ceza Yasasının sanık lehine olduğunun kabulüyle anılan Yasa uyarınca temel ceza belirlenip uygulama yapıldığı halde 647 sayılı Yasanın 6. maddesinin sonucu itibariyle sanık lehine sonuç doğurduğu da gözetilmeden, hapis cezasının 5237 sayılı Yasanın 51. maddesi uygulanarak ertelenmesi suretiyle karma uygulama yapılması yasaya aykırı,
+2-) Sanığın adli sicilindeki "çek defterlerini geri vermemek" suçundan mahkumiyetlerine ilişkin kayıtların, hükümden sonra 20.12.2009 tarihli resmi gazetede yayımlanarak aynı gün yürürlüğe giren 5941 sayılı "Çek Kanunu" ile çek defterlerini geri vermemek fiilinin suç olmaktan çıkartıldığı cihetle, hakkında takdiri indirim maddesi uygulanan, tekrar suç işlemeyeceği yönünde mahkemede olumlu kanaatin oluştuğu gerekçesiyle cezası ertelenen sanık hakkında, daha önce kasıtlı suçlardan mahkum olması ve kişiliğinden bahisle çelişkili gerekçelerle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi karşısında; sanık hakkında CMK'nun 231/5. maddesinin uygulanıp uygulanmayacağının yeniden takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25.03.2013 gününde oybirliği ile karar verildi.
