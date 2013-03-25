@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/2372 E. , 2013/2288 K.
+
+"İçtihat Metni"Birden fazla kişi ile tehdit suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Bartın Asliye Ceza Mahkemesiyle Bartın Ağır Ceza Mahkemesi arasında oluşan olumsuz zımni görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bartın Ağır Ceza Mahkemesinin itiraz üzerine verdiği 08/08/2012 gün ve 2012/973 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bartın Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bartın Ağır Ceza Mahkemesinin 08/08/2012 gün ve 2012/973 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/03/2013 tarihinde oybirliğiyle karar verildi.
