@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/7328 E. , 2013/4334 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 111 ada 327 parsel sayılı 6500,94 m2 yüzölçümündeki taşınmaz bağışa ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalılar ... ve ... adlarına tespit edilmiştir. Davacı Hazine tapu kaydına dayanarak ve taşınmazın kanunları uyarınca Hazine'ye intikal eden yerlerden olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava konusu taşınmazın Hazine'nin tutunduğu tapu kaydının kapsamı dışında kaldığı, taşınmaz üzerinde zilyet davalılar yararına 3402 Sayılı Kadastro Kanunu'nun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile mülk edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 25.03.2013 gününde oybirliği ile karar verildi.
