@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2011/8190 E. , 2013/4856 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Noter belgesinde sahtecilik, Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+I- Sanık müdafiinin, resmi evrakta sahtecilik suçundan müvekkili hakkında kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Sanığın 26.11.2001 tarihinde vefat eden ... adına İstanbul 33. Noterliğinde içeriği itibariyle sahte 01.03.2005 tarihli vekaletnamenin tanzim edilmesini sağlayıp, kullanarak 34 V 0225 plakalı aracı katılan ...'a Karşıyaka 3. Noterliği'nde 07.03.2005 tarihinde kati satış sözleşmesi ile devrettiği anlaşılmakla sanık hakkında 5237 sayılı TCK'nun 43. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II- Sanık müdafiinin, dolandırıcılık suçundan müvekkili hakkında kurulan hükme yönelik temyiz isteminin incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 07.03.2005 tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 25.03.2013 gününde oybirliği ile karar verildi.
