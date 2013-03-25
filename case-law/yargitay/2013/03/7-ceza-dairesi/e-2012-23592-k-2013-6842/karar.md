@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2012/23592 E. , 2013/6842 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1163 sayılı yasaya aykırılık
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+İddianamedeki sevk ve nitelendirmeye, hükmün konusuna, 2797 sayılı Yargıtay Kanunu'nun 6110 sayılı Yasa'yla değişik 14.maddesinin son fıkrası, 6110 sayılı Yasa'nın geçici 1.maddesinin 2.fıkrası ile Yargıtay Büyük Genel Kurulu'nun iş bölümüne ilişkin 02.06.2011 tarih ve 27952 sayılı Resmi Gazetede yayımlanarak 01.07.2011 tarihinde yürürlüğe giren 12.05.2011 tarih ve 2011/1 sayılı kararı ve 18.02.2012 tarih ve 28208 sayılı Resmi Gazetede yayımlanarak 01.03.2012 tarihinde yürürlüğe giren 09.02.2012 tarih ve 2012/1 sayılı kararına göre, inceleme görevi Yargıtay Yüksek 5.Ceza Dairesine ait bulunduğundan dairemizin GÖREVSİZLİĞİNE, dosyanın anılan daireye sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.03.2013 günü oybirliğiyle karar verildi.
