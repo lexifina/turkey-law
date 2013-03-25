@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/2411 E. , 2013/2268 K.
+
+"İçtihat Metni"Sistemi engelleme, bozma, verileri yok etme suçundan sanık ...'un yapılan yargılanması sırasında; Kartal 7. (İstanbul Anadolu 34.) Asliye Ceza Mahkemesiyle Kartal 3. (İstanbul Anadolu 7.) Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kartal 3. (İstanbul Anadolu 7.) Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kartal 7. (İstanbul Anadolu 34.) Asliye Ceza Mahkemesinin 29/09/2011 gün ve 2009/1360 E, 2011/405 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/03/2013 tarihinde oybirliğiyle karar verildi.
