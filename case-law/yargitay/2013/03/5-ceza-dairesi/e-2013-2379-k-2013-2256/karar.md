@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/2379 E. , 2013/2256 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Şanlıurfa 1. Asliye Ceza Mahkemesiyle Sakarya 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 1. Asliye Ceza Mahkemesinin 19/06/2012 gün ve 2012/759 E, 2012/698 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/03/2013 tarihinde oybirliğiyle karar verildi.
