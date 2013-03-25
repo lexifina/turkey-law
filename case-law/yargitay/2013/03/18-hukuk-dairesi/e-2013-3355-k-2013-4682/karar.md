@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/3355 E. , 2013/4682 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malda kurulacak irtifakın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı temsilcisi tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Dairenin 03.12.2012 tarihli geri çevirme kararı gerekleri tam olarak yerine getirilmemiştir.
+Bilirkişi kurulu raporunda münavebeye alınan buğday, saman, mısır, yer fıstığı ve yer fıstığı sapının sulu şartlarda 2010 yılına ilişkin dekar başına ortalama verimi, kg başına toptan satış fiyatı ile dekara ayrıntılı üretim giderlerini gösterir veri cetvelinin ... Gıda, Tarım ve Hayvancılık İl Müdürlüğünden istenilerek dosya içerisine konulması istenilmiş, mahkemece geri çevirme kararı üzerine dosyaya konulan veri cetvelinde ayrıntılı üretim giderlerinin bulunmadığı anlaşılmıştır. Bu nedenle bilirkişi kurulu raporunda münavebeye alınan buğday, saman, mısır, yer fıstığı ve yer fıstığı sapının sulu şartlarda 2010 yılına ilişkin dekar başına ortalama verimi, kg başına toptan satış fiyatı ile dekara ayrıntılı üretim giderlerini gösterir veri cetvelinin ... Gıda, Tarım ve Hayvancılık İl Müdürlüğünden istenilerek dosya içerisine konulması ve geri çevirme kararının yerine getirildiğinin mahkeme hakimince bizzat denetlenmesinden sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine bir kez daha GERİ ÇEVRİLMESİNE, 25.03.2013 gününde oybirliğiyle karar verildi.
