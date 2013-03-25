@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/2388 E. , 2013/2286 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanıklar ... ve ...'nun yapılan yargılanmaları sırasında; İstanbul 29. Asliye Ceza Mahkemesiyle ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 29. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Asliye Ceza Mahkemesinin 04/05/2012 gün ve 2012/545 E, 2012/636 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/03/2013 tarihinde oybirliğiyle karar verildi.
