@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/2380 E. , 2013/2189 K.
+
+"İçtihat Metni"Özel belgede sahtecilik ve 213 sayılı Yasaya muhalefet suçlarından sanık ...'nin yapılan yargılanması sırasında; Kayseri 2. Ağır Ceza Mahkemesiyle Yeşilhisar Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yeşilhisar Asliye Ceza Mahkemesinin 30/05/2012 gün ve 2011/171 E, 2012/107 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/03/2013 tarihinde oybirliğiyle karar verildi.
