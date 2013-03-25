@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2010/11801 E. , 2013/6760 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 1. Fikrî ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 Sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+
+Dava konusu eşya hakkında müşteki vekillerinin 14/06/2007 tarihli katılma dilekçesi ekinde hak sahipliği belgelerinin bulunmadığı gibi daha sonra da sunulmadığı cihetle; 5846 sayılı yasanın 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı yasa ile değişik soruşturma ve kovuşturma usulünü düzenleyen 75.maddesindeki "71 ve 72.maddelerde sayılan suçlardan dolayı soruşturma ve kovuşturma yapılması şikayete bağlıdır. Yapılan şikayetin geçerli kabul edilebilmesi için hak sahiplerinin veya üyesi oldukları meslek birliklerinin haklarını kanıtlayan belge ve sair delilleri Cumhuriyet Başsavcılığına vermeleri gerekir. Bu belge ve sair delillerin şikayet süresi içinde Cumhuriyet Başsavcılığına verilmemesi halinde kovuşturmaya yer olmadığı kararı verilir" ve suç tarihinde yürürlükte bulunan 75. maddenin 03/03/2004 tarih ve 5101 sayılı Yasanın 21. maddesi ile değişik 1. fıkrasındaki "71, 72, 73 ve 80. maddelerde sayılan suçlardan dolayı soruşturma şikâyete bağlıdır. Şikâyet üzerine hak sahiplerinin haklarını kanıtlayan belge ve/veya nüshaları Cumhuriyet Savcılığına sunmaları halinde kamu davası açılır. Altı ay içinde bu belge ve/veya nüshaların sunulmaması halinde takipsizlik kararı verilir, bu Kanunun 76 ncı madde hükümleri saklıdır..." şeklindeki düzenlemelere göre müştekinin hak sahibi olduğunu kanıtlayan belgeleri ibraz etmediği gözetilmeden, davaya katılma hakkı bulunmayan Kabushiki Kaisha Sony Computer Entertainment Sony ( Playstation )'nin müdahilliğine karar verilerek lehine vekalet ücretine hükmedilmesi,
+
+Yasaya aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca, hükmün vekalet ücreti ile ilgili 6. fıkrasının hükümden çıkarılması ve diğer kısımlarının aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 25.03.2013 günü oybirliğiyle karar verildi.
