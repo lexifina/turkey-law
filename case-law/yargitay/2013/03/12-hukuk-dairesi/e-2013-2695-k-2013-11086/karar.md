@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2013/2695 E. , 2013/11086 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 4. İcra Hukuk Mahkemesi
+TARİHİ : 25/12/2012
+NUMARASI : 2012/642-2012/1120
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :İİK.nun 82/1.maddenin 12. bendi uyarınca borçlunun haline münasip evi haczedilemez. Aynı maddenin ikinci fıkrasında ise; meskeniyet nedeniyle haczedilmezlik şikayetinde bulunulabilmesi için haczin dayanağını teşkil eden borcun haczedilmezlik iddiasına konu edilen evin bedelinden doğmamış olması koşul olarak düzenlenmiştir. Borcun bu eşya yani evin bedelinden doğması halinde bu madde uygulanmaz ve bu sebepten haczedilmezlik şikayeti ileri sürülemez. Somut olayda alacaklı tarafından icra takibine dayanak yapılan Ankara 1. Aile Mahkemesi'nin 2009/1030 E., 2012/562 K. sayılı ilamının incelenmesinde; takip konusu borcun alacaklının şikayete konu Ankara .... de bulunan ......ada .. parsel, .. no'lu taşınmazdaki katılma payı alacağına ilişkin olduğu, dolayısıyla borcun şikayete konu taşınmazın bedelinden doğduğu görülmüştür. Bu durumda İİK.nun 82/2. maddesi uyarınca borçlunun haczedilmezlik şikayetinde bulunması mümkün değildir. O halde mahkemece borçlunun şikayetinin reddi gerekirken, yazılı gerekçe ile kabulüne karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25/03/2013 gününde oybirliğiyle karar verildi.
