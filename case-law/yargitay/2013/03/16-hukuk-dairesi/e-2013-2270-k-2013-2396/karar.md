@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/2270 E. , 2013/2396 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dava konusu Karakoç Köyü 107 ada 119 parsel sayılı 400.597,88 ve 107 ada 228 parsel sayılı 102.751,93 metrekare yüzölçümündeki taşınmazlar, kadastro çalışmaları sırasında ham toprak vasfı ile Hazine adına tespit ve tescil edilmiştir. Davacı ..., dava konusu 107 ada 228 parsel sayılı taşınmazın içerisinde sınırlarını göstereceği bölümün anne ve babasından kendisine kaldığı iddiasıyla dava açmış, yapılan keşif sırasında davacının dava ettiği bölümün kısmen 107 ada 119 parsel sayılı taşınmazın içerisinde kaldığı anlaşılmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, hükme dayanak yapılan fen bilirkişisi raporunda (A) harfi ile gösterilen 15.166,17 metrekarelik bölümün 107 ada 228 parselden, (B) harfi ile gösterilen 16.034,21 metrekarelik bölümün 107 ada 119 parselden ifraz edilerek davacı ... adına tesciline karar verilmiş; hüküm, Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 25.03.2013 gününde oybirliği ile karar verildi.
