@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/5314 E. , 2013/2330 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davaya konu edilen Müslüm Köyünün 2, 3, 4, 6, 7, 38, 39, 41, 42, 47, 48, 50, 51, 52, 53, 54, 55, 56, 57, 59, 60, 62, 63, 65, 66, 68, 92, 93 sayılı parsellerin kadastro tespit tutanaklarının asılları ile bu parsellerle ilgili olup, birleştirilen ana dosyanın eki niteliğinde bulunan Kadastro Mahkemesinin 1978/48, 1978/39, 1978/45, 1978/42, 1978/46, 1978/47, 1978/43, 1978/44, 1978/41, 1978/15, 1978/14, 1978/36, 1978/37, 1978/38, 1978/12, 1978/13, 1978/40, 1978/32, 1978/35, 1978/31, 1978/34, 1978/33, 1978/65, 1978/64, 1987/167, 1987/221, 1987/220, 1987/174 Esas sayılı dava dosyaları dosya içinde bulunamamaktadır. Dava konusu parsellerin tutanak asılları ile bu parseller hakkında açılmış; yukarıda esas numaraları gösterilen dava dosyalarının bu dosya içine konulması,
+2- ... mirasçısı ... ... mirasçısı ...evladı İsmet mirasçısı eşi ... mirasçısı oğlu ... ile ...)'e hükmün tebliğ edildiğine dair tebligat parçaları dosyada bulunmamaktadır. Adı geçenlere tebligat yapılmış ise tebliğ belgelerinin dosyasına konulması, tebligat yapılmamış ise Tebligat Kanununa uygun olarak kararın tebliği ile temyiz süresinin beklenilmesi, bundan sonra temyiz incelemesi yapılamak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 25.03.2013 gününde oybirliğiyle karar verildi.
