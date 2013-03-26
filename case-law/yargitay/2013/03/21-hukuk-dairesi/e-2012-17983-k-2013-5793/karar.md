@@ -1,0 +1,22 @@
+(Kapatılan)21. Hukuk Dairesi 2012/17983 E. , 2013/5793 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalılardan ... İnş. Mad. Tic. Ltd. Şti. Vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici nedenlere göre davalı ... İnşaat Madencilik Tic Ltd Şti' nin aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddine,
+2-Dava, iş kazası nedeniyle sigortalının maddi ve manevi zararların giderilmesi istemine ilişkindir.
+Mahkemece, davanın kısmen kabulü ile, 14258,94 TL maddi ve 20.000,00 TL manevi tazminatın kaza tarihi olan 10/07/2003 tarihinden itibaren yasal faizi ile birlikte davalılardan tahsili ile davacıya verilmesine karar verilmiştir.
+Dosyadaki kayıt ve belgelerin incelenmesinden; iş kazası sonucu davacının sürekli iş göremezlik oranının % 16 olduğu, Sosyal Güvenlik Kurumu Teftiş Kurulu Başkanlığı tarafından olayın iş kazası olduğunun tespit edildiği, olayın meydana gelmesinde, davacı işçinin % 25, davalı işverenin % 75 oranında kusurlu bulundukları, mahkemece hesap raporunda belirtilen davacının maddi zararı miktarı olan 44.525,27 TL den Kurumca davacıya ödenen 25.513,34 TL indirilerek 19.011,93 TL bulunmuş ve bu miktar üzerinden de davalının % 75 kusuruna isabet eden miktar olarak 14258,94 TL bulunarak davacının maddi zararının bu şekilde tespit edildiği anlaşılmaktadır.
+İş kazası ya da meslek hastalığı nedeniyle davacının maddi zararı hesaplanırken öncelikle tazminat hesabı yapılıp, kusur indirimi yapıldıktan sonra, en son aşamada yapılan ödemeler ve bağlanan gelirlerin peşin sermaye değerinin düşülmesi gerekirken bu sıralamaya uyulmaması hatalı olmuştur.
+Yapılacak iş; maddi tazminat hesabında, davacının geçici iş göremezlik dönemi ve sürekli iş göremezlik dönemine ilişkin toplam zarar miktarı belirlendikten sonra öncelikle kusur indirimi yapılması ve ardından Sosyal Güvenlik Kurumu tarafından davacıya ödenen bağlanan gelirlerin toplam zarar miktarından indirilmesi ile sonucuna göre karar vermekten ibarettir.
+3-Borçlar Kanunu’nun 47. maddesi hükmüne göre hakimin özel halleri göz önünde tutarak manevi zarar adı ile hak sahibine verilmesine karar vereceği bir para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. O halde, bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 22.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı’nın gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Hakimin bu takdir hakkını kullanırken, ülkenin ekonomik koşulları, tarafların sosyal ve ekonomik durumları, paranın satın alma gücü, tarafların kusur durumu, olayın ağırlığı, olay tarihi gibi özellikleri göz önünde tutması, bunun yanında olayın işverenin işçi sağlığı ve güvenliği önlemlerini yeterince almamasından kaynaklandığı da gözetilerek gelişen hukuktaki yaklaşıma da uygun olarak tatmin duygusu yanında caydırıcılık uyandıran oranda manevi tazminat takdir edilmesi gerektiği açıkça ortadadır. ( HGK 23/06/2004, 13/291-370 )
+Bu ilkeler gözetildiğinde davacı yararına hükmedilen 20.000,00 TL manevi tazminatın fazla olduğu ortadadır.
+Mahkemece bu maddi ve hukuki olgular nazara alınmaksızın ... şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı ... İnşaat Madencilik Tic Ltd Şti' nin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edene iadesine, 26/03/2013 gününde oybirliğiyle karar verildi.
