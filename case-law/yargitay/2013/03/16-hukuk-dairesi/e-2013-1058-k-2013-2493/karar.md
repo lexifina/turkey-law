@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/1058 E. , 2013/2493 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ... vekili, davacı adına hükmen tescil edilen 1238 parsel sayılı taşınmazın yüzölçümü 9640 metrekare olmasına ve hükmen tescile ilişkin keşif ve bilirkişi raporlarında ve kadastro tespitinde taşınmazın 9640 metrekare olduğu belirlenmesine karşın, mahkeme kararında yüzölçümünün sehven 4640 metrekare olarak yazılmış olması nedeniyle düzeltme işlemi için Tapu Sicil Müdürlüğüne başvurduklarını ancak taşınmazın hükmen tescil edilmiş olması sebebiyle düzeltme talebinin reddedildiğini öne sürerek 1238 parsel sayılı taşınmazın yüzölçümünün 3402 sayılı Kadastro Kanunu'nun 41. maddesi gereğince 9640 metrekare olarak düzeltilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile dava konusu 1238 parsel sayılı taşınmazın yüzölçümünün 9640 metrekare olarak düzeltilmesine karar verilmiş; hüküm, davalı ... Müdürlüğüne izafeten Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 26.03.2013 gününde oybirliği ile karar verildi.
