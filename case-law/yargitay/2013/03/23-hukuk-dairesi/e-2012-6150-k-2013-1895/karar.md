@@ -1,0 +1,15 @@
+23. Hukuk Dairesi 2012/6150 E. , 2013/1895 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen sözleşmenin iptali davası sonucunda verilen hükmün değişik gerekçe ile onanmasına ilişkin Dairemizin 04.06.2012 gün ve 2472 Esas, 3923 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davacı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Davacı vekili, müvekkili ile arsa sahibi-davalılardan ... ve ...'ya vekaleten diğer davalı ... arasında ....04.2006 tarihinde taşınmaz mal satış vaadiyle arsa payı karşılığı inşaat sözleşmesinin imzalandığını, müvekkilinin, edimlerini büyük ölçüde yerine getirdiğini, davalılar vekilinin sözleşmenin tek taraflı olarak feshedildiğine dair noterden keşide edilen 03.....2007 tarihli ihtarnameyi göndermesi üzerine sözleşmenin geçerli olduğuna dair dava açtıklarını, sözleşmenin yürürlükte olduğuna ilişkin kesinleşmiş ilam olmasına rağmen davalı arsa sahiplerinin müteahhitlik yapan diğer davalı ... ile yeni tarihli arsa payı karşılığı inşaat sözleşmesi yaptıklarını ve tapuya da şerh ettirdiklerini ileri sürerek, bu yeni tarihli sözleşmenin iptalini, tapuya konulan şerhin kaldırılmasını, müvekkili ile imzalanan sözleşmenin tapuya şerhini ve taşınmaza tedbir konulmasını talep ve dava etmiştir.
+Davalılardan ... vekili, eldeki davanın açılmasına davalıların eylemlerinin sebebiyet verdiğini, kendilerinin de mağdur duruma düşürüldüğünü, davanın kabulü halinde davalı aleyhine yargılama giderine hükmolunmamasını ve davanın reddini istemiştir.
+Davalılardan ..., ... ve ... vekili ise davacının, arsa sahibi olan müvekkilleri ile davalı ... arasındaki sözleşmeye taraf olmadığı için sözleşmenin iptalini talep edemeyeceğini savunarak, davanının reddini istemiştir.
+Diğer davalılar yargılamaya katılmamışlardır.
+Mahkemece; davacının talebinin ve sunulan delillerin tetkiki yönünden keşif yapılması gerektiği, keşif yapılmasına ilişkin ara kararına rağmen davacının keşif avansını yatırmadığı gerekçesiyle, davanın reddine dair verilen karar, davacı vekilinin temyiz istemi üzerine Dairemizin 04.06.2012 tarih ve 2472 E, 3923 K sayılı ilamıyla değişik gerekçeyle onanmıştır.
+Bu kez, davacı vekili karar düzeltme isteminde bulunmuştur.
+... ilamında belirtilen gerektirici sebeplere ve özellikle Tapu Kanunu'nun .... maddesi uyarınca, noterler tarafından düzenlenen taşınmaz satış vaadi sözleşmelerinin şerhi için ayrıca tarafların şerh anlaşması yapmalarının gerekmemesine ve taraflardan birinin talebi üzerine sözleşmenin sicile şerh verilebilmesine göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+... ilamında belirtilen gerektirici sebeplere göre, HUMK'nın 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme isteminin REDDİNE, ...,55 TL harç ve takdiren 219,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, ....03.2013 tarihinde oybirliğiyle karar verildi.
