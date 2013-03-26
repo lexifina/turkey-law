@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/47 E. , 2013/3383 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan hükümlüler ... ve ... hakkında 5237 sayılı TCK.nın uygulanıp uygulanamayacağı ile ilgili olarak Alanya 1. Ağır Ceza Mahkemesinden bozma üzerine verilen 15.02.2011 gün ve 2010/114 Esas, 2011/50 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi hükümlüler müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle 5237 sayılı TCK.nın lehe kabul edilip buna göre hükümlülerin cezalarının yeniden belirlenmesine dair kararlar usul ve kanuna uygun olduğundan, hükümlüler müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 26.03.2013 tarihinde oybirliğiyle karar verildi.
