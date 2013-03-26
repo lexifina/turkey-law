@@ -1,0 +1,14 @@
+22. Hukuk Dairesi 2012/13093 E. , 2013/6366 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA : Taraflar arasındaki, kıdem, ihbar tazminatı, fazla çalışma, hafta tatili, ulusal bayram genel tatili, yıllık izin, ücret alacağının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı sebeplerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davalı avukatınca istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 26.03.2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü yapılan tebligata rağmen taraflar adına kimse gelmediğinden incelemenin evrak üzerinde yapılmasına karar verildikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, iş sözleşmesinin işverence haksız feshedildiğini, iş yerinde fazla çalışma yaptığını, hafta tatilleri ile ulusal bayram genel tatil günlerinde çalışmaya devam ettiğini, hak kazandığı yıllık izinlerin kullandırılmadığı ileri sürerek, kıdem ve ihbar tazminatları ile bir kısım işçilik alacaklarının tahsilini istemiştir.
+Davalı vekili, davacının kusuru sebebi ile kaza sonucunda işverene otuz günlük ücreti tutarını aşacak şekilde zarara uğrattığını, iş sözleşmesinin bu sebeple 4857 sayılı İş Kanunu'nun 25. maddesinin (II) numaralı bendinin (ı) alt bendi gereğince haklı feshedildiğini, davacının hak kazandığı fazla çalışma ücret alacaklarının ödendiğini, iş yerinde hafta tatilleri ile ulusal bayram genel tatil günlerinde çalışılmadığını savunarak, davanın reddini talep etmiştir.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davalının iş sözleşmesini fesihte haklı olduğu, davacının fazla mesai ve ulusal bayram genel tatil günlerinde çalışma iddiasını tanık beyanları ile ispatladığı, işveren tarafından davacının hak kazandığı yıllık izinlerinin kullandırıldığını veya ücretlerinin ödendiğini gösteren delil ibraz edilmediği gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Kararı davalı taraf temyiz edilmiş ise de, davacı vekili Avukat ... .. 08.03.2013 tarihli dilekçesi ile davadan feragat ettiklerini bildirmiştir Dosyada mevcut vekaletname ile davacı vekilinin feragata yetkili olduğu anlaşılmıştır.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 311. maddesi uyarınca feragat kesin hüküm gibi hukuki sonuçlarını doğurur. Aynı Kanun'un 310. maddesi gereğince karar kesinleşinceye kadar davadan feragat mümkün olduğundan, feragata ilişkin karar verilmesi için hükmün bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 26.03.2013 tarihinde oy birliğiyle karar verildi.
