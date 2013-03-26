@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/841 E. , 2013/2466 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro çalışmaları sırasında Karakocalı Köyü çalışma alanında bulunan 137 ada 43 parsel sayılı 740.91 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiştir. Davacı Hazine, çekişmeli taşınmazın yayla olduğunu, davalı yararına 3402 sayılı Yasanın 14 ve 17. maddesinde belirtilen edinme koşullarının gerçekleşmediğini, aynı Kanunun 18.maddesine göre Hazine adına tespit edilmesi gerektiğini iddia ederek ... aleyhinde dava açmış, Hazine adına tesciline karar verilmesini talep etmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne, 137 ada 143 parselin yayla vasfıyla özel siciline tesciline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Kararın, hükmü temyiz eden davalı tarafa tebliğ edildiği 30.10.2012 tarih ile hükmün temyiz edildiği 19.11.2012 tarihi arasında 1086 sayılı H.U.M.K'nun 432/1. maddesinde yazılı 15 günlük temyiz süresi geçmiştir. Yargıtay İçtihatları Birleştirme Büyük Genel Kurulu'nun 01.06.l990 tarih l989/3 Esas ve l990/4 sayılı kararı ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432/4. maddesi gereğince temyiz isteminin süre yönünden REDDİNE, 26.03.2013 gününde oybirliğiyle karar verildi.
