@@ -1,0 +1,9 @@
+(Kapatılan)13. Ceza Dairesi 2013/8500 E. , 2013/8365 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Elektrik hırsızlığı
+HÜKÜM : Davanın düşmesine
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 231/6-son cümlesi hükmü uyarınca suç tarihi olan 15.06.2004 ila hükmün açıklanmasının geri bırakılmasına karar verildiği 02.05.2008 tarihine kadar bazı kesintilerle, her seferinde yeniden başlayan dava zamanaşımı süresinin işlediği, bu tarihten sonra ve denetim süresi içinde işlenen kasıtlı suçtan dolayı verilen ve 01.03.2012 tarihinde kesinleşen mahkumiyet hükmü nedeniyle dosya ele alınıp 09.11.2012 tarihinde hükmün verildiği, böylelikle hükmün açıklanmasının geri bırakılması kararının verildiği 02.05.2008 ila deneme süresi içinde işlenen ikinci suçtan verilen mahkumiyet kararının kesinleştiği 01.03.2012 tarihleri arasında dava zamanaşımının durduğu ve katılan kurumun zararını tazmin etmiş olan sanık hakkında, 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları ile tebliğnamedeki düşünce bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, 6352 sayılı Yasanın Geçici 2/2 ve 5271 sayılı CMK'nın 223/4-(a) maddeleri uyarınca sanık hakkında CEZA VERİLMESİNE YER OLMADIĞINA, 26.03.2013 gününde oy birliğiyle karar verildi.
