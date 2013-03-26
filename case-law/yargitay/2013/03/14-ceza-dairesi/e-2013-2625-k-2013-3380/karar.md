@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/2625 E. , 2013/3380 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'nın yapılan yargılaması sonunda; şikâyetten vazgeçme nedeniyle kamu davasının düşmesine yönelik müşteki baba ...'ın temyiz isteminin usulüne uygun katılma olmadığından bahisle reddine ilişkin Bursa 8. Sulh Ceza Mahkemesinden verilen 17.12.2012 gün ve 2012/373 Esas, 2012/981 Karar sayılı Ek Karar ile ilgili dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mahkemece temyiz isteminin reddine dair 17.12.2012 gün ve 2012/373 Esas, 2012/981 sayılı Ek Karar 18.12.2012 tarihinde müştekiye tebliğ edildiği halde bu karara yönelik müştekinin bir temyizinin bulunmadığı anlaşılmakla incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.03.2013 tarihinde oybirliğiyle karar verildi.
