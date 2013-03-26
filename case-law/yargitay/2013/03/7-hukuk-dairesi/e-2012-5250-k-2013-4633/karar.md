@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/5250 E. , 2013/4633 K.
+
+"İçtihat Metni"
+Mahkemece yargılama sırasında adlarına davetiye tebliğ edilen ... ... mirasçıları ..., ..., ... ... ve ... ... mirasçıları ile adlarına tescil kararı verilen ... mirasçıları adına mahkeme hükmünün tebliğ edildiğine dair belgeye dosyada rastlanmamıştır. Öncelikle adı geçenler ve mirasçıları adına mahkeme hükmü tebliğ edilmiş ise tebliğ gününün saptanarak bildirilmesi, tebliğ edilmemiş ise ... ... mirasçıları ..., ..., ... ... ve ... ... mirasçıları ile adlarına tescil kararı verilen ... mirasçıları adına 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 26.03.2013 gününde oybirliği ile karar verildi.
