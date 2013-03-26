@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2013/2137 E. , 2013/11481 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 9. İcra Hukuk Mahkemesi
+TARİHİ : 15/11/2012
+NUMARASI : 2012/884-2012/1136
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü : 05.06.2001 tarihinde alacaklı Sosyal Siortalar Kurumu Genel Müdürlüğü vekilince borçlu hakkında eşinden aylık almakta iken kendi çalışmaları dolayısıyla da aylık aldığı tespit edildiğinden bahisle 3.194.500.000 TL'nin iadesi amacıyla genel haciz yoluyla ilamsız takip başlatılımış, ödeme emri borçluya 31.10.2001 tarihinde tebliğ edilmiştir. Borçlu ise 14.08.2012 tarihinde takibin kesinleşmesinden sonraki dönemde zamanaşımının gerçekleştiği nedeni ile İcra Mahkemesine başvurmuştur. İcra dosyasında alacaklı tarafça 18.05.2012 tarihinde borçlunun adresinde haciz işlemi yapılmıştır. Alacaklı tarafından yapılan bu icra işlemi zamanaşımını keseceğinden bu tarihten sonra dosyanın yenilendiği 16.03.2011 tarihine kadar yasal 10 yıllık zamanaşımı süresi dolmadığından Mahkemece zamanaşımı itirazının reddi yerine kabulü isabetsizdir. SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26.03.2013 gününde oybirliğiyle karar verildi.
