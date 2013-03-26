@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/642 E. , 2013/2488 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Tavşanlı Köyü çalışma alanında bulunan dava konusu 105 ada 11 parsel sayılı 4459,11 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan yerlerden olması nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak, çekişmeli taşınmazın tespitinin iptali ile adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli taşınmazın fen bilirkişilerinin 23.03.2012 tarihli rapor ve krokisinde (A), (B) ve (C) harfleri ile gösterdiği bölümlerinin tespitinin iptali ile davacı adına tapuya tesciline; aynı rapor krokisinde (D) harfi ile gösterilen bölüm yönünden davanın reddine, bu bölümün tespit gibi davalı ... adına tapuya tesciline karar verilmiş; hüküm, davacı ve davalı ... temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan, harç alınmasına yer olmadığına, 26.03.2013 gününde oybirliği ile karar verildi.
