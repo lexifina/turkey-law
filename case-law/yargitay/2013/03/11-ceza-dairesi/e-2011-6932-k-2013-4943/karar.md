@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/6932 E. , 2013/4943 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmemek
+HÜKÜM : Mahkumiyet
+
+Hükümden önce 08.02.2008 tarihli Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Kanunun 276. maddesiyle değişik 213 sayılı Vergi Usul Kanununun 359/a-2 maddesi gereğince, uygulamalı karşılaştırma yapılarak lehe hükmün tespitinden sonra hüküm kurulması gerektiği ve maddenin değişiklikten önceki halinin uygulanarak ceza tayin edilmesi durumunda, kısa süreli hapis cezasının para cezasına çevrilmesinde asgari ücretin esas alınacağı gözetilmeden, 213 sayılı Kanunun 359/a-2 maddesinden hükmolunan 6 ay hapis cezasının 5237 sayılı TCK'nun 50 ve 52. maddelerine göre para cezasına çevrilmesi suretiyle eksik ceza tayini ile adli sicil kaydındaki mahkumiyetlerine ilişkin kararların, kesinleşme ve infaz tarihlerini içeren onaylı örnekleri getirtilip incelenerek, TCK'nun 58. maddesinin uygulanmasının gerekip gerekmediğinin karar yerinde tartışılmaması karşı temyiz olmadığından bozma sebebi sayılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen "defter ve belgeleri ibraz etmemek" suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve dereceleri takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde eleştirilen hususlar dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 26.03.2013 gününde oybirliğiyle karar verildi.
