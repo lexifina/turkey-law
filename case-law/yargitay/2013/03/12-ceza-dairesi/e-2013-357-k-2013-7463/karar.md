@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/357 E. , 2013/7463 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62/1, 50/1-a, 52/4, 53/6, 63/1. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeye dayalı olarak karar verildiğine, kusur durumuna, hükmün açıklanmasının geri bırakılmamasına ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+1- Tayin olunan 1 yıl 8 ay hapis cezasının adli para cezasına çevrildiği sırada, sanık hakkında 12.100,00 TL yerine, 12.300,00 TL adli para cezasına hükmolunarak sanığa fazla ceza verilmesi,
+2- Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanığa hükmolunan uzun süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken, tayin olunan hapis cezasının kısa süreli olduğu belirtilip, sanık hakkında belirlenen tam gün sayısının gösterilmemesi suretiyle 5237 sayılı TCK'nın 52/3. maddesine ve bir gün karşılığı olarak takdir edilen miktarın belirlenmesi sırasında uygulanan Kanun ve maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususların aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 3. paragrafında yer alan “kısa süreli hürriyeti bağlayıcı hapis cezası” ibaresinin hükümden çıkartılması, aynı paragrafta yer alan “beher günü” ibaresinden önce gelmek üzere “605 gün karşılığı ve aynı Kanunun 52/2. maddesi gereğince” ibaresinin ilave edilmesi ve “12.300 TL” sonuç adli para cezasının “12.100 TL” şeklinde düzeltilmesi, hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26.03.2013 tarihinde oybirliğiyle karar verildi.
