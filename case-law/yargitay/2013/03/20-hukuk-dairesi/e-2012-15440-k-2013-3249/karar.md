@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2012/15440 E. , 2013/3249 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı gerçek kişi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+5831 sayılı Kanunun 8. maddesi ile 3402 sayılı Kanuna eklenen Ek 4. madde gereğince yapılan kadastro çalışmalarında, ..... Köyü 232 ada 5 nolu 2128,38 m² yüzölçümlü parsel Hazine adına orman sınırları dışına çıkarılarak, tutanağının beyanlar hanesinde, taşınmazın davalı gerçek kişi tarafından kullanıldığı belirtilmiştir. Davacı ... Yönetimi, çekişmeli taşınmazın eylemli orman niteliğinde olduğu halde, Hazine adına orman rejimi dışına çıkarıldığı, kadastro tesbitinin iptal edilerek orman niteliği ile Hazine adına tapuya tescili ve beyanlar hanesindeki şerhlerin silinmesi istemiyle dava açmıştır. Mahkemece, çekişmeli taşınmazın orman sayılan yerlerden olduğu gerekçesiyle davanın kabulüne ve 232 ada 5 nolu parselin kullanıcı şerhi olmaksızın orman niteliği ile Hazine adına tesciline karar verilmiş, hüküm davalı gerçek kişi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava 3402 sayılı Kanuna eklenen Ek 4. madde gereğince yapılan kullanım kadastro tespitine itiraza ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi raporuna göre, taşınmazın eylemli biçimde orman olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 16. maddesi ile 3402 sayılı Kanuna eklenen 36/A maddesi gereğince davalıdan onama harcı alınmasına yer olmadığına ve alınan temyiz harcının istek halinde iadesine 26/03/2013 gününde oy birliği ile karar verildi.
