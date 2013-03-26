@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2011/21186 E. , 2013/5531 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Bedelsiz senedi kullanma suçunun oluşabilmesi için;sanığın elinde borçlusunca bedelinin tamamı yada kısmen ödenmiş bir senet olmalı ve bunu kısmen veya tamamen ödenmemiş gibi tahsile sokması veya bir başkasına devretmesi gerekmektedir.Borcun bir bölümü ödenmiş ve geri kalan miktar için elinde tuttuğu senedi, tümü veya kalandan fazla miktarı için kullanan sanığın fiili de bedelsiz senedi kullanma suçunu oluşturacaktır.
+Somut olayda; sanığın ... isimli şahsa araç sattığı, karşılığında katılanın asıl borçlu ...'un kefil olduğu 19.500 YTL. lik bono aldığı, katılanın bononun 11.000,50 TL. lik kısmını ödediği, kalan 8000 TL lik kısmı için ise ... marka aracı sanığa teslim ettiği, sanığın yapılan ödeme ve takasa rağmen senedi iade etmeyip katılan hakkında 19.500 YTl. asıl alacak 4290 YTl. faiz alacağı, 58.50. TL komisyon olmak üzere toplam 23.848.50 TL lik icra takibi başlattığı olayda bedelsiz senedi kullanma suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir
+Yapılan yargılamaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine göre sair temyiz itirazları yerinde görülmemiştir.
+Ancak,
+Yargıtay Ceza Genel Kurulunun 2007/10-108 E., 2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, bunun gerekçelerinin gösterilmesi, dayanılan gerekçelerin de yasal olması ve dosya içeriğiyle örtüşmesi gerektiği halde mahkemece adli para cezasının gerekçe gösterilmeksizin alt sınırın üzerinde 300 gün olarak tayin edilmesi suretiyle 5237 sayılı TCK'nun 61. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 Sayılı CMUK'nun 321.maddesi gereğince BOZULMASINA, ancak bu aykırılık aynı kanunun 322. maddesi gereğince yeniden yargılamayı gerektirmediğinden; hükümde yer olan 300 gün adli para cezasının 5 gün olarak tayin edilmesi ve aynı Yasanın 62.maddeleri uygulanması ile adli para cezasının 4 güne indirilmesi, aynı yasanın 52/2 maddesine göre sonuç adli para cezasının 80 TL'ye indirilmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 26.03.2013 gününde oybirliğiyle karar verildi.
