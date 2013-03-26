@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2012/4467 E. , 2013/2420 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "4721 sayılı T.M.K’nun 640. maddesi uyarınca birden çok mirasçısının olması halinde miras bırakandan intikal eden pay için iştirak halinde mülkiyet hükümlerinin geçerli olduğu, bu nedenle intikal eden pay için ya tüm mirasçıların birlikte dava açması veya diğer mirasçıların muvafakatinin alınması ya da miras şirketine mümessil tayin edilmiş olmasının gerektiği, bu nedenle diğer mirasçıların davaya muvafakatlerinin sağlanması, mümkün olmadığı takdirde terekeye mümessil tayini suretiyle davaya devam edilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın usulden reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, eksik alınan 3.15 TL. temyiz karar harcının davacıdan alınmasına 26.03.2013 gününde oybirliği ile karar verildi.
