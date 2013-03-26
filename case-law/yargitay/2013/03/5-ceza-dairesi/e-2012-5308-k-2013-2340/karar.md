@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2012/5308 E. , 2013/2340 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Düşme
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen zamanaşımı nedeniyle düşme hükümleri usul ve kanuna uygun olduğundan yerinde görülmeyen katılan vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 26/03/2013 tarihinde oybirliğiyle karar verildi.
