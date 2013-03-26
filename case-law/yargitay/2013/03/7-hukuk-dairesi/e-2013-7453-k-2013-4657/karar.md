@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/7453 E. , 2013/4657 K.
+
+"İçtihat Metni"
+Davalı taraf cevap dilekçesinde BDDK'nın 02.07.2011 tarihli 4295 sayılı kararı kapsamında 03.07.2011 tarih 2011/221 sayılı Fon Kurulu Kararıyla davalı banka yönetiminin TMSF'ye geçtiğini ileri sürmüş ancak belgeler ibraz edilmediğinden Fon Kurulunca şirketin tasfiyesine ve sicilden terkin olunmasına karar verilip verilmediği anlaşılamamıştır. Bu durumun TMSF'den sorularak şirketin tasfiyesine ve sicilden terkin olunmasına karar verildiğinin anlaşılması halinde gerekçeli kararın TMSF'ye tebliğ edilerek temyiz süresi geçtikten ve tebligat parçası eklendikten sonra gönderilmesi, şirketin tüzel kişiliğinin halen devam ettiğinin anlaşılması halinde ise dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için mahkemesine GERİ ÇEVRİLMESİNE, 26.03.2013 gününde oybirliği ile karar verildi.
