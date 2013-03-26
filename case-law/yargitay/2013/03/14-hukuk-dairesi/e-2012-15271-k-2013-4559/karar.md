@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2012/15271 E. , 2013/4559 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 30.12.2010 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 19.04.2012 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 26.03.2013 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraftan davalı kooperatif vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü açıklamaları dinlendi duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Mahkeme kararı ve dayandığı gerekçeler, yapılan yargılamaya, toplanan delillere ve dosya içeriğine uygun olduğu gibi özellikle davalılar arasındaki arsa payı devri karşılığı inşaat sözleşmesinin 43. maddesinin "B" bendinde belirtilen koşulların yerine getirilmediğinin anlaşılmış olmasına göre yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, davacı tüketici harçtan muaf olduğundan harç alınmasına yer olmadığına, 990 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalı kooperatife verilmesine, 26.03.2013 tarihinde oybirliği ile karar verildi.
