@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/16414 E. , 2013/7476 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 89/1, 52/1-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Şikayetçinin içinde bulunduğu özel halk otobüsüyle seyri sırasında aniden fren yapılması sonucu yaralanması şeklinde gerekleşen olay sebebiyle şikayetçi tarafından ibraz edilen bilet üzerindeki numaralardan yola çıkılarak EGO Genel Müdürlüğünün 04.12.2009 tarihli yazısı ile bu numaralı biletin ... Ltd şirketi adına kayıtlı ve sanığın da bir süre şoför olarak çalıştığı ... plakalı otobüse ait olduğunun bildirilmesiyle başlatılan soruşturma sonunda, sanığın suçlamaları inkara yönelen savunmaları yerinde görülmeyerek mahkumiyetine karar verilmişse de, sanığın hükümden sonra ibraz ettiği, temyiz dilekçesine ekli 15.06.2010 tarihli ... Ltd şirketi tarafından verilen yazı içeriğinde "şirkete ait 92 tane otobüs bulunduğunun, alınan biletlerin tüm araçlara dağıtıldığının, şikayetçi tarafından sunulan 258662 numaralı biletin ise olay tarihinde... plakalı araca verildiğinin, suç tarihinde bu ... şoförünün ... olduğunun şirket kayıtlarından anlaşıldığının" belirtilmesi karşısında, bu hususun ilgili yerlerden sorulup, ... hakkında açılmış bir dava bulunup bulunmadığı da araştırılıp, gerektiğinde sanık ile şikayetçi yüzleştirilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden eksik soruşturma ile yazılı şekilde karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 26.03.2013 tarihinde oybirliği ile karar verildi.
