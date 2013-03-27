@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/9746 E. , 2013/3452 K.
+
+"İçtihat Metni"
+Hayasızca hareketlerde bulunma suçundan sanık ...'nin yapılan yargılaması sonunda; mahkûmiyetine dair ... 3. Sulh Ceza Mahkemesinden verilen 20.07.2011 gün ve 2010/67 Esas, 2011/921 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle dosya incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA, Hakimler ve Savcılar Yüksek Kurulunun 30.11.2012 gün ve 2891 sayılı Kararı ile ... Adliyesi kapatıldığından dosyanın yargı çevresinin bağlandığı İstanbul Anadolu 14. Sulh Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.03.2013 tarihinde oybirliğiyle karar verildi.
