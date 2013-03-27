@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/7239 E. , 2013/5034 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Değişen suç vasfı nedeniyle prim borcu bulunmadığına dair sahte belge düzenlemek
+HÜKÜM : Beraat
+
+Suça konu sahte olarak düzenlenen "SSK prim borcu bulunmadığına dair belge" suç tarihinde yürürlükte bulunan 765 sayılı TCK'nun 355. maddesinde tanımlanan belgelerden olup eylemin aynı Yasanın 356. maddesinde yazılı suçu oluşturduğundan değişen suç vasfı nedeniyle sanıklara yüklenen "prim borcu bulunmadığına dair sahte belge düzenlemek" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 21.12.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 27.03.2013 gününde oybirliğiyle karar verildi.
