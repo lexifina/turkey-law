@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/6126 E. , 2013/5963 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... .... Asliye Hukuk Mahkemesi’nce verilen ....2011 tarih ve 2008/260-2011/460 sayılı kararın Yargıtayca incelenmesi davalı ... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; davalı ...'nin muhtelif tarihlerde gerçekleştirdiği kanal yapımı ve diğer alt yapı çalışmaları sırasında, davacının sigortalısı EGO Genel Müdürlüğü'ne ait taşınır,taşınmaz mal ve imalatlara zarar verdiğini, müvekkilinin Yangın Sigortası Poliçesi kapsamında sigortalısına toplam 7.841,04 TL ödediğini ileri sürerek, şimdilik bu meblağın faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili,davanın zamanaşımına uğradığını,her biri ayrı bir dava konusu olan hasarların tek bir dava konusu yapılamayacağını, müvekkilinin yapacağı çalışmalar sırasında teknik elaman bulundurmasının sigortalı kurumdan istediğini, kusurun bu isteği yerine getirmeyen sigortalıya ait olduğunu, savunmuştur.
+Mahkemece, bilirkişi raporu ve tüm dosya kapsamına dayanılarak,davalı ... elamanları veya davalı adına iş yapan şirket elamanlarınca yapılan çalışmalar sırasında, sigortalı EGO Genel Müdürlüğü'ne ait polieliten boru hatlarına hasar verildiği, davacının, sigortalısına toplamda 7.841,04 TL ödediği gerekçesiyle, davanın kabulüne, 7.841,04 TL'nin ödeme tarihlerinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davalı ... vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ... vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 69,80 TL temyiz ilam harcının temyiz edenden alınmasına, 27.03.2013 tarihinde oybirliğiyle karar verildi.
