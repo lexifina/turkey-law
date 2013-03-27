@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2012/6327 E. , 2013/5643 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vd. vekili Avukat ... tarafından, davalı ... vd. aleyhine 05/09/2011 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalı ... hakkındaki davanın reddine, diğer davalı ... hakkındaki davanın kısmen kabulüne dair verilen 08/03/2012 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacıların diğer temyiz itirazlarına gelince;
+Dava, trafik kazası nedeniyle murisin ölümü sonucu uğranılan manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Davacılar, davalı sürücü ...'nun kusuru ile meydana gelen trafik kazasında murislerinin vefat ettiğini beyanla, uğranılan manevi zararın davalı sürücü ... ve işleten ...'dan dayanışmalı olarak alınmasını istemişlerdir.
+Davalılar, davanın reddini talep etmişlerdir.
+Mahkemece, haksız fiile dayalı manevi tazminat talebinin malen sorumludan talep edilemiyeceği gerekçesi ile davalı ......hakkında açılan davanın reddine, diğer davalı ... hakkındaki davanın kısmen kabulüne karar verilmiştir.
+Dosya kapsamından, aracın olay tarihindeki kayıt malikinin davalı ... olduğu anlaşılmaktadır. 2918 sayılı Karayolları Trafik Kanununun 3. maddesi hükmüne göre, başka bir kişinin aracı kendi hesabına ve tehlikesi kendisine ait olmak üzere işlettiğini ve araç üzerinde fiili tasarrufu bulunduğunu ispat edemediği takdirde kayda göre araç sahibi olan veya mülkiyeti muhafaza kaydıyla satışta alıcı sıfatıyla sicilde kayıtlı görülen veya aracın uzun süreli kiralanması, ariyeti veya rehni gibi hallerde kiracı, ariyet veya rehin alan kişi; işletendir. Aynı kanunun 85. maddesi hükmüne göre ise, bir motorlu aracın işletilmesinden doğan zarardan o aracın işleteni sorumlu olur hükmü gereği davalı araç malikinin işleten sıfatıyla davacılara karşı dayanışmalı olarak sorumlu tutulması gerekirken, hakkında açılan davanın reddine karar verilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ : Temyiz edilen kararın yukarıda (2) numaralı bentte gösterilen nedenlerle davacılar yararına BOZULMASINA, davacıların diğer temyiz itirazlarının (1) numaralı bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 27/03/2013 gününde oybirliğiyle karar verildi.
