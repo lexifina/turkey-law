@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2012/6508 E. , 2013/5711 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... temsilcisi ... tarafından, davalı ... aleyhine 21/12/2010 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 03/02/2012 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazına gelince;
+Dava, 6831 sayılı yasaya muhalefet edilerek Devlet ormanında izinsiz ağaç kesmek fiilinden dolayı uğranılan idari zararın tazmin edilmesi istemine ilişkindir. Yerel mahkemece istem kısmen kabul edilmiş; karar, davalı tarafından temyiz edilmiştir.
+Davacı dava dilekçesinde ağaçlandırma giderine yönelik maddi zararının yasal faizi ile birlikte ödetilmesini istemiş, yerel mahkemece alınan bilirkişi raporu doğrultusunda hesaplanan ağaçlandırma giderinin yasal faizi ile birlikte tahsiline karar verilmiştir.
+Davacı temsilcisi bila tarihli cevaba cevap dilekçesinde “taleplerinin ağaçlandırma gideri olduğu dava dilekçesinde yasal faiz ile birlikte denmesinin maddi hatadan kaynaklı olduğunu” beyan etmiştir. Bu kapsamda davacı tarafın faiz istemi bulunmadığının kabulü gerekir. Yerel mahkemece açıklanan yönler gözetilmeyerek, davalının yasal faiz ile sorumlu tutulmuş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Muhakemeleri Kanunu'nun 370/2. maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının tazminat tutarına ilişkin fıkrasında yer alan “olay (suç) tarihi olan 18/04/2005 tarihinden itibaren işleyecek yasal faizi ile birlikte” biçimindeki sözcüklerin silinmesine; öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 27/03/2013 gününde oybirliğiyle karar verildi.
