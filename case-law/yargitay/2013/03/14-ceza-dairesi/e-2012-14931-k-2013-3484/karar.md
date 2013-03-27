@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2012/14931 E. , 2013/3484 K.
+
+"İçtihat Metni"
+
+Kumar oynanması için yer ve imkan sağlama suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Kayseri 5. Sulh Ceza Mahkemesinden verilen 17.02.2011 gün ve 2009/352 Esas, 2011/122 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin Uygulanması Hakkında Kanunun 108/1-c maddesinde, tekerrür halinde işlenen suçtan dolayı mahkûm olunan süreli hapis cezasının dörtte üçünün infaz kurumunda iyi halli olarak çekilmesi durumunda, koşullu salıvermeden yararlanılabileceği ve ancak aynı maddenin 2. fıkrasına göre, tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın, tekerrüre esas alınan cezanın en ağırından fazla olamayacağına dair hükümler içerdiği nazara alındığında, mükerrirlere özgü infaz rejiminin uygulanabilmesi için hapis cezasına hükmedilmesi gerektiği cihetle, tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.03.2013 tarihinde oybirliğiyle karar verildi.
