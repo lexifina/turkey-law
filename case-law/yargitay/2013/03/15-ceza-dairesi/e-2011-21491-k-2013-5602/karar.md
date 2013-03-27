@@ -1,0 +1,17 @@
+(Kapatılan)15. Ceza Dairesi 2011/21491 E. , 2013/5602 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda; sanığın soyadı benzerliğinden istifade ederek ... isimli telefon acentalığı yapan işyerinden müştekinin adını yazdığı sözleşmeyi imzalayarak telefon hattı satın aldığı ve 2006 yılı Ekim, Aralık, 2007 Yılı Ocak ve Şubat ayı faturalarını ödememesi üzerine icra takibine başlanıldığı, müştekinin bu suretle olayı öğrendiği, telefon abonelik sözleşmesindeki imzanın sanık eli ürünü olduğunun belirlendiği anlaşıldığından,eyleminin dolandırıcılık ve özel belgede sahtecilik suçlarını oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Sanık hakkında Özel Belgede Sahtecilik suçundan kurulan hükmün temyiz incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+Sanık hakkında Dolandırıcılık suçundan kurulan hükmün temyiz incelenmesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezasının alt sınırdan tayin olunmasına karşılık adli para cezası belirlenirken yasal ve yeterli gerekçe gösterilmeden tam gün sayısının asgari hadden uzaklaşılması suretiyle sanığa fazla ceza tayin edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı yasanın 8.maddesi uyarınca uygulanması gereken CMUK'un 321.maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükümde hapis cezası yanında verilen "5237 sayılı TCK'nın 157/1, 62,52/2 maddeleri gereğince sonuç olarak verilen 10 ay süreyle adli para cezası ile cezalandırılmasına” ifadelerinin yerine "5237 sayılı TCK'nın 157/1 maddesi gereğince 5 gün adli para cezası ile cezalandırılmasına, 62. madde gereğince cezasından 1/6 oranında indirim yapılarak sanığın 4 gün adli para cezası ile cezalandırılmasına, aynı yasanın 52/2 maddesi gereğince günlüğü 20 TL'den olmak üzere sonuç olarak 80 TL adli para cezası ile cezalandırılmasına” yazılmak suretiyle; sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.03.2013 gününde oybirliğiyle karar verildi.
