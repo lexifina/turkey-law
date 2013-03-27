@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/22015 E. , 2013/5051 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Ortadan kaldırma
+
+Gerekçeli karar başlığında eksik gösterilen suç tarihinin 19.11.2002 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+1- Sanık ...'ın UYAP kanalıyla mernis üzerinden temin edilen 23.03.2013 tarihli nüfus kayıt örneğine göre, hükümden önce 21.09.2004 tarihinde öldüğü ve TCK'nun 64. maddesi uyarınca ölüm nedeniyle düşme kararı verilmesi gerektiği gözetilmeden yazılı şekilde "zamanaşımı" nedeniyle ortadan kaldırma kararı verilmesi,
+2- Hastanede teknisyen olarak görev yapan sanık ...'in hastalar ... ve ... adına sağlık kurulu raporu almak istediklerine dair 2 adet dilekçeyi sahte olarak tanzim edip diğer doktor sanık ...'ye yakını olduklarından bahisle götürdüğü, sanık ...'nün de iki hastayı görmeden ve muayene etmeden adı geçen hastalar adına hasta muayene evrakını (kurul sevk kağıdı) imzalayarak sağlık kuruluna gönderdiği ve şeklen gerçek içerik itibariyle sahte sağlık kurulu raporlarının oluşmasını sağladıklarının iddia ve kabul olunması karşısında, adlarına sahte sağlık kurulu raporu düzenlenen ... ve ...'nin suça konu raporların düzenlendiği tarihte rapor düzenlenmesine konu olan hastalığa düçar olup olmadıkları hususunda bilirkişi raporu aldırılıp böyle bir hastalıklarının olmadığının anlaşılması halinde eylemlerinin suç tarihinde yürürlükte bulunan 765 sayılı TCK'nun 339/1 ve sonradan yürürlüğe giren 5237 sayılı TCK'nun 204/2. maddesinde öngörülen "memurun resmi evrakta sahteciliği ve bu suça iştirak" suçunu oluşturacağı gözetilmeden suç vasfında yanılgıya düşülerek görevi ihmal suçundan kamu davasının zamanaşımı nedeniyle düşürülmesine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27.03.2013 gününde oybirliği ile karar verildi.
