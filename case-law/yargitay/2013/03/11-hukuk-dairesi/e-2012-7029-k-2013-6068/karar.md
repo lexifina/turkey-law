@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/7029 E. , 2013/6068 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce verilen 07.03.2012 tarih ve 2011/331-2012/81 sayılı kararın Yargıtayca incelenmesi davalı ... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davacı ile davalı ...'ın diğer davalı şirketin ortakları ve münferiden imzaya yetkili temsilcisi olduklarını, şirkete ait iş makinesini davalı ...'ın davacıdan habersiz sattığını, satış bedelinin şirket hesaplarına girmediğini, bu konuda tasarrufun iptali davası açıldığını, davacının diğer ortağa güveninin tamamen sarsıldığını ileri sürerek, davalı şirketin feshine karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, taraflar arasında güven unsurunu ortadan kaldıran somut olgu bulunmadığını, anlaşmazlıkları mevcut ise de, şirketin feshini gerektirmediğini savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, davanın taraflarının olayın özelliğine göre ceza soruşturması ve hukuk davası dolayısıyla hasım oldukları, bu durumun şirketin kuruluşunu gerektiren şahsi ve fiili sebepleri ortadan kaldırdığına dâlalet ettiği, bu hali ile şirketin devamının ve amacını gerçekleştirmesinin mümkün olmadığı, şirketin feshi ve tasfiyesi için haklı nedenlerin oluştuğu gerekçesiyle, davanın kabulüne, davalı şirketin fesih ve tasfiyesine, tasfiye memuru olarak ...’nın re’sen atanmasına karar verilmiştir.
+Kararı, davalı ... vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ... vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,... TL temyiz ilam harcının temyiz edenden alınmasına, 27.03.2013 tarihinde oybirliğiyle karar verildi.
