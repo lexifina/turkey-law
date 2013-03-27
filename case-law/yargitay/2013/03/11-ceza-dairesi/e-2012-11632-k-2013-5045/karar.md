@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/11632 E. , 2013/5045 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık ... ile sanık ... müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- Başka yer cezaevinde başka suçtan tutuklu bulunan ve talimatla savunması alınan sanığa 1412 sayılı CMUK'nun 226 ve 5271 sayılı CMK'nun 196. maddeleri uyarınca duruşmadan vareste tutulmayı isteyip istemediği sorulmadan sorgusu yapılmak suretiyle savunma hakkının kısıtlanması,
+2- Sanık ...'in iş vaadi ile katılan ...'in kimlik fotokopisini alıp katılan adına sahte nüfus cüzdanı çıkardıktan sonra bu kimlikle diğer sanık ... ile birlikte şirketler kurup çek hesabı açtırarak aldıkları çeklerden suça konu 05.08.2003 keşide tarihli çeki kullandıklarının iddia olunması, sanıklardan ...'in suçlamayı kabul etmeyerek kendisinin de kimliğini kaybettiğini ve hakkında davalar açıldığını, katılan ...'i tanımadığını ve diğer sanık ...'in de suçu işlemediğini savunmaları karşısında; öncelikle dosya içinde bulunan ve katılan ...'in suça konu çekten yargılandığı ve hakkında beraat kararı verilen Konya 5. Asliye Ceza Mahkemesi'nin 2006/146 E- 2007/431 K sayılı dosyasında bulunan 14.10.2002 gün ve 30396 yevmiye nolu imza beyannamesi üzerinde imza incelemesi yapılarak aidiyetinin tespiti ve çekin arkasında ciroları bulunan cirantalardan çeki kimden ve ne şekilde aldıklarının sorulup, sanık ... ile katılan ... ve sanıklar ile katılan ... arasında yüzleştirme yapıldıktan sonra sanıkların hukuki durumlarının takdir ve tayini gerekirken yazılı şekilde eksik inceleme ile karar verilmesi,
+Yasaya aykırı, sanık ... ile sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27.03.2013 gününde oybirliği ile karar verildi.
