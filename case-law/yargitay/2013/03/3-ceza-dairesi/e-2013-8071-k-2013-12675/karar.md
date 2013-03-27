@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2013/8071 E. , 2013/12675 K.
+
+"İçtihat Metni"
+Kasten yaralama ve hakaret suçlarından sanık ...'nın, 5237 ... Ceza Kanunu'nun 125/1 (iki kez), 125/4 (iki kez), 86/2, 35, 62/1 (üç kez), 52/2 (üç kez), maddeleri gereğince iki kez 2.100,00 ... lirası adlî para ve 2.400,00 ... lirası adlî para cezaları ile cezalandırılmasına dair, Karşıyaka 1. Sulh Ceza Mahkemesinin 25/09/2012 tarihli ve 2012/157-854 sayılı kararına karşı Adalet Bakanlığı'nın 29.01.2013 tarih ve 2013/1771-7375 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın ....03.2013 tarih ve 2013/49577 sayılı tebliğnamesiyle Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Sanık hakkında iddianame ile kasten yaralamaya teşebbüs suçundan dava açıldığı halde, sanığa 5271 sayılı Ceza Muhakemesi Kanunu'nun 226. maddesi uyarınca ek savunma ... verilmeden, suçun tamamlanmış olduğundan bahisle yazılı şekilde hüküm kurulmasında isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ... sürülen düşünce yerinde görüldüğünden Karşıyaka 1. Sulh Ceza Mahkemesinin 25.09.2012 tarih ve 2012/157-854 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesinin (b) bendi gereğince kanun yararına BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.03.2013 tarihinde oybirliğiyle karar verildi.
