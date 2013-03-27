@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/7377 E. , 2013/5102 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Defter ve belgeleri gizlemek suçunun oluşabilmesi için, "varlığı noter tasdik kayıtları veya sair suretlerle sabit..." olan defter ve belgelerin, saklama zorunluluğu olan beş yıllık süre içerisinde usulüne uygun olarak yapılan tebligata rağmen vergi incelemesi için yetkili memura ibraz edilmemesinin yeterli olduğu, sanıktan 2005 yıllarına ait yasal defter ve belgelerin 10.03.2008 tarihli usulüne uygun tebligatla ibrazının istenmesi üzerine, sanığın suça konu belgeleri yasal süresi içerisinde ibraz etmeyip, anılan belgelerin muhasebecisinde bulunduğunu, zamanında kendisiyle irtibat kuramadığı için ibraz edemediğini, ancak ilgili mercie süresinden sonra ibrazına rağmen teslim almadıkları yolundaki savunması, 213 sayılı VUK’nın 13. maddesinde belirtilen mücbir sebeplere veya kastı kaldıran diğer nedenlerden birine dayanmadığından, defter ve belgeleri saklama ve ibraz etme zorunluluğunu ortadan kaldırmayacağı cihetle, mahkemenin atılı suçun unsurları itibariyle oluştuğuna dair kabulünde isabetsizlik görülmediğinden, tebliğnamedeki bozma istemine iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 5271 sayılı CMK'nın 231. maddesinin uygulanmama gerekçeleri gösterilmiş ve incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş olduğundan, sanığın bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 27.03.2013 gününde oybirliğiyle karar verildi.
