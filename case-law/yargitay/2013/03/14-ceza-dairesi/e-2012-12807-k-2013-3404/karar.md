@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/12807 E. , 2013/3404 K.
+
+"İçtihat Metni"
+Kumar oynanması için yer ve imkan sağlama suçlarından sanıklar ... ve ...'nın yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair İzmir 3. Sulh Ceza Mahkemesinden verilen 16.12.2010 gün ve 2010/1093 Esas, 2010/2567 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 08.05.2012 gün ve 2012/3-153 Esas, 2012/179 sayılı Kararında belirtildiği üzere; adli sicil kaydı 16.12.2010 günlü duruşmada okunup, tekerrüre esas hükümlülüğünü ve adli sicil kaydını kabul eden, içeriğine yönelik olarak herhangi bir itirazda bulunmayan sanık ... hakkında tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 27.03.2013 tarihinde oybirliğiyle karar verildi.
