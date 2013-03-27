@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/1340 E. , 2013/2376 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan yargılama sırasında; İstanbul 3. Sulh Ceza Mahkemesiyle İstanbul 23. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Asliye Ceza Mahkemesi yargı çevresinde bulunan İstanbul 3. Sulh Ceza Mahkemesi ile İstanbul 23. Sulh Ceza Mahkemesi arasında meydana gelen olumsuz görev uyuşmazlığının çözüm yerinin CMK'nın 4/2. maddesi uyarınca ortak yüksek görevli Asliye Ceza Mahkemesi olduğu, görev uyuşmazlığınında İstanbul 43. Asliye Ceza Mahkemesince kesin olarak çözüldüğü anlaşılmakla Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/03/2013 tarihinde oybirliğiyle karar verildi.
