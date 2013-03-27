@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/13062 E. , 2013/3458 K.
+
+"İçtihat Metni"
+Hayâsızca hareketlerde bulunma suçundan sanıklar ... ile ...'nın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... 1. Sulh Ceza Mahkemesinden verilen 12.10.2010 gün ve 2009/1217 Esas, 2010/1118 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikat yapılmış bulunduğundan, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan mahkûmiyet hükümlerinin ONANMASINA, Hakimler ve Savcılar Yüksek Kurulunun 15.07.2011 tarih ve 1364 sayılı kararı ile ... 1. Sulh Ceza Mahkemesi kapatıldığından, dosyanın İstanbul 20. Sulh Ceza Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.03.2013 tarihinde oybirliğiyle karar verildi.
