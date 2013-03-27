@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2011/21375 E. , 2013/5554 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi,failin kendisine verilen malı, veriliş gayesinin dışında,zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi,değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; katılanın istasyon müdürü olduğu ... Pertol istasyonunda pompa görevlisi olarak çalışan sanığın, 16/06/2005 günü 15:00-22:00 saatleri arasında çalıştığı vardiyada topladığı 2.200 TL'lik kredi kartı slipleri ve 2.500 TL nakit parayı koymakla yükümlü olduğu kasaya koymayarak mal edinip işten ayrıldığı iddiasıyla yapılan yargılama sonucunda; sanığın, petrol istasyonunda çalıştığı sürelerde lavaboya gittiği sırada işini oradaki herhangi bir pompacıya devrettiğini, bu şekilde birbirlerini idare ettiklerini, ancak görevini devrettiği zamanlarda akşam hesapta açık verdiğini beyan ettiği de gözetilerek, gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından, katılan tarafından sunulan vardiya hesabı listesi ve ekindeki belgeler ile iş yerine ait defter ve belgeler üzerinde bilirkişi incelemesi yaptırılıp, söz konusu para ve kredi kartı sliplerinin sanığın uhdesinde olup olmadığı tespit edildikten ve sanık ile birlikte aynı vardiyada çalışan ..., ..., ... ve ...'in tanık olarak beyanlarına başvurulduktan sonra sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 27.03.2013 tarihinde oy birliğiyle karar verildi.
