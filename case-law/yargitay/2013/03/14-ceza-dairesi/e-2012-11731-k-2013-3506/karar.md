@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/11731 E. , 2013/3506 K.
+
+"İçtihat Metni"
+Resmî evlenme işlemi olmadan evlenmenin dinsel törenini yaptırma suçundan sanık ... (...) ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Delice Sulh Ceza Mahkemesinden verilen 18.05.2011 gün ve 2008/31 Esas, 2011/2 Karar sayılı Ek Kararın süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mahkemece yapılan yargılama sonucunda kısa süreli hapis cezasından çevrilerek tayin edilen 660 TL. adli para cezasına ilişkin hükmün 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanuna 6217 sayılı Kanunla eklenen geçici 2. madde düzenlemesi nazara alındığında temyizi mümkün olduğundan, tebliğnamedeki sanık müdafiin temyiz isteminin reddine ilişkin görüşe iştirak edilmemiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.03.2013 tarihinde oybirliğiyle karar verildi.
