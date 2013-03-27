@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/9768 E. , 2013/3450 K.
+
+"İçtihat Metni"
+Evi terk eden çocuğu ailesini veya yetkili makamları durumdan haberdar etmeksizin yanında tutma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair Gediz Sulh Ceza Mahkemesinden verilen 21.06.2011 gün ve 2011/80 Esas, 2011/217 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi müşteki ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yargılama aşamasında şikâyetçi olan ve davaya katılmak istediğini beyan eden müşteki ...'ın katılmasına dair bir karar verilmemiş ise de; Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 19.10.2010 gün ve 2010/9-149 Esas, 2010/205 sayılı Kararında da belirtildiği üzere, müştekinin katılan sıfatını alabilecek surette suçtan zarar gördüğü konusunda araştırma yapmayı gerektirecek bir tereddüt bulunmadığı görülmekle, CMK.nın 237/2. maddesi uyarınca suçtan zarar gören müşteki ...'ın davaya katılmasına karar verilerek yapılan incelemede;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükmü usul ve kanuna uygun olduğundan katılanın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.03.2013 tarihinde oybirliğiyle karar verildi.
