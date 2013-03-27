@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/1223 E. , 2013/5069 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi evrakta sahtecilik
+HÜKÜM : Temyiz istemenen reddi, 5237 sayılı TCK.nun 204/1, 43/1, 62, 53. maddeleri uyarınca 2 yıl 1 ay hapis cezası, hak yoksunluğu,
+
+Yokluğunda verilen hükmün sanığa, 28.06.2010 tarihinde 7201 sayılı Tebligat Kanunu'nun 21. maddesine göre tebliğ edilmesine rağmen tebligatta komşusunun imzasının alınmadığı, 7201 sayılı Tebligat Kanunu'nun "Tebliğ imkansızlığı ve tebellüğden imtina" başlıklı 21. maddesi ve muhatabın adreste bulunmaması halinde tebliğ memurunun ne şekilde davranması gerektiğini düzenleyen Tebligat Tüzüğünün 28. maddesinin birinci fıkrasında; "muhatap veya adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmazsa, tebliğ memurunun adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar kurulu veya meclisi üyeleri, zabıta amir ve memurlarından tahkik ederek beyanlarını tebliğ tutanağını yazıp altını imzalatması, imzadan çekinmeleri halinde de bu durumu yazarak kendisinin imzalaması gerekir." hükmünü öngördüğü, bu itibarla sanığa yapılan tebligat işlemi usule aykırı olup temyizin öğrenme üzerine süresinde yapıldığı kabul edilerek 20.10.2010 tarihli red kararı kaldırılarak yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 27.03.2013 gününde oybirliğiyle karar verildi.
