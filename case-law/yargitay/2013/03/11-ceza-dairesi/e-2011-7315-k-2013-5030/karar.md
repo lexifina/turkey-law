@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/7315 E. , 2013/5030 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+28.01.2008 tarihli iddianamede sanığın, "... ihale sonucunda alıcısı Fehmi Turna olan 406 ve 417 nolu partilerdeki orman emvallerinin açık artırma bedellerini resmi işleme dayanak mahiyetindeki ihale komisyonu üyesi ...'ın düzenlediği bilgi notunda daha sonra kalemle alıcı lehine değişiklik yaparak, değiştirilen ihale bedelleri üzerinden resmi belge niteliğindeki satış sonu bilgi cetvelini tanzim ettiği, sonrasında da resmi imzaların tamamlanması amacıyla bilgi cetvelini içeren ihale dosyasını yeniden sanıklar ... ile ...'a sunup, onların imzalamasıyla ihaleye geçerlilik kazandırdığından" bahisle dava açılarak kamu görevlisinin resmi belgede sahteciliği suçu tavsif edilmiş buna göre de Asliye Ceza Mahkemesi tarafından görevsizlik kararı verilmiş olduğunun anlaşılması ve sanığın oluşa uygun olarak sübutu kabul edilen eyleminde TCK.nun 235 ve 236. maddelerinin 2. fıkralarında sayılan hallerin bulunmaması nedeniyle tebliğnamedeki ihaleye (edimin ifasına) fesat karıştırma suçlarının oluştuğuna ilişen bozma düşüncesine iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.03.2013 gününde oybirliği ile karar verildi.
