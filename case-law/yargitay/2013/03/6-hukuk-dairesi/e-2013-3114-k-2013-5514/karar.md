@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/3114 E. , 2013/5514 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan Maliye Hazinesi tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davalılar “... ve ...’ye” hüküm ilanen tebliğ edilmiş ise de, mahkeme divanhanesine asıldığına ilişkin askı ilan tutanağına dosya arasında rastlanılmadığından dosya eksik olan askı ilan tutanaklarının varsa dosya içine alınması için geri çevrilmiş, mahkeme tarafından geri çevirme kararı üzerine 11/02/2013 tarihli askı ilan tutanağı düzenlenerek dosya içine alındığı anlaşılmıştır. Sonradan düzenlenen askı ilan tutanağı usulsüz gerçekleşen ilanen tebliği geçerli hale getirmez. Bu durumda öncelikle ...'ın nüfus kaydından, .../... 2011/73 tescil numarası ile anne adının düzeltilmesi davası açıldığı anlaşılmakla davalının dava dosyasındaki adresi tespit edilerek öncelikle tespit edilen adrese kararın usulünce tebliğ edilmesi, ayrıca davalı ...'dan davalı ...'nün adresinin sorulması, adresinin tespiti halinde ilamın bu adrese tebliğ edilmesi ve temyiz süresinin beklenmesi, tebliğin mümkün olmaması halinde ... ve ...'ye hükmün usulünce ilanen tebliğ edilerek tebliğine ilişkin askı ilan tutanaklarıyla birlikte gönderilmesi için dosyanın GERİ ÇEVRİLMESİNE, 27/03/2013 tarihinde oybirliğiyle karar verildi.
