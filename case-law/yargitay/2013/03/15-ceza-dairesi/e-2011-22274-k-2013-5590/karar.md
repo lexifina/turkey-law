@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2011/22274 E. , 2013/5590 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi,failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması,rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılanın avukatlığını yapan sanıkların, ... 1.İcra Müdürlüğü'nün 2005/3687 esas sayılı dosyasında yürüttükleri takip sırasında 21.08.2006 tarih ve 2530 sayılı reddiyat makbuzu ile tahsil ettikleri 42.280,40 TL'yi katılana hemen ödemedikleri gibi 28.09.2006 tarihinde banka yoluyla sadece 6.000 TL gönderdikleri, katılanın kalan miktarın ödenmesi hususunda ihtarı üzerine 07.12.2006 tarihinde 8.543,15 TL daha gönderdikleri kalan kısmı uhdesinde tuttukları iddiasıyla açılan davada; sanıkların, katılanın ihtarnamesi üzerine tahsil edilen bir kısım parayı ödedikleri dikkate alınarak, gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından; katılan tarafından sanıklar aleyhine ... 7. Asliye Hukuk Mahkemesinde açılan itirazın iptali davası yargılaması sonunda, katılanın sanıklardan alacaklı olduğuna ilişkin karar verildiği anlaşılmakla, ilgili mahkeme dosyasının celp edilip incelenerek, yargılama dosyasının konusunda uzman bilirkişi kuruluna tevdi edilerek sanıkların hizmetlerine karşılık hakettikleri alacaklarının tesbitinden sonra sanıkların hukuki durumunun takdiri yerine eksik soruşturma sonucu yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu seplerden dolayı 5320 Sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 27.03.2013 gününde oybirliğiyle karar verildi.
