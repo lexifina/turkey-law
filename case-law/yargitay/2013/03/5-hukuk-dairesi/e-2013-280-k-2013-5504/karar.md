@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2013/280 E. , 2013/5504 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 19.maddesi uyarınca zemini Hazineye ait taşınmaz üzerinde bulunan muhdesatın kamulaştırma bedelinin tespiti davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi taraf vekilleri yönünden verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 19.maddesi uyarınca zemini Hazineye ait taşınmaz üzerinde bulunan muhdesatın kamulaştırma bedelinin tespiti istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor uyarınca dava konusu kavak ve söğüt ağaçlarının bedelinin tespitinde bir isabetsizlik görülmemiştir. Ancak;
+DSİ Genel Müdürlüğü, 02.11.2011 tarihli 662 sayılı K.H.K.'nin 58. maddesi uyarınca genel bütçeli idareler arasından çıkartılarak özel bütçeli idareler arasına alındığından, 492 sayılı Harçlar Kanunu'nun 13/j maddesi uyarınca harçtan muaf olmadığı halde muafiyet kararı verilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının harca ilişkin bendinin çıkartılarak, yerine (Alınması gerekli 21,15-TL başvurma ve 21,15-TL karar ve ilam harcının davacıdan tahsili ile Hazineye irad kaydına) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, taraflardan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 27.03.2013 gününde oybirliğiyle karar verildi.
