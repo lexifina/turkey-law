@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2012/6594 E. , 2013/5968 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+... olarak görülen davada ... 1. Asliye Ticaret Mahkemesi’nce verilen ....02.2012 tarih ve 2012/43-2012/76 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili,İşbankası'ndan verilme içinde 18 adet çek yaprağı bulunan çek karnesi ile Dışbank'tan verilme içinde ... adet çek bulunan iki adet çek karnesinin 2007 yılında müvekkilinin arabasından çalındığını, çeklerin boş ve imzasız olduğunu, bunlardan dört adet çekin çekleri çalan kişi veya kişilerce piyasaya sunulduğunu, diğer çeklerin akıbetinin bilinmediğini, piyasaya sunulan çeklerden Finasbank'tan verilme ... nolu çekin karşılığının olmaması ve bedelinin de ödenmemiş olması nedeniyle TC Merkez Bankası tarafından davacının ticari kredi kullanmasının engellendiğini ileri sürerek, çalınan ve henüz kimin elinde olduğu bilinmeyen çeklerin iptaline karar verilmesini talep ve dava etmiştir.
+Mahkemece, tüm dosya kapsamına göre, ...'nun 711 ve 724 maddelerine uyarınca, keşidecinin zayi nedeni ile iptal davası açma hakkı bulunmadığı gibi, iptali istenen boş çek yaprakları kıymetli evrak vasfını taşımadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,... TL temyiz ilam harcının temyiz edenden alınmasına, 27.03.2013 tarihinde oybirliğiyle karar verildi.
