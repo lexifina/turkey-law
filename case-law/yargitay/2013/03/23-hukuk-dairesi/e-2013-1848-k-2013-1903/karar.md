@@ -1,0 +1,7 @@
+23. Hukuk Dairesi 2013/1848 E. , 2013/1903 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-KARAR-
+... Büyük Genel Kurulu'nun 09.02.2012 tarih ve 2012/... sayılı Kararı'nın dayanağı olan 2797 sayılı ... Yasası'nın .... maddesini değiştiren 6110 sayılı Yasa'nın .... maddesinde, daireler arası işbölümünün belirlenmesinde mahkeme kararındaki nitelendirmenin esas alınacağı öngörülmüştür. Dairemizin görevi, yerel mahkemelerden verilmiş iflas ve iflasın ertelenmesine ilişkin hüküm ve kararlar ile İİK'nın 235. maddesi uyarınca iflas tasfiyesinde düzenlenen sıra cetveline yönelik şikayet ve davalarla sınırlıdır. Esasen dava, ... .... İflas Müdürlüğü dosyasında müflisin taşınmazının pazarlık suretiyle yapılan satışının iptali istemi ile ilgili olduğundan, ... Mahkemesine açılması gereken iflas memurunun işlemini şikayet niteliğinde ise de, mahkemenin nitelendirilmesine göre, uyuşmazlık; sözleşmenin iptali istemine ilişkin olup; kararın temyiz incelemesi ve bu kapsamda görev bozması yapılıp yapılamayacağının takdiri, Yüksek .... Hukuk Dairesinin görevine girmektedir. Ne var ki, anılan Yüksek Dairece daha önce dosya Dairemize gönderildiğinden, işbölümü uyuşmazlığının çözümlenmesi için dosyanın Hukuk Daireleri Başkanlar Kuruluna gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın Hukuk Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, ....03.2013 tarihinde oybirliğiyle karar verildi.
