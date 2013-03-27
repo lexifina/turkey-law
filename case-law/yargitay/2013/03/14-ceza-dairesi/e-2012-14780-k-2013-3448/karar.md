@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2012/14780 E. , 2013/3448 K.
+
+"İçtihat Metni"
+Hayâsızca hareketlerde bulunma suçundan sanık ...'ün bozma üzerine yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Bakırköy 2. Sulh Ceza Mahkemesinden verilen 04.05.2010 gün ve 2010/202 Esas, 2010/520 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Olay tutanağına göre, "kırmızı mini etek giymiş halde otolara otostop çekerken görüldüğü, tutanak tanıklarının duruşmada alınan beyanlarına göre de "kırmızı mini etek giymiş halde otolara otostop çektiği ve vücudunu teşhir ettiği" ileri sürülen sanığın vücudunun hangi bölgelerini ne şekilde teşhir ettiği, suç teşkil eden eylemlerinin nelerden ibaret olduğu tutanak tanıklarına açıklattırılıp denetime olanak verecek şekilde tartışılmadan, eksik incelemeyle yazılı şekilde karar verilmesi,
+Adli para cezasının ertelenmesi kanunen mümkün olmadığı halde, sanık hakkında belirlenen adli para cezasının ertelenmesi,
+Kanuna aykırı, sanık müdafıin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sanığın ceza miktarı itibarıyla kazanılmış hakkı saklı kalmak kaydıyla hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321 ve 326. maddeleri uyarınca BOZULMASINA, 27.03.2013 tarihinde oybirliğiyle karar verildi.
