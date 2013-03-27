@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/3436 E. , 2013/5501 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : (Menfi tespit) İhtiyati tedbir
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ihtiyati tedbir (menfi tespit) davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, taraflar arasında imzalanan kira sözleşmesinin özel şartlar 5. maddesinde düzenlenen tahliye taahhüdünün yetki ve esas yönünden geçersiz olduğunun,kira sözleşmesinin başlangıç tarihinin 01/05/1998 olduğunun ve davalıların tahliye haklarının olmadığının tespiti, muarazanın giderilmesi ve hüküm kesinleşinceye kadar ihtiyati tedbir kararı verilmesi istemine ilişkindir. Mahkemece, 11/01/2013 tarihli tensip tutanağı ile ihtiyati tedbir isteminin reddine karar verilmiş davacı vekilinin vekilinin talebi ile 22/01/2013 tarihinde ihtiyati tedbir talebinin kabulüne karar verilmiş, davalılar vekilinin itirazı üzerine 31/01/2013 tarihli ara karar ile ihtiyati tedbir kararının kaldırılmasına karar verilmesi üzerine davacı kiracı vekili ihtiyati tedbirin kaldırılması ara kararının bozulması için kararı temyiz etmiştir.
+6100 sayılı Hukuk Muhakemeleri Kanununun 394.maddesine göre, karşı taraf dinlenmeden verilen ihtiyati tedbir kararlarına itiraz edilebilir. Yapılan itiraz üzerine, HMK.nun 394/4 maddesi gereğince, mahkeme tarafından, ilgililer dinlenmek üzere davet edilmeli, gelmedikleri takdirde dosya üzerinden inceleme yapılarak karar verilmelidir.
+Olayımızda; Mahkeme, ihtiyati tedbir kararı istemini tensip tutanağı düzenlendiği sırada reddetmesine rağmen, davacı vekilinin yeniden talep etmesi üzerine ara kararı ile ihtiyati tedbir kararı vermiştir. İlgililere usulüne uygun tebligat yapılarak davet edildikten sonra deliller incelenerek, itirazla ilgili bir karar verilmesi gerekirken, taraflar davet edilmeden karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 27/03/2013 tarihinde oybirliğiyle karar verildi.
