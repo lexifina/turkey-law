@@ -1,0 +1,16 @@
+12. Hukuk Dairesi 2013/569 E. , 2013/11829 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Serik İcra Hukuk Mahkemesi
+TARİHİ : 19/11/2012
+NUMARASI : 2012/179-2012/221
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+1-) HMK'nun 73., Avukatlık Kanunu'nun 41. ve Tebligat Kanunu'nun 11. maddeleri gereğince vekille takip edilen işlerde vekile tebligat zorunludur.
+Borçlular vekili Avukat Emin Erhan Karaçam vekaletnamesini mahkemeye ibraz ederek 17/08/2012 tarihli taşınmaz ihalesinin feshini talep etmiştir. İcra dosyası incelendiğinde, borçlu vekili 14/02/2012 tarihinde kıymet takdirine itiraz etmiş, Serik İcra Mahkemesi 30/04/2012 tarih ve 2012/23 Esas, 2012/98 Karar sayılı ilamı dosyanın mahkemenin 2012/3 Esas sayılı dosyası ile birleştirilmesine karar vermiştir. Serik İcra Mahkemesi'nin 18/05/2012 tarih ve 2012/3 Esas, 2012/120 Karar sayılı kıymet takdirine itiraz dosyasında ise kıymet takdirinin 275.000.000,00 TL olarak tespitine ilişkin kararının alacaklı vekiline tefhim edildiği, böylece alacaklı vekilinin, borçluların hakkındaki takibi vekille sürdürdüğünü öğrendiği anlaşılmaktadır. Ayrıca borçlular vekilinin icra dosyasına vekaletnamesini ibraz etmesine gerek yoktur.
+Dairemizin süreklilik arzeden içtihatları gereği; İİK'nun 127. maddesinin emredici hükmüne göre gayrimenkul ihalelerinde satış ilanının şikayetçi borçlular vekiline usulüne uygun tebliğ edilmemesi başlı başına ihalenin feshi sebebidir.
+O halde mahkemece, şikayetin kabulü ile ihalenin feshine karar verilmesi gerekirken, yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+2-) Diğer taraftan 25.10.1984 tarih ve 3065 Sayılı Katma Değer Vergisi Kanunu'nun 1/1. maddesi gereğince, Türkiye'de ticari, sınai, zirai, faaliyet ve serbest meslek çerçevesinde yapılan teslim ve hizmetler; ile aynı Kanun'un 1/3-d maddesi gereğince de müzayede mahallerinde ve gümrük depolarında yapılan satışlar KDV'ye tabidir
+Anılan Kanun'un 17/4-r madesinde ise, "Kurumların aktifinde veya belediyeler ile il özel idarelerinin mülkiyetinde, en az iki tam yıl süreyle bulunan iştirak hisseleri ile taşınmazların satışı suretiyle gerçekleşen devir ve teslimler ile bankalara borçlu olanların ve kefillerinin borçlarına karşılık taşınmaz ve iştirak hisselerinin (müzayede mahallerinde yapılan satışlar dahil) bankalara devir ve teslimleri"nin KDV kapsamından istisna olduğu belirtilmiştir.üzerinden KDV alınıp alınmayacağı talebi ve talibi olumsuz yönde etkileyeceğinden 3065 Sayılı Katma Değer Vergisi Kanunu'nun 17/4-r maddesinde belirtilen istisna kapsamına taşınmazın girip girmediği mahkemece yöntemince araştırılmadan şikayetin reddine karar verilmesi de doğru görülmemiştir.
+SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 28/03/2013 gününde oybirliğiyle karar verildi.
