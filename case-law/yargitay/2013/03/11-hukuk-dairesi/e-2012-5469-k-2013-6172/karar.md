@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2012/5469 E. , 2013/6172 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Hasımsız olarak görülen davada ... 7. Asliye Ticaret Mahkemesi’nce verilen 16.01.2012 tarih ve 2012/...-2012/8 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı, Yapı ve Kredi Bankası A.Ş ... Şubesinde şirketleri adına kayıtlı bulunan çek koçanından ... seri numaralı toplam ... adet boş çek ile T.C. Garanti Bankası A.Ş. ... Şubesinde şirketleri adına kayıtlı bulunan ... nolu hesabına ait ... seri numaralı 1 adet boş ve imzasız çekin kaybolduğunu, çek yapraklarının üçüncü kişiler tarafından bulunması, çeklerin doldurulup piyasada kullanılabileceğini ileri sürerek dava konusu çeklerin iptaline karar verilerek, çekler üzerine teminatsız olarak ödeme yasağı konulmasını talep ve dava etmiştir.
+Mahkemece iddia ve tüm dosya kapsamına göre, dava konusu boş çek yaprakları kambiyo senedi niteliğinde olmadığından ve dosya kapsamına göre davacı hesap sahibi olup, keşide edilmemiş olsa dahi, davaya konu çeklerin keşidecisi sıfatında olduğu, oysa kıymetli evrak kaybından kaynaklanan hasımsız iptal davası açma hakkı hamile ait olup, bu haliyle keşide edenin keşide ettiği çeklerin iptali istemiyle dava açmakta hukuki yararı bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,... TL temyiz ilam harcının temyiz edenden alınmasına, 28.03.2013 tarihinde oybirliğiyle karar verildi.
