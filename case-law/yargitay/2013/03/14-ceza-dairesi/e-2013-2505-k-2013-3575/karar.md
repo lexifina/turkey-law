@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/2505 E. , 2013/3575 K.
+
+"İçtihat Metni"
+İftira suçundan sanık ... Kurnaz'ın, kasten yaralama suçundan sanık ...'ın yapılan yargılamaları sonunda; kasten yaralama suçundan açılan davanın şikâyetten vazgeçme nedeniyle düşürülmesine, iftira suçundan sanık ...'nin beraatine dair Kelkit Asliye Ceza Mahkemesinden verilen 23.09.2010 gün ve 2009/211 Esas, 2010/200 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamelerin içeriğine, sevklere, temyizin kapsamına göre, Yargıtay Kanununun 14. maddesine, 26.01.2013 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 21.01.2013 tarih ve 2013/1 sayılı Yargıtay Büyük Genel Kurulunun kararına göre temyiz incelemesi yapma görevi Yüksek 9. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.03.2013 tarihinde oybirliğiyle karar verildi.
