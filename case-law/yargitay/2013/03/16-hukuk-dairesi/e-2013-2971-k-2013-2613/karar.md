@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/2971 E. , 2013/2613 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım Kadastrosu sırasında dava konusu 264 ada 17 parsel sayılı 318,34 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve bahçe olarak ... kullanımında olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı ..., taşınmazın bir bölümünün kendi kullanımında olduğunu belirterek bu bölüm yönünden adına beyanlar hanesine zilyetlik şerhi verilmesi istemi ile Kadastro Müdürlüğünü hasım göstererek dava açmıştır. Yargılama sırasında Hazine ve ... davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesine taşınmazın 152.25/318.34 payının davacının, 166.09/318.34 payının da dahili davalı ...'in fiili kullanımında olduğu şerhinin verilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 28.03.2013 gününde oybirliği ile karar verildi.
