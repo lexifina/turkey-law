@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2013/1344 E. , 2013/4513 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtiraz
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+K A R A R
+İİK'nun 33/1. maddesinde, “İcra emrinin tebliği üzerine borçlu yedi gün içinde dilekçe ile icra mahkemesine başvurarak borcun zamanaşımına uğradığı veya imhal veya itfa edildiği itirazında bulunabilir. İtfa veya imhal iddiası yetkili mercilerce re'sen yapılmış veya usulüne göre tasdik edilmiş yahut icra dairesinde veya icra mahkemesinde veya mahkeme önünde, ikrar olunmuş senetle tevsik edildiği takdirde icra geri bırakılır.”, yine aynı Yasanın 16/1 . maddesinde; '' Kanunun hallini mahkemeye bıraktığı hususlar müstesna olmak üzere İcra ve İflas Dairelerinin yaptığı muameleler hakkında kanuna muhalif olmasından veya hadiseye uygun bulunmamasından dolayı icra mahkemesine şikayet olunabilir. Şikayet bu muamelelerin öğrenildiği tarihten yedi gün içinde yapılır.'' düzenlemeleri yer almaktadır.
+Somut olayda, icra emrinin 03.08.2011'de bizzat borçluya tebliğ edildiği, borçlunun yedi günlük süreden sonra 24.08.2011 harç tarihli dilekçesiyle, şikayet ve itirazlarını bildirdiği görülmektedir.
+Bu durumda, Mahkemece, İİK'nun 33/1. maddesine göre borçlunun itirazları ile İİK'nun 16/1. maddesine göre icra emrinin iptaline yönelik şikayetlerinin yedi günlük süre içinde yapılmadığı nazara alınarak reddi gerekirken, işin esası incelenerek yazılı şekilde borcun zamanaşımına uğradığı gerekçesi ile icranın geri bırakılmasına karar verilmesi doğru olmamıştır.
+Alacaklı vekilinin temyiz isteminin kabulü ile Mahkeme kararının yukarıda açıklanan nedenle İİK'nun 366 ve HUMK'nun 428. maddesi gereğince BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, harç alınmasına yer olmadığına, 28.03.2013 tarihinde oybirliğiyle karar verildi.
