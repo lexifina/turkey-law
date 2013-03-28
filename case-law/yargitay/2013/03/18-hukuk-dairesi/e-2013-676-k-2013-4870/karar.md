@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/676 E. , 2013/4870 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, kat malikleri kurulu toplantısının iptali istenilmiştir. Mahkemece davanın reddine karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davacı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davacı vekili Av.... geldi. Aleyhine temyiz olunan davalı adına gelen olmadı. Gelen vekilin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dava, birden çok parsel üzerinde kurulu sitede, site kat malikleri kurulu kararının iptali istemine ilişkin olup, mahkemece davanın reddine karar verilmiştir.
+Dosyadaki bilgi ve belgeler ile Dairemiz geri çevirme kararından sonra dosyaya konulan tapu kayıtlarının incelenmesinden; davaya konu sitenin birden fazla parsel üzerinde kurulduğu ve 5711 Sayılı Kanunun 22. maddesi ile Kat Mülkiyeti Kanunu'na eklenen 66. ve devamı maddelerinde düzenlenen Toplu Yapılara İlişkin Özel Hükümler uyarınca sitede henüz toplu yapı yönetimine geçilmediği, bu nedenle uyuşmazlığa Kat Mülkiyeti Kanunu'nun değil genel hükümlerin uygulanması dolayısıyla görev hususunun da bu çerçevede belirlenmesi gerektiği anlaşılmaktadır.
+Hukuki uyuşmazlıklarda asliye mahkemelerinin görevi asıl, sulh mahkemesinin görevi ise istisnadır. Özel bir kanun hükmü ile açıkça sulh mahkemesinde bakılacağı bildirilmeyen bütün dava ve işler asliye mahkemesinde görülür. Bu durumda mahkemece; asliye hukuk mahkemesinde bakılmak üzere dava dilekçesinin görev yönünden reddi yerine davanın esası hakkında karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 28.03.2013 gününde oybirliğiyle karar verildi.
