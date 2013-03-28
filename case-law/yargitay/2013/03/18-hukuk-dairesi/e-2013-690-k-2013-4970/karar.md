@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/690 E. , 2013/4970 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, davacının annesinin anne ve baba hanesinin tespiti ve tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm dahili davalı ... tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Dahili davalılar ..., ..., ..., ..., ..., ..., ..., ..., ...'ün hepsine mahkemenin gerekçeli kararının tebliğinin aynı adrese yapıldığı ve bu adreste aynı kişiler tarafından tebliğ alındığı anlaşılmıştır. Bu kişilerin tamamının aynı adreste birlikte oturmaları hayatın olağan akışına uygun bulunmadığından tebligatların gerçekçi olmadığı izlenimi uyanmaktadır. Adı geçenlerin aynı çatı altında oturup oturmadıklarının, oturmuyorlarsa tebliğe elverişli adreslerinin araştırılıp belirlenip gerekçeli kararın ve temyiz dilekçesinin tebliğinin sağlanması, temyiz ve cevap sürelerinin beklenmesi ile tebligatların yöntemince yapıldığının mahkeme hakimince denetlenmesinden,
+2-Dosya içerisindeki belgelerin incelenmesinde davaya dahil edilen dahili davalılardan bir kısımının aynı isme ve soyisme sahip olup bu kişilerin sadece baba adlarının farklı olduğu anlaşılmıştır. İsimleri aynı olan dahili davalılardan iki ... ve yine aynı isme sahip iki ...'lere çıkartılan tebligatlarda ayırıcı unsur olan baba isimleri yazılmaması sebebiyle mahkeme kararının hangi dahili davalıya tebliğ edildiği denetlenememektedir. Bu sebeple adı geçen dahili davalıların baba adları da belirtilerek mahkeme kararının hangi dahili davalıya hangi tarihte tebliğ edildiği tespit edilip buna ilişkin bilgi ve belgelerin dosyaya konulmasından ve tebligat yapılmayan adı geçen dahili davalı var ise bu kişilere mahkeme kararı tebliğ edilip temyiz süresinin beklenilmesinden,
+3-Davacının annesi olan ... ve babası olduğu iddia olunan ...'ün tüm geldi ve gittileriyle birlikte vukuatlı nüfus kaydının nüfus müdürlüğünden getirtilip dosyaya konulmasından,
+4-Davacının annesinin, annesi ve babası olduğu iddia olunan ..., ... ile davacının annesi ile babası olan ... ve ...'ın veraset ilamlarının dosyaya konulmasından,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 28.03.2013 gününde oybirliğiyle karar verildi.
