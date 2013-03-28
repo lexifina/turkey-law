@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/3038 E. , 2013/6121 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... .... Asliye Hukuk Mahkemesi’nce verilen .../04/2011 gün ve 2010/180-2011/163 sayılı kararı onayan Daire’nin .../.../2012 gün ve 2012/1651-2012/16375 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili tarafından ... Merkez ve Çevre Köyleri Tütün Tarım Satış Kooperatifi'ne 11...1999 tarihinde Tarım Satış Kooperatifleri ve Birlikleri kredi sözleşmesine dayanılarak 550.000 TL tutarında kredi açıldığını, kooperatif tarafından kredinin teminatı olarak ortaklardan alınan müşterek ve müteselsil borç senetlerinin bankaya temlik edildiğini, temlik eden alacaklının da tasarruf hak ve yetkisinin bulunmadığını, dolayısıyla borçlunun, borcundan kurtulması için kural olarak borcunu yeni alacaklıya ödemesinin gerektiğini, kooperatif ortakları ile müşterek borçlu ve müteselsil borç senedi başlığı altında düzenlenen sözleşmelerde bu hususun belirtildiğini ileri sürerek ....500 TL'nın dava tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir
+Davalı ... vekili, usulüne uygun bir temlik işleminin bulunmadığını, müvekkilinin dava dışı kooperatife ödeme yapmakla borcundan kurtulduğunu savunarak, davanın reddini istemiştir.
+Davalılar, ..., ..., ..., ... ve ..., davaya konu krediden kaynaklanan borçlarını ödediklerini savunarak, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar, davacı vekili ile davalı ... vekilinin temyiz istemi üzerine Dairemizce onanmıştır.
+Bu kez, davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, karar düzeltme isteyen davacı harç ve cezadan muaf olduğundan harç ve ceza alınmasına mahal olmadığına, 28/03/2013 tarihinde oybirliğiyle karar verildi.
