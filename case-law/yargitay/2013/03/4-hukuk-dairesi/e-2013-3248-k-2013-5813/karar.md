@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2013/3248 E. , 2013/5813 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 25/04/2011 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 27/12/2012 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne ve miktar itibariyle duruşma isteminin reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, basın yoluyla kişilik haklarına saldırıya dayalı manevi tazminat istemine ilişkindir. Mahkemece, istemin bir bölümü kabul edilmiş; karar, davalı tarafından temyiz edilmiştir.
+Davacı, davalının basın toplantısında ve internet sitesinde yaptığı bir kısım açıklamalar ile kişilik haklarına saldırıda bulunduğunu ileri sürerek manevi tazminata hükmedilmesini istemiştir.
+Davalı, davaya konu açıklamaların kaynağının davacının kendi beyanları olduğunu, kamuoyunda Ergenekon ismi ile bilinen dava dosyasının içerisinde yer alan ifadelerden yola çıkılarak açıklamaların yapıldığını iddia ederek davanın reddedilmesi gerektiğini savunmuştur.
+Mahkeme tarafından, "davacının başkalarını kötülemek amaçlı olarak ve para karşılığı kitap yazdığı iddiasının davalı tarafça kanıtlanamadığı" gerekçesiyle verilen, davanın kısmen kabulüne dair 02/06/2011 tarihli karar, Dairemizin 20/06/2012 gün 2011/9284 Esas - 2012/10834 Karar sayılı ilamı ile bozulmuştur. Bozma ilamında; kamuoyunda Ergenekon ismi ile bilinen ve davacının yargılandığı davayı gören mahkemeye müzekkere yazılarak; davacının, davalının söyleminde geçtiği şekilde bir beyanı olup olmadığı ve dosya arasında bu konuda bir makbuz bulunup bulunmadığı sorularak toplanan delillere ve sonucuna göre bir karar verilmesi gerektiği belirtilmiştir.
+Mahkemece bozma ilamına uyulmasına karar verilmiş ancak ilgili mahkemeye müzekkere yazılmamıştır. Davalı yan, davacının adı geçen dosyadaki savunmalarına ve dosyada olduğunu iddia ettiği makbuza dayandığına ve mahkemece bozma ilamına uyulduğuna göre bozma ilamının gereği yerine getirilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda açıklanan nedenle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 28/03/2013 gününde oybirliğiyle karar verildi.
