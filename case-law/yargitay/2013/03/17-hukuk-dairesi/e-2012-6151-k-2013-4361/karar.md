@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2012/6151 E. , 2013/4361 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili müvekkillerinin davalı ...’in hakkında tazminat davası açtıklarını, bu sırada kendisine ait taşınmazı davalı ...’ya sattığını, onun da diğer davalıya sattığını öne sürerek yapılan satış işlemlerinin iptalini talep etmiştir.
+Davalılar davanın reddini savunmuştur.
+Mahkemece İİK.nin 277 ve devamı maddelerinin uygulanması koşullarının oluşmaması nedeniyle davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dava, İİK.nin 277 ve devamı maddeleri uyarınca açılan tasarrufun iptali isteğine ilişkin olup koşulları oluşmayan davanın reddine karar verilmiş ise de verilen karar dosya içeriğine uygun düşmemektedir.
+Bir davada taraflarca öne sürülen maddi olayların hukuki değerlendirmesini yapmak, uygulanacak yasa maddelerini bulmak ve uygulamak 1086 sayılı HUMK'nin 76.(6100 sayılı HMK.nin 33) maddesi gereğince hakimin doğrudan görevidir.
+İİK.nin özü ve amacı dikkate alınarak iptal davası; borçlunun alacaklısını zarara uğratmak kastıyla mal varlığın-
+dan çıkarmış olduğu, mal ve hakların veya bunların yerine geçen değerlerin, tasarruftan zarar gören alacaklının, alacağını elde etmesi amacıyla dava açarak tekrar borçlunun mal varlığına geçmesini sağlaması şeklinde tanımlanabilir. İptal davaları ile güdülen amaç; bir alacağın tamamının yada bir kısmının tahsiline olanak bırakmamak amacıyla, borçlu tarafından yapılan bir taraflı hukuksal işlemlerle, borçlunun amacını bilen veya bilmesi gereken kimselerle yapılan bütün hukuksal işlemlerin hükümsüzlüğünü sağlamak ve bu yol ile alacağı tahsil etmektir. Ayrıca İİK.nin 277 ve devamı maddeleri uyarınca açılan tasarrufun iptali davalarında alacaklı tarafından yapılan ve kesinleşen bir icra takibinin bulunması, bu takip sırasında alacağını tahsil edememesi ve aciz belgesi alması ve dava açmak için 5 yıllık hak düşürücü sürenin geçmemesi davanın ön koşuludur. Somut olayda; davacılar tarafından davalı ... hakkında tazminat davası açtıklarını, dava sırasında kusur raporu alındıktan sonra kendisine ait taşınmazı alacaklılarından mal kaçırmak amacıyla diğer davalı ...'ya onun da diğer davalı ...'a sattığı ileri sürülerek yapılan muvazaalı satışın iptali talep edilmiş, dosyaya aciz belgesi ibraz edilmemiştir. Bu durumda davacının dava açma hakkını muvazaa yönünde tercih etmiş olması karşısında mahkemece davanın BK.nin 18. maddesindeki genel muvazaaya dayalı tapu iptal ve tescil istemi doğrultusunda değerlendirilmesi, tarafların iddia, savunma ve delillerinin bu yönde incelenip sonuçlandırılması gerekirken yazılı olduğu üzere yanlış değerlendirme sonucu davanın reddine karar verilmiş olması doğru bulunmamıştır.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 28.3.2013 gününde oybirliğiyle karar verildi.
