@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "15. Daire",
+  "chamber_as_listed": "15. Daire",
+  "esas_no": "2012/2423",
+  "karar_no": "2013/2394",
+  "decision_date": "2013-03-28",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=45634000",
+  "source_id": "45634000",
+  "source_sha256": "1791b37a0c65cb311be1f0c08dbb3446db62cd4e7646a5ccdab721426b8a4a96",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:45634000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
