@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2012/6694 E. , 2013/9924 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+
+Ses ve gaz fişeklerini istimal etmek üzere imal edilmiş olan tabanca ile beraber özel nitelikli fişek ele geçmemiş olması, sanık ...’ın ifadesinde silahı kurusıkı olarak aldığını savunması ve faturasını ibraz etmesi, sanık ...'nin ifadesinde ise sanık ... sarhoşluk ve alkollü araç kullanmadan dolayı yakalandığı sırada suça konu silahın kuru-sıkı olduğu kabul edilerek polisler tarafından kendisine verildiğini savunması, ayrıca dosyada mevcut ekspertiz raporunda, dava konusu tabancanın "Namlu içerisinde gaz ayırım parçasının bulunduğu, ancak tahdit parçasının bulunmadığı, bu nedenle saçma veya metal bilye tanesi ihtiva eden özel nitelikteki fişekleri de istimal edebileceği'' belirtilmiş olup, teknik özelliklerinde sonradan değişiklik yapılıp yapılmadığı ile ilgili değerlendirme bulunmadığından; davaya konu tabancanın marka, model ve üretim yılı tespit olunup Bilim, Sanayi ve Teknoloji Bakanlığından marka, model ve üretim yılı itibariyle bu silahların mevcut haliyle üretilmesine izin verilip verilmediği sorulup, bu silahların üretim şeması getirtilip, üretim şemasının bulunmaması ihtimali karşısında emanetteki silahın gaz ayırıcı parçasınıda gösterir fotoğraflar ve ekspertiz raporu da eklenerek üretici firmadan silahın orijinal üretiminden sonra gaz ayırıcı parça üzerinde bilye, mermi çekirdeği geçişine imkan verecek şekilde tadilat yapılıp yapılmadığı sorulup gelen cevabi yazı ile birlikte dosya kül halinde Adli Tıp Kurumu'na gönderilerek silahın üretim izni verilen orjinal haline uygun şekilde bilye geçişine imkan verecek nitelikte gaz ayırıcı parçasının tadil edilip edilmediğine dair alınacak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptandıktan sonra sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerektiği gözetilmeden, eksik soruşturma ile yazılı biçimde hüküm kurulması,
+
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 28.03.2013 gününde oybirliğiyle karar verildi.
