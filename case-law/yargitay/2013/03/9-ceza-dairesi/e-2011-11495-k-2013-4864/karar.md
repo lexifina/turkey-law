@@ -1,0 +1,18 @@
+9. Ceza Dairesi 2011/11495 E. , 2013/4864 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, 2911 sayılı Kanuna aykırılık
+Hüküm : 1- Sanık ... hakkında; a- TCK’nın 314/3, 220/6. maddeleri delaletiyle 314/2, 31/3, 62/1, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet b- 2911 sayılı Kanunun 23/b maddesi delaletiyle 33/b, TCK’nın 31/3, 62/1. maddeleri uyarınca mahkumiyet 2- Sanıklar ... ve ... hakkında; a- TCK’nın 314/3, 220/6. maddeleri delaletiyle 314/2, 31/3, 62/1, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet b- 2911 sayılı Kanunun 23/b maddesi delaletiyle 33/b, TCK’nın 31/3, 62/1, CMK’nın 231. maddeleri uyarınca hükmün açıklanmasının geri bırakılmasına
+
+Dosya incelenerek gereği düşünüldü:
+
+Hükmedilen cezaların sürelerine göre şartları bulunmadığından, sanıklar müdafiinin duruşmalı inceleme isteğinin 1412 sayılı CMUK'nın 318. maddesi uyarınca REDDİNE,
+
+1- Sanıklar ... ve ... hakkında 2911 sayılı Kanuna aykırılık suçundan verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararlar 5271 sayılı CMK'nın 231/12. maddesi uyarınca itiraza tabi olup, temyizi mümkün bulunmadığından, temyiz incelemesine yer olmadığına, gereğinin merciince yapılmasına,
+2- Sanık ... hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme ve 2911 sayılı Kanuna aykırılık; sanıklar ... ve ... hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan kurulan hükümlere yönelik temyize gelince;
+a- Sanıklar tarafından terör örgütü adına işlenen suçun tarihi de dikkate alınarak hükümden sonra yürürlüğe giren 6008 sayılı Kanunun 3. maddesiyle ekli 2911 sayılı Kanunun 34/A maddesinde yer alan “kanuna aykırı toplantı ve gösteri yürüyüşlerine katılarak direnme suçunu veya katıldıkları toplantı ve gösteri yürüyüşleri sırasında propaganda suçunu işleyen çocuklar hakkında bu suçlara bağlı olarak ayrıca 3713 sayılı Terörle Mücadele Kanununun 2. maddesinin ikinci fıkrası hükmü uygulanmaz” şeklindeki düzenleme nazara alınarak sanıkların hukuki durumunun yeniden takdir ve tayininde zorunluluk bulunması,
+b- Hükümden sonra 25.07.2010 tarihinde yürürlüğe giren 6008 sayılı Kanunun ilgili maddeleriyle 2911 sayılı Kanunda yapılan değişiklikler karşısında; sanık ...’a atılı eylemin 6008 sayılı Kanunla değişik 2911 sayılı Kanunun 32/1 ve 33/1. maddeleri ile anılan Kanunun 32/2. maddesi delaletiyle TCK'nın 265. maddesine uyacağı,
+Buna göre; sanığa atılı 2911 sayılı Kanunun 32/1 ve 33/1. maddelerine aykırılık suçunun tarihi, işlenme yöntemi ve temel şekilleri itibariyle gerektirdiği cezaların sürelerine göre; hükümden sonra 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Kanunun geçici 1 ve 2. maddeleri kapsamında kaldığı, TCK'nın 265. maddesine uyan suçun ise sanığın kastı da dikkate alındığında 6352 sayılı Kanunun geçici 1. maddesi kapsamında düşünce ve kanaat açıklaması niteliğinde olmadığı nazara alınıp, hükümden sonra yürürlüğe giren 6352 sayılı Kanunun 105/2-b maddesiyle 3713 sayılı Kanunun 13. maddesinin yürürlükten kaldırılmış olması da dikkate alınarak sanığın hukuki durumunun yeniden takdir ve tayininde zorunluluk bulunması,
+c- Tüm sanıklar yönünden ayrıca hükümden sonra yürürlüğe giren 6008 sayılı Kanunun 8. maddesi ile CMK'nın 250. maddesine eklenen 4. fıkra hükmü ile 6352 sayılı Kanunun 75. maddesiyle değişik 3713 sayılı Kanunun 10. maddesinin usul ve görev hususuna ilişkin son fıkra hükmünün gözetilmesinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı BOZULMASINA, 28.03.2013 tarihinde oybirliğiyle karar verildi.
