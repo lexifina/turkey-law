@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/12392 E. , 2013/7915 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/2, 53/6. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, sanığın nüfus kaydına göre "..." olan soyadının, "..." şeklinde gösterilmesi, mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Olay tarihinde saat 00.05 sıralarında, alkol derecesi ölçülmemiş olmakla birlikte hakkındaki adli rapora göre koklamakla alkollü olduğu belirtilen sanık ...'in kullandığı kamyonet ile Soma'dan Kırkağaç ilçesi istikametine seyrettiği sırada, yolun gidişine göre sola doğru virajlı ve hafif eğimli kısmına geldiğinde, şerit ihlali yaparak direksiyon hakimiyetini kaybedep karşı yönden normal şeridinde seyreden ... yönetimindeki çekicinin sol tekeri ile arkasına bağlı römorkun arasına çarpması sonucunda, kamyonette yolcu olarak bulunan ...ve...'in basit tıbbı müdahale ile giderilebilecek, ...'nun kafa travması geçirecek şekilde yaralandıkları ve sol arka koltukta oturan ...'ın ise öldüğü olayda; çarpma noktasından 150 metre önce sanığın yönündeki yol kenarında sollama yasağı levhası ile yol zemininde de sollama yasağını gösteren devamlı çizgi bulunduğu halde, şerit ihlali yapması nedeniyle asli ve tamamen kusurlu şekilde olaya sebebiyet veren sanığın cezasında bilinçli taksir hükmü gereğince artırım yapılması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sanığın olay sırasında aracı kullanmadığına, eksik inceleme yapıldığına, alt sınırdan ceza verilerek lehe hükümlerin uygulanması gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 28.03.2013 tarihinde oybirliğiyle karar verildi.
