@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2013/2219 E. , 2013/3367 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı ... Yönetimi, asıl ve birleşen davasıyla,.... Beldesi 1453 parsel sayılı 2383,15 m² yüzölçümündeki taşınmazın tapuda davalılar adına kayıtlı olduğunu, yörede 1941 yılında yapılan ve kesinleşen orman kadastrosu sınırları içinde kaldığını ileri sürerek, davalılar adına olan tapu kaydının iptali ile orman niteliğiyle Hazine adına tescili, el atmanın önlenmesi ve tapudaki vakıf şerhinin kaldırılması istemiyle dava açmıştır. Mahkemece, davanın kabulüne ve dava konusu parselin tapu kaydının iptaline, orman niteliğiyle Hazine adına tapuya tesciline, davalıların el atmalarının önlenmesine, taşınmaz üzerindeki vakıf şerhinin kaldırılmasına karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dava, kesinleşen orman kadastrosu sınırları içinde kalan taşınmazın tapu kaydının iptali ve tescili ile elatmanın önlenmesi ve şerhin silinmesi istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1941 yılında 3116 sayılı Kanun hükümlerine göre yapılan orman kadastrosu, 1977 yılında yapılarak kesinleşen aplikasyon ve 2. madde uygulamaları, 27.06.1997’de kesinleşen aplikasyon ve 2/B madde uygulamaları ile 26.03.2007’de ilâna çıkan 6831 sayılı Kanunun 4999 sayılı Kanunla değişik 9. madde çalışmaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırma sonucunda çekişmeli taşınmazın orman kadastrosu içinde kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA,19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 16. maddesi ile 3402 sayılı Kanuna eklenen 36/A maddesi gereğince Vakıflar Genel Müdürlüğünden onama harcı alınmasına yer olmadığına ve yatırdığı temyiz harcının istek halinde iadesine 28/03/2013 gününde oy birliği ile karar verildi.
