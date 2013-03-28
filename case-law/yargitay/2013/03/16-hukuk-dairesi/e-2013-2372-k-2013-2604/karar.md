@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/2372 E. , 2013/2604 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Ahmet Yesevi Mahallesi çalışma alanında bulunan 218 ada 16 parsel sayılı 118.96 metrekare yüzölçümünde bahçe vasıflı taşınmaz, beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. İş bu taşınmaz bahçe ve üzerindeki 4 katlı bina 1993 yılından beri ... evladı ...'ın fiili kullanımındadır." şerhi verilerek Hazine adına tespit ve tescil edilmiştir. Davacı ..., taşınmazın beyanlar hanesine isminin yanlış yazıldığını ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile; çekişmeli taşınmazın tapu kaydının beyanlar hanesinde "... evladı ..." olarak yer alan ismin, "... evladı ..." olarak düzeltilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 28.03.2013 gününde oybirliği ile karar verildi.
