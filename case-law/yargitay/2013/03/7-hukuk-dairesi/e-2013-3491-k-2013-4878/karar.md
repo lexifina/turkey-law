@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2013/3491 E. , 2013/4878 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Hakimin son oturumda tutanağa yazdırıp tefhim ettiği karar, esas karar olup, 6100 sayılı HMK'nun 298/2.maddesi gereğince sonradan yazılan gerekçeli kararın bu karara aykırı olmaması gerekir. Oysa 22.11.2012 günlü oturumda tefhim edilen kısa karar ile, gerekçeli kararın aykırı olduğu zaptın ve kararın incelenmesinden açıkça anlaşılmaktadır. Kısa kararda 5.300,00 TL kıdem tazminatı ile 1.690,00 TL ihbar tazminatına hükmedilirken, gerekçeli kararın hüküm fıkrasında 3.340,00 TL kıdem tazminatı ile 1.090,00 TL ihbar tazminatının tahsiline karar verilmiştir. Konuyla ilgili 10.4.1992 günü ve 991/7 Esas, 1992/4 Karar sayılı İçtihadı Birleştirme Kararı uyarınca bu aykırılığın giderilmesi suretiyle gerçeğe ve hukuka uygun bir karar verilmesi gereği açıktır. Mahkemece bu maddive hukuki olgular gözetilmeksizin yazılı biçimde karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde temyiz edenin sıfatına bakılmaksızın hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre davalının temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde temyiz eden davalıya iadesine, 28.03.2013 gününde oybirliğiyle karar verildi.
