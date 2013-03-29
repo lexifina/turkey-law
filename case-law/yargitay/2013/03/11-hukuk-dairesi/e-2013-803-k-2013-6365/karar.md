@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/803 E. , 2013/6365 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... .... Asliye Hukuk Mahkemesi’nce verilen 11/.../2012 tarih ve 2012/258-2012/710 sayılı kararın duruşmalı olarak incelenmesi davalı vekili ve katılma yoluyla davacı vekili tarafından istenmiş olup, duruşma için belirlenen 29.03.2013 günü hazır bulunan davacı vekili Av. ... ile davalı vekili Av. ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacılar vekili, ... ... Asliye Hukuk Mahkemesi tarafından verilen 31.01.2011 tarih 4 O 338/... numaralı kararın kesinleştiğini ileri sürerek, bu kararın ve masraf tespit kararının tenfizine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, tüm dosya kapsamına göre, MÖHUK'un 54. maddesinde düzenlenen tenfiz şartlarının oluştuğu gerekçesiyle davanın kabulüne, ... Asliye Hukuk Mahkemesi'nin 31.01.2011 tarih 4 O 338/... sayılı ilamının tenfizine karar verilmiştir.
+Kararı, davalı vekili ve katılma yoluyla davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, dava dilekçesinde yargılama masraflarına ilişkin tespit kararının tenfizinin istenilmiş olmasına ve mahkemece de davanın kabulüne karar verilmesi karşısında işbu kabul kararının masraf tespit kararını da kapsayacak bulunmasına göre taraf vekillerinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, takdir olunan 990,00 TL vekalet ücretinin her bir yandan alınarak yek diğerine verilmesine, aşağıda yazılı bakiye 03,... TL temyiz ilam harcının temyiz eden davacıdan alınmasına, aşağıda yazılı bakiye 03,... TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 29.03.2013 tarihinde oybirliğiyle karar verildi.
