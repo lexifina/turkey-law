@@ -1,0 +1,28 @@
+22. Hukuk Dairesi 2012/16987 E. , 2013/6843 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+İHBAR OLUNANLAR :
+
+DAVA : Davacı, kıdem, ihbar tazminatı, fazla çalışma, hafta tatili, genel tatil, yıllık izin ücret alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı, iş sözleşmesinin haksız şekilde işverence feshedildiğini ileri sürerek, kıdem ve ihbar tazminatları ile izin, fazla çalışma, hafta ve genel tatil alacaklarını istemiştir.
+Davalı Cevabının Özeti:
+Davalı, davacının verilen talimatlara aykırı hareket etmesi, yapmakla ödevli olduğu görevleri yapmamakta ısrar etmesi, işverene sataşması ve işe devamsızlık yapması nedeni ile haklı olarak feshedildiğini savunarak, davanın reddini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davalının iş sözleşmesini fesihte haksız olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı temyiz etmiştir.
+Gerekçe:
+Uyuşmazlık davalı işyerinde yapılan işin mevsimlik iş olup olmadığı noktasında toplanmaktadır.
+Çalışmanın sadece yılın belirli bir döneminde sürdürüldüğü veya tüm yıl boyunca çalışılmakla birlikte çalışmanın yılın belirli dönemlerinde yoğunlaştığı işyerlerinde yapılan işler mevsimlik iş olarak tanımlanabilir. Söz konusu dönemler işin niteliğine göre uzun veya kısa olabilir. Her zaman aynı miktarda işçi çalıştırmaya elverişli olmayan ve işyerinde yürütülen faaliyetin niteliğine göre işçilerin her yıl belirli sürelerde yoğun olarak çalıştıkları ve fakat yılın diğer döneminde işçilerin iş sözleşmelerinin ertesi yılın faaliyet dönemi başına kadar ara vermeyi gerektiren işler mevsimlik iş olarak değerlendirilebilir.
+Mevsimlik iş sözleşmeleri 4857 sayılı Kanun'un 11. maddesindeki hükümlere uygun olarak, belirli süreli olarak yapılabileceği gibi belirsiz süreli olarak da kurulabilir. Tek bir mevsim için yapılmış belirli süreli iş sözleşmesi, mevsimin bitimi ile kendiliğinden sona erer ve bu durumda işçi ihbar ve kıdem tazminatına hak kazanamaz.Buna karşılık, işçi ile işveren arasında mevsimlik bir işte belirli süreli iş sözleşmesi yapılmış ve izleyen yıllarda da zincirleme mevsimlik iş sözleşmelerle çalışılmışsa iş sözleşmesi 4857 sayılı Kanun'un 11/son maddesi uyarınca belirsiz süreli nitelik kazanacaktır.
+Mevsime tabi olarak yapılan işlerde, belirsiz süreli iş sözleşmesiyle çalışan işçi hizmet edimini, ancak iş mevsiminde ifa etmekle yükümlüdür. Mevsimlik çalışmanın sona ermesi nedeniyle işyerinden ayrılmak zorunda kalan, fakat iş sözleşmesi bozulmamış olan işçi, ertesi mevsim başına kadar işverene hizmet etmek, işveren de ona ücret ödemek zorunda değildir. Bir başka anlatımla, işçi ve işverenin iş sözleşmesinden doğan temel borçları bir sonraki mevsim başına kadar askıya alınmaktadır. Askı döneminde, işçinin iş görme, işverenin ise ücret ödeme borcu ortadan kalkmakta, ancak işçinin sadakat ve kısmen işyerindeki kurallara uyma talimat borçları, işverenin ise gözetme borcu ve eşit işlem borçları devam etmektedir. İşçi mevsim başında işbaşı yapınca, tarafların askıda olan temel borçları yeniden aktif hale gelmektedir. Mevsim sona ermiş olmasına rağmen, iş sözleşmesi bozulmamış olduğu için yeni mevsim başında tarafların tekrar sözleş­me yapmalarına gerek kalmaksızın işçinin iş görme edimini ifa, işverenin de işçisine iş verme ve ücret ödeme borçları yeniden yürürlük kazanacaktır.
+İşçi mevsimlik işlerde çalışmış ise mevsimlik çalıştığı sürelerin dikkate alınarak ve bu sürelere göre kıdem tazminatının ödenmesi gerekir. Başka bir anlatımla, işçinin askıda geçen süresi, fiilen çalışma olgusunu taşımadığından kıdemden sayılmayacaktır.
+4857 sayılı Kanun'un 53/3. maddesi uyarınca, mevsimlik işlerde yıllık ücretli izinlere ilişkin hükümler uygulanmaz. Bir başka anlatımla, mevsimlik işçi, 4857 sayılı Kanun'un yıllık ücretli izin hükümlerine dayanarak, yıllık ücretli izin kullanma veya buna dayanarak ücret alacağı isteminde bulunamaz. Hemen belirtmek gerekir ki, 53/3. maddede ki kural, nispi emredici kural olup, işçi lehine bireysel iş sözleşmesi yada toplu iş sözleşmesi ile yıllık ücretli izne ilişkin hükümler düzenlenebilir. Bu durumda sözleşmedeki izinle ilgili hükümler uygulanacaktır.
+Dosya içeriğine ve davacının hizmet döküm cetvelindeki kayıtlara göre, davacının Tonya İmam Hatip Lisesi Erkek Öğrenci Yurdunda, okulların açık olduğu dönemle sınırlı olarak çalıştığı, her yıl haziran ayının sonunda çıkışının yapıldığı ve eylül sonu ekim başı gibi de tekrar işe girişinin bildirildiği anlaşılmaktadır. Okulların kapalı olduğu Haziran-Ekim döneminde davacının çalıştığı işyeri de kapalı olacağından davacının davalı işyerinde mevsimlik işçi olarak çalıştığı kabul edilmelidir. Bu durumda az yukarıda açıklandığı üzere mevsimlik çalıştığı sürelerin dikkate alınarak ve bu sürelere göre kıdem ve ihbar tazminatının hesaplanarak hüküm altına alınması gerekmektedir. Hüküm altına alınan fazla çalışma alacağı da fiilen çalıştığı süre ile sınırlı olarak hesaplanmalıdır. Ancak davacının tüm çalışma dönemi içinde yılda 330 günü geçen çalışması bulunmadığından yıllık izin talebinin reddi gerekmektedir. Mahkemece bu yönler gözetilmeden eksik inceleme ile yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 29.03.2013 tarihinde oybirliğiyle karar verildi.
