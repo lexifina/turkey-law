@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/21199 E. , 2013/8015 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, müşteki vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılma isteminde bulunmasına rağmen, bu konuda herhangi bir karar verilmeyen Maliye Hazinesi'nin, 5271 sayılı CMK'nın 260. maddesi uyarınca katılma istemi hakkında karar verilmeyenler sıfatıyla hükmü temyiz hakkının bulunduğu, suçtan doğrudan zarar gördüğü anlaşılan ve hükmü temyiz etmek suretiyle katılma iradesini ortaya koyan Maliye Hazinesi'nin 5271 sayılı CMK'nın 237/2. maddesi uyarınca davaya katılmasına karar verilerek yapılan incelemede;
+Sanığın, Uşak Banaz Ahat göleti sulaması inşaatı işini üstlenen ... İnşaat Taahhüt Sanayi ve Ticaret Anonim Şirketinde kepçe operatörü olarak çalıştığı, olay günü Banaz ilçesi Akmonia antik kentinin yaklaşık olarak 3 km kuzey batısında Susuz yol ayrımında kanal çalışması yapıldığı, sanığın sevk ve idaresindeki kepçe ile su kanalı açtığı sırada kepçenin kovasına sert bir cisim geldiğini, iki üç defa aynı yere kepçenin kovası ile vurduğunu, kanalın düz olması için bu şekilde işlem yapması gerektiğini, kanalın içinden bir adet taş çıktığını, taşı kanalın içinden çıkartarak kanalın dışında kenara koyduğunu, taşın tarihi özelliği olduğunu bilmediğini, normal bir kaya parçası sandığını, şirketin talimatı doğrultusunda bildirilen yerleri kazdığını savunması ve kasten zarar verdiğine dair bir tespitin bulunmaması karşısında, mahkemece sanığın beraatine karar verilmesinde isabetsizlik bulunmadığı anlaşılmakla,
+Yapılan yargılama sonunda sanığın suç işleme kastı ile hareket ettiği yolunda her türlü şüpheden uzak, kesin ve inandırıcı kanıt elde edilemediği mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik incelemeye ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 29/03/2013 tarihinde oybirliğiyle karar verildi.
