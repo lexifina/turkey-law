@@ -1,0 +1,19 @@
+17. Hukuk Dairesi 2012/6585 E. , 2013/4513 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davayı temlik alan ... Yönetimi AŞ vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı Banka vekili asıl ve birleşen davada, davalı borçlu ... aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunamadığını ileri sürerek borçlunun, dava konusu taşınmazlarını davalılar ...,... ’a davalı ...’ın da aldığı taşınmazı diğer davalı ...’a satışına ilişkin tasarrufun iptalini talep etmiştir.
+Davalı vekilleri davanın reddini savunmuştur.
+Mahkemece, taşınmazların satış bedeli ile gerçek değerleri arasında fahiş fark bulunmadığı ve satışların alacaklılara zarar vermek amacı ile yapılmadığı gerekçesi ile davanın reddine karar verilmiş; hüküm, davayı temlik alan ... Yönetimi AŞ vekili tarafından temyiz edilmiştir.
+Dava, İİK.277 ve devamı maddelerine dayanılarak açılmış tasarrufun iptali istemine ilişkindir.
+İcra ve İflas Kanununun 277 ve izleyen maddelerinde düzenlenen tasarrufun iptali davalarında amaç, borçlunun haciz
+ya da iflasından önce yaptığı ve aslında geçerli olan bazı tasarrufların geçersiz ya da "iyiniyet kurallarına aykırılık" nedeniyle alacaklıya karşı sonuçsuz kalmasını ve dolayısıyla o mal üzerinden cebri icraya devamla alacağın tahsilini sağlamaktır.
+Borçlunun aciz ya da iflasından önce yaptığı iptale tabi tasarrufları, üç grup altında ve İİK.nın 278, 279 ve 280. maddelerinde düzenlenmiştir. Ancak, bu maddelerde iptal edilebilecek bütün tasarruflar, sınırlı olarak sayılmış değildir. Kanun, iptale tabi bazı tasarruflar için genel bir tanımlama yaparak hangi tasarrufların iptale tabi olduğu hususunun tayinini hakimin takdirine bırakmıştır ( İİK.md.281). Bu yasal nedenle de davacı tarafından İİK.nun 278, 279 ve 280. maddelerden birine dayanılmış olsa dahi mahkeme bununla bağlı olmayıp diğer maddelerden birine göre iptal kararı verebilir ( Y.H.G.K.25.11.1987 Tarih, 1987/15-380 Esas ve 1987/872 Karar sayılı ilamı ). Genelde, borçlunun iptal edilebilecek tasarrufları, alacaklılarından mal kaçırılmasına yönelik olarak yapılan ivazsız veya aciz halinde yapılan tasarruflar ile alacaklılarına zarar verme kastıyla yapılan tasarruflardır.
+Somut olaya dönüldüğünde, Mahkemece hakkındaki dava reddedilen ... için bedel farkı tek başına iptal nedeni olamayacağı gibi davalılar ...,... arasında akrabalık, arkadaşlık, ticari ilişki gibi borçlunun mal kaçırma kastını 4. kişi durumundaki ... ’ın bildiği ya da bilebilecek durumda olduğunu gösterir bir yakınlığın da ispat edilememesine nazaran red kararı verilmesinde bir isabetsizlik yoktur.
+Davalı 3. kişiler ...,...’ın durumuna gelince dosya içindeki belgeler ve tanık anlatımlarına bakarak borçlu ...,... arasında tasarruf öncesinde kiracılık ilişkisi mevcut olup borçlu ile ticari ilişki içinde olan ...’ın borçlunun mal kaçırma kastını bildiği ya da bilebilecek durumda olduğu anlaşılmaktadır. Davalı ... ise satış yapılmadan önce 15 gün önce satış bedeline mahsuben borçluya 50.000 TL para göndermiş ayrıca satış işlemlerinin devam ettiği sırada davalı ... ile 29/08/2009 tarihli rehin bedelinin ne şekilde taksim edileceği hususunda bir sözleşme de imzalamıştır. Borçlunun durumundan en azından satış öncesinde haberdar olup satış sonrasında borçlu şirkete bu
+taşınmazı kiraya vermiştir. Hal böyle olunca davalılar ...,... yönünden iptal koşullarının oluştuğu kabul edilerek sonucuna göre hüküm tesisi gerekirken yazılı olduğu gibi davanın tümden reddine karar verilmesi doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle temlik alan ... Yönetimi AŞ vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, karar düzeltme yolu açık olmak üzere 01.04.2013 tarihinde oybirliği ile karar verildi.
