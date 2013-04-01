@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/4869 E. , 2013/5063 K.
+
+"İçtihat Metni"
+Davacılardan ... ve ... vekille temsil edildikleri halde hüküm vekilleri yerine kendilerine, davacılardan ... vekille temsil olunmadığı halde hüküm vekili olduğu gerekçesiyle Av. ...'e tebliğ edilmiştir. 7201 Sayılı Tebligat Kanununun 11.maddesine göre "vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır." Hükmün vekilleri yerine adı geçen davacılar ... ve ...'e, vekili bulunmayan davacı ... yerine ise vekili sıfatıyla Av. ...'e tebliğ edildiği anlaşılmakla yapılan tebligatlar geçersizdir. Bu nedenle hükmün adı geçen ... ve ... vekillerine ve davacı ...'e 7201 Sayılı Tebligat Kanunu ve Tüzüğüne uygun biçimde tebliği, temyiz süresinin beklenmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 01.04.2013 gününde oybirliğiyle karar verildi.
