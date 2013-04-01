@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/5870 E. , 2013/8210 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/4, 51/1-3-6, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanık ...'nun mahkumiyetine ilişkin hüküm, sanık ... ve katılan ... ile katılan ... Bekler vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Olay nedeniyle yaralanmayan sanık ...'nun temyiz talebinin kendisi hakkında verilen mahkumiyet hükmüne yönelik olduğu anlaşılmakla yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık ...'nun oluşa, olayda kusurunun bulunmadığına, bilirkişi raporunun yanlı ve bilimsellikten uzak olduğuna, tanık beyanlarının gerçeğe aykırı ve yanlı olduğuna, alt sınırdan uzaklaşılarak ceza tayinine, lehe olan hükümlerin ve takdiri indirimin uygulanmamasına, katılan ... ve katılan ... Bekler vekillerinin ise, sanığa verilen cezanın eksik inceleme ve değerlendirme sonucu verildiğine, katılan ... yönünden verilen raporda yaralanmanın yüzde sabit iz ve yüzünün sürekli değişikliğine neden olacak şekilde olduğu halde TCK'nın 89/3-d ile 89/2-e fıkraları dikkatte alınmadan karar verildiğine, katılan ...'in ağır (5) derecede, katılan ... Bekler'in ise orta (2) derecede kemik kırığı oluşur şekilde yaralanmalarına rağmen TCK'nın 89/2-b fıkrasının dikkatte alınmadığına, yasal arttırım uygulanmamasına, üst sınıra yaklaşılmadan ve ağırlaştırıcı sebepler uygulanmadan ceza verildiğine, iddianamedeki sevk maddelerinin dikkatte alınmadığına ve ağırlaştırıcı sebepler yönünden ek savunma hakkı tanınmamasına ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 01.04.2013 tarihinde oybirliğiyle karar verildi.
