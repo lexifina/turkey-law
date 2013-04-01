@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2013/1797 E. , 2013/5145 K.
+
+"İçtihat Metni"
+Taraflar arasındaki işe iade davasının yapılan yargılaması sonunda; hüküm duruşmalı olarak süresi içinde davalı ... vekili tarafından temyiz edilmiş ise de; işin mahiyeti itibariyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Davacı vekili taraflar arasındaki iş sözleşmesinin davalı işveren tarafından geçerli nedene dayanmaksızın feshedildiğini belirterek davacının işe iadesine karar verilmesini istemiştir.
+Davalı vekili davacının davalı işçisi olmadığını belirterek husumet yokluğundan davanın reddini talep etmiştir.
+Mahkemece yargı kararlarına göre davacının davalı işçisi olduğunun belirlendiği, davalı işverence feshin geçerliliğini ispat bakımından delil sunulmadığı bu nedenle feshin geçesiz sayılması gerektiği gerekçesiyle davanın kabulüne karar verilmiştir.
+Dosya içerisinde 26.3.2012 tarihli davacı asilin davalı işverene hitaben tekrar işe başladığına ve açmış olduğu işe iade davasından vazgeçtiğine dair beyan içeren dilekçesinin bulunduğu anlaşılmaktadır. Mahkemece bu dilekçeye Hakim ya da başka bir yetkiliye sunulmuş geçerli bir feragat dilekçesi olmadığı gerekçesi ile itibar edilmemişse de dilekçe içeriğinde davanın devamı sırasında davacının işine döndüğüne dair ifadesi yer almaktadır. Bu haliyle davanın konusuz kalması söz konusu olabilecektir. Mahkemece davacı asilin beyanının tespiti ve gerekirse davacının dava tarihinden sonra işine dönüp dönmediğini gösterir belgelerin getirtilerek sonuca göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi isabetsiz olup bozma nedenidir.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA, bozma nedenine göre davalı vekilinin öteki itirazlarının incelenmesine şimdilik yer olmadığına, 01.04.2013 tarihinde oybirliğiyle KESİN olarak karar verildi.
