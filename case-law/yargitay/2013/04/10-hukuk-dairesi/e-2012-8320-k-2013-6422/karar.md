@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/8320 E. , 2013/6422 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ... ile 1-... İnş.Turz. ve Tic.A.Ş. 2-... İnşaat Ltd.Şti. 3-T.C. ... adına Av. ... 4-... aralarındaki dava hakkında .1. Asliye Hukuk (İş) Mahkemesinden verilen 28.12.2011 günlü ve 2009/825-2011/896 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün, davalı ... İnş.Turz. ve Tic.A.Ş.'ye tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla,; tebliğ edilmiş ise tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 01.04.2013 gününde oybirliğiyle karar verildi.
