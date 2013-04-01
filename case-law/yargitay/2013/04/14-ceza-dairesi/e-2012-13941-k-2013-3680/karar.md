@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/13941 E. , 2013/3680 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Merzifon Sulh Ceza Mahkemesinden verilen 01.02.2012 gün ve 2010/696 Esas, 2012/45 Karar sayılı hüküm ile temyiz talebinin reddine dair aynı Mahkemece verilen 13.03.2012 tarihli Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 01.04.2013 tarihinde oybirliğiyle karar verildi.
