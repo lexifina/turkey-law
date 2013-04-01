@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/25547 E. , 2013/5339 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Suça konu sahte vekaletnamenin TCK.nun 342/2. maddesi kapsamında kanun hükmü gereği sahteliği sabit oluncaya kadar geçerli belgelerden olduğu gözetilmeyerek eksik ceza tayini isabetsizliği karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca suç tarihinde yürürlükte bulunan 765 sayılı Yasa ile sonradan yürürlüğe giren 5237 sayılı Yasanın ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe Yasanın belirlenmesi gerektiği ve temel cezanın alt sınırdan tayini durumunda 765 sayılı TCK.nun 342/1 ve 5237 sayılı TCK.nun 204/1. maddeleri uyarınca hükmolunacak cezalar eşit ise de 5237 sayılı TCK.nun 53. maddesinde düzenlenen hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanan hak yoksunluğuna ilişkin güvenlik tedbirlerinin 765 sayılı Kanunda bulunmaması nedeniyle 5237 sayılı TCK.nun aleyhe olduğu gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından "lehine olan 5237 sayılı TCK.nun 204/1", "5237 sayılı TCK.nun 51 ve 62" ibarelerinin çıkartılıp yerlerine sırasıyla "765 sayılı TCK.nun 342/1, 59 ve 647 sayılı Yasanın 6. ibareleri eklenmek, TCK.nun 53 ve 51/3. maddelerinin uygulanmasına ilişkin bölümlerin tümden çıkarılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01.04.2013 gününde oybirliğiyle karar verildi.
