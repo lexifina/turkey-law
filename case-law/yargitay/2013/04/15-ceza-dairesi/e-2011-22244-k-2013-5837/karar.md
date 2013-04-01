@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2011/22244 E. , 2013/5837 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni Kötüye Kullanma
+...
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın, katılan şirketten Finansal kiralama yolu ile " ... fotoğrafçılık Şirketi adına fotoğrafçılıkta kullanılan baskı makinesini sözleşme ile kiraladığı ancak kira ücretlerini ödemediği, bunun üzerine kendisine 01/09/2006 tarihli ihtarname çekildiği, ihtarnameye rağmen makinenin teslim edilmesi için İstanbul 12. Asliye Ticaret Mahkemesi kararıyla eşya üzerine ihtiyati tedbir kararı konduğu, bu kararın Ankara 26. İcra Müdürlüğü'nce infazına başlanmasına rağmen, mahalline gidildiğinde makinenin yerinde olmadığını tespit edildiği, böylece, sanığın kendisine teslim edilen eşyayı iade etmeyerek güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda,
+Sanık ve katılan arasında finansal kiralama ilişkisi çerçevesinde bir hizmet ilişkisinin bulunması, katılanın da bu ilişki gereği kendisine teslim edilen eşyayı iade etmemesi karşısında, eylemin 5237 sayılı TCK'nın 155/2.maddesinde düzenlenen Hizmet nedeniyle güveni kötüye kullanma suçunu oluşturup oluşturmadığına ilişkin delilleri takdir ve tartışmanın üst dereceli Asliye Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenlerle, 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, aynı yasanın 326/son maddesi uyarınca ceza miktarı yönünden sanığın kazanılmış haklarının saklı tutulmasına, 01/04/2013 gününde oybirliğiyle karar verildi.
