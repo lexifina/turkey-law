@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/2747 E. , 2013/5921 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ...... aleyhine 27/11/2009 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; mahkemenin görevsizliğine dair verilen 20/11/2012 günlü kararın Yargıtay’ca incelenmesi davalılar vekillerince süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre davalı ...'nın temyiz itirazları reddedilmelidir.
+2-Davalı ...'nun temyiz itirazlarına gelince; dava, maddi ve manevi tazminat istemlerine ilişkindir. Mahkemece, idari yargı yolu bakımından görevsizlik kararı verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
+Kamu görevlilerinin yetkilerini kullanırken veya görevlerini yaparken kişilere zarar vermesi ilgili kamu kurumunun hizmet kusurunu oluşturur. Bu durumda sorumlu, kamu görevlisinin emrinde çalışmakta olduğu kamu kurumu olup dava o kurum aleyhine açılmalıdır. (T.C. Anayasası 40/III, 129/V, 657 Sy.K.13, HGK 2011/4-592 E., 2012/25 K.) Bu konuda yasal düzenlemeler emredici hükümler içermektedir. Diğer yandan Sorumluluk Hukukunun temel ilkeleri açısından bakıldığında da bu şekilde düzenlemenin mevzuatta yer almış olması zarar görenin zararının karşılanması yönünde önemli bir teminattır.
+... Devlet Hastanesi'nde hekim olan ve kamu görevlisi sıfatını taşıyan davalı ...'nun, hatalı ameliyat yaptığı ileri sürülerek tazminat isteminde bulunulmuştur. Yukarıda açıklanan ilkeler ışığında, davanın idari yargı yerinde ve idareye karşı açılması gerekir. Davalıya husumet yöneltilemez. Mahkemece, husumet yokluğu nedeniyle davanın reddi gerekir. Bu davalı hakkında da yargı yolu bakımından görevsizlik kararı verilmesi doğru görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle davalılardan Yasir Türkoğlu yönünden BOZULMASINA; davalı ...'nın temyiz itirazlarının ise (1) sayılı bentte açıklanan nedenlerle reddine ve temyiz eden davalı ...'ndan peşin alınan harcın istek halinde geri verilmesine 01/04/2013 gününde oybirliğiyle karar verildi.
