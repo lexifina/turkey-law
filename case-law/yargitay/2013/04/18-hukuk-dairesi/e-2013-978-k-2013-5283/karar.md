@@ -1,0 +1,16 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/978 E. , 2013/5283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Yargıtay'ın yerleşmiş uygulamalarına göre özel ve dikkate alınması gereken haklı bir neden bulunmadıkça tarım arazilerinin olduğu gibi kullanılması halinde getireceği net gelir üzerinden bilimsel yöntemle yapılacak değerlendirmede münavebeye alınacak ürünler için dekar başına elde edilecek ortalama verim, üretim gideri ve toptan satış fiyatına ilişkin olarak ciddi istatistiki bilgilere dayalı olduğu bilinen o yerdeki gıda, tarım ve hayvancılık müdürlüğü verilerinin esas alınması gerekmektedir.
+Dairemizce incelenerek karara bağlanan 2012/15193 Esas-2013/1130 Karar sayılı dosyada yer alan gıda, tarım ve hayvancılık ilçe müdürlüğü verilerine göre münavebeye alınan ürünlerden bezelyenin dekar başına ortalama verimi 700 kg ve toptan satış fiyatının 1 TL/kg, baklanın kuru şartlarda ortalama verimi 500 kg bildirildiği halde, hükme esas alınan bilirkişi kurulu raporunda sırasıyla 1200 kg, 1,25 TL/kg, 900 kg alınması suretiyle daha yüksek değerin tespit edilmiş olması,
+2-Mahkemece tespit edilen ve kamulaştırılan taşınmaz malın malikine ödenmesine karar verilen bedelin tutarı 966,81 TL dir. Kendisini vekille temsil ettiren idare yararına hükmedilen avukatlık ücreti ise 1.200 TL dir. Anayasamızın kamulaştırmayı düzenleyen 46. maddesine göre; Devlet ve kamu tüzel kişileri kamu yararının gerektirdiği hallerde, gerçek karşılıklarını peşin ödemek şartıyla, özel mülkiyette bulunan taşınmaz malların tamamını veya bir kısmını kamulaştırmaya yetkilidir. Bu düzenlemeden de anlaşılacağı gibi kamulaştırma yapma yetkisine sahip kuruluşların kamulaştırma yapmaları halinde kamulaştırılan taşınmaz malın değerinin tam karşılığını, taşınmaz malın malikine kural olarak ödemek zorundadırlar. Öte yandan 2942 sayılı Kamulaştırma Yasası'nın 10. maddesinin sekizinci fıkrasına göre; hakim, adil ve hakkaniyete uygun bir kamulaştırma bedeline hükmetmelidir. Hakim, karar verirken taşınmaz malikinin eline geçecek bedelin miktarının kamulaştırılanın değerine uygun olup olmadığını gözetmesi gerekir. Bu açıklamalardan da anlaşılacağı gibi somut olayda, mahkemece hükmolunan kamulaştırma bedelinin miktarı, işin önemi ve niteliği, hükmolunan şeyin tahammülü dikkate alınarak idare yararına vekalet ücretine hükmedilmemesi gerekirken, idareye avukatlık ücreti verilmesinin kararlaştırılması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 01.04.2013 gününde oybirliğiyle karar verildi.
