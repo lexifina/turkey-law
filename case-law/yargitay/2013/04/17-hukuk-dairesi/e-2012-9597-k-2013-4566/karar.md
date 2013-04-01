@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2012/9597 E. , 2013/4566 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Davacı vekili, müvekkiline ait, davalıya kasko sigortalı aracın, tek taraflı kaza sonucu hasarlandığını, başvuruya rağmen davalı ... şirketinin ödeme yapmadığını, araçtaki hasarın mahkeme aracılığı ile tespit edildiğini belirterek fazlaya ilişkin hakları saklı kalmak üzere 10.000,00 TL hasar bedelinin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, kazayı alkollü bir sürücünün yaptığına dair şüpheler olduğunu, ayrıca davacının aracı kiraladığının belirlendiğini ileri sürerek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan delillere göre; aracın davacı tarafından kiralık olarak kullanılması nedeniyle teminat kapsamında olmadığı gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, kasko sigorta poliçesinden kaynaklanan tazminat istemine ilişkindir.
+6762 sayılı TTK.'nun 1290. maddesi ve Kasko Sigortası Genel Şartları”nın C.2.2. maddesi uyarınca, sigorta ettiren kimse sigortacının sözleşme yapılırken gerçek durumu bildiği takdirde sözleşmeyi yapmamasını veya daha ağır koşullarda yapmasını gerektirecek bütün hususları sigortacıya bildirmekle yükümlüdür. Bu yükümlülüğü yerine getirmemiş olması her ne kadar sigortacıya gerçeği öğrendiği tarihten itibaren bir ay içerisinde sigortalının kastı varsa akitten cayma hakkı verirse de, sigortalının kastı yoksa, yani ihlâl kusura dayanıyorsa bu hak rizikonun gerçekleşmesinden sonra kullanılamaz, sigortacının orantılı tazminat ödemesi gerekir.
+Dosya içeriğine göre, dava konusu aracın dava dışı şahsa kiraya verildiği ve kazanın kiracı tarafından yapıldığı anlaşılmaktadır. Taraflar arasında tanzim edilen poliçede aracın "rent a car" olarak kullanılması halinde teminat dışı olacağına dair özel bir şartın olmadığı görülmüştür. O halde mahkemece, hususi olarak sigortalanan araç için tahakkuk ettirilen prim ile aracın kiralanarak kullanılacağının bilinmesi durumunda ödenmesi gereken prim miktarının, davalı dışındaki sigorta şirketlerinden davacıya ait aracın özellikleri bildirilerek sorulması suretiyle belirlenerek arasındaki orana göre hasardan proporsiyon indirimi yapılarak sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm kurulması isabetli değildir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 1.4.2013 gününde oybirliğiyle karar verildi.
