@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2013/807 E. , 2013/5988 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava, hakim olan davalının haksız fiili nedeniyle uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece, hakim aleyhine açılan tazminat davalarında, Yargıtay ilgili hukuk dairesinin görevli olduğundan bahisle görevsizlik kararı verilmiş, kararın davacı tarafından temyiz edilmesi üzerine hüküm, dairenin 22.11.2012 tarih ve 2012/14785 Esas, 2012/17671 Karar sayılı kararı ile onanmış, karar düzeltme isteminde bulunulmaması üzerine görevsizlik kararı kesinleşmiş, dosyanın ilgili hukuk dairesine gönderilmesi istemine dair davacı dilekçesi üzerine dosya, ilk derece mahkemesi sıfatı ile inceleme yapılmak üzere daireye gönderilmiş, buna rağmen, dosyanın temyiz esasına kaydı yapılmıştır. Şu halde, karar düzeltme istemi ile daireye gönderilmeyen dosyanın, dairece, maddi hata sonucu temyiz esasına kaydedildiği anlaşılmakla, gereği düşünüldü.
+KARAR: Hakimlerin bir soruşturma, kovuşturma veya davayla ilgili olarak yaptıkları işlem, yürüttükleri faaliyet veya verdikleri her türlü kararlar nedeniyle açılan tazminat davalarında, esas dava bakmakla görevli ilgili Yargıtay dairesi görevlidir. Somut olayda, davalı hakim Sami Uçar'ın eylemi gözetildiğinde dairemiz ilk derece mahkemesi sıfatıyla görevli olduğundan, dosyanın temyiz esasının kapatılmasına, ilk derece mahkemesi sıfatı ile inceleme yapılmak üzere dosyanın ilk derece esasına kaydedilmesine 01/04/2013 gününde oybirliğiyle karar verildi.
