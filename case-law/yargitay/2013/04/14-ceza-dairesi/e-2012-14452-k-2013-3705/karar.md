@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/14452 E. , 2013/3705 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkân sağlama suçundan sanık ...'nin yapılan yargılaması sonunda; atılı suçtan beraatine dair Antalya 1. Sulh Ceza Mahkemesinden verilen 31.01.2011 gün ve 2010/644 Esas, 2011/86 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Kumar oynatıldığı ihbarı üzerine sanığın işlettiği kahvehaneye giden polis memurları tarafından, yapılan kontrol sonucu düzenlenen 19.04.2010 tarihli tutanakta belirtilen ve oyunda kullanılan üzerinde rakam ve 5 milyon ibareleri bulunan markaların bulunması, sanığın kaçamaklı ikrarı ve tüm dosya kapsamı birlikte değerlendirildiğinde, sanığın sübut bulan eyleminden mahkûmiyeti yerine, beraatine karar verilmesi,
+Adli emanetin 2010/3440 sırasında kayıtlı oyun kağıtı ve oyun pulları hakkında TCK. nın 54. maddesi uyarınca bir karar verilmemesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi gereğince BOZULMASINA, 01.04.2013 tarihinde oybirliğiyle karar verildi.
