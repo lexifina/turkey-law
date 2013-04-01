@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/6287 E. , 2013/5295 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kredi kartının kötüye kullanılması
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK'nun 230/1-a maddesi gereğince gerekçeli kararda Cumhuriyet savcısının iddiası gösterilmemiş ise de; 6217 sayılı Yasanın 26. maddesiyle 5320 sayılı Yasaya eklenen geçici 3. madde hükmü karşısında Cumhuriyet savcısının mütalaasına yer verilmemesi sonuca etkili görülmemiş, suça konu kredi kartının değişik iş yerlerinde kullanılması sebebiyle zincirleme suç hükümlerinin uygulanmaması isabetsizliği aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında temel ceza belirlendikten sonra, tespit edilen gün para cezası üzerinden TCK'nun 62. maddesi gereğince indirim yapıldıktan sonra aynı Yasanın 52/2. maddesi gereğince, sanığın sosyal ve ekonomik durumuna göre belirlenen bir gün karşılığı 20 TL üzerinden belirlenmek suretiyle sonuç olarak hapis cezasının yanısıra 80 TL adli para cezası uygulanması gerekirken, yazılı şekilde uygulama yapılarak fazla adli para cezası tayini suretiyle 5237 sayılı TCK'nun 61/8. maddesine aykırı davranılması,
+Yasaya aykırı, ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı Yasanın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; sanığa 5237 sayılı TCK'nun 245/1. maddesi hükmü uyarınca tayin olunan 3 yıl hapis cezası yanında hükmolunan 5 gün adli para cezasının aynı Yasanın 62. maddesi gereğince 4 güne indirilmesi, mahkemenin takdire ilişkin uygulaması da nazara alınarak belirlenen tam gün sayısının 52. maddesi uyarınca 20 TL'den paraya çevrilerek sonuç adli para cezasının "80 TL'ye" indirilmesi suretiyle eleştiriler dışında sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01.04.2013 gününde oybirliği ile karar verildi.
