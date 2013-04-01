@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/8617 E. , 2013/5283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Adli sicil kaydına göre tekerrüre esas sabıkası bulunan sanık ... hakkında TCK'nun 58. maddesinin uygulanmamasındaki isabetsizlik aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık ... ile sanıklar ... ve ... müdafilerinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Yargıtay Ceza Genel Kurulu'nun 08.06.2010 gün ve 98/143 sayılı ve Dairemizin benzer birçok kararında açıklandığı üzere, 5237 sayılı TCK'nun 43. maddesinin uygulanabilmesi için "bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi" gerektiği, suç tarihinde sanıkların içerisinde bulunduğu araçta yapılan aramada, sahte olan araç trafik ve tescil belgesi ile plakaların aynı anda ele geçirildiği gibi dosya kapsamına göre de bu belgelerin farklı zamanlarda düzenlendiğine dair kesin delil bulunmadığı anlaşıldığından sanıklar hakkında zincirleme suç hükümlerinin uygulanamayacağı, eylemin kül halinde 5237 sayılı Yasanın 204/1. maddesinde öngörülen resmi belgede sahtecilik suçunu oluşturacağı ancak, birden çok sahte belgenin düzenlenmesi/kullanılması olgusunun 5237 sayılı TCK'nun 61. maddesi uyarınca temel cezanın belirlenmesi sırasında nazara alınabileceği gözetilmeden, yazılı şekilde, suçun zincirleme şekilde işlendiğinin kabulü ile temel cezanın TCK'nun 43. maddesi uyarınca artırılması suretiyle fazla ceza tayini,
+Yasaya aykırı, sanık ... ile sanıklar ... ve ... müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, ceza miktarı itibariyle kazanılmış hakların saklı tutulmasına, 01.04.2013 gününde oybirliğiyle karar verildi.
