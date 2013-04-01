@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/7683 E. , 2013/6381 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... . Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 29.09.2011 tarih ve 2010/198-2011/170 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin ağaç ve ağaçtan mamül ürünler üretip sattığını, '...-...' ile biten tanınmış markaların sahibi olduğunu, davalının, bu marka ile karıştırma ihtimali bulunacak derecede benzer nitelikteki “... ... Kapı gibi pencere+Şekil” ibaresini marka olarak tescil ettirmek üzere davalı ...’ye başvuruda bulunduğunu, itirazlarının ... tarafından reddedildiğini, markaların ve kapsamlarındaki malların benzer olduğunu ileri sürerek 2010-M-2466 sayılı ... kararının aynı ve benzer mallar yönünden iptalini, tescili halinde markanın aynı ve benzer mallar yönünden hükümsüzlüğünü ve sicilden terkinini talep ve dava etmiştir.
+Davalı ... vekili, davalı başvuru ile davacı markaları arasında benzerlik bulunmadığını, karıştırılma ihtimalinden söz edilemeyeceğini savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davacı markalarından biri veya bir kaçı yönünden yoğun kullanım ve tanıtım ile sağlanmış bir yüksek tanınmışlığın olmadığı, davacı markaları ile başvurunun karıştırılma ihtimali bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,15 TL temyiz ilam harcının temyiz edenden alınmasına, 01.04.2013 tarihinde oybirliğiyle karar verildi.
