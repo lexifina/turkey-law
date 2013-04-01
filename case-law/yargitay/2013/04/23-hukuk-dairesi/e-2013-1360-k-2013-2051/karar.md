@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2013/1360 E. , 2013/2051 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, sıra cetvelinde bedeli paylaşıma konu taşınmaz üzerinde müvekkilinin serbest dereceli .... derecedeki ipoteğinin bulunmasına rağmen tapu sicil müdürlüğünde resmi evrakta sahtecilik yapıldığından bahisle müvekkilinin serbest derece hakkı iptal edilerek müvekkilinin .... dereceye çıkmasının engellendiğini, bu olayla ilgili olarak görevli memurlar hakkında açılan ceza davasının derdest olduğunu, müvekkilinin ipoteğinden sonra davalı lehine .... derecede davalı lehine ipotek tesis edildiğinden sıra cetvelinde davalıya birinci sırada yer verilerek müvekkiline pay ayrılmadığını, oysa davalının alacağının bulunmadığını ileri sürerek, düzenlenecek sıra cetvelinde birinci sırada müvekkiline ödeme yapılmasına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, takip borçlusunun müvekkili bankadan almış olduğu kredinin teminatını oluşturmak üzere taşınmaz üzerine birinci sırada ipotek konulduğunu, sıra cetvelinin doğru olduğunu savunarak, davanın reddine karar verilmesini istemiştir.
+Mahkemece, iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre; ... müdürlüğünce yapılan işlemin doğru olduğu, davacının tapu sicil müdürlüğündeki usulsüz işlemlerle ilgili iddiası hususunda davalının bir kusurunun olmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+...) Dava, sıra cetveline itiraz istemine ilişkindir. Davacının tapu sicil müdürlüğünde müvekkili lehine konulmuş ipotek kaydında sahtecilik yapıldığı iddiasıyla ilgili olarak iki görevli hakkında resmi evrakta sahtecilik ve görevi kötüye kullanma suçlarından ... Ağır Ceza Mahkemesi’nin 2011/73 esas sayılı dosyasında yapılan yargılama sonucunda verilecek kararın işbu davanın sonucunu etkileyebileceği gözetilerek, o davanın sonucunun beklenmesi gerekirken, yazılı şekilde karar verilmiş olması doğru olmamıştır.
+...) Bozma nedenine göre, davacı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA, (...) numaralı bentte açıklanan nedenlerle, diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere 01.04.2013 tarihinde oybirliğiyle karar verildi.
