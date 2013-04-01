@@ -1,0 +1,14 @@
+9. Ceza Dairesi 2011/9932 E. , 2013/4902 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, silahlı terör örgütünün propagandasını yapma
+Hüküm : 1- TCK'nın 314/3 ve 220/6. maddeleri yollaması ile 314/2, 62, 53/1-2-3, 63, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet
+2- 3713 sayılı Kanunun 7/2, 62, 53/1-2-3. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığına suç tarihi olarak 13.06.2010 yazılmaması mahallinde giderilebilir eksiklik olarak görülmüştür.
+Sanıklar ... ve ...'ın haklarında verilen beraat hükümlerinin temyiz edilmediği belirlenerek yapılan incelemede;
+Tayin olunan cezaların süresi itibariyle şartları oluşmadığından sanık müdafiinin duruşmalı inceleme isteminin CMUK'nın 318. maddesi uyarınca REDDİNE,
+1- UYAP ortamında yapılan kontrolde sanık hakkında 15.07.2010 tarihinde işlemiş olduğu silahlı terör örgütünün propagandasını yapma ve silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçlarından Adana Cumhuriyet Başsavcılığının (CMK 250. Maddesi ile Görevli) 02.09.2010 tarih ve 2010/349 nolu iddianamesi ile dava açıldığı, anılan davanın Adana 6. Ağır Ceza Mahkemesinin 2010/244, 2011/208 sayılı dosyası üzerinden yürütüldüğü ve Dairemizin 12.04.2012 tarih, 2012/1579-4731 karar sayılı ilamı ile temyiz incelemesinden geçerek mahkumiyet hükümlerinin onandığı, sanığın temyiz incelememize konu suçları 13.06.2010 tarihinde işlediği ve Adana Cumhuriyet Başsavcılığının (CMK 250. Maddesi ile Görevli) 07.09.2010 tarih ve 2010/357 nolu iddianamesi ile dava açıldığı, bu suçlardan dolayı Adana 6. Ağır Ceza Mahkemesine açılan 2010/349 nolu iddianamenin düzenlenme tarihinden önce bir dava açılarak hukuki kesinti meydana getirilmemiş olduğunun tespiti karşısında; örgüte üye olmamakla birlikte örgüt adına suç işlediği için örgüte üye olmak suçundan cezalandırılan sanığın, örgüt üyeliği suçunun temadi eden suçlardan olması da nazara alındığında incelemeye konu davanın CMK'nın 223/7. maddesi gereğince reddine karar verilmesi gerektiği gözetilmeden, yargılamaya devamla yazılı şekilde hüküm kurulması,
+2- Silahlı terör örgütünün propagandasını yapma suçundan açılan dava nedeniyle sanığın mukayese amaçlı yeni fotoğraf ve görüntüler elde edilerek bunların olaya ait kamera görüntüleri ile birlikte Tübitak veya TRT gibi uzman kuruluşlara mensup bilirkişilere fotoğraf ve görüntü analizleri yaptırılarak, görüntülerdeki şahsın sanık olup olmadığının tespit ettirilmesinden sonra hukuki durumunun tayin ve takdiri gerekirken, eksik soruşturma ile yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı BOZULMASINA, 01.04.2013 tarihinde oybirliğiyle karar verildi.
