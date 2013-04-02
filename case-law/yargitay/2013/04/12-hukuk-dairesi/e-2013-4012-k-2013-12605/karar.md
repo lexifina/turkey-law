@@ -1,0 +1,17 @@
+12. Hukuk Dairesi 2013/4012 E. , 2013/12605 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Nazilli İcra Hukuk Mahkemesi
+TARİHİ : 06/12/2012
+NUMARASI : 2012/279-2012/273
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK'nun 83. maddesi uyarınca maaş ve ücretlerin borçlu ve ailesinin geçinmesi için icra müdürünce lüzumlu olarak takdir edilen miktar indirildikten sonra kalan kısmın haczi mümkün olup, haczedilecek bu miktar maaş veya ücretin 1/4'ünden az olamaz.
+02.11.2011 tarihinde Resmi Gazetede yayımlanan 666 Sayılı Kanun Hükmünde Kararname ile 375 Sayılı Kanun Hükmünde Kararnameye ek 9. madde eklenmiştir. Bu maddeye göre 161 nolu Devlet Memurları Kanunu genel tebliğinde de belirtildiği üzere, 375 Sayılı Kanun Hükmünde Kararnamenin ek 3. maddesine göre yapılan ek ödeme ile mevzuatı uyarınca yapılmakta olan tüm kurumsal ek ödemeler, ikramiye ödemeleri ve fazla çalışma ücreti gibi çeşitli adlar altında yapılan ilave ödemeler kaldırılmış ve yerine tek bir ödeme getirilmiştir. Yine 161 nolu tebliğde belirtildiği üzere 375 Sayılı KHK'nin ek 9. maddesinin 1. fıkrasına göre bu fıkrada sayılan personele, 15.01.2012 tarihinden itibaren yapılacak ek ödeme en yüksek Devlet memuru aylığının (9500 gösterge rakamı ile memur aylık katsayısının çarpımı sonucu bulunacak tutara) 375 Sayılı KHK ekli (1) Sayılı cetvelde yer alan kadro, görev ve pozisyon oranlarına karşılık gelen oranların uygulanması sureti ile hesaplanacaktır.
+Aynı maddenin 2. fıkrasında ise ek ödemeye hak kazanılmasında ve bu ödemenin yapılmasında aylıklara ilişkin hükümlerin uygulanacağı açıkça düzenlenmiş olup, bu ödemenin hesap şeklinin, ilgili mevzuatları uyarınca ödenmekte olan zam, tazminat, ödenek, döner sermaye ödenmesi, ikramiye, ücret ve her ne ad altında olursa olsun yapılan benzeri ödemelerin hesabında dikkate alınacağı düzenlenmiştir.
+375 Sayılı KHK ek 9. maddesinin 1. fıkrasına göre bu düzenleme, maddede belirtilen personele yapılan toplam ödeme tutarı dikkate alınarak aynı veya benzer kadro ve görevlerde bulunanlar arasında ücret dengesi sağlamak amacında olup yukarıda belirtilen hesap şekline göre personele ek ödeme yapılması hükme bağlanmıştır.
+Yukarıda yapılan yasal düzenlemeden de anlaşılacağı üzere ek ödeme, maaştan ayrı olarak yapılmakla birlikte, maaştan sayılan, ödenmesi süregelen, herhangi bir koşulun gerçekleşmesine bağlı bulunmayan, personel arası maaş ve ücret dengesizliğini gidermek amacı ile kanunda belirtilen hesaplama şekline göre tespit edilip her ay yapılan ödemelerdir. Bu nedenle tazminatının haczi mümkün olmayıp maaş gibi İİK'nun 83. maddesi çekçevesinde kısmen haczedilebilir.
+Somut olayda Sağlık Bakanlığı'na bağlı ......nde görev yapan borçlunun 08.11.2012 tarihinde maaşının
+1/4'üne ve aldığı ek ödemenin ise tamamına haciz konduğu, borçlunun bu işlemi şikayet konusu yaptığı görülmektedir.
+O halde mahkemece yukarıda yazılan ilke ve kurallar uyarınca şikayetin kabulüne karar verilmesi gerekirken yazılı gerekçe ile reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02/04/2013 gününde oybirliğiyle karar verildi.
