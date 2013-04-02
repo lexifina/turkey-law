@@ -1,0 +1,13 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/3949 E. , 2013/5930 K.
+
+"İçtihat Metni"
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, ihtiyaç nedeniyle kiralananın tahliyesine ilişkindir.
+Davacı dava dilekçesinde mesken vasfındaki taşınmazı 03.07.2012 tarihinde satın aldığını, yevmiye sayılı ihtarnamesiyle, kira bedellerinin tarafına ödenmesini ve kira dönemi sonu olan 31.08.2012 tarihinde sözleşmenin yenilenmeyeceğini davalıya bildirdiğini belirterek annesinin konut ihtiyacı nedeniyle tahliye talebinde bulunmuştur. Davalı vekili, davanın süresinde açılmadığını ve samimi ihtiyaç iddiasının bulunmadığını savunmuş ve davanın reddini talep etmiştir. Mahkemece davanın reddine karar verilmiştir.
+Konut ya da çatılı işyeri niteliğindeki bir taşınmazı iktisap eden kimse dilerse eski malik ile kiracı arasında yapılmış sözleşmeye dayanarak sözleşmenin sonunda bir ay içinde, dilerse TBK.’nun 351. maddesi uyarınca edinme günü de dahil olmak üzere edinme tarihinden başlayarak bir ay içinde durumu kiracıya yazılı olarak bildirmek koşuluyla edinme tarihinden itibaren altı ay sonra ihtiyaç nedeniyle tahliye davası açabilir. Davanın altı ayın sonunda hemen açılması şart olmayıp sözleşme sonuna kadar açılması mümkündür. Ancak edinmeyi izleyen bir ay içerisinde bildirimin tebliği zorunlu olup bunun sonradan giderilmesi mümkün değildir. Açılacak davada tahliyeye karar verilebilmesi için ihtiyacın varlığının kanıtlanması gerekir.
+Olayımıza gelince; davalının kiracı olduğu gayrimenkulün davacı tarafından 03.07.2012 tarihinde satın alındığı, davalıya Karşıyaka 6. Noterliğinin 24.07.2012 tarih ve 12167 yevmiye sayılı ihtarnamesiyle kiralananı satın aldığını ve mevcut kira sözleşmesinin 31.08.2012 tarihinde sona erdiğini ve sözleşmeyi yenilemeyeceğini bildirdiği anlaşılmıştır. Davacı eski malik ile yapılan 31.08.2012 bitiş tarihli sözleşmeye dayanarak 28.9.2012 tarihinde davasını açmıştır. Eski malik ile yapılan 01.09.2009 başlangıç tarihli, 1 yıl süreli sözleşmeye göre dava süresinde olduğundan işin esasının incelenerek taraf delilleri de toplanıp sonucuna göre bir karar vermek gerekirken, davanın yazılı şekilde reddine karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 02.04.2013 tarihinde oybirliğiyle karar verildi.
