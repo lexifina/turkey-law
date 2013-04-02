@@ -1,0 +1,19 @@
+(Kapatılan)15. Ceza Dairesi 2011/21793 E. , 2013/6040 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda; sanığın değişik tarihlerde sevk ve idaresindeki araçla müştekilerin yanına yaklaşarak parasız kaldığını, zor durumda olduğunu, aracındaki sony marka kamerayı göstererek 1.000 TL değerinde olduğunu, ancak içinde bulunduğu durum nedeniyle cüzi fiyata verebileceğini söyleyerek şikayetçileri ikna ettiği ve kamera görünümlü plastik aletleri 100 ve 110 TL'ye sattığı sabit olmakla dolandırıcılık suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Adli sicil kaydına göre tekerrüre esas ilamı bulunan sanık hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmaması aleyhe temyiz olmadığından; ayrıca sanık hakkında 5237 sayılı TCK'nın 53/1 maddesi uyarınca belirli hakları kullanmaktan yoksun bırakılmasına karar verilmemiş ise de, hapis cezasının kanuni sonucu olması nedeniyle infaz aşamasında gözetilmesi mümkün görüldüğünden bozma nedeni yapılmamıştır.
+1-Sanığın katılan ...'a yönelik eylemi açısından kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanık hakkında belirlenen 5 gün adli para cezasından, TCK'nın 168/1.maddesi uyarınca 2/3 oranında indirim yapılırken "1 gün" yerine "3 gün" adli para cezası ve buna bağlı olarak da aynı yasanın 62.maddesi uyarınca 1/6 oranında indirim yapılırken adli para cezası bir günün altına düşemeyeceğinden yine "1 gün" yerine "2 gün" adli para cezasına hükmedilmesi suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. un 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan,hüküm fıkrasından adli para cezasına ilişkin sırasıyla "3 gün", "2 gün" ve "40 YTL" (2 gün X 20 TL = 40 YTL) adli para cezası terimlerinin tamamen çıkartılaak yerine, sırasıyla "1 gün" yine "1 gün" ve (1 gün X 20 TL = 20 TL) "20 TL" adli para cezası ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2-Sanığın şikayetçi ...'e yönelik eylemi açısından kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 02.04.2013 gününde oybirliğiyle karar verildi.
