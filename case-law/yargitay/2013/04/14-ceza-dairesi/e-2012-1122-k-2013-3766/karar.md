@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/1122 E. , 2013/3766 K.
+
+"İçtihat Metni"Mala zarar verme suçundan sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Akhisar 2. Asliye Ceza Mahkemesinden verilen 18.03.2010 gün ve 2009/648 Esas, 2010/155 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, Yargıtay Kanununun 14. maddesine ve Yargıtay Büyük Genel Kurulunun 21.01.2013 gün ve 2013/1 sayılı Kararına göre temyiz incelemesini yapma görevi Yüksek 15. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.04.2013 tarihinde oybirliğiyle karar verildi.
