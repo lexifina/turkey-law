@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/3800 E. , 2013/6536 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... . Asliye Hukuk Mahkemesi’nce verilen 17.11.2011 tarih ve 2010/266-2011/600 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkillerinin murisinin davalı ... şirketine ait Ferdi Kaza Sigortasıyla sigortalı olduğunu, davalı ... şirketi tarafından poliçede belirttilen tazminatın müvekkillerine ödenmediğini ileri sürerek, 110.000,00 TL'nin yasal faiziyle tahsilini talep ve dava etmiştir.
+Davalı vekili, sigortalı murisin alkol sonucu meydana gelen trafik kazasında vefat ettiğini, poliçe genel şartları gereğince alkol alımı sonucu meydana gelen ölümlerin teminat dışı olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, kazanın sigortalının münhasıran alkol kullanmasından kaynaklanmadığı bu bağlamda Genel Şartların 4/d bendi uyarınca, rizikonun kaza niteliğinde olduğu ve aşikar sarhoşluğa ilişkin hükümlerin uygulama alanı bulamayacağı, sigortalının ehliyetine el konulması halinin ve alkol varlığının ağır tehlikeye vücut vermeyeceği, ağır bir tehlikeye vücut vermesi yönündeki iddiaların sigortacı tarafından kanıtlanamadığı gerekçesiyle, davanın kabulü ile 110.000,00 TL'nin yasal faiziyle tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 5.879,10 TL temyiz ilam harcının temyiz edenden alınmasına, 02.04.2013 tarihinde oybirliğiyle karar verildi.
