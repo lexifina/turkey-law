@@ -1,0 +1,19 @@
+14. Hukuk Dairesi 2013/3218 E. , 2013/5062 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 24.02.2006 gününde verilen dilekçe ile tapu iptali ve yayla olarak sınırlandırma istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 26.05.2006 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Dava, çekişmeli taşınmaz evveliyatının yayla olduğu, zilyetlikle kazanılmasının söz konusu edilemeyeceği iddiasıyla tapu iptali ve özel siciline işlenmesi istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz edilmiştir.
+Dava ehliyeti davada taraf olma ehliyetidir. 6100 sayılı HMK’nun 50. maddesinde medeni haklardan yararlanma ehliyetine sahip olanların, davada taraf ehliyetine de sahip olacağı hüküm altına alınmıştır. Yasa hükmünde belirtildiği üzere taraf ehliyeti, medeni hukuktaki hak ehliyetinin usul hukukunda büründüğü şekildir. Maddede gerçek ve tüzel kişi ayırımı yapılmaksızın, medeni haklardan yararlanma ehliyetine sahip olanların davada taraf ehliyetine de sahip olacağı belirtilmiştir.
+6100 sayılı HMK’nun “Tarafta iradî değişiklik” başlıklı 124. maddesi gereğince;
+Bir davada taraf değişikliği, ancak karşı tarafın açık rızası ile mümkündür.
+Ancak, maddi bir hatadan kaynaklanan veya dürüstlük kuralına aykırı olmayan taraf değişikliği talebi, karşı tarafın rızası aranmaksızın hâkim tarafından kabul edilir.
+Dava dilekçesinde tarafın yanlış veya eksik gösterilmesi kabul edilebilir bir yanılgıya dayanıyorsa, hâkim karşı tarafın rızasını aramaksızın taraf değişikliği talebini kabul edebilir.
+
+Türk Medeni Kanununun 28. maddesinde ise; gerçek kişinin ölümüyle medeni haklardan yararlanma ehliyeti ve buna bağlı olarak da taraf ehliyetinin sona ereceği belirtilmiştir. Dava tarihinden önce ölüm nedeniyle şahsiyeti son bulan kişi taraf ehliyetini yitireceğinden aleyhine dava açılamaz ise de; yukarıda belirtildiği üzere maddi hatadan dolayı muhatabın yanlış gösterilmesi, davacının tüm özeni göstermesine rağmen dava açacağı kişiyi doğru tespit edememesi, kısa süre önce kendisiyle işlem yapılmış ya da sadece vekiliyle muhatap olunmuş bir işlemden sonra muhatabın ölmesi durumlarında yanlış taraf gösterilmesi dürüstlük kuralına aykırı değilse ortaya çıkan dava ilişkisi sebebiyle daha üstün bir yarar dikkate alınarak yargılamaya gerçek tarafla devam edilmelidir.
+Bu durumda mahkemece, ölen kişinin veraset belgesi ile belirlenen tüm mirasçılarına dava dilekçesi tebliğ edilerek taraf teşkili sağlanmak suretiyle davanın esasına girilmesi gerekir.
+Somut olayda; davacı Hazine davayı tapuda malik gözüken ... aleyhine açmıştır. Davalı ... veraset ilamına göre dava tarihinden önce 16.03.2000 tarihinde vefat etmiş olmasına rağmen mirasçıları tarafından taşınmazın tapu kaydında intikali yaptırılmamıştır. TMK’nun 28. maddesinde gerçek kişinin ölümü ile medeni haklardan yararlanma ehliyeti ve buna bağlı olarak da taraf ehliyetinin sona ereceği düzenlenmiş olduğuna göre, dava tarihinden önce ölümü nedeni ile şahsiyeti son bulan davalının taraf ehliyetini yitireceğinden aleyhine dava açılamaz ise de bu dava davacı Hazine tarafından intikal yapılmayan tapu kaydı esas alınarak açılmış olduğundan mahkemece davalı ...'un veraset belgesine göre belirlenen tüm mirasçıları davaya dahil edilerek taraf teşkili sağlandıktan sonra davanın esasına girilerek sonucuna göre bir karar verilmesi gerektiğinden hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma sebebine göre diğer hususların şimdilik incelenmesine yer olmadığına, 02.04.2013 tarihinde oybirliği ile karar verildi.
