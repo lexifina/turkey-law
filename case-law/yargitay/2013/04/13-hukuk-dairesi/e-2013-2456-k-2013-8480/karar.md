@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2013/2456 E. , 2013/8480 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı; davalı bankadan 75.000 TL tutarında konut kredisi kullandığını, 09.10.2009 tarihinde davalı bankaca yeniden yapılandırma sırasında 2.155,50 TL para kesildiğini belirterek tahsil edilen 2.155,50 TL'nin tahsilat tarihi olan 09.10.2009 tarihinden itibaren işleyecek yasal faiziyle birlikte tahsiline karar verilmesini istemiştir.
+Davalı; davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile, davalı banka tarafından 09/10/2009 tarihinde alınan 2.155,50-TL komisyon masraf kesintisi ve erken ödeme ücretinin, ödeme tarihi olan 09/10/2009 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+1- Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2- Davacı eldeki dava ile 2.155,50 TL'nin tahsilat tarihi olan 09.10.2009 tarihinden yasal faizi ile birlikte davalıdan tahsilini istemiş ve mahkemece bu tarih esas alınmak suretiyle belirtilen miktarın davalıdan tahsiline karar verildiği anlaşılmış ise de; B.K.’nun 101.maddesi hükmü uyarınca muaccel bir borcun borçlusu, alacaklının ihtarı ile mütemerrit olur. Dava konusu olayda davacının, davalıyı dava tarihinden önce temerrüde düşüren ihtarı söz konusu olmadığı halde, mahkemece hükmedilen meblağa dava tarihten itibaren yasal faiz yürütülmesi gerekirken önceki dönem faizine hükmedilmiş olması usul ve yasaya aykırı olup bozmayı gerektirir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, usulün 438/7.maddesi gereğince hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ : Yukarıda birinci bentte belirtilen nedenlerle davalının diğer temyiz itirazlarının reddine, ikinci bentte belirtilen nedenle temyiz olunan kararın hüküm fıkrasında yer alan “……..ödeme tarihi olan 09/10/2009 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı bankadan alınarak davacıya verilmesine” cümlesinin hükümden çıkarılarak yerine aynen, “dava tarihinden işleyecek yasal faizi ile birlikte davalı bankadan alınarak davacıya verilmesine“ ibaresinin yazılmasına, hükmün düzeltilmiş bu şekli ile ONANMASINA, peşin alınan 36.80 TL temyiz harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 2.4.2013 gününde oybirliğiyle karar verildi.
