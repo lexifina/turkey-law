@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2012/14418 E. , 2013/3787 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan açılan kamu davasının düşmesine dair Seyitgazi Sulh Ceza Mahkemesinden verilen 16.07.2010 gün ve 2009/104 Esas, 2010/142 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcıları tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanığa isnat edilen TCK.nın 234/1. maddesindeki suçun şikâyete tâbi olmadığı, mağdurenin 09.06.2010 tarihli celsede şikâyetinden vazgeçmesinin, sanığın da bu vazgeçmeyi kabul etmesinin uzlaşmanın hukuki sonuçlarını doğurmayacağı gözetilmeden, sanık hakkında açılan kamu davasının usulünce uzlaştırma işlemi yapılmaksızın CMK.nın 254 ve 223/8. maddeleri uyarınca düşmesine karar verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcılarının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, Hakimler ve Savcılar Yüksek Kurulunun 15.06.2012 gün ve 347 sayılı kararı ile Seyitgazi adli teşkilatı kapatıldığından, dosyanın Eskişehir 4. Sulh Ceza Mahkemesine TEVDİİNE, 02.04.2013 tarihinde oybirliğiyle karar verildi.
