@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/15607 E. , 2013/8276 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık müdafinin 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 310. maddesi gereğince bir haftalık süre içinde temyiz kanun yoluna başvurabileceği, 15.11.2010 (yarım gün), 16.11.2010, 17.11.2010, 18.11.2010 ve 19.11.2010 günlerinin Kurban Bayramı nedeniyle resmi tatil; 20.11.2010 ve 21.10.2010 günlerinin hafta sonu tatili olduğu dikkate alındığında, 10.11.2010 tarihinde tefhim olunan hükme karşı 22.11.2010 hakim havaleli dilekçeyle yapılan temyiz isteminin süresinde olduğu anlaşılmakla, tebliğnamedeki süresinde olmadığı düşüncesiyle sanık müdafinin temyiz isteminin reddine karar verilmesi gerektiğine dair görüşe iştirak edilmemiştir.
+Yapılan yargılama sonunda, yüklenen suç açısından sanığın taksirinin bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin eksik incelemeye dayalı olarak karar verildiğine ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+Hakkında beraat hükmü kurulan ve kendisini vekil ile temsil ettiren sanık yararına, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13/5. maddesi gereğince, 500,00 TL maktu vekalet ücreti hükmedilmesi gerekirken, yazılı şekilde eksik vekalet ücreti tayini,
+Kanuna aykırı olup, sanık müdafii ve katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 2. paragrafında yer alan “231” ibaresinin hükümden çıkartılarak, yerine “500,00” ibaresinin yazılması ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.04.2013 tarihinde oybirliğiyle karar verildi.
