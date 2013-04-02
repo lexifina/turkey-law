@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/3076 E. , 2013/3722 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanıklar ..., ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Ankara 3. Sulh Ceza Mahkemesinden verilen 05.10.2009 gün ve 2009/868 Esas, 2009/2077 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi mağdure zorunlu vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Çocuğun kaçırılması ve alıkonulması suçundan şikâyet hakkının anne ve babaya ait olduğu ve TCK.nın 234/3. maddesinde düzenelenen suçun mağduru kaçırılan yada alıkonulan çocuğun kanuni temsilcisi olduğundan ve bunların da bir temyizinin bulunmadığı anlaşılmakla mağdure zorunlu vekilinin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 02.04.2013 tarihinde oybirliğiyle karar verildi.
