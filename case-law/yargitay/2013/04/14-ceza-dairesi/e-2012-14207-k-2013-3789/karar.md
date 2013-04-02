@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/14207 E. , 2013/3789 K.
+
+"İçtihat Metni"Hayâsızca hareketlerde bulunma suçundan sanık ...'ün yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Sakarya 1. Sulh Ceza Mahkemesinden verilen 06.04.2010 gün ve 2009/1327 Esas, 2010/229 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ...'in, hakkındaki mahkûmiyet hükmünün açıklanmasının geri bırakılmasına karar verilen sanık ... ile gündüz vakti yol kenarındaki mısır tarlasında cinsel ilişkide bulunmaları şeklindeki olaya, mahallinde keşif yapılarak aleniyet unsurunun ne şekilde gerçekleştiği araştırılıp, bundan sonra karar verilmesi gerekirken eksik araştırma ile sanığın mahkûmiyetine hükmolunması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 02.04.2013 tarihinde oybirliğiyle karar verildi.
