@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/11671 E. , 2013/6638 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ...,... San.Tic.Ltd. Şti. 2-... adına Av.... aralarındaki dava hakkında ...1.Asliye Hukuk Mahkemesi tarafından İş Mahkemesi sıfatıyla verilen 07.12.2009 günlü ve 2006/714-2009/814 sayılı hükmün, davalı ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Mahkemece, İflas idaresi memuru olarak ... gıyabi hükmün tebliğ edildiği anlaşılmakla, anılan avukata ait vekâletname aslı veya onaylı örneği dosya içeriğinde bulunmadığı anlaşıldığından; anılan avukattan vekaletname ibrazı istenerek, bu konudaki işlem eksiği giderildikten sonra, vekaletname bulunmamakta ise; iflas idaresinden, iflas idare memurlarının müştereken mi münferiden mi temsile yetkili oldukları sorularak verilecek cevaba göre cevabi yazı dosyaya eklendikten ve tebliğ işlemleri tamamlandıktan sonra gönderilmek üzere,dosyanın mahalline GERİ ÇEVRİLMESİNE, 02. 04 .2013 gününde oybirliğiyle karar verildi
