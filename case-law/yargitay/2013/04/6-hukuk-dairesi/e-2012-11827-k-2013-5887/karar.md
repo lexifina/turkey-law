@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/11827 E. , 2013/5887 K.
+
+"İçtihat Metni"MAHKEMESİ :Aile Mahkemesi
+DAVA TÜRÜ : Eşya alacağı
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı eşya alacağı davasına dair karar, davacı ve davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacının temyizi üzerine davalı vekili 17/07/2012 havale tarihli dilekçesinde, davacının temyiz itirazlarının reddi ile yerel mahkeme hükmünün davalı lehine bozulmasını istemiştir. Davalı vekilinin bu isteğinin katılma yolu ile temyiz dilekçesi olarak kabulünün zorunlu olup, katılma yolu ile kararı temyiz eden davalıdan temyiz harcı alındığına ve temyiz dilekçesinin hangi tarihte temyiz defterine kaydedildiğine ilişkin bir belge ve kayda dosya içinde rastlanamamıştır. Temyiz harcı yatırılmış ise harç tahsil makbuzunun evraka eklenmesi ve temyiz dilekçesi temyiz defterine kaydedilmiş ise kayıt tarihinin tespit edilmesi, temyiz defterine kayıt tarihi itibariyle temyizin süresinde yapılıp yapılmadığının belirlenmesi, temyiz kayıt tarihi itibariyle temyiz süresinde yapılmış, ancak temyiz harcı yatırılmamış ise davacıya muhtıra gönderilerek temyiz harcının ve giderlerinin tamamlattırılması ve ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 02.04.2013 tarihinde oybirliğiyle karar verildi.
