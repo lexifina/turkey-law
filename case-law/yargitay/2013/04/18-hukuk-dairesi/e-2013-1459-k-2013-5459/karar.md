@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/1459 E. , 2013/5459 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, davalı derneğin 24.04.2011 tarihli olağan genel kurul toplantısının iptali istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davalı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalı vekili Av.... ile aleyhine temyiz olunan davacı asiller ..., ..., ..., ... ile vekilleri Av.... ve Av.... geldiler. Gelen asiller ve vekillerin sözlü açıklamaları dinlendikten sonra dosya incelenmek üzere tetkik hakimine verildi. Dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere, davalı dernek tüzüğünün 17.maddesinde; genel kurulca belirlenecek yıllık aidat miktarı, her yılın ilk altı ayı içinde defeaten ödeneceğinin açıkça belirtilmiş olmasına, derneğin merkez ve şubelerine aidat ve sair borcu olan üyelere ödeme yapmaları için bir ay süreli mektup yazılacağının, verilen süre içinde borçlarını ödemeyen üyeler hakkında tüzük hükümlerinin uygulanacağının düzenlenmesine, davalı dernek yönetiminin aidat ve sair borcu olan üyelere borçlarını ödemeleri için bir istemde bulunduğuna dair dava dosyasında bilgi ve belgenin bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usule ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil edilen davacılar yararına takdir edilen 990,00 TL vekalet ücretinin davalıdan alınarak davacı taraflara verilmesine, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 02.04.2013 gününde oybirliğiyle karar verildi.
