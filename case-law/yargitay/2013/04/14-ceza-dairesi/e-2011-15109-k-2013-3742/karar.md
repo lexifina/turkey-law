@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/15109 E. , 2013/3742 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...’ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Kahramanmaraş 2. Asliye Ceza Mahkemesinden verilen 27.12.2007 gün ve 2007/346 Esas, 2007/998 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... müdafii ve sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delilllere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Dosya içeriğine göre, sanık ... savunmasında müsaderesine karar verilen aracın babasına ait olduğunu belirtmesi, 21.02.2007 tarihli tutanağa göre de araç sahibi olarak sanığın babasına aracın yediemin olarak teslim edildiği anlaşılmakla, müsaderesine karara verilen aracın sanığın babası adına tescilli olup olmadığı, ayrıca söz konusu aracın babasının bilgisi dışında kullanıp kullanılmadığı tesbit edilmeden eksik araştırma ile müsadere kararı verilmesi,
+Kanuna aykırı, sanık ... müdafii ve sanık ...’in temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 02.04.2013 tarihinde oybirliğiyle karar verildi.
