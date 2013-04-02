@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2012/7742 E. , 2013/6088 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... vd. vekili Avukat ... tarafından, davalılar ....vdl. aleyhine 25/06/2008 gününde verilen dilekçe ile tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın reddine dair verilen 13/12/2011 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar vekili duruşmasız olarak incelenmesi de davalılar vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 02/04/2012 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat ...ile temyiz eden davalılar vekili Avukat ..... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalılar yararına takdir olunan 990,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının 24,30 TL'sinin davacılara, 24,30 TL'sinin de temyiz eden davalılara yükletilmesine, peşin alınan harçların bundan mahsubuna 02/04/2013 gününde oybirliğiyle karar verildi.
