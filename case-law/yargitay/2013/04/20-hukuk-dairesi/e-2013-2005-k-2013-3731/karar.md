@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2013/2005 E. , 2013/3731 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, Sarıvadi Köyünde 5304 sayılı Kanun ile değişik 3402 sayılı Kanun hükümlerine göre yapılan çalışmalarda, orman niteliğindeki taşınmazların sınırlandırılıp Hazine adına tesbit tutanağı düzenlenerek 30 günlük kısmî ilâna çıkartıldığını, ekli haritada gösterilen alanın da orman sayılan yerlerden olduğu halde, orman alanı dışında bırakıldığını ileri sürerek bu alanın orman sınırları içine alınarak orman niteliği ile Hazine adına tapuya tescilini istemiş, davaya konu yer hakkında 232 ada 1, 2 ve 3 parsel numarası verilerek ve kadastro mahkemesinde orman kadastrosuna itiraz davasına konu olduklarından söz edilerek malik hanesi açık bırakılıp kadastro tespit tutanağı düzenlenerek 3402 sayılı Kanunun 5. maddesi gereğince mahkemeye gönderilmiş, zilyetleri davaya dahil edilerek davaya devam edilmiş ve mahkemece açılan davanın kabulüne, dava konusu 232 ada 1 ve 2 parsel sayılı taşınmazların orman niteliğiyle Hazine adına tapuya kayıt ve tesciline, 3 parsel sayılı taşınmazın teknik bilirkişi rapor ve krokisinde (3A) ile işaretli 1045,78 m²’lik bölümünün orman niteliğiyle Hazine, (3B) ile işaretli 40558,73 m²’lik bölümünün ise, kararda gösterilen paylar oranında .... mirasçıları adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna ve kadastro tesbitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu, 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parseller orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli 3 sayılı parselin (3B) ile gösterilen bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davalılar yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 02/04/2013
+gününde oy birliği ile karar verildi.
