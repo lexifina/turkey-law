@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/16626 E. , 2013/8581 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/1-a, 52/4. maddelerigereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+24/12/2009 gecesi saat 17:15 sıralarında, kapalı havada, meskun mahal dışı, 7,7 metre genişliğinde, iki yönlü, aydınlatması olmayan, görüşü far ışığında açık yolda, içinde diğer katılanların da bulunduğu, yönetimindeki otoyla seyir halinde olan olan katılan ...' in, olay mahalli olan üç yönlü T kavşağa geldiğinde, sağındaki tali ham köy yolunda çalışmakta iken kontrolsüzce geri manevra yaparak ana yola girmek suretiyle yolunu kapatan sanığın yönetimindeki iş makinasıyla çarpışması sonucunda, dört katılanın da biri hayati tehlike geçirerek 3. derece kemik kırığı oluşacak, ikisi 4. ve 6. derece kemik kırığı oluşacak, biri ise basit tıbbi müdahale ile giderilebilecek şekilde yaralanması şeklinde gerçekleşen olayda , dosya arasındaki mahkemece hükme esas alınan ve oluşa uygun bilirkişi raporuna göre tam kusurlu olan sanık hakkında temel cezanın tayininde, katılanların yaralanma dereceleri de dikkate alınarak alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, eksik inceleme ile kusur tespit edildiğine, müştekinin adli raporlarında belirtilen derecede yaralanmadığına, ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 27/03/2013 tarihinde oy birliğiyle karar verildi.
