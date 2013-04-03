@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2013/1862 E. , 2013/2977 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “12.05.2009 tarihli oturumda davacılar vekilinin davayı takip etmediklerini beyan etmesine karşın, hazır olan davalılar ... ve ... vekili ile Hazine vekilinin davayı takip ettiklerini bildirmiş olmaları nedeniyle, hazır olmayan diğer davalılar ..., ..., ..., Ölüdeniz Belediye Başkanlığı ve ... İnş ve Sanayi Ticaret Limited Şirketi yönünden 12.05.2009 tarihi itibariyle dosyanın HUMK'nun 409/1. maddesi gereğince işlemden kaldırılmasına, hüküm tarihine kadar HUMK'nun 409/5. maddesi gereğince 3 aylık sürenin de dolmuş olması sebebi ile davanın açılmamış sayılmasına karar verilmesi ve davayı takip etmeyen davalı Belediye yönünden de HUMK'nun 409. maddesi gereğince hüküm kurulması” gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda “davayı takip etmeyen davalılar ..., ... Belediye Başkanlığı ve ... İnşaat ve Sanayii Ticaret Limited Şirketi yönünden 12.05.2009 tarihi itibarıyla HMK'nun 150/1. maddesi uyarınca dosyanın işlemden kaldırılmasına, hüküm tarihine kadar HMK'nun 150/5. maddesi gereğince üç aylık sürenin dolmuş olması nedeniyle davanın açılmamış sayılmasına” karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna, hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve Mahkemenin 27.09.2010 tarih ve 2010/282 Esas, 2010/450 sayılı kararı ile Hazine lehine vekalet ücretine hükmedildiğine ve bu husus bozma kapsamı dışında tutularak kesinleştiğine göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan, harç alınmasına yer olmadığına, 03.04.2013
+gününde oybirliği ile karar verildi.
