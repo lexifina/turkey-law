@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2011/22347 E. , 2013/6102 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Cumhuriyet Savcısının esas hakkındaki mütalaasını usulüne uygun olarak sunduğu, mütalaanın gerekçeli kararda yazılmamış olmasının sonuca etkili olmadığı anlaşıldığından tebliğnamedeki düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen temyiz itirazlarının reddine,ancak;
+... Ceza Genel Kurulunun 2006/10-11 esas. 2006/12 karar sayılı ilamında da açıklandığı üzere; esasen sadece hükmün kesinleşmesinden önceki yargılama giderlerinden sorumlu bulunan ve CMK'nun 325/3 maddesinde öngörülen “hakkaniyet” ölçütünün bir gereği olarak, sınırlı ve zorunlu bir yargılama faaliyeti olan mahkumiyet hükmünde değişiklik yargılaması sırasında yapılan yargılama giderlerinin yargılamaya neden olmayan hükümlüye yüklenemeyeceği ve bu yargılama nedeniyle katılan lehine vekalet ücretine hükmolunamayacağı, ancak yeni hükmün kesinleşmesi üzerine önceki kararın infaza esas alınacak hüküm bölümü ortadan kalkıp geçerliliği sona ereceği için, önceki hükümdeki yargılama giderleri ile vekalet ücretinin infazda doğabilecek kuşku ve duraksamaları gidermek üzere uyarlama kararında da aynen gösterilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, hükümlünün temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması
+gereken 1412 sayılı CMUK.un 321. maddesi uyarınca BOZULMASINA, ancak bu durum aynı kanunun 322. maddesi gereğince yeniden yargılamayı gerektirmediğinden hüküm fıkrasında yer alan “575 TL vekalet ücreti ile 33.89 TL yargılama giderinin tahsiline” ilişkin kısmın çıkartılarak yerine “uyarlama yargılamasında yapılan yargılama giderinin hazine üzerinde bırakılmasına ve 04.04.1997 tarihli kararla alınmasına karar verilen 65 TL vekalet ücreti ile 1,885 TL yargılama giderinin hükümlüden tahsiline” ibaresinin yazılması suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin istem gibi DÜZELTİLEREK ONANMASINA, 03.04.2013 gününde oybirliğiyle karar verildi.
