@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2012/4998 E. , 2013/2832 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemes
+SUÇ : Kasten öldürme, 6136 sayılı Yasaya aykırılık.
+HÜKÜM : 5237 sayılı TCK.nun 81, 29, 53. maddeleri uyarınca 15 yıl hapis cezası ; 6136 sayılı Yasanın 15/1, 5237 sayılı TCK.nun 62, 53. maddeleri uyarınca 5 ay hapis ve 500.TL adli para cezası ile cezalandırılmasına.
+
+TÜRK MİLLETİ ADINA
+
+1) Katılanlar ...., ... ve ...'in, sanık ... hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükümleri temyize yetkileri bulunmadığından, katılan ... ile katılanlar vekilinin bu suçtan kurulan hükme yönelik temyiz istemlerinin CMUK.nun 317.maddesi uyarınca reddine karar verilmiştir.
+2) Sanık ... hakkında maktul ...'ı kasten öldürme ve 6136 sayılı Yasaya aykırılık suçlarından kurulan mahkumiyet hükümlerinin incelemesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği ile haksız tahrikin varlığı takdir kılınmış, savunması inandırıcı gerekçeler ile kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümlerde bozma nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, suç vasfına, yasal savunma koşullarının varlığına, katılanlar ....ve ... vekili ile katılan ...in suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle;
+A) Sanık hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan mahkumiyet hükmünün tebliğnamedeki düşünce gibi (ONANMASINA),
+B) Sanık hakkında maktul ...'ı kasten öldürme suçundan kurulan mahkumiyet hükmü yönünden;
+Dosya kapsamına göre; suç tarihi 11.08.2011 olmak üzere, sanık İsmail hakkında maktul ... ve ...'e yönelik tehdit ve hakaret, suç tarihi 02.09.2011 olmak üzere maktul ... hakkında sanık İsmal'in oğlu Uğur'a yönelik tehdit ve hakaret suçları nedeniyle müracaat üzerine kolluk kuvvetlerince evrak düzenlendiğinin, yine maktul ve sanık arasında kasten yaralama, hakaret ve tehdit suçlarından Silifke Sulh Ceza Mahkemesi'nin 2011/1246 ve 2011/1328 esas sayılı dosyaları üzerinden devam eden yargılamaların bulunduğunun anlaşılması karşısında, kolluk kuvvetlerince düzenlenen evraklar sonucunda soruşturma yapılıp yapılmadığının ve kamu davası açılıp açılmadığının araştırılması ile açılmış dava bulunması durumunda; bu dosyalar ile Silifke Sulh Ceza Mahkemesi'nin 2011/1246 ve 1328 esas sayılı dosyalarının getirtilerek incelenmesi, denetime imkan verecek şekilde onaylı örneklerin dosya arasına alınması, sonucuna göre haksız tahrik yönünden sanığın hukuki durumunun değerlendirilmesi gerektiği düşünülmeden eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş olup, sanık müdafiinin, katılan ...'in ve katılanlar Velittin, Gülten, Nurşen, Gülşen ve ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün değişik gerekçeyle tebliğnamedeki düşünce gibi CMUK.nun 321.maddesi gereğince (BOZULMASINA), 03/04/2013 gününde oybirliği ile karar verildi.
