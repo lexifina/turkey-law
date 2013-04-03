@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2012/5861 E. , 2013/2816 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemes
+SUÇ : Kasten öldürme
+HÜKÜM : TCK 81/1, 29, 62.maddeleri uyarınca neticeten 12 yıl 6 ay hapis cezası ile cezalandırılmasına.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçeler ile kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin duruşmalı incelemede ve temyiz dilekçesinde eksik incelemeye, suç vasfına, yasal savunmaya, haksız tahrikin derecesine vesaireye, Cumhuriyet Savcısının haksız tahrik bulunmadığına vesaireye ilişen, katılan vekilinin eksik incelemeye, gerekçenin yetersiz olduğuna, haksız tahrik bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, adli emanetin 2011/1113 sırasında kayıtlı 1 adet plastik tapa ile 2 adet metal parçanın müsaderesi yerine dosyada delil olarak saklanmasına, yine adli emanetin 2011/1341 sırasında kayıtlı maktule ait giysilerin maktulün mirasçılarına iadesi yerine dosyada delil olarak saklanmasına karar verilmesi yasaya aykırı ise de bu hususlar yeniden yargılamayı gerektirmediğinden, CMUK.nun 322.maddesinin tanıdığı yetkiye dayanılarak; Hüküm fıkrasının ilgili bölümündeki adli emanetin 2011/1113 ve
+2011/1341 sırasında kayıtlı eşyalar hakkında karar verilen bendlerin "2011/1113 sırasında kayıtlı 1 adet plastik tapa ile 2 adet metal parçanın TCK.nun 54.maddesi gereğince müsaderesine ve 2 adet kemik parçasının maktulün mirasçılarına iadesine" ve "2011/1341 sırasında kayıtlı giysilerin maktulün mirasçılarına iadesine" şekli değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 03.04.2013 gününde oybirliği ile karar verildi.
+03/04/2013 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı Murat Küçük'ün huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... Kaplan müdafii Avukat Pınar Ana Gürışık Dağ'ın yokluğunda 04/04/2013 gününde usulen ve açık olarak anlatıldı.
