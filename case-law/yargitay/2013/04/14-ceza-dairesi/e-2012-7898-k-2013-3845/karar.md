@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/7898 E. , 2013/3845 K.
+
+"İçtihat Metni" Aralarında resmi evlenme olmaksızın evlenmenin dinsel törenini yapma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair Arhavi Sulh Ceza Mahkemesinden verilen 16.11.2009 gün ve 2009/60 Esas, 2009/164 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmekle dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Tanıklar ..., ... ve ...'nın hazırlık aşamasındaki samimi beyanlarında sanığın iman nikah kıydığını belirtmeleri ve kovuşturma aşamasında sanığın yalnızca dua okuduğunu söylemelerinin sanığın cezadan kurtarmaya yönelik olduğunun anlaşılması karşısında sanığın atılı suçtan mahkûmiyeti yerine yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 03.04.2013 tarihinde oybirliğiyle karar verildi.
