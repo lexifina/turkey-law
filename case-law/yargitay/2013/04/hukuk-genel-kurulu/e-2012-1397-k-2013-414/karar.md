@@ -1,0 +1,25 @@
+Hukuk Genel Kurulu 2012/1397 E. , 2013/414 K.
+SUDAN KADİM YARARLANMA HAKKI
+
+TÜRK MEDENİ KANUNU (TMK) (4721) Madde 756
+
+"İçtihat Metni"Taraflar arasındaki “suya elatmanın önlenmesi” davasından dolayı yapılan yargılama sonunda; Çameli Sulh Hukuk Mahkemesi'nce davanın kabulüne dair verilen 23.11.2011 gün ve 2008/193 E.- 2011/280 K. sayılı kararın incelenmesi davalı tarafından istenilmesi üzerine, Yargıtay 3.Hukuk Dairesi'nin 18.04.2012 gün ve 2012/2862 E.-2012/10612 K. sayılı ilamı ile;
+(...Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.
+Dava, suya vaki müdahalenin önlenmesi istemine ilişkindir. Dava konusu suyun yeraltı kaynak suyu olduğu, orman içinden çıktığı, tarafların kadim hakkı bulunmadığı, mahkemece davalının müdahalesinin önlenmesine karar verilmişse de, su kullanım rejimi kurulmadığı anlaşılmaktadır. Davaya konu su genel sudur. Genel sulardan herkes ihtiyacı oranında yararlanır. Kadim hak bulunmadığından içme suyuna öncelik tanınmak suretiyle sudan faydalananların ihtiyacı belirlenerek taraflar arasında su kullanım rejimi kurulması gerekirken mahkemece yazılı şekilde karar verilmesi bozma nedenidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsizdir...)
+gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiştir. HUKUK GENEL KURULU KARARI
+Hukuk Genel Kurulu'nca incelenerek direnme kararının süresinde temyiz edildiği anlaşıldıktan ve dosyadaki kağıtlar okunduktan sonra gereği görüşüldü:
+Dava, suya elatmanın önlenmesi istemine ilişkindir.
+Davacı vekili, müvekkilinin babası ile davalının Cumalanı köyü, Atizi mevkiinde çıkan su kaynağı konusunda 1974-1975 yıllarında anlaştıklarını, anlaşmaya göre müvekkilinin babasının suyu borularla 600 metre kadar uzaklıktaki evine götürdüğünü, yol kenarına havuz yaptığını, bu sudan hem kendisi hem de komşularının içme ve sulama suyu olarak faydalandıklarını, davalının hiçbir neden yokken bir yıl kadar önce su borusunu keserek suyu kendi arazisine akıttığını, bu nedenle sudan faydalananların mağdur olduklarını belirterek, davalının suya vaki tecavüzünün önlenmesine ve eski hale getirilmesine karar verilmesini talep ve dava etmiştir.
+Davalı cevabında, dava konusu suyun kaynağının kendisine ait olduğunu ve kendi taşınmazından çıktığını, davacının babasına faydalanması için geçici olarak izin verdiğini, ancak köye 6 yıl kadar önce tazyikli su geldiği için suyun kullanılmadığını, bunun üzerine suyun gözüne çeşme yaptırdığını ve gelen geçenin buradan su içtiğini, davacının bu suya ihtiyacının olmadığını belirterek, davanın reddini savunmuştur.
+Mahkemece, davacının dava konusu sudan kadim yararlanma hakkı bulunduğu gerekçesi ile davanın kabulüne dair verilen karar davalının temyizi üzerine, Özel Daire'ce yukarda başlık bölümünde yer alan nedenlerle bozulmuştur.
+Mahkemece, önceki kararda direnilmiş; hükmü davalı temyiz etmiştir.
+Direnme yoluyla Hukuk Genel Kurulu önüne gelen uyuşmazlık; davacının dava konusu sudan kadim yararlanma hakkının bulunup bulunmadığı noktasında toplanmaktadır.
+Hemen belirtmek gerekir ki, genel sulardan yararlanmaya yönelik davalarda kadim hak belirleyici rol oynamaktadır.
+Burada 'kadîm' terimi üzerinde durmakta yarar vardır.
+Kadim, başlangıcı bilinemeyecek kadar eski olan demektir. Kadim yararlanmadan söz edilebilmesi için de bu yararlanmanın başlangıcı belli olmayacak kadar eskiye dayanması zorunludur. Süresi ne kadar uzun olursa olsun, başlangıcı bilinen kullanma veya intifa kadim sayılmaz. Bu sebeple, genel sudan yararlanmaya başlanıldığı tarihi belirlemek mümkünse kadim yararlanmadan söz edilemez.
+Somut olay incelendiğinde; davacı, babası ile davalının dava konusu su kaynağından yararlanılması konusunda 1974-1975 yıllarında anlaştıklarını, o tarihten beri babasının ve ölümü ile kendisinin bu sudan içme ve sulama suyu olarak yararlandığını belirtmekte olup davacının kadim yararlanma hakkı olduğu iddiası bulunmamaktadır.
+Öte yandan, böyle bir iddası bulunsa dahi, dava konusu sudan yararlanma tarihi belirli olduğu için davacının kadim yararlanma hakkı bulunduğundan söz edilmesi mümkün değildir.
+Hal böyle olunca; aynı hususa işaret eden ve Hukuk Genel Kurulu’nca da benimsenen Özel Daire bozma kararına uyulmak gerekirken, önceki kararda direnilmesi usul ve yasaya aykırıdır.
+Açıklanan nedenlerle direnme kararı bozulmalıdır.
+S O N U Ç : Davalının temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429.maddesi gereğince BOZULMASINA, istek halinde temyiz peşin harcının geri verilmesin, aynı Kanun'un 440.maddesi uyarınca, karar düzeltme yolu kapalı olmak üzere 03.04.2013 gününde oybirliğiyle karar verildi.
