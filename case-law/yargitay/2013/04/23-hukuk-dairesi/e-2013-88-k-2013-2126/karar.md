@@ -1,0 +1,11 @@
+23. Hukuk Dairesi 2013/88 E. , 2013/2126 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-KARAR-
+...- ... .... Asliye Hukuk Mahkemesi'nin 2006/... Esas sayılı dava dosyasının dosya içerisine konulması,
+...-Davalı ...'e gerekçeli karar ve temyiz dilekçesinin ilanen tebliğine ilişkin gazete örneklerinin dosyaya eklenmesi,
+...-Temyiz dilekçesinin verilme usulü HUMK'nın 434. maddesinde açıklanmış olup, buna göre harca tabi ise temyiz dilekçesinin temyiz defterine kayıt ettirilip, temyiz harcının yatırılmış olması gerekmektedir. Temyiz defterine kayıt ettirilip, harcı alınmayan temyiz dilekçeleri bakımından çözüm getiren ....05.1985 gün ve 1984/... esas,1985/... karar sayılı ... İçtihadı Birleştirme Kararında,harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da HUMK`nın 434/.... maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin, temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Hükmü temyiz eden davalılar ..., ..., ..., ..., ..., ... vekili tarafından verilen temyiz dilekçesi, temyiz defterine kaydedilmiş ise de 03.04.2012 tarihinde yürürlüğe giren Hukuk Muhakemeleri Kanunu Yönetmeliği'nin 48. maddesi uyarınca zorunlu dava arkadaşı olmayan davalıların herbirinden ecrimisil ve elatmanın önlenmesi istemi yönünden ayrı ayrı temyiz harcı alınması gerekirken, alınması gereken temyiz harcının yatırıldığına dair bilgi ve belge bulunmadığından, temyiz harcı yatırılmışsa buna ilişkin belgenin, dosya içerisine konulması, yatırılmamışsa anılan davalılar vekilinden hangi davalı için temyiz harcı yatırmadığı sorulup yazılı beyan alındıktan sonra temyiz harcı yatırmayan davalılar yönünden vekile HUMK`nın 434/.... maddesi uyarınca muhtıra çıkarılması, temyiz harcının yatırılmaması halinde aynı hüküm uyarınca temyiz harcı yatırılmayan davalılar yönünden mahkemece bir karar verilmesi,
+Dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 03.04.2013 tarihinde oybirliğiyle karar verildi.
