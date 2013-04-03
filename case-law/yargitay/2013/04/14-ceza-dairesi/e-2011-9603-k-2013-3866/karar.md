@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/9603 E. , 2013/3866 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ... 'un yapılan yargılaması sonunda; çocuğun kaçırılıp alıkonulması suçundan mahkûmiyetine dair Kayseri 1. Ağır Ceza Mahkemesinden verilen 26.11.2008 gün ve 2007/123 Esas, 2008/401 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmekle dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Düzeltildiği şekliyle mağdurenin doğum tarihinin kardeşi ...'ın doğum tarihi ile aynı olması ve ikizlik iddiasının da bulunmaması karşısında, bu şekilde nüfusa işlenmesinde kayıt engeli oluşacağı hususundaki sorunun mahallinde çözümü mümkün görülmüştür.
+Çocuğun kaçırılıp alıkonulması suçunun maddi unsuru çocuğun kendi rızası ile evini terk etmesi ve yanında bulunduğu kişinin de ihmali bir davranışla bildirimde bulunulmaması olup, olayda TCK.nın 234/3. maddesindeki suçun unsurlarının oluşmadığı anlaşıldığından, sanığın beraati yerine mahkûmiyetine hükmedilmesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu bakımdan yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 03.04.2013 tarihinde oybirliğiyle karar verildi.
