@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/12322 E. , 2013/3882 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Keşan Asliye Ceza Mahkemesinden verilen 30.12.2010 gün ve 2010/570 Esas, 2010/1114 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre, sanığın mağdureyi rızasıyla farklı zamanlarda üç kez kaçırdığının anlaşılması karşısında, TCK.nın 43. maddesinin uygulanıp uygulanmayacağının karar yerinde tartışılmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA, 03.04.2013 tarihinde oybirliğiyle karar verildi.
