@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2013/2221 E. , 2013/5796 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkili aleyhine davalı yanca çeke dayalı olarak icra takibine girişildiğini, müvekkilinin bir dönem toptan meyve sebze ticareti yaptığını, müvekkilinin davalı şirketle dayısı dava dışı ... aracılığıyla tanıştığını, yanlar arasında gerçekleşecek ticari ilişkinin teminatı olarak dava konusu 50.000,00 TL bedelli keşide tarihi ve yeri boş olan bir adet hamiline yazılı çekin imzalanarak davalıya verildiğini, daha sonradan müvekkilinin davalı şirket ile ticaret yapma düşüncesinden vazgeçtiğini, ancak davalı yanca teminat olarak alınan dava konusu çekin müvekkilinin dayısının davalı şirkete borcundan dolayı iade edilmediğini, çekin eksik unsurlarının doldurularak bankaya ibraz edildiğini, karşılığının bulunmaması üzerine icra takibine konu edildiğini ileri sürerek çeke dayalı icra takibinden dolayı borçlu olmadığının tespitine ve % 40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili tarafından davalıya satılıp teslim edilen mal karşılığı dava konusu çekin alındığını, çek bedelinin kısmen ödendiğini, kalan 35.000,00 TL. bakiye borcun tahsili için çekin bu miktar üzerinden icra takibine konu edildiğini belirterek davanın reddine ve %40 tazminata karar verilmesini istemiştir.
+Mahkemece iddia, savunma ve toplanan deliller doğrultusunda, çek ödeme aracı olup mevcut bir borcun ifası amacıyla verildiğinin kabulu gerektiği, aksini iddia eden davacının iddiasını yazılı delillerle ispat edemediği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Davacı tarafından dosyaya fotokopisi sunulan 21.12.2010 tarihli “Tediye Makbuzu” başlıklı belgede dava konusu çekin teminat olarak alındığına dair bir açıklama bulunmaktadır. Beyan altındaki teslim eden ve teslim alan imzaları mevcuttur. Bu durumda mahkemece, anılan belge üzerinde durulup tartışılarak davaya etkisi tüm delillerle birlikte değerlendirilip sonucuna göre bir karar verilmesi gerekirken bu yön üzerinde durulmadan eksik inceleme ile yazılı şekilde hüküm tesisi doğru görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin harcın istek halinde iadesine, 03.04.2013 gününde oybirliğiyle karar verildi.
