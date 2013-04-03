@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/10025 E. , 2013/5502 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmemek
+HÜKÜM : Unsurları oluşmayan suçtan sanığın beraatine.
+
+213 sayılı Vergi Usul Kanununun 253. maddesine göre tutulan ve ait olduğu yılı takip eden takvim yılından başlamak üzere beş yıl süre ile muhafaza etmek mecburiyetinde bulunulan defter ve belgelerin kaybolması halinde, ayrıntıları Ceza Genel Kurulu'nun 23.11.1999 gün ve 273/288 sayılı kararında açıklandığı üzere usulüne uygun tebligat aranmayacağından yüklenen defter ve belgeleri gizlemek suçunun tüm yasal unsurları itibariyle oluşacağı cihetle; dosya içerisinde mevcut 09.10.2007 tarihli tutanak içeriğinden sanığın, 2002 yılına ait işletme defterini kaybettiğinden ibraz edemediğini beyan etmesi, mahkemesindeki savunmasında ise muhasebecisi Aydın Yılmaz'ın, defter ve belgelerini vergi denetmeni Ümit Necdet Topaloğlu'na verdiğini savunup buna ilişkin bir yazının fotokopisini ibraz etmesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, suça konu işletme defterinin sanığın muhasebecisi tarafından vergi denetmenine verilip verilmediği, sanığın ibraz ettiği "Defter Belgelerini İbraz Eden Mükelleflere Ait Dizi Pusulası"nın doğru olup olmadığı sorulup, gerektiğinde dinlenerek sonucuna göre sanığın hukuki durumunun takdir ve tayini yerine, eksik inceleme ile yazılı şekilde beraatine hükmolunması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 03.04.2013 gününde oybirliğiyle karar verildi.
