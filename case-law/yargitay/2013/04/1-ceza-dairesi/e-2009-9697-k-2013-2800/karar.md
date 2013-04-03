@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/9697 E. , 2013/2800 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+TÜRK MİLLETİ ADINA
+
+1) Sanık ...'ın bıçakla mağdur ...'un kol ve göğüs bölgesine toplam yedi bıçak darbesi vurduğu, darbelerden dört tanesi göğüse nafiz, bir tanesi göğüs ve batına nafiz olup, her iki akciğer, karaciğer, diyafragma yaralanmasına, koldaki darbelerin ven ve kas kesisine neden olduğu, yaralanmalar nedeniyle mağdurun yaşamsal tehlike geçirdiği olayda; teşebbüs nedeniyle 9-15 yıl arasında ceza öngören 5237 sayılı TCK.nun 35. maddesinin uygulanması sırasında, meydana gelen zarar ve tehlikenin ağırlığına göre alt ve üst sınırlar arasında üst sınıra yakın bir ceza yerine 12 yıl hapis cezasına hükmedilerek yazılı şekilde eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanık ...'ın mağdur ...'u öldürmeye teşebbüs, sanık ...'un 6136 sayılı kanuna aykırılık ve mağdur ...'ı tehdit suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, sanık ... yönünden tahrik ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi, sanık ... yönünden cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin suç niteliğine, meşru savunmaya, tahrikte indirim oranına vesaireye, sanık ...'un sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 03/04/2013 gününde oybirliği ile karar verildi.
