@@ -1,0 +1,21 @@
+(Kapatılan)15. Ceza Dairesi 2011/21893 E. , 2013/6100 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, Özel Belgede Sahtecilik
+...
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanıklar hakkında özel belgede sahtecilik suçundan kurulan hüküm bakımından yapılan temyiz isteğinin incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, yerinde görülmeyen sanık, sanık müdafiinin temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2-Sanıklar hakkında dolandırıcılık suçundan kurulan hüküm bakımından yapılan temyiz isteğinin incelenmesinde;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda; sanık ...'ın ... Plastik Ambalaj ...Reklam Tekstil Sanayi ve Ticaret Ltd Şti'nin ortağı ve yetkili şirket müdürü olduğu, diğer sanık ... ile anlaşarak,sanığın şirkette çalışmadığı halde "... 2003 Ocak ayından itibaren firmamızda imalat sorumlusu olarak çalışmaktadır. 2500 YTL maaş almaktadır. Herhangibir haciz ve kesintisi yoktur. Bilgilerinize sunarız." şeklindeki sahte özel belgeyi düzenlediği,yine ... Bölgede bulunan pafta 958, ada 72 ve parsel 66'da kayıtlı taşınmazın tamamının, ... adına kayıtlı iken sanık ... adına satışı yapılmış gibi sahte tapu senedi fotokopisi düzenleyerek, ilgili bankaya ibraz ettikleri ve
+24.750 TL tutarında kredi kullandıkları şeklinde gelişen olayda mahkemenin "banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla dolandırıcılık" suçunun oluştuğuna yönelik kabulünde bir isabetsizlik görülmemiştir.
+Diğer temyiz itirazlarının reddine ancak;
+5237 Sayılı TCK. nun 158. maddesinin 1. fıkrasının (e), (f) ve (j) bentlerinde sayılan hallerde adli para cezasının tayininde öncelikle suçtan elde edilen haksız menfaat miktarının belli olup olmadığına bakılacaktır.
+Eğer suçtan elde edilen haksız menfaat miktarı belli değil ise, 5 ila 5.000 tam gün arasında TCK. nun 61. maddesi hükmü göz önünde bulundurularak takdir edilen gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 YTL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezası belirlenecektir.
+Eğer suçtan elde edilen haksız menfaat miktarı belli ise; o takdirde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 YTL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezası belirlenecektir.
+Bu açıklama kapsamında sonuç adli para cezası belirlenmesi gerekirken, yazılı şekilde doğrudan haksız elde olunan yararın iki katı esas alınmak suretiyle yazılı şekilde faz la ceza tayini,
+Bozmayı gerektirmiş, temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK 'un 321.maddesi uyarınca BOZULMASINA, ancak bu durum aynı kanunun 322.maddesi gereğince yeniden yargılamayı gerektirmediğinden, hükümde yer alan sonuç olarak belirlenen adli para cezasına ilişkin kısmın tamamen çıkartılarak yerine sanığın 41.240.00 TL adli para cezasıyla cezalandırılmasına” denilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 03.04.2013 tarihinde oybirliğiyle karar verildi.
