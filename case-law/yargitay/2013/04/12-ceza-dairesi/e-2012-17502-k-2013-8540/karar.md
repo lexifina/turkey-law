@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/17502 E. , 2013/8540 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç :Taksirle Yaralama
+Hüküm :TCK'nın 89/1, 89/2-e, 52/2-4. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında CMK’nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiş; sanığa ait adli sicil kaydı ile nüfus kayıt örneğinin imzasız olması sebebiyle UYAP sisteminden temin edilen kayıtlar dosya içerisine konmuştur.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın hükmün açıklanmasının geri bırakılmasına ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Vekalet ücretine hükmedilirken; müşteki ...'un katılma talebinin bulunmadığı ve 20.04.2010 günlü oturumda sanık hakkındaki şikayetinden vazgeçtiğinin gözetilmemesi, vekalet ücretinin 1136 sayılı Avukatlık Kanunu’nun 4667 sayılı Kanunun 77. maddesi ile değişik 164/ son maddesi yanlış yorumlanarak, katılan ... yerine davanın tarafı olmayan “katılan vekili” lehine hükmedilmesi, vekalet ücretinin karar tarihi itibariyle yürürlükte bulunan avukatlık asgari ücret tarifesine göre 500 TL yerine, 750 TL olarak belirlenmesi,
+Kanuna aykırı olup hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün vekalet ücretine ilişkin 6. paragrafının hükümden çıkartılarak yerine “Kendisini vekil ile temsil ettiren katılan lehine, karar tarihi itibariyle yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre 500,00 TL vekalet ücretinin sanıktan alınarak katılan ...'a verilmesine” ibaresinin yazılarak, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 03.04.2013 tarihinde oybirliğiyle karar verildi.
