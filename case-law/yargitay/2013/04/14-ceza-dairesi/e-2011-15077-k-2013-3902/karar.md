@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/15077 E. , 2013/3902 K.
+
+"İçtihat Metni"
+Cebir, tehdit veya hile kullanarak kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Afyonkarahisar 4. Asliye Ceza Mahkemesinden verilen 04.11.2008 gün ve 2008/217 Esas, 2008/389 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Dosya kapsamına göre sanığın, Çay ilçesinde mağdureyi saat 17.00 sıralarında motosiklete bindirerek Afyonkarahisar il merkezine getirip bir sokak üzerinde motosikletten indirmesi ve mağdureyi gören tanık ...,'in saat 19.50 sıralarında olayı kolluğa ihbar etmesi şeklinde gerçekleşen olayla ilgili olarak dosya kapsamından mağdurenin annesi katılan ...'nin saat kaçta kolluğa başvurduğunun tespit edilemediği, 24.04.2008 tarihli ilk kolluk beyanında da bu hususta açıklık bulunmadığı anlaşıldığından, katılanın kolluğa başvuru saatinin kesin olarak tespitinden sonra TCK.nın 110. maddesi açısından sanığın hukuki durumunun tayin ve takdiri gerekirken eksik soruşturma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gözetilerek hükmün CMUK.nın 321. maddesi uyarınca BOZULMASINA, 03.04.2013 tarihinde oybirliğiyle karar verildi.
