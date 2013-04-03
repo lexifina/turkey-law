@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/21744 E. , 2013/3898 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması (iki kez) suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Alanya 2. Sulh Ceza Mahkemesinden verilen 10.02.2009 gün ve 2007/259 Esas, 2009/169 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+21.07.2004 günlü Resmî Gazete'de yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 3/B maddesi ile değişik CMUK.nın 305/1-3. maddesi gereğince 2000 TL'ye kadar olan para cezaları kesin nitelikte bulunup, hükümlerin temyiz kabiliyeti bulunmadığından, CMUK.nın 317. maddesi uyarınca sanığın temyiz isteminin REDDİNE, 03.04.2013 tarihinde oybirliğiyle karar verildi.
