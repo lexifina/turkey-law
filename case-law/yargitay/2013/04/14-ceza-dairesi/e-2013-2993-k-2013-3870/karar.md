@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/2993 E. , 2013/3870 K.
+
+"İçtihat Metni"Aile hukukundan kaynaklanan yükümlülüğü ihlâli suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Çorlu 1. Sulh Ceza Mahkemesinden verilen 25.05.2010 gün ve 2009/721 Esas, 2010/449 Karar sayılı hükme karşı sanığın temyiz talebinin reddine ilişkin 26.08.2010 günlü Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın 23.09.2010 günlü temyiz dilekçesiyle hükmü temyiz etmesine rağmen 27.02.2013 gün ve 4-2011/79151 sayılı tebliğnamede bu hususlarda görüş bildirilmediği anlaşıldığından, açıklanan noksanlığın giderilip ek tebliğname düzenlenmek üzere, incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.04.2013 tarihinde oybirliğiyle karar verildi.
