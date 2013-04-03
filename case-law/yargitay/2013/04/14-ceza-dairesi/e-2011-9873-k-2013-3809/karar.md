@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/9873 E. , 2013/3809 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nün yapılan yargılaması sonunda; atılı suçtan beraatine dair İzmir 3. Ağır Ceza Mahkemesinden verilen 30.12.2008 gün ve 2008/129 Esas, 2008/494 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmesi üzerine dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Müdafiin sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan beraat hükmünü vekâlet ücretine yönelik olarak temyiz ettiği anlaşılmakla, bu hususla sınırlı olarak yapılan incelemede;
+Yargılama sırasında beraat eden sanığı baro tarafından atanan müdafii temsil ettiğinden, CMK.nın 324/1. maddesi uyarınca müdafiin ücreti hazine tarafından ödeneceği ve bu itibarla sanık lehine vekâlet ücretine hükmedilemeyeceğinden, sanık müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 03.04.2013 tarihinde oybirliğiyle karar verildi.
