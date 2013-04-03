@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/2249 E. , 2013/6670 K.
+
+"İçtihat Metni"... Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... İnş. Müh. Müm. Müş. Paz. İml. San. ve Tic. Ltd. Şti. adına Av. ... ... 2-... İnş. Tes. A.Ş. adına Av. ... aralarındaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesinden verilen 31.07.2009 günlü ve 2008/180-2009/496 sayılı hükmün, temyizen incelenmesi davacı Kurum ve davalılardan ... İnş. Tes. A.Ş. avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+İş kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan peşin değerli gelirin ilk tahsis tarihindeki ilk peşin sermaye değeri ve ... yardım zamları Kurumdan sorulması yönünde dosya geri çevrilmiş ise de dosya içeriğine göre sigortalının hak sahibinin eş Hapa olduğu, başka hak sahibi gözükmemesine rağmen Kurumca ... da hak sahibi olarak gönderildiği, ...’in hak sahibi olduğuna dair dayanak belgeler ile ... ’ya ait ilk peşin sermaye değeri kurumdan sorulup temin edilmek üzere dosyanın GERİ ÇEVRİLMESİNE, 03.04.2013 gününde oybirliğiyle karar verildi.
