@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2011/21928 E. , 2013/6068 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırcılık
+...
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda;Sanığın ... adına kayıtlı ancak kendisinin kullandığı, ... numaralı telefondan katılanı arayıp kendisini kombi işleri ile uğraşan...olarak tanıtarak"ben ... . Isı teknikten iki tane kombi lazım. Şu an ben İzmit'deyim. Sana bir arkadaş gönderiyorum. Ona iki tane kombi verir misin?" dediği aradan 15 dakika sonra katılana ait iş yerine gelerek kendisini ... 'in gönderdiğini söyleyerek katılandan iki adet kombi cihazını alıp götürdüğü anlaşılmakla, dolandırıcılık suçunun unsurlarının oluştuğuna dair mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Diğer temyiz itirazlarının reddine ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş olduğundan hükmün, 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan,hükümde yer alan ''5237 sayılı TCK'nın 157/1,52/2 maddeleri gereğince sonuç olarak verilen 100 gün adli para cezası karşılığı aynı yasanın 52. maddesi gereğince günlüğü 20.00 TL 'den olmak üzere 2000 TL adli para cezası ile cezalandırılmasına ifadelerinin yerine'' 5237 sayılı TCK'nın 157/1 maddesi gereğince 5 gün adli para cezası ile cezalandırılmasına, aynı yasanın 52/2 maddeleri gereğince verilen 5 gün adli para cezası karşılığı aynı yasanın 52.maddesi gereğince günlüğü 20.00 TL'den olmak üzere sonuç olarak 100.00 TL adli para cezası ile cezalandırılmasına denilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 03.04.2013 tarihinde oybirliğiyle karar verildi.
