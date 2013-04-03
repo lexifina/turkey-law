@@ -1,0 +1,15 @@
+(Kapatılan)15. Ceza Dairesi 2011/21659 E. , 2013/6122 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni Kötüye Kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda sanığın şikayetçi şirkette işe başladığı tarihte kendisine teslim edilen bir adet donanımlı bilgisayar ile bir adet sim kartı, ... akti feshedildiği halde geri vermemek suretiyle güveni kötüye kullanma suçunu işlediği iddiasıyla açılan davada;
+Sanığın bilgisayar ve sim kartı şirketin ... bölge müdürü ...'a teslim ettiğini beyan etmesi karşısında, maddi gerçeğin hiçbir kuşkuya yer bırakmayacak şekilde ortaya çıkartılması açısından adıgeçen tanığın dinlenilerek sanığın bilgisayar ve sim kartı tamamen ya da kısmen iade edip etmediği tespit edildikten sonra sanığın hukuki durumunun ve 5237 Sayılı TCK'nun 168. maddesinin uygulanıp uygulanmayacağının takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kabule göre de;
+1-Hapis cezası alt sınırdan tayin edildiği halde yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle adli para cezası tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+2-5237 sayılı TCK.nun 52. maddesinin 1.fıkrası “Adli para cezası, beş günden az ve kanunda aksine hüküm bulunmayan hallerde yediyüzotuz günden fazla olmamak üzere belirlenen tam gün sayısının, bir gün karşılığı olarak takdir edilen miktar ile çarpılması suretiyle hesaplanan paranın hükümlü tarafından Devlet Hazinesine ödenmesinden ibarettir.” şeklindeki adli para cezasının tanımı yapıldıktan sonra aynı maddenin 3. fıkrasında “Kararda, adli para cezasının belirlenmesinde esas alınan tam gün sayısı ile bir gün karşılığı olarak takdir edilen miktar ayrı ayrı gösterilir.” ve aynı Kanunun 61. maddesinin 8. fıkrasında ise “Adli para cezası hesaplanırken, bu madde hükmüne göre cezanın belirlenmesi ve bireyselleştirilmesine yönelik artırma ve indirimler, gün üzerinden yapılır. Adli para cezası, belirlenen sonuç gün ile kişinin bir gün karşılığı ödeyebileceği miktarın çarpılması suretiyle bulunur.” hükümleri gözetilmeden yazılı şekilde uygulama yapılması,
+3- 5237 sayılı TCK'nun 51. maddesi uyarınca sadece hapis cezalarının ertelenebileceği, adli para cezalarının ertelenemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan vekillerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 03.04.2013 tarihinde oybirliğiyle karar verildi.
