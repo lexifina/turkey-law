@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2013/4513 E. , 2013/6163 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 19/02/2007 gününde verilen dilekçe ile hatalı tedavi nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 18/12/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kamu görevlilerinin yetkilerini kullanırken, kusurları sonucu kişilere zarar vermelerinden kaynaklanan ve zarar görenlerin kamu görevlileri aleyhine açtıkları tazminat davasıdır. Yerel mahkemece istemin reddine dair verilen karar, davacı tarafından temyiz edilmiştir.
+Kamu görevlilerinin yetkilerini kullanırken veya görevlerini yaparken kişilere zarar vermesi ilgili kamu kurumunun hizmet kusurunu oluşturur. Bu durumda sorumlu, kamu görevlisinin emrinde çalışmakta olduğu kamu kurumu olup dava o kurum aleyhine açılmalıdır. (T.C. Anayasası 40/III, 129/V, 657 Sy.K.13, HGK 2011/4-592 E., 2012/25 K.) Bu konuda yasal düzenlemeler emredici hükümler içermektedir. Diğer yandan Sorumluluk Hukukunun temel ilkeleri açısından bakıldığında da bu şekilde düzenlemenin mevzuatta yer almış olması zarar görenin zararının karşılanması yönünde önemli bir teminattır.
+Eldeki dava, doktor olan davalının davacıya uyguladığı iddia edilen hatalı tedavi nedeniyle maddi ve manevi tazminat istemine ilişkindir. Adı geçen davalı, kamu görevinin icrası sırasında yürüttüğü görev kapsamında yaptığı tedavi nedeniyle dava edildiğine göre, Anayasa'nın 129/5 maddesi uyarınca kamu görevlisi durumundaki davalıya husumet yöneltilemez. Açıklanan nedenlerle davanın husumetten reddi gerekirken işin esasına girilerek reddedilmiş olması doğru değildir. Bu nedenle kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının incelenmesine yer olmadığına 28/03/2013 gününde oybirliğiyle karar verildi.
