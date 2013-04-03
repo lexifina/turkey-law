@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/15506 E. , 2013/6742 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... ... 5. Asliye Ticaret (... 5. Asliye Ticaret) Mahkemesi’nce verilen tarih ve sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirket nezdinde nakliyat sigorta poliçesi ile sigortalı bulunan cam emtiasının 09/.../2005 tarihinde davalının taşıyıcısı olduğu ... plakalı araç ile nakliyesi sırasında meydana gelen trafik kazası sonucu hasarlandığını, müvekkili şirket tarafından sigortalısına 06/04/2006 tarihinde 7.480,00 TL hasar tazminatı ödendiğini ileri sürerek anılan meblağın faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin kusuru bulunmadığını, taşımanın dava dışı başka bir şirket tarafından yapıldığını savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, hasarın meydana geldiği kazanın 09/.../2005 tarihinde meydana geldiği, "Nakliyat Kati Sigorta Sözleşmesi" zeyilnamesinin 14...2005 tarihinde tanzim edildiği, bu durumda davacı ... şirketinin sigortalısına tazminat ödeme sorumluluğu olmadığı halde ... olduğu tazminattan dolayı olaya sebebiyet veren davalı şirkete rücu ile tazminatı talep etme hakkı bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,... TL temyiz ilam harcının temyiz edenden alınmasına, 03.04.2013 tarihinde oybirliğiyle karar verildi.
