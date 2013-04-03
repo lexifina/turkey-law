@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/7922 E. , 2013/3843 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'ın yapılan yargılaması sonunda; sanığın atılı suçtan mahkûmiyetine dair Tarsus 1. Sulh Ceza Mahkemesinden verilen 28.01.2011 gün ve 2009/855 Esas, 2011/90 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın işlediği iddia olunan çocuğun kaçırılması ve alıkonulması suçunun 5560 sayılı Kanun ile değişik CMK.nın 253. maddesi uyarınca uzlaşma kapsamında kaldığı ve kovuşturma şartı olan uzlaşma hükümlerinin uygulanması gerektiğinden, atılı suçtan CMK.nın 253 ve 254. maddeleri uyarınca uzlaşma girişiminde bulunularak sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerektiğinin nazara alınmaması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair hususları incelenmeyen hükmün bu nedenle BOZULMASINA, 03.04.2013 tarihinde oy birliğiyle karar verildi.
