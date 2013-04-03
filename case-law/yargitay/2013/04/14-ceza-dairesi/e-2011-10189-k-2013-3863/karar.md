@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/10189 E. , 2013/3863 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in bozma üzerine yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Niğde Ağır Ceza Mahkemesinden verilen 28.12.2009 gün ve 2009/265 Esas, 2009/362 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık ve müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 03.04.2013 tarihinde oybirliğiyle karar verildi.
