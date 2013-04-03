@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/4088 E. , 2013/5984 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından, davalı borçlu aleyhine kira alacağı ve tahliye istekli olarak başlatılan icra takibine, davalı borçlunun itirazının bulunmaması üzerine, davacı icra mahkemesinden tahliye isteminde bulunmuş, mahkemece davalıya ödeme emrinin usulüne uygun tebliğ edilmediğinden bahisle istemin reddine karar verilmiş, karar davacı alacaklı tarafından temyiz edilmiştir.
+Borçluya gönderilen 13 örnek ihtarlı ödeme emri 12.4.2012 tarihinde şirketin yetkilisi iş için dışarda olduğundan birlikte çalışan işçisi ... imzasına tebliğ edilmiştir. Davalı vekili cevap dilekçesinde, ödeme emrinin tebliğinin usülsüzlüğünü ileri sürerek davalı şirketin icra takibini ve davayı öğrenme tarihinin 06.06.2012 olduğunu bildirmiştir. Bu durumda, davalı borçlunun ödeme emrini en geç bu tarihte öğrendiğinin kabulü gerekir. Ne var ki, bu tarih itibariyle tebligatın usulsüzlüğünü icra mahkemesinde şikayet yoluyla ileri sürüp, tebliğ tarihini düzelttirmediği gibi, süresinde de itirazda bulunmadığından 12.4.2012 tarihinde yapılan tebligat geçerli hale gelmiştir. İcra mahkemesi ödeme emrinin tebliğindeki usulsüzlüğü kendiliğinden nazara alamaz. YHGK.nun 30.3.2005 gün ,...sayılı kararları da bu doğrultudadır. Bu durumda, mahkemece işin esası hakkında bir karar verilmesi gerekirken, yazılı gerekçeyle istemin reddine karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, bozma nedenine göre sair temyiz itirazlırının şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 03.04.2013 tarihinde oybirliğiyle karar verildi.
