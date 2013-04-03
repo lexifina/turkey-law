@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/8181 E. , 2013/5474 K.
+
+"İçtihat Metni"
+1-Davalılardan ... adına hüküm tebliğ edilen Av. ...'in adı geçen davalı adına aldığı vekaletnamenin aslı ya da onaylı örneği dosya içerisinde bulunmamaktadır. Adı geçen davalı tarafından Av. ...’e verilmiş vekaletname mevcut ise baro pulu eklenmiş aslının veya onaylı örneğinin getirtilerek dosyaya konulması, vekaletnamenin bulunmadığının belirlenmesi halinde aleyhindeki hükmün davalı ...'e 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun biçimde tebliği, temyiz sürelerinin beklenilmesi,
+2-Temyiz eden davalı ...'dan temyiz harcı alındığına ilişkin makbuz dosyada bulunmamaktadır. Temyiz harcı ödenmiş ise ödendiğine ilişkin makbuzun dosyaya konulması, ödenmemiş ise eksikliğin giderilmesi ve gerektiğinde Hukuk Muhakemeleri Kanunu'nun 323 ve devamı maddesi hükmü gereğince işlem yapılması, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 03.04.2013 gününde oybirliğiyle karar verildi.
