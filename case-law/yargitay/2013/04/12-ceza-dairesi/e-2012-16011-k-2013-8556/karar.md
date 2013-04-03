@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/16011 E. , 2013/8556 K.
+
+"İçtihat Metni"Mahkemesi :Ağır ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 22/3, 62, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+28.06.2008 gecesi saat 23.00 sıralarında, 6 metre genişliğinde, iki yönlü, yüzeyi kuru, görüşü far ışığı altında açık olan meskun mahal içi yolda, yönetimindeki otomobil ile, olaydan 1 saat sonraki ölçüme göre 1,49 promil alkollü vaziyette ve mahal şartlarına uygun olmayan bir hızla seyir halinde olan sanığın, yola gereken dikkati vermemesi, seyrini müteyakkız bir şekilde sürdürmeyip direksiyon hakimiyetine özen göstermemesi sonucu sevk ve idare hatası ile karşı yönden gelen vasıtaların yol bölümüne geçerek, karşı yönden gelen kamyon ile çarpışması sonucu, otomobilde yolcu olarak bulunan oğlu ... ile baldızının oğlu ...'ın ölümüne ve ...'ın ise kemik kırığı oluşacak şekilde yaralanmasına neden olduğu olayda, dosya arasındaki oluşa uygun görülen tüm bilirkişi raporlarına göre tam kusurlu olan sanık hakkında temel cezanın tayininde alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre,sanık müdafinin, olayda bilinçli taksirin şartlarının bulunmadığına, sanık hakkında 5237 sayılı TCK'nın 22/6. maddesinin uygulanması şartlarının oluştuğuna, ve sair nedenlere ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 03/04/2013 tarihinde oybirliğiyle karar verildi.
