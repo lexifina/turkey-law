@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2011/21727 E. , 2013/6168 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı,veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın, müştekinin firmasından nakledilmek üzere aldığı 25.000,00 TL tutarındaki konserve ve meyve sularını ilgili yere teslim etmeyip mal edindiği olayda, mahkemenin hizmet nedeniyle güveni kötüye kullanma suçunun oluştuğuna ilişkin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, Ancak;
+-... Ceza Genel Kurulu'nun 07/06/2011 tarih ve 2011/9-88 Esas, 2011/116 karar sayılı kararına göre, sanığın tekerrüre esas başkaca mahkumiyeti bulunmasına karşın tekerrüre esas olmayan ve suç tarihinden sonra kesinleşen hükümlülüğünün tekerrüre esas alınarak sanık hakkında hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+2-Mükerrir olan sanık hakkında 5237 sayılı TCK’nın 58/7. maddesi gereğince "mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" karar verilmesi ile yetinilmesi gerekirken, 1 yıl süreli olmak üzere denetimli serbestlik tedbirine de hükmedilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün, 5320 sayılı Kanun’un 8/1.maddesine istinaden uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, TCK'nın 58. maddesinin uygulanmasına ilişkin bölümden ilgili ilamın çıkartılarak yerine "... . Sulh Ceza Mahkemesinin 23/03/2007 tarihinde kesinleşen 2004/349 Esas, 2007/177 karar sayılı ilamı çerçevesinde sanığın cezasının TCK'nın 58. maddesine göre mükerrirlere özgü infaz rejimine göre çektirilmesine,” cümlesinin hükme eklenmesi, yine hükümden “5275 sayılı TCK 108/4-5 maddesi gereğince 1 yıl denetim süresine tabi kılınarak" ibarelerinin çıkartılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 04.04.2013 tarihinde oybirliğiyle karar verildi.
