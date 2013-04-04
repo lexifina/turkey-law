@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/2774 E. , 2013/5657 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, Dairemizin bozma kararı çerçevesin de işlem yapıldığının ve hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de göz önünde bulundurulduğunun anlaşılmasına, davanın dava ön şartı yokluğundan reddedilmiş olmasına göre temyiz eden davalı yararına maktu avukatlık ücretine hükmedilmesinde bir isabetsizlik bulunmadığından az yukarıda adı geçen davalının yerinde görülmeyen temyiz itirazlarının reddi ile daire bozma kararı gereğine uygun bulunan hükmün ONANMASINA, peşin ödenen harcın mahsubu ile geriye kalan 3,15 TL harcın davalı ...'ndan alınmasına, 04.04.2013 gününde oybirliği ile karar verildi.
