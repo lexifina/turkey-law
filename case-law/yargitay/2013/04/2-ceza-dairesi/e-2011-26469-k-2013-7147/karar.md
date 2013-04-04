@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2011/26469 E. , 2013/7147 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın daha önce kasıtlı bir suçtan mahkum olduğu anlaşıldığından, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan, 5271 sayılı CMK.nun 231/6.maddesinin (a) bendinde yazılı “kasıtlı bir suçtan mahkum olmama” koşulunun bulunmaması nedeniyle, sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede;
+Suç için, yasada, kısa süreli özgürlüğü bağlayıcı ceza (hapis cezası) ve para cezası seçenekli olarak öngörülmüş olup da, mahkemece özgürlüğü bağlayıcı cezaya (hapis cezasına) hükmedilmişse, bu ceza artık adli para cezasına çevrilemez (Yeni TCY.m.50/2). Bu durumda, yasada yalnızca adli para cezasına çevrilemeyeceği belirtildiği için, önlemlere çevrilebilir TCY.nın 125/3-a maddesindeki suç tanımında, hapis cezası ile adli para cezası seçenekli olarak öngörülmüştür. Mahkemece hapis cezasına hükmedilmesine karşın, bu cezanın artık adli para cezasına çevrilemeyeceği gözetilmeden, hapis cezasının adli para cezasına dönüştürülmesi suretiyle aynı Yasanın 50/2.maddesine aykırı davranılması, sanık hakkında 5237 sayılı TCK.nun 62/1 maddesi uyarınca verilen cezadan 1/6 oranında indirim yapılırken, 1 yıl 15 gün yerine hesap hatası sonucu 11 ay 15 gün hapis cezasına hükmedilerek eksik ceza tayini ve adli sicil kaydına göre tekerrüre esas mahkumiyeti bulunan sanık hakkında hükmolunan cezanın, 5237 sayılı TCK’nun 58. maddesinin 6. ve 7. fıkraları uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre sanığın temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 04.04.2013 tarihinde oybirliğiyle karar verildi.
