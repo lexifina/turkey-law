@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2012/10888 E. , 2013/5084 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+... ile ... İl Özel İdaresi ve ... Köyü Tüzel Kişiliği aralarındaki tapu iptali ve tescil davasının reddine dair ...Asliye Hukuk Mahkemesi'nden verilen 07.06.2012 gün ve 30/61 sayılı hükmün Yargıtay'ca incelenmesi davacı ... tarafından süresinde istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, kadastro çalışmaları sırasında tespit dışı bırakılan taşınmazın Türk Medeni Kanunu'nun 713/1 ve 3402 sayılı Kadastro Kanunu'nun 14 ve 17. maddesi hükümleri uyarınca tescili isteğine ilişkindir. Paftasında gösterilmek suretiyle yapılan tespit dışı bırakma işleminde taşınmaz hakkında kadastro tutanağı düzenlenmediğinden, bu işlemin tespit veya sınırlandırma olarak kabulü mümkün değil ise de, bir kadastro işlemi olduğu kuşkusuzdur. Yargıtay'ın kararlılık kazanan uygulamalarına göre; tespit dışı bırakılan bir yerin, Türk Medeni Kanunu'nun 713/1 ve 3402 sayılı Kadastro Kanunu'nun 14 ve 17. maddesi hükümlerine göre tapuda tescil edilebilmesi için, tespit dışı bırakılma işleminin yapıldığı tarihten, dava tarihine kadar 20 yıldan fazla süre ile anılan maddelerde belirtilen koşullar altında tasarruf edilmesi gerekir.
+Somut olayda, toplanan delil ve belgelere davacının babasına ait 140 ada 11 sayılı parselin tespit tarihine göre; tespit dışı bırakılma işleminin yapıldığı 25.03.2007 tarihinden davanın açıldığı 24.03.2010 tarihine kadar 20 yıllık kazanma süresi dolmamıştır. Bu açıklamalara göre, kazanma koşullarının davacı yararına gerçekleştiğinden söz edilemez. Açıklanan nedenle davanın reddine karar verilmesi gerekirken farklı bir gerekçe ile davanın reddine karar verilmiş ise de dava redle sonuçlanmış olup, hüküm sonucu itibariyle doğru bulunduğundan davacının tüm temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan hükmün ONANMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve
+HUMK'nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve aşağıda dökümü yazılı 21,15 TL peşin harcın onama harcına mahsubu ile kalan 3,15 TL'nin temyiz eden davacıdan alınmasına 04.04.2013 tarihinde oybirliğiyle karar verildi.
