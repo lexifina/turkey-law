@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/16045 E. , 2013/8694 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62/1, 53/6. maddelerigereğincemahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına ve oluşa göre, sanık müdafinin, kusur durumuna ve alt sınırdan ceza verilmesi gerektiğine ilişkin diğer temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 50. maddesinin sanık hakkında uygulanıp uygulanmamasına karar verilirken, sanığın kişiliği, sosyal ve ekonomik durumu, yargılama sürecinde duyduğu pişmanlık ile suçun işlenmesindeki özellikler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılmasının gerektiği, dosya içeriğine göre; kazanın oluşumunda, sanığın asli kusurlu olduğu tespit edilmiş ise de, ölenin içinde bulunduğu aracın sürücüsünün de kazada tali derecede kusurlu olduğu, sanığın sabıkasının bulunmadığı, mahkemece sanığın dosyaya yansıyan iyi halinden dolayı cezasında 5237 sayılı TCK'nın 62. maddesi gereğince indirim yapıldığı ölenin eşi ve yaralanan çocukları olan katılanın hükümden önce 15.03.2010 tarihli dilekçeyle zararını karşılayan sanık hakkında herhangi bir şikayetinin bulunmadığı hak ve alacağı kalmadığını beyan ettiği ve sanığın olumlu kişilik özelliklerine, yargılama sürecindeki davranışlarına, olayın oluş şekli ve sonuçlarına göre, dosya kapsamına uygun düşmeyen yetersiz gerekçe ile sanık hakkında hükmolunan hapis cezasının adli para cezasına çevrilmemesine karar verilmesi,
+Kanuna aykırı olup sanık müdafinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 04.04.2013 tarihinde oybirliğiyle karar verildi.
