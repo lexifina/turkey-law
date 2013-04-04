@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/4060 E. , 2013/6822 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 4. Asliye Ticaret Mahkemesi’nce verilen 29.11.2012 tarih ve 2012/250-2012/250 sayılı kararın Yargıtayca incelenmesi ihtiyati hacze itiraz eden vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati hacze itiraz eden vekili, müvekkilinin ikametgahının "..." olduğunu, senetlerde de ... Mahkemelerinin yetkili kılındığını, ihtiyati haciz kararının yetkisiz mahkemece verildiğini ileri sürerek, yetki itirazının kabulü ile ihtiyati haciz kararının kaldırılmasını talep ve dava etmiştir.
+İhtiyati haciz isteyen alacakıl vekili, itirazın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, takibe ve karara konu senetlerde keşide yerinin ... olarak belirtildiği, takip borçlusunun ikametgahının da ... olduğu gerekçesiyle itirazın kabulü ile İİK'nın 258-50 ve HMK'nın 6. maddeleri uyarınca itirazın kabulü ile yetkisizlik nedeniyle ihtiyati haciz kararının kaldırılmasına karar verilmiştir.
+Kararı, ihtiyati hacze itiraz eden borçlu vekili temyiz etmiştir.
+1- Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, ihtiyati hacze itiraz eden borçlu vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+...- Ancak, mahkemece, ihtiyati hacze itiraz eden borçlunun ihtiyati haciz kararına karşı itirazları kabul edilerek ihtiyati haciz kararının kaldırılmasına karar verilmesine rağmen ihtiyati hacze itiraz eden borçlu vekili tarafından yapılan masraflar konusunda olumlu ya da olumsuz karar verilmemesi doğru görülmemiş, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle ihtiyati hacze itiraz eden borçlu vekilinin sair temyiz itirazlarının reddine; (...) numaralı bentte açıklanan nedenlerle ihtiyati hacze itiraz eden borçlu vekilinin temyiz itirazlarının kabulü ile kararın ihtiyati hacze itiraz eden borçlu yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 04.04.2013 tarihinde oybirliğiyle karar verildi.
