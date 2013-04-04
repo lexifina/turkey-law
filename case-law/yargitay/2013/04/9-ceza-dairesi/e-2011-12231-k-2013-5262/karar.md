@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2011/12231 E. , 2013/5262 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma, patlayıcı madde bulundurma, mala zarar verme
+Hüküm : 1- TCK’nın 314/2, 62, 53/1-2-3, 58/9, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet
+2- TCK’nın 174/1-2, 62, 52/4, 53/1-2-3. maddeleri uyarınca mahkumiyet
+3- TCK’nın 152/1-f, 152/2-a, 62, 53/1-2-3. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın eylemi birlikte gerçekleştirdiği ve sanıkla aynı örgütsel konumdaki başka dosya sanığı ... ... hakkında silahlı örgütün hiyerarşik yapısına dahil üyesi olma suçundan tesis edilen hükmün Dairemizce onanması ve kabul edilen eylemin işleniş şekli ve niteliği karşısında, sanığın silahlı örgütün hiyerarşik yapısına dahil üyesi olduğu ve doğrudan örgüt üyesi olarak kabul edilmesi gerektiği gözetilmeden yazılı şekilde kabul ve uygulama yapılması, TCK'nın 314/3 ve 220/6. maddelerindeki atfın niteliği ve suçun böylelikle TCK'nın 220/6. maddesine 6352 sayılı Kanunun 85. maddesiyle eklenen 2. cümlesinin kapsamı dışında kalması karşısında bozma nedeni yapılmamış, TCK'nın 58/9. maddesi infaz rejimi ile ilgili olup kazanılmış hak oluşturmayacağı da gözetilerek örgüt faaliyeti çerçevesinde işlenen patlayıcı madde bulundurma ve mala zarar verme suçlarından mahkumiyetine karar verilen sanık hakkında anılan maddenin uygulanması konusunda her zaman bir karar verilmesi mümkün görülmüş, patlayıcı madde bulundurma suçundan tayin edilen gün para cezasının adli para cezasına çevrilmesine ilişkin yasal dayanağın Türk Ceza Kanununun 52/2. maddesi yerine 52/4. maddesi olarak gösterilmesi mahallinde düzeltilebilir maddi hata kabul edilmiştir.
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, olay niteliğine ve soruşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiriler dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 04.04.2013 tarihinde oybirliğiyle karar verildi.
