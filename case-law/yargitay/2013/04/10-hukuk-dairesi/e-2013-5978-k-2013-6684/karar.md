@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2013/5978 E. , 2013/6684 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+
+Mahkemece, uyulan bozma ilamı sonrasında davanın kabulüne karar verilmiştir.
+Hükmün, davalılar avukatlarınca temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre; davalı ... Turizm Seyahat ... Gıda ve İçecek Maddeleri İmalat San. .... Şti. vekilinin tüm, davalı Kurum vekilinin ise aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2-) 26.04.2006 – 15.11.2006 tarihleri arasında davalı işveren şirkete ait işyerinde hizmet akdine dayalı olarak geçen ve Kuruma bildirilmeyen çalışma sürelerinin tespiti istemine ilişkin davanın yasal dayanağı 506 sayılı Kanunun 79. maddesinin onuncu fıkrası olup, 5502 sayılı ... Güvenlik Kurumu Kanununun 36. maddesi gereğince, ilgili kanunlarda yer verilmemiş olsa dahi, Kurumun taraf olduğu davalar, icra kovuşturmaları ile ilâmların harçlardan bağışık olduğu göz önünde bulundurulmaksızın, üstelik ilk kararda da yapılan aynı yanlışlık bozma ilamında bozma sebebi olarak belirtilmesine karşın, mahkemece eksik inceleme sonucu davalı Kurumun harç tutarından sorumluluğu yönünde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 günü yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesinin yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hükmün; (2) numaralı bendinde yer alan “davalılardan” sözcüğünün çıkartılarak yerine “davalı ... Turizm Seyahat ... Gıda ve İçecek Maddeleri İmalat San. ... Şti.’nden” sözcüklerinin yazılmasına, (4) numaralı bendinde yer alan “247,50” rakamlarının çıkartılarak yerine “219,50” rakamlarının ve “alınarak” sözcüğünün çıkartılarak yerine “28,00 TL. harç giderinin ise davalı ... Turizm Seyahat ... Gıda ve İçecek Maddeleri İmalat San.... Şti.’nden alınarak” sözcüklerinin yazılmasına, aynı bentte yer alan “28 TL harç gideri,” sözcüklerinin çıkartılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, 04.04.2013 gününde oybirliğiyle karar verildi.
