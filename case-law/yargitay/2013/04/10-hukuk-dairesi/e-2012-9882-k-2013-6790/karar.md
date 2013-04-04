@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/9882 E. , 2013/6790 K.
+
+"İçtihat Metni"... Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... Genel Sigorta A.Ş. adına Av. ... 2-... aralarındaki dava hakkında ... 1. İş Mahkemesinden verilen 29.12.2011 günlü ve 2011/109-2011/1009 sayılı hükmün, temyizen incelenmesi davacı Kurum Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkeme gerekçeli kararın, davalılardan ...'e, Tebligat Kanunu ve Tüzüğüne uygun olarak yapılmaması nedeniyle, 7201 sayılı Tebligat Kanunu'nun 6099 sayılı Kanunun 3. maddesi ile eklenmiş 10/2. fıkrası gereği, davalılardan ...'in mernis adresine usule uygun olarak tebliğ edilmesi ve tebliğ mazbatasının da iş bu dosyaya eklenmesinden sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 04.04.2013 gününde oybirliğiyle karar verildi.
