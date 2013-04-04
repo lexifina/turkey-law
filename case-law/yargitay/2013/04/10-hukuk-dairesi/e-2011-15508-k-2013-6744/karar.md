@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/15508 E. , 2013/6744 K.
+
+"İçtihat Metni"Davacı ... Başk adına Av. ... ile, ... adına Av. ...'in aralarındaki dava hakkında ... Asliye (İş) Mahkemesince verilen 26.05.2011 günlü ve 2010/50 Esas ve 2011/65 Karar sayılı hükmün, temyizen incelenmesi davacı Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı hakkında sahte bordro düzenlediklerinden bahisle ... eski ... başkanı ..., hesap işleri müdürü ..., tahakkuk memuru ... haklarında sahtecilik suçundan açılmış bir ceza soruşturma/kovuşturma dosyası bulunup bulunmadığı araştırılarak varsa celb edildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 04.04.2013 gününde oybirliğiyle karar verildi.
