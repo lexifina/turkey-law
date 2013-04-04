@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2013/3399 E. , 2013/10806 K.
+
+"İçtihat Metni" Taksirle yaralama suçundan şüpheli ... hakkında yapılan soruşturma evresi sonucunda, Adana Cumhuriyet Başsavcılığınca verilen 15.09.2006 tarihli ve 2006/31259(21)-26454 sayılı kovuşturmaya yer olmadığına dair kararı müteakip aynı Cumhuriyet Başsavcılığınca dosya kapsamında bulunan 2 adet kovan ve 1 adet deforme olmuş mermi çekirdeğinin müsaderesine ilişkin talep üzerine şüpheliye ait emanetin 2006/3929 sırasında kayıtlı Browning marka ... seri numaralı silahın müsadere edilmesine dair (ADANA) 5. Sulh Ceza Mahkemesinin 29.05.2007 tarihli ve 206/723 esas, 2006/486 sayılı kararını kapsayan dosyası ile ilgili olarak;
+
+5237 sayılı Türk Ceza Kanunu'nun "İyi niyetli üçüncü kişilere ait olmamak koşuluyla, kasıtlı bir suçun işlenmesinde kullanılan veya suçun işlenmesine tahsis edilen ya da suçtan meydana gelen eşyanın müsaderesine hükmolunur. Suçun işlenmesinde kullanılmak üzere hazırlanan eşya, kamu güvenliği, kamu sağlığı veya genel ahlak açısından tehlikeli olması durumunda müsadere edilir" şeklindeki 54/1. maddesi karşısında, şüpheli ...'e ait, bir suçta kullanılmamış olan taşıma ruhsatlı tabancanın müsaderesine karar verilemeyeceği gözetilmeksizin yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 08.06.2012 gün ve 34376 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığının 28.06.2012 gün ve KYB/2012-168029 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+Gereği görüşülüp düşünüldü:
+
+Dosya içeriğine göre; mağdur ...in yatak odasında bulunan ve eşi ... adına taşıma ruhsatlı silahla oynarken kendi kendini yaralaması karşısında, silahın kasıtlı bir suçta kullanılmadığı gibi iyiniyetli üçüncü kişiye ait olup sahibine iadesi yerine müsaderesine karar verilmesi,
+
+Yasaya aykırı ve kanun yararına bozma istemine dayalı Yargıtay Cumhu- riyet Başsavcılığınca düzenlenen ihbarname içeriği bu nedenle yerinde görüldüğünden,
+
+Adana 5. Sulh Ceza Mahkemesinin 29.05.2007 tarih ve 2006/723 esas, 2006/486 sayılı kararının 5271 sayılı CMK.nun 309/4-d maddesi uyarınca (BOZULMASINA), hükmün müsadereye ilişkin kısmından "adli emanetin ... sırasına kayıtlı Browning marka tabancanın TCK.nun 54. maddesi uyarınca Müsaderesine" ilişkin kısmın çıkarılmasına, "adli emanetin ... sırasına kayıtlı Browning marka tabancanın ruhsat sahibine iadesine" karardaki diğer hususların aynen muhafazasına, dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay C.Başsavcılığına tevdiine, 04.04.2013 gününde oybirliğiyle karar verildi.
