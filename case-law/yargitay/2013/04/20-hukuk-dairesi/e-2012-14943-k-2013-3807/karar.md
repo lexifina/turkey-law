@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2012/14943 E. , 2013/3807 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+MÜDAHİL : Orman Yönetimi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında Çayır Köyü 245 ada 8 parsel sayılı 12738,37 m² yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına kargir ev ve meyve bahçesi vasfıyla tesbit edilmiştir. Davacı Hazine, davalının zilyetlikle mülk edinme koşullarının oluşmadığı iddiasıyla dava açmıştır. Yargılama sırasında Orman Yönetimi, 245 ada 8 parselin kısmen orman olduğu iddiasıyla davaya aslî müdahil olarak katılmış, mahkemece; Hazinenin asıl davası yönünden davanın reddine, aslî müdahil Orman Yönetiminin davasının kabulü ile 245 ada 8 parselin (B) ile gösterilen 15915,65 m²'lik kısmının kadastro tespitinin iptali ile bu kısmın aynı adada en son parsel numarası verilmek sureti ile orman vasfı ile Hazine adına tesbit ve tapuya tesciline, (A) ile gösterilen 11828,49 m² kısmının aynı ada ve parsel numarası adı altında tespit gibi tesbit maliki adına tapuya tesciline karar verilmiş, hüküm davacı Hazine vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. maddesi hükmüne göre orman sınırlandırılması yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın (B) bölümünün orman sayılan, (A) bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek, yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 04/04/2013 gününde oy birliği ile karar verildi.
