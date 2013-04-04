@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/7899 E. , 2013/3959 K.
+
+"İçtihat Metni"
+Evi terk eden çocuğu ailesini veya yetkili makamları durumdan haberdar etmeksizin yanında tutma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan beraatine dair İzmir 5. Çocuk Mahkemesinden verilen 16.09.2008 gün ve 2007/175 Esas, 2008/531 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılanlar vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+5237 sayılı Türk Ceza Kanunu'nun 234/3. maddesinde düzenlenen suçun mağdurunun evi terkeden çocuğun kanuni temsilcisi olduğu, dosya içeriği ve oluşa göre, suç tarihinde 17 yaş içerisinde bulunan çocuk Senem'in kanuni temsilcisinin rızası ve bilgisi dışında evden sanıkla kaçıp şikâyet üzerine evine döndüğü anlaşılmış olduğu halde, anılan maddede düzenlenen suçun oluştuğu gözetilerek sanığın mahkûmiyetine karar verilmesi gerekirken isabetsiz gerekçeyle beraatine hükmedilmesi,
+Kanuna aykırı, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 04.04.2013 tarihinde oybirliğiyle karar verildi.
