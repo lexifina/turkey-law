@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/10790 E. , 2013/5617 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, iftira
+HÜKÜM : 5237 sayılı TCK.nun 268/1. maddesi atfıyla 267/1, 269/1, 62, 53. maddeleri uyarınca 2 ay hapis cezası, belli hakları kullanmaktan yoksun bırakılma
+
+Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 29.05.2007 gün 7/114-113 sayılı kararında açıklandığı üzere gerek yüze karşı, gerekse gıyapta verilen hüküm ve kararlarda, başvurulacak yasa yolunun, süresinin, başvuru yapılacak merci ile başvuru şeklinin belirtilmesi gerekmekte olup, 26.09.2008 gün 2008/92-457 E-K sayılı hükümde temyiz süresinin ne zaman başlayacağının gösterilmediği anlaşıldığından temyizin süresinde yapıldığının kabulü ile yapılan incelemede gereği görüşüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Cezaevinden izinli olarak çıkan ve izin süresi dolmasına rağmen cezaevine teslim olmayıp firari duruma düşen sanığın dışarıda rahatça dolaşabilmek için ... isimli şahsa ait nüfus cüzdanına kendi resmini yapıştırıp kullandığı, suç tarihinde sahte kimlikle dolaştığı ihbarı üzerine yakalandığında görevli kolluk mensuplarına gerçek kimliğini beyan ettiği ve üzerinde yapılan aramada ... adına düzenlenmiş suça konu sahte nüfus cüzdanının ele geçirilmesinden ibaret olayda, sanığın sabit olan eyleminin 5237 sayılı TCK.nun 267. maddesinde düzenlenen iftira suçunu değil, 5237 sayılı TCK.nun 204/1. madde ve fıkrasındaki resmi belgede sahtecilik suçunu oluşturduğu gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, sonuç ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına, 04.04.2013 gününde oybirliği ile karar verildi.
