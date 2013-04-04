@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/10773 E. , 2013/5621 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı yasaya muhalefet
+HÜKÜM : Beraat
+
+Defter ve belgeleri ibraz etmemek suçunun varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili kimselere ibraz edilmemesi ile oluştuğu, ibraz için verilen sürenin bitimini izleyen tarihin suç tarihi olduğu cihetle; sanığa 06.03.2007 tarihinde tebligat yapıldığı ve ibraz için 15 gün süre verildiği gözetildiğinde suç tarihinin 22.03.2007 olduğu nazara alınarak gerekçeli karar başlığına 02.04.2007 olarak yanlış yazılan suç tarihinin 22.03.2007 olarak mahallinde düzeltilmesi mümkün görülmüş, katılma kararının verildiği 01.11.2007 tarihli duruşmada hazır olan sanığın verilen katılma kararına karşı o celse ve daha sonraki celselerde bir itiraz ileri sürmediği anlaşılmakla tebliğnamedeki bu yönden bozma isteyen düşünceye iştirak edilmemiştir.
+213 sayılı Yasanın 139/2. maddesinde incelemenin dairede yapılmasına imkan veren istisnalardan birinin varlığı önceden belirlenmeden, dosyada mevcut vergi suçu ile eki vergi inceleme raporları ile defter ve belgelerin ibrazı için çıkartılan yazının 06.03.2007 tarihinde işyeri adresinde sanığa tebliğ edilmiş olmasına göre, faaliyetini sürdürdüğü anlaşılan sanığa defter ve belgelerin ibrazı için yapılan tebligatın hukuki geçerliliği bulunmadığı ve atılı suçun yasal unsurları itibariyle oluşmadığının anlaşılması karşısında katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle sonucu itibariyle doğru bulunan hükmün isteme aykırı olarak ONANMASINA, 04.04.2013 gününde oybirliğiyle karar verildi.
