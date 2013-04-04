@@ -1,0 +1,6 @@
+(Kapatılan)21. Hukuk Dairesi 2013/591 E. , 2013/6783 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+Hüküm önceki geri çevirme kararı uyarınca yapılan araştırma sonucunda davalı şirket olduğu gerekçesiyle ... Ticaret Sicil nolu ... İşletmeleri Sanayi ve Ticaret AŞ'nin Kütahya adresine tebliği yapılmış ise de davalı ... Ticaret Sicil numaralı ... Madenleri A.Ş. ile geri çevirme kararından sonra kararın tebliğ edildiği ... Maden İşletmeleri Sanayi ve Ticaret AŞ'nin Ticaret Sicili numaraları ile unvanlarının farklı olduğu anlaşılmakla her iki şirketin ve ortaklarının aynı olup olmadığının ilgili Ticaret Sicili Memurluğu kayıtlarından araştırılarak aynı şirketler olduğunun tespit edilmesi halinde dosyanın işlem yapılmaksızın iade edilmesi, şirketlerin farklı şirketler olduğunun tespit edilmesi halinde ise, hükmün davalı ... Ticaret Sicil numaralı ... Madenleri A.Ş.'ne yöntemince (adres tespitinin yapılamaması halinde gerekirse bozmadan önce yapıldığı gibi ilanen) tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 04/04/2013 gününde oybirliğiyle karar verildi.
