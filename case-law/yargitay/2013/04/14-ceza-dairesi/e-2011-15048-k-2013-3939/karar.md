@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/15048 E. , 2013/3939 K.
+
+"İçtihat Metni"
+Kasten basit yaralama suçundan (2 kez) sanık ...'ın yapılan yargılaması sonunda; atılı suçtan(1 kez) ve diğer atılı kasten basit yaralama eyleminin kişiyi hürriyetinden yoksun kılma suçunu oluşturduğunun kabulü ile mahkûmiyetine dair Doğanhisar Asliye Ceza Mahkemesinden verilen 30.01.2008 gün ve 2005/152 Esas, 2008/8 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın, mağdure...'e yönelik kişiyi hürriyetinden yoksun kılma suçundan kurulan mahkûmiyet hükmünün temyiz incelemesinde:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA,
+Sanığın, mağdure...'e yönelik kasten basit yaralama suçundan kurulan mahkûmiyet hükmünün temyiz incelemesinde ise;
+Sanığın amacının eşi olan mağdure...'i babasının evinden alarak zorla eve götürmek olduğu, bu nedenle buna engel olmak isteyen mağdure...'ü de darp ederek basit tıbbi müdahale ile giderilebilecek şekilde yaralamasının, sanığın mağdure...'e yönelik işlemeyi kastettiği TCK.nın 109/2. maddesinde düzenlenen kişiyi hürriyetinden yoksun kılma suçunun cebir unsurunu oluşturduğu halde, buna aykırı olarak sanığın mağdure...'e yönelik kasten basit yaralama suçundan cezalandırılması cihetine gidilerek yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 04.04.2013 tarihinde oybirliğiyle karar verildi.
