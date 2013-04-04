@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/17220 E. , 2013/8767 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanık ... müdafii ile sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların nüfus kayıt örnekleri ile sabıka kayıtları uyap ortamından temin edilip dosyaya ilave edildiğinden, sanık ... müdafiinin isminin ise gerekçeli karar başlığına mahallinde ilavesi mümkün görüldüğünden ve İnşaat konusunda uzmanlığı bulunmayan ...'in, müteahhit olarak yaptırdığı binanın çatı kaplama ve izalosyon işini, inşaat ustası olan ...' ne verdiği, ...'nin yanında çalışan ...'in, çatıya malzeme çektiği sırada 5. kattan aşağıya düşerek ölmesi şeklindeki olayda, inşaatı teknik eleman nezaretinde yaptırmama, yapı alanından düşme ve kayma ihtimali olan çatı üzerindeki çalışmalarda, gırgır vinçten malzeme alımı gibi tehlikeli işlerde, çalışanlara baret, emniyet ipi ve kemeri vermeme, eğitim, nezaret ve gözetim ile kullanılmalarını sağlanmama, çatı üzerindeki çalışmalarda, muhkem korkuluk yaptırmama nedeniyle, kusurlu olduklarını belirten bilirkişi raporu, olaya ve dosya kapsamına uygun bulunduğundan, tebliğnamedeki bozma düşüncesine iştirak olunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ...'nin, olayda kusurunun bulunmadığı, alt sınırdan uzaklaşılarak ceza tayin sebebinin açık olmadığına, sanık ... müdafiinin ise bilirkişi raporlarının müvekkilinin olaydaki konumuna göre yerinde bulunmadığına, alt sınırdan ceza tayini gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 04.04.2013 tarihinde oybirliğiyle karar verildi.
