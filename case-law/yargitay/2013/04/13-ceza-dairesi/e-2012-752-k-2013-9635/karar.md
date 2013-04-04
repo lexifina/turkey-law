@@ -1,0 +1,14 @@
+(Kapatılan)13. Ceza Dairesi 2012/752 E. , 2013/9635 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet ve beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I) Sanıklar ..., ... ve ... hakkında verilen beraat kararlarına yönelen temyiz itirazlarının incelenmesinde;
+Sanıklar müdafiilerinin temyiz istemlerinin beraat kararlarının gerekçelerine yönelik olmadığı ve kararı temyiz etmelerinde de hukuki yararları bulunmadığından, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'un 317. maddesi gereğince sanıklar ..., ... ve ... müdafiilerinin temyiz taleplerinin tebliğnameye uygun olarak REDDİNE;
+II) Sanık ...'na yüklenen hırsızlık suçu bakımından yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+5237 sayılı TCK'nın 61/1. maddesine göre malın değerinin az ya da çok olmasının temel cezanın belirlenmesinde alt sınırdan uzaklaşmak için bir kriter olduğu; hırsızlık suçuna konu malın değerinin az olmasının ise, 5237 sayılı TCK'nın 145. maddesinde ayrıca düzenlenmesi nedeniyle yasa koyucunun hırsızlık suçunda malın değerinin az olmasına verdiği öneme işaret ettiği; diğer yandan, malın değerinin azlığının Ceza Genel Kurulunun içtihadında da belirtildiği şekilde çoğun içinde azın alınması haline indirgenemeyeceği; anılan yasanın 145.maddesine göre, faile verilen cezada indirim yapılabilmesi için malın değerinin az olması yeterli olup, bu durumda hakimin indirim oranını TCK'nın 3. maddesinde öngörüldüğü üzere “işlenilen fiilin ağırlığıyla orantılı” olacak şekilde saptamasının gerekli olduğu; ancak, ceza vermekten vazgeçmeye karar verilebilmesi için malın değerinin azlığı yanında “suçun işleniş şekli ve özelliklerinin” de dikkate alınmasının gerektiği; TCK'nın 145. maddesinin uygulanmasında hakime takdir hakkı tanınmış olup, hakimin takdir hakkını kullanırken keyfiliğe kaçmadan, her somut olaya uygun, yasal ve yeterli gerekçe göstermek suretiyle uygulama yapacağı; tüm bu açıklamalar ışığında somut olaya gelince, yakınana ait iş yerine girip, 15 TL tutarındaki bozuk parayı çalan sanık hakkında, suçun işleniş şekli ve özellikleri itibariyle ceza vermekten vazgeçilemeyecek ise de, hırsızlık konusunu oluşturan malın değerinin az olması nedeniyle TCK'nın 145. maddesi gereğince verilen cezadan “işlenilen fiilin ağırlığıyla orantılı” şekilde belirlenecek oranda indirim yapılması gerektiğinin gözetilmemesi;
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 04/04/2013 tarihinde oy birliğiyle karar verildi.
