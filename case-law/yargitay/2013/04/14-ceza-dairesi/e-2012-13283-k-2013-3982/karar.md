@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/13283 E. , 2013/3982 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanıklar ..., ..., ..., ... ve ...un yapılan yargılamaları sonunda; şikâyetten vazgeçme nedeniyle kamu davalarının düşmesine dair Sincan 1. Sulh Ceza Mahkemesinden verilen 18.10.2010 gün ve 2010/661 Esas, 2010/980 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklara atılı 5237 sayılı TCK.nın 234/3. maddesinde düzenlenen suçta korunan hukuki yarar kanuni temsilcinin (...) aile hukukundan kaynaklanan velâyet ... olduğundan şikâyet hakkının velâyet ... sahibi mağdurenin annesine ait olduğu ve mağdurenin annesi ...'ın beyanının alınması için yazılan talimat cevabının sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerekirken talimat cevabının beklenilmesinden vazgeçilerek sanıklar hakkındaki kamu davalarının mağdurenin şikâyetten vazgeçmesi nedeniyle düşürülmesine karar verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 04.04.2013 tarihinde oybirliğiyle karar verildi.
