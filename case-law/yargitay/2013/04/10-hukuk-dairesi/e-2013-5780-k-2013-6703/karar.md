@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/5780 E. , 2013/6703 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+İnceleme konusu karar, hizmet tespiti isteğine ilişkin olup, Yargıtay 21. Hukuk Dairesinin bozma kararı bulunmaktadır. Belirtilen nedenle dosyanın Yargıtay 21. Hukuk Dairesine GÖNDERİLMESİNE, 04.04.2013 gününde oybirliğiyle karar verildi.
