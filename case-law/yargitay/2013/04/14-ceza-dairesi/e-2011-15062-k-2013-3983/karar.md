@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15062 E. , 2013/3983 K.
+
+"İçtihat Metni"
+İftira ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'nın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Gaziantep 2. Asliye Ceza Mahkemesinden verilen 26.10.2007 gün ve 2006/792 Esas, 2007/1160 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+TCK.nın 53/1. maddesinin her hüküm için ayrı ayrı uygulanması gerektiği belirtilmemiş ise de, bu husus infaz aşamasında nazara alınacağından, sanığın adli sicil kaydına göre daha önce kasıtlı birçok suçtan mahkûm olduğunun anlaşılması karşısında hükümden sonra yürürlüğe giren 5728 sayılı Kanunun 562. maddesiyle değişik CMK.nın 231. maddesi gereğince hükmün açıklanmasının geri bırakılıp bırakılmayacağının mahkemesince değerlendirilmesinin gerekmemesi nedeniyle bu husus da bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle eleştiri dışında usul ve kanuna uygun olan hükümlerin ONANMASINA, 04.04.2013 tarihinde oybirliğiyle karar verildi.
