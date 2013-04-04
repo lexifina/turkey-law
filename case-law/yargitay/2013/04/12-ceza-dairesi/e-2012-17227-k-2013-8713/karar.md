@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/17227 E. , 2013/8713 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62/1, 51/1-3, 63. maddelerigereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafinin sanığın kusuru olmadığına ilişkin, katılan vekillerinin bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+1- Güvenlik tedbiri olması nedeniyle kazanılmış hak oluşturmayacağından, 1 yıl 8 ay hapis cezasına mahkum edilen ve bu cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 51/3. maddesi uyarınca tayin edilecek denetim süresinin, ceza süresinden az olamayacağının gözetilmemesi,
+2- 5237 sayılı TCK’nın 51/7. maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi ve kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine, denetim süresi içerisinde işlenecek ikinci suçtan dolayı hüküm veren mahkeme tarafından karar verileceği gözetilmeden, infazı kısıtlar şekilde, denetim süresi içinde kasıtlı bir suç işlenmesi halinde cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, hükmün 4. paragrafında "1 yıl" ibaresinin çıkarılarak yerine "1 yıl 8 ay" ibaresinin eklenmesi ve erteli cezanın infazına ilişkin 5. paragrafın hükümden çıkarılarak yerine
+''5237 sayılı TCK’nın 51/7. maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin sanığa bildirilmesine'' şeklinde yazılması ve hükümdeki diğer hususların aynen bırakılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04/04/2013 tarihinde oybirliğiyle karar verildi.
