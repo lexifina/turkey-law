@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2012/13850 E. , 2013/14300 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet, ceza verilmesine yer olmadığına, beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Katılan sanık ...'in temyiz dilekçesinin kapsamına göre; temyiz incelemesinin, katılan sanık hakkında basit yaralama suçundan kurulan mahkumiyet hükmü, sanık ... hakkında basit yaralama suçundan verilen mahkumiyet hükmü ve hakaret eylemi açısından verilen ceza verilmesine yer olmadığına dair karar ve sanık ... basit yaralama eylemi açısından verilen beraat kararı yönünden yapılması gerektiği anlaşılmakla;
+Dava konusu eylemlerin iddianamede belirlenen yasal niteliğine ve uygulanması öngörülen yasa maddelerine göre; Yargıtay Yasasının 14. maddesi uyarınca mahkemece kurulan hükümlere yönelik temyiz itirazlarının incelenmesi Yargıtay 4.Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İadesine, 04/04/2013 gününde oy birliğiyle karar verildi.
+
+...
+...
+...
+...
+...
+2.Heyet Başkanı
