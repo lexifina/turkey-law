@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2013/1534 E. , 2013/5252 K.
+
+"İçtihat Metni"Mahkemesi :Çocuk Mahkemesi
+Suç : İftira
+Hüküm : TCK'nın 31/2, CMK'nın 223/3-a maddeleri uyarınca ceza verilmesine yer olmadığına
+
+Dosya incelenerek gereği düşünüldü:
+İftira suçunun oluşabilmesi için; yetkili makamlara ihbar veya şikayette bulunarak işlemediğini bildiği halde, hakkında soruşturma ve kovuşturma başlatılmasını ya da idari bir yaptırım uygulanmasını sağlamak için bir kimseye hukuka aykırı bir fiil isnat edilmesinin gerektiği, somut olayda; sanığın kolluk ve mahkemedeki savunmaları ile adli tıp raporuna göre, iddialarının maddi vakalara dayandığı ve eyleminin suç işlemediğini bildiği kimseye suç atmak biçiminde olmayıp Anayasal şikayet hakkını kullanma niteliğinde bulunduğu bu nedenle sanığa atılı iftira suçunun unsurları itibariyle oluşmadığı gözetilmeden beraati yerine yazılı şekilde ceza verilmesine yer olmadığına karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı BOZULMASINA, 04.04.2013 tarihinde oybirliğiyle karar verildi.
