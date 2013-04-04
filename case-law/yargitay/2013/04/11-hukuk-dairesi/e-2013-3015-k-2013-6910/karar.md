@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/3015 E. , 2013/6910 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 4. Asliye Hukuk Mahkemesi’nce verilen 22.09.2011 gün ve 2011/64-2011/463 sayılı kararı bozan Daire’nin 05...2012 gün ve 2012/6215-2012/15281 sayılı kararı aleyhinde davalılardan ... Holding A.Ş. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, ... ... Eyalet Mahkemesi tarafından verilen 20.01.2009 tarihli 327 O 526/08 numaralı kararın kesinleştiğini ileri sürerek, tenfizine karar verilmesini talep ve dava etmiştir.
+Mahkemece, davalı ... yönünden davanın reddine, davalı şirket yönünden ise davanın kabulüne verilen karar davacı vekili ile davalı şirket vekilinin temyizi üzerine Dairemizce 05/.../2012 gün 2012/6215-2012/15281 sayılı karar ile davacı yararına bozulmuş, davalı şirket vekilinin temyiz itirazları sair yönden reddedilerek, şirket aleyhine hükmedilen harç yönünden bozulmuştur.
+Davalılardan ... Holding A.Ş. vekili karar düzeltme isteminde bulunmuştur.
+Davalı şirket vekili, karar düzeltme dilekçesi ekinde "İbraname" başlıklı belge ibraz ederek tarafların anlaştıklarını, uyuşmazlığın sona erdiğini, davacının davalıyı ibra ettiğini beyan etmiştir.
+HMK'nun 310 ve 314. maddelerine göre, feragat, kabul ve sulh hüküm kesinleşinceye kadar her zaman yapılabilir. Davalı vekilinin bu yöndeki karar düzeltme itirazının kabulüyle Dairemizin 05...2012 tarih 2012/6215-2012/15281 sayılı bozma kararının kaldırılarak, davalının ibraz ettiği "İbraname" başlıklı belgenin, mahkemece değerlendirilerek, oluşacak sonuç çerçevesinde bir karar verilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle, davalılardan ... Holding A.Ş. vekilinin karar düzeltme itirazının kabulü ile Dairemizin 05...2012 gün 2012/6215 Esas, 2012/15281 Karar sayılı bozma ilamının kaldırılmasına, yerel mahkeme kararının BOZULMASINA, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalı ...Ş'ye iadesine, 04.04.2013 tarihinde oybirliğiyle karar verildi.
