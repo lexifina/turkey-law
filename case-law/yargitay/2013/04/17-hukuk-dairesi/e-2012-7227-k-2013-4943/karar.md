@@ -1,0 +1,23 @@
+17. Hukuk Dairesi 2012/7227 E. , 2013/4943 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkilinin kullandığı araç ile seyir halinde iken plakası belirlenemeyen bir aracın çarpması sonucu meydana gelen kazada ağır yaralandığını, takılan platin bedelinin tazmini için davalı ... hesabına başvuruda bulunulduğunu, ancak platin bedelinin ödenebilmesi için talep edilen fatura aslının ibraz edilememesi nedeniyle taleplerinin reddedildiğini belirterek 5.369,00 TL tedavi giderinin ödenmesini talep etmiştir.
+Davalı sigorta vekili, davanın reddini savunmuştur.
+Mahkemece, toplanan delillere göre, kaza sonucu yaralanan davacının tedavi gideri olarak yapmış olduğu masrafların davalıdan tahsiline yönelik talebin, yürürlüğe giren 6111 sayılı yasa kapsamında SGK tarafından karşılanacağının öngörüldüğü gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+1-)Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-)Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
+Yargılama sırasında yürürlüğe giren ve 2918 sayılı yasanın 98.maddesinde değişiklik yapan 6111 sayılı Yasanın
+59.maddesinde, “trafik kazaları nedeniyle üniversitelere bağlı hastaneler ve diğer resmi ve özel sağlık kuruluşlarının sundukları sağlık hizmet bedellerinin kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın "Sosyal Güvenlik Kurumu tarafından karşılanacağı",
+Yasanın geçici 1.maddesi ile de "Bu Kanunun yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerinin Sosyal Güvenlik Kurumu tarafından karşılanacağı, sözkonusu sağlık hizmet bedelleri için bu Kanunun 59 uncu maddesine göre belirlenen tutarın %20'sinden fazla olmamak üzere belirlenecek tutarın üç yıl süreyle ayrıca aktarılmasıyla anılan dönem için ilgili sigorta şirketleri ve Güvence Hesabının yükümlülüklerinin sona ereceği" öngörülmüştür.
+2918 sayılı Karayolları Trafik Kanununun 91. maddesi ve Zorunlu Mali Sorumluluk Sigortası Genel Şartları A-1.maddesinde, sigortacı poliçede belirtilen aracın işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olmasından dolayı 2918 sayılı Karayolları Trafik Kanununa göre işletene düşen hukuki sorumluluğu zorunlu sigorta limitlerine kadar temin edeceği, düzenlenmiştir. Karayolları Trafik Kanuna göre, zorunlu mali sorumluluk sigortası yaptırmak zorunludur.
+Sigorta poliçesinde belirtilen, motorlu aracın işletilmesinden kaynaklanan kaza nedeniyle sigorta şirketi zarar görenlerin tedavisi için ödenen giderleri zorunlu olarak teminat altına alır. Sigorta şirketinin yasadan ve sözleşmeden doğan bu yükümlülüğü, 6111 sayılı Yasa ile getirilen düzenleme ile sona erdirilmiş bulunmaktadır.
+Yukarıda açıklanan yasal düzenlemelere göre, 2918 sayılı Yasanın 98.maddesinde belirtilen tedavi giderleri yönünden sorumluluğun "Sosyal Güvenlik Kurumu'na" geçtiğinden kuşku yoktur.
+Ancak; somut olayda davacı vekili taleplerinin dava konusu kaza nedeni ile müvekkiline takılan platin bedelinin tahsiline ilişkin olduğunu açıkça belirtmiştir. Dosya kapsamı itibari ile davacıya takılan platin bedeline ilişkin, ... Kardiyoloji Ltd tarafından düzenlenmiş bir faturada bulunmaktadır.
+O halde, dava konusu davacıya takılan platin bedeline ilişkin talep, yukarıda açıklanan ve 2918 sayılı yasanın 98.maddesi kapsamındaki ''trafik kazaları nedeni ile üniversi-
+telere bağlı hastaneler ve diğer resmi ve özel sağlık kuruluşlarının sundukları sağlık hizmet bedelleri'' ne ilişkin tedavi giderleri kapsamında olmayıp, anılan yasa kapsamı dışında kalan bu giderlerden davalı ... Hesabının sorumluluğu devam ettiğinden, mahkemece yargılamaya devamla, dosya kapsamındaki tüm deliller tartışılıp değerlendirilerek sonucuna göre karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle, davacı vekilinin diğer temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 4.4.2013 gününde oybirliğiyle karar verildi.
