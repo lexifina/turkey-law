@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2011/22045 E. , 2013/6199 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Hakkında yakalama emri düzenlenen mağdurun bir arkadaşının kendisine bu konuda sanık ...’ün yardımcı olabileceğini söyleyerek sanık ile tanıştırdığı, sanığın 13/03/2008 tarihinde mağduru arayarak ... İnfaz Savcısı olan ... ... olduğunu söylediği bir şahıs ile görüştürdüğü, telefonda konuşan şahsın “sen ...’in arkadaşı mısın?” dediği, mağdurun '' evet '' diye karşılık vermesi üzerine “tamam, hallederiz ya, neyse ya” dediği, daha sonra sanığın “ben Savcı beyinen bugün içmeye gidiyorum bir yerlere, ben senin için ta gittim onunan konuştum” dediği, 26/03/2008 tarihli görüşmede de sanığın “senin mal beyanı cezan komple düşmüş, haberin olsun, cezan gelmeyecek,
+jandarma komutanı ile görüştüm, ben hallettiğimi ona söyledim, biliyon mu benim ara iyi buradaki jandarma komutanı ile” dediği ve bu yardımlarına karşılık mağdurdan 220 TL para isteyip almak suretiyle haksız menfaat temin ettiğinin anlaşıldığı olayda, eyleminin kamu görevlileri ile ilişkisi olduğundan ve onlar nezdinde hatırı sayıldığından bahisle bir işin gördürüleceği vaadi ile dolandırıcılık suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Sanığın bir suç işleme kararının icrası kapsamında değişik zamanlarda mağdurdan para istemeye devam ederek aynı suçu birden fazla kez işlemesi nedeniyle eylemini zincirleme şekilde gerçekleştirdiğinden tayin olunan cezanın 5237 sayılı TCK'nın 43/1 maddesi uyarınca arttırılması gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazlarının reddiyle hükmün ONANMASINA, 04.04.2013 tarihinde oybirliğiyle karar verildi.
