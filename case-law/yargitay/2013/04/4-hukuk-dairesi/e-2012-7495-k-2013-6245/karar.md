@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2012/7495 E. , 2013/6245 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğeri aleyhine 06/08/2004 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 25/10/2011 günlü kararın Yargıtay’ca incelenmesi davalı ... vekili ile davalı ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalıların diğer temyizine gelince:
+Dava, davalıların haksız eylemi sonucu uğranılan kurum zararının ödetilmesi istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
+Mahkemece, davalıların dayanışmalı (müteselsil) sorumluluğuna karar verilmiştir. Oysa ki, rücuu (dönme) davasında sorumlular (davalılar) arasında teselsül hükümleri uygulanamaz. Davalılar, iç ilişki bakımından kusurları oranında sorumludurlar. Mahkemece, dosya kapsamına uygun biçimde davalı ...'ın %75, davalı ...'in %25 oranında kusurlu olduğu belirlendiğine göre, davalıların kusurları oranında sorumlu olduğu miktarın hüküm altına alınması gerekir. Kararın, bu bakımdan bozulması gerekirse de, bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden 6100 sayılı HMK'nın geçici 3. maddesi uyarınca uygulanmasına devam olunan 1086 sayılı HUMK'nun 438. maddesi uyarınca karar düzeltilerek onanmalıdır.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) numaralı bentte açıklanan nedenle, hüküm fıkrasının 2. bendinde yer alan "...müteselsilen..." ifadesinin silinerek yerine "...kusurları oranında müştereken..." ifadesinin yazılmasına, diğer temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 04/04/2013 gününde oybirliğiyle karar verildi.
