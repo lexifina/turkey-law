@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/16674 E. , 2013/6941 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce verilen .../04/2012 tarih ve 2011/297-2012/340 sayılı kararın duruşmalı olarak incelenmesi davacı vekili tarafından istenmiş olup, duruşma için belirlenen 05/04/2013 günü hazır bulunan davacı vekili Av. ... ile davalı vekili Av. ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, ... ... 1. Eyalet Mahkemesi tarafından verilen 07.11.2006 tarih 30 O 25231/05 numaralı kararın kesinleştiğini ileri sürerek, bu kararın tenfizine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davacının tenfizini istediği yabancı mahkeme ilamının aslını ya da onaylı örneğini dosyaya sunmadığı, ayrıca verilen kesin süre içerisinde de söz konusu ilamın tebliğine ilişkin belgeleri ibraz etmediği, dolayısıyla tenfizi istenilen kararın varolup olmadığının ve davalıya tebliğ edilip edilmediğinin anlaşılamadığı, bu durumda tenfiz şartlarının oluşmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, 5718 sayılı Kanun'un 53/1-a maddesi uyarınca dava dilekçesine eklenmesi gereken yabancı mahkeme ilamının, o ülke makamlarınca usulen onanmış aslının veya ilamı veren yargı organı tarafından onanmış örneğinin de dava dilekçesine eklenmemiş olmasına göre davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye ...,... TL temyiz ilam harcının temyiz edenden alınmasına, takdir olunan 990,00 TL duruşma vekalet ücretinin davacıdan alınarak davalıya verilmesine, 05.04.2013 tarihinde oybirliğiyle karar verildi.
