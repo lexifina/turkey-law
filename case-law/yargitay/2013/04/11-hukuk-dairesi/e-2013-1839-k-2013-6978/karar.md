@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2013/1839 E. , 2013/6978 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Sulh Hukuk Mahkemesi’nce verilen ....05.2011 tarih ve 2005/1552-2011/982 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, bazı noksanlıkların ikmali için dosya mahalline gönderilmişti. Bu noksanlıkların giderilerek dosyanın gönderildiği anlaşılmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilince dava dışı ... Merkez ve Köyleri Tütün Tarım Satış Kooperatifi’ne 11...1999 tarihinde Tarım Satış Kooperatifleri ve Birlikleri Kredi Sözleşmesine dayanılarak 550.000,00 TL tutarında kredi açılıp kullandırıldığını, borçlu kooperatifçe bu kredinin ortaklarına dağıtıldığını ve kredinin teminatı olarak ortaklardan alınan müşterek ve müteselsil borç senetlerinin müvekkili bankaya temlik edildiğini, bu temlik işlemi ile kooperatifin alacakla ilgili tasarruf hak ve yetkisinin kalmadığını, borçluların borçlarından kurtulmaları için kural olarak alacağı yeni alacaklı olan müvekkili bankaya ödemeleri gerektiğini, kooperatif ile ortakları arasında müşterek borçlu ve müteselsil borç senedi başlığı altında düzenlenen sözleşmelerde yer alan ibarelerle ortakların temlikten haberdar olduklarını ileri sürerek, 1.955,00 TL alacağın dava tarihinden itibaren işleyecek %... değişken faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalılar ..., ..., ... ve ... dava dışı kooperatife borçlarını ödediklerini savunarak davanın reddini istemişlerdir.
+Davalı ..., diğer davalılara kefil olduğunu, dışı kooperatiften para almadığını belirterek davanın reddini savunmuştur.
+Davalı ...’ın dava tarihinden önce öldüğü tespit olunmuştur.
+Mahkemece, iddia, savunmalar ve benimsenen son bilirkişi raporuna göre, davalı borçluların davaya konu borç için kooperatif alacağına mahsuben alacaklarından yapılan
+kesintilerle fazlasıyla ödeme yaptıkları, yapılan ödemelerin mahsubundan sonra davacıya borçlarının bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, davacı harçtan muaf olduğundan dolayı, harç alınmasına mahal olmadığına, 05.04.2013 tarihinde oybirliğiyle karar verildi.
