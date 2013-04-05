@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/3741 E. , 2013/4000 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ...’nın yapılan yargılaması sonunda; atılı suçtan beraatine dair Dazkırı Sulh Ceza Mahkemesinden verilen 26.07.2011 gün ve 2011/72 Esas, 2011/194 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+5237 sayılı TCK.nın 234/3. maddesinde düzenlenen suçun mağdurunun kaçırılan veya alıkonulan çocuğun kanuni temsilcisi olması, çocuğun babası olan müşteki Baki'nin yokluğunda verilen hükmün 19.09.2011 tarihinde usulüne uygun olarak tebliğ edilmiş ve hükmü temyiz etmemiş bulunması karşısında Cumhuriyet Savcısının temyizinin konusu bulunmaması nedeniyle temyize ... olmadığından, O Yer Cumhuriyet Savcısının temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 05.04.2013 tarihinde oybirliğiyle karar verildi.
