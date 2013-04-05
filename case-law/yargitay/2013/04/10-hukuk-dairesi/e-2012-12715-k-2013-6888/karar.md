@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2012/12715 E. , 2013/6888 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, faiz alacağı istemine ilişkindir.
+
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf avukatlarınca temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi gerekir.
+2- Davacı vekilinin temyiz itirazlarının incelenmesine gelince;
+Davacının, biriken yaşlılık aylıklarının ödendiği 24.03.2010 tarihinden önce, 28.11.2008 tarihinde Kurum’a verdiği dilekçe ile faize ilişkin haklarını saklı tuttuğu gözetildiğinde, 506 sayılı Kanunun 116. maddesi gereği faiz başlangıcını, yaşlılık aylığı tahsis talebine ilişkin dilekçesinin Kurum’a verildiği tarihe 3 aylık süreyi de ekleyerek faiz hesabının yapıldığı 14.06.2011 tarihli bilirkişi raporunda doğru olarak hesaplanıp talebe konu olan 12.623,49 TL’nin tahsili yerine, faiz başlangıcı olarak, sigortalılık süresinin tespitine ilişkin mahkeme kararının kesinleştiği 04.11.2008 tarihi esas alınarak, davanın kısmen reddine karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki atıf gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hüküm fıkrasının birinci paragrafında yazılı “kısmen kabul ve kısmen reddi” sözcükleri silinerek, yerine, “KABULÜ” sözcüğünün; alacağa ilişkin ikinci paragrafında yazılı “4937,40 TL” rakamları silinerek, yerine, “12.623,49 TL” rakamlarının yazılmasına; fazla istemin reddine ilişkin üçüncü paragrafta yazılı cümle ile yargılama giderine ilişkin beşinci paragrafında yazılı “davanın kısmen kabul ve kısmen red oranına göre 124,80 TL'sinin” rakam ve sözcüklerinin ve aynı paragrafta yazılı “geri kalan kısmının davacı üzerinde bırakılmasına” sözcüklerinin silinerek, hüküm fıkrasından çıkarılmasına; davacı lehine vekalet ücretine ilişkin altıncı paragrafında yazılı “1200,00 TL” rakamları silinerek, yerine, “1514,82 TL” rakamlarının yazılmasına; davalı lehine vekalet ücretine ilişkin yedinci paragrafında yazılı cümlenin silinerek hüküm fıkrasından çıkarılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 05.04.2013 gününde oybirliğiyle karar verildi.
