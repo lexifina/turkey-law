@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2013/2383 E. , 2013/6840 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Davacı, 01.05.1983 tarihinin sigortalılık başlangıç tarihi olarak tespitine karar verilmesini istemiştir.
+Mahkemece, davanın kabulüne karar vermiştir.
+Hükmün, davalılardan Kurum Avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+506 sayılı Kanunun 60/G maddesi; malüllük, yaşlılık ve ölüm sigortaları uygulanmasında 18 yaşından önce malüllük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık sürelerinin 18 yaşını doldurdukları tarihte başlamış kabul edileceği, ancak, bu tarihten önceki sürelerin prim ödeme gün sayısına dahil edileceği hükmünü içermekte olup, aynı Kanunun Geçici 54. maddesi kapsamında 01.04.1981 tarihinden önce malullük,yaşlılık ve ölüm sigortalarına tescili bulunmayan ve 01.02.1966 doğumlu olan davacı sigortalının; sigortalılık başlangıcı olarak 18 yaşını ikmal ettiği 01.02.1984 tarihinin esas alınması gerektiğinin, karar yerinde gösterilmemiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının sigortalılık süresine ilişkin birinci bendinde yazılı cümle silinerek, “Davanın kabulü ile, davacının, 01.05.1983 tarihinde 1 gün sigortalı olarak çalıştığının; 506 sayılı Yasanın 60/G maddesi gereğince, malüllük, yaşlılık ve ölüm sigortalarına esas olmak üzere sigortalılık başlangıcı olarak; 18 yaşını ikmal ettiği 01/02/1984 tarihinin esas alınmasına ve tespitine, karar verilen 1 günlük sürenin prim ödeme gün sayısına dahil edilmesi gerektiğinin tespitine” sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 05.04.2013 gününde oybirliği ile karar verildi.
