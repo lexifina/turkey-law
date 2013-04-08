@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/1623 E. , 2013/3227 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... İlçesi Yıldız Mahallesi çalışma alanında bulunan 1030 ada 22 parsel sayılı 1028,42 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve üzerindeki tek katlı kargir evin ... oğlu ...oğlu...'ın kullanımında olduğu şerhleri verilerek davalı Hazine adına tespit edilmiştir. Davacı ..., beyanlar hanesindeki şerhte isminin "..." olarak yanlış yazıldığını, doğrusu olan "..." olarak düzeltilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın kadastro tutanağının beyanlar hanesinde mevcut bulunan zilyetlik şerhinde ...oğlu... olan ismin ... oğlu ... olarak düzeltilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı Hazine vekilinin sair temyiz itirazları yerinde değildir. Nevarki; 3402 sayılı Yasa'nın 1. maddesi gereğince kadastro hakimi, çekişmeli taşınmaz hakkında sicil oluşturmakla yükümlü olduğu halde taşınmaz hakkında tescil hükmü kurulmamış olması isabetsiz olup, bozma nedeni ise de, bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden, hüküm fıkrasının 1 numaralı bendinin 2. satırında yer alan "parsel sayılı" sözcüğünden sonra gelen "taşınmaz ile ilgili" sözlerinin hükümden çıkarılmasına, yerine, "taşınmazın Hazine adına tapuya tesciline," sözlerinin yazılmasına ve hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, 08.04.2013 gününde oybirliğiyle karar verildi.
