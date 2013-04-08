@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2013/1511 E. , 2013/7030 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Davacı, iş kazası sonucu Kurumca sigortalının sürekli iş göremezlik oranının yüksek belirlendiğini iddia ederek, sigortalının sürekli iş göremezlik oranının tespitini istemiştir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kısmen kabulüne sigortalının sürekli iş göremezlik oranının %65 olduğunun tespitine karar verilmiştir.
+Hükmün, davacı ve davalılardan Kurum vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6100 sayılı Hukuk Muhakemeleri Kanununun 26. maddesinin 1. fıkrası gereğince “Hâkim, tarafların talep sonuçlarıyla bağlıdır; ondan fazlasına veya başka bir şeye karar veremez. Duruma göre, talep sonucundan daha azına karar verebilir.”. Somut olayda; Kurumca, sigortalının sürekli iş göremezlik oranının %45 olarak belirlenmesi, davacının, dava dilekçesinde, açıkça, sigortalının sürekli iş göremezlik oranının Kurumca belirlenenden aşağı olduğunun tespitini talep etmesi, Adlı Tıp Genel Kurulunca iş kazası sonucu sigortalıda oluşan sürekli iş göremezlik oranının %65 olduğunun belirlenmesi ve davalı sigortalı tarafından, usulünce açılan karşı davanın veya eldeki dava ile birleştirilen ve sürekli iş göremezlik oranının arttırılarak tespiti talebini içeren davanın bulunmaması karşısında, mahkemece, davanın reddine karar verilmesi gerekirken, talep aşılarak davacı aleyhine sigortalının sürekli iş göremezlik oranının arttırılması sonucunu doğuracak şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı vekili ile davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 08.04.2013 gününde oybirliğiyle karar verildi.
