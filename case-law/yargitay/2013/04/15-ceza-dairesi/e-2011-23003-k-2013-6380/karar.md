@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2011/23003 E. , 2013/6380 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+...
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; sanığın, katılan ... ile birlikte 2 yıl kadar önce İstanbul'a giderek araç satın aldıkları, İbrahim’in babası olan katılan ... adına trafiğe kayıt yapıldığı, ancak bu araçla katılan ...'in bilgisi dahilinde katılan ...'in ilgilendiği, sanığın katılanlara olan 1500 TL borcu istemeleri üzerine hasarlı olan suça konu aracı borca karşılık yapabileceğini yapamadığı halde başkasına yaptırabileceğini söyleyerek yaklaşık 1,5 yıl önce aldığı, sanığın arabayı nerede tamir ettiğini veya tamir ettireceğini söylemediği, bir süre geçtikten sonra sanığın arabayı geri getirmemesi üzerine mağdur ... telefonla şüpheliden arabayı getirmesini istediği, şüpheli Kutsal bir süre mağdurun talebini yerine getirmedikten sonra bir ara mağdur ...'i arayarak arabanın Geyve'de ... isimli kişinin tamirhanesinde olduğunu söylediği, mağdurlar aracın durumunu araştırmak için Geyve'ye giderek ... isimli kişinin işlettiği Geyve sanayi Sitesinde bulunan tamirhanede araçlarının ruhsatı, plakası, motorunun yerinde olmadığını tespit ettikleri, olayda; şikayetten vazgeçme nedeniyle verilen düşme kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanların yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 08/04/2013 tarihinde oybirliğiyle karar verildi.
