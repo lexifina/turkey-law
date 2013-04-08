@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2013/2955 E. , 2013/6448 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... vdl. vekili Avukat ... tarafından, davalılar.....Müdürlüğü'ne İzafeten ..... Bakanlığı vd. aleyhine 03/10/2011 gününde verilen dilekçe ile haksız eylem nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın usulden reddine dair verilen 18/09/2012 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre davacıların davalılardan .... Müdürlüğü'ne yönelik temyiz itirazları reddedilmelidir.
+2-Davacıların davalılardan ....'ne yönelik temyiz itirazlarına gelince;
+Dava, haksız eylem sonucu desteğin ölümü nedeniyle uğranılan maddi ve manevi zararın giderilmesi istemine ilişkindir. Mahkemece, yargı yolu bakımından dava dilekçesinin reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Davacılar,...Müdürlüğü tarafından, kış aylarında ve yağışlı geçen dönemlerde sel baskınlarına engel olmak için diğer davalı yüklenici şirkete taşkın koruma inşaatı projesi kapsamında yaptırılan inşaat sahasında tersip bendi ve beş adet kademeli ıslah sekileri önünde biriken çamurlu su birikintisi içine giren destekleri .....'ın ölümüne neden olunduğunu beyan ederek maddi ve manevi zararlarının giderilmesi isteminde bulunmuşlardır.
+Mahkemece, istemin hizmet kusuruna dayandığı gerekçesiyle tüm davalılar hakkında yargı yolu bakımından görevsizlik kararı verilmiştir.
+İdari yargı yerlerinde açılacak davalarda husumetin kimlere yöneltileceğine ilişkin 2577 sayılı İdari Yargılama Usulü Yasası'nın 2. maddesi gereğince, idari yargı yerlerinde ancak ilgili idare kurumu dava edilebilir. Bu yasal düzenlemeye göre gerçek ve özel hukuk tüzel kişileri aleyhine idare mahkemelerinde dava açılamaz.
+Davacılar, özel hukuk tüzel kişiliği niteliğindeki .....Şti'nin haksız eylemi nedeniyle zarara uğradığını ileri sürüp istekte bulunduğuna göre, gerçek ve özel hukuk tüzel kişileri hakkındaki davanın görüm ve çözüm yerinin idari yargı olmayıp adli yargı yeri olduğu gözetilerek işin esası incelenip varılacak sonuca uygun bir karar verilmesi gerekirken, yerinde olmayan yazılı gerekçeyle, yargı yolu bakımından mahkemenin görevsizliği nedeniyle dava dilekçesinin reddedilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenlerle davalı şirket yönünden BOZULMASINA, davacıların davalılardan DSİ Genel Müdürlüğüne yönelik temyiz itirazlarının ilk bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 08/04/2013 gününde oybirliğiyle karar verildi.
