@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/10335 E. , 2013/4058 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçuna teşebbüs suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Akhisar 2. Asliye Ceza Mahkemesinden verilen 30.12.2008 gün ve 2008/232 Esas, 2008/572 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurenin aşamalardaki beyanları, tanıkların anlatımları ve tüm dosya kapsamı dikkate alındığında, sanığın tarlaya çalışmak amacıyla gelen mağdureyi cebir kullanmak suretiyle arabanın içerisinden inmesini engelleyip, arabanın kapısını kilitlemek suretiyle 10 -15 dakika kadar götürmesi şeklinde subuta eren eylemin cinsel amaçla kişiyi hürriyetinden yoksun kılma suçunu oluşturup, TCK.nın 109/2 ve 109/5. maddelerine uyduğu ve suçun da tamamlandığı gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün kazanılmış hak saklı kalmak kaydıyla 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321 ve 326. maddeleri uyarınca BOZULMASINA, 08.04.2013 tarihinde oybirliğiyle karar verildi.
