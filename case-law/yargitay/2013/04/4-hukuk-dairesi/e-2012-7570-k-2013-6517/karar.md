@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2012/7570 E. , 2013/6517 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... mirasçıları .... vekili Avukat ....tarafından, davalı ... vd. aleyhine 12/04/2011 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 15/12/2011 günlü kararın Yargıtay’ca incelenmesi davalı ... vekili ve davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kişilik haklarına saldırıya dayalı manevi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm davalı ... vekili ile davalı ... Müdürlüğü tarafından temyiz edilmiştir.
+Davacı, davalı ...Oda isimli programa katılan davalı ...'un kendisine yönelik kullandığı "ultra ırkçı" ifadeleri ile kişilik haklarına saldırıda bulunduğunu belirterek uğradığı manevi zararının davalılar tarafından tazmin edilmesini talep etmiştir. Davalılar davanın reddini savunmuşlardır.
+Mahkemece, davalı ...'un davalı...'de katılmış olduğu ...Oda isimli canlı yayınlanan programda davacı aleyhinde kullandığı ultra ırkçı nitelemesi ile davacının kişilik haklarına saldırı da bulunduğundan bahisle davanın kısmen kabulüne karar vermiştir.
+Dosya arasındaki bilgi ve belgelerden; davacının, dava konusu ifadelerin kullanıldığı program öncesinde davalı ...'un etnik kimliğini ön plana alarak yazmış olduğu yazılarının olduğu; davalı ...'un dava konusu ifadeleri kullandığı canlı yayında "Yurt dışından çok sayıda katılımcının da yer alacağı ....de dil zenginliği ile ilgili organize ettikleri konferansın davacı ...'tan gelen mektup üzerine iptal etmek zorunda kaldıklarını, davacının mektubunda "dil zenginliği derken Kürt dilini mi konuşacaksınız" ifadelerini kullandığını, bunun ultra ırkçı bir adamın yazısı olduğuna" ilişkin açıklamada bulunduğu anlaşılmaktadır.
+Davacının yazmış olduğu mektup ve daha önce davalı ... ile ilgili yazıları göz önüne alındığında davalının açıklaması olgusal bir temele oturmaktadır. Olgusal temele dayanan bu açıklama "saldırı teşkil etmemektedir. Ayrıca davalının davacı hakkında "ultra ırkçı" nitelemesinde bulunması da "değer yargısı" olup saldırı oluşturmamaktadır.
+Şu durumda mahkemece istemin tümden reddi gerekirken, yazılı gerekçe ile kısmen kabulü doğru olmamış, kararın bozulmasını gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 08/04/2013 gününde oybirliğiyle karar verildi.
