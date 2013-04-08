@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/3244 E. , 2013/3331 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu Fehimli Köyü 144 ada 1 parsel sayılı, 340.900 metrekare yüzölçümündeki taşınmaz tapu kaydı nedeniyle ... İşletmesi Genel Müdürlüğü adına tespit ve tescil edilmiştir. Davacı, adına tescil edilen 144 ada 1 parsel sayılı taşınmazın 2.783,59 metrekarelik bölümünün yol olarak tescil harici bırakılan bölümde kaldığı iddiasıyla bu bölümün adına tescili talebi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davacının dava ettiği taşınmaz bölümünün davacı adına tescil edilen 144 ada 1 parsel sayılı taşınmaz içerisinde kaldığı; ancak 2.783,59 metrekarelik miktarının eksik tespit edildiği belirtilerek, davacının talebinin 3402 sayılı Yasa'nın 41. maddesi kapsamında değerlendirilebileceği, ancak davacının 3402 sayılı Yasa'nın 41. maddesinde belirtilen idari başvuruyu yapmadığı gerekçesiyle davanın yargı yolu yokluğu nedeniyle reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 08.04.2013 gününde oybirliği ile karar verildi.
