@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2011/23444 E. , 2013/6321 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni Kötüye Kullanma
+...
+
+Dosya incelenerek gereği düşünüldü:
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın, silah teknik servisinin işleticisi olduğu, müştekinin tabancasını boyama işlemleri için servise teslim ettiği, işlem sonrası müştekiye gönderilmek için aras kargo’nun ... şubesine poşet içinde tabanca olduğunu söylemeden teslim ettiği ancak müştekiye gelen kargonun içinin boş olduğu şeklinde gerçekleştiği iddia edilen olayda güveni kötüye kullanma suçundan mahkumiyetine yeter delil elde edilemediğine dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13.maddesinin 5.fıkrası uyarınca, beraat eden ve kendisini vekille temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan vekili ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "sanığın kendisini vekil ile temsil ettirdiği anlaşıldığından, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre belirlenen 575 TL vekalet ücretinin hazineden alınarak sanığa verilmesi" fıkrasının eklenmesi suretiyle 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 322.maddesi uyarınca hükmün DÜZELTİLEREK ONANMASINA, 08/04/2013 tarihinde oybirliğiyle karar verildi.
