@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/4225 E. , 2013/6316 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi(Ümraniye 1.İHM.)
+DAVA TÜRÜ : İtirazın kaldırılması-Tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan icra takibine yapılan itirazın kaldırılması ve tahliye istemine ilişkindir.Mahkemece itirazın kaldırılması talebinin kısmen kabulüne, tahliye talebi konusuz kaldığından karar verilmesine yer olmadığına karar verilmiş,karar davacı vekili tarafından temyiz edilmiştir.
+İcra İflas Kanunu'nun 68.maddesinin son fıkrası gereğince, itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine %40'tan aşağı olmamak üzere tazminata mahkum edilir. Davacının itirazın kaldırılmasına ilişkin talebi, anahtarın teslim edildiği tarihten sonraki kira alacağının yargılamayı gerektirmesi nedeniyle reddedildiğinden, yukarıdaki esaslar doğrultusunda reddedilen kısım için davalı taraf yararına %40 icra tazminatına karar verilmiş olması doğru değil ise de bu durum yeniden yargılama gerektirmediği için karar fıkrasının 4.bendinde yazılı “İtirazın kaldırılması reddedilen 31.500 TL asıl alacağın %40 oranında davacı tarafın icra inkar tazminatına mahkumiyetine ” ilişkin kısmın çıkarılması suretiyle hükmün düzeltilmiş bu şekli ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3. madde hükmü gözetilerek HUMK 438.maddesi uyarınca düzeltilerek ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 08/04/2013 tarihinde oybirliğiyle karar verildi.
