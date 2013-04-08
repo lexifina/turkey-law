@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15035 E. , 2013/4020 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Nazilli 1. Asliye Ceza Mahkemesinden verilen 12.02.2008 gün ve 2007/36 Esas, 2008/54 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+5237 sayılı TCK.nın 62. maddesinde yer alan takdiri indirim nedenleri sınırlı bir biçimde sayılmadığı gibi, anılan maddenin ikinci fıkrasında takdiri indirim nedenlerinin varlığı halinde kararda gösterileceğinin düzenlenmiş bulunması karşısında, mahkemenin "şartları bulunmadığından sanığın cezasından başkaca arttırım ve indirim yapmaya takdiren yer olmadığına" dair gerekçesinde isabetsizlik görülmediğinden tebliğnamedeki bozma isteyen düşünceye katılınmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 08.04.2013 tarihinde oybirliğiyle karar verildi.
