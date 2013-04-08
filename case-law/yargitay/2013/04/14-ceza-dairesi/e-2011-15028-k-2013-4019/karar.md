@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15028 E. , 2013/4019 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve kasten basit yaralama suçlarından sanık ...'ın yapılan yargılaması sonunda; kasten basit yaralama suçundan mahkûmiyetine, diğer atılı suçtan beraatine dair Bakırköy 32. Asliye Ceza Mahkemesinden verilen 25.03.2008 gün ve 2007/276 Esas, 2008/92 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan mağdur vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Hüküm tarihinde yürürlükte bulunan CMUK.nın 305/1. maddesi gereğince cezanın miktarına göre kesin olan kasten yaralama suçundan kurulan mahkûmiyet hükmünün temyiz kabiliyeti bulunmadığından, CMUK.nın 317. maddesi uyarınca katılan mağdur vekilinin temyiz isteminin reddiyle, incelemenin kişiyi hürriyetinden yoksun kılma suçundan verilen beraat hükmüne yönelik temyizle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delilleri takdir ve gerekçeleri gösterilmek suretiyle verilen beraat hükmü usul ve kanuna uygun olduğundan katılan mağdur vekilinin yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA, 08.04.2013 tarihinde oybirliğiyle karar verildi.
