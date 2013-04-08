@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/9530 E. , 2013/4077 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve yaralama suçlarından sanık ...'in yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Antalya 2. Asliye Ceza Mahkemesinden verilen 28.11.2007 gün ve 2007/94 Esas, 2007/944 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için sanığın tekrar suç işlemeyeceği hususunda mahkemece olumlu kanaate varılmasının gerektiği ve bu kanaatin oluşmaması nedeniyle de sanık hakkındaki hükümlerin açıklanmasının geri bırakılmasına yer olmadığına karar verildiği anlaşıldığından, tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 08.04.2013 tarihinde oybirliğiyle karar verildi.
