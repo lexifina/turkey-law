@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/15643 E. , 2013/9199 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 89/1-2-b, 52. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki otomobille meskun mahalde, gündüzleyin, tali yoldan ana yola kontrolsüzce çıkış yaptığında, ana yolda seyreden ve geçmekte olan motosiklete arka yandan çarparak bir kişinin yaralanmasına neden olması şeklinde gerçekleşen olayda asli kusurlu olup, hükme esas alınan bilirkişi raporunun dosya ve oluşa uygun bulunduğu anlaşılmakla, bilirkişiye yemin yaptırılmaması ise bu oluş ve kabul karşısında sonuca etkili görülmediğinden tebliğnamedeki bozma düşüncelerine iştirak edilmemiş, adli para cezasının tayininde "gün" yerine "ay"ın esas alınması sonuca etkili görülmediğinden, iki sınır arasında temel ceza belirlenirken; suçun işleniş biçimi, meydana gelen zararın ağırlığı sanığın asli kusurlu olması nazara alınıp adalet, hakkaniyet ve nasafet kurallarına uygun olarak asgari sınırdan ayrılmak suretiyle makul bir cezaya hükmedilmesi gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçta kastın yoğunluğu gerekçesine dayanılamayacağının gözetilmemesi,
+Kanuna aykırı olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, belirtilen hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olmakla, hüküm fıkrasından “suç kastının yoğunluğuna” ibaresinin çıkartılmasına, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 09.04.2013 tarihinde oybirliği ile karar verildi.
