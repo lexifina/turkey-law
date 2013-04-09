@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2013/730 E. , 2013/3013 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+TÜRK MİLLETİ ADINA
+
+1-a-) Temyiz edenlerin sıfatları ve dilekçelerinin içerikleri dikkate alındığında, temyiz incelemesi, sanıklar ... ve ... hakkında "mağdur ...'e yönelik kasten yaralama", sanık ... hakkında "mağdur ...'a yönelik kasten yaralama" suçlarından kurulan hükümlerle sınırlı olarak yapılmıştır.
+b-) Oluşa ve dosya kapsamına göre; olay tarihinde çıkan kavga sırasında sanık ...'ın mağdur ...'e kafa attığı, daha sonra sanıklar ... ve ...'ın bıçaklarla mağdur ...'e saldırdıkları, mağdurun sağ kaşından ve sırtından yaralandığı ve yaşamsal tehlike geçirdiği olayda; sanıklar ... ve ...'ın fiil üzerinde ortak hakimiyet kurarak suçu birlikte işledikleri anlaşıldığından, TCK'nun 37/1 maddesi kapsamında cezalandırılmaları yerine, yazılı şekilde eylemlerinin suça yardım olarak kabulü ile eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+c-) Sanıklar ... ve ... hakkında mağdur ...'e yönelik kasten yaralama suçundan hüküm kurulurken belirlenen temel cezada bir isabetsizlik görülmediğinden tebliğnamedeki eleştiri öneren düşünce benimsenmemiştir.
+2-) Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, takdire ve sanık ... yönünden tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış,savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta, hükmün açıklanmasının geri bırakılması ve lehe olan yasaların uygulanması gerektiğine vesaireye, sanık ... müdafiinin sühuta, haksız tahrik hükümlerinin uygulanması gerektiğine vesaireye, sanık ...'in meşru savunmaya yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin, tebliğnamedeki düşünce gibi (ONANMASINA), 09/04/2013 gününde oybirliği ile karar verildi.
