@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/4267 E. , 2013/6472 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatmış olduğu icra takibi nedeniyle düzenlenen ödeme emrine davalı borçlunun yasal süresinde itiraz etmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması, takibin devamı ve temerrüt nedeniyle tahliye isteminde bulunmuştur. Mahkemece itirazın kaldırılmasına, takibin devamına ve tahliyeye karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına göre davalı borçlunun alacağa yönelik temyiz itirazları yerinde değildir.
+2-Davalının tahliyeye yönelik temyiz itirazlarına gelince; alacaklı tarafından borçlunun kira borcunu ödemediğinden bahisle icra takibi başlatıldığı, davalıya gönderilen örnek 13 nolu ihtarlı ödeme emrinin davalı borçluya 27.03.2012 tarihinde tebliğ edildiği ve bu ödeme emri ile borçluya 30 günlük süre verildiği anlaşılmıştır. İ.İ.K.nun 269/1. maddesinin göndermesi ile uygulanması gereken BK’nun 260.maddesi (TBK.nun 315 md.) gereğince 30 günlük ödeme süresinin dolması beklenmeden alacaklı tarafından icra mahkemesinden tahliye isteminde bulunulamaz. Alacaklı tarafından 30 günlük ödeme süresi dolmadan 02.04.2012 tarihinde icra mahkemesinden tahliye isteminde bulunulması doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ;Yukarıda 1 nolu bentte açıklanan nedenlerle alacağa ilişkin kararın ONANMASINA, 2 nolu bentte açıklanan nedenlerle davalının tahliyeye yönelik temyiz itirazlarının kabulü ile kararın tahliye istemine hasren BOZULMASINA ve onanan kısım için aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 09.04.2013 tarihinde oybirliğiyle karar verildi.
