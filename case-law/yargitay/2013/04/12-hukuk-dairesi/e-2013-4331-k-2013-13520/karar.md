@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2013/4331 E. , 2013/13520 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 9. İcra Hukuk Mahkemesi
+TARİHİ : 28/12/2012
+NUMARASI : 2012/20-2012/1251
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından çeke dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla takibe karşı borçlu şirketin, takibe konu çekteki cironun ve imzanın şirket yetkilisine ait olmadığını belirterek takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, imzaya itirazın kabulü ile takibin durdurulmasına ve alacaklı aleyhine tazminata karar verildiği anlaşılmaktadır.
+İİK.nun 170/4 maddesine göre, imzaya tirazın kabulüne karar verilmesi halinde icra mahkemesi, senedi takibe koymada kötü niyeti ve ağır kusuru bulunduğu takdirde alacaklıyı senede dayanan takip konusu alacağın % 20’sinden aşağı olmamak üzere tazminata ve alacağın % 10’u oranında para cezasına mahkum eder.
+Somut olayda, alacaklının, takip dayanağı çekte, lehtardan ve diğer üç cirantadan sonra yer alan ciranta Sait Yılmaz'ın cirosu ile yetkili hamil sıfatını kazandığı görülmektedir. Bu durumda, alacaklı hamil, imzaya itiraz eden ilk ciranta lehtar şirketin imzasının sıhhatini bilemeyeceğinden ağır kusurlu kabul edilemez. Ayrıca, alacaklının çeki takibe koymada kötü niyeti ve ağır kusuru bulunduğu ispatlanamadığına göre tazminattan sorumlu tutulması ve itiraz etmeyen diğer borçluları da kapsar şekilde takibin durdurulmasına karar verilmesi isabetsiz olup, kararın bu nedenlerle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ: Alacaklının temyiz itirazlarının kısmen kabulü ile İstanbul 9.İcra Mahkemesi'nin 28/12/2012 tarih ve 2012/20 E.-1251 K. sayılı kararının hüküm bölümünün birinci bendine “takibin” kelimesinden sonra gelmek üzere “itiraz eden borçlu yönünden” ibaresinin eklenmesine ve tazminata ilişkin ikinci bendinin karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09/04/2013 gününde oybirliğiyle karar verildi.
