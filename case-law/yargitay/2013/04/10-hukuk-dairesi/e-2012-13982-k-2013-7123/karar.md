@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2012/13982 E. , 2013/7123 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, trafik kazasında vefat eden kurum sigortalısının haksahiplerine bağlanan alylıkların 1479 sayılı Yasanın 63. maddesi gereğince davalılardan tahsili istemine ilişkindir.
+Mahkemece; ilamında belirtildiği şekilde, davanın kabulüne karar verilmiştir. Hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı Kurum sigortalısı B... 'nın 12.12.2004 tarihinde davalı ...'un sevk ve idaresindeki aracın neden olduğu trafik kazasında vefat etmesi üzerine, hak sahiplerine bağlanan ölüm aylıklarının davalılardan tahsili talep edilmiş, yargılama sonucu, mahkemece, davalı ...'un %12.50, sigortalı ...'nın %87.50 oranında kusurlu olduğu kabul edilerek , davanın kabulüne karar verilmiştir. Mahkemece, hükme esas alınan kusur raporunun trafik polis memurunca düzenlendiği ve hükük kurmaya elverişli olmadığı anlaşılmakla, trafik kazasındaki kusur durumlarının uzman bilirkişilerden, yada, Adli Tıp Kurmu Trafik İhtisas Dairesince belirlenmesi istendikten sonra, sonuca varılması gerekirken, yazılı şekilde eksik inceleme ve yanılgılı değerlendirme ile karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir. O halde, davacı Kurum avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 09.04.2013 gününde oybirliğiyle karar verildi.
