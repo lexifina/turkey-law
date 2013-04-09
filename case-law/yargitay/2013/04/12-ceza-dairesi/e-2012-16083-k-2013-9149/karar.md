@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/16083 E. , 2013/9149 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 2-b, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 62. maddesinin uygulanıp uygulanmaması yönünden 5237 sayılı TCK'da hakime geniş bir takdir yetkisi tanınmış takdiri indirim nedenleri ise örnekseme yoluyla sayılmış, ancak bu hallerin sınırlı olmadığı, tamamının sayılmasının da mümkün olmayacağı nazara alınarak benzer durumların da bu kapsamda değerlendirilebileceğini ifade açısından bu husus “gibi” şeklinde ifade edilmiş, takdiri indirim nedeni olarak kabul edilen hususların kararda gösterilmesi gerektiği belirtilmiştir. Anılan hüküm uyarınca takdiri indirim nedeni uygulandığında, hangi nedenlerle bu müessesenin uygulandığı kararda gösterilecek, uygulanmadığı takdirde ise fiili taktirin bu yönde olduğu kabul edilecek ve bu husus ancak gösterilen gerekçenin yasal ve yeterli olmaması veya fiili taktirin uygulanan diğer müesseseler karşısında hukuka aykırılık oluşturduğu ya da dosya kapsamı itibariyle açıkça kanuna aykırı olduğunun saptanması halinde bozma nedeni oluşturacaktır. Mahkemece, sanığın tutanaklara yansıyan kişiliği gözetilerek takdiren anılan hükmün uygulanmaması yeterli görülüp tebliğnamenin bu yöndeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanığın hükmün açıklanmasının geri bırakılmasına ilişkin temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 09.04.2013 tarihinde oybirliğiyle karar verildi.
