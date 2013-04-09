@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/12606 E. , 2013/4172 K.
+
+"İçtihat Metni"
+Kötü muamele suçundan sanık ... ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 4. Sulh Ceza Mahkemesinden verilen 24.09.2010 gün ve 2009/1676 Esas, 2010/884 Karar sayılı hükme karşı sanığın temyiz talebinin reddine ilişkin 24.11.2010 günlü Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair Ek Karar usul ve kanuna uygun olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, Hakimler ve Savcılar Yüksek Kurulunun 30.11.2012 gün ve 2891 sayılı Kararı ile ... Adliyesi kapatıldığından dosyanın yargı çevresinin bağlandığı İstanbul Anadolu 15. Sulh Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.04.2013 tarihinde oybirliğiyle karar verildi.
