@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2012/15074 E. , 2013/4084 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, ....Mah/Köyü .... Mevkii 283 ada 91 parsel sayılı 1.659,70 m² yüzölçümündeki taşınmaz, tarla niteliği ile 3402 sayılı Kanunun geçici 8. maddesi gereğince, davalı Hazine adına tesbit edilmiştir. Davacı ..., taşınmazın beyanlar hanesindeki kulanımın iptali, taşınmazın kullanıcısı olduğunun tespiti istemiyle dava açmıştır. Mahkemece davanın kabulüne, 283 da 91 parsel sayılı taşınmazın kadastro tesbit tutanağının beyanlar hanesine, taşınmazın 2002 yılından itibaren.... Hakkı oğlu ... zilyetliğinde olduğu ve üzerindeki zeytin ağaçlarının kendisine ait olduğunun beyanlar hanesine şerh edilerek, malik hanesi aynı kalmak suretiyle kadastro tespiti gibi Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı Hazine vekili tarafından, yeterli inceleme yapılmadan davacının kullanımı hakkında karar verilmesinin kanuna aykırı olduğu gerekçesi ve inceleme ile anlaşılacak nedenlerle temyiz edilmiştir.
+Dava, kadastro tesbitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde, 6831 sayılı Kanun hükümlerine göre 07/01/1998 tarihinde ilân edilip 07/07/1998 tarihinde kesinleşen orman kadastrosu ve 2/B madde uygulama çalışmaları ve 28/03/2011 - 27/04/2011 tarihinde ilân edilen 3402 sayılı Kanunun geçici 8. maddesi gereğince tespit harici bırakılan yerlerde yapılan kadastro çalışmaları vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi ve ziraat bilirkişi raporlarından ve keşifte dinlenen yerel bilirkişi ve tanık beyanlarından, taşınmazın zilyedinin davacı ... olduğu anlaşıldığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla 1086 sayılı ...M.K.'nun 438. maddesi gereğince ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 09/04/2013 günü oy birliğiyle karar verildi
