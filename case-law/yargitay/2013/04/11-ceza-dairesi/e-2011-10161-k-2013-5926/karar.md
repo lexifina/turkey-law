@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/10161 E. , 2013/5926 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK.nun 204/1, 62, 51/1, 3, 53. maddeleri gereğince 1 yıl 8 ay hapis cezası-erteleme- 1 yıl 8 ay Den. Sür. Hak Yoksunluğu
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine; ancak:
+Sanık tarafından Çay İcra Müdürlüğünün 2007/184 esas sayılı dosyasında 21.02.2007 tarihinde takibe konulan kambiyo senedindeki borçlu imzasının katılanın eli ürünü olmadığının tespit edilmiş olması karşısında; sanığın, katılan tarafından çekilen tüketici kredisinin kefili olduğunu, katılanın kredi borcunu ödememesi nedeniyle, maaşından kesinti yapılmak suretiyle kendisi tarafından ödendiğini, suça konu senedin de bu nedenle düzenlendiğini savunması, tanık ...'ın yeminli beyanının da bu yönde olmasına göre, katılanın kredi çekip çekmediği, çekmiş ise sanığın kefil olup olmadığı, katılan tarafından ödenmeyen kredinin sanığın maaşından kesilmek suretiyle ödenip ödenmediği, kredi çekilmiş ve geri ödenmesi sanığın maaşından kesilmek suretiyle yapılmış ise, bunların suça konu senedin tanzim tarihinden (en geç senedin takibe konulması tarihinden) önce olup olmadığı araştırılarak sonucuna göre sanık hakkında TCK.nun 211. maddesinin uygulanması gerekip gerekmediğinin karar yerinde tartışılması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 09.04.2013 gününde oybirliği ile karar verildi.
