@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/4254 E. , 2013/6404 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için icira takibine yapılan itirazın kaldırılması ve icra inkar tazminatı istemine ilişkindir. Mahkemece davanın kabulüne. itirazın kaldırılmasına ve icra inkar tazminatına karar verilmiş, hüküm davacı vekili taarfından icra inkar tazminatına hasren temyiz edilmiştir
+Davacının itirazın kaldırılması talebinin kabulü ile itirazın kaldırılmasına ve takibin devamına karar verilirken, hüküm altına alınan alacak miktarı üzerinden takip tarihinde yürürlükte olan İİK hükümlerine göre icra inkar tazminatına hükmedilmesi gerekir. Takip 4.1.2011 tarihinde yapıldığına göre, bu tarihte yürürlükte olan İİK.nun 68/son maddesine göre %40 oranında icra inkar tazminatına hükmedilmesi gerekirken, %20 oranında icra inkar tazminatına hükmedilmesi doğru değilse de, bu yanlışlığın bozularak yeniden yargılama yapılmasında usul ekonomisi açısından yarar görülmediğinden hükmün 2. maddesinde yazılı "Asıl alacağın %20 sine karşılık gelen icra inkar tazminatının davalıdan alınarak davacıya verilmesine" ibaresinin çıkarılarak yerine "Asıl alacağın %40 na karşılık gelen icra inkar tazminatının davalıdan alınarak davacıya verilmesine" ibaresinin eklenmek suretiyle kararın DÜZELTİLEREK ONANMASINA ve temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 09.04.2013 tarihinde oybirliğiyle karar verildi.
