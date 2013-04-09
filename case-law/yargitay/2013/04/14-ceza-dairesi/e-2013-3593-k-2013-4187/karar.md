@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/3593 E. , 2013/4187 K.
+
+"İçtihat Metni"
+Aile hukukundan kaynaklanan yükümlülüğün ihlali suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Lapseki Sulh Ceza Mahkemesinden verilen 06.10.2010 gün ve 2010/83 Esas, 2010/139 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+21.07.2004 günlü Resmî Gazete'de yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 3/B maddesi ile değişik 1412 sayılı CMUK.nın 305/1-3. maddesi gereğince 2.000 TL'ye kadar olan para cezaları kesin nitelikte olup, aile hukukundan kaynaklanan yükümlülüğün ihlali suçundan verilen tür ve miktarı itibarıyla kesin olan ceza hükmünün temyizi mümkün bulunmadığından, sanığın temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 09.04.2013 tarihinde oybirliğiyle karar verildi.
