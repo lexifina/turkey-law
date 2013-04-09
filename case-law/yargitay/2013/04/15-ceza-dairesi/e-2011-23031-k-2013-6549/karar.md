@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2011/23031 E. , 2013/6549 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle emniyeti suistimal
+...
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılan ... Sigorta T.A.Ş ile 07.07.2005 tarihli acentelik sözleşmesi imzalayan sanığın, katılan şirket adına tahsil ettiği toplam 35.065,56 TL primi katılan şirkete ödemeyerek hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda; gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından; öncelikle sanığın savunmasında iddia ettiği katılan şirketle hesaplarının net olarak belirli olup olmadığı, sonradan aralarında hesap mutabakatı sağlanıp sağlanmadığı, borcunu ödeyip ödemediği ve evini teminat olarak verip vermediği hususlarının araştırılması ve katılan kurum yetkilisinden sorulması, sanığın müşterilerden hangi tarihlerde ne kadar sigorta primi tahsil ettiği, ödeme yapmakla yükümlü olduğu tarihler ile toplam ödenmesi gereken meblağın ne kadar olduğu ve tahsil edilen sigorta primlerinin süresi içinde katılan ... şirketine ödenip ödenmediği hususlarının belirlenmesi bakımından tarafların kayıtları üzerinde bilirkişi incelemesi yaptırılarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik soruşturmaya dayanarak taraflar arasındaki ilişkinin hukuki nitelikte olduğundan bahisle beraat kararı verilmesi,
+Bozmayı gerektirmiş, O yer Cumhuriyet Savcısının itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu seplerden dolayı 5320 Sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 Sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 09/04/2013 gününde oybirliğiyle karar verildi.
