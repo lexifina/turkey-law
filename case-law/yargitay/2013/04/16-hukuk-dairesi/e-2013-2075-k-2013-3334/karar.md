@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/2075 E. , 2013/3334 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Karaöz Köyü çalışma alanında bulunan 121 ada 515 parsel sayılı 14080,36 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın 1996 yıldan beri ...'in kullanımında olduğu şerhi verilerek tarla niteliği ile davalı Hazine adına tespit edilmiştir. Davacı ..., beyanlar hanesindeki zilyetlik şerhinin iptali ve taşınmazın 2150 metrekare yüzölçümündeki bölümünde adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesindeki zilyetlik şerhinin iptali ile teknik bilirkişi krokisinde (A) harfi ile gösterilen 2252,63 metrekare yüzölçümündeki bölümünün "Bekir oğlu 1949 doğumlu ...'in 1976 yılından beri kullanımında olduğunun, (B) harfi ile gösterilen 11827,73 metrekare yüzölçümündeki bölümünün ise Ahmet oğlu 1932 doğumlu ...'in 1996 yılından beri kullanımında olduğunun" şerhine ve taşınmazın Hazine adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve temyiz edenin sıfatına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 09.04.2013 gününde oybirliği ile karar verildi.
