@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2012/8419 E. , 2013/5130 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekilince istenmiş olmakla duruşma için tayin edilen 9.4.2013 Salı günü davacı vekili Avukat ... ile davalı ...Ş vekili Avukat ... geldiler. Diğer davalılar tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraf vekilleri dinlendikten sonra dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada davacının yaralandığını açıklayıp, fazlaya dair haklarını saklı tutarak 1.200 TL maddi ve 15.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müşterek ve müteselsilen (davalı ... sadece maddi tazminattan poliçe limiti ile sınırlı ve dava tarihinden işleyecek yasal faizden sorumlu olarak) tahsiline karar verilmesini talep etmiştir. Davacı vekili ıslah ile maddi tazminat talebi miktarı toplamını bilirkişi raporu doğrultusunda 205 TL hastane yol gideri ile 101.768 TL iş göremezlik tazminatı olarak talep etmiştir.
+Davalılar ve vekilleri, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kısmen kabulü ile, 101.969 TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline (davalı ... dava tarihinden itibaren işleyecek yasal faizden sorumlu olarak), 205 TL maddi tazminatında ıslah tarihi olan 12.10.2010'dan işleyecek yasal faizi ile davalılardan tahsiline, 7.500 Tl manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... ve ...'dan tahsiline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre davalı ...Ş vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve 990.00 TL vekalet ücretinin davalıdan alınarak duruşmada vekille temsil olunan davacıya verilmesine, aşağıda dökümü yazılı 5.350,51 TL kalan onama harcının temyiz eden davalı ... şirketinden alınmasına 9.4.2013 gününde oybirliğiyle karar verildi.
