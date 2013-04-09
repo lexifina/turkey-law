@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/10770 E. , 2013/5939 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : TCK'nun 206,43/1,62,52/2 maddelerinin uygulanarak sanığın 3.740 TL adli para cezası ile cezalandırılmasına
+1- Sanığın başka bir suç nedeniyle yakalanması üzerine yapılan adli soruşturma sırasında ismini '...' olarak bildirdiği, 17.06.2006 tarihinde savcılıkta alınan ifadesinde gerçek kimlik bilgilerini açıklayarak, ...'i daha önceden tanıdığı için onun kimlik bilgilerini kullandığını beyan ettiği anlaşılmakla, ... isimli şahsın gerçek kişi olup olmadığı araştırılıp, kimlik bilgilerinin gerçekte var olan kişiye ait olduğunun belirlenmesi durumunda sanığın eyleminin 5237 sayılı TCK'nun 268/1. maddesi yollamasıyla, 267/1. maddesindeki "iftira" suçunu oluşturacağı, hayali kişiye ait olduğunun anlaşılması durumunda anılan Yasanın 206/1. maddesinin uygulanması gerektiği ve eylemin 5237 sayılı TCK'nun 268/1. maddesi delaleti ile 267/1. maddesinde öngörülen "iftira" suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir ve tartışma görevinin üst dereceli asliye ceza mahkemesine ait olduğu gözetilmeden eksik soruşturmayla yazılı şekilde hüküm kurulması,
+2- Kabule göre de; uygulama yeri bulunmayan zincirleme suç hükmü nedeniyle temel cezadan artırım yapılması,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 09.04.2013 gününde oybirliğiyle karar verildi.
