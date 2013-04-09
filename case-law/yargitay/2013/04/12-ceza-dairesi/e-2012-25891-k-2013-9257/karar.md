@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/25891 E. , 2013/9257 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tespit tarihi olan “05/04/2007” tarihinin suç tarihi olduğu gözetilmeksizin gerekçeli karar başlığında “03/05/2007” şeklinde gösterilmesi mahallinde düzeltilebilir yazım hatası olarak değerlendirilmiştir.
+05/04/2007 tarihli tutanak ile sanık tarafından, Taşınmaz Kültür ve Tabiat Varlıklarını Koruma Yüksek Kurulunun 19/04/1985 tarih ve 915 sayılı kararı ile belirlenen 3. derece arkeolojik sit alanı içerisinde yer alan, İzmir II Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulunun 29/03/2000 tarih ve 9262 sayılı kararı ile uygun bulunan Akyaka Koruma Amaçlı İmar Planında “park alanı” olarak belirtilen suça konu taşınmazda, geçici olarak bitkisel toprak temizliği yapılarak imar yolu dışında tali bir yol açıldığının tespit edildiği, belediye görevlileri tarafından düzenlenen 14/05/2007 tarihli tutanak ile dava konusu yerde açılan imar dışı yolların eski haline getirildiğinin belirlendiği, mahkemece icra edilen keşfe katılan arkeolog bilirkişi raporu ile de sanığın izinsiz olarak açtığı patika yolun, dava ve keşif tarihinden önce eski haline getirilerek taşınmazın doğal yapısına kavuşturulduğunun, sit alanına fiziki ve inşai müdahale teşkil eden bir eylemin bulunmadığının belirlendiği, tüm dosya kapsamı itibarıyla sanığın üzerine atılı suçun manevi unsurunun oluşmadığı, bu itibarla mahkemece sanığın beraatine karar verilmesinde bir isabetsizlik bulunmadığı anlaşılmakla,
+Yapılan yargılama sonunda sanığa yüklenen suçun unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, beraat kararının usul ve kanuna aykırı olduğuna ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 09/04/2013 tarihinde oybirliğiyle karar verildi.
