@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/15324 E. , 2013/4256 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan (2 kez) sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Afşin Sulh Ceza Mahkemesinden verilen 20.05.2009 gün ve 2008/41 Esas, 2009/179 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı ve sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ve Yargıtay Yüksek 2. Ceza Dairesinin görevsizlik kararı ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın sabıka kaydında gözüken ve 14.04.2009 tarihinde kesinleşen Manavgat 1. Sulh Ceza Mahkemesinin 23.03.2006 gün, 205/369 Esas, 2006/262 sayılı Kararının tekerrüre esas olduğu gözetilerek, sanık hakkında TCK.nın 58. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, O Yer Cumhuriyet Savcısı ve sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 10.04.2013 tarihinde oybirliğiyle karar verildi.
