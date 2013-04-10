@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2012/21976 E. , 2013/7760 K.
+
+"İçtihat Metni"Tebliğname No : 6 - 2010/129160
+MAHKEMESİ : Ankara 6. Asliye Ceza Mahkemesi
+TARİHİ : 04/11/2009
+NUMARASI : 2009/457 (E) ve 2009/1161 (K)
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü;
+Ceza Muhakemesinde Beden Muayenesi, Genetik İncelemelere ve Fizik Kimliği Tespiti Hakkındaki Yönetmeliğin 12/2 ve devamı maddeleri ile 5271 sayılı Ceza Muhakemesi Kanunu’nun 75 ve 76 ncı maddelerinde öngörülen işlemlerle elde edilen örnekler üzerinde, “soy bağının veya elde edilen bulgunun şüpheli veya sanığa ya da mağdura ait olup olmadığının tespiti için zorunlu olması halinde moleküler genetik incelemeler yapılabilir”, düzenlemesiyle aynı Kanun’un 79/1. maddesindeki “78 inci madde uyarınca moleküler genetik incelemeler yapılmasına sadece hâkim karar verebilir,” hükümleri birlikte değerlendirildiğinde, suç yerinde elde edilen bulgular üzerinde moleküler genetik incelemeler yapılabileceği ve bunun sadece hakim kararı ile mümkün olduğu, somut olayda ise suça konu otomobil içinde bulunan eldiven üzerinde hakim kararı olmaksızın moleküler genetik inceleme yapılıp elde edilen DNA analiz sonucunun arşive alındığı, suç tarihinden sonra başka bir soruşturma nedeniyle sanığın DNA analizinin yapılıp arşivde sorgulama yapıldığında daha önce arşive alınan DNA analiz sonucu ile sanığın DNA analiz sonucunun aynı olduğunun, buna göre aracı çalan kişinin sanık olduğunun tespit edildiği, bu suretle kanuna aykırı olarak elde edilen delilin, Anayasanın 38. maddesine 03/10/2001 tarih ve 4709 sayılı Kanunla eklenen 5. fıkrasında yer alan “Kanuna aykırı olarak elde edilmiş bulgular, delil olarak kabul edilemez” ve 5271 sayılı CMK.nun 206/2-a maddesinde yer alan “Ortaya konulması istenilen bir delil, kanuna aykırı olarak elde edilmişse reddolunur” biçimindeki düzenlemeler gözetildiğinde hükme esas alınamayacağı, DNA analiz sonucundan başkaca sanığın suçu işlediğine dair delil bulunmadığı gözetilmeden yasal ve yeterli gerekçe olmadan yazılı biçimde sanığın mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 10/04/2013 gününde oybirliğiyle karar verildi.
