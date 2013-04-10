@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/10174 E. , 2013/4223 K.
+
+"İçtihat Metni"
+Reşit mağdureyi zorla kaçırıp alıkoymaya teşebbüs suçundan sanık ...'ın bozma üzerine yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılmaya teşebbüs suçundan mahkûmiyetine dair Denizli 2. Ağır Ceza Mahkemesinden verilen 22.12.2008 gün ve 2008/327 Esas, 2008/413 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazlarının reddine,
+Ancak:
+Mahkemece sanık hakkında tayin edilen hürriyeti sağlayıcı ceza nedeniyle ayrıca koşulları oluşmadığı halde 2918 sayılı Kanunun 119/2. maddesinin uygulanması,
+Kanuna aykırı sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden yargılama yapılmaksızın CMUK.nın 322. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, adı geçen sanık hakkındaki hükmün "Sanığa ait Sarayönü Trafik Tescil Denetleme Şube Müdürlüğünden alınan 03.12.1997 tarih ve 01639 nolu E sınıfı sürücü belgesinin 2918 sayılı Kanunun 11/2. maddesi gereğince 3 ay süreyle geri alınmasına" şeklindeki 10. fıkrasının karardan çıkartılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 10.04.2013 tarihinde oybirliğiyle karar verildi.
