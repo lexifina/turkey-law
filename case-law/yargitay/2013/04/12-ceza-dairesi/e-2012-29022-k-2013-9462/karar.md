@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2012/29022 E. , 2013/9462 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nun 89/1,62,52/2-4. maddeleri uyarınca mahkumiyet.
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesi’nin 07/10/2009 gün ve 27369 sayılı Resmi Gazete’de yayınlanıp, yayımından itibaren bir yıl sonra 07/10/2010 tarihinde yürürlüğe giren, 23/07/2009 gün ve 2006/65 Esas, 2009/114 Karar sayılı iptal hükmünün yürürlüğe girdiği tarihe kadar 5237 sayılı TCK’nın 50 ve 52. Maddeleri ve 765 sayılı TCK hükümleri uyarınca doğrudan hükmedilip başkaca hak mahrumiyeti içermeyen 2000 TL’ye kadar ( 2000 TL dahil) adli para cezalarına ilişkin mahkumiyet hükümleri 5320 sayılı kanunun 8. Maddesi uyarınca halen uygulanmakta olan 1412 sayılı kanunun 305. Maddesi gereğince kesin nitelikte olup, 07/10/2010 ila 6217 sayılı kanunun yürürlüğe girdiği 14/04/2011 tarihine kadar ise mahkumiyet hükümlerinin hiçbir istisna öngörülmeksizin temyizinin mümkün olduğu, 14/04/2011 ve sonrasında ise doğrudan hükmedilen 3000 TL’ye kadar( 3000 TL dahil) para cezalarının 5320 sayılı kanunun geçici 2. maddesi uyarınca kesin nitelikte olduğu, 14/04/2011 tarihinde verilen 2000 TL’den ibaret mahkumiyet hükmüne karşı suç niteliğine ilişkinde herhangi bir temyiz istemi bulunmadığından sanığın temyiz isteminin 1412 sayılı CMUK’un 317. maddesi uyarınca REDDİNE, 10/04/2013 tarihinde oybirliği ile karar verildi.
