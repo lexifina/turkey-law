@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2013/2841 E. , 2013/7709 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay Cumhuriyet Başsavcılığının 28/01/2013 tarihli kenar yazısı ile Daireye gönderilmekle başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Sanık ...’ın yokluğunda tefhim olunun 20/06/2008 günlü mahkumiyet hükmünün, 10/07/2008 günü sanığın “askerde olduğu ve “kendi isteği ile” açıklamasıyla aynı konutta oturan annesi ...’a, 7201 sayılı Tebligat Yasası hükümlerine aykırı biçimde tebliğ edildiği bu nedenle; sanığın gerekçeli kararın tebliği tarihinde askerde bulunup bulunmadığı araştırıldıktan sonra sonucuna göre, adı geçen sanığın yokluğunda tefhim olunan hükmün 7201 sayılı Tebligat Yasası hükümlerine uygun olarak tebliği ile buna ilişkin belge ve sunarsa temyiz dilekçesi de eklenmesi için Yargıtay 6. Ceza Dairesinin 04.10.2012 günlü 2009/332-2012/16535 esas-karar sayılı ilamı ile dosyanın iadesine karar verilmesine rağmen; anılan kararın 1 (bir) nolu bendinin gereği yerine getirilmeden sanığa yokluğunda hükmedilen, Giresun 2. Asliye Ceza Mahkemesi'nin 20.06.2008 gün 2008/93-222 sayılı mahkumiyet hükmünün, 27.11.2012 tarihinde Giresun E.Tipi Ceza ve İnfaz Kurumu Müdürlüğü tarafından tebliğ edildiği, sanık tarafından da 28.11.2012 tarihinde anılan cezaevi yönetimine verdiği dilekçe ile temyiz talebinde bulunduğunun anlaşılması karşısında; Yargıtay 6. Ceza Dairesi'nin 04.10.2012 günlü yukarıda belirtilen kararının 1 (bir) nolu bendinin gereği yerine getirildikten ve sanığın temyiz talebine ilişkin ek tebliğname de düzenlendikten sonra, incelenmek üzere gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı’na İADESİNE, 10.04.2013 tarihinde oybirliğiyle karar verildi.
