@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/15064 E. , 2013/6485 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davacı ve davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+İncelenmesine gerek görülen ... 2. Asliye Hukuk Mahkemesinin 2009/.... E. sayılı dosyasının ya da tasdikli örneğinin evraka eklenip gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 10.04.2013 tarihinde oybirliğiyle karar verildi.
