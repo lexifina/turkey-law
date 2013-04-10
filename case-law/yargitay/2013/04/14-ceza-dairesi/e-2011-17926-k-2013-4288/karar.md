@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/17926 E. , 2013/4288 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan beraatine dair İzmir 7. Sulh Ceza Mahkemesinden verilen 27.05.2009 gün ve 2007/2418 Esas, 2009/1121 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdurlar vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle dosya incelenerek gereği düşünüldü:
+Korunan hukuki yararın, velinin aile hukukundan kaynaklanan velâyet hakkı olan atılı suçla ilgili olarak, mağdurların annesi... ...'nün usulüne uygun şekilde başvurarak katılan sıfatını kazanmasına rağmen kararı temyiz etmediği, baro tarafından çocuklar için atanan ve kamu davasına katılmayan mağdurlar vekilinin 5271 sayılı CMK.nın 237 ve devamı maddelerine göre hükmü temyiz etmeye hakkı bulunmadığından temyiz isteğinin 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK.nın 317. maddeleri uyarınca REDDİNE, 10.04.2013 tarihinde oybirliğiyle karar verildi.
