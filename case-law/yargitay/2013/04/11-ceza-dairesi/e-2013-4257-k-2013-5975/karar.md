@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2013/4257 E. , 2013/5975 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Mahkumiyet, temyiz talebinin reddi
+
+6110 sayılı Yasanın 8. maddesiyle değişik 2797 sayılı Yargıtay Kanununun 14. maddesinde yer alan "ceza daireleri arasındaki işbölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda açıklamaya itibar edilir. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir." hükmü ile Ceza Daireleri Başkanlar Kurulu'nun yerleşik kararlarında da belirtildiği üzere görevli dairelerin tayininde iddianamedeki açıklama esas alınmalıdır.
+Buna göre, 27.06.2007 günlü iddianame ile sanığın, katılanın yetkili olduğu Bora İnşaat Sanayi Ticaret Limited Şirketinin 11298728 numaralı hesabına ait 352928 seri numaralı gerçekte 10.11.2005 vade tarihli ve 7.000 TL bedelle olarak düzenlenmiş çeki elde ederek, bu çeki 15.10.2005 keşide tarihli ve 2.500 TL bedelli hamiline yazılı olarak doldurmak suretiyle düzenleyerek şikayetçi ...'ten aldığı mal karşılığı vermek suretiyle resmi belgede sahtecilik ve dolandırıcılık suçlarını işlediği iddiasıyla, 5237 sayılı TCK'nun 158/1-f maddesinde öngörülen "bankanın araç olarak kullanılması suretiyle dolandırıcılık" suçu tavsif edilerek dava açılmıştır.
+Bu itibarla iddianamedeki anlatıma, tavsifin ağırlığına, temyizin kapsamına ve 2797 sayılı Yargıtay Yasası'nın 6110 sayılı Yasa ile değişik 14. maddesine ve Yargıtay Büyük Genel Kurulu’nun 12.05.2011 gün ve 2011/1 sayılı iş bölümü kararına göre temyiz inceleme görevinin Yüksek 15. Ceza Dairesine ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na TEVDİİNE, 10.04.2013 gününde oybirliği ile karar verildi.
