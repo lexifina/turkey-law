@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2011/13488 E. , 2013/6027 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı VUK.na muhalefet
+HÜKÜM : 213 sayılı VUK.nun 359/a-2. maddesi ile TCK.nun 62, 53/1-3, 51/1, 51/3. maddeleri gereğince 10 ay hapis ve belirtilen sürelerde belirtilen haklardan yoksunluk, cezanın ertelenmesi ve 2 yıl denetim süresi
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1) Kendini vekille temsil ettiren katılan idare lehine hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücretine hükmolunmaması,
+2) 5237 sayılı TCK.nun 53/4. maddesi uyarınca, kısa süreli hapis cezası ertelenen sanık hakkında aynı Kanunun 53/1. maddesindeki hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi, yasaya aykırı,
+3) Sanığın adli sicil kaydında yer alan 3167 sayılı Kanunun 13/1. maddesinden hükümlülüğüne ilişkin kaydın, 31.01.2012 tarih ve 28193 sayılı Resmi Gazete'de yayımlanarak 03.02.2012 tarihinde yürürlüğe giren 6273 sayılı Çek Kanununda değişiklik yapılmasına dair Kanun gereğince idari yaptırıma dönüştüğü dikkate alındığında, 5271 sayılı CMK.nun 231/6-a maddesi anlamında hükmün açıklanmasının geri bırakılmasına engel bir mahkumiyeti bulunmadığı cihetle "suçunu ikrarı ve pişmanlığı" gözönüne alınarak hakkında TCK.nun 62. maddesinin uygulanmasına karar verilip, "yargılama sürecinde gözlenen davranışları nedeniyle tekrar suç işlemeyeceği konusunda kanaat oluştuğu" gerekçesiyle cezası ertelenen sanık hakkında, 08.02.2008 günlü 26781 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK.nun 231 ve TCK.nun 7/2. maddeleri gereğince, "hükmün açıklanmasının geri bırakılması" kararı verilip verilmeyeceği hususunun tartışılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 10.04.2013 gününde oybirliğiyle karar verildi.
