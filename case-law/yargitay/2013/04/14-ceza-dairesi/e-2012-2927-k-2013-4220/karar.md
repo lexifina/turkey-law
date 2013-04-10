@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/2927 E. , 2013/4220 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Akyaka Sulh Ceza Mahkemesinden verilen 04.04.2011 gün ve 2010/63 Esas, 2011/27 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın hükümden sonra 17.07.2012 tarihinde öldüğünün Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla temin edilen nüfus kaydından anlaşılması karşısında, Mahkemece 5237 sayılı TCK.nın 64/1. maddesi göz önüne alınarak adı geçen sanık hakkında değerlendirme yapılması lüzumu,
+Bozmayı gerektirmiş, O Yer Cumhuriyet Savcısının temyiz itirazları bu bakımdan yerinde görüldüğünden, hükümlerin 5271 sayılı CMK.nın 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, Hakimler ve Savcılar Yüksek Kurulunun 15.06.2012 tarih ve 347 sayılı Kararı ile Akyaka adlî teşkilatı kapatıldığından dosyanın Kars Nöbetçi Sulh Ceza Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.04.2013 tarihinde oybirliğiyle karar verildi.
