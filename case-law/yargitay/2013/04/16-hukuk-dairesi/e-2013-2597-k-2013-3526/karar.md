@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/2597 E. , 2013/3526 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Aksu Köyü çalışma alanında bulunan 116 ada 2 parsel sayılı 29808.14 metrekare yüzölçümündeki taşınmaz, toprak tevzi komisyonunca oluşturulmuş Hazine'ye ait tapu kaydı kapsamında kaldığı ve davacı ...’nın zilyetliğinde olduğu belirtilerek Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ..., tarafından davalı ... aleyhine Asliye Hukuk Mahkemesinde açılan tapu iptal tescil davası davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda davanın kabulüne ve çekişmeli parselin davacı adına tesciline karar verilmiş; hüküm, davalı ... temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,10.04.2013 gününde oybirliği ile karar verildi.
