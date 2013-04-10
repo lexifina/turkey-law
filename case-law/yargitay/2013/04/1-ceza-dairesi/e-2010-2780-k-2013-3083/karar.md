@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/2780 E. , 2013/3083 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK.nun 81/1, 35/2, 29, 62, 53/1-2, 63, 54.maddeleri uyarınca 5 yıl 7 ay 15 gün hapis cezası.
+TÜRK MİLLETİ ADINA
+1) Oluş ve kabule göre, mahkemenin delilleri takdirinde isabetsizlik bulunmadığından tebliğnamedeki eksik incelemeye ve suçun nitelendirilmesine yönelen bozma düşünceleri benimsenmemiştir.
+2) Sanığın mağdur ...'ı, sağ kulak ön yüzde bir, çene alt sağ yanda bir, sağ omuz ön yüzde iki, sağ aksilla ön yüzde bir, sağ ön kol ön yüzde bir, sağ ön kol yan yüzde bir, sağ arkada bir, boyunda bir, sol scapula yanında bir ve sağ kosta vertebrada bir olacak şekilde bıçak ile yaraladığı, toraksa nafiz olan yaralanması nedeniyle mağdurun hayati tehlike geçirdiği anlaşılmakla, teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören 5237 sayılı TCK.nun 35.maddesi uyarınca yapılan uygulama sırasında, zarar ve tehlikenin ağırlığı birlikte değerlendirilerek, makul ceza belirlenmesi yerine oluşa uygun olmayacak şekilde, alt sınırdan ceza tayin edilmek suretiyle eksik ceza verilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+3) Toplanan deliller karar yerinde incelenip, sanık ...'in kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin vasfa, yasal savunma koşullarının oluştuğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce hilafına (ONANMASINA), 10/04/2013 gününde oybirliği ile karar verildi.
