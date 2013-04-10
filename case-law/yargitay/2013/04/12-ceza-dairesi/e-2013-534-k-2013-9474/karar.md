@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/534 E. , 2013/9474 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanuna göre Tazminat
+Hüküm : 541,69 TL maddi, 1000 TL manevi tazminatın davalıdan alınarak davacıya verilmesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizce benimsenen görüşe göre asgari ücret üzerinden hesaplanan maddî tazminat miktarından hafta sonu, dinî ve millî bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması ve manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar da gözetilmek suretiyle hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, hükmedilen manevi tazminatın belirtilen ölçütlere uymayıp az olduğunun gözetilmemesi, temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+26.02.2009 tarihli ilk hükümde davalı lehine 1.250 TL vekalet ücretine hükmedilmesi ve hükmün sadece davalı vekili tarafından temyiz edilmiş olması nedeniyle vekalet ücreti yönünden kazanılmış hak oluşacağı nazara alındığında davalı lehine vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinadenhüküm fıkrasının sonuna gelmek üzere “Avukatlık Asgari Ücreti Tarifesine göre karar tarihinde geçerli 1.250 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine” ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 10.04.2013 tarihinde oy birliğiyle karar verildi.
