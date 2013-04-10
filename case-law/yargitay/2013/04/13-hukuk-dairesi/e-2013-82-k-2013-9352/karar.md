@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2013/82 E. , 2013/9352 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalı ile Facebook'ta tanışarak arkadaş olduklarını, arkadaşlıkları ilerledikçe davalının, zor durumda olduğunu, çok borçlu olduğunu söyleyerek çeşitli tarihlerde kendisinden borç aldığını, banka hesabından davalının hesabına değişik tarihlerde 36.715,00 TL yatırdığını, davalının bu zamana kadar borcunu ödemediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 36.715,00 TL nın dava tarihinde itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, dava konusu miktarın kendisine bağış olarak verildiğini savunarak davanın reddini dilemiştir.
+Mahkemece, davacının bu miktar parayı göndermesinin bağış niteliğinde sayılamayacağı gerekçesi ile davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, davalıya banka havalesi yoluyla ödünç verdiğini ileri sürerek alacağının tahsili için dava açmış, davalı ise borç verme iddiasının gerçek dışı olduğunu, davacının dava konusu parayı kendisine bağış olarak verdiğini savunarak akdi ilişkiyi inkar etmiştir. Hemen belirtmek gerekir ki, havale ödeme vasıtası olup, var olan bir borcun ödendiğini gösterir. Bu karinenin aksini havaleyi gönderen şahsın ispat etmesi gerekir. Bu durumda ödünç ilişkisini ispat etme yükümlülüğü, onu iddia eden davacıya aittir. Davada dayanılan hesap ekstrelerinde gönderilen paranın ne için gönderildiği yazılı olmadığından, söz konusu hesap ekstreleri, ödünç ilişkisini kanıtlamaya yeterli olmadığı gibi, yazılı delil başlangıcı olarak da kabul edilemez. HUMK’nun 288. maddesi gereğince miktar itibariyle olayda tanık dinlenmesi de mümkün değildir. O halde davacı iddiasını yasal delillerle ispat edememiştir. Ne var ki dava dilekçesinde yemin deliline de dayanmış olduğundan bu konuda davacıya, karşı tarafa yemin yöneltmeye hakkı bulunduğu hatırlatılarak, sonucuna göre bir karar verilmesi gerekirken, mahkemece, yanlış değerlendirmeyle yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz olunan kararın davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 10.04.2013 gününde oybirliğiyle karar verildi.
