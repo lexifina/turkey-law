@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/20015 E. , 2013/9448 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/1,2-b; 62/1; 52/2-4. maddelerigereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 14:00 sıralarında, meskûn mahalde, 9 m genişliğinde, iki yönlü yolda, yolun sağında kaldırıma 70 cm mesafede park halinde bulunan otosunun sol ön kapısını açarak içinden bir evrak almakta olan katılan, kendisi ... dışında ve ... kapısı açık durumda iken, yönetimindeki minibüs ile kontrolsüz dört yol kavşağından sola dönerek bu yola giren ve seyir halinde iken sokak içinde yolcu indirdikten sonra tekrar harekete geçen sanık sürücünün bu sırada açık bıraktığı minibüsün havalı kapısının, katılanın sağdaki otosunun açık kapısına çarpmasıyla, sol eli kapanan kapıya sıkışan katılanın, sol el üçüncü parmak distal falanksında bir kısım tırnağı da içine alan distal pulpa kopması sonucu 2. (orta) derece kemik kırığı oluşacak şekilde yaralanması şeklinde gerçekleşen olayda, dosya arasındaki mahkemece hükme esas alınan ve oluşa uygun Adli Tıp Kurumu raporuna göre katılanla eşit derecede kusurlu olan sanık hakkında, katılanın yaralanmasının niteliği de gözetilerek temel cezanın tayininde alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, kusur durumuna, lehe olan hükümlerin uygulanmadığına, hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 10/04/2013 tarihinde oybirliğiyle karar verildi.
