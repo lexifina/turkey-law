@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2012/14972 E. , 2013/4148 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında .... Kasabası, .... Mahallesi 106 ada 93 parsel sayılı 3889,30 m² yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliği ile davalılar murisi adına tesbit edilmiştir. Davacı ... Yönetimi, dava konusu parselin orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece; davanın reddine ve dava konusu taşınmazın tesbit gibi tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tesbitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 05.04.1988’de altı aylık ilân sonucu kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve özellikle keşif sonucu düzenlenen orman bilirkişi kurulu raporunda, 2 Eylül 1986 tarihli Resmî Gazetede yayımlanan 6831 sayılı Orman Kanununa Göre Orman Kadastrosu ve Aynı Kanunun 2/B maddesinin uygulanması Hakkındaki Yönetmeliğin 54. maddesi uyarınca hazırlanan Orman Kadastrosu Teknik İzahnamesinin 49. maddesinde yazılı “orman sınır noktası ve hatların uygulanmasında tutanaklardan, orman kadastro haritasından, hava fotoğraflarından, varsa ölçü karnelerinden, nirengi, poligon, röper noktalarından yararlanılır. Sınırlama tutanakları ile orman kadastro haritaları arasında çekişme olduğunda ölçü değerleri ve tutanaktaki ifadeler arazinin durumuna göre incelenir, hangisi daha çok uyum gösteriyorsa ve gerçek duruma uygun ise o esas alınır.” hükmü ile 15.07.2004 tarihli Resmî Gazetede yayımlanan Orman Kadastrosunun Uygulanması Hakkında Yönetmeliğin “Teknik İşler” başlıklı Dokuzuncu Bölümde yazılı esaslara göre gerçek duruma uygun düşen tutanaklara değer verilerek yapılan uygulama sonucu 702 ve 703 nolu OTS’lere göre kişi tarlaları takip edilerek orman sınırının belirlendiği gözönünde bulundurularak çekişmeli taşınmazın orman tahdidi dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 11.04.2013 günü oy birliği ile karar verildi.
