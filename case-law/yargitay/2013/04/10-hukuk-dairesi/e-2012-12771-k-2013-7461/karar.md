@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2012/12771 E. , 2013/7461 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ödeme emrinin iptali istemine ilişkindir.
+Mahkemece, ilamında belirtildiği üzere davanın reddine karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan ve Yargıtay incelemesinin duruşmalı olarak yapılmasını isteyen davacı vekilinin, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. Maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi hükmü uyarınca, duruşma için gerekli tebligat giderlerini vermediği anlaşıldığından, duruşma isteğinin bu nedenle reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+6100 Sayılı Hukuk Muhakemesi Kanunu'nun geçici 3. Maddesi yollamasıyla uygulanmakta olan Mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427. maddesindeki temyiz (kesinlik) sınırı, 21.07.2004 gün ve 25529 sayılı Resmi Gazete’de yayımlanarak, öngördüğü istisnalar dışındaki hükümleri yayım tarihinde yürürlüğe giren, 14.07.2004 tarih ve 5219 sayılı “Çeşitli Kanunlarda Değişiklik Yapılmasına Dair Kanun” ve ayrıca 5236 sayılı Kanun; katsayı artışı da uygulanmak suretiyle bu kanunların yürürlük tarihinden sonra yerel mahkemelerce verilen hükümler yönünden 2011 Yılı için, 1540,00 TL olarak değiştirilmiştir.
+Alacağın bir kısmının dava edilmiş olması halinde temyiz (kesinlik) sınırının belirlenmesinde alacağın tamamının gözetilmesi; tamamı dava edilen alacağın kısmen kabulünde ise temyiz (kesinlik) sınırının belirlenmesinde kabul ve reddedilen miktarların esas alınması, 6100 Sayılı Hukuk Muhakemesi Kanunu'nun geçici 3. Maddesi yollamasıyla uygulanmakta olan Mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427. maddesi hükmü gereğidir.
+Somut olayda, uyuşmazlık konusu alacağın tamamı 181,23 TL olup, anılan karara karşı temyiz yoluna başvurulması, miktar itibariyle mümkün bulunmadığından, davalı vekilinin temyiz dilekçesinin REDDİNE, 11.04.2013 gününde oybirliğiyle karar verildi.
