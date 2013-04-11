@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2013/3652 E. , 2013/4313 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma, hakaret ve mala zarar verme suçlarından sanık ...'ın yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma ve hakaret suçlarından hükmün açıklanmasının geri bırakılmasına ve diğer atılı suçtan mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen 16.10.2012 gün ve 2012/12 Esas, 2012/290 Karar sayılı hükümler ile temyiz talebinin reddine dair aynı Mahkemece verilen 02.01.2013 tarihli Ek Kararın süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanık hakkında, kişiyi hürriyetinden yoksun kılma ve hakaret suçlarından dolayı verilen hükmün açıklanmasının geri bırakılmasına dair kararların 5271 sayılı CMK.nın 231/12. maddesine göre itirazı kâbil nitelikte olduğu, sanık müdafiin 29.11.2012 tarihli itiraz dilekçesi ile bu kararlara itiraz ettiği ve merciince de itirazın reddine karar verildiği anlaşıldığından, incelemenin mala zarar verme suçu yönünden temyiz talebinin reddine dair hüküm ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 11.04.2013 tarihinde oybirliğiyle karar verildi.
