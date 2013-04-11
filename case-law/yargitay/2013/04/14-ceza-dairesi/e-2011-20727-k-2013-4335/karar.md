@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/20727 E. , 2013/4335 K.
+
+"İçtihat Metni"
+
+İnsan ticareti suçundan sanıklar ..., ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Ankara 5. Ağır Ceza Mahkemesinden verilen 03.04.2007 gün ve 2005/166 Esas, 2007/113 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Yüksek 8. Ceza dairesinin görevsizlik kararı ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevke, uygulamanın 765 sayılı TCK.nın 201/b maddesi olmasına, Yargıtay Kanununun 14/son maddesi ve 26.01.2013 tarihli Resmî Gazete'de yayımlanarak 01.02.2013 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulunun 21.01.2013 tarih ve 2013/1 sayılı Kararı uyarınca temyiz incelemesi yapma görevi Yargıtay 8. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, daha önce görevsizlik kararı veren Yüksek 8. Ceza Dairesi ile Dairemiz arasında doğan görev uyuşmazlığının giderilmesi için dosyanın Yargıtay Ceza Daireleri Başkanlar Kuruluna iletilmesi için Yargıtay Birinci Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.04.2013 tarihinde oybirliğiyle karar verildi.
