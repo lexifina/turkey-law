@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2011/22954 E. , 2013/6667 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Bedelsiz Senedi Kullanma
+...
+
+Dosya incelenerek gereği düşünüldü;
+Bedelsiz senedi kullanma suçunun oluşabilmesi için; sanığın elinde borçlusunca bedelinin tamamı yada kısmen ödenmiş bir senet olmalı ve bunu kısmen veya tamamen ödenmemiş gibi tahsile sokması veya bir başkasına devretmesi gerekmektedir. Borcun bir bölümü ödenmiş ve geri kalan miktar için elinde tuttuğu senedi, tümü veya kalandan fazla miktarı için kullanan sanığın fiili de bedelsiz senedi kullanma suçunu oluşturacaktır.
+Katılanın, sanığa ait taşınmazı 110.000 TL bedel ile satın aldığı, borcun 42.000 TL'sini tapuda satış esnasında elden ödediği,geriye kalan 68000 TL içinde 11.6.2005 vade tarihli senet verdiği, bononun vadesi geldiğinde sanığın ...,... Şubesinde bulunan hesabına 01.06.2005 tarihinde 58000 TL, 06.06.2005 tarihinde 10.000 TL para yatırarak borcunu ödediği halde, sanığın suça konu bono üzerinden katılan aleyhine icra takibi yaptığı olayda; mahkemenin bedelsiz senedi kullanma suçunun oluştuğuna ilişkin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı yasanın 8.maddesi uyarınca uygulanması gereken CMUK'un 321.maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanunun 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükümde yer alan "5237 sayılı TCK'nın 156, 52/2.maddeleri gereğince sonuç olarak verilen 30 gün adli para cezası karşılığı aynı yasanın 52.maddesi gereğince günlüğü 20.00 TL'den olmak üzere 600 TL adli para cezası ile cezalandırılmasına ifadelerinin yerine "5237 sayılı TCK'nın 156.maddesi gereğince 5 gün adli para cezası ile cezalandırılmasına, aynı yasanın 52/2.maddeleri gereğince verilen 5 gün adli para cezası karşılığı günlüğü 20.00 TL'den olmak üzere 100.00 TL adli para cezası ile cezalandırılmasına, yazılmak suretiyle hükmün DÜZELTİLEREK ONANMASINA, 11.4.2013 tarihinde oybirliğiyle karar verildi.
