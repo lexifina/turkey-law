@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2013/4135 E. , 2013/13729 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Karşıyaka 1. İcra Hukuk Mahkemesi
+TARİHİ : 21/11/2012
+NUMARASI : 2012/245-2012/515
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklının genel haciz yoluyla başlattığı icra takibinde İİK'nun 68/1. maddesinde yer alan ve mücerret borç ikrarını içeren bir belgeye dayanmadığı tartışmasızdır. Borçlunun icra dairesine verdiği itiraz dilekçesinde de borcun tamamına itiraz ettiği görülmektedir. Ancak borçlu cevap dilekçesinde ödeme iddiasında bulunmuştur. Borçlu, borç doğuran hukuki ilişkiyi kabul edip, itirazını ödeme olgusuna dayandırdığına göre itirazın kaldırılması isteminin mahkemede incelenmesi sırasında alacaklının artık İİK'nun 68/1. maddesinde belirtilen bir belgesinin mevcut olup olmadığı üzerinde durulmasına gerek ve yer yoktur. Çünkü anılan maddede yazılı belgelerle ispatlanacak olan "hukuki ilişki ve borçtur." Borçlu hukuki ilişki ve borcu kabul edip bir kısım ödemelerde bulunduğunu ileri sürdüğüne göre kabul edilen bir hususun ayrıca İİK'nun 68/1. maddesinde yazılı belgelerle ispatına yer olmadığı kabul edilmelidir(H.G.K.'nun 04.12.1985 tarih ve 1984/12-527 E. 984. K.). Bu durumda borçlunun ödeme iddiasının alacaklının da bir miktar ödemeleri kabule ilişkin beyanları da dikkate alınarak incelenip oluşacak sonuca göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi isabetsizdir.
+SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11.04.2013 gününde oybirliğiyle karar verildi.
