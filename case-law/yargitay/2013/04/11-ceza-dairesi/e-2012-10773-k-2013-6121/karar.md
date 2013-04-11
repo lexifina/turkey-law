@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/10773 E. , 2013/6121 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : İİK'nun 331 ve 337/a maddesine muhalefet etmek
+HÜKÜM : Düşme
+
+1- Alacaklıyı zarara uğratmak kastıyla mevcudu eksiltmek suçu açısından; şikayet dilekçesinde, sanıkların Malatya'da bulunan fabrikadaki makinaları Özbekistan'a kaçırdıklarının iddia edilmesi karşısında, bu konuda tarafların göstereceği tüm deliller toplanıp, 26.10.2009 tarihinde hacze gidilen sanıkların yetkilisi olduğu şirkete ait üzerinde fabrika binasının da bulunduğu Malatya 1. caddede kain taşınmazın değeri bilirkişi marifetiyle tespit edilerek, takip dosyası borcunu karşılayıp karşılamayacağı saptanıp, sonucuna göre hukuki durumlarının takdiri yerine yazılı şekilde karar verilmesi,
+2- Ticareti usulüne aykırı terk suçu açısından ise; ticaret şirketinin yetkilileri olan sanıklara isnat edilen suçun oluşabilmesi için tacirin fiili olarak ticareti terk etmesi, bu durumu onbeş günlük süre içerisinde kayıtlı olduğu ticaret siciline bildirmemesi, bütün aktif ve pasifi ile alacaklılarının isim ve adreslerini içeren bir mal beyannamesi vermemesinin gerekmesi nedeniyle, borçlu ticaret şirketlerinin ticareti terk edip etmedikleri yönünde zabıta araştırması yaptırılarak ve kayıtlı oldukları Vergi Dairesi Müdürlüğünden mükellefiyetlerinin devam edip etmediği sorulup, şirket yetkililerini gösterir Ticaret Sicili Gazetesinin ilgili bölümü ve şirket ana sözleşmesi getirtilmek suretiyle şirket yetkililerinin tespitinden sonra hukuki durumlarının takdir edilmesi gerekirken, eksik inceleme ile yazılı şekilde davanın düşürülmesine karar verilmesi,
+3- Kabule göre de; İİK'nun 347. maddesi gereğince müştekinin şikayet hakkının düşürülmesine karar verilmesi yerine davanın düşürülmesine karar verilmesi,
+Yasaya aykırı, şikayetçi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca her iki suç açısından kurulan hükmün istem gibi BOZULMASINA, 11.04.2013 gününde oybirliği ile karar verildi.
