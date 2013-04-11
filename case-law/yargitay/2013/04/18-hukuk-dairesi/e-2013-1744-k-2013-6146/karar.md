@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/1744 E. , 2013/6146 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Bilirkişi kurulunca değerlendirmeye alınan, incir (Bursa Siyahı) ve erik (Japon Eriği) ağacının dekara kaç adet dikilebileceği, incir (Bursa Siyahı) ve eriğin (Japon Eriği) 2010 yılı itibarıyla ayrı ayrı dekara ortalama verimi, kg başına toptan satış fiyatı ve dekara ayrıntılı üretim giderlerinin, ayrıca 7-8 yaş erik ve incir ağaçlarının yaş ve cinsine göre ağaç başına rayiç değerlerinin, Çine ve Aydın Gıda, Tarım ve Hayvancılık Müdürlüğünden sorularak alınacak yazı cevaplarının dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 11.04.2013 gününde oybirliğiyle karar verildi.
