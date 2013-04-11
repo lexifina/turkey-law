@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2012/13402 E. , 2013/7468 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, bakiye rücu alacağının tahsili istemine ilişkindir.
+Mahkemece, ilamda belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı ve davalı avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşılıp Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağını oluşturan 506 sayılı Kanunun 26. maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, ... Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayımlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı kararı ile 26. maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptali sonrasında, Kurumun rücu hakkının, yasadan doğan kendine özgü ve sigortalı, ya da, hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında, ilk peşin değerli gelirler ile harcama ve ödemelerin; tazmin sorumlularının kusuruna isabet eden miktarıyla sınırlı kısmına hükmedilmesi gerekir.
+Dava dilekçesinde, davacının talebinin sadece artışlara ilişkin olmadığı, ilk davada hüküm altına alınan miktardan; ilk peşin sermaye değerli gelir ile tedavi gideri ve geçici iş göremezlik ödemelerinin kusur karşılığından, bakiye alacağının bulunduğu anlaşılmaktadır.... Mahkemesi iptal kararı gereği Kurum artışları isteyemez ise de,kusur farkını isteyebilir. Mahkemece, gelir yönünden artışları da içine alacak şekilde, kara verildiği gibi, tedavi gideri ve geçici iş göremezlik ödemeleri yönünden bakiye kusur farkını aşan şekilde, rücu alacağından fazlaya hükmedilmiştir.
+Mahkemece, bağlanan gelirin ilk peşin sermaye değeri ile tedavi gideri ve geçici iş göremezlik ödemelerinin kusur farkına isabet eden kısmı belirlenerek, ilk davada hüküm altına alınmayan bölümünün kabulüne, artışlara ilişkin istemin ise reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem halinde davalıya iadesine, 11.04.2013 gününde oybirliğiyle karar verildi.
