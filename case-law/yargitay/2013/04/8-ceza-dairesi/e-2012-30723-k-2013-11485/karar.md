@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2012/30723 E. , 2013/11485 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Parada sahtecilik
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+
+Bozmaya uyularak; yapılan yargılamaya, toplanan kanıtlara, hükmün dayandığı gerekçe ve takdire göre yerinde görülmeyen sair itirazların reddine, ancak:
+
+765 sayılı TCK.nun 36. maddesi uyarınca müsaderesine karar verilen suça konu sahte paraların 5320 sayılı Yasanın 17. maddesi uyarınca T.C Merkez Bankasına gönderilmesine karar verilmesi gerektiği gözetilmeden yazılı şekilde sadece müsadere kararı ile yetinilmesi,
+
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden hüküm fıkrasına 765 sayılı TCK.nun 36. maddesi uyarınca müsaderesine karar verilen suça konu sahte paraların, "5320 sayılı Kanunun 17. maddesi uyarınca işlem yapılmak üzere Merkez Bankasına gönderilmesine" ibaresi eklenmek suretiyle sair yönleri usul ve yasaya uygun olan hükmün (DÜZELTİLEREK ONANMASINA), 11.04.2013 gününde oybirliğiyle karar verildi.
