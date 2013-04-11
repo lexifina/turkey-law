@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2013/3686 E. , 2013/5627 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 06.12.2011 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 28.12.2012 günlü hükmün Yargıtayca incelenmesi taraf vekillerince istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, önalım hakkı nedeniyle payın iptali ve tescili istemine ilişkindir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Önalım hakkı paylı mülkiyet hükümlerine tabi taşınmazlarda bir paydaşın taşınmaz üzerindeki payını kısmen veya tamamen üçüncü bir kişiye satması halinde diğer paydaşlara bu satılan payı öncelikle satın alma yetkisi veren bir haktır. Bu hak paylı mülkiyet ilişkisi kurulduğu anda doğar ve satışın yapılmasıyla kullanılabilir hale gelir.
+Önalım hakkının kullanılmasıyla bu hakkı kullanan paydaş ile alıcı arasında kapsam ve şartları satıcı ile davalı arasında yapılan sözleşmenin aynı olan bir satım ilişkisi kurulmuş olur. Önalım bedeli tapuda gösterilen satış bedeli ile davalı tarafından ödenen harç ve masrafların toplamından ibarettir.
+Olayımıza gelince; davacı bedelde muvaaza iddiasında bulunarak önalım hakkı nedeniyle payın iptali ve adına tescilini talep etmiştir. Bedelde muvaaza iddiası satım sözleşmesinin tarafı olmayan davacı tarafından her türlü delille kanıtlanabilir. Davacı delil olarak tanık ve bilirkişi raporlarına dayanmıştır. Davalıya pay satan ... tanık olarak dinlenmiş, taşınmazı 30.000TL’ye sattığını beyan etmiş ve alıcı ile arasında düzenlenen 15.10.2011
+tarihli protokol olduğunu bildirmiştir. Davacı tarafından da bu belgenin fotokopisi dosyaya ibraz edilmiştir. Mahallinde yapılan keşif neticesinde alınan bilirkişi raporu ile de dava konusu payın değerinin 25.000 TL olduğu belirlenmiştir. Tüm bu deliller ile davacı bedelde muvaaza iddiasını kanıtlamıştır. Mahkemece 30.000 TL üzerinden önalım hakkının tanınması ve bu bedel ile ödenmesi zorunlu harç ve masrafların toplamından ibaret olan önalım bedelinin 20.6.1951 gün ve 13/5 sayılı ... gereğince hükümden önce mahkemece belirlenecek uygun bir zaman içinde depo edilmesi için davacıya önel verilmesi gerekirken, davacı tarafından davalıya yemin teklifinde bulunulmadığı ve davacı vekilinin bedelde muvazaa iddiasının çelişkili olduğu gerekçesiyle davanın reddi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre davalının temyiz itirazlarının incelenmesine yer olmadığına, peşin yatırılan harcın istek halinde yatırana iadesine, 11.04.2013 tarihinde oybirliği ile karar verildi.
