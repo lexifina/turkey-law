@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2012/14328 E. , 2013/4150 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında Kokurdan Mahallesi, 113 ada 1 parsel sayılı 12867,02 m² yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliğiyle davalılar adlarına tesbit edilmiştir. Davacı Hazine, dava konusu taşınmazın Devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece; davanın kısmen kabulüne ve dava konusu parselin 01.04.2011 günlü fen bilirkişi raporunda (A) harfi ile gösterilen 12685,47 m²'lik kısmının tesbit gibi davalılar adlarına tapuya tesciline, (B) harfi ile gösterilen 181,55 m²'lik kısmının Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı Hazine tarafından ( A) harfi ile gösterilen bölüm yönünden temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tesbitine itiraza ilişkindir.
+Bölgede, 11.08.1973’de kesinleşen orman kadastrosu ile 1991 yılında yapılarak kesinleşen 2/B madde uygulamaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosuna, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda, çekişmeli taşınmazın ( A) harfi ile gösterilen bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişiler yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 11/04/2013 gününde oy birliği ile karar verildi.
