@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/1504 E. , 2013/6229 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün sair itirazlarının REDDİNE ve DÜZELTİLEREK ONANMASINA ilişkin olarak daireden verilen 8.12.2011 gün ve 2011/4241-2011/7811 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı ... ve davalı ... ve paydaşları tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+1-Karar düzeltme isteğinde bulunan davacı ... hükmü temyiz etmediği gibi düzeltilmesi istenen onama ilamı ile de aleyhine bir durum yaratılmamıştır. Bu sebeplerle davacı tarafın karar düzeltme inceleme isteminin REDDİNE, peşin alınan harcın istek halinde davacı tarafa iadesine,
+2-Davalı ... ve paydaşlarının karar düzeltme isteklerine gelince; Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442. maddesi hükmünce 219 TL para cezasının ve peşin alınan red harcının mahusubu ile geriye kalan 6,55 TL red harcının davalı ... ve paydaşlarından alınmasına, 11.04.2013 gününde oybirliği ile karar verildi.
