@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/4322 E. , 2013/6745 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm, davalı ... tarafından temyiz edilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HMK.'nun 27. maddesi hükmü uyarınca, davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi haklarıyla bağlı olarak hukuki dinlenilme hakkına sahiptirler. Hukuki dinlenilme hakkı, Anayasanın 36. maddesinde ve Avrupa İnsan Hakları Sözleşmesinin 6. maddesinde düzenlenen adil yargılama hakkının en önemli unsurudur. Bu itibarla, paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince, dava konusu taşınmazda paydaş olan ...’in karar tarihinden önce 13.11.2011 tarihinde vefat etmiş olduğu dosya kapsamındaki nüfus kaydından anlaşılmaktadır. Adı geçen davalının mirasçılık belgesine göre tespit edilecek mirasçılarına dava dilekçesi ve duruşma gününün tebliğ edilerek usulünce taraf teşkili sağlandıktan sonra işin esası ile ilgili bir karar verilmesi gerekirken, bu husus üzerinde durulmadan yazılı şekilde kabul kararı verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenle davalının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nun 428. maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre sair yönlerin şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 11.04.2013 tarihinde oybirliğiyle karar verildi.
