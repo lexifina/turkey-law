@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/11286 E. , 2013/7533 K.
+
+"İçtihat Metni"... Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-..., 2-..., 3-..., 4-..., 5-... 6-... arasındaki dava hakkında, ... 1. İş Mahkemesi tarafından verilen 29.12.2011 günlü ve 2006/585-2011/1236 sayılı hükmün temyizen incelenmesi davacı kurum vekilince istenilmesi üzerine, dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece davalı ...’un vefat edip etmediğinin tespit edilmesi, hayatta ise ... ile ..., ..., ..., ... adına dosyaya belge ve beyan sunan Av. ...’in bu kişiler adına mevcut vekaletnamesinin bulunup bulunmadığının araştırılması, bu davalılar adına böyle bir vekaletname mevcut değil ise, davalı asillere gerekçeli kararın tebliğ edilmesi için, dosyanın mahalline GERİ ÇEVRİLMESİNE, 11.04.2013 gününde oybirliğiyle karar verildi.
