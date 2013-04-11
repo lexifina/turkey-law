@@ -1,0 +1,11 @@
+23. Hukuk Dairesi 2013/346 E. , 2013/2335 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen iflasın ertelenmesi davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin ........2012 gün ve 3151 Esas, 5957 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davacı vekilleri tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Davacı vekili, müvekkili şirketin 2004 yılında kurulduğunu, otomotiv serisi madeni yağ ürettiğini ve bu alanda tescil edilmiş markaları bulunduğunu, piyasadaki genel ekonomik kriz ve durgunluk, hammadde fiyatlarının artması, kurlardaki dalgalanmalar, bürokrasideki gecikmelerden kaynaklanan tahsilât sorunları, yapılan yeni yatırımların getirisini uzun vadede sağlayacak olmasına dayalı sermaye kaybı nedeniyle darboğaza girildiğini, iflas erteleme tedbirleri sayesinde bir yıl içinde borca batıklıktan kurtulabileceklerini ileri sürerek, iflasın bir yıl süreyle ertelenmesine karar verilmesini talep ve dava etmiştir.
+Mahkemece, iyileştirme projesindeki sermaye arttırımı, yeni ortak bulunması, yeni pazar edinilmesi, üretim ve pazarlama tekniklerinin değiştirilmesi gibi hedeflere ulaşılamadığı, faaliyetinin büyük oranda yabancı kaynağa dayalı olması nedeniyle piyasadaki olumsuzluklardan kolayca etkilendiği, borçların azaltılamadığı, sezon itibariyle canlı olması gereken satışların arttırılamadığı, projenin inandırıcılığının sona erdiği gerekçesiyle davacı şirketin iflasına dair verilen karar, davacı vekili ile müdahillerden ... Kim. Mad. San. Dış. Tic. Ltd. Şti. vekilinin temyiz üzerine, Dairemizin ........2012 tarih ve 3151 E, 5957 K. sayılı ilamıyla onanmıştır.
+Bu kez, davacı vekilleri ayrı ayrı karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip ... ilamında benimsenen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekillerinin karar düzeltme istemlerinin REDDİNE, fazla yatırılan karar düzeltme peşin harcının istek halinde davacıya iadesine, takdiren 219,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, ....04.2013 tarihinde oybirliğiyle karar verildi.
