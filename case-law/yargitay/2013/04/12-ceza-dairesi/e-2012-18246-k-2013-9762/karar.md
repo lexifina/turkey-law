@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/18246 E. , 2013/9762 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62, 51, 63. maddeleri gereğincemahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin, sanığın savunma hakkı kısıtlandığına, sabıkasız oluşunun lehine değerlendirilmediğine ilişkin ve yerinde görülmeyen tüm temyiz itirazlarının reddine, ancak;
+1-Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (b), (f) ve (g) bendlerinde yer alan ''suçun işlenmesinde kullanılan araçlar, failin kasta dayalı kusurunun ağırlığı, failin güttüğü amaç ve saiki, suç sebepleri ve saikleri'' gerekçelerine dayanılamayacağının gözetilmemesi,
+2-Sanık hakkında hükmolunan 1 yıl 8 ay süreli hapis cezasının ertelenmesi ve denetim süresinin belirlenmesi sırasında yasal dayanak olan 5237 sayılı Türk Ceza Kanunun 51/1. ve 51/3 maddelerinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine muhalefet edilmesi,
+3- Sanıktan alınan teminatın 5271 sayılı CMK'nın 113, 115. maddeleri uyarınca geri verilmesi yerine karar kesinleştiğinde sanığa iadesine karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 1. fıkrasındaki ''suçun işlenmesinde kullanılan araçlar, failin güttüğü amaç ve saiki, suç sebepleri ve saikleri'' ibareleri ile ''kast veya'' ibaresinin çıkarılması, hükmün 4. fıkrasındaki ''51.'' ibaresinin çıkarılarak yerine ''51/1.'' ibaresinin yazılması, hükmün 5. fıkrasının başına ''5237 sayılı TCK'nın 51/3. maddesi gereğince'' ibaresinin eklenmesi, hükmün nakdi teminata ilişkin 11. fıkrasının hükümden çıkarılarak, yerine "teminatın 5271 sayılı CMK'nın 113. ve 115. maddeleri uyarınca sanığa iadesine" ibaresinin yazılması suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 12.04.2013 tarihinde oybirliğiyle karar verildi.
