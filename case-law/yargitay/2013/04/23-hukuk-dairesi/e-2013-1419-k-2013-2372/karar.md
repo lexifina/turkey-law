@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/1419 E. , 2013/2372 K.
+
+"İçtihat Metni"MAHKEMESİ :... Hukuk Mahkemesi
+
+Taraflar arasında görülen sıra cetveline şikayet sonucunda verilen hükmün onanmasına ilişkin Dairemizin 07.....2012 gün ve 2012/4705 Esas, 2012/6522 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi şikayetçi vekilince istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Şikâyetçi vekili borçluya miras yolu ile intikal eden taşınmaz hissesinin satışından sonra düzenlenen sıra cetvelinde üst sıraya alınan alacaklının takip dosyasında açık satış talebinin bulunmadığını, sadece avansın yatırılması yönünde talep açıldığını, ... ve İflas Kanunu’nun 121 inci maddesi kapsamında alınan yetki belgesi ile açılacak ortaklığın giderilmesi davası için de aynı sürenin aranması gerektiğini, şikâyet olunanın bu davayı da açmadığını, ayrıca kendilerince yapılan masrafların da öncelikle ödenmediğini ileri sürerek, sıra cetvelinin iptaline karar verilmesini talep etmiştir.
+Şikâyet olunan vekili yasal süre içinde kıymet takdirinin yapılması ve satış avansının depo edilmesi amacıyla talepte bulunduklarını ve ... müdürünün bu talebi kabul ettiğini, satış avansının da yasal süre içinde yatırıldığını, ortaklığın giderilmesi amacıyla açtıkları davanın, taşınmazın satılması nedeniyle reddolunduğunu ve ortak giderlerin izale-i şüyu satış memurluğunca ayrıldığını bildirerek, şikâyetin reddini savunmuştur.
+Mahkemece yasal süre içinde avansı da yatırılmak suretiyle satış talep edildiği ve ortaklığın giderilmesi davası açıldığı, satış yapılmaması nedeniyle şikâyet olunanın tekrar satış istediği, bütün alacaklıları ilgilendiren giderlerin de usulüne uygun biçimde ödendiği gerekçesiyle şikâyetin reddine dair verilen karar, şikâyetçi vekilinin temyiz itirazı üzerine Dairemizce onanmıştır.
+Bu kez, şikâyetçi vekili kararın düzeltilmesini talep etmiştir.
+Dosyadaki yazılara, ... Mahkemesi kararında belirtilip ... ilamında benimsenen gerektirici sebeplere göre İİK’nun 366.maddesi ve HUMK’nun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin karar düzeltme isteminin REDDİNE, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına ve takdiren 219,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, ....04.2013 tarihinde oybirliğiyle karar verildi.
