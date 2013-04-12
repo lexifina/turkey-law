@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/5744 E. , 2013/7703 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ... 1. İş Mahkemesinden verilen 28.12.2012 günlü ve 2011/805-2012/829 sayılı hükmün, davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının sağlık sigortasından yararlandırılan anne ve babası için yapılıp davaya konu edilen sağlık yardımlarının, her bir hak sahibi için ayrı ayrı olmak üzere, tedavi giderlerinin tarihlerini ve miktarlarını gösterir şekilde bildirilmesi davalı Kurum’dan istenilip, cevabi yazı dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 12.04.2013 gününde oybirliğiyle karar verildi.
