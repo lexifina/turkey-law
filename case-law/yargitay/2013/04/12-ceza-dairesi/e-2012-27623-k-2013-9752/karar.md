@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/27623 E. , 2013/9752 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bursa ili, Osmangazi İlçesi, Tahtakale mahallesinde, Muradiye-Maksem batısı-Hisar Koruma Amaçlı İmar planı dahilindeki kentsel sit alanında bulunan E:161/Y:22D07A4B pafta, E:639/Y:5557 ada, E:35/Y:11 parselde yer alan 641 envanter numarasıyla korunması gerekli taşınmaz kültür varlığı olarak tescilli yapının sanık tarafından yıkıldığı iddiası ile hakkında dava açıldığı, sanığın hazırlıktaki beyanında, 2007 yılı sonlarında Tahtakale mahallesi Maksem caddesi 161 pafta, 639 ada, 34 ve 35 parselde bulunan binaları satın aldığını, kendisinden önceki taşınmaz sahibinin, binanın yıkılarak yerine betonarme bina yapılması için müteahhitle anlaştığını, müteahhit ve mimar tarafından Osmangazi Belediyesi ve Anıtlar Kurulundan izin alınarak tasdikli projeyle yapının yıkılıp bina yapılması yönünde karar alındığını, kendisinin de bu karara istinaden inşaata başlamak ve eski bina olması sebebiyle tehlike arzettiğinden bu tehlikeyi ortadan kaldırmak amacıyla her iki binayı da yıktığını beyan ettiği, bu itibarla 2863 sayılı Kanunun 65/a maddesine temas eden suçun sübuta erdiğinin anlaşılması karşısında, dosya kapsamına uygun olmayan gerekçe ve hatalı değerlendirme ile sanığın beraatine karar verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 12/04/2013 tarihinde oybirliğiyle karar verildi.
