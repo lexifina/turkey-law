@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/15168 E. , 2013/4487 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda; sanık ...'in atılı suçtan beraatine, diğer sanıkların atılı suçtan mahkûmiyetlerine dair Akçakoca Asliye Ceza Mahkemesinden verilen 25.11.2008 gün ve 2007/155 Esas, 2008/380 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii ve Üst Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanıklar müdafii temyiz dilekçesinde, sanık ...'ı da göstermiş ise de; temyiz talebinin mahkûmiyet hükümlerine ilişkin olduğu ve Üst Cumhuriyet Savcısının temyizinin de mahkûmiyet hükümlerine yönelik bulunduğundan, temyiz incelemesinin sanıklar ... ve ... hakkında kurulan mahkûmiyet hükümleri ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanıkların mağdureyi cinsel amaçla kaçırdıkları anlaşıldığı halde, 5237 sayılı TCK.nın 109/5. maddesinin uygulanmaması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanıklar müdafii ve Üst Cumhuriyet Savcısının yerinde görülmeyen temyiz itirazlarının reddiyle eleştiri dışında usul ve kanuna uygun olan hükmün ONANMASINA, 15.04.2013 tarihinde oybirliğiyle karar verildi.
