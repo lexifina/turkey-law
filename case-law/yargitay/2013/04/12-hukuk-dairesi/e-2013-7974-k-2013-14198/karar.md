@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2013/7974 E. , 2013/14198 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Bursa 4. İcra Hukuk Mahkemesi
+TARİHİ : 12/06/2012
+NUMARASI : 2012/359-2012/541
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 20.12.2012 tarih, 23394/39117 sayılı daire ilamının müddeti içinde tashihen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK. nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK.nun 366. ve HUMK.nun 442. maddeleri uyarınca (REDDİNE), takdiren 220,00 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir yazılmasına, 50,45 TL karar düzeltme harcı peşin alındığından harç alınmasına yer olmadığına, 15.04.2013 gününde oybirliğiyle karar verildi.
