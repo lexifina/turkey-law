@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2013/1282 E. , 2013/3171 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bir suçun delillerini gizlemek, değiştirmek veya saklamak amacıyla çocuğu veya beden veya ruh bakımından kendisini savunamayacak durumdaki kimseyi öldürme
+HÜKÜM : Uyarlama sonucu; 5237 sayılı TCK.nun 82/1-e-h, 31/3. maddeleri uyarınca 20 yıl hapis cezası ile cezalandırılmasına.
+
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında 765 sayılı TCK.nun 450/9, 55/1, 33. maddeleri uyarınca kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan yargılama sonucu bozmaya uyularak kurulan hükümde düzeltme nedeni dışında isabetsizlik görülmediğinden, hükümlü müdafiinin sanığın yaşı nedeniyle yapılan indirimin az olduğuna, takdiri indirim hükmünün uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle; uyarlama yargılaması yasa gereği zorunlu olarak yapıldığından, bu yargılama sırasında yapılan yargılama giderlerinden hükümlünün sorumlu tutulamayacağı, kesinleşen ve uyarlama yargılamasına konu edilen hükümdeki yargılama giderlerinin gösterilmesi ile yetinilmesi gerektiğinin gözetilmemesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasında yargılama giderleri ilgili bölümünün hükümden çıkartılmasına yerine, "uyarlama yargılaması yasa gereği yapıldığından, bu yargılama nedeniyle yapılan yargılama giderlerinin hazine üzerinde bırakılmasına, sanığın mahkum olduğu suç nedeniyle yapılan 0.54 TL yargılama giderinin sanıktan alınarak hazineye irad kaydına" ibaresinin hüküm fıkrasına eklenmesine karar verilmek suretiyle CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (BOZULMASINA), 15/04/2013 gününde oybirliği ile karar verildi.
