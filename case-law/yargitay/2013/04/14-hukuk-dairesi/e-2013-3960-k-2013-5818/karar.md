@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2013/3960 E. , 2013/5818 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 14.03.2011 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 28.12.2012 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, satış vaadi sözleşmesine dayalı tapu iptali ve tescil isteğine ilişkindir.
+Davalı, öncelikle davanın zamanaşımına uğradığını, sözleşmenin muvazaalı olarak düzenlendiğini savunarak davanın reddini istemiştir.
+Mahkemece, davanın yasal zamanaşımı süresi geçtikten sonra açıldığı, yasal şartları oluşmadığından reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+Kaynağını Borçlar Kanununun 22. maddesinden alan taşınmaz satış vaadi sözleşmeleri, Borçlar Kanununun 213. maddesi ile Türk Medeni Kanununun 706. ve Noterlik Kanununun 89. maddesi hükümleri uyarınca noter önünde re’sen düzenlenmesi gereken, bir başka anlatımla geçerliliği resmi şekil şartına bağlı kılınan, tam iki tarafa borç yükleyen ve kişisel hak sağlayan sözleşme türüdür. Vaat alacaklısı, taşınmaz satış vaadi sözleşmesi ile mülkiyet devir borcu yüklenen satıcıdan edim yerine getirilmediğinde Türk Medeni Kanununun 716. maddesi uyarınca açacağı tapu iptali ve tescil davasında borcun hükmen yerine getirilmesini isteyebilir.
+Taşınmaz mal satış vaadi sözleşmesinden doğan davalar için özel bir zamanaşımı süresi öngörülmediğinden Borçlar Kanununun 125. maddesi hükmü gereğince on yıllık zamanaşımı süresi uygulanır ve bu süre sözleşmenin ifa olanağının doğması ile işlemeye başlar. Ancak satışı vaat edilen taşınmaz, sözleşme ile veya fiilen satış vaadini kabul eden kişiye yani vaat alacaklısına teslim edilmiş ise on yıllık zamanaşımı süresi geçtikten sonra açılan davalarda zamanaşımı savunması Türk Medeni Kanununun 2. maddesinde yer alan “dürüst davranma kuralı” ile bağdaşmayacağından dinlenmez.
+Davacının dayandığı 10.04.1996 tarihli satış vaadi sözleşmesinde satmayı vaat eden ...’nun temsilcisi ... dava konusu taşınmazın zilyetliğini alıcısına terk ve teslim ettiğini, alıcı ... de dava konusu taşınmazın zilyetliğini tesellüm ettiğini resmi sözleşmede açıkça belirtmişlerdir.
+Mahkemece, bir kısım tanık beyanlarına itibar edilerek ve resmi şekilde düzenlenen senetlerin aksinin ancak yine aynı nitelikte bir belge ile kanıtlanabileceği kuralına aykırı olarak davacı tarafça satış vaadi sözleşmesi yapıldıktan sonra malik gibi zilyetliğin devralındığının anlaşılamadığından bahisle teslimin gerçekleşmediği kabul edilerek davanın zamanaşımından reddine karar verilmesi doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, istek halinde peşin harcın yatırana iadesine, 15.04.2013 tarihinde oybirliği ile karar verildi.
