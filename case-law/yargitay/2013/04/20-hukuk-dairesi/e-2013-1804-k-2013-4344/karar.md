@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2013/1804 E. , 2013/4344 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyü Gazallık mevkiinde bulunan toplam dört parça taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararlarına oluştuğunu iddia ederek, Medenî Kanunun 713. maddesi hükmüne göre adına tescili istemiyle dava açmıştır. Mahkemece, dava dilekçesinde sınırları yazılı ve krokide (B) ile gösterilen 673.15 m2, (C) ile gösterilen 1216.42 m2 ve (D) ile gösterilen 437.69 m2 yüzölçümündeki taşınmazlar hakkındaki davanın kabulü ile davacı ... adına tapuya tesciline, dava dilekçesinin birinci sırasında yazılı (A) ile gösterilen taşınmaz hakkındaki davanın reddine karar verilmiş, hüküm davalı Hazine ve Orman Yönetimi tarafından (B), (C) ve (D) ile gösterilen taşınmazlara yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmü uyarınca tapusuz olan taşınmazların tesciline ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce 1944 yılında yapılıp kesinleşen orman kadastrosu ile daha sonra 1996 yılında yapılarak kesinleşen aplikasyon ve 2/B uygulaması vardır. Genel arazi kadastrosu işlemi 15/04/1955 tarihinde yapılmış ve kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosuna, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli taşınmazların orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davacı yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 15/04/2013 gününde oy birliği ile karar verildi.
