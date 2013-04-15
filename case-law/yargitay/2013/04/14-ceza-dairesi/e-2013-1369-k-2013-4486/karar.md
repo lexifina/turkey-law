@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/1369 E. , 2013/4486 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılmak ve konut dokunulmazlığının ihlali suçlarından sanık ...'in yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Kestel Asliye Ceza Mahkemesinden verilen 16.09.2011 gün ve 2011/192 Esas, 2011/289 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, Hakimler ve Savcılar Yüksek Kurulunun 15.06.2012 gün ve 347 sayılı Kararı ile Kestel Asliye Ceza Mahkemesi kapatıldığından, dosyanın Bursa 15. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.04.2013 tarihinde oybirliğiyle karar verildi.
