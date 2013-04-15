@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2013/6700 E. , 2013/7828 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, davalılardan işverene ait işyerinden kısa vadeli sigorta kollarından bildirilen çalışmaların uzun vadeli sigorta kollarına tabi olarak gerçekleştiğinin tespiti istemine ilişkindir
+
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir. Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilinin, yerinde görülmeyen sair temyiz itirazlarının reddi gerekir.
+2-20.05.2006 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 5502 sayılı ... Güvenlik Kurumu Kanunun 36. maddesi hükmüne göre, ilgili kanunlarda yer verilmemiş olsa dahi, Kurumun taraf olduğu davalar, icra kovuşturmaları ile ilamların harçtan muaf olduğu göz önünde bulundurulmaksızın, mahkemece yanılgılı değerlendirme sonucu davalı Kurumun yargılama giderleri içinde yazılan harçtan sorumluluğu yönünde karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir. Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün yargılama giderlerine ilişkin 4 numaralı bendinde yazılı bulunan “peşin harç” sözcüklerinden sonra gelmek üzere, “davalılardan işverenden alınarak davacıya” sözcüklerinin; aynı bentte yazılı bulunan “bilirkişi ve talimat gideri olmak üzere toplam 302,00 TL masrafın” rakam ve sözcüklerinin silinerek, yerine “yargılama giderinin” yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, 15.04.2013 gününde oybirliği ile karar verildi.
