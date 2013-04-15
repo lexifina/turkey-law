@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2013/3991 E. , 2013/5817 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 14.01.2010 gününde verilen dilekçe ile geçit hakkı istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 27.11.2012 günlü hükmün Yargıtayca incelenmesi davalılar ..., ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, Türk Medeni Kanununun 747. maddesi gereğince geçit hakkı kurulması isteğine ilişkindir.
+Davalılar, davanın reddini istemişlerdir.
+Mahkemece, davanın kabulü ile 29 sayılı parsel üzerinden 3.00 m. eninde geçit kurulmasına karar verilmiştir.
+Hükmü, davalılardan ... ve ... temyiz etmişlerdir.
+Bu tür davalar ülkemizde arazi düzenlenmesinin sağlıklı bir yapıya kavuşmamış olması ve her taşınmazın yol ihtiyacına cevap verilmemesi nedeniyle zorunlu olarak açılmaktadır, Geçit hakkı verilmesiyle genel yola bağlantısı olmayan veya yolu bulunsa bile bu yol ile ihtiyacı karşılanamayan taşınmazın genel yolla kesintisiz bağlantısı sağlanır. Uygulama ve doktrinde genellikle bunlardan ilkine “mutlak geçit ihtiyacı” veya “geçit yoksunluğu”, ikincisine de “nispi geçit ihtiyacı” ya da “geçit yetersizliği” denilmektedir.
+Türk Medeni Kanununun 747/2 maddesi gereğince geçit isteği, önceki mülkiyet ve yol durumuna göre en uygun komşuya, bu şekilde ihtiyacın karşılanmaması halinde geçit tesisinden en az zarar görecek olana yöneltilmelidir. Zira geçit hakkı taşınmaz mülkiyetini sınırlayan bir irtifak hakkı olmakla birlikte, özünü komşuluk hukukundan alır. Bunun doğal sonucu olarak yol saptanırken komşuluk hukuku ilkeleri gözetilmelidir. Geçit
+ihtiyacının nedeni, taşınmazın niteliği ile bu ihtiyacın nasıl ve hangi araçlarla karşılanacağı davacının sübjektif arzularına göre değil, objektif esaslara uygun olarak belirlenmeli, taşınmaz mülkiyetinin sınırlandırılması konusunda genel bir ilke olan fedakârlığın denkleştirilmesi prensibi dikkatten kaçırılmamalıdır.
+Yararına geçit kurulacak taşınmazın tapuda kayıtlı niteliği ve kullanım amacı nazara alınarak özellikle tarım alanlarında, nihayet bir tarım aracının geçeceği genişlikte (emsaline göre 2,5-3 m.) geçit hakkı tesisine karar vermek gerekir. Bu genişliği aşan bir yol verilmesinin zorunlu olduğu hallerde, gerekçesi kararda dayanakları ile birlikte gösterilmelidir.
+Geçit hakkı kurulmasına ilişkin davalarda davanın niteliği gereği yargılama giderleri davacı üzerinde bırakılmalıdır.
+Somut olaya gelince; dosya içerisindeki tapu kayıtlarına göre aleyhine geçit kurulan 29 parsel sayılı taşınmazın yüzölçümü 391.40 m2’dir. Bu parselin 12.01.2009 tarihli bilirkişi raporu ekindeki krokide sarı renkle gösterilen kısmından 3.00 m. eninde ve toplam 70,50 m2'lik alanda geçit kurulması halinde miktar olarak %15 oranında değer kaybına uğrayacağı belirtilmiştir. Dairemizin yukarıda açıklanan ilkelerinde de belirtildiği üzere aleyhine geçit kurulan taşınmazın imar parseli olması ve yüzölçümünün azlığı da gözetilerek alt limitten yani 2,5 m genişliğinde geçit kurulmasına karar verilmesi gerekirken gerekçe gösterilmeden yazılı şeklide hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalılar ... ve ... temyiz itirazlarının kabulü ile hükmün BOZULMASINA, istek halinde peşin harcın yatırana iadesine, 15.04.2013 tarihinde oybirliği ile karar verildi.
