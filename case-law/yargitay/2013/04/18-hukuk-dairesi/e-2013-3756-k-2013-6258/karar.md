@@ -1,0 +1,20 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/3756 E. , 2013/6258 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece yapılan araştırma ve inceleme ile alınan bilirkişi raporu hükme yeterli değildir.
+Şöyle ki;
+1-2942 sayılı Yasanın (4650 sayılı Yasayla değişik) 11. maddesinin (f) bendi uyarınca arazi niteliğindeki taşınmaz malın kamulaştırma (değerlendirme) tarihindeki mevkii ve şartlarına göre ve olduğu gibi kullanılması halinde getireceği net gelir üzerinden bilimsel yöntemle kamulaştırma bedeli tespit edilir.
+Yargıtay uygulamalarına göre, dikkate alınması gereken özel bir neden veya yanlış bulunmadığı takdirde ciddi istatistiki bilgilere dayandığı bilinen gıda, tarım ve hayvancılık müdürlüğünün münavebeye alınacak ürünler için değerlendirme yılına ilişkin ortalama verilerin (dekar başına verim, üretim gideri ve toptan satış fiyatı) değerlendirmeye esas alınması gerekir.
+Mahkemece yapılan keşif sonucu bilirkişi kurulunca düzenlenen raporda, dava tarihi olan 17.04.2009 tarihi itibari ile değer tespiti yapıldığı bildirilmişse de dosyada bulunan 2009 yılı gıda, tarım ve hayvancılık ilçe müdürlüğü verilerine göre zeytinin ortalama satış fiyatı 1,10 TL iken 1,20 TL; 340 parselde ise zeytinin ortalama satış fiyatı 1,10 TL iken 1,50 TL alınması suretiyle fazla bedel belirlenmesi;
+2-Ülkemizde zeytin üretiminin en çok yapıldığı Marmara, Ege ve Akdeniz bölgelerinde dekar başına zeytin veriminin genelde ortalama 400-550 kg civarında olduğu yıllardır Yargıtay’a gelen kamulaştırma bedelinin tespitine ilişkin dava dosyalarından bilinmektedir. Hükme esas alınan bilirkişi raporunda 761 parselde bulunan zeytinde verimin 700 kg üzerinden değerlendirme yapıldığı belirtilmiş ise de ülke genelinde geçerli olan ortalama miktarın dikkate alınması ve böylece en fazla 550 kg verim miktarına göre hesaplama yapılıp bedel tespit edilmesi gerektiğinin düşünülmemesi,
+3-Gerekçeli kararın, tefhim edilen kısa karara uygun olması gerekir. Kısa kararla gerekçeli kararın çelişkili bulunması, 10.04.1992 gün ve 1991/7-1992/4 sayılı İçtihadı Birleştirme Kararı gereğince mutlak bozma nedeni olup, taraflara tefhim edilen kısa kararda "Maliye hazinesi adına tapuya kayıt ve tesciline" denildiği halde gerekçeli kararda, "davacı adına tapuya kayıt ve tesciline" şeklinde karar verilmesi,
+4-Dava konusu taşınmazlarda hissesi bulunan ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... ferağ verdiği halde onların hissesini kapsar şekilde taşınmazın tamamı üzerinden bedel belirleyen rapora göre hüküm kurulmuş olması,
+5-Yukarıda sözü edilen Kanun Hükmünde Kararnamenin 58.maddesi ile “10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun eki (I) sayılı cetvelin 48 inci ve 51 inci sıraları ile anılan Kanunun eki (II) sayılı cetvelin "B) Özel Bütçeli Diğer İdareler" bölümünün 19 uncu sırası yürürlükten kaldırılmış, anılan Kanunun eki (II) sayılı cetvelin "B) Özel Bütçeli Diğer İdareler" bölümüne "42) Devlet Su İşleri Genel Müdürlüğü" sırası eklenmiştir” hükmü uyarınca yapılan düzenleme ile özel bütçeli idareler kapsamına alınan Devlet Su İşleri Genel Müdürlüğü'nün 492 Sayılı Harçlar Yasasının 13/J maddesi hükmünden kaynaklanan yargı harçlarından muafiyetinin ortadan kalktığı gözetilmeden harç alınmasına yer olmadığına karar verilmesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 15.04.2013 gününde oybirliğiyle karar verildi.
