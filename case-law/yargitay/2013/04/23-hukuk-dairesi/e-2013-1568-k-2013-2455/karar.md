@@ -1,0 +1,10 @@
+23. Hukuk Dairesi 2013/1568 E. , 2013/2455 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+-KARAR-
+
+Dava dosyası davalı vekilinin istemi üzerine temyiz incelemesi için Daire’mize gönderilmiştir. Ne var ki dosyada temyiz harcının ödendiğine dair makbuz bulunmamaktadır. Türkiye Kalkınma Bankası Anonim Şirketinin Kuruluşu Hakkında Kanun'un 17/5. maddesi uyarınca anılan banka davacı tarafta bulunduğu davalarda harçtan muaftır. Somut uyuşmazlıkta ise anılan banka müdahil konumundadır. Dolayısıyla harçtan muafiyeti söz konusu değildir.
+Temyiz dilekçesinin verilme usulü HUMK’nun 434. maddesinde açıklanmış olup, buna göre harca tabi ise temyiz dilekçesinin temyiz defterine kayıt ettirilip, temyiz harcının yatırılmış olması gerekmektedir. Temyiz defterine kayıt ettirilip, harcı alınmayan temyiz dilekçeleri bakımından çözüm getiren 21.05.1985 gün ve ... Esas, 1985/1 Karar sayılı Yargıtay İçtihadı Birleştirme Kararında, harca tâbi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da HUMK’nun 434/3. maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin, temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Hükmü temyiz eden davalı vekili tarafından verilen temyiz dilekçesi temyiz defterine kaydedilmiş ise de, temyiz defterine kaydedildiği tarih yazılmadığı gibi temyiz harcının da yatırıldığına dair bilgi ve belge bulunmadığından, temyiz dilekçesinin temyiz defterine kaydedildiği tarihi gösterir belgenin eklenmesi ve temyiz harcı yatırılmışsa buna ilişkin belgenin, yatırılmamışsa yatırılması için HUMK’nın 434/3. maddesi uyarınca muhtıra çıkarılması, sonucuna göre gerektiğinde dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi veya HUMK’nın 432/4. maddesi uyarınca mahkemece bir karar verilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 15.04.2013 tarihinde oybirliğiyle karar verildi.
