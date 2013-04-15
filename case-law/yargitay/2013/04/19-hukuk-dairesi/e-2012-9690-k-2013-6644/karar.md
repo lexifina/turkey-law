@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2012/9690 E. , 2013/6644 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı davalı vekilince de duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı şirket yetkilisi ... ile vek. Av. ... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan şirket yetkilisi ile avukatın sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Dava, taraflar arasındaki distribütörlük sözleşmesinin davalı tarafından haksız olarak feshi nedeniyle uğranılan maddi zararın tahsili istemine ilişkindir.
+Davalı vekili, zamanaşımı itirazında bulunarak sözleşmenin davacının sözleşmeye aykırı eylemleri nedeniyle haklı olarak feshedildiğini bildirerek davanın reddini istemiştir.
+Mahkemece toplanan delillere göre, davacı tarafça davalıya sözleşmenin devamı içerisinde verilen çeklerin karşılıksız çıktığı, sözleşmenin 13/a maddesinde çeklerin karşılıksız çıkması halinde davalı şirket tarafından sözleşmenin derhal feshedilebileceği hüküm altına alınmış olmakla, davalı tarafından sözleşmenin bu hükmüne dayanılarak haklı nedene dayalı olarak sözleşmenin feshedildiği anlaşılmakla davacının, sözleşmenin haksız feshedildiği iddiasına dayalı olarak davalıdan talepte bulunamayacağı gerekçeleriyle davanın reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin temyiz itirazlarının reddi ile hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 990,00 TL. duruşma vekalet ücretinin davalıdan alınarak davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, 15.04.2013 gününde oybirliğiyle karar verildi.
