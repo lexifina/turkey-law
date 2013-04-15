@@ -1,0 +1,3 @@
+10. Hukuk Dairesi 2013/1680 E. , 2013/7825 K.
+
+"İçtihat Metni"Davacı ... adına avukat ... ile davalı ... Güvenlik Kurumu Başkanlığı adına avukat ...'ın arasındaki dava hakkında, ... 5.İş Mahkemesi tarafından verilen 03.12.2012 günlü 2011/781 Esas ve 2012/823 Karar sayılı hükmün temyizen incelenmesinin davalı Kurum tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü. Davacının yurda kesin dönüş yaptığına dair belgenin celbi ile dosyaya eklenerek gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 15.04.2013 gününde oybirliğiyle karar verildi.
