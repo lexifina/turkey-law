@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/11628 E. , 2013/4440 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'nin yapılan yargılaması sonunda; şikâyetten vazgeçme sebebiyle kamu davasının düşürülmesine dair Samsun 3. Sulh Ceza Mahkemesinden verilen 30.05.2011 gün ve 2008/102 Esas, 2011/868 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan ... ve Çocuk Esirgeme Kurumu (SHÇEK) vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Kastamonu Kız Yetiştirme Yurt Müdürlüğünün 14.12.2009 tarihli yazısı ile mağdurenin 18 yaşını tamamlaması nedeni ile 01.06.2009 tarihinde kuruluş ile ilişiğinin kesildiğinin belirtilmesi karşısında karar tarihi itibarıyla mağdurenin kurumun bakım ve koruması altında olmadığı ve katılan kurum vekilinin hükmü temyiz etme hakkının bulunmadığı anlaşıldığından temyiz isteminin CMUK.nın 317. maddesi uyarınca REDDİNE, 15.04.2013 tarihinde oybirliğiyle karar verildi.
