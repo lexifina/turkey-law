@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/12580 E. , 2013/7869 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... İnşaat Ticaret AŞ. adına Av. ... 2-... 3-... Özen 4-... Mirasçıları a-... b-... c-... d-... e-... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 24.02.2012 günlü ve 2004/112-2011/56 sayılı hükmün, temyizen incelenmesi davacı Kurum avukatı ve davalılardan ...İnşaat Tic. AŞ. Avukatı, ... , ..., tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Dosyadan yargılama aşamasında vefat eden davalı ...’in mirasçılarına karşı davaya devam edildiği anlaşılmakta olup, gıyabi hükmün, dahili davalılardan ...’e yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki atıf gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 15.04.2013 gününde oybirliğiyle karar verildi.
