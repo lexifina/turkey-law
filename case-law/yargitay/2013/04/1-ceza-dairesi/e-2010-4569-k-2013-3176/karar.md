@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2010/4569 E. , 2013/3176 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mağdur ...'yi bıçakla kasten yaralama suçundan; 5237 sayılı TCK'nun 86/1, 86/3-e, 86/3, 29, 62/1, 53/1-a-b-c-d-e, 58/7 maddelerince 4 yıl 22 gün hapis cezası
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın kasten yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, Cumhuriyet Savcısının temyiz itirazları yerinde görüldüğünden,
+CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak;
+a)Mağdurun hayati tehlike geçirmesi nedeniyle cezada artırım yapılırken artırım oranının ve uygulama maddesinin gösterilmemesi yasaya aykırı ise de aykırılık yeniden yargılamayı gerektirmediğinden hüküm fıkrasının ilgili bölümünün çıkartılarak yerine “Mağdurun hayati tehlike geçirecek şekilde yaralandığı anlaşıldığından, cezanın TCK.nun 87/1-d maddesi uyarınca bir kat arttırılarak sanığın 6 yıl hapis cezası ile cezalandırılmasına” ibaresinin eklenmesine,
+b)Sanığın, mağduru batına nafiz bıçak darbesiyle kaburgada kırığa ve yaşamsal tehlike geçirmesine neden olacak şekilde yaraladığı olayda; TCK.nun 44. maddesinde düzenlenen fikri içtima kuralları gözetilerek, kasten yaralama suçunda birden fazla nitelikli halin birleşmesi durumunda en ağır cezayı gerektiren suçtan hüküm kurulması gerektiği, bu durumda kemik kırığının ancak teşdit nedeni sayılabileceği ve daha ağır cezayı gerektiren mağdurun hayati tehlike geçirmesi dikkate alınarak 5237 Sayılı TCK.nun 86/1, 3-e, 87/1-d maddeleri uyarınca uygulama yapılarak hüküm kurulması gerekirken, ayrıca diğer nitelikli hal olan kemik kırığı nedeniyle 87/3.maddesi ile artırım yapılarak fazla ceza verilmesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasındaki cezanın kemik kırığı nedeniyle 5237 Sayılı TCK.nun 87/3 maddesi uyarınca artırımına ilişkin kısmın çıkartılmasına, TCK.nun 86/1, 86/3-e, 87/1-d maddeleri uyarınca tayin olunan 6 yıl hapis cezasından 29. madde uygulamasıyla 1/4 oranında indirim yapılarak sanığın 4 yıl 6 ay hapis, 62. madde uygulamasıyla 1/6 oranında indirim yapılarak sonuçta 3 yıl 9 ay hapis cezası ile cezalandırılmasına,
+Karar verilmek suretiyle DÜZELTİLEN, hükmün kısmen tebliğnamedeki düşünceye aykırı olarak (ONANMASINA), 15/04/2013 gününde oybirliği ile karar verildi.
