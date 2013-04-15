@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/15060 E. , 2013/4419 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair İzmir 10. Asliye Ceza Mahkemesinden verilen 25.06.2008 gün ve 2007/111 Esas, 2008/412 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanıkla ilgili olarak, TCK.nın 53/1. maddesi gereğince uygulama yapılırken 53/1-c madde ve bendinde sayılan velâyet, vesayet veya kayyımlığa ait bir hizmetten bulunmaktan yoksunluğun kendi alt soyu yönünden koşullu salıverilme tarihine kadar, alt soyu haricindekiler yönünden ise yoksunluğun hapis cezasının infazı tamamlanıncaya kadar devam edeceği gözetilmeden yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Kanunun 322. maddesi uyarınca hüküm fıkrasından TCK.nın 53. maddesinin uygulanması ile ilgili bölümün çıkartılarak, yerine “TCK.nın 53/3. maddesi uyarınca TCK.nın 53/1. maddesinin (c) bendinde belirtilen kendi alt soyu üzerindeki velâyet, vesayet ve kayyımlık yetkilerinin koşullu salıverilmesine kadar, diğer kişiler yönünden ise hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına" ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA,15.04.2013 tarihinde oybirliğiyle karar verildi.
