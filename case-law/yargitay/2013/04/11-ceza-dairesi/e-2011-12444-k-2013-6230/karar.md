@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/12444 E. , 2013/6230 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+213 sayılı Vergi Usul Kanunu'nun 253. maddesine göre tuttuğu defter ve belgeleri ait olduğu yılı takip eden takvim yılı başından başlayarak beş yıl süre ile muhafaza etmek zorunluluğu bulunan sanığa 2003 ve 2004 takvim yıllarına ait defter ve belgeleri, ibrazı için usulüne uygun tebligatın yapıldığı, sanığın 2003 ve 2004 yıllarına ait defter ve belgelerinin kendisi cezaevinde bulunduğu esnada muhasebecisi tarafından işyerinin kapatılması nedeniyle annesi ...'na teslim edildiğini, annesinin ise kızgınlıkla defter ve belgelerini yakarak yok ettiğini savunması karşın, defter ve belgelerin yakılması olayını vergi dairesine bildirmediği gibi sanık tarafından hukuk mahkemelerine müracaatla usulünce alınmış bir zayi belgesinin bulunmaması karşısında; soyut beyana dayanan bu durumun mücbir sebep ya da irade dışı zayi olmayı kanıtlayıcı kuvvet ve nitelikte olmadığı, bu nedenlerle savunmanın geçerli sayılamayacağı cihetle, sübut bulan suçtan sanığın mahkumiyetine karar verilmesi gerektiği gözetilmeden yazılı gerekçe ile beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 15.04.2013 gününde oybirliği ile karar verildi.
