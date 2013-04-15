@@ -1,0 +1,20 @@
+3. Hukuk Dairesi 2013/5341 E. , 2013/6308 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen tazminat davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davalı ... tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davacılar dava dilekçelerinde; ... Belediyesi... Dairesinde nikah ve düğün yaptıklarını, davalı firmanın düğün esnasında sesli video çekimi ve fotoğrafçılık hizmeti sunduğunu, firmanın hatası nedeni ile ses kaydının yapılamadığının anlaşıldığını, manevi yıkıma uğradıklarını belirterek davacı ... için 12.080 TL maddi; her iki davacı için 50.000'er TL manevi tazminatın müteselsilen davalılardan alınmasına karar verilmesini talep etmişlerdir.
+Davalı vekilleri davanın reddine karar verilmesini talep etmişlerdir.
+Mahkemece taraflar arasında 4077 sayılı Yasa kapsamında kalan bir hukuki ilişki bulunduğu, tüketici mahkemesinin görevli olduğu gerekçesi ile göreve yönelik dava şartı yokluğundan davanın usulden reddine karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1.maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2.maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. 4077 sayılı yasanın 23. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür.
+Anılan tanımlamalara göre 4077 sayılı yasa; "hazır bir malı veya hizmeti" satın alarak onu günlük yaşamında kullanan veya tüketen kişiyi korumaktadır. Başka bir deyişle yasada dar kapsamlı mal ve hizmet ilişkileri, olağan tüketim işleri kapsama alınmıştır.
+818 sayılı BK.nun 355.maddesinde (6098 sayılı TBK.nun 470.maddesi) gereğince, eser sözleşmesi, yüklenicinin bir eser meydana getirmeyi, iş sahibinin de bunun karşılığında bir bedel ödemeyi üstlendiği sözleşmedir. Eser sözleşmesinin bu tanımı ile satım sözleşmesinden ayıran en önemli yanı, satımda sözleşme anında satın alınan şey mevcut ve kullanılabilir iken, eser sözleşmesinde sözleşme anında eser ortada olmayıp, sözleşmeden sonra imali söz konusudur. İstenilen vasıfta imalatın gerçekleştirilmesini gerektirmektedir.
+Davada, davacıların düğününün sesli olarak video çekiminin yapılması çekişmenin konusudur.
+Bu durumda, eser sözleşmelerinden doğan uyuşmazlıkların çözümünde 4077 sayılı Tüketicinin Korunması Hakkındaki Kanunun uygulanması hukuken olanaklı değildir. Yargıtay H.G.K.nun 26.02.2003 tarih ve 2003/15-127 E.-2003/102 K.sayılı kararında da bu husus belirtilmiştir.
+Mahkemece uyuşmazlığın çözümünde genel mahkemelerin görevli olması nedeni ile esasa girilerek araştırma yapılıp ulaşılacak sonuca göre karar verilmesi gerekir iken yasal olmayan gerekçe ile görevli olunmadığına karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 15.04.2013 tarihinde oybirliğiyle karar verildi.
