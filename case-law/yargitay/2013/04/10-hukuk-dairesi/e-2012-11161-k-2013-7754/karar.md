@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2012/11161 E. , 2013/7754 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, muris Mustafa Medin'in işkazası sonucu öldüğünün tespiti istemine ilişkindir.
+Mahkeme, davanın kabulüne karar vermiştir.Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi. Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere göre, sair temyiz itirazlarının REDDİNE; 6100 sayılı Hukuk Muhakemeleri Kanununun, hükmün kapsamı başlığını taşıyan 297. maddesindeki "...Tarafların ve davaya katılanların kimlikleri ile ... Cumhuriyeti kimlik numarası, varsa kanuni temsilci ve vekillerinin ad ve soyadları ile adreslerini" hükmüne aykırı olarak, velisi olduğu 10.12.1996 tarihinde doğan ... adına dava açan ...'nun kendi adına da dava açtığına ilişkin ibarenin hüküm başlığına yazılmış olması, usul ve yasaya aykırı olup, bozma nedenidir. Ne var ki; bu aykırılıkların giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ:Hüküm başlığındaki "ve kendi adına asaleten" ibaresinin silinerek çıkarılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 15.04.2013 gününde oybirliğiyle karar verildi.
