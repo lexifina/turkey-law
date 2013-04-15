@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/8979 E. , 2013/7211 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 7. Asliye Ticaret Mahkemesi’nce verilen 02/02/2012 tarih ve 2011/365-2012/35 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı şirketin pay sahiplerinden olduğunu, davalı şirket müdürü ve aynı zamanda şirket ortağı olan davalı ...'ın sahte evrak tanzim etmek suretiyle şirkete ait paraları kendi şahsi hesaplarına aktardığını, bu nedenle hakkında suç duyurusunda bulunulduğunu, davalı fiillerinin şirket ortaklığından çıkarılma hususunda haklı sebep teşkil ettiğini ileri sürerek, davalının şirket ortaklığından çıkarılmasını talep ve dava etmiştir.
+Davalılar vekili, ...'nun 551/.... maddesine göre davacının aktif dava ehliyeti bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, ...'nun 551/.... maddesi uyarınca haklı nedenlerden dolayı ortağın şirketten çıkarılabilmesi için dava açma hakkı şirkete ait olup, bunun için esas sermayenin yarısından fazlasına sahip bulunan ortakların ekseriyetinin muvafakatinin gerektiği, üç ortaklı şirkette dava açılması yönünde bir karar alınmadığı gibi davacının hisse çoğunluğuna da sahip olmadığı gerekçesiyle, davanın aktif dava ehliyeti yokluğundan reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye ...,... TL temyiz ilam harcının temyiz edenden alınmasına, .../04/2013 tarihinde oybirliğiyle karar verildi.
