@@ -1,0 +1,12 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/1553 E. , 2013/6867 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+D.DAVACI : ... ve ark
+D.DAVALI : ... ve ark
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+1-Kayyım atanmasına ilişkin ...Sulh Hukuk Mahkemesi'nin 2007/... E, 2007/... K sayılı ilamının kesinleşme şerhli onaylı suretinin temini ile evraka eklenmesi,
+2-Dava konusu taşınmazların tapu kaydı düzeltilmesine ilişkin ... Asliye Hukuk Mahkemesi'nin 2011/... E, 2012/... K sayılı ilamının kesinleşme şerhli onaylı suretinin ve bu davaya konu taşınmazların tapu kayıtlarının temini ile evraka eklenmesi,
+3-T.K'nun 35/2 maddesi “ Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.” hükümlerini içermektedir. Açıklanan yasa hükmüne göre, adres kayıt sisteminde adresleri tespit edilebilen taraflara Tebligat Kanunu 35. maddesine göre tebligat yapılması yerinde değildir.Gerekçeli karar davalılar ... ve ...’a Tebligat Yasasının 35. maddesine göre tebliğ edilmiş olup, tebligat 6099 Sayılı Yasanın yürürlüğe girmesinden sonra yapılmış olması nedeni ile usulsüzdür. Gerekçeli kararın adı geçen davalıların, kimlik bilgilerine göre adres kayıt sistemindeki son adresleri tespit edilerek, tespit edilen adreslerine tebliğ edilmesi ve temyiz süresinin beklenilmesi,
+4-Davalı ...’a hükmün Tebligat Yasasının 21. maddesi gereğince tebliğ edildiği bildirilmiş ise de tebligat mazbatasındaki adresin “adres kayıt sistemi”nde gösterilen adres ile aynı olup olmadığı belirtilmemiştir. Bu durumda tebliğ işleminin Tebligat yasasının değişik 21/2.maddesinde belirtilen usule uygun olduğu düşünülemez. Öte yandan adreste komşu imzası ya da imzadan imtinaya ilişkin bir kayıt da bulunmadığından Tebligat Kanununun 21/1.maddesinde belirtilen usule de uyulmamıştır. Bu nedenle yapılan tebligat usulsüz olup mahkemece hükmün adı geçen davalıya yöntemine uygun tebliği ile temyiz süresinin beklenmesi ve bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 15.04.2013 tarihinde oybirliğiyle karar verildi.
