@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2011/20842 E. , 2013/6862 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+...
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; sanığın, katılanın şirketinde şube sorumlusu olarak çalıştığı dönem içinde müşterilerden tahsil ettiği yaklaşık 20.000 TL civarındaki parayı şirkette teslim etmediği şeklinde gerçekleşen eyleminin güveni kötüye kullanmak suçunu oluştuğuna ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddine, ancak,
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı yasanın 8.maddesi uyarınca uygulanması gereken CMUK'un 321.maddesi gereğince BOZULMASINA; Fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükümde yer alan ''5237 sayılı TCK'nın 155/2,43,62, 52/2 maddeleri gereğince sonuç olarak verilen 2.080 TL adli para cezası ile cezalandırılmasına ifadelerinin yerine ''hapis cezasının yanı sıra 5237 sayılı TCK'nın 155/2 maddesi gereğince 5 gün adli para cezası ile cezalandırılmasına, aynı yasanın 43. maddesi gereğince 1/4 arttırım ile 6 gün adli para cezası ile cezalandırılmasına, aynı yasanın 62. Maddesi gereğince 1/6 indirim ile 5 gün adli para cezası ile cezalandırılmasına, aynı yasanın 52/2 maddeleri gereğince verilen 5 gün adli para cezası karşılığı aynı yasanın 52. maddesi gereğince günlüğü 20.00 TL 'den olmak üzere sonuç olarak 100,00 TL adli para cezası ile cezalandırılmasına yazılmak suretiyle hükmün DÜZELTİLEREK ONANMASINA, 15/04/2013 tarihinde oybirliğiyle karar verildi.
