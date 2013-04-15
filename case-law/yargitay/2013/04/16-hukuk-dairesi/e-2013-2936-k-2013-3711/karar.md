@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2013/2936 E. , 2013/3711 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+7201 sayılı Tebligat Kanunu'nun 28. maddesi ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 48. maddesine göre tebliğ memuru tarafından adresi tespit edilemeyen, adres kayıt sisteminde de yerleşim yeri adresi bulunmayan kişinin adresinin tespiti için öncelikle tebligatı çıkaran merci tarafından muhatabın adresinin resmî veya özel kurum ve dairelerden, bunlardan sonuç alınamadığı takdirde kolluk vasıtasıyla araştırılması, yapılan araştırmalara rağmen muhatabın adresinin tespit edilememesi halinde ilanen tebligat yapılabileceği düzenlenmiştir. Ancak davalılar ...hakkında mevzuatta öngörülen araştırma yapılmadan ilanen tebligat yapılmıştır. Bu nedenle Tebligat Kanunu ve Tebligat Kanunu’nun Uygulanmasına Dair Yönetmeliğin hükümleri dikkate alınarak mahkeme kararının adı geçen davacılara yöntemine uygun şekilde tebliği ile temyiz sürelerinin beklenilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 15.04.2013 gününde oybirliğiyle karar verildi.
