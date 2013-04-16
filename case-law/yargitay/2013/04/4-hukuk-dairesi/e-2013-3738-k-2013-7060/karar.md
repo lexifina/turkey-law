@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2013/3738 E. , 2013/7060 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 30/10/2012 gün ve 2011/12926-2012/15644 sayılı ilamıyla bozulmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Temyiz ilamında bildirilen gerektirici nedenler karşısında Hukuk Usulü Muhakemeleri Kanununun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan davacının aşağıdaki bendin kapsamı dışında kalan karar düzeltme itirazları reddedilmelidir.
+2-Davacının diğer karar düzeltme itirazlarına gelince:
+Dava, askerlik hizmeti sırasında verilen zarar nedeni ile dayanışmalı sorumlu olan devletin ödediği zarar tutarının, öteki sorumludan rücu yolu ile alınmasına ilişkindir. Yerel mahkemece, davanın kısmen kabulüne karar verilmiş; tarafların temyizi üzerine, dairemizin 30.10.2012 gün ve 2011/12926-2012/15644 sayılı ilamı ile hükmün bozulmasına karar verilmiştir.
+Dava, askerlik hizmeti sırasında verilen zarar nedeni ile müteselsil sorumlu devletin ödediği tutarın, öteki sorumlulara rücuuna ilişkindir.
+Dairemizce yeniden yapılan incelemede; davalının olay tarihinde Piyade.. olarak görev yaptığı anlaşılmaktadır. Davalı ücretli olarak çalışan astsubay olduğuna göre, anayasal görev niteliğinde olan askerlik hizmetini yerine getirdiği sırada davaya konu zararın gerçekleştiği kabul edilerek belirlenen tazminat miktarından hakkaniyet indirimi yapılması da söz konusu olmayacaktır. O halde, dava konusu olaya ilişkin davalının kusurunun olup olmadığı araştırılarak kusur oranı belirlenmeli ve bu belirlemeye göre hesaplanacak miktar üzerinden kusur oranına göre karar verilmelidir. Eksik inceleme ile karar verilmiş olması doğru değildir. Karar bu nedenle bozulmalıdır.
+Açıklanan nedenlerle davacının karar düzeltme istemi HUMK.'nın 440-442 maddeleri uyarınca kabul edilmeli, dairemizin 30.10.2012 gün ve 2011/12926-2012/15644 karar sayılı bozma kararının (2-b) numaralı bendi kaldırılmalı ve karar açıklanan nedenlerle bozulmalıdır.
+SONUÇ: Hukuk Usulü Muhakemeleri Yasası'nın 440-442. maddeleri gereğince davacının karar düzeltme isteminin kabulüne, yukarıda açıklanan nedenlerle Dairemizin 30.10.2012 gün ve 2011/12926-2012/15644 karar sayılı bozma kararının (2-b) numaralı bendi kaldırılarak yukarıda gösterilen nedenle de kararın BOZULMASINA davacının diğer karar düzeltme istemlerinin yukarıda (1) nolu bentte açıklanan nedenlerle reddine 16/04/2013 gününde oybirliğiyle karar verildi.
