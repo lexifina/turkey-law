@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/4049 E. , 2013/3808 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Çevreli Köyü çalışma alanında bulunan 136 ada 5 parsel sayılı 4.975,08 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu gerekçesiyle ve hali arazi vasfıyla davalı Hazine adına tespit edilmiştir. Davacı ..., satın alma, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 136 ada 5 parsel sayılı taşınmazın kadastro tespitinin iptali ile fen bilirkişinin rapor ve krokisinde (A) harfiyle gösterilen 2085,36 metrekare yüzölçümündeki bölümün tarla vasfıyla davacı ... adına, (B) harfiyle gösterilen 2889,72 metrekare yüzölçümündeki bölümün ise tespit gibi davalı Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı Hazine temsilcisinin sair temyiz itirazları yerinde değildir. Ancak, mahkemece davanın kısmen kabulüne karar verilmiştir. O halde, taraflara yükletilecek yargılama giderlerinin, kabul red oranında taraflar üzerinde bırakılması gerekirken; bu yön göz ardı edilerek, hesap edilen toplam 954,55 TL yargılama giderinin tamamının davalı ... yükletilmiş olması isabetsiz olup, temyiz itirazları açıklanan nedenle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, 16.04.2013 gününde oybirliğiyle karar verildi.
