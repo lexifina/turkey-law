@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2013/7321 E. , 2013/6363 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sonunda; mahkumiyetine ilişkin İzmir 6. Ağır Ceza Mahkemesince verilen 23.01.2012 tarihli hükmün Dairemizin 23.01.2013 gün ve 2012/28156-2013/1169 esas-karar sayılı ilamı ile onanmasına ilişkin kararına karşı Yargıtay Cumhuriyet Başsavcılığı'nın 19.03.2013 gün ve 2012/107664 sayılı yazısı ile 6352 sayılı Kanun'un 99. maddesi ile değişik 5271 sayılı CMK'nun 308. maddesi uyarınca süresinde itirazda bulunulması üzerine dosya yeniden okunarak gereği görüşülüp düşünüldü:
+1) Yargıtay Cumhuriyet Başsavcılığı'nın itirazı yerinde olduğundan kabulü ile Dairemizin 23.01.2013 gün ve 2012/28156-2013/1169 esas-karar sayılı ONAMA İLAMININ KALDIRILMASINA,
+2) UYAP kanalı ile mernis üzerinden alınan güncellenmiş nüfus kayıt örneğinden sanığın, hükümden sonra 24.10.2012 tarihinde vefat ettiği anlaşıldığından 5237 sayılı TCK'nun 64/1 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 16.04.2013 gününde oybirliği ile karar verildi.
