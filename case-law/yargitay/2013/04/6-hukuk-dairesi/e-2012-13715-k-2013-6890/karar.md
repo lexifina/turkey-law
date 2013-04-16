@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/13715 E. , 2013/6890 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiracılık sıfatının tespiti
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kiracılık sıfatının tespiti davasına dair karar, davacı ve davalılardan .... Belediye Başkanlığı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, kiracılık sıfatının tespiti ve kiralanana müdahalenin önlenmesi istemine ilişkindir. Mahkemece davanın görev yönünden usulden reddine karar verilmesi üzerine hüküm davacı vekili ve davalı .... Belediye Başkanlığı vekili tarafından ayrı ayrı temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına, takdirde de bir isabetsizlik olmamasına göre temyiz eden davalı Şahinbey Belediye Başkanlığı vekilinin temyiz itirazları yerinde değildir.
+2-Davacı vekilinin temyiz itirazlarına gelince ;
+1.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nun sulh hukuk mahkemelerinin görevini düzenleyen 4. maddesinin 1 / a bendi gereğince kiralanan taşınmazların İcra ve İflas Kanunu'na göre ilamsız icra yolu ile tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalar sulh hukuk mahkemesinin görevine girmektedir. Mülga 1086 Sayılı HMUK'dan farklı olarak bu düzenlemede miktar ayırımı yapılmaksızın tahliye, alacak, tazminat, kiracılık sıfatının tespiti gibi tüm kira ilişkisinden kaynaklanan uyuşmazlıkların çözüm yeri sulh hukuk mahkemesi olarak gösterilmiştir. Davadaki uyuşmazlık da, kiracılık sıfatının tespitine yönelik olduğundan mahkemece işin esasının incelenerek sonucuna göre bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmediğinden hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda ( 2 ) No'lu bentte yazılı nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 16.04.2013 tarihinde oybirliğiyle karar verildi.
