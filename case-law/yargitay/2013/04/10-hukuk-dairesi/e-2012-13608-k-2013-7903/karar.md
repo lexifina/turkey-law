@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2012/13608 E. , 2013/7903 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, trafik kazasında yaralanan sigortalıya yapılan tedavi giderleri ile ödenen geçici iş göremezlik ödeneklerinin tahsili istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde, davanın kısmen kabulüne, kısmen konusuz kalması nedeniyle karar verilmesine yer olmadığına karar verilmiştir.
+Hükmün, taraflar vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davalı tarafın temyiz itirazlarının reddi gerekir.
+2- Davacı Kurumun temyiz itirazlarının incelenmesine gelince;
+Yapılan yargılama sonunda, mahkemenin, tedavi giderleri kapsamında, sigorta şirketinin, motorlu araç işletilmesinden kaynaklanan sorumluluğunun, zorunlu olarak sigorta teminatına bağlanmasını nedeniyle yasadan ve sözleşmeden doğan yükümlülüğünün, 6111 sayılı Yasanın geçici 1. Maddesi ile getirilen düzenleme ile sona erdirilmiş bulunduğuna; ancak geçici işgöremezlik ödeneklerinin anılan düzenleme kapsamı içerisinde bulunmadığına, Kurumca sigortalıya yapılan geçici iş göremezlik ödemelerinın, işletenden, şoföründen ve zorunlu mali sorumluluk sigortası poliçe limitleri içerisinde kalmak koşuluyla sigorta şirketleri ve Güvence Hesabından 506 sayılı Yasanın 39. Maddesi kapsamında tahsilinin mümkün bulunduğuna dair yaklaşımı isabetlidir.
+Ancak, bu haktan, sigorta sözleşmesinin tarafı olan işleteni ve şoförlerinin yararlanması gerekmekte olup, poliçe limiti kapsamında kalan tedavi giderleri nedeniyle sorumlulukları sona erecektir. Ancak, zorunlu sigorta teminat tutarlarını aşan tedavi giderlerinin, zarara sebep olan veya hukuken sorumlu olanlar tarafından karşılanacağı, bu kişiler yönünden poliçe limitini aşan kısım yönünden sorumluğun devam edeceği de kabul edilmelidir. Yine Karayolları Trafik Kanunundaki mali mesuliyet sigortası yaptırmaya ilişkin zorunluluğa rağmen sigorta yapılmaması halinde; işletenin hukuki sorumluluğunu üzerine alan Güvence Hesabının sorumluluğu ortadan kalkmasına karşın, bu haktan zorunlu mali mesuliyet sigortasının yaptırmayan araç işleteni ve şoförünün yararlanamayacaktır. Mahkemece açıklanan maddi ve hukuki esaslar gözetilmeksizin eksik araştırma ve inceleme ile yazılı biçimde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 16.04.2013 gününde oybirliğiyle karar verildi.
