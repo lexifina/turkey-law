@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2013/5759 E. , 2013/14578 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : İstanbul 20. İcra Hukuk Mahkemesi
+TARİHİ : 15/11/2012
+NUMARASI : 2010/1087-2012/1135
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emri tebliği üzerine borçlunun yasal sürede icra mahkemesine başvurarak imzaya itiraz ettiği, mahkemece dosyanın 2. kez takipsiz bırakılması nedeniyle HMK 320/son ve 150. maddeleri gereğince davanın açılmamış sayılmasına karar verildiği anlaşılmıştır.
+Uyuşmazlık, İİK'nun 18/1. maddesi uyarınca basit yargılama usulünün uygulandığı icra mahkemelerinde 01.10.2011 tarihinden önce açılmış ve bir kez işlemden kaldırılmasına karar verilmiş olan davalarda 1086 Sayılı HUMK'nun 409. maddesi mi yoksa 6100 Sayılı HMK’nun madde 320/4 bendinin mi uygulanacağı noktasındadır.
+6100 Sayılı HMK'nun zaman bakımından uygulanma başlıklı 448 maddesi "Bu kanun hükümleri, tamamlanmış işlemleri etkilememek kaydıyla derhal uygulanır" hükmünü içermektedir. Buna göre somut olayda 1086 Sayılı HUMK'nun yürürlükte olduğu dönemde yasanın 409/1 bendi bakımından tamamlanmış bir işlem sözkonusu olmadığından 6100 Sayılı Yasanın uygulanma olanağı bulunmadığından anılan yasanın 320/4 bendinde belirtilen işlemden kaldırılmasına karar verilmiş olma koşulunun gerçekleştiğinin kabulü mümkün değildir. Öte yandan dosyanın işlemden kaldırılmasına karar verildiği tarih olan 15.03.2011 tarihinde yürürlükte olan 1086 Sayılı HUMK.'nun 409. maddesine göre davacının bir defadan fazla dosyayı takipsiz bırakması halinde, açılmamış sayılmasına karar verileceği konusunda kazanılmış hakkı bulunduğu, her ne kadar usul hükümlerinin derhal uygulanırlığı sözkonusu ise de hukuka güven ilkesinin bir sonucu olarak davacının ilk yenilemeden sonra bir defadan fazla takipsiz bırakılamayacağı kuralının 01.10.2011 tarihinden önce bir kez işlemden kaldırılmasına karar verilen dosyalar için 6100 Sayılı HMK'nun yürürlük döneminde de uygulanması gerektiğinin kabulü gerekir.
+Yukarıda açıklanan nedenlerle, davacı tarafın 15.11.2012 tarihli duruşmaya katılmamış olması nedeni ile HMK.'nun 150. maddesi gereğince dosyanın işlemden kaldırılmasına karar verilmesi gerekirken 6100 Sayılı Yasanın 320/4. maddesi gereği davanın açılmamış sayılmasına karar verilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16/04/2013 gününde oybirliğiyle karar verildi.
