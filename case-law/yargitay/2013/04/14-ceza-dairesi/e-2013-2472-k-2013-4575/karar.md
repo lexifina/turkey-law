@@ -1,0 +1,10 @@
+(Kapatılan)14. Ceza Dairesi 2013/2472 E. , 2013/4575 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Adana 7. Asliye Ceza Mahkemesinden verilen 18.10.2011 gün ve 2005/1329 Esas, 2010/352 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre, yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Mağdurun, sanığın arkadaşının ruhsatsız tabancasını bilgisi dışında alması eyleminin sanık için haksız tahrik oluşturmayacağı gözetilmeyerek sanık hakkında TCK.nın 29. maddesinin uygulanması suretiyle eksik ceza tayini,
+CMK.nın 231/5. maddesine göre açıklanması geri bırakılan bir hüküm, yeniden ele alındığında aynı Kanunun 231/11. madde ve fıkrasında belirtilen hususlar dışında değişiklik yapılamayacağı, mahkemece sanık hakkında verilip açıklanması geri bırakılan 06.05.2010 tarih ve 2005/1329 Esas, 2010/352 Karar sayılı ilamda TCK.nın 62. maddesinin uygulanmadığı halde, denetim süresi içinde yeniden suç işlemesi üzerine verilen, anılan hükmün açıklanmasına ilişkin 18.10.2011 tarih ve 2005/1329 Esas, 2010/352 Karar sayılı hükümde sanığın cezasının TCK.nın 62. maddesiyle indirilmesine karar verilerek CMK.nın 231/11. maddesine aykırılık yapılması,
+Dosyada bulunan sabıka kaydına göre, daha önce kasıtlı bir suçtan üç aydan fazla hapis cezasına mahkum edildiği anlaşılan sanık hakkında TCK.nın 51. maddesinin uygulanmayacağı gözetilmeden cezasının ertelenmesine karar verilmesi
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 16.04.2013 tarihinde oybirliğiyle karar verildi.
