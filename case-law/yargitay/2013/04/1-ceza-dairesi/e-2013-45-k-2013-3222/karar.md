@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2013/45 E. , 2013/3222 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+TÜRK MİLLETİ ADINA
+
+1-a) Katılan-sanık ... müdafii yasal süresi içinde verdiği süre tutum dilekçesinde hükmü sadece "sanık" sıfatıyla temyiz ettiğinden, yasal süreden sonra "katılan" sıfatıyla yapmış olduğu temyiz isteminin CMK.nun 317. maddesi uyarınca reddine karar verilmiştir.
+b) Sanık ... hakkında mağdur ...'i yaralama ve 6136 sayılı Yasaya aykırılık suçları yönünden; CMK.nun 231.maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararlar CMK.nun 231/12. maddesi uyarınca itiraz yoluna tabi olduğundan, itiraz merciince incelenmek üzere kararların inceleme dışı tutulmasına karar verilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'ın mağdur ...'u silahla yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrike ve takdire ilişen sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan sanık müdafiinin suç vasfına, TCK'nun 25 ve 27.maddelerinin uygulanması, tahrik indiriminin daha fazla olması ve tecil hükmünün uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Sanık hakkında silahla yaralama suçundan 5237 sayılı TCK.nun 86/1, 86/3-e, 87/1-d-son maddeleri uyarınca tayin olunan 5 yıl hapis cezasından TCK.nun 29.maddesi uyarınca indirim yapılması sırasında "3 yıl 4 ay" hapis cezası yerine 3 yıl 9 ay" hapis cezasına hükmedilmesi yasaya aykırı ise de, bu husus yeniden yargılama gerektirmediğinden, CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında TCK.nun 29.maddesinin uygulandığı, A) 5 bendinde yer alan "3 yıl 9 ay" ibaresinin "3 yıl 4 ay" olarak, A) 6 bendinde bulunan "3 yıl 1 ay 15 gün" ibaresinin "2 yıl 9 ay 10 gün" olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 16/04/2013 gününde oybirliği ile karar verildi.
