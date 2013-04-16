@@ -1,0 +1,14 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/14335 E. , 2013/6872 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Önalım
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı önalım davasına dair karar, davalı ve davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, önalım hakkı nedeniyle payların iptali ve tescile ilişkindir. Mahkemece davanın raiç bedel üzerinden kabulüne karar verilmiş, hüküm davacı ve davalı tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, kararın dayandığı gerekçeye göre, davalının temyiz itirazları yerinde değildir.
+2-Davacının önalım bedeline ilişkin temyiz itirazına gelince;
+Önalım hakkı paylı mülkiyet hükümlerine tabi taşınmazlarda payın üçüncü kişiye satılması halinde, diğer paydaşlara o payı öncelikle satın alma yetkisi veren bir haktır. Bu hak paylı mülkiyet ilişkisi kurulduğu anda doğar ve payın üçüncü kişiye satılması ile kullanılabilir hale gelir.
+Önalım hakkının kullanılmasıyla bu hakkı kullanan paydaş ile alıcı arasında kapsam ve şartları satıcı ile davalı arasında yapılan sözleşmenin aynı olan bir satım ilişkisi kurulmuş olur. Önalım bedeli tapuda gösterilen satış bedeli ile davalı tarafından ödenen harç ve masrafların toplamından ibarettir.
+Olayımıza gelince; Dava konusu taşınmazdan davalı 6.7.2009 tarihinde toplam 9.000.-TL bedel ile pay satın almış, davacı vekili 14/6/2010 tarihinde açtığı dava ile yasal önalım hakkına dayanarak bu payın iptali ile adına tescilini talep etmiştir. Önalım davalarında önalım bedeli tapuda gösterilen bedel ile tapu harç ve masrafların toplamından ibarettir.Türk Medeni Kanunu’nun 733. maddesinde yapılan satışın alıcı veya satıcı tarafından diğer paydaşlara noter aracılığıyla bildirilmesi yükümlülüğü getirilmiştir. Bu yükümlülük yerine getirilmediğinden 29.05.2007 tarihinde açılan dava süresindedir. Davalı alıcı, satışı noter aracılığı ile davacıya bildirmediğine ve satış tarihi ile dava tarihi arasındaki sürenin geçmesine kendi eylemiyle sebebiyet verdiğine göre önalım bedelinin tapudaki satış bedeli, harç ve masraflar tutarı üzerinden tanınması gerekir. O halde davacı tapuda gösterilen satış bedeli, tapu harç ve masraflarından oluşan önalım bedelinden sorumludur. Bu durumda mahkemece tapudaki satış bedeli ve tapu harç ve masrafları üzerinden önalım hakkı tanınması gerekirken taşınmazın raiç bedeli olan 20 000 TL üzerinden önalım hakkının tanınması doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 16.04.2013 tarihinde oybirliğiyle karar verildi.
