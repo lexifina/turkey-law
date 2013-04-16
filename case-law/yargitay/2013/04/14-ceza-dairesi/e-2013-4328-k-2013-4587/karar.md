@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2013/4328 E. , 2013/4587 K.
+
+"İçtihat Metni"
+
+Çocuğun kaçırılması ve alıkonulması ile kasten yaralama suçlarından sanık ...'nun yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair ... Sulh Ceza Mahkemesinden verilen 28.04.2009 gün ve 2008/310 Esas, 2009/214 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ve Yüksek 3. Ceza Dairesinin 06.03.2011 günlü görevsizlik kararı ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay Kanunun 14. maddesi göre çocuğun kaçırılması ve alıkonulması suçunun cezası, 5237 sayılı TCK.nın 234/1. maddesi uyarınca üç aydan bir yıla kadar hapis cezası, kasten yaralama suçunun cezası aynı Kanunun 86/2. maddesi uyarınca dört aydan bir yıla kadar hapis veya adli para cezasından ibaret olup, cezaların alt sınırları itibarı ile temyiz incelemesi yapma görevi Yüksek 3. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, daha önce görevsizlik kararı veren Yüksek 3. Ceza Dairesi ile Dairemiz arasında doğan görev uyuşmazlığının giderilmesi için dosyanın Ceza Daireleri Başkanlar Kuruluna gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.04.2013 tarihinde oybirliğiyle karar verildi.
