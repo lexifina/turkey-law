@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2012/9081 E. , 2013/8148 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, icra takibine yapılan itirazın iptali ile takibin devamına ve %40 icra inkar tazminatı istemine ilişkindir.
+
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf avukatları tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava; fuzulen ödenen yaşlılık aylıklarının ferileriyle birlikte tahsili için borçlu aleyhine girişilen icra takibine vaki itirazın iptali, %40 icra inkar tazminatı ile sorumlu tutulması istemine ilişkin olup, takip konusu alacağın likit, yani belirgin olması, başka bir anlatımla, hak etmediği aylıkların her ay kendisine ödenen borçlunun herhangi bir hesaplamaya gerek olmaksızın yalnız başına borç miktarını bilebilecek durumda olması karşısında; borçlunun icra inkar tazminatı ile sorumlu tutulmasına ve talep doğrultusunda davanın kabulüne karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde icra inkar tazminatına yönelik istemin reddine karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 1. bendinde yer alan “KISMEN” sözcüğünün silinerek, hükümden çıkarılmasına ve "İcra inkar tazminatına hükmedilmesine yer olmadığına" cümlesinin silinerek, yerine, "Asıl alacak üzerinden hesaplanacak %40 icra inkar tazminatının davalıdan alınarak davacıya verilmesine," cümlesinin yazılmasına, 3. bendinde yer alan “kabul edilen miktara göre hesap edilen 224,90 TL'sinin” ve “davacının yaptığı diğer giderlerin kendi üzerinde bırakılmasına” ifadelerinin çıkarılmasına, 5. bendinin tamamen silinmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 16/04/2013 gününde oybirliğiyle karar verildi.
