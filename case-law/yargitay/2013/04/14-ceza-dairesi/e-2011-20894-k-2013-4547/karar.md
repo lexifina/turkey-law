@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/20894 E. , 2013/4547 K.
+
+"İçtihat Metni"
+Aralarında resmî evlenme olmaksızın evlenmenin dini törenini yaptırma suçundan sanıklar ... ve ..., resmî evlenme olmaksızın evlenmenin dini törenini yapma suçundan sanık ...'un yapılan yargılamaları sonunda; atılı suçlardan beraatlerine dair Kula Sulh Ceza Mahkemesinden verilen 14.04.2009 gün ve 2009/22 Esas, 2009/83 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar yargılama aşamasında cezadan kurtulmaya yönelik olarak dini nikah kıyılmadığı sadece dua okunduğu şeklinde savunma yapmışlarsa da, soruşturmada tarihini de belirterek dini nikahı sanık ...'in kıydığı şeklindeki beyanları ve tüm dosya içeriğinden, sanıkların üzerine atılı suçların sabit olduğu halde mahkûmiyetleri yerine yazılı gerekçeyle beraatlerine karar verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 16.04.2013 tarihinde oybirliğiyle karar verildi.
