@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2013/118 E. , 2013/12135 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, erteleme ve müsadere
+
+Gereği görüşülüp düşünüldü:
+Suça konu silahın 13.02.2012 tarihli ... Polis Laboratuvarı Müdürlüğü ekspertiz raporuna göre namlusu boru tipi bir namlu olup, bu nedenle ses gaz fişekleri ile yasak niteliğe haiz özel nitelikteki fişekleri atabilme imkanına sahip olduğunun belirtilmesi, raporda gaz ayırıcı parçasının bulunmadığının belirtilmesi, ele geçen fişeklerin de gaz tabancası fişeği olması karşısında, davaya konu tabancanın marka, model ve üretim yılı tespit edilerek Bilim, Sanayi ve Teknoloji Bakanlığından marka, model ve üretim yılı itibariyle bu silahın mevcut haliyle üretilmesine izin verilip verilmediği sorulup, bu silahın üretim şeması getirtilip, üretim şemasının temin edilememesi halinde suça konu silahın gaz ayırıcı parçasının fotoğrafları varsa faturası ve dosyadaki Polis kriminal raporu eklenip üretici firmadan gaz ayırıcı parçanın mevcut şekli ile imal edilip edilmediği, izne uygun imalattan sonra gaz ayırıcı parça üzerinde mermi çekirdeği geçişine imkan verecek şekilde tadilat yapılıp yapılmadığı sorulup dosya kül halinde Adli Tıp Kurumu'na gönderilerek silahın üretim izni verilen orjinal haline uygun şekilde bilye geçişine imkan verecek nitelikte gaz ayırıcı parçasının tadil edilip edilmediğine dair alınacak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptandıktan sonra karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, C.Savcısı ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca (BOZULMASINA), 17.04.2013 gününde oybirliğiyle karar verildi.
