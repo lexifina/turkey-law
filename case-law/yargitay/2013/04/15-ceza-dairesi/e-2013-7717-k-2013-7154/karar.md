@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2013/7717 E. , 2013/7154 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala Zarar Verme
+...
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Türk Medeni Kanununun 706, Borçlar Kanununun 213, 2644 sayılı Tapu Kanununun 26.maddeleri hilafına tapulu taşınmazların harici veya fiili taksimi ile paylarının mülkiyeti ana taşınmazdan ayrılamaz. Ne var ki, taşınmazın kullanma biçimi tüm paydaşlar arasında varılan bir anlaşmayla belirlenmiş ya da fiili bir kullanma biçimi oluşmuş, uzun süre de paydaşlar bu durumu benimsemişlerse, kayıtta paylı, eylemli olarak bağımsız bu oluşumun resmi taksim yapılana veya ortaklığın giderilmesine kadar "ahde vefa" (sözde sadakat) kuralı doğrultusunda korunması gerekir.
+Sanıkların, hukuki yollara başvurmak yerine katılan ...'ın suça konu yeri katılan ...'ye kiralaması sonucunda, katılan ... tarafından ekilen, sanıklar ve katılan ...'ın iştirak halinde malik oldukları tarlayı sürmek suretiyle ürüne zarar verdikleri, sanıkların ikrarları, tanık beyanları, olay yeri tespit tutanağı, mahallinde yapılan keşif ile anlaşılmakla tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, Ancak;
+Raporları hükme esas alınan ve resmi bilirkişi listesinde bulunup bulunmadıkları anlaşılmayan,ziraat bilirkişisi ... ve kadastro bilirkişisi ... 'in yeminlerinin yaptırılmaması suretiyle 5271 sayılı CMK'nın 54 ve 64/6.maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, 17.04.2013 gününde oybirliğiyle karar verildi.
