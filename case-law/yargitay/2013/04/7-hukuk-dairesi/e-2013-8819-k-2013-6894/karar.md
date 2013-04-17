@@ -1,0 +1,20 @@
+7. Hukuk Dairesi 2013/8819 E. , 2013/6894 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı vekili, İş Kanunu kapsamındaki davacı işçinin iş sözleşmesinin geçerli neden olmadan feshedildiğini belirterek, feshin geçersizliğine ve işe iadesine karar verilmesini talep etmiştir.
+Davalı işveren vekili davacının iş sözleşmesinin yeniden tanımlanan ve davacının da kabul ettiği iş sözleşmesine aykırı hareket ettiğini, verim alınamaması ve hizmetinden istifade edilemediği için feshedildiğini, feshin geçerli nedene dayandığını, davanın reddi gerektiğini savunmuştur.
+Mahkemece, fesih sebebinin açık ve kesin olarak belirtilmediği, feshin geçerli nedene dayanmadığı gerekçesi ile feshin geçersizliğine, davacı işçinin işe iadesine ve işe başlatmama tazminatının kıdem ve fesih nedeni dikkate alınarak davacı işçinin 8 aylık ücreti tutarında belirlenmesine karar verilmiştir.
+4857 sayılı İş Kanunu’nun 21. maddesi uyarınca, mahkemece feshin geçersizliğine karar verildiğinde, işçinin başvurusu üzerine işveren tarafından bir ay içinde işe başlatılmaz ise, işçiye ödenmek üzere en az 4, an çok 8 aylık ücreti tutarında tazminatın belirlenmesi gerekir. İş güvencesi niteliğindeki bu tazminat işçinin kıdemi, fesih sebebi gibi olgular dikkate alınarak belirlenmelidir. Maddenin alt ve üst sınırları aşılamaz. Üst sınırın aşılmasının tek istisnası 2821 sayılı Sendikalar Kanunu’nun 31. maddesindeki sendikal nedenle yapılan fesihlerdir. Bu maddede sendikal neden halinde işe başlatmama tazminatının işçinin en az bir yıllık ücreti tutarında belirleneceği açıklanmıştır. Dairemizin uygulaması bu yöndedir. Yıllık ücretli izinle ilgili 53. maddedeki kıdem sürelerini dikkate alarak 6 ay ile 5 yıl arasında kıdemi olan işçi için 4, 5 yıl ile 15 yıl arasında kıdemi olan işçi için 5, 15 yıldan fazla kıdemi olan işçi için 6 aylık ücreti tutarında işe başlatmama tazminatın belirlenmesini öngörmekte, fesih sebebine göre bu miktarlarda azami sınır 8 aya kadar da çıkmaktadır.
+Dosya içeriğine göre somut uyuşmazlıkta davacı işçinin davalıya ait işyerinde yaklaşık 13 aydır çalıştığı, iş sözleşmesinin davalı işveren tarafından ,geçerli fesih nedeninin kanıtlanmadığı ve işverence gerçekleştirilen feshin 4857 sayılı İş Kanunu’nun 19. maddesi uyarınca geçerli nedene dayanmadığı anlaşıldığından feshin geçersizliğine ve davacının işe iadesine karar verilmesi isabetlidir. Ancak mahkemece Dairemizce belirlenen kıstaslara aykırı olarak işe başlatmama tazminatının davacı işçinin 8 aylık ücreti tutarında belirlenmesi doğru bulunmamıştır. Bu tazminatın Dairemizin uygulaması gereği kıdemi dikkate alınarak davacının 4 aylık ücreti oranında belirlenmesinin dosya içeriğine uygun düşecektir.
+4857 sayılı İş Yasası'nın 20/3 maddesi uyarınca Dairemizce aşağıdaki şekilde karar verilmiştir.
+HÜKÜM: Yukarıda açıklanan gerekçe ile;
+1-Mahkemenin kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-Feshin GEÇERSİZLİĞİNE ve davacının İŞE İADESİNE,
+3-Davacının yasal süre içinde başvurusuna rağmen davalı işverence süresi içinde işe başlatılmaması halinde ödenmesi gereken tazminat miktarının davacının kıdemi, fesih nedeni ve davacının talebi de dikkate alınarak takdiren davacının 4 aylık brüt ücreti tutarında BELİRLENMESİNE,
+4-Davacı işçinin işe iadesi için işverene süresi içinde müracaatı halinde hak kazanılacak olan ve kararın kesinleşmesine kadar en çok 4 aya kadar ücret ve diğer haklarının davalıdan tahsilinin GEREKTİĞİNE,
+5-Alınması gereken 24,30 TL harçtan peşin harcın mahsubuyla kalan 5.90 TL harcın davalıdan tahsili ile Hazine'ye gelir kaydına,
+6-Davacının yapmış olduğu toplam 99.90 TL yargılama giderinin davalıdan tahsili ile davacıya verilmesine,
+7-Karar tarihinde yürürlükte bulunan AAÜT'ne göre 1.320,00 TL avukatlık ücretinin davalıdan alınarak davacıya verilmesine,
+8-Artan gider ve delil avansının istek halinde ilgilisine iadesine,
+9-Peşin alınan temyiz harcının isteği halinde davalıya iadesine, 17.04.2013 tarihinde oybirliği ile KESİN olarak karar verildi.
