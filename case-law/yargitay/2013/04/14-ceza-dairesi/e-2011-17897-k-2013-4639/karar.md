@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/17897 E. , 2013/4639 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve tehdit suçlarından sanık ...'in yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Trabzon 2. Asliye Ceza Mahkemesinden verilen 11.10.2006 gün ve 2005/471 Esas, 2006/306 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Suçun oluşumuna etkisi bakımından mağdurenin nüfus kaydı getirtilmeden hüküm kurulmuş ise de, Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla nüfus kayıt örneği temin edildiğinden ve sanık hakkında TCK.nın 53/1. maddesinin uygulanmaması ise, bu husus hapis cezasına mahkûmiyetlerinin kanunî sonucu olarak infaz aşamasında nazara alınması mümkün görüldüğünden, bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle eleştiri dışında usul ve kanuna uygun olan hükümlerin ONANMASINA, 17.04.2013 tarihinde oybirliğiyle karar verildi.
