@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2012/29280 E. , 2013/9158 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, denetim süresine tabi tutulmasına ve müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Kararın gerekçesinde sanığın daha önce kasıtlı suçtan mahkum olması nedeniyle sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmiş olup, sanığın sabıkasına esas olan elektrik hırsızlığı suçunun 05.07.2012 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı kanunun 82.maddesi uyarınca yürürlükten kaldırılarak TCK.nun 163/3.maddesinde yeniden düzenlenmesi ve anılan Kanunun Geçici 2.maddesinin 2.fıkrasında; elektrik enerjisi hakkında hırsızlık suçundan mahkumiyeti bulunan kişinin anılan Kanunun yürürlüğe girdiği tarihten itibaren 6 ay içinde zararı tamamen tazmin etmesi halinde verilen cezanın tüm sonuçlarıyla ortadan kaldırılacağı hükme bağlanmış ise de; kaçakçılık suçundan doğan ve kamu zararı olarak kabul edilen "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler" toplam tutarının sanık tarafından giderilmediği cihetle, 5271 sayılı CMK.nun 231.maddesinin uygulanma imkanı bulunmadığından bu husus sonuca etkili görülmeyerek bozma nedeni yapılmamıştır.
+5237 sayılı TCK.nun 51/7.maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi gerektiği halde infazı kısıtlayacak şekilde sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin ve müdahil vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca, sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi, diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 17.04.2013 günü oybirliğiyle karar verildi.
