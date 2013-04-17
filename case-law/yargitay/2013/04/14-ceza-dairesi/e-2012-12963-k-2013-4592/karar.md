@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/12963 E. , 2013/4592 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Üsküdar 2. Asliye Ceza Mahkemesinden verilen 24.03.2011 gün ve 2011/45 Esas, 2011/181 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle dosya incelenerek gereği düşünüldü:
+Sanığın, dosyaya onaylı sureti getirtilen Üsküdar 2. Asliye Ceza Mahkemesinin 07.07.2005 gün, 2004/659 Esas, 2005/497 Karar sayılı ilamının tekerrür şartlarını taşıdığı anlaşılmasına rağmen hakkında TCK.nın 58. maddesinin uygulanmaması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, Hakimler ve Savcılar Yüksek Kurulunun 30.11.2012 gün ve 2891 sayılı Kararı ile Üsküdar Adliyesi kapatıldığından, dosyanın yargı çevresinin bağlandığı İstanbul Anadolu 12. Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.04.2013 tarihinde oybirliğiyle karar verildi.
