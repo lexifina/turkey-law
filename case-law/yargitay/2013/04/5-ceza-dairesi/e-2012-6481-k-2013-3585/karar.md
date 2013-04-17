@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2012/6481 E. , 2013/3585 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Beraet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dalaman Devlet Hastanesinde dahiliye uzmanı olarak görev yapan sanığın, "dislipidemi" tanısı ile düzenlenen sağlık kurulu raporları ile ilaç raporlarında "Ezitimib, statinlerle kan kollestrol seviyesi yeterince kontrol altına alınamadığı için başlandı" ibaresinin bulunmasına karşın, bazı raporlarda mevzuatın talep ettiği şekilde hastasında önce statin grubu ilaçlarla tedavi yapılmış gibi raporlar düzenleyerek doğrudan ezetimib etken maddeli ezetrol ve inegy isimli ilaçları reçete etmek, bazılarında statin grubu ilaç kullanmasına rağmen, son kullanımdan itibaren 6 ay, 1 veya 2 yıl gibi sürelerin geçmiş olması, bazılarında ise rapor tarihinden 10-15 gün önce statin kullandığı, ancak olumlu veya olumsuz bir sonuç almadan rapor çıkarılmak suretiyle toplam 736 adet usulsüz rapor tanzim ederek Sosyal Güvenlik Kurumunu zarara uğratmak şeklinde iddia olunan eylemlerinin sübutu halinde resmi evrakta sahtecilik ve kamu kurumu aleyhine dolandırıcılık suçlarını oluşturabileceği gözetilerek delillerin takdir ve tartışmasının, davaya bakmanın 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 12. maddesi uyarınca Ağır Ceza Mahkemesinin görevi kapsamında bulunması nedeniyle görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı biçimde hüküm kurulması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 17/04/2013 tarihinde oybirliğiyle karar verildi.
