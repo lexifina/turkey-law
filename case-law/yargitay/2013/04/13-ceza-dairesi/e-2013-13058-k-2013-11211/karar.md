@@ -1,0 +1,9 @@
+(Kapatılan)13. Ceza Dairesi 2013/13058 E. , 2013/11211 K.
+
+"İçtihat Metni"Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hırsızlık suçundan sanık ... hakkında yapılan duruşma sonunda; mahkumiyetine ilişkin Erdemli (Kapatılan) 2. Asliye Ceza Mahkemesince verilen 13.11.2008 tarih ve 2008/448 E, 2008/439 K sayılı hükmün sanık tarafından temyizi üzerine Dairemizin 06.03.2013 tarih ve 2011/32560 E, 2013/5098 K. sayılı ilamı ile onanması yolundaki kararına karşı, Yargıtay Cumhuriyet Başsavcılığı’nın 05.04.2013 tarih ve 6-2009/31231 sayılı yazısı ile verilen kararın kaldırılarak hükmün ölüm nedeniyle düşmesi yönünde Dairemize itiraz 05.04.2013 gününde Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+TÜRK MİLLETİ ADINA
+Yargıtay Cumhuriyet Başsavcılığının 05.04.2013 tarih ve 6-2009/31231 sayılı itiraz istemi yerinde görülmüş olduğundan Dairemizin 06.03.2013 tarih ve 2011/32560 E, 2013/5098 K. sayılı kararı kaldırılarak yeniden yapılan incelemede;
+Dairemizce de benimsenen ve Yargıtay CGK'nın 05.03.2013 günlü, 2012/1-1560 esas ve 2013/81 karar sayılı ve aynı günlü 2013/8-131 esas ve 2013/75 karar sayılı içtihatlarında da belirtildiği üzere, temyiz incelemesinden önce sanığın ölmesi halinde, müsadereye tâbi eşya olsa bile 5237 sayılı TCK'nın 64. maddesi uyarınca, hükmün bozulmasıyla yetinilmesi, müteakip işlemlerin ise; mahkemesince yapılması gerekir.
+UYAP'tan alınan nüfus kaydına göre, sanığın 06.11.2012 tarihinde öldüğünün belirtilmiş olması karşısında 5271 sayılı CMK'nın 223/8 ve TCK'nın 64/1. maddeleri uyarınca sanığın öldüğünün anlaşılması hâlinde kamu davasının düşürülmesine karar verilmesinde zorunlululuk bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 17.04.2013 gününde oybirliğiyle karar verildi.
