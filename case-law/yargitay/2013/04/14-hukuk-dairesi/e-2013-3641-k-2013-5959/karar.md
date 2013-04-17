@@ -1,0 +1,18 @@
+14. Hukuk Dairesi 2013/3641 E. , 2013/5959 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 21.03.2008 gününde verilen dilekçe ile önalım hakkına dayalı tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 08.11.2012 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+
+Davacı; 898 parsel sayılı taşınmazın paydaşı olduğunu, 15/32 payın ... adına kayıtlı iken adı geçenlerin 14.03.2008 ve 19.03.2008 tarihinde paylarını toplam 105.000 TL bedelle davalıya sattıklarını ancak bedelin önalım hakkını engellemek amacıyla tapuda yüksek gösterildiğini 6.500TL değer üzerinden önalım hakkı nedeniyle payın iptali ve adına tescilini istemiştir.
+Davalı ise muvazaa iddiasının doğru olmadığını, gerçek satış bedeli üzerinden işlem yapıldığını ve taşınmazın fiilen taksim edildiğini belirterek davanın reddini savunmuştur.
+Mahkemece istemin kabulüne karar verilmiş, hükmü davalı temyiz etmiştir.
+1- Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre davalı vekilinin sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2- Davalı vekilinin diğer temyiz itirazlarına gelince;
+Önalım hakkının kullanılmasıyla bu hakkı kullanan paydaş ile alıcı arasında kapsam ve şartları satıcı ile davalı arasında yapılan sözleşmenin aynı olan bir satım ilişkisi kurulmuş olur. Önalım bedeli tapuda gösterilen satış
+bedeli ile davalı tarafından ödenen harç ve masrafların toplamından ibarettir. Önalım hakkını kullanan paydaş bu payı satın almak isterken tapuda gösterilen satış bedeli ile davalı tarafından ödenen harç ve masraflar toplamını önalım bedeli olarak depo etmesi gerekir. Ancak davacı tapuda yapılan satış sözleşmesinin tarafı olmadığından bedelde muvazaa iddiasında bulunabilir ve bu iddiasını her türlü delil ile kanıtlayabilir.
+Olayımızda; önalım hakkına konu 1067 ada 12 parsel sayılı taşınmazın 15/32 payı 105.000 TL bedelle davalıya satılmıştır. Davacı ise tapuda satış bedelinin muvazaalı olarak yüksek gösterildiğini, bu hususun keşif dahil her türlü delille kanıtlanacağını iddia etmiştir. Davacı bedelde muvazaa iddiasında bulunduğuna göre bu iddiasını kanıtlaması gerekir. Ancak bu konuda dinlenen davacı tanıkları payın davalıya hangi bedel karşılığı satıldığı konusunda açık, kesin ve görgüye dayalı bir beyanda bulunmamıştır. Mahkemece yerinde yapılan keşif sonunda hükme esas alınan bilirkişi raporunda dava konusu edilen payın değeri 7.694,72 TL olarak bildirilmiş ise de, muvazaa iddiasının kanıtlanması için keşif tek başına yeterli değildir. Sadece davacının diğer delillerini doğrulamak bakımından önem arz eder. Bedelde muvazaa iddiası kanıtlanmadığına göre, mahkemece davacıya, tapuda gösterilen satış bedeli ve satış masraflarından oluşan önalım bedelini depo etmesi için uygun süre tanınması ve sonucuna göre bir karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru değildir.
+Karar açıklanan nedenlerle bozulmalıdır.
+Kabule göre de; önalım bedeli tapuda gösterilen satış bedeli ile davalı tarafından ödenen harç ve masrafların toplamından ibaret olmasına alım-satım akdi nedeniyle davalı tarafından ödenen harç ve giderlerin önalım bedeline dahil edilerek depo ettirilmesi gerekirken, bedelin eksik depo ettirilmesi de doğru değildir.
+SONUÇ: Yukarıda (1.) bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine (2). bentte açıklanan nedenlerle hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının davalıya iadesine, 17.04.2013 tarihinde oybirliğiyle karar verildi.
