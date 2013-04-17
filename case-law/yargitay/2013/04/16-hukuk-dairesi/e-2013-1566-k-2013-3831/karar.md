@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/1566 E. , 2013/3831 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : MÜDAHALENİN MEN'İ, KAL,TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "asıl dava, çaplı taşınmaza elatmanın önlenmesi ve yıkım, birleşen dava ise 2859 sayılı Yasa uyarınca yapılan uygulama sonucu taşınmazın bir bölümünün davalı yana ait çap kapsamına dahil edildiği iddiasına dayalı tapu kaydının düzeltilmesi isteğine ilişkin olup; yargılama sırasında davalı (birleşen davanın davacısı) tarafından dava dışı kişiye pay temlik edildiği ve bu kişinin davaya dahil edilmediği; oysa, gerek 121 ada 2 parselde olup da 1 parsele taşkın olduğunu ileri sürülen yapıların hadim değil hakim gayrimenkulun bütünleyici parçası olması nedeniyle ve gerekse tapu iptali, tescil ve yıkım davasının niteliği itibariyle 2 parsel paydaşlarının tamamının davada yer almalarının zorunlu olduğu; o halde anılan eksikliğin giderilmesi" gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda asıl davanın reddine, birleşen davaların davalılar ... ve ... bakımından kabulüne, diğer davalılar hakkındaki davaların reddine karar verilmiş; hüküm, davacı (bir.dos.davalısı) ... ve davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 17.04.2013 gününde oybirliği ile karar verildi.
