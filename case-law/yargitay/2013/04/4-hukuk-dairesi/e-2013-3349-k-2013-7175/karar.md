@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2013/3349 E. , 2013/7175 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kişilik haklarına saldırı nedeniyle manevi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 26/06/2012 günlü ve 2011/9908-2012/11115 sayılı ilamıyla onanmasına karar verilmiştir. Davacı tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+HUMK'nun 442. maddesi uyarınca aynı ilam aleyhinde bir defadan fazla karar düzeltme yoluna gidilemeyeceği gibi Yargıtayca verilmiş karar düzeltme isteminin reddine ya da kabulüne dair ilamlara karşı da karar düzeltme yoluna gidilemez.
+Somut olayda, mahkemece verilen davanın reddine ilişkin ilam hakkında davacı tarafından temyiz kanun yoluna başvurulmuş, dairemizin 26/06/2012 gün ve 2011/9908 esas, 2012/11115 karar sayılı ilamı ile hükmün onanmasına karar verilmiştir. Davacı bu kez dairemizin onama ilamına karşı karar düzeltme yoluna başvurmuş, bunun üzerine de dairemizin 18/12/2012 gün ve 2012/14889 esas, 2012/19533 karar sayılı ilamı ile "Hukuk Usulü Muhakemeleri Yasası'nın 5236 sayılı yasa ile eklenen Ek Madde 4'e göre karar düzeltmeye konu bölümünün 10.300,00 TL'den az olması durumunda karar düzeltilmesi yoluna gidilemez. Somut olayda karar düzeltmeye konu olan tutar bu düzeye ulaşmadığından dilekçenin reddine" şeklinde karar verilmiştir. Dairemizin karar düzeltme isteminin reddine ilişkin kararında maddi hata da bulunmayıp davacının ikinci kez karar düzeltme istediği anlaşıldığından yukarıda açıklanan gerekçe uyarınca ikinci karar düzeltme istemine ilişkin dilekçenin reddine ve peşin alınan harcın istek halinde geri verilmesine 17/04/2013 gününde oybirliğiyle karar verildi.
