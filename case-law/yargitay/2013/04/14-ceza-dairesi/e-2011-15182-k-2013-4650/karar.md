@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15182 E. , 2013/4650 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Manisa 1. Asliye Ceza Mahkemesinden verilen 06.11.2008 gün ve 2008/375 Esas, 2008/715 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın kaldığı evden ailesine haber vermeden ayrıldığını bildiği 15 yaşından küçük olduğu anlaşılan mağdureyi ailesine veya yetkili makamlara haber vermeden ve kendisine yönelik suç teşkil eden hiç bir eylemde bulunmadan bir gece yanında kalmasını sağladığı dosya içeriği ile sabit olduğu, mevcut haliyle sanığın eyleminin şikâyete tâbi olup TCK.nın 234/3. maddesinde düzenlenen çocuğun kaçırılması ve alıkonulması suçunu oluşturduğu halde suç vasfında yanılgıya düşülerek kişiyi hürriyetinden yoksun kılma suçundan yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 17.04.2013 tarihinde oybirliğiyle karar verildi.
