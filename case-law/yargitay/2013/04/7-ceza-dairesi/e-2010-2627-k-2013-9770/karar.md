@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2010/2627 E. , 2013/9770 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 Sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Yasasının 14. maddesinde, "Daireler arasındaki işbölümünün belirlenmesinde, dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir." hükmü yer almaktadır.
+Ayrıca "Tavsif"in ve buna bağlı olarak görevli dairenin neye göre belirleneceğine ilişkin Ceza Daireleri Başkanlar Kurulu'nun 15.07.2009 gün, 2009/7-7, 15.07.2009 gün 2009/8-8, 25.12.2009 gün ve 2009/13-13 sayılı ve benzeri kararlarında da belirtildiği üzere, iddianamedeki anlatım ile sevk maddeleri arasında uyumsuzluk bulunması ve sevk maddelerinin yanılgı sonucu belirlenmesi durumunda görevli dairenin yanlış belirlenmiş sevk maddelerine göre değil, vasfı iddianame metninden açıkça saptanabilen suça göre belirlenmesi gerekmektedir.
+İddianame içeriğinde özetle" sanıkta ele geçen CD lerden 41 adet CD nin hayvanlarla cinsel ilişkiyi gösterdiği ve kalan 177 adetinin 18 yaş üstündeki kişilerin izleyebileceği normal kadın erkek ilişkisini gösteren müstehcen filmlerden oluştuğu" iddia edilmiş ve sevk maddesi olarak 765 sayılı TCK.nun 226/4.maddesi gösterilmiş ise de, niteleme ve anlatıma nazaran, eylemin daha ağır cezayı gerektiren, 5237 Sayılı TCK 226/3 maddesinde belirtilen suçu oluşturacağı cihetle, Yargıtay Kanunu'nun 14. Maddesi ve yukarıda açıklanan Ceza Daireleri Başkanlar Kurulu kararlarında ortaya konan ilkeler doğrultusunda, tesis edilen hükmün incelenmesini yapmakla görevli dairenin belirlenmesinde, yanlış gösterilen sevk maddelerinin değil, vasfı iddianame metninde açıkça anlatılan ve daha ağır cezayı gerektiren TCK'nun 226/3.madde fıkrasında öngörülen suçun dikkate alınması gerektiği ve bu durumda temyiz inceleme görevinin Yüksek 14. Ceza Dairesine ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına 17. 04. 2013 günü oybirliğiyle karar verildi.
