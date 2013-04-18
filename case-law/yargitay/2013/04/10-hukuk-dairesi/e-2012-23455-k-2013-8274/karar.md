@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/23455 E. , 2013/8274 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Başkanlığı adına Av. ... aralarındaki dava hakkında ... 7. İş Mahkemesinden verilen 13.09.2012 günlü ve 2012/180-2012/668 sayılı hükmün, davalı Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+... ... sigortasına giriş tarihinin, ...’de sigorta başlangıç tarihi olarak tespiti istemine ilişkin olan davada, Davalı Kurum nezdinde bulunan, davacıya ait şahsi sicil dosyasının (özellikle yurt dışı borçlanması süresine ilişkin tüm borçlanma belgeleri ile borçlanma bedelinin ödendiğini gösterir ödeme belgelerini içerecek şekilde) eksiksiz bir suretinin celbi ile, eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 18.04.2013 günü oybirliği ile karar verildi.
