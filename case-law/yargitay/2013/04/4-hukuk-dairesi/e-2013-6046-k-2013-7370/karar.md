@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/6046 E. , 2013/7370 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 08/05/2008 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 16/01/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili Avukat ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece, istemin kabulüne dair verilen karar, davacı tarafından temyiz edilmiştir.
+Konusu para ve para ile değerlendirilebilen davalar yönünden vekalet ücreti, karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 12. maddesine göre aynı yasanın 7/2, 9/1-son cümle ve 10/4 maddeleri saklı kalmak kaydıyla tarifenin 3. kısmına göre belirlenir.
+Davacı, maddi tazminat isteminde bulunmuş, yerel mahkemece 21/01/2013 tarihinde istemin kabulüne karar verilmiştir. Şu durumda eldeki davada 21/12/2012 tarihinde yürürlüğe giren Avukatlık Asgari Ücret Tarifesi uygulanmalıdır.
+Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 12. maddelerine göre kabul edilen maddi tazminat miktarı yönünden davacı yararına aynı tarifenin 12/2. maddesinde öngörülen ve hüküm altına alınacak vekalet ücretinin asıl alacaktan daha fazla olmayacağına dair düzenleme de gözetilerek avukatlık vekalet ücretine karar verilmesi gerekirken yazılı şekilde davacı yararına hiç vekalet ücreti takdir edilmemiş olması doğru değildir. Ne var ki bu durum yeniden yargılamayı gerektirmediğinden karar HUMK 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenle yerel mahkeme kararının hüküm kısmına yeni bir bent eklenerek; "Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 12/2. maddesine göre kabul edilen maddi tazminat miktarı yönünden davacı yararına 220 TL vekalet ücreti takdirine.." söz dizisinin yazılarak kararın düzeltilmiş bu hali ile ONANMASINA 18/04/2013 gününde oybirliğiyle karar verildi.
