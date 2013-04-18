@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/6745 E. , 2013/7052 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... ve paydaşları tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 184 ada 5 ve 10 parsel sayılı 967,77 m2 ve 1488,53 m2 yüzölçümündeki taşınmazlar miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... Sarı adına tespit edilmiştir. Davacı ... ve ... miras yoluyla gelen hakka dayanarak dava konusu taşınmazların muris ... mirasçıları adına tescili istemiyle dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazların 2/8 payının davalı ... Sarı, 3/8 payının ..., 3/8 payının ... adına tapuya tesciline karar verilmiş; hüküm, davacı ... ve paydaşları tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ... ve paydaşlarının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davacı ... ve paydaşlarından alınmasına, 18.04.2013 gününde oybirliği ile karar verildi.
