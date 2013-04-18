@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/22771 E. , 2013/10450 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle öldürme
+Hüküm :5237 sayılı TCK'nın 85/1, 62/2, 50, 52, 52/4, 63. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, gerekçenin çelişkili olduğuna, fazla ceza verildiğine, hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen 2 yıl 6 ay hapis cezası, TCK'nın 49/2. maddesi gereğince uzun süreli hapis cezası olduğundan, TCK 50/4-1a, 52/2. maddeleri gereğince adli para cezasına çevrilmesi yerine, sadece 50, 52. maddelere göre çevrilmesi ile hapis cezasından çevrilen gün para cezalarının adli para cezasına çevrilmesine karar verilmesi sırasında hapis cezasının kaç gün üzerinden çevrildiğinin belirtilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine ve TCK'nın 52/3 maddesine aykırı davranılması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 2. Fıkrasının 4. bendindeki "TCK 50 ve 52 maddeleri" ibaresinin "5237 sayılı TCK'nın 50/4-1a, 52/2. maddeleri" olarak düzeltilmesine ve "uyarınca" kelimesinden sonra gelen "adli para cezasının" ibaresinin çıkarılması ile yerine "hapis cezasının 910 gün adli para cezasına çevrilmesine" ibaresinin eklenmesine, diğer hususların aynen bırakılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 18.04.2013 tarihinde oybirliğiyle karar verildi.
