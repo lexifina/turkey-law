@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/5769 E. , 2013/7254 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili ve kiralananın tahliyesi için başlatılan icra takibine vaki itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir. Mahkemece itirazın kaldırılmasına, inkar tazminatına ve tahliyeye karar verilmiş, karar davalı borçlu tarafından temyiz edilmiştir.
+1-Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçeye göre davalı vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde değildir.
+2-Davalı vekilinin tahliyeye yönelik temyiz itirazlarına gelince; Davacı kiraya veren tarafından 01.10.2010 başlangıç tarihli bir yıl süreli kira sözleşmesine istinaden davalı ... ve borçlu .... hakkında icra takibi başlatılmıştır. Ödeme emrinin tebliği üzerine borçlu ...borca itiraz etmemiş, davalı Borçlu ... nun ise borca itiraz etmesi nedeniyle, davacı alacaklı sadece itiraz eden borçlu ... hakkında itirazın kaldırılması ve kiralananın tahliyesini talep etmiştir. Kira sözleşmesinde birden fazla kiracı olması halinde tahliye istemi bölünemeyeceğinden ve kiracılar arasında zorunlu dava arkadaşlığı olduğundan tahliyeye yönelik takibin ve takip neticesinde tahliye isteminin her iki kiracıya birlikte yöneltilmesi gerekmektedir. Takibe konu kira sözleşmesinde, kiracılar .... ve ... olup her ikisi hakkında icra takibi yapılmış ise de, sadece kiracı ... hakkında tahliye talep edilmiş, Borca itiraz etmeyen diğer kiracı Cannur Solum'un tahliyesi talep edilmemiştir. Bu durumda tahliye isteminin reddine karar verilmesi gerekirken, davalının kiralanandan tahliyesine karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle kararın alacağa ilişkin kısmının ONANMASINA, 2 nolu bentte açıklanan nedenlerle tahliyeye ilişkin kısmının BOZULMASINA ve onanan kısım için temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 18.04.2013 tarihinde oybirliğiyle karar verildi.
