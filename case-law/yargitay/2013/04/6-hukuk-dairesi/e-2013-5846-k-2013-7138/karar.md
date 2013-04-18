@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/5846 E. , 2013/7138 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması-tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, tahliye taahhüdü nedeniyle başlatılan icra takibine itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece istemin reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili tarafından, tahliye taahhüdüne dayanılarak 15.06.2012 tarihinde başlatılan icra takibi ile davalının tahliyesi istenilmiş, davalının itirazı üzerine, icra mahkemesine başvurarak itirazın kaldırılması ve tahliye isteminde bulunulmuştur. Davalı ise takibe itirazında dayanak taahhüde karşı çıkmaksızın, taraflar arasındaki sözleşmenin yenilendiğini, bu nedenle takibin yasaya aykırı olduğunu beyan etmiş, yargılamadaki savunmasında ise, takibe konu taahhüdün kira sözleşmesi ile aynı anda düzenlendiğini, taahhüt tarihinin davacı tarafından sonradan yazıldığını, geçersiz olduğunu belirterek, davanın reddini savunmuştur.
+Mahkemece, davalı kiracının yargılama sırasında tahliye taahhüdündeki tarihlere itiraz ettiği, itirazının senet metninden anlaşılır nitelikte olduğu gerekçesiyle, davanın reddine karar verilmiş ise de, takibin dayanağı tahliye taahhütnamesindeki taahhüt tarihinin elle yazılmış olması, tek başına söz konusu tarihin sonradan anlaşmaya aykırı olarak düzenlendiğini göstermez. İcra takibinde bu tarihlere karşı çıkmayan davacının İİK.nun 170/b maddesi delaletiyle aynı Kanunun 63. maddesi gereğince, yargılama sırasında itiraz sebeplerini genişleterek tarihlere karşı çıkması mümkün değildir. Mahkemece, tahliye isteminin kabulüne karar vermek gerekirken, yazılı gerekçe ile reddine karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ : Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 18.04.2013 tarihinde oybirliğiyle karar verildi.
