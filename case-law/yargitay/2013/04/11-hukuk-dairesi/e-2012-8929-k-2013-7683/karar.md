@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2012/8929 E. , 2013/7683 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... 6. Asliye Ticaret Mahkemesi’nce verilen 18...2011 gün ve 2008/432-2011/448 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın tetkikinden mahkeme gerekçeli kararının davacı vekiline 16.02.2012 tarihinde, davalı vekiline ise 06.03.2012 tarihinde tebliğ edildiği; davacı vekilinin 02.03.2012 tarihinde temyiz dilekçesi verdiği ancak temyiz posta giderini yatırmadığı, bunun üzerine mahkemece eksik temyiz posta gideri olan 60 TL'yi yatırması için muhtıra gönderildiği, kesin süreye rağmen muhtıra gereğinin yerine getirilmemesi nedeniyle mahkemece davacı vekilinin temyiz talebinden vazgeçmiş sayılmasına karar verilmiş, mahkemenin bu kararı da temyiz edilmemiştir. Davalı vekili ise 16.04.2012 havale tarihli dilekçesi ile katılma yoluyla temyiz yoluna başvurmuştur. Davacı vekilinin, süresi içinde eksik olan temyiz posta giderini yatırmayıp temyiz talebinden vazgeçmiş sayılmasına karar verilmesi nedeniyle davalının katılma yoluyla temyize başvurma hakkı bulunmadığından davalı vekilinin temyiz isteminin de reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz istemlerinin REDDİNE, aşağıda yazılı bakiye 03,... TL temyiz ilam harcının temyiz edenden alınmasına, 18.04.2013 tarihinde oybirliğiyle karar verildi.
