@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/12286 E. , 2013/4718 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Düzce 2. Asliye Ceza Mahkemesinden verilen 23.11.2010 gün ve 2009/737 Esas, 2010/725 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın adli sicil kaydı incelendiğinde Düzce 1. Asliye Ceza Mahkemesinin 08.02.2007 gün ve 2006/218 Esas, 2007/35 sayılı Kararı ile TCK.nın 86/2, 3-a, e, 62. maddeleri uyarınca verilen 5 ay hapis cezasının aynı Kanunun 51. maddesi uyarınca ertelendiği ve bu hükmün 16.02.2007 tarihinde kesinleştiği gözetilmeden, tekerrür hükümlerinin uygulanmaması ve sanığa hükmolunan neticeten 1 yıl 8 ay hapis cezasının ertelenmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 18.04.2013 tarihinde oybirliğiyle karar verildi.
