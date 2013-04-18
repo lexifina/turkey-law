@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/8300 E. , 2013/10431 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62, 51/1-3. maddeleri gereğincemahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK’nın 5728 sayılı Kanun’un 562. maddesiyle değişik 231. maddesindeki “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin sanık hakkında uygulanıp uygulanmamasına karar verilirken, dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle paraya çevirme ve erteleme hükümlerinden önce değerlendirilip takdir hakkının kullanılması gerektiği gözetilmeden “Erteleme kararı verildiğinden hükmün açıklanmasının geri bırakılmasına yer olmadığına,” şeklindeki yetersiz ve yasal olmayan gerekçe ile sanık hakkında 5271 sayılı CMK’nın 5728 sayılı Kanun’un 562. maddesiyle değişik 231. maddesindeki “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin uygulanmamasına karar verilmiş ise de ölenin yakınlarının zararının giderildiğine ilişkin dosyaya yansıyan bir bilgi veya belge olmadığından bu husus bozma sebebi yapılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına ve oluşa göre, sanık müdafinin sair temyiz itirazlarının reddine, ancak;
+Güvenlik tedbiri olması nedeniyle kazanılmış hak oluşturmayacağından hakkında 1 yıl 8 ay hapis cezasına hükmedilen ve bu cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 51/3. maddesi uyarınca en az ceza süresi kadar denetim süresi belirlenmesi gerekirken denetim süresinin 1 yıl olarak belirlenmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümdeki denetim süresinin 1 yıl 8 ay olarak belirlenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18/04/2013 tarihinde oybirliğiyle karar verildi.
