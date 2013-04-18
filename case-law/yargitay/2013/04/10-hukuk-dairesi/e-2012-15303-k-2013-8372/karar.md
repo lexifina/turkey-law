@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/15303 E. , 2013/8372 K.
+
+"İçtihat Metni"... adına Av. ... ile ...... Bakanlığı adına Av. ... aralarındaki dava hakkında ... ... 8. (... 4.) İş Mahkemesinden verilen 07.03.2012 günlü ve 2011/1146-2012/188 sayılı hükmün, davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Meslek hastalığı sonucu sürekli iş göremez duruma giren sigortalıya aynı zamanda aylık da bağlandığından, meslek hastalığı nedeniyle bağlanan gelirin 92. madde uygulaması da gözetilerek ilk peşin değeri ile ödenen geçici iş göremezliklere ilişkin ödeme belgeleri Kurumdan celb edildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 18.04.2013 gününde oybirliğiyle karar verildi.
