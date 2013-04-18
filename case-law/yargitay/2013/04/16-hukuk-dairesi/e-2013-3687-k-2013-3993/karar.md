@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/3687 E. , 2013/3993 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Kadastro Kanunu'nun 22/a maddesi uyarınca yapılan uygulama kadastrosu sırasında Dereçepni Köyü çalışma alanında ve davalı ... adına tapuda kayıtlı bulunan eski 164 parsel sayılı 19700,00 metrekare yüzölçümündeki taşınmaz, 116 ada 7 parsel numarasıyla 20165.34 metrekare olarak tespit edilmiştir. Davacı Hazine, taşınmazın yüzölçümünün haklı bir nedene dayanılmaksızın artırıldığı ve tescil harici yerde azalma meydana geldiği iddiasına dayanarak dava açmıştır. Yargılama sırasında davalı ...'ın mirasçıları davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli 116 ada 7 parsel sayılı taşınmazın davalı ... mirasçıları ..., ..., ..., ..., ..., ..., ... ve ... adlarına tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 18.04.2013 gününde oybirliği ile karar verildi.
