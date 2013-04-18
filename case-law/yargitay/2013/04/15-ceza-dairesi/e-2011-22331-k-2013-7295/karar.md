@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2011/22331 E. , 2013/7295 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+...
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; katılan ... adına sözleşme yapma ve pirim tahsil etme yetkisine sahip olan sanığın müşterilerden topladığı paraların bir kısmını mal edindiği şeklinde gerçekleşen eylemde hizmet nedeni ile güveni kötüye kullanma suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulu'nun 06.04.2010 tarihli ve 2010/4-71 E, 2010/76 K sayılı ilamında belirtildiği gibi; 5237 sayılı TCK.nun 51. maddesiyle, ceza infaz kurumu haline getirilip, sadece hapis cezasıyla sınırlı olarak kabul edilen ertelemede, maddenin 3. fıkrası uyarınca mahkemece bir deneme süresinin belirlenmesi zorunlu olup, bu sürenin belirlenmemesi veya eksik belirlenmesi, denetim süresi, ertelemenin yasal sonucu olduğundan, aleyhe bozma yasağı kapsamında değerlendirilemeyecektir. Bu kapsamda sanık hakkında TCK'nun 51. maddesinde düzenlenen erteleme hükümleri uygulanırken denetim süresinin belirlenmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 5. bendindeki ERTELENMESİNE cümlesinden sonra gelmek üzere “TCK'nun 51.maddesinin 3.fıkrası uyarınca 1 yıl 8 ay denetim süresi belirlenmesine" ibaresi eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.04.2013 tarihinde oybirliğiyle karar verildi.
