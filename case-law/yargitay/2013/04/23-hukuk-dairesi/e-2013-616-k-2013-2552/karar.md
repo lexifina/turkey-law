@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2013/616 E. , 2013/2552 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen kooperatif üyeliğinin tespiti, tescil ve alacak davaları sonucunda verilen hükmün bozulmasına ilişkin Dairemizin ....09.2012 gün ve 2012/2611 Esas, 2012/5228 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi asıl ve birleşen davada davacı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Davacı vekili asıl davada, davalı ...'ün davalı kooperatifteki payını dava dış....'e ve ....'in de davacıya devrettiğini, gerek ...'in gerekse müvekkilinin devir keyfiyetini kooperatife bildirmelerine rağmen kooperatifçe davalı ... ile dava dışı ... arasındaki takas işlemi sonucunda dava konusu payın ... adına tescil edilip daha sonra da dava dışı ...'e devredildiğinin bildirildiğini ileri sürerek, payın davacı adına tesciline, mümkün olmaz ise davalıların bilerek zarara neden olduklarından taşınmazın dava tarihindeki değerinin faiziyle birlikte davalılardan müteselsilen tahsiline karar verilmesini istemiştir.
+Davacı vekili birleşen davalarda, müvekkiline devredilen payın devreden davalı ... ile davalı ... arasındaki takas işlemi nedeniyle ....02.2002 tarihinde ... adına tescil edildiği, ...'in de bu payı ....06.2002 tarihinde davalı ...'e bu davalı tarafından da davalı ...'a devredildiğini, bozma ilamı doğrultusunda sonradan payı devralan kişilerin de davalı olarak gösterilmesi gerektiğini ileri sürerek, kooperatif ortaklığının müvekkili adına tesciline, olmaz ise taşınmazın asıl dava tarihindeki değerinin faiziyle birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Asıl ve birleşen dosyada davalılar davanın reddini istemiştir.
+Mahkemece, uyulmasına karar verilen bozma ilamı ve dosya kapsamına göre, asıl ve birleşen ... .... Asliye Ticaret Mahkemesi'nin 2008/333 esas sayılı davalarının reddine, birleşen ... .... Asliye Ticaret Mahkemesi'nin 2009/106 esas sayılı davanın kabulü ile 4185 parsel, ... numaralı bağımsız bölümün davalı ... adına olan tapu kaydının iptali ile davacı adına tesciline karar verilmiş, karar davalı ... vekilinin temyiz istemi üzerine, Dairemizin ....09.2012 günlü, 2012/2611 esas, 2012/ 5228 karar sayılı ilam ile bozulmuştur.
+Bu kez, asıl ve birleşen davalarda davacı ... vekili karar düzeltme isteminde bulunmuştur.
+... ilamında belirtilen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, asıl ve birleşen davada davacı vekilinin karar düzeltme isteminin REDDİNE, 57,00 TL harç ve takdiren 219,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, ....04.2013 tarihinde oybirliğiyle karar verildi.
