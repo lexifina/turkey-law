@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2013/2422 E. , 2013/6033 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar- davalılar vekili tarafından, davalılar aleyhine 07.09.2006 gününde verilen dilekçe ile yaylaya elatmanın önlenmesi ve aidiyetinin tespiti, birleştirilen davada da yaylanın aidiyetinin tespiti ve elatmanın önlenmesi istenmesi üzerine yapılan duruşma sonunda; dava ve birleştirilen davanın kısmen kabulüne dair verilen 18.12.2012 günlü hükmün Yargıtayca incelenmesi davalı- davacı ... ile davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı ... Köyü Tüzel Kişiliği ve ... Köyü Tüzel Kişiliği, 128 ada 1 ve 103 ada 1 parsel sayılı taşınmazların köylerine ait kadim yayla olduğu halde davalı ..., ... ve ... Köyü Tüzel kişiliğinin idari sınırları içerisinde kalmaları nedeniyle davalı köylere ait yayla olarak sınırlandırıldığını ileri sürerek, dava konusu yaylanın köylerine ait olduğunun tespiti ile elatmanın önlenmesi ve çekişmenin giderilmesini istemişlerdir.
+Birleştirilen davada, davalı-davacı ..., 103 ada 1 parsel sayılı taşınmazın kadim yaylaları olduğu halde köyleri ile birlikte ... Köyü Tüzel Kişiliği ile ... Köyü Tüzel Kişiliğinin müşterek yaylası olarak sınırlandırıldığını ileri sürerek, dava konusu taşınmazın müstakil yaylaları olduğunun tespiti ile elatmanın önlenmesi ve çekişmenin giderilmesini istemiştir.
+Mahkemece, 128 ada 1 parsel sayılı taşınmazın 05.09.2012 tarihli bilirkişi raporunda B harfi ile işaretli 230078,85 metrekarelik kısmı ile 103 ada 1 parsel sayılı taşınmazın aynı bilirkişi raporunda D harfi ile işaretli 101908,96 metrekarelik kısmının davacı-davalı ... ve ... köylerine ait müşterek mera
+olduğunun, kalan kısmın ise ... Köyü Tüzel kişiliğine aidiyetinin tespitine, ... Tüzel Kişiliği aleyhine açılan dava ile fazlaya ilişkin istemlerin reddine karar verilmiştir.
+Karar davalı ... ve davalı-davacı ... vekili tarafından temyiz edilmiştir.
+Birleştirilen davada davalı- davacı ..., 103 ada 1 parsel sayılı taşınmazın kadim yaylaları olduğunu ancak, köyleri ile birlikte ... Köyü Tüzel Kişiliği ile ... Köyü Tüzel Kişiliğinin müşterek yaylası olarak sınırlandırıldığını ileri sürerek, elatmanın önlenmesi ile çekişmenin giderilmesini istemiştir. Mahkemece, birleştiren davadaki bu talep hakkında olumlu ya da olumsuz bir karar verilmemiştir.
+Birleştiren davadaki elatmanın önlenmesi ve çekişmenin giderilmesi talebi hakkında olumlu ya da olumsuz bir karar verilmemesi doğru görülmemiş, bu nedenle kararın bozulması gerekmiştir.
+SONUÇ: Temyiz itirazlarının yukarıda açıklanan nedenlerle kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına, peşin yatırılan temyiz harcının istek halinde yatırana iadesine, 18.04.2013 tarihinde oybirliği ile karar verildi.
