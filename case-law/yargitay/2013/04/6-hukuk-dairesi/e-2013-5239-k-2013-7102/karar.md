@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/5239 E. , 2013/7102 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece, itirazın kaldırılmasına, kiralananın tahliyesine ve davacı lehine icra tazminatına karar verilmiş, karar davalılar tarafından temyiz edilmiştir.
+1-Tarafların karşılıklı iddia ve savunmalarına dayandıkları belgelere temyiz olunan kararda yazılı gerekçelere göre, davalı kiracı ...'in temyiz itirazları yerinde değildir.
+2- Davalılardan kefil ...'ın temyiz itirazlarına gelince;
+Taraflar arasında 01.09.2011 başlangıç tarihli ve bir yıl süreli kira sözleşmesi düzenlendiği hususunda uyuşmazlık bulunmamaktadır. Davalı borçlulardan ... kira sözleşmesini müşterek muteselsil kefil sıfatıyla imzalamıştır. Davacı alacaklı, davalı kiracı ve kefil aleyhine 06.09.2012 tarihinde başlatmış olduğu icra takibi ile 01/09/2012-01/09/2013 kira dönemine ait yıllık kira bedeli 15.000 Euro karşılığı 34.475,04 TL'nın tahsilini istemiştir. Müşterek kefaleti düzenleyen B.K. m.487 (T.M.K. m.586) ile kefalette şekil şartını düzenleyen m.484 (m.583) hükmüne göre kefilin sorumlu olacağı azami miktar ile kefalet tarihi belirtilmedikce kefalet geçerli olamaz. Müteselsil kefilin sorumluluğu kira sözleşmesindeki ilk yıl için geçerlidir. Yenilenen dönemlerde de sorumlu tutulabilmesi için kefalet süresi ile kefil olunan miktarın açıkça kararlaştırılması gerekmektedir. Davacının dayandığı kira sözleşmesinde de kefilin sorumlu olduğu süre ve kefalet miktarı açıkça kararlaştırılmadığına göre yenilenen döneme ait kira parasından kefilin sorumlu tutulması doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ;Yukarıda (1) No'lu bentte açıklanan nedenlerle kiracı hakkındaki hükmün ONANMASINA, (2) No'lu bentte yazılı nedenlerle kefil hakkındaki hükmün BOZULMASINA ve onanan kısım için temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 18/04/2013 tarihinde oybirliğiyle karar verildi.
