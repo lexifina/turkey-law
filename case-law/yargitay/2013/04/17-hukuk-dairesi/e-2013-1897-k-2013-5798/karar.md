@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2013/1897 E. , 2013/5798 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 6183 sayılı Yasadan kaynaklanan menfi tespit davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın görevsizlik nedeniyle usulden reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Hükmüne uyulan bozma ilamında, davanın Sosyal Güvenlik Kurumu Başkanlığı tarafından prim alacağına ilişkin olarak gönderilen haciz ihbarnamesi ve ödeme emirlerine karşı açılan menfi tespit istemine ilişkin olduğu, davalı taraf Sosyal Güvenlik Kurumu olmakla, davanın 5510 sayılı Yasanın 88. maddesinde Kurumun prim ve diğer alacaklarının tahsilinde, 6183 sayılı Amme Alacaklarının Tahsil Usûlü Hakkında Kanunun uygulamasından doğacak uyuşmazlıkların çözümlenmesinde Kurumun alacaklı biriminin bulunduğu yer iş mahkemesi yetkili olduğu, mahkemece görevsizlik kararı verilmesi gereğine değinilmiştir.
+Mahkemece bozmaya uyularak yapılan yargılama sonunda 5510 sayılı Yasa'nın 88. maddesi gereğince İş Mahkemesi'nin görevli olduğu gerekçesiyle dava dilekçesinin görevsizlik nedeniyle reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava, Sosyal Güvenlik Kurumu Başkanlığı tarafından prim alacağına ilişkin olarak gönderilen haciz ihbarnamesi ve ödeme emirlerine karşı açılan menfi tespit istemine ilişkindir.
+01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Esastan Sonuçlanmayan Davada Yargılama Gideri başlıklı 331/II. fıkrası “Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmesi hâlinde, yargılama giderlerine o mahkeme hükmeder. Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmemiş
+ise talep üzerine davanın açıldığı mahkeme dosya üzerinden bu durumu tespit ile davacıyı yargılama giderlerini ödemeye mahkûm eder” hükmünü içermektedir. Bu bakımdan mahkemece görevsizlik kararı verilmesine karşın davalı lehine maktu vekalet ücreti taktir edilmesi yerinde değil bozma nedeni ise de, bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 Sayılı HMK’nin geçici 3/II. maddesi delaletiyle 1086 Sayılı HUMK’nin 438/7 maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile, hüküm fıkrasının (5) numaralı bendinde yer alan “Avukatlık Asgari Ücret Tarifesi'nin 7. maddesi gereğince kendini vekille temsil ettiren davalı için taktir olunan 1.200,00.-TL avukatlık ücretinin davacıdan tahsili ile davalıya verilmesine” ibaresinin çıkartılarak hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 18.04.2013 gününde oybirliğiyle karar verildi.
