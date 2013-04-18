@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2012/14381 E. , 2013/4530 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında Gökçeören Köyü, 171 ada 3 parsel sayılı 373,26 m² yüzölçümündeki taşınmaz, belgesizden meşelik niteliği ile davalı ... adına tespit edilmiştir. Davacı, kendisine ait olan taşınmazın dava konusu taşınmaz ile 191 ada 22 parsel arasında kaldığı iddiasıyla dava açmıştır. Yapılan yargılama sırasında dava konusu edilen yerin 245 ada 1 nolu orman parseli içinde kaldığı anlaşılmıştır.
+Mahkemece; 171 ada 3 parsel hakkında açılan davanın reddi ile orman niteliğiyle Hazine adına tapuya kayıt ve tesciline, 05.08.2011 günlü bilirkişi raporunda (A) ve (B) harfleri ile gösterilen 245 ada 1 parsel kapsamında kalan taşınmaza yönelik açılan davanın görevsizlik nedeniyle reddine, dosyanın talep halinde asliye hukuk mahkemesine gönderilmesine karar verilmiş, hüküm davalı ... tarafından 171 ada 3 sayılı parsele yönelik olarak temyiz edilmiştir.
+Dava, kadastro tesbitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1967 yılında kesinleşen orman kadastrosu ile 1982’de yapılarak kesinleşen 2. madde uygulamaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve mahkemece dava konusu olan (A) ve (B) harfleri ile gösterilen 245 ada 1 parsel kapsamında kalan taşınmaza yönelik açılan davanın görevsizlik nedeniyle reddine, dosyanın talep halinde asliye hukuk mahkemesine gönderilmesine karar verilmesinde bir isabetsizlik bulunmamaktadır. Ancak; Gökçeören Köyü 171 ada 3 nolu parsel dava konusu olmadığı ve Hazine tarafından niteliğinin değiştirilmesine ilişkin talep olmadığı halde davalı kabul edilerek niteliği değiştirilmek suretiyle sicil oluşturulmuş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün 1. bendinde yer alan “ dava konusu edilen 171 ada 3 parsel hakkında açılan davanın reddi ile orman niteliğiyle Hazine adına tapuya kayıt ve tesciline” cümlesinin çıkarılarak 1. bent olarak “Gökçeören Köyü 171 ada 3 sayılı parsel dava konusu olmadığından olağan usule göre kesinleştirilmesi için kadastro tutanak aslının kadastro müdürlüğüne gönderilmesine ” cümlesinin eklenmesi suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA 18.04.2013 günü oy birliği ile karar verildi.
