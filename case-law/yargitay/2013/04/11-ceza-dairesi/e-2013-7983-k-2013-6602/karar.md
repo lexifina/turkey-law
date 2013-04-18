@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2013/7983 E. , 2013/6602 K.
+
+"İçtihat Metni"
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 25.02.2013 gün ve 2012/3160/13169 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 18.03.2013 gün ve KYB.2013/77040 sayılı ihbarnamesi ile;
+Ödeme şartını ihlâl suçundan sanık ...'in, 2004 sayılı İcra ve İflâs Kanunu'nun 340. maddesi gereğince 3 aya kadar tazyik hapsi ile cezalandırılmasına dair Erzurum 1. İcra Ceza Mahkemesinin 03/07/2012 tarihli ve 2012/462-562 sayılı kararına karşı yapılan itirazın reddine ilişkin Erzurum 2. İcra Ceza Mahkemesinin 16/08/2012 tarihli ve 2012/822-822 değişik iş sayılı kararını kapsayan dosyanın incelenmesinde;
+Yargılama sırasında sanığa meşruhatlı davetiye gönderilmediği, sanığın yokluğunda yargılama yapılıp savunması alınmadan mahkûmiyet hükmü kurulduğu gözetilmeden itirazın kabulü yerine reddine karar karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istenilmiş olmakla, Dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğündün Erzurum 2. İcra Ceza Mahkemesinin 18.06.2012 tarihli ve 2012/822 değişik iş sayılı kararının 5271 sayılı CMK'nun 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde takdir ve ifasına, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.04.2013 gününde oybirliğiyle karar verildi.
