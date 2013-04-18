@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2013/8198 E. , 2013/7054 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 121 ada 16 parsel sayılı 2753,41 m2 yüzölçümündeki taşınmaz miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... tapu kaydına ve miras yoluyla gelen hakka dayanarak dava açmıştır. Mahkemece davanın kabulüne, dava konusu 121 ada 16 parsel sayılı taşınmazın 1/3'er paylı olarak davacı ..., .... ve ... adlarına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Mahkemece dava konusu 121 ada 16 parsel sayılı taşınmazın davacı tarafın tutunduğu 1945 tarih ve 147 sayılı tapu kaydı kapsamında kaldığı kabul edilerek hüküm kurulmuş ise de varılan sonuç dosya kapsamına uygun düşmemiştir.
+Dava ve temyize konu 121 ada 16 parsel sayılı taşınmazın davacı tarafın tutunduğu 1945 tarih ve 147 sayılı tapu kaydı kapsamında kalmadığı, dayanılan tapu kaydının hark sınırı itibariyle sabit hudutlu olmayıp yüzölçümü ile geçerli olduğu, yüzölçümü ile dava dışı 121 ada 17 parsel sayılı taşınmazı kapsadığı, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Hal böyle olunca; mahkemece davacı tarafın davasının reddine, dava konusu taşınmazın tespit gibi davalı ... adına tapuya tesciline karar verilmesi gerekirken, yazılı şekilde hüküm kurulması isabetsiz olduğu gibi, ... ve ....'in kadastro tespitine karşıdavalarının bulunmadığı, açılan davaya da yöntemine uygun şekilde katılmadıkları halde adlarına tescil hükmü kurulması dahi isabetsiz, davalı tarafın temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde davalı ...'a iadesine, 18.04.2013 gününde oybirliği ile karar verildi.
