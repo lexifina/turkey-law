@@ -1,0 +1,14 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/5995 E. , 2013/7128 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kesinleşen takip nedeniyle tahliye istemine ilişkindir. Mahkemece, istemin reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Takibe dayanak yapılan ve karara esas alınan 15.06.2010 başlangıç tarihli ve 5 yıl süreli yazılı kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşmede aylık kira parası 9.165,00 TL olup, her ayın 5.günü akşamına kadar ödeneceği kararlaştırılmıştır. Davacı kiralayan tarafından 25.05.2012 tarihinde başlatılan icra takibinde 2011/11-12.ayları ile 2012/1-2-3-4-5.ayların kirası ve faiz olmak üzere toplam 123.367,19 TL nin tahsili ve tahliye istenilmiştir.Ödeme emrinin tebliğine rağmen davalı borçlu tarafından takibe itiraz edilmemiş olup, kesinleşmesi üzerine açılan bu dava ile tahliye isteminde bulunulmuştur.
+Mahkemece, takibe konu borcun büyük kısmının (78.000,00 TL) ödeme emrinde verilen 30 günlük ödeme süresi içinde ödenmiş olduğu, bakiye miktarın ise dava sırasında ödendiği, alacaklı tarafça söz konusu paranın alındığının icra müdürlüğüne bildirildiği, bu bildirim yapılırken ihtirazi kayıt konulmamasının İİK 269/a maddesi ile davalıya tanınan tahliye isteğini hükümden düşürdüğü gerekçesiyle, tahliye isteğinin reddine karar verilmiş ise de, ödeme emri kendisine tebliğ edilen borçlunun temerrütten kurtulabilmesi için takibe konu miktarın tamamını yasal 30 günlük süre içerisinde ödemesi gerekir. Süresinden sonra yapılan ödemeler kabul edilirken ihtirazi kayıt konulmamış olması gerçekleşen temerrüt olgusunu ortadan kaldırmaz.
+Takibe konu borç miktarını gösterir ödeme emri davalı borçluya 27.06.2012 tarihinde tebliğ edilmiş olup, takip konusu miktarın 78.000,00 TL kısmının yasal 30 günlük süre içinde ödendiği, kalan borcun bir kısmının 30 günlük ödeme süresi geçtikten sonra, bir kısmının da dava tarihinden sonra ödenmiş olduğu hususu dosya kapsamındaki ödeme belgelerinden anlaşılmaktadır. Esasen bu husus mahkemenin de kabulündedir. Bu durumda mahkemece temerrüt olgusunun gerçekleşmiş olması nedeniyle tahliyeye karar verilmesi gerekirken, yazılı gerekçe ile talebin reddine karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ : Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 18.04.2013 tarihinde oybirliğiyle karar verildi.
+
+AÖ/MG/FE
