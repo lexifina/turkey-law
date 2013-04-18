@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2012/23043 E. , 2013/8264 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, yurt dışında ... Vatandaşı olarak geçen sürelerin 3201 sayılı Yasa kapsamında borçlanılabileceğinin tespiti ile ... ... sigortasına giriş tarihinin, ...’de sigorta başlangıcı olarak tespiti istemine ilişkindir.
+
+Mahkeme, ilamında belirtildiği şekilde isteğin kabulüne karar vermiştir. Hükmün, davalı Kurum Avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilinin aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddi gerekir.
+2- 27.04.2011 tarihinden itibaren 5510 sayılı Yasanın 4/1-a maddesi kapsamında sigortalı bulunan davacının, 04.10.2011 günlü borçlanma başvurusunun ... Vatandaşı olmadığı gerekçesiyle reddi üzerine açılan iş bu dava ile; Yurt dışında ... Vatandaşı olarak geçen sürelerin 3201 sayılı Yasa kapsamında borçlanılabileceğinin tespiti, ... ... sigortasına giriş tarihinin, ...’de sigorta başlangıcı olarak tespit edilmesi istenmiş; Mahkemece, istem gibi davanın kabulüne karar verilmiş ise de, sigorta başlangıcına ilişkin mahkeme hükmü eksik inceleme ve araştırmaya dayalıdır.
+... Cumhuriyeti ile ... Federal Cumhuriyeti arasında imzalanan ... ... Sözleşmesinin, konuya ilişkin 29’uncu maddesinin 4’üncü bent hükmü, bir kimsenin ... sigortasına girmeden önce, ... ... sigortasına girmiş bulunması halinde, ... sigortasına giriş tarihinin, ... sigortasına giriş tarihi olarak kabul edileceğini öngörmüştür. Ancak anılan sözleşme hükmünün uygulanabilmesi, ... ... sigortasına giriş tarihini içerecek şekilde yurt dışı borçlanmasının usulünce yapılması halinde mümkündür.
+Şu halde yapılması gereken iş; davacıya ait yurt dışı sürelerinin 3201 sayılı Yasa uyarınca borçlanılmasına dair tüm borçlanma belgeleri (özellikle, yurt dışı sigortalılık süreleri ve ... sigortasına giriş tarihini gösterir ... sigortalılık cetveli v.s ) davalı Kurum’dan celbedilmeli, ...-... ... ... Sözleşmesinin sigorta başlangıcına dair sözleşme hükmünün uygulanmasını gerektirecek nitelikte ... sigortasına girişin bulunması halinde, davacı tarafa yöntemine uygun şekilde verilecek mehille, ... ... sigortasına giriş tarihini de içerecek şekilde 3201 sayılı Yasa kapsamındaki yurt dışı borçlanmasının usulünce yapılması sağlanmalı ve varılacak sonuca göre karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular dikkate alınmaksızın, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 18.04.2013 gününde oy birliğiyle karar verildi.
