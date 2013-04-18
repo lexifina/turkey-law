@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2011/12704 E. , 2013/6617 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik ve dolandırıcılık
+HÜKÜM : 1- Sanıklar ..., ..., ..., ... hakkkında; Dolandırıcılık ve Resmi belgede sahtecilik suçlarından; beraat
+2- Sanık ... hakkında; a- Ana dosya ile birleşen Bakırköy 10. Ağır ceza mahkemesinin 2008/438 esas ve Üsküdar Ağır ceza mahkemesinin 2007/34-323-427 esas sayılı dosyalarındaki dolandırıcılık suçlarından beraat
+b- Üsküdar 3. Ağır ceza mahkemesinin 2007/34 esas sayılı dosyası ile birleşin 2007/427 sayılı dosyada muris Sevim'e yönelik eyleminden beraat
+c- TCK.nun 204/1-3, 43, 62. maddeleri gereğince 5 yıl 7 ay 15 gün hapis cezası
+
+Katılan idare vekilinin, Maliye Bakanlığı Baş Hukuk Müşavirliği'nin 16.06.2010. gün ve 79637 sayılı oluruna istinaden 25.06.2010 havale tarihli dilekçesi ile temyizden vazgeçtiği anlaşıldığından katılanlar vekili ile sanık ... ve müdafıinin temyizine hasren yapılan incelemede gereği görüşüldü:
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılanlar vekili ile sanık ... ve müdafıinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Suça konu sahte 01.08.2005 tarih ve 19862 yevmiye numaralı vekaletnamenin akıbeti hakkında bir karar verilmemesi,
+Yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususlarda 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı Yasanın 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, "Suça konu 01.08.2005 tarih ve 19862 yevmiye numaralı vekaletnamenin dosya arasında delil olarak saklanılmasına" ibaresi eklenilmek suretiyle sair yönleri usul ve yasaya uygun bulunan sanık ... hakkında resmi belgede sahtecilik suçundan kurulan hükmün (Üsküdar 3. Ağır Ceza Mahkemesinin2007/34 Esas sayılı dava dosyası ile birleştirilen 2007/427 Esas sayılı dava dosyasına konu sahtecilik eylemi hariç) DÜZELTİLEREK ONANMASINA, sanıklar ..., ..., ..., ... hakkkında; "dolandırıcılık ve resmi belgede sahtecilik", sanık ... hakkında "dolandırcılık ve resmi belgede sahtecilik" (Üsküdar 3. Ağır Ceza Mahkemesinin 2007/34 Esas sayılı dava dosyası ile birleştirilen 2007/427 Esas sayılı dava dosyasına konu sahtecilik eylemine ilişkin olarak) suçlarından haklarında elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılanlar vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle sanıklar ..., ..., ..., ... ve ... hakkındaki beraat kararlarının DOĞRUDAN ONANMASINA, 18.04.2013 gününde oybirliği ile karar verildi.
