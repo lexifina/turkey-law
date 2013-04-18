@@ -1,0 +1,17 @@
+(Kapatılan)16. Hukuk Dairesi 2013/2214 E. , 2013/3968 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Davacı ... vekili, Yüce Köyü çalışma alanında bulunan, kadastro sırasında taşlık olması sebebi ile tespit harici bırakılan 1000 metrekare yüzölçümündeki taşınmazın davacı adına tescili talebi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulü ile fen bilirkişisi raporunda (A) harfi ile gösterilen 334,38 metrekare yüzölçümündeki betonarme ev ile raporda (B) harfi ile gösterilen 377,21 metrekare yüzölçümündeki bahçe vasfındaki taşınmazın davacı adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Mahkemece, davacının dava konusu taşınmazları kadastro çalışmalarının kesinleşmesinden itibaren 20 yıldan fazla süredir ev ve bahçe vasfı ile ve malik sıfatıyla zilyetliğinde bulundurduğu gerekçesi ile yazılı şekilde hüküm kurulmuştur. Dava konusu taşınmaz, kadastro tespiti sırasında taşlık olması sebebi ile tescil harici bırakılmıştır. Böyle bir arazinin kullanım süresi ve niteliği ile üzerinde imar-ihya işlemlerinin tamamlandığı tarihi en iyi belirleme yöntemi hava fotoğraflarıdır. Hava fotoğraflarının yörede kadastro çalışmalarının yapıldığı 1982 yılı ile dava tarihinden en az 20 yıl önceki yıllara ait iki ayrı zamana ilişkin olması ve bu fotoğrafların stereoskopla incelenmesi gerekir. Bu yöntemle inceleme yapıldığında arazinin üç boyutlu görülmesi, taşınmazın sınırlarının belirlenebilmesi ve bu amaçla ekilemeyen bakir alanların net bir biçimde tespitinin yapılabilmesi mümkündür. Mahkemece, uyuşmazlığın çözüme kavuşturulabilmesi için gerekli bulunan hava fotoğraflarından yararlanılmadığı gibi keşif esnasında dinlenilen tek bir ziraatçi bilirkişinin yeterli olmayan raporuna dayanılarak karar verilmiş olması nedeniyle yapılan araştırma ve inceleme hüküm vermeye yeterli değildir. Hal böyle olunca, doğru sonuca varılabilmesi için, 1982 yılına ait hava fotoğrafı ile dava tarihine göre 20-25 yıl öncesine ait ve iki ayrı tarihte çekilmiş stereoskopik çift hava fotoğrafları getirtilmeli, mahkemece, tarafsız, yöreyi iyi bilen, davada yararı bulunmayan, elverdiğince yaşlı şahıslar arasından seçilecek yerel bilirkişilerle, taraf tanıkları, fen bilirkişi,
+./...
+
+2013/2214-3968 SH:2
+
+üç kişiden oluşan bilirkişi kurulu, ziraat, jeodezi ve fotoğrametri mühendisi hazır olduğu halde mahallinde yeniden keşif yapılmalı, çekişmeli taşınmazın ne zamandan beri kim tarafından ne şekilde kullanıldığı, kimden kime ne şekilde intikal ettiği, ekonomik amaca uygun bir kullanımın bulunup bulunmadığı kesin olarak belirlenmeli, yerel bilirkişi ve taraf tanıkları beyanları arasında çelişki doğduğu takdirde yüzleştirme yapılmak suretiyle çelişki giderilmeli, bilirkişilere stereoskop aletiyle yukarıdaki açıklamalar doğrultusunda inceleme yaptırılarak taşınmazın niteliği ile zilyetliğin ne zaman başladığının belirlenmesine çalışılmalı, bundan sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre karar verilmelidir. Mahkemece eksik inceleme ile yazılı şekilde hüküm kurulması isabetsiz olup, davalı Hazinenin temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 18.04.2013 gününde oybirliğiyle karar verildi.
+
+...
