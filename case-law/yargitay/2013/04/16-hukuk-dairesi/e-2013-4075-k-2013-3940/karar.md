@@ -1,0 +1,13 @@
+(Kapatılan)16. Hukuk Dairesi 2013/4075 E. , 2013/3940 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVACILAR : ... VE ARKADAŞLARI
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Bozarmut Köyünde bulunan dava konusu 101 ada 448, 105 ada 6, 7, 111 ...,... 122 ada 29 ve 31 parsel sayılı 3.335,34, 4.238,20, 12.854,93, 2.989,82, 2.343,77, 5.554,61, 6.707,87, 12.801,40, 2.091,88, 5.936,50, 1.912,76, 3.867, 7.939,28, 535,22 ve 436,72 metrekare yüzölçümündeki taşınmazlar, kadastro çalışmaları sırasında irsen intikal, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adlarına tespit ve tescil edilmiştir. Davacı ... ve arkadaşları, irsen intikal ve taksim yapılmadığı iddiasına dayanarak taşınmazların tapu kayıtlarının iptali ve muris ... ... mirasçıları adına tescili istemi ile dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli taşınmazların tapu kayıtlarının davacıların payları oranında iptali ile veraset ilamındaki payları oranında davacılar adına, geriye kalan payların davalılar adına tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre sair temyiz itirazları yerinde değildir. Ancak, Hakim doğru ve infaz sırasında duraksamaya neden olmayacak biçimde, infazı kabil hüküm oluşturmak zorundadır. Kararda her bir pay sahibinin açık kimliği ve pay oranları tereddüte meydan vermeyecek şekilde açık ve anlaşılır olmalıdır. Mahkemece çekişmeli taşınmazların tarafların ortak miras bırakanı ... ...'e ait iken ölümü ile tüm mirasçılarına kaldığı, taksim edilmediği kabul edilmek suretiyle çekişmeli taşınmazların tapu kayıtlarının davacıların payları oranında iptali ile veraset ilamındaki payları oranında davacılar adına, geriye kalan payların davalılar adına tesciline karar verilmiş ise de hükmün infaz kabiliyeti bulunmamaktadır. Veraset ilamı kararın eki niteliğinde olmadığından hükmün müstakilen infaz kabiliyetinin bulunması gerekir. Hal böyle olunca, mahkemece kimin ne oranda pay aldığı belirtilmeden tescil hükmü kurulması isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan temyiz karar harcının talep halinde temyiz edene iadesine, 18.04.2013 gününde oybirliğiyle karar verildi.
+
+...
