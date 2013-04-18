@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/17095 E. , 2013/10491 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 22/3, 62/2, 53/6. maddeleri gereğincemahkumiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü gece saat 01:00 sıralarında sanığın yönetimindeki aracıyla, meskun mahal içi, iki yönlü, iki şeritli, 11,5 mt genişliğindeki, hafif ıslak yolda 170 promil alkollü halde seyir halinde iken, olay yeri olan hafif viraja hızlı girip, alkolün de etkisiyle aracın direksiyon hakimiyetini kaybedip karşı yol şeridine tecavüz ederek, karşı yönden gelen ...'un kullandığı aracın ön kısmına kendi aracının sol ön ve yan kısmı ile çarparak, aracındaki yolculardan birinin ölümüyle kendi aracındaki bir kişi ile çarptığı araçtaki iki kişinin de muhtelif kemik kırığı meydana gelecek şekilde yaralanmalarına bilinçli taksirli eylemiyle ve tam kusurlu şekilde neden olduğu olayda; iki sınır arasında temel ceza belirlenirken suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt sınırı, nazara alınmak suretiyle, adalet, hakkaniyet kurallarına uygun şekilde asgari hadden daha fazla uzaklaşılması gerektiği gözetilmeden yazılı şekilde ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin eleştirilen husus dışında kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, eksik inceleme ile karar verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, eleştirilen hüküm dışında sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak ONANMASINA, 18/04/2013 tarihinde oy birliğiyle karar verildi.
