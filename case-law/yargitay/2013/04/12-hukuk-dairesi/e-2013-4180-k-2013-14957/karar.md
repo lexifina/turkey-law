@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2013/4180 E. , 2013/14957 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 4. İcra Hukuk Mahkemesi
+TARİHİ : 20/09/2012
+NUMARASI : 2012/298-2012/847
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+TTK'nun 690. maddesi göndermesi ile bonolarda da uygulanması gereken TTK'nun 592. maddesi uyarınca, açık bono düzenlenmesi mümkündür. Tamamen doldurulmamış bono tedavüle çıkarken anlaşmaya aykırı olarak doldurulduğu yazılı belge ile kanıtlanmadığı sürece, bono üzerinde yazılı vade, tanzim gibi tarihler gerçekliğini ve varlığını korur.
+Öte yandan, TTK'nun 688/7. maddesi gereğince, takip konusu belgenin kambiyo vasfını taşıması için "senedi tanzim edenin imzasını" ihtiva etmesi zorunludur. Anılan maddede sorumluluk için sadece imzadan söz edilmiş, birden fazla imzanın bulunması koşul olarak kabul edilmemiştir. TTK'nun 690. maddesi göndermesiyle bonolar hakkında da uygulanması gereken 589.maddesi gereğince şirketin münferiden temsile yetkili temsilcinin şirket adına atmış olduğu imza dışında senet üzerine atmış olduğu imza bizatihi kendisini sorumlu kılar. Yine TTK'nun 690.maddesi göndermesi ile bonolar hakkında da uygulanması gereken aynı kanunun 613 ve 614/1.maddeleri gereğince, keşideci imzası dışında bononun ön yüzüne konulan her imza aval şerhi sayılır. Aval için sadece imza yeterli olup, ayrıca ad ve soyadının yazılması gerekli değildir.
+Senedin keşideci bölümünde şirket ve şirket temsilcisinin (aynı kişinin) elinden çıkmış iki imzasının bulunması halinde ve imzalayanın şirket temsilcisi olması durumunda imzalardan bir tanesinin şirket, açığa atılan diğer imzanın da imza sahibinin şahsı adına atılmış olduğunun kabulü zorunludur. Zira, senetteki borçtan sorumlu olmak için keşidecinin tek imzası yeterli olup birden fazla imza atılmasına gerek bulunmamaktadır.
+Somut olayda, takip dayanağı bonolarda iki adet imza bulunduğu, bunlardan birinin şirket kaşesi üzerine diğerinin de açığa atıldığı görülmektedir. O halde mahkemece, yukarıda açıklanan kural gereğince borçlunun şahsen sorumlu olduğunun kabulü ile itirazın reddine karar verilmesi gerekirken yazılı şekilde itirazın kabulüne yönelik hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18.04.2013 gününde oybirliğiyle karar verildi.
