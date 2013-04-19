@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/28650 E. , 2013/10606 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1-2-b, 62/1, 52/2, 52/4. maddelerigereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre, sanığın tam kusurlu hareketi ile katılanın vücudunda orta derecede çıkık oluşacak ve basit tıbbi müdahale ile giderilemez şekilde yaralanmasına neden olduğu olayda, temel ceza belirlenirken suçun işleniş şekli, meydana gelen zararın ağırlığı, failin taksire dayalı kusurunun yoğunluğu da nazara alınmak suretiyle, adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği gözetilmeden, sanık hakkında alt sınırdan ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, kazaya karışan aracı sanığın kullandığına ilişkin delil bulunmadığına ilişkin temyiz itirazlarının reddine ancak;
+Katılanın olay nedeniyle sol kolunda çıkık oluşacak şekilde yaralanmasının vücudunda kırık meydana gelecek şekilde yaralanma olarak kabul edilemeyeceği dikkate alınmadan sanık hakkında 5237 sayılı TCK'nın 89/1. maddesi gereğince belirlenen cezada 89/2-b. maddesi gereğince arttırım yapılması suretiyle fazla cezaya hükmolunması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 2 numaralı bendinin çıkarılması, hükmün 5 numaralı bendindeki ''112'' ibaresinin çıkarılarak yerine ''90'' ibaresinin yazılması, yine aynı benddeki ''2240'' ibaresinin çıkarılarak yerine ''1.800'' ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,19.04.2013 tarihinde oybirliğiyle karar verildi.
