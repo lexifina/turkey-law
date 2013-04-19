@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/14943 E. , 2013/8551 K.
+
+"İçtihat Metni"... adına Av. ... ile ... aralarındaki dava hakkında ...İş Mahkemesinden verilen 10.052012 günlü ve 2012/39-2012/119 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece, davalı ...'e gıyabi kararın tebliğ edilmediği anlaşılmakla; gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, usulüne uygun tebliğinin sağlanmasını takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. Maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. Maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum vekilinin temyiz itirazlarının bu noksanlık giderilip, dosya geldikten sonra incelenmesine, 19.04.2012 gününde oybirliğiyle karar verildi.
