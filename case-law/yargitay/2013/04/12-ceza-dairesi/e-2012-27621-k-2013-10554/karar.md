@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/27621 E. , 2013/10554 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 70,75, TCK'nın 62, 50/1-a, 52 maddeleri uyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay tarihinde Söğüt İlçe Jandarma Komutanlığına, Jandarma haber elemanı (İ) tarafından İnegöl İlçesinde ikamet eden sanığın elinde satmaya çalıştığı çeşitli dönemlere ait çok miktarda madeni sikke olduğunun bildirilmesi üzerine, haber elemanı (İ) tarafından sanık ile irtibata geçilerek sikkeleri pazarlamak amacıyla Söğüt İlçesine davet edildiği, sanığın teklifi kabul etmesiyle yine haber elemanı (R) tarafından sanığın araçla İnegöl’den alınarak Söğüt İlçesi Küre Beldesine getirildiği, sanığın içinde bulunduğu araçta usulüne uygun arama kararına istinaden yapılan aramada 266 adet sikkenin ele geçirildiği, dosya kapsamında mevcut bilirkişi raporunda söz konusu sikkelerden 72 tanesinin 2863 sayılı Kanun kapsamında olduğunun belirlendiği, sanığın kollukta verdiği ifadesinde, ... isimli şahsa para borcunun olduğunu, olay günü İlyas'ın ısrarla sikkeleri Küre'ye getirmesini istediğini, kendisinin de sikkeleri vermek için Küre beldesine gittiğini beyan etmesi karşısında, sanığın eyleminin 2863 sayılı Kanunun 67/2 maddesine temas eden suçu oluşturduğu gözetilmeksizin, dosya kapsamına uymayan gerekçe ile anılan Kanunun 70. maddesi uyarınca hüküm verilmesi, temyiz edenin sıfatı nazara alınarak bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın savunma hakkının kısıtlandığına ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 19/04/2012 tarihinde oybirliğiyle karar verildi.
