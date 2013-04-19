@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/10808 E. , 2013/8496 K.
+
+"İçtihat Metni"... ... Kurumu Başkanlığı adına Av. ... ile 1-... San. ve Tic. Ltd. Şti. adına Av. ... 2-... adına Av. ... 3-... ve İhbar olunan; 1-... Mak. San. ve Tic. Ltd. Şti. 2-... arasındaki dava hakkında... 2. İş Mahkemesinden verilen 14.03.2012 günlü ve 2008/540-2012/210 sayılı hükmün, davacı ve davalılardan ... San. ve Tic. Ltd. Şti. ve ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Gıyabi hükmün, aleyhine hüküm kurulan davalılardan ...’a, aralarında menfaat çatışması bulunan diğer davalılardan ... San. Tic. Ltd. Şti. adresinde, şirket çalışanına tebliği usulsüz olup; gıyapta verilen kararın davalılardan ...’a yukarıda belirtilen husus gözetilerek usulünce tebliğ edilip, temyiz süresi geçtikten ve gerektiğinde Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki atıf gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 19.04.2013 gününde oybirliğiyle karar verildi.
