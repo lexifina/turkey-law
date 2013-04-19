@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/27768 E. , 2013/10565 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 65-d, TCK'nın 62, 50, 52 maddeleriuyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ... müşteki vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1) Müşteki ... vekilinin temyiz itirazlarının incelenmesinde:
+Mahkemece katılma talebi reddedilen ...'nın 2863 sayılı Kanuna aykırılıktan doğan davalara katılma ve tesis edilen hükmü temyiz etme hak ve yetkisi bulunmadığı anlaşılmakla, müşteki ... vekilinin temyiz isteminin 1412 sayılı CMUK'un 317. maddesi uyarınca isteme uygun olarak REDDİNE,
+2) Sanığın temyiz itirazlarının incelenmesine gelince:
+Konak belediyesi yapı kontrol şubesi tarafından düzenlenen 03/06/2008 tarihli yapı tatil zaptında, zemin kattan ibaret yığma binanın, duvarları kısmen korunarak 6 adet kolon ikmal edilerek güçlendirme yapıldığı, çatısının kaldırılarak tabliye kalıbı çakıldığı, demir donatıları döşendiği sırada tespit yapıldığının, dosya kapsamında mevcut bilirkişi kurulu tarafından düzenlenen 21/10/2009 tarihli bilirkişi raporunda, yapılan keşifte, yapı tatil zaptında tespit edilen inşai müdahalelerin tümüyle tamamlandığı ve zemin kat üzerine yeni kolonların da desteğiyle ikinci bir katın çıkıldığı ve kaba inşaat halinde tutulduğu, kentsel sit ve üçüncü derece arkeolojik sit alanında bulunan eski eser bitişiğinde yer alan binada yapılan inşai faaliyet için koruma bölge kurulunun ardından belediyeden inşaat ruhsat izni alınması gerekirken iznin alınmadığı, bilirkişi raporunda eski eser bitişiği denilmesine rağmen tapu kaydında böyle bir şerhin bulunmadığı gibi bu hususa ilişkin kayıtlarında koruma kurulundan getirtilmediği, bu nedenle inşai müdahalenin 2863 sayılı Kültür Varlıklarını Koruma Kanununa aykırı olduğunun belirlendiğinin anlaşılması karşısında, sanığın eyleminin 2863 sayılı Kanunun 65/b maddesine temas eden suçu oluşturduğunun gözetilmemesi, temyiz edenin sıfatı nazara alınarak bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 19/04/2013 tarihinde oybirliğiyle karar verildi.
