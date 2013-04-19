@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/15420 E. , 2013/8501 K.
+
+"İçtihat Metni"... Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... 2-... 3-... 4-... 5-... 6-... adlarına Av. ... aralarındaki dava hakkında ... İş Mahkemesinden verilen 06.06.2012 günlü ve 2010/333-2012/205 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Hükmün tefhiminin, Hukuk Muhakemeleri Kanununun 321/2. maddesi gereğince, aynı Kanunun 297. maddesinde belirtilen unsurları (HUMK 489. maddesinin yollamada bulunduğu, aynı Kanunun 388. maddesindeki unsurları) içerir biçimde yapılmadığı gibi, davalıların vekiline tebliğ de edilmediği anlaşıldığından; gerekçeli kararın davalıların vekiline tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki atıf gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu noksanlıklar giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 19.04.2013 gününde oybirliğiyle karar verildi.
