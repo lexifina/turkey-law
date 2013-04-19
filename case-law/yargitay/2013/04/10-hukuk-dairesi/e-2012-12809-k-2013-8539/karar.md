@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/12809 E. , 2013/8539 K.
+
+"İçtihat Metni" ... adına Av. ... ile 1-... Sigorta A.Ş. adına Av. ... 2-... arasındaki dava hakkında ... 1. İş Mahkemesinden verilen 14.02.2012 günlü ve 2010/232 Esas 2012/67 Karar sayılı hükmün, davalılardan ...avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davalı ...'ın yargılama sırasında, askerde olduğunu belirtir dilekçe sunduğu halde, gıyabi hükmün davalının köy adresinde, birlikte çalıştığı denerek...'e teslim edildiği anlaşılmakla; gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, davalının askerliğinin bitip bitmediği belirlenerek, adresine usulüne uygun tebliğinin sağlanmasını takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 19.04.2013 gününde oybirliğiyle karar verildi.
