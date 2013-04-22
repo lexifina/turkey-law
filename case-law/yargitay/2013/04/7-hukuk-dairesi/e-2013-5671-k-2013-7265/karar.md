@@ -1,0 +1,16 @@
+7. Hukuk Dairesi 2013/5671 E. , 2013/7265 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı taşeron işçisi olarak davalı işyerinde 25.06.2007-07.04.2009 tarihleri arasında çalıştığını, sözleşmenin işveren tarafından haksız feshedildiğini, Adana 4 İş Mahkemesinin 2009/251 E. sayılı işe iade kararına rağmen işe başlatılmadığını belirterek kıdem tazminatı, ihbar tazminatı, yıllık izin, ilave tediye, fazla çalışma, ulusal bayram genel tatil, ücret farkı, döner sermaye alacağı, eşit işlem tazminatı alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı vekili, davacının müvekkili kurum çalışanı olmayıp temizlik işlerini ihale ile alan şirket çalışanı olduğunu ileri sürerek bu nedenle davanın reddini istemiştir.
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+Davacı dava dilekçesinde aldığı ücreti belirtmediği gibi ücretinin bilirkişi raporunda kabul edildiği üzere 1593,00 TL olduğu iddiasında da bulunmamıştır. Bilirkişi dosyada bu yönde herhangi bir ispat bulunmadığı halde, bu dosya dışında başka bir davada edindiği bulgular doğrultusunda o dosyadaki tanık beyanlarına ve teknik şartnameye göre ücretin 1593,00 TL olabileceği kanaatiyle alternatif hesaplama yapmış ve mahkemece bu hesap doğrultusunda karar verilmiştir.
+6100 sayılı HMK 25.maddesine göre “Kanunda öngörülen istisnalar dışında, hâkim, iki taraftan birinin söylemediği şeyi veya vakıaları kendiliğinden dikkate alamaz ve onları hatırlatabilecek davranışlarda dahi bulunamaz.
+(2) Kanunla belirtilen durumlar dışında, hâkim, kendiliğinden delil toplayamaz.”
+Bilirkişinin yetkisinin sınırları dışına çıkarak bir dosyada savunulmayan ve o dosyada yer almayan delilleri gerekçe göstererek hesaplama yapması son derece hatalıdır. Kaldı ki duruşma tutanağında mevcut olmayan bir sebebe dayanılarak hüküm verilmiş olması 6100 sayılı HMK 46/ç maddesi gereği hâkimin hukuki sorumluluğunu da gerektirebilir.
+Mahkemece dosyada bulunan deliller çerçevesinde bordrolarda geçen ücret üzerinden hüküm kurulması gerekirken delil olarak dayanılmayan bir dosyadaki veriler üzerinden gidilerek iddia edilmeyen ve ispatlanamayan ücrete itibar edilmesi isabetsiz olmuştur.
+3-Davacı tarafından savunulmayan ancak başka dosyalarda edindiği veriler doğrultusunda nöbet teslimlerinde 1,5 saatlik sarkma bulunduğunu kabul ederek bu çalışma sürelerini de haftalık fazla çalışmaya dahil etmiştir. Dosyaya delil olarak yansımayan ve iddia dahi edilmeyen bir husus vaki kabul edilerek hesaplama yapılması ve bu hatalı hesaba itibarla hüküm kurulması hatalı olmuştur.
+Mahkemece bu maddi ve hukuki olgular gözetilmeksizin yazılı şekilde karar verilmiş olması bozma nedenidir.
+SONUÇ; Temyiz olunan kararın, yukarıda yazılı nedenlerle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalıya iadesine 22.04.2013 tarihinde oybirliğiyle karar verildi.
