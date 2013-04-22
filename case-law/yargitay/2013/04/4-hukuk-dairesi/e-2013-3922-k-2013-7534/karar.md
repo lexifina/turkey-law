@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2013/3922 E. , 2013/7534 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye...Hukuk...Mahkemesi
+
+Taraflar...arasındaki...manevi...tazminat...davasından...dolayı...yerel...mahkemece...verilen...gün...ve...sayısı...yukarıda...yazılı...kararın; Dairemizin...29/11/2012...gün...ve...2012/14880-2012/18178...sayılı...ilamıyla...onanmasına...karar...verilmiştir. Süresi...içinde...davalı ... vekili...ve...davacılar...vekili...tarafından...kararın...düzeltilmesi...istenilmiş...olmakla...HUMK’nun...440-442. maddeleri...uyarınca...tetkik...hakimi...tarafından...hazırlanan...rapor...ile...dosya...içerisindeki...kağıtlar...incelenerek...gereği...görüşüldü.
+1-Temyiz...ilamında...bildirilen...gerektirici...nedenler...karşısında...Hukuk...Usulü...Muhakemeleri...Kanununun...değişik...440. maddesinde...sayılan...nedenlerden...hiç...birine...uygun...olmayan...davalı ...'nün...karar...düzeltme...talebi...reddedilmelidir.
+2-Davacıların...maddi...hatanın...düzeltilmesi...talebine...gelince:
+Dava, manevi...tazminat...istemine...ilişkindir. Mahkemece, davanın...kısmen...kabulüne...karar...verilmiş; tarafların...temyizi...üzerine...mahkeme...ilamı...onanmıştır. Dairemizin...onama...ilamında...onama...harcının...1.021,15...TL...olarak...hesaplanmasına...rağmen...sehven...121,15...TL...olacak...şekilde...taraflara...yükletilmesine...karar...verildiği...anlaşılmış...ve...bu...nedenle...maddi...hatanın...düzeltilmesi...gerekmiştir.
+SONUÇ: Yukarıda (2) numaralı...bentte...açıklanan...nedenlerle...davacıların...maddi...hatanın...düzeltilmesi...isteminin...kabulü...ile...Dairemizin...29/11/2012...gün...ve...2012/14880...E-2012/18178...K...sayılı...ilamının...2. paragrafında "100,00...TL" ibaresinin...çıkarılarak...yerine "1.000,00...TL" ibaresinin...yazılmasına...ve...maddi...hatanın...bu...şekilde...düzeltilmesine; davalı..Genel...Müdürlüğünün...karar...düzeltme...isteminin...ilk...bentte...açıklanan...nedenlerle...reddine...ve...aşağıda...yazılı...ret...karar...harcının...davalı........Genel...Müdürlüğüne...yükletilmesine, peşin...alınan...harcın...bundan...mahsubuna...22/04/2013...gününde...oybirliğiyle...karar...verildi.
