@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2013/5190 E. , 2013/15232 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kayseri 2. İcra Hukuk Mahkemesi
+TARİHİ : 19/12/2012
+NUMARASI : 2010/831-2012/954
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+TTK'nun 542.maddesi göndermesi ile uygulanması gereken aynı Kanunun 321.maddesine göre geçerli bir yönetim kurulu kararına dayanmaksızın temsilci tayin edilen kişilerin şirket adına yapacağı işlemler geçersiz olur. Zira, TTK'nun 539.maddesine göre atanan müdürler, esas itibariyle ticari mümessil niteliğinde olduklarından bir başka kişiyi ticari mümessil tayin etme yetkisine haiz değillerdir. Ayrıca TTK'nun 545.maddesine göre de, sözleşmede aksine hüküm olmadıkça ticari mümessiller ile bütün işletmeyi idare selahiyetine haiz olan ticari vekiller, şirketi oluşturan ortaklar kurulu kararı ile tayin olunabilirler.
+Somut olayda şirket ortaklar kurulu kararı ile Şebnem Vurar'ın müdür olarak atandığı, senedi imzaladığı iddia olunan ve bu müdür tarafından vekaletname ile yetki verilen Şenol Duru'nun şirket ortaklar kurulu kararı ile verilmiş şirketi borçlandırma yetkisi bulunmadığı anlaşılmaktadır. Bu sebeple tarafından borçlu şirketi bağlayıcı bono düzenlenemez.
+Takibin durdurulmasına dair Mahkeme kararının itiraz eden borçlu ......................... Tic Ltd Şti yönünden hüküm ifade edeceğinin tabii bulunmasına, takip dayanağı bonodaki imzanın borçlu şirket yetkilisi .......ait olmadığı yöntemince yapılan bilirkişi incelemesi ile tespit edildiğinden vekil .......n imzaladığı bonodan dolayı şirket sorumlu tutulamayacağına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), 21,15 TL onama harcı alındığından mahsubuna bakiye, 3,15 TL harcın temyiz edenden alınmasına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22.04.2013 gününde oybirliğiyle karar verildi.
