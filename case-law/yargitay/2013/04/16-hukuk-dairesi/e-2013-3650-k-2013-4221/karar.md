@@ -1,0 +1,12 @@
+(Kapatılan)16. Hukuk Dairesi 2013/3650 E. , 2013/4221 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sonucunda ...,... ada 1 parsel sayılı 17967.94 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit ve tescil edilmiştir. Davacı Hazine, tapu kaydına dayanarak oluşan tapu kaydının iptali ve taşınmazın adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Mahkemece, davacı Hazinenin dayanağı tapu kaydının çekişmeli taşınmazı kapsamadığı kabul edilmek suretiyle hüküm kurulmuş ise de; yapılan araştırma ve inceleme dosya kapsamına uygun düşmemektedir. Davacı Hazine, 10800 metrekare yüzölçümündeki Nisan 1951 Tarih ve 77 sıra sayılı tapu kaydına dayanmıştır. Davacı Hazinenin dayanağı kayıt, Toprak Tevzi Komisyonunca oluşturulup, dağıtım suretiyle kişilere verilen tapu kaydının Sulh Hukuk Mahkemesinin 16.2.1949 tarih 276/224 sayılı kararı ile iptali suretiyle Hazine adına hükmen oluşmuştur. Bu nedenle dayanağı haritası bulunmaktadır. Böyle olduğu halde davacı Hazinenin dayanağı tapu kaydının haritası getirtilip yöntemince kapsamı belirlenmemiştir. Bu tür eksik ve yetersiz soruşturmaya dayanılarak karar verilemez. Doğru sonuca varılabilmesi için; mahallinde yaşlı, tarafsız, yöreyi iyi bilen yerel bilirkişi ve teknik bilirkişi huzuru ile yapılacak keşif sırasında davacı tarafın dayandığı tapu kaydı ve haritası uygulanıp, kapsamı 3402 sayılı Kadastro Yasası'nın 20/A maddesi gereğince haritasına göre belirlenmelidir. Davacı dayanağı tapu kaydının haritasının uygulama kabiliyetinin bulunmaması durumunda ise, tapu kaydının hudutlarının mahalli bilirkişilerce zeminde tek tek gösterilmesi istenilmeli, bilirkişilerin gösteremediği hudutların tespiti için tanık dinletme imkanı sağlanmalı, teknik bilirkişiye uygulanan tapu kaydının kapsadığı alanı gösterir ve keşfi takibe imkan verir kroki düzenlettirildikten sonra sonucuna göre bir karar verilmelidir. Eksik inceleme ile yazılı olduğu şekilde hüküm kurulması isabetsiz olup, temyiz itirazları açıklanan nedenle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, 22.04.2013 gününde oybirliği ile karar verildi.
+
+...
