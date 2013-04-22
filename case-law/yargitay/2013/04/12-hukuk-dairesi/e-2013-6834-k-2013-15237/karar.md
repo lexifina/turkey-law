@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2013/6834 E. , 2013/15237 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Dalaman(Kapatılan) İcra Hukuk Mahkemesi
+TARİHİ : 11/10/2011
+NUMARASI : 2011/44-2011/46
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 13.09.2012 tarih, 17461/26239 sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Borçlu vekili 15.07.2011 tarihinde icra mahkemesine başvurusunda, icra dosyasında vekil olarak bulunmalarına rağmen taraflarına satış ilanı tebliğ edilmediğini ileri sürerek 04.07.2011 tarihinde yapılan ihalenin feshini talep etmiş, mahkemece; satış ilanının davacı ......'a ve vekiline ayrı ayrı tebliğ edildiği gerekçeleri ile ihalenin feshi isteminin reddine ve davacının ihale bedelinin % 10' u oranın da para cezası ile cezalandırılmasına karar verilmiştir.
+İİK’nun 134.maddesinin 2.fıkrası uyarınca “…Talebin reddine karar verilmesi halinde icra mahkemesi davacıyı feshi istenilen ihale bedelinin yüzde onu oranında para cezasına mahkum eder. Ancak işin esasına girilmemesi nedeniyle talebin reddi halinde para cezasına hükmolunamaz.”
+Somut olayda, şikayetçi borçlu vekiline yapılan satış ilanı tebliğ işlemi usulüne uygun olduğuna göre, istemin süre aşımı nedeniyle reddi ile bu durumda işin esasına girilmediğinden para cezasına hükmedilmemesi gerekirken, borçlunun ihale bedelinin %10'u oranında para cezasına mahkum edilmesi isabetsizdir. Mahkeme kararının bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması gerekirken onandığı anlaşıldığından, borçlunun karar düzeltme isteminin kısmen kabulü gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kısmen kabulü ile, Dairemizin 13.09.2012 tarih ve 2012/17461 E., 2012/26239 K. sayılı onama ilamının kaldırılarak; Dalaman İcra Hukuk Mahkemesi'nin 11.10.2011 tarih ve 2011/44 E.-2011/46 K. sayılı kararının hüküm bölümünde yer alan “davacının İİK' nun 134/2 maddesi gereği esasa girildiğinden davanın ihale bedeli olan 26.500,00 TL nin % 10' u olan 2.650,00 TL para cezası ile cezalandırılmasına” cümlesinin karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, 22.04.2013 gününde oybirliğiyle karar verildi.
