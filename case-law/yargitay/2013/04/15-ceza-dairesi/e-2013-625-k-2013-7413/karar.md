@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/625 E. , 2013/7413 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu, başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç,seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanılış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder.Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır.Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Şikayetçinin yöneticiliğini yaptığı sitede evi bulunan sanığın, site yönetimi tarafından dikilmiş olan ayva ve armut ağaçlarını manzarasını kapattığı gerekçesiyle kestiği iddia olunan somut olayda ; sanığın ek temyiz dilekçesine eklediği belgelere göre, suça konu yerin Pelitköy Belediyesine ait yol olduğu ve Belediye Başkanlığı tarafından site yönetimine söz konusu yola yapılan tecavüzün kaldırılması için yazı yazıldığı ve tecavüzün kaldırıldığının belirtilmesi karşısında; mahallinde fenmemuru da hazır edilerek yeniden keşif yapılarak suça konu armut ve ayva ağaçlarının bulunduğu yerin mülkiyetinin kime ait olduğu tespit edildikten sonra, suça konu yerin Belediye'ye ait olması halinde Belediye yetkilileri de dinlenerek bu ağaçların kaldırılması için karar alınıp alınmadığı belirlenerek sonucuna göre bir karar verilmesi gerektiği gözetilmeksizin eksik incelemeyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, 5320 sayılı yasanın 8/1.maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321.maddesi gereğince hükmün BOZULMASINA, 22/04/2013 gününde oybirliğiyle karar verildi.
