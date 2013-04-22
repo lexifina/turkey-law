@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/11410 E. , 2013/4772 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve tehdit suçlarından sanık ...'un yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair İkizce Asliye Ceza Mahkemesinden verilen 10.06.2009 gün ve 2008/7 Esas, 2009/18 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, Hakimler ve Savcılar Yüksek Kurulu Genel Kurulunun 26.06.2012 gün ve 1706 sayılı Kararı uyarınca İkizce Adliyesi kapatıldığından dosyanın yargı çevresinin bağlandığı Ünye Asliye Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.04.2013 tarihinde oybirliğiyle karar verildi.
