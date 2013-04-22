@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/4058 E. , 2013/4225 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Yigitali Köyü çalışma alanında bulunan 113 ada 81 parsel sayılı 5509.50 metrekare yüzölçümündeki taşınmaz, tapu kaydı nedeniyle davalı ... adına tespit edilmiştir. Davacı El-Yasin İnşaat ve Ticaret Ltd. Şti, tapu kaydına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli 113 ada 81 parsel sayılı taşınmazın fen bilirkişisi rapor ve krokisinde gösterilen 113 ada 81 parsel sayılı taşınmazın yüzölçümünün 4602,30 metrekare olarak davalı ... adına tesciline, aynı rapor ve krokide (B) harfi ile gösterilen 907,20 metrekarelik bölümün en son parsel numarası verilmek suretiyle davacı... İnşaat ve Ticaret Ltd.Şti adına tesciline karar verilmiş; hüküm, davalı vekili ile davacı vekili tarafından vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden ayrı ayrı alınmasına, 22.04.2013 gününde oybirliği ile karar verildi.
