@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/6521 E. , 2013/7346 K.
+
+"İçtihat Metni"KARAR
+
+Nitelikli dolandırıcılık suçundan sanık ...’ün, 5237 sayılı Türk Ceza Kanunu’nun 158/1-h ve 62/1. maddeleri gereğince iki kez 1 yıl 8 ay hapis ve 4.000,00 Türk lirası adlî para cezası ile cezalandırılmasına dair Kavak Asliye Ceza Mahkemesinin 11/07/2007 tarihli ve 2007/14 esas, 2007/181 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 11/02/2013 gün ve 2010/2416/9959 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 05/03/2013 gün ve 2013/49533 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+1-Sanığın nitelikli dolandırıcılık şeklindeki eylemi ile ilgili davaya bakma 5235 sayılı Adli Yargı ilk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 12.maddesi gereğince Ağır Ceza Mahkemesinin görevi kapsamında kaldığı halde, görevsizlik kararı verilmesi yerine yargılamaya devam olunarak karar verilmesinde;
+2-Katılan mağdur ... ’ın 08/03/2007 tarihli dilekçesinde, sanığın babasının zararını giderdiğini ve diğer katılan mağdur ...’ın 07/03/2007 tarihli dilekçesinde, dava konusu alacağını aldığını belirtmeleri karşısında, sanık hakkında tayin olunan cezalarından, 5237 sayılı Türk Ceza Kanunu’nun 168/2. maddesi gereğince indirim yapılmamak suretiyle fazla ceza tayininde, isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Kavak Asliye Ceza Mahkemesinden verilen 11/07/2007 gün ve 2007/14 esas, 2007/181 sayılı kararın 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, bozma sonucuna göre de (2) no” lu bozma talebi hakkında karar verilmesine yer olmadığına, 22/04/2013 gününde oy birliğiyle karar verildi.
