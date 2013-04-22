@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/15193 E. , 2013/4847 K.
+
+"İçtihat Metni"
+
+Hürriyeti tahdit suçundan sanık...in yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine dair Aydın 1. Ağır Ceza Mahkemesinden verilen 10.04.2008 gün ve 2004/138 Esas, 2008/96 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii ve katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanıkla ilgili olarak TCK.nın 53/1. maddesi gereğince uygulama yapılırken aynı maddenin 3. fıkrası gözetilmeksizin 53/1-c madde ve bendinde sayılan velâyet ..., vesayet veya kayyımlığa ait bir hizmetten bulunmaktan yoksunluğun sadece kendi alt soyu yönünden koşullu salıverilme tarihine kadar süreceği, alt soyu haricindekiler yönünden ise yoksunluğun hapis cezasının infazı tamamlanıncaya kadar devam edeceği gözetilmeden yazılı şekilde karar verilmesi, kanuna aykırı olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Kanunun 322. maddesi uyarınca TCK.nın 53. maddesinin uygulanması ile ilgili bölümün hükümden çıkartılarak, yerine "sanık hakkında TCK.nın 53. maddesinin 1 ve 2. fıkrası ile 3. fıkrasının 1. cümlesinin uygulanmasına" ibaresinin yazılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 22.04.2013 tarihinde oybirliğiyle karar verildi.
