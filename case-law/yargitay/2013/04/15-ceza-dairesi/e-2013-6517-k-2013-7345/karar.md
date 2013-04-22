@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2013/6517 E. , 2013/7345 K.
+
+"İçtihat Metni"KARAR
+
+Dolandırıcılık ve tehdit suçlarından şüpheliler ... ve ... haklarında yapılan soruşturma evresi sonucunda, Ankara Cumhuriyet Başsavcılığınca verilen 05/11/2010 tarihli ve 2010/76791 soruşturma, 2010/63351 sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın reddine dair mercii Sincan 1. Ağır Ceza Mahkemesinin 27/09/2011 tarihli ve 2011/1842 değişik ... sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 01.02.2013 gün ve 2012/2103/8507 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 05.03.2013 gün ve 2013/49516 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre; müştekinin şikâyet dilekçesinde ve 01/06/2010 tarihli savcılık ifadesinde bahsi geçen ...,... ve ... isimli şahıslar ile sanık ...'un kimlik bilgilerinin tespitiyle beyanlarının alınması ve sanıklara isnat edilen suça ilişkin maddi gerçeğin ortaya çıkarılmasına yarar her türlü delilin etraflıca araştırılıp ortaya çıkacak uygun sonuç çerçevesinde bir karar verilmesi gerekirken, eksik soruşturmaya dayalı verilen kovuşturmaya yer olmadığına dair karara yapılan itirazın kabulü yerine reddine karar verilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309.maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Sincan 1. Ağır Ceza Mahkemesinden verilen 27.09.2011 gün ve 2011/1842 D. ... sayılı kararın 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmek üzere dosyanın Yargıtay C. Başsavcılığına TEVDİİNE, 22.04.2013 gününde oybirliğiyle karar verildi.
