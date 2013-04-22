@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2013/6550 E. , 2013/15299 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından, ... 4. Asliye Ticaret Mahkemesi'nin 26.07.2012 tarihli 2012/50 D. İş esas, 2012/50 karar sayılı ihtiyati haciz kararı alınarak, borçlu aleyhine kambiyo senetlerine mahsus haciz yolu ile icra takibine başlanmıştır. Borçluya örnek 10 numaralı ödeme emri tebliğ edildiği ve borçlunun yasal sürede icra mahkemesine başvurarak icra dairesinin yetkisine itiraz ettiği anlaşılmıştır.
+İİK.nun 261. maddesi uyarınca alacaklı, mahkemeden aldığı ihtiyati haciz kararının infazını on gün içinde kararı veren mahkemenin yargı çevresindeki icra dairesinde istemek zorundadır. Aksi halde ihtiyati haciz kararı kendiliğinden kalkar.
+Buna göre İİK.nun 261. maddesi hükmü doğrultusunda alacaklının ihtiyati haciz kararını veren ... Asliye Ticaret Mahkemesinin bulunduğu Bursa İcra Dairesinde icra takibi başlatmasında yasaya aykırılık bulunmadığından, mahkemece borçlunun diğer itirazları incelendikten sonra oluşacak sonuca göre bir karar verilmesi gerekirken, anılan yasal düzenleme gözardı edilmek suretiyle yetki itirazının kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22.04.2013 gününde oybirliğiyle karar verildi.
