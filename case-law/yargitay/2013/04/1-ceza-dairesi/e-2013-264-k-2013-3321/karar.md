@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2013/264 E. , 2013/3321 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'in maktuller ... ve ...i kasten öldürme, mağdurlar ... ve Bozan'ı olası kasıtla yaralama ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin
+nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan sanık ..müdafiilerinin temyiz dilekçesinde ve duruşmalı incelemede usule, eksik incelemeye, delillerin takdirinde hata yapıldığına, sübuta, beraat kararı verilmesi gerektiğine vesaireye, sanık ... müdafiilerinin temyiz dilekçesinde ve duruşmalı incelemede usule, eksik incelemeye, delillerin takdirinde hata yapıldığına, sübuta, beraat karan verilmesi gerektiğine vesaireye ilişen, Cumhuriyet Savcısının sanıkların öldürme suçlarında vasfa yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle kısmen re'sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarı ve tutuklulukta kalınan süre nazara alınarak sanı....müdafiilerinin ve sanık ... müdafiilerinin tahliye taleplerinin REDDİNE, 24/04/2013 gününde oybirliği ile karar verildi.24/04/2013 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'un huzurunda ve duruşmada savunmasını yapmış bulunan sanıklar ... ve Nadir Kaplan müdafii Avukatlar ...’un yokluğunda, ...'in yüzüne karşı 02/05/2013 gününde usulen ve açık olarak anlatıldı.
