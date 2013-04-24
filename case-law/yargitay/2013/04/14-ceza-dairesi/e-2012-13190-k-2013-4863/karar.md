@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2012/13190 E. , 2013/4863 K.
+
+"İçtihat Metni"
+Kumar oynanması için yer ve imkan sağlama suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Aksaray 2. Sulh Ceza Mahkemesinden verilen 20.01.2011 gün ve 2010/374 Esas, 2011/50 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+TCK.nın 58. maddesinde öngörülen mükerrirlere özgü infaz rejiminin sonuç cezanın hapis olması halinde uygulanabileceği gözetilmeden, 5237 sayılı TCK.nın 58. maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasındaki mükerrirlere özgü infaz rejiminin uygulanması ile ilgili bölümün hüküm fıkrasından çıkartılmak suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 24.04.2013 tarihinde oybirliğiyle karar verildi.
