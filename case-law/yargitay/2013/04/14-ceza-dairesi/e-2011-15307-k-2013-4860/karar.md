@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/15307 E. , 2013/4860 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Bartın Asliye Ceza Mahkemesinden verilen 11.10.2007 gün ve 2007/6 Esas, 2007/572 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın kişiyi hürriyetinden yoksun kılma eylemini cinsel amaçla gerçekleştirdiği sabit olduğu halde TCK.nın 109/5. maddesinin uygulanmaması suretiyle eksik ceza tayini karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Mahkemece tekerrüre esas alınan Bartın Sulh Ceza Mahkemesinin 02.03.2006 gün ve 2004/679 Esas, 2006/71 Karar sayılı ilamı ile sanık hakkında hükmolunan cezanın doğrudan adli para cezası olması ve hükmolunduğu tarih itibarıyla da kesin olan bu cezanın temyiz kabiliyetinin bulunmaması nedeniyle CMUK.nın 305. maddesi uyarınca tekerrüre esas olmayacağı gözetilmeden 5237 sayılı TCK.nın 58. maddesinin sanık hakkında uygulanmasına karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihetin yeniden duruşma yapılmaksızın CMUK.nın 322. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, hükümdeki tekerrür uygulamasına ilişkin bölümün hükümden çıkarılması suretiyle eleştiri dışında sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 24.04.2013 tarihinde oybirliğiyle karar verildi.
