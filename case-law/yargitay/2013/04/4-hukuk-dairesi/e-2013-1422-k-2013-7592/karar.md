@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/1422 E. , 2013/7592 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... ve diğerleri aleyhine 18/09/2008 gününde verilen dilekçe ile kişilik haklarının ihlaline dayalı manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; feragat nedeniyle davanın reddine dair verilen 13/09/2012 günlü kararın Yargıtay’ca incelenmesi davacı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kişilik haklarının ihlaline dayalı manevi tazminat istemine ilişkindir. Mahkemece, davanın feragat nedeniyle reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Mahkemece, davacının 07.06.2012 dilekçesi ile isteminden vazgeçtiği, ancak son celsede vazgeçme dilekçesinden de vazgeçerek taleplerinin devam ettiği şeklinde beyanda bulunduğu, feragat ve kabulün kesin hüküm gibi hukuki sonuç doğurduğu, yalnızca irade bozukluğu hallerinde feragat ve kabulün iptalinin istenebileceği, davacının feragatinden vazgeçmesi talebinin HMK'nun 311 maddesine göre, feragatin iptali olduğu, ancak karar oturumunda davacının feragatı irade bozukluğu içinde yaptığına ilişkin bir beyanı olmadığı, şeklindeki gerekçe ile davanın feragat nedeniyle reddine karar verilmiştir.
+Dosya kapsamından, davacının karar oturumundan önce 07.06.2012 tarihinde açmış olduğu manevi tazminat davasından hukuki hakları saklı kalmak kaydı ile vazgeçtiğine yönelik dilekçe sunduğu, karar oturumunda ise, ceza davasının Yargıtay aşamasının çok uzun sürmesi ve ameliyat olması nedeni ile vazgeçtiğini, bu dilekçenin işleme konulmamasını talep ettiği anlaşılmaktadır.
+Davacının 07.06.2012 tarihli dilekçesindeki hukuki haklarını saklı tuttuğuna yönelik ifade ve karar oturumundaki beyanı dikkate alındığında, dilekçesinin feragat beyanı olarak değerlendirilemeyeceği, davanın takipsiz bırakılmasına yönelik bir irade beyanı olduğu görülmektedir. Şu durumda, işin esasının incelenerek karar verilmesi gerekirken feragat nedeniyle davanın reddine karar verilmesi doğru görülmemiş ve kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA 24/04/2013 gününde oybirliğiyle karar verildi.
