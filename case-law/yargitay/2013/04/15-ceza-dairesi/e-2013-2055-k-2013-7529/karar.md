@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/2055 E. , 2013/7529 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala Zarar Verme, Kasten Yaralama
+...
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Aralarında önceye dayalı husumet nedeniyle aracı ile seyir halinde bulunan katılanı gören sanığın, ele geçirilemeyen tabancayla araç içerisinde bulunan katılana doğru ateş ettiği, katılanın aracını durdurarak aşağıya indiği sırada da ateş etmeye devam ettiği, son merminin katılanın ceketinin sol cebini delip geçtiği, katılanın aracıyla olay yerinden kaçması nedeniyle eylemin tamamlanamamış olduğunun iddia edilmesi karşısında, sanığın eyleminin TCK'nun 81/1, 35.maddelerinde öngörülen adam öldürmeye teşebbüs suçunu oluşturup oluşturmadığına ilişkin delilleri takdir ve değerlendirmenin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek, görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, aynı yasanın 326/son maddesi uyarınca ceza miktarı yönünden sanığın kazanılmış haklarının saklı tutulmasına 24.04.2013 gününde oybirliğiyle karar verildi.
