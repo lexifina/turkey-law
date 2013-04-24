@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2013/1784 E. , 2013/7470 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu Malına Zarar Verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma suça konu şeyin amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanığın, GBT sorgulamasında arandığının tespit edilmesi üzerine Karşıyaka Emniyet Müdürlüğü'ne getirildiği, alkollü olmasının etkisiyle, asayiş bürosundaki idari evrak odasını ayıran ve suntadan yapılmış bölme duvarı kafası ile vurmak suretiyle kırdığı şeklindeki eyleminin, kamu malına zarar verme suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine göre yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+Adli sicil kaydında tekerrüre esas alınabilecek nitelikte birden fazla ilam bulunan sanık hakkında, 5275 sayılı Yasanın 108/2. maddesi gözetilerek hangi hükümlülüğün tekerrüre esas alındığının gösterilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı yasanın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümde “ÇEKTİRİLMESİNE” ibaresinden sonra gelmek üzere “infazda Karşıyaka 6. Asliye Ceza Mahkemesinin 28.07.2008 tarih ve 2008/77 E, 2008/558 K sayılı ilamının dikkate alınmasına” ibaresinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 24.04.2013 tarihinde oybirliğiyle karar verildi.
