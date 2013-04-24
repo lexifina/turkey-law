@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/19965 E. , 2013/11116 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/2-b, 22/3, 62/1, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+24/08/2009 günü gündüz saat 19:40 sularında, sanığın yönetimindeki kamyonet ile, refüjle bölünmüş tek yönlü, 7 m genişliğindeki, meskun mahal içi yolda, seyir halinde iken, olay mahalli olan refüj boşluğu şeklindeki ışık kontrollü üç yönlü T kavşağa geldiğinde kendisine kırmızı ışık yanmasına rağmen mevcut hızıyla yoluna devam ederek, kavşağı geçtikten hemen sonra, sağdaki kaldırımdan kavşak yakınında motorsikletle ters yönden yola girerek çapraz şekilde kestirmeden yolu geçip kavşağa giriş yapmak isteyen katılanın yönetimindeki motosiklete 20 m fren yapmasına rağmen duramayarak çarpması sonucu, katılanın vücudunda (5.) ağır derecede kemik kırıkları oluşacak şekilde yaralanmasına neden olması şeklinde gerçekleşen olayda, dosya arasındaki mahkemece hükme esas alınan ve oluşa uygun bilirkişi raporuna göre katılan gibi asli kusurlu olan sanık hakkında temel cezanın tayininde alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sanık hakkında bilinçli taksir attırımı yapılmasının ve hükmün açıklanmasının geri bırakılmamasının hukuka aykırı olduğuna ve taksit sayısının az olduğuna ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 24/04/2013 tarihinde oy birliğiyle karar verildi.
