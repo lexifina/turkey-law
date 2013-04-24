@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2013/5341 E. , 2013/7649 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı .... tarafından, davalı ... aleyhine 05/02/2013 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın görevsizlik nedeniyle reddine dair verilen 07/02/2013 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, tacirler arası tazminat istemine ilişkindir. Yerel mahkemece, görevli mahkemenin ... Asliye Ticaret Mahkemesi olduğundan bahisle görevsizlik kararı verilerek dosyanın talep halinde adı geçen mahkemeye gönderilmesine dair karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dava, Asliye Hukuk Mahkemesinde açılmış, mahkemece, 6272 sayılı TTK'nın 4. maddesi gereği davaya bakma görevinin Ticaret Mahkemesinde olduğu gerekçesiyle görevsizlik kararı verilmiş ve dosyanın karar kesinleştiğinde talep halinde görevli Asliye Ticaret Mahkemesine gönderilmesine dair hüküm kurulmuştur. Ayrı ticaret mahkemesi bulunan yerlerdeki ticaret mahkemesi ve asliye hukuk mahkemesi arasındaki görev yönünden ilişki işbölümü ilişkisidir. 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen "Geçici madde 3" atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu 427. maddesi ve 11/10/1976 gün ve 515 sayılı Yargıtay İçtihadı Birleştirme Kararı gereğince yerel mahkemece verilen işbölümüne dair karar tek başına temyizi kabil karar niteliğinde olmayıp ancak esas kararla birlikte temyiz edilebilecektir. Bu nedenle temyiz dilekçesinin reddine ve peşin alınan harcın istek halinde geri verilmesine 24/04/2013 gününde oybirliğiyle karar verildi.
