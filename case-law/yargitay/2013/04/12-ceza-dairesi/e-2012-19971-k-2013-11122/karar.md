@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/19971 E. , 2013/11122 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü :
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 20.10.2009 gün ve 89/243 sayılı kararında belirtildiği üzere; davaların gereksiz yere uzamasını engellemek amacıyla ihdas edilen ve toplanan delillere göre mahkumiyet dışında bir karar verilmesi gereken hallerde, sorgu yapılmadan davanın bitirilmesine imkân sağlayan, 5271 sayılı CMK’nın 193/2 maddesinin “Sanık hakkında, toplanan delillere göre mahkûmiyet dışında bir karar verilmesi gerektiği kanısına varılırsa, sorgusu yapılmamış olsa da dava yokluğunda bitirilebilir” hükmünün aynı Kanunun 223. maddesinin 9. fıkrasındaki, “derhal beraat kararı verilebilecek hallerde, durma, düşme veya ceza verilmesine yer olmadığı kararı verilemez” hükmü ile bir bağlantısı bulunmadığı anlaşılmakla, tebliğnamedeki bozma isteyen görüşe iştirak edilmemiştir.
+Sanığın müştekinin aniden yola girdiği şeklindeki savunmasıyla çarpma noktası arasındaki çelişkinin giderilmesi ve olayın oluş şekli ve tarafların kusur durumunun net şekilde tayin ve tesbiti için, olay yerinde soruşturma aşamasında dinlenilen tanıkların ve tarafların da bulundurulması suretiyle mahkemece keşif yapılarak, dosyada toplanması mümkün tüm deliller birlikte değerlendirilmek suretiyle Adli Tıp Kurumu, Karayolları Trafik Fen Heyeti veya üniversitelerin konuyla ilgili bölümlerinde uzman öğretim görevlilerinden oluşturulacak bilirkişi kurulu aracılığıyla yeniden kusur incelemesi yaptırılmak suretiyle sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik soruşturma ile yazılı şekilde hüküm tesisi,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmekle, hükmün bu nedenle, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 24/04/2013 tarihinde oybirliğiyle karar verildi.
