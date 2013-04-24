@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/18116 E. , 2013/10891 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 89/2, 62, 50/1, 52/4. maddeleri gereğince mahkumiyet.
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 89/1. maddesinde hapis ve adli para cezasının seçenek olarak düzenlendiği aynı Kanunun 50/2. maddesinde hapis cezası ile adli para cezasının seçenek olarak öngörüldüğü hallerde, hapis cezasına hükmedilmişse, bu cezanın artık adli para cezasına çevrilmeyeceği belirtilmiş olması rağmen, sanık hakkında tayin edilen hapis cezasının paraya çevrilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamış; TCK’nın 89/1, 89/2-b maddelerinde düzenlenen taksirle yaralama suçuna bakmakla görevli mahkemenin 5235 sayılı Kanunun 10. maddesi gereğince Sulh Ceza Mahkemesi olduğu gözetilmeyerek, görevsizlik kararı verilmeyip yargılamaya devamla karar verilmiş ise de, yargılamanın sanık açısından daha güvenceli Asliye Ceza Mahkemesi tarafından yapılması nedeniyle tebliğnamede bu konuda bozma öneren düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin, eksik inceleme ile karar verildiğine ve olayda sanığın kusurunun bulunmadığına ilişkin, yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanık hakkında tayin edilen adli para cezasının bir gün karşılığının belirlenmesi sırasında CMK'nın 232/6. maddesine aykırı olarak, uygulanan kanun maddesinin gösterilmemesi;
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden sanık hakkındaki hükmün beşinci paragrafındaki, “50/1” ibaresinden sonra gelmek üzere “ 52/2 ” ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24/04/2013 tarihinde oybirliğiyle karar verildi.
