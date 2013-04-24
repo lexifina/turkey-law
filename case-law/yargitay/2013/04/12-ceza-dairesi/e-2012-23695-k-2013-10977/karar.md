@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/23695 E. , 2013/10977 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç :Taksirle Yaralama
+Hüküm :TCK'nın 89/1, 89/3-b, 62/1, 51/1-3-7-8, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin bilinçli taksirin yasal şartlarının oluştuğuna, takdiri indirim ve erteleme hükümlerinin uygulanma şartlarının bulunmadığına, sair nedenlere ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK’nın 51/7. maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi ve kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine, denetim süresi içerisinde işlenecek ikinci suçtan dolayı hüküm veren mahkeme tarafından karar verileceği gözetilmeden, infazı kısıtlar şekilde, denetim süresi içinde kasıtlı bir suç işlenmesi halinde cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi,
+Kanuna aykırı olup hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, erteli cezanın infazına ilişkin 8. bendin hükümden çıkarılarak yerine ''5237 sayılı TCK’nın 51/7. maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin sanığa bildirilmesine'' ibaresinin eklenerek, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 24.04.2013 tarihinde oybirliğiyle karar verildi.
