@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/9237 E. , 2013/8115 K.
+PARA YATIRMAK SURETİYLE KARA VE ZARARA KATILIM ŞEKLİNDE ŞİRKETE ORTAKLIK
+TASFİYE HALİNDEKİ ŞİRKETİN KAR PAYI DAĞITMASI
+
+"İçtihat Metni"Taraflar arasında görülen davada Bakırköy 3. Asliye Ticaret Mahkemesi’nce verilen 15/03/2012 tarih ve 2011/302-2012/158 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı şirkete 10.000 USD para yatırmak suretiyle kar ve zarara katılım şeklinde ortak olduğunu, ancak aradan uzun zaman geçmesine rağmen ortaklık hesabı ile ilgili bilgi verilmediği gibi, kar payı da ödenmediğini ileri sürerek, şimdilik 10.000 USD ana paranın, bu mümkün olmazsa hak edilen kar payının faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı şirket vekili, davacının kâr ve zarara katılım hesabına para yatırdığını, müvekkili şirketin tasfiye halinde olduğunu, bu süreç tamamlanmadan şirketin kâr edip etmeyeceğinin belli olmadığını, tasfiyede bakiye kaldığı takdirde alacağın talep edilebileceğini, alacağın muaccel olmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia,savunma ve tüm dosya kapsamına göre,taraflar arasındaki ilişkinin kar ve zarara katılım ortaklığı olarak kurulduğu, davalı şirketin tasfiye halinde olduğu, tasfiye sürecinin henüz sonuçlanmadığı, alacağın muaccel hale gelmediği, gerekçesiyle zamansız açılan davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,15 TL temyiz ilam harcının temyiz edenden alınmasına, 24.04.2013 tarihinde oybirliğiyle karar verildi.
