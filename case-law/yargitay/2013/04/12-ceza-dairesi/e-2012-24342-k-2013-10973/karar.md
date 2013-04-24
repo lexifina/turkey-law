@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/24342 E. , 2013/10973 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç :Taksirle Yaralama
+Hüküm :TCK'nın 89/1, 89/2, 62/1, 52/1-4, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında, “taksirin ve sonuçlarının ağırlığı” şeklindeki yasal ve yeterli olmayan gerekçeyle 5271 sayılı CMK'nın 231. maddesindeki hükmün açıklanmasının geri bırakılmasına ilişkin düzenlemenin uygulanmamasına karar verilmiş ise de; dosya içeriğine göre katılanın şikayetinin devam ettiği ve zararlarının giderilmediğinin anlaşılması; keza, sürücü belgesinin onaylı örneği getirtilmeden TCK'nın 53/6. maddesi uyarınca geri alınmasına karar verilmesi, UYAP sisteminden temin edilen ve dosya içine konulan, sanığa ait sürücü belgesinin, suç tarihi itibariyle ve halen geçerli olduğunun anlaşılması sebebiyle bu hususlar bozma konusu yapılmamış; gerekçeli karar başlığında CMK’nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusura, bilirkişi raporuna, ceza uygulamasına, ertelemeye, hükmün açıklanmasının geri bırakılmasına ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanık hakkında tayin olunan temel cezada TCK'nın 89/2. maddesi uyarınca arttırım yapılırken uygulanan bentlerin belirtilmemesi ve sanık hakkında bir gün karşılığı adli para cezası miktarının belirlenmesi sırasında uygulanan fıkranın yanlış gösterilmesi,
+Kanuna aykırı olup hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 2. bendinde yer alan “89/2” ibaresinin, “89/2 (b, e)” şeklinde; hüküm fıkrasının 4. bendinde yer alan “52/1” ibaresinin “52/2” şeklinde değiştirilerek, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 24.04.2013 tarihinde oybirliğiyle karar verildi.
