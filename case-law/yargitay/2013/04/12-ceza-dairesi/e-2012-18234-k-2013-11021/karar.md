@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/18234 E. , 2013/11021 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62, 51/1-3, 63. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, katılanlar ..., ..., ...ile suçun işlendiği zaman diliminin gösterilmemesi, mahallinde ilavesi mümkün noksanlıklar olarak kabul edildiğinden, bozma nedeni sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin eksik incelemeye dayalı olarak karar verildiğine, kusur durumuna, ceza miktarına ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+1- TCK'nın 51/3. maddesi uyarınca, cezası ertelenen sanık hakkında, bir yıldan az, üç yıldan fazla olmamak üzere ve mahkum olunan ceza süresinden az olmayacak şekilde denetim süresi belirlenmesi gerektiğinin gözetilmemesi,
+2- Kendisini vekil ile temsil ettiren katılanlar lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususların aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükme “Hapis cezası ertelenen sanık hakkında, TCK'nın 51/3. maddesi gereğince 1 yıl 8 ay denetim süresi belirlenmesine, TCK'nın 51/7. maddesi gereğince, sanığın denetim süresi içerisinde kasten suç işlemesi durumunda ertelenen hapis cezasının kısmen ya da tamamen infaz edileceği, TCK'nın 51/8. maddesi gereğince, denetim süresini iyi halli olarak geçirmesi durumunda cezasının infaz edilmiş sayılacağı hususunun sanığa bildirilmesine,”; “Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1.000,00 TL maktu vekalet ücretinin sanıktan alınarak katılanlara ödenmesine” paragraflarının ilave edilmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.04.2013 tarihinde oybirliğiyle karar verildi.
