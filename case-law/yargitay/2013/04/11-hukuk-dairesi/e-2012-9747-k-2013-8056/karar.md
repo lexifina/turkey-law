@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/9747 E. , 2013/8056 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... .... Asliye Hukuk Mahkemesi’nce verilen 06...2011 tarih ve 2007/336-2011/351 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı banka nezdinde bulunan hesabındaki paraların internet bankacılığı yolu ile üçüncü kişiler hesabına aktarılarak çekildiğini, yapılan işlem sebebiyle davalı bankanın kusurlu ve sorumlu olduğunu ileri sürerek, ....360 TL’nin işlem tarihi olan 04/.../2006 tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili bankanın her türlü güvenlik önlemini aldığını, davacının ek güvenlik önlemlerini kullanmadığını bildirerek, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı bankanın bilgisayar sistem ve programlarını daha sıkı güvenlik tedbirleri ile donatması gerekirken iyiniyetli olmayan üçüncü kişilere sisteme girme imkanı bırakması sebebiyle %70 oranında kusurlu olduğu, davacının ise kendisine düşen gerekli tedbirleri almadığı için %30 oranında kusurunun bulunduğu gerekçesiyle, davanın kısmen kabulü ile ....752 TL’nin olay tarihi olan 04/.../2006 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 948,95 TL temyiz ilam harcının temyiz edenden alınmasına, ....04.2013 tarihinde oybirliğiyle karar verildi.
