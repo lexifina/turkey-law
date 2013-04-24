@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2013/1580 E. , 2013/7300 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilince davalıya satılan buğday karşılığında düzenlenen fatura bedellerinin ödenmemesi üzerine tahsili için başlatılan ilamsız icra takibine itiraz edilmesi üzerine takibin durduğunu, müvekkilinin davalıya satıp sevk irsaliyeleriyle teslim etmiş olduğu buğday satışından doğan 3 adet fatura bedeli olan toplam 34.057,00 TL.nin ödenmediğini ileri sürerek fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla müvekkilinin 34.057,00 TL. alacağının, alacağın doğduğu tarihten itibaren en yüksek banka reeskont faizi ile birlikte davalıdan alınarak müvekkiline verilmesini talep ve dava etmiştir.
+Davalı şirket temsilcisi ... davayı kabul etmediğini beyan etmiştir.
+Mahkemece yapılan yargılama sonunda Dairemiz Bozma ilamına uyularak toplanan delillere ve benimsenen bilirkişi raporuna göre; davalının dava tarihinden önce temerrüde düşürüldüğüne ilişkin dosyada herhangi bir belgenin bulunmadığı, bu sebeple faizin başlangıç tarihinin dava tarihi olması gerektiği, yine reeskont faizi talep edilmiş ise de bu talep için yasal faize hükmedilebileceği gerekçesiyle davanın kısmen kabulü ile 34,057.TL. alacağın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, davacının fazla yatırdığı peşin harcın istek halinde iadesine, 24.04.2013 gününde oybirliğiyle karar verildi.
