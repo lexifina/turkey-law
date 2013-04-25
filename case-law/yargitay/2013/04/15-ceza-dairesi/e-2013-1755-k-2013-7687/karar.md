@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/1755 E. , 2013/7687 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala Zarar Verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Yokluğunda verilen mahkumiyet hükmünün sanığın bildirdiği ... adresine tebligat çıkarılmadan, ev adresine Tebligat Kanunu 35.maddesine göre yapılması nedeniyle sürenin geçirilmesi karşısında, temyiz isteminin süresinde olduğunun kabulü ile yapılan incelemede,
+Mala zarar verme suçu; başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, katılana ait aracın lastiklerinin havasını indirmek suretiyle mala zarar verme suçunu işlediğinin iddia ve kabul olunduğu olayda, katılanın hükümden sonra 29.12.2008 havale tarihli dilekçesi ile şikayetten vazgeçtiğinin anlaşılması karşısında, sanığa yüklenen mala zarar verme suçunun soruşturulması ve kovuşturulmasının şikayete bağlı olup sanık müdafinin 12.04.2010 havale tarihli dilekçesi ile vazgeçmeyi zimni olarak kabul edip davanın ortadan kaldırılmasına ilişkin talepte bulunması nedeniyle sanık hakkındaki kamu davasının 5237 Sayılı TCK.un 73.maddesi uyarınca düşürülmesinde zorunluluk bulunduğundan, 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.un 321.maddesi uyarınca hükmün BOZULMASINA, ancak bu durum aynı kanunun 322.maddesi gereğince yeniden yargılamayı gerektirmediğinden sanık hakkındaki kamu davalarının 5237 Sayılı TCK’nun 73. ve CMK’nun 223/8.maddeleri gereğince DÜŞMESİNE, 25.04.2013 tarihinde oybirliğiyle karar verildi.
