@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2012/7945 E. , 2013/7510 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 16.04.2013 günü belirlenen saatte temyiz eden davacı asil ... geldi. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü:
+1-Temyize konu 139 ada 42, 141 ada 1, 2 ve 10, 144 ada 6 ve 8, 145 ada 5 parsel sayılı taşınmazlara ait kadastro tespit tutanak asılları ile ekleri, varsa dayanağı vergi kayıtlarının Özel İdare Müdürlüğünden, tapu kayıtlarının Tapu Sicil Müdürlüğünden, dava konusu iseler dava dosyalarının mahkemesinden,
+2-Çamlıhemşin Kadastro Mahkemesinin 2009/245 Esas ve 2009/250 Esas sayılı dava dosyalarının aslı ya da onaylı örneklerinin mahkemesinden,
+3-Tarafların ortak miras bırakanı Bektaş Kutlu ile Bektaş Kutlu mirasçıları adına tespit edilen başkaca taşınmazlar olup olmadığı Tapu Sicil Müdürlüğünden sorularak, varsa kadastro tespit tutanak örnekleri ile dayanak tapu kayıtlarının, kesinleşmiş iseler kadastroca oluşan tapu kayıtlarının Tapu Sicil Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 25.04.2013 gününde oybirliği ile karar verildi.
