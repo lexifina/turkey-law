@@ -1,0 +1,10 @@
+23. Hukuk Dairesi 2013/1128 E. , 2013/2667 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+KARAR
+
+7201 sayılı Tebligat Kanunu'nun 35. ve 7201 sayılı Tebligat Kanunu ve ....01.2012 tarih ve 28184 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Tebligat Kanunu'nun Uygulanmasına DairYönetmeliğin 57. maddesinde yer alan düzenlemeye göre, tüzel kişiler bakımından daha önce tebligat yapılmamış olsa bile, tüzel kişiler ana statü, sicil, tüzük ve kuruluş senedi gibi resmî kayıtlardaki adresin değiştiğini bildirmedikleri takdirde, tebliğ olunacak evrakın bir nüshası resmi kayıtlarda yazılı adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.
+Somut olayda, davalı kooperatife gerekçeli karar ve davalı vekilinin temyiz dilekçesinin tebliği "... Mah. ... Sokak No: ... ..." adresine Tebligat Kanunu'nun 35. maddesine göre yapılmış ise de, bu adresin davalı kooperatifin resmi kayıtlarındaki (ticaret sicilindeki) adresi olduğuna dair dosyada bilgi ve belgeye rastlanmamıştır. Bu itibarla, gerekçeli kararın ve davacı vekilinin temyiz dilekçesinin davalıya usulüne uygun tebliğ edilip edilmediği anlaşılamamaktadır. Bu adrese dava sırasında tebligat çıkartılmış ise de, usulüne uygun bir tebligat yapılmamıştır.
+Bu durumda, ilgili Ticaret Sicili Memurluğu'ndan davalı kooperatifin sicil adresi sorularak, aynı adresin bildirilmesi halinde işlem yapılmaksızın dosyanın iade edilmesi; anılan adresin kooperatifin daha önceki ya da halen sicilde kayıtlı adresi olmadığının anlaşılması halinde, bildirilen sicil adresine gerekçeli kararın ve davacı vekilince sunulan temyiz dilekçesinin anılan Yönetmelik hükümlerine uygun tebliği ile temyiz ve temyize cevap süresinin beklenmesi ve temyiz edilmesi halinde temyiz dilekçesinin eklenmesinden sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, ....04.2013 tarihinde oybirliğiyle karar verildi.
