@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2013/6605 E. , 2013/13294 K.
+
+"İçtihat Metni" Ruhsatsız silâh taşımak suçundan sanık ...'ın, 6136 sayılı Ateşli Silâhlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'un 13/1, 5237 sayılı Türk Ceza Kanunu'nun 62/1-2. maddeleri uyarınca 10 ay hapis ve 25 gün adlî para cezaları ile cezalandırılmasına, hapis cezasının 5237 sayılı Kanun'un 51/1. maddesi gereğince ertelenmesine dair (BÜYÜKÇEKMECE) 1. Asliye Ceza Mahkemesinin 04.05.2010 tarihli ve 2005/273 esas, 2010/541 sayılı kararını kapsayan dosya incelendi.
+
+Dosya kapsamına göre, söz konusu hükmün 1-a bendinde sanığın 10 ay hapis cezası ile cezalandırıldığının belirtilmesine rağmen, 1-c bendinde neticeten verilen 6 aylık kısa süreli hürriyeti bağlayıcı hapis cezasının ertelenmesine karar verilmiş ise de söz konusu yanlışlığın maddi hata olduğu ve mahkemesince mahallinde düzeltilebileceği değerlendirilerek yapılan incelemede;
+
+5237 sayılı Türk Ceza Kanunu'nun 52/1 ve 2. fıkrasında yer alan "Adlî para cezası, beş günden az ve kanunda aksine hüküm bulunmayan hâllerde yediyüzotuz günden fazla olamamak üzere belirlenen tam gün sayısının, bir gün karşılığı olarak takdir edilen miktar ile çarpılması suretiyle hesaplanan meblağın hükümlü tarafından Devlet Hazinesine ödenmesinden ibarettir. En az yirmi ve en fazla yüz Türk lirası olan bir gün karşılığı adlî para cezasının miktarı, kişinin ekonomik ve diğer şahsi hâlleri göz önünde bulundurularak takdir edilir." düzenleme karşısında, 25 gün olarak hükmedilen adlî para cezasının miktarının belirlenmemesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 25.02.2013 gün ve 13374 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığının 18.03.2013 gün ve KYB/2013-77061 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+
+5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 5/2. maddesinde yer alan ''Bu kanunlarda Türk Ceza Kanununda belirlenen cezalar sistemine uygun değişiklik yapılıncaya kadar, alt veya üst sınırlar arasında uygulama yapılmasını gerektirir nitelikteki adli para cezalarında cezanın alt sınırı dörtyüzellimilyon, üst sınırı yüzmilyar Türk Lirası olarak uygulanır.'' şeklindeki düzenleme uyarınca suç tarihinde yürürlükte bulunan 6136 sayılı Yasanın 13/1. maddesi uyarınca temel adli para cezasının 450 TL olduğu gözetilerek bu yönden kanun yararına bozma isteminde bulunulup bulunulmayacağının takdiri için dosyanın Adalet Bakanlığına sunulmak üzere Yargıtay C.Başsavcılığına (TEVDİİNE), sonucuna göre diğer kanun yararına bozma isteminin incelenmesine, 25.04.2013 tarihinde oybirliğiyle karar verildi.
