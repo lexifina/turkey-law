@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/632 E. , 2013/7628 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli Mala Zarar Verme, Görevi Yaptırmamak için Direnme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanığın, başka bir adli olayın soruşturulması için yanında Adana 1. Çocuk Mahkemesinin 4.3.2008 tarihli kararı ile hakkında mahkumiyet kararı verilen..... de olduğu halde .... plakalı aracın görevlilerce durdurulması ve teşhis için polis merkezine davet edildiklerinde, olayı görüp müdahale eden ve yukarıda zikrolunan .......'in amcaoğlu ......'in de katılımı ile görevlilerle tartışmaya başlaması, 20.1.2006 tarihli tutanakla belirtildiği gibi görevlilere direnmesi, zorla polis merkezine getirildiğinde binanın girişine göre sol duvarda asılı bulunan ebatları belli kamu malı niteliğindeki boy aynasını tekme atmak suretiyle kırması eylemlerinin "nitelikli mala zarar verme" ve "görevli memura direnme" suçlarını oluşturduğunu takdir eden mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın suçun faili olmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 25.4.2013 tarihinde oybirliğiyle karar verildi.
