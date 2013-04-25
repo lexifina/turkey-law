@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/15163 E. , 2013/5058 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...’nın yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Torbalı 2. Asliye Ceza Mahkemesinden verilen 06.12.2007 gün ve 2007/662 Esas, 2007/518 Karar sayılı hükümlerin Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının temyiz dilekçesinde hakim havalesinin bulunmadığı, ancak dilekçe üzerinde talebinin temyiz defterinin 2007/167 sırasına kaydedildiğinin ve temyiz numarasının 2007/11 olduğununun belirtildiği görülerek, temyiz tarihinin tespiti amacıyla temyiz kayıt defterinin ilgili sayfasının onaylı suretinin dosyaya eklenmesinden sonra iade edilmek üzere, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.04.2013 tarihinde oybirliğiyle karar verildi.
