@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/120 E. , 2013/7824 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı.... ve diğerleri vekili Avukat ... tarafından, davalı ... vd. aleyhine 11/08/2006 gününde verilen dilekçe ile alacak istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın reddine dair verilen 03/03/2011 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 20/11/2012 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat ... ile karşı taraftan davalılar vekili Avukat ....geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince:
+Dava, miras payına dayalı alacak istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Dosya kapsamından, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 12. maddesi hükümlerine aykırı olarak davalılar yararına fazla miktarda avukatlık ücreti takdir edildiği anlaşılmaktadır. Ancak, bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, kararın HUMK'nun 438/son maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenlerle hüküm fıkrasının 3 numaralı bendinde yer alan "69.139,89" sayısının çıkarılarak yerine "67.616,00" sayısının yazılmasına, diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddi ile kararın düzeltilmiş bu biçiminin ONANMASINA ve davacılar yararına takdir olunan 900.00 TL duruşma avukatlık ücretinin davalılara yükletilmesine, temyiz eden davacılardan peşin alınan harcın istek halinde geri verilmesine 25/04/2013 gününde oybirliğiyle karar verildi.
