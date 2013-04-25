@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2013/1269 E. , 2013/5036 K.
+
+"İçtihat Metni"
+
+Kötü muamele suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Ünye Sulh Ceza Mahkemesinden verilen 17.05.2010 gün ve 2009/756 Esas, 2010/482 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yokluğunda verilen hükmün o sırada evde bulunmayan sanık yerine, aynı konutta birlikte oturduğu belirtilerek eşi olan mağdure Naciye Avcıoğlu'na tebliğ edildiği, hükme konu olay nedeniyle sanık ile mağdure arasında husumet bulunması nedeniyle, sanık adına eşine yapılan söz konusu tebligatın 7201 sayılı Tebligat Kanununun 35. maddesi hükmü karşısında usulüne uygun bulunmadığı anlaşıldığından, sanığa gerekçeli karar usulünce tebliğ edilmişse buna ilişkin tebligat parçasının eklenmesi, aksi halde yokluğunda verilen kararın sanığa usulünce tebliği ile tebellüğ belgelerinin ve verildiği taktirde temyiz dilekçesinin eklenmesinden ve bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.04.2013 tarihinde oybirliğiyle karar verildi.
