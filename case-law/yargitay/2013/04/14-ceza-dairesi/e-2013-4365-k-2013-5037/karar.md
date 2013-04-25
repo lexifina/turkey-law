@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/4365 E. , 2013/5037 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'ın yapılan yargılaması sonunda; kasten basit yaralama suçundan kurulan hükmün açıklanmasının geri bırakılmasına dair Sarıgöl Sulh Ceza Mahkemesinden verilen 17.12.2010 gün ve 2009/310 Esas, 2010/185 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında kasten basit yaralama suçundan kurulan hükmün açıklanmasının geri bırakılmasına dair karar, 5271 sayılı Ceza Muhakemesi Kanununun 231/12. maddesi uyarınca itirazı kabil kararlardan olup temyiz yeteneği bulunmadığı anlaşıldığından, O Yer Cumhuriyet Savcısının temyiz isteminin aynı Kanunun 264. maddesi hükmüne göre itiraz niteliğinde kabul edilip gerekli karar merciince mahallinde verilmek üzere, dosyanın inceleme yapılmaksızın mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.04.2013 tarihinde oybirliğiyle karar verildi.
