@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2011/15021 E. , 2013/7744 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 25/06/2008 gününde verilen dilekçe ile haksız fiil nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 16/03/2011 günlü kararın Yargıtay’ca incelenmesi davalılardan .... ve ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 25/04/2013 gününde oyçokluğuyla karar verildi.
+Basın Hukukunun en temel ilkesine göre "Basın özgürdür." Modern ve demokratik dünyada basın özgürlüğü devletlerin ve toplumların en benimsenmiş ve en vazgeçilmez kurallarından biridir. Bunun böyle olmasının asıl nedeni basının kamusal hizmet görmesidir. Basının kamusal hizmeti özellikle kamusal tasarruflar, devlet yönetimi ve her türlü güncel olayların toplum yararına takip edilmesi, diğer ifadeyle toplumsal denetimin (sivil denetimin) basın vasıtasıyla gerçekleştiriliyor olmasıdır. Bu anlamda basının işlevi haber verme hak ve
+görevi, eleştiri ve değerlendirme hakkından ibarettir. Basın fiziki, sosyal ve duygusal kişilik değerleri, özel hayatın gizlilik bölümüne saldırı olmaması kaydıyla, güncel olayları toplumun genel menfaatine ve saydığımız kişilik değerlerine hukuk sınırları içinde kalan ifadelerle eleştirel olarak yaklaşmalıdır. Basının sınır ihlali ise kişilik hakkının ağır veya hafif zedelenmesi şeklinde gerçekleşebilir. Bazen ihlaller olmasına rağmen toplumun menfaati açısından hukuka uygunluk da söz konusu olabilir. Böyle hallerde de saldırı gerçekleşmez.
+Dava konusuna gelince, davaya konu edilen yazının olgusal temeli bulunmaktadır. Bu durumda yazı ve yorumlar kesin olarak eleştiri sınırları içinde kalmaktadır.
+İkinci olarak, davacı olgusal temeli üretmekle kendi reklamını yapmıştır. Magazin yazarları ve magazin yayınları da olgusal temele dayanan eleştirileriyle aslında davacının şöhretini artırmışlardır. Bu durumda "saldırı" söz konusu olamaz.
+Bu nedenle çoğunluk görüşüne katılmıyorum. 25/04/2013
