@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/1701 E. , 2013/5031 K.
+
+"İçtihat Metni"
+Hakaret, resmî belgenin düzenlenmesinde yalan beyan ve görevi yaptırmamak için direnme suçlarından sanık ...'nin yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Seferihisar Asliye Ceza Mahkemesinden verilen 12.05.2010 gün ve 2009/18 Esas, 2010/316 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamı ile Resmî Gazete'nin 26.01.2013 gün ve 28540 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun 21.01.2013 gün ve 2013/1 Karar sayılı Kararına ve Yargıtay Kanununun 14. maddesine göre, temyiz incelemesini yapma görevi Yargıtay Yüksek 5. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.04.2013 tarihinde oybirliğiyle karar verildi.
