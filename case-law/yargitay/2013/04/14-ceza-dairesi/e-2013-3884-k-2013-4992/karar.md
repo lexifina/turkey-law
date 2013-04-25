@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/3884 E. , 2013/4992 K.
+
+"İçtihat Metni"
+Kasten yaralama ve kötü muamele suçlarından sanık ...'nin yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair İzmir 18. Sulh Ceza Mahkemesinden verilen 28.12.2011 gün ve 2011/887 Esas, 2011/1986 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevklere ve hükümlerin içeriğine, temyizin kapsamına, kasten yaralama suçunun, kötü muamele suçundan daha ağır ceza içermesine göre, Resmî Gazete'nin 26.01.2013 gün ve 28540 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 3. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.04.2013 tarihinde oybirliğiyle karar verildi.
