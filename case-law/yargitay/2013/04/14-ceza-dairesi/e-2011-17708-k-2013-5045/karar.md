@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/17708 E. , 2013/5045 K.
+
+"İçtihat Metni"
+Çocukların kullanıldığı müstehcen görüntüleri satmak suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Büyükçekmece 2. Sulh Ceza Mahkemesinden verilen 17.12.2009 gün ve 2008/68 Esas, 2009/1040 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya kapsamına göre 17.12.2007 tarihli CD izleme tutanağı ve 20.02.2008 tarihli bilirkişi raporunda ele geçen CD'lerden 50 adetinin içinde çocuk pornosuna ait görüntüler bulunduğunun belirtilmesi karşısında sanığın eylemlerinin TCK.nın 226/3. maddesindeki suçu oluşturup oluşturmayacağının değerlendirilmesi görevinin asliye ceza mahkemesine ait olduğu gözetilerek, 5235 sayılı Kanunun 10,11; CMK.nın 4 ve 5. maddeleri uyarınca görevsizlik kararı verilmesi yerine duruşmaya devamla yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu nedenle 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321 ve 326. maddeleri uyarınca kazanılmış hak saklı kalmak kaydıyla BOZULMASINA, 25.04.2013 tarihinde oybirliğiyle karar verildi.
