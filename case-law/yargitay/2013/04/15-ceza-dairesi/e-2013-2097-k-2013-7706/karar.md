@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/2097 E. , 2013/7706 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur.Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanığın Sur Kaymakamlığı Sosyal Yardımlaşma Vakfı'ndan istediği yardımın hemen verilmemesine sinirlenerek müdür odasının camlarını kırdığı iddiasıyla açılan davada, kolluğun 28.5.2010 tarihli zorla getirme müzekkeresine ilişkin cevabi yazısında sanığın akli dengesinin yerinde olmadığının bildirilmesi ve sanığın temyiz dilekçesinin ekinde ibraz ettiği 06.09.2006 tarihli Elazığ Ruh ve Sinir Hastalıkları Hastanesi'nden alınan sağlık raporunda ayrışmamış şizofreni hastası olduğunun bildirilmesi karşısında suç tarihi itibariyle 5237 Sayılı TCK.nın 32.maddesi gereğince, işlediği fiilin hukuki anlam ve sonuçlarını algılayıp algılayamadığı veya bu fiille ilgili olarak davranışlarını yönlendirme yeteneği önemli derecede azalmış olup olmadığı saptandıktan sonra, hukuki durumunun takdir ve tayini gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 25.04.2013 gününde oybirliğiyle karar verildi.
