@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/8146 E. , 2013/8256 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... .... Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 08.03.2012 tarih ve 2011/95-2012/51 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, “WAFFLE HOUSE” ve “WAFFLE HOUSE+şekil” markalarının müvekkili adına tescilli olduğunu, davalı ...’in “EDIFICUS WAFFLE HOUSE+şekil” ibaresinin tescili için ...'ye başvurduğunu, müvekkilinin başvuruya yaptığı itirazın ...-... tarafından nihai olarak reddedildiğini, davalının ibaresinin tescilinin 556 sayılı KHK'nın .../...-b ve .../...-b maddelerine aykırı bulunduğunu, davalı ...’in müvekkili şirketin markalarının tanınmışlığından haksız yarar sağlayacağını ileri sürerek, ...-...'nın kararının iptaline, davalı markasının hükümsüzlüğü ile sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, davacı markaları ile davalı ...’e ait markanın 556 sayılı KHK'nın .../...-b maddesi anlamında benzer olmadığını savunarak, davanın reddine karar verilmesini istemiştir.
+Davalı ... vekili, müvekkili markası ile davacı markalarının 556 sayılı KHK'nın .../...-b maddesi anlamında benzer olmadığını, iltibas tehlikesinin bulunmadığını savunarak, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, tüm dosya kapsamına, toplanan delillere ve düzenlenen bilirkişi raporuna göre, davacı markaları ile davalı ... markasının 556 sayılı KHK'nın .../...-b ve .../...-b hükümleri anlamında benzer olmadıkları, davacı markalarının tanınmış olmadığı, ... kararının hukuka uygun olduğu gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,... TL temyiz ilam harcının temyiz edenden alınmasına, ....04.2013 tarihinde oybirliğiyle karar verildi.
