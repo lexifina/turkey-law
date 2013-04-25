@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/24611 E. , 2013/11373 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Her iki sanık hakkında; 5271 sayılı CMK'nın 223/2-c maddesi uyarınca Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında suç tarihinin 23/11/2007 şeklinde gösterilmesi, mahallinde düzeltilebilir yazım yanlışlığı olarak kabul edilmiştir.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanıkların, Sivas ili, Ulaş ilçesi, Baharözü Beldesi'nde bulunan suça konu taşınmazın 1/2'şer hisse ile sahibi olup, 07/05/2007 tarihinde, aynı beldeden olan on yedi kişi ile birlikte Kaymakamlık Makamı'na başvurarak, evlerini yenilemeleri hususunda belediye tarafından engellendiklerini bildirdikleri, belediyenin müsaade etmemesine rağmen sanıkların, sanık ...'in aşamalardaki savunmasına göre 2009 yılı Eylül ayında, Kayseri Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'nun 11/12/2003 tarih ve 3465 sayılı kararı ile 1. ve 3. derece arkeolojik sit alanı olarak tescil edilen Topakkaya Höyüğü içerisinde mevcut taşınmaz üzerine ev yapımı için inşaata başladıkları, anılan kararın belediye ve kaymakamlık tarafından mahallinde usulüne uygun şekilde ilan edilmiş olduğu, kovuşturma aşamasında yapılan keşifte de, suça konu taşınmaz üzerinde on bir adet betonarme kolon bulunduğunun belirlendiği anlaşılmakla, gerek bölgede yapılaşmaya izin verilmediğinin sanıklar tarafından bilinmesi, gerekse sanıklarca ikamet edilen mahalde sit ilanının usulüne uygun şekilde yapılmış olması birlikte değerlendirildiğinde, sanıkların, taşınmazın bulunduğu yerin arkeolojik sit alanı sınırları içerisinde kaldığını bildikleri sonucuna varılacağı, bu durumda, gerçekleştirilen izinsiz inşai ve fiziki müdahalenin de 2863 sayılı Kanunun 65/b maddesinde düzenlenen suçu oluşturacağı gözetilmeksizin, hatalı değerlendirme ile atılı suçtan beraat kararı verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 25/04/2013 tarihinde oybirliğiyle karar verildi.
