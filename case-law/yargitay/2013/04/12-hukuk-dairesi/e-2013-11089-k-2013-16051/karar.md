@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2013/11089 E. , 2013/16051 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya 3. İcra Hukuk Mahkemesi
+TARİHİ : 06/11/2012
+NUMARASI : 2012/561-2012/954
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizine ilişkin dilekçenin reddini mutazammın 14.02.2013 tarih, 2747/4294 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü : İİK'nun 363/2. maddesi uyarınca icra mahkemesince verilen kararlar tefhim veya tebliğ tarihinden itibaren on gün içinde temyiz edilebilir. Temyiz tarihi ise, temyiz harcının yatırıldığı veya temyiz dilekçesinin temyiz defterine kaydedildiği tarihtir. Somut olayda, icra mahkemesince 26.11.2012 tarihinde tebliğ edilen kararın, davalı alacaklı vekili tarafından 04.02.2012 tarihinde temyiz edildiği, temyiz harcının da aynı tarihte yatırıldığı ve temyiz defterine kayıt edildiği, dolayısıyla temyiz isteminin süresinde olduğu anlaşılmıştır.
+Bu durumda, temyiz dilekçesinin süre aşımından reddine dair Dairemizin 14.02.2013 tarih ve 2747/4294 sayılı kararı maddi hataya dayalı olduğundan, alacaklının karar düzeltme isteminin kabulü ile anılan kararın kaldırılmasına oybirliğiyle karar verildikten sonra adı geçenin Antalya 3. İcra Mahkemesi'nin 06.11.2012 tarih ve 2012/561 Esas-2012/954 Karar sayılı kararına yönelik temyiz itirazlarının incelenmesine geçildi:
+HUMK'nun 428/son maddesi hükmüne, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 21.15 TL onama harcının mahsubuna bakiye, 3,15 TL harcın temyiz edenden alınmasına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26.04.2013 gününde oybirliğiyle karar verildi.
