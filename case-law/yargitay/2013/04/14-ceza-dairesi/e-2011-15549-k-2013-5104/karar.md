@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/15549 E. , 2013/5104 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma, kasten yaralama ve tehlikeli maddelerin izinsiz olarak bulundurulması veya el değiştirmesi suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Adana 12. Asliye Ceza Mahkemesinden verilen 18.02.2008 gün ve 2006/229 Esas, 2008/132 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 sayılı Kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 8. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.04.2013 tarihinde oybirliğiyle karar verildi.
