@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2013/1198 E. , 2013/2710 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat ve aynen ifa davalarının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, taraflar arasında imzalanan arsa payı karşılığı inşaat sözleşmesi gereğince davalıların eksik ve ayıplı imalat yaptığını, davacının, ... ve ... nolu daireleri fiilen teslim aldığı halde, ayıpları nedeniyle halen kiraya veremediğini bu nedenle zarara uğradığını ileri sürerek eksik, ayıplı işbedeli ile kira alacağının tahsilini talep ve dava etmiştir.
+Davalılar, ayıplı ve eksik işlerin fazla gösterildiğini savunarak, davanın reddini istemişlerdir.
+Mahkemece, bilirkişi raporu da dikkate alınarak davacının, daireleri fiilen teslim aldığı tarih ile sözleşme gereğince teslim edilmesi gereken tarih arasında eksik işleri gidermeyerek zararın artmasına sebep olduğu gerekçesiyle kira talebinin reddine; eksik ve ayıplı işbedelinin tahsiline karar verilmiştir.
+Karar, davacı vekili tarafından temyiz edilmiştir.
+...-Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+...-Mahkemece yargılama giderleri kapsamında değerlendirilmesi gereken delil tespiti masraflarının nazara alınmaması ve davada reddedilen miktar yönünden davalılar lehine karar tarihi itibariyle fazla vekalet ücretine hükmedilmesi hatalı olmuştur. Ne var ki yapılan bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden mahkeme kararının HUMK'nın 438/VII. Maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda (...) numaralı bentte açıklanan nedenlerle, davacı vekilinin diğer temyiz itirazlarının reddine, (...) numaralı bent uyarınca kabulü ile mahkeme kararının hüküm fıkrasının beşinci bendinde yer alan “1450.00 TL” rakamından sonra gelen kelime ve rakamlarının bu bentten çıkartılarak yerine “ve 966.... TL delil tespiti masrafları olmak üzere toplam 3272.... TL'nin kabul ve red oranına göre 1809.49 TL'lik kısmının davalılardan alınarak, davacıya verilmesine” kelime grubunun yazılmasına; yine hüküm fıkrasında yer alan altıncı bendindeki “5517.00” rakamının çıkartılarak yerine “4417.00” rakamının yazılmasına, kararın değiştirilmiş bu şekliyle düzeltilerek ONANMASINA, peşin alınan harcın istek halinde iadesine, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere, ....04.2013 tarihinde oybirliğiyle karar verildi.
