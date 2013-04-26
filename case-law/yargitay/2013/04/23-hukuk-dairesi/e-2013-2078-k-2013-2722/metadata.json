@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "23. Hukuk Dairesi",
+  "chamber_as_listed": "23. Hukuk Dairesi",
+  "esas_no": "2013/2078",
+  "karar_no": "2013/2722",
+  "decision_date": "2013-04-26",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=486465400",
+  "source_id": "486465400",
+  "source_sha256": "5a2fb68746c5b828eb45aa0ffc1db771ed51f1a088e70bbf15e6e2d66aab56cb",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:486465400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
