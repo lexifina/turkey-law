@@ -1,0 +1,13 @@
+(Kapatılan)13. Ceza Dairesi 2012/2508 E. , 2013/11942 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-5237 sayılı TCK'nın 61/1.maddesine göre malın değerinin az ya da çok olması cezanın temel cezanın belirlenmesinde alt sınırdan uzaklaşmak için bir kriter olup, hırsızlık suçuna konu malın değerinin az olmasının 5237 sayılı TCK'nın 145. maddesinde ayrı olarak düzenlenmesi yasa koyucunun hırsızlık suçunda malın değerinin az olmasına verdiği önemi belirtmekte, bu durum malın değerinin azlığının Ceza Genel Kurulu'nun içtihadında belirtildiği şekilde çoğun içinde azın alınması haline indirgenemeyeceğini göstermektedir. Anılan yasanın 145. maddesine göre, faile verilen cezada indirim yapılabilmesi için malın değerinin az olması yeterli olup, hakim indirim oranını TCK'nın 3. maddesinde öngörüldüğü üzere “işlenilen fiilin ağırlığıyla orantılı” olacak şekilde saptamalıdır. Ceza vermekten vazgeçme kararı verilecekse malın değerinin azlığı yanında “suçun işleniş şekli ve özellikleri” de dikkate alınmalıdır.TCK'nın 145. maddesinin uygulanmasında hakime takdir hakkı tanınmış olup, hakim takdir hakkını kullanırken keyfiliğe kaçmadan, her somut olaya uygun, yasal ve yeterli gerekçe göstermek suretiyle uygulama yapmalıdır. Somut olayda ise, 5 TL değerindeki küpeyi çalan sanık hakkında, suçun işleniş şekli ve özellikleri itibariyle ceza vermekten vazgeçilemeyecek ise de, hırsızlık konusunu oluşturan malın değerinin az olması nedeniyle TCK'nın 145. maddesi gereğince verilen cezadan belirlenecek oranda indirim yapılması gerektiğinin gözetilmemesi,
+2-Adli sicil kaydına göre sanığın sabıkasının bulunmadığı ve katılanın da bir zararının olmadığının anlaşılması karşısında, konut dokunulmazlığını ihlal suçunda hükmolunan cezanın tür ve süresine göre hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesi gerektiğinin gözetilmemesi,
+3-Konut dokunulmazlığını ihlal suçundan hüküm kurulurken hükümlülüğün yasal sonucu olan ve 5237 sayılı TCK'nın 53. maddesinde belirtilen haklardan yoksun kılınma kararı verilmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye kısmen uygun olarak BOZULMASINA, 29.04.2013 tarihinde oy birliği ile karar verildi.
