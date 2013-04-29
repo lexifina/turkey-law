@@ -1,0 +1,48 @@
+(Kapatılan)22. Hukuk Dairesi 2012/28434 E. , 2013/8870 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davacı ve davalı ... Belediye Başkanlığı avukatları tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, davacı ve arkadaşlarının davalı ... Belediyesinde kadrolu olarak çalışan ve sendikalı olan işçilerle aralarındaki mali ve sosyal hakların düzeltilmesi amacıyla sendikal faaliyetlerde bulunduklarını ve davacının iş sözleşmesinin sendikal sebeple feshedildiğini; Maltepe Belediyesi ile diğer davalı arasındaki ilişkinin muvazaalı olup müvekkilinin baştan beri belediyenin işçisi olduğunu, iş sözleşmesine işverence haklı ve geçerli sebep olmadan son verildiğini ileri sürerek feshin geçersizliğine karar verilmesini, buna bağlı sendikal tazminat ile boşta geçen süre ücretinin belirlenmesini talep etmiştir.
+Davalı ... Belediye Başkanlığı vekili, davacının ...Temizlik Otomasyon Bilgi İşlem Organizasyon San. Tic. Ltd. Şti.'nin elemanı olarak çalıştığını, ihale makamı olması sebebi ile belediyeye husumet yöneltilemeyeceğini belirterek davanın reddini savunmuştur.
+Davalı ...Temizlik Otomasyon Bilgi İşlem Organizasyon San. Tic. Ltd. Şti. vekili, iş sözleşmesinin sözleşme süresinin sona ermesi sebebi ile feshedildiğini belirterek davanın reddini talep etmiştir.
+Mahkemece, davacının sendikal sebep iddasını ispat edemediği, davalılar arasındaki ilişkinin muvazaalı olduğu belirtilerek, feshin geçersizliğine, davacının Maltepe Belediyesinde işe iadesine karar verilmiştir.
+Karar davacı ve davalı ... Belediye Başkanlığı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davacının tüm, davalı ... vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+./..
+- 2 -
+
+Taraflar arasındaki temel uyuşmazlık, asıl işveren-alt işveren ilişkisinin muvazaaya dayanıp dayanmadığı noktasında toplanmaktadır.
+Alt işveren; bir işyerinde yürütülen mal ve hizmet üretimine ilişkin asıl işin bir bölümünde veya yardımcı işlerde, işletmenin ve işin gereği ile teknolojik sebeplerle uzmanlık gerektiren alanlarda iş alan ve bu iş için görevlendirdiği işçilerini, sadece bu işyerinde aldığı işte çalıştıran diğer işveren olarak tanımlanabilir. Alt işverenin iş aldığı işveren ise asıl işveren olarak adlandırılabilir. Bu tanımlamalara göre asıl işveren-alt işveren ilişkisinin varlığından söz edebilmek için iki ayrı işverenin olması, mal veya hizmet üretimine dair bir işin varlığı, işçilerin sadece asıl işverenden alınan iş kapsamında çalıştırılması ve tarafların muvazaalı bir ilişki içine girmemeleri gerekmektedir.
+Alt işverene yardımcı işin verilmesinde bir sınırlama olmasa da, asıl işin bir bölümünün teknolojik uzmanlık gerektirmesi zorunludur. 4857 sayılı İş Kanunu'nun 2. maddesinde, asıl işveren-alt işveren ilişkisinin sınırlandırılması yönünde kanun koyucunun amacından da yola çıkılarak, asıl işin bir bölümünün alt işverene verilmesinde “işletmenin ve işin gereği” ile “teknolojik nedenlerle uzmanlık gerektiren işler” ölçütünün bir arada bulunması şarttır. 4857 sayılı Kanun'un 2. maddesinin 6. ve 7. fıkralarında “işletmenin ve işin gereği ile teknolojik nedenlerle uzmanlık gerektiren işler” sözcüklerine yer verilmiş olması bu gerekliliği ortaya koymaktadır. Alt İşverenlik Yönetmeliğinin 11. maddesinde de yukarıdaki anlatımlara paralel biçimde, asıl işin bir bölümünün alt işverene verilebilmesi için “işletmenin ve işin gereği ile teknolojik sebeplerle uzmanlık gerektirmesi” şartlarının birlikte gerçekleşmesi gerektiği belirtilmiştir.
+İşverenler arasında muvazaalı biçimde asıl işveren-alt işveren ilişkisi kurulmasının önüne geçilmek amacıyla 4857 sayılı Kanun'un 2. maddesinde bazı muvazaa kriterlerine yer verilmiştir. Muvazaa 818 sayılı Borçlar Kanunu'nda düzenlenmiş olup, tarafların üçüncü kişileri aldatmak amacıyla, kendi gerçek iradelerine uymayan, aralarında hüküm ve sonuç meydana getirmesini arzu etmedikleri, görünüşte bir anlaşma olarak tanımlanabilir. Muvazaada, taraflar arasında üçüncü kişileri aldatma kastı bulunmakta ve sözleşmedeki gerçek amaç gizlenmektedir. Muvazaa genel ispat kuralları ile ispat edilebilir. Bundan başka 4857 sayılı Kanun'un 2. maddesinin 7. fıkrasında sözü edilen hususların, aksi kanıtlanabilen adi kanunî karineler olduğu kabul edilmelidir.
+5538 sayılı Kanun ile 4857 sayılı Kanun'un 2. maddesine bazı fıkralar eklenmiş ve kamu kurum ve kuruluşlarıyla sermayesinin yarısından fazlasının kamuya ait olan ortaklıklara dair ayrık durumlar düzenlenmiştir. Ancak, maddenin diğer hükümleri değişikliğe tabi tutulmadığından, asıl işveren-alt işveren ilişkisinin unsurları ve muvazaa öğeleri değişmemiştir. Kanuni olarak verilmesi mümkün olmayan bir işin alt işverene bırakılması veya muvazaalı bir ilişki içine girilmesi halinde, işçilerin baştan itibaren asıl işverenin işçileri olarak işlem görecekleri 4857 sayılı Kanun'un 2. maddesinin yedinci fıkrasında açık biçimde ifade edilmiştir. Kamu işverenleri bakımından farklı bir uygulamaya gidilmesi hukuken korunamaz. Muvazaaya dayanan bir ilişkide işçi, gerçek işverenin işçisi olmakla kıdem ve unvanının dışında bir kadro karşılığı çalışması ve diğer işçilerle aynı ücreti talep edememesi, 4857 sayılı Kanun'un 5. maddesinde öngörülen eşitlik ilkesine aykırılık oluşturur.
+4857 sayılı Kanun'un 3. maddesinin 2. fıkrası, 15.05.2008 tarihinde yürürlüğe giren 5763 sayılı Kanun'un 1. maddesiyle değiştirilmiş ve alt işverenin işyerini bildirim yükümü getirilmiştir. Alt işveren bu bildirimi asıl işverenle aralarında düzenlenmiş olan yazılı alt ./..
+- 3 -
+
+işverenlik sözleşmesi ve gerekli belgelerle birlikte yapmak durumundadır. Alt işverenlik sözleşmesi ilgili bölge müdürlüğü ile gerektiğinde iş müfettişleri tarafından incelenecek ve kurumca re’sen muvazaa araştırması yapılabilecektir.
+Muvazaanın tespiti halinde bu yönde hazırlanan müfettiş raporu ilgililere bildirilir ve ilgililer altı iş günü içinde yetkili iş mahkemesine itiraz edebilirler. İtiraz üzerine verilen kararlar kesindir. İş müfettişliği tarafından hazırlanan muvazaalı alt işverenlik ilişkisinin tespit edildiği rapora ilgililerin süresi içinde itiraz etmemesi ya da mahkemece muvazaalı işlemin varlığına dair hüküm kurulması halinde, alt işverenliğe dair tescil işlemi iptal edilir.
+Bu halde alt işveren işçileri başlangıçtan itibaren asıl işverenin işçileri sayılır.
+Asıl işveren-alt işveren ilişkisi ve muvazaa konuları, 5763 sayılı Kanun'un iş kanununda yapılan değişiklikler ve buna bağlı olarak çıkarılan Alt İşveren Yönetmeliğinin ardından farklı bir anlam kazanmıştır. Yönetmelikte “yazılı alt işverenlik sözleşmesi”nden söz edilmiş ve çeşitli tanımlara yer verilmiştir.
+Alt İşveren Yönetmeliğinde;
+1-İşyerinde yürütülen mal veya hizmet üretimine ilişkin asıl işin bir bölümünde uzmanlık gerektirmeyen işlerin alt işverene verilmesini,
+2-Daha önce o işyerinde çalıştırılan kimse ile kurulan alt işverenlik ilişkisini,
+3-Asıl işveren işçilerinin alt işveren tarafından işe alınarak hakları kısıtlanmak suretiyle çalıştırılmaya devam ettirilmesini,
+4-Kamusal yükümlülüklerden kaçınmak veya işçilerin iş sözleşmesi, toplu iş sözleşmesi yahut çalışma mevzuatından kaynaklanan haklarını kısıtlamak ya da ortadan kaldırmak gibi tarafların gerçek iradelerini gizlemeye yönelik işlemleri, ihtiva eden sözleşmeler muvazaalı olarak açıklanmıştır.
+Somut olayda, tüm dosya içeriği ve davalılar arasında destek elemanı hizmet alım sözleşmesi yapılmış olmasına göre, asıl işveren-alt işveren ilişkisinin kanuna uygun olarak kurulduğu ve muvazaaya dayanmadığı anlaşılmaktadır. Bu sebeple davacı davalı şirkete ait işyerine iade edilmeli ve kıdemine uygun işe başlatmama tazminatı ve boşta geçen süre alacağından davalıların birlikte sorumluluğuna karar verilmelidir.
+Belirtilen sebeplerle, 4857 sayılı Kanun'un 20. maddesinin 3. fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+HÜKÜM: Yukarıda açıklanan gerekçe ile;
+1-Mahkemenin yukarıda tarih ve sayısı belirtilen kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-İşverence yapılan FESHİN GEÇERSİZLİĞİNE, davacının davalı ...Temizlik Otomasyon Bilgi İşlem Organizasyon San. Tic. Ltd. Şti.'ye İADESİNE,
+3-Davacının kanuni sürede işe başvurmasına rağmen, işverenin süresi içinde işe başlatmaması halinde davalılar tarafından müştereken ve müteselsilen ödenmesi gereken tazminat miktarının fesih sebebi ve kıdemi dikkate alınarak dört aylık ücreti olarak belirlenmesine,
+4-Davacının işe iade için işverene süresi içinde başvurması halinde hak kazanılacak olan ve kararın kesinleşmesine kadar doğmuş bulunan en çok dört aylık ücret ve diğer haklarının davalılardan müştereken ve müteselsilen alınarak davacıya ödenmesi gerektiğinin belirlenmesine, davacının işe başlatılması halinde varsa ödenen ihbar ve kıdem tazminatının bu alacaktan mahsubuna,
+5-Harç peşin alındığından yeniden alınmasına yer olmadığına,
+6-Davacı vekille temsil edildiğinden, karar tarihinde yürürlükte olan tarifeye göre 1.320,00 TL vekâlet ücretinin davalılardan alınıp davacıya verilmesine,
+7-Davacı tarafından yapılan 30,00 TL yargılama giderinin davalılardan alınıp davacıya verilmesine, davalının yaptığı yargılama giderinin üzerinde bırakılmasına,
+8-Peşin alınan temyiz harcının istek halinde ilgiliye iadesine, kesin olarak 29.04.2013 tarihinde oybirliği ile karar verildi.
