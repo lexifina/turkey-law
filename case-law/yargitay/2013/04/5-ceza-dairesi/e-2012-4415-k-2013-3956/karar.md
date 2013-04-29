@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2012/4415 E. , 2013/3956 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma
+HÜKÜM : Beraet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Suç tarihinde yürürlükte bulunan 765 sayılı TCK'nın 205. maddesinde belirtilen ihaleye fesat karıştırma suçunun oluşabilmesi için sanığın kendisi veya üçüncü kişiler lehine haksız çıkar sağlamasının gerektiği ve bunun suçun maddi unsuru olduğu, Kadirli Devlet Hastanesi temizlik işi ihale komisyonunda görev alan sanıkların ihalede tek sözleşmeye dayanan iş deneyimi yerine toplam iş deneyimini baz alarak ve bu hususu komisyon kararında yeterince açıklayıp tartışmadan ihaleyi en uygun ve aynı miktarda teklif veren iki firmadan biri lehine sonuçlandırdıkları iddia edilen somut olayda ise, sanıkların bu eylemle kendileri veya üçüncü kişiler lehine haksız çıkar sağladıklarına ilişkin bir delilin ve bu yönde bir iddianın bulunmamasına göre sanıkların eylemlerinin 765 sayılı TCK'nın 366/2. maddesinde düzenlenen suçu oluşturabileceği, ancak bu suçun anılan maddede öngörülen cezasının üst sınırı itibariyle aynı Kanunun 102/4. maddesinde belirlenen 5 yıllık asli zamanaşımına tabi olduğu, sanıkların sorgusunun yapıldığı 21/03/2007 ve 18/04/2007 tarihleri ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından hükümlerin 5237 sayılı TCK'nın 7/2 maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca sanıklar hakkındaki kamu davalarının zamanaşımı nedeniyle DÜŞMESİNE, 29/04/2013 tarihinde oybirliğiyle karar verildi.
