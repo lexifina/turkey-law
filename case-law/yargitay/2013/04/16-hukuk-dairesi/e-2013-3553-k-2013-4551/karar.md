@@ -1,0 +1,18 @@
+(Kapatılan)16. Hukuk Dairesi 2013/3553 E. , 2013/4551 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVALILAR : HAZİNE, ...
+DAVA TÜRÜ : KULLANIM KADASTROSU
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 1528 ada 10 parsel sayılı 2603.04 metrekare yüzölçümündeki taşınmaz beyanlar hanesinde “6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve "taşınmazın bahçe olarak 35 yıldan beri ... oğlu ...'un fiili kullanımınında olduğu” şerhi verilerek Hazine adına tespit edilmiş, tespite itiraz edilmediğinden kesinleşerek tescil edilmiştir. Davacı ... taşınmazda fiilen kendisinin zilyet bulunduğu iddiasına dayanarak beyanlar hanesine kendisi lehine zilyetlik şerhi verilmesini talep etmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişme konusu 1528 ada 10 sayılı parselin ... oğlu ...'ün kullanımında olduğunun tespitine, beyanlar hanesinin bu şekilde düzeltilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Mahkemece, davalının, davayı kabul beyanına değer verilerek beyanlar hanesinde davacının fiili kullanımında olduğu belirtilmek suretiyle çekişmeli taşınmazın ... adına tapuya tesciline şeklinde hüküm kurulmuş ise de; yapılan araştırma ve inceleme hüküm için yeterli bulunmamaktadır. Hazine adına orman sınırları dışına çıkarılan yerlerin 5831 sayılı Yasa ile 3402 sayılı Yasaya eklenen ek 4. maddesi gereğince yapılan kadastro tespiti sırasında, fiili kullanım durumları dikkate alınmak ve varsa üzerindeki muhtesatın kime veya kimlere ait olduğu ve kim veya kimler tarafından ne zamandan beri kullanıldığı kadastro tutanağının beyanlar hanesinde gösterilmek suretiyle Hazine adına tescil edileceği düzenlenmiştir. Bu kapsamda, çekişmeli taşınmazın 35 yıldan beri davalı ...'un kullanımında olduğu taşınmazın beyanlar hanesine yazılmıştır. Davacı, çekişmeli taşınmazın kullanım durumunun yanlış tespit edildiği iddiasına dayanarak dava açmıştır. Her ne kadar davalı ... davayı kabul etmişse de, taşınmazın mülkiyeti Hazineye ait olduğuna göre, ileri sürülen zilyetlik iddiasının Hazineye karşı da kanıtlanması gerekir. Ne var ki, mahkemece, taşınmaz üzerinde kimin zilyet olduğunun tespiti için keşif yapılmamış, çekişmeli taşınmaz üzerindeki kullanım durumu yöntemince araştırılmamış, gerçek kişi davalının kabul beyanı ile yetinilerek karar verilmiştir. Eksik araştırma ve inceleme ile hüküm kurulamaz. Doğru sonuca ulaşılabilmesi için, mahallinde yerel bilirkişi ve
+./....
+
+2013/3553-4551 S/2
+
+yöntemince belirlenecek taraf tanıkları ile keşif yapılarak çekişmeli taşınmazın 3402 sayılı Yasa'ya 5831 sayılı Yasa ile eklenen Ek 4. maddesi uyarınca yerel bilirkişi ve tanıklara çekişmeli taşınmazın fiilen ve ne kadar süreyle kim veya kimler tarafından kullanıldığı etraflıca sorulup maddi olaylara dayalı olarak açıklattırılmalı, gerektiğinde bilirkişi ve tanık beyanları arasındaki çelişkiler yüzleştirme yapılmak suretiyle giderilmeli, tespite aykırı sonuca ulaşılması halinde tüm tespit bilirkişileri tanık sıfatıyla dinlenilerek çelişkinin giderilmesine çalışılmalı, bundan sonra toplanmış ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmelidir. Mahkemece bu hususlar göz ardı edilerek eksik inceleme ile yazılı olduğu şekilde hüküm kurulması isabetsiz, davalı Hazine vekilinin temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 29.04.2013 gününde oybirliğiyle karar verildi.
+
+...
