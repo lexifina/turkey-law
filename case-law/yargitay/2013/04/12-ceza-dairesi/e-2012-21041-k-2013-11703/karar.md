@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2012/21041 E. , 2013/11703 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle Yaralama
+Hüküm :TCK'nın 89/4, 62, 51, 51/3-7, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında CMK’nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusura, bilirkişi raporuna, lehe hükümlerin uygulanmasına, eksik incelemeye ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1.) Cezası ertelenen sanık hakkında; denetim süresinin herhangi bir yükümlülük belirlemeden veya uzman kişi görevlendirmeden geçirilmesine karar verilirken uygulama maddelerinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı davranılması,
+2.) 5237 sayılı TCK’nın 51/7. maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi ve kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine, denetim süresi içerisinde işlenecek ikinci suçtan dolayı hüküm veren mahkeme tarafından karar verileceği gözetilmeden, infazı kısıtlar şekilde, denetim süresi içinde kasıtlı bir suç işlenmesi halinde cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi,
+3.) Sanık hakkında 5237 sayılı TCK'nın 51/8. maddesi uyarınca denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılacağının kararda belirtilmemesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 4. bendinin 2. alt paragrafında yer alan “belirlenmesine,” ibaresinden sonra gelmek üzere “TCK'nın 51/6. maddesi gereğince” ibaresinin eklenmesine, aynı paragrafta yer alan “cezanın” ibaresinden sonra gelmek üzere “kısmen veya tamamen” ibaresinin eklenmesine, aynı paragrafın sonuna, “TCK'nın 51/8. maddesi gereğince sanık denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılmasına'' ibarelerinin eklenerek, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 29.04.2013 tarihinde oybirliğiyle karar verildi.
