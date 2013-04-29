@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/18937 E. , 2013/11630 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK 89/1, 89/2-e, 62/1, 50/1-e, 6 maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafi tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+TCK’nın 53/6. maddesi uyarınca sürücü belgesinin geri alınabileceği gözetilmeden, trafik kazası sonucu katılanın yaralanmasına sebep olan sanığa verilen hürriyeti bağlayıcı cezanın, uygulama yeri bulunmayan TCK'nın 50/1-e maddesi uyarınca, 3 ay 22 gün süre ile ehliyetinin geri alınması, bu süre içinde şoförlük yapmaktan yasaklanması seçenek yaptırımına çevrilmesi ile asli kusurlu olarak kemik kırığı oluşacak nitelikte yaralanmaya sebebiyet veren sanık hakkında temel ceza belirlenirken 5237 sayılı TCK'nın 22/4 ve 61. maddelerindeki ölçütler de gözetilerek, asgari hadden uzaklaşılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin bir nedene dayanmayan sair temyiz itirazlarının reddine, ancak;
+Katılanın olay nedeniyle hayati tehlike geçirmeden kemik kırığı oluşacak nitelikte yaralanmış olmasına karşın hüküm fıkrasında katılanın hayati tehlike geçirip kemik kırığı oluşacak nitelikte yaralandığı belirtilerek temel cezanın TCK'nın 89/2-e maddesi gereğince artırılması suretiyle hükmün karıştırılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden diğer gerekçeler yeterli görülmekle hükmün 2 nolu paragrafındaki “...hayati tehlike geçirip” ibaresinin hükümden çıkartılmak, aynı paragraftaki “TCK'nın 89/2-e m.si” ibaresinin “TCK'nın 89/2-b maddesi” olarak değiştirilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 29.04.2013 tarihinde oybirliğiyle karar verildi.
