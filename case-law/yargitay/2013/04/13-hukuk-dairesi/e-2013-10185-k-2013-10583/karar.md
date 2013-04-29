@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2013/10185 E. , 2013/10583 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki tüketicinin açtığı tüketici kredisinden kaynaklanan davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan 2008 yılında kredi sözleşmesi ile kredi kullandığını, ancak dosya masrafı, komison adı altında 2.500,00 TL kesinti yapıldığını, İl Tüketici Hakem Heyetinden bu konuda karar aldığını,ancak hakem heyetinin kararının miktar olarak bağlayıcı olmadığını belirterek, 2500,00 TL'nin davalıdan tahsilini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, hakem heyeti kararının ilam mahiyetinde bulunduğu bu nedenle davacının hukuki yararı bulunmadığı gerekçesi ile davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+4077 sayılı Yasanın 22.maddesi gereğince; değeri beş yüz milyon liranın altında bulunan uyuşmazlıklarda Tüketici Sorunları Hakem Heyetine başvuru zorunlu olup, bu uyuşmazlıklarda heyetin vereceği kararların tarafları bağlayacağı, bu kararların ise İcra ve İflas Kanununun ilamların yerine getirilmesi hakkındaki hükümlerine göre yerine getirileceği, Tüketici Sorunları Hakem Heyeti kararlarına karşı yapılan itiraz üzerine tüketici mahkemesinin vereceği kararın kesin olduğu, değeri beş yüz milyon lira ve üstündeki uyuşmazlıklarda ise tüketici sorunları hakem heyetlerinin verecekleri kararların ancak tüketici mahkemelerinde delil olarak ileri sürülebileceği, kararların bağlayıcı veya delil olacağına ilişkin parasal sınırların ise her yılın Ekim ayı sonunda Devlet İstatistik Enstitüsünün Toptan Eşya Fiyatları Endeksinde meydana gelen yıllık ortalama fiyat artışı oranında artacağı
+belirtilmiştir. Tüketici Sorunları Hakem Heyetleri Yönetmeliğinin 5. maddesindeki düzenleme ise büyükşehir statüsünde bulunan illerde kurulan il hakem heyetleri ile büyükşehir belediyesi sınırları dahilinde kurulu ilçelerdeki hakem heyetlerinin görev sınırını belirlemeye ilişkin olup, bu heyetlerce verilecek kararların miktar itibariyle bağlayıcılığına dair bir düzenleme içermemektedir.
+4077 sayılı yasanın 22.maddesinde belirlenen kesinlik sınırı 01.01.2013 tarihi itibariyle 1.191,50 TL olarak belirlenmiş olup, davaya konu olan bedelin 2.500,00 TL olduğu nazara alındığında, kararın infaz edilmesi mümkün olmayıp, ancak tüketici mahkemelerinde delil olarak ileri sürülebileceği anlaşılmaktadır. Hal böyle olunca davacının eldeki davayı açmasında hukuki yararı bulunduğunun kabulü ile, mahkemece taraf delilleri toplanarak, işin esasına girilmek suretiyle hüküm tesisi gerekirken, davanın hukuki yarar yokluğu nedeni ile reddine karar verilmesi usul ve yasaya aykırı olup , bozma nedenidir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 29.04.2013 gününde oybirliğiyle karar verildi.
