@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/673 E. , 2013/6785 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlamak
+HÜKÜM : Beraat
+
+Sanığın aşamalardaki savunmalarında, müştekiden hemen sonra suça konu bankamatik kartının unutulduğu ATM cihazına geldiğinde olay yerinden uzaklaşan müştekiyi gördüğünü, kendisine seslendiğini ancak sesini duyuramadığını, bu nedenle de müştekiyi cep telefonundan aradığını, fakat ulaşamadığını, hesabından 940 TL'yi şaka yapmak amacıyla çektikten sonra birden çok kez cep telefonundan müştekiyi aramasına rağmen ulaşamadığını savunması, dosyada mevcut 10.03.2009 tarihli CD izleme ve inceleme tutanağında sanığın savunmasında belirttiği şekilde müştekinin arkasından seslendiğine ve cep telefonundan arama yaptığına dair görüntülere ilişkin bir tespitin bulunmaması karşısında, maddi gerçeğin kuşkuya yer bırakmayacak şekilde tespiti ve suç kastının tayini bakımından sanığın ve müştekinin kullandığı cep telefonu numaraları tespit edilip, olay anı ve sonrasına ilişkin cep telefonlarına ait arayan ve aranan numaları gösterir ayrıntılı iletişim bilgilerinin temini ile sanığın savunmasında iddia ettiği şekilde müştekiye ulaşmaya çalışıp çalışmadığı araştırıldıktan sonra neticesine göre sanığın hukuki durumunu takdir ve tayini yerine eksik inceleme sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 29.04.2013 gününde oybirliğiyle karar verildi.
