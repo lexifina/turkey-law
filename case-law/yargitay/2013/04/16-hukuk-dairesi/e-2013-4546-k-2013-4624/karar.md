@@ -1,0 +1,14 @@
+(Kapatılan)16. Hukuk Dairesi 2013/4546 E. , 2013/4624 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DÜZELTME İSTEMİNDE BULUNAN: ...
+KARŞI TARAF : ...
+YARGITAY İLAMI TARİH VE NOSU: ...
+DAVA TÜRÜ : KULLANIM KADASTROSU
+KANUN YOLU : KARAR DÜZELTME
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+
+Kullanım kadastrosu sırasında Mimar Sinan Mahallesi çalışma alanında bulunan 106 ada 48 parsel sayılı 278,16 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve bahçe olarak 18 yıldan beri ...'in kullanımında olduğu şerhi verilerek davalı Hazine adına tespit ve tescil edilmiştir. Davacı, taşınmazın beyanlar hanesinde adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın kabulüne, çekişmeli taşınmazın beyanlar hanesine, taşınmazın bahçe olarak 1998 yılından beri davacı ...'ın fiili kullanımında olduğunun şerh edilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiş, Dairemizin 15.11.2012 tarih, 2012/8369-9500 sayılı kararı ile davalı Hazine vekilinin temyiz talebinin reddi ile hükmün onanmasına karar verilmiştir. Duruşma gün ve saatini bildirir davetiye davalı ...'e Tebligat Kanununun 21. maddesi ve tebliğ tarihi olan 17.1.2011 tarihinde yürülükte bulunan Tebligat Tüzüğünün 28. maddesine göre tebliğ edilmiş olup, söz konusu tebligat parçasının arkasına “adreste kimse bulunmaması üzerine komşusu muhatabın çarşıda olduğunu beyan etti.Tebliğdeki imkansızlık sebebiyle evrak muhtarlığa teslim edildi. Haber kağıdı muhatabın kapısına yapıştırıldı. Muhataba haber vermek üzere komşusu ...'e bilgi verildi” şerhi düşülmüş olup, tebliğ tutanağının altının komşusu ...'e imzalatılmaması, adı geçenin imzadan çekinmesi halinde ise bu durumun yazılarak imzalanmaması nedeniyle, davalı ...'e yapılan tebligat, Tebligat Kanunun 21. maddesi ve tebliğ tarihi olan 17.1.2011 tarihinde yürürlükte bulunan Tebligat Tüzüğünün 28. maddesine göre usulsüz bulunmaktadır. Duruşma gün ve saatini bildirir davetiyenin davalıya usulsüz tebliği nedeniyle, mahkeme kararının da Tebligat Kanunun 35. Maddesine göre davalıya tebliğ edilmesi usulsüz tebliğ olarak kabul edilmelidir. Hal böyle olunca, tarafların delilleri toplanarak taşınmaz başında yöntemine uygun şekilde keşif yapılmalı, taşınmaz üzerindeki kullanım durumu ve süresi belirlendikten sonra sonucuna göre bir karar verilmelidir. Açıklanan nedenlerle, davalı ...'in temyiz isteminin kabulü ile Dairemizin 15.11.2012 tarih ve 2012/8369-9500 sayılı onama kararının kaldırılarak hükmün BOZULMASINA, 29.04.2013 gününde oybirliği ile karar verildi.
+
+...
