@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/19442 E. , 2013/6790 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Beraat, zamanaşımı nedeniyle ortadan kaldırma
+
+I- Katılan kurum vekilinin sanıklar hakkında "nitelikli dolandırıcılık"suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen "nitelikli dolandırıcılık" suçunun yasada gerektirdiği cezalarının türü ve üst sınırı itibariyle tabi olduğu 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten hüküm tarihine kadar gerçekleştiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II- Katılan kurum vekilinin sanıklar hakkında "resmi belgede sahtecilik" suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde ise;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. madde hükümleri karşısında; sanıklara yüklenen "resmi belgede sahtecilik" suçunun lehe olan 5237 sayılı TCK'nun 204/1. maddesindeki cezasının miktarına göre tabi olduğu aynı kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği Ağustos 2000 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nun 6b/l-e, 67/4 ve CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 29.04.2013 gününde oybirliğiyle karar verildi.
