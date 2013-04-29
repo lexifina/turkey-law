@@ -1,0 +1,17 @@
+(Kapatılan)21. Hukuk Dairesi 2013/58 E. , 2013/8364 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün, davalılardan ... Kundura ve Deri San. Tic. Ltd. Şti. vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+Dava, davacının 01/02/1996 - 15/08/2001 tarihleri arasında davalı işverene ait iş yerinde geçen ve Kuruma bildirilmeyen sigortalı çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, davanın kabulü ile davacının davalı ... KUNDURA VE DERİ SANAYİ TİCARET LİMİTED ŞİRKETİNDE 02/1996-15/08/2001 tarihleri arasında çalıştığının tespitine karar verilmiş ise de bu sonuca eksik araştırma ve inceleme ile gidilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de, davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Dosyadaki kayıt ve belgelerden; davacının davalı işyerinden Kuruma bildiriminin yapılmadığı, davalı şirkete ait ... sicil numaralı işyerinin dava konusu dönem bordrolarının bulunduğu, 2000 yılı Aralık ayı ücret bordrosunun olduğu, davacı ve davalı tanıklarının beyanlarının alındığı, tanık beyanları arasında çelişki bulunduğu anlaşılmaktadır.
+Yapılacak iş, dava konusu edilen döneme ve davacının çalıştığı işyerine ait dönem bordrolarını getirtip davalı işyerinin kanun kapsamına alındığı tarihi araştırmak, dönem bordrolarında ihtilaflı dönemin tamamında kayıtlı ve tarafsız tanıklar saptanarak bunların bilgilerine başvurmak, bordolarda adı geçen kişilerin adreslerinin tespit edilememesi veya beyanları ile yetinilmediği takdirde, Sosyal Güvenlik Kurumu, zabıta, maliye, meslek odası aracılığı ve muhtarlık marifetiyle davalı işyerine komşu işyerlerini tespit edip bu işyerlerinin uyuşmazlık konusu dönemde çalıştığı tespit edilen kayıtlı çalışanları, yoksa işyeri sahipleri araştırılıp tespit edilerek çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarını almak, komşu işyeri çalışanı olduğunu söyleyen davacı tanıklarının gerçekten komşu işyerlerinde çalışıp çalışmadıklarını tespit etmek, tanık beyanları arasındaki çelişkiyi gidermek ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde kanıtladıktan sonra davacının çalışmasının sürekli çalışma olduğu anlaşılırsa sonucuna göre karar vermekten ibarettir.
+Kabule göre de; davacının 23/08/1994-24/02/1996 tarihleri arasında askerliğini yaptığının anlaşılmasına göre askerlik yaptığı süre ile çakışan 01/02/1996-24/02/1996 tarihleri arasında davalı işyerinde çalıştığının tespitine karar verilmesi doğru olmamıştır.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı şirket vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edene iadesine, 29/04/2013 gününde oybirliğiyle karar verildi.
