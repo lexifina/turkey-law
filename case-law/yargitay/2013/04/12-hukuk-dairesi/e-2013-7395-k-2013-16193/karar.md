@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2013/7395 E. , 2013/16193 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Anadolu 11. İcra Hukuk Mahkemesi
+TARİHİ : 02/11/2012
+NUMARASI : 2011/1126-2012/1022
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından, borçlu aleyhine genel haciz yoluyla ilamsız takip başlatıldığı, borçlunun icra mahkemesine şikayet yoluyla yaptığı başvuruda, örnek 7 ödeme emrinin tebliğ edildiği adres ile ilgisinin olmadığını belirterek tebliğ tarihinin düzeltilmesini istediği, mahkemece tebliğ tarihinin düzeltilmesine karar verildiği anlaşılmaktadır.
+Somut olayda, örnek 7 ödeme emrinin, ...mahallesi...sokak no:... ...Ankara adresinde, borçlunun çarşıda olduğunu beyan eden aynı çatı altında birlikte çalışan sekreter ...'e 15.09.2011 tarihinde tebliğ edilmiştir. Borçlu şikayetinde her ne kadar örnek 7 ödeme emrinin tebliğ edildiği adresin kendisi ile ilgisi bulunmadığını iddia etmiş ise de; şikayetçi borçlu vekili ... tarafından mahkeme dosyasına sunulan ve Ankara 50. Noterliği'nce düzenlenen 01.11.2012 tarih ve 17269 yevmiye numaralı vekaletnamede borçlunun adresinin “...mah. ...Sok. No. ....../Ankara” olarak beyan edildiği görülmüştür. Her ne kadar vekaletnamedeki adres ile örnek 7 ödeme emrinin tebliğ edildiği adresin mahalle adları farklı ifade edilmiş olsa da her iki yerin de aynı adres olduğundan, örnek 7 ödeme emrinin tebliğ edildiği adresin borçlu ile ilgisinin bulunmadığına yönelik beyan gerçeğe uygun değildir. Buna göre şikayetçi borçlu adına çıkartılan örnek 7 ödeme emri tebliğ işleminin 7201 Sayılı Tebligat Kanunu'nun 17. maddesine uygun olarak yapılmış olması nedeniyle mahkemece şikayetin reddine karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 29/04/2013 gününde oybirliğiyle karar verildi.
