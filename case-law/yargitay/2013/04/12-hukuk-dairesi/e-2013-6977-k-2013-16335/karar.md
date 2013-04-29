@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/6977 E. , 2013/16335 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 13. İcra Hukuk Mahkemesi
+TARİHİ : 24/12/2012
+NUMARASI : 2012/960-2012/1008
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK.nun 4. maddesi gereğince, takip hangi icra dairesinden başlamış ise bu takiple ilgili itiraz ve şikayetler, takibin yapıldığı yer icra müdürlüğünün bağlı olduğu icra mahkemesinde çözümler. Bu husus, kamu düzenine ilişkin, kesin yetki niteliğindedir. Yasada, koşulları oluşması halinde İİK.nun 79. ve 360. maddeleri bu husustaki (yetki ile ilgili) istisnaları düzenler.
+İİK.nun 79. maddesi gereğince haczolunacak malların başka bir yerde bulunması halinde icra dairesi, malların bulunduğu yer icra dairesine talimat yazarak haczin yapılmasını ister. Bu halde, hacizle ilgili şikayetler kendisine talimat yazılan icra dairesinin bağlı bulunduğu icra mahkemesince çözümlenir. Anılan husus, kesin yetki kuralı olup mahkemece re'sen uygulanmalıdır. Ancak, talimat yazısı (borçluya ait menkul ve gayrimenkul malları ile 3. kişilerdeki hak ve alacakların) haczi yönünde ve (genel nitelikli) olmayıp da belli bir malın haczini isteyen (nokta haczi) biçiminde yazılmış ise, bu halde anılan hacizle ilgili şikayet, talimatı yazan icra dairesinin bağlı olduğu icra mahkemesince incelenir. Bir başka deyişle böyle hallerde İİK.nun 79. maddesi uygulanamaz.
+Somut olayda Bursa 2. İcra Dairesi tarafından Ankara 18. İcra Dairesi'ne yazılan talimat, borçluya ait taşınır, taşınmaz ile 3.kişilerdeki hak ve alacaklarının borç miktarı kadar ihtiyaten haczi yönünde genel nitelikli olup, belli bir malın haczini isteyen (nokta haczi) biçiminde yazılmış bir talimat değildir. Sözkonusu şikayeti inceleme yetkisi İİK.nun 79. maddesi gereğince talimat icra dairesinin bağlı olduğu Ankara İcra Mahkemelerine aittir. O halde mahkemece, işin esasının incelenerek bir karar verilmesi gerekirken yazılı gerekçe ile yetkisizlik kararı verilmesi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 29.04.2013 gününde oybirliğiyle karar verildi.
