@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/3594 E. , 2013/7056 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı taşınmaz bedelinin tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Temyiz eden davalı ... Başkanlığının ödemesi gereken harcın temyiz tarihi itibariyle geçerli olan oran üzerinden alınmayıp eksik yatırıldığı anlaşılmıştır. HUMK'nun 2494 sayılı Kanun ile değiştirilen 434. maddesinin 3. fıkrası hükmü uyarınca eksik harcın süresinde tamamlanması için temyiz eden tarafa gerekli tebligat yapılıp eksik harcın tamamlattırılması,
+2-Dosyada mevcut fen bilirkişi raporunda dava konusu taşınmaza asfalt ve stabilize yol olarak el atıldığı anlaşıldığından, bu kısma hangi tarihte el atıldığının davalı idarelerden,
+3-El atma tarihi tespit edildikten sonra dava konusu taşınmazın el atma tarihi itibariyle imar planı içinde olup olmadığı, imar planı içinde ise ilk olarak imara alınış tarihi, ölçeği ve türü (nazım-uygulama), belediye ve diğer altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskûn bulunup bulunmadığı, nazım imar planı içinde ise bu plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezine uzaklığı, belediye sınırları içinde bulunup bulunmadığı, beldenin gelişme yönünde olup olmadığı ilgili belediye başkanlığından,
+4-Davacının dava açılmadan önce 30.06.2010 tarihinde yürürlüğe giren 5999 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununa eklenen Geçici 6. madde ve 25.02.2011 tarihinde yürürlüğe giren 6111 sayılı Kanun ile Kamulaştırma Kanununa eklenen Geçici 2. maddede öngörülen uzlaşma yoluna gitmek üzere ilgili idareye başvuruda bulunup bulunmadığının ve başvurmuşsa ne gibi bir işlem yapıldığının belgeleriyle birlikte ilgili idareden,
+5-Dava konusu taşınmaza emsal alınan ... 1024 ada 27 parsel sayılı taşınmazın 29.05.2000 tarihli satışına ilişkin alıcı, satıcı ve satış bedelini gösteren tapu kaydı ile resmi satış akit tablosunun onaylı bir örneğinin tapu müdürlüğünden,
+6-Emsal olarak alınan ... 1024 ada 27 parsel sayılı taşınmazın satış tarihi (29.05.2000) itibariyle imar düzenlemesi sonucu oluşmuş imar parseli olup olmadığı, imar parseli ise düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüşse ne oranda düşüldüğünün belediye imar ve tapu müdürlüklerinden,
+Sorularak alınacak cevap yazılarının dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 29.04.2013 gününde oybirliğiyle karar verildi.
