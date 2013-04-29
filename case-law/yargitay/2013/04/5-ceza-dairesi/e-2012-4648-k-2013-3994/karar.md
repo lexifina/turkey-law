@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2012/4648 E. , 2013/3994 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırmak
+HÜKÜM : Beraet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+28/08/2006 tarihinde Viranşehir İlçe Milli Eğitim Müdürlüğü tarafından Viranşehir Öğretmenevinde, Kadıköy Köyü İlköğretim Okuluna öğrenci taşınması için yapılan araç kiralama ihalesine 3 firmanın katıldığı, ... şirketi adına ihaleye katılan sanığın, yanına aldığı aşiretinden 50-60 kişiyle ihale salonuna geldiği, ihale sırasında ... şirketinin sahibi müşteki ve diğer şirket temsilcilerinden önce "tekliflerini geri almalarını” istediği, kabul görmemesi üzerine “ihale kimde kalırsa kalsın çalıştırmayacağım" diye söylediği, Kadıköy ve çevre köylerinin sanığın aşiretine bağlı olduğu, yapılan ihale sonucunda ihalenin en düşük teklifi veren müştekide kaldığı, ancak sanığın tehditleri sonucu bölgedeki araç sahiplerinin müşteki ile çalışmadıkları gibi bölge dışından da araç getirilmesine müsaade etmediklerinden müştekinin ihale sözleşmesini imzalayamadığı, geçici teminatı gelir kaydedilerek 6 ay ihalelerden men kararı verildiği, sanığın tehditle 5237 sayılı TCK'nın 235/2-c maddesi kapsamında ihaleye fesat karıştırmaya teşebbüs suçunu işlediği halde; ihale sürecinde müştekiye yönelik tehdit eylemlerini doğrulayan tanıkların, sanığın atılı suçtan tutuklanması üzerine, sanığı suçtan kurtarmaya yönelik hayatın olağan akışına aykırı gerekçelere dayalı ifade değişikliklerine itibar edilerek yanılgılı değerlendirmeyle sanığın beraetine karar verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 29/04/2013 tarihinde oybirliğiyle karar verildi.
