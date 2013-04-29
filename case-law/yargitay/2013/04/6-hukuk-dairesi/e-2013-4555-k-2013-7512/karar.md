@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/4555 E. , 2013/7512 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar Dairemizin 20/11/2012 gün ve 11822-15089 sayılı ilamı ile bozulmasına karar verilmesi üzerine bu defa davacı ve davalılar tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+1-) Davacının Karar düzeltme istemi yönünden; Yargıtay ilamı, karar düzeltme isteminde bulunan davacıya 04.01.2013 tarihinde tebliğ edildiği halde, karar düzeltme dilekçesi onbeş günlük yasal süre geçirildikten sonra, 22.01.2013 tarihinde verilip kaydettirilmiştir. Karar düzeltme dilekçesinin süre yönünden REDDİNE, red esasa ilişkin olmadığından para cezasının tayinine yer olmadığına, istek halinde peşin alınan karar düzeltme harcının karar düzeltme isteyene iadesine,
+2-) Davalının Karar Düzeltme istemine gelince; Mahkemenin kararında ve Yargıtay ilamında yazılı sebeplere, Kararın eksik incelemeden bozulması nedeniyle faize yönelik temyiz itirazlarının bu aşamada incelenmemiş olmasına göre 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 440.maddesinde yazılı hallerden hiçbirine uymayan karar düzeltme isteminin REDDİNE ve aynı yasanın 442.maddesi gereğince takdiren 210.00.-TL para cezasının karar düzeltme isteyen davalıdan alınmasına, karar düzeltme harcı peşin alındığından başkaca harç alınmasına yer olmadığına, 29/04/2013 tarihinde oybirliğiyle karar verildi.
