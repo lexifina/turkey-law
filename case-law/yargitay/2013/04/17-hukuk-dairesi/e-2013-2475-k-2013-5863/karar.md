@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2013/2475 E. , 2013/5863 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkiline kasko sigortalı aracın yol üzerinde davalıya ait telefon kablolarına takılması üzerine kabloların bağlı bulunduğu direğin uç kısmının koparak kasko sigortalı araca çarpması sonucu aracın hasarlandığını belirtip hasar bedelinin tahsili için yapılan icra takibine vaki itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini istemiştir.
+Davalı vekili kusur oranı ve hasar miktarına itiraz ederek davanın reddini savunmuştur.
+Mahkemece toplanan delillere ve tüm dosya kapsamına göre davanın kabulü ile davalının Konya 8. İcra Müdürlüğü’nün 2011/11794 sayılı icra dosyasındaki itirazının asıl alacak olarak 1.717,47 TL ve takip tarihine kadar işletilen 108,84 TL işlemiş faiz olmak üzere toplam 1.826,31 TL’ye yönelik olarak iptaline, asıl alacağa takip tarihinden itibaren yasal faiz yürütülmesi suretiyle takibin devamına, asıl alacağın % 20'si olan 343,49 TL icra inkar tazminatının davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1.Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranlarının ve maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2. Dava, kasko sigorta sözleşmesine dayanılarak itirazın iptali şeklinde açılan rücuen tazminat istemine ilişkindir.
+Davalının sorumlu tutulacağı alacak miktarı likit (belirli, muaccel) olmayıp, alacak miktarının tesbiti yargılama yapılmasını gerektirdiğinden davalı aleyhine icra inkar tazminatına hükmedilmemesi gerekirken yazılı olduğu biçimde karar verilmesi doğru değil, bozma sebebi ise de bu yöndeki yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden 6100 sayılı HMK.nin geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK.nin 438/7 maddesi uyarınca hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının 1. bendinde yazılı "asıl alacağın %20’si olan 343,49 TL icra inkar tazminatının davalıdan tahsili ile davacıya verilmesine,” tümcesinin hüküm fıkrasından çıkartılmasına yerine "talep yargılamayı gerektirdiğinden davacının icra inkar tazminatı talebinin reddine" tümcesinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 29.4.2013 gününde oybirliğiyle karar verildi.
