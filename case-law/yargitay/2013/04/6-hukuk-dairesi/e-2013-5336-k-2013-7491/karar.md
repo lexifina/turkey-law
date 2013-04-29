@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/5336 E. , 2013/7491 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına, taşınmazın değerinin satış aşamasında tespit edilebileceğinin anlaşılmasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir.
+Ancak taşınmazlar ve taşınır mallar üzerinde ortaklığın giderilmesi davalarında taşınmazlar yönünden alınması gereken nisbi harcın yanında taşınırlar yönünden de maktu harç alınması gerekirken, taşınır yönünden harca karar verilmemesi doğru değil ise de bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasında fayda görülmediğinden hüküm fıkrasına “satışına karar verilen 48 EE 008 plakalı taşıt yönünden maktu 18,40 TL harcın taraflardan hisseleri oranında alınmasına” ibaresinin eklenmek sureti ile hükmün 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3/2.madde hükmü gözetilerek HUMK.nun 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve taşınmaz malın satış bedelinden paylarına düşecek paranın %011.38 oranında hesaplanacak onama harcından peşin alınan 21.15.-TL’nın mahsubu ile bakiyesinin temyiz edenlerden alınmasına, taşınır mal için aşağıda yazılı temyiz harcının temyiz edenlerden alınmasına, 29/04/2013 tarihinde oybirliğiyle karar verildi.
