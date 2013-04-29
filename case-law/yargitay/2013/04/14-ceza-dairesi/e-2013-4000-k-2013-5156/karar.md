@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/4000 E. , 2013/5156 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ... hakkında Uşak 1.Ağır Ceza Mahkemesince verilen 05.10.2012 gün ve 2012/60 Esas, 2012/295 Karar sayılı hükmün onanmasına dair Dairemizin 19.02.2013 gün ve 2012/15606 Esas, 2013/1564 sayılı Kararına, Yargıtay Cumhuriyet Başsavcılığının 05.04.2013 gün 2012/292076 sayılı itiraznamesi ile itiraz etmesi üzerine, 05.07.2012 gün ve 28344 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Kanunun 99. maddesiyle 5271 sayılı CMK.nın 308. maddesine eklenen 2 ve 3. fıkraları gereğince itiraz konusunda bir karar verilmek üzere dava evrakı Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 02.05.2012 gün ve 2012/4568 - 2012/5029 Karar sayılı onama kararı usul ve kanuna uygun bulunduğundan, itiraz yerinde görülmemiş olup, 6352 sayılı Kanunun 99. maddesiyle 5271 sayılı CMK.nın 308. maddesine eklenen 2 ve 3. fıkraları uyarınca itirazın Yargıtay Ceza Genel Kurulunca incelenmesi için dosyanın Yargıtay 1. Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.04.2013 tarihinde oybirliğiyle karar verildi.
