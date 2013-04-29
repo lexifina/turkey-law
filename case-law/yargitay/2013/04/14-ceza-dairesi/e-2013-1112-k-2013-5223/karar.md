@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2013/1112 E. , 2013/5223 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ...’ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Körfez Sulh Ceza Mahkemesinden verilen 21.06.2011 gün ve 2010/398 Esas, 2011/406 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+TCK.nın 234/1. maddesinin 1. fıkrasında öngörülen suçun failinin velâyet ... elinden alınmış ana ya da baba olabileceği, sanığın bir süre nikahsız yaşadıktan sonra ayrıldığı katılan ...'da bulunan ve 23.11.2009 tarih ve 2939 nolu tanıma senedi ile babalığı nüfusa tescil edilmiş olan sanığın, kendisinin de velisi olduğu çocuğu kaçırma eyleminde, çocuğun kaçırılması ve alıkonulması suçunun unsurlarının oluşmadığı gözetilmeden hükümlülük kararı verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 29.04.2013 tarihinde oybirliğiyle karar verildi.
