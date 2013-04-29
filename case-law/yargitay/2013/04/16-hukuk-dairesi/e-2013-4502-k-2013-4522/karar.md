@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2013/4502 E. , 2013/4522 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda İncekaya Köyü çalışma alanında bulunan ve davacılar adına tescil edilen 116 ada 17, 23, 120 ada 22, 166 ada 2, 13, 15, 16, 167 ada 4 ve 193 ada 2 parsel sayılı taşınmazların sınırında yer alan taşınmaz kısmı paftasında yol olarak gösterilmiştir. Davacılar, kazandırıcı zamanaşımı zilyetliğine dayanarak, adlarına tescil edilen taşınmazlarla yol olarak gösterilen taşınmaz bölümlerinin bütün olduğunu ileri sürerek adlarına tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda, davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Mahkemece, çekişmeli taşınmazın bulunduğu bölgede kadastro çalışmalarının 2008 yılı sonlarında tamamlanıp aynı yıl kesinleştiği, dava tarihine kadar geçen süre içinde hak arama yoluna başvurulmadığı, böylece davanın makul sürede açılmadığı gerekçesiyle davanın reddine karar verilmiş ise de; yapılan değerlendirme dosya kapsamına ve mevzuata uygun düşmemektedir. Kadastro öncesi nedenlere dayanarak hakkında tutanak düzenlenmeyen yerlerle ilgili açılan davalara ilişkin yasalarda süre sınırı bulunmamaktadır. Ayni haklar, yasal kısıtlama yok ise nitelikleri gereği her zaman ve herkese karşı ileri sürülebilir. 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde yazılı 10 yıllık sınırlama hakkında kadastro tutanağı düzenlenen taşınmazlara ilişkindir. Hal böyle olunca, mahkemece davanın süresinde açıldığı kabul edilerek, işin esasına girilip iddia ve savunma doğrultusunda inceleme ve araştırma yapılarak ulaşılacak sonuca göre bir karar verilmelidir. Davacılar vekilinin temyiz itirazları bu nedenlerle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edenlere iadesine,
+29.04.2013 gününde oybirliğiyle karar verildi.
