@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/458 E. , 2013/6808 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nüfus cüzdanı talep belgesi ve nüfus cüzdanında sahtecilik
+HÜKÜM : Mahkumiyet
+
+İddianamedeki anlatım da gözetildiğinde; sanığa yüklenen, nüfus cüzdanı talep belgesi ve nüfus cüzdanını sahte olarak düzenletmek eylemlerinin suç tarihinde yürürlükte bulunan 765 sayılı TCK'nun 350. maddesinde düzenlenen suça uyduğu gözetilmeden, suç vasfının tayininde hataya düşülerek yazılı şekilde 765 sayılı TCK'nun 342/1 ve 80. maddelerine göre uygulama yapılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak, 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen 'nüfus cüzdanı talep belgesi ve nüfus cüzdanında sahtecilik' suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 20.08.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 29.04.2013 gününde oybirliğiyle karar verildi.
