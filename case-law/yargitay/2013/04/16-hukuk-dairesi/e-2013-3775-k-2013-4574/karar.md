@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/3775 E. , 2013/4574 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Şevket Paşa Köyü çalışma alanında bulunan 107 ada 10 parsel sayılı 6793,32 metrekare yüzölçümündeki taşınmaz, beyanlar hanesinde “6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı" ve “taşınmazın tarla olarak 20 yıldan beri ... evladı...'in fiili kullanımında olduğu” şerhi verilerek Hazine adına tespit edilmiştir. Davacı ... taşınmazın murisi ...'e iskanen verildiği iddiasına dayanarak beyanlar hanesine kendisi lehine zilyetlik şerhi verilmesini talep etmiştir. Yargılama sırasında ... taşınmazın bir kısmında fiilen kendisinin zilyet bulunduğu iddiasına dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişme konusu 107 ada 10 sayılı parselin tespit gibi Hazine adına tesciline ve beyanlar hanesinin aynen bırakılmasına karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin alındığından harç alınmasına yer olmadığına, 29.04.2013 gününde oybirliği ile karar verildi.
