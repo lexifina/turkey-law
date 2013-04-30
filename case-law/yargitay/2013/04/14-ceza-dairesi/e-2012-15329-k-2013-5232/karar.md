@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/15329 E. , 2013/5232 K.
+
+"İçtihat Metni"
+Kumar oynanması için yer ve imkan sağlama suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Adana 4. Sulh Ceza Mahkemesinden verilen 14.04.2011 gün ve 2011/5 Esas, 2011/618 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Ayrıntıları Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 05.03.2013 gün ve 2013/8-131 Esas, 2013/75 sayılı Kararında açıklandığı üzere, Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla alınıp dosyaya eklenen nüfus kaydına göre sanığın hükümden sonra 12.09.2011 tarihinde öldüğü anlaşıldığından, mahallinde gerekli araştırma yapılarak sanığın gerçekten öldüğünün saptanması halinde sanık hakkındaki kamu davasının 5237 sayılı TCK.nın 64. maddesi uyarınca düşmesine karar verilmesi lüzumu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 30.04.2013 tarihinde oybirliğiyle karar verildi.
