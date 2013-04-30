@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/15142 E. , 2013/5234 K.
+
+"İçtihat Metni"
+6136 Kanuna muhalefet etme suçundan sanık ... kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın bozma üzerine yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Ankara 6. Ağır Ceza Mahkemesinden verilen 16.06.2009 gün ve 2009/134 Esas, 2009/233 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar ...müdafileri ile sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamenin içeriğine, sevke, temyizin kapsamına, sanıklar hakkında kurulan ilk hükümlerin Yargıtay 1. Ceza Dairesince 02.02.2009 gün 2008/5324 Esas, 2009/3364 sayılı Kararı ile işin esasına girilerek incelenmiş olmasına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 1. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.04.2013 tarihinde oybirliğiyle karar verildi.
