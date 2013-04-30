@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/15233 E. , 2013/7853 K.
+
+"İçtihat Metni"
+14.02.2013 tarihli kararın davalı şirket tarafından 20.02.2013 tarihli temyiz dilekçesi ile temyiz edilmesi üzerine mahkemece HUMK.'nun 434. maddesi gereğince davalı şirket vekiline 50.00 TL temyiz posta giderinin tebliğden itibaren yedi günlük kesin süre içinde mahkeme veznesine yatırılması, aksi takdirde temyiz isteminden vazgeçilmiş sayılacağına karar verileceği ihtarı ile muhtıra gönderildiği, muhtıranın 22.03.2013 gününde tebliğ edildiği, temyiz posta giderinin ise 7 günlük kesin sürenin dolmasından sonra 12.04.2013 gününde yatırıldığı görülmekle mahkemece HUMK.'nun 434/3. maddesi gereğince bir karar vermek ve bu kararın temyiz edilmesi halinde temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 30.04.2013 gününde oybirliği ile karar verildi.
