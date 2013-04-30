@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2012/10027 E. , 2013/8683 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Dava, marka hükümsüzlüğü isteminden ibaretttir. Mahkemece yukarda tarih ve numarası verilen karar ile dava reddedilmiş, karar davacı vekili tarafından temyiz edilmiş olup, dosya Dairemize gönderilmiş, bu aşamada davacı vekilinin Uyap üzerinden alınan 22.04.2013 tarihli dilekçesiyle davadan feragat ettiklerini bildirdiği anlaşılmış olmakla, dosya re'sen ele alındı, gereği görüşülüp düşünüldü:
+Uyuşmazlık, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olup davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacı vekilinin davadan feragate ilişkin beyanının, vekaletnamesinde HMK'nın 74. maddesine uygun şekilde bu konuda özel bir yetkisi bulunduğu da gözetildiğinde, HMK'nın 307 vd. maddeleri uyarınca sonuç doğurucu nitelikte olduğu anlaşılmış, Yargıtay İBK'nun 11.4.1940 gün ve 70 sayılı ve HGK'nun 21.11.1981 gün ve 1981/2-551 sayılı kararları uyarınca, davadan feragate ilişkin bir hüküm verilmesini teminen yerel mahkeme kararının bozulmasına, davacı vekilinin temyiz itirazının bu aşamada incelenmesine yer olmadığına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle yerel mahkeme kararının BOZULMASINA, davacı vekilinin temyiz itirazının bu aşamada incelenmesine yer olmadığına, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 30.04.2013 tarihinde oybirliğiyle karar verildi.
