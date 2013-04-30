@@ -1,0 +1,22 @@
+(Kapatılan)22. Hukuk Dairesi 2012/22188 E. , 2013/9068 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı-karşı davalı kıdem ve ihbar tazminatının ödetilmesine davalı-karşı davacı ise ihbar tazminatının tahsiline karar verilmesini istemiştir.
+Mahkeme, asıl davayı red, karşı davayı ise kısmen kabul etmiştir.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı-karşı davalı vekili, davacının iş sözleşmesinin haklı sebep olmadan işverence feshedildiğini, işçilik alacaklarının ödenmediğini beyanla, kıdem ve ihbar tazminatı alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı-karşı davalı vekili, davacı işçinin işyerinden fesih ihbarında bulunmadan işyerini terk ettiğini, yapılan çağrıya rağmen işyerine dönmediğini, iş sözleşmesini davacı tarafından süresiz olarak feshedildiğinden kıdem ve ihbar tazminatına hak kazanılmadığını, davanın reddini savunmuş, karşı dava ile ihbar tazminatı talebinde bulunmuştur.
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, iş sözleşmesinin davacı karşı davalı işçi tarafından önelsiz olarak feshedildiği gerekçesiyle asıl davanın reddine karşı davanın kısmen kabulüne karar verilmiştir.
+Karar davacı- karşı davalı ve davalı- karşı davacı vekili tarafından temyiz edilmiştir.
+A- Davacı- karşı davalının temyizi yönünden;
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere göre, yerinde bulunmayan ve sebepleri bildirilmiş olmayan bozma isteğinin reddine;
+B- Davalı-karşı davacının temyizi yönünden;
+Taraflar arasındaki uyuşmazlık, vekalet ücretinin miktarı noktasında toplanmaktadır. Davacı çalışan kıdem ve ihbar tazminatı talebinde bulunmuş, davalı işveren ise karşı dava ile ihbar tazminatı talebinde bulunmuştur. Mahkemece asıl davanın reddinde karşı davanın taleple bağlı kalınarak kabulüne karar verilmiş, kendisini vekil ile temsil ettiren davalı-karşı davacı karar yararına karşı dava için hüküm altına alınan tutar üzerinden 168,00 TL nispi vekalet ücretine hükmedilmiştir. Öncelikle Avukatlık Asgari Ücret Tarifesinin 8. maddesine aykırı olarak reddedilen asıl dava ve kabul edilen karşı dava için davalı-karşı davalı yararına ./..
+-2-
+her dosya için ayrı ayrı vekalet ücretine hükmedilmemesi hatalı olmuştur. Diğer taraftan karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 12. maddesinde tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) tarifenin üçüncü kısmına göre belirleneceği, ancak asıl alacak miktarı 3.333,33 TL’ye kadar olan davalarda avukatlık ücreti, tarifenin ikinci kısmının, ikinci bölümünde, icra mahkemelerinde takip edilen davalar için öngörülen maktu ücret olduğu, ancak bu ücretin asıl alacağı geçemeyeceği düzenlenmiş olmasına rağmen davalı-karşı davalı yararına 400,00 TL vekalet ücretine hükmedilmesi yerine hatalı olarak belirlenen eksik vekalet ücretine hükmedilmesi ve reddedilen asıl dava için davalı- karşı davacı yararına vekalet ücretine hükmedilmemesi hatalı olup bozma nedeni ise de bu hususlar yeniden yargılamayı gerektirmediğinden, hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca halen yürürlükte olan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Temyiz olunan kararın hüküm fıkrasının (7) no’lu bendinin tamamen çıkarılarak yerine " Davalı-karşı davacı kendisini vekille temsil ettirdiğinden reddedilen asıl dava için karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 12/1. maddesi ve davalı-karşı davacı vekilinin temyiz dilekçesindeki talebi ile bağlı kalınarak belirlenen 1200.00 TL vekalet ücretinin; karşı dava için Avukatlık Asgari Ücret Tarifesi'nin 12/2. maddesi uyarınca belirlenen 400.00 TL vekalet ücretinin davacı-karşı davalıdan alınarak davalı karşı davacıya verilmesine" ifadesinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz giderinin davalıya yükletilmesine, 30.04.2013 günü oybirliği ile karar verildi.
