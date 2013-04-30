@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/15179 E. , 2013/5273 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma (2 kez) ve iftira (2 kez) suçlarından sanık ...’un yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair ... 4. Asliye Ceza Mahkemesinden verilen 29.04.2008 gün ve 2007/801 Esas, 2008/294 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanığın 05.09.2007 tarihinde kolluktaki ifadesinde iftira suçunun mağdurları ... ve ... hakkındaki iddialarda bulunduktan sonra, 26.09.2007 tarihinde Cumhuriyet Başsavcılığındaki ifadesinde gerçeğe döndüğünün anlaşılması karşısında, sanık hakkında 5237 sayılı TCK.nın 269. maddesinde yer alan etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının tartışılmaması,
+Sanık hakkında kişiyi hürriyetinden yoksun kılma ve iftira suçlarında 5271 sayılı CMK.nın 231. maddesinde öngörülen diğer koşullar değerlendirilmeden, yasal ve yeterli gerekçe gösterilmeden şartları bulunmadığından bahisle, sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, hükmü veren ... 4. Asliye Ceza Mahkemesi, Hakimler ve Savcılar Yüksek Kurulunun 30.11.2012 gün ve 2891 sayılı Kararı ile kapatıldığından dosyanın İstanbul Anadolu 16. Asliye Ceza Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 30.04.2013 tarihinde oybirliğiyle karar verildi.
