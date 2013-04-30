@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/9487 E. , 2013/8578 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Mersin 2. Asliye Hukuk Mahkemesi’nce verilen 02/02/2012 tarih ve 2012/19-2012/36 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline sigortalı konuta çatı kısmından akan suların hasara neden olduğunu, hasardan binanın bakım ve onarımını yapmayan kat maliklerinin sorumlu olduğunu ileri sürerek, 14.058 TL’nin davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Bir kısım davalılar vekili ve davalı ... davanın reddini istemiştir.
+Mahkemece, yapılan inceleme sonucunda Kat Mülkiyetinden doğan davalarda değere bakılmaksızın SHM’nin görevli olduğu gerekçesiyle, mahkemenin görevsizliğine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+1- Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2- Ancak, HMK’nun 331/2. maddesi “Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmesi halinde, yargılama giderlerine o mahkeme hükmeder“ hükmünü haiz olup, mahkemece anılan kanun maddesine aykırı olarak davacı aleyhine vekalet ücretine karar verilmesi doğru olmamış ve kararın bu nedenle bozulması gerekmiş ise de, bu yanlışlığın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK'nun 438/7. maddesi uyarınca hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazının kabulü ile mahkeme kararının hüküm bölümünün 5. fıkrasının çıkartılarak, yerine “ Vekalet ücretinin görevli mahkemece ele alınmasına” ibaresi yazılarak kararın bu şekli ile davacı yararına DÜZELTİLEREK ONANMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 30.04.2013 tarihinde oybirliğiyle karar verildi.
