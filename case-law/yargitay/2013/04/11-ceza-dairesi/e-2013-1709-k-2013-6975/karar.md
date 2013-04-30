@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/1709 E. , 2013/6975 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek ve yasal defter ve belgeleri ibraz etmemek
+HÜKÜM : Sanık ... hakkında: DüşmeSanık ... hakkında: Mahkumiyet
+
+I-Katılan vekilinin sanık ... hakkında verilen düşme kararına yönelik temyiz itirazlarının incelenmesinde;
+Vergi Usul Kanununa Muhalefet suçundan sanık hakkında kamu davası açılmış ise de, 213 sayılı VUK'un 367. maddesi uyarınca dava şartı olan defterdarlık mütalaası bulunmadığından 5271 sayılı CMK'nun 223/8. maddesi uyarınca kamu davasının düşürülmesi gerektiği dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Sanık ... hakkında '2002-2003 takvim yıllarında sahte fatura düzenlemek ve yasal defter ve belgeleri ibraz etmemek' suçlarından kurulan mahkumiyet hükümlerine yönelik sanık ve katılan vekilinin temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "2002-2003 takvim yıllarında sahte fatura düzenlemek ve yasal defter ve belgeleri ibraz etmemek" suçlarının yasada gerektirdiği cezalarının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, yüklenen suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 30.04.2013 gününde oybirliğiyle karar verildi.
