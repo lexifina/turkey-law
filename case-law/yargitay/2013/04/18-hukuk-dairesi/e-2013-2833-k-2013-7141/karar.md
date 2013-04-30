@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/2833 E. , 2013/7141 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalıdan tahsili, birleştirilen dava dilekçesinde ise taşınmazın tapusunun iptali ile bedelsiz olarak davacı ... adına tescili istenilmiştir. Mahkemece asıl davanın kabulüne, birleştirilen davanın ise reddine karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise asıl dava davalısı ... vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davalı vekili Av.... ve davacı vekili Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dava, kamulaştırmasız el atma nedenine dayalı olarak dava konusu taşınmaz bedelinin tahsili istemine, birleştirilen dava ise 221 sayılı Yasa uyarınca bedelsiz olarak taşınmazın belediye adına tescili istemine ilişkindir.
+Mahkemece asıl davanın kabulüne, birleştirilen davanın ise reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosya içeriğine göre, dava konusu taşınmaza 09.10.1956 tarihinden önce el atıldığı anlaşıldığından, davada 221 sayılı Kanun hükümleri uygulanmalıdır.
+221 sayılı Kanunun 1.maddesinde "6830 sayılı İstimlak Kanununun yürürlüğe girdiği 09.10.1956 tarihine kadar kamulaştırma işlerine dayanmaksızın Kamulaştırma Kanunlarının göz önünde tuttuğu maksatlara fiilen tahsis edilmiş olan gayrimenkuller ilgili amme hükmi şahsı veya müessesesi adına tahsis tarihinde kamulaştırılmış sayılır”, 4. maddesinde de; “Gayrimenkulün bedelini dava hakkı, bu Kanunun yürürlüğe girdiği tarihten itibaren iki sene sonra düşer.” hükümleri yer almaktadır.
+221 sayılı Yasa 12.01.1961 günü yürürlüğe girdiğinden, davacının dava hakkı 2 sene sonrası olan 13.01.1963 günü sona ermiş olup, dava konusu taşınmaza 09.10.1956 gününden önce el atıldığı dikkate alınarak asıl davanın reddi ile birleştirilen davanın kabulüne karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davalı-karşı davacı yararına takdir edilen 990,00 TL vekalet ücretinin davacı-karşı davalıdan alınarak davalı-karşı davacı (Belediye Başkanlığı) tarafa verilmesine, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 30.04.2013 gününde oybirliğiyle karar verildi.
