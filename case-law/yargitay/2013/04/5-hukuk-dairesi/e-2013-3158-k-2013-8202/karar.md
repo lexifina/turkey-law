@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2013/3158 E. , 2013/8202 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacı idare vekili ile davalılardan .... yönünden verilen dilekçelerle istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve taşınmazın davacı idare adına tescili istemine ilişkindir.
+Bilirkişi incelemeleri yaptırılmıştır. Taşınmazın tarım arazisi niteliğinde kabulü ile olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tespit edilmesinde; bir isabetsizlik görülmemiştir. Ancak;
+Dava konusu taşınmazın acele el koyma kararından sonra davalı taraf adına bankaya bloke edilen miktarın, tespit edilen kamulaştırma bedelinden mahsup edilmesi gerektiğinin düşünülmemesi ve 2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6.maddesi ile eklenen hüküm uyarınca, dava dört ay içinde sonuçlandırılamadığından, belirlenen kamulaştırma bedeline 27.01.2012 tarihinden itibaren, faiz yürütülmemiş olması,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının 4 nolu bendinin tümüyle çıkarılmasına, yerine (Dava konusu taşınmazın, kamulaştırma bedelinin 37.188,99-TL olarak tespitine, bu bedelden acele el koyma dosyasında bloke edilen 16.180,83-TL’nin mahsubu ile .... Şube Müdürlüğüne yatırılan 21.008,16-TL fark bedelin, 27.01.2012 tarihinden karar tarihine kadar geçen süre için yasal faizi ile davalı tarafa ödenmesi için bankaya müzekkere yazılmasına) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, temyiz edenlerden peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 30.04.2013 gününde oybirliğiyle karar verildi.
