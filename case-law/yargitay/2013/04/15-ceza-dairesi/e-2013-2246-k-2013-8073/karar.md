@@ -1,0 +1,16 @@
+(Kapatılan)15. Ceza Dairesi 2013/2246 E. , 2013/8073 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret, mala zarar verme
+HÜKÜM : Ceza verilmesine yer olmadığına dair karar, mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık ... hakkında mala zarar verme suçundan verilen mahkumiyet kararının temyiz incelemesinde;
+Hükmolunan cezanın miktar ve türüne göre hükmün 21.07.2004 tarihinde yürürlüğe giren 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 5219 Sayılı Kanunun 3-B maddesi ile değişik 1412 Sayılı CMUK’ un 305/1.maddesi gereğince hüküm tarihine göre, temyizi mümkün olmadığından sanığın bu suçtan kurulan hükme yönelik temyiz isteğinin aynı kanunun 317.maddesi gereğince REDDİNE,
+2-Sanıklar ..., ... hakkında hakaret suçundan verilen ceza verilmesine yer olmadığına dair kararların incelenmesinde;
+Hakaret suçunun oluşabilmesi için, bir kimseye onur, şeref ve saygınlığını incitecek ölçüde, somut bir fiil veya olgu isnat etmek yada yakıştırmalarda bulunmak yada sövmek gerekmektedir. Kişiye isnat edilen somut fiil veya olgunun gerçek olup olmamasının bir önemi yoktur.İsnadın ispatın konusu ayrıdır. Somut bir fiil ve olgu isnat etmek; isnat, mağdurun onur şeref ve saygınlığını incitecek nitelikte olacaktır. Mağdura yüklenen fiil ve olgunun belirli olması şarttır. Fiilin somut sayılabilmesi için, şahsa, şekle, konuya, yere ve zamana ilişkin unsurlar gösterilmiş olmalıdır. Bu unsurların tamamının birlikte söylenmesi şart değildir. Sözlerin isnat edilen fiilî belirleyecek açıklıkta olması yeterlidir. Çoğu zaman isnat edilen fiil ve olgunun, hangi zaman ve yerde meydana geldiğinin belirtilmesi, onur ve saygınlığı incitecek niteliği tespit için yeterli olmaktadır.
+Tarafların sosyal durumları, sözlerin söylendiği yer ve söyleniş şekli, söylenmeden önceki olaylar nazara alınarak suç vasfı tayin olunmalıdır.
+Hakaretin kişiyi küçük düşürmeye yönelik olması gerekir. Kişiye onu toplum nazarında küçük düşürmek amaçlı belli bir siyasi kanaatin isnat edilmesi hâlinde de suç oluşacaktır. Bir kişiye yönelik sözlerin veya yapılan davranışın o kişiyi küçük düşürücü nitelikte olup olmadığını tayin ederken, topluma hâkim olan anlayışlar, örf ve adetler göz önünde bulundurulmalıdır.
+Suçun alenen işlenmesi, nitelikli hâl kabul edilmiştir. Aleniyet, belirsiz sayıda kişilerin hakaret oluşturan sözü duymalarına olanak sağlamak suretiyle suçun işlenmesini ifade eder. Failin, hakaret oluşturan sözün duyulması olanağını yaratmış olması yeterlidir. Söylenen sözün fiilen duyulmuş olup olmaması önemli değildir.
+Somut olayda; sanıkların yönetimlerindeki araçlarla seyrederken trafik nedeniyle doğan problemlerle birbirlerine küfürler ettikleri, mahkemece hakaretlerinin karşılıklı olması ve kimin daha önce küfür ettiğinin belirlenememesi gerekçesiyle 5237 Sayılı TCY’nın 129/3 maddesi uyarınca karşılıklı hakaret hükümleri uygulanarak ceza verilmesine yer olmadığına dair karar verilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan-sanık ...'ın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 30.04.2013 tarihinde oybirliğiyle karar verildi.
