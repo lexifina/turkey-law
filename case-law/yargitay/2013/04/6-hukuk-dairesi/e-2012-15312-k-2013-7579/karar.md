@@ -1,0 +1,12 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/15312 E. , 2013/7579 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Önalım, tapu iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tapu iptali, önalım davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, önalım hakkının kullanılması nedeniyle tapu iptali ve tescili istemine ilişkindir. Mahkemece davanın kabulüne karar verilmesi üzerine hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacılar vekili dava dilekçesinde; Davalının 20.01.2010 tarihinde satın aldığı ... parsel sayılı taşınmazdaki 15/247 payın iptali, davacılar adına tescilini istemiştir. Davalı vekili, taşınmazın fiilen taksim edildiğini, önalım hakkının kullanılamayacağını belirterek davanın reddini savunmuştur.
+Önalım davasına konu payın ilişkin bulunduğu taşınmaz paydaşlarca özel olarak kendi aralarında taksim edilip her bir paydaş belirli bir kısmı kullanırken bunlardan biri kendisinin kullandığı yeri ve bu yere tekabül eden payı bir üçüncü şahsa satarsa, satıcı zamanında bu yerde hak iddia etmeyen davacının tapuda yapılan satış nedeniyle önalım hakkını kullanması T.M.K.nun 2.maddesinde yer alan dürüstlük kuralı ile bağdaşmaz. Kötü niyet iddiası 14.2.1951 gün ve 17/1 sayılı İçtihadı Birleştirme Kararı uyarınca davanın her aşamasında ileri sürülebileceği gibi mahkemece de kendiliğinden nazara alınması gerekir. Bu gibi halde savunmanın genişletilmesi söz konusu değildir. Eylemli paylaşmanın varlığı halinde davanın reddi gerekir.
+Olayımıza gelince; Davalı vekili 07.05.2012 tarihli dilekçesinde dava konusu taşınmazın fiilen taksim edildiğini savunmasına rağmen bu konuda araştırma yapılmamıştır. Mahkemece, mahallinde keşif yapılarak, tarafların fiili taksim konusunda gösterecekleri tanıkların keşif yerinde dinlenip, davacıların ve diğer paydaşların kullandıkları yerlerin olup olmadığının saptanması ve bundan sonra tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde eksik inceleme ile karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 30.04.2013 tarihinde oybirliğiyle karar verildi.
