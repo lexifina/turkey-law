@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/4399 E. , 2013/7107 K.
+
+"İçtihat Metni"
+Davacı K.H. ile davalılar Nüfus Müdürlüğü, ... ve ... arasındaki davada Baskil Asliye Hukuk Mahkemesince verilen ve Yargıtay'ca incelenmeksizin kesinleşmiş bulunan 28.07.2010 günlü ve 2010/24-2010/27 sayılı kararın yürürlükteki hukuka aykırı olduğu savıyla Yargıtay Cumhuriyet Başsavcılığının 10.06.2011 gün ve Hukuk-2011/366375 sayılı yazısıyla kanun yararına temyiz edilerek bozulması istenilmiş olmakla, dosyadaki tüm kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Baskil Cumhuriyet Başsavcılığı tarafından 05.05.2010 tarih ve 2010/22 esas sayılı davaname ile açılan davada, davalıların müşterek çocukları olan ...'in doğum tarihinin 01.10.1997, ...'in ise 25.01.1998 olduğu, kardeş olan bu kişilerin doğum tarihleri arasındaki farkın 180 günden az olduğu, bu durumun ise tıbben, fiilen ve hukuken imkansız olduğu, her iki şahsın veya şahıslardan birinin doğum tarihinin yanlış olduğu ileri sürülerek, adı geçen şahısların nüfus kaydındaki doğum tarihleri arasındaki farkın 180 günden fazla olacak şekilde düzeltilmesine karar verilmesinin talep edildiği, mahkemece davanın kabulü ile ...'in doğum tarihinin ay ve gün baki kalmak üzere 25.01.2000 olarak değiştirilerek düzeltilmesine karar verildiği, hükmün temyiz edilmeksizin kesinleştiği anlaşılmıştır.
+Dosya içerisindeki mevcut nüfus kaydından, doğum tarihinin düzeltilmesine karar verilen ...'in 30.09.1999 tarihinde tescil edildiği görülmüştür. Bir kimsenin doğmadan önce nüfusa tescili mümkün olmadığı halde, doğum tarihinin 25.01.2000 olarak düzeltilmesi nüfus kayıtlarında çelişki meydana getirmektedir.
+Hakim nüfus kayıtlarında düzeltme yapılmasına karar verirken, bu kayıtlar arasında çelişki meydana getirmemek ve hayatın olağan akışına ters düşecek durumlara yol açmamaya özen göstermek zorunda olup, bu hususa uyulmaması usul ve kanuna aykırı bulunmuştur.
+Bu itibarla yukarıda açıklanan nedenlerle Yargıtay Cumhuriyet Başsavcılığının temyiz itirazlarının kabulü ile hükmün HUMK nun 427. maddesi gereğince sonuca etkili olmamak kaydıyla kanun yararına BOZULMASINA ve gereği yapılmak üzere kararın bir örneği ile dosyanın Yargıtay Cumhuriyet Başsavcılığına gönderilmesine, 30.04.2013 gününde oybirliğiyle karar verildi.
