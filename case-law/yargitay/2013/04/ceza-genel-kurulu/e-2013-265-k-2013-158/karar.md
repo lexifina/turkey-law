@@ -1,0 +1,29 @@
+Ceza Genel Kurulu 2013/1-265 E. , 2013/158 K.
+
+"İçtihat Metni"
+İtirazname : 2007/114141
+Yargıtay Dairesi : 1. Ceza Dairesi
+Mahkemesi : MANİSA Ağır Ceza Ceza
+Günü : 20.03.2007
+Sayısı : 748 -151
+
+Kasten öldürme suçuna teşebbüsten sanık F. A..'nın TCK'nun 81/1, 35/2, 29, 62 ve 53. maddeleri uyarınca iki kez 4 yıl 2 ay hapis, kasten yaralama suçundan sanık B. A..'nın 86/2, 29, 62 ve 53. maddeleri uyarınca iki kez 1 ay 20 gün hapis cezasıyla cezalandırılmalarına ilişkin, Manisa Ağır Ceza Mahkemesince verilen 20.03.2007 gün ve 748-151 sayılı hükmün sanık F.. müdafii, Cumhuriyet savcısı ve katılan Ş..vekili tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 1. Ceza Dairesince 17.12.2012 gün ve 8097-9546 sayı ile;
+“Sanıklar B.. ve F..'ın 05.04.2008 tarihinde öldükleri, Manisa Ağır Ceza Mahkemesinin 18.04.2008 tarihli yazısı ekinde sunulan, 10.04.2008 tarihli Mernis ölüm formlarından anlaşılmakla, sanıklara ait ölüm kaydı düşülmüş nüfus kayıtları getirtildikten sonra haklarında açılan kamu davalarının 5237 sayılı TCK’nun 64. maddesi uyarınca düşmesine karar verilmesi zorunluluğu” nedeniyle bozulmasına karar verilmiştir.
+Yargıtay Cumhuriyet Başsavcılığı ise 01.01.2013 gün ve 114141 sayı ile; sanıklar hakkındaki kamu davasının ölüm nedeniyle düşmesine Özel Dairece hükmedilmesi gerektiği görüşüyle itiraz kanun yoluna başvurmuştur.
+CMK'nun 308. maddesi uyarınca inceleme yapan Özel Dairece 25.02.2013 gün ve 154-1400 sayı ile; itirazının yerinde görülmemesi üzerine Yargıtay Birinci Başkanlığına gönderilen dosya, Ceza Genel Kurulunca değerlendirilmiş ve açıklanan gerekçelerle karara bağlanmıştır.
+TÜRK MİLLETİ ADINA
+CEZA GENEL KURULU KARARI
+Özel Daire ile Yargıtay Cumhuriyet Başsavcılığı arasında oluşan ve Ceza Genel Kurulunca çözümlenmesi gereken uyuşmazlık; yerel mahkemece hükümden sonra gönderilen mernis ölüm formlarında ve çıkartılan nüfus kaydında sanıkların temyiz aşamasında öldüğünün belirtilmesi halinde yapılması gereken işlemin belirlenmesine ilişkindir.
+İncelenen dosya içeriğinden;
+Temyiz aşamasında yerel mahkemece gönderilen mernis ölüm formlarında, sanıkların yerel mahkeme hüküm tarihinden sonra 05.04.2008 tarihinde öldüğü bilgisinin yer aldığı anlaşılmaktadır.
+5237 sayılı TCK’nun 64. maddesinde; sanığın ölümü durumunda kamu davasının düşürüleceği, sadece niteliği itibarıyla müsadereye tâbi olan eşya ve yararlar hakkında yargılamaya devam edileceği, hükümlünün ölümü halinde ise cezanın ortadan kaldırılmasına karar verilmekle birlikte, müsadere ve yargılama giderlerine ilişkin hükmün infaz edileceği belirtilmek suretiyle hükümlü ile sanığın ölümüne farklı sonuçlar yüklenmiştir.
+Buna göre, kamu davası açılmadan önce şüphelinin ölmesi halinde kovuşturma imkanının bulunmaması nedeniyle kovuşturmaya yer olmadığı kararı, kamu davası açıldıktan sonra sanığın ölmesi halinde ise mahkemece düşme kararı verilecektir. Ölümün ceza ilişkisini sadece ölen kişi bakımından sona erdirdiğinden iştirak halinde işlenen suçlarda diğer sanıklar hakkında davaya devam edilecek, sanığın ölümü niteliği itibarıyla müsadereye tâbi eşya ve maddi menfaatler hakkında davaya devam olunarak müsadere kararı verilmesine engel olmayacaktır. Sanığın ölümü ceza ve infaz ilişkisini düşürürken, hakkındaki mahkûmiyet hükmü kesinleşmiş olan hükümlünün ölümü sadece hapis ve henüz infaz edilmemiş adli para cezalarının infaz ilişkisini ortadan kaldıracaktır. Buna bağlı olarak ölümden önce tahsil edilmiş bulunan para cezaları mirasçılarına iade edilmeyecek, buna karşın tahsil edilmemiş bulunan para cezaları da mirasçılardan istenmeyecek, bunun yanında müsadereye ve yargılama giderlerine ilişkin hükümler ölümden önce kesinleşmiş olmak kaydıyla infaz olunacaktır.
+Görüldüğü gibi, suç teşkil eden bir fiilin işlenmesiyle fail ile devlet arasında doğan ceza ilişkisi, bu fiili işleyen sanığın ya da hükümlünün ölümüyle cezaların şahsiliği ilkesi nedeniyle başkası sorumlu tutulamayacağından, düşmektedir. Ölüm, bir vakıa olan suçu ortadan kaldırmayacak, suçtan sorumlu tutulacak kişi olmadığından, devletin suçla birlikte ortaya çıkan cezalandırma sorumluluk ve yetkisini sona erdirecektir.
+Temyiz aşamasında sanığın öldüğüne ilişkin bir iddianın ortaya çıkması ya da UYAP (Ulusal Yargı Ağı Bilişim Sistemi) vasıtasıyla alınan nüfus kaydında öldüğü bilgisinin yer alması veya sanık adına tebliğnamenin tebliğ edilmesi için çıkarılan evrakın öldüğünden bahisle iade edilmesi gibi durumlarda, ölümün kamu davasının düşürülmesini gerektiren bir neden olduğu da göz önüne alınarak, ölüm nedeniyle düşme kararının temyiz merciince dosya üzerinde yapılan inceleme sırasında verilmesi yerine, ölüm bilgisi nedeniyle diğer yönleri incelenmeyen hükmün bozulmasına karar verilerek yerel mahkemelerce mahallinde yapılan araştırmada sanığın öldüğünün kesin olarak belirlenmesinden sonra düşme kararı verilmesinin sağlanması gerekmektedir. Nitekim Ceza Genel Kurulunun 05.03.2013 gün ve 131-75, 13.03.2012 gün ve 360-95 ile 06.05.2008 gün ve 97–101 sayılı kararlarında da aynı sonuca ulaşılmıştır.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde;
+Temyiz aşamasında yerel mahkemece gönderilen mernis ölüm formlarında ve UYAP (Ulusal Yargı Ağı Bilişim Sistemi) kullanılarak çıkartılan nüfus kaydında sanıkların hükümden sonra 05.04.2008 tarihinde öldüğü bilgisi yer aldığından, gerekli araştırmanın yapılarak sonucuna göre TCK’nun 64 ile 5271 sayılı CMK'nun 223. maddeleri uyarınca gereken hükmün mahkemesince verilmesinin temini için hükmün bozulmasına dair Özel Daire kararında bir isabetsizlik bulunmamaktadır.
+Bu itibarla, Yargıtay Cumhuriyet Başsavcılığı itirazının reddine karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle;
+1- Yargıtay Cumhuriyet Başsavcılığı itirazının REDDİNE,
+2- Dosyanın, mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.04.2013 günü yapılan müzakerede oybirliğiyle karar verildi.
