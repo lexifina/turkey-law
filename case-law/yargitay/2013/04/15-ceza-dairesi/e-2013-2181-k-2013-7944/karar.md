@@ -1,0 +1,15 @@
+(Kapatılan)15. Ceza Dairesi 2013/2181 E. , 2013/7944 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, tehdit
+HÜKÜM : Mahkumiyet, ceza verilmesine yer olmadığı kararı
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın miras meselesi nedeniyle tartıştığı annesi ve kız kardeşini ölümle tehdit edip olayın meydana geldiği evin içerisindeki eşyayı dağıtıp zarar vermesi şeklinde gelişen olayda, mahkemenin mala zarar verme ve tehdit suçlarının oluştuğuna yönelik kabulünde bir isabetsizlik görülmemiştir.
+1) Sanık hakkında tehdit suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik temyiz isteğinin incelenmesinde;
+5271 Sayılı CMK.nun 231.maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "hükmün açıklanmasını geri bırakılmasına" ilişkin karara karşı aynı kanunun 231/12.maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığından, 5271 Sayılı CMK.nun 264.maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda merciin belirlenmesinde yanılma, başvuran sanığın haklarını ortadan kaldırmayacağından temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile görevli ve yetkili ilk derece mahkemesince itiraz konusunda inceleme yapılması için, dosyanın incelenmeksizin iade edilmek üzere Yargıtay C.Başsavcılığına GÖNDERİLMESİNE,
+2)Sanık hakkında kız kardeşi katılan .....'a karşı işlediği mala zarar verme suçundan verilen adli para cezasına yönelik temyiz isteğinin incelenmesinde;
+Sanık hakkında hükmolunan cezanın miktar ve türüne göre hükmün 21.07.2004 tarihinde yürürlüğe giren 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 5219 Sayılı Kanunun 3-B maddesi ile değişik 1412 Sayılı CMUK.nun 305/1.maddesi gereğince hüküm tarihine göre temyizi mümkün olmadığından, sanığın bu suçtan kurulan hükme yönelik temyiz isteğinin aynı kanunun 317.maddesi gereğince REDDİNE,
+3)Sanık hakkında annesi katılan ...'a karşı işlediği mala zarar verme suçundan verilen ceza verilmesine yer olmadığı kararına yönelik temyiz isteğinin incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 30.04.2013 tarihinde oybirliğiyle karar verildi.
