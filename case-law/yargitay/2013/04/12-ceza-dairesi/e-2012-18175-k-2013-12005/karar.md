@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/18175 E. , 2013/12005 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 89/3-b, 62, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerektiği gözetilmeden, asli kusurlu olarak meydana getirdiği kaza sonucu mağdurun yaşamını tehlikeye sokacak, hayat fonksiyonlarını orta (2) derecede etkileyen kemik kırığı oluşacak, duyularından veya organlarından birinin işlevinin yitirilmesine neden olacak şekilde yaralanmasına sebebiyet veren sanık hakkında, TCK'nın 89/1 maddesi gereğince, 3 ay ile 1 yıl arasında hapis veya 90 gün ile 365 gün arasında adli para cezası tayin ve takdir etmek durumunda olan yerel mahkemece, temel cezanın 150 gün adli para cezası olarak belirlenmesi suretiyle adalet ve hakkaniyete uygun olmayacak şekilde sanığa az ceza tayini, aleyhe temyiz bulunmadığından bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeye dayalı olarak karar verildiğine, kusur durumuna, hükmün açıklanmasının geri bırakılmamasına ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 30.04.2013 tarihinde oybirliğiyle karar verildi.
