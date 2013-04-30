@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/5245 E. , 2013/8608 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 6. Asliye Ticaret Mahkemesi’nce verilen 31.05.2011 gün ve 2011/203-2011/227 sayılı kararı onayan Daire’nin 20.12.2012 gün ve 2011/14868-2012/21384 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin davalı Banka'nın internet bankacılığı hizmetinden yararlandığını, hesabından bilgisi dışında 13.850,00 TL tutarındaki paranın müvekkilinin tanımadığı kişilere aktarıldığını, davalı Banka'ya başvurmasına rağmen müvekkiline ödeme yapılmadığını, davalının özen yükümlülüğünü yerine getirmemesinden dolayı müvekkilinin uğradığı zarardan sorumlu olduğunu ileri sürerek, 13.850,00 TL tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, Dairemizin bozma ilamına uyularak yapılan yargılama sonucunda, davalı Banka'nın meydana gelen zarardan sorumlu olduğu gerekçesiyle, davanın kabulü ile 13.850,00 TL’nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline dair tesis edilen karar, taraf vekillerinin temyizi üzerine, Dairemizce onanmıştır.
+Davalı vekili, karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 30.04.2013 tarihinde oybirliğiyle karar verildi.
