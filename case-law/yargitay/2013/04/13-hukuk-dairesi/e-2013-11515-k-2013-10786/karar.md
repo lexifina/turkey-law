@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2013/11515 E. , 2013/10786 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+
+Dava, sigorta hukukundan kaynaklanan uyuşmazlığa ilişkindir.
+9.2.2011 gün ve 6110 sayılı Bazı Kanunlarda Değişiklik yapılmasına Dair Kanunun 8.maddesi ile 2797 sayılı Yargıtay Yasasının 14.maddesinde yapılan değişiklik uyarınca; Yargıtay Büyük Genel Kurulunun 21.01.2013 günlü ve 2013/1 sayılı kararı uyarınca sigorta hukukundan kaynaklanan alacak davaları yanında İİK'nın 67. maddesine dayalı itirazın iptali ve İİK'nın 72. maddesinden kaynaklanan borçlu olmadığının tespiti davaları sonucu verilen hüküm ve kararların temyizen incelenme görevi 1.2.2013 tarihinden itibaren Yargıtay 11.Hukuk Dairesine verilmiştir.
+SONUÇ: Dosyanın görevli Yargıtay Yüksek 11.Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 30.04.2013 gününde oybirliğiyle karar verildi.
