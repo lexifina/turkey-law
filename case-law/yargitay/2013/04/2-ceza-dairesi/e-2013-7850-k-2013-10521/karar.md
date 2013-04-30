@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2013/7850 E. , 2013/10521 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/311
+İMAHKEMESİ : Edirne 2. Asliye Ceza Mahkemesi
+TARİHİ : 12/06/2012
+NUMARASI : 2012/221 (E) ve 2012/294 (K)
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+Katılan kurumun zararını tazmin etmiş olan sanık hakkında, 05.07.2012 tarihli Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin 2. fıkrası uyarınca ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilmeden, yazılı şekilde önceki hükmün tüm sonuçlarıyla ortadan kaldırılmasına karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları ile tebliğnamedeki düşünce bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8. maddesi uyarınca halen yürürlükte bulunan, 412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında CEZA VERİLMESİNE YER OLMADIĞINA, 30.04.2013 gününde oybirliğiyle karar verildi.
