@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2012/2147 E. , 2013/13265 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Dairemizce de benimsenen YCGK'nın 03.02.2009 gün ve 08/250-09/13 sayılı kararında belirtildiği üzere; CMK'nın 231/6-c maddesindeki zarar kavramının yalnız basit bir araştırma ile belirlenebilecek maddi, somut ve belirlenebilir nitelikteki zararı kapsaması ve sanığa yükletilen tehdit suçundan dolayı maddi nitelikte bir zararın oluşmaması ve hükmün açıklanmasının geri bırakılması kurumunun, TCK'nın 50 ve 51. maddelerindeki lehe hükümlerden önce değerlendirilmesinde zorunluluk bulunması karşısında, CMK'nın 231/6. maddesi uyarınca, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işleyip işlemeyeceği hususunda bir değerlendirme yapılıp, sonucuna göre hükmün açıklanmasının geri bırakılmasıyla ilgili bir karar verilmesi gerektiği gözetilmeden, "erteleme hükmü uygulandığı ve katılanın zararını gidermediği" biçiminde kanuni ve yeterli olmayan gerekçelerle CMK'nın 231/5. maddesinin uygulanmamasına karar verilmesi,
+Kanuna aykırı ve sanık ... müdafiinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 30/04/2013 tarihinde oybirliğiyle karar verildi.
