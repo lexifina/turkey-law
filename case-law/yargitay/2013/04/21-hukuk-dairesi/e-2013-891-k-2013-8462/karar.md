@@ -1,0 +1,20 @@
+(Kapatılan)21. Hukuk Dairesi 2013/891 E. , 2013/8462 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalılar vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2- Dava, davacının 05/07/1999-13/08/2003 tarihleri arasında davalı işverene ait iş yerinde geçen ve Kuruma bildirilmeyen sigortalı çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, davanın hükümde yazılı şekilde kabulüne karar verilmiş ise de bu sonuca eksik araştırma ve inceleme ile gidilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de, davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Mahkemenin bu tür davaların kişilerin sosyal güvenliğine ilişkin olması ve kamu düzenini ilgilendirdiğini göz önünde tutarak gerektiğinde; doğrudan soruşturmayı genişletmek suretiyle ve olabildiğince delilleri toplaması gerekmektedir. Bu yön, Yargıtay Hukuk Genel Kurulu’nun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555, 5.2.2003 gün 2003/21-35-64, 15.10.2003 gün 2003/21-634-572, 3.11.2004 gün 2004/21-480-579 ve 2004/21-479-578, 10.11.2004 gün 2004/21-538 ve 1.12.2004 gün 2004/21-629 sayılı kararlarında da vurgulanmıştır.
+Somut olayda; davalı işverence davacının 30/11/1999 tarihinde işe girdiğine ilişkin bildirge verildiği, 30/11/1999-10/01/2000 tarihleri arasında sigortalı çalışmasının bildirildiği, davacının 21/08/2000-21/02/2002 tarihleri arasında askerlik hizmetini yaptığı, davalı işyerinin 1.5.1995 tarihinden itibaren 506 sayılı Kanun kapsamında olduğu görülmüştür. Bordro tanıklarından bir kısmının ve komşu işyeri tanıklarının davacıyı tanımadıklarını
+beyan etmişlerdir. Davacı tanıkları dahi çalışmayı tam olarak doğrulayamamışlardır. Buna göre tanık beyanlarının hükme dayanak alınacak yeterlilikte olmadığı açıktır. Ayrıca, mahkemece davalı işveren aleyhine aynı mahiyette açılan davalarda tanıkların bir kez dinlenerek, tanık sözleri eldeki ve benzer dosyalara aktarılmak suretiyle, bireyselleştirilmeyen tanık beyanlarına itibar edilerek ve böylece çalışma olgusu yeterli ve gerekli bir araştırmayla hiç bir kuşku ve duraksamaya yer bırakmayacak sağlıklı bir biçimde belirlenmeden karar verildiği anlaşılmaktadır.
+Yapılacak iş, işin mevsimlik iş olup olmadığı, mevsimlik ise sezonun başlama ve sona erme tarihleri ve davacının çalışma olgusu konusunda tanıkları yeniden dinlemek, gerek görüldüğü takdirde dava konusu dönemi kapsar biçimde diğer bordro tanıklarını ve zabıta araştırması ile tespit edilecek komşu işyerlerinin işverenleri veya bu işverenlerin resmi kayıtlarına geçmiş çalışanların beyanlarına başvurmak, zabıta araştırması ile benzer işi yapan işyerlerinden sorularak işin mevsimlik iş olup olmadığı , mevsimlik ise sezonun başlama ve sona erme tarihlerinin tespit edilmesi ve davanın nitelikçe kamu düzenini ilgilendirdiği nazara alınıp araştırma genişletilerek tüm deliller birlikte değerlendirilip sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ... Dış Ve İç Ticaret Ltd Şti.'ne iadesine 30/04/2013 gününde oybirliğiyle karar verildi.
