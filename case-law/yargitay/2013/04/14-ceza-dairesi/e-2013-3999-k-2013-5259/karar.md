@@ -1,0 +1,5 @@
+14. Ceza Dairesi 2013/3999 E. , 2013/5259 K.
+
+"İçtihat Metni"
+Sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Afyonkarahisar 2. Ağır Ceza Mahkemesinden verilen 13.06.2012 gün ve 2012/90 Esas, 2012/126 Karar sayılı hükmün sanık müdafiin temyizi üzerine, Dairemizin 12.02.2013 gün ve 2012/14775 Esas, 2013/1148 Karar sayılı ilamı ile onama yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 05.04.2013 gün ve 14-2012/271456 sayılı itiraznamesi ile 6352 sayılı Kanunun 99. maddesi ile eklenen 5271 sayılı CMK.nın 308. maddesinin 2 ve 3. fıkraları gereğince itiraz etmesi üzerine dosya Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 12.02.2013 gün ve 2012/14775 Esas, 2013/1148 Karar sayılı onama ilamı usul ve kanuna uygun olup, Yargıtay Cumhuriyet Başsavcılığı tarafından ileri sürülen itiraz nedenleri yerinde görülmediğinden CMK.nın 308/2 ve 3. maddesi uyarınca itirazın Yargıtay Ceza Genel Kurulunca incelenmesi için dosyanın Yargıtay 1. Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.04.2013 tarihinde oybirliğiyle karar verildi.
