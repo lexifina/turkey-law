@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/12409 E. , 2013/6907 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Sanığın TCK.nun 207/1, 43/1, 53, 58/6. maddeleri gereği 4 yıl 6 ay hapis cezası ile cezalandırılmasına, belli hakları kullanmaktan yasaklanmasına ve mükerrirlere özgü infaz rejiminin uygulanmasına dair.
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Eskişehir Cumhuriyet Başsavcılığınca yürütülen soruşturma sırasında sanığın ... sahte kimliği ile çeşitli operatörlerden telefon hatları aldığının tespit edildiği, İzmir'den alınan hatlar için evrak tefrik edilerek İzmir Cumhuriyet Başsavcılığına gönderilmesi üzerine incelemeye konu bu davanın açıldığı, Eskişehir'den alınan hatlar ile ilgili soruşturmanın ise Eskişehir Cumhuriyet Başsavcılığında yürütüldüğünün anlaşılması karşısında sözleşmelerin imzalanmasında kullanılan sahte nüfus cüzdanı ile Eskişehir'de düzenlenen abonelik sözleşmeleriyle ilgili soruşturma akıbeti araştırılıp, mükerrer yargılamanın ve cezalandırmanın önüne geçilmesi açısından kamu davası açılmış ise usulen mümkün bulunduğu takdirde birleştirilerek yargılamaların birlikte yürütülmesi, aksi halde dava dosyası getirtilip incelenerek özetinin duruşma tutanağına geçirilmesi ve bu davayı ilgilendiren delillerin onaylı örneklerinin dosya içine alınmasından sonra zincirleme suç hükümleri de değerlendirilerek sonucuna göre hukuki durumunun tayin ve takdiri yerine eksik soruşturmayla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 30.04.2013 gününde oybirliğiyle karar verildi.
