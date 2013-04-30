@@ -1,0 +1,16 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/5524 E. , 2013/7191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava ve ıslah dilekçesinde, eğitim ve öğretim giderlerinden kaynaklanan 60.464,33 TL borcun 31.915,95 TL sinden borçlu olmadığının tespiti istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava ve ıslah dilekçesinde, davacının askeri lise ve GATA'da eğitim gördükten sonra, tabip subay olarak görev yapmakta iken mecburi hizmetini tamamlamadan 28/02/2011 tarihinde Türk Silahlı Kuvvetleri ile ilişiğinin kesildiğini, davalı idare tarafından faiz hariç 60.464,33 TL borç tahakkuk ettirildiğini belirterek, bu borcun 31.915,95 TL'sinden borçlu olmadığının tespitini istemiş; alınan bilirkişi raporunda dava tarihinden önce yürürlüğe giren "6000 sayılı Askeri Mahkemeler Kuruluşu Ve Yargılama Usulü Kanunu İle Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun" ile yargılama sırasında 03.06.2012 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 6318 Sayılı Askerlik Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 47. maddesiyle 926 Sayılı Türk Silahlı Kuvvetleri Personel Kanunu’nun 112. maddesinin birinci fıkrasında yapılan değişiklik uyarınca davacının borçlu olmadığı miktar belirlenmiş ve mahkemece bu rapor doğrultusunda davanın kabulüne karar verilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Dosya içerisinde bulunan, Gülhane Askeri Tıp Akademisi dönemine ilişkin maliyet çizelgesinde yer alan 2.273,24 TL tutarındaki ek ders ücretinin .... Noterliğince 11.02.2004 tarihinde 1103 yevmiye numarasıyla düzenlenmiş yüklenme senedinde belirtilen “benzeri eğitim ve öğretim masrafları” içerisinde değerlendirilerek bu kalem masraflardan da davacının sorumlu olacağı dikkate alınmadan davacının borçlu olduğu ve olmadığı miktarları belirleyen bilirkişi raporuna göre hüküm kurulması,
+2-Davacının borçlu olmadığı miktar, dava tarihinden sonra yürürlüğe giren 6318 Sayılı Askerlik Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 47. maddesiyle 926 Sayılı Türk Silahlı Kuvvetleri Personel Kanunu’nun 112. maddesinin birinci fıkrasında yapılan değişiklik uyarınca belirlendiğine göre; taraflar yararına hükmedilecek vekalet ücreti ile yargılama giderlerinin dava tarihindeki haklılık miktarlarına göre belirlenmesi gerekir. Bu sebeple; mahkemece, yargılama sırasında yürürlüğe giren 6318 Sayılı Kanun yürürlüğe girmemiş olsaydı davacının borçlu olmayacağı miktar bilirkişiye hesap ettirilip red ve kabul oranına göre, davada kendisini vekille temsil ettiren taraflar yararına vekalet ücretine ve yargılama giderlerine hükmedilmesi gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 30.04.2013 gününde oybirliğiyle karar verildi.
