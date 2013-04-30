@@ -1,0 +1,21 @@
+(Kapatılan)22. Hukuk Dairesi 2012/22234 E. , 2013/9285 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, kıdem, ihbar tazminatı ve yıllık izin ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... Karakülah tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, müvekkili işçinin değişen alt işverenler bünyesinde davalı asıl işveren işyerinde çalıştığını, iş sözleşmesinin işverence haklı neden olmadan feshedildiğini, işçilik alacaklarının ödenmediğini beyanla, kıdem tazminatı, ihbar tazminatı ve yıllık izin ücreti alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı vekili, müvekkili kurumun ihale makamı konumunda olup, davacı işçinin yüklenici firmalar işçisi olarak çalıştığını, müvekkilinin işçilik hak ve alacaklarından sorumluluğu bulunmadığını beyanla davanın reddini savunmuştur.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, iş sözleşmesinin işverence haklı neden olmadan feshedildiği, davalının asıl işveren sıfatıyla alacaklardan sorumlu olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Karar davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında, işçiye ödenen aylık ücretin miktarı noktasında uyuşmazlık bulunmaktadır.
+İş sözleşmesinin tarafları, asgari ücretin altında kalmamak kaydıyla sözleşme özgürlüğü çerçevesinde ücretin miktarını serbestçe kararlaştırabilirler. İş sözleşmesinde ücretin miktarının açıkça belirtilmemiş olması, taraflar arasında iş sözleşmesinin bulunmadığı anlamına gelmez. Böyle bir durumda dahi ücret, 6098 sayılı Türk Borçlar Kanunu’nun 401. maddesine göre tespit olunmalıdır. İş sözleşmesinde ücretin kararlaştırılmadığı hallerde ücretin miktarı, asgari ücretten az olmamak üzere emsal ücret gözönünde tutularak belirlenir.
+Çalışma yaşamında daha az vergi ya da sigorta primi ödenmesi amacıyla zaman zaman, iş sözleşmesi veya ücret bordrolarında gösterilen ücretlerin gerçeği yansıtmadığı görülmektedir. Bu durumda gerçek ücretin tespiti önem kazanır. İşçinin kıdemi, meslek unvanı, fiilen yaptığı iş, işyerinin özellikleri ve emsal işçilere ödenen ücretler gibi hususlar dikkate alındığında imzalı bordrolarda yer alan ücretin gerçeği yansıtmadığı şüphesi ortaya çıktığında, bu konuda tanık beyanları gözetilmeli ve işçinin meslekte geçirdiği süre, işyerinde çalıştığı tarihler, meslek unvanı ve fiilen yaptığı iş bildirilerek sendikalarla, ilgili işçi ve işveren kuruluşlarından emsal ücretin ne olabileceği araştırılmalı ve tüm deliller birlikte değerlendirilerek bir sonuca gidilmelidir.
+Somut olayda, davacı taraf aylık ücret miktarının net 1.100,00 TL (brüt 1.535,24 TL) olduğunu iddia etmiş, davalı işverence işçinin aylık ücretinin Sosyal Güvenlik Kurumuna da bildirildiği üzere asgari ücret seviyesinde olduğu savunulmuştur. Dinlenen davacı tanıkları, kendilerinin aylık ücretlerinin asgari ücret seviyesinde olmakla birlikte, davacının şef olarak çalıştığından ayrıca bir asgari ücret meblağı kadar fazla ücret aldığını beyan etmişlerdir. Mahkemece, aylık ücret miktarı talep gibi kabul edilmişse de, emsal ücret araştırması yapılmaksızın ve davacı tanık beyanları değerlendirilmeden sonuca gidilmesi hatalı olmuştur. Anılan nedenle, işçinin meslekte geçirdiği süre, işyerinde çalıştığı tarihler, meslek unvanı ve fiilen yaptığı iş bildirilerek sendikalarla, ilgili işçi ve işveren kuruluşlarından emsal ücretin ne olabileceği araştırılmalı ve dosya kapsamındaki tüm deliller, özellikle tanık beyanları da birlikte değerlendirilerek aylık ücret miktarı hususunda bir sonuca gidilmeli, neticeye göre hüküm altına alınan alacakların miktarları yeniden değerlendirmeye tabi tutulmalıdır. Yazılı şekilde, eksik araştırmayla karar verilmesi bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 30.04.2013 gününde oybirliğiyle karar verildi.
