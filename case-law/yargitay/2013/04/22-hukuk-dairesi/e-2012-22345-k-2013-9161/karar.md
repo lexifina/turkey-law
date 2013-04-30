@@ -1,0 +1,24 @@
+(Kapatılan)22. Hukuk Dairesi 2012/22345 E. , 2013/9161 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, kıdem tazminatı, fazla çalışma ücreti, yıllık izin ücreti, ücret alacağı ile ulusal bayram ve genel tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, davalıya ait işyerinde 27.07.2005-31.07.2009 tarihleri arasında çalıştığını, işyerinde fazla çalışma yaptığını ve ulusal bayram genel tatil günlerinde çalışmaya devam ettiğini, iş sözleşmesinin işverence haksız feshedildiğini ileri sürerek, kıdem tazminatı ile bir kısım işçilik alacaklarının tahsilini istemiştir.
+Davalı vekili; müvekkiline ait işyerinde istisnai olarak yapılan fazla çalışma ücretlerin ödendiğini, ulusal bayram genel tatil günlerinde çalışma yapılmadığını savunarak, davanın reddini talep etmiştir.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davacının fazla mesai ve ulusal bayram genel tatil günlerinde çalışma iddiasını tanık beyanları ile ispatladığı, bu çalışmaların karşılığı olan ücret alacaklarının ödendiğine ilişkin işverence delil ibraz edilmediği gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Kararı davalı taraf temyiz etmiştir.
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davacı işçinin ulusal bayram ve genel tatillerde çalışma karşılığı ücretlere hak kazanıp kazanmadığı hususu taraflar arasında uyuşmazlık konusudur.
+4857 sayılı İş Kanunu'nun 47. maddesinde, kanunun kapsamındaki işyerleri bakımından, ulusal bayram ve genel tatil günü olarak kabul edilen günlerde çalışma karşılığı olmaksızın o günün ücretinin ödeneceği, tatil yapılmayarak çalışıldığında ise, ayrıca çalışılan her gün için bir günlük ücretin ödenmesi gerektiği hükme bağlanmıştır.
+Ulusal bayram ve genel tatil günlerinde çalıştığını iddia eden işçi, bu iddiasını ispatla yükümlüdür. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda yer alan bayram ve genel tatil ücreti ödemesinin yapıldığı varsayılır. Bordroda ilgili bölümünün boş olması ya da bordronun imza taşımaması halinde işçi, ulusal bayram ve genel tatil günlerinde çalıştığını her türlü delille ispat edebilir.
+Ulusal bayram ve genel tatillerde çalışıldığının ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları, yazılı delil niteliğindedir. Ancak, sözü edilen çalışmanın bu tür yazılı belgelerle kanıtlanamaması durumunda, tarafların dinletmiş oldukları tanık beyanları ile sonuca gidilmesi gerekir. Bununla birlikte, işyerinde çalışma düzenini bilmeyen ve bilmesi mümkün olmayan tanıkların anlatımlarına değer verilemez.
+İmzalı ücret bordrolarından, ulusal bayram ve genel tatil ücretlerinin ödendiği anlaşılıyorsa, işçi tarafından daha fazla çalışıldığının ileri sürülmesi mümkün değildir. Ancak, işçinin alacağının bordroda görünenden daha fazla olduğu yönünde bir ihtirazi kaydının bulunması halinde, ulusal bayram ve genel tatil çalışmalarının ispatı her türlü delille yapılabilir. Bordroların imzalı ve ihtirazi kayıt taşımaması durumunda dahi, işçinin bordroda yazılı olanın dışında ulusal bayram ve genel tatil çalışmalarının yapıldığını yazılı delille kanıtlaması imkân dahilindedir.
+Somut olayda, davalı işveren tarafından ibraz edilen puantaj kayıtlarının incelenmesinde, davacının çalıştığı veya izinli olduğu ulusal bayram genel tatil günlerinin işaretlenerek gösterildiği ve bu kayıtların davacı tarafından itirazı kayıtsız imzalandığı görülmektedir. Hükme esas alınan bilirkişi raporunda, puantaj kayıtlarının ait olduğu döneme ilişkin sunulan ücret bordrolarının imzasız olması nedeni ile ibraz edilen puantaj kayıtları dikkate alınmamıştır. Ancak, anılan dönemde bordro karşılıklarının davacının banka hesabına yatırılarak ödendiği anlaşılmaktadır. Bu durumda ücret bordrolarına imza bulunmaması nedeni ile puantaj kayıtlarının dikkate alınmaması hatalıdır. Puantaj kayıtlarında gösterilen çalışma karşılıklarının, ücret bordrolarına yansıtılarak davacının banka hesabına ödenip ödenmediği belirlenmeli, ödenmiş ise imzalı puantaj kayıtları esas alınarak sonuca gidilmelidir . Eksik incelemeye dayalı olarak karar verilmesi isabetsizdir.
+Sonuç:
+Temyiz olunan kararın, yukarıda yazılı nedenlerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 30.04.2013 tarihinde oybirliğiyle karar verildi.
