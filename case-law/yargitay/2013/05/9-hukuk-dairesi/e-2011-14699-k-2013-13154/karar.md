@@ -1,0 +1,8 @@
+9. Hukuk Dairesi 2011/14699 E. , 2013/13154 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Y A R G I T A Y K A R A R I
+
+Davalı vekili kararı temyiz etmiş ise de davalı vekilinin 08.04.2013 tarihli temyizden feragat ettiğine dair dilekçede usulüne uygun olarak hakim onaylı kimlik tespiti yapılmadığından dilekçenin davalı vekiline aidiyeti tespit edilememiştir.
+SONUÇ: Davalı vekilinin hakim onaylı kimlik tespiti yapılarak temyizden feragat dilekçesi ile birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE 02.05.2013 tarihinde oybirliğiyle karar verildi.
