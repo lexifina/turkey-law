@@ -1,0 +1,19 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/4449 E. , 2013/7401 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili ile bir kısım davalılar vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-2942 Sayılı Yasanın 4650 Sayılı Yasa ile değişik 11. maddesinin 1.fıkrasının (f) bendi uyarınca bilirkişi kurulu, arazi niteliğindeki taşınmazın kamulaştırma tarihindeki mevki ve şartlarına göre ve olduğu gibi kullanılması halinde getireceği net gelirini esas tutarak düzenleyeceği raporda, bedelin tespitinde etkili olacak bütün nitelik ve unsurları ve her unsurun ayrı ayrı değerini belirtmek suretiyle ve ilgililerin de beyanını dikkate alarak gerekçeli bir değerlendirme raporuna dayalı olarak değerini tespit etmesi gerekmekte olup Yargıtay’ın yerleşmiş uygulamalarında ise özel ve dikkate alınması gereken haklı bir neden bulunmadıkça tarım arazilerinin olduğu gibi kullanılması halinde getireceği net gelir üzerinden bilimsel yöntemle yapılacak değerlendirmede münavebeye alınacak ürünler için aynı Yasanın 4650 Sayılı Yasa ile değişik 15.maddesinin son fıkrasına göre kamulaştırma belgelerinin mahkemeye verildiği gün itibarıyla dekar başına elde edilecek ortalama verimine, üretim giderine ve toptan satış fiyatına ilişkin olarak ciddi istatistiki bilgilere dayalı olduğu bilinen o yerdeki gıda, tarım ve hayvancılık müdürlüğü verilerinin esas alınması aranmaktadır.
+Bu sebeple, bilirkişi kurulunca münavebeye alınan ürünlerin değerlendirme tarihi olan 2008 yılı itibarıyla sulu şartlarda dekar başına ortalama verimine,
+toptan satış fiyatına ve dekar başına üretim giderine ilişkin veri listesine göre taşınmazın değerinin tespiti gerekirken, yasaya ve Yargıtay uygulamalarına uygun düşmeyecek şekilde şeker pancarı, buğday, ayçiçeğinin son beş yıllık verim ortalamasının değerlendirmeye esas alınmak suretiyle taşınmazın değerinin eksik tespit edilmesi,
+2-2942 sayılı Kamulaştırma Yasası’nın 4650 sayılı Yasayla değişik 18.maddesi uyarınca, dava konusu taşınmazın mülkiyeti ile ilgili bir dava olması halinde bu davanın taraflarının kamulaştırma bedelinin tespiti ve tescili davasında da taraf olarak gösterilmesi gerekmektedir.
+Dava konusu 1382 parsel sayılı taşınmazın tapu kaydından mülkiyetinin itirazlı olduğu, geri çevirme kararı üzerine dosyaya getirtilen bilgi ve belgelerden ise, kamulaştırılan taşınmazın Afşin Kadastro Mahkemesinin 2004/1 Esas sayılı dosyası ile dava konusu olup bu derdest davanın davacısı ile bir kısım davalı mirasçılarının eldeki kamulaştırma bedelinin tespiti ve taşınmazın idare adına tesciline ilişkin davada taraf olarak yer almadıkları anlaşılmaktadır. Sözü edilen 2004/1 Esas sayılı davanın sonuçlanıp sonuçlanmadığı yeniden araştırılarak, kesinleşmiş ve tapuya tescili sağlanmış ise tapu malikinin, kesinleşmemiş ise söz konusu dava dosyasında taraf olup da eldeki kamulaştırma bedelinin tespiti ve taşınmazın idare adına tescili davasında yer almayan davalı ve mirasçılarının da davaya dahil edilip taraf teşkili yapılmadan işin esası hakkında karar verilmesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 02.05.2013 gününde oybirliğiyle karar verildi.
