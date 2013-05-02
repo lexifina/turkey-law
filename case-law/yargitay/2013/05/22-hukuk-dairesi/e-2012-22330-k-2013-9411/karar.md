@@ -1,0 +1,8 @@
+(Kapatılan)22. Hukuk Dairesi 2012/22330 E. , 2013/9411 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+İncelenmesine ihtiyaç duyulduğundan ilgili kurumdan davacının davalı işyerinden ayrıldıktan sonra başka işyerinde işe giriş çıkış kayıtlarını gösteren belgelerin ve hizmet dosyasının istenerek eklendikten sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 02.05.2013 tarihinde oybirliğiyle karar verildi.
