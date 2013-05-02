@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2012/7209 E. , 2013/4351 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırmak
+HÜKÜM : Beraet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıklar ..., ..., ..., ..., ..., ... ve ... hakkındaki hükümlerin incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Avukatlık Asgari Ücret Tarifesinin 13/5. maddesinde yer alan “Beraat eden ve kendisini vekil ile temsil ettiren sanıklar yararına Hazine aleyhine maktu avukatlık ücretine hükmedilir.” biçimindeki düzenleme ile Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 16/10/1978-2/324-350 sayılı Kararında belirtildiği üzere; Avukatlık Asgari Ücret Tarifesi, vekalet ücretinin tayininde esas ilke olarak sanıkların adedi ya da sanığın birden çok suç işlemiş olmasını değil, usulünce açılan ve avukat tarafından takip edilen davaların adedini esas almış ve taraflara yükletilecek avukatlık parasının her dava için ayrı ayrı tayinini öngörmüş olması karşısında; ayrı ayrı dava açılmadıkça ücreti vekaletin de ayrı ayrı tayin ve takdiri mümkün bulunmadığı da nazara alınarak kendisini vekille temsil ettiren ve beraetine karar verilen sanıklar ..., ..., ..., ..., ... ve ... yararına ücreti vekalete hükmedilmesi gerektiğinin gözetilmemesi,Kanuna aykırı, sanıklar müdafii ile katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin bu nedenle BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince belirlenen 2.200 TL vekalet ücretinin hazineden alınarak kendilerini vekille temsil ettiren sanıklar ..., ..., ..., ..., ... ve ...’e verilmesine" cümlesinin eklenmesi suretiyle bu sanıklar hakkında kurulan ve sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK, diğer sanıklar hakkındaki hükümlerin ise doğrudan ONANMASINA, 02/05/2013 tarihinde oybirliğiyle karar verildi.
