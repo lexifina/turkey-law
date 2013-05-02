@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/4418 E. , 2013/4306 K.
+
+"İçtihat Metni"İcra ve İflas Kanununa aykırılık suçundan sanık ...'un yapılan yargılanması sırasında; Nazilli İcra Ceza Mahkemesiyle Nazilli 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Nazilli 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nazilli İcra Ceza Mahkemesinin 08/11/2012 gün ve 2012/531 E. 2012/1084 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/05/2013 tarihinde oybirliğiyle karar verildi.
