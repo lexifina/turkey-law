@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/5828 E. , 2013/4281 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ün yapılan yargılaması sırasında; Mersin 5. Ağır Ceza Mahkemesiyle Mersin 2. Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 2. Çocuk Mahkemesinin 07/11/2012 gün ve 2012/778 E. 2012/580 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/05/2013 tarihinde oybirliğiyle karar verildi.
