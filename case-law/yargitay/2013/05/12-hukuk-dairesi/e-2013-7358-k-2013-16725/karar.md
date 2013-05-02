@@ -1,0 +1,17 @@
+12. Hukuk Dairesi 2013/7358 E. , 2013/16725 K.
+
+"İçtihat Metni"
+ESAS NO : 2013/7358
+KARAR NO : 2013/16725
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu, aleyhinde başlatılan kambiyo senetlerine özgü haciz yolu ile icra takibinde imzaya itiraz etmiştir.
+İmza itirazında, imzanın borçluya ait olduğunu ispat külfeti, takibe başlayarak imzanın borçluya ait olduğunu iddia eden alacaklıya aittir (HGK'nun 26.04.2006 tarih ve 2006/12-259 Esas, 2006/231 Karar sayılı kararı).
+Dava 03.08.2012 tarihinde, 6100 Sayılı HMK yürürlükte iken açılmıştır. 6100 Sayılı HMK'nun 114. madesinin "g" bendinde gider avansının yatırılmış olmasının dava şartları arasında sayılmış, aynı Kanun'un 115. maddesinin 1. fıkrasında bu koşulun mevcut olup olmadığını kendiliğinden araştıracağı, ikinci fıkrasında bu şartın noksanlığı tespit edilirse davanın usulden reddine karar verileceği öngörülmüştür. HMK'nun "Harç ve Avans Ödemesi" başlıklı 120. maddesinin birinci fıkrası harç ve avansların Bakanlıkça saptanacağı, dava açılırken mahkeme veznesine yatırılacağı, avansın yeterli olmadığının anlaşılması durumunda davacıya iki haftalık kesin süre verileceği düzenlenmiştir.
+Delil ikamesi için avans başlıklı HMK'nun 324. maddesinin birinci fıkrasında; "taraflardan herbiri ikamesini talep ettiği delil için mahkemece belirlenen avansı, verilen kesin sürede yatırmak zorundadır. Taraflar birlikte aynı delilin ikamesini talep etmişlerse, gereken gideri yarı yarıya avans olarak öderler" hükmü düzenlendikten sonra ikinci fıkrasında; tarafların bu yükümlülüğü yerine getirmemesinin hukuki sonucu olarak delil ikamesinden vazgeçmiş sayılacağı öngörülmüştür.
+Görüldüğü üzere HMK'nun 324. maddesinde düzenlenen delil ikamesi avansı, HMK'nun 114. maddesinin "g" bendinde belirtilen gider avansından hüküm ve sonuçları itibariyle farklı olup, dava şartı niteliğinde değildir.
+Somut olayda borçlunun imzaya itirazı üzerine mahkemece bu hususta bilirkişiden rapor alınması için 13.08.2012 tarihli tensip zaptının 6 nolu ara kararı ile 250,00 TL bilirkişi ücretini iki haftalık kesin sürede yatırması için davacıya süre verilmesine, kesin süre içerisinde yatırılmaz ise HMK'nın 120. maddesi gereği davanın usulden reddedileceğinin ihtarına karar verildiği, tensip zaptının davacıya 07.09.2012 de tebliğ edildiği anlaşılmıştır.
+Söz konusu ara kararında istenen avansın bilirkişi ücreti olduğu belirtildiğinden, istenen avansın delil ikamesi avansı niteliğinde olup, HMK'nun 324. maddesi bu avansın sürede yatırılmamasının hukuki sonucu, delile dayanan tarafın delilden vazgeçmiş
+sayılmasıdır.
+Bu durumda mahkemece ispat yükünün alacaklıda olduğu göz önünde bulundurularak HMK 324. maddesi kapsamında delil avansının yatırılması için işlem yapılması, sonucuna göre imza itirazı hakkında bir karar verilmesi gerekirken yazılı gerekçe ile işin esasına girilmeden davanın usulden reddi yönünde hüküm kurulması isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02/05/2013 gününde oybirliğiyle karar verildi.
