@@ -1,0 +1,18 @@
+4. Ceza Dairesi 2011/16255 E. , 2013/13358 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜM : Beraat, ceza verilmesine yer olmadığı
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+1-Sanık ... hakkında tehdit ve sanık ... hakkında hakaret suçlarından kurulan beraat ve ceza verilmesine yer olmadığına dair hükümlerin temyizinde,
+Eylemlere ve yükletilen suçlara yönelik, katılan ...'ın ileri sürdüğü nedenler yerinde görülmemiş olmakla, tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA,
+2-Sanık ... hakkında, tehdit suçundan kurulan hükme yönelik temyize gelince;
+Başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Tehdit suçunun manevi öğesi genel kasttan ibaret olup suçun kanuni tanımındaki unsurlarının bilerek ve istenerek işlenmesini ifade eder. Olayda tasarlamanın varlığı aranmadığı gibi, saikin de önemi yoktur.
+Kavga ve tartışma sırasında haksız bir fiilin kendisinde husule getirdiği şiddetli öfke ve elemin (gazabın) failin iradesini etkileyen bir etken olarak kusur yeteneğinde meydana getirdiği azalma nedeniyle koşulları varsa ancak kanuni indirim nedeni olarak kabul edilebilmesi olanaklı ise de, önceden ilke boyutunda kastı kaldıran ve suçun oluşumunu engelleyen bir husus olarak kabulü mümkün değildir.
+Bu açıklamalar doğrultusunda, sanığın katılanın telefonuna gönderdiği, mesaj içeriğindeki “akıllı ol seni yok ederiz” biçimindeki ibarelerin, objektif olarak tehdit suçunun oluşmasına elverişli ve yeterli olduğu gözetilmeden, kanuni ve yeterli olmayan gerekçeyle beraat kararı verilmesi,
+Kanuna aykırı ve katılan ...'ın temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 02/05/2013 tarihinde oybirliğiyle karar verildi.
