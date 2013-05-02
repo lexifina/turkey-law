@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/4609 E. , 2013/4235 K.
+
+"İçtihat Metni" Dolandırıcılık suçundan sanık ...'in yapılan yargılanması sırasında; Trabzon 1. Ağır Ceza Mahkemesiyle Ankara Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre Trabzon 1. Ağır Ceza Mahkemesi tarafından Ankara Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, ancak bu mahkemeye dosyanın gönderilmeden dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına (TEVDİİNE), 02/05/2013 tarihinde oybirliğiyle karar verildi.
