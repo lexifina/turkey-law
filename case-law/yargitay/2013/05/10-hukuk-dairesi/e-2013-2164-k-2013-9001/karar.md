@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/2164 E. , 2013/9001 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ...8. İş Mahkemesinden verilen 22.11.2012 günlü ve 2011/24-2012/977 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davacının, 01.03.1976 – 31.01.1977, 01.02.1977 – 30.04.1979, 01.09.1980 – 31.12.1987, 01.02.1989 – 13.02.1989, 01.03.1989 – 01.02.1990, 01.07.1990 – 01.12.1990, 25.08.2006 – 01.07.2008 tarihleri arasında SSK, 04.10.2000–17.03.2008 tarihleri arasında zorunlu Bağ-Kur sigortalılığının; 01.09.2003 – 02.01.2006 tarihleri arasında Bağ-Kur sigortalılığı nedeniyle prim ödemelerinin; 26.04.2011 tarihi itibariyle 35.059,34 TL prim borcu bulunduğunun anlaşılması karşısında; prim ödemelerinin 1479 sayılı Kanun kapsamındaki sigortalılığının hangi dönemini kapsadığının Kurumdan sorulmak suretiyle, yazı cevabı eklenerek gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 02.05.2013 gününde oybirliğiyle karar verildi.
