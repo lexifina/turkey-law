@@ -1,0 +1,5 @@
+11. Hukuk Dairesi 2013/5683 E. , 2013/8877 K.
+
+"İçtihat Metni"MAHKEMESİ:TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 9. Asliye Ticaret Mahkemesi’nce verilen 11.11.2010 gün ve 2010/249-2010/616 sayılı kararı onayan Daire’nin 09.10.2012 gün ve 2011/8439-2012/15576 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü: Hukuk Usulü Muhakemeleri Kanunu’nun 440'ncı maddesinin 3'ncü fıkrasının 3 numaralı bendi uyarınca yetkisizlik kararlarına ilişkin ilamlara karşı karar düzeltme isteminde bulunulamaz. Somut olayda, davalı vekilinin karar düzeltme isteminin mahkemenin 11.11.2010 tarihli yetkisizlik kararını onayan 09.10.2012 tarihli Dairemiz kararına karşı yapılmış bulunduğu anlaşılmakla anılan Kanun hükmü gereğince davalı vekilinin karar düzeltme istemli dilekçesinin reddine karar vermek gerekmiştir.SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme istemli dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 02.05.2013 tarihinde oybirliğiyle karar verildi.
