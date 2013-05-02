@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/14241 E. , 2013/5396 K.
+
+"İçtihat Metni"
+
+Hayâsızca hareketlerde bulunma suçundan sanıklar ... ve ...'nın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair....Sulh Ceza Mahkemesinden verilen 23.07.2009 gün ve 2008/340 Esas, 2009/356 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı ve sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıkların adli sicil kaydı incelendiğinde sabıkalarının bulunması nedeniyle, tebliğnamede belirtilen yetersiz gerekçe ve soyut değerlendirmelerle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verildiğine ilişkin bozma isteyen düşünceye iştirak edilmemiştir.
+Sanıklar hakkında TCK.nın 225/1. maddesi uyarınca 6 ay hapis cezasına hükmedildikten sonra TCK.nın 62. maddesi uyarınca indirim yapılırken hapis cezasının 5 ay yerine, maddi hata sonucu 6 ay olarak gösterilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısı ve sanık ...'ın temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın 1412 sayılı CMUK.nın 322. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, sanıklar hakkında hayâsızca hareketlerde bulunma suçundan TCK.nın 225. maddesi uyarınca hapis cezası tayin edilirken yazılan 6 ay hapis cezası yerine, 5 ay hapis cezasının hükme eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 02.05.2013 tarihinde oybirliğiyle karar verildi
