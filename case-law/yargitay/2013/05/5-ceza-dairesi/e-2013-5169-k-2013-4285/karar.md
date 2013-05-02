@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/5169 E. , 2013/4285 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'un yapılan yargılanması sırasında; Beyoğlu 3. (İstanbul 17.) Asliye Ceza Mahkemesiyle Beyoğlu 1. (İstanbul 18.) Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Beyoğlu 3. (İstanbul 17.) Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beyoğlu 1. (İstanbul 18.) Ağır Ceza Mahkemesinin 17/02/2010 gün ve 2010/56 E. 2010/43 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/05/2013 tarihinde oybirliğiyle karar verildi.
