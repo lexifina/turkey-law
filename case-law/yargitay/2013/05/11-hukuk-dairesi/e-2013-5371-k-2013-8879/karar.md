@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2013/5371 E. , 2013/8879 K.
+
+"İçtihat Metni"MAHKEMESİ:TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... ... 4. Asliye Ticaret (... 4. Asliye Ticaret) Mahkemesi’nce verilen 17.06.2010 gün ve 2009/479-2010/504 sayılı kararı bozan Daire’nin 13.12.2012 gün ve 2011/13883-2012/20727 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinin 3. fıkrasının 3 numaralı bendi uyarınca görevsizlik kararlarına ilişkin ilamlara karşı karar düzeltme isteminde bulunulamaz. Somut olayda, davalı vekilinin karar düzeltme isteminin ... 4. Asliye Ticaret Mahkemesi'nin 17.06.2010 tarihli görevsizlik kararının bozulmasına ilişkin 13.12.2012 tarihli Dairemiz kararına karşı yapılmış olması nedeniyle anılan Kanun hükmü gereğince davalı vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir. SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme istemli dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 02.05.2013 tarihinde oybirliğiyle karar verildi.
