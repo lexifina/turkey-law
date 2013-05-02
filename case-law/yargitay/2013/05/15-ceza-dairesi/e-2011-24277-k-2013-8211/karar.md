@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2011/24277 E. , 2013/8211 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet Nedeni ile Güveni Kötüye Kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı veriliş gayesinin dışında zilyedi olduğu malda malikmiş gibi satması, rehnetmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; sanığın katılan ...İç ve Dış Ticaret A.Ş adına nakliyesini yaptığı 24.400 kg serbest dolaşımda olmayan kurşunsuz benzin yükünü ...'deki dolum tesisinde tankerine yükleyerek yola çıktığı, ancak... Gümrük Kapısı'ndaki kontrollerde yapılan tartımda yükün 350 kg eksik çıktığı iddia edilen olayda, ...1. Asliye Ceza Mahkemesi tarafından 02.08.2006 tarihinde yapılan keşifte dinlenen bilirkişinin keşif yapılan tankerde sıcaklardan ötürü oluşacak herhangi bir buharlaşmanın emniyetli bir şekilde absorbe edilmesi için her kapağa, çapı yaklaşık 2 cm olan havalandırma deliklerinin açıldığını, keşif yapılan tarihte bölgede hava sıcaklığının 40 derece üzerinde olduğunu, bu değerde uçucu bir madde olan benzin maddesinin gaz fazına geçerek bu deliklerden havaya karışarak zayi olduğu için araçta günde yaklaşık 20 kg benzin yükünün zayi olduğuna yönelik beyanı ve sanığın şamalarda değişmeyen savunmasında... Gümrük Kapısı park alanında 14 gün bekledikten sonra yükünün tartıldığını iddia etmesi karşısında tankerdeki 350 kg eksikliğin bu nedenle meydana gelip gelmediği araştırılmadan eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK' un 321. maddesi uyarınca BOZULMASINA, 02.05.2013 tarihinde oybirliğiyle karar verildi.
