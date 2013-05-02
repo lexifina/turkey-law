@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/23945 E. , 2013/12071 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 223/2-e maddesi uyarınca Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hazine vekili, suçtan zarar gören Kültür ve Turizm Bakanlığı adına davaya katılma talebinde bulunduğu ve mahkemece anılan talebin kabulüne karar verildiği halde, gerekçeli karar başlığında ...'nün katılan şeklinde gösterilmesi, mahallinde düzeltilebilir yazım yanlışlığı olarak kabul edilmiştir.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığın, hakkında aynı suçtan hükmün açıklanmasının geri bırakılması kararı verilen kardeşi ... ile birlikte, Gayrımenkul Eski Eserler ve Anıtlar Yüksek Kurulu'nun 13/11/1976 tarih, A-229 sayılı ve İzmir II Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 18/03/1998 tarih, 7720 sayılı kararları ile belirlenen 1. derece arkeolojik sit alanı içerisinde mevcut iki katlı evin üzerine üçüncü kat inşa ettikleri ve taşınmazın çevresine bahçe duvarı yaptıkları iddiasıyla dava açıldığı, aşamalarda verdiği benzer ifadelerde suça konu kat ilavesi işleminin kardeşi tarafından yapıldığını, kendisinin de zaman zaman maddi yardımda bulunduğunu beyan eden sanığın, evin etrafına inşa edilen tuğla duvar ile ilgili olarak herhangi bir açıklamada bulunmadığı, diğer yandan ...'ın kovuşturma aşamasında yaptığı savunmada, sadece üçüncü katın kendisi tarafından inşa edildiğini söylediği anlaşılmakla, sanık hakkında düzenlenen iddianame içeriğinde yer alan tuğla duvar imalatı işleminin sanık tarafından yapılıp yapılmadığı araştırılıp bu konuda sanığın savunması da alınarak sonucuna göre değerlendirmede bulunulması gerektiği gözetilmeksizin, eksik araştırma ile delil yetersizliği gerekçe gösterilmek suretiyle beraat kararı verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 02/05/2013 tarihinde oybirliğiyle karar verildi.
