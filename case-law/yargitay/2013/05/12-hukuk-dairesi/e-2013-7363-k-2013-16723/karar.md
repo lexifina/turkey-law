@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2013/7363 E. , 2013/16723 K.
+
+"İçtihat Metni"
+ESAS NO : 2013/7363
+KARAR NO : 2013/16723
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK.nun 170/4.maddesinde imzaya itirazın kabulüne karar verilmesi halinde senedi takibe koymada kötüniyetli veya ağır kusurlu bulunduğu takdirde alacaklı aleyhine senede dayanan takip konusu alacağın %20'sinden aşağı olmamak üzere tazminata ve alacağın %10'u oranında para cezasına hükmedileceği hususu getirilmiştir.
+Somut olayda, alacaklı tarafından 14.08.2012 tarihinde 21.500 TL miktarlı senede dayalı olarak kambiyo senetlerine mahsus haciz yoluyla yapılan takipte, 20.500 TL asıl alacak üzerinden takibe geçilmiştir. Bu durumda, mahkemece hükmedilen icra inkar tazminatının ve para cezasının takip konusu asıl alacak üzerinden verilmesi gerekirken, toplam alacağı da aşan tutar üzerinden hesaplanması isabetsiz olup, açıklanan nedenlerle kararın bozulması gerekir ise de yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Kadıköy 2. İcra (İstanbul Anadolu 7. İcra) Hukuk Mahkemesi'nin 27.12.2012 tarih ve 2012/1066 E.- 2012/1345 K. sayılı kararının hüküm fıkrasının icra inkar tazminatı ve para cezası ile ilgili ikinci paragrafının tamamen karar metninden çıkartılmasına, yerine “Asıl alacak miktarı olan 20.500 TL'nin % 20'si oranında tazminatın davalıdan alınarak davacıya verilmesine ve asıl alacak miktarı olan 20.500 TL'nin % 10'u oranında para cezasının davalıdan alınarak hazineye irat kaydına" ibaresinin yazılarak kararın düzeltilmiş bu şekliyle İİK. 366 ve HUMK.’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02/05/2013 gününde oybirliğiyle karar verildi.
