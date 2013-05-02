@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/14913 E. , 2013/9043 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... adına Av. ... 2-... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 20.10.2011 günlü ve 2007/231-2011/352 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece gerekçeli kararın davalı ...'a cezaevinde tebliğ olunduğu nazara alınarak, iş bu davalının cezaevinde hükümlü olarak bulunup bulunmadığının tespit edilmesi, hükümlü ise vasisi tespit edilip, gerekçeli kararın 7201 sayılı Tebligat Kanunu'nun 6099 sayılı Kanunun 3. maddesi ile eklenmiş 10/2. fıkrası gereği, davalı vasisinin mernis adresine tebliğ edilmesi ve tebliğ mazbatasının da iş bu dosyaya eklenmesinden sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 02.05.2013 gününde oybirliğiyle karar verildi.
