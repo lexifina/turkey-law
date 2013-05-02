@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/22769 E. , 2013/12099 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 62/1, 50, 52, 52/4, 53/6, 63. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine, katılan vekilinin, sanığa verilen cezanın az olduğuna ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen 10 ay hapis cezası, TCK'nın 49/2. maddesi gereğince kısa süreli hapis cezası olduğundan, 5237 sayılı TCK'nın 50/1a, 52/2. maddeleri gereğince adli para cezasına çevrilmesi yerine, sadece 50, 52. maddelere göre çevrilmesi ile hapis cezasından çevrilen gün para cezasının adli para cezasına çevrilmesine karar verilmesi sırasında hapis cezasının kaç gün üzerinden çevrildiğinin belirtilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine ve TCK'nın 52/3 maddesine aykırı davranılması,
+Kanuna aykırı olup, sanığın ve katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 1. fıkrasının 5. bendindeki "TCK’nın 50-52. maddesi" ibaresinin "5237 sayılı TCK'nın 50/1a, 52/2. maddeleri" olarak düzeltilmesine ve "gereğince" kelimesinden sonra gelmek üzere "hapis cezasının 300 gün adli para cezasına çevrilmesine ve" ibaresinin eklenmesine, diğer hususların aynen bırakılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 02.05.2013 tarihinde oybirliğiyle karar verildi.
