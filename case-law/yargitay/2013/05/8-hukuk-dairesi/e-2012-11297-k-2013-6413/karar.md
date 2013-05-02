@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2012/11297 E. , 2013/6413 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın önlenmesi ve yıkım
+
+K A R A R
+
+Davacı Hazine vekilinin davada; idare adına kayıtlı bulunan 71 ada 127 parsel sayılı taşınmazın tapu kaydına dayanarak elatmanın önlenilmesi ve kal isteğinde bulunduğuna ve Mahkemece uyuşmazlık bu şekilde nitelendirilerek çözüme kavuşturulduğuna göre; dosyanın Yargıtay'a geliş tarihinde yürürlükte bulunan Yargıtay Başkanlar Kurulu'nun 26.01.2012 tarih ve 1 sayılı Kararı ile hazırlanıp Yargıtay Büyük Genel Kurulu'nun 09.02.2012 tarih 1 sayılı Kararı ile aynen kabul edilen ve 18.02.2012 tarih 28208 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren hukuk dairelerine ilişkin iş bölümü uyarınca Yargıtay Birinci Hukuk Dairesi'nin Görevleri başlıklı birinci bent aynen şöyledir; “1- Taşınmaz mallara ilişkin, tapu kaydına ve mülkiyet hakkına dayalı tapu iptal, tescil, elatmanın önlenmesi, yıkım (kal) istemli davalar ile bu davalarla birlikte açılan haksız işgal tazminatı (ecrimisil) istemli davalar sonucu verilen hüküm ve kararlar. (16. HD.nce bakılan kadastro sonucu oluşan tapu kaydının, kadastro öncesi neden olarak tapu kaydına dayalı iptal ve tescil davaları, 8. HD.nce bakılan Hazine'nin Devletin hüküm ve tasarrufu altındaki yer ya da zilyetlikle iktisap koşullarının oluşmadığı iddiasına dayalı tapu iptali ve tescil davaları ile 3. HD.nce bakılan ve müstakilen açılan haksız işgal tazminatı (ecrimisil) davaları hariç olmak üzere...) biçiminde formüle edilmiştir. Bu açıklamalar karşısında, Hazine'nin tapusuz yer bakımından mülkiyet hakkına dayanarak açtığı davalar 8.Hukuk Dairesi'nin temyiz incelemesi alanına girmektedir.
+Bu bakımdan, hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (1.) Hukuk Dairesi'ne ait olması icap eder.
+Ne var ki; anılan Dairece uyuşmazlık hakkında görevsizlik kararı verilmek suretiyle dava dosyası Dairemize gönderilmiş bulunduğundan, hükme yöneltilen temyiz itirazlarını inceleyecek Daire'nin Hukuk Daireleri Başkanlar Kurulu'nca belirlenmek üzere dosyanın Yüksek Yargıtay Birinci Başkanlığı'na GÖNDERİLMESİNE, 02.05.2013 tarihinde oybirliğiyle karar verildi.
