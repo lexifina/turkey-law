@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2012/18789 E. , 2013/8368 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne ve müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi ve ele geçen eşyanın niteliğine göre, sanığın 5752 sayılı yasa ile değişik 4733 sayılı yasanın 8/4.maddesi uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi aleyhe temyiz olmadığından bozma nedeni yapılmayarak yapılan incelemede,
+Sanık hakkında kısa süreli hapis cezasından çevrili 3000 TL adli para cezası ile doğrudan 1000 TL adli para cezası tayin olunduğu halde sanığa verilen adli para cezasının birer ay ara ile 24 eşit taksitte tahsiline denilmek suretiyle infazda tereddüt oluşturacak şekilde hangi adli para cezasının taksitlendirildiğinin belirtilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi gereğince, hüküm fıkrasından "Sanığa verilen adli para cezasının 5237 sayılı yasanın 52/4.maddesi gereğince kararın kesinleşme tarihinden itibaren birer aylık taksitler halinde 10 eşit taksitte tahsiline, taksitlerden birinin süresinde ödenmemesi halinde geri kalan kısmının tamamının tahsil edilip, ödenmeyen adli para cezasının hapse çevrilmesine" ibaresinin çıkarılarak, yerine "Sanık hakkında hapisten çevrili 3000 TL adli para cezası ile doğrudan verilen 1000 TL adli para cezalarının ayrı ayrı 5237 sayılı yasanın 52/4.maddesi gereğince kararın kesinleşme tarihinden itibaren birer aylık taksitler halinde 10 eşit taksitte tahsiline, taksitlerden birinin süresinde ödenmemesi halinde geri kalan kısmının tamamının tahsil edilip, ödenmeyen adli para cezasının hapse çevrilmesine" ibaresinin eklenmesi ve diğer hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 02.05.2013 gününde oybirliğiyle karar verildi.
