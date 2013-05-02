@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/4569 E. , 2013/4298 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kartal 1. (İstanbul Anadolu 1.) Ağır Ceza Mahkemesiyle Pendik 4. (İstanbul Anadolu 18.) Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kartal 1. (İstanbul Anadolu 1.) Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Pendik 4. (İstanbul Anadolu 18) Asliye Ceza Mahkemesinin 28/03/2012 gün ve 2012/476 E. 2012/758 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/05/2013 tarihinde oybirliğiyle karar verildi.
