@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/285 E. , 2013/7215 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartının kötüye kullanılması, hırsızlık
+HÜKÜM : Her iki suçtan mahkumiyet
+
+Tekerrüre esas geçmiş hükümlülüğü bulunan sanığın gece sayılan zaman diliminde hırsızlık yoluyla ele geçirdiği kredi kartını değişik işyerlerinde kullandığının anlaşılması karşısında, koşulları oluştuğu halde hırsızlık suçu nedeniyle kurulan hükümde TCK'nun 143; banka veya kredi kartlarının kötüye kullanılması suçu nedeniyle kurulan hükümde aynı Yasanın 43/1 ve anılan Yasanın 58. maddesindeki tekerrür hükümlerinin uygulanmaması isabetsizlikleri aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, hüküm fıkrasında gün para cezasının adli para cezasına çevrilmesi sırasında gösterilmeyen uygulama maddesinin '' TCK.nun 52/2. '' maddesi olarak mahallinde ilavesi mümkün görülmüş, kredi kartının kötüye kullanılması suçundan hüküm kurulurken harcama miktarı da dikkate alınarak gün adli para cezasını alt sınırdan uzaklaşarak takdir ve tayin eden mahkemenin kabul ve uygulamasında bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak olunmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfları tayin, cezayı azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, CMK.nun 231. maddesinin uygulanmama gerekçeleri gösterilmiş ve incelenen dosyaya göre verilen hükümlerde eleştirilen hususlar dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 03.05.2013 gününde oybirliğiyle karar verildi.
