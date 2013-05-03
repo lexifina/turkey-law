@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2013/7726 E. , 2013/9191 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkeme ilamında belirtildiği şekilde davanın kısmen kabulüne karar vermiştir.
+Hükmün, davacı vekili ve davalılardan SGK Başkanlığı vekili tarafından temyiz edilmesi üzerine davalı Kurum yönünden temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki belgeler okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) 5521 sayılı İş Mahkemeleri Kanununun 8. maddesi hükmüne göre, iş mahkemelerinden verilmiş bulunan nihai kararların 8 gün içinde temyiz olunması gerekir.
+Olayda hüküm, temyiz eden davacı vekiline 24.01.2012 tarihinde teblig edilmesine rağmen, temyiz ise, 16.05.2012 tarihinde vuku bulmuştur. Şu duruma göre davada 8 günlük temyiz süresi fazlası ile geçmiştir.
+O hâlde, 01.06.1990 gün ve 1989/3 Esas 1990/4 Karar sayılı Yargıtay İçtihadı Birleştirme Kararı da gözönünde tutularak davacı vekilinin temyiz dilekçesinin süre aşımı yönünden REDDİNE,
+2-) Davalı Kurum vekilinin temyiz itirazlarına gelince; dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilinin sair temyiz itirazlarının reddine,
+Davanın niteliği gereği, çalışma olgusu her türlü delille ispatlanabilmesine karşın, ücretin ispatında bu denli bir serbestlik söz konusu değildir. Hukuk Genel Kurulu'nun 2005/21-409 E., 2005/413 K. sayılı kararında da belirtildiği üzere, Hukuk Usulü Muhakemeleri Kanunu'nun 288. maddesindeki (Hukuk Muhakemeleri Kanunu'nun 200. maddesi) yazılı sınırları aşan ücret alma iddialarının yazılı delille kanıtlanması zorunluluğu bulunmaktadır. 506 sayılı Kanunun 78. maddesinde prime esas günlük kazançların alt ve üst sınırlarının ne olacağı gösterilmiştir. Günlük
+kazancın alt sınırı, HUMK'nun 288. maddesinde belirtilen sınırı aşıyorsa ücretin yazılı delille saptanması gereğinin pratikte bir önemi kalmayacaktır. Zira, 506 sayılı Kanunun 78. maddesine göre, günlük kazançları alt sınırın altında olan sigortalılar ile, ücretsiz çalışan sigortalıların günlük kazançları alt sınır üzerinden hesaplanacaktır. İncelenen dosyada, davacının asgari ücret üzerinden çalıştığının tespitine karar verilmesi gerekirken, asgari ücretin üstünde ücretle çalıştığının tespitine karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu aykırılıkların düzeltilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla uygulanmakta olan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438’inci maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının (1) nolu bendi (a) fıkrasında bulunan "günlük brüt 74,43 TL ücretle" ibarelerinin hükümden silinip çıkartılarak yerine "asgari ücretle" ibaresinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, fazla alınan temyiz harcının istek halinde davacıya iadesine, 03.05.2013 günü oybirliğiyle karar verildi.
