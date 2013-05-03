@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/4478 E. , 2013/4873 K.
+
+"İçtihat Metni"
+MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Başlamış Köyü çalışma alanında bulunan 136,85 metrekare yüzölçümündeki taşınmaz yol vasfıyla tespit harici bırakılmıştır. Davacı ..., çekişmeli taşınmazın kayden maliki olduğu dava dışı 134 ada 2 parsel sayılı taşınmaza ait olduğunu ve çekişmeli taşınmazı kadastro tespitinden önce satın aldığını iddia ederek adına tescile karar verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Mahkemece tescil harici bırakılan yer hakkında komşu parsellerin kadastro tutanağı kesinleştikten 5 yıl sonra dava açıldığı,bu sürenin kadastrodan önceki nedene dayanarak dava açmak için makul süreyi aştığı gerekçesiyle davanın reddine karar verilmiş ise de; varılan sonuç dosya kapsamına uygun düşmemektedir. Davacı, çekişmeli taşınmazı kadastro tespitinden önce satın aldığını ileri sürerek dava açmıştır. Kadastro tutanağı düzenlenip kesinleşen yerlerde dahi 3402 sayılı Yasa'nın 12. maddesinin 3. fıkrasında öngörülen 10 yıllık süre içerisinde dava açılabildiğine ve Yasa'da tescil harici bırakılan yerler hakkında kadastro öncesi sebeplere dayanarak dava açma hakkını sınırlayan bir süre de öngörülmediğine göre dosyadaki tüm deliller birlikte değerlendirilerek sonucuna göre hüküm kurulmalıdır. Davacı vekilinin temyiz itirazlarının bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde davacıya iadesine, 03.05.2013 gününde oybirliği ile karar verildi.
