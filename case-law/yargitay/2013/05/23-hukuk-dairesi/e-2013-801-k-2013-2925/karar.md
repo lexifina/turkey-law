@@ -1,0 +1,11 @@
+23. Hukuk Dairesi 2013/801 E. , 2013/2925 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki sözleşmenin iptali, tazminat ve alacak davalarının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı asıl davanın kabulüne, birleşen davanın reddine yönelik olarak verilen hükmün asıl davada davalı birleşen davada davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde asıl davada davalı birleşen davada davacı ... ... vekili Av. ... ile davalı ..., ..., ... vekili Av. ... ve davacı vekilleri Av. ..., Av....'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+
+Asıl dava, arsa payı karşılığı inşaat sözleşmesinin feshi, müspet zararların tazmini, birleşen dava ise cezai şart alacağının tahsili istemine ilişkindir. Mahkemece sözleşmenin feshi konusunda taraf iradelerinin birleştiği ve fesihte tarafların ortak kusurunun bulunduğu gerekçesiyle asıl davanın kabulüne, birleşen davanın reddine dair verilen karar, asıl davada davalı-birleşen davada davacı vekili ile asıl davadaki diğer davalılar vekili tarafından temyiz edilmiştir
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre ve özellikle tarafların 09.04.2009 günlü arsa payı karşılığı inşaat sözleşmesinin feshi konusunda iradelerinin ....05.2011 tarihinde birleştiği ve bu suretle sözleşmeden dönmüş olduklarından, asıl davada davalı-birleşen davada davacı vekili ile asıl davada diğer davalılar vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davalı- birleşen davada davacı vekili ile asıl davada diğer davalılar vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili ... duruşmasında hazır bulunan davacı yararına takdir olunan 990,00 TL duruşma vekalet ücretinin davalılardan alınarak davacıya verilmesine, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere 03.05.2013 tarihinde oybirliğiyle karar verildi.
