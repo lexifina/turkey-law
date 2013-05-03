@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/2071 E. , 2013/4825 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Aksaz Köyü çalışma alanında bulunan 106 ada 538 parsel sayılı 1.179,21 metrekare yüzölçümündeki taşınmaz, beyanlar hanesinde 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı belirtilmek suretiyle tarla niteliği ile davalı Hazine adına tespit edilmiş ancak taşınmazın kullanıcı hanesi, davalı olduğundan sözedilerek boş bırakılmak suretiyle taşınmaza ait tutanak Kadastro Mahkemesi'ne gönderilmiştir. Davacı ... tarafından davalı ... aleyhine Sulh Hukuk Mahkemesinde açılan elatmanın önlenmesi davasında tespit gününden önce davanın kabulüne yönelik verilen hüküm, kadastro mahkemesinde yargılama devam ederken Yargıtay 8. Hukuk Dairesi tarafından onanarak, karar düzeltme isteminin de reddedilmesi üzerine 23.03.2011 tarihinde kesinleşmiştir. Mahkemece Sulh Hukuk Mahkemesinin dava dosyası dosya içerisine konulup, Hazine de davaya dahil edilmek suretiyle yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın 1976 yılından beri davacı ...'nın kullanımında olduğunun taşınmazın beyanlar hanesine şerh verilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 03.05.2013 gününde oybirliği ile karar verildi.
