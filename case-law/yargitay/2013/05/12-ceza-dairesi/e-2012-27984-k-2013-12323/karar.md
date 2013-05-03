@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/27984 E. , 2013/12323 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Sanıklar ... ve ... hakkında; Beraat,
+Sanık ... hakkında; 2863 sayılı Kanunun
+67/1, TCK'nın 62, 53, 54 maddeleri uyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanık ...'ın mahkumiyetine, sanıklar ... ve ...'ün beraatine ilişkin hükümler, sanık ... ve müşteki vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Şikayetçi ...'na duruşma günü bildirilmediğinden, 5271 sayılı CMK'nın 260. maddesi uyarınca katılan sıfatını alabilecek surette suçtan zarar gören sıfatıyla temyiz hakkının bulunduğu kabul edilerek, suçtan doğrudan zarar gördüğü anlaşılan ve hükmü temyiz etmek suretiyle katılma iradesini ortaya koyan şikayetçi ...'nın 5271 sayılı CMK'nın 237/2. maddesi uyarınca davaya katılmasına, vekilinin de katılan vekili olarak kabulüne karar verilerek yapılan incelemede;
+Kolluk kuvvetlerince, Özdilek minibüslerinin arkasında park halinde bulunan ... plakalı kapalı kasa kamyonetin kasasında mermer heykel görüldüğü ihbarının alınması üzerine, sanık ...'ın sürücülüğünü yaptığı kamyonet durdurularak, usulüne uygun arama kararına istinaden araçta yapılan aramada, bir adet sütun başlığı, bir adet dedektör ele geçirildiği, bağımsız bilirkişi raporuna göre, Bizans dönemine ait mermer eserin 2863 sayılı Kanun kapsamında olduğunun belirlendiği, sanık ...'ın aşamalardaki tutarlı beyanlarında olaydan 3 gün önce sütun başlığını yol kenarında bulduğunu, müzeye teslim etmek üzere aracına aldığını, diğer sanıkların bu olayla ilgisi bulunmadığını beyan ettiği anlaşılmakla,
+Sanıklar ... ve ... hakkında yapılan yargılama sonunda yüklenen suçu işlediklerine dair cezalandırılmaları için yeterli somut ve inandırıcı delil elde edilemediği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, sanık ... hakkında yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanık ...'ın beraat etmesi gerektiğine, katılan vekilinin eksik incelemeye, beraat kararının usul ve kanuna aykırı olduğuna, sanık ...'a alt sınırdan ceza tayin edilmesine ilişkin temyiz itirazlarının reddiyle, sanıklar ... ve ... hakkındaki beraat, sanık ... hakkındaki mahkumiyet hükümlerinin isteme uygun olarak ONANMASINA, 03/05/2013 tarihinde oybirliğiyle karar verildi.
