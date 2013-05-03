@@ -1,0 +1,5 @@
+11. Hukuk Dairesi 2012/8028 E. , 2013/8995 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... 1. Asliye Hukuk Mahkemesi’nce verilen 25/01/2011 gün ve 2007/296-2011/19 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:Mahkemenin gerekçeli kararı davalı vekiline 29.03.2011 günü tebliğ edilmiş ve hüküm HUMK'nun 432. maddesinde yazılı süre geçirildikten sonra 14.04.2011 günü davalı vekili tarafından temyiz edilmiştir. Aynı Yasa’nın 432/4. maddesine göre süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay da bu konuda karar verebileceğinden, davalı vekilinin temyiz isteminin süre yönünden reddine karar vermek gerekmiştir.SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin REDDİNE, istek halinde aşağıda yazılı 345,70 TL harcın temyiz edene iadesine, 03.05.2013 tarihinde oybirliğiyle karar verildi.
