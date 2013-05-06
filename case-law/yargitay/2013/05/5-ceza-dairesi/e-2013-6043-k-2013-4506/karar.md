@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6043 E. , 2013/4506 K.
+
+"İçtihat Metni"Taksirle yaralama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Adana 5. Ağır Ceza Mahkemesiyle Adana 13. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 13. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 5. Ağır Ceza Mahkemesinin 25/01/2013 gün ve 2013/34 E. 2013/16 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
