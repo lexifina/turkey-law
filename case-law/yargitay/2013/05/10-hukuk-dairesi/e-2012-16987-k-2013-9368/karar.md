@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/16987 E. , 2013/9368 K.
+
+"İçtihat Metni" Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... Otomotiv Yapı San. ve Tic. Ltd. Şti. 2-... adlarına Av. ... arasındaki dava hakkında, ... İş Mahkemesi tarafından verilen 30.5.2012 günlü ve 2010/581-2012/339 Karar sayılı hükmün temyizen incelenmesi davacı Kurum avukatı ve davalı ... Otomotiv Yapı San. ve Tic. Ltd. Şti. tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+
+Gıyabi hükmün davalı ... avukatı adına tebliğ edildiğine dair evrakın dosya içinde bulunmadığı anlaşılmakla; gıyabi hükmün yöntemince davalı avukatına tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten, diğer davalı şirket avukatının ise duruşma talebi olduğu ancak duruşma harç ve masraflarının yatırılmadığı anlaşılmakla; gerekli giderlerin ikmalinden sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 6.5.2013 gününde oybirliğiyle karar verildi.
