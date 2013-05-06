@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2013/10129 E. , 2013/8268 K.
+
+"İçtihat Metni"
+Mala zarar verme suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 151/1 ve 62/1. maddeleri gereğince 2.000,00 Türk lirası adlî para cezası ile cezalandırılmasına dair...3. Asliye Ceza Mahkemesinin 08/01/2013 tarihli ve 2012/109 esas, 2013/22 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 04/03/2013 gün ve 2013/3697/15303 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 26/03/2013 gün ve 2013/91102 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre; sanık ... ...in suçtan zarar gören...in altsoyu olduğu ve 5237 sayılı Türk Ceza Kanunu'nun 167/1 maddesi hükmünce mala zarar verme suçunu üstsoyu aleyhine işleyen sanık hakkında cezaya hükmolunamayacağı gözetilmeden yazılı şekilde mahkûmiyet karan verilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden...3. Asliye Ceza Mahkemesi'nin 08/01/2013 tarih 2012/109 esas, 2013/22 karar sayılı hükmünün 5271 sayılı CMK'nın 309. maddesi gereğince BOZULMASINA, aynı Kanun'un 309. maddesinin 4. (d) bendinin verdiği yetkiye dayanılarak,5237 Sayılı TCK'nın 167/1-b maddesi ve CMK'nın 223/4-b maddeleri gereğince hükümlü hakkında cezaya hükmolunmamasına bu nedenle verilen cezanın KALDIRILMASINA, mahalline gönderilmek üzere dosyanın Yargıtay C. Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oy birliğiyle karar verildi.
