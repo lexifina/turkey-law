@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2012/7659 E. , 2013/4599 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5237 sayılı TCK'nın 53/1-a maddesindeki yetkinin kötüye kullanılması suretiyle işlenen suç nedeniyle aynı Yasanın 53/5. madde ve fıkrası gereğince bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiği gözetilmeyerek, sadece “memuriyet görevinin yasaklanmasına” ilişkin hak yoksunluğuna karar verilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Sanığın 1993 yılında Tavas Devlet Hastanesinde Yardımcı Hizmetler Sınıfında gassal unvanıyla göreve başladığı, 09/09/1997 tarihinden itibaren Döner Sermaye Saymanlığında veznedar olarak, 01/05/2002 tarihinden sonra da sayman mutemedi olarak görevlendirildiği, uzun süre bu görevi benimseyip yürüttüğü, gassalların görevini düzenleyen Yataklı Tedavi Kurumları İşletme Yönetmeliğinin 162 ve diğer maddelerinde başka görevde çalıştırılmalarını yasaklayıcı bir düzenlemenin bulunmadığı, bu durumda oluşa uygun olarak işlediği sabit görülen “veznedarlık ve sayman mutemetliği görevini sürdürürken vezne ve saymanlık mutemedi alındıları ile yaptığı tahsilatların bir kısmını tahsilat kayıtlarına intikal ettirmeyerek ve saymanlık hesaplarına yatırmayarak mal edinme” eylemlerinin zimmet olarak nitelendirilmesinde bir isabetsizliğin bulunmadığından bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine;
+Ancak;
+Dairemizce de benimsenen Ceza Genel Kurulunun 16/12/2008 gün ve 2008/146-235 sayılı Kararına göre, mağdurun belli olması ve maddi menfaatin suçun mağduruna iade edilebileceği durumlarda 5237 sayılı TCK'nın 55/2. maddesi uyarınca zimmetin maddi konusunu oluşturan değerlerin karşılığının müsaderesine karar verilemeyeceği gözetilmeksizin yazılı şekilde kazanç müsaderesine hükmedilmesi,
+
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihetin yeniden duruşma yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki “Sanığın zimmetine geçirdiği ve kendisinde kalan 21.800,15 TL kazancın 5237 sayılı TCK'nın 55/2 maddesi gereğince zor alımına” ilişkin bölümün hükümden çıkarılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 06/05/2013 tarihinde oybirliğiyle karar verildi.
