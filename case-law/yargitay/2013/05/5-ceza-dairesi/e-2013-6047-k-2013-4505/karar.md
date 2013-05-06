@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6047 E. , 2013/4505 K.
+
+"İçtihat Metni"Kasten öldürmeye teşebbüs suçundan sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; Sungurlu Ağır Ceza Mahkemesiyle Sungurlu Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sungurlu Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sungurlu Ağır Ceza Mahkemesinin 29/11/2012 gün ve 2012/125 E. 2012/118 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
