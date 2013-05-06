@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6605 E. , 2013/4392 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'nın yapılan yargılanması sırasında; Beypazarı Asliye Ceza Mahkemesiyle Sincan 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Sincan 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beypazarı Asliye Ceza Mahkemesinin 13/09/2010 gün ve 2010/258 E. 2010/257 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
