@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6138 E. , 2013/4479 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Konya 4. Ağır Ceza Mahkemesiyle Sarayönü Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Konya 4. Ağır Ceza Mahkemesiyle Sarayönü Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığı hakkında Dairemizin 24/01/2013 gün ve 2012/15800 E, 2013/683 K. sayılı ilamı ile karar verilmesi nedeniyle ortada çözümü gereken görev uyuşmazlığı bulunmadığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
