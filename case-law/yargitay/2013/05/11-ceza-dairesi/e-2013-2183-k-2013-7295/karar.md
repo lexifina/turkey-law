@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2013/2183 E. , 2013/7295 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, iftira
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılması, temyiz talebinin reddi
+
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların 5560 sayılı Yasa ile değişik 5271 sayılı CMK'nun 231/12. maddesi uyarınca temyizinin mümkün olmayıp, itiraz yasa yoluna tabi olduğu cihetle, Söğüt Asliye Ceza Mahkemesinin 27.02.2008 tarih ve 2007/105 Esas, 2008/33 Karar sayılı kararı ile verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararlara yönelik sanığın itirazı üzerine Bilecik Ağır Ceza Mahkemesinin 16.08.2010 tarih ve 2010/520 D.İş sayılı kararı ile kesin nitelikte olmak üzere itirazın reddine karar verildiği, sanığın 28.10.2010 havale tarihli dilekçesinde, dosyayla ilgili olarak temyiz hakkını kullanmak istediğini belirtmesi üzerine, Söğüt Asliye Ceza Mahkemesinin 10.12.2010 tarih ve 2007/105 Esas, 2008/33 sayılı ek kararı ile, Bilecik Ağır Ceza Mahkemesi kararının kesin olarak verildiği, temyize tabi olmadığı gerekçesiyle, sanığın temyiz isteminin reddine karar verildiği anlaşılmakla, verilen bu kararda usul ve yasaya aykırı bir yön bulunmadığından sanığın Söğüt Asliye Ceza Mahkemesinin 10.12.2010 tarih ve 2007/105 Esas, 2008/33 Karar sayılı ek kararına yönelen temyiz itirazlarının reddi ile ek kararın istem gibi ONANMASINA, 06.05.2013 gününde oybirliğiyle karar verildi.
