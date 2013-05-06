@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/4514 E. , 2013/4557 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Yozgat Ağır Ceza Mahkemesiyle Şefaatli Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Yozgat Ağır Ceza Mahkemesinin itiraz üzerine verdiği 01/02/2013 gün ve 2013/65 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Yozgat Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şefaatli Asliye Ceza Mahkemesinin 04/01/2013 gün ve 2012/34 E, 2013/2 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
