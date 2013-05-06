@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/1063 E. , 2013/7892 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazda ortaklığın giderilmesi istemine ilişkindir. Mahkemece davanın kabulüyle taşınmazdaki ortaklığın satış suretiyle giderilmesine karar verilmiş, hüküm taraflarca temyiz edilmiştir.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. Davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince, dava konusu taşınmazın maliklerinden ..., ... ve ...’a dava dilekçesi ve hüküm ilanen tebliğ edilmiş ise de, tebliğ yöntemine uygun değildir. Tebligat Kanunun 29 ve Tebligat Tüzüğün 47 maddesi gereğince tebliğ olunacak evrak ve suretinin mahkeme divanhanesinde bir ay süreyle asıldığına dair belgeye dosya içerisinde rastlanılamamıştır. Bu durumda, Tebligat Kanunu’nun 29 ve Tebligat Tüzüğü’nün 47. maddeleri gereği usulüne uygun şekilde ilanen tebligat yapıldığından söz edilemez. Ayrıca ilanen tebligatın geçerli olması için muhatabın adres kayıt sistemindeki adresi öncelikle araştırılmalıdır. Mahkemece, dava dilekçesi ile duruşma gün ve saatinin yukarıda açıklanan esas ve usuller dairesinde, yöntemine uygun şekilde tüm tapu maliklerine tebliğ edilmesi ve buna göre taraf teşkili sağlanmak suretiyle işin esasına girilmesi gerekirken, taraf teşkili sağlanmadan yazılı şekilde karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 06.05.2013 tarihinde oybirliğiyle karar verildi.
