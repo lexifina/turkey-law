@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/3959 E. , 2013/7550 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı, dava dilekçesinde kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin tahsilini talep etmiş, mahkemece bozma ilamına uyularak davanın kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+Her ne kadar mahkemece bozma ilamına uyularak karar verilmiş ise de, dosyadaki bilgi ve belge ile raporların incelenmesinden; fen bilirkişisinin krokili raporunda dava konusu taşınmazın D, E, B, A, F ve G harfleriyle gösterilen kısımlarına fiili el atma bulunmayıp idare tarafından 3194 sayılı İmar Kanunu'nun 7. ve 8. maddeleri uyarınca düzenlenen 1/1000 ölçekli imar uygulama planına göre kamu hizmetine tahsis edilmesi nedeniyle kullanım hakkının kısıtlanmasının söz konusu olduğu ve bu kısımların bedeline bu sebeple hükmedildiği anlaşıldığından; mahkemece dava konusu taşınmazın yalnızca fiilen el atılan C harfiyle gösterilen 1832,90 m² kısmının davacının hissesine düşen bedeline hükmedilmesi, D, E, B, A, F ve G harfleriyle gösterilen kısımlarıyla ilgili olarak ise davacının mülkiyet hakkına getirilen kısıtlamanın dava konusu taşınmazın genel ve düzenleyici bir işlem olan imar planıyla kamu hizmetine özgülenmesinden ve bu planda öngörülen kamulaştırma işlemlerinin zamanında yapılmamasından kaynaklandığının kabulü ile idari işlem ve eylemden doğan zarara ilişkin davanın Uyuşmazlık Mahkemesi kararı da dikkate alınarak 2577 sayılı İdari Yargılama Usulü Kanunu hükümleri uyarınca idari yargı yerinde çözümlenmesi gerektiğinden 6100 sayılı Hukuk Muhakemeleri Kanununun 114/1-b ve 115/2. maddeleri uyarınca bu kısımlara yönelik davanın usulden reddi yerine davanın kabulüne karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 06.05.2013 gününde oybirliğiyle karar verildi.
