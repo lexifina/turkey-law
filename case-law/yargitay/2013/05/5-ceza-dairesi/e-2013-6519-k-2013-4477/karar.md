@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6519 E. , 2013/4477 K.
+
+"İçtihat Metni"Yağma suçundan sanık ...'nin yapılan yargılanması sırasında; Sinop Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine; ... 1. Ağır Ceza Mahkemesi tarafından soruşturma aşamasında Sinop ve Çerkezköy Savcılıkları arasında oluşan yetki uyuşmazlığı konusunda karar verildiği, kovuşturma aşamasında ... 1. Ağır Ceza Mahkemesince verilmiş bir karar bulunmadığı, dosyanın yetkisizlik kararı verilen mahkemeye gönderilmesi gerekirken Dairemize gönderildiği, bu haliyle henüz yetki ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
