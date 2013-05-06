@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2013/1362 E. , 2013/6357 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalı şirkete kasko sigortalı aracın tek taraflı trafik kazasında hasarlandığını, davalının ihbara rağmen sigorta tazminatı ödemediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 15.000,00 TL. nın olay tarihinden itibaren faiziyle davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, kaza sırasında sürücünün davacı olmayıp, davacının oğlu ... olduğunu, kazanın alkolün etkisiyle meydana geldiğini, doğru ihbar yükümlülüğüne uyulmadığını, hasarın sigorta teminatı dışında kaldığını ve davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan delillere göre, kaza anında sürücünün davacı olmadığı, aracı kullanan kişinin 182 promil alkollü ... olduğu, rizikonun sigorta teminatı dışında kaldığı gerekçesiyle, davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, mal sigortası türünden olan kasko sigorta sözleşmeleri gerek kuruluşlarında gerek devamı sırasında ve gerekse rizikonun gerçekleşmesi aşamasındaki ihbar yükümlülükleri bakımından iyiniyet esasına dayalı sözleşme türlerinden olup, TTK.nun 1282. maddesi uyarınca, sigortacı geçerli bir sigorta ilişkisi kurulduktan sonra oluşan rizikolardan sorumlu olduğu gibi, aynı Yasanın 1281. maddesi hükmüne göre, kural olarak rizikonun teminat dışında kaldığına ilişkin iddianın sigortacı tarafından kanıtlanması gerekmesi karşısında ve dosya kapsamı itibariyle, kaza sırasında sigortalı araç sürücüsünün 182 promil oranında alkollü olan ... olduğunun ve kazanın münhasıran (salt) alkolün etkisiyle meydana geldiğinin ispat yükü üzerinde olan davalı sigortacı tarafından kanıtlanmış olmasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 3,15 TL kalan onama harcının temyiz eden davacıdan alınmasına 6.5.2013 gününde oybirliğiyle karar verildi.
