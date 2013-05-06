@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2011/25702 E. , 2013/11618 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+21/02/2006 tarihli duruşma tutanağının ilk sayfasında zabıt katibi imzası yoksa da, bu eksikliğin mahallinde tamamlanması mümkün görülmekle tebliğnamedeki açıklanan bozma düşüncesine katılınmamış, dosya kapsamına göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+5275 sayılı Yasa'nın 108/2.maddesi gözetilerek, en ağır cezaya ilişkin hükümlülüğün mükerrirliğe esas alınması gerekirken, sanığın sabıkasına konu Hopa Asliye Ceza Mahkemesinin 2004/62 esas, 2005/108 karar sayılı ilamı ile Hopa Asliye Ceza Mahkemesi'nin 2003/169 esas, 2005/119 karar sayılı ilamlarının tekerrüre esas alındığı belirtilmiş ise de, sanığın sabıkasına konu Hopa Asliye Ceza Mahkemesinin 2004/62 esas - 2005/108 karar sayılı ve 07/03/2005 tarihli kesin nitelikteki 520,14 YTL ağır para cezasına ilişkin ilamın, 5320 sayılı Yasa'nın 8.maddesi uyarınca yürürlükte bulunan, 1412 sayılı CMUK'nın 305/son maddesi gereğince tekerrüre esas alınamayacağı, sanığın adli sicil kaydında yer alan ve 765 sayılı TCK.nun 459/2.maddesi uyarınca verilen Hopa Asliye Ceza Mahkemesi'nin 2003/169 esas, 2005/119 karar sayılı ve 10/03/2005 tarihli cezasının, taksirli suçtan verilen ceza niteliğinde olduğu gözetilerek, 5237 sayılı TCK.nun 58/4.maddesi uyarınca tekerrüre esas alınamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün olduğundan, hükümde yer alan "Sanık Hopa Asliye Ceza Mahkemesi'nin 2004/62 esas, 2005/108 karar, 2003/169 esas, 2005/119 karar sayılı kararları ile mükerrir bulunduğundan TCY'nın 58/6. maddesi gereğince cezasının mükerrirlere özgü infaz
+rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" şeklindeki bölümün hükümden çıkartılmasına karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 06/05/2013 gününde oybirliğiyle karar verildi.
