@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2013/2794 E. , 2013/5022 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Tapuda davalılar adına kayıtlı olan eski...Köyü 2135 parsel sayılı 642 m² yüzölçümündeki parsel, 5304 sayılı Kanunun 6. maddesi ile değişik 3402 sayılı Kanunun 22. maddesinin 2. fıkrasının (a) bendi hükmüne göre yapılan kadastro haritalarının yeniden düzenlenmesi ve tapu sicilinde gerekli düzeltmelerin yapılması sırasında 28079 ada 4 parsel sayısı, 662,49 m² yüzölçümü ve yeni haritası ile malik hanesi “Tapu kütüğünde olduğu gibi” şeklinde tesbit edilmiş, 3402 sayılı Kanunun 11. maddesine göre 28.9.2010 - 27.10.2010 tarihinde ilân edildiği tutanak arkasına yazılmıştır.
+Davacı ... Yönetimi, vekili yörede 1942 yılında 3116 sayılı Kanun hükümlerine göre yapılıp kesinleşen orman kadastrosunda çekişmeli parselin tamamının orman tahdidi içinde bırakıldığı iddiasıyla, tesbitin iptali ve orman niteliğiyle Hazine adına tapuya tescili istemiyle dava açmıştır.
+Mahkemece, çekişmeli parselin yenileme kadastrosunun yapıldığı, bu çalışmanın teknik çalışmalar ile sınırlı olduğu, yenileme kadastrosu nedeniyle tapu siciline geçmiş ya da geçmemiş mülkiyete ilişkin hakların inceleme konusu yapılamayacağı, yenilemede ilk kadastroda belirlenen sınırlara uyulacağı, tapudaki maliklerin intikal ve ifraz işlemine tabi tutulmaksızın olduğu gibi tapu siciline aktarılacağı gerekçesiyle davanın reddine, çekişmeli parselin 662,49 m² yüzölçümü ile tapu kütüğüne aynen aktarılmasına, sınırların ve yüzölçümünün düzeltilmesine karar verilmiş, hüküm Orman Yönetimi vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 3402 sayılı Kanunun 22/2-a maddesi gereğince yapılan, kadastro haritalarının yeniden düzenlenmesi ve tapu sicilinde gerekli düzeltmelerin yapılması işlemine itiraza ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, taraflar arasında kesin hüküm oluşturan, çekişmeli taşınmazın mülkiyetini belirleyen ve davacı idare tarafından yenileme kadastro tarihine kadar tapu siciline infazı yaptırılmayan Asliye 4. Hukuk Mahkemesi'nin 2009/81 Esas - 2008/166 Karar sayılı kararının her zaman infazının mümkün olduğu belirlenerek hüküm kurulduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 06/05/2013 günü oy birliği ile karar verildi.
