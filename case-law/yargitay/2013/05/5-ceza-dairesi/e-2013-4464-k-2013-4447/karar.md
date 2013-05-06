@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/4464 E. , 2013/4447 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'nin yapılan yargılanması sırasında; İzmir 12. Asliye Ceza Mahkemesiyle Bursa 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 11. Asliye Ceza Mahkemesinin 22/09/2012 gün ve 2012/455 E, 2012/678 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
