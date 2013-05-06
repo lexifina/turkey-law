@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/5286 E. , 2013/4532 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Muğla 2. Ağır Ceza Mahkemesiyle Muğla 2. Asliye Ceza Mahkemesi ve Yatağan Asliye Ceza Mahkemesi arasında oluşan olumsuz görev ve yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Muğla 2. Ağır Ceza Mahkemesiyle Yatağan Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 2. Asliye Ceza Mahkemesinin 10/01/2012 gün, 2012/3 E. 2012/3 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
