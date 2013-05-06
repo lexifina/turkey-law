@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2013/3554 E. , 2013/4926 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 2.7.2012 tarihli geri çevirme kararının gereği yerine getirilmemiştir. Dava konusu 109 parsel sayılı taşınmaz 19.08.1976 yılında yapılan ve 16.05.1977 yılında kesinleşen kadastro sonucunda eşit paylarla ..., ... oğlu ... ve Hazine adına tescil edilmiştir. 109 parsel sayılı taşınmaz 12.01.1983 yılında yapılan hükmen tescil işlemi ile eşit paylarla ... ve ... oğlu ... adlarına tescil edilmiştir. 12.01.1983 tarihinde yapılan hükmen tescil işleminin ve tapu kaydının oluşumuna esas olan, mahkeme kararı ve krokisi de dahil olmak üzere tüm oluşum belgelerinin tapu müdürlüğünden, ilgili dava dosyasının da mahkemesinden getirtilmesi, geri çevirme kararında sözü edilen eksiklikliğin titizlikle takip edilmesi, geri çevirme kararının tam olarak yerine getirilmemesinde ihmali ya da kusuru bulunanlar hakkında yasal sorumluluğun doğacağı hususunun unutulmaması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 06.05.2013 gününde oybirliğiyle karar verildi.
