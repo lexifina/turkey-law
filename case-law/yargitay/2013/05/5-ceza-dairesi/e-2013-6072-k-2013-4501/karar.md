@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6072 E. , 2013/4501 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ...'in yapılan yargılanması sırasında; Çorum 3. Asliye Ceza Mahkemesiyle Çorum 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Çorum 3. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen Çorum 2. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği, Çorum ilinde birden fazla Ağır Ceza Mahkemesi bulunduğu, bu nedenle kararın kanun yararına bozma yoluyla kaldırılmadığı sürece kesin nitelikte olduğu, bu itibarla ortada çözümü gereken bir görev uyuşmazlığının bulunmadığı anlaşıldığından, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
