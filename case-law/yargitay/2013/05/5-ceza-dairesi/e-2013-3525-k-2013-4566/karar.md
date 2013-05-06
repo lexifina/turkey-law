@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/3525 E. , 2013/4566 K.
+
+"İçtihat Metni"Kasten öldürmeye teşebbüs suçundan sanık ...'in yapılan yargılanması sırasında; Tavşanlı Ağır Ceza Mahkemesiyle Tavşanlı Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tavşanlı Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tavşanlı Ağır Ceza Mahkemesinin 24/12/2012 gün ve 2012/89 E, 2012/94 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
