@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2013/10132 E. , 2013/8267 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık, resmî belgede sahtecilik ve karşılıksız çek düzenleme suçlarından şüpheliler ... ..., ..., ... ve ... Nakliyat Otomotiv Gıda Petrol Ürünleri Pazarlama Sanayi ve Tic. Ltd. Şirketi haklarında yapılan soruşturma evresi sonucunda, ... Cumhuriyet Başsavcılığınca verilen 18/05/2012 tarihli ve 2009/33383 soruşturma, 2012/10880 sayılı kovuşturmaya ve idarî yaptırım kararı uygulanmasına yer olmadığına dair karara karşı yapılan itirazın kısmen kabulüne ilişkin mercii...Ağır Ceza Mahkemesinin 08/11/2012 tarihli ve 2012/1114 değişik iş sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 05/03/2013 gün ve 2013/3842/15601 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 26/03/2013 gün ve ...sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre; Yargıtay 10. Ceza Dairesi'nin 20/12/2009 tarihli ve... sayılı kararında da belirtildiği üzere, 20/12/2009 tarihinden önce işlenen karşılıksız çek keşide etme fiilinden dolayı 5237 sayılı Türk Ceza Kanunu'nun 5 ve 20/2 maddeleri ile 5560 sayılı Kanunla değişik 5252 sayılı Kanun'un geçici 1. maddesi uyarınca tüzel kişiler hakkında yaptırım uygulanmasına imkân kalmadığı gözetilmeden, itirazın reddi yerine kısmen kabulüne karar verilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden,... Ağır Ceza Mahkemesi'nden verilen 08/11/2012 gün ve 2012/1114 D. İş sayılı kararın 5271 sayılı Ceza Muhakemesi Kanunu'nun 309.maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmek üzere dosyanın Yargıtay C. Başsavcılığına TEVDİİNE, 06/05/2013 gününde oy birliğiyle karar verildi.
