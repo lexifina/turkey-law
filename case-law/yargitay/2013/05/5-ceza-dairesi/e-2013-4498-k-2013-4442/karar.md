@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/4498 E. , 2013/4442 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanık ...'un yapılan yargılanması sırasında; Erzurum 4. Asliye Ceza Mahkemesiyle Oltu Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erzurum 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Oltu Asliye Ceza Mahkemesinin 22/10/2012 gün ve 2012/183 E. 2012/158 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
