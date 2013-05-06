@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6110 E. , 2013/4488 K.
+
+"İçtihat Metni"Hırsızlık, konut dokunulmazlığını ihlal ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'un yapılan yargılanması sırasında; İstanbul 20. Ağır Ceza Mahkemesiyle İstanbul 42. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 42. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 20. Ağır Ceza Mahkemesinin 09/01/2013 gün ve 2013/12 E, 2013/2 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
