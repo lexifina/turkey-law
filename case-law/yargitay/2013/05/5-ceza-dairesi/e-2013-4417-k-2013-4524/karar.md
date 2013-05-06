@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/4417 E. , 2013/4524 K.
+
+"İçtihat Metni"Yaralama suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Kadıköy 3. (İstanbul Anadolu 8.) Ağır Ceza Mahkemesiyle Kadıköy 7. (İstanbul Anadolu 36.) Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kadıköy 3. (İstanbul Anadolu 8.) Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 7. (İstanbul Anadolu 36.) Asliye Ceza Mahkemesinin 20/11/2012 gün ve 2012/193 E. 2012/908 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
