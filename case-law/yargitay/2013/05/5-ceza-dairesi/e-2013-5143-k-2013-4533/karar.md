@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/5143 E. , 2013/4533 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Silivri 1. Asliye Ceza Mahkemesiyle Silivri Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Silivri 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri Ağır Ceza Mahkemesinin 30/05/2012 gün ve 2012/119 E. 2012/120 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
