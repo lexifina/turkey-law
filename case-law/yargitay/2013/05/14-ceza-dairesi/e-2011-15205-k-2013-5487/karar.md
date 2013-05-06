@@ -1,0 +1,14 @@
+(Kapatılan)14. Ceza Dairesi 2011/15205 E. , 2013/5487 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair ... 4. Ağır Ceza Mahkemesinden verilen 04.05.2007 gün ve 2006/274 Esas, 2007/177 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakında kişiyi hürriyetinden yoksun kılma suçundan verilen hükmün temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanıkla ilgili olarak TCK.nın 53/1. maddesi gereğince uygulama yapılırken aynı maddenin 3. fıkrası gözetilmeksizin 53/1-c madde ve bendinde sayılan velâyet ..., vesayet veya kayyımlığa ait bir hizmetten bulunmaktan yoksunluğun sadece kendi alt soyu yönünden koşullu salıverilme tarihine kadar süreceği, alt soyu haricindekiler yönünden ise yoksunluğun hapis cezasının infazı tamamlanıncaya kadar devam edeceği gözetilmeden yazılı şekilde karar verilmesi, kanuna aykırı olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Kanunun 322. maddesi uyarınca TCK.nın 53. maddesinin uygulanması ile ilgili bölümün hükümden çıkartılarak, yerine "Sanık hakkında TCK.nın 53. maddesinin 1 ve 2. fıkrası ile 3. fıkrasının 1. cümlesinin uygulanmasına" ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+Sanık hakkında kasten yaralama suçundan verilen hükmün temyiz inecelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Hükümden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nın 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nın 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkartılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikâyete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece 6008 sayılı Kanunun 7. maddesi gözetilerek hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi gereğince BOZULMASINA, 06.05.2013 tarihinde oybirliğiyle karar verildi.
