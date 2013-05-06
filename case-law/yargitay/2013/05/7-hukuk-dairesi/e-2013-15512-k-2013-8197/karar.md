@@ -1,0 +1,21 @@
+7. Hukuk Dairesi 2013/15512 E. , 2013/8197 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalılardan ... vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalı ...'nin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı, iş sözleşmesinin işverence haksız feshedildiğini ileri sürerek, kıdem ve ihbar tazminatı ile fazla mesai, ulusal bayram genel tatil ücreti ve hafta tatili alacaklarını istemiştir.
+Davalılar, davanın reddini talep etmiştir.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak davanın kısmen kabulüne karar verilmiştir.
+İşçilerin gece çalışmaları günde yedibuçuk saati geçemez (İş Kanunu, Md. 69/3). Bu durum günlük çalışmanın, dolayısıyla fazla çalışmanın sınırını oluşturur. Gece çalışmaları yönünden, haftalık kırkbeş saat olan yasal çalışma sınırı aşılmamış olsa da günde yedibuçuk saati aşan çalışmalar için fazla çalışma ücreti ödenmelidir.
+Somut olayda, davacının davalı işyerinde hafta içi 18:00-08:00 ve hafta sonu 16:00-08:00 saatleri arasında çalıştığı ve gece çalışması yapıldığı sabittir. Bilirkişi 2 saat ara dinlenme süresi bulunduğu hesabıyla hafta içi 12saatlik çalışmadan 7,5 saati aşan 4,5 hafta tatilinde ise 6,5 saatlik sürelerin gece fazla çalışması niteliğinde olduğunu kabul ederek alacakları günlük 1 saate denk gelen ücretin %50 artırılmış kısmı üzerinden hesaplamıştır.
+Davacının haftalık çalışmasının 4 gün çalışılan günlerde 50 saat olduğu ve 3 gün çalışılan günlerde ise 38 saat olduğu anlaşılmaktadır. Bilirkişi gece çalışmalarını iki haftanın ortalamasını alarak 17,5 saat üzerinden hesaplamışsa da fazla çalışmanın haftalık esasa göre her hafta için ayrı ayrı yapılmaması hatalıdır.
+4857 SK. 69. Maddesine göre gece çalışması; Çalışma hayatında "gece" en geç saat 20.00'de başlayarak en erken saat 06.00'ya kadar geçen ve her halde en fazla onbir saat süren dönemdir.
+Bazı işlerin niteliğine ve gereğine göre yahut yurdun bazı bölgelerinin özellikleri bakımından, çalışma hayatına ilişkin "gece" başlangıcının daha geriye alınması veya yaz ve kış saatlerinin ayarlanması, yahut gün döneminin başlama ve bitme saatlerinin belirtilmesi suretiyle birinci fıkradaki hükmün uygulama şekillerini tespit etmek yahut bazı gece çalışmalarına herhangi bir oranda fazla ücret ödenmesi usulünü koymak veyahut gece işletilmelerinde ekonomik bir zorunluluk bulunmayan işyerlerinde işçilerin gece çalışmalarını yasak etmek üzere yönetmelikler çıkartılabilir.
+Davacının çalışma saatleri itibariyle çalışmaları gece çalışması niteliğinde ise de, 16:00-20:00 ile sabah 06:00-08:00 saatleri arası çalışması gece çalışma saatleri dışında kaldığından, bu saatlerin gece çalışması sayılacağına ilişkin yönetmelik de bulunmadığından bilirkişinin günlük hafta içi 12 ve hafta sonu 14 saatin tamamını gece çalışması olarak değerlendirmesi hatalıdır.
+Haftalık çalışma süresi kural olarak 45 saat olup bu haftalık fazla çalışma süresini aşan kısım fazla çalışmadır. Bir saate denk gelen ücretin %50 artırılması ile hesaplama yapılması gerekir. Ancak gece çalışmalarının 7,5 saati geçen kısmı 69.maddeye göre fazla çalışma niteliğinde olup, 45 saat aşılmasa da o günlerde 7,5 saati aşan kısımlar için fazla çalışma ücreti ödenmelidir. Davalı işveren bu fazla çalışmanın normal kısmını yani 45 saat içinde kalan kısmını aylık ücret içinde ödemiştir. Bu durumda davacının 7,5 saati aşan kısımlar açısından sadece %50 zamlı kısım alacağı bulunmaktadır. Mahkemece gerekirse bilirkişiden rapor alınmak suretiyle 45 saat geçmeyen saatler yönünden %50 zamlı kısmı hüküm altına alınmalıdır.
+Mahkemece bu yön gözetilmeden hesaplama yapan bilirkişi raporunun hükme esas alınması hatalı olup bozma nedenidir.
+SONUÇ:Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalı ...’ye iadesine 06.05.2013 gününde oybirliğiyle karar verildi.
