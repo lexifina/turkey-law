@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6518 E. , 2013/4514 K.
+
+"İçtihat Metni"Kasten yaralama ve tehdit suçlarından sanık ...'nın yapılan yargılanması sırasında; Sinop Ağır Ceza Mahkemesiyle Sinop Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Sinop Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sinop Sulh Ceza Mahkemesinin 04/01/2013 gün ve 2013/56 E. 2013/8 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
