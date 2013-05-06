@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/10216 E. , 2013/5409 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma ve geceleyin konut dokunulmazlığının ihlali suçlarından sanıklar ... ve ... ile kişiyi hürriyetinden yoksun kılma suçundan ...'nın yapılan yargılamaları sonunda; atılı suçlardan beraatlerine dair... Asliye Ceza Mahkemesinden verilen 10.03.2009 gün ve 2007/43 Esas, 2009/28 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurenin olayın intikalinden hemen sonra alınan 23.03.2006 günlü soruşturma aşamasındaki samimi anlatımında, olay gecesi sanıklar ... ve odasının kapısının camını kırdıktan sonra içeriye girerek kendisini evden dışarıya zorla çıkartarak dışarda bekleyen diğer sanık ...'in kullandığı araca bindirdiğine ilişkin anlatımları, bu anlatımları doğrulayan mağdurenin annesi tanık...'nün soruşturma aşamasındaki beyanları, olay yeri görgü tespit tutanağı, doktor raporu ve tüm dosya kapsamından, sanıkların atılı suçları işledikleri sabit olduğu halde haklarında mahkûmiyet yerine beraat kararı verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi gereğince BOZULMASINA, 06.05.2013 tarihinde oybirliğiyle karar verildi.
