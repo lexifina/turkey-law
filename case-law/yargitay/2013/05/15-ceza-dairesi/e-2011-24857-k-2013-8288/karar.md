@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2011/24857 E. , 2013/8288 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet Nedeniyle Güveni Kötüye Kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+... Fabrikasının sahibi olan müştekinin, ...'da faaliyet gösteren ...Taşımacılık Şirketinden ...'a un göndermek üzere kamyon temin edilmesini istediği, şirketin ise sanığı,... plakalı kamyonla birlikte müştekinin fabrikasına gönderdiği, müştekinin olay tarihinde fabrikaya gelen... plakalı kamyona üzerinde kendi fabrikasının bilgileri bulunan 50 kg'lik 320 adet un çuvallarını yüklettiği, sanığa ait araç kullanma belgesi ve aracın ruhsatının fotokopilerini alıp irsaliye ve faturayı keserek aracı gönderdiği, bir süre sonra kendisini Mersinden arayan bir şahsın, unlarının ucuz fiyata ...'de satıldığını söylemesi üzerine müştekinin unların gideceği yer olan ...'daki un dükkanını arandığında unların gelmediğini öğrendiği, bunun üzerine yapılan incelemede ...'de unun başka kişilere satıldığı ve yükün ilgili yere teslim edilmediğinin tespit edildiği, böylece sanığın hizmet nedeniyle güveni kötüye kullanmak suçunu işlediği iddia edilen olayda, suçun sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Tekerrüre esas mahkumiyeti bulunan sanık hakkında 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmemesi, aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazlarının reddiyle hükmün ONANMASINA, 06/05/2013 tarihinde oybirliğiyle karar verildi.
