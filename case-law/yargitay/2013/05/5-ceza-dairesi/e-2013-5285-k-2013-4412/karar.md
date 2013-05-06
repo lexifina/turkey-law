@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/5285 E. , 2013/4412 K.
+
+"İçtihat Metni"Parada sahtecilik ve dolandırıcılık suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Tutak Asliye Ceza Mahkemesiyle Ağrı Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Tutak Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ağrı Ağır Ceza Mahkemesinin 21/01/2013 gün ve 2013/4 E. 2013/15 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
