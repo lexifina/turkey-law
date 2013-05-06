@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/433 E. , 2013/7303 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nun 204/1, 43/1, 62/1, 53. maddeleri gereğince sanıkların 2 yıl 1 ay hapis cezası ile cezalandırılmalarına.
+1- Sanıklardan ...'in savunmasında, suçlamayı kabul etmeyerek, söz konusu araç muayene işlemleri ile ilgisinin olmadığını beyan etmesi karşısında, davaya konu sahte muayene işlemlerine ilişkin yazı, imza ve rakamların bu sanığın eli ürünü olup olmadığı hususunda bilirkişi incelemesi yaptırılmadan eksik soruşturma sonucu yazılı şekilde hüküm tesisi,
+2- Sahtecilik suçlarında aldatıcılık özelliğinin tespitinin hakime ait olduğu cihetle, suça konu belgelerin getirtilerek duruşmada incelenip özellikleri duruşma tutanağına yazıldıktan ve denetime olanak verecek şekilde dosyada bulundurulduktan sonra iğfal kabiliyetleri bulunup bulunmadığı tespit edilerek sonucuna göre sanıkların hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+3-Kabule ve uygulamaya göre ise;
+Her ne kadar mahkemece iki farklı araca sahte vize işlemi yapıldığından bahisle zincirleme suç hükümlerinin uygulanmasına karar verilmiş ise de; 5237 sayılı TCK'nun 43. maddesinde, "değişik zamanlarda" denildiğinden, aynı anda işlenen eylemlerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığı cihetle, suça konu araç muayene işlemlerinin farklı zamanlarda yapıldığına ilişkin delil bulunmaması, her iki araç ruhsatının da aynı anda ele geçirilmesi, araçlardan birinin çekici, diğerinin de yarı römork olması karşısında, 5237 sayılı TCK'nun 43. maddesi kapsamında zincirleme suç koşullarının oluşmadığı gözetilmeden yazılı şekilde anılan maddenin uygulanması suretiyle cezanın artırılması,
+Yasaya aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 06.05.2013 gününde oybirliği ile karar verildi.
