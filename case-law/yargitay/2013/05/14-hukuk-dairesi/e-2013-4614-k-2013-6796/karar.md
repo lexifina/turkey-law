@@ -1,0 +1,12 @@
+14. Hukuk Dairesi 2013/4614 E. , 2013/6796 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 19.06.2012 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 02.01.2013 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Mahkemece, ortaklığın satış suretiyle giderilmesine karar verilmiş olup, hükmü davalı ... vekili temyiz etmiştir.
+1- Yapılan yargılamaya toplanan delillere ve tüm dosya içeriğine göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz ititrazları yerinde görülmemiş, reddi gerekmiştir.
+2- Ortaklığın giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama giderleri ve bu kapsamda olan vekalet ücretinin taraflara payları oranında yükletilmesi, satış bedeli üzerinden alınacak harcın kimlerden ne oranda alınacağının hüküm sonucunda gösterilmesi gerekir.
+Mahkemece toplam 814,15 TL yargılama giderinin davalıdan alınarak davacılara verilmesi ve taşınmazın satış bedeli üzerinden alınacak harcın kimlerden hangi oranda alınacağının hüküm sonucunda gösterilmemesi doğru görülmemiş ise de bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nun 438/7. maddesi uyarınca hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1 no'lu bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, 2 no'lu bent uyarınca hüküm fıkrasının 4 nolu bendinin hükümden çıkartılarak bunun yerine 4 nolu bent olarak; ''Taşınmazın satış bedeli üzerinden alınacak binde 9,9 oranındaki harcın, tapudaki hisseleri oranında taraflardan alınmasına'' ve; 8 no'lu bendinin hükümden çıkarılarak bunun yerine ''Davacı tarafından yapılan 37,60 TL ilk dava gideri, 28,00 TL tebligat gideri, 598,55 TL keşif ücreti, 150,00 TL araç ücreti olmak üzere toplam 814,15 TL yargılama giderinin davalıdan hissesi oranında tahsiline davacılar payına isabet eden kısmın üzerinde bırakılmasına" cümlesinin yazılmasına, hükmün HUMK'nun 438/7 maddesi gereğince DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu hali ile ONANMASINA, peşin harcın istek halinde yatırana iadesine 06.05.2013 tarihinde oybirliği ile karar verildi.
