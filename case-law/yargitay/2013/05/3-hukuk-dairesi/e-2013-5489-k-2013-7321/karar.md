@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2013/5489 E. , 2013/7321 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında taşınmaz satımına dair geçerli sözleşme bulunmakta olup, uyuşmazlık; bu satışa konu edilen taşınmazların zaptedilmesi nedeniyle satıcının zabta karşı tekeffül borcu hukuksal nedenine dayalı tazminat istemine ilişkindir. Yerel mahkemece de, Yargıtay 13.Hukuk Dairesinin bu olguya işaret eden 29.05.2012 gün ve 2011/18679 E. - 2012/13835 K. Sayılı bozma ilamına uyularak hüküm tesis edilmiştir. Diğer bir anlatımla davada sebepsiz zenginleşmeye dayanılmadığı gibi bu yönde bir nitelendirmede bulunmamaktadır.
+14.02.2011 gün ve 27846 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 09.02.2011 gün ve 6110 sayılı bazı kanunlarda değişiklik yapılmasına dair Kanunun 8.maddesiyle Yargıtay Yasasının 14.maddesinde yapılan değişiklik uyarınca 01.03.2012 tarihinden itibaren uygulanmaya başlanan iş bölümü kararının Yüksek 13.Hukuk Dairesi için Borçlar Kanunun ikinci kısmında yer alan sözleşmelerden (istisna akdi hariç akdin muhtelif nevilerinden) kaynaklanan davalar bakımından Sulh ve Asliye ayrımının yapılmadığı ve incelemenin bu nedenlerle Yüksek 13.Hukuk Dairesince yapılacağından uyuşmazlık konusu dosyanın temyiz incelemesi Dairemizin görevi dışındadır.
+Ancak, anılan daire dosyayı dairemize göndermiş olduğundan; dosyanın Hukuk Daireleri Başkanlar Kurulunca temyiz incelemesini yapacak daire belirtilmek üzere dosyanını Yargıtay Birinci Başkanlığına gönderilmesine, 06.05.2013 tarihinde oybirliğiyle karar verildi.
