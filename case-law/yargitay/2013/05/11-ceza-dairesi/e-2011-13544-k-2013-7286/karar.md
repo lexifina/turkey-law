@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/13544 E. , 2013/7286 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kredi kartının kötüye kullanılması
+HÜKÜM : Sanığın TCK.nun 245/1, 53. maddeleri gereği 3 yıl hapis ve 1.000 TL apc ile cezalandırılmasına ve belli hakları kullanmaktan yoksun bırakılmasına dair.
+
+Hakkında mahkumiyet hükmü kurulan sanık ... tarafından verilen dilekçe kapsamında yapılan incelemede;
+Şikayetçinin mehtaplı geceler isimli restoranta gittiğini, bira içerken masasına Sevgi isimli bir bayanın geldiğini ona da içki söylediğini, daha sonra hesap istediğinde 153,00 TL olarak gelen hesabı ödemek için kredi kartını verdiğini, o sırada görevli kişinin pos makinesinde bir hata olduğunu söyleyerek 90 ve 60 lira şeklinde iki seferde çekim yaptığını söylediğini, gerekli belgeleri bakmadan imzaladığını, daha sonra ekstre geldiğinde 500 ve 900 liralık iki çekim yapıldığını görmesi üzerine sanıklardan şikayetçi olduğu, sanık ...'in suçlamayı kabul etmediği, soruşturma aşamasında dinlenen tanıklar ... ile ....'ın beyanları ve 20.07.2007 tarihli ekspertiz raporunda, incelemeye konu olan 900 ve 500 TL'lik sliplerdeki imzaların kendi aralarında farklılık gösterdiğini, aynı şahıs elinden çıkmadıklarının belirtilmesi karşısında; şikayetçi, sanık ... ve hakkında beraat kararı verilen ...'ın imza örnekleri alınıp suça konu slipler üzerindeki imzaların kime ait olduğunun tespitinden sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik incelemeye dayanarak yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 06.05.2013 gününde oybirliği ile karar verildi.
