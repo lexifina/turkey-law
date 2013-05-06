@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6118 E. , 2013/4432 K.
+
+"İçtihat Metni"Terör örgütüne üye olma, kamu malına zarar verme, terör örgütü propagandası yapma ve patlayıcı madde bulundurma suçlarından sanık ...'ın yapılan yargılanması sırasında; ... 2. Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 26/09/2012 gün ve 2011/326 E. 2012/633 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
