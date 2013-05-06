@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/4478 E. , 2013/4445 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartlarının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Sincan 5. Asliye Ceza Mahkemesiyle Uşak 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Uşak 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sincan 5. Asliye Ceza Mahkemesinin 27/09/2012 gün ve 2012/129 E. 2012/105 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
