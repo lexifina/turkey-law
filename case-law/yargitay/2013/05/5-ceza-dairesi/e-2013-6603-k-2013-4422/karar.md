@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6603 E. , 2013/4422 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve 5941 sayılı Yasaya muhalefet suçlarından sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Menderes Asliye Ceza Mahkemesiyle İzmir 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve İzmir 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Menderes Asliye Ceza Mahkemesinin 14/10/2010 gün ve 2010/413 E. 2010/943 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/05/2013 tarihinde oybirliğiyle karar verildi.
