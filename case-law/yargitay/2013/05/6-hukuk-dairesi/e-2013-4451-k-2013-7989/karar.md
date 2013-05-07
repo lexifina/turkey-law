@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/4451 E. , 2013/7989 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, yedi adet taşınmaz ile bir adet taşınır ve araç hattı üzerindeki ortaklığın giderilmesine ilişkindir. Mahkemece davanın kabulü ile dava konusu edilen taşınır, taşınmaz ve araç hattının satışı suretiyle ortaklığın giderilmesine karar verilmesi üzerine hüküm bir kısım davalılar vekili tarafından temyiz edilmiştir.
+Dosya kapsamına,toplanan delillere,mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına, takdirde de bir usulsüzlük bulunmamasına göre temyiz eden davalılar vekilinin hükmün esasına ilişkin temyiz itirazları yerinde değildir.Ancak, 1 Sayılı Tarifeye göre ortaklığın giderilmesine karar verilen menkul eşya yönünden 15.60.-TL maktu harç ile yetinilmesi gerekirken satış bedeli üzerinden binde 9 harç alınmasına karar verilmesi doğru değil ise de bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasında yarar görülmediğinden hüküm fıkrasının beş numaralı bendine “taşınır eşya yönünden 15,60 TL maktu harcın taraflardan payları oranında alınmasına” ibaresinin eklenerek HUMK.nun 438.maddesi gereğince hükmün bu düzeltilmiş şekliyle ONANMASINA ve taşınmaz malların satış bedelinden paylarına düşecek paranın %011.38 oranında hesaplanacak onama harcının, taşınır mal için ise aşağıda yazılı temyiz harcının temyiz edenlerden alınmasına, 07/05/2013 tarihinde oybirliğiyle karar verildi.
