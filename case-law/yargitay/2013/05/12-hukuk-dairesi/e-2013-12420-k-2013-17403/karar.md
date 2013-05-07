@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2013/12420 E. , 2013/17403 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : İstanbul 3. Sulh Hukuk Mahkemesi
+TARİHİ : 22/07/2009
+NUMARASI : 2008/249-2009/950
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İstanbul 3.Sulh Hukuk Mahkemesi'nin 22.07.2009 tarih ve 2008/249 Esas sayılı kararında şikayete konu taşınmazın satılarak ortaklığın giderilmesine karar verilmiş, taşınmaz 06.04.2011 tarihinde davalılara ihale edilerek adlarına tescil edilmiş, satışın kesinleşmesinden sonra şikayetçi üçüncü kişiye tahliye emrinin gönderildiği görülmüştür.
+İİK.nun 135/2.maddesi; "Taşınmaz borçlu tarafından veya hacizden evvelki bir tarihte yapıldığı resmi bir belge ile belgelenmiş bir akde dayanmayarak başkaları tarafından işgal edilmekte ise on beş gün içinde tahliyesi için borçluya veya işgal edene bir tahliye emri tebliğ edilir. Bu müddet içinde tahliye edilmez ise zorla çıkarılıp taşınmaz alıcıya teslim olunur" hükmünü içermektedir. Anılan hükme göre, alıcıya ihale edilen taşınmaz bir üçüncü kişi tarafından işgal edilmekte ise "ihalenin kesinleşmesi üzerine" alıcı, satış memurluğundan, üçüncü kişinin taşınmazdan çıkarılmasını isteyebilir.
+Dairemiz tarafından oluşturulan son içtihatlar uyarınca, üçüncü kişi, sulh hukuk mahkemesinde, taşınmazı, ortaklığın giderilmesi davasının açıldığı tarihten önce yapıldığı resmi bir belge ile belgelenmiş bir akde dayanarak işgal etmekte olduğunu ispat etmekle yükümlüdür. (m. 135/II). Üçüncü kişi, taşınmazı işgal etmekte haklı bulunduğunu, ortaklığın giderilmesi davasından önce yapılmış resmi bir belge ile ispat ederse, (örneğin; kiracı olduğunu ortaklığın giderilmesi davasından önce tapuya şerh verilmiş ya da ortaklığın giderilmesi davasından önce noterde düzenlenmiş veya onaylanmış bir kira sözleşmesi ile ispat ederse) sulh hukuk mahkemesi, tahliye emrinin iptaline karar verir.
+Somut olayda, ortaklığın giderilmesi davası 18.02.2008 tarihinde açılmış olup şikayetçinin dayandığı belge ise 15.04.2009 tarihli adi yazılı kira sözleşmesidir. Bu durumda şikayetçi, ortaklığın giderilmesi davasında önce taşınmazı işgal etmekte haklı bulunduğunu, İİK.nun 135/2.maddesinde yazılı nitelikte resmi bir belge ile ispat1ayamadığına göre, sulh hukuk mahkemesince şikayetin reddi yerine kabulüne karar verilmesi isabetsizdir.
+SONUÇ : Davalıların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 8 gün içinde karar düzeltme yolu açık olmak üzere, 07.05.2013 gününde oybirliğiyle karar verildi.
