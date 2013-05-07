@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6105 E. , 2013/4654 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Pendik 5. (İstanbul Anadolu 29.) Asliye Ceza Mahkemesiyle Kartal 2. (İstanbul Anadolu 2.) Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Pendik 5. (İstanbul Anadolu 29.) Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kartal 2. (İstanbul Anadolu 2.) Ağır Ceza Mahkemesinin 21/05/2012 gün ve 2012/150 E. 2012/215 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/05/2013 tarihinde oybirliğiyle karar verildi.
