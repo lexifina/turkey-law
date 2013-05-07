@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6086 E. , 2013/4633 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve suç ortaklarının yapılan yargılanması sırasında; ... 8. Ağır Ceza Mahkemesiyle Büyükçekmece 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Büyükçekmece 1. Asliye Ceza Mahkemesinin 23/03/2012 gün ve 2010/1692 E, 2012/822 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/05/2013 tarihinde oybirliğiyle karar verildi.
