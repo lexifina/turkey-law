@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15045 E. , 2013/5561 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma, haberleşmenin engellenmesi ve hırsızlık suçlarından sanık ... ile kişiyi hürriyetinden yoksun kılma ve hırsızlık suçlarından sanık ...'in yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Çameli Asliye Ceza Mahkemesinden verilen 08.02.2007 gün ve 2006/2 Esas, 2007/4 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Katılan ...'a yokluğunda verilen gerekçeli kararın tebliğ edilmesi gerektiği, buna karşın dosya içerisinde katılana tebligat yapıldığına dair bir belge bulunmadığı anlaşıldığından, katılana gerekçeli karar tebliğ edilmişse buna ilişkin tebligat parçasının eklenmesi, aksi halde yokluğunda verilen kararın katılana usulünce tebliği ile tebellüğ belgesinin ve verildiği takdirde temyiz dilekçesinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.05.2013 tarihinde oybirliğiyle karar verildi.
