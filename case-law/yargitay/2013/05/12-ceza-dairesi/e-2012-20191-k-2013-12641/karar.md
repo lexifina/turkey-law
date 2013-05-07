@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/20191 E. , 2013/12641 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5237 sayılı TCK'nın 179/3-2, 62/1, 50/1-3, 52/4. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının sanık hakkında tekerrür hükümlerinin uygulanmamasına ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+1- Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanığa hükmolunan hapis cezasının adli para cezasına çevrilmesine karar verilirken, sanık hakkında belirlenen tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine ve bir gün karşılığı olarak takdir edilen miktarın belirlenmesi sırasında uygulanan Kanun ve maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+2- Daha önce hapis cezasına mahkum edilmemiş sanık hakkında tayin edilen ceza 1 ay 20 gün hapis cezası olduğu ve sanık 65 yaşını bitirmediği halde, hapis cezasının adli para cezasına çevrilmesine karar verilirken, uygulama yeri bulunmayan TCK'nın 50/3. maddesine de yer verilmesi,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususların aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 3. bendinde yer alan “TCK.’ nun 50/1-3.” ibaresinin “TCK'nın 50/1-a” şeklinde düzeltilmesi, aynı bentte yer alan “sanığın kişiliği ile sosyal ve ekonomik durumuna göre” ibaresinden önce gelmek üzere “50 gün karşılığı ve aynı Kanunun 52/2. maddesi gereğince” ibaresinin ilave edilmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07.05.2013 tarihinde oybirliğiyle karar verildi.
