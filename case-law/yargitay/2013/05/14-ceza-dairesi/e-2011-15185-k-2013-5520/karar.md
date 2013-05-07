@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/15185 E. , 2013/5520 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ...ve ...'nın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair... Asliye Ceza Mahkemesinden verilen 18.06.2008 gün ve 2007/122 Esas, 2008/90 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıkların eylemlerini cinsel amaçla gerçekleştirdikleri anlaşıldığı halde, haklarında TCK.nın 109/5. maddesinin uygulanmaması suretiyle eksik ceza tayini karşı temyiz olmadığından, kişiyi hürriyetinden yoksun kılma suçunu cebir kullanarak işledikleri anlaşılan sanıklar hakkında temel cezanın TCK.nın 109. maddesinin 2. fıkrası ile tayin edilmesi gerektiği gözetilmeyerek, aynı maddenin 1. fıkrası ile belirlenen cezanın 2. fıkrası ile artırılması suretiyle kademeli uygulama yapılması sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 07.05.2013 tarihinde oybirliğiyle karar verildi.
