@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2011/24353 E. , 2013/8420 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet Nedeniyle Güveni Kötüye Kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Katılan firmanın İzmit'ten ...'e götürülecek ticari emtianın nakli için anlaştığı ... isimli şahsın... plakalı kamyonuna yüklenen malı teslim yerine götürmeyip ortadan kaybolduğu olayda, sanık ...'ın sorgusunda suçlamayı reddederek ehliyet bilgilerini kullandığı anlaşılan kişilerin suçu işlediklerini söylemesi,... plaka sayılı aracın ruhsat sahibi görünen diğer sanık ...'nın sorgusunda suçlamayı reddederek suç tarihinde aracının serviste bulunduğuna dair fatura ibraz etmesi, bu hususta mahkemece herhangi bir araştırma yapılmamış olması karşısında, gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından; sanık ...'ın ehliyeti ile dosya arasında mevcut suçta kullanılan ehliyetin mukayesesinin yapılması, sanık ...'nın ibraz ettiği belgelerin içeriğinin araştırılarak sanığın savunmasının doğru olup olmadığının belirlenmesi, katılan firmada suça konu emtiayı suç failine teslim eden çalışanların kimlik bilgileri tespit edilerek sanıkların usulüne uygun teşhislerinin yapılması, katılan firmaya kamyonu temin ettiği anlaşılan İMOTAŞ Taşıyıcılar Kooperatifi yetkililerinin olayla ilgili beyanlarına başvurulması, taşıma irsaliyelerindeki failin irtibat numarası olarak verdiği telefon numarası üzerinden telefon kullanıcısının kim olduğunun araştırılması suretiyle toplanan tüm deliller birlikte değerlendirilerek sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerekirken, eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 07.05.2013 tarihinde oybirliğiyle karar verildi.
