@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/5908 E. , 2013/9247 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 26.10.2010 gün ve 2009/308-2010/265 sayılı kararı onayan Daire’nin 23.01.2013 gün ve 2012/1296-2013/1413 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili şirketin “BENİMO”, “BENİM”, “BENİM’O”, “BENİM’O LOKMALIK”,“ETİ BENİM’O ÇİKOLATALI” ve “GÜN BENİM GÜNÜM” ibareli markaları bulunduğunu, davalının bu markalar ile benzer nitelikteki “BENİM PASTAM + ŞEKİL” ibaresinin 30. ve 43. sınıf emtilarda marka olarak tescili için davalı TPE’ne başvurduğunu, müvekkili tarafından başvuruya yapılan itirazın TPE YİDK tarafından nihai olarak reddedildiğini, oysa davalı başvurusunun müvekkili şirketin markaları ile ayırt edilemeyecek kadar benzer olup, iltibas doğurduğu gibi başvurunun kötü niyetli de olduğunu ileri sürerek 2009-M-3552 sayılı YİDK kararının iptaline, tescili halinde davalı markasının hükümsüzlüğüne ve sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalı TPE vekili, markaların işaret ve kapsamlarındaki mal ve hizmetler bakımından benzer olmadıklarını savunarak, davanın reddini istemiştir.
+Davalı şirket davaya cevap vermemiştir.
+Mahkemece, davanın kısmen kabulüne ilişkin verilen karar davacı vekili ile davalı TPE vekilinin temyizi üzerine Dairemizce onanmıştır.
+Bu kez, davacı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 07.05.2013 tarihinde oybirliğiyle karar verildi.
