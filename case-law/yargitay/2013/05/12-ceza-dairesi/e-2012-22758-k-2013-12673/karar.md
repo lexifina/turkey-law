@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/22758 E. , 2013/12673 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya kapsamı ve oluşa göre; Hicran Özbük'ün idaresindeki aracı ile ışıklı kavşağa geldiğinde kavşakta kırmızı ışıkta beklemekte olan sanık ...'ın kullandığı körüklü İETT otobüsünün sol yan kısmına yanaşarak durduğu ve aracında yolcu olarak bulunan katılanlar Burcu ve Temam Özbük'ü aracından usulsüz bir şekilde indirdiği sırada bekleyen araçlara yeşil ışığın yanması ile sanık ...'ın kullanmakta olduğu körüklü otobüs ile harekete geçtiği anda otobüsün arka kısmının iki ... arasında bulunan araçtan inen yolculara çarptığı, olayın hemen akabinde düzenlenen trafik kaza raporunda... ile katılanların "yolcu indirme ve bindirme veya inme ve binme "kurallarına riayet etmemekten kusurlu bulundukları, sanık ...'a kusur izafe edilmediği, yargılama aşamasında alınıp hükme esas teşkil eden bilirkişi raporunda da...'ün "yolcu indirme ve bindirme" kuralına uymamaktan tali derecede kusurlu, katılanların da duran aracın önünden-arkasından çıkıp, araçlara ilk geçiş hakkını vermemekten asli kusurlu bulundukları, yine sanık ...'a herhangi bir kusur izafe edilmediği, düzenlenen raporlar arasında sanık yönünden bir çelişki bulunmadığı raporların olayın oluşu ve dosya kapsamına uygun olduğu anlaşılmakla, tebliğnamede raporlar arasında çelişki bulunduğundan bahisle bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılama sonunda sanığın üzerine atılı suç açısından taksirinin bulunmadığının gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılanlar vekilinin olayın oluşuna ve kusur oranlarına ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle beraata ilişkin hükmün isteme aykırı olarak ONANMASINA, 07.05.2013 tarihinde oybirliğiyle karar verildi.
