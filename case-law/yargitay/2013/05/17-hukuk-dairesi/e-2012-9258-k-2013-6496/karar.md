@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2012/9258 E. , 2013/6496 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili ile davalı ... ve ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada davacının yaralandığını açıklayıp fazlaya dair haklarını saklı tutarak 5.000 TL daimi iş göremezlik, 1.000 TL geçici iş göremezlik, 40.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile davalılardan (sigorta şirketi sadece maddi tazminattan ve temerrüt tarihinden işleyecek faiz den sorumlu olarak) tahsiline karar verilmesini talep etmiştir. Davacılar vekili ıslah ile maddi tazminat talebi miktarı toplamını bilirkişi raporu doğrultusunda 63.346,09 TL ye yükseltmiş, 13.9.2011 tarihli celsede de maddi zararlarının davalı ... tarafından karşılandığı için konusuz kaldığını beyan etmiştir.
+Davalılar vekilleri, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davacının maddi tazminat istemi dava açıldıktan sonra ödenmiş olup davacı vekili 13.9.2011 tarihli celsede maddi tazminat istemlerinin karşılandığını ve maddi tazminat isteminin konusuz kaldığını beyan ettiğinden maddi tazminat isteminin reddine, manevi tazminat isteminin kısmen kabulü ile, 10.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... ve
+...'tan müştereken ve müteselsilen tahsiline karar verilmiş; hüküm, davacı vekili ile davalı ... ve ... vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekili ile davalı ... ve... vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
+Mahkemece manevi tazminat isteminin kısmen kabulüne karar verilmiştir. Borçlar Kanunu’nun 47. maddesi hükmüne göre hakimin özel halleri göz önüne alarak manevi tazminat adı ile hak sahibine verilmesine karar vereceği para tutarının adalete uygun olması gerekir. Tazminatın amacı zarara uğrayanda bir huzur duygusu doğurmaktır. Somut olayda, tarafların kusur oranı, davacının yaralanma derecesi, tarafların ekonomik ve sosyal durumu, duyulan acı gibi nedenler dikkate alındığında, davacı için hükmedilen manevi tazminat miktarı, duyulan acıyı, çekilen sıkıntıyı hafifletebilecek düzeyde değildir. Hükmedilen manevi tazminat miktarı az olup daha üst düzeyde manevi tazminat takdiri gerekir
+3-Islaha konu 27.764 TL yönünden davacının istemi red edilmiş olmasın rağmen davalılar lehine AAÜT hükümlerine uygun olarak avukatlık ücreti takdir edilmemesi isabetli değildir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davacı vekili ile davalı ... ve ... vekilinin sair temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle davacı vekilinin, 3 numaralı bentte açıklanan nedenle davalı ... ve ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacı ve davalı ... ve ...'a geri verilmesine 7.5.2013 gününde oybirliğiyle karar verildi.
