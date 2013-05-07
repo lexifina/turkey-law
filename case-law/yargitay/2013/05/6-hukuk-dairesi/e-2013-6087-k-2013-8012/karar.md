@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/6087 E. , 2013/8012 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde duruşmalı olarak temyiz edilmiş ancak, davanın niteliği itibari ile duruşmaya tabi olmadığından duruşma talebinin reddine karar verildikten sonra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, iktisap ve işyeri ihtiyacı nedeniyle tahliye istemine ilişkindir. Mahkemece istemin kabulü ile kiralananın tahliyesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili; davalının 01.01.2010 başlangıç tarihli sözleşme uyarınca eski malik ... ile ...’ın kiracısı olduğunu, müvekkilinin kiralananı 11.08.2010 tarihinde satın aldığını, satın alma olgusu ve ihtiyaç iddiasının süresinde davalıya bildirildiğini, ancak davalının kiralananı tahliye etmediğini belirterek, işyeri ihtiyacı nedeniyle kiralananın tahliyesine karar verilmesini istemiştir. Davalı ise dava konusu yerin işitme cihazı satışı yapmaya uygun olmadığını, ihtiyaç iddiasının samimi olmadığını savunmuştur. Mahkemece davanın kabulüne karar verilmiştir.
+İhtiyaç iddiasına dayalı davalarda tahliyeye karar verilebilmesi için ihtiyacın gerçek, samimi ve zorunlu olduğunun kanıtlanması gerekir.
+Olayımıza gelince; her ne kadar mahkemece tanık beyanlarından ihtiyacın samimi ve inandırıcı olduğu kanaatine varıldığı gerekçesiyle tahliye isteminin kabulüne karar verilmiş ise de, dava konusu yerin yapılmak istenen işe uygun olup olmadığının tespiti için yapılan keşif neticesinde düzenlenen medikal cihazlar bilirkişi raporu sonucuna göre dava konusu yerin medikal koşullara uygun olmadığı belirtildiğinden tahliye isteminin reddine karar verilmesi gerekirken yazılı şekilde davanın kabulüne karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 07.05.2013 tarihinde oybirliğiyle karar verildi.
