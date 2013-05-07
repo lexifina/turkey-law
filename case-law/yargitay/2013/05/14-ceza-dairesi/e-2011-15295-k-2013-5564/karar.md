@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/15295 E. , 2013/5564 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...’ın yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair ... 2. Asliye Ceza Mahkemesinden verilen 27.11.2008 gün ve 2007/366 Esas, 2008/666 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurenin kovuşturma aşamasındaki samimi anlatımına, mağdurenin annesi müşteki ...’ın aşamalardaki beyanlarına, sanıkların savunmalarına ve tüm dosya içeriğine göre, sanıkların akrabası olan Gülbahçe Sağlam'ın mağdurenin ağabeyi tarafından kaçırıldığı, olay günü sanıkların mağdurenin evine giderek kaçırılan Gülbahçe’nin nerede olduğunu sordukları, mağdurenin annesinin yerini bilmediğini söylemesi üzerine, sanıkların mağdurenin kolundan tutup sürükleyerek zorla evlerine götürerek onu hürriyetinden yoksun bıraktıkları anlaşıldığından, sanıkların atılı suçtan mahkûmiyeti yerine yazılı gerekçeyle beraatlerine karar verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 07.05.2013 tarihinde oybirliğiyle karar verildi.
