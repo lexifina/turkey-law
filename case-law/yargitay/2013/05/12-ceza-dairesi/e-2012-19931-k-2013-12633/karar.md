@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/19931 E. , 2013/12633 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 89/2-b-e, 62/1, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, suçun işlendiği tarihin 26.03.2008 yerine “26.02.2008” olarak yazılması, mahallinde düzeltilmesi mümkün yazım yanlışlığı; suçun işlendiği zaman diliminin gösterilmemesi, mahallinde ilavesi mümkün noksanlık kabul edilmiş; mağdurda meydana gelen yaralanmanın TCK'nın 89/3. maddesi kapsamında bulunup bulunmadığına ilişkin mağdurun kesin raporu alınarak, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiğinin gözetilmemesi, mağdur hakkında Gebze Merkez Hastanesi tarafından düzenlenen 26.03.2008 tarihli raporda, mağdurun sağ bacağında tıbia fibulada parçalı kırık olduğunun belirtilmesine rağmen temel cezanın asgari hadden tayin edilmesi aleyhe temyiz bulunmaması nedeniyle bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik incelemeye dayalı olarak karar verildiğine, kusur durumuna, hükmün açıklanmasının geri bırakılmamasına ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+1- Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından TCK'nın 61/1. maddesinin (g) bendinde yer alan “failin güttüğü amaç ve saiki” gerekçesine dayanılamayacağının gözetilmemesi,
+2- Tali kusurlu olduğu kabul edilen sanık hakkında temel cezanın belirlenmesi sırasında, “sanığın taksire dayalı kusurunun ağırlığı”nın gerekçe olarak gösterilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususların aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün ilk paragrafındaki “sanığın taksire dayalı kusurunun ağırlığı ve sanığın güttüğü saik ve amaç” ibarelerinin hükümden çıkartılması ve hükümdeki diğer hususların aynen bırakılması suretiyle, eleştiri dışında, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07.05.2013 tarihinde oybirliğiyle karar verildi.
