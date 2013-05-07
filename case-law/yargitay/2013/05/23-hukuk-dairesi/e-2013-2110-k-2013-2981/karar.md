@@ -1,0 +1,11 @@
+23. Hukuk Dairesi 2013/2110 E. , 2013/2981 K.
+
+"İçtihat Metni"MAHKEMESİ :... Hukuk Mahkemesi
+
+Taraflar arasında görülen sıra cetveline şikayetin yapılan yargılama sonucunda verilen hükmün düzeltilerek onanmasına ilişkin Dairemizin ........2012 gün ve 6231 Esas, 7430 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi şikayet olunan vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Şikayetçiler vekili, borçluya ait taşınmazın satışından sonra düzenlenen sıra cetvelinde ipotek fazlası paranın tamamının isabet ettirildiği Tasfiye Halinde ... A.Ş.'nin alacağının yasa gereği kamu alacağına dönüştüğü kabul edilse bile haczinin düştüğünü ileri sürerek, sıra cetvelinin iptaline karar verilmesini talep etmiştir.
+Şikayet olunan vekili, alacağın kamu alacağına dönüştüğünü, 5411 sayılı Bankacılık Kanunu’nun Geçici .... maddesinin atfıyla uygulanan 141. maddesi uyarınca zamanaşımının ... yıl olduğunu savunarak, şikayetin reddini istemiştir.
+Mahkemece, şikayetin reddine dair verilen kararın, şikayetçiler vekili tarafından temyizi üzerine ... .... Hukuk Dairesi'nin ....09.2010 tarih ve 5910 Esas, 10139 Karar sayılı ilamıyla şikayet olunanın haczinin düştüğünün kabulü ile sıra cetvelinin iptaline karar verilmesi gerekirken, alacağın esasına uygulanacak ... yıllık zamanaşımı süresinin, satış isteme süresi olarak değerlendirilmesinin doğru olmadığı gerekçesiyle bozulması üzerine, bozmaya uyularak şikayetin kabulü ile sıra cetvelinin iptaline dair verilen karar şikayet olunan vekilinin temyizi üzerine Dairemizin 08.05.2012 tarih 6231 Esas ve 7430 Karar sayılı ilamıyla düzeltilerek onanmıştır.
+Şikayet olunan Bankanın alacağını 31.....2012 tarihinde temlik alan Birleşik Fon ... A.Ş. vekili, süresi içinde Dairemiz kararına karşı, 08.02.2013 tarihinde karar düzeltme isteminde bulunmuş ise de, ....04.2013 tarihli dilekçe ile karar düzeltme isteminden feragat ettiğinden ve vekaletnamesinde de feragat yetkisi bulunduğundan karar düzeltme isteminin feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle, şikayet olunan vekilinin karar düzeltme isteminin feragat nedeniyle REDDİNE, 07.05.2013 tarihinde oybirliğiyle karar verildi.
