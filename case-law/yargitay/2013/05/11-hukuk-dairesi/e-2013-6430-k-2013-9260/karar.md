@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2013/6430 E. , 2013/9260 K.
+
+"İçtihat Metni"MAHKEMESİ:TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 5. Asliye Ticaret Mahkemesi’nce verilen 25.01.2011 gün ve 2009/104-2011/24 sayılı kararı onayan Daire’nin 17.09.2012 gün ve 2011/6757-2012/13449 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:HUMK'nın 440. maddesi uyarınca karar düzeltme süresi 15 gündür. Dairemizce verilen karar davacı vekiline 09.11.2012 günü tebliğ edilmiş olup, davacı vekilince karar düzeltme süresi geçirildikten sonra 28.03.2013 günü karar düzeltme isteminde bulunulmuştur.Bu durum karşısında HUMK'nın 440. maddesi uyarınca davacı vekilinin karar düzeltme istemli dilekçesinin süre yönünden reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme dilekçesinin REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 07.05.2013 tarihinde oybirliğiyle karar verildi.
