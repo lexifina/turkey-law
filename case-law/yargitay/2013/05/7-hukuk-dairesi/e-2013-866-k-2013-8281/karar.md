@@ -1,0 +1,13 @@
+7. Hukuk Dairesi 2013/866 E. , 2013/8281 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı, tarımsal sulama aboneliğinin adına kayıtlı olduğunu öne sürerek, davalı kuruma borçlu olmadığının tespitine karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir
+1-4822 sayılı Yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanun'un “Amaç” başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra “Kapsam” başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gereklidir.
+Somut uyuşmazlıkta ise, davacı ile davalı arasında mesleki amaçlı tarımsal sulama aboneliği sözleşmesi bulunduğundan davacı tüketici tanımına uymadığı gibi, olayda 4077 sayılı kanun hükümlerinin uygulanması da mümkün değildir. Bu duruma göre uyuşmazlığın çözümü genel mahkemelerin görevi içerisindedir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Öyle olunca mahkemece davaya genel mahkeme sıfatıyla bakılması gerekirken yazılı şekilde Tüketici Mahkemesi sıfatıyla bakılarak hüküm tesisi usul ve yasaya aykırıdır.
+2-Bozma nedenine göre davalının diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Temyiz edilen kararın (1) no’lu bentte açıklanan nedenlerle BOZULMASINA, (2) no’lu bent gereğince davalının diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz eden davalıya iadesine, 07.05.2013 gününde oybirliğiyle karar verildi.
