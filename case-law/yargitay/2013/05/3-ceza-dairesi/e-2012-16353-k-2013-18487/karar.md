@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2012/16353 E. , 2013/18487 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrür hükümlerinin tatbikine karar verilirken, sanığın adli sicil kaydında bulanan ... 4. Asliye Ceza Mahkemesinin 27.04.2006 tarihinde kesinleşmiş 2003/740 E, 2006/207 K sayılı ilamı ile verilen 10 ay hapis cezasına ilişkin mahkumiyeti yerine, yalnız bir ilamın tekerrüre esas alınacağı da gözetilmeden yazılı şekilde ... 2.Asliye Ceza Mahkemesinin 2003/421 Esas 2006/211 K sayılı ilamı ile verlen 285 TL adli para cezasına ilişkin ilamı ile ... 2.Sulh Ceza Mahkemesinin 2003/1351 E,2004/105 K sayılı ilamı ile verilen 445.615.000 TL ağır para cezasına ilişkin ilamların tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin paragrafının '' ... 4. Asliye Ceza Mahkemesinin 27.04.2006 tarihinde kesinleşmiş 2003/740 E, 2006/207 K sayılı ilamı ile verilen 10 ay hapis cezası nedeni ile sanığın cezasının TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra sanık hakkında denetimlik serbestlik tedbiri uygulanmasına, kazanılmış hak nedeniyle 5275 sayılı Kanunun 108/2. maddesinin tatbikinde ... 2.Asliye Ceza Mahkemesinin 2003/421 Esas 2006/211 K sayılı ilamı ile verlen 285 TL adli para cezasına ilişkin ilamı ile tayin olunan cezanın esas alınmasına" şeklinde değiştirilmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 07.05.2013 gününde oybirliğiyle karar verildi.
