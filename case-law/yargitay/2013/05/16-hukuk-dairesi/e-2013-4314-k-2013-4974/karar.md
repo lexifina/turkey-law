@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/4314 E. , 2013/4974 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 02.02.2012 tarihli geri çevirme kararı ile tespite esas ve davalı Hazinenin dayandığı tapu kaydının uygulandığı kadastro parsellerini bir arada gösterir kadastro paftasının getirtilerek tapu kaydının revizyon gördüğü taşınmazları çevreleyen tüm komşu taşınmazların kadastro tutanaklarının onaylı örnekleri ile varsa tespitlerin dayanağını oluşturan belgelerin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşmiş iseler mahkeme ilamlarının onaylı örneklerinin getirtilerek dosyaya konulması istenilmiş ise de; geri çevirme kararı gereği tam olarak yerine getirilmemiştir. Bu nedenle belirtilen tapu kaydının revizyon gördüğü taşınmazları çevreleyen 101 ada 27, 34, 35, 36 ve 90 parsel sayılı taşınmazların kadastro tutanaklarının onaylı örnekleri ile varsa tespitlerin dayanağını oluşturan belgelerin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşmiş iseler mahkeme ilamlarının onaylı örneklerinin getirtilerek dosyaya konulması, geri çevirme kararı gereğinin bir daha geri çevirmeye meydan vermeyecek şekilde titizlikle yerine getirilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE 07.05.2013 gününde oybirliği ile karar verildi.
