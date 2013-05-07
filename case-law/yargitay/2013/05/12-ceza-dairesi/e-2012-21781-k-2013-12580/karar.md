@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/21781 E. , 2013/12580 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulunun 13/03/1976 tarih ve 8994 sayılı kararı ile belirlenen 1. derece arkeolojik sit alanı içerisinde bulunan, aynı zamanda Antalya Kültür ve Tabiat Varlıklarını Koruma Kurulunun 15/03/1998 tarih ve 3771 sayılı kararı ile onaylanan “Side Koruma Amaçlı Revizyon İmar Planında” mevcut hali ile korunacak alan olarak işaretlenen suça konu taşınmazda, izinsiz ve ruhsatsız olarak, profil demir üzerine branda ile kapatılmış iş yeri inşa ettiğinin tespit edildiği, sanığın savunmasında, dava konusu yerin sit alanı içerisinde bulunduğunu bilmediğini, söz konusu imalatı portatif malzemeden sökülüp takılabilir şekilde yaptığını, Belediye görevlilerinin ikazı üzerine yapıyı 2009 yılının Kasım ayında sökerek kaldırdığını beyan ettiği, hükme esas alınan inşaat mühendisi bilirkişi raporu ile keşif tarihi itibarıyla kaldırılmış olan yapının dosya içerisinde mevcut bilgi ve fotoğraflardan portatif ve kolaylıkla kaldırılabilir nitelikte olduğu, sit alanına fiziki ve inşai müdahale teşkil etmediği, doğal zeminde kazı yapılmamış olduğu ve kültür katmanlarında herhangi bir tahribat izine rastlanılmadığı hususlarının belirlenmesi karşısında sanığın üzerine atılı suçun unsurlarının oluşmadığı anlaşılmakla,
+Yapılan yargılama sonunda sanığa atılı suçun unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik araştırma sonucu beraat karar verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 07/05/2013 tarihinde oybirliğiyle karar verildi.
