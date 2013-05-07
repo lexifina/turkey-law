@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/6248 E. , 2013/9261 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye Hukuk Mahkemesi’nce verilen 07/12/2011 gün ve 2010/418-2011/598 sayılı kararı onayan Daire’nin 19/11/2012 gün ve 2012/12248-2012/18517 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili tarafından ... Merkez ve Köyleri Tütün Tarım Satış Kooperatifine 11.10.1999 tarihinde Tarım Satış Kooperatifleri ve Birlikleri Kredi Sözleşmesine dayanılarak 550.000 TL tutarında kredi açılıp kullandırıldığını, borçlu kooperatifçe bu kredinin ortaklarına dağıtıldığını ve kredinin teminatı olarak ortaklardan alınan müşterek ve müteselsil borç senetlerinin bankaya temlik edildiğini, bu temlik işlemi ile kooperatifin alacakla ilgili tasarruf hak ve yetkisinin kalmadığını, borçluların borçlarından kurtulmaları için kural olarak alacağı yeni alacaklı olan müvekkili bankaya ödemeleri gerektiğini, kooperatif ile ortakları arasında müşterek borçlu ve müteselsil borç senedi başlığı altında düzenlen 22.491 TL alacağın dava tarihinden itibaren işleyecek % 26 değişken faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalılar, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, Mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, davacı harç ve cezadan muaf olduğundan harç ve ceza alınmasına mahal olmadığına, 07/05/2013 tarihinde oybirliğiyle karar verildi.
