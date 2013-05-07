@@ -1,0 +1,26 @@
+17. Hukuk Dairesi 2013/2843 E. , 2013/6524 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın 6100 Sayılı HMK'nin 320/4 maddesi gereğince açılmamış sayılmasına dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-KARAR-
+
+Davacı vekili dava dilekçesinde, müvekkiline ait aracın davalıya zorunlu mali mesuliyet sigortalı araçla çarpışması sonucu müvekkilinin aracının hasarlandığını ileri sürerek 3.965 TL alacağın ihbar tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili özetle davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan delillere göre; 6100 Sayılı HMK'nin 320/4 maddesi gereğince davanın açılmamış sayılmasına karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava, 1086 sayılı HUMK hükümlerinin yürürlükte olduğu dönemde 17.06.2011’de açılmış, ilk kez 14.09.2011’de işlemden kaldırılmış, aynı gün davacı vekili tarafından yenilenmiş, 02.11.2012 tarihli oturuma da davacı tarafın geçerli bir mazeret bildirmeden katılmadığı, hazır bulunan davalı vekilinin davacı tarafın yokluğunda davayı takip etmediği yönünde açık beyanının bulunduğu görülmüştür. Bunun üzerine 6100 sayılı HMK’nun 320/4. maddesi uygulanarak davanın açılmamış sayılmasına karar verilmiştir.
+1086 sayılı HMK’nun 409/ 1,3, 5, 6. maddesinde: “Oturuma çağrılmış olan tarafların hiçbiri gelmediği veya gelip de davayı takip etmeyeceklerini bildirdikleri takdirde dava yenileninceye kadar dosyanın işlemden kaldırılmasına karar verilir..."
+Yukarıdaki fıkralar hükmü gereğince dosyası işlemden kaldırılmış olan dava, işlemden kaldırıldığı tarihten başlayarak üç ay içinde taraflardan birinin dilekçe ile başvurması üzerine yenilenebilir…
+İşlemden kaldırıldığı tarihten başlayarak üç ay içinde yenilenmeyen davalar açılmamış sayılır ve mahkemece bu hususta kendiliğinden karar verilerek kayıt kapatılır.
+Birinci ve ikinci fıkralar gereğince işlemden kaldırılmasına karar verilmiş ve sonradan yenilenmiş olan dava, ilk yenilemeden sonra bir defadan fazla takipsiz bırakılamaz. Aksi halde beşinci fıkra hükmü uygulanır.“ düzenlemesi yer almaktadır.
+Anılan madde kapsamında ilk defa işlemden kaldırılmasına karar verilmiş ve sonradan yenilenmiş olan dava (bu) ilk yenilemeden sonra birden fazla takipsiz bırakılamaz. Bir diğer anlatımla 1086 sayılı HUMK’nun yürürlükte olduğu dönemde bir dava en fazla iki kez takipsiz bırakılabilir.
+6100 sayılı HMK’nun 320/4 maddesinde ise: “…(4) Basit yargılama usulüne tabi davalarda, işlemden kaldırılmasına karar verilmiş olan dosya, yenilenmesinden sonra takipsiz bırakılırsa, dava açılmamış sayılır.“ düzenlemesi yer almaktadır. Böylece HMK ile basit yargılama usulüne tabi davalarda davanın işlemden kaldırılması sayısını kısıtlayan bir düzenleme getirilmiştir.
+Eldeki dava da sulh hukuk mahkemesinde görülmekte olup basit yargılama usulüne tabidir.
+Somut olayda çözüme kavuşturulması gereken şey, 1086 sayılı HUMK’nun 409. maddesinin mi 6100 sayılı HMK’nun 320/4. maddesinin mi uygulanacağı konusudur.
+Yargılama hukuku ile ilgili kurallar genel olarak geriye yönelik uygulanabilir. Ne var ki hukuk sistemimize egemen olan hukuki güvenlik ilkesinin bir gereği olarak geriye yürüyen kuralların uygulanması sırasında kazanılmış haklara dokunulmaması gerekir.
+Kazanılmış hakkın tanımı, bu konudaki yargı kararlarına ve öğretideki açıklamalara göre “kişinin bulunduğu statüden doğan, kendisi yönünden kesinleşmiş ve kişisel niteliğe dönüşmüş hak” olarak belirtilebilir. 1086 sayılı HUMK’nun 578. maddesinde bu konuda açık bir düzenlemeye yer verilerek kazanılmış hakları ihlal etmemek kaydı ile bu kanun hükümlerinin geriye yönelik uygulanabileceği açıkça
+belirtilmiştir. 6100 sayılı HMK’nda bu konu ile ilgili düzenleme 448. maddesinde yer almaktadır ve bununla yeni kanun hükümlerinin tamamlanmış işlemleri etkilememek kaydı ile derhal uygulanacağı öngörülmüştür.
+Yukarıda yapılan açıklamaların ışığında, HUMK'nun yürürlükte bulunduğu dönemde açılan davalarda davacı sıfatının kazanılması ile birlikte davayı iki kez takipsiz bırakabilme konusunda usuli kazanılmış bir hakkın da doğduğunu, böylece takipsiz bırakma süresini kısıtlayan yeni düzenlemenin geriye uygulanamayacağını kabul etmek gerekir. Bu sonuç, Anayasa’nın 36. maddesi ile teminat altına alınan ve 18.05.1954 tarihinde ana metnini imzalayıp 25.09.1989 tarih, 89/14563 sayılı kararnameyle Avrupa İnsan Hakları Mahkemesi’nin bağlayıcı yetkisini tanıyan Ülkemizde de geçerlilik kazanmış bulunan AİHS’nin 6. maddesinde düzenlenen adil yargılanma hakkına da uygun olacaktır.
+Öyleyse somut olayda davacının ilk kez takipsiz bırakılmasından sonra bir kez daha takipsiz bırakılma hakkının bulunduğunun kabulü ile 1086 sayılı HUMK’nun 409. maddesindeki prosedürün uygulanması gerekirken 6100 sayılı HMK’nun 320/4. maddesi gereğince davanın açılmamış sayılmasına karar verilmesi hatalı olmuştur.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 7.5.2013 gününde oybirliğiyle karar verildi.
