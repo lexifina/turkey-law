@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2011/13562 E. , 2013/7431 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 1- Sanık ... hakkında; TCK'nun 204/1, 58, 53/1. maddeleri uyarınca 4 yıl hapis, cezanın mükerrirlere özgü rejime göre infazı, hak yoksunluğu,
+2- Sanıklar ..., ..., ... hakkında; TCK'nun 204/1, 53/1. maddeleri uyarınca 2'şer yıl hapis cezası, hak yoksunluğu
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıklar ..., ..., ... müdafii ve sanık ... ve müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine: ancak:
+1- UYAP ortamında yapılan araştırmada, sanık ... hakkında benzer nitelikteki fiilleri nedeniyle mahkumiyetine karar verilmiş ve temyiz incelemesi sırası bekleyen kamu davaları bulunduğu anlaşılmakla, belgelerde sahtecilik suçunun hukuki konusunun kamu güveni olduğu ve fiil tarihleri birlikte değerlendirilerek sanığın fiillerinin her biri yenilenen kastla işlenmiş ayrı suçlar mı, yoksa bir suç işleme kararının yerine getirilmesi amacıyla kanunun aynı hükmünü kısa zaman aralıkları içerisinde, birkaç kez ihlal etmek suretiyle zincirleme tek suçu mu oluşturduğunun değerlendirilmesi açısından, bu dosyanın benzer nitelikteki, İzmir 26. Asliye Ceza Mahkemesinin 2007/65-2008/256, İzmir 4. Asliye Ceza Mahkemesinin 2008/871-2011/364 ve Karaburun Asliye Ceza Mahkemesinin 2009/104-2011/85 sayılı dosyalarıyla birleştirilerek yargılamaların birlikte yürütülüp sonucuna göre hukuki durumunun tayin ve takdiri gerektiğinin gözetilmemesi,
+2- Muayenesi sahte olarak yapılan aracın sanık ...'ye teslim edildiğinin kabul edilmesi karşısında, sanıklar ..., ... ve ...'ın sanık ...'nin fiiline ne şekilde iştirak ettikleri karar yerinde açıklanıp tartışılmadan yazılı şekilde mahkumiyetlerine hükmolunması,
+Yasaya aykırı, sanık ... ve müdafii ile sanıklar ..., ..., ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 07.05.2013 gününde oybirliğiyle karar verildi.
