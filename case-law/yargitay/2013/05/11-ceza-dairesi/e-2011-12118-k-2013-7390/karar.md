@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/12118 E. , 2013/7390 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanığın, katılan ile alışverişinin bulunmamasına rağmen suça konu sahte senedi tanzim ederek katılandan senet bedelini ödemesini istediği, icra takibinden çekinen katılanın borcu ödeyerek senet aslını teslim aldığı iddiasından ibaret olayda; sanığın, yetkilisi olduğu şirkete ait dört ayrı mağazanın bulunduğunu, katılanın bu mağazalardan birinden alışveriş yaptığını ve senet bedelini ilgili mağazaya ödediğini, kendisi ile ilgisinin bulunmadığını savunması, ekspertiz raporunda ise senet üzerindeki yazı ve imzaların sanığa veya katılana ait olduğunun belirlenememesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespiti açısından; savunma doğrultusunda sanığa alışverişin şirkete ait hangi mağazadan yapıldığı ve katılana senet bedelinin kim tarafından tahsil edildiği hususlarının sorulmasından sonra ilgili mağazanın muhasebe kayıtları ve defterleri incelenerek belirtilen tarihte katılana satılmış bir mal olup olmadığının saptanması, gerektiğinde ilgili mağaza çalışanlarının da tanık sıfatıyla dinlenip katılanla yüzleştirilmek suretiyle suça konu senedin ne şekilde ve kim tarafından tanzim edildiğinin araştırılması ve sonucuna göre sanığın hukuki durumunun tayin ve takdir edilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 07.05.2013 gününde oybirliğiyle karar verildi.
