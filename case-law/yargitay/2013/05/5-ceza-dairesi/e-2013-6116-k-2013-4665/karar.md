@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6116 E. , 2013/4665 K.
+
+"İçtihat Metni"Bilişim sisteminin işleyişini engelleme veya bozma suçundan sanık ...'in yapılan yargılanması sırasında; ... 3. Asliye Ceza Mahkemesiyle Adana 15. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 15. Asliye Ceza Mahkemesinin 07/11/2012 gün ve 2011/53 E, 2012/578 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/05/2013 tarihinde oybirliğiyle karar verildi.
