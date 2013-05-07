@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6079 E. , 2013/4661 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve ...'nun yapılan yargılanmaları sırasında; İstanbul Anadolu 4. Ağır Ceza Mahkemesiyle Gebze 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 2. Ağır Ceza Mahkemesinin 28/12/2012 gün ve 2012/154 E, 2012/45 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/05/2013 tarihinde oybirliğiyle karar verildi.
