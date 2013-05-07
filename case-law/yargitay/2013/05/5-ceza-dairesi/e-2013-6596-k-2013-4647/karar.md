@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6596 E. , 2013/4647 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Seydişehir Ağır Ceza Mahkemesiyle Seydişehir Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Seydişehir Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Seydişehir Asliye Ceza Mahkemesinin 07/12/2012 gün ve 2012/442 E, 2012/516 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/05/2013 tarihinde oybirliğiyle karar verildi.
