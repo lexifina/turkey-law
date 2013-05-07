@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/8893 E. , 2013/7427 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK.nun 204/1, 62, 53, 58/6. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına, hak yoksunluğuna,suça konu belgenin delil olarak dosyada saklanmasına, sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına dair.
+
+UYAP ortamında yapılan araştırmada, sanık hakkında benzer nitelikteki fiilleri nedeniyle mahkumiyetine karar verilmiş ve temyiz incelemesi sırası bekleyen kamu davaları bulunduğu anlaşılmakla, belgelerde sahtecilik suçunun hukuki konusunun kamu güveni olduğu ve fiil tarihleri birlikte değerlendirilerek sanığın fiillerinin her biri yenilenen kastla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararının yerine getirilmesi amacıyla kanunun aynı hükmünü, kısa zaman aralıkları içerisinde, birkaç kez ihlal etmek suretiyle zincirleme tek suçu mu oluşturduğunun değerlendirilmesi açısından, bu dosyanın benzer nitelikteki, İzmir 26. Asliye Ceza Mahkemesinin 2007/65-2008/256, İzmir 28. Asliye Ceza Mahkemesinin 2008/328-2009/205 ve İzmir 4. Asliye Ceza Mahkemesinin 2008/871-2011/364 sayılı dosyalarıyla birleştirilerek yargılamaların birlikte yürütülüp sonucuna göre hukuki durumunun tayin ve takdiri gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 07.05.2013 gününde oybirliğiyle karar verildi.
