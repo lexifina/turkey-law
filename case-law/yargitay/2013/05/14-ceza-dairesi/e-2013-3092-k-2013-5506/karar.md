@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2013/3092 E. , 2013/5506 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair..... Asliye Ceza Mahkemesinden verilen 13.04.2010 gün ve 2009/298 Esas, 2010/133 Karar sayılı hükmün Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Temyiz süresi konusunda eski hale getirme şartlarının oluşup oluşmadığının değerlendirerek, kabulüne ya da reddine dair karar verme yetkisi Yargıtay ilgili ceza dairesine ait olduğundan, mahkemece verilen eski hale getirmenin kabulüne dair 26.08.2011 tarih ve 2011/184 D. ... sayılı Karar ile itiraz üzerine ... Ağır Ceza Mahkemesinin verdiği 24.10.2011 gün ve 2011/1154 D. ... sayılı kararın hukuki değerden yoksun olup yok hükmünde olduklarının kabulü ile yapılan incelemede;
+Sanığın yokluğunda verilen 13.04.2010 tarihli hükmün 09.07.2010 günü, sanığın duruşmada beyan ettiği son adresine Tebligat Kanununun 21. maddesine göre usulüne uygun şekilde tebliğ edilmesinin ardından, sanığın anılan hükmü CMUK.nın 310/1. maddesinde öngörülen kanuni bir haftalık süre geçtikten sonra 13.01.2011 ve 21.11.2011 tarihli dilekçeleri ile temyiz ettiği anlaşıldığından, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 317. maddesi uyarınca REDDİNE, 07.05.2013 tarihinde oybirliğiyle karar verildi.
