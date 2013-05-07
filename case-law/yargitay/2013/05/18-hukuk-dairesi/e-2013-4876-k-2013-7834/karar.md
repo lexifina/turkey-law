@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/4876 E. , 2013/7834 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, eğitim ve öğretim giderlerinden kaynaklanan 389.709,78 TL alacağın dava tarihinden itibaren işleyecek yasal faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili ile bir kısım davalılar vekili Av.... tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Bir kısım davalılar vekili Av. ... mahkeme kararını (davacı vekilinin temyiz dilekçesinin tebliği üzerine) temyiz etmiş ise de, dilekçenin süresinde temyiz defterine kaydının yapıldığını gösteren ve ayrıca ödenmesi gereken harcın alındığına dair belge ya da bilgi dosya içerisinde bulunmamaktadır. Söz konusu dilekçenin süresinde mahkemenin temyiz defterine kaydedilmediğinin ve harcının yatırılmadığının inceleme sonucu anlaşılması halinde keyfiyetin tutanakla tespit edilip başkaca işlem yapılmadan, süresinde kayıt yapılmış ve harcı da alınmışsa kayıt tarihi bildirilmekle birlikte harcın alındığına dair belgenin dosyasına konulmasından, deftere kaydı yapılmış ve ancak temyiz harcı alınmamışsa HUMK nun 2494 sayılı Kanun ile değiştirilen 434. maddesinin 3. fıkrası uyarınca gerekli tebligat yapılarak harcın süresinde tamamlanmasından,
+2-Davacı vekiline davalı tarafın temyiz dilekçesinin tebliğine dair belge dosyada bulunmamaktadır. Temyiz dilekçesi tebliğ edilmiş ise belgesinin dosyasına konulması ya da kayıtlara dayanılarak tarihinin bildirilmesi, tebliğ edilmemiş ise, yöntemince tebliğ edilerek cevap süresinin beklenmesinden,
+3-Tebligat Yasası’nın 11. maddesine göre vekille temsil ettirilen davalarda tebligatların vekile yapılması gerekmektedir. Dosyada mevcut vekaletnamelere göre, davalı ... davada kendisini vekille temsil ettirdiği halde gerekçeli kararın doğrudan asile tebliğ edildiği anlaşıldığından, yapılan bu tebligat geçerli değildir. Bu sebeple davalı vekilleri Av...., Av.... veya Av. ...'e mahkemenin gerekçeli kararının ve temyiz dilekçesinin yöntemince tebliğ edilerek temyiz ve cevap sürelerinin beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 07.05.2013 gününde oybirliğiyle karar verildi.
