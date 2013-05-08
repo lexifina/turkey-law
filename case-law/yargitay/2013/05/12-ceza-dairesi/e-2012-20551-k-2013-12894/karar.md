@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2012/20551 E. , 2013/12894 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5237 sayılı TCK'nın 179/3, 62/1,52/2-son maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve Üst Cumhuriyet savcısı tarafından temyiz edilmekle,
+1- Sanığın temyiz itirazlarının incelenmesinde;
+Anayasa Mahkemesinin 07.10.2009 gün ve 27369 sayılı Resmi Gazete'de yayınlanıp, yayımından itibaren bir yıl sonra 07.10.2010 tarihinde yürürlüğe giren, 23.07.2009 gün ve 2006/65 Esas, 2009/114 karar sayılı iptal hükmünün yürürlüğe girdiği tarihe kadar 5237 sayılı TCK'nın 50 ve 52. maddeleri ve 765 sayılı TCK. Hükümleri uyarınca doğrudan hükmedilip, başkaca hak mahrumiyeti içermeyen 2000 TL'ye kadar (2000 TL. Dahil) adli para cezalarına ilişkin mahkumiyet hükümleri 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı Kanunun 305. maddesi gereğince kesin nitelikte olup, 07.10.2010 ila 6217 sayılı Kanunun yürürlüğe girdiği 14.04.2011 tarihine kadar ise mahkumiyet hükümlerinin hiçbir istisna öngörülmeksizin temyizinin mümkün olduğu, 14.04.2011 ve sonrasında ise, doğrudan hükmedilen 3000 TL'ye kadar (3000 TL dahil) para cezalarının 5320 sayılı Kanunun geçici 2. maddesi uyarınca kesin nitelikte olduğu, 16.07.2009 tarihinden verilen mahkumiyet hükmüne karşı suç niteliğine ilişkin de herhangi bir temyiz istemi bulunmadığından 500 TL'den ibaret mahkumiyet hükmüne yönelik sanığın temyiz isteminin 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE,
+2- Üst Cumhuriyet savcısının temyiz itirazlarının incelenmesine gelince;
+Üst Cumhuriyet savcısının temyiz isteminin suçun vasfına yönelik olduğu değerlendirilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre sanığın ve Üst Cumhuriyet savcısının, yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Olay tarihinde saat 18:00 sıralarında, gündüz vakti, yerleşim yeri sınırlarında, iki yönlü yol üzerinde, sanığın sevk ve idaresindeki kamyon ile seyri sırasında, olay mahalline geldiğinde, kamyonun kasasında bulunan kepçenin, yol üzerindeki Türk Telekom'a ait kabloları koparması şeklinde meydana gelen olayla ilgili olarak dosyada, sanığın alkol veya uyuşturucu madde etkisiyle ya da başka bir nedenle emniyetli bir şekilde ... sevk ve idare edemeyecek durumda olduğuna dair bir tespit bulunmaması karşısında, sanığa atılı trafik güvenliğini tehlikeye sokma suçunun oluşmayacağı gözetilmeden, yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, Üst Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 08/05/2013 tarihinde oybirliğiyle karar verildi.
