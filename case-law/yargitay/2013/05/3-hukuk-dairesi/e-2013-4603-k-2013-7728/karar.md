@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2013/4603 E. , 2013/7728 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davada, davalılara ait arsa üzerine davacıların murisi tarafından ev yapılması nedeniyle, evin ve üzerinde bulunduğu arsanın temliken tescil suretiyle davacılar adına tescil edilmesine, almadığı takdirde evin bedelinin tazminat olarak davalılardan tahsiline karar verilmesi istenilmiş, mahkemece temliken tescil talebinin reddine, tazminat talebinin kabulüne karar verilmiş, Yargıtay 14.Hukuk Dairesince hüküm, bir kısım davalılar tarafından tazminat yönünden temyiz edildiği gerekçesiyle görevsizlik kararı verilerek dosya dairemize gönderilmiştir. Ancak, temyiz eden bir kısım davalılardan olan ... hükmün reddedilen temliken tescil kısmına ilişkin olarak vekalet ücreti ve yargılama harçlarından dolayı temyiz talebinde bulunmuştur. Bu haliyle hükmün temliken tescil kısmı da temyiz edildiğinden temyiz inceleme görevi Yargıtay 14.Hukuk Dairesine aittir.
+Ancak, anılan daire dosyayı dairemize göndermiş olduğundan; dosyanın Hukuk Başkanlar Kurulunca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Yargıtay Birinci Başkanlığına gönderilmesine, 08.05.2013 gününde oybirliğiyle karar verildi.
