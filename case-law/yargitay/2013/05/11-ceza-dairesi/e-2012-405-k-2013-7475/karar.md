@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/405 E. , 2013/7475 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1)765 sayılı TCK.nun 342/1, 59 maddeleri gereğince 1 yıl 8 ay hapis cezası, 2)5237 sayılı TCK.nun 157/1, 62/1, 52/2, 53. maddeleri gereğince 10 ay hapis ve 2.500,00 TL adli para cezası, belirtilen sürelerde belirtilen haklardan yoksun bırakılma
+
+1) Sanık müdafiinin, "dolandırıcılık" suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, 01.05.2003 suç tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2. ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+2) Sanık müdafiinin, "resmi belgede sahtecilik suçundan" kurulan hükme yönelik temyiz itirazlarına gelince;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve taktirine incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+İşlenen suç nedeniyle mağdur ...'ın uğradığı zararı tamamen gideren, suç tarihinde ve halen sabıkası bulunmayan, hakkında 765 sayılı TCK'nun 59. maddesi uyarınca takdiri indirim uygulanan sanık hakkında , "suç tarihinden sonra da olsa yeni bir suç işlediği, bu durumun da sanığın kişiliğini gösterdiğinden" bahisle dosya kapsamına uymayan yasal olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 08.05.2013 gününde oybirliğiyle karar verildi.
