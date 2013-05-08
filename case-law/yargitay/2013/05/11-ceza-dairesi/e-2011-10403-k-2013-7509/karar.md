@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/10403 E. , 2013/7509 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 1-Sahte fatura düzenlemek suçundan; 213 S.Y.nın 359/b-1 ve 5237 Sayılı TCK.nun 43 mad.ce 22 ay 15 gün H.C. Ayrıca TCK.nun 53/1 mad.si (her bir yıl için ayrı ayrı uygulanmak üzere 3 defa) 2-Defter ve belgeleri ibraz etmemek suçundan;213 S.Y.nın 359/a-2 ve 50/1-a ve 52/2 mad.ce 7.300 TL A.P.C.
+Ayrıntıları Ceza Genel Kurulunun 03.06.2008 gün ve 2008/1-89/2008/158 sayılı kararında da açıklandığı üzere; Türkiye Cumhuriyet Anayasasının 141 ve 5271 sayılı Ceza Muhakemesi Kanununun 230 ve 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 308/7. maddeleri uyarınca, mahkeme kararlarının Yargıtay denetimine olanak sağlayacak biçimde açık olması ve Yargıtay'ın bu işlevini yerine getirebilmesi için, kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma, Cumhuriyet savcısının mütalaası ve dosyadaki diğer belgelere ilişkin değerlendirmelerin, sanık yönünden suçun sübutuna ilişkin deliller ile suçun yasal unsurlarının ne olduğunun açık olarak gerekçeye yansıtılması gerekirken, bu ilkelere uyulmadan ve gerekçeden yoksun olarak hükmün kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 08.05.2013 gününde oybirliği ile karar verildi.
