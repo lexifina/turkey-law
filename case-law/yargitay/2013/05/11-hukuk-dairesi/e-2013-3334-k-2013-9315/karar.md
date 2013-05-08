@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2013/3334 E. , 2013/9315 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 5. Asliye Hukuk Mahkemesi’nce verilen 28/12/2012 tarih ve 2012/577-2012/320 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, ... Eyalet (Asliye Hukuk) Mahkemesi tarafından verilen 08.02.2010 tarih 4 O 85/09 numaralı kararın kesinleştiğini ileri sürerek, bu kararın tenfizine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, tüm dosya kapsamına göre, MÖHUK'un 54. maddesinde düzenlenen tenfiz şartlarının oluştuğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+1- Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2- Dava, yabancı mahkeme kararının tenfizi istemine ilişkin olup, mahkemece, davanın kabulüne karar verilmiş ise de, yabancı bir mahkeme kararının tenfiz edilmesi için öncelikle kararın usulünce kesinleşmiş olması gerekmektedir.
+Davaya konu tenfizi istenen ... Eyalet (Asliye Hukuk) Mahkemesi’nin kararında, kararın bir suretinin davalıya 07.06.2010 tarihinde idareten tebliğ edildiği yazılı ise de dosyaya sunulan tebliğe ilişkin belgelerden kararın Adalet Bakanlığı Uluslararası Hukuk ve Dış İlişkiler Genel Müdürlüğü aracılığı ile 17.09.2010 tarihinde davalı vekili Av. ...’na tebliğ edildiği anlaşılmaktadır. Bu itibarla, mahkemece tenfizi istenilen kararın davalıya hangi tarihte tebliğ edildiğine ilişkin yukarıda açıklanan çelişkinin giderilmesi ve kararın usulünce kesinleşip kesinleşmediğinin tesbiti ile oluşacak sonuca göre bir karar verilmesi gerekirken, eksik incelemeye dayalı yazılı şekilde hüküm tesisi doğru olmamış, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın, davalı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 08.05.2013 tarihinde oybirliğiyle karar verildi.
