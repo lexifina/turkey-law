@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/12284 E. , 2013/5613 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nin yapılan yargılaması sonunda; atılı suçtan beraatine dair Karacabey Asliye Ceza Mahkemesinden verilen 28.12.2010 gün ve 2010/571 Esas, 2010/747 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla alınan nüfus kayıt örneğine göre doğum tarihi kayden 20.11.1995 tarihi iken ... 2. Ağır Ceza Mahkemesinin 13.04.2012 kesinleşme tarihli 2010/405 Esas 2012/47 Karar sayılı ilamı uyarınca 20.11.1994 olarak düzeltilen ve buna göre suç tarihinde 15 yaşını doldurmuş olan mağdurenin ve müştekinin 20.10.2010 tarihli talimat duruşmasında alınan beyanlarında sanıktan şikâyetçi olmadıklarının ve aynı şekilde mağdure vekilinin de katılma talebinde bulunmadığının anlaşılması karşısında hükmü temyize ... bulunmayan mağdure vekilinin vâki temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 08.05.2013 tarihinde oybirliğiyle karar verildi.
