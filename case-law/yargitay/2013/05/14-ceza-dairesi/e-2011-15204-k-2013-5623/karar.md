@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15204 E. , 2013/5623 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma ve yaralama suçlarından sanıklar ..., ... ve ...'in yapılan yargılamaları sonunda; kişiyi hürriyetinden yoksun kılma suçundan beraatlerine, yaralama suçundan mahkûmiyetlerine dair Doğanhisar Asliye Ceza Mahkemesinden verilen 13.05.2009 gün ve 2008/182 Esas, 2009/268 Karar sayılı hükmün süresi içerisinde Yargıtayca incelenmesi sanıklar ... ve ... müdafii ile katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle sanıklar hakkında kişiyi hürriyetinden yoksun kılma suçlarından verilen beraat hükümleri ile delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıklar hakkında yaralama suçlarından kurulan mahkûmiyet hükümleri usul ve kanuna uygun olduğundan, sanıklar ... ve ... müdafii ile katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 08.05.2013 tarihinde oybirliğiyle karar verildi.
