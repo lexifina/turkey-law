@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/5634 E. , 2013/5666 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma ve resmî makamlara kimliği hakkında yalan beyanda bulunma suçlarından sanık ...'ın yapılan yargılaması sonunda; iftira ve resmî belgenin düzenlenmesinde yalan beyanda bulunma suçlarından mahkûmiyetine ilişkin kurulan hükümlere karşı sanığın vâki temyiz talebinin reddine dair ... 9. Asliye Ceza Mahkemesinden verilen 01.11.2011 gün ve 2010/183 Esas, 2011/56 sayılı Ek Kararı müteakip Mahkemece dosyanın Yargıtaya gönderilmesi üzerine dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın 09.02.2011 tarihli asıl hükmü 01.11.2011 tarihinde temyiz ettiği, bu temyiz talebinin mahkemece aynı tarihli Ek Kararla süresinde yapılmadığından bahisle reddedildiği ve temyizin reddine ilişkin bu Ek Kararın da 08.12.2011 tarihli üst yazı ekinde 14.12.2011 tarihinde sanığa tebliğ edildiği, sanığa Ek Kararın tebliğ edildiği 14.12.2011 ve bu tarihi takip eden günlerde sanığın anılan Ek Kararı temyiz ettiğine ilişkin dosyada herhangi bir temyiz dilekçesinin olmadığı, mevcut haliyle dosyada Ek Kararın temyizine ilişkin herhangi bir temyiz başvurusunun bulunmadığı anlaşıldığından, dosyanın incelenmeksizin mahalline İADESİNE, 08.05.2013 tarihinde oybirliğiyle karar verildi.
