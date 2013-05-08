@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2013/3331 E. , 2013/9323 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 5. Asliye Hukuk Mahkemesi’nce verilen 27.12.2012 tarih ve 2012/459-2012/304 sayılı kararın Yargıtayca incelenmesi davalı şirket vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili,... Eyalet (Asliye Hukuk) Mahkemesi tarafından verilen 24.06.2010 tarih 8 O 436/08 numaralı kararın kesinleştiğini ileri sürerek, bu kararın ve masraf tespitine ilişkin kararın tenfizine karar verilmesini talep ve dava etmiştir.
+Davalı şirket vekili, davanın reddini istemiştir.
+Diğer davalı, davaya cevap vermemiştir.
+Mahkemece, tüm dosya kapsamına göre, MÖHUK'un 54. maddesinde düzenlenen tenfiz şartlarının oluştuğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, davalı şirket vekili temyiz etmiştir.
+1- Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı şirket vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2- Dava, yabancı mahkeme kararının tenfizi istemine ilişkin olup davalı tarafça tenfizi istenilen yabancı mahkeme kararının kendilerine Lahey Sözleşmesi hükümlerine uygun olarak Adalet Bakanlığı aracılığıyla tebliğinden sonra hükmü veren yabancı mahkemeye yaptıkları itirazın, anılan mahkeme tarafından kararın kendilerine posta yoluyla daha önceden tebliğ edildiği ve bu tebliğden sonra davacının talebi üzerine diplomatik yoldan yapılan tebliğin davalıya yeni bir hak bahşetmeyeceği gerekçesiyle reddedildiği savunulmuş ve buna ilişkin yabancı mahkeme karar fotokopileri dosyaya ibraz edilmiştir.
+Yabancı bir mahkeme kararının tenfiz edilmesi için öncelikle kararın usulünce kesinleşmiş olması gerekmektedir. Türkiye ile Almanya arasında 28.04.1972 tarihinde yürürlüğe giren 1965 tarihli Adli Yardımlaşmaya İlişkin Lahey Sözleşmesi hükümleri gereğince tebligatların diplomatik yolla yapılacağı kararlaştırılmış olup bu yolla tebliğ edilmeyen bir yabancı mahkeme ilamının kesinleşmesi mümkün bulunmamaktadır. O halde, mahkemece davalı savunması üzerinde durularak tenfizi istenilen kararın usulünce kesinleşip
+kesinleşmediğinin araştırılması ve sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi doğru olmamış, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı şirket vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı şirket vekilinin temyiz itirazlarının kabulü ile hükmün davalı şirket yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz eden davalı şirkete iadesine, 08.05.2013 tarihinde oybirliğiyle karar verildi.
