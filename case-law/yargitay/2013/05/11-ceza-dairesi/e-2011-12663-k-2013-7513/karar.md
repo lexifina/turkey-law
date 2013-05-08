@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/12663 E. , 2013/7513 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmemek
+HÜKÜM : 213 sayılı VUK'nun değişiklikten önceki 359/a-2, TCK'nun 51/1. maddeleri uyarınca erteli 6 ay hapis cezası, hükmün açıklanmasının geri bırakılmasına yer olmadığına
+
+Gerekçeli karar başlığında yanlış yazılan suç tarihinin, defter ve belgeleri isteme yazısının tebliğinin yapıldığı tarihden 15. günden sonraki gün olan 22.11.2007 olarak mahallinde düzeltilmesi mümkün görülmüş, sanığın, şirketi devraldığı tarihten önce 04.01.2007 tarihinden itibaren şirketin müdürü olduğu ve savunmasında "şirketi devralmasına rağmen defter ve belgeleri teslim almadığı için ibraz edemediğini" açıklaması karşısında; incelemenin işyerinde yapılmasının mümkün olmadığı, bu nedenle 213 sayılı Vergi Usul Kanunu'nun 139. maddesindeki istisnai durumun gerçekleştiği belirlenerek defter ve belgelerin vergi incelemesi için ibrazının tebligatla istenmesinde yasaya aykırılık görülmediği cihetle tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafıinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezasının ertelenmesine göre, sanık açısından daha lehe sonuç doğuran CMK'nun 231. maddesinde yazılı hükmün açıklanmasının geri bırakılması müessesesinin şartları oluşması halinde öncelikle uygulanması gerektiği gözetilmeden, verilen cezanın ertelenmesine karar verilip, sonra da cezanın ertelendiğine dair yasal ve yeterli olmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 08.05.2013 gününde oybirliği ile karar verildi.
