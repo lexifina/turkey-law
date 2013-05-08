@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/20221 E. , 2013/12870 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 62, 53/6, 51/1-3. maddeleri gereğince mahkumiyet.
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde saat 11:20 sıralarında, gündüz vakti, yerleşim yeri sınırlarında, sollama yapmanın yasak olduğunun zeminde bulunan sürekli çizgilerle belirtildiği iki yönlü yol üzerinde, sanığın sevk ve idaresindeki ... ile seyri sırasında, olay mahalline geldiğinde, önünde bulunan aracı sollamak için karşı yol bölümüne geçtiği esnada, müşteki ...'nun sevk ve idaresindeki ... ile çarpıştığı olayda, sanığın bilinçli taksirle hareket ettiği ve tayin edilen temel ceza üzerinden TCK'nın 22/3. maddesi gereğince artırım yapılması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın, eksik inceleme ile karar verildiğine ve olayda tam kusurlu olmadığına ilişkin, yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Kısa süreli ve taksirli suçlardan dolayı hükmolunan uzun süreli hapis cezalarına ilişkin seçenek yaptırımlar, TCK'nın 50. maddesinde düzenlenmiş olmasına karşılık, hükmün dördüncü paragrafında, sanığın taksire dayanan kusurunun ağırlığı ve suçun işlenmesindeki özellikler dikkate alınarak, verilen cezanın TCK'nın 51. maddesi uyarınca seçenek yaptırımlardan birine çevrilmesine yer olmadığına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün dördüncü paragrafındaki “TCK'nın 51.” ibaresinin “TCK'nın 50.” şeklinde düzeltilmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08/05/2013 tarihinde oybirliğiyle karar verildi.
