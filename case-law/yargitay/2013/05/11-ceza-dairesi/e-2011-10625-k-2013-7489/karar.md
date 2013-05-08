@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/10625 E. , 2013/7489 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+Vergi suçu ve ekindeki vergi inceleme raporunda, sanığın yetkilisi olduğu şirketin, haklarında düzenlenen vergi suçu ve vergi tekniği raporlarına göre sahte fatura düzenledikleri belirlenen Alesa İnşaat Tic. Ltd. Şti ve Kardelen İnşaat. Tic. Ltd. Şti. isimli şirketlerden sahte fatura alarak kullandığının tespit edilmesi, dosya arasında mevcut karşıt inceleme raporlarında sahteliği iddia olunan faturaların gerçek bir ticari ilişkiye dayanılarak düzenlenmediklerinin belirtilmesi, Alesa İnşaat Tic. Ltd. Şti ve Kardelen İnşaat. Tic. Ltd. Şti isimli şirketlerin yetkilileri hakkında sahte fatura düzenlemek suçlarından açılan kamu davalarına ilişkin dosyaların kapsamı ve 213 sayılı Kanunun 359. maddesinde 4369 sayılı Kanunla yapılan değişiklik ile vergi kaçakçılığı suçunda vergi ziyaının suçun unsuru olmaktan çıkarılması karşısında, yüklenen "2005 takvim yılında sahte fatura kullanmak" suçunun tüm unsurlarıyla oluşup sübuta erdiği ve sanığın mahkumiyetine karar verilmesi gerektiği gözetilmeden, yetersiz bilirkişi raporuna dayanılarak yazılı şekilde beraat hükmü tesis edilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 08.05.2013 gününde oybirliğiyle karar verildi.
