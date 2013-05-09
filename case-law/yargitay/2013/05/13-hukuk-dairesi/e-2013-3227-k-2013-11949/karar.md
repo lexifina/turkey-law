@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2013/3227 E. , 2013/11949 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki bedel indirimi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabul kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalının yaptırdığı ... Vadisi Konutlarından daire satın aldığını, dairenin 14.8.2008 tarihinde teslim edildiğini, taşınmazın ayıplı olduğunu tespit ettiğini, ayıpları önce sözlü olarak bildirmesine rağmen olumlu cevap alamayınca 18.12.2008 tarihinde ihtar çektiğini, ayıplar nedeniyle taşınmazda değer kaybı meydana geldiğini ileri sürerek, fazlası saklı kalmak üzere 10.000TL’nin satış bedelinden indirilmesini ve bedel tenzili tutarının faiziyle birlikte davalıdan tahsilini istemiştir.
+Davalı, davacının süresinde ayıp ihbarında bulunmadığını savunarak davanın reddini dilemiştir.
+Mahkemece, alınan bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, davalıdan satın aldığı dairenin ayıplı olduğunu, bu nedenle dairede değer düşüklüğü meydana geldiğini ileri sürerek, değer düşüklüğü nedeniyle meydana gelen zararın satış bedelinden indirilmesi istemiyle eldeki davayı açmıştır. Davalı, davacının süresinde ayıp ihbarında bulunmadığını savunmuştur. Mahkemece, alınan bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir. Davaya konu dairenin 14.8.2008 tarihinde davacı tüketiciye teslim edildiği, davacı tüketicinin 18.12.2008 tarihli ihtarname ile davalıya ayıp ihbarında bulunduğu dosya kapsamından anlaşılmaktadır. 4077 sayılı kanunun 4.maddesinin 2.fıkrası hükmüne göre; tüketici, malın teslimi tarihinden itibaren otuz gün içerisinde açık ayıpları satıcıya bildirmekle yükümlüdür. Tüketici bu durumda, bedel iadesini de içeren sözleşmeden dönme, malın ayıpsız misliyle değiştirilmesi veya ayıp oranında bedel indirimi ya da ücretsiz onarım isteme haklarına sahiptir. Hükme esas alınan bilirkişi raporunda taşınmazda tespit edilen tüm ayıpların açık ayıp niteliğinde olduğu belirtilmiştir. Davacı, yazılı belge ile süresinde ayıp ihbarında bulunduğunu ispatlayamamıştır. Bu husus tanıkla ispatlanamaz. Öyle olunca mahkemece davanın tümden reddine karar verilmesi gerekirken yanlış değerlendirme ile yazılı şekilde davanın kısmen kabulüne karar verilmiş olması usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ:Yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 09.05.2013 gününde oybirliğiyle karar verildi.
