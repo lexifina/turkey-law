@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2013/4773 E. , 2013/5176 K.
+
+"İçtihat Metni"
+MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : 3402 SY'NIN 41.MD.Sİ UYARINCA YAPILAN DÜZELTME İŞLEMİNİN İPTALİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğü tarafından tapu kaydındaki yüzölçümünde hesaplama hatası yapıldığı kabul edilerek 3402 sayılı Kadastro Kanunu'nun 41. maddesi gereğince 241 parsel sayılı taşınmazın yüzölçümü düzeltilmiştir. Davacı Hazine vekili, çekişmeli parselin yüzölçümünün hatalı şekilde düzeltildiği iddiasına dayanarak yapılan düzeltme işleminin iptali istemi ile dava açmıştır. Yargılama sırasında Tapu Müdürlüğü davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda husumet nedeniyle davanın reddine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dava, 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca yapılan düzeltme işleminin iptali isteğine ilişkindir. Kadastro Müdürlüğünün re'sen veya ilgililerin başvurusu üzerine yapacağı düzeltme işlemlerini ilgililere tebliğinden sonra, Sulh Hukuk Mahkemesine 30 gün içinde açılacak davada, düzeltme işlemi yararına olan kişi ya da kişiler hasım gösterilerek işlemin iptali istenebilir. Düzeltme işleminin Kadastro Müdürlüğünce re'sen yapıldığı durumlarda müdürlüğe karşı da dava yöneltilmelidir. Somut olayda ise, re'sen yapılan düzeltme işleminde Kadastro Müdürlüğü yasal hasımdır. Mahkemece, doğru hasma yöneltilen davanın esasına girilmek suretiyle araştırma ve inceleme yapılarak bir karar verimesi gerekirken, davanın pasif husumet yokluğundan reddine karar verilmesi isabetsiz olup, davacı vekilinin temyiz itirazları açıklanan nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 09.05.2013 gününde oybirliğiyle karar verildi.
