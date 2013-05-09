@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15015 E. , 2013/5683 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... 1. Ağır Ceza Mahkemesinden verilen 21.02.2008 gün ve 2006/146 Esas, 2008/44 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Her ne kadar sanık ... hakkında kurulan hüküm Av. ... tarafından 25.02.2008 havale tarihli dilekçe ile temyiz edilmiş ise de aralarında vekâlet ilişkisi olmadığı sanığın vekâletnameli avukatının Av. ... olduğu ve gıyaplarında verilen hükmün sanığa ve vekiline tebliğ edilmediği tüm dosya içeriğinden anlaşılmakla, kararın sanık vekiline sanık vekilinin duruşmalara katılmadığı da gözetilmekle ayrıca sanığa da ayrı ayrı tebliği ve alınacak tebligat parçaları ile verdikleri takdirde temyiz dilekçeleri de eklenip birlikte gönderilmesinin temini için incelenmeyen dosyanın mahallinde gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.05.2013 tarihinde oybirliğiyle karar verildi.
