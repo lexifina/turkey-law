@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/4794 E. , 2013/5182 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “ziraat mühendisi, kadastro fen elemanı, jeodezi ve fotoğrametri mühendisinden oluşacak üç kişilik uzman bilirkişi kurulu marifetiyle dava tarihine göre 20-30 yıl öncesine ait ve iki ayrı tarihte çekilmiş stereoskopik çift hava fotoğraflarının getirtilip stereoskop aletiyle inceleme yaptırılarak taşınmazın niteliğinin, kullanım süresinin ve başlangıç tarihinin belirlenmesine çalışılması, tanık ve bilirkişi sözlerinin bilirkişi raporlarıyla denetlenmesi, taşınmaz üzerinde imar-ihya işlemlerine başlandığı ve tamamlandığı tarih ile tarımsal amaçlı zilyetlik başlangıç tarihinin ayrı ayrı belirlendikten sonra sonucuna göre karar verilmesi gereğine” değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sırasında davalı Hazine vekili, çekişmeli taşınmazın Hazine adına tescilini talep etmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne, fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen doğusu yol ve ... taşınmazları, batısı boşluk, kuzeyi ... taşınmazı, güneyi ...taşınmazı ile çevrili 828.83 metrekare yüzölçümlü taşınmazın ev ve bahçe niteliği ile davacı adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 09.05.2013 gününde oybirliği ile karar verildi.
