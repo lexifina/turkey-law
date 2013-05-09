@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2012/20781 E. , 2013/13048 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına ve oluşa göre; kazadan yaklaşık 9 saat sonra yapılan ölçümde orta dereceli alkollü olduğu tespit edilen sanığın, yönetimindeki aracı ile seyir halinde iken virajlı yolda aracının direksiyon hakimiyetini kaybedip yol dışı kalarak tek taraflı trafik kazasına sebebiyet verdiği, dosya içinde bulunan ve jandarma tarafından tutulan 13.08.2009 tarihli tutanakta, aracın içinde boş bira şişelerinin bulunduğunun tespit edildiği, sanığın savunmasında, kazadan 5-6 saat kadar önce alkol aldığını, kazanın alkolden kaynaklanmadığını, uykusuz olduğu ve yolun virajlı olması nedeniyle meydana geldiğini beyan etmesi karşısında, sanığın almış olduğu alkolün ve uykusuzluğunun etkisi ile olay tarihinde güvenli sürüş yeteneğini kaybettiği ve dolayısıyla atılı suçtan mahkumiyetine karar verilmesi gerektiği halde, beraatine karar verilmesi isabetsiz olup, mahalli Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 09.05.2013 tarihinde oybirliğiyle karar verildi.
