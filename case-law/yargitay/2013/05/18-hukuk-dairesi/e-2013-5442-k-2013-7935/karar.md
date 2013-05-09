@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/5442 E. , 2013/7935 K.
+
+"İçtihat Metni"
+Davacılar ... vd. ile davalı ... Konutları Site Yön. aralarındaki yönetici atanması ve yöneticiye genel kurulu toplantıya çağırma yetkisi verilmesi davasına dair ...Sulh Hukuk Mahkemesinden verilen 05.06.2012 günlü ve ....sayılı hükmün onanması hakkında Dairece verilen 14.01.2013 günlü ve ... sayılı ilama karşı davalı tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davalı tarafın karar düzeltme istemi üzerine dosya eklerinin yeniden incelenmesi sonucunda; anataşınmaza ait yönetim planının 7. maddesine göre olağan toplantı zamanının iki yılda bir ocak ayı içinde yapılmasının öngörüldüğü, yönetim ve denetim kurullarının seçiminin yapıldığı 30.01.2011 tarihinden sonraki seçim dönemi gelmeden seçilmiş yöneticinin görevini gereği gibi yapmadığı gerekçesiyle mahkemece dava konusu ... Konutları Sitesinde yönetim ve denetim kurulunun seçimi gündemiyle kat maliklerini olağanüstü genel kurula çağırması ve olağanüstü genel kurul yapılmasına, kat malikleri ..., ... 'ın yetki ve görevlendirilmesine karar verilmiş ve bu yöndeki karar Dairemizce onanmış ise de, karar düzeltme dilekçesi ve ekinde sunulan 27.01.2013 tarihli kat malikleri kurulu kararı ile hüküm kesinleşmeden ve yönetim planındaki olağan toplantı zamanında kat maliklerinin yeni yönetim ve denetim kurulunu seçtikleri bu nedenle yönetici atanması istemine ilişkin davanın konusuz kaldığı anlaşıldığından davalının karar düzeltme isteminin bu nedenle kabulüne, Dairemizin 14.01.2013 gün ... Karar sayılı onama kararının kaldırılmasına, konusuz kalan dava hakkında mahkemece karar verilmek üzere mahkeme kararının BOZULMASINA, temyiz onama harcı ile karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 09.05.2013 gününde oybirliğiyle karar verildi.
