@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/14688 E. , 2013/9743 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-...Tur.İnş.Nak.Tic.A.Ş. adına Av. ... 3-... Tur. Otel İnş.Yat.Nak.Tic.A.Ş. Aralarındaki dava hakkında Arsin Asliye Hukuk (İş) Mahkemesinden verilen 28.03.2012 günlü ve... esas ve 2012/77 karar sayılı hükmün, temyizen incelenmesi davalı Kurum avukatı ve davalı ... Tur. Otel İnş.Yat.Nak.Tic.A.Ş. adına Av. ... tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ... Tur. Otel İnş.Yat.Nak.Tic.A.Ş. Adına hükmü temyizeden avukatın vekaletnamesinin dosyada bulunmadığı anlaşılmaktadır. Vekaletname dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 09.05.2013 gününde oybirliğiyle karar verildi.
