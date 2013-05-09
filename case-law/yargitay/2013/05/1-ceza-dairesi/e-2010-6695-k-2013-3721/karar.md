@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2010/6695 E. , 2013/3721 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama, 6136 Sayılı Yasaya Aykırılık
+HÜKÜM :1-5237 sayılı TCK.nun 86/1, 86/3-e, 29, 31/3 maddeleri uyarınca 1 yıl 6 ... hapis cezası, (3 kez)
+2-6136 sayılı Yasanın 13/1, 5237 sayılı TCK.nun 62, 52 maddeleri uyarınca 1 yıl 4 ... hapis cezası ve 800 TL adli para cezası,
+
+TÜRK MİLLETİ ADINA
+
+1-) Oluşa ve dosya kapsamına göre; Sanık ...'ın aracıyla gezerken tanık Murat'ın da mağdurlar ..., Yaşar ve ... ile birlikte araçla gezdiği sırada araçların çarpışma tehlikesi atlatması üzerine tanık Murat'ın sanığa "ulan Ero" şeklinde seslendiği, sanığın sinirlenip araçtan inerek tanık Murat ile tartışmaya başladığı, tartışma sırasında tanık Murat'ın sanığın aracının camını kırdığı, bunun üzerine sanığın da mağdur ...'e ait aracın sağ ön ... camını kırdığı, mağdur ...'in de tartışmaya dahil olduğu, sanığın tanık Murat ve mağdur ... ile kavga etmeye başlaması üzerine mağdurlar ... ve ... ile olay yerinde bulunan vatandaşların tarafların arasına girerek kavgayı sonlandırdıkları, tanık Murat'ın mağdurlardan ayrılarak evine gittiği, mağdurların da internet kafe önüne geldikleri, sanığın aracı ile internet kafe önüne gelerek silahla ... ederek mağdurları yaraladığı olayda; Mağdurlar ... ve ...'ın sanığa yönelik haksız tahrik içeren söz ve davranışı bulunmadığı, mağdur ...'in aracının camının sanık tarafından kırılması üzerine kavgaya dahil olduğu, ilk haksız hareketin sanıktan geldiği anlaşılmakla, sanık hakkında haksız tahrik hükmü uygulanmak suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2-) Toplanan deliller karar yerinde incelenip, sanık ...'ın mağdurlar ..., Yaşar ve ...'ı kasten yaralama suçları ile 6136 sayılı yasaya aykırılık suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve yaş küçüklüğüne ilişen cezayı azaltıcı sebeplerin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle kısmen kabul edilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün kısmen tebliğnamedeki düşünce gibi (ONANMASINA), 09/05/2013 gününde oybirliği ile karar verildi.
