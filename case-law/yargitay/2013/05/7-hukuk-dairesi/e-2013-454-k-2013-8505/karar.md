@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2013/454 E. , 2013/8505 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 30.04.2013 günü belirlenen saatte taraflara tebligat yapıldığı halde gelmedikleri görülerek incelemenin evrak üzerinde yapılmasına karar verildi. Dosyadaki belgeler incelendi. Gereği görüşüldü;
+1-492 Sayılı Harçlar Kanunu hükümlerine göre yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemler yapılamaz. Harcın hiç yatırılmamış veya eksik yatırılmış olması halinde mahkemece ilgilisine harcın tamamlattırılması, müteakip işlemlerin daha sonra yapılması gerekir.
+Temyiz işleminin harca tabi olduğu, hükmü temyiz eden ve yargı harçlarından muaf olmayan davalı ...'ın temyiz harçlarını yatırması gerektiği kuşkusuzdur. Ne var ki, adı geçen davalının temyiz harçlarını yatırdığını kanıtlamaya yarar harç makbuzu dosya içinde bulunmamaktadır.
+Hal böyle olunca davalı taraf temyiz harcını yatırmış ise buna ilişkin harç makbuzunun dosya içine konulması, harç yatırılmamış ise davalı tarafa meşruhatlı davetiye gönderilerek HUMK'nun 434/3. maddesi uyarınca 7 günlük süre içinde temyiz harcının yatırılmasının ve harç makbuzunun dosya içine konulmasının sağlanması, harcın yatırılmaması halinde durumun belgelendirilmesi ve HUMK'nun 434/3. maddesi uyarınca işlem yapılacağının da gözönünde bulundurulması,
+2-Davalı ...'e aleyhindeki mahkeme hükmünün 7201 sayılı Tebligat Kanunu ve Tüzüğü uyarınca yöntemine uygun şekilde tebliği, temyiz süresinin beklenilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 09.05.2013 gününde oybirliği ile karar verildi.
