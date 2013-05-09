@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2013/5710 E. , 2013/7298 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ELATMANIN ÖNLENMESİ,ECRİMİSİL
+
+Taraflar arasında görülen davada;
+Davacılar, davalının kooperatifin 1130 sayılı üyesi iken 09/10/2001 tarih, 32-9 sayılı Yönetim Kurulu kararı ile ortaklıktan çıkarıldığını, “ihraç kararının iptali” istemi ile açtığı davanın açılmamış sayılmasına, “üyeliğin tespiti” istemi ile açılan davanın da kanıtlanamadığından reddine karar verildiği ve anılan kararların temyiz incelemesinden geçerek kesinleştiği halde davalının “F caddesi 114 nolu dükkanı” kullanmaya devam ettiğini ileri sürerek elatmanın önlenmesine, 30.01.2002-10.07.2005 tarihleri arası için fazlaya ilişkin hakları saklı kalmak kaydıyla her ayın tahakkuk tarihinden itibaren işleyecek yasal faizi ile birlikte 4.000,00 TL ecrimisil ve 10.02.2005 – 10/07/2005 tarihleri için de işletme katılım payının tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulüne ilişkin olarak verilen karar Dairece''.. dava dilekçesinde elatmanın önlenmesi isteği bakımından çekişmeli taşınmazla ilgili olarak keşfen belirlenen değer üzerinden belirlenecek nispi tarifeye göre harcın tamamlattırılması, bu koşul yerine getirildiği takdirde davaya devam edilmesinin ayrıca davacının dava dilekçesindeki istekle sınırlı olmak ve infazda tereddüt yaratmayacak şekilde ecrimisile karar verilmesinin gerekeceği;kabule göre de; çekişme konusu taşınmazın yargılama aşamasında davalı tarafından tahliye edildiğine göre “elatmanın önlenmesi bakımından davanın konusu kalmadığından hüküm kurulmasına yer olmadığına dair karar verilmesi gerekeceği..” gerekçeleri ile bozulmuş olup hükmüne uyulan bozma ilamı doğrultusunda yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiştir.
+Karar, davalı vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü. -KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davalının temyiz itirazı yerinde değildir. Reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 1.012,60 .-TL. bakiye onama harcının temyiz edenden alınmasına, 09.05.2013 tarihinde oybirliğiyle karar verildi.
