@@ -1,0 +1,30 @@
+9. Hukuk Dairesi 2011/9166 E. , 2013/14083 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Davacı, fazla mesai ücreti, ulusal bayram ve genel tatil ücreti, ücret zam farkı alacağı, sosyal yardım alacağı, ikramiye alacağı, hafta tatili ücreti, yemek yardımı alacağı, fark gece çalışma ücreti alacağı ile ücret alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin ödenmeyen işçilik alacakları için yaptığı ilamsız takibe davalının haksız olarak itiraz ettiğini belirterek, fazla sürelerle çalışma-fazla çalışma, hafta tatili, ulusal bayram-genel tatil, ücret zam farkı, sosyal yardım paketi, ikramiye, yemek yardımı, gece çalışma ve ücret (maaş) alacaklarının ödetilmesini istemiştir
+B) Davalı Cevabının Özeti:
+Davalı ... Belediyesi vekili, davacının tüm alacaklarının ödendiğini belirterek, davanın reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, toplu iş sözleşmesine ve bordrolara göre ödenmeyen alacaklar kısmen hüküm altına alınmıştır.
+D) Temyiz:
+Kararı taraflar temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalının tüm, davacının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Somut olayda davacı, dava dilekçesinde ve ıslah dilekçesinde genel tatil ücreti için en yüksek mevduat faizi, diğer talepleri için ise en yüksek işletme kredisi faizi uygulanmasını istemiştir.
+Mahkemece, genel tatil ücreti alacağı için yasal faiz, diğer alacaklar için ise en yüksek işletme kredisi faizi uygulanmıştır.
+Dairemizin yerleşik kararlarına göre yıllık izin ücreti dışındaki ücret niteliğindeki alacaklar için bankalarca bir yıllık mevduata fiilen uygulanan en yüksek mevduat faizi uygulanmalıdır. Toplu iş sözleşmesinden doğan diğer alacaklar için ise en yüksek işletme kredisi faizi uygulanmalıdır.
+Mahkemece hüküm altına alınan genel tatil ücreti alacağı için bankalarca bir yıllık mevduata fiilen uygulanan en yüksek mevduat faizi oranında faiz yerine yasal faize hükmedilmesi hatalıdır.
+3- Somut olayda davacı, hak ettiği alacaklar için hak ediş tarihinden itibaren faiz uygulanmasını istemiştir.
+Mahkemece, hüküm altına alınan alacaklara dava dilekçesinde istenen miktarlar için dava tarihinden, ıslah ile artırılan miktarlara ise ıslah tarihinden itibaren faiz uygulanmıştır.
+Toplu iş sözleşmesinin 50. maddesinde ücretin hak edilen tarihte ödeneceği, 53. maddesinde ise ikramiyelerin aylara eşit olarak dağıtılarak her ayın ücreti ile birlikte ödeneceği öngörülmüştür.
+Mahkemece toplu iş sözleşmesinde öngörülen temerrüt tarihleri ve toplu iş sözleşmesinde temerrüt hükmüne bağlanmayan alacaklar için de icra takip tarihi dikkate alınmadan tüm alacaklara dava tarihinden veya ıslah tarihinden itibaren faiz başlatılması hatalı olup, bozmayı gerektirmiştir.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı nedenlerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek hâlinde ilgiliye iadesine, 09.05.2013 tarihinde oybirliği ile karar verildi.
