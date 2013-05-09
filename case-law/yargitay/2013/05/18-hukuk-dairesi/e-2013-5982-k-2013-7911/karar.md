@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/5982 E. , 2013/7911 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmazdaki pilon yeri ve irtifak hakkının idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Anayasanın kamulaştırmayı düzenleyen 46. maddesinde, devlet ve kamu tüzel kişilerinin kamu yararının gerektirdiği hallerde, gerçek karşılıklarını peşin ödemek şartıyla, özel mülkiyette bulunan taşınmazların tamamını veya bir kısmını kamulaştırmaya yetkili oldukları belirtilmiştir. Bu düzenlemeye göre, kamulaştırma yapma yetkisine sahip kuruluşlar kamulaştırılan taşınmazın değerinin tam karşılığını malikine ödemek zorundadırlar. Öte yandan, 2942 sayılı Kamulaştırma Yasası'nın 10. maddesinin sekizinci fıkrasına göre; hakimin, adil ve hakkaniyete uygun bir kamulaştırma bedeline hükmetmeli ve taşınmaz malikinin eline geçecek bedelin kamulaştırılanın değerine uygun olup olmadığını gözetmesi gerekir. Bu açıklamalardan da anlaşılacağı gibi somut olayda, mahkemece hükmolunan kamulaştırma bedeli, işin önemi ve niteliği, hükmolunan şeyin tahammülü dikkate alınarak idare yararına vekalet ücretine hükmedilmemesi gerekirken, idareye avukatlık ücreti verilmesi doğru değil ise de, bu yanılgının düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden gerekçeli kararın hüküm kısmında yer alan davacı idare yararına vekalet ücreti verilmesine ilişkin (7) numaralı paragrafının metinden çıkartılmak suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harçlarının temyiz edenlere yükletilmesine, 09.05.2013 gününde oybirliğiyle karar verildi.
