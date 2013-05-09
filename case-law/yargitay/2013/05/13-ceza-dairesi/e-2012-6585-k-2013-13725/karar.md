@@ -1,0 +1,10 @@
+(Kapatılan)13. Ceza Dairesi 2012/6585 E. , 2013/13725 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal etme, mala zarar verme
+HÜKÜM : Mahkumiyet
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanığın, 5237 sayılı TCK’nın 58. maddesinin uygulanmasına dayanak yapılan adli sicil kaydında bulunan mahkumiyet hükümlerinden ...1. Asliye Ceza Mahkemesi'nin 23.12.2005 infaz tarihli 2005/38 esas ve 2005/633 sayılı ilam dosyasındaki hükümlülüğün tekerrüre esas alınması gerektiği halde, ...Asliye Ceza Mahkemesi'nin 24.12.2007 kesinleşme tarihli 2007/243-206 sayılı kararıyla hükmolunan 6 ay hapis cezasının suç tarihinden sonra kesinleşmiş olması gözetilmeksizin sanık hakkında TCK'nın 58. maddesinin uygulanması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları yerinde görülmüş olduğundan hükmün açıklanan nedenle 1412 sayılı CMUK’nın 321. maddesi gereğince tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak ve Yargıtay Ceza Genel Kurulunun 07.06.2011 tarih ve 2011/9-88 esas ve 2011/116 karar sayılı içtihadı da gözönüne alınarak hüküm fıkrasından TCK'nın 58. maddenin uygulanmasına ilişkin bölümün çıkarılarak yerine “Sanık hakkında 5237 sayılı TCK'nın 58/6-7. maddesi uyarınca ...1. Asliye Ceza Mahkemesi'nin 23.12.2005 infaz tarihli 2005/38 esas ve 2005/633 sayılı ilam dosyasındaki hükümlülüğünün mükerrirliğe esas alınmasına; cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” ibaresinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 09/05/2013 tarihinde oybirliği ile karar verildi.
