@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/20118 E. , 2013/13105 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/1-a, 52/2-4 ,53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 15:15 sıraları, sanığın meskun mahalde idaresindeki kamyonla olay mahalli kavşağa geldiğinde, kavşak girişinde bulunan “DUR” trafik levhasını da dikkate almadan kavşaktan sola dönmek için kontrolsüzce kavşağa girip ilk geçiş hakkını vermediği ve önünü kapattığı, tek yönlü, bölünmüş yolda yönetimindeki otomobil ile seyreden katılan sürücünün yönetimindeki otomobilin ön kesimine, aracının sol yan kesimiyle çarpması sonucu, otoda bulunan 5 katılandan, birinin hayati tehlike geçirecek, üçünün ise biri ağır olmak üzere kemik kırıkları oluşacak şekilde yaralanmalarına neden olması şeklinde gerçekleşen olayda, asli kusurlu olan sanık hakkında, iki sınır arasında temel ceza belirlenirken, suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı ve maddede öngörülen cezanın alt sınırı, nazara alınmak suretiyle, adalet ve hakkaniyet kurallarına uygun şekilde asgari hadden daha fazla uzaklaşılması gerektiği gözetilmeyerek eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, eksik incelemeye, kusur durumuna, teşdiden ceza tayinine ve hükmün açıklanmasının geri bırakılması gerektiğine ilişkin, yerinde görülmeyen temyiz itirazlarının reddiyle, eleştirilen hususlar dışında sair yönleri usul ve kanuna uygun olan hükmün, isteme uygun olarak ONANMASINA, 09/05/2013 tarihinde oybirliğiyle karar verildi.
