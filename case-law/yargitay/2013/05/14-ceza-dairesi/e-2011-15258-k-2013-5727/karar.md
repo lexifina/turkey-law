@@ -1,0 +1,11 @@
+(Kapatılan)14. Ceza Dairesi 2011/15258 E. , 2013/5727 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma ve hakaret suçlarından sanıklar ..., ... ve ...'nun yapılan yargılamaları sonunda; sanık ...'ün atılı suçlardan, sanıklar ... ve ...'nin hakaret suçlarından beraatlerine, sanıklar ... ve ...'nin kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair ... 3. Asliye Ceza Mahkemesinden verilen 08.05.2008 gün ve 2007/517 Esas, 2008/239 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan ... ve sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre, sanık ...'ın mağdure ...'ye yönelik kasten yaralama eyleminin aynı sanığa atılı kişiyi hürriyetinden yoksun kılma suçunun unsurunu oluşturduğu anlaşıldığından, bu suçtan ayrıca hüküm kurulmaması bozma nedeni yapılmamıştır.
+Sanık ... hakkında tehdit suçundan verilen beraat kararına yönelik temyiz bulunmadığından, kesinleşen bu hüküm yönünden tebliğnamedeki onama isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanıklar ... ve ... hakkındaki kişiyi hürriyetinden yoksun kılma suçundan kurulan mahkûmiyet hükümleri ile delilleri takdir ve gerekçesi gösterilmek suretiyle verilen hakaret suçundan aynı sanıklar hakkındaki beraat hükümleri usul ve kanuna uygun olduğundan, katılan ile sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+Sanık ... hakkında kurulan hükümlere yönelik temyize gelince;
+Sanığın Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla alınan nüfus kayıt örneğinden 06.10.2010 tarihinde öldüğü anlaşılmakla, 5237 sayılı TCK.nın 64/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca mahkemesince bir karar verilmesi lüzumu;
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 09.05.2013 tarihinde oybirliğiyle karar verildi.
