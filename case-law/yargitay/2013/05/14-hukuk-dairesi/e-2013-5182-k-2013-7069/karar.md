@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2013/5182 E. , 2013/7069 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı tarafından, davalılar aleyhine 28.07.2011 gününde verilen dilekçe ile komşuluk hukukundan kaynaklanan elatmanın önlenmesi ve kal istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 27.01.2012 günlü hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, komşuluk hukukuna dayalı elatmanın önlenmesi ve kal isteğine ilişkindir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile davalıların müdahalelerinin men'ine, davalı ...'un paydaşı bulunduğu 1884 sayılı parsel üzerinde bulunan 1 adet dut ağacının kesilmek suretiyle kaline karar verilmiştir.
+Dava konusu 1884 parsel sayılı taşınmazın tapu kaydının incelenmesinden, davalı ... dışında ... isimli şahsın da taşınmazda paylı malik olduğu anlaşılmaktadır.
+Türk Medeni Kanunu’nun 688 ve devamı maddeleri uyarınca paylı mülkiyetin konusu fiili olarak bölünmemiş eşya ve müşterek mülkiyet ise aynı hukuki statüde bulunan birden çok kişinin belirli bir eşyaya aynı anda paylı olarak malik oldukları bir topluluk mülkiyeti şeklidir. Paydaşların eşya üzerinde sahip bulundukları hisse maddi olarak (fiilen) bölünmüş olmayan soyut bir hisse niteliğindedir. Başka bir anlatımla fiziki bölünme değil, fikri bölünmenin söz konusu olduğu, dolayısıyla her paydaşın müşterek eşyanın her parçasında hakkının bulunduğu, ayrıca müşterek eşya ile ilgili bölünebilen yetkiler üzerinde her hissedarın payı oranında bağımsız hakkının bulunduğu, fakat bölünemeyen yetkilerde herkesin hakkının eşyanın tamamını kapsadığı açıktır. Bunun sonucu olarak da, kal istemine ilişkin davalarda verilecek karar tapuda malik olarak yer alan tüm paydaşların hukuki durumunu etkileyeceğinden davada yer almaları zorunludur.
+Türk Medeni Kanununun 718. maddesi hükmüne göre, arazi mülkiyeti kapsamına üzerindeki ağaçlar da girer. Kural olarak da bir şeye malik olan kimse o şeyin bütünleyici parçalarının da malikidir. 1884 parsel sayılı taşınmaz üzerindeki ağaçta davada taraf olmayan malikin de Türk Medeni Kanununun 718. maddesi hükmüne göre hakkı bulunmaktadır. Ağaçların kesilmesine ilişkin hüküm davanın tarafı olmayan bu paydaşın hukukunu da etkileyeceğinden, davada 1884 sayılı parselin davalı dışındaki diğer paydaşının da yer alması zorunludur.
+Mahkemece, taraf teşkili tamamlanmadan davanın esastan sonuçlandırılması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Temyiz itirazlarının yukarıda açıklanan nedenlerle kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin yatırılan harcın istek halinde yatırana iadesine, 09.05.2013 tarihinde oybirliği ile karar verildi.
