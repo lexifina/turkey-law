@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2013/8678 E. , 2013/9854 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkeme, ilâmında belirtildiği şekilde davanın kabulüne karar vermiştir.
+Hükmün, davalılardan SGK Başkanlığı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, 5510 sayılı Kanun’un geçici 7/1’inci maddesi uyarınca uygulama alanı bulan, mülga 506 sayılı Kanun’un 79/10 hükmü uyarınca açılmış hizmet tespiti davasıdır. Bu tür sigortalı hizmetlerin tespitine ilişkin davalar, kamu düzenine ilişkindir. Bu nedenle özel bir duyarlılıkla ve özenle yürütülmesi zorunludur. Bu çerçevede hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyerek, gerekli araştırmaların re'sen yapılması ve kanıtların toplanması gerektiği göz önünde bulundurulmalıdır.
+Mahkemece, yapılan araştırma ve inceleme, hüküm kurmaya yeterli ve elverişli değildir. Zira, mahkemece dinlenen tanık beyanları yeterli olmayıp, talep edilen uyuşmazlığa ilişkin dönemde davalı Kuruma verilmiş dönem bordrolarından kayden çalışması görünen diğer bordro tanıkları re’sen belirlenerek, beyanlarına başvurulmalı; bodro tanıkları bulunamadığı takdirde, aynı çevrede işyeri olan işveren ya da bu işverenlerin çalıştırdığı kişiler re’sen saptanarak bilgi ve görgülerine başvurulmalı varsa işçilik hakları dava dosyası getirtilmeli, o davada dinlenilen tanıkların anlatımları ile işbu davada bilgi ve görgülerine başvurulan tanıkların beyanları arasında varsa çelişkiler giderilmeli; toplanan tüm kanıtlar birlikte değerlendirildikten sonra, elde edilecek sonuca göre bir karar verilmelidir
+Kabule göre ise; dava dilekçesindeki talebe göre, hüküm altına alınmayan süre yönünden, avukatla temsil edilen davalılar lehine karar tarihi itibariyle yürürlükte olan tarife uyarınca vekalet ücretine karar verilmesi ve kabul ret oranına göre yargılama giderine hükmedilmesi gerekirken, hatalı değerlendirme sonucu, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+Mahkemece, bu maddi ve hukuki olgular göz ardı edilerek eksik araştırma ve inceleme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalılardan SGK Başkanlığı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 10.05.2013 gününde oybirliğiyle karar verildi.
