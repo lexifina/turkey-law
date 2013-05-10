@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2012/23474 E. , 2013/13132 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 62/1, 50/1a, 52/4, 53/6. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanın duruşmalı inceleme isteminin, hükmedilen cezanın on yıl hapis cezasından aşağı olması nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 318 ve 5271 sayılı CMK'nın 299. maddeleri gereğince reddine karar verilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın, sanığın tam kusurlu olduğuna, eksik inceleme yapıldığına, tanıklarının beyanının duruşma tutanağına eksik geçirildiğine ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Olay tarihinde sanığın sevk ve idaresindeki otomobili ile meskûn mahalde bölünmemiş iki yönlü sokakta seyri sırasında olay mahalli kontrolsüz dört yönlü kavşağa geldiğinde, 5. sokak istikametinden gelerek kavşağa giriş yapan katılan ...'in yönetimindeki motorlubisikletle çarpıştığı olayda; her ne kadar sanığın tali kusurlu olduğu tespit ve kabul edilmiş ise de; katılan ... hayati fonksiyonlarını ağır (6.) derecede etkileyen sağ fibula-tibia kırığı oluşacak biçimde yaralanmasının ağırlığının yanı sıra, motorlubisiklette yolcu olarak bulunan müşteki ...'in de basit tıbbi müdahale ile giderilebilecek şekilde yaralandığı nazara alınıp 5237 sayılı TCK'nın 22. ve 61. maddesinde öngörülen cezanın belirlenmesi ve bireyselleştirilmesi şartları dikkate alınarak; temel cezanın asgari hadden uzaklaşılmak suretiyle tayini gerektiği gözetilmeden, yazılı şekilde eksik cezaya hükmolunması,
+2) Sanık hakkında hükmedilen 5 ay hapis cezası, TCK'nın 49/2. maddesi gereğince kısa süreli hapis cezası olduğu, 5237 sayılı TCK'nın 50/1a, 52/2. maddeleri gereğince adli para cezasına çevrilmesi yerine, sadece 50/1a. maddesine göre çevrilmesi ile hapis
+cezasından çevrilen gün para cezasının adli para cezasına çevrilmesine karar verilmesi sırasında hapis cezasının kaç gün üzerinden çevrildiğinin belirtilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine ve TCK'nın 52/3 maddesine aykırı davranılması,
+Kanuna aykırı olup, katılanın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 10.05.2013 tarihinde oybirliğiyle karar verildi.
