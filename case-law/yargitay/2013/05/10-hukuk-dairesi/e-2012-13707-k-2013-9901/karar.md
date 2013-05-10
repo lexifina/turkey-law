@@ -1,0 +1,22 @@
+10. Hukuk Dairesi 2012/13707 E. , 2013/9901 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ödeme emrinin iptali istemine ilişkindir.
+
+Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
+
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+Tüzel kişi işverenlerin ortak ve yetkililerinin kamu alacaklarından sorumluluğu 6183 sayılı Kanunun 35, mükerrer 35 ve 506 sayılı Kanunun 80'inci ve 5510 sayılı Kanunun 88. maddesinde düzenlenmiştir. 506 sayılı Kanunun 80'inci maddesi hükmüne göre; tüzel kişiliği haiz işverenlerin, temsil ve ilzama yetkili üst düzeydeki yönetici ve yetkilileri haklı bir sebep olmaksızın ödenmeyen prim, sosyal yardım zammı ve ferilerinden dolayı Kuruma karşı işveren ile birlikte müteselsilen sorumludurlar. 5510 sayılı Kanunun 88/2 maddesi de ufak farklar dışında anılan maddeye paralel düzenleme getirmiş olup, "Kurumun sigorta primleri ve diğer alacakları haklı bir sebep olmaksızın bu Kanunda belirtilen sürelerde ödenmez ise kamu idarelerinin tahakkuk ve tediye ile görevli kamu görevlileri, tüzel kişiliği haiz diğer işverenlerin şirket yönetim kurulu üyeleri de dahil olmak üzere üst düzeydeki yönetici veya yetkilileri ile kanuni temsilcileri Kuruma karşı işverenleri ile birlikte müştereken ve müteselsilen sorumludur. " hükmünü öngörmüştür.
+
+6183 sayılı Kanunun mükerrer 35'inci maddesine göre; amme alacakları ve bu bağlamda davalı Kurumun işveren tüzel kişilerden prim ve diğer alacaklarının, tüzel kişinin mal varlığından kısmen veya tamamen tahsil edilememesi ya da tahsil edilemeyeceğinin anlaşılması halinde kanuni temsilciler mal varlıklarıyla sorumludurlar. Her iki düzenlemede de sadece ortak olmak yeterli olmayıp, prim alacağının tahakkuk ettiği ve ödenmesi gereken dönemde, üst düzey yönetici ya da kanuni temsilci sıfatıyla işveren tüzel kişiliği temsil ve ilzama yetkili bulunması gerekir. 6183 sayılı Kanunun 35'inci maddesinde ise; limited şirket ortaklarının kamu alacaklarından sorumluluğu düzenlenmiş, şirketten tamamen veya kısmen tahsil
+edilemeyen ya da tahsil edilemeyeceği anlaşılması koşuluyla şirket ortaklarının sermaye hisseleri oranında sorumlu olacağı öngörülmüştür.
+
+Davacı, limited şirketin ortağı olduğu iddiasıyla, şirketin 2008 Nisan ile 2009 Ağustos arası dönemdeki prim borçlarının tahsili amacıyla başlatılan icra takibi kapsamında kendisine gönderilen ödeme emrinin iptalini istemiştir. Mahkemece, davacının TTK.md.540 ve 5510 sayılı Kanunun 88. maddesi uyarınca sorumluluğu olduğu gerekçesiyle davanın reddine karar verilmiştir.
+
+6762 sayılı Türk Ticaret Kanunu'nun 540'ıncı maddesi uyarınca limited şirketlerde "aksi kararlaştırılmış olmadıkça, ortaklar hep birlikte müdür sıfatıyla şirket işlerini idareye ve şirketi temsile mezun ve mecburdurlar. Şirket mukavelesi veya umumi heyet kararı ile şirketin idare ve temsili ortaklardan bir veya birkaçına bırakılabilir." Davacının 09.08.1995 tarihli hisse devir sözleşmesi ile prim borçlusu işveren "...Taahhüt Ticaret Limited Şirketi" ortağı olduğu anlaşılmakta olup, şirket biri davacı olmak üzere iki ortaklıdır. Ancak, ana sözleşmesi bulunmadığından şirketi temsil ve ilzam yetkisi hususunda bir tespit yapılamadığı gibi, alacağın prim borçlusu şirketten tamamen veya kısmen tahsil edilip edilemeyeceği de anlaşılamamaktadır. Bu nedenle; öncelikle Ticaret Sicil Müdürlüğünden anılan şirket kayıtları ilgili sicil gazeteleri ile birlikte celp edilmeli, davacının ortaklık ve yöneticilik sıfatları şüpheye yer bırakmayacak şekilde tespit edilmeli, anılan şirket hakkında yapılan takibe ilişkin bilgi ve belgeler davalı Kurumdan getirtilmeli, buna bağlı olarak davacının sorumluluğunun yasal dayanağı belirlenmeli, 506 sayılı Kanun'un 80, 5510 sayılı kanunun 88. maddesi, 6183 sayılı Kanun'un 35 ve mükerrer 35'inci maddesinde zikredilen şartların oluşup oluşmadığı hususunda deliller hep birlikte değerlendirilerek sonucuna göre bir karar verilmesi gerekirken, eksik inceleme ve araştırma ile hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 10.05.2013 gününde oybirliğiyle karar verildi.
