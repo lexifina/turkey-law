@@ -1,0 +1,8 @@
+23. Hukuk Dairesi 2013/2692 E. , 2013/3101 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-KARAR-
+
+Dosyada bulunan ....07.2011 tarihli Ticaret Sicil Memurluğu yazısından, asıl davanın davacısı Tasfiye Halinde S.S. Beykent Konut Yapı Kooperatifi'nin 03.06.2011 tarihinde ticaret sicil kayıtlarından terkin edildiği ve Kooperatif tüzel kişiliğinin sona erdiği anlaşıldığından, gerekçeli kararın davacı kooperatif vekiline tebliği usulsüz olmuştır. Bu itibarla mahkemece, asıl davanın taraflarına adı geçen kooperatif hakkında ihya davası açmak üzere yetki verilmesi, açılmış bir dava varsa bunun sonucunun beklenerek ihyasının sağlanması, ihyanın sağlanması halinde tasfiye halinde dönen kooperatifi 1163 sayılı Kooperatifler Kanunu'nun 98. ve TTK'nın 450.maddeleri yollamasıyla aynı Kanun'un 219/... . maddesi uyarınca davalarda temsil yetkisi tasfiye memurlarına ait olduğundan kooperatifin en son görevde olan tasfiye kurulu üyelerinin belirlenerek, bunların gerekçeli kararı tebliğ alan davacı vekiline vekaletname veren yöneticiler olmadığının anlaşılması halinde, anılan tasfiye kurulu üyelerinden alınmış vekaletname varsa ibrazının sağlanması, ibrazı halinde dosyaya eklenmesi, bu mümkün olmaz ise gerekçeli kararın anılan tasfiye kurulu üyelerine tebliği ile temyiz süresinin beklenmesi, kararı temyiz etmeleri halinde temyiz dilekçesinin, vekilin temyiz dilekçesini benimsediklerini yazılı olarak bildirmeleri halinde bu dilekçenin eklenmesi için Dairemize gönderilmek üzere dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, ....05.2013 tarihinde oybirliğiyle karar verildi.
