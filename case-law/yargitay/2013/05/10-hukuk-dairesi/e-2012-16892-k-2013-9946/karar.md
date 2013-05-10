@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2012/16892 E. , 2013/9946 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... arasındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 10.05.2012 günlü ve 2008/132-2012/99 sayılı hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davalının ... 1. Ağır Ceza Mahkemesi kararı ile bir yıldan fazla hapis cezası ile cezalandırıldıkları anlaşılmakla, davalının şartla tahliye ve bihakkın tahliye tarihleri sorularak, hüküm tarihinde şartlı tahliye süreleri dolmuş ise yapılan tebligatların geçerli olacağı, ancak karar tarihinde henüz şartlı tahliyesi dolmamış ise, Türk Medeni Kanunu'nun 407. maddesi gereği bir yıl ve daha fazla hürriyeti bağlayıcı bir cezaya mahkum olan her ergine vasi tayini gerektiğinden, vasi tayin edilip edilmediği, edilmemiş ise; vasi tayini sağlandıktan sonra, gerekçeli kararın vasiye yöntemince tebliğ edilmesi, tebliğ belgelerinin dosyasına konularak, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi gereğince uygulanan Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek dosyanın mahalline GERİ ÇEVRİLMESİNE, 10.05.2013 gününde oybirliğiyle karar verildi.
