@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/18751 E. , 2013/13148 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 53/6. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık ve müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde saat 15.10 sıralarında sanığın sevk ve idaresindeki ticari minibüs ile Konyaaltı Caddesi üzerinde seyrederken, olay mahalli olan ışık kontrollü dört yönlü Falez Kavşağına geldiğinde, sağ tarafından gelerek 100. Yıl Bulvarını takiben adliye kavşağı istikametine seyreden sürücü ...'nın yönetimindeki otomobil ile kavşak içinde çarpışması sonucunda, otomobilde yolcu olarak bulunan katılanlar ..., ... ve ...'in basit tıbbi müdahale ile giderilebilecek biçimde yaralandıkları olayda; kırmızı ışıkta kavşağa girmesi nedeniyle tamamen kusurlu olduğu tespit edilen sanık hakkında, 5237 sayılı TCK'nın 22/4 ve 61. maddelerine göre temel cezanın belirlenmesi ve bireyselleştirilmesi şartları ile bilinçli taksir hükmünün uygulanma koşullarının oluştuğu gözetilmeden, asgari hadden ceza tayini ve TCK'nın 22/3. maddesi gereğince cezada artırım yapılmaması suretiyle eksik cezaya hükmolunması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bir nedene dayanmayan, sanık müdafinin, sanığın olayda kusurunun bulunmadığına, eksik inceleme yapıldığına, lehe hükümlerin uygulanması gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 10.05.2013 tarihinde oybirliğiyle karar verildi.
