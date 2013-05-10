@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2012/6203 E. , 2013/3112 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin ....05.2012 gün ve 2012/1402 Esas, 2012/3532 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davacı vekilince istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Davacı vekili, müvekkili ile davalı ... arasında müvekkilinin maliki olduğu taşınmaz üzerinde inşaat yapılması amacıyla adi yazılı şekilde arsa payı karşılığı inşaat sözleşmesi düzenlendiğini, resmi şekilde yapılmayan sözleşmenin geçersiz olduğunu, davalıların, müvekkilini aldatarak haksız çıkar elde ettiklerini, inşaata dahi başlanmadan sözleşmenin ifasından sonra davalıya verilmesi kararlaştırılan ... daireyi hile ile davalı ... adına tescil ettirdiklerini ileri sürerek, resmi şekilde yapılmayan sözleşmenin feshine, hile ile davalı ... adına tescil ettirilen bağımsız bölümlerin tapu kayıtlarının iptali ile müvekkili adına tesciline; bozma sonrası ıslahla, kararlaştırılan sürede ifa edilmeyen, ifası için inşaata dahi başlanmayan sözleşmenin feshine ve dairelerin müvekkili adına tescile karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne dair verilen karar davalılar vekilinin temyiz istemi üzerine ... .... Hukuk Dairesince, sözleşmenin ifası amacıyla pay devri yapıldıktan sonra sonra sözleşmenin adi yazılı şekilde yapılması nedeniyle geçersizliğinin ileri sürülmesinin MK’nun .... maddesi ile bağdaşmadığı, ancak ehliyetsizlik nedenine de dayanan davacının bu iddiasının araştırılmadan eksik incelemeye dayalı karar verildiği gerekçesiyle karar bozulmuş; mahkemece uyulmasına karar verilen bozma ilamı, dosya kapsamı ve Adli Tıp Kurumu raporuna göre davacının hukuki işlem ehliyetinin bulunduğu, ıslahta belirtilen fesih nedeninin bozma öncesi ileri sürülmediği gerekçesiyle, davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizin ....05.2012 tarih ve 2012/1402 Esas, 2012/3532 Karar sayılı ilamı ile onanmıştır.
+Bu kez davacı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip ... ilamında benimsenen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme isteminin REDDİNE, ...,55 TL harç ve takdiren 219,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, ....05.2013 tarihinde oybirliğiyle karar verildi.
