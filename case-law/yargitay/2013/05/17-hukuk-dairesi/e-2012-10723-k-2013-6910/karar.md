@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2012/10723 E. , 2013/6910 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın trafik kazası sonucunda tam kusurlu olarak yaya müvekkiline çarpması sonucu ağır şekilde yaralanmasına neden olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, iş gücü kaybı için 100,00 TL. Maddi tazminat ve 20.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, 05.04.2012 tarihinde verilen ıslah dilekçesi ile daimi iş gücü kaybı tazminatını 1.919,31 TL olarak ıslah ettiğini bildirmiştir.
+Davalı ... vekili ile diğer davalılar, davanın reddi gerektiğini savunmuşlardır.
+Mahkemece, toplanan delillere göre davanın kısmen kabulü ile 1.919,31 TL. maddi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, davalı sigortanın poliçe limiti ile sorumluluğuna, 3.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, davalı ... açısından açılan davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+1-)Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-)Dava, sigorta sözleşmesinden kaynaklanan tazminat istemine ilişkindir.
+Taraflar arasındaki ilişki TTK.’nda düzenlenen sigorta sözleşmesinden kaynaklandığından ve bu tür sözleşmeler TTK.’nun 3. ve 4. maddeleri hükmü uyarınca tarafların tacir olup olmadıklarına bakılmaksızın mutlak ticari işlerden olduğundan avans faizi istenebilir. Buna göre dava dilekçesinde avans faizine karar verilmesi talep edilmiş olup mahkemece, talep gibi hükmedilen alacağa avans faizi uygulanmasına karar verilmesi gerekirken, yasal faize karar verilmesi bozma nedeni ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün, 6100 Sayılı HMK’nin geçici 3/2 maddesi delaletiyle 1086 Sayılı HMUK’nin 438/7 maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin diğer temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün (1) numaralı bendinde yer alan “yasal faizi” ibaresinin hükümden çıkartılarak yerine “avans faizi” ibaresinin yazılmasına ve hükmün bu haliyle DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 13.5.2013 gününde oybirliğiyle karar verildi.
