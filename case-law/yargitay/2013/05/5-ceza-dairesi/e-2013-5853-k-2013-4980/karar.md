@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/5853 E. , 2013/4980 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde imal ve ticareti yapma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Adana 10. Ağır (TMK'nın 10. maddesi ile görevli) Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 10. Ağır (TMK'nın 10. maddesi ile görevli) Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 09/11/2012 gün ve 2012/242 E. 2012/217 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
