@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2013/2874 E. , 2013/10090 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, davacının davalı işveren yanındaki çalışmaları kapsamında itibari hizmet süresinin tespiti ve sigortalılık sürelerine eklenmesi istemine ilişkindir.
+
+Mahkemece, hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+
+Hükmün, davalıların vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici sebeplere göre, davalıların vekillerinin sair temyiz itirazlarının reddi gerekir.
+
+2-Hukuk Muhakemeleri Kanunu’nun 297. maddesinin (2). fıkrasında “hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, mümkünse sıra numarası altında açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir”, hükmü öngörülmüş olup, 506 sayılı Yasanın Ek 5. maddesinin 3. fıkrasının “… Fiilen çalışılmış güne eklenecek itibari hizmet günü sayısının bulunmasında (Çalışılan gün sayısı x 0,25) formülü uygulanır.” hükmü gereği, davacının 15/07/2003-30/09/2008 tarihleri arasında davalı işyerindeki geçici ve daimi kadroyla çalışılan, sigorta primi ödenmiş günleri x 0,25 formülüyle hesaplanan 1890x0,25=473 gün itibari hizmet süresi bulunduğunun ve bu sürenin sigorta primi ödenmiş günlerine itibari hizmet süresi olarak eklenmesi gerektiğinin tespitine karar verilmesi gerekirken, infazda tereddüt oluşturacak şekilde “Davacının davalı işverendeki sigorta primi ödenmiş çalışmalarının 506 sayılı Yasada değişiklik yapan 2098 sayılı Yasaya 3395 sayılı Yasa ile eklenen 13. maddenin 4. bendi kapsamına girdiği anlaşılmakla 07/07/2003 tarihinden 01/10/2008 tarihine kadar geçerli olmak üzere davalı işyerindeki geçici ve daimi kadro ile sigorta pirimi ödenmiş günleri üzerinden, yasada belirlenen oranda “itibari hizmet süresi”nden yararlanması gerektiğinin TESPİTİNE; belirlenen itibari hizmet süresinin, 506 sayılı Yasanın 108. maddesinde öngörülen salt sigortalılık süresine eklenmesi gerektiğinin TESPİTİNE,” karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılıkların giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+
+SONUÇ: Hüküm fıkrasının 1. bendinin silinerek yerine “1-Davanın kabulüne, davacının davalı işverene ait işyerinde 15.07.2003-30.09.2010 tarihleri arasında elektrik atölyesi bölümünde geçici ve daimi kadroyla çalışılan, sigorta primi ödenmiş günleri x 0,25 formülüyle hesaplanan 1890x0,25=473 gün itibari hizmet süresi bulunduğunun ve bu sürenin davacıya ait sigortalılık süresine itibari hizmet süresi olarak eklenmesi gerektiğinin tespitine,” cümlesinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalılardan Türkiye Şeker Fabrikaları A.Ş. Genel Müdürlüğü'nden alınmasına, 13.05.2013 gününde oybirliğiyle karar verildi.
