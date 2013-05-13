@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/7061 E. , 2013/4901 K.
+
+"İçtihat Metni"Kasten öldürme suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Yalova Ağır Ceza Mahkemesiyle Kocaeli 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Yalova Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 2. Ağır Ceza Mahkemesinin 31/01/2013 gün ve 2002/281 E. 2013/30 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
