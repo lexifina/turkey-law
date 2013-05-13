@@ -1,0 +1,17 @@
+4. Hukuk Dairesi 2012/8946 E. , 2013/8672 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ....vdl. aleyhine 20/10/2011 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 21/03/2012 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne her bir davalıdan istenilen miktar itibariyle duruşma isteminin reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kişilik haklarına saldırıya dayalı manevi tazminat istemine ilişkindir. Mahkemece davanın reddine karar verilmiş; hüküm davacı tarafından temyiz edilmiştir.
+Davacı, davalı rektör ve iç denetçilerin görev gereklerine aykırı davranmak sureti ile manevi zarara uğramasına sebebiyet verdiklerini belirterek uğradığı manevi zararın davalılar tarafından tazmin edilmesini talep etmiştir.
+Davalılar davanın reddini savunmuştur.
+Mahkemece, davalıların eylemlerinin hukuka aykırı olmadığı tespit edilerek davanın reddine karar verilmiştir.
+Kamu görevlilerinin yetkilerini kullanırken veya görevlerini yaparken kişilere zarar vermesi ilgili kamu kurumunun hizmet kusurunu oluşturur. Bu durumda sorumlu, kamu görevlisinin emrinde çalışmakta olduğu kamu kurumu olup dava o kurum aleyhine açılmalıdır. (T.C. Anayasası 40/III, 129/V, 657 Sy. K.13, HGK 2011/4-592 E., 2012/25 K.) Bu konuda yasal düzenlemeler emredici hükümler içermektedir. Diğer yandan Sorumluluk Hukukunun temel ilkeleri açısından bakıldığında da bu şekilde düzenlemenin mevzuatta yer almış olması zarar görenin zararının karşılanması yönünde önemli bir teminattır.
+Somut olayda kamu görevlisi olan davalıların görevi sırasındaki eylemleri nedeni ile tazminat talep edilmiş olmasına göre davanın idari yargı yerinde ve idareye karşı açılması gerekmektedir. Mahkemece kamu görevlisi olan davalılar hakkında, taraf sıfatı bulunmadığından, davanın husumet yönünden reddine karar verilmesi gerekirken, işin esası incelenerek yazılı şekilde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre davacının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 13/05/2013 gününde oyçokluğuyla karar verildi.
+
+KARŞI OY YAZISI
+
+Anayasa’nın 129/5. maddesi ile 657 sayılı Devlet Memurları Yasası’nın 13/1. maddesi gereğince memurlar ve diğer kamu görevlilerinin yetkilerini kullanırken kusurlu eylemleri nedeniyle oluşan zararlardan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla ve yasada gösterilen biçim ve koşullara uygun olarak idare aleyhine açılabilir. İdare aleyhine böyle bir davanın açılabilmesi, hizmet kusurundan kaynaklanmış, idari işlem ve eylem niteliğini yitirmemiş davranışlar ile sınırlıdır. Kamu görevlisinin, özellikle haksız eylemlerde, Anayasa ve özel yasalardaki bu güvenceden yararlanma olanağı bulunmamaktadır.
+Dava dilekçesinde belirtilen maddi olgulardan davalının salt kişisel kusuruna dayanıldığının anlaşılması karşısında öncelikle bu iddia doğrultusunda delillerin toplanıp değerlendirilerek sonuca varılması gerekir. Açıklanan nedenlerle çoğunluğun bozma kararına katılmıyorum. 13/05/2013
