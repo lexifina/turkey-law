@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/6636 E. , 2013/4897 K.
+
+"İçtihat Metni"Taksirle ölüme neden olma suçundan sanık ...'ın yapılan yargılanması sırasında; Tarsus Ağır Ceza Mahkemesiyle Tarsus 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Tarsus Ağır Ceza Mahkemesinin itiraz üzerine verdiği 20/04/2011 gün ve 2011/1273 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tarsus 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tarsus Ağır Ceza Mahkemesinin 20/04/2011 gün ve 2011/1273 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
