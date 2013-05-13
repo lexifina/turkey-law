@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6506 E. , 2013/4870 K.
+
+"İçtihat Metni"5682 sayılı pasaport Kanununa aykırılık suçundan sanık ...'in yapılan yargılanması sırasında; Diyarbakır 2. Sulh Ceza Mahkemesiyle Silopi Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silopi Sulh Ceza Mahkemesinin 21/03/2007 gün ve 2006/82 E. 2007/167 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
