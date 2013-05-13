@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2012/9188 E. , 2013/8586 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... Otomotiv Ben Turizm Ltd. Şti. vd. aleyhine 01/03/2005 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 07/02/2012 günlü kararın Yargıtay’ca incelenmesi davalı ... Otomotiv Ben Turizm Ltd. Şti. vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+İlam, temyiz eden tarafa 23.03.2012 gününde tebliğ edilmiş olmasına rağmen, Uyap üzerinden alınan .... sorgulama evrakında tebliğ tarihi olarak 28.03.2012 gözüktüğünden, mahkemece bu çelişki ... Şube Müdürlüğünden sorulmuş, cevabi yazı ile tebliğ tarihinin 22.03.2012 olduğu bildirilmiştir. Şu halde, tebliğ işleminin 23.03.2012 tarihinde yapıldığı kabul edilmelidir. Temyiz dilekçesi ise 12/04/2012'de verilmiştir. HUMK’nun 432/1. maddesi uyarınca temyiz süresi onbeş gündür. Kararın tebliğ tarihi ile temyiz edildiği gün gözetildiğinde onbeş günlük yasal sürenin geçtiği anlaşılmaktadır. Bu nedenle temyiz dilekçesinin reddine ve peşin alınan harcın istek halinde geri verilmesine 13/05/2013 gününde oybirliğiyle karar verildi.
