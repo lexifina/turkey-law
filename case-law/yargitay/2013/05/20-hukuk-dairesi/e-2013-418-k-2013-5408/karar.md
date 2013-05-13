@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2013/418 E. , 2013/5408 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı 01.07.2008 tarihli dava dilekçesinde sınırlarını bildirdiği ... ( ...) Köyünde bulunan toplam bir parça taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararlarına oluştuğunu iddia ederek, Medenî Kanunun 713. maddesi hükmüne göre adına tescili istemiyle dava açmıştır. Davanın devamı sırasında, davalı taşınmazın içinde bulunduğu alana 1553 parsel numarası verilerek 26/12/2008 tarihinde Hazine adına ihdasen tapu kaydı oluşturulmuş, imar uygulaması ile de 1023 ada 2 parsel numarası ile arsa niteliğinde Hazine adına tescil edilmiştir. Mahkemece, davanın kabulü ile, Ferhuş Köyü 1023 ada 2 parsel sayılı taşınmazın Hazine adına olan tapu kaydının iptali ile davacı ... adına tapuya tesciline karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tescili ve davanın devamı sırasında ihdasen tapu kaydı oluşturularak tapuya tecil edilen taşınmazın tapu iptali ve tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 19/04/1999 tarihinde ilânı yapılıp kesinleşen orman kadastrosu bulunmaktadır. Genel arazi kadastrosu işlemi 17/09/1961 tarihinde kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davacı yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 13/05/2013 gününde oy birliği ile karar verildi.
