@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6846 E. , 2013/4965 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'in yapılan yargılanması sırasında; Gaziantep 3. Ağır Ceza Mahkemesiyle Gaziantep 4. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 4. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 3. Ağır Ceza Mahkemesinin 17/01/2013 gün ve 2013/2 E, 2013/8 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
