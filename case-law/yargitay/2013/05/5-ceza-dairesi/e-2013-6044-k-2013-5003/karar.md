@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6044 E. , 2013/5003 K.
+
+"İçtihat Metni"Edimin ifasına fesat karıştırma suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Kayseri 1. Asliye Ceza Mahkemesiyle Kayseri 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Kayseri 1. Asliye Ceza Mahkemesinin 2008/587 E. 2012/926 K. sayılı görevsizlik kararının itarezen Kayseri 2. Ağır Ceza Mahkemesince incelenip 21/02/2013 gün ve 2013/193 Değişik İş sayılı kararı ile kaldırılmış olmasına ve Kayseri ilinde birden fazla Ağır Ceza Mahkemesi bulunmasına göre ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
