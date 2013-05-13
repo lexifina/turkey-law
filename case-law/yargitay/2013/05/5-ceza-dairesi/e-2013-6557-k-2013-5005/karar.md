@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/6557 E. , 2013/5005 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan yargılama sırasında; İstanbul 29. Sulh Ceza Mahkemesiyle İstanbul 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İstanbul 3. Sulh Ceza Mahkemesinin yetkisizlik kararıyla dosyayı gönderdiği ... 11. Sulh Ceza Mahkemesinin 2012/1026 D. İş sayılı kararının karşı yetkisizlik kararı niteliğinde olduğu ve iki mahkeme arasında yetki uyuşmazlığı oluştuğu kabul edilerek yapılan incelemede;
+İncelenen dosya içeriğine, idari para cezasına konu olayın niteliğine ve ... 11. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 3. Sulh Ceza Mahkemesinin 26/04/2012 gün ve 2012/2803 D. İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
