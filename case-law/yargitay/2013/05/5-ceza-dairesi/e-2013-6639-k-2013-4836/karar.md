@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6639 E. , 2013/4836 K.
+
+"İçtihat Metni"Hükümlü ... hakkında denetim süresinde başka bir suçtan tutuklanarak denetimli serbestlik şartlarını kaybetmesinden sonra denetimli serbestlikte geçen sürenin infazdan sayılıp sayılmayacağı ve geri kalan süreyi kapalı ceza infaz kurumunda geçirmesi hususunda yapılan yargılama sırasında; ... İnfaz Hakimliği ile Kocaeli İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Kocaeli İnfaz Hakimliğinin kararındaki gerekçeye göre, yerinde görülmeyen ... İnfaz Hakimliğinin 08/02/2013 gün ve 2013/15 E, 2013/27 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
