@@ -1,0 +1,21 @@
+22. Hukuk Dairesi 2013/9056 E. , 2013/10682 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Davacı işçi, iş sözleşmesinin haklı ve geçerli sebep olmadan işverence feshedildiğini ileri sürerek feshin geçersizliğine ve işe iadesine karar verilmesini, işe başlatılmama halinde ödenmesi gereken tazminat ile boşta geçen süre ücret ve diğer haklarının belirlenmesini istemiştir.
+Davalı vekili, davacının iş sözleşmesinin kendisinden beklenin performansı gösterememesi sebebi ile geçerli sebeple sona erdirildiğini belirterek davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, toplanan kanıtlar neticesinde davanın kabulüne karar verilmiştir.
+Karar, davalı vekili tarafından temyiz edilmiştir.
+Taraflar arasında iş sözleşmesinin feshinin geçerli sebebe dayanıp dayanmadığı uyuşmazlık konusu olup, normatif dayanak 4857 sayılı İş Kanunu’nun 18 ve devamı maddeleridir.
+4857 sayılı Kanun’un 18. maddesine göre otuz veya daha fazla işçi çalıştıran işyerlerinde en az altı aylık kıdemi olan işçinin belirsiz süreli iş sözleşmesini fesheden işveren, işçinin yeterliliğinden veya davranışlarından ya da işletmenin, işyerinin veya işin gereklerinden kaynaklanan geçerli bir sebebe dayanmak zorunadır.
+Yetersizlikten kaynaklanan sebepler işçinin ortalama benzer işi görenlere göre daha az verimli çalışması, gösterdiği niteliklerden beklenenden daha düşük performansa sahip olması, işe yoğunlaşmasının giderek azalması, işe yatkın olmaması, öğrenme ve kendisini geliştirme konusunda yetersiz kalması, sık sık hastalanması, çalışamaz duruma getirmemekle birlikte işini gerektiği şekilde yapmasını devamlı olarak etkileyen hastalığa yakalanması ve uyum yeterliliğinin azalması gibi işyerinde işin görülmesini önemli ölçüde olumsuz etkileyen sebeplerdir.
+İşçinin performans ve verimlilik sonuçlarının geçerli bir sebebe dayanak olabilmesi için objektif ölçütlerin belirlenmesi zorunludur. Performans ve verimlilik standartları işyerine özgü olmalıdır. Objektiflik ölçütü o işyerinde aynı işi yapanların aynı kurallara bağlı olması şeklinde uygulanmalıdır. Performans ve verimlilik standartları gerçekçi ve makul olmalıdır. Performans ve verimlilik sonuçlarına dayalı geçerli bir sebebin varlığı için süreklilik gösteren düşük veya düşme eğilimli sonuçlar olmalıdır. Koşullara göre değişen, süreklilik göstermeyen sonuçlar geçerli neden için yeterli kabul edilmeyebilir. Ayrıca performans ve verimliliğin yükseltilmesine dönük hedeflere ulaşılamaması tek başına geçerli sebep olmamalıdır. İşçinin kapasitesi yüksek hedefler için yeterli ise ancak işçi bu hedefler için gereken gayreti göstermiyorsa geçerli neden söz konusu olabilir.
+4857 sayılı Kanun’un 20. maddesinin ikinci fıkrasına göre feshin geçerli sebebe dayandığını ispat yükümlülüğü işverene aittir. İşçi, feshin başka bir sebebe dayandığını iddia ettiği takdirde, bu iddiasını ispatla yükümlüdür.
+Somut olayda, davalı işveren iş yerinde 20.07.2009 ila 22.09.2012 tarihleri arasında, tıbbı tanıtım temsilcisi ünvanıyla görev yapan davacı işçinin iş sözleşmesi, hedeflenen sayı ve nitelikte doktor ve eczane ziyaretlerini gerçekleştirmemesiyle mesleki açıdan yetersiz kalması sebebiyle feshedilmiştir. Mahkemece, davanın kabulüne karar verilmiş ise de davacıya verilen hedefin objektif olarak belirlenip belirlenmediği hususu araştırılmamıştır. Davacıya verilen hedefin, sorumlu olduğu bölgenin genişliği, trafik durumu gibi hususlar dikkate alınarak, emsal işçi ile karşılaştırma da yapılarak, objektif olarak belirlenip belirlenmediği, alanında uzman bilirkişi incelemesi marifetiyle tespit edilerek sonuca göre bir karar verilmelidir. Anılan sebeple, eksik incelemeyle yazılı şekilde karar verilmesi hatalı olup, bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 13.05.2013 gününde oybirliğiyle karar
