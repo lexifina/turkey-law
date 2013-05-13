@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/19126 E. , 2013/13265 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62/1, 51/1-3, 63. maddeleri gereğince mahkumiyet, erteleme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılan vekili tarafından temyiz edilmiş olup, sanık müdafinin 26.04.2011 tarihli dilekçesi ile temyiz isteminden vazgeçtiği belirlenerek katılan vekilinin temyizine hasren dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 231. maddesindeki “hükmün açıklanmasının geri bırakılması”nın uygulanması konusunda olumlu ya da olumsuz bir karar verilmemiş ise de, katılanın zararının giderilmediği anlaşılmakla belirtilen husus bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sonuç olarak 1 yıl 8 ay hapis cezası hükmedilen ve cezası ertelenen sanık hakkında, 5237 sayılı TCK'nın 51/7-8 maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi halinde cezanın kısmen veya tamamen infazına karar verileceğinin ve denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılacağının kararda belirtilmemesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, yeniden yargılamayı gerektirmeyen bu hususun CMUK’un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının (4). paragrafının sonuna “Sanığın, TCK’nın 51/7 maddesi uyarınca denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin ihtarına ve TCK'nın 51/8 maddesi gereğince sanık denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılmasına” ibaresinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 13.05.2013 tarihinde oybirliğiyle karar verildi.
