@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6891 E. , 2013/4862 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Zile Ağır Ceza Mahkemesiyle Zile Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Zile Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Zile Asliye Ceza Mahkemesinin 28/01/2013 gün ve 2012/224 E. 2013/21 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
