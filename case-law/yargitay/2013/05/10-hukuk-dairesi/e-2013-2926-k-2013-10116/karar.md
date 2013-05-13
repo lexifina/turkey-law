@@ -1,0 +1,25 @@
+10. Hukuk Dairesi 2013/2926 E. , 2013/10116 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, davacının davalı işveren yanındaki çalışmaları kapsamında itibari hizmet süresinin tespiti ve sigortalılık sürelerine eklenmesi istemine ilişkindir.
+
+Mahkemece, hükümde belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+
+Hükmün, davacı vekili ile davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davacı vekili ile davalı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+
+2-Davacı, davalı işyerinde geçen ve kuruma bildirilen hizmetlerin karşılığı itibari hizmet süresinin tespitini talep etmiş olup, küp şeker bölümünde geçen çalışmalara yönelik açıkça bir talebinin bulunmadığı, özlük dosyasındaki bilgilere göre itibari hizmet kazandıran sürelerin kabulüne karar verilmesinde kısmen kabul sonucunun oluşmadığı gözetilerek karar verilmesi gerekirken yazılı şekilde hüküm kurulması;
+
+3-Hukuk Muhakemeleri Kanunu’nun 297. maddesinin (2). fıkrasında “hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, mümkünse sıra numarası altında açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir”, hükmü öngörülmüş olup, 506 sayılı Yasanın Ek 5.
+./...
+-2-
+
+maddesinin 3. fıkrasının “… Fiilen çalışılmış güne eklenecek itibari hizmet günü sayısının bulunmasında (Çalışılan gün sayısı x 0,25) formülü uygulanır.” hükmü gereği, davacının 04/09/1992-30.09.2008 tarihleri arasında davalı işyerindeki geçici ve daimi kadroyla çalışılan, sigorta primi ödenmiş günleri x 0,25 formülüyle hesaplanan 4977x0,25=1245 gün itibari hizmet süresi bulunduğunun ve bu sürenin sigorta primi ödenmiş günlerine itibari hizmet süresi olarak eklenmesi gerektiğinin tespitine karar verilmesi gerekirken, infazda tereddüt oluşturacak şekilde “Davanın kısmen kabulü ile; 1- Davacının davalı ... makinistik bölümünde; 15/08/1991- 02/03/1992 tarihleri arasında 197 gün, 04/09/1992- 19/02/1993 tarihleri arasında 165 gün, 01/09/1993- 13/02/1994 tarihleri arasında 162 gün, 09/09/1994- 07/02/1995 tarihleri arasında 148 gün, 02/09/1995- 04/02/1996 tarihleri arasında 152 gün, 30/08/1996- 26/02/1997 tarihleri arasında 176 gün, 29/08/1997- 31/12/1997 tarihleri arasında 121 gün, 01/01/1998- 22/02/1998 tarihleri arasında 51 gün, 23/02/1998- 03/09/1998 tarihleri arasında 190 gün, 04/09/1998- 22/03/199- tarihleri arasında 198 gün, 23/03/1999- 26/08/1999 tarihleri arasında 153 gün, 27/08/1999- 15/03/2000 tarihleri arasında 198 gün, 16/03/2000-01/09/2000 tarihleri arasında 165 gün, 02/09/2000 -15/03/2001 tarihleri arasında 193 gün, 16/03/2001- 13/09/2001 tarihleri arasında 177 gün, 14/09/2001- 21/01/2002 tarihleri arasında 127 gün, 22/01/2002-14/09/2002 tarihleri arasında 232 gün, 15/09/2002-22/03/2003 tarihleri arasında 187 gün, 23/03/2003- 14/09/2003 tarihleri arasında 171 gün, 15/09/2003-17/01/2004 tarihleri arasında 122 gün, 18/01/2004- 03/09/2004 tarihleri arasında 225 gün, 04/09/2004- 18/01/2005 tarihleri arasında 134 gün, 19/01/2005-15/09/2005 tarihleri arasında 236 gün, 16/09/2005-31/01/2006 tarihleri arasında 134 gün, 01/02/2006-03/09/2006 tarihleri arasında 212 gün, 04/09/2006- 25/01/2007 tarihleri arasında 141 gün, 26/01/2007- 17/09/2007 tarihleri arasında 231 gün, 18/09/2007-12/12/2007 tarihleri arasında 84 gün, 13/12/2007- 30/09/2008 tarihleri arasında 287 gün çalışmalarının itibari hizmet süresinden sayılması gerektiğinin tespitine, ” karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+
+Ne var ki; bu aykırılıkların giderilmesi, yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+
+SONUÇ: Hüküm fıkrasının 1. bendinin silinerek, yerine “1-Davanın kabulü ile davacının davalı işverene ait işyerinde 04/09/1992-30.09.2008 tarihleri arasında makinistlik bölümünde geçen, geçici ve daimi kadroyla çalışılan, sigorta primi ödenmiş günleri x 0,25 formülüyle hesaplanan 4977x0,25=1245 gün itibari hizmet süresi bulunduğunun ve bu sürenin davacıya ait sigortalılık süresine itibari hizmet
+
+süresi olarak eklenmesi gerektiğinin tespitine,” cümlesinin yazılmasına, 2. ve 6. bentlerin silinerek hüküm fıkrasından çıkarılmasına, 7. bendin silinerek, yerine, “Davacı tarafından yapılan tebligat ve diğer mahkeme masrafı olan 231,00TL yargılama giderinin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine,” cümlesinin yazılmasına, 9. bendin silinerek, yerine, “Davalı ...Ş tarafından yapılan yargılama giderinin davalı üzerinde bırakılmasına,” cümlesinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 13.05.2013 gününde oybirliğiyle karar verildi
