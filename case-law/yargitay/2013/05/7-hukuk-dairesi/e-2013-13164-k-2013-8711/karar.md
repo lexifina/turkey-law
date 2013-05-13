@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/13164 E. , 2013/8711 K.
+
+"İçtihat Metni"
+Ankara 18. İş Mahkemesinin 26.1.2010 tarih ve 2008/740 E.-2010/17 K. Sayılı kararının davalı-karşı davacı vekili tarafından temyizi üzerine Yargıtay (9). Hukuk Dairesinin 14.6.2012 tarih ve 2010/13878 E.-2012/22969 K. Sayılı ilamıyla bozulmasına karar verilmesi sonucunda davalı-karşı davacı vekilince kararın maddi hataya dayandığı gerekçesiyle ortadan kaldırılması istenilmiştir.Her ne kadar Mahkemece bu isteğin reddine talep dilekçesi üzerine derkenar şeklinde karar verilmiş ve yargılamaya devam edilmişse de, İlk derece mahkemesinin bahsi geçen maddi hata talebi üzerine dilekçe ve ekleriyle birlikte dosyayı incelenmek üzere Yargıtay ilgili Dairesine göndermesi gerekir.İlk derece mahkemesinin talebin reddi ya da kabulü şeklinde karar vermesi mümkün değildir.Bu haliyle dosyanın incelemesi Yargıtay (9). Hukuk Dairesi görevi içine girmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı dava dosyasının Yargıtay (9). Hukuk Dairesine GÖNDERİLMESİNE, 13/05/2013 gününde oybirliğiyle karar verildi.
