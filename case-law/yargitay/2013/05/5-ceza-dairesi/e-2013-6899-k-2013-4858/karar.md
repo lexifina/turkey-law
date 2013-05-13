@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6899 E. , 2013/4858 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Akhisar Ağır Ceza Mahkemesiyle Gördes Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gördes Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akhisar Ağır Ceza Mahkemesinin 18/03/2013 gün ve 2013/293 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
