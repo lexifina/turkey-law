@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2012/18229 E. , 2013/10128 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+
+Dava, davacının davalı işveren yanındaki çalışmaları kapsamında itibari hizmet süresinin tespiti ve sigortalılık sürelerine eklenmesi istemine ilişkindir.
+
+Mahkemece, ilâmında belirtildiği şekilde isteğin reddine karar verilmiştir.
+
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+Dava konusu edilen dönemde geçerli, 506 sayılı Yasanın Ek. 5. maddesindeki düzenlemeyle tanınan itibari hizmet süresinden yararlanma olanağı, Yasanın öngördüğü biçimde, işkolu ve işyeri koşullarının birlikte gerçekleşmesi halinde, “Azotlu gübre ve şeker sanayiinde, fabrika, atölye, havuz ve depolarda, trafo binalarında çalışan sigortalılardan, 1. Çelik, demir ve tunç döküm, 2. Zehirli, boğucu, yakıcı, öldürücü ve patlayıcı gaz, asit, boya işleriyle gaz maskesi ile çalışmayı gerektiren işlerde, 3. Patlayıcı maddeler yapılmasında, 4. Kaynak işlerinde çalışanlar” için öngörülmüş olup; anılan madde koşullarının davacı yönünden gerçekleşip gerçekleşmediğinin bilimsel ve teknik veriler ışığında incelenmesi amacıyla oluşturulan bilirkişi kurulu tarafından düzenlenen raporda, davacının bir kısım çalışmalarının geçtiği mekanik atölye bölümünde kimyasal etkilere ve gazlara maruz kalmadıkları, gürültünün üst seviyede olmadığından itibari hizmeti gerektirmediği bildirilmiştir. Davacının, davalı işverene ait işyerindeki çalışmalarının itibari hizmet süresinden yararlanmayı gerektirir koşullarda geçip geçmediğinin tespiti amacıyla, bilirkişi kurulunun katılımıyla yapılan keşifte, işyerine ilişkin gözlemler keşif tutanağına yansıtılmadığı gibi, hükme esas alınan raporda davacının çalıştığı birimin üretimin yapıldığı birimle bağlantı ve uzaklığı ve bu çerçevede üretim bölümünde oluşan zararlı etkenlerden etkilenip etkilenmediği irdelenmemiştir.
+
+Mahkemece, işyerinde yapılan işin niteliği ve üretim aşamalarına göre, davanın yasal dayanağını oluşturan 506 sayılı Yasanın Ek 5/IV. maddesindeki şeker sanayi işyerinin mekanik atölye kısmındaki çalışmaları nedeniyle sigortalının çalıştığı yerle ilgili olarak, 1-Çelik, demir ve tunç döküm, 2-Zehirli, boğucu, yakıcı, öldürücü ve patlayıcı gaz, asit, boya işleriyle gaz maskesi ile çalışmayı gerektiren işlerde, 3-Patlayıcı maddeler yapılmasında, 4-Kaynak işlerinde çalışanların itibari hizmet süresinden yararlandırılması gereğine ilişkin koşulların oluşup oluşmadığı; üretim ve üretimle ilgili teknik ve yardımcı birimlerin birbirlerine bağlantı ve uzaklıkları ile bir bölümdeki fiziksel dış etkenlerden diğer bölümlerdeki çalışanların etkilenme dereceleri de belirlenerek; davacı işçinin işyerinde yapmakta olduğu işin niteliğine göre hangi zararlı etkenlerden ne şekilde etkilendiği hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde açıklığa kavuşturulduktan sonra karar verilmesi gereği üzerinde durulmaksızın, davacının bir kısım çalışmalarının geçtiği mekanik atölye bölümü yönünden yetersiz inceleme içeren bilirkişi raporuna dayanılarak hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+
+O hâlde, davacı vekilinin, bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem halinde davacıya iadesine, 13.05.2013 gününde oybirliğiyle karar verildi.
