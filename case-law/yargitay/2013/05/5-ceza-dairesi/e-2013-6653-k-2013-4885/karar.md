@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6653 E. , 2013/4885 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu ve uyarıcı madde kabul etmek ve bulundurmak suçundan sanık ...'in yapılan yargılanması sırasında; Beyoğlu 3. (İstanbul 20.) Ağır Ceza Mahkemesiyle İstanbul 8. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 8. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beyoğlu 3. (İstanbul 20.) Ağır Ceza Mahkemesinin 29/12/2006 gün ve 2006/263 E. 2006/314 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
