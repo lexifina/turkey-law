@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/5800 E. , 2013/4983 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde bulundurmak suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 15. Ağır Ceza Mahkemesiyle ... 4. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 15. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Sulh Ceza Mahkemesinin 28/12/2012 gün ve 2012/267 E. 2012/4096 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
