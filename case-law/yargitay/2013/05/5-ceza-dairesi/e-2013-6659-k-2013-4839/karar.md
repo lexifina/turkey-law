@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/6659 E. , 2013/4839 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanık ... ve suç ortaklarının yapılan yargılanması sırasında; Sungurlu Ağır Ceza Mahkemesiyle Alaca Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Sungurlu Ağır Ceza Mahkemesinin itiraz üzerine verdiği 12/02/2013 gün ve 2013/156 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Sungurlu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Alaca Asliye Ceza Mahkemesinin 14/11/2012 gün ve 2012/133 E, 2012/223 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
