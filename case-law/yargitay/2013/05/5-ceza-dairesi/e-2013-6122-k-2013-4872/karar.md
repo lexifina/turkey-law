@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6122 E. , 2013/4872 K.
+
+"İçtihat Metni"677 sayılı Kanuna aykırılık suçundan sanık ...'in yapılan yargılanması sırasında; Midyat Ağır Ceza Mahkemesiyle Midyat Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Midyat Sulh Ceza Mahkemesinin görevsizlik kararı üzerine, Midyat Ağır Ceza Mahkemesi tarafından 24/01/2013 gün ve 2012/188 E. 2013/24 K. sayılı Kararı ile Midyat Asliye Ceza Mahkemesine görevsizlik kararı verildiği, bu mahkemece verilmiş görevsizlik kararı bulunmaması nedeniyle ortada çözümü gereken görev uyuşmazlığının henüz doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
