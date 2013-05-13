@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6100 E. , 2013/4837 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan yargılama sırasında; ... 12. Sulh Ceza Mahkemesiyle Bölge İdare Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 12. Sulh Ceza Mahkemesi tarafından görevsizlik kararı verildiği, Bölge İdare Mahkemesince verilmiş herhangi bir görevsizlik kararı dosyada bulunmadığından ortada çözümü gereken görev uyuşmazlığının henüz doğmadığı, ayrıca böyle bir ihtilaf doğması durumunda bile bu hususun dairemizin görev alanına girmediği anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
