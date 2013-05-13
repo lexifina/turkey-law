@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2013/14984 E. , 2013/8682 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 145 ada 78 parsel sayılı 558581,15 m2 yüzölçümündeki taşınmaz mera niteliği ile sınırlandırılmak suretiyle tespit edilmiştir. İtirazı Komisyonca reddedilen davacı ... adlarına tespit edilen dava dışı 105 ada 73 parsel sayılı taşınmazın yüzölçümünün eksik tespit edildiğini, öne sürerek bu eksikliğin dava konusu 145 ada 78 parsel sayılı taşınmazdan tamamlanması için dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi mera olarak sınırlandırılmasına karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava ve temyiz konusu taşınmaz bölümünün dört tarafının mera ile çevrili olup, mera parseli ile arasında ayırıcı sınır yeri de bulunmadığından davacının talep ettiği bölümün meradan kazanıldığının kabulü gerekir. Kural olarak bu nitelikteki taşınmazlar üzerinde sürdürülen zilyetlik süresi ne olursa olsun hukukça değer taşımaz.
+Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...’nun temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,70 TL harcın davacıdan alınmasına, 13.05.2013 gününde oybirliği ile karar verildi.
