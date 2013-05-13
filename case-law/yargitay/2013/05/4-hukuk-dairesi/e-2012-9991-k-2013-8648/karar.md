@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2012/9991 E. , 2013/8648 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... vdl. aleyhine 14/02/2011 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 01/03/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalılardan ... ile ...'e yönelik tüm temyiz itirazları ile davalılardan ...'ya yönelik maddi tazminat istemine ilişkin temyiz itirazları reddedilmelidir.
+2-Davacının, davalılardan ...'ya yönelik manevi tazminata ilişkin temyiz itirazlarına gelince; dava, haksız eylem nedeniyle maddi ve manevi tazminat istemlerine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz olunmuştur.
+Dava konusu olayda, davalılardan ... tarafından davacı aleyhine ilamsız icra takibi yapılmış ve davacının bankada bulunan mevduatı üzerine haciz uygulanmış; itiraz üzerine ise, takip durdurulmuş ve haciz de kaldırılmıştır.
+Açıklanan bu gelişim biçimi itibariyle, takibin ve buna bağlı olarak da yapılan haciz işleminin haksız olduğu sabittir. Diğer yandan, hakka dayanmayan haciz işlemi; salt bu nedenle, kişilik haklarının ihlali niteliğinde olup; BK'nun 49. maddesi uyarınca manevi tazminat sorumluluğunu gerektirir. Şu durumda, davacı yararına uygun bir miktar manevi tazminat takdir edilmesi gerekir. Karar, bu bakımdan yerinde görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle davalılardan ... aleyhine BOZULMASINA; davacının öteki temyiz itirazlarının ise (1) sayılı bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 15/05/2013 gününde oybirliğiyle karar verildi.
