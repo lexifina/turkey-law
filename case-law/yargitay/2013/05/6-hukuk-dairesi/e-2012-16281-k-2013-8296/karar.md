@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/16281 E. , 2013/8296 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Menfi tespit
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı menfi tespit davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, taşınır mal kira sözleşmesine dayalı menfi tespit istemine ilişkindir. Mahkemece görevsizlik kararı verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili, taraflar arasında düzenlenen 25/11/2008 tarihli, üç yıl süreli sözleşme ile reklam pano yerlerinin kiralandığını, sözleşmenin davalı tarafından feshedilmesi üzerine sözleşmeye konu reklam pano yerlerinin davalıya iade edildiğini, müvekkilinin sözleşme ile yüklendiği tüm edimleri yerine getirdiğini belirterek, davalıya borcu bulunmadığının tespitine ve sözleşmesinin teminatını oluşturmak için verilen teminat mektubunun iadesine karar verilmesini talep etmiştir. Mahkemece, davanın Asliye Hukuk Mahkemesinin görevine girdiği gerekçesiyle görevsizlik kararı verilmiştir.
+Dava, 16/05/2012 tarihinde açılmış olup, dava tarihinde yürürlükte bulunan 6100 sayılı HMK.nun 4/1. maddesi gereğince Sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara bakmakla görevlidir. Somut olayımızda davacı ile davalının 25/11/2008 tarihinde imzaladıkları kira sözleşmesinden kaynaklanan menfi tespit ve teminat mektubunun iadesine ilişkin davaya bakma görevi HMK.nun 4/1.maddesi gereğince değerine bakılmaksızın Sulh Hukuk Mahkemesine aittir.Bu nedenle mahkemece işin esasına girilerek sonucuna göre bir karar verilmesi gerekirken, yazılı gerekçe ile görevsizlik kararı verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 13.05.2013 tarihinde oybirliğiyle karar verildi.
