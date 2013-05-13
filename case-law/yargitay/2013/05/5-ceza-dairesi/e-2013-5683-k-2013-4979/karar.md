@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/5683 E. , 2013/4979 K.
+
+"İçtihat Metni"Güveni kötüye kullanma, iftira, başkasına ait kimliği kullanma ve resmi belgede sahtecilik suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Aydın 1. Ağır Ceza Mahkemesiyle Çine Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Aydın 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çine Asliye Ceza Mahkemesinin 12/09/2012 gün ve 2008/680 E, 2012/621 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
