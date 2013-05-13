@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2013/4178 E. , 2013/7742 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Değişen suç vasfına göre sahte belge düzenlemek
+HÜKÜM : Mahkumiyet
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığın komisyon karşılığı "sahte yazar kasa fişi" düzenlemek şeklinde iddia olunan eyleminin, 213 sayılı Vergi Usul Kanununun 359/b-1. madde ve fıkrası kapsamında kaldığı gözetilmeden suç vasfının tayininde yanılgıya düşülerek "özel belgede sahtecilik" suçu olarak nitelendirilmişse de; sanığa değişen suç vasfına göre yüklenen 2004 takvim yılında "sahte belge düzenlemek" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suç tarihinden inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri gereğince istem gibi DÜŞÜRÜLMESİNE, 13.05.2013 tarihinde oybirliğiyle karar verildi.
