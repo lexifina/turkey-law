@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6632 E. , 2013/4849 K.
+
+"İçtihat Metni"Silahlı tehdit ve suç işlemek amacıyla örgüt kurma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 12. Ağır Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 07/11/2012 gün ve 2012/369 E, 2012/400 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
