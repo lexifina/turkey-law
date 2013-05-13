@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2013/1522 E. , 2013/3742 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+ÖLDÜRÜLEN : ...
+SUÇ : Eşini öldürme
+HÜKÜM : 5237 sayılı TCK.nun 82/1-d, 29, 62, 53. maddeleri uyarınca 16 yıl 8 ay hapis cezası ile cezalandırılmasına.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın kasten eşini öldürme suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümde düzeltme sebebi dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik soruşturmaya, sanığın öldürme kastının bulunmadığına, delillerin hatalı takdir edildiğine, haksız tahrikte indirim oranına, katılan vekilinin haksız tahrik bulunmadığına, ceza miktarına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, 5320 sayılı Yasanın 13/1. maddesi gereğince baro tarafından soruşturma aşamasında sanığa atanan müdafiiye ödenen ücretin sanığa yargılama gideri olarak yüklenmesi gerektiğinin gözetilmemesi yasaya aykırı ise de aykırılık yeniden yargılamayı gerektirmediğinden, hüküm fıkrasının ilgili bölümüne "5320 sayılı Yasanın 13/1. maddesi gereğince baro tarafından soruşturma aşamasında sanığa atanan müdafiiye ödenen 160.TL ücretin sanıktan alınmasına" ibaresinin eklenmesine karar verilmek suretiyle CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak DÜZELTİLEN, re'sen de temyize tabi bulunan hükmün kısmen tebliğnamedeki düşünce gibi (ONANMASINA), 13/05/2013 gününde oybirliği ile karar verildi.
