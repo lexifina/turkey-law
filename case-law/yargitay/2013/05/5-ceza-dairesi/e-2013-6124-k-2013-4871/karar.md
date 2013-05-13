@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6124 E. , 2013/4871 K.
+
+"İçtihat Metni"Suç eşyasını satın alma suçundan sanık ...'ın yapılan yargılanması sırasında; Gümüşhane Asliye Ceza Mahkemesiyle Bayburt Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gümüşhane Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bayburt Asliye Ceza Mahkemesinin 09/01/2013 gün ve 2013/30 E. 2013/12 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
