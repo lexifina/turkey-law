@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2013/6898 E. , 2013/4879 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık suçundan sanık ...'in yapılan yargılanması sırasında; İzmir 5. Ağır Ceza Mahkemesiyle Menderes Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Menderes Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 5. Ağır Ceza Mahkemesinin 05/03/2013 gün ve 2013/108 E. 2013/98 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
