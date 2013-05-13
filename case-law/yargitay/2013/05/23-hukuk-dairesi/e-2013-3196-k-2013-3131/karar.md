@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/3196 E. , 2013/3131 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki genel kurul karar iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın açılmamış sayılmasına yönelik olarak verilen hükmün süresi içinde davacı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı, ....01.2013 tarihli genel kurulun ve alınan kararların kanuna, anasözleşmeye ve iyiniyet kurallarına aykırı olduğunu ileri sürerek, genel kurul kararlarının ve seçimin iptali ile seçimlerin yenilenmesine karar verilmesini talep ve dava etmiştir.
+Mahkemece, dosya üzerinde yapılan inceleme sonucunda, HMK'nın 119/...-e ve f maddeleri gereğince dava dilekçesinde iddianın dayanağı olan bütün vakaların sıra numarası adı altında açık özetleri bulunmadığı gibi iddia edilen her bir vakıanın hangi delillerle ispat edileceği de gösterilmediği, dava dilekçesinin yasada sayılan zorunlu unsurları taşımadığı gerekçesiyle, HMK'nın 119/son maddesi uyarınca davanın açılmamış sayılmasına karar verilmiştir.
+Kararı, davacı temyiz etmiştir.
+...-Mahkemece, dava dilekçesinin 6100 Sayılı HMK'nın 119/....fıkra e ve f bentlerinde sayılan zorunlu unsurları taşımadığı gerekçesiyle aynı maddenin .... fıkrası uyarınca davanın açılmamış sayılmasına karar verilmiştir. 6100 sayılı HMK'nın 119/....maddesi "Birinci fıkranın (a), (d), (e), (f) ve (g) bentleri dışında kalan hususların eksik olması hâlinde, hâkim davacıya eksikliği tamamlaması için bir haftalık kesin süre verir. Bu süre içinde eksikliğin tamamlanmaması hâlinde dava açılmamış sayılır.” hükmünü içermektedir. ....fıkrada açıkça bu bentlerin dışında kalan hususların dava dilekçesinde bulunmaması halinde nasıl bir yol izleneceğini düzenlemiştir. Sayılan bentlerin dışında kalan hususların eksikliği halinde davanın açılmamış sayılmasına karar verileceğine dair bir hüküm bulunmamaktadır. Anılan hükmün yanlış yorumlanması sonucunda davanın açılmamış sayılmasına karar verilmesi doğru görülmemiştir.
+...-Bozma nedenine göre, davacının diğer temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda (...) numaralı bentte açıklanan nedenlerle, davacının temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA, (...) numaralı bentte açıklanan nedenlerle, diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, karar düzeltme yolu kapalı olmak üzere, ....05.2013 tarihinde oybirliğiyle karar verildi.
