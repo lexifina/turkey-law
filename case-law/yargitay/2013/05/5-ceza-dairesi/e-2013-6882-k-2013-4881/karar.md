@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/6882 E. , 2013/4881 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Çankırı Ağır Ceza Mahkemesiyle Ilgaz Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Çankırı Ağır Ceza Mahkemesinin itiraz üzerine verdiği 04/02/2013 gün ve 2013/32 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ilgaz Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çankırı Ağır Ceza Mahkemesinin 04/02/2013 gün ve 2013/32 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
