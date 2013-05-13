@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/1190 E. , 2013/7753 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Sahtecilik suçunu oluşturan bir belgeden bahsedilebilmesi için; belgenin yazılı olması, bir içeriğinin olması ve düzenleyeninin belli olması gerekmekte olup belgenin kim tarafından düzenlendiği ya imzadan ya da yazının içeriğinden tespit edilebilir. Yazının özelliğine göre imzalanmasına gerek duyulmayan yazılarda belge olarak değerlendirilir. Madde gereçesinde de belirtildiği üzere; kambiyo senetleri gibi bazı belgeler açısından belge üzerinde düzenleyen kişinin el yazısı ile imzasının atılmış olması gerekli ve aynı zamanda ilgili kambiyo senedeninin kurucu bir unsurunu oluşturmakta olup, bu tür bir belgenin geçerli olabilmesi için imza taşıması gerekli ve içermiyorsa artık bu yazı belge sayılamayacağı, dolayısıyla sahtecilik suçuna konu teşkil etmeyeceği cihetle; somut olayda 06.10.2007 tarihli çekte keşideci imzasının bulunmadığı, mevcut durumu itibariyle hukuki değer taşımayan suça konu belge üzerinde sahtecilik suçunun maddi unsurunun gerçekleşmediğini, 5271 sayılı CMK'nun 217. maddesi uyarınca duruşmadan edindiği kanaate göre değerlendirip suçun sübutu yönünden vicdani kanıya ulaşamayan mahkemenin takdir ve kabulünde bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yüklenen suçun yasal unsurları itibariyle oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılanın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 13.05.2013 tarihinde oybirliğiyle karar verildi.
