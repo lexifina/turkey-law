@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2013/9431 E. , 2013/10174 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Davacı, davalı nezdinde 01.04.1984-01.07.1984 tarihleri arasında hizmet akdine dayalı olarak çalışmalarının sigortalı çalışma olarak tespitini istemiştir.
+Mahkemece, hükümde belirtilen gerekçelerle; davanın kabulü ile davacının davalı yanında 01.04.1984-01.07.1984 tarihleri arasında asgari ücretle sigortalı olarak çalıştığının tespitine, karar verilmiştir.
+Hükmün, davalı kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra sonra, işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+1-) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum avukatının, sair temyiz itirazlarının reddi gerekir.
+2-) 10.01.1967 doğumlu davacının, 01.04.1984 tarihinde henüz 18 yaşını doldurmamış olduğu, buna göre de; 506 sayılı Yasanın 60/G maddesinde yer alan, “18 yaşından önce malullük, yaşlılık ve ölüm Sigortalarına tabi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak, bu tarihten önceki süreler için ödenen malullük, yaşlılık ve ölüm Sigortaları primleri, prim ödeme gün sayılarının hesabına dâhil edilir.” düzenlemesi karşısında; aynı Yasanın Geçici 54. maddesi uyarınca 01.04.1981 tarihinden önce malullük, yaşlılık ve ölüm sigortalarına tescili bulunmayan davacı sigortalının; 18 yaşını ikmal ettiği tarihten önceye ilişkin tespite konu sigortalılığının bu çevrede değerlendirilmesi gereğinin hükümde gözetilmemiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılıkların giderilmesi, yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hükmün 2.fıkrasının sonuna gelmek üzere, “506 sayılı Yasanın 60-G maddesine göre, davacının sigortalılık başlangıç tarihinin 18 yaşını doldurduğu 10.01.1985 tarihi olduğunun ve 01.04.1984-01.07.1984 arası döneme ait primlerin prim ödeme gün sayısına dahil edilmesi gerektiğinin tespitine” hükmünün yazılmasına, kararın bu biçimiyle, DÜZELTİLEREK ONANMASINA, 13.05.2013 gününde oybirliğiyle karar verildi.
