@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/11111 E. , 2013/9693 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Yozgat 1. Asliye Hukuk Mahkemesi’nce verilen 07.06.2012 tarih ve 2012/67-2012/213 sayılı kararın Yargıtayca incelenmesi davalılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirket tarafından müvekkilinden para tahsil edildiğini, bir çok defa istemesine rağmen alınan paranın geri verilmediğini, müvekkilinin bu nedenle davalı şirket aleyhine Federal ...Eyalet (Asliye Hukuk) Mahkemesi'nde dava açtığını ve yapılan yargılama sonunda 17.895,22 Euro ana paranın 31/12/1999 tarihinden itibaren işleyecek yasal %5 faizi ile birlikte davalılardan alınarak davacıya verilmesi yönünde karar verildiğini, kararın davalılar vekiline 28/09/2010 tarihinde tebliğ edildiğini ve 13/12/2010 tarihinde kesinleştiğini ileri sürerek Fedara... (Asliye Hukuk) Mahkemesi 12. Hukuk Dairesi'nin kararının tenfizine karar verilmesini talep ve dava etmiştir.
+Davalılar vekili davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, tenfize konu yabancı mahkeme kararının açıkça kamu düzenine aykırı bulunmadığı, kendisine karşı tenfiz istenen davalının mahkemeye usulünce çağrıldığı ve kararın da usulünce davalıya tebliğ edildiği ve tenfiz şartlarının oluştuğu gerekçesiyle Fedaral ...Eyalet (Asliye Hukuk ) Mahkemesi 12. Hukuk Dairesi'nin 12 O 477/07 sayı ve 15/04/2010 tarihli kararının tenfizine karar verilmiştir.
+Kararı davalılar vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalılar vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,15 TL temyiz ilam harcının temyiz eden davalılardan alınmasına, 13.05.2013 tarihinde oybirliğiyle karar verildi.
