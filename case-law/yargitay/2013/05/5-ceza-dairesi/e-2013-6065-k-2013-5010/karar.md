@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6065 E. , 2013/5010 K.
+
+"İçtihat Metni"Suç işlemek amacıyla kurulan örgüte üye olma ve dolandırıcılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 2. Asliye Ceza Mahkemesiyle Viranşehir Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Viranşehir Asliye Ceza Mahkemesinin 14/02/2013 gün ve 2013/162 E. 2013/159 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
