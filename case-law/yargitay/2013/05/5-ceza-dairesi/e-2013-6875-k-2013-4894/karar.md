@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6875 E. , 2013/4894 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ağrı Ağır Ceza Mahkemesiyle Ağrı 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Ağrı Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ağrı 1. Asliye Ceza Mahkemesinin 10/01/2013 gün ve 2012/3 E. 2013/12 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
