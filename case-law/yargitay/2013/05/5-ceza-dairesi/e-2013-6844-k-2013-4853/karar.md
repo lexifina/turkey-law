@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6844 E. , 2013/4853 K.
+
+"İçtihat Metni"Bilişim sistemindeki verileri bozma, yok etme ve erişilmez kılma suçlarından sanık ...'ın yapılan yargılanması sırasında; Mersin 5. Asliye Ceza Mahkemesiyle Erdemli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Erdemli 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 5. Asliye Ceza Mahkemesinin 26/11/2012 gün ve 2012/1146 E. 2012/879 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2013 tarihinde oybirliğiyle karar verildi.
