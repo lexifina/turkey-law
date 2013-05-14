@@ -1,0 +1,15 @@
+(Kapatılan)13. Ceza Dairesi 2011/36174 E. , 2013/14381 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A-Sanık hakkında... İlköğretim Okulu kantini ve Hicret Gıda isimli işyerine yönelik işyeri dokunulmazlığını bozma suçundan kurulan hükümlerin incelenmesinde;
+Hüküm tarihinde yürürlükte bulunan 5237 sayılı TCK'nın 50/5. maddesinde öngörülen düzenlemeye göre, hükmolunan cezaların türü ve miktarına göre, 1412 sayılı CMUK'un 5219 sayılı Yasa ile değişik 305/1 maddesi gereğince hükmün temyizi olanaklı bulunmadığından, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'un 317. maddesi gereğince sanık ... müdafiinin temyiz itirazlarının istem gibi REDDİNE,
+B-Sanık hakkında diğer eylemleri nedeniyle kurulan hükümlerin incelenmesinde;
+1-T.C. Anayasasının 141, 1412 sayılı CMUK'un 32, 260, 308/7. maddeleri (5271 sayılı CMK'nın 34/1, 223/2, 230/2, 289/1-9. maddeleri) uyarınca mahkeme kararlarının; sanıkları, mağdurları, Cumhuriyet Savcısını ve herkesi inandıracak ve de Yargıtay denetimine olanak verecek biçimde olması, Yargıtay’ın gerekçelerle tutarlılık denetimini yapması ve bu açıdan gerekçelerde disiplin işlemini yerine getirmesi için; mahkemenin ulaştığı sonuçların, iddianın, savunma ve tanık anlatımlarına ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması gerektiği gözetilmeden ve bu ilkelere uyulmadan yazılı biçimde hüküm kurulması,
+2-Sanık hakkında denetim süresi içerisinde kasıtlı suç işlemesi nedeniyle hükmün açıklanmasına karar verildiğinde, mahkemece hüküm değiştirilmeden açıklanacağı gibi kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek, cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabileceği hususları yer almış, hüküm fıkrasının değiştirilebileceğine ilişkin 5271 sayılı CMK'nın 231. maddesinde düzenlenmemiş olması karşısında hükmün değiştirilerek 5271 sayılı CMK'nın 231/11. maddesine aykırı davranılması,
+
+3-Ayrıntıları Ceza Genel Kurulunun 15.2.2005 gün, 6-16-14 sayılı ka­rarında da açıklandığı üzere, cezanın belirlenmesi ve kişiselleştirilmesi, her bir olay yönünden farklı koşullara tabi olacağı bu kuralın aksine dav­ranışın denetim olanağını ortadan kaldıracağı gibi infazda da tereddütlere yol açacağı gözetilmeden, sanık hakkında her mağdura yönelik eylemin hüküm fıkrasında ayrı ve bağımsız değerlendirilmesi yerine yazılı şekilde topluca hüküm kurulması suretiyle 5271 sayılı CMK'nın 232. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan,diğer yönleri incelenmeyen hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 14.05.2013 tarihinde oybirliğiyle karar verildi.
