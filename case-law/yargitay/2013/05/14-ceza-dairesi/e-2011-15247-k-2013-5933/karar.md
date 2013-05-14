@@ -1,0 +1,13 @@
+(Kapatılan)14. Ceza Dairesi 2011/15247 E. , 2013/5933 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Turgutlu 2. Asliye Ceza Mahkemesinden verilen 18.04.2008 gün ve 2007/93 Esas, 2008/282 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Hükmolunan cezanın miktarı itibarıyla sanığın duruşmalı inceleme isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 318. maddesi uyarınca reddiyle, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanığın, eylemi cinsel amaçla işlediği anlaşıldığı halde, hakkında TCK.nın 109/5. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+TCK.nın 62/2. son cümle uyarınca takdiri indirim uygulandığı hallerde gerekçesinin gösterilmesi gerektiği bir yana mahkemece TCK.nın 62. maddesinin uygulanmamasına ilişkin olarak yasal ve dosya kapsamına uygun yeterli gerekçe gösterildiği anlaşıldığından, tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre, yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanık hakkında hapis cezasına mahkûmiyetinin kanuni sonucu olarak 5237 sayılı TCK.nın 53. maddesinde belirtilen hak yoksunluklarının seçimlik olarak verilemeyeceği gözetilmeden yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın CMUK.nın 322. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan "sanığa verilen hapis
+cezasının infazı tamamlanıncaya kadar, TCK.nın 53/1-e maddesi gereğince, bir kamu kurumunun veya kamu kurumu niteliğindeki meslek kuruluşunun iznine tabi bir meslek veya sanatı, kendi sorumluluğu altında serbest meslek erbabı veya tacir olarak icra etmekten yoksun bırakılmasına" şeklindeki ilgili bölüm hükümden çıkarılarak bunun yerine "sanığın 5237 sayılı TCK.nın 53/3. maddesine göre 53/1-c maddesinde yer alan kendi alt soyu üzerindeki velâyet, vesayet ve kayyımlık yetkileri ile haklarından koşullu salıverilme tarihine, 53/1. maddesinde yazılı diğer haklardan 53/2. maddesi gereğince hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına" denilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 14.05.2013 tarihinde oybirliğiyle karar verildi.
