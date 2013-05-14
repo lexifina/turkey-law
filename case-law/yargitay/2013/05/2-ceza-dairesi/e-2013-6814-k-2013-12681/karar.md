@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2013/6814 E. , 2013/12681 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Karşılıksız yararlanma ve mühür bozma suçlarından sanık hakkında yapılan yargılama sonucunda, 01.03.2012 gün ve 2011/59 esas sayılı hükümle, sanığın mahkûmiyetine hükmolunduğu, sanığın yokluğunda verilen bu kararın sanığa 29.03.2012 tarihinde tebliğ edildiği ve sanık tarafından yasal temyiz süresinden sonra 06.04.2012 tarihinde temyiz edilmesi üzerine, 12.04.2012 gün ve 2011/59 esas sayılı ek kararla temyiz talebinin reddine karar verildiği, bu ek kararın 07.05.2012 tarihinde tebliği üzerine sanık tarafından 07.05.2012 tarihinde süresinde temyiz edilerek dosyanın Yargıtaya gönderilmesi üzerine, Yargıtay 2.Ceza Dairesince 01.08.2012 tarih ve 2012/21091 esas sayılı yazısı ile 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Dava ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. Maddesinin 1. Fıkrası uyarınca aynı maddenin 2. Fıkrasına göre işlem yapılması için mahkemesine iadesi üzerine mahkemece dosya üzerinde yapılan inceleme sonucunda 19.10.2012 gün ve 2011/59–63 sayılı ek kararla karşılıksız yararlanma suçundan sanığa ceza verilmesine yer olmadığına karar verilmiş ise de; öncelikle Mahkemenin 12.04.2012 tarihli temyiz isteminin reddi kararına yönelik temyiz başvurusunun sonuçlandırılması gerektiği bu nedenle, Yargıtay 2.Ceza Dairesinin 01.08.2012 tarihli iade yazısı sonrasında yapılan işlemler ve 19.11.2012 tarihli ceza verilmesine yer olmadığına dair kararın hukuken geçersiz ve yok hükmünde olduğu belirlenerek;
+Sanığın 14.04.2012 tarihli temyiz isteminin reddi kararına yönelik temyiz başvurusunun incelenmesinde;
+Temyiz isteminin reddine dair 12.04.2012 gün ve 2011/59 esas sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik temyiz itirazlarının reddiyle, temyiz isteminin reddine dair ek kararın ONANMASINA, 14.05.2013 gününde oybirliğiyle karar verildi.
