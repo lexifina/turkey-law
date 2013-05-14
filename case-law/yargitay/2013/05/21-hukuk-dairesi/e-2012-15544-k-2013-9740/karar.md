@@ -1,0 +1,9 @@
+(Kapatılan)21. Hukuk Dairesi 2012/15544 E. , 2013/9740 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacılar karşı davalılar, yaşlılık aylığının kesilmesine ilişkin Kurum işleminin ve çıkarılan borcun iptaline, yeniden aylık bağlanmasına, ödenmeyen aylıkların yasal faiziyle birlikte ödenmesine;
+Davalı karşı davacı Kurum ise, icra takibine yapılan itirazın iptaline, icra takibinin devamına, icra inkar tazminatına hükmedilmesi davasının yapılan yargılaması sonunda; bozmaya uyarak ilamda yazılı nedenlerle, davacılar karşı davalıların davasının reddine, davalı karşı davacı Kurumun, davalı ... ...’a açtığı davanın reddine, davalılardan ... vs. açtığı davanın kabulüne ilişkin hükmün süresi içinde temyizen incelenmesi davacılar ile davalılardan Kurum vekillerince istenilmesi ve davacılar vekilince de duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 14.05.2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacılar karşı davalılar vekili Avukat ... ile davalı karşı davacı Kurum vekili Avukat ... ... geldiler. Davalı ... ... adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıda karar tespit edildi.
+K A R A R
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar-karşı davalılar ve davalı-karşı davacı vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz edenlerden davacılar-karşı davalılara yükletilmesine 14/05/2013 gününde oybirliğiyle karar verildi.
