@@ -1,0 +1,15 @@
+(Kapatılan)15. Ceza Dairesi 2011/24673 E. , 2013/8863 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda; sanığın “arabam.com” adlı internet sitesine satılık araç ilanı verip telefonla bu ilan için irtibat kuran şikayetçiyi yönlendirerek 10.08.2007 tarihinde ... numaralı PTT posta çeki hesabına 200 TL para göndermesini sağlayarak aynı gün söz konusu parayı çektiği, sanığın üzerine atılı suçun sübuta erdiğine dair kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+
+5237 sayılı TCK.nun 158. maddesinin 1. fıkrasının (e), (f) ve (j) bentlerinde sayılan hallerde, adli para cezasının tayininde takdir olunacak temel gün, suçtan elde olunan haksız yararın iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı Kanunun 52. maddesi uyarınca 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetilmeden, fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK 'un 321.maddesi uyarınca BOZULMASINA, ancak bu durum aynı kanunun 322.maddesi gereğince yeniden yargılamayı gerektirmediğinden, hükümde yer alan gün adli para cezasına ilişkin kısımların tamamen çıkartılarak yerine ''sanığın, 200,00 TL olan haksız menfaat miktarı karşılığı 20 gün adli para cezası ile cezalandırılmasına, TCK'nın 62/1.maddesi gereğince cezasında 1/6 oranında indirim yapılarak sanığın 16 gün adli para cezasıyla cezalandırılmasına, aynı yasanın 52/2 maddesi gereğince günlüğü 20.00 TL'den hesap edilerek neticeten sanığın 320,00 TL adli para cezasıyla cezalandırılmasına” denilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 14.05.2013 gününde oybirliğiyle karar verildi.
