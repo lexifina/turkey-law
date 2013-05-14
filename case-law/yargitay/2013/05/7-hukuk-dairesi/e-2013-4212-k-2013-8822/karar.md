@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/4212 E. , 2013/8822 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 14.05.2013 günü belirlenen saatte temyiz eden davalı Survery Fuarcılık Danışmanlık Ltd.Şti. vekili Av.Irmak Ertürk geldi, karşı taraftan gelen olmadı. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle talep olmadığı ve ispatlanmadığı halde giydirilmiş ücrete yol ücreti eklenmesi hatalı ise de, davacının çıplak ücretinin tavanı aşması nedeni ile kıdem tazminatı tavandan hesaplandığından mevcut yanlışlığın sonuca etkili olmadığının anlaşılmasına göre, davalının yerinde olmayan tüm temyiz itirazlarının reddiyle sonucu itibari ile doğru olan kararın ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 14/05/2013 gününde oybirliğiyle karar verildi.
