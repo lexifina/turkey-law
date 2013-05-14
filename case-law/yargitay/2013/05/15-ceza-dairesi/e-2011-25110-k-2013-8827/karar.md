@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2011/25110 E. , 2013/8827 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet Nedeniyle Güveni Kötüye Kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Suçun, meslek ve sanat, ticaret veya hizmet ilişkisinin ya da hangi nedenden doğmuş olursa olsun, başkasının mallarını idare etmek yetkisinin gereği olarak tevdi ve teslim edilmiş eşya hakkında işlenmesi hâlinde, nitelikli hali oluşmaktadır.
+Sanığın 10/06/2002 ila 16/05/2006 tarihleri arasında yönetim kurulu başkanı sıfatı ile yöneticiliğini yaptığı altmış dört daireden ibaret sitenin harcamalarında yaptığı usulsüzlükler nedeniyle yöneticiliği devrettiği tarih itibarıyla bilirkişi raporu ile tespiti yapılan 75.668,43 TL'yi uhdesine geçirmesi şeklinde gelişen olayda, mahkemenin "hizmet nedeniyle güveni kötüye kullanma" suçunun oluştuğuna yönelik kabulünde bir isabetsizlik görülmemiş olup; sanığın yöneticilik yaptığı yaklaşık dört yıllık dönemde farklı tarihlerde bir takım usulsüzlükler yaparak siteyi zarara uğratması karşısında hakkında 5237 sayılı TCK'nun 43. maddesinde düzenlenen zincirleme suç hükümlerinin uygulanmaması hususu aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin olunduğu halde ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye düşülmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün fıkrasında adli para cezasının belirlenmesine ilişkin kısımdaki "1000 gün" ve 20.000 TL" ibarelerinin yerine "5 gün" ve "100 TL" ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 14.05.2013 tarihinde oybirliğiyle karar verildi.
