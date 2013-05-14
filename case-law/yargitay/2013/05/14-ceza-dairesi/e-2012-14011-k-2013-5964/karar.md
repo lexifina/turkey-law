@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/14011 E. , 2013/5964 K.
+
+"İçtihat Metni"
+
+Kumar oynanması için yer ve imkan sağlama suçundan sanıklar ..., ... ve ...'ün yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Sincan 2. Sulh Ceza Mahkemesinden verilen 14.12.2010 gün ve 2009/1182 Esas, 2010/1241 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar ... ve ...'in yokluğunda verilen mahkûmiyet hükmünü içerir gerekçeli kararın sanıkların dosyada bulunan adreslerine tebliğe çıkarıldığı, ancak yapılan tebliğin sanıkların adreslerinden taşınmaları nedeniyle iade edildiği, bunun üzerine sanıkların belirtilen adreslerine 7201 sayılı Tebligat Kanununun 35. maddesi gereğince yeniden tebliğ yapıldığı, 11.01.2011 gün ve 6099 sayılı Kanunla değişik 10/2 ve 35. maddeleri gereğince sanıkların mernis adresi yerine adres araştırılması yapılmayarak 7201 sayılı Tebligat Kanununun 35. maddesine göre usulsüz olarak tebligat yapıldığı anlaşılmakla, anılan tebligatların yapılması amacıyla incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.05.2013 tarihinde oybirliğiyle karar verildi.
