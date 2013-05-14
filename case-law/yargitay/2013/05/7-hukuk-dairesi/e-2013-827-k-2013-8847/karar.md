@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2013/827 E. , 2013/8847 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, telefon aboneliği sözleşmesinden kaynaklanan ve istenen miktarda borçlu olmadığının tespiti istemine ilişkindir.
+Mahkemece benimsenen bilirkişi raporu doğrultusunda davanın kabulüne karar verilmiş ise de varılan sonuç yasal düzenlemelere uygun düşmemiştir.
+HUMK'nun 275. maddesi (yeni HMK 266.) hükmüne göre, çözümü özel veya teknik bir bilgiyi gerektiren konularda bilirkişi oy ve görüşünün alınması zorunludur. Genel hayat tecrübesi ve kültürünün sonucu olarak herkes gibi hakimin de bildiği konularda bilirkişi dinlenmesine karar verilemeyeceği gibi, hakimlik mesleğinin gereği olarak hakimin hukuki bilgisi ile çözümleyebileceği konularda da bilirkişi dinlenemez. Her halde seçilecek bilirkişinin mesleği itibarıyla konunun uzmanı olması gerektiği kuşkusuzdur.
+Somut olaya gelince; mahkemece yargılama sırasında bilgisine başvurulan hukukçu bilirkişinin raporu doğrultusunda karar verilmiştir. Rapor düzenleyen bilirkişinin telefon faturası hesabı konusunda uzman olmadığı bu nedenle bilirkişi olarak dinlenemeyeceği kuşkusuzdur.
+Hal böyle olunca, mahkemece dava dosyasının telefon faturası hesabı konusunda uzman olan mühendis bir bilirkişiye verilerek rapor düzenlettirilmesi gerekirken, konusunda uzman olmayan bilirkişiden alınan rapor doğrultusunda yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ :Yukarıda açıklanan nedenle kararın davalı yararına BOZULMASINA, peşin ödenen harcın istek halinde davalıya iadesine, 14.05.2013 gününde oybirliği ile karar verildi.
