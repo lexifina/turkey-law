@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6825 E. , 2013/5058 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nun yapılan yargılanması sırasında; İstanbul 9. Asliye Ceza Mahkemesiyle İstanbul 21. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; İstanbul 9. Asliye Ceza Mahkemesinin 2011/212 E, 2013/49 K. sayılı görevsizlik kararının itirazen İstanbul 21. Ağır Ceza Mahkemesince incelenip 01/03/2013 gün ve 2013/289 Değişik İş sayılı kararı ile kaldırılmış olmasına ve İstanbul'da birden fazla Ağır Ceza Mahkemesi bulunmasına göre ortada çözümü gereken görev uyuşmazlığının henüz doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/05/2013 tarihinde oybirliğiyle karar verildi.
