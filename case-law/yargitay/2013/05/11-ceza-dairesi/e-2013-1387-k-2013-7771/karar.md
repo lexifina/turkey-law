@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/1387 E. , 2013/7771 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nun 204/1. maddesince 2 yıl hapis cezası ve TCK'nun 53/1. maddesi
+
+Sanık hakkında sahte araç muayenesi yapmak suçundan açılan kamu davasında, UYAP ortamında yapılan araştırmada, benzer nitelikteki fiilleri nedeniyle mahkumiyetine karar verilmiş ve temyiz incelemesi sırası bekleyen kamu davaları bulunduğu anlaşılmakla, belgelerde sahtecilik suçunun hukuki konusunun kamu güveni olduğu ve fiil tarihleri birlikte dikkate alınarak; sanığın fiillerinin her biri yenilenen kastla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararının yerine getirilmesi amacıyla kanunun aynı hükmünü, kısa zaman aralıkları içerisinde, birkaç kez ihlal etmek suretiyle zincirleme tek suçu mu oluşturduğunun değerlendirilmesi açısından, bu dosyanın benzer nitelikteki, İzmir 23. Asliye Ceza Mahkemesinin 2007/194-2010/797, İzmir 10. Asliye Ceza Mahkemesinin 2008/79-2008/366, Karşıyaka 3. Asliye Ceza Mahkemesinin 2007/636-2009/436, Menemen 1. Asliye Ceza Mahkemesinin 2009/277-2010/163, Menemen 2. Asliye Ceza Mahkemesinin 2007/45- 2008/364 sayılı dosyalarıyla birleştirilerek yargılamaların birlikte yürütülüp sonucuna göre hukuki durumunun tayin ve takdiri gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 14.05.2013 gününde oybirliğiyle karar verildi.
