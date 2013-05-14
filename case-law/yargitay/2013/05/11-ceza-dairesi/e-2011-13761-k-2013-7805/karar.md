@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/13761 E. , 2013/7805 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : CMK.nun 223/2-e maddesi gereğince sanığın beraatine.
+
+Gerekçeli karar başlığına "müşteki" olarak sehven yanlış yazılan sıfatın "katılan" olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Finansbank Operasyon Merkezinin 08.01.2008 günlü yazısı ve devamındaki tabloda, katılana ait kredi kartının ek kartı olarak, kardeşi Fatma Kuran adına 07.09.2007 tarihinde tahsis edilen, ancak henüz katılanda bulunan 4022....2194 numaralı kredi kartı ile 22.11.2007 tarihinde sanığın işyerinde 300, 250 ve 150 TL'lik üç ayrı işlemin başarı ile gerçekleştirilmesine rağmen, aynı gün 1750, 750, 250 ve 100 TL'lik dört işlemin bakiye yetersizliği nedeniyle gerçekleştirilemediğinin anlaşılması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenebilmesi açısından öncelikle sanıktan üç ayrı çekim nedeniyle gerçekleşen alışveriş karşılığı düzenlediği fatura/faturaları ibrazı ile bakiye yetersizliği nedeniyle gerçekleştirilemeyen dört ayrı işlemin neden yapıldığı sorulup, katılanın suça konu ek kartın işlemlerin yapıldığı tarihte kendisinde olduğuna dair beyanı ile sanığın suça konu kartı kullananın kimliği ile kartı kontrol ederek işlem yaptığına dair savunmasına göre işlemlerin sahte üretilmiş bir kart ile yapılmış olabileceğinden, eyleminin TCK.nun 245. maddesinin 3. fıkrasındaki suçu oluşturup oluşturmayacağı karar yerinde tartışılıp sonucuna göre hukuki durumunun takdir ve tayini gerekirken eksik soruşturmayla yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılanın temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 14.05.2013 gününde oybirliğiyle karar verildi.
