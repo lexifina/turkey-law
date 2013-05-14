@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6918 E. , 2013/5062 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı müdahale suretiyle haksız kazanç sağlama suçundan sanıklar ... ve ...'nun yapılan yargılanmaları sırasında; Kahramanmaraş 4. Asliye Ceza Mahkemesiyle İstanbul 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kahramanmaraş 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 9. Asliye Ceza Mahkemesinin 03/05/2010 gün ve 2010/162 E. 2010/289 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/05/2013 tarihinde oybirliğiyle karar verildi.
