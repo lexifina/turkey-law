@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6581 E. , 2013/5020 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Düzce 1. Asliye Ceza Mahkemesiyle ... 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Düzce 1. Asliye Ceza Mahkemesinin 29/11/2012 gün ve 2012/407 E. 2012/637 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/05/2013 tarihinde oybirliğiyle karar verildi.
