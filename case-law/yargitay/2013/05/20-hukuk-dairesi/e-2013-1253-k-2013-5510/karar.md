@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2013/1253 E. , 2013/5510 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar ... ve arkadaşları tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacılar, dava dilekçelerinde ... Köyündeki 101 ada 1 parsel sayılı taşınmazın kadastro çalışmalarında orman niteliği ile tespit edildiğini, dava konusu taşınmazın kök murisleri ... oğlu ... ve tasarrufunda iken onun ölümü ile mirasçılar arasında yapılan taksim ile babasına babasından da kendilerine kaldığını iddia ederek, tespitin iptali ile keşif sırasında gösterecekleri miktar ve sınırlarda adlarına tapuya kayıt ve tesciline karar verilmesini talep etmişlerdir. Ergani 1. Kadastro Mahkemesinin 11.06.2010 tarih ve 2010/38 E. - 2010/113 K. sayılı kararında, taşınmaza kadastro tespitinin 08.07.2008 tarihinde kesinleştiği, kadastro mahkemesinin 30 günlük kesin askı ilân süresi içerisinde açılan davalara bakmakla görevli olduğu, kadastro tespit tutanağı kesinleştiğinden davaya genel mahkemelerin bakmakla görevli olacağı açıklanarak mahkemenin görevsizliğine, dava dilekçesinin görev yönünden reddine karar verilmiştir. Ergani Asliye Mahkemesince yukarıda esas ve karar numarası açıklanan kadastro mahkemesinin dosyasında görevsizlik kararının kesinleştiği tarihten itibaren 1086 sayılı H.U.M.K'nun 193/3. maddesi ve yine H.M.K.'nun 20/1. maddesinde sözü edilen süreler içinde davacı tarafın dosyanın mahkemeye gönderilmesi konusunda talepte bulunmadığı açıklanarak davanın açılmamış sayılmasına karar verilmiş, hüküm davacılar ... ve arkadaşları tarafından temyiz edilmiştir.
+İncelenen dosya kapsamına, toplanan delillere ve kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 14/05/2013 gününde oy birliği ile karar verildi.
