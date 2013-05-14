@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2013/6510 E. , 2013/7201 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+
+Temyize konu karar ipoteğin fekkine ilişkin olup İİK.nun 363/1. maddesi uyarınca temyizi kabildir. Bu nedenle, ... 2. İcra Hukuk Mahkemesi'nin 25.09.2012 tarihli 2011/872 E., 2012/494 K. sayılı temyiz talebinin reddine dair ek kararın kaldırılmasına oybirliğiyle karar verilip Mahkemenin 14.09.2012 tarihli aynı sayılı kararına yönelik davalı ... vekilinin temyiz itirazlarının incelenmesine geçildi
+İİK.nun 153.maddesinde, "ipotek ile temin edilmiş vadesi gelmiş bir alacağın borçlusu icra dairesine müracaatla alacaklının gaip ve ikametgahının meçhul bulunduğunu veya alacağı almaktan ipoteği çözmekten imtina ettiğini beyan ederse, icra dairesi on beş gün içinde daireye gelerek parayı almasını ve ipoteği çözmesini, alacaklıya usulüne göre tebliğ eder. Alacaklı bu müddet içinde gelmediği veya gelip de kanunen makbul bir sebep beyan etmeksizin parayı almaktan ve ipoteği çözmekten imtina eylediği takdirde borçlu borcunu icra dairesine tamamıyla yatırırsa İcra mahkemesi verilen paranın alacaklı namına hıfzına ve ipotek kaydının terkinine karar verir. Bu karar tapu dairesine tebliğ edilerek ipotekli taşınmazın siciline geçilir" hükmü düzenlenmiştir.
+Somut olayda, anılan maddede belirtildiği üzere alacaklı taraf, depo edilen ipotek borcunun kabul edilemeyeceği, 01.10.1963'den itibaren işleyecek faizin eksik hesaplandığı yönünde kanunen makbul bir sebep beyan ederek 15.11.2011 havale tarihli dilekçesiyle itiraz etmiş olduğundan, artık İİK'nun 153.maddeye dayanılarak İcra Mahkemesi'nde ipoteğin fekki istenilemez. İhtilafın çözümlenmesinin yargılamayı gerektirdiği gözardı edilerek işin esası incelenip ipoteğin kaldırılmasına karar verilmesi doğru olmamıştır. Mahkemece istemin anılan gerekçeyle reddi gerekirken, yazılı şekilde kabulüne karar verilmesi isabetsizdir
+SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK.nun 428. maddeleri uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine 14.05.2013 gününde oybirliğiyle karar verildi.
