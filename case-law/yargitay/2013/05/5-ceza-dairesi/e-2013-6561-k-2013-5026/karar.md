@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6561 E. , 2013/5026 K.
+
+"İçtihat Metni"Kulanmak için uyuşturucu ve uyarıcı madde kabul etmek veya bulundurmak suçundan sanık ...'in yapılan yargılanması sırasında; Antalya 5. Ağır Ceza (TMK'nın 10. maddesi ile görevli) Mahkemesiyle Konya 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 5. Ağır Ceza (TMK'nın 10. maddesi ile görevli) Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 4. Ağır Ceza Mahkemesinin 12/12/2012 gün ve 2012/402 E, 2012/86 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/05/2013 tarihinde oybirliğiyle karar verildi.
