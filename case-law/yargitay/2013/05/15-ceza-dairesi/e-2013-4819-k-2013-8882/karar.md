@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2013/4819 E. , 2013/8882 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık, kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu, başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanılış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanıkların gece saat 03.00 sıralarında Türk Telekom A.Ş'ye ait telefon kabloları ve üç adet katılan şirkete ait ağaç direklerini kestikleri, ancak ihbar alan Jandarma görevlilerine yakalanmamak için araç ile kaçarak suç eşyası bakır teli Demirbilek mahallesine bıraktıkları şeklindeki eylemin kamu malına zarar verme ve nitelikli hırsızlık suçlarını oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Tekerrüre esas mahkumiyeti bulunan sanık ... hakkında 5237 sayılı TCK.nun 58. maddesinin uygulanmaması ve hırsızlık eyleminin tamamlanmış olmasına rağmen oluşa uygun düşmeyen şekilde teşebbüs olarak kabul edilmesi katılan vekilinin sadece vekalet ücretine ilişkin temyizi olması karşısında aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; yerinde görülmeyen temyiz itirazlarının reddine, ancak,
+Sanıklar hakkında mahkumiyet hükmü kurulmuş olması karşısında, kamu davasında kendisini vekille temsil ettiren katılan kurum lehine Avukatlık Asgari Ücret Tarifesi gereğince vekalet ücretine hükmedilmemesi,
+Bozmayı gerektirmiş, katılan vekili ve sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "Katılan kurumun kendisini vekil ile temsil ettirdiği anlaşıldığından, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre belirlenen 1.100 TL vekalet ücretinin sanıklardan alınarak katılana verilmesi" fıkrasının eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 14.05.2013 gününde oybirliğiyle karar verildi.
