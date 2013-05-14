@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/6561 E. , 2013/9904 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce verilen 11.05.2011 gün ve 2001/827-2011/123 sayılı kararı onayan Daire’nin 17.01.2013 gün ve 2012/18462-2013/903 sayılı kararı aleyhinde davalı ... A.Ş. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+HUMK'nun 5219 sayılı Kanun ile değişik 427/2. maddesi uyarınca 01.01.2013 tarihinden sonra karar düzeltme sınırı 11.100 TL'ye yükseltilmiştir. 17.01.2013 tarihinde temyiz incelemesi yapılan davada davacı vekili davasında 2.305,00 TL'nin tahsiline karar verilmesini istemiştir. Mahkemece, bir kısım davalılar hakkındaki davanın kabulüne dair tesis edilen karar, davalı ... A.Ş ile davalı ... vekillerinin temyizi üzerine Dairemizce onanmıştır. O halde, karar düzeltme istemine konu miktar itibariyle davalı ... A.Ş vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ; Yukarıda açıklanan nedenlerle davalı ... A.Ş. vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalı ... A.Ş.'ye iadesine, 14.05.2013 tarihinde oybirliğiyle karar verildi.
