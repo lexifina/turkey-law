@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2011/25086 E. , 2013/8828 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığındaki tefrik edilen olayın suç tarihi olan "20/09/2005" ibaresinin mahallinde çıkartılması mümkün görülmüş ve bozma nedeni yapılmamıştır.
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Yargıtay Ceza Genel Kurulunun 07/02/2006 tarih, 11-129-13 sayılı içtihadında belirtildiği üzere; banka ya da kredi kurumlarının araç olarak kullanıldığından söz edilebilmesi için, dolandırıcılık fiili gerçekleştirilirken bankaların olağan faaliyetlerinden ya da bu faaliyeti yürüten sujelerden hileli araçlar kullanılarak yararlanılması veya banka ve kredi kurumlarının olağan faaliyetleri nedeniyle üretmiş oldukları maddi varlıkların suçta araç olarak kullanılarak haksız çıkarın elde edilmesi gerekir. Suçun bu nitelikli halinin oluşabilmesi için, bankaya ait mal veya hizmetler ile fonksiyonlarının kullanılması yeterlidir; suçun mağdurunun kim olduğu nitelikli halin oluşumu bakımından ayırıcı bir ehemmiyet arz etmemektedir.
+Yukarıdaki ilkeler ışığında somut olay incelendiğinde;
+Şikayetçi ...'ın elinden rızası hilafına çıkan çeki ele geçiren sanığın, katılan ...'den satın aldığı mal karşılığı bahsi geçen çeki unsurları tamamlanmış olarak ciro ederek katılana verip kullanması şeklinde gelişen olayda, mahkemenin "banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık" ve "resmi belgede sahtecilik" suçlarının oluştuğuna yönelik kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,14.05.2013 tarihinde oybirliğiyle karar verildi.
