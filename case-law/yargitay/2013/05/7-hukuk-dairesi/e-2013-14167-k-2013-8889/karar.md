@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/14167 E. , 2013/8889 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 23.01.2013 gün ve 2012/8971-2013/376 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davalı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar yargılamanın yenilenmesi talebine ilişkin olmayıp, mirasçılık belgesinin iptali istemi ile ilgili Ayaş Sulh Hukuk Mahkemesinin 09.03.2012 tarihli, 2001/36-2004/252 E.K. sayılı Ek Kararının karar düzeltme talebine ilişkin olup dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442. maddesi hükmünce 219,00 TL para cezasının karar düzeltme isteğinde bulunan davalı ...'ndan alınmasına, red harcı peşin alındığından yeniden alınmasına yer olmadığına, 15.05.2013 gününde oybirliği ile karar verildi.
