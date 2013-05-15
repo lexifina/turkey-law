@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/6310 E. , 2013/8899 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 14/02/2012 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 05/02/2013 günlü kararın Yargıtay’ca incelenmesi davacılar vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Davacılar, ... terör örgütü tarafından gerçekleştirilen canlı bomba eylemi sırasında desteklerini kaybettiklerini belirterek uğradıkları maddi ve manevi zararın ödetilmesini istemiştir.
+Davalı, haksız ve yersiz açılan davanın reddini savunmuştur.
+Yerel mahkemece, istemin kısmen kabulüne dair verilen karar, taraflarca temyiz edilmiştir.
+Dava, davacıların desteğinin terör örgütünce gerçekleştirilen canlı bombanın patlaması sonucu ölmesi nedeniyle uğranılan maddi ve manevi zararın genel güvenliği ve can güvenliğini sağlamakla görevli İçişleri Bakanlığından tahsili istemine ilişkindir.
+Davaya konu zararlı sonucun, davalı idarenin önlemekle yükümlü olduğu terör örgütü eylemi sırasında patlatılan bomba sonucu desteğin ölmesi biçiminde gerçekleştiği anlaşılmaktadır. Kamu hizmeti kapsamında can güvenliğini korumak ve bu konuda her türlü tedbiri almak hazırlıkları yapmak davalı idarenin görevi olup, bu görevin hiç veya gereği gibi yerine getirilmemesi hizmet kusuru niteliğindedir. İdare’nin işlemi ya da eylemi nedeni ile doğan zararlardan dolayı; İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince İdare’ye karşı, idari yargı yerinde tam yargı davası açılması gerekir. Görev sorunu, açıkça veya hiç ileri sürülmese de kendiliğinden dikkate alınır. Yerel mahkemece yargı yolu bakımından görevsizlik kararı yerine, işin esasının incelenmesi doğru görülmemiş, kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenle BOZULMASINA, bozma nedenine göre tarafların diğer temyiz itirazlarının incelenmesine yer olmadığına ve temyiz eden davacılardan peşin alınan harcın istek halinde geri verilmesine 15/05/2013 gününde oybirliğiyle karar verildi.
