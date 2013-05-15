@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/12673 E. , 2013/7973 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Beraat
+
+Sanık ...'in olay tarihinde hız sınırını aşması nedeniyle kullandığı aracı durduran görevlilere, kendisini arkadaşı olan diğer sanık ... olarak tanıtıp bu sanığa ait sürücü belgesini ibraz ettiği ve bunun üzerine E0555517 seri nolu idari para cezası tutanağının tanzim edildiği ancak ibraz edilen sürücü belgesindeki fotoğrafın sanık ...'e benzememesi üzerine durumun ortaya çıkarıldığının iddia olunması, sanıkların kollukta eylemlerini iddiaya uygun olarak ikrar etmelerine rağmen kovuşturma aşamasında birlikte ortak iş yaptıklarını ve ...'ya ait ehliyetin aracın ruhsatının içinde bulunması nedeniyle yanlışlıkla ibraz edildiğini savunmaları karşısında; gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi amacıyla öncelikle dosya içinde bulunmayan ve iptal edilen E0555517 seri nolu idari para cezası tutanağının akıbeti araştırılıp, bir örneği dosya arasına konulduktan sonra tutanak mümzilerinin de tanık olarak dinlenip, gerektiğinde suç tarihinde sanıkların iş ortaklıkları bulunup bulunmadığı da araştırılarak sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerekirken eksik inceleme sonucu yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 15.05.2013 gününde oybirliği ile karar verildi.
