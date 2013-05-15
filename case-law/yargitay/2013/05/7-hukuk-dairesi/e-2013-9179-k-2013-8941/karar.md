@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/9179 E. , 2013/8941 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle 10.05.2010 tarihli iş sözleşmesinin 2.12 maddesi gereği arka arkaya 3 ay ve ya bir yıl içerisinde 5 ay kota altında kalan Bireysel Güvence Danışmanı/Bireysel Güvence Yetkilisinin iş sözleşmesi 7. madde hükümlerine göre feshedilir hükmü gereğince davacının Kasım, Aralık, Ocak aylarında kota altında kaldığından işverence iş akdinin feshedildiğinin ve davacının da savunmasında sağlık sorunu nedeniyle performans düşüklüğünün şahsından kaynaklandığını kabul etmiş olduğunun anlaşılmasına göre davacı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün bu gerekçeyle ONANMASINA, aşağıda yazılı temyiz harcının temyiz edene yükletilmesine, 15.5.2013 gününde oybirliğiyle KESİN olarak karar verildi.
