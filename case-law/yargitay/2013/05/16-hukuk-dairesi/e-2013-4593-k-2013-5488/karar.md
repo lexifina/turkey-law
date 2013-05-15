@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2013/4593 E. , 2013/5488 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında 244 ada 10 parsel sayılı 240.40 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı şerhi verilerek bahçe niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı ..., tapu kaydının beyanlar hanesinde adına zilyetlik şerhi verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, tapu kaydının beyanlar hanesine taşınmazın 13.12.2010 tarihinden beri davacı ...’ın fiili kullanımında olduğunun şerh edilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava konusu taşınmaz hakkında kadastro tespiti 02.8.2010 tarihinde yapılmıştır. Davacı her ne kadar, dava dilekçesinde zilyetliğinin tespitten önce 1991 yılında başladığını iddia etmiş ise de davacının çekişmeli taşınmazdaki zilyetliğinin 13.12.2010 tarihinden yani kadastro tespit gününden sonra başladığı dava dilekçesine ekli olarak sunduğu vergi kaydı ve 13.12.2010 tarihli adi senet örneği ile keşif tutanağındaki davacı tanıklarının beyanlarından anlaşılmaktadır. Bu husus mahkemenin de kabulündedir. Kullanım kadastrosuna karşı açılacak zilyetlik şerhine ilişkin davalarda taşınmaz üzerindeki zilyetliğin tespit gününden öncesine dayanması zorunludur. Kadastro tespit tarihinden sonraki el değiştirmeler yönünden ancak idareye başvurularak güncelleme yapılması talep edilebilir. Hal böyle olunca, kadastro tespit gününden sonra başlayan zilyetliğe dayalı davanın reddine karar verilmesi gerekirken, kabulüne karar verilmesi isabetsiz olup, olup, davalı Hazine vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulüyle hükmün BOZULMASINA, 15.5.2013 gününde oybirliğiyle karar verildi.
