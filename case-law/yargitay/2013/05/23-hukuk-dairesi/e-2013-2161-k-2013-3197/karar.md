@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/2161 E. , 2013/3197 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sözleşmenin feshi, tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, arsa maliki olan müvekkilleri ile davalı arasında 07.03.2005 tarihli arsa payı karşılığı inşaat sözleşmesi düzenlendiğini, sözleşme ve yapılan ek sözleşme gereği davalı yüklenicinin borcunu zamanında ifa etmediğini ileri sürerek, sözleşmelerin feshi ile müvekkillerine düşecek her villa için aylık 750,00 TL gecikme cezasının tahsilini, sözleşmenin .... maddesi uyarınca, yapılan inşaatların müvekkiline terk edilmesini talep ve dava etmiştir.
+Davalı vekili, sözleşme konusu inşaatların %70 seviyesinde bitirildiğini, kooperatifin üyelerinin aidat ödemelerindeki gecikmeler, ... takiplerine yapılan itirazlar nedeniyle inşaatta gecikmeler olduğunu savunarak, davanın reddine karar verilmesini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; taraflar arasında düzenlenen sözleşme gereği davacılara ait olan taşınmaz üzerine ... adet villa yapılması, bunların ... adedinin davacılara verilmesinin kararlaştırıldığı, ana ve ek sözleşmelerle belirlenen sürede inşaatın tamamlanmadığının sabit olduğu, inşaatın %63,... seviyesinde olduğu, davacıların sözleşmenin feshinde haklı olduğu, davacı, gecikme tazminatı istemişse de sözleşmenin feshi halinde müspet zarar kapsamındaki bu zararın talep edilemeyeceği gerekçesiyle, 07.03.2005, ....05.2006 ve 03.....2008 tarihli sözleşmelerin geriye etkili olarak feshine, davalının yaptığı imalat bedeline ilişkin talepte bulunma hakkının saklı tutulmasına, davacının kira tazminatı talebinin reddine karar verilmiştir.
+Karar, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere, ....05.2013 tarihinde oybirliğiyle karar verildi.
