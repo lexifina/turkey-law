@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/24542 E. , 2013/13702 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 22/3, 62, 53/1, 53/6, 63. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suçun bilinçli taksirle işlenmesi nedeniyle 5237 sayılı TCK'nın 50/4-son maddesi uyarınca uzun süreli hürriyeti bağlayıcı cezanın adli para cezasına çevrilmesine yasal olanak bulunmadığı halde, sanık hakkında tayin edilen 4 yıl 5 ay 10 gün hapis cezasının adli para cezasına çevrilmeme gerekçesi olarak “sanığın kişiliği ve suçun işlenmesindeki özellikler”in gösterilmesi; keza sanık hakkında tayin edilen hürriyeti bağlayıcı ceza süresinin 2 yıldan fazla olması sebebiyle CMK'nın 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına yasal engel bulunduğu halde, anılan hükmün uygulanmama gerekçesi olarak “Sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda olumlu vicdani kanaate varılamaması”nın gösterilmesi fazlalık olarak; gerekçeli karar başlığında CMK’nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusura, bilirkişi raporuna, ceza uygulamasına, sair nedenlere ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Taksirli suçlarda uygulama olanağı bulunmadığı gözetilmeden, sanık hakkında TCK'nın 53/1. maddesi gereğince hak yoksunluğuna hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın, aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün hak yoksunluğuna ilişkin 6. paragrafının çıkarılarak, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 15.05.2013 tarihinde oybirliğiyle karar verildi.
