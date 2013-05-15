@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/27588 E. , 2013/13722 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Suç tarihinin “2001 yılı ve öncesi” olduğu nazara alınmaksızın, gerekçeli karar başlığında “20/06/2009” olarak gösterilmesi mahallinde düzeltilebilir yazım hatası olarak değerlendirilmiştir.
+Hükme esas alınan inşaat mühendisi bilirkişi tarafından düzenlenen raporda; İzmir I Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulunun 06/10/1995 tarih ve 5932 sayılı kararı ile belirlenen 1. derece doğal sit alanı içerisinde yer alan suça konu taşınmazda izinsiz olarak demir profilden balkon, ahşap müştemilat ile cam ve doğramadan inşa edilen, fiili durumda depo olarak kullanılan yapı ilave edildiği, ruhsata aykırı olarak yapılan imalatların beton, tuğla ve diğer yapı elemanlarında oluşan renk değişimi, solmalar, eskime durumu, parlaklık, solukluk, dökülmeler ve diğer teknik özellikler nazara alındığında sözü edilen Kurul kararının mahallinde ilan edildiği 03/04/2001 tarihinden önce yapılmış oldukları hususlarının belirlendiği, sanığın savunmasında, dava konusu taşınmazı 1997 tarihinde satın aldığını ve suça konu imalatların taşınmazı satın aldığı tarihte mevcut olduğunu beyan ettiği, dava konusu uygulamaların anılan kurul kararının ilanından önce yapılması ve söz konusu imalatların sanık tarafından yapıldığının sübuta ermemesi karşısında, mahkemece sanığın beraatine karar verilmesinde bir isabetsizlik bulunmadığı anlaşılmakla,
+Yapılan yargılama sonunda yüklenen fiilin suç teşkil etmediği, sanığın üzerine atılı suçun yasal unsurlarının oluşmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik araştırma sonucu beraat karar verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 15/05/2013 tarihinde oybirliğiyle karar verildi.
