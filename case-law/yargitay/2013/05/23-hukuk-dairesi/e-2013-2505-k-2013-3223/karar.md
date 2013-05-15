@@ -1,0 +1,10 @@
+23. Hukuk Dairesi 2013/2505 E. , 2013/3223 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+Dosya içerisinde mevcut ....01.2012 tarihli Ticaret Sicil Memurluğu yazısından kooperatifin davadan önce ....06.2008 tarihinde tasfiyeye girdiği ve tasfiye memurluğuna ... ve ...'ın atandığı anlaşılmıştır. Gerekçeli karar ve davacı vekilinin temyiz dilekçesi kararı temyiz eden davalı kooperatif vekili Av....'e tebliğ edilmiş olup, adı geçen kooperatif vekiline tasfiyeye girmeden önceki yönetim kurulunca vekalet verildiği görülmüştür. Bu durumda;
+...- 1163 sayılı Kooperatifler Kanunu'nun 98. maddesi yollamasıyla TTK'nın 450 ve 219/.... maddeleri uyarınca, tasfiye halindeki kooperatif tüzel kişiliğini davalarda tasfiye memurlarının temsil etmesi gerektiğinden, Ticaret Sicil Memurluğu'ndan davalı kooperatifin son sicil kaydı getirtilerek, tasfiye devam ediyorsa en son görevde olan tasfiye memurlarının; kooperatif sicilden terkin edilmiş ise davacı tarafa davalı kooperatifin ihyası için dava açmak üzere süre verilip, ihyası halinde kooperatif tasfiye haline geri döndüğünden en son görevde olan tasfiye memurlarının isim ve adresleri sorularak, bunların davalı vekiline vekalet veren kişiler olduğunun tespiti halinde başka bir işlem yapılmaksızın; farklı kişiler olduğunun tespiti halinde ise, anılan vekile verilmiş vekaletname varsa sunulmasının temini, mümkün olmaz ise gerekçeli kararın ve davacı vekilinin temyiz dilekçesinin davalı kooperatif adına en son görevde olan tasfiye memurlarına tebliği ile temyiz süresi beklendikten sonra, kararı temyiz etmeleri halinde temyiz dilekçesinin, kararı temyiz eden kooperatif vekilinin temyizini benimsediklerini yazılı olarak bildirmeleri halinde ise bu dilekçenin dosyaya eklenmesinden,
+...- ... ....Vergi Mahkemesi'nin 2009/1766 Esas sayılı dosyasına ait gerekçeli kararın kesinleşme şerhli örneğinin temini ile dosya içerisine konulmasından,
+Sonra dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, ....05.2013 tarihinde oybirliğiyle karar verildi.
