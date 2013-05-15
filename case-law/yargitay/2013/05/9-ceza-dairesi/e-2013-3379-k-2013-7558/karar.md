@@ -1,0 +1,22 @@
+9. Ceza Dairesi 2013/3379 E. , 2013/7558 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : İnfaz kurumuna veya tutukevine yasak eşya sokma
+Hüküm : 1- Sanık ... hakkında; TCK'nın 38. maddesi delaletiyle 297/1, 35/2, 53, 58. maddeleri uyarınca mahkûmiyet
+2- Sanık ... hakkında; TCK'nın 297/1, 35/2, 53, 54, 58. maddeleri uyarınca mahkûmiyet, müsadere
+Temyiz edenler : 1- Sanıklar, 2- Cumhuriyet savcısı
+
+Dosya incelenerek gereği düşünüldü:
+
+Cumhuriyet savcısının temyiz isteminden 18.02.2011 havale tarihli dilekçe ile sanıklar lehine vazgeçtiği kabul edilerek, vaki vazgeçme nedeniyle sanıkların temyizine hasren yapılan incelemede;
+1- Sanık ... hakkında kurulan hükme yönelik temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2- Sanık ... hakkında kurulan hükme yönelik temyize gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık ...’ın dosyada mevcut adli sicil kaydında yer alan Soma Sulh Ceza Mahkemesinin 2007/188-336 Esas-Karar sayılı ilamında "kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek veya bulundurmak" suçundan TCK'nın 191/1. maddesine göre 10 ay hapis cezası verildikten sonra, aynı maddenin 6-7. fıkraları gereğince tedavi ve denetimli serbestlik tedbirinin uygulanmasına karar verildiği, bu tedavi ve denetim kararının infaz edildiğinin ve tedavi ve denetimli serbestlik tedbirinin TCK'nın 58. maddesinde yer alan mahkumiyet hükmü niteliğinde bulunmadığının anlaşılması karşısında tekerrüre esas alınamayacağının gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle BOZULMASINA, bu husus yeniden yargılama yapılmasını gerektirmediğinden 1412 sayılı CMUK'nın 5320 sayılı Kanun uyarınca halen yürürlükte bulunan 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki hükümden TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkartılması suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15.05.2013 tarihinde sanık ... yönünden oyçokluğuyla diğer sanık yönünden oybirliğiyle karar verildi.
+
+KARŞI OY:
+
+Sanık ... hakkında infaz kurumuna yasak eşya sokmaya teşebbüs suçundan TCK'nın 297/1, 35/2. maddeleri uyarınca 1 yıl hapis cezası verilmiş ve sanığın Soma Sulh Ceza Mahkemesinin 20.12.2007 tarihinde kesinleşmiş 2007/188-336 sayılı kararı ile mahkumiyeti bulunduğu gerekçesiyle sanığa tayin edilen cezanın TCK'nın 58/6. maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına karar verilmiştir.
+Soma Sulh Ceza Mahkemesince uyuşturucu madde kullandığı kabul edilip kullanmak için uyuşturucu madde satın alma suçundan sanığın TCK'nın 191/6. maddesi ile, aynı Kanunun 191/1, 62. maddeleri tatbik edilmek suretiyle 10 ay hapis cezasına hükmedildikten sonra maddenin iki ila dördüncü fıkralar hükümlerine göre tedaviye ve denetimli serbestlik tedbirine tabi tutulmasına karar verilmiş olup; verilen kararın kesinleşmesi üzerine tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranarak 29.04.2009 tarihinde infazın yapıldığı belirlenen olayda TCK'nın 191. maddesinin 7. fıkrasına göre sanığın mahkum olduğu 10 ay hapis cezasının infaz edilmiş sayılması gerektiği, zira tedavi ve denetimli serbestlik tedbirinin ceza ya da kısa süreli hapis cezasına seçenek yaptırım niteliğinde bulunmadığı sonuç itibariyle sanığın hapis cezasına mahkumiyetinin bulunduğu, kesinleşmiş hapis ya da adli para cezasına mahkumiyetin infaz edilmiş olup olmadığına bakılmaksızın diğer koşulların varlığı halinde tekerrüre esas teşkil edeceğinin nazara alınması gerektiği, buna göre de sanığın daha önce işlediği suç nedeniyle kesinleşmiş ve infaz edilmiş hapis cezasına mahkumiyetinin bulunduğu, 3 yıl geçmeden de yeni suçu işlediğinin anlaşılması karşısında sanık hakkında TCK'nın 58. maddesinin uygulanmasının yerinde ve kanuna uygun olduğu, bu nedenle de sanık ... hakkındaki mahkumiyet hükmünün onanmasının icabettiği kanaatinde olduğumdan sayın çoğunluğun anılan sanık hakkında TCK'nın 58. maddesinin uygulanmasını bozma nedeni sayan düşüncesine katılmıyorum.15.05.2013
