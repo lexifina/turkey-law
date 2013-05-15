@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/19954 E. , 2013/13645 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62/1, 52/2-4, 63. Maddeleri uyarınca mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen süreli 2 yıl 6 ay hapis cezasının adli para cezasına çevrilmesi sırasında adli para cezasının belirlenmesine esas tam gün sayısının belirtilmemesi, keza adli para cezasına çevirmeye yasal dayanak oluşturan kanun maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6 ve TCK'nın 50/4. maddesine aykırı davranılması,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün adli para cezasına çevirme konulu 4 nolu bendinin hükümden çıkartılarak yerine “Sanığa verilen hürriyeti bağlayıcı cezanın TCK’nın 50/4 maddesi delaletiyle 50/1-a maddesi gereğince adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 910 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince bir gün karşılığı adli para cezasının takdiren 20-TL olarak hesabıyla 18.200 TL adli para cezası ile cezalandırılmasına” ibaresinin yazılmak suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 15.05.2013 tarihinde oybirliğiyle karar verildi.
