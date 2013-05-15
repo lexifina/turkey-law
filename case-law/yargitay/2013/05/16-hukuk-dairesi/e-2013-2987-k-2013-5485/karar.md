@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2013/2987 E. , 2013/5485 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 18.12.2012 tarihli geri çevirme kararı gerekleri yerine getirilmemiştir. Geri çevirme kararında; çekişmeli 68 ve 484 parsel sayılı taşınmazların kadastro tutanak asılları istenmesine rağmen mahkemece getirtilerek dosya içerisine konulmamıştır. Mahkemece tutanak asılları için yapılan araştırma yetersizdir. Aynı taşınmazlar hakkında başka davalar bulunulabileceği, komşu taşınmazlara ait davalar bulunması nedeniyle tutanak asıllarının bu dosyalara gönderilmiş olabileceği veya dava dosyasının ek klasörleri varsa tutanak asıllarının burada olabileceği hususları dikkate alınarak buna göre araştırma yapılarak tutanak asıllarının temini ile dosyasına konulması, geri çevirme kararlarında sözü edilen eksikliklerin titizlikle takip edilmesi, geri çevirme kararlarının tam olarak yerine getirilmemesinde ihmali yada kusuru bulunanlar hakkında yasal sorumluluğun doğacağı hususunun unutulmaması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 15.05.2013 gününde oybirliğiyle karar verildi.
