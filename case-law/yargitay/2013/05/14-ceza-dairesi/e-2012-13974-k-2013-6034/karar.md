@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2012/13974 E. , 2013/6034 K.
+
+"İçtihat Metni"
+
+Çocuğun kaçırılması ve alıkonulması suçundan sanıklar ... ile ...'ın yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair ... 7. Sulh Ceza Mahkemesinden verilen 24.12.2009 gün ve 2009/572 Esas, 2009/2487 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılanlar vekili ile O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurenin olay sonrası zorunlu vekil ile uzman refakatinde verdiği emniyet ifadesinde hakkında yaş küçüklüğünden dolayı ayrıca soruşturma yapılıp kamu davası açılan ...'le birlikte gittiği sanıkların evinde durumundan ailesinin haberdar olduğu söylenerek gece misafir kaldıklarını bildirmesi, sanıkların bu yöndeki savunmaları ile ...'in aşamalardaki beyanlarında mağdurenin isteği doğrultusunda sanıklara otobüsü kaçırmaları nedeniyle gece misafir kalmak istediklerini ve bu durumdan mağdurenin ailesinin haberdar olduğunu söylediklerini ifade etmesi karşısında tebliğnamedeki bozma isteyen düşünceye katılınmamıştır.
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan katılanlar vekili ile O Yer Cumhuriyet Savcısının yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 15.05.2013 tarihinde oybirliğiyle karar verildi.
