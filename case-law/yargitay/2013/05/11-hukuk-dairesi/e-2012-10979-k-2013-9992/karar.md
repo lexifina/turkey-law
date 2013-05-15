@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2012/10979 E. , 2013/9992 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... 1. Sulh Hukuk Mahkemesi’nce verilen 22.11.2011 gün ve 2011/50-2011/1698 sayılı hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:HUMK’nın 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/2. maddesi hükmüne göre 21.7.2004 hüküm tarihi itibariyle miktar veya değeri 1.000 TL'yi geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar kesin olup, anılan miktar 01.01.2011 tarihi itibariyle 1.540 TL’na çıkarılmıştır.
+Somut olayda, davacı taraf 1.901,71 TL'nin tahsilini talep etmiş, mahkemece 22.11.2011 tarihinde 863,60 TL'nin davalılardan tahsiline karar verilmiştir. Davalılar vekilleri hükmü temyiz etmiş ise de hüküm tarihi itibariyle yukarıda anılan Kanun hükmü uyarınca temyiz sınırının altında kaldığı anlaşıldığından temyizi kabil olmayıp, davalılar vekillerinin temyiz isteminin bu nedenle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekillerinin temyiz istemlerinin HUMK'nın 432/4. maddesi hükmü uyarınca REDDİNE, ödediği temyiz peşin harcın isteği halinde temyiz eden davalı ...'ne iadesine, aşağıda yazılı bakiye 03,15 TL temyiz ilam harcının temyiz eden davalı ....'den alınmasına, 15.05.2013 tarihinde oybirliğiyle karar verildi.
