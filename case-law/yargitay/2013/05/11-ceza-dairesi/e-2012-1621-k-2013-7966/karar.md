@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/1621 E. , 2013/7966 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Suça konu sahte nüfus cüzdanının dosyada delil olarak saklanmasına karar verilmesi gerekirken zoralımına hükmolunması, mükerrir olan sanık hakkında 5237 sayılı TCK.nun 58/7. maddesi gereğince “mükerrirlere özgü infaz rejiminin uygulanmasına ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” karar verilmesi ile yetinilmesi gerekirken, infazda duraksamaya, karışıklığa neden olacak ve infaz yetkisini kısıtlayacak şekilde denetimli serbestlik süresinin de belirlenmesi, yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususlarda 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, hüküm fıkrasının emanet eşyası ile ilgili bölümündeki “...TCK'nun 54. maddesi gereğince zor alımına” bölümünün karardan çıkarılarak yerine “sahte nüfus cüzdanının dosyada delil olarak saklanmasına", denilmek TCK.nun 58. maddesinin uygulanmasına ilişkin bölümden “sanık hakkında ayrıca infazın tamamlanmasından sonra başlamak üzere bir yıl süreyle denetimli serbestlik tedbiri uygulanmasına” şeklindeki ibarenin karardan çıkartılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15.05.2013 gününde oybirliğiyle karar verildi.
