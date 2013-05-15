@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2011/11528 E. , 2013/10691 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 Sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi itibariyle sanıkların eylemi toplu kaçakçılık suçunu oluşturduğu halde, ön ödeme önerisinin dava konusu eşyanın bilirkişi tarafından belirlenen CİF değeri üzerinden gümrük idaresine hesaplattırılan gümrüklenmiş değerinin 4,5 katı yerine 3 katı üzerinden yapılması ve yine sanıkların toplu kaçakçılık suçundan mahkumiyetlerine karar verilmesi gerekirken yazılı şekilde eksik ceza tayin edilmesi hususu ile 4926 sayılı Yasa'nın 4/3.maddesi hükmü uyarınca, kaçakçılık suçundan mükerrir olan sanık ...' ın cezasından eşyanın değerine göre indirim yapılamayacağı gözetilmeksizin, değerin pek hafif olduğundan bahisle cezadan indirim yapılmış olması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Müsaderesine karar verilen dava konusu nakil aracı yargılama sırasında teminatla iade edildiği halde, müsadere gerçekleşmediği takdirde alınan teminatın hazineye irad kaydına karar verilmesi ve müsadere gerçekleştiği takdirde teminatın yatırana iadesine karar verilmesi gerektiği hususları gözetilmeksizin yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık ...'ın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322.maddesi uyarınca, hükmün 4 numaralı bendinde yer alan "katılan idare adına irat kaydına" ibaresinin çıkarılarak yerine "hazineye irat kaydına, müsadere gerçekleştiği takdirde teminatın yatırana iadesine" ibaresinin eklenmesi ve diğer kısımların aynen bırakılmasına karar verilmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 465,46 TL nisbi temyiz onama harcının sanık ...' dan alınmasına, 15.05.2013 gününde oybirliğiyle karar verildi.
