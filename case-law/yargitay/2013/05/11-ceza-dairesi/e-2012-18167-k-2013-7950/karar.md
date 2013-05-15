@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/18167 E. , 2013/7950 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Beraat
+
+Sanığın 25.05.2005 tarihinde sahte pasaport kullanırken yakalanması şeklindeki olayda, suça konu belgenin 765 sayılı TCK'nun 350. maddesi kapsamında olup suç ve iddianame tarihinde davaya bakma görevinin Asliye Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması, yasaya aykırı ise de; 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Yasanın 9. madde hükümleri karşısında; sanığa yüklenen "sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde verilen yetkiye dayanılarak sanık hakkındaki kamu davasının vaki zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 15.05.2013 gününde oybirliğiyle karar verildi.
