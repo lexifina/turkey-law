@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2012/6659 E. , 2013/5153 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında kamu görevlisine görevi nedeniyle hakaret suçundan zamanaşımı süresi içinde mahallinde işlem yapılması mümkün görülmüştür.
+Sanığın direnme suçunu birden fazla kamu görevlisine karşı işlediği kabul edilmesine rağmen TCK'nın 43/2. maddesinin uygulanmaması, aynı suçtan yaşı küçük şüpheli ... hakkında tefrik edilen soruşturma akıbetinin araştırılmaması ve yakalanamadığı için kimliği tespit edilemeyen bir kişinin daha olayda görevlilere karşı direnme eylemlerinde bulunduğu anlaşılmasına göre TCK'nın 265/3. maddesinin uygulanıp uygulanmayacağının tartışılmaması, 5237 sayılı TCK'nın 61. maddesi uyarınca temel ceza belirlenirken söz konusu maddenin 1. fıkrasında yedi bent halinde sayılan hususlarla aynı Kanunun 3. maddesinin 1. fıkrasındaki "suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur" şeklindeki yasal düzenlemeler ile dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, olayın oluş şekli ve süresi, meydana gelen zararın ağırlığı, sanığın suçu sürdürmedeki ısrarlı tutumu gözönüne alınarak temel cezanın hak ve nesafete uygun bir şekilde belirlenmesi gerekirken, 5237 sayılı TCK'nın 3/1. maddesindeki orantılılık ilkesine aykırı olacak şekilde takdirde hataya düşülerek temel cezanın alt sınırdan belirlenmesi hususları karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Hükümden önce 08/02/2008 tarihinde yayımlanarak yürürlüğe giren ve TCK'nın 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK'nın 231/5. maddesinde öngörülen sınırın 2 yıla çıkarılması ve anılan Kanunun 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, CMK'nın 231/6. maddesinde yer alan objektif ve subjektif koşullar değerlendirilmek suretiyle hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 15/05/2013 tarihinde oybirliğiyle karar verildi.
