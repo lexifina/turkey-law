@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/20017 E. , 2013/13639 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Taksirle öldürme suçundan sanıkların beraatine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde, ölenin, gündüz saat 14:20 civarında idaresindeki ... plakalı motorsikletiyle Çanakkale-İzmir Devlet Karayolu güzergahında bulunan Çiğli ilçesi istikametinden gelip orta şerit üzerinde Karşıyaka Serinkuyu istikametine seyrederken Anadolu ..... sayılı yer önünde orta şerit içerisinde yerden 6 cm derinlikte bulunan atıksu kanal kapağı üstünden geçerken, hızın da etkisiyle direksiyon hakimiyetini kaybederek aynı istikamete önünde orta şeritte seyreden bir kısım araçlara da çarpması sonucu motorsikletin devrilerek 16 metre sürüklendikten sonra yol kenarında nizami park halinde duran otomobilin sol arka köşe tamponuna çarparak hayatını kaybettiği olayda, dosya içerisinde bulunan Adli Tıp Kurumu raporu dahil tüm bilirkişi raporlarında, logar kapağının zeminden düşük ve asfaltla uyumlu bulunmamasının kazaya etken olduğu belirtilmesine ve İZSU Genel Müdürlüğünün 07.06.2010 tarihli görev yazısında da ilgili bölgeden sanıkların sorumlu olduğunun belirtilmesi de nazara alınarak, uyumsuzluğun ilk yapım esnasında mı, yoksa bilahare yapılan yeni bir asfaltlama üzerine mi oluştuğu tespit edilerek sonucuna göre sanıkların hukuki durumunun belirlenmesi yerine, dosya kapsamıyla örtüşmeyecek gerekçelerle sanıkların beraatlerine karar verilmesi,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 15.05.2013 tarihinde oybirliğiyle karar verildi.
