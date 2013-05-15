@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/2397 E. , 2013/3222 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-K A R A R-
+Davalı kooperatifin dava dilekçesinde bildirilen adresine tebligat yapılamaması üzerine gerekçeli karar ile davacı vekilinin temyiz dilekçesi davalı kooperatife Tebligat Kanunu'nun 35. maddesine göre tebliğ edilmiştir. Oysa, dosya içerisinde mevcut 1995 tarihli Ticaret Sicil kaydında kooperatifin muamele merkezi olarak farklı bir adres bildirildiğinden, Tebligat Kanunu'nun 35. maddesine göre tebliğ yapılan ve dava dilekçesinde bildirilen adresin kooperatifin ticaret sicilinde kayıtlı adresi olup olmadığı hususunda tereddüte düşülmüştür. Bu durumda;
+...- İlgili Ticaret Sicil Memurluğu'ndan davalı kooperatifin en son sicil kaydı getirtilerek sicilden terkin edilmemiş ve tasfiye haline de girmemiş ise ve ticaret sicilindeki adresinin de dava dilekçesinde bildirilen ve dava dilekçesinin tebliğe çıkarıldığı tarihteki adres olması halinde dosyanın başka bir işlem yapılmadan iade edilmesinden;
+...- Terkin edilmiş ise davacı tarafa kooperatifin ihyası için dava açmak üzere süre verilip, ihyanın sağlanması halinde tasfiye haline dönen kooperatifi 1163 sayılı Kooperatifler Kanunu'nun 98. maddesi yollamasıyla TTK'nın 450 ve 219/.... maddeleri uyarınca davalarda temsil yetkisi tasfiye memurlarına ait olduğundan, en son görevde olan tasfiye memurlarına gerekçeli kararın ve davacı vekilinin temyiz dilekçesinin tasfiye halinde iken en son adresine tebliğe çıkarılarak kooperatif adına tebliğ edilmesi, temyiz ve temyize cevap süresinin beklenmesi, temyiz edilmesi halinde temyiz dilekçesinin eklenmesinden;
+...- Sicilden terkin edilmemiş ve tasfiye haline de girmemiş ise ve en son sicil kaydında bildirilecek adres dava dilekçesinde bildirilen ve dava dilekçesinin tebliğe çıkarıldığı tarihteki adresten farklı bir adres olması halinde ise bu adrese gerekçeli kararın ve davacı vekilinin temyiz dilekçesinin davalı kooperatife 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun tebliği sağlanarak temyiz ve temyize cevap süresinin beklenmesi ve temyiz edilmesi halinde temyiz dilekçesinin eklenmesinden,
+...- Alanya ....... Müdürlüğü'nün 2006/4084 Esas sayılı dosyasının celbi ile dosya içerisine konulmasından,
+Sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, ....05.2013 tarihinde oybirliğiyle karar verildi.
