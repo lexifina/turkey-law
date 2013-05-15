@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2012/10183 E. , 2013/8849 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... .... vekili Avukat ... tarafından, davalı ... aleyhine 15/03/2010 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 01/03/2012 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, yayın yoluyla kişilik haklarına saldırı nedeniyle uğranılan manevi zararın ödetilmesi istemine ilişkindir. Mahkemece istem kısmen kabul edilmiş; karar, davalı tarafından temyiz edilmiştir.
+Davacı, davalı tarafından "Gaflet, Delalet, Hıyanet", "Avrupa Birliği Tabuta Çakılan Son Çivi" isimli kitaplarının bazı bölümlerinde ve sahibi olduğu......adresinde 03/11/2004 tarihinden 15/09/2009 tarihine kadar yayınlanan "Mandacı Profesörler", "Altın Vererek İğfal Etmek", ".... Siyonist Korsanlar", "Özür Dileyenler", "Cahillere Avrupa Anayasalarında Ana Dil Kavramı", ".... 13. Ağır Ceza Mahkemesine Duyuru" isimli yazılarıyla kişilik haklarına saldırı oluştuğunu ileri sürerek, davalının manevi tazminat ile sorumlu tutulmasını istemiştir.
+Davalı taraf ise, yazılarında ve kitaplarında geçen ibarelerin kişilik haklarına saldırı değil; sert eleştiri, basın ve ifade özgürlüğü kapsamında yazılar olduğunu belirterek, istemin reddedilmesi gerektiğini savunmuştur.
+Mahkemece; dava konusu kitap ve yazılarda geçen ibarelerin bazılarının davacının kişilik haklarına saldırı niteliğinde olduğu gerekçesiyle istem kısmen kabul edilmiştir.
+Dosya kapsamından davalı tarafından kaleme alınan ve yukarıda isimleri belirtilen kitaplar ve yazıların ilgili bölümlerinde yer alan ibarelerin, konu ve yazıların bütünlüğü göz önünde bulundurulduğunda, düşünce açıklaması ve ağır eleştiri kapsamında olduğu ve kişilik haklarına saldırı mahiyetinde olmadığı sonucuna varılmaktadır.
+Mahkemece bu yön gözetilerek, istemin tümden reddedilmesi gerekirken, yerinde olmayan yazılı gerekçeyle, davalının manevi tazminat ile sorumlu tutulmuş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 15/05/2013 gününde oybirliğiyle karar verildi.
