@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/8060 E. , 2013/7953 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nüfus cüzdanında sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın 19.04.2007 tarihli dilekçesinin sadece temyiz istemini içerip eski hale getirme konusunda bir talebin bulunmaması nedeniyle tebliğnamedeki düşünceye iştirak edilmemiştir.
+"Nüfus cüzdanında sahtecilik" suçundan sanık ...'nun mahkumiyetine ilişkin mahkemenin 07.11.2006 gün 2004/1599 esas 2006/502 karar sayılı hükmünün 19.04.2007 tarihinde sanık tarafından temyizi üzerine mahkemenin 10.05.2007 gün aynı esas nolu ek kararı ile temyiz isteminin yasal süresinden sonra yapıldığından bahisle reddine karar verildiği, dosyaya 25.02.2011 günü vekaletname sunan sanık müdafiinin de aynı günlü dilekçesinde mahkemenin 07.11.2006 gün 2004/1599 esas 2006/502 karar sayılı hükmünün sanığa usulsüz olarak tebliğ edilip kesinleştirilerek infaz edildiğini, sanığın temyiz hakkını kullanamaması nedeniyle mağdur olduğunu hükmün infazının durdurularak mahkumiyet kararının yeniden kendilerine tebliğini istediklerini belirttiği, sanığın cezaevinde olduğu bir tarihte Tebligat Yasası'nın 35. maddesi uyarınca yapılan tebliğ işleminin geçersiz olup bu nedenle yasaya aykırı olan temyiz isteminin reddi kararına yönelik kanun yararına bozma yasa yoluna gidilebileceği de gözetilerek; sanık veya müdafiinin mahkemenin 10.05.2007 gün 2004/1599 esas 2006/502 karar sayılı temyiz isteminin reddine dair ek kararına yönelik bir temyiz istemlerinin bulunmadığı cihetle dosyanın incelenmeksizin mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.05.2013 gününde oybirliği ile karar verildi.
