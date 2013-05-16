@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/15558 E. , 2013/6079 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair Kandıra Asliye Ceza Mahkemesinden verilen 30.07.2008 gün ve 2008/6 Esas, 2008/310 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Şikâyetçi olduğunu bildiren ve 14.05.2008 günlü oturumda davaya katılmak isteyen mağdure ve vekilinin bu isteği hususunda herhangi bir karar verilmediği; CMK.nın 260/1. maddesine göre katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolunun açık olduğu, zorunlu vekilin mahkemece verilen hükmü temyiz ettiği, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 19.10.2010 gün ve 2010/9-149 Esas, 2010/205 Karar sayılı ilamında da belirtildiği üzere mağdurenin katılan sıfatını alabilecek surette suçtan zarar gördüğü konusunda araştırma yapmayı gerektirecek bir tereddüt bulunmadığı görülmekle, CMK.nın 237/2. maddesi uyarınca suçtan zarar gören mağdure Azime'nin katılmasına, zorunlu vekilinin katılan vekili olarak kabul edilmesine karar verilerek katılan mağdure vekilinin temyizi üzerine yapılan incelemede;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükmü usul ve kanuna uygun olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 16.05.2013 tarihinde oybirliğiyle karar verildi.
