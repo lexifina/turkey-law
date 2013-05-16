@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2013/3541 E. , 2013/5707 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVALILAR : Orman ve Su İşleri Bakanlığı - Hazine
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ile davalı ... ve Su İşleri Bakanlığı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... Yönetimi, yörede 2004 yılında ilk kez yapılan ve 24/02/2011 tarihinde ilân edilen 6831 sayılı Kanununa göre yapılan orman kadastrosu ve 2/B çalışması sırasında, Şeyhyayla Köyü mülkî hudutları içerisindeki 15 ve 30 O.S noktaları ile çevrili olan parselinin kadastro komisyonu tarafından ziraat alanı olarak tespit edildiğini, tespit gören çekişmeli taşınmazın öncesi ve fiilî durumu orman olduğunu ileri sürerek, tespitin iptali ile taşınmazın tamamının orman vasfıyla tapuya kayıt ve tescilini istemiştir.
+Mahkemece, davanın kısmen kabulüne ve (B) harfi ile gösterilen 33592,48 m²'lik taşınmazın orman niteliği ile Hazine adına tapuya tesciline, fazlaya ilişkin talebin reddine karar verilmiş, hüküm davacı ... Yönetimi ve davalı ... ve Su İşleri Bakanlığı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, altı aylık süre içinde açılan orman kadastrosuna itiraz niteliğindedir.
+Yörede 1974 tarihinde yapılıp kesinleşen genel arazi kadastro çalışması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın krokide (B) harfi ile gösterilen bölümün orman sayılan yerlerden olduğu anlaşıldığına göre, mahkemece, davanın kısmen kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak, mahkemece, taşınmazın (B) harfi ile gösterilen bölümünün orman sınırları içine alınmasına karar verilmesi gerekirken, bu hususta karar verilmiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle; hüküm fıkrasının 2. bendinde yer alan “taşınmazın” kelimesinden sonra gelme üzere “orman sınırları dışında bırakılma işleminin iptaline, orman sınırları içine alınmasına ve bu bölümün 6831 sayılı Kanunun 11. maddesi gereğince” ifadesinin yazılması suretiyle düzeltilmesine ve 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 438/7. maddesine göre hükmün bu düzeltilmiş şekliyle ONANMASINA, temyiz harcının istek halinde iadesine 16/05/2013 günü oy birliği ile karar verildi.
