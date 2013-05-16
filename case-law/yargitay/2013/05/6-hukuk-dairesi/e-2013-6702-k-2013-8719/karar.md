@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/6702 E. , 2013/8719 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından, davalı borçlu hakkında, kira alacağı nedeniyle tahliye istekli olarak başlatılan icra takibi gereğince düzenlenen ödeme emrine borçlu tarafından itiraz edilmemesi üzerine takip kesinleştiğinden, davacı alacaklı icra mahkemesine başvurarak tahliye isteminde bulunmuştur. Mahkemece davanın kabulüne karar verilmesi üzerine, karar davalı tarafından temyiz edilmiştir.
+Dava dilekçesi davalı şirkete, “şirket yetkilisi ...'e tebliğ edildi” şerhi ile tebliğ edilmiştir. Tüzel kişilere yapılacak tebligatın ne şekilde yapılacağı Tebligat Kanununun 12-13 ve Tebligat Tüzüğünün17-18.maddelerinde düzenlenmiştir. Buna göre öncelikle tebligatın tüzel kişinin yetkili temsilcisine yapılması, bulunmama sebebi yazılmak suretiyle diğer ilgililere tebliğ edilmesi gerekir. Dosyada mevcut Ticaret Sicil Müdürlüğünün yazısında tebligat yapılan “Osman Gök” isimli kişinin şirketi temsile yetkili kişi olmadığı anlaşılmıştır. Bu nedenle dava dilekçesinin davalı şirkete yöntemince tebliğ edildiğinden söz edilemez. Mahkemece, davalıya dava dilekçesi ve duruşma gününü bildirir usulüne uygun tebligat yapıldıktan sonra işin esası hakkında bir karar verilmesi gerekirken, taraf teşkili sağlanmadan yazılı şekilde karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 16.05.2013 tarihinde oybirliğiyle karar verildi.
