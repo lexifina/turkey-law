@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2013/6079 E. , 2013/9106 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkili ile dava dışı ... Gıda Ltd.Şti. arasında imzalanan protokol gereğince müvekkilinin dava dışı şirketten kamyonet malzemesi alacağını, karşılığında müvekkilinin dava konusu çeki verdiğini , ancak dava dışı şirketin söz konusu malları teslim etmediğini, bu nedenle bononun bedelsiz kaldığını , çekin davalıda olduğunu ve takibe konulduğunu oysa davalının iyi niyetli hamil olmadığını zira çek ile rehin cirosu yapılamayacağını belirterek müvekkilinin bu çekten dolayı borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin iyi niyetli hamil olduğunu, bu çekin kredi borcuna teminat amacıyla verildiğini çekin arkasındaki cironun rehin cirosu olduğunun davacının iddiası olduğunu belirterek davanın reddini istemiştir.
+Mahkemece iddia, cevap ve toplanan deliller doğrultusunda 26.12.2008 keşide tarihli 29.950.TL bedelli çekten dolayı davacının dava dışı ... Ltd.Şti.ne borçlu olmadığının tespit edildiği, yine dava dışı bu şirket tarafından davalı bankaya kredi borcuna teminat olarak verildiğinin yazılı belge ile sabit olduğu, bu nedenle TTK'nun 730/1-4. maddesi uyarınca çekte rehin cirosunun olamayacağı gerekçesiyle davanın kabulüne karar verilmiş hüküm davalı vekilince temyiz edilmiştir.
+Dava tarihinde yürürlükte bulunan 6762 sayılı TTK'nun 601.maddesine göre rehin cirosu "bedeli teminattır", "bedeli rehindir" veya bunlara uygun bir ibarenin senede yazılması ve altının meşru hamil tarafından imzalanıp senedin rehnalana teslimi ile oluşur. Senette yukarıda açıklanan ibarelerden birinin yer almaması halinde senedin rehin cirosu ile değil temlik cirosu ile verildiği kabul edilmelidir. Dava konusu çekin lehtarı tarafından yapılan ciro da çekin davalı banka "emrine ödeyiniz" ibaresi yer almakta olup ibarede çekin rehin cirosu ile devredilmediğini göstermektedir. Mahkemenin gerekçesinde yer alan 20.08.2008 tarihli karar föyünde dava konusu çek belirtilmiştir. Genel olarak kredinin teminat alınarak kullandırılacağına ilişkin açıklamalar dava konusu çekin de rehin cirosu ile verildiğini göstermez. Mahkemece, açıklanan yönler gözetilmeden yazılı gerekçe ile davanın kabulüne karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 16.05.2013 gününde oybirliğiyle karar verildi.
