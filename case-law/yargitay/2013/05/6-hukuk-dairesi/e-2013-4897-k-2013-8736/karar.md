@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/4897 E. , 2013/8736 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, hükmün dayandığı gerekçelere göre davalının hükmün esasına ilişkin temyiz itirazları yerinde değildir. Ancak, Harçlar Kanunu uyarınca karar tarihi itibariyle taşınmazın satış bedeli üzerinden %09,9 harç alınması gerekirken %09 harç alınması ve ayrıca hazine harçtan muaf olduğu halde harçla yükümlü tutulması doğru değil ise de, bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasının harca ilişkin bölümünün hükümden çıkarılmasına, yerine "Satış bedelinden Hazine payı çıktıktan sonra %09,9 oranında harç alınmasına" ibaresinin eklenmesine, hükmün bu şekilde düzeltilmesine, 6100 sayılı HMK.'ya 6217 sayılı Kanunla eklenen geçici 3. madde hükmü gözetilerek HUMK.nun 438. maddesi uyarınca bu düzeltilmiş haliyle ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %011.38 oranında hesaplanacak onama harcından peşin alınan 21.15.-TL’nın mahsubu ile bakiyesinin temyiz eden davalılardan ...'dan alınmasına, 16.05.2013 tarihinde oybirliğiyle karar verildi.
