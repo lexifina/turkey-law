@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2013/7870 E. , 2013/10481 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Davacı, yurt dışında Türk Vatandaşı olarak geçirilen borçlanma kapsamındaki süreleri 3201 sayılı Yasa uyarınca borçlanılabileceğinin tespitini; borçlanma bedelinin, borçlanma talep tarihindeki prim tutarları üzerinden belirlenmesini; ...Sigortasına giriş olan 01.05.1984 tarihinin, Türkiye’de 5510 sayılı Yasanın 4/1-a maddesi kapsamında sigorta başlangıcı olarak kabulünü ve 3201 sayılı Yasa kapsamında yapılacak borçlanmanın 5510 sayılı Yasanın 4/I-a maddesi kapsamında yapılması gerektiğinin tespitini istemiştir.
+Mahkeme, yurt dışında Türk Vatandaşlığında geçen sürelerin 3201 sayılı Yasa uyarınca borçlanılabileceğinin tespitine, ...Sigortasına giriş olan 01.05.1984 tarihinin, Türkiye’de sigorta başlangıcı olarak kabulüne; borçlanma bedelinin, borçlanma başvuru tarihinde geçerli olan günlük asgari prime esas kazanç üzerinden yapılacak hesapla belirlenmesine karar verirken; yurt içi sigortalılık kayıt ve tescili bulunmadığı için,yapılacak borçlanmanın 5510 sayılı Yasanın 4/1-b maddesinde öngörülen sigortalılık niteliğinde olacağından, 4/1-a maddesine yönelik davacı istemlerinin ise, reddine karar vermiştir.
+Hükmün, davacı ile davalı Kurum vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, taraf vekillerinin, sair temyiz itirazlarının reddi gerekir.
+Mahkemenin, henüz yapılmış bir borçlanma işlemi bulunmadan, sigorta başlangıcına ilişkin kabulü eksik inceleme ve araştırmaya dayalıdır.
+Türkiye Cumhuriyeti ile Almanya Federal Cumhuriyeti arasında imzalanan Sosyal Güvenlik Sözleşmesinin, konuya ilişkin 29’uncu maddesinin 4’üncü bent hükmü, bir kimsenin Türk sigortasına girmeden önce,...sigortasına girmiş bulunması halinde, sigortasına giriş tarihinin, Türk sigortasına giriş tarihi olarak kabul edileceğini öngörmüştür.
+Ancak, anılan sözleşme hükmünün uygulanabilmesi; davacı tarafa yöntemine uygun şekilde verilecek mehille, ...sigortasına giriş olan 01.05.1984 tarihini içerecek şekilde ve borçlanma talep tarihindeki şartlar çerçevesinde yurt dışı borçlanması, 5510 sayılı Yasanın 4/1-b madde kapsamında öngörülen sigortalılık niteliğinde olmak üzere, usulünce sağlanmalı ve borçlanmanın varlığı halinde, sigorta başlangıcına hükmedilmelidir.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın, eksik inceleme ve araştırmayla yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, 16.05.2013 gününde oybirliğiyle karar verildi.
