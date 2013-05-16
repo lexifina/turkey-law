@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/7235 E. , 2013/10054 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye Ticaret Mahkemesi’nce verilen 07.03.2011 gün ve 2008/421-2011/46 sayılı kararı onayan Daire’nin 17.01.2013 gün ve 2011/15335-2013/905 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01.01.2013 tarihinden sonra karar düzeltme sınırı 11.100 TL'ye yükseltilmiştir. 17/01/2013 tarihinde temyiz incelemesi yapılan davada davacı, 96.570,96 TL’nin davalılardan tahsiline karar verilmesini talep etmiştir. Mahkemece davanın kısmen kabulü ile, davalı şirketten 87.168,75 TL’nin davalı ...’nin 25.000 TL’nin, asıl alacak 25.000 TL’ye dava tarihinden itibaren işletilecek değişen oranlarda avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, fazlaya ilişkin talebin reddine dair verilen karar taraf vekillerinin temyizi üzerine onanmıştır. Karar düzeltme istemine konu miktar mahkemece reddedilen 9.402.21 TL’ye ilişkin olup, anılan miktar yukarıda belirtilen karar düzeltme sınırının altında olduğundan davacı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme dilekçesinin REDDİNE, 16.05.2013 tarihinde oybirliğiyle karar verildi.
