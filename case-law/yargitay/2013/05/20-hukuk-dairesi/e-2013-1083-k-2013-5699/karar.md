@@ -1,0 +1,15 @@
+(Kapatılan)20. Hukuk Dairesi 2013/1083 E. , 2013/5699 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı Hazine vekili, tapuda davalı adına kayıtlı...,Mahallesi, 139 ada 166 parselin, 6831 sayılı Kanunun 2/B maddesi gereğince Hazine adına orman sınırı dışına çıkarıldığını ileri sürerek, taşınmazın tapu kayıtlarının iptali ile Hazine adına tescilini istemiştir.
+Mahkemece, davanın 5841 sayılı Kanunun 2. maddesi ile 3402 sayılı Kanuna eklenen 12. maddenin 3. fıkrasındaki hak düşürücü süre nedeniyle davanın reddine karar verilmiş, hüküm Hazine vekili tarafından temyiz edilmiştir.
+Dava, 2/B madde uygulamasına dayalı tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede, 6831 sayılı Kanuna göre yapılıp 10/08/1989 tarihinde kesinleşen orman kadastrosu ve 2/B madde uygulama çalışması ile 12/10/1993 - 11/11/1993 tarihleri arasında ilân edilen arazi kadastrosu vardır.
+Mahkemece, çekişmeli parselin kadastro tespitinin askı suretiyle ilânını takiben, 3402 sayılı Kanunun 12/3. maddesinde öngörülen hak düşürücü sürenin geçtiği gerekçesiyle, davanın reddine karar verilmiş ve çekişmeli parselin kadastro tespitlerinin kesinleşmesinden sonra 3402 sayılı Kanunun 12/3. maddesinde öngörülen hak düşürücü süreler geçmiş ise de, 14/03/2009 tarihinde yürürlüğe giren 5841 sayılı Kanunun 2. maddesi ile 3402 sayılı Kadastro Kanununun 12. maddesinin 3. fıkrasına eklenen "Bu hüküm, iddianın ve taşınmazın niteliği ile devlet ya da diğer kamu tüzel kişilikleri olsa dahi, tarafların sıfatına bakılmaksızın uygulanır" hükmü ve 5841 sayılı Kanunun 3. maddesi ile 3402 sayılı Kadastro Kanununa eklenen geçici 10. maddesindeki (Bu Kanunun 12 nci maddesinin üçüncü fıkrası hükmü, Devletin hüküm ve tasarrufu altında olduğu iddiası ile yürürlük tarihinden önce açılmış ve henüz kesin hükme bağlanmamış olan davalarda dahi uygulanır.) hükmü, Anayasa Mahkemesinin 12/5/2011 gün ve 2009/31-77 sayılı kararı ile iptal edildiği, gerekçeli iptal kararının 23 Temmuz 2011 tarihli ve 28003 sayılı Resmî Gazetede yayımlanarak yürürlüğe girdiğine göre, davanın hak düşürücü süre nedeniyle reddine karar verilmesi usûl ve kanuna aykırıdır.
+Ayrıca, 19/4/2012 tarihli ve 6292 sayılı “Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi İle Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun”, 26/04/2012 tarihli ve 28275 sayılı Resmî Gazetede yayımlanarak, aynı tarihte yürürlüğe girmiş olduğundan, dava konusu taşınmazın niteliğine ve durumuna göre, görülmekte olan davaya etkisinin değerlendirilmesi de gözönünde bulundurulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacı Hazine vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer yönlerin bu aşamada incelenmesine yer olmadığına 16/05/2013 günü oy birliği ile karar verildi.
