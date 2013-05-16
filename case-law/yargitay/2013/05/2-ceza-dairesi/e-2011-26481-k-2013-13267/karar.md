@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2011/26481 E. , 2013/13267 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre sair temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında sübut bulan hakaret suçundan uygulama yapılırken 5237 sayılı TCK.nun 125/1. maddesi uyarınca temel cezanın alt sınırdan uzaklaşılmaksızın ilgili maddede seçimlik olarak öngörülen cezalardan adli para cezası olarak belirlendiği, ancak aynı kanunun 125/3-a maddesi uyarınca cezanın bu kez 1 yıl hapis cezası olarak öngörüldüğü ve TCK'nın 62. maddesi uyarınca hapis cezası üzerinden indirim yapıldığı sonuç olarak belirlenen cezasının ise TCK'nın 50/1-a maddesi uyarınca seçenek yaptırımlardan adli para cezasına çevrildiği böylelikle uygulama sonucuna göre mahkemenin iradesinin esasen sanığın adli para cezası ile cezalandırılması yolunda olduğu anlaşıldığı halde temel cezanın adli para cezası olarak belirlenmesine karşın hapis cezası ile uygulamaya devam edilmesi ve sonuç cezanın yeniden adli para cezasına çevrilmesi sureti ile uygulamada çelişkiye düşülmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK.nun 321.maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün olduğundan;
+“Sanığın kamu görevlisine görevinden dolayı hakaret suçundan 5237 sayılı TCK.nun 125/3-a maddesi uyarınca takdiren 365 gün adli para cezası ile cezalandırılmasına, TCK.nun 62. maddesi uyarınca cezasından 1/6 oranında indirim yapılarak sanığın 304 gün adli para cezası ile cezalandırılmasına, TCK.nun 52/2. maddesi uyarınca bir gün karşılığı 20 TL hesabıyla NETİCETEN 6080 TL ADLİ
+PARA CEZASI İLE CEZALANDIRILMASINA, sanığa verilen cezanın TCK.nun 52/4 maddesi gereğince 4 eşit aylık taksitler halinde tahsiline, taksitlerden birinin ödenmemesi halinde geri kalan taksitlerin tamamının tahsil edileceğinin ve ödenmeyen para cezasının hapis cezasına çevrileceğinin sanığa ihtarına", bozmadan önce verilen kararda sonuç olarak 6000 TL. adli para cezasına hükmedilmiş olması ve aleyhe temyiz bulunmaması nedeniyle 1412 CMUK'nun 326/son maddesi gereği sonuç cezanın 6000 TL. adli para cezası olarak belirlenmesine, infazın bu miktar üzerinden yapılmasına karar verilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA 16/05/2013 tarihinde oybirliğiyle karar verildi.
