@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2012/1565 E. , 2013/6123 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma, tehdit, hakaret ve görevi yaptırmamak için direnme suçlarından sanık ...'ın yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine, atılı diğer suçlardan hükümlerin açıklanmasının geri bırakılmasına dair Karaisalı Asliye Ceza Mahkemesinden verilen 30.03.2010 gün ve 2009/48 Esas, 2010/19 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanık hakkında tehdit, hakaret ve görevi yatırmamak için direnme suçlarından CMK.nın 231. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına dair kararlar itirazı kabil kararlardan olup, temyiz yeteneği bulunmadığı anlaşıldığından sanık müdafiin temyiz istemi CMK.nın 264. maddesi hükmüne göre itiraz niteliğinde kabul edilip gerekli karar merciince mahallinde verilmek üzere, incelemenin sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükümle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 16.05.2013 tarihinde oybirliğiyle karar verildi.
