@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2013/10461 E. , 2013/8059 K.
+
+"İçtihat Metni"
+
+Borçlunun ödeme şartını ihlali suçundan sanık ... hakkında yapılan yargılama sonucunda beraatine ilişkin Mersin 2. İcra Ceza Mahkemesinden verilen 07.06.2012 tarihli ve 2012/147 Değişik iş sayılı kararı Dairemizin 07.03.2013 gün ve 2013/4394 – 3766 sayılı ilamı ile bozulmasına ilişkin kararına karşı Yargıtay Cumhuriyet Başsavcılığının 25.04.2013 gün ve 2013/4255 sayılı yazısı ile karar düzeltme isteminde bulunulması üzerine dosya 29.04.2013 tarihinde Daireye gönderilmekle yeniden okunarak gereği görüşülüp düşünüldü:
+Sanık... hakkındaki Mersin 2. İcra Ceza Mahkemesinin 07/06/2012 tarihli ve 2012/147 değişik iş sayılı kararının 5271 sayılı CMK’nun 309. maddesi uyarınca kanun yararına bozulmasına karar verildiği halde, devamında borçlu sanık adının sehven "Hasan Bektaş" olarak yazıldığı, Yargıtay Ceza Daireleri ile Ceza Genel Kurulu kararlarındaki yazıma ilişkin maddi hataların düzeltilmesinin her zaman mümkün olduğu cihetle, Yargıtay Cumhuriyet Başsavcılığının maddi hata nedeniyle karar düzeltme istemi yerinde görüldüğünden;
+Dairemizin 07.03.2013 gün ve 2013/4394-3766 sayılı ilamının son bölümünden "Hasan Bektaş" isminin çıkartılarak yerine "..." yazılmak suretiyle düzeltilmesine, ilamdaki diğer hususların aynen muhafaza edilmesine, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.05.2013 gününde oybirliğiyle karar verildi.
