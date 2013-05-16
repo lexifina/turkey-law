@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/17876 E. , 2013/13922 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK' nın 85/1, 22/3, 53/6, 63 maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık kendisine yeşil ışık yanarken kavşağa girmiş ise de; tali kusurlu olduğu, olay tarihinden önce iki defa alkollü ... kullanmaktan ehliyeti geri alındığı ve olay sırasında 209 promil alkollü olduğu, alkol oranının güvenli sürüş yeteneğini ortadan kaldıracak miktarda olması nedeniyle mahkemece bilinçli taksirin uygulanmasında isabetsizlik bulunmadığı anlaşılmakla tebliğnamede bozma öneren (2) nolu, 18.05.2009 tarihli ölü muayene tutanağı zabıt katibi tarafından imzalanmamış ise de, tutanağın sayfalarının Cumhuriyet savcısı ve hazır bulunanlar tarafından imzalanmış olması ve sözkonusu tutanağın sahteliğine ilişkin bir iddia bulunmaması karşısında, bu husus ve gerekçeli karar başlığında katılan Dilber Acar'ın katılan olarak gösterilmemesi, mahallinde giderilebilir eksiklik olarak kabul edildiklerinden, yine sanığın sürücü belgesinin suç tarihinde var olmasına rağmen suç tarihinden önce geri alınması 5237 sayılı TCK'nın 53/6 maddesinin uygulanmasına engel teşkil etmeyeceği, geri alma süresinin cezanın infazından önce sona ermiş olacağı nazara alındığında tebliğnamedeki (1), (4) ve (3) nolu bozma düşüncelerine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılanlar vekilinin tüm, sanık müdafinin sair temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 16/05/2013 tarihinde oybirliğiyle karar verildi.
