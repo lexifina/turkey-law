@@ -1,0 +1,15 @@
+(Kapatılan)15. Ceza Dairesi 2012/13762 E. , 2013/9121 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz etme, dikili ağaç fidan veya bağ çubuğuna zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur.Bu bakımdan,söz konusu suç,seçimlik hareketli bir suçtur.Yıkma,yalnızca taşınmazlar için söz konusudur.Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder.Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır.Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır.Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanığın suça konu ... ilçesi, .... köyü 3 pafta, ... numaralı parsel sınırları içerisinde yer alan maliye hazinesi adına tapuda kayıtlı arazinin etrafını tel örgü ile çevirerek işgal ettiği ve suça konu yerde bulunan bir çok ağacı sökerek zarar verdiği anlaşılmakla atılı suçların subut bulduğuna dair kabulde bir isebetsizlik görülmemiştir.
+21.04.2009 olan suç tarihinin gerekçeli karar başlığında " 21.04.200 " şeklinde yazılması mahallinde düzeltilebilir hata olarak görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+1-5237 sayılı Yasanın 53. maddesinin hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanabileceği gözetilmeden yazılı şekilde adli para cezasına mahkumiyetten sonra hüküm kurulması,
+2- 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanununun 108. maddesinde düzenlenen mükerrirlere özgü infaz rejiminin, yalnızca hapis cezalarına ilişkin olduğu ve aynı kanunun adli para cezalarının infaz yöntemini gösteren 106. maddesinde de mükerrirlikle ilgili bir düzenlemeye yer verilmediği gözetilmeksizin, mahkemece hükmolunan adli para cezası nedeniyle sanık hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK 'un 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan ,hüküm fıkrasından " 5237 sayılı Yasanın 53. maddesi ve tekerrür uygulamasına " ilişkin bölümlerin çıkartılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16.05.2013 gününde oybirliğiyle karar verildi.
