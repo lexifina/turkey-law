@@ -1,0 +1,22 @@
+22. Hukuk Dairesi 2012/22389 E. , 2013/11146 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+...
+
+DAVA : Davacı, kıdem ve ihbar tazminatı, fazla mesai, hafta tatili, ulusal bayram ve genel tatil ile yıllık izin ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, davacı işçinin iş sözleşmesinin haklı sebep olmadan feshedildiğini, işçilik alacaklarının işveren tarafından ödenmediğini beyanla, kıdem tazminatı, ihbar tazminatı, fazla mesai, hafta tatili, ulusal bayram ve genel tatil ücreti ile yıllık izin ücreti alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı vekili, davacının kendi isteğiyle haklı sebep olmaksızın işten ayrıldığını, dava konusu alacakların bulunmadığını beyanla davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, davalının iş sözleşmesini fesihte haksız olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Karar davalı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, taraflar vekillerinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasındaki uyuşmazlık, fazla çalışma ücretlerinin hesabı noktasında toplanmaktadır.
+Ara dinlenme 4857 sayılı İş Kanunu'nun 68. maddesinde düzenlenmiştir. Anılan hükümde ara dinlenme süresi, günlük çalışma süresine göre kademeli bir şekilde belirlenmiştir. Buna göre dört saat veya daha kısa süreli günlük çalışmalarda ara dinlenmesi en az onbeş dakika, dört saatten fazla ve yedibuçuk saatten az çalışmalar için en az yarım saat ve günlük yedibuçuk saati aşan çalışmalar bakımından ise en az bir saat ara dinlenmesi verilmelidir. Uygulamada yedibuçuk saatlik çalışma süresinin çok fazla aşıldığı günlük çalışma sürelerine de rastlanılmaktadır. 4857 sayılı Kanun'un 63. maddesi hükmüne göre, günlük çalışma süresi onbir saati aşamayacağından, 68. maddenin belirlediği yedibuçuk saati aşan çalışmalar yönünden en az bir saatlik ara dinlenmesi süresinin, günlük en çok onbir saate kadar olan çalışmalarla ilgili olduğu kabul edilmelidir. Başka bir anlatımla günde onbir saate kadar olan çalışmalar için ara dinlenmesi en az bir saat, onbir saat ve daha fazla çalışmalarda ise en az birbuçuk saat olarak verilmelidir.
+4857 sayılı Kanun'a İlişkin Çalışma Süreleri Yönetmeliği'nin 3. maddesinin ikinci fıkrasında, ara dinlenmelerinin iklim, mevsim, yöredeki gelenekler ve işin niteliğine göre yirmidört saat içinde kesintisiz oniki saat dinlenme süresi dikkate alınarak verileceği hükme bağlanmıştır. Değinilen maddenin birinci fıkrasında ise, ara dinlenme süresinin çalışma süresinden sayılmayacağı açıklanmıştır. 180 sayılı Uluslararası Çalışma Örgütü sözleşmesi ile 1999/63/EC sayılı Avrupa Birliği Direktifi hükümlerinde işçinin sağlığının ve güvenliğinin korunması amacıyla çalışma sürelerinde sınırlamaya gidilmiş ve asgari dinlenme süreleri belirlenmiştir. Buna göre "azami çalışma süresi yirmidört saatlik sürede ondört saati, yedi günlük sürede yetmişiki saati geçemez. Dinlenme süresi ise yirmidört saatte on saatten, yedi günlük sürede yetmişyedi saatten az olamaz."
+Somut olayda, davacı işçinin, davalı işverene ait işyerinde garson olarak, yirmidört saat çalışma, yirmidört saat dinlenme esasına göre çalıştığı anlaşılmaktadır. Davacının, işin niteliğine göre, yirmidört saatlik çalışmada yemek, içme ve benzeri ihtiyaçları sebebi ile on saat ara dinlenmesi yaptığı ve çalıştığı günlerde günlük ondört saat çalışma süresi olduğuna göre, üç saat fazla çalışmasının bulunduğu kabul edilmelidir. Buna göre, davacının bir hafta dokuz saat, diğer hafta oniki saat fazla çalışma yaptığı anlaşılmaktadır. Bu sebeple davacı açısından yirmidört saat çalışma esasına göre on saat ara dinlenmesi yaptığgı kabul edilerek fazla mesai ücret alacağı belirlenmeli ve daha sonra hakkaniyet indirim oranı yeniden değerlendirilerek, hesap edilecek fazla çalışma ücret alacağından hakkaniyet indirimi yapılmalıdır. Yazılı gerekçe ile fazla çalışma ücret alacağının hüküm altına alınması hatalı olup, bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 16.05.2013 gününde oybirliğiyle karar verildi.
