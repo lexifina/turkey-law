@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/15184 E. , 2013/6139 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ...'in bu suç ve tehdit suçundan sanık ...'in yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair ... 1. Ağır Ceza Mahkemesinden verilen 12.11.2008 gün ve 2008/256 Esas, 2008/423 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya içeriğine ve mahkemenin gerekçesine göre, tehdit suçu ile ilgili CMK.nın 231. maddesinin uygulanmama nedeni olarak gösterilen “Cezanın caydırıcı olmayacağı” şeklindeki gerekçenin, ayrıca belirtilen ''Sanığın tespit edilen kimliği, sosyal ve ekonomik durumu, yargılama sürecindeki savunmaları ve davranışları” şeklindeki diğer gerekçelerle birlikte değerlendirildiğinde, yeniden suç işlemeyeceği hususunda mahkemenin vardığı olumsuz kanaati ifade ettiğinin anlaşılması karşısında, tebliğnamedeki bu hususa ilişkin bozma isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 16.05.2013 tarihinde oybirliğiyle karar verildi.
