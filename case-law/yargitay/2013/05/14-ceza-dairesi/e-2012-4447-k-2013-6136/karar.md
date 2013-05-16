@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/4447 E. , 2013/6136 K.
+
+"İçtihat Metni"
+Tehdit ve hakaret suçlarından sanık ...'ın yapılan yargılaması sonunda; tehdit eyleminin de hakaret suçunu oluşturduğunun kabulü ile bu suçtan şikâyetten vazgeçme nedeniyle davanın düşmesine dair Malatya 1. Sulh Ceza Mahkemesinden verilen 30.03.2010 gün ve 2006/478 Esas, 2010/286 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine ve temyizin kapsamına, tehdit suçunun diğer suçlardan daha ağır ceza içermesine Resmî Gazete'nin 26.01.2013 gün ve 28540 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye TEVDİİNE, 16.05.2013 tarihinde oybirliğiyle karar verildi.
