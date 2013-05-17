@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2013/5626 E. , 2013/7530 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava konusu taşınmaz 16.000 m2'lik yüzölçümü ile davalı adına kayıtlı ise de Kadastro Müdürlüğünce 3402 sayılı Kadastro Kanununun 41. maddesi gereğince yapılan inceleme sonucu yüzölçümünün 32250 m2 olduğu belirlenmiş yüzölçümünün düzeltilmesi için Hazineye bildirimde bulunulmuştur. Ancak davacı Hazine yüzölçümünün düzeltilmesi için değil aynı Yasa'nın 20/c maddesi hükmü doğrultusunda dava konusu taşınmazın kadastro ile davalı adına tespitine esas alınan tapu kaydının miktar fazlasının iptali ile adına tescili için dava açmıştır. Dava, devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayalı tapu iptali ve tescil isteğine ilişkin olduğundan, 2797 sayılı Yargıtay Kanununun 14/son maddesi gereğince 01.02.2013 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulunun Hukuk Dairelerinin iş bölümünü düzenleyen 21.01.2013 tarihli ve 2013/1 sayılı Kararı uyarınca ve davanın açıklanan niteliği itibariyle temyiz inceleme görevi Yargıtay 8. Hukuk Dairesine ait bulunmaktadır.
+Ancak, anılan Daire Başkanlığınca da görevsizlik kararı verildiğinden, görev uyuşmazlığının giderilmesi için dosyanın Yargıtay Yüksek Birinci Başkanlığına sunulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, görev sorunu giderilmek üzere dosyanın Yargıtay Yüksek Birinci Başkanlığına GÖNDERİLMESİNE, 17.05.2013 tarihinde oybirliğiyle karar verildi.
