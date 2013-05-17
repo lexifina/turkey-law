@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/18100 E. , 2013/10595 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-Finans Sigorta A.Ş. Adına Av. ... 2-... 3-... arasındaki dava hakkında ... İş Mahkemesinden verilen 15.05.2012 günlü ve 1222/496 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Dava konusu olayda, davalılardan ...'na gıyabi hükmün, usulüne uygun tebliğ edilmediği anlaşılmakla; , gıyabi hükmün, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, 7201 sayılı Tebligat Kanunu'nda düzenlenen tebliğ yollarına başvurularak, dosya içeriğinde bulunan dava dilekçesinin davalıya usulüne uygun tebliğ edildiği adrese tebliğinin sağlanmasını takiben, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi yollamasıyla Hukuk Usulü Muhakemeleri Kanunu'nun 426/E ve F maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.05.2013 gününde oybirliğiyle karar verildi.
