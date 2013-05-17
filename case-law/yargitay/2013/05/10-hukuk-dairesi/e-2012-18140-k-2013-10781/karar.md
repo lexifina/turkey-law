@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2012/18140 E. , 2013/10781 K.
+
+"İçtihat Metni"KARAR
+
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1- ...İnş. Müh. San. Tic. Ltd. Şti 2- ... vekili Av. ... arasındaki dava hakkında ... İş Mahkemesinden verilen 28.05.2012 günlü ve ... E. 2012/279 K. sayılı hükmün, davacı SGK Başkanlığı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılardan ... vekille temsil edilmesine rağmen tebliğatın davalı asile çıkarıldığı, ayrıca davalı ... İnş. Müh. San. Tic. Ltd. Şti'ne yapılan tebliğatın davalı ...'un ev adresine yapıldığı ve davalı ...'un eşine teslim edildiği anlaşılmakla; gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, davalı ...'un vekili ile davalı şirketin doğru ticaret ünvanı ile birlikte Ticaret Sicil Memurluğundan ticari sicil adresinin belirlenerek, Ticaret Sicilinde kayıtlı en son adresine usulüne uygun tebliğinin sağlanmasına takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.05.2013 gününde oybirliğiyle karar verildi.
