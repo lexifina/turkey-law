@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/34041 E. , 2013/13995 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 223/7 maddesi uyarınca davanın
+reddine
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında açılan kamu davasının reddine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Kültür ve Turizm Bakanlığı adına katılma talebinde bulunulduğu ve katılma kararı adı geçen kurumun dilekçesine istinaden verildiği halde, gerekçeli karar başlığında ...'nin katılan olarak gösterilmesi, mahallinde düzeltilebilir yazım yanlışlığı olarak değerlendirilmiştir.
+Jandarma görevlileri tarafından düzenlenen 22/03/2009 tarihli tutanak ile Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulu'nun 14/10/1978 gün ve A-1362 sayılı kararı ile tescilli 1. derece arkeolojik sit alanında bulunan suça konu arazide yapılan kontrolde sanığa ait evde tadilat ve inşaat yapıldığının belirlendiği, sanık hakkında belirtilen tutanağa istinaden Milas Cumhuriyet Başsavcılığının 13/04/2009 tarihli iddianamesi ile 2863 sayılı Kanunun 65/b maddesine aykırılık suçundan dava açıldığı, mahkemece yapılan yargılama sırasında, Milas 2. Asliye Ceza Mahkemesi'ne ait 2009/425 Esas 2010/323 Karar sayılı dosyası getirtilerek yapılan incelemesinde, sanık hakkında aynı dava konusu yere ilişkin olarak 06/04/2009 tarihli tutanağa istinaden 03/06/2009 tarihli iddianame ile dava açıldığı, yapılan yargılama sonunda sanık hakkında 22/04/2010 tarihli hükmün açıklanmasının geri bırakılması kararı verildiği, her iki davaya konu olan eylemin, suça konu evin arka cephesine ruhsatsız, altı tuvalet üstü banyo yapı yapılmasından ibaret olduğu, bu itibarla, sanık hakkında aynı eylem nedeniyle daha önce açılmış bir dava bulunduğu ve ikinci davanın mükerrer olduğu anlaşılmakla,
+Yapılan yargılama sonunda sanık hakkında açılan kamu davasının, aynı eylem nedeniyle önceden açılmış bir dava ve verilmiş bir karar bulunduğu gerekçe gösterilerek mahkemece reddine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin, eksik inceleme ile karar verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, kamu davasının reddine ilişkin hükmün isteme uygun olarak ONANMASINA, 17/05/2013 tarihinde oybirliğiyle karar verildi.
