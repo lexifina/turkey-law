@@ -1,0 +1,35 @@
+(Kapatılan)22. Hukuk Dairesi 2012/22718 E. , 2013/11342 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, kıdem, ihbar tazminatı, yıllık izin, fazla çalışma, genel tatil ve ücret alacağının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalılar avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Alt işveren işçisi olarak davalı Belediyede çalışan davacı, iş sözleşmesinin haksız şekilde işverence feshedildiğini ileri sürerek, kıdem ve ihbar tazminatları ile ücret, izin, fazla çalışma ve genel tatil alacaklarını istemiştir.
+Davalı Cevabının Özeti:
+Davalı ..., davacının taşeron şirket işçisi olduğunu ve davanın husumetten reddi gerektiğini belirterek , davanın reddini istemiştir.
+Diğer davalılar davaya cevap vermemişlerdir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davalının iş sözleşmesini fesihte haksız olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı tüm davalılar temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalıların aşağıdaki bentlerin kapsamı dışındaki tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-İşyeri devrinin iş ilişkisine etkileri ile işçilik alacaklarından sorumluluk bakımından taraflar arasında uyuşmazlık söz konusudur.
+İşyeri devrinin esasları ve sonuçları 4857 sayılı İş Kanunu'nun 6. maddesinde düzenlenmiştir. Sözü edilen hükümde, işyerinin veya bir bölümünün devrinde devir tarihinde mevcut olan iş sözleşmelerinin bütün hak ve borçlarıyla devralan işverene geçeceği öngörülmüştür. Devir tarihinden önce doğmuş ve devir tarihinde ödenmesi gereken borçlarda ise, devreden işverenle devralan işverenin birlikte sorumlu olduğu aynı yasanın 3. fıkrasında açıklanmış ve devreden işverenin sorumluluğunun devir tarihinden itibaren iki yıl süreyle sınırlı olduğu hükme bağlanmıştır.
+4857 sayılı Kanun'un 120. maddesi hükmüne göre 1475 sayılı Kanun'un 14. maddesi halen yürürlükte olduğundan, kıdem tazminatına hak kazanma ve hesap yöntemi bakımından işyeri devirlerinde belirtilen hüküm uygulanmalıdır. Anılan hükme göre, işyerlerinin devir veya intikali yahut herhangi bir suretle bir işverenden başka bir işverene geçmesi veya başka bir yere nakli halinde işçinin kıdemi, işyeri veya işyerlerindeki hizmet akitleri sürelerinin toplamı üzerinden hesaplanmalıdır.
+Somut olayda; davalı Küre İnşaat Taahhüt Turizm Taşımacılık San ve Dış Tic. A.Ş.'nin, davacının son alt işvereni olmasına rağmen, fazla çalışma ve genel tatil alacaklarından sadece kendi dönemi ile sorumlu tutulduğu anlaşılmaktadır. Davalı şirketin devralan işveren sıfatı ile davacının tüm çalışma süresinden sorumlu olduğu gözetilmeden yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+3-Davacı işçinin fazla çalışma yapıp yapmadığı ve genel tatil ücretine hak kazanıp kazanmadığı hususu taraflar arasında uyuşmazlık konusudur.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları, delil niteliğindedir. Ancak, fazla çalışmanın bu tür yazılı belgelerle kanıtlanamaması durumunda tarafların dinletmiş oldukları tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille söz konusu olabilir. Buna karşın, bordroların imzalı ve ihtirazi kayıtsız olması durumunda dahi, işçinin geçerli bir yazılı belge ile bordroda yazılı olandan daha fazla çalışmayı yazılı delille kanıtlaması gerekir. İşçiye bordro imzalatılmadığı halde, fazla çalışma ücreti tahakkuklarını da içeren her ay değişik miktarlarda ücret ödemelerinin banka kanalıyla yapılması durumunda da ihtirazi kayıt ileri sürülmemiş olması, ödenenin üzerinde fazla çalışma yapıldığının yazılı delille ispatlanması gerektiği sonucunu doğurmaktadır.
+Fazla çalışmanın yazılı delil ya da tanıkla ispatı imkan dahilindedir. İşyerinde çalışma düzenini bilmeyen ve bilmesi mümkün olmayan tanıkların anlatımlarına değer verilemez.
+Fazla çalışmanın belirlenmesinde 4857 sayılı Kanun'un 68. maddesi uyarınca ara dinlenme sürelerinin dikkate alınması gerekir.
+4857 sayılı Kanun'un 47. maddesinde, Kanunun kapsamındaki işyerleri bakımından, ulusal bayram ve genel tatil günü olarak kabul edilen günlerde çalışma karşılığı olmaksızın o günün ücretinin ödeneceği, tatil yapılmayarak çalışıldığında ise, ayrıca çalışılan her gün için bir günlük ücreti ödeneceği hükme bağlanmıştır.
+Dosya içeriğine göre, davacının fazla çalışma ve genel tatil alacaklarının, biri davacının eski işyerinden çalışma arkadaşı, biri de kayınbiraderi olan iki tanık anlatımına göre hesaplandığı ve hüküm altına alındığı anlaşılmaktadır. İnandırıcılığı yeterli olmayan tanık anlatımlarına itibarla sonuca gidilmesi isabetli bulunmamıştır. Mahkemece, asıl işveren olan davalı belediyenin alt işverene verdiği işin yapılmasına ve alt işveren işçilerinin günlük çalışma sürelerine yönelik olarak yaptığı düzenlemeler bulunup bulunmadığı, alt işveren işçilerinin işyerine giriş ve çıkışlarının kayıt altına alınıp alınmadığı, araştırılarak varsa bu hususlardaki tüm kayıt ve belgeler getirtilmeli, davalı alt işverenlerden davacının günlük ve haftalık çalışma saatlerini gösterir kayıt ve belgeler getirtilmeli, işyerinde haftanın kaç günü çalışma yapıldığı, genel tatillerde çalışma yapılıp yapılmadığı, vardiya usulüyle çalışma olup olmadığı araştırılıp belirlenmeli, bu suretle işyerinde iddia edildiği gibi fazla çalışma yapılıp yapılmadığı duraksamaya yer vermeyecek şekilde açıklığa kavuşturulmalı, fazla çalışma yapılmışsa talimatın kim tarafından verildiği tespit edilmeli, bundan sonra tüm deliller birlikte değerlendirilerek oluşacak sonuca göre karar verilmelidir. Eksik incelemeyle ve denetime elverişli olmayan bilirkişi raporuna dayanılarak karar verilmesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 17.05.2013 tarihinde oybirliğiyle karar verildi.
