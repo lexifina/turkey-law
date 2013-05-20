@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2013/4356 E. , 2013/10002 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 2942 sayılı Kamulaştırma Kanununun 12. maddesine dayanan baraj için yapılan kamulaştırma sonucu çevrenin sosyal, ekonomik ve yerleşme düzeninin bozulması nedeniyle, taşınmazdan ekonomik ve sosyal yönden yararlanma olanağı kalmadığı iddiasına dayanan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi taraf vekilleri yönünden verilen dilekçelerle istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 2942 sayılı Kamulaştırma Kanununun 12. maddesine dayanan baraj için yapılan kamulaştırma sonucu çevrenin sosyal, ekonomik ve yerleşme düzeninin bozulması nedeniyle, taşınmazdan ekonomik ve sosyal yönden yararlanma olanağı kalmadığı iddiasına dayanan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Dava konusu taşınmazın yüzölçümü ve niteliğine göre değer düşüklüğü oranının taşınmazın tüm değerinin % 17'sini geçmeyeceği gözetilmeksizin, daha yüksek oranda değer düşüklüğü belirlenerek fazla bedel tespit edilmesi doğru değil ise de; taleple bağlı kalınarak karar verildiği için bu husus bozma nedeni yapılmamıştır.
+Kapama fıstık bahçesi niteliğindeki kamulaştırma sahasına mücavir olan taşınmaza net fıstık geliri üzerinden değer biçilmesi doğru olduğu gibi, davacının yasal müraacatına rağmen kamulaştırılmayan bu bölümde değer kaybı olacağı kabul edilmek suretiyle tespit edilen bedelin, istem de nazara alınarak davalı idareden tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.Ancak;
+Dava da hüküm altına alınan miktar 3333.33-TL’nin altında olduğundan vekille temsil edilen taraflar lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 12/2 maddesi gereğince 400.00-TL maktu vekalet ücretine hükmedilmesi gerekirken, fazla vekalet ücreti tayin edilmiş olması,
+Doğru değilse de, bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının 5. ve 6. bentlerindeki (1200,00) rakamlarının çıkartılarak yerlerine (400,00) rakamlarının yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 20.05.2013 gününde oybirliğiyle karar verildi.
