@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/13803 E. , 2013/9245 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava ve temyiz konusu 166 ada 14 ve 15 parsel sayılı sırasıyla 1334,50 m2 ve 282,58 m2 yüzölçümündeki taşınmazlar miras yoluyla gelen hakka, paylaşmaya, bağışlamaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak taraflar adına paylı olarak tespit edilmiştir. Davacı ... kazandırıcı zamanaşımı zilyetliğine dayanarak davalıların payına yönelik olarak dava açmıştır. Mahkemece davanın reddine, dava ve temyiz konusu 166 ada 14 ve 15 parsel sayılı taşınmazların tespit gibi tapuya tescillerine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ...'nın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davacıdan alınmasına, 20.05.2013 gününde oybirliği ile karar verildi.
