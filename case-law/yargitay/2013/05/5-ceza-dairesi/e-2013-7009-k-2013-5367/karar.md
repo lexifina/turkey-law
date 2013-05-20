@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/7009 E. , 2013/5367 K.
+
+"İçtihat Metni"2911 sayılı Yasaya muhalefet ve örgüt adına suç işlemek suçlarından sanık ...'in yapılan yargılanması sırasında; Diyarbakır 5. Ağır Ceza Mahkemesi ve ... Ağır Ceza Mahkemesi ile ... Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 5. Ağır Ceza Mahkemesi ve ... Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen ... Çocuk Mahkemesinin 23/11/2010 gün ve 2010/543 E, 2010/287 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/05/2013 tarihinde oybirliğiyle karar verildi.
