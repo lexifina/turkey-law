@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/1795 E. , 2013/8191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK'nun 204/1, 62. maddeleri uyarınca hükmedilen 1 yıl 8 ay hapis cezası ve aynı Yasanın 53/1. maddesinde belirtilen hak yoksunluklarının anılan Yasanın 51/1. maddesi gereğince ertelenmesine
+
+1- Belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdirinin mahkemeye ait olduğu gözönüne alınarak, sahte olduğu iddia edilen sürücü belgesi ile basın ekspres kartı celp edilip incelenmek suretiyle, özelliklerinin duruşma tutanağına yazılması, gerekçeli kararda aldatma yetenekleri bulunup bulunmadığının tartışılıp değerlendirilmesi ve denetime olanak verecek şekilde dosya içine konulmaları gerektiğinin gözetilmemesi, yasaya aykırı;
+2- Hüküm tarihinden sonra 20.12.2009 tarih ve 27438 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı Çek Kanunu'nda, çek karnesini iade etmemek fiilinin suç olarak düzenlenmediği, 03.02.2012 tarih ve 28193 mükerrer sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 6273 sayılı yasa karşılıksız çek keşide etmek fiilinin suç olmaktan çıkarıldığı cihetle; sanığın hükmün açıklanmasının geri bırakılmasına engel olan geçmiş hükümlülüklerinin adli sicil kaydından silinmesi gerektiği gözetilerek, 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK'nun 231. maddesi gereğince, "hükmün açıklanmasının geri bırakılması'na karar verilip verilmeyeceğinin yeniden takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 20.05.2013 gününde oybirliği ile karar verildi.
