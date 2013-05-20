@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/15414 E. , 2013/6253 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma, tefecilik ve yağma suçlarından sanık ...; tefecilik, kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'ın yapılan yargılamaları sonunda; sanık ...'un yağma suçunun silahla tehdit suçunu oluşturduğunun kabulüyle bu suçtan ve diğer atılı saçlardan, sanık ...'ın ise tefecilik ve kişiyi hürriyetinden yoksun kılma suçlarından mahkûmiyetlerine dair Giresun Ağır Ceza Mahkemesinden verilen 27.01.2009 gün ve 2008/64 Esas, 2009/14 Karar sayılı hükümlerin Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, görevsizlik kararına, sevke, temyizin kapsamına, Yargıtay Büyük Genel Kurulunun 21.01.2013 gün ve 2013/1 sayılı Kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 6. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye TEVDİİNE, 20.05.2013 tarihinde oybirliğiyle karar verildi.
