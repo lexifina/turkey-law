@@ -1,0 +1,16 @@
+4. Hukuk Dairesi 2012/9813 E. , 2013/9168 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ... vdl. aleyhine 29/08/2011 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 20/03/2012 günlü kararın Yargıtay’ca incelenmesi davacı ve davalı .... vekilleri tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının tüm temyiz itirazları reddedilmelidir.
+2-Davalı ... AŞ.'nin temyiz itirazlarına gelince;
+Dava, basın yoluyla kişilik haklarına saldırı nedeniyle uğranılan manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davacı ve davalılardan .... tarafından temyiz edilmiştir.
+Davacı, davalı ... ...'ün düzenlemiş olduğu basın açıklamasında dile getirdiği kişilik haklarına saldırı teşkil eden iddianın, diğer davalılara ait basın ve yayın organlarında haber olarak kaleme alındığını ve asılsız ithamlarda bulunduklarını belirterek, davalıların manevi tazminat ile sorumlu tutulmalarını istemiştir.
+Davalılar, kişilik haklarına saldırı kastlarının bulunmadığını belirterek, hukuki dayanaktan yoksun ve mesnetsiz olarak açılan davanın reddini savunmuşlardır.
+Yerel mahkemece, davalı ....'nin, basın açıklamasını haber konusu yaptığı yazının davacının kişilik haklarını ihlal ettiği, eleştiri sınırlarını aştığı gerekçesiyle bu davalı yönünden istemin bir bölümü kabul edilmiş, diğer davalıların kullandıkları ifadelerin ise, eleştiri sınırları içerisinde kaldığı kabul edilerek, davanın reddine karar verilmiştir.
+Dava konusu “... Belediyesi,....'nun isteği üzerine toplantıyı iptal etti.” başlıklı yazıda, “...... Genel Başkan Yardımcısı ...'i kastederek “tenzili rütbeye uğramış” bir ... yöneticinin gönderdiği iş adamının da kendisine rüşvet teklif ettiğini açıklamıştı...” ifadelerinin yazılı olduğu görülmüştür.
+Dava konusu yazı bir bütün olarak değerlendirildiğinde, davalı ... AŞ.'nin, diğer davalı ... .... İl Başkanı olan .... ...'ün basın açıklamasını haber yaptığı, basın açıklamasında kullanılan ifadelerin, davalı ... AŞ. tarafından daha dikkat çekici bir şekilde kaleme alındığı, davacının, kişilik haklarına saldırı niteliğinde olmayan sert eleştirilerde bulunduğu, öte yandan siyasi bir kişilik
+olan davacının da hakkında yapılan bu sert eleştirilere katlanması gerektiği, yazının tümünün eleştiri sınırları içinde kaldığı anlaşılmaktadır.
+Şu halde, açıklanan olgular gözetilerek, istemin tümden reddedilmesi gerekirken, yerinde olmayan yazılı gerekçeyle, davalı ... AŞ.'nin manevi tazminat ile sorumlu tutulmuş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte açıklanan nedenlerle davalı ... AŞ. yararına BOZULMASINA, davacının tüm temyiz itirazlarının (1) nolu bentte açıklanan nedenlerle reddine ve temyiz eden davalıdan peşin alınan harcın istek halinde geri verilmesine 20/05/2013 gününde oybirliğiyle karar verildi.
