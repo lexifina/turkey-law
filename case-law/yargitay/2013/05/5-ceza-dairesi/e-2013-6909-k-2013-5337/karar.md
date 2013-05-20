@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6909 E. , 2013/5337 K.
+
+"İçtihat Metni"Yaralama ve suç delillerini yok etme suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Ereğli Ağır Ceza Mahkemesiyle Karapınar Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ereğli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karapınar Asliye Ceza Mahkemesinin 27/12/2012 gün ve 2012/426 E, 2012/366 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/05/2013 tarihinde oybirliğiyle karar verildi.
