@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/15466 E. , 2013/6230 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma ve iftira suçlarından sanık ... ile 6136 sayılı Kanuna muhalefet suçundan sanık ...'in yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Bayındır Asliye Ceza Mahkemesinden verilen 07.04.2009 gün ve 2007/178 Esas, 2009/121 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanıklar hakkında “suçu işledikten sonra yargılama sürecindeki davranışları nedeniyle pişmanlık duydukları ve tekrar suç işlemeyecekleri konusunda mahkemede kanaat oluşması” gerekçesiyle TCK.nın 51. maddesi uygulanmak suretiyle mahkûmiyet hükümleri ertelenmesine rağmen, CMK.nın 231/6. maddelerinde aranan koşullar yöntemine göre irdelenip değerlendirilmeden "Suçun işleniş şekli, kastın yoğunluğu, sanıkların şahsi ve sosyal hali dikkate alındığında verilen cezaların aynen infazı halinde kanunun amaçladığı uslandırıcı etkinin daha iyi sağlanacağı ve sanıklar üzerinde daha etkili olacağı" biçimdeki yasal ve yeterli olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi ve ertelemeye yer olup olmadığının hükmün açıklanmasının geri bırakılması kurumundan sonra değerlendirilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 20.05.2013 tarihinde oybirliğiyle karar verildi.
