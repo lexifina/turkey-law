@@ -1,0 +1,11 @@
+13. Hukuk Dairesi 2012/17187 E. , 2013/13085 K.
+
+"İçtihat Metni"... Varlık Yönetimi A.Ş (Yapı Krediden Temlik alan) vekili avukat ... aralarındaki alacak davası hakkında ... 3.Sulh Hukuk Mahkemesinden verilen 27.7.2011 gün ve 695-1592 sayılı hükmün davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+
+Davacı, davalının kredi kartı borcu nedeniyle davalı aleyhine icra takibinde bulunduğunu, davalının itirazı üzerine takibin durduğunu ileri sürerek, itirazın iptaline takibin devamına karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne, ... 7. icra müdürlüğünün 2010/516 sayılı dosyasına davalının yaptığı itirazın kısmen iptali ile takibin 199,26 TL asıl alacak, 23,28 TL işlemiş faiz, 1,16 TL temerrüt faizi alacağı ve asıl alacağa takip tarihinden itibaren %43,92 TL temerrüt faizi alacağı ile birlikte devamına, fazlaya dair talebin reddine karar verilmiş; hüküm, verilen karar davalı tarafından temyiz edilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2011 tarihinden itibaren 1.540,00 YTL.ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davalı tarafından temyiz edilen bölüm 1.226,30 TL olup, 27.07.2011 karar tarihi itibariyle 1.540,00 YTL.yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427.maddesinin 2.fıkrası gereğince davalının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 20.5.2013 gününde oybirliğiyle karar verildi.
