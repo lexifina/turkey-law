@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2012/9714 E. , 2013/9145 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... vdl. vekili Avukat ... tarafından, davalılar ..., ..., .. ... aleyhine 13/07/2007 ve 29/08/2008 günlerinde verilen dilekçeler ile maddi ve manevi tazminat, davacı ... ... tarafından davalı ... aleyhine rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davacı ... ve arkadaşları tarafından açılan davaların kısmen kabulüne, davacı ... ... A.Ş. tarafından açılan davanın açılmamış sayılmasına dair verilen 23/03/2012 günlü kararın Yargıtay’ca incelenmesi davalılardan ..., ... ve ...vekilleri tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalılara yükletilmesine, peşin alınan harcın bundan mahsubuna 20/05/2013 gününde oybirliğiyle karar verildi.
