@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2013/3630 E. , 2013/5799 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen dava sırasında davalı tarafından reddi hâkim yoluna başvurulmuştur.
+Bu konuda verilen kararın Yargıtayca incelenmesi davalı tarafından istenilmiş olmakla, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Taraflar arasında görülen manevi tazminat davası sırasında davalı tarafından 15.02.2013 tarihli dilekçe ile "...Hâkim hakkında 05.02.2013 tarihli dilekçe ile Hakimler ve Savcılar Yüksek Kurulu'na şikayette bulunulduğundan aralarında husumet oluştuğu...” gerekçesiyle reddi hâkim yoluna başvurulmuştur.
+Reddedilen Hâkim Sibel Korkmaz (29489)'ın, talebin reddinin gerektiği yönündeki görüşü üzerine dosyayı inceleyen merci tarafından, "...HMK 36. maddede sayılan sebeplere uymadığı..." gerekçesiyle reddi hâkim talebinin REDDİNE ve ret talebinde bulunan tarafın 500.- TL disiplin para cezası ile cezalandırılmasına ilişkin verilen karar davalı tarafından temyiz edilmiştir.
+İncelenen dosya kapsamına göre, hakimin reddi için ileri sürülen hususlar H.M.K.'nun 36. maddesinde tanımı yapılan sebeplerden olmadığına ve yargılamanın devamı sırasında taraflardan birinin mahkeme hâkimi hakkında şikayette bulunması veya aleyhine dava açması, H.M.K.’nun 36/1-d maddesinde belirtilen “davalı olmak” anlamında yorumlanamayacağı, aksine bir yorum, yargılama yapan tüm hâkimlerin kötü niyetli taraflarca reddedilmesini kolaylaştıracağı gibi, bu hakkı kötüye kullanmak isteyenlerin davranışını da korumak anlamına geleceği, hiçbir hukuk kuralının, kötü niyetliyi korumayacağı, aksini kabul etmek, kötü niyetli kişilerce açılacak uydurma dava ve şikayetler sonucu, davaya bakan hakimlerin sağlıklı, baskıdan uzak ve hür iradeleri ile görev yapmalarına engel olacağı gibi, tâbiî hâkim ilkesini de zedeleyeceğinden konuyu inceleyen mercinin H.M.K.’nun 36/1-d. maddesi hükmünü yorumlaması usûl ve kanunlara uygun görüldüğünden merci kararının onanması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalının temyiz itirazlarının reddi ile hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 20/05/2013 günü oy birliği ile karar verildi.
