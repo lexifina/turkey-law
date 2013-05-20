@@ -1,0 +1,19 @@
+10. Hukuk Dairesi 2012/11771 E. , 2013/10816 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+
+Mahkemece, hükümde belirtilen gerekçelerle davanın reddine karar verilmiştir.
+
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun geçiş hükümlerini içeren Geçici 7. maddesinin “Bu Kanunun yürürlük tarihine kadar 17/7/1964 tarihli ve 506 sayılı, 2/9/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, bu Kanunla mülga 17/10/1983 tarihli ve 2926 sayılı, 8/6/1949 tarihli ve 5434 sayılı Kanunlar ile 17/7/1964 tarihli ve 506 sayılı Kanunun geçici 20 nci maddesine göre sandıklara tâbi sigortalılık başlangıçları ile hizmet süreleri, fiilî hizmet süresi zammı, itibarî hizmet süreleri, borçlandırılan ve ihya edilen süreler ve sigortalılık süreleri tabi oldukları Kanun hükümlerine göre değerlendirilirler” hükmü ve genel olarak Kanunların geriye yürümemesi (geçmişe etkili olmaması) kuralı karşısında, davanın yasal dayanağı 506 sayılı Yasanın 79/10. maddesi olup bu tür sigortalı hizmetlerin tespitine ilişkin davaların, kamu düzeniyle ilgili olduğu ve bu nedenle de özel bir duyarlılıkla ve özenle yürütülmesinin zorunlu ve gerekli bulunduğu açıktır. Bu çerçevede, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde resen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+
+Eldeki dava dosyasına konu olayda, Mahkemece, davanın ispatlanamadığından hareketle reddine karar verilmiş ise de, yapılan araştırma ve inceleme, hüküm kurmaya yeterli ve elverişli değildir. Mahkemece, öncelikle, çalışmaların geçtiği iddia edilen besi çiftliğinin tapu sicilinde kim adına kayıtlı olduğu, çiftliği kimin kendi nam ve hesabına işlettiği, davalıların, anılan yerin sahibi yada kira ve benzeri hukuki ilişkiler sonucu işleticisi olup olmadıkları araştırılarak, çalışmaların geçtiği besi çiftliğinin büyüklüğü, yılın her döneminde hayvan bakım ve gözetim işinin yapılıp yapılmadığı, ihtilaf konusu dönemde çiftliğin faal olup olmadığı Tarım İlçe Müdürlüğünden sorularak ve mahallinde zabıta marifeti ile araştırılmalı, ihtilaf konusu dönemde hayvan bakım ve gözetim hizmetlerinin kim yada kimler tarafından karşılandığı belirlenmeli, çalışmaların geçtiği iddia edilen besi çiftliğine komşu çalışan yada oturanlar zabıta marifetiyle belirlenmeli, çiftliğin bulunduğu köyün ihtilaf konusu dönemdeki muhtar ve ihtiyar heyeti üyeleri tespit edilerek, çalışmaların varlığı ve süresi yönünden bilgi ve görgülerine başvurulmalı, yargılama sürecinde dinlenen tanık anlatımlarının değerlendirilmesinde; iş yerinin kapsamı, kapasitesi ile işin ve işyerinin niteliği nazara alınmalı, böylece bu konuda gerekli tüm soruşturma yapılarak taraflar arasındaki ilişkinin niteliği tereddütsüz belirlenerek, uyuşmazlık konusu husus, hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde çözümlenip, deliller hep birlikte değerlendirilip takdir edilerek, varılacak sonuca göre bir karar verilmelidir.
+
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın, eksik inceleme ve araştırma sonucu, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem halinde davacıya iadesine, 20/05/2013 gününde oybirliğiyle karar verildi.
