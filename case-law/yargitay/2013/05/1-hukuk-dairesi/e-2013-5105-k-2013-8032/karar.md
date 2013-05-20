@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2013/5105 E. , 2013/8032 K.
+
+"İçtihat Metni"
+MAHKEMESİ : SAMANDAĞ ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 01/12/2005
+NUMARASI : 2004/395-2005/539
+
+Taraflar arasındaki davadan dolayı Samandağ Asliye Hukuk Hakimliğinden verilen 01.12.2005 gün ve 2004/395 esas 2005/539 karar sayılı hükmün bozulmasına ilişkin olan 18.10.2010 gün ve 9546-10543 sayılı kararın düzeltilmesi süresinde davacı vekili tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+Dava, tapu iptal ve kayıt terkini isteğine ilişkin olup, yerel mahkemece kurulan hükmün temyizi üzerine; Dairece, 14.03.2009 tarihinde yürürlüğe giren 5841 sayılı Yasa hükümleri uyarınca hak düşürücü süreden dolayı davanın reddi gerektiği gerekçesiyle kararın bozulduğu görülmektedir.
+Gerçekten de; 5841 sayılı Yasanın yürürlüğü döneminde işin esasına ilişkin Daire bozma kararı doğrudur. Ancak anılan yasa Anayasa Mahkemesinin 12.05.2011 tarih, 2009/31 Esas, 2011/77 Karar sayılı ilamı ile iptal edilmiş ve karar Resmi Gazetede yayımlanarak iptal hükmü yürürlüğe girmiştir.
+Öyle ise, kesin hüküm halini almamış ve kazanılmış hakkın istisnasını teşkil eden bu durum karşısında 5841 sayılı Yasa hükümleri uyarınca davanın reddine ilişkin kurulan hükmün verildiği tarih itibarıyla doğru olduğu düşünülse ve ayrıca Anayasanın 153. maddesine göre iptal kararı geriye yürümez ise de, 10.3.1969 gün ve 1/3 sayılı İçtihadı Birleştirme Kararının gerekçe bölümünde belirtildiği üzere; iptalin kesin şekilde çözüme bağlanmış uyuşmazlıkları etkilemeyeceği, ancak henüz devam eden uyuşmazlıkların iptal kapsamında bulunacağı açıktır. Öyleyse, davanın hak düşürücü süreden reddine ilişkin kurulan kararın Anayasa Mahkemesinin anılan iptal kararından sonra doğru olduğu söylenemez.
+Hal böyle olunca; işin esasının 28.11.1997 tarih 5/3 sayılı İçtihadı Birleştirme Kararına göre değerlendirilmesi, davanın kısmen veya tamamen kabulü halinde de, 19.1.2011 tarihinde yürürlüğe giren 6099 sayılı Yasa hükümleri de gözetilerek taraf iddiaları doğrultusunda gerekli araştırma ve inceleme yapılmak suretiyle uyuşmazlığın çözüme kavuşturulması bakımından bu gerekçeyle hükmün bozulması gerekmektedir.
+Davacı Hazinenin, karar düzeltme isteğinin HUMK.'nun 440. maddesi uyarınca kabulüyle, Dairenin 18.10.2012 tarih, 2010/9546E. ,2010/10543K. Sayılı bozma kararından, işin esasına ilişkin bozma gerekçesinin çıkartılmasına, Yerel Mahkemenin 1.12.2005 gün, 2004/395 Esas, 2005/539 Karar sayılı kararının yukarıda açıklanan nedenlerden ötürü (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK.'nın 428.maddesi gereğince BOZULMASINA, 20.05.2013 tarihinde oybirliğiyle karar verildi.
