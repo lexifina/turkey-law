@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2013/5503 E. , 2013/6169 K.
+
+"İçtihat Metni"
+
+Sanık ... hakkında çocuğun kaçırılması ve alıkonulması (4 kez) suçundan ... 4. Asliye Ceza Mahkemesince verilen 28.05.2008 gün ve 2007/1116 Esas, 2008/474 Karar sayılı hükümlerin bozulmasına dair Dairemizin 25.02.2013 gün ve 2011/8159 Esas, 2013/1830 sayılı Kararına, Yargıtay Cumhuriyet Başsavcılığının 08.05.2013 gün 5-2009/27646 sayılı itiraznamesi ile itiraz etmesi üzerine, 05.07.2012 gün ve 28344 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Kanunun 99. maddesiyle 5271 sayılı CMK.nın 308. maddesine eklenen 2 ve 3. fıkraları ve aynı Kanunun 101. maddesi ile 5320 Kanuna eklenen geçici 5. maddesi gereğince itiraz konusunda bir karar verilmek üzere dava evrakı Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 25.02.2013 gün ve 2011/8159 Esas, 2013/1830 Karar sayılı bozma Kararı usul ve kanuna uygun bulunduğundan, itiraz yerinde görülmemiş olup, 6352 sayılı Kanunun 99. maddesiyle 5271 sayılı CMK.nın 308. maddesine eklenen 2 ve 3. fıkraları uyarınca itirazın Yargıtay Ceza Genel Kurulunca incelenmesi için dosyanın Yargıtay 1. Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.05.2013 tarihinde oybirliğiyle karar verildi.
