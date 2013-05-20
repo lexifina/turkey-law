@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2013/2054 E. , 2013/5838 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayılı yazısı hükmün Dairemizin 29/02/2010 gün ve 2009/9005 - 2010/10816 sayılı ilâmıyla 5 ada 1 parselin (İ) bölüm, 5 ada 2 parselin (C) bölüm, 5 ada 11 parselin (E) bölümü için hükmün onanmasına, ... mirasçıları... mirasçıları ... mirasçıları bozulmasına, ... ...'nun 5 ada 10 parselden ifraz edilen 5 ada 48 parsele yönelik itirazlarının reddine karar verilmiştir. Süresi içinde müdahil davacı ... vekili, davacı ..., davacı ... ve arkadaşları vekili, müdahil davacı ..., ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+Çekişmeli taşınmazların bulunduğu ...İlçesi, Yanıklar Köyü 5 ada 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 ve 13 sayılı parseller ve çevresine ait 1940'lı ve 1950'li yıllara ait varsa en eski tarihli hava fotoğrafı ve memleket haritasının orijinalinden çekilmiş onaylı renkli örneği Harita Genel Komutanlığından ve Orman Genel Müdürlüğünden getirtildikten sonra dosya 02/12/2004 tarihli raporu düzenleyen fen bilirkişi ... 'a ve mahkemece belirlenecek bir başka fen bilirkişiye birlikte verilerek; keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) memleket haritasının (1/5000- 1/10.000 ve 1/25.000 ölçekli olarak ayrı ayrı) ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte haritalar üzerinde gösterecekleri müşterek imzalı rapor kendilerinden alınarak dosya içine konulması,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklik giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 20/05/2013 günü oy birliği ile karar verildi.
