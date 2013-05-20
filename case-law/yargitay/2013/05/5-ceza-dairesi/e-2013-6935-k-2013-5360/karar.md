@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6935 E. , 2013/5360 K.
+
+"İçtihat Metni"Tehdit suçundan sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Adana 1. Sulh Ceza Mahkemesiyle Tuzla (İstanbul Anadolu 7.) Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tuzla (İstanbul Anadolu 7.) Sulh Ceza Mahkemesinin 25/04/2012 gün ve 2011/880 E. 2012/1315 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/05/2013 tarihinde oybirliğiyle karar verildi.
