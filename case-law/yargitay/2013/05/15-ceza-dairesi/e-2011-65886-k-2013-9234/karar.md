@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2011/65886 E. , 2013/9234 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp,onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı,sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurundurumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanığın, doğrudan gelir desteği ve yem bitkileri desteğinden faydalanmak amacıyla tapu kayıtlarına göre kendisi üzerinde kayıtlı olmayıp, 2001 yılında vefat eden babasından kalan; ancak mirasçılar arasında taksimi ve intikali yaptırılmayan... İlçesi ...Köyü C 9 Ada ve 420, 502, 553 ve 587 parsel numaralı taşınmazları kendisininmiş gibi göstererek 2003-2004 ve 2005 yıllarında her iki destekleme fonundan toplam 2.796 TL’yi aldığı, ayrıca 15.06.1997 doğumlu çocuğu Büşra Alabay'ın geçirdiği hastalık nedeniyle 1998 yılı Şubat ayında vefat ettiği ancak 13.04.2004 tarihinde Kaymakamlık Makamına müracaat ederek ölmüş kızı adına yeşil kart çıkarttığı ve 2005, 2006 ve 2007 yıllarında da söz konusu yeşil kartın vizesini yaptırdığı, 28.12.2006 tarihinde de söz konusu yeşil kart ile... Devlet Hastanesine başvuruda bulunarak kimliği tespit edilemeyen ve vefat etmiş olan çocuğu Büşra Alabay ile aynı yaşlarda olan bir başka çocuğunu hastanede muayene ettirerek 15 TL olan muayene ücretinin ödenmesini sağladığı ve 2006 yılında sağ
+
+olan diğer 3 çocuğu ile birlikte Büşra Alabay adına da... Kaymakamlık Makamı Sosyal Yardınlaşma ve Dayanışma fonuna dosya arasında mevcut Şartlı Nakit Transferi Sağlık Yardımı Fayda Sahibi Başvuru formu ile başvuru formunu bilerek yanlış doldurmak suretiyle müracaatta bulunarak toplam 140 TL çocuk yardımı aldığı ve bu yardımın 35 TL'lik kısmının vefat eden Büşra Alabay adına tahakkuk ettirildiği şeklinde gerçekleştiği iddia edilen olaylarda dolandırıcılık suçunu işlediğine dair delil elde edilemediğine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 20/05/2013 tarihinde oybirliğiyle karar verildi.
