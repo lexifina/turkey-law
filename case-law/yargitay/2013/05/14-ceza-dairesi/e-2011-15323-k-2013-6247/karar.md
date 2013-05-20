@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/15323 E. , 2013/6247 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... Asliye Ceza Mahkemesinden verilen 25.09.2008 gün ve 2008/3 Esas, 2009/194 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurenin sanık ... tarafından zorla araca bindirilmesi sırasında, araç içerisinde bulunan ve benzin almaya gittikleri sırada bağırıp yardım istemesini engellemek için tenha bir yerde araçtan indirdikleri mağdurenin, yanında diğer sanık ... ile birlikte bekleyen sanık ...'in suçun işlenmesine TCK.nın 37/1. maddesi anlamında eylemi birlikte gerçekleştiren fail olarak katıldığı anlaşıldığından, tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiş, mağdureyi cinsel amaçla kaçırdıkları halde sanıklar hakkında TCK.nın 109/5. maddesinin uygulanmaması ise karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 20.05.2013 tarihinde oybirliğiyle karar verildi.
