@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/2723 E. , 2013/9240 K.
+
+"İçtihat Metni"
+1-Davacılardan ... oğlu ...'in ölüm tarihi dikkate alınarak verasete esas nüfus kayıtlarının ilgili Nüfus Müdürlüğünden getirtilerek mirasçılarının belirlenmesi,
+2-...'in tespit edilecek mirasçılarından ... dışındaki mirasçıları tarafından Avukat ...’ya verilmiş vekaletname dosya içinde bulunmadığından, öncelikle ... dışındaki mirasçılar tarafından ilgili Avukata bir vekaletname verilip verilmediği araştırılarak, varsa vekaletname aslının ya da harçlandırılmış onaylı örneğinin dosyaya alınması, vekaletnamenin bulunmaması halinde adı geçen mirasçılara 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği ve temyiz süresinin beklenilmesi,
+3-Dava konusu taşınmazların bulunduğu kadastro çalışma alanı içerisinde davacılar ... ve ... ile miras bırakan babaları ... adına kayıtsız ve belgesizden taşınmaz mal tespit ya da tescil edilip edilmediği Tapu Sicil Müdürlüğü, Kadastro Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüğünden ayrı ayrı sorulup varsa tespit tutanaklarının onaylı örneklerinin Tapu Sicil ve Kadastro Müdürlüğünden, tescil dosyasının ilgili mahkemesinden getirtilerek dosyaya konulması, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 20.05.2013 gününde oybirliği ile karar verildi.
