@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6686 E. , 2013/5336 K.
+
+"İçtihat Metni"6136 sayılı yasaya aykırılık, mala zarar verme, hırsızlık suçlarından sanık ... ve suç ortaklarının yapılan yargılanması sırasında; ... 10. Ağır Ceza Mahkemesiyle Büyükçekmece 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 10. Ağır Ceza Mahkemesinin 14/02/2013 gün ve 2012/305 E, 2013/30 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/05/2013 tarihinde oybirliğiyle karar verildi.
