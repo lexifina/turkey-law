@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2013/16180 E. , 2013/9246 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kural olarak öğretide ve uygulamada kararlılık kazanan görüşlere göre davada taraf koşulunun oluşturulmamış olması başlı başına bozma nedenidir. Dava konusu 106 ada 28 parsel sayılı taşınmazın maliklerinden ... 29.11.1991 tarihinde öldüğü halde mirasçıları davaya dahil edilmemiş, taraf koşulu gerçekleştirilmeden hüküm verilmiştir. Taraf koşulu gerçekleştirmeden hüküm verilemez.
+O halde mahkemece öncelikle ... mirasçılarına duruşma gününü bildirir davetiye tebliğ edilmeli, bu şekilde taraf koşulu gerçekleştirildikten sonra davanın esasına girilmeli, taraflardan varsa delilleri de sorulup saptanmalı, toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre bir hüküm verilmelidir.
+Mahkemece taraf koşulu sağlanmadan yazılı şekilde hüküm kurulması isabetsiz olduğu gibi, tespitte saptanan hukuksal olgu ile yargılama sırasında saptanan hukuksal olgu birbirine aykırı düştüğü halde tespit bilirkişilerinin taşınmaz başında dinlenmemesi dahi isabetsiz davalı ...'ın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenlerine göre de sair yönlerin incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde ilgilisine iadesine, 20.05.2013 gününde oybirliği ile karar verildi.
