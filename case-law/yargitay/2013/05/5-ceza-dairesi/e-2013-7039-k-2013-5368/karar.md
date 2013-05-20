@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/7039 E. , 2013/5368 K.
+
+"İçtihat Metni"Müddetnameye itiraz eden hükümlü ... hakkında yapılan yargılama sırasında; ... 1. Ağır Ceza Mahkemesiyle ... 1. Çocuk Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Çocuk Mahkemesinin 01/02/2013 gün ve 2006/336 E, 2009/166 Ek Karar sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/05/2013 tarihinde oybirliğiyle karar verildi.
