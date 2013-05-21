@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/9807 E. , 2013/11101 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-SGK Başkanlığı (devredilen SSK) adına Av. ... ile 2-... Gıda San. Tic. Ltd. Şti., 3-... aralarındaki dava hakkında ... İş Mahkemesi tarafından verilen 27/02/2013 günlü ve 2012/643-2013/115 sayılı hükmün, temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine hüküm kurulan davalılar ... Gıda San. Tic. Ltd. Şti. ile ...’e yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 Sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca 1086 Sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum avukatının temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 21.05.2013 gününde oybirliğiyle karar verildi.
