@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2013/3694 E. , 2013/9356 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalılar 1) ... Akaryakıt Dağ. Paz. Pet. Ürünl. İhr. San. Ltd. Şti. Dahili davalı 2) ... Hiz. AŞ. vs. Aralarındaki menfi tespit davası hakkında Aksaray 1. Asliye Hukuk Mahkemesinden verilen 06.03.2012 gün ve 328-84 sayılı hükmün davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Dairemizin 10.12.2012 tarihli geri çevirme kararı ile davaya konu dosyada mevcut olmayan 23677,23681,23682, 23684,23685 nolu çeklerin arkalı önlü onaylı örneğinin gönderilmesi için dosya mahalline geri çevrilmiş ise de çeklerin davacı vekilinden talep edildiği, davacı vekilinin çekleri sunmadığı gerekçesiyle dosyanın dairemize gönderildiği anlaşılmakla, dosya kapsamında yapılan incelemede ... Ziraat Bankasına ait 23681,23682 seri numaralı çeklerin İstanbul 2 İcra Müdürlüğü'nün 2007/6369 (dilekçelere göre 2007/6367 de olabilir) esas sayılı icra dosyasına konu olduğu, 23684 seri numaralı çekin ise Ankara 28.İcra Müdürlüğü'nün 2007/3390 esas sayılı icra dosyasına konu olduğu, 23677,23685 seri numaralı çekler hakkında ise icra takibi yapılmadığı anlaşıldığından icra takibi yapılan çeklerin ilgili icra müdürlüklerinden, icra takibi yapılmayan çeklerin ise ... Ziraat Bankası Şubesinden aslının veya onaylı suretinin temin edilerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.05.2013 gününde oybirliğiyle karar verildi.
