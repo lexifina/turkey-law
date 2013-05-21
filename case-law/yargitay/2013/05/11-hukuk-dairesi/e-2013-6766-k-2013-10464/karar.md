@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2013/6766 E. , 2013/10464 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Samsun Asliye Ticaret Mahkemesi’nce verilen 06.11.2012 gün ve 2012/907-2012/908 sayılı kararı onayan Daire’nin 11.02.2013 gün ve 2013/473-2013/2233 sayılı kararı aleyhinde ihtiyati haciz isteyen vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+İhtiyati haciz isteyen vekili, müvekkili bankaya Niğmet Kömür Katı Yakıt Gıda İnş. Tur. İth. İhr. San. ve Tic. Ltd. Şti. tarafından verilen 24/08/2012 keşide tarihli 10.000,00 TL bedelli ve 09/07/2012 keşide tarihli 14.000,00 TL bedelli olmak üzere toplam 24.000,00 TL 2 adet çekin karşılığının süresi geçmesine rağmen borçlu tarafından ödenmediğini ileri sürerek, borçlunun taşınır ve taşınmaz malları ile üçüncü şahıslardaki hak ve alacakları hakkında ihtiyati haciz kararı verilmesini talep etmiştir.
+Mahkemece, ihtiyati haciz isteyenin yetkili hamil olmadığı gerekçesiyle, ihtiyati haciz isteminin reddine dair verilen kararın ihtiyati haciz isteyen vekilince temyizi üzerine karar dairemizce onanmıştır.
+İhtiyati haciz isteyen vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, ihtiyati haciz isteyen vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, ihtiyati haciz isteyen vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 21.05.2013 tarihinde oybirliğiyle karar verildi.
