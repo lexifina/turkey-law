@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/7056 E. , 2013/5461 K.
+
+"İçtihat Metni"Banka veya kredi kartı kullanmak suretiyle yarar sağlama suçundan sanık ...'ın yapılan yargılanması sırasında; Ünye Ağır Ceza Mahkemesiyle Korgan Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ünye Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Korgan Asliye Ceza Mahkemesinin 16/01/2013 gün ve 2011/126 E. 2013/7 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/05/2013 tarihinde oybirliğiyle karar verildi.
