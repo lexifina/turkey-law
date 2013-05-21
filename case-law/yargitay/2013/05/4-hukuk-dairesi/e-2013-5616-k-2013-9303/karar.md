@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2013/5616 E. , 2013/9303 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı Tasfiye Halinde....Bankası AŞ vekili Avukat ... tarafından, davalı ... ... . (...) aleyhine 22/03/2010 gününde verilen dilekçe ile kurum zararının tahsili istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın zamanaşımı nedeniyle reddine dair verilen 02/03/2012 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 21/05/2013 duruşma günü için yapılan tebligat üzerine temyiz eden davacı banka vekili Avukat ... geldi, karşı taraftan davalı adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 21/05/2013 gününde oybirliğiyle karar verildi.
