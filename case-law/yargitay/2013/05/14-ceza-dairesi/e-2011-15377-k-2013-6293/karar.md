@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/15377 E. , 2013/6293 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair Bolu 2. Asliye Ceza Mahkemesinden verilen 13.10.2008 gün ve 2008/204 Esas, 2008/436 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı ve mağdur vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdur ... vekilinin Bolu Sulh Ceza Mahkemesinde 27.11.2007 tarihli celsede, davaya katılmak istediğini beyan etmesine karşın CMK.nın 238/2. maddesi gereğince katılma hususunda bir karar verilmemiş ise de;
+CMK.nın 260/1. maddesine göre katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolunun açık olduğu, suçtan zarar gören mağdur vekilinin şikâyetçi olup davaya katılmak istediğini beyan ettiği, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 19.10.2010 gün ve 2010/9-149 Esas, 2010/205 sayılı Kararında da belirtildiği üzere mağdurun katılan sıfatını alabilecek surette suçtan zarar gördüğü konusunda araştırma yapmayı gerektirecek bir tereddüt bulunmadığı görülmekle, CMK.nın 237/2. maddesi uyarınca suçtan zarar gören mağdur ...'in davaya katılmasına ve vekil Av. ...'ın katılan vekili olarak kabul edilmesine karar verilerek yapılan incelemede;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükmü usul ve kanuna uygun olduğundan O Yer Cumhuriyet Savcısı ve katılan mağdur vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 21.05.2013 tarihinde oybirliğiyle karar verildi.
