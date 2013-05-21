@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2012/327 E. , 2013/10978 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne ve müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+01.03.2008 tarih ve 26803 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 26.02.2008 tarih ve 5739 sayılı yasanın 5.maddesiyle, 5275 sayılı yasanın 106/10.maddesinde yer alan "Türk Ceza Kanununun 50'nci maddesinin birinci fıkrasının (a) bendine göre kısa süreli hapis cezasından çevrilen adli para cezalarının infazında, aynı maddenin altıncı ve yedinci fıkraları hükümleri saklıdır." şeklindeki hükmün yürürlükten kaldırılmış ve yine aynı yasanın 4.maddesi ile 5237 sayılı TCK.nun 50/6.maddesinde yer alan "yaptırımın" ibaresinin "tedbirin" şeklinde değiştirilmiş olması karşısında, hapisten çevrilen adli para cezası ile doğrudan hükmolunan adli para cezasının infaz rejimleri arasında bir fark kalmadığı gözetilerek hüküm verilmesinin gerekmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca, hüküm fıkrasında yer alan infaz aşamasıyla ilgili olan "5237 sayılı TCK nun 50/6.maddesi gereğince hüküm kesinleştikten sonra Cumhuriyet Savcılığınca yapılan tebligata rağmen 30 gün içinde seçenek yaptırım gereklerinin yerine getirilmesine başlanmaması veya başlanılıp da devam edilmemesi halinde hükmü veren mahkemenin kısa süreli hapis cezasının tamamen veya kısmen infazına karar verebileceğinin sanığa ihtarına (yapıldı)" ilişkin bölümün hükümden çıkartılması, diğer kısımlarının aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 21.05.2013 gününde oybirliğiyle karar verildi.
