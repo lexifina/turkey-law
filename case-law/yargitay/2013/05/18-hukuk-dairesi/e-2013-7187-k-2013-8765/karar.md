@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/7187 E. , 2013/8765 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ... vd. aralarındaki kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili davasına dair Andırın Asliye Hukuk Mahkemesinden verilen 20.01.2012 günlü ve ..... sayılı hükmün bozulması hakkında Dairece verilen 04.12.2012 günlü ve ....sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+
+Davalılardan ..., ... ve....'a, evrakın üzerine mernis adresi olduğu da yazılarak çıkarılan Yargıtay ilamı ve karar düzeltme dilekçeleri 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri gözetilerek Tebligat Yasası'nın 21. maddesi gereğince tebliğ edilmiş ise de; tebliğ yapılan adresin adı geçen davalıların adres kayıt sistemindeki adresleri olduğuna dair belge dosyada bulunmadığından, ayrıca teslim alanın adresini ihtiva eden ihbarnamenin davalının adresindeki binanın kapısına yapıştırılmadığından yapılan tebligatlar geçerli değildir. Bu nedenle, nüfus müdürlüğünden davalıların adresleri sorulup belgesinin dosyaya konularak, davalıların nüfus müdürlüğünde kayıtlı adresleri yoksa tebligata yarar açık adresleri ilgili kurum ve zabıtadan araştırılarak, adı geçen davalılara Yargıtay ilamının ve karar düzeltme dilekçesinin usulüne uygun olarak tebliği ile sürelerinin beklenmesinden sonra karar düzeltme incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 21.05.2013 gününde oybirliğiyle karar verildi.
