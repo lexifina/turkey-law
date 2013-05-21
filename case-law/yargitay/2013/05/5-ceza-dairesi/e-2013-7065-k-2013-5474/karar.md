@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/7065 E. , 2013/5474 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ün yapılan yargılanması sırasında; Kayseri 5. Asliye Ceza Mahkemesiyle İstanbul 40. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 40. Asliye Ceza Mahkemesinin 07/09/2012 gün ve 2012/689 E, 2012/421 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/05/2013 tarihinde oybirliğiyle karar verildi.
