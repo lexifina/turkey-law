@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2013/4513 E. , 2013/9336 K.
+
+"İçtihat Metni"Davacı-davalı ... Bankası vek. Av. ... ile davalılar-davacılar 1) ... 2) ... 3) ... vek. Av. ... aralarındaki itirazın iptali davası hakkında Karayazı Asliye Hukuk Mahkemesinden verilen 26.04.2011 gün ve 44-280 sayılı hükmün davacı-davalı vekili ile davalılar-davacılar tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Hükmü temyiz eden davalılar/birleşen dava davacıları ..., ... ve ... tarafından Harçlar Kanununa göre nisbi temyiz harcı yatırılması gerekirken, maktu temyiz harcı yatırılması nedeniyle eksik harcın tamamlanması için muhtıra çıkarılarak HUMK’un 434/3 maddesi uyarınca işlem yapıldıktan sonra sonucuna göre gönderilmesi,
+Ayrıca, 4603 Sayılı Kanunda ... Bankası A.Ş., Halk Bankası A.Ş., Tasfiye Hâlinde Emlak Bankası A.Ş. aleyhine açılan davalar bakımından harç muafiyeti getirildiğine ilişkin bir düzenleme bulunmadığı, 4603 sayılı Kanunun 4684 Sayılı Kanunla değişik geçici 4. Maddesinin 2. Fıkrasında getirilen harç muafiyetinin adı geçen bankalarca kredi alacaklarının tahsili amacı ile yeniden yapılandırma süreci içerisinde açılmış ve açılacak dava veya takiplerle ilgili olup, birleşen davada davalı konumda bulunan ... Bankası A.Ş.' nin sözü geçen yasa hükmündeki muafiyetten yararlanamayacağından temyiz harcının yatırılması gerektiği dikkate alınarak mahkemece temyiz başvuru ve temyiz harcının yatırılması konusunda HUMK 434/3 maddesi uyarınca işlem yapıldıktan sonra yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 21.05.2013 gününde oybirliğiyle karar verildi.
