@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2013/5618 E. , 2013/9304 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı Tasfiye Halinde... Bankası A.Ş. vekili Avukat ... tarafından, davalı ... vdl. aleyhine 22/03/2010 gününde verilen dilekçe ile kurum zararının tahsili istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın zamanaşımı nedeniyle reddine dair verilen 28/12/2011 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 21/05/2013 duruşma günü için yapılan tebligat üzerine temyiz eden davacı banka vekili Avukat.... ile karşı taraftan davalılardan ... vekili Avukat .... geldiler. Diğer davalılar adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalı ... yararına takdir olunan 990,00 TL duruşma avukatlık ücretinin temyiz eden davacıya yükletilemesine 21/05/2013 gününde oybirliğiyle karar verildi.
