@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2013/4927 E. , 2013/6355 K.
+
+"İçtihat Metni"
+
+Evi terk eden çocuğu, ailesini veya yetkili makamları durumdan haberdar etmeksizin yanında tutma suçundan sanık ...'un yapılan yargılaması sonunda; davanın düşmesine dair ... 1. Sulh Ceza Mahkemesinden verilen 22.09.2011 gün ve 2010/296 Esas, 2011/1312 Karar sayılı hükmün Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı ve mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının 22.09.2011 tarihinde verilen hükmü, 1412 sayılı CMUK.nın 310. maddesinde öngörülen bir aylık yasal süreden sonra 31.10.2011 günlü dilekçe ile temyiz etmiş olduğu, mağdurenin yargılama aşamasında 18 yaşının içinde olup sanıktan şikâyetçi olmadığı, bu sebeple mağdurenin katılmasına da karar verilmediği, usulüne uygun katılma kararı olmaması nedeniyle mağdure vekilinin de hükmü temyiz ... bulunmadığı anlaşılmakla, O Yer Cumhuriyet Savcısının ve mağdure vekilinin temyiz istemlerinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 21.05.2013 tarihinde oybirliğiyle karar verildi.
