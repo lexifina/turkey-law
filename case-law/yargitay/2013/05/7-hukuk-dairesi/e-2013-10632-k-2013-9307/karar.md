@@ -1,0 +1,21 @@
+7. Hukuk Dairesi 2013/10632 E. , 2013/9307 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+(İş Mahkemesi Sıfatıyla)
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün uyulan önceki Yargıtay bozma ilamına uygun biçimde verilmiş olmasına, bozma ile kesinleşen ve karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin yeniden incelenmesine hukukça ve yasaca cevaz bulunmamasına ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı vekili davacının davalıya ait işyerinde garson olarak çalıştığını, iş sözleşmesinin feshi ile birlikte ödenen kıdem ve ihbar tazminatının sosyal hakların dikkate alınmaması nedeni ile eksik hesaplanarak ödendiğini, davacının yaz kampı niteliğindeki davalı işyerinde yazın ve kışın fazla mesai yaptığını, milli bayram ve genel tatil günlerinde çalıştığını ancak karşılıklarının ödenmediğini iddia ederek fark kıdem tazminatı ile diğer kısım işçilik alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı vekili davacıya tüm haklarının eksiksiz ödendiğini, fazla mesai, milli bayram ve genel tatil mesai ücretine ilişkin iddialarının yerinde olmadığını savunarak davanın reddini istemiştir.
+Mahkemece davanın kabulüne dair verilen kararın temyizi üzerine Yargıtay 9. Hukuk Dairesi'nin 12/09/2011 tarihli kararı ile özetle, kıdem ve ihbar tazminatı dışındaki feshe bağlı olmayan alacaklar bakımından gerekçesiz hüküm kurulması, kabule göre de dava ve ıslaha karşı yönelen zamanaşımı def'inin değerlendirilmemesi, fazla mesai ve tatil ücretlerinden hakkaniyet indirimi yapılmaması nedenleri ile bozulmuştur.
+Bozmaya uyan mahkeme tarafından başka bir bilirkişiden zamanaşımı def'ini de kapsayacak şekilde rapor alındıktan sonra 29/05/2012 tarihinde fazla mesai, milli bayram ve genel tatil mesai ücretleri bakımından davanın kabulüne, kıdem ve ihbar tazminatı hakkında ise bozma kararı dışında kalıp kesinleşmesi nedeni ile karar verilmesine yer olmadığına karar verilmiştir. Bu kararın da temyizi üzerine Yargıtay 9. Hukuk Dairesinin 24/09/2012 tarihli kararı ile özetle "...Mahkeme tarafından hükmüne uyulan bozma kararı doğrultusunda yapılan inceleme sonunda bütün talepler hakkında yeniden hüküm kurulması gerekirken “Kıdem ve ihbar tazminatı yönünden karar kesinleştiğinden bu konuda karar verilmesine yer olmadığına,” şeklinde karar verilmesi hatalı olduğu" gerekçesi ile yeniden bozulmuştur.
+Bozma kararına uyan mahkeme davacının fark kıdem ve ihbar tazminatı ile fazla mesai, milli bayram ve genel tatil mesai ücretleri bakımından taleple bağlı kalarak kabul kararı vermiştir.
+Mahkemece benimsenen bilirkişi raporlarında davacının tanık anlatımlarına istinaden kamp sezonunda yani 1 Haziran ile 10 Ekim tarihleri arasındaki dönemde haftanın 7 günü 08.00-23.00 saatleri arasında çalıştığı kabul edilerek 1,5 saat ara dinlenme tenzili ile 7. günden 6 saat eklenmek sureti ile haftalık 42 saat üzerinden fazla mesai ücreti hesap edilmiştir.
+Ancak davacı vekili dava dilekçesinde davacının haftada 6 gün çalışıp 1 gün izin kullandığını beyan ve kabul ettiğinden fazla mesai süresi ve ücretinin kamp döneminde yani sezonda haftanın 6 günü üzerinden hesap edilmesi gerekir.
+Öte yandan dosya içinde davacının yıllık izin belgesi ve sair belgeler mevcut olup bunların tetkiki ile davacının yıllık izin, rapor ve sair nedenlerle fiilen çalışmadığı günlerin tespiti ve çalışılmayan günlerin fazla mesai ile milli bayram ve genel tatil çalışma ücretinin hesabında dışlanması gerekirken davalı vekilinin bu yöne ilişkin itirazı da nedensiz şekilde yerinde bulunmayarak yazılı şekilde rapor tanzimi doğru olmamıştır.
+Yapılacak iş; bilirkişiden ek hesap raporu alınarak bir değerlendirme yapıldıktan sonra çıkacak sonuca göre karar vermektir.
+Mahkemece bu maddi ve hukuki olgular gözetilmeksizin yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenlerle BOZULMASINA, peşin alınan harcın istek halinde davalıya iadesine, 21.05.2013 gününde oybirliği ile karar verildi.
