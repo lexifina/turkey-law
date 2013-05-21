@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/1329 E. , 2013/8229 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kredi kartının kötüye kullanılması
+HÜKÜM : TCK'nun 245/1,168/1, 63, 52/2-4 ,53/1. maddeleri uyarınca 1 yıl 3 ay hapis ve 8320 TL adli para cezası.
+
+Takdiri indirim hükmü uygulama maddesinin, TCK.nun 62. yerine, 63 olarak gösterilmesi, mahallinde düzeltilmesi olanaklı maddi hata olarak değerlendirilmiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+TCK.nun 245/1. maddesine göre temel cezaların belirlenmesi sırasında, suçun işleniş şekline göre takdiren asgari hadden tayin edileceği belirtilerek hapis cezasının asgari hadden tayin edilmesine rağmen, adli para cezası için ayrıca gerekçe gösterilmeksizin, alt sınırdan çok uzaklaşılarak 1000 tam gün olarak takdir ve tayini suretiyle çelişkili karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanunun 322.maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün görüldüğünden, TCK.nun 245/1, maddesi uyarınca uygulama yapılan hüküm fıkrasının ikinci bendindeki "1000" ibaresi çıkartılarak yerine "5 tam gün karşılığı" ibaresinin, üçüncü bendindeki "500 gün" ibaresi çıkartılarak yerine "2 tam gün karşılığı" ibaresinin, dördüncü bendindeki "416 gün" ibaresi çıkartılarak, yerine "1 tam gün karşılığı" ibaresinin ve altıncı bendindeki "20 TL hesabı ile 8.320 TL" ibaresi çıkartılarak yerine "bir tam gün adli para cezasının 20 TL'den adli para cezasına çevrilmesine" ibaresinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21.05.2013 gününde oybirliğiyle karar verildi.
