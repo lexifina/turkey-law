@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/2277 E. , 2013/6344 K.
+
+"İçtihat Metni"
+Hürriyeti tahdit ve örgüte üye olmak suçlarından sanık ...'nun bozma üzerine yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma suçundan ve diğer atılı suçtan mahkûmiyetine dair İstanbul 9. Ağır Ceza Mahkemesinden verilen 24.11.2009 gün ve 2008/277 Esas, 2009/195 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamenin içeriğine, sevke, temyizin kapsamına, sanık hakkında kurulan ilk hükümlerin Yargıtay 6. Ceza Dairesince işin esasına girilerek incelenmiş olmasına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 6. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.05.2013 tarihinde oybirliğiyle karar verildi.
