@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/12216 E. , 2013/9328 K.
+
+"İçtihat Metni"
+Dairemizce dosya, davalının temyiz harçlarını yatırdığını kanıtlamaya yarar harç makbuzu dosya içinde bulunmadığından geri çevrilmesine karar verilmiş; yerel mahkemece dosyada herhangi bir eksiklik bulunmadığına ilişkin tutanak düzenlenerek dosya yeniden Dairemize gönderilmiştir.
+Mahkemece davanın kısmen kabulüne dair verilen kararın süresinde davacı tarafından temyiz edildiği ve temyiz harçlarının yatırıldığı hususunda kuşku bulunmamaktadır. Davacının temyiz dilekçesi davalıya tebliğ edilmiş, davalı temyize cevap dilekçesinde kararın bozulmasını da talep ederek kararı temyiz etmiş ise de, bu temyize ilişkin harç makbuzuna dosya içerisinde rastlanmamıştır. Yerel mahkemece düzenlenen tutanak davalı temyizine ilişkin olmayıp, davacı temyizine ilişkindir.
+Hal böyle olunca, davalı taraf temyiz harcını yatırmış ise buna ilişkin harç makbuzunun dosya içine konulması, harç yatırılmamış ise davalı tarafa meşruhatlı davetiye gönderilerek verilecek uygun süre içinde temyiz harcının yatırılmasının ve harç makbuzunun dosya içine konulmasının sağlanması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 21.05.2013 gününde oybirliği ile karar verildi.
