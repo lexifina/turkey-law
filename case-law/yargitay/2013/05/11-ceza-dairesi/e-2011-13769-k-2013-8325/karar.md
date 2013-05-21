@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2011/13769 E. , 2013/8325 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait banka veya kredi kartının izinsiz kullanılması
+HÜKÜM : 5237 sayılı TCK.nun 245/1, 168/2, 52, 52, 58/6, 53, 63. maddeleri gereğince sanığın 1 yıl 6 ay hapis cezası ve 5.000 TL adli para cezası ile cezalandırılmasına. Hükmün açıklanmasının geri bırakılmasına yer olmadığına. Mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına.
+
+1- Sanığın, önceden hazırladığı tertibatla mağdura ait bankamatik kartının ATM’de sıkışmasını sağlayıp mağdurun oradan ayrılmasını müteakip hileli davranışlarla elde ettiği kartın şifresini kullanarak, bankamatik yoluyla hesaptan para çektiğinin iddia olunması, sanığın tüm aşamalarda eylemi gerçekleştirmediğini beyan etmesi karşısında; gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından, mağdura ait suçta kullanıldığı kabul edilen bankamatik kartına ilişkin suç tarihine ait yapılan işlemlerin yer, tarih ve saatlerini gösterir ayrıntılı hesap özetinin celbi ile para çekilip çekilmediğinin, çekilmiş ise miktarının da belirlenmesi, varsa suç tarihini kapsayan kartın kullanıldığı bankamatik kamera kayıtlarının da temininden sonra sonucuna göre hukuki durumunun takdir ve tayini gerekirken eksik incelemeyle yazılı şekilde hüküm kurulması,
+Kabule göre de;
+2- Hükmolunan hapis cezası takdiren asgari hadden tayin olunduğu halde aynı gerekçeler ile hapis cezası yanında hükmolunan adli para cezasının birim gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle gerekçede çelişkiye düşülmesi,
+3- TCK.nun 58. maddenin uygulanmasına esas alınan Çorum 4. Asliye Ceza Mahkemesi'nin 24.03.2008 gün, 337-132 sayılı ilamındaki mahkumiyetinin, doğrudan ve hapisten çevrilerek verilmiş adli para cezası olup, sonuç ceza miktarı itibariyle kesin olduğu, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 305/son maddesi hükmü gereğince tekerrüre esas alınamayacağı gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık ve müdafıinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 21.05.2013 gününde oybirliği ile karar verildi.
