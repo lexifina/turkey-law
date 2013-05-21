@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/9251 E. , 2013/9332 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı-davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşılmakla, dosya incelendi, dosyadaki belgeler okundu. Gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, hükmüne uyulan bozma kararı çerçevesinde işlem yapılmasına, hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulmasına göre davacı-davalı Hazine’nin sair temyiz itirazları yerinde değildir.
+Ne var ki; Kadastro Hakimi infazı mümkün doğru sicil oluşturmak zorundadır. Mahkemece 204 ada 33 parsel sayılı taşınmaza yönelik hükümde ... oğlu ... mirasçısı olan ...’in adının daktilo hatası nedeni ile ... olarak yazılması isabetsiz, davacı-davalı Hazine’nin temyiz itirazları bu nedenle yerinde ise de yanılgının giderilmesi yargılamanın tekrarını gerektirmediğinden hükmün 2 nolu bendinin 13.satırında yazılı bulunan “ ... adına “ sözlerinin hüküm yerinden çıkarılmasına, yerine “ ... adına “ sözlerinin yazılmasına, hükmün düzeltilen bu şekli ile ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 21.05.2013 gününde oybirliği ile karar verildi.
