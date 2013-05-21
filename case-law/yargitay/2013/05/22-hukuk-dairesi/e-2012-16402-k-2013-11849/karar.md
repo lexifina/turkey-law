@@ -1,0 +1,17 @@
+(Kapatılan)22. Hukuk Dairesi 2012/16402 E. , 2013/11849 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Taraflar arasındaki, kıdem tazminatı alacağının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı sebeplerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davalı avukatınca istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 21.05.2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı adına Avukat ... geldi. Karşı taraf adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, davalıya ait iş yerinde 15.11.1993-25.06.2008 arasında çalıştığını, yaş şartı dışında emeklilik hakkını elde etmiş olması sebebi ile iş sözleşmenin feshettiğini ileri sürerek, kıdem tazminatının tahsilini istemiştir.
+Davalı, davacının ailevi sebeplerle istifa ederek iş yerinden ayrıldığını, bildirmiş olduğu bu fesih sebebi ile bağlı olduğunu savunarak, davanın reddini talep etmiştir.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, emeklilik sebebi ile iş sözleşmesini fesheden davacının kıdem tazminatına hak kazandığı gerekçesiyle davanın kabulüne karar verilmiştir.
+2-İş sözleşmesinin işçi tarafından yaşlılık aylığı tahsisi amacıyla feshedilip feshedilmediği ve buna göre kıdem hakkının doğup doğmadığı konularında taraflar arasında uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanunu'nun 120. maddesi uyarınca yürürlüğü devam eden 1475 sayılı Kanun'un 14. maddesinin birinci fıkrasının dördüncü bendinde, işçinin bağlı bulunduğu kurum veya sandıktan yaşlılık, emeklilik veya malullük aylığı yahut toptan ödeme almak amacıyla ayrılması halinde, kıdem tazminatına hak kazanılabileceği hükme bağlanmıştır. 4447 sayılı Kanun'un 45. maddesi ile 1475 sayılı Kanun'un 14. maddesinin birinci fıkrasına (5) numaralı bent eklenmiştir. Anılan hükme göre, işçinin emeklilik konusunda yaş hariç diğer kriterleri yerine getirmesi halinde kendi isteği ile işten ayrılması imkânı tanınmıştır.
+Emeklilik sebepi ile fesih bildiriminde bulunulabilmesi için işçinin bağlı bulunduğu kurum veya sandıktan yaşlılık, emeklilik, malullük ya da toptan ödemeye hak kazanmış olması şarttır. Bundan başka işçinin bağlı bulunduğu kurum ya da sandığa bahsi geçen işlemler için başvurması ve bu yöndeki yazıyı işverene bildirmesi gerekir.
+Somut olayda; davacı fesih öncesinde emeklilik hakkını elde ettiğine ilişkin belgenin düzenlenmesi için bağlı olduğu kuruma başvuruda bulunmamış ve bu yönde kurumca düzenlenen bir belgeyi de işverene ibraz etmemiştir. 24.06.2008 tarihli istifa dilekçesinde, iş sözleşmesini özel sebeplere feshettiğini bildirdiği görülmektedir. Davacı bildirdiği bu fesih sebebi ile bağlıdır .Saptanan bu durum karşısında ve yukarıda açıklanan maddi ve hukuki olgular göz önünde tutulduğunda, davanın reddi gerekirken kabulüne karar verilmesi isabetsizdir.
+SONUÇ:Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, davalı yararına tsözleşmer edilen 990,00 TL duruşma avukatlık parasının karşı tarafa yükletilmesine, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 21.05.2013 tarihinde oybirliğiyle karar verildi.
