@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/7082 E. , 2013/5438 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Pendik 5. Asliye Ceza Mahkemesinin görevsizlik kararından sonra yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Pendik 5. Asliye Ceza Mahkemesinin görevsizlik kararına karşı sanıklar tarafından 21/01/2013 havale tarihli dilekçeyle itiraz edilmiş olduğu bu itirazın usulünce incelenerek kararın kesinleşmesi sağlanmadan Yargıtaya gönderildiği, bu haliyle henüz görev ihtilafı oluşmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/05/2013 tarihinde oybirliğiyle karar verildi.
