@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2013/5499 E. , 2013/6284 K.
+
+"İçtihat Metni"
+
+Sanık ... hakkında resmi evlenme işlemi olmadan evlenmenin dinsel törenini yapmak suçundan yapılan yargılama sonunda; atılı suçtan mahkûmiyetine dair Diyadin Sulh Ceza Mahkemesinden verilen 05.04.2011 gün ve 2011/4 Esas, 2011/100 Karar sayılı hükmün sanık tarafından temyizi üzerine verilen Dairemizin 25.01.2013 gün ve 2012/5990 Esas, 2013/580 Karar sayılı ilamı ile onama yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 08.05.2013 gün ve KD-14/2013/363596 sayılı itiraznamesi ile 6352 sayılı Kanunun 99. maddesi ile eklenen 5271 sayılı CMK.nın 308. maddesinin 2 ve 3. fıkraları gereğince itiraz etmesi üzerine dosya Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 25.01.2013 gün ve 2012/5990 Esas, 2013/580 Karar sayılı onama kararı usul ve kanuna uygun olup, Yargıtay Cumhuriyet Başsavcılığı tarafından ileri sürülen itiraz nedenleri yerinde görülmediğinden CMK.nın 308/2 ve 3. maddeleri uyarınca itirazın Yargıtay Ceza Genel Kurulunca incelenmesi için dosyanın Yargıtay 1. Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.05.2013 tarihinde oybirliğiyle karar verildi.
