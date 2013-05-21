@@ -1,0 +1,19 @@
+(Kapatılan)21. Hukuk Dairesi 2012/5435 E. , 2013/10441 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+Dava, davacının 25/06/2005-20/10/2006 tarihleri arasında davalı işverene ait işyerinde cam imalat işinde geçen ve Kuruma bildirilmeyen sigortalı çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı yasanın 79. maddesi bu tip hizmet tesbiti davaları için özel bir ispat yöntemi öngörmemiş ise de davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir. Bu tür davalarda öncelikle davacının çalışmasına ilişkin belgelerin işveren tarafından verilip verilmediği yöntemince araştırılmalıdır. Bu koşul oluşmuşsa işyerinin gerçekten var olup olmadığı kanun kapsamında veya kapsama alınacak nitelikte bulunup bulunmadığı eksiksiz bir şekilde belirlenmeli daha sonra çalışma olgusunun varlığı özel bir duyarlılıkla araştırılmalıdır. Çalışma olusu her türlü delille ispat edilebilirse de çalışmanın konusu niteliği başlangıç ve bitiş tarihleri hususlarında tanık sözleri değerlendirilmeli, dinlenen tanıkların davacı ile aynı dönemlerde işyerinde çalışmış ve işverenin resmi kayıtlara geçmiş bordro tanıkları yada komşu işverenlerin aynı nitelikte işi yapan ve bordrolarına resmi kayıtlarına geçmiş çalışanlardan seçilmesine özen gösterilmelidir. Bu tanıkların ifadeleri ile çalışma olgusu hiçbir kuşku ve duraksamaya yer vermeyecek şekilde belirlenmelidir. Yargıtay Hukuk Genel Kurulunun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555- 3.11.2004 gün 2004/21- 480-579 sayılı kararları da bu doğrultudadır.
+Davada sıfat, tarafın, dava konusu maddi hukuk ilişkisinin süjesi olup olmamasıyla ilgilidir. Taraf ehliyeti dava şartlarından olup yargılamanın her safhasında re’sen gözönünde tutulması gerekir. Taraf sıfatının bulunmaması halinde dava, sıfat yokluğundan (husumet yönünden) reddedilecektir.
+Hizmet tespiti davalarında, davacının tespitini istediği çalışmanın geçtiği işyerinin sahibi olan gerçek ya da tüzelkişi işveren, Sosyal Güvenlik Kurumu ile zorunlu dava arkadaşıdır. Hal böyle olunca, işveren dışındaki gerçek ya da tüzelkişilere bu davada husumet yöneltilemez.
+Dosyadaki kayıt ve belgelerden, 17.08.2005 ve 26.08.2005 tarihli ... Kristal Cam A.Ş kantin veresiye satış fişinde davacının teslim alan sıfatıyla ad ve imzasının bulunduğu, 5 avukatın istifalarına diyeceklerinin olmadığını ve ibra ettiklerini bildirir 31.12.2008 tarihli ... AŞ, ... AŞ, ... AŞ ve Teyfik Kızıler adlarına Teyfik Kızıler imzalı ibranamenin bulunduğu, tanık beyanlarının çelişkili ve hüküm kurmaya yeterli olmadığı anlaşılmakla eksik araştırma ve inceleme sonucu verilen karar usul ve yasaya olup, bozma nedenidir.
+Yapılacak iş, davacının davalı işyerinde ne iş yaptığı başkaca dinlenecek bordro tanık beyanlarıyla tespit edilerek,
+17.08.2005 ve 26.08.2005 tarihli kantin veresiye satış fişindeki ve 31.12.2008 tarihli ibranamedeki ... Kristal Cam A.Ş.’nin işyeri tescil belgeleri getirtilip davalı şirket ile ilişkisi araştırılarak sonucuna göre karar vermekten ibarettir.
+O halde davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 21.05.2013 gününde oybirliğiyle karar verildi.
