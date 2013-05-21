@@ -1,0 +1,12 @@
+(Kapatılan)13. Ceza Dairesi 2012/3856 E. , 2013/15226 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre suçların sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak ;
+1-Şüphe üzerine yakalanan sanıkların çikolata kolilerini çaldıkları müştekiye ait aracı söylemek suretiyle çalınanların müştekiye iadesinin sağlandıklarının anlaşılması karşısında, sanıklar hakkında 5237 sayılı Yasanın 168/1. maddesinin uygulanıp uygulanamayacağının tartışılmaması,
+2- 5237 sayılı TCK'nın 61/1. maddesine göre malın değerinin az ya da çok olması temel cezanın belirlenmesinde alt sınırdan uzaklaşmak için bir kriter olup, hırsızlık suçuna konu malın değerinin az olmasının 5237 sayılı TCK'nın 145. maddesinde ayrı olarak düzenlenmesi yasa koyucunun hırsızlık suçunda malın değerinin az olmasına verdiği önemi belirtmekte, bu durum malın değerinin azlığının Ceza Genel Kurulunun içtihadında belirtildiği şekilde çoğun içinde azın alınması haline indirgenemeyeceğini göstermektedir. Anılan yasanın 145. maddesine göre, faile verilen cezada indirim yapılabilmesi için malın değerinin az olması yeterli olup,hakim indirim oranını TCK'nın 3. maddesinde öngörüldüğü üzere “işlenilen fiilin ağırlığıyla orantılı”olacak şekilde saptamalıdır.Ceza vermekten vazgeçme kararı verilecekse malın değerinin azlığı yanında “suçun işleniş şekli ve özellikleri” de dikkate alınmalıdır.TCK'nın 145. maddesinin uygulanmasında hakime takdir hakkı tanınmış olup, hakim takdir hakkını kullanırken keyfiliğe kaçmadan,her somut olaya uygun,yasal ve yeterli gerekçe göstermek suretiyle uygulama yapmalıdır. Somut olayda ise, 42 TL değerinde çikolatayı çalan sanıklar hakkında, suçun işleniş şekli ve özellikleri itibariyle ceza vermekten vazgeçilemeyecek ise de, hırsızlık konusunu oluşturan malın değerinin az olması nedeniyle TCK'nın 145. maddesi gereğince verilen cezadan belirlenecek oranda indirim yapılması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar ..., ..., ... müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 21.05.2013 tarihinde oybirliğiyle karar verildi.
