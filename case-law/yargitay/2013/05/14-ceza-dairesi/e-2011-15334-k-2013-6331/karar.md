@@ -1,0 +1,10 @@
+(Kapatılan)14. Ceza Dairesi 2011/15334 E. , 2013/6331 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma, kasten yaralama ve tehdit suçlarından sanık ..., 6136 sayılı Kanuna muhalefet suçundan sanık ...’ın yapılan yargılamaları sonunda; atılı suçlardan beraatlerine dair ... 4. Asliye Ceza Mahkemesinden verilen 27.06.2008 gün ve 2007/1085 Esas, 2008/661 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında 6136 sayılı Kanuna muhalefet suçundan verilen beraat hükmüne yönelik temyizin incelemesinde;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükmü usul ve kanuna uygun olduğundan, O Yer Cumhuriyet Savcısının yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Sanık ... hakkında kişiyi hürriyetinden yoksun kılma, kasten yaralama ve tehdit suçlarından verilen beraat hükümlerine yönelik temyizlere gelince,
+Mağdurenin soruşturma aşamasına kolluktaki samimimi anlatımlarına, 15.06.2007 tarihli olay yeri tespit, yakalama ve el koyma tutanağı içeriğine, tanık ... ’in aşamalardaki beyanlarına, mağdure hakkında ... Ocağında 15.06.2007 tarihinde düzenlenen rapora ve tüm dosya içeriğine göre, sanığın eylemlerinin bir bütün halinde kişiyi hürriyetinden yoksun kılma suçunu oluşturduğu, tehdit ve kasten yaralama suçlarının kişiyi hürriyetinden yoksun kılma suçunun unsuru niteliğinde olduğu gözetilerek, sanığın kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine, tehdit ve kasten yaralama suçlarından hüküm kurulmasına yer olmadığına karar verilmesi gerektiği halde, yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 21.05.2013 tarihinde oybirliğiyle karar verildi.
