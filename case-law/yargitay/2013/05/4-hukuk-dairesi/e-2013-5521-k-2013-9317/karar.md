@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2013/5521 E. , 2013/9317 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... vdl. vekili Avukat ... tarafından, davalılar ... vdl. aleyhine 31/12/2003 gününde verilen dilekçe ile tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 08/01/2013 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı ... vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 21/05/2013 duruşma günü için yapılan tebligat üzerine temyiz eden davalı ... adına gelen olmadı. Karşı taraf davacılardan asil ... geldi. Davalı vekili Avukat ....'ın mazeret dilekçesi gönderdiği, başka duruşması olduğundan duruşmaya gelemeyeceğini, duruşmanın başka bir güne verilmesini istediği görüldü. Mazeret yerinde görülmedi. Reddedildi. Açık yargılamaya devam olundu. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA
+ve aşağıda yazılı onama harcının temyiz eden davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna 14/05/2013 gününde oybirliğiyle karar verildi.
