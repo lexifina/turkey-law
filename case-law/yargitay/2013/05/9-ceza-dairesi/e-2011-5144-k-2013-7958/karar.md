@@ -1,0 +1,13 @@
+9. Ceza Dairesi 2011/5144 E. , 2013/7958 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Devletin birliğini ve ülke bütünlüğünü bozma, kasten öldürme, kasten yaralama, silahlı terör örgütüne yardım
+Hüküm : Sanıklar hakkında; Beraat
+Temyiz edenler : 1- Cumhuriyet savcısı, 2- Katılan vekili
+
+Dosya incelenerek gereği düşünüldü:
+Hükmün niteliğine ve duruşmalı inceleme isteyenin sıfatına göre katılan vekilin duruşmalı inceleme isteminin CMUK'nın 318. maddesi uyarınca REDDİNE,
+1- Sanıklar ..., ..., ..., ..., ..., ..., ..., ...’e atılı 03.05.2007 tarihli devletin birliğini ve ülke bütünlüğünü bozma, kasten öldürme, kasten yaralama suçları, sanıklar ..., ..., ..., ..., ..., ... ve ...’e atılı 29.05.2007 tarihli devletin birliğini bozma suçu ile sanıklar ..., ..., ..., ..., ... ve ...’e atılı silahlı terör örgütüne yardım suçunun niteliği itibariyle suçtan doğrudan doğruya zarar görmeyen ve bu nedenle de davaya katılma hakkı bulunmayan ...’ın davaya katılmasına ilişkin karar hukuki değerden yoksun olup, hükmü temyiz yetkisi vermeyeceğinden, ... vekilinin temyiz isteminin 1412 sayılı CMUK'nın 317. maddesi gereğince REDDİNE,
+2- Sanıklar ..., ..., ..., ..., ..., ..., ... ve ...’e atılı devletin birliğini ve ülke bütünlüğünü bozma, kasten öldürme, kasten yaralama suçları ile sanıklar ..., ..., ... ile ...’a atılı silahlı terör örgütüne yardım suçu yönünden Cumhuriyet savcısının; sanıklar ..., ..., ..., ..., ..., ... ve ...’e atılı 29.05.2007 tarihli kasten öldürme suçu yönünden kurulan hükme ilişkin katılan vekilinin temyizine gelince;
+Sanıklar ..., ... ve ...’in soruşturma aşamasındaki iddiaları üzerine tanık İsmail Güneşer hakkında Van Cumhuriyet Başsavcılığı tarafından 01.08.2007 tarihinde işkence suçundan ayırma kararı verildiği anlaşıldığından, tanık hakkında dava açılıp açılmadığı, dava açılmış ise sonucunun ne olduğu araştırıldıktan ve sanık ...’in yer göstermede bulunmadığını beyan etmesi karşısında mukayeseye elverişli fotoğrafları temin edilerek dosya içerisindeki 01.06.2007 tarihli yer gösterme tutanağına ait CD'de bulunan kamera görüntüleri ile birlikte TÜBİTAK veya TRT gibi uzman kuruluşlardan birisine gönderilip fotoğraf ve görüntü analizleri yaptırılarak, görüntülerdeki şahsın sanık ... olup olmadığı kuşkuya yer vermeyecek biçimde kesin olarak saptandıktan sonra sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerektiği gözetilmeden eksik araştırma ve yazılı gerekçe ile beraatlerine karar verilmesi,
+Kanuna aykırı, Cumhuriyet savcısı ile katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün diğer yönleri incelenmeksizin öncelikle bu sebeplerden dolayı BOZULMASINA, 22.05.2013 tarihinde oybirliğiyle karar verildi.
