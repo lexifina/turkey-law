@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2013/5273 E. , 2013/9371 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki haksız şikayet nedeniyle manevi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 07/02/2013 gün ve 2012/2397-2013/1833 sayılı ilamıyla dilekçenin reddine karar verilmiştir. Süresi içinde davacılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız şikayet nedeniyle uğranılan manevi zararın ödetilmesi istemine ilişkindir. Davanın reddine dair verilen kararın davacılar tarafından temyizi üzerine; Dairemizce davacıların temyiz istemi süre yönünden reddedilmiş, davacılar kararın düzeltilmesini talep etmişlerdir.
+Mahkeme kararının davacılara 02/02/2012 tarihinde tebliğ edildiği, davacılar tarafından 08/02/2012 tarihinde temyiz edildiği anlaşıldığından, davacıların karar düzeltme itirazı yerinde görülerek Dairemizin 07/02/2013 tarih, 2012/2397 esas ve 2013/1833 sayılı kararının kaldırılmasına karar verilerek temyiz incelemesine geçildi.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanmasına karar verildi.
+SONUÇ: Dairemizin 07/02/2013 tarih, 2012/2397 esas, 2013/1833 sayılı kararının kaldırılarak, davacıların temyiz talebinin yukarıda gösterilen nedenlerle reddi ile hükmün ONANMASINA ve aşağıda yazılı onama harcının davacılara yükletilmesine, davacılardan peşin alınan tashihi karar harcının istek halinde geri verilmesine 22/05/2013 gününde oybirliğiyle karar verildi.
