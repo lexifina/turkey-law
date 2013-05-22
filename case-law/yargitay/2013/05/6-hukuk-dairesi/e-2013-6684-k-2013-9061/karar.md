@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/6684 E. , 2013/9061 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, alacaklı tarafından açılan ortaklığın giderilmesi istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir.
+Ancak, davaya konu taşınmaz elbirliği mülkiyetine tabi olduğundan, davada satış bedelinin veraset ilamına göre hisseleri oranında paydaşlara dağıtılmasına karar verilmesi ile yetinmek gerekirken, hükmün ikinci fıkrası son cümlesinde “mirasçılardan icra borçlusu olan ...'nın payına düşen hisseden icra dosyasındaki borç miktarı oranında gelirin Gaziantep 10. İcra Müdürlüğünün 2010/8671 sayılı takip dosyası ile Gaziantep 9. İcra Müdürlüğünün 2010 /13920'a gönderilmesine ” şekinde karar verilmesi doğru değil ise de, bu nedenle hükmün bozularak yeniden yargılama yapılmasında yarar görülmediğinden, hüküm ikinci fıkrasındaki yukarıda belirtilen cümlenin hükümden çıkartılarak, 6100 Sayılı HMK'na 6217 Sayılı Kanunla eklenen, geçici 3/2. maddesi hükmü gözetilerek, HUMK.nun 438.maddesi gereğince hükmün bu düzeltilmiş şekliyle ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %011.38 oranında hesaplanacak onama harcından peşin alınan 21.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 22.05.2013 tarihinde oybirliğiyle karar verildi.
