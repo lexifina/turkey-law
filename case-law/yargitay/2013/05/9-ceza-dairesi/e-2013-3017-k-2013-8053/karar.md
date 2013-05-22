@@ -1,0 +1,17 @@
+9. Ceza Dairesi 2013/3017 E. , 2013/8053 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne yardım etme
+Hüküm : TCK'nın 314/3 ve 220/7. maddesi yollamasıyla TCK'nın 314/2, 3713 sayılı Kanunun 5, TCK'nın 62/1, 53, 58/9, 63, 54. maddeleri uyarınca mahkumiyet, müsadere
+
+Dosya incelenerek gereği düşünüldü:
+Ceza Genel Kurulunun 27.06.2006 tarih, 2006/172-168 ve 23.01.2007 tarih, 2006/143-2007/8 sayılı kararları çerçevesinde; Yargıtay Cumhuriyet Başsavcılığının 6352 sayılı Kanunun geçici 2. maddesi uyarınca yaptığı bozma etkisi gösteren ve mevcut temyiz sürecini sonlandıran iade işlemi üzerine 08.09.2011 tarihli önceki hükmün bozularak tamamen ortadan kalktığı ve 31.10.2012 tarihli kararın yeni bir hüküm niteliğinde bulunduğu kabul edilerek yapılan incelemede;
+1- Sanık ... (... oğlu) hakkında kurulan hükme ilişkin olarak yapılan incelemede;
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+
+2- Sanıklar ... ve ... hakkında kurulan hükme ilişkin olarak yapılan incelemede;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Anayasanın 138/1. maddesi hükmü, 6352 sayılı Kanunun amaç, kapsam ve gerekçesi, TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle, 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde, suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, konusunun önem ve değeri, meydana getirdiği zarar ve tehlikenin ağırlığı, sanığın kasta dayalı kusuru, güttüğü amaç ve saik ile terör örgütüne yaptıkları sübutu kabul edilen yardımın nitelik ve miktarı göz önünde bulundurularak; tayin olunan cezadan TCK'nın 220. maddesinin 7. fıkrasının 2. cümlesinde yer alan düzenleme uyarınca azami oranda indirim yapılması gerekirken, dosya kapsamına uymayacak biçimde eylemlerin niteliğinin değerlendirilmesinde isabetsizliğe düşülerek indirim yapılmasına yer olmadığına karar verilmesi,
+3- Sanıklar ... (... oğlu), ..., ..., ..., ..., ..., ... ve ... hakkında kurulan hükme ilişkin temyize gelince;
+Sanıkların 2011 yılı ve öncesinde kırsalda faaliyet gösteren silahlı terör örgütü PKK mensuplarına değeri para ile temsil edilebilen giyim eşyası, gübre, mutfak tüpü, dürbün, erzak ve yaşam malzemesi vermek ve temin etmek biçimindeki eylemlerinin, suç tarihinde yürürlükte bulunan 3713 sayılı Kanunun 8/1, hüküm tarihinden sonra yürürlüğe giren 6415 sayılı Kanunun 4. maddelerinde düzenlenen terörizmin finasmanı suçunu oluşturacağı gözetilerek, hukuki durumlarının 5237 sayılı TCK'nın 7/2, 5252 sayılı Kanunun 9/3. maddeleri uyarınca, suçun işlendiği zamandaki kanun ile sonradan yürürlüğe giren kanunun ilgili tüm hükümlerinin somut olaya ayrı ayrı uygulanması ve her iki kanuna göre hükmedilecek cezalar belirlendikten sonra, sanıkların lehine olan kanunun tespiti ve uygulanmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ... (... oğlu), ..., ..., ..., ..., ..., ... , ..., ... ve ... müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 22.05.2013 tarihinde oybirliğiyle karar verildi.
