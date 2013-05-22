@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/10685 E. , 2013/6389 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ...... yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair ... 2. Asliye Ceza Mahkemesinden verilen 12.06.2008 gün ve 2008/121 Esas, 2008/370 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Resmî bir kurumda doğup doğmadığı dosya kapsamından anlaşılmayan mağdurenin kayden 10.08.1991 doğumlu olup suç tarihinde 14 yıl 8 aylık olması, nüfusa 09.03.1994 tarihinde tescil edilmesi ve sanık ...'nin mağdurenin kendisine yaşının büyük olduğunu söylediği ve yaşını büyük bildiği şeklindeki beyanı karşısında suç niteliğine etkisi nazara alınarak öncelikle resmi bir kurumda doğup doğmadığının araştırılıp, doğmadığının tespit edilmesi halinde mağdurenin yaş tespitine esas olacak şekilde kemik grafileri çektirilip tam teşekküllü bir hastaneden içinde radyoloji uzmanının da bulunduğu ... kurulundan rapor alınması, duraksama halinde Adli Tıp Kurumundan görüş alınarak gerçek yaşının bilimsel şekilde saptanmasından sonra suç niteliğinin ve sanıkların hukuki durumunun tayin ve takdiri gerektiğinin gözetilmemesi,
+Kanuna aykırı, katılan mağdure vekilinin temyiz itirazları bu bakımdan yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 22.05.2013 tarihinde oybirliğiyle karar verildi.
