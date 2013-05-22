@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2013/4193 E. , 2013/6360 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılmaya teşebbüs suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan beraatine dair ... 3. Asliye Ceza Mahkemesinden verilen 28.10.2011 gün ve 2009/614 Esas, 2011/619 Karar sayılı hükmün süresi içerisinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Müdafiin, sanık hakkında kurulan beraat hükmünü vekâlet ücretine yönelik olarak temyiz ettiği anlaşılmakla, bu hususta yapılan incelemede;
+1136 sayılı Avukatlık Kanununun 164 ve 168. maddeleri ile hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 5. fıkrası uyarınca beraat eden ve kendisini vekil ile temsil ettiren sanık yararına hazine aleyhine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu aykırılığın yeniden yargılamayı gerektiren bir hal teşkil etmemesi nedeni ile aynı Kanunun 322. maddesi uyarınca hüküm fıkrasına "Sanığın kendisini vekil ile temsil ettirdiği anlaşılmakla, hüküm tarihindeki Avukatlık Asgari Ücret Tarifesi esas alınarak 1.100 TL maktu vekâlet ücretinin hazineden alınarak sanığa verilmesine" ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 22.05.2013 tarihinde oybirliğiyle karar verildi.
