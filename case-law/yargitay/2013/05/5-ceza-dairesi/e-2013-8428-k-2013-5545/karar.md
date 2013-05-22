@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/8428 E. , 2013/5545 K.
+
+"İçtihat Metni"Kişisel verileri hukuka aykırı olarak ele geçirmek veya yaymak suçundan sanık ...'ın yapılan yargılanması sırasında; Nazilli 3. Asliye Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nazilli 3. Asliye Ceza Mahkemesinin 01/02/2013 gün ve 2013/41 E, 2013/34 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/05/2013 tarihinde oybirliğiyle karar verildi.
