@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/8435 E. , 2013/5550 K.
+
+"İçtihat Metni"Edimin ifasına fesat karıştırma ve resmi belgede sahtecilik suçlarından sanık ...'ın yapılan yargılanması sırasında; Kütahya Ağır Ceza Mahkemesiyle Gediz Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Kütahya Ağır Ceza Mahkemesinin itiraz üzerine verdiği 27/03/2013 gün ve 2013/396 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gediz Asliye Ceza Mahkemesinin 24/01/2013 gün ve 2012/13 E. 2013/15 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/05/2013 tarihinde oybirliğiyle karar verildi.
