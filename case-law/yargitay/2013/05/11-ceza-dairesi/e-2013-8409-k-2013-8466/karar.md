@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/8409 E. , 2013/8466 K.
+
+"İçtihat Metni"
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 04.03.2013 gün ve 2013/3688/15290 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 26.03.2013 gün ve KYB.2013/91116 sayılı ihbarnamesi ile;
+Resmi belgede sahtecilik ve dolandırıcılık suçlarından şüpheli ... hakkında yapılan soruşturma evresi sonucunda Ankara Cumhuriyet Başsavcılığınca verilen 04/04/2012 tarihli ve 2011/91448 soruşturma, 2012/19291 sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın reddine ilişkin mercii Sincan 1. Ağır Ceza Mahkemesinin 18/10/2012 tarihli ve 2012/2656 değişik iş sayılı kararını kapsayan dosyanın incelenmesinde;
+Kovuşturmaya yer olmadığına dair karara esas alınan bilirkişi raporunun, suça konu senet fotokopisi üzerindeki inceleme neticesi düzenlendiğinin anlaşılması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi açısından, suça konu senet aslının Amasya 2. İcra Müdürlüğünün 2011/2199 sayılı takip dosyasından getirtilip, senet aslı üzerinde yeniden bilirkişi incelemesi yaptırılarak, yazı ve imzaların sanığın eli ürünü olup olmadığı belirlenip, toplanan deliller bir bütün halinde değerlendirildikten sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, itirazın kabulü yerine reddine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istenilmiş olmakla, Dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre, kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden, Ankara Cumhuriyet Başsavcılığınca düzenlenen 04.04.2012 gün ve 2011/91448 soruşturma, 2012/19291 sayılı kovuşturmaya yer olmadığı kararına yönelik itirazın reddine ilişkin mercii Sincan 1. Ağır Ceza Mahkemesinin 18.10.2012 gün ve 2012/2656 değişik iş sayılı kararının CMK.nun 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 22.05.2013 gününde oybirliğiyle karar verildi.
+
+S.T.
