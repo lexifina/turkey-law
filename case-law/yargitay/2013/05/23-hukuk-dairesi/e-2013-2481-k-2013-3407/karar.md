@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/2481 E. , 2013/3407 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kooperatif ortaklığından çıkarma kararının iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkilinin 07.06.2011 tarihinde olağan genel kurulda alınan karar doğrultusunda kooperatif anasözleşmesinin .../b bendi ile .../b bendini ihlal ettiği bildirilerek ....06.2011 tarihli ihtarname ile üyesi olduğu davalı kooperatif ortaklığından hukuka aykırı olarak çıkarıldığını ileri sürerek, üyelikten çıkarılma kararının iptalini talep ve dava etmiştir.
+Davalı vekili, kooperatif üyelerinin ihtiyaçlarının karşılanması amacı ile alınan çayır biçme ve ot toplama makinesinin kullanılmasına davalının engel olduğunu ve bu konuda üyeleri tehdit ettiğini, davacının genel kurula katılan tüm üyelerin oybirliği ile almış olduğu karar sonucunda ortaklıktan çıkarıldığın savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, dosya kapsamına göre; davacının 07.06.2011 tarihli genel kurulda anasözleşmenin .../ b bendi ve .../b bendine aykırı hareket etmesi nedeniyle ortaklıktan çıkarılmasına karar verildiği, ancak bu aykırılığın somut olarak ne olduğu konusunda herhangi bir gerekçeye yer verilmediği, ihtarnamede de gerekçe bildirilmeksizin aynı kararın davacıya tebliğ edildiği, bu durumda ortaklık koşullarına aykırılık oluşturan davranışların ne olduğu somutlaştırılmadığı gibi, bunun ne şekilde ve hangi süre içerisinde düzeltilmesi gerektiği kooperatifçe ilgili ortağa ihtar çekilerek bildirilmediğinden ihraç edilmesinin iyiniyet kurallarına aykırı olduğu gibi, kooperatifin amacına da aykırı olduğu gerekçesiyle, davanın kabulü ile davacının kooperatif üyeliğinden çıkarılmasına ilişkin 07.06.2011 tarihli genel kurulda alınan kararın iptaline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere ....05.2013 tarihinde oybirliğiyle karar verildi.
