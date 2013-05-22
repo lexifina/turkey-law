@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/6816 E. , 2013/9373 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 14/10/2011 gününde verilen dilekçe ile hatalı vergi tarihi nedeniyle uğranılan maddi ve manevi zararın tazmini istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 18/12/2012 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, hatalı vergi tarhı nedeniyle uğranılan maddi ve manevi zararının ödetilmesi istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, hakkında bilgisi dışında emlak komisyonculuğu iştigali nedeniyle vergi açılışı yapılarak vergi tarh ettirildiğini, hatalı mükellefiyet nedeniyle zarara uğradığını belirterek maddi ve manevi tazminat talebinde bulunmuştur.
+Davalı idare, davacının başvurusu üzerine aynı tarih itibariyle tüm vergi ceza ve faizlerinin silindiğini belirterek davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama sonucunda, davacının hatalı vergi tahakkuku nedeniyle zarara uğradığı kabul edilerek davanın kısmen kabulüne karar verilmiştir.
+Bir kamu kurumunun görevlerinden olan bir işi yapmayı kararlaştırması idari bir karar olduğu gibi, bu kararı yerine getirmek üzere yaptığı işlemler de verilen kararın neticesi olan birer idari eylemdir. Davacı, hakkında düzenlenen vergi tarhı nedeniyle zarara uğradığını ileri sürerek davalı .... Vergi Dairesi Başkanlığı ... Vergi Müdürlüğü'nün hizmet kusuru niteliğindeki eylemine dayandığına göre, bu tür isteklerin 2577 sayılı İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince, idari yargı yerinde tam yargı davası olarak ileri sürülmesi gerekir. Bu davalara bakma görevi İdari Yargı yerine aittir. Mahkemece; dava dilekçesinin yargı yolu bakımından reddine karar verilmesi gerekirken işin esasının incelenmesi doğru değildir. Kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre öteki yönlerin incelenmesine şimdilik yer olmadığına 22/05/2013 gününde oybirliğiyle karar verildi.
