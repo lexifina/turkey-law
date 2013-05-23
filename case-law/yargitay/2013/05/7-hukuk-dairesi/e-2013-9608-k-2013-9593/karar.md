@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2013/9608 E. , 2013/9593 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün uyulan önceki Yargıtay bozma ilamına uygun biçimde verilmiş olmasına, bozma ile kesinleşen ve karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin yeniden incelenmesine hukukça ve yasaca cevaz bulunmamasına ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine.
+2-Davada davalı olarak gösterilen Güneydoğu Anadolu Projesi Bölge Kalkınma İdaresi Başkanlığı’nın tüzel kişiliğinin olduğu vekili tarafından dosyaya sunulan vekaletnameden anlaşılmaktadır. Buna rağmen karar başlığında davalı başkanlığa izafeten T.C.Başbakanlığı’nın gösterilmesi hatalı olmuştur. Maddi hata niteliğinde bulunan bu yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden karar bozlumamalı HMK.nun 370/2. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; Karar başlığında davalı olarak gösterilen Güneydoğu Anadolu Projesi Bölge Kalkınma İdaresi Başkanlığı’na izafeten T.C. Başbakanlığı ifadesinin tümü ile çıkartılarak yerine;
+"Güneydoğu Anadolu Projesi Bölge Kalkınma İdaresi Başkanlığı” sözcüklerinin yazılmasına, kararın bu düzeltilmiş şekli ile ONANMASINA, hüküm düzeltilerek onandığından harç alınmasına yer olmadığına, peşin alınan harcın istek halinde davalıya iadesine, 23.05.2013 gününde oybirliği ile karar verildi.
