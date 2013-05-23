@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2013/11061 E. , 2013/8587 K.
+
+"İçtihat Metni"
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 26.03.2013 gün ve 2013/4690/20016 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 24.04.2013 gün ve KYB.2013/128449 sayılı ihbarnamesi ile;
+Ödeme şartını ihlal suçundan sanık ...'in, 2004 sayılı İcra ve iflas Kanunu'nun 340. maddesi gereğince 3 ay tazyik hapsi ile cezalandırılmasına dair İstanbul 8. İcra Ceza Mahkemesinin 27/05/2010 tarihli ve 2010/227-272 sayılı kararını müteakip, sanık müdafiince yapılan eski hale getirme talebinin reddine ilişkin aynı Mahkemenin 18/05/2012 tarihli ve 2010/227-272 sayılı ek kararına yönelik itirazın kabulü ile İstanbul 8. İcra Ceza Mahkemesinin 18/05/2012 tarihli ve 2010/227-272 sayılı ek kararının ortadan kaldırılmasına dair, İstanbul 9. İcra Ceza Mahkemesinin 13/04/2012 tarihli ve 2012/123 değişik iş sayılı kararını kapsayan dosyanın incelenmesinde;
+İstanbul 9. İcra Ceza Mahkemesinin 2012/123 değişik iş sayılı kararındaki karar tarihinin mahallinde mahkemesince düzeltilebileceği düşünülerek yapılan incelemede,
+İtiraz süresine ilişkin eski hale getirme talebi ile birlikte hükme itiraz niteliğindeki istemlere yönelik inceleme görevinin, 5271 sayılı Ceza Muhakemesi Kanunu'nun 42/1. maddesi gereğince itiraz incelemesini yapacak olan mahkemeye ait bulunması karşısında, sanık müdafii tarafından verilen 18/05/2012 tarihli dilekçeyle itiraz talebi ve eski hale getirme isteminin birlikte ileri sürüldüğü, esas hakkında bir karar verilmesi gerektiği gözetilmeksizin, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istenilmiş olmakla, Dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden İstanbul 9. İcra Ceza Mahkemesinin 13.04.2012 tarih, 2012/123 değişik iş sayılı kararının 5271 sayılı CMK'nun 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde takdir ve ifasına, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.05.2013 gününde oybirliğiyle karar verildi.
+
+S.T
