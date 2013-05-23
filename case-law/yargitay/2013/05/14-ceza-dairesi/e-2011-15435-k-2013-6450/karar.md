@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/15435 E. , 2013/6450 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Geyve Asliye Ceza Mahkemesinden verilen 08.04.2008 gün ve 2007/189 Esas, 2008/82 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında tekerrüre esas adli sicil kaydı bulunduğu halde TCK.nın 58. maddesinin uygulanmaması karşı temyiz olmadığından bozma nedeni yapılmamış, "Sanıkların suç işleme eğilimlerine göre cezaları ertelendiği takdirde başka bir suç işlemeyecekleri hususunda kanaat oluşmadığı" gerekçe gösterilerek cezalarının ertelenmesine yer olmadığına karar verilmesi, ayrıca "Sanıkların yargılamadaki hal ve davranışları itibarıyla bir daha suç işlemeyecekleri hususunda olumlu kanaat oluşmadığı" gerekçesiyle de hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi karşısında tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 23.05.2013 tarihinde oybirliğiyle karar verildi.
