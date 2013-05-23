@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2013/1160 E. , 2013/3429 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen kooperatifin ihyası davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin ....09.2012 gün ve 3173 Esas, 5211 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı Vahit Oğuz tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Davacılar vekili, müvekkillerinin ...Toplu Konut Yapı Kooperatifi aleyhine açtığı tazminat davası sırasında, bu kooperatifin tasfiye edilerek sicilden terkin edildiğini öğrendiklerini ileri sürerek, anılan kooperatifin ihyasına karar verilmesini talep etmiştir.
+Davalılardan..., davanın reddini istemiş, diğer davalılar davaya yanıt vermemiştir.
+Mahkemece, davanın kabulüne dair verilen karar, davalılardan...’un temyiz istemi üzerine, Dairemizin ....09.2012 tarih ve 3173 E, 5211 K sayılı ilamı ile onanmıştır.
+Bu kez, davalı ... karar düzeltme isteminde bulunmuştur.
+...)Dosyadaki yazılara, mahkeme kararında belirtilip ... ilamında benimsenen gerektirici sebeplere göre, davalılardan...’un HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan ve aşağıdaki bendin kapsamı dışında kalan diğer karar düzeltme itirazlarının reddi gerekmiştir.
+...)Mahkemece, kooperatifin ihyası ile yetinilmesi gerekirken, ihyaya ilişkin hükümde ilana karar verileceğine ilişkin yasal bir dayanak bulunmadığı ve esasen ihya üzerine yapılacak tescilin ilanı işleminin sicilin idari görevi dahilinde olduğu gözetilmeden, ilana hükmedilmesi doğru olmamış ve hükmün bu nedenle bozulması gerekmiş ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanmasına karar verilmesi gerekirken, bu hususun Dairemizin ....09.2012 tarih ve 3173 Esas, 5211 Karar sayılı ilamında gözden kaçırılması doğru olmadığından, onama kararı kaldırılarak HUMK'nın 438/.... maddesi uyarınca hükmün aşağıda yazılı olduğu şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, davalı ...’un diğer karar düzeltme itirazlarının reddine, (...) numaralı bentte açıklanan nedenlerle, karar düzeltme itirazının kabulü ile hüküm fıkrasının .... maddesinin .... paragrafında yer alan “masrafı yasal hasım konumundaki ... dışındaki davalılardan alınmak suretiyle kararın Türkiye Ticaret Sicil Gazetesinde ilanına” kelime grubunun hüküm fıkrasından çıkartılması suretiyle kararın düzeltilerek ONANMASINA, evvelce alınan onama harcı ile karar düzeltme peşin harcının istek halinde karar düzeltme isteyene iadesine, ....05.2013 tarihinde oybirliğiyle karar verildi.
