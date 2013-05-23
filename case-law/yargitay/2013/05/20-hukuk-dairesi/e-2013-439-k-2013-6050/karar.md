@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2013/439 E. , 2013/6050 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı ... vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Çekişmeli parsellere komşu olan parsellere ait tesbit tutanakları ve tesbitlerine esas alınan tapu ve vergi kayıtları ile, parsellerin tesbiti itirazsız kesinleşmişse bu yolla oluşan tapu kayıtları, hükmen kesinleşmişse ilgili dava dosyaları ve tapu kayıtları getirtilmeli,
+2) Çekişmeli taşınmazların bulunduğu yöreye ait en eski tarihli memleket haritası ve 1980'li yıllara ait memleket haritası (yok ise daha sonraki tarihlere ait) ve bu haritaların yapımına esas alınan hava fotoğrafları getirtilerek dosyaya konulduktan sonra,
+3) Dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek; mahkemece getirtilen eski ve yeni tarihli orijinal-renkli (renkli fotokopi) memleket haritasının (1/10.000 - 1/25.000 ölçekli olarak ayrı ayrı) ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazların konumunu çevre parsellerle birlikte haritalar üzerinde gösterecekleri, yine değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde, dava konusu taşınmazlar ile komşu taşınmazların, memleket haritası, kadastro paftası, orman kadastro haritası ile aplikasyon ve 2/B madde uygulama haritasına göre konumu ve orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları bu haritalar ile paftaların tümü üzerinde ayrı renkli kalemlerle çizilip gösterilecek şekilde müşterek imzalı rapor kendilerinden alınarak dosya içine konulması, bilirkişilerce hava fotoğrafları incelenmek suretiyle taşınmazların önceki ve aktüel durmunu belirtir üzerindeki bitki örtüsünü açıklayan açıklamalı ve gerekçeli ek raporun alınıp,
+bu dava dosyası içine konulması; ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 23/05/2013 günü oy birliği ile karar verildi.
