@@ -1,0 +1,9 @@
+(Kapatılan)13. Ceza Dairesi 2013/14423 E. , 2013/15714 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, kasten yaralama, ruhsatsız tabanca taşıma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hırsızlık ihbarı üzerine , ...İlçe Emniyet Müdürlüğü'nde asayiş ekibinde görevli polis memuru ...'in katılan mağdurenin villasının bulunduğu ...sayılı yerde bulunan adrese gittiklerinde bu villaya hırsızlık maksadıyla, pimapen pencere camını tornavida ile zorlayarak giren, içeriden çalınacak eşya arayan, mağdureye ait Motorola marka cep telefonunu alan, dışarıdan sesler gelmesi üzerine, yakalanacağını anlayan, panikleyen, çaldığı mobil telefonu üzerinde muhafaza etmeye devam eden, çatıda bulunan çanak antenin yanına gizlenen, polis memuru katılan ...'nın yanına gelmesi, kendisini fark etmesi üzerine, dur ikazına aldırış etmeyerek, üzerinde bulunan cep telefonunu da iade etmeyerek, çatıdan atlayarak kaçmaya başlayan, kaçmaya başladığı anda yakalanmamak için üzerinde taşımış olduğu, ele geçirilemeyen 7.65 çapında tabancayı çekerek katılan ...'ya ateş eden ve adı geçenin kolundan basit tıbbi tedaviyle giderilecek ölçüde, yaralanmasına neden olan, çalmış olduğu cep telefonuyla olay yerinden kaçmayı başaran, sanığın eyleminin yağma suçunu oluşturup oluşturmadığına ilişkin kanıtları takdir ve tartışma görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK’un 326/son maddesi uyarınca kazanılmış haklarının korunmasına, 23.05.2013 tarihinde oybirliğiyle karar verildi.
