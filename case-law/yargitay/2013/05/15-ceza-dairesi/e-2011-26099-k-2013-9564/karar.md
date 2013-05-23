@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2011/26099 E. , 2013/9564 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp,onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanıkların, müştekiler ...ve ...'un evine gelerek kendilerini ... Elektrik Kurumu görevlileri olarak tanıttıkları, akabinde müştekilere kaçak elektrik kullandıklarını belirtip bunun için 500 TL para vermeleri gerektiğini söyledikleri, müşteki Zeynep'in parayı vermesi üzerine tekrar elektrik saatini kontrol edip geleceklerini söyleyip olay yerinden ayrılıp bir daha gelmemeleri şeklinde gerçekleşen somut olayda; ...'ın bir kamu kurumu olmaması, ayrıca sanıkların herhangi bir kamu kurumuna ait belge, bilgi, kimlik vs. gibi maddi varlıkları kullanmadan kendilerini ... görevlisi olarak tanıtıp haksız menfaat temin ettikleri cihetle, kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık suçunun unsurları itibariyle oluşmadığı, bu nedenle sanıkların eylemlerinin 5237 sayılı TCK'nın 157.maddesinde düzenlenen basit dolandırıcılık suçunu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek TCK'nun 158/1-d maddesinde düzenlenen dolandırıcılık suçundan hüküm kurulması suretiyle sanıklara fazla ceza tayini,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 23.05.2013 gününde oybirliği ile karar verildi.
