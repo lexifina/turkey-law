@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/15003 E. , 2013/6466 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma (iki kez) suçundan sanık ...'ın yapılan yargılaması sonunda; eylemlerin zincirleme şekilde kişiyi hürriyetinden yoksun kılma suçunu oluşturduğunun kabulüyle mahkûmiyetine dair Turgutlu 1. Asliye Ceza Mahkemesinden verilen 03.04.2007 gün ve 2006/520 Esas, 2007/170 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurlar ... ve ...'e karşı işlenen kişiyi hürriyetinden yoksun kılma eylemlerinin iki ayrı suç oluşturacağı nazara alınmadan, zincirleme suç hükümlerinin uygulanması karşı temyiz bulunmadığından, mahkûmiyet hükmü kurulması sırasında temel ceza belirlendikten sonra 109/3-b-e, 35 ve 43. maddeleri uyarınca hüküm kurulması gerekirken, 5237 sayılı TCK.nın 61. maddesinde belirtilen bu sıraya uyulmadan uygulama yapılması sonuç ceza değişmeyeceğinden bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle eleştiri dışında usul ve kanuna uygun olan hükmün ONANMASINA, 23.05.2013 tarihinde oybirliğiyle karar verildi.
