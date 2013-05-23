@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2012/8098 E. , 2013/5597 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Suçun zincirleme biçimde işlendiği gözetilmeksizin sanık hakkında eksik ceza tayini, Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 27/12/2011 gün ve 2011/2-286 Esas, 2011/295 sayılı Kararı uyarınca; kendisini vekille temsil ettiren katılan yararına Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücretine hükmedilmesi gerekirken dilekçe yazım ücretine hükmedilmesi ve yine Yargıtay Ceza Genel Kurulunun 20/09/2011 gün ve 2011/5-104 Esas, 2011/183 sayılı Kararında belirtildiği üzere TCK'nın 53/5. maddesinin uygulanmaması kazanılmış hak niteliğinde olup aleyhe bozma yasağına konu olacağından suçun 5237 sayılı Yasanın 53/1-e maddesindeki yetkinin kötüye kullanılması suretiyle işlendiği kabul edilmesine rağmen sanık hakkında aynı Yasanın 53/5. maddesinin uygulanmaması karşı temyiz bulunmadığından bozma sebebi sayılmamış, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 16/12/2008 gün ve 2008/146-235 sayılı Kararına göre mağdurun belli olması ve maddi menfaatin suçun mağduruna iade edilebileceği durumlarda, 5237 sayılı TCK'nın 55/2. maddesi uyarınca zimmetin maddi konusunu oluşturan değerlerin karşılığının müsaderesine karar verilemeyeceğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Yasanın 322. maddesi uyarınca, hükümde yer alan “Katılan kurum vekili Av. ...'un dilekçesi ile kurum zararı olarak 3,929,00 TL'nin ödenmesini istediği gözetilerek 3.929,00 TL'nin sanıktan alınarak TCK'nun 55 gereği kuruma verilmesine,” ibarelerinin çıkarılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 23/05/2013 tarihinde oybirliğiyle karar verildi.
