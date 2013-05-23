@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/5716 E. , 2013/8521 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memura yalan beyanda bulunmak
+HÜKÜM : Mahkumiyet
+
+Sanığın yokluğunda verilen 09.06.2010 günlü hükmün sanıkla aynı çatı altında oturduğu belirtilen sanığın yengesine tebliğ edildiği, 23.09.2010 tarihinde sanığın başka bir suçtan Çerkezköy K1 Tipi Kapalı Cezaevinde tutuklu olduğu anlaşılmakla yapılan tebligatın usulüne uygun olmaması nedeniyle öğrenme üzerine 04.10.2010 tarihli dilekçe ile yapılan temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “memura yalan beyanda bulunmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suç tarihi olan 18.03.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 23.05.2013 gününde oybirliğiyle karar verildi.
