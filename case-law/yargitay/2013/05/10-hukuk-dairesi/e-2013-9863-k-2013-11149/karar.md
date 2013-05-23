@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/9863 E. , 2013/11149 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+İnceleme konusu karar, T.İ.S. den yararlandırılması gerektiğinin tespiti isteğine ilişkin olup, dosyanın Yargıtay 22. Hukuk Dairesine GÖNDERİLMESİNE, 23.05.2013 gününde oybirliğiyle karar verildi.
