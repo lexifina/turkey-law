@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/2113 E. , 2013/10728 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki limited şirket ortaklığından çıkma, ortaklıktan çıkarma konulu birleştirilerek görülen davalara ilişkin olarak İzmir 7. Asliye Ticaret Mahkemesi’nce verilen yukarıda tarih ve numarası yazılı olup asıl ve birleşen 2010/368 esas sayılı davanın reddine, birleşen diğer davaların kabulüne dair hükmün Yargıtayca incelenmesi taraf vekilleri tarafından istenilmekle dosya Dairemize intikal etmiş olup mümeyyiz taraf vekillerinin yerel mahkemenin tarihsiz yazısı ekindeki 03.05.2013 tarihli ortak imzalı dilekçe ile temyiz istemlerinden karşılıklı olarak feragat ettiklerini bildirdikleri gözlenmiş olmakla dosya re’sen ele alındı, içindeki kağıtlar okundu, gereği görüşülüp düşünüldü:
+Feragat, HMK’nun 307. maddesi uyarınca istemde bulunanın talep sonucundan vazgeçmesidir. Mümeyyiz taraf vekillerinin 03.05.2013 tarihli dilekçeleri temyiz talebinden vazgeçme mahiyetinde ve HMK’nın 74. maddesi de gözetildiğinde sonuç doğurucu niteliktedir. Bu itibarla, mümeyyiz taraf vekillerinin temyiz istemlerinin feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, temyiz eden ..., ... ve ...Süt Ürünleri Gıda İnşaat San. ve Tic. Ltd. Şti. vekillerinin temyiz istemlerinin HUMK’nun 432/4. maddesi uyarınca ayrı ayrı REDDİNE, aşağıda yazılı bakiye 76,05 TL temyiz ilam harcının temyiz edenlerden ayrı ayrı alınmasına, 24.05.2013 tarihinde oybirliğiyle karar verildi.
