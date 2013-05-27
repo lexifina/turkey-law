@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/5772 E. , 2013/5693 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+2859 sayılı Yasa uyarınca yapılan yenileme kadastrosu sırasında Okurcalar Köyü çalışma alanında bulunan eski 1194 parsel sayılı 9633 metrekare yüzölçümündeki taşınmaz yeni 116 ada 12 parsel sayılı ve 9612,76 metrekare yüzölçümü ile tespit edilmiştir. Davacı ..., 116 ada 7 parsel sayılı taşınmazının bir bölümünün çekişmeli taşınmaz içerisinde tespit gördüğünü ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli 116 ada 12 parsel sayılı taşınmazın 07.12.2005 havale tarihli fen bilrkişi rapor ve krokisinde (C) harfi ile gösterilen 65,07 m2'lik bölümün iptali ile 116 ada 7 parsel sayılı taşınmaza eklenerek tesciline karar verilmiş; hüküm, davacı vekili ile davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının ilgilisinden alınmasına, 27.05.2013 gününde oybirliği ile karar verildi.
