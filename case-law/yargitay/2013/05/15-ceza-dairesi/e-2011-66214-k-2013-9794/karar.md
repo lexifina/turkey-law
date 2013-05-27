@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2011/66214 E. , 2013/9794 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet Nedeniyle Güveni Kötüye Kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehin etmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; sanığın, katılan ... vekili sıfatıyla katılanın alacaklısı olduğu 11.500,00 YTL bedelli bonoya dayalı olarak ... 13.İcra Müdürlüğü’nün 2005/3009 esas sayılı takip dosyası üzerinden kambiyo senetlerine mahsus icra takibinde bulunduğu, takip sırasında borçlular ... ve ...’tan 7.000,00 TL’yi tahsil ettiği halde bu paranın 4.000,00 TL’sini katılana verdiği, geriye kalan miktarı ise hiçbir hakkı bulunmadığı halde uhdesinde tutarak atılı suçu işlediği iddia edilen olayda; sanığın borçlulardan haricen tahsil ettiği 4500 TL ve 7000 TL’yi katılan ile ortak arkadaşları olan ve kendisini tanıştıran, aynı zamanda katılanın iş ortağı olan ...’e verdiğini, imzalı belge aldığını savunması, temyiz dilekçe ekinde ... imzalı iki adet ibraname sunması, katılan ve tanık Süleyman’ın hükümden sonra 06/12/2012 cd 10/12/2012 tarihli sanığın savunmalarını doğrulayan dilekçeleri ibraz etmeleri karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti için dosyada bulunan ibranameler ve dilekçeler nazara alınarak katılan ve tanık ...’ün beyanı alınıp sonucuna göre hüküm kurulması gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 27/05/2013 gününde oybirliği ile karar verildi.
