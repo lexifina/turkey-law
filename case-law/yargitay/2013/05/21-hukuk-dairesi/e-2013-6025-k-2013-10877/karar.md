@@ -1,0 +1,18 @@
+(Kapatılan)21. Hukuk Dairesi 2013/6025 E. , 2013/10877 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacılar, murisinin iş kazası sonucu ölümünden ... maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme, bozmaya uyarak ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalılar vekilileri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici nedenlere ve temyiz nedenlerine göre davalılar Karayolları Gen.Müd. ile Türk Telekom A.Ş vekillerinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddine,
+2-Dava, 10.10.2008 tarihindeki iş kazasında vefat eden sigortalının haksahibi olan babası, çocuğu ve kardeşinin manevi zararlarının giderilmesi istemlerine ilişkindir.
+Mahkemece, manevi tazminat davasının kabulüne karar verilmiştir.
+Borçlar Kanunu’nun 47. maddesi hükmüne göre hakimin özel halleri göz önünde tutarak manevi zarar adı ile sigortalı yakınlarına verilmesine karar vereceği bir para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. O halde, bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 22.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararının gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir. Hakimin bu takdir hakkını kullanırken, ülkenin ekonomik koşulları,tarafların sosyal ve ekonomik durumları, paranın satın alma gücü, tarafların kusur durumu,olayın ağırlığı,davacının sürekli iş göremezlik oranı, işçinin yaşı, olay tarihi gibi özellikleri göz önünde tutması, hükmedilecek tutarın manevi tatmin duygusu yanında
+caydırıcılık uyandıran oranda olması gerektiği de söz götürmez ve yine 22.06.1966 gün 1966/7-7 sayılı İçtihadı Birleştirme Kararı’nın gerekçesinde de açıklandığı üzere zarar görenin müterafik kusurunun varlığı halinde bu durumun manevi tazminatın takdirinde göz önünde bulundurulması gerekir.
+Bu açıklamalardan olarak somut olayda, tarafların kusur durumu, sosyal ekonomik halleri ile tüm dosya kapsamı gözetildiğinde davacı baba ... lehine hükmedilen 40.000,00 TL miktarlı manevi tazminat fazladır.
+O halde, davalılar Karayolları Ge.Müd. ile Türk Telekom A.Ş vekillerinin bu yönleri amaçlayan temyiz itirazları kabul olunmalı ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenle BOZULMASINA, temyiz harcının istek halinde davalılardan Türk Telekomünikasyon A.Ş.'ye iadesine, 27/05/2013 gününde oybirliğiyle karar verildi.
