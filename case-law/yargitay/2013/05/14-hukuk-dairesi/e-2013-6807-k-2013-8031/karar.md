@@ -1,0 +1,22 @@
+14. Hukuk Dairesi 2013/6807 E. , 2013/8031 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 20.10.2008 günlerinde verilen dilekçe ile mecra hakkı istenmesi üzerine yapılan yargılama sonunda; davanın kabulüne dair verilen 01.03.2013 günlü hükmün Yargıtayca incelenmesi davalı ... ve Hazine vekilleri tarafından istenmekle süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, Türk Medeni Kanunun 744. maddesi gereğince mecra irtifakı kurulması isteğine ilişkindir.
+Davacılar vekili, müvekkillerinin maliki olduğu 943 parsel sayılı taşınmaz yararına davalılara ait taşınmazlardan su yolu mecra hakkı kurulmasını istemiştir.
+Davalı Hazine ve ... vekilleri, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı Hazine ve ... vekilleri temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan deliller ve tüm dosya içeriğine göre davalı Hazine vekilinin temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Davalı ...'ın temyiz itirazlarına gelince;
+Türk Medeni Kanununun 744. maddesi uyarınca “Her taşınmaz maliki, uğrayacağı zararın tamamının önceden ödenmesi koşuluyla su yolu, kurutma kanalı, gaz ve benzerlerine ait boruların, elektrik hat ve kablolarının, başka yerden geçirilmesi olanaksız veya aşırı ölçüde masraflı olduğu takdirde, kendi arazisinin altından veya üstünden geçirilmesine katlanmakla yükümlüdür.”
+Mecra irtifakı kurulması istemine ilişkin davalarda, irtifak hakkı taşınmaz leh ve aleyhine kurulacağından, leh ve aleyhine irtifak hakkı kurulması istenen taşınmaz maliklerinin tamamının davada yer alması zorunludur. Ancak, yararına mecra irtifakı kurulacak taşınmaz müşterek mülkiyete konu ise, dava paydaşlardan biri veya birkaçı tarafından açılabilir.
+Mecra irtifakı kurulması isteğine ilişkin davalar, özünü komşuluk hukuku ilkelerinden alması nedeniyle yapılacak araştırma ve incelemede, öncelikle davacının mecra ihtiyacının bulunup bulunmadığı saptanmalıdır. İhtiyacın saptanması halinde de, çevre taşınmazların tamamının üzerinde irtifak hakkı kurmaya elverişli olup olmadığı incelenip, hukukun genel bir ilkesi olan
+“fedakârlığın denkleştirilmesi ilkesi” uyarınca taraf yararları da gözetilerek en az masrafı gerektiren ve bundan da en az zarar görecek kişi taşınmazı üzerinden taşınmazın kullanım şekli ve ekonomik kullanım bütünlüğü korunmak suretiyle ve mecra irtifakının bağlanacağı su, elektrik, gaz ve benzerine ait yol ya da kaynak ile yararına mecra hakkı kurulan taşınmaz arasında kesintisiz bağlantı sağlayacak şekilde kurulmalıdır. Ayrıca mecranın niteliği, nasıl ve hangi araçlarla geçirileceği ayrıca belirlenerek kararda gösterilmelidir.
+İrtifak hakkının bedeli, taşınmazların niteliğine göre uzman bilirkişiler aracılığı ile objektif kıstaslar esas alınarak saptanmalı ve bedel hükümden önce mahkeme veznesine depo ettirilmelidir. Hemen belirtmek gerekir ki, bedelin saptanmasından sonra hüküm tarihine kadar taşınmazın değerinde önemli derecede değişim yaratabilecek uzunca bir süre geçmiş veya bedel tespitinden sonra yörede taşınmazın değerini artıracak değişiklikler meydana gelmiş olabilir. Bu gibi durumlarda mülkiyet hakkı kısıtlanan taşınmaz malikinin mağduriyetine neden olmamak ve diğer tarafın hakkın kötüye kullanılması sonucunu doğuracak olası davranışlarını önlemek için hüküm tarihine yakın yeni bir değer tespiti yapılmalıdır.
+Davanın niteliği gereği, yargılama giderleri davacı üzerinde bırakılmalıdır.
+Anılan maddenin son fıkrası uyarınca, istem halinde gideri davacı tarafından karşılandığında mecra hakkının tapu siciline kaydına da karar verilmelidir.
+Mahkemece, aleyhine mecra hakkı kurulan davalı ...'ın 28 parsel sayılı taşınmazının kullanım şekli ve ekonomik bütünlüğü bozulacak şekilde mecra irtifakı kurulduğu anlaşılmıştır. Bu durumda mahkemece, Dairemizin yukarıda belirtilen ilkeleri doğrultusunda gerekli inceleme ve araştırma yapılarak sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda (1). bentte açıklanan nedenlerle davalı Hazine vekilinin temyiz itirazlarının reddine, hükmün (2). bentte yazılı nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatıran davalı ...'a iadesine, 27.05.2013 tarihinde oybirliği ile karar verildi.
