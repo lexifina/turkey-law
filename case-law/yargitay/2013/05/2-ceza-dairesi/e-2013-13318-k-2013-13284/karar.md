@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2013/13318 E. , 2013/13284 K.
+
+"İçtihat Metni"
+Suç eşyasının satın alınması veya kabul edilmesi suçundan sanığın mahkumiyetine ilişkin Adana 11.Asliye Ceza Mahkemesinin 21.10.2009 tarih 2006/683 - 2009/838 sayılı kararının, sanık müdafii tarafından temyizi üzerine, dairemizce yapılan temyiz incelemesi sonunda; 28.01.2013 gün, 2012/29397 - 2013/1071 sayılı ilam ile "sanık müdafiinin 1412 sayılı CMUK.nun 310.maddesinde belirtilen yasal bir haftalık süreden sonra hükmü temyiz ettiğinden temyiz isteminin süre yönünden reddine ", karar verilip Yargıtay Cumhuriyet Başsavcılığının 17.04.2013 gün, 2013/86721 sayılı itirazı üzerine, dosya dairemizce gönderilmekle, 6352 sayılı Yasanın 99. maddesiyle, 5271 sayılı Ceza Muhakemesi Kanunun 308. maddesine eklenen 2 ve 3.fıkralar uyarınca yapılan incelemede;
+Yargıtay Cumhuriyet Başsavcılığının itirazının temyiz isteminin süresinde olması nedeniyle KABULÜNE, dairemizin 28.01.2013 gün ve 2012/29397 esas, 2013/1071 karar sayılı temyiz isteminin reddine dair ilamının KALDIRILMASINA karar verilerek yapılan incelemede;
+Yapılan duruşmaya toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre sanığın temyiz itirazları yerinde olmadığından reddiyle hükmün ONANMASINA, 27.05.2013 tarihinde oyçokluğuyla karar verildi.
