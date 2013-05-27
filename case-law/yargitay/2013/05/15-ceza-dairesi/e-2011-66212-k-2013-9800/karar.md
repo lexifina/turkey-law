@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2011/66212 E. , 2013/9800 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanığın, şikayetçi...’nin yengesine ait MSN adresini ele geçirerek şikayetçiyle MSN üzerinden mesajlaşıp kontör talebinde bulunduğu, şikayetçinin yengesi sandığı kişiye satın aldığı kontörleri 5 adet kontör kartının seri ve şifre numaralarını MSN üzerinden yolladığı olayda, suça konu kontörlerin sanık dışında ... ilinde yaşayan ... ..., ... isimli şahısların telefonlarına yüklendiği, adı geçen kişilerin kontörleri seyyar satıcıdan aldıklarını beyan ettikleri ve mahkeme tarafından adı geçen kişiler hakkında suç duyurusunda bulunulduğu, kontörlerin 24/08/2007 tarihinde telefonlara yüklendiği ve ilk yüklemenin ...’in hattına saat 16:35’te, son yüklemenin ise sanığın hattına saat 17:30’da
+
+yapıldığının GSM operatörleri tarafından tespit edildiği, ele geçirilen MSN adresinin hangi IP numarasından kullanıldığı hususunda ...firması tarafından gönderilen cevabi yazıda ise kontörlerin yükleme tarihinden sonra olan 25/08/2007 ile 29/08/2007 tarihleri arasındaki kayıtlarda IP araştırması yapıldığının anlaşılması karşısında, şikayetçinin hangi tarihte kontörleri gönderdiği sorularak suç tarihinin tereddütsüz tespiti ile bu tarihte ele geçirilen MSN adresinin hangi IP numaralı internet hattında kullanıldığının ilgili şirketten sorularak ve haklarında suç duyurusunda bulunulan ... ... ve ... ile ilgili dava açılıp açılmadığı araştırılıp açılmış ise ilgili dosyalar getirtilip incelenerek, karara bağlanmamış ise birleştirilmesine karar verilip tüm deliller birlikte değerlendirilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.un 321. maddesi uyarınca BOZULMASINA, 27/05/2013 gününde oybirliği ile karar verildi.
