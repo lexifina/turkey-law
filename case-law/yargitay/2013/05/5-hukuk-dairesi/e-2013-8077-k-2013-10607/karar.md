@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2013/8077 E. , 2013/10607 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekilleri yönünden verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Mahkemece, bozma ilamına uyulup inceleme ve araştırma yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+Mahkemece, ... Müdürlüğü davada taraf olarak gösterilmediğinden, pasif husumetten davanın reddine karar verilmiş olup, dava konusu taşınmaz 08.11.2004 tarihli protokol ile ... Büyükşehir Belediye Başkanlığına devredilen yollardan ise de gerek 23.06.2010 tarih ve 2010/665 sayılı Bayındırlık ve İskan Bakanlığının kararı, gerekse 07.03.2011 tarihli ek protokol gereği ... Müdürlüğünün sorumluluğunda kaldığı anlaşıldığından, davacı tarafça hangi idarenin sorumlu olacağının bilinememesi ve davalı tarafın yanlış gösterilmesi dürüstlük kuralına aykırı olmadığından, karşı tarafın rızası olmaksızın, taraf değişikliği hususunda davacı tarafa mehil verildikten sonra davacı tarafça ... Müdürlüğü davaya dahil edilip, bu idareye karşı davaya devam edilmesi gerekirken, yazılı gerekçeyle ret kararı verilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 27.05.2013 gününde oybirliğiyle karar verildi.
