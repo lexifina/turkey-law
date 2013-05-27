@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/13270 E. , 2013/8643 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 765 sayılı TCK'nun 342/1. maddeleri gereğince 2 yıl hapis cezası
+
+Sanığın yemek tertip etmek için Sabancı Organizasyon adına Paksoylu Catering'i temsilen ... ile sözleşme imzalayıp ödemenin nakit yapıldığını suça konu çeki kendisinin vermediğine dair aşamalarda değişmeyen savunması, 21.11.2008 ve 22.12.2008 tarihli bilirkişi raporlarında çek üzerindeki yazı, rakamlar, keşideci imzaları ile arka yüzündeki ikinci ciranta sıfatıyla (Sabancı) ibareli kaşe üzerindeki imzaların sanığın eli ürünü olmadığı, bahsedilen sözleşmedeki (Sabancı) kaşesi ile çekteki ikinci ciranta ile ilgili basılı bulunan (Sabancı) kaşesi izlerinin farklı kaşeler ile basılmış oldukları, 06.07.2006 tarihli bilirkişi raporunda ise çekin ön yüzünde bulunan yazı, rakamlar ile arka yüzdeki ikinci ciranta imzasının sanığın eli ürünü olduğunun belirtilmesi karşısında, gerçeğin kuşkuya yer bırakmayacak biçimde belirlenebilmesi bakımından, belirtilen raporlar arasındaki çelişkinin giderilmesi amacıyla Adli Tıp Kurumu Fizik İhtisas Dairesinden rapor aldırılması, çekte birinci ciranta olarak görünen Doğru Dış Ticaret Ltd. Şti.'nin yetkilileri dinlenilerek sanığa bu çeki verip vermedikleri de sorulup sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik soruşturma sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafıinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27.05.2013 gününde oybirliği ile karar verildi.
