@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2012/10960 E. , 2013/7849 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkiline ait araç ile davalı ...'nin sürücüsü, davalı ...'in işleteni olduğu ve davalı ...'ya ZMSS poliçesi ile sigortalı olan aracın karıştığı kaza sonucu yol kenarında bulunan yaya ... ’nun yaralandığını, yaralanan şahıs tarafından açılan tazminat davasında tazminata hükmedildiği ve kararın icraya konulduğunu, müvekkili tarafından Eskişehir 3.icra Müdürlüğünün 2006/1479 sayılı dosyası ve 7.İcra Müdürlüğünün 2009/9176 sayılı dosyalarında toplam 177.363,69 TL tazminat ödediklerini, davalıların 5/8 kusur oranına isabet eden 110.852,30 TL tazminatın ödeme tarihlerinden işleyecek avans/yasal faizi ile davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
+Davalı ... vekili, dava açma hakkının zamanaşımına uğradığını, müvekkilinin taraf olmadığı davadaki kusur ve zarar miktarını kabul etmediklerini, davadan önce başvuru yapılmadığını belirterek davanın reddini savunmuştur.
+Diğer davalılar davanın reddine karar verilmesini istemişlerdir.
+Mahkemece, toplanan delillere ve alınan bilirkişi raporuna göre; Eskişehir 3. icra Müd.2006/1479 sayılı dosyasına yapılan ödemeye ilişkin olarak açılan davanın kabulü ile, 36.884,59 TL. tazminatın davalı ...
+A.Ş.'nin 20.000 TL maddi tazminattan poliçe limiti ile sorumlu olduğu gözetilerek davalılardan tahsiline; Eskişehir 7. İcra Müdürlüğü'nün 2009/9176 sayılı takip dosyasına yapılan ödemeye ilişkin olarak açılan davanın kabulü ile 74.007,71 TL tazminatın sigorta şirketi 3.000 TL. poliçe limiti ile sorumlu olmak üzere davalılardan tahsiline dair verilen hükmün davalı ... şirketi vekili tarafından temyizi üzerine Dairemizin 2010/7622 esas-2011/10944 karar sayılı ilamıyla bozulmasına karar verilmiş olup mahkemece bozmaya uyularak yapılan yargılama neticesinde davanın kısmen kabulü ile Eskişehir 3.İcra Müdürlüğünün 2006/1479 sayılı takip dosyasına yönelik olarak açılan davanın sigorta şirketi yönünden reddine, Eskişehir 7.İcra Müdürlüğünün 2009/9176 sayılı takip dosyasına yönelik olarak açılan davanın kabulü ile 74.007,71 TL.nin sigorta şirketi poliçe limiti olan 3.000 TL ile sorumlu olmak ve tahsilde tekerrüre sebep olmayacak şekilde davalı taraftan tahsiline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 348,75 TL fazla alınan peşin harcın temyiz eden davacıya geri verilmesine 27.5.2013 gününde oybirliğiyle karar verildi.
