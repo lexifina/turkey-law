@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/12333 E. , 2013/14149 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+
+Yargıtay Cumhuriyet Başsavcılığı’nın 16.04.2013 tarih ve 2012/289269 sayılı yazısında; Yargıtay Cumhuriyet Başsavcılığının 22.11.2012 tarih ve 2012/289269 sayılı tebliğnamesiyle, Antalya 1. Sulh Ceza Mahkemesinin 12/10/2009 tarihli ve 2008/1485 esas ve 2009/1414 sayılı kararının, 5271 sayılı Ceza Muhakemesi Kanunu'nun 309.maddesi gereğincebozulması talep edildiği halde, dairemiz ilamının sonuç kısmında sehven Kayseri 3.Asliye Ceza Mahkemesinin 25/10/2011 gün ve 2010/829 esas, 2011/675 sayılı ilamının bozulmasına karar verildiği, bu nedenle ilamdaki maddi hatanın düzeltilmesi talep edilmiştir.
+Dosya incelenerek gereği düşünüldü:
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 12/11/2012 gün ve 63414 sayılı yazılı istemleri üzerine düzenlenen, Yargıtay Cumhuriyet Başsavcılığının 22.11.2012 tarih ve 2012/289269 sayılı tebliğnamesiyle Antalya 1. Sulh Ceza Mahkemesinin 12/10/2009 tarihli ve 2008/1485 esas ve 2009/1414 sayılı kararının, 5271 sayılı Ceza Muhakemesi Kanunu'nun 309. maddesi gereğince bozulması talep edildiği ve bu talebin dairemizce kabulüne karar verildiği halde, Dairemizin 24.01.2013 tarih ve 2012/32803 esas, 2013/2137 karar sayılı ilamının sonuç kısmında sehven Kayseri 3.Asliye Ceza Mahkemesinin 25/10/2011 gün ve 2010/829 esas, 2011/675 sayılı kararının bozulmasına karar verilerek maddi hata yapıldığı anlaşılmıştır.
+KARAR: Yukarıdaki nedenlerle:
+Yargıtay Cumhuriyet Başsavcılığının, 5320 sayılı Kanunun 8. maddesinin 1. fıkrasının ikinci cümlesi uyarınca yaptığı, maddi hatanın düzeltilmesine ilişkin talebin KABULÜNE,
+Dairemizin 24.01.2013 tarih ve 2012/32803 esas, 2013/2137 karar sayılı ilamının sonuç kısmında yer alan "Kayseri 3. Asliye Ceza Mahkemesinin 25/10/2011 gün ve 2010/829 esas, 2011/675 sayılı kararı" ibaresinin ilamdan çıkartılarak, yerine "Antalya 1. Sulh Ceza Mahkemesinin 12/10/2009 tarihli ve 2008/1485 esas ve 2009/1414 sayılı kararı" ibaresinin ilama eklenmek suretiyle ilamın düzeltilmesine, 27.05.2013 tarihinde oybirliğiyle karar verildi.
