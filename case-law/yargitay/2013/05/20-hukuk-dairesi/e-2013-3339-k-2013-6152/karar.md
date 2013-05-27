@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2013/3339 E. , 2013/6152 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, dava konusu Maraşlı Köyü 205 ada 3 parsel sayılı taşınmaz, davalılar adına tesbit edilmiştir. Davacı ... Yönetimi, orman sayılan yer olduğu ve 102 ada 1 sayılı orman parseli içinde yer alması gerektiği iddiasıyla dava açmıştır.
+Mahkemece; davanın reddine, Maraşlı Köyü 205 ada 3 parsel sayılı taşınmazın tesbit gibi tesciline karar verilmiş; davacı ... Yönetimi tarafından temyiz edilmesi üzerine, Yargıtay 20. Hukuk Dairesinin 2009/10716-13341 sayılı kararıyla hüküm bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; “Mahkemece, eski tarihli memleket haritası, hava fotoğrafları ve varsa amenajman planı ilgili yerlerden getirtilip, önceki bilirkişiler dışında halen Çevre ve Orman Bakanlığı (Orman ve Su İşleri Bakanlığı) ve bağlı birimlerinde görev yapmayan bu konuda uzman orman yüksek mühendisleri arasından seçilecek bir orman yüksek mühendisi ve bir fen elemanı aracılığıyla yeniden yapılacak inceleme ve keşifte, paftaya göre çekişmeli taşınmaz ile birlikte komşu 205 ada 1, 2, 4 ve 5 sayılı parseller toplu halde bulunan parsellerin aynı sebeple açılmış olan davalarının keşfinin birlikte yapılıp orman niteliklerinin bu parsellerin tümü değerlendirilerek saptanması gerektiğinin düşünülerek, çekişmeli taşınmaz ile birlikte çevre araziye de uygulanmak suretiyle dava konusu taşınmaz ve bitişiğindeki komşu parsellerin öncesinin bu belgelerde ne şekilde nitelendirildiği belirlenmeli; tüm deliller toplandıktan sonra oluşacak sonuca göre bir karar verilmeli” denilmiştir.
+Mahkemece, bozmaya uyulduktan sonra davanın reddi ile dava konusu Maraşlı Köyü 205 ada 3 sayılı parselin tesbit gibi tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraza ilişkidir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu, 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. madde hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 27/05/2013 gününde oy birliği ile karar verildi.
