@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2013/3024 E. , 2013/6614 K.
+
+"İçtihat Metni"
+
+Sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan yapılan yargılama sonunda; atılı suçtan beraatine dair ... 3. Ağır Ceza Mahkemesinden verilen 14.02.2008 gün ve 2007/316 Esas, 2008/35 Karar sayılı hükmün O Yer Cumhuriyet Savcısı tarafından temyizi üzerine, Dairemizin 17.12.2012 gün ve 2011/6257 Esas, 2012/13123 sayılı onama yönündeki Kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 27.02.2013 gün ve 2008/139479 sayılı itirazname ile itiraz etmesi üzerine, 05.07.2012 gün ve 28344 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Kanunun 99. maddesiyle 5271 sayılı CMK.nın 308. maddesine eklenen 2 ve 3. fıkraları gereğince itiraz konusunda bir karar verilmek üzere dava evrakı Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 17.12.2012 gün ve 2011/6257 Esas, 2012/13123 Karar sayılı ilamı usul ve kanuna uygun bulunduğundan itiraz yerinde görülmemiş olup, 6352 sayılı Kanunun 99. maddesiyle 5271 sayılı CMK.nın 308. maddesine eklenen 2 ve 3. fıkralar uyarınca itirazın Yargıtay Ceza Genel Kurulunca incelenmesi için dosyanın Yargıtay 1. Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.05.2013 tarihinde oybirliğiyle karar verildi.
