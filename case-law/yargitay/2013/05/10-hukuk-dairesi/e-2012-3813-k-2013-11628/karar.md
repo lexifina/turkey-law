@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/3813 E. , 2013/11628 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... adına Av...., 2-... adına Av...., 3-..., 4-... aralarındaki dava hakkında ... İş Mahkemesinden verilen 21.10.2011 günlü ve 2009/255-2011/1043 sayılı hükmün, davacı Kurum avukatı ve davalı ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Hüküm, her ne kadar, kısa karar yüzünde açıklanan davalı ... ve ... avukatları tarafından temyiz edilmemiş ise de, hükmün fer'ilerinin açıklanmaması nedeniyle, hükmün tefhiminin Hukuk Muhakemeleri Kanununun 294 ve 297. maddelerindeki unsurları içerecek şekilde yapılmadığı gibi, tebliğ de edilmediği anlaşıldığından, gerekçeli kararın, bu davalılara yöntemince tebliği sağlanarak, temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesindeki düzenleme gereği, gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.05.2013 gününde oybirliğiyle karar verildi.
