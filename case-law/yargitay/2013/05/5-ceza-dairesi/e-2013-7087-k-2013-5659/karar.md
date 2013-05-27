@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2013/7087 E. , 2013/5659 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma ve görevli memura direnme suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Adana 8. Ağır Ceza Mahkemesi (CMK 250. madde ile görevli) ile Adana 10. Ağır Ceza Mahkemesi (TMK 10. madde ile görevli) arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre, suç tarihleri ile olayların ve müştekilerin farklı bulunması, her iki dosyanın birleştirilmesinde usul ekonomisi ve maddi gerçekliğin tespiti yönünde fiili ve hukuki yarar görülmemesine, her iki dosyada mevcut delillerin onaylı örneklerinin getirtilmesi olanağı da nazara alındığında; Adana 8. Ağır Ceza (CMK 250. madde ile görevli) Mahkemesinin 2012/99 E. sayılı dosyası ile Adana 10. Ağır Ceza (TMK 10. madde ile görevli) Mahkemesinin 2012/2 E.sayılı dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, Adana 8. Ağır Ceza Mahkemesinin 2012/99 E. ve 2013/13 sayılı birleştirme kararının kaldırılmasına, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/05/2013 tarihinde oybirliğiyle karar verildi.
