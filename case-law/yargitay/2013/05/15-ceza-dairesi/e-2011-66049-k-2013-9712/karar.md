@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2011/66049 E. , 2013/9712 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni Kötüye Kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunda, başkasına ait olup da, muhafaza etmek veya belirli bir şekilde kullanmak üzere zilyetliği kendisine devredilmiş olan mal üzerinde, kendisinin veya başkasının yararına olarak, zilyetliğin devri amacı dışında tasarrufta bulunan veya bu devir olgusunu inkar eden kişi, şikayet üzerine, cezalandırılmaktadır. Zilyetlik rızayla faile devredilmelidir.
+Somut olayda; sanığın 2007 yılı içerisinde katılanın müdürü olduğu ...Gıda Ltd Şti adlı şirkette işçi olarak çalıştığı ve Şirkete ait tavuk ürünlerini ... yerlerine satmak ve paralarını tahsille görevli olduğu, piyasada çeşitli ... yerlerine herhangi bir fatura düzenlemeden açıktan tavuk ürünleri sattığı ve buna karşılık daha önce tavuk ürünleri satılan şirketin bağlantılı olduğu ... yerlerine ilişkin gerçeği yansıtmayan faturalar düzenlediği ve ayrıca sattığı bir kısım ürünlerin karşılığında da cep telefonu alarak kendisinin kullandığı ve hizmet sebebiyle güveni kötüye kullanma suçunu işlediği anlaşılmakla, mahkumiyetine dair kabulde bir isabetsizlik görülmemiştir.
+Sanığın bir suç işleme kararının icrası kapsamında değişik zamanlarda atılı suçu işlemesi nedeniyle, hakkında verilen cezadan TCK 43/1.maddesi gereğince artırım yapılması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle, asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanık hakkındaki hüküm fıkrasından sırasıyla "250 gün" ve "5.000 TL adli para cezası" ifadelerinin yerine, sırasıyla "5 gün" ve "100 TL adli para cezası" yazılmak suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.05.2013 tarihinde oybirliğiyle karar verildi.
