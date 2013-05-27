@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2013/3026 E. , 2013/6615 K.
+
+"İçtihat Metni"
+
+Sanık ... hakkında özel hayatın gizliliğini ihlal suçlarından yapılan yargılama sonunda; atılı suçtan mahkûmiyetine dair ... 1. Ağır Ceza Mahkemesinden verilen 03.11.2011 gün ve 2009/276 Esas, 2011/172 Karar sayılı hükmün sanık müdafii ve katılanlar vekili tarafından temyizi üzerine, Dairemizin 17.12.2012 gün ve 2012/13366 Esas, 2012/13125 sayılı Kararına, Yargıtay Cumhuriyet Başsavcılığının 28.02.2013 gün ve 2012/2887 sayılı itirazname ile itiraz etmesi üzerine, 05.07.2012 gün ve 28344 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Kanunun 99. maddesiyle 5271 sayılı CMK.nın 308. maddesine eklenen 2 ve 3. fıkraları gereğince itiraz konusunda bir karar verilmek üzere dava evrakı Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 17.12.2012 gün ve 2012/13366 Esas, 2012/13125 sayılı Kararı usul ve kanuna uygun bulunduğundan itiraz yerinde görülmemiş olup, 6352 sayılı Kanunun 99. maddesiyle 5271 sayılı CMK.nın 308. maddesine eklenen 2 ve 3. fıkralar uyarınca itirazın Yargıtay Ceza Genel Kurulunca incelenmesi için dosyanın Yargıtay 1. Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.05.2013 tarihinde oybirliğiyle karar verildi.
