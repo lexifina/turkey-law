@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2013/7018 E. , 2013/5704 K.
+
+"İçtihat Metni"
+
+6136 sayılı Yasaya aykırılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Samsun 3. (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesiyle Samsun 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, suç tarihlerine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Samsun 3. (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesinin 2013/13 Esas sayılı dava dosyası ile Samsun 1. Ağır Ceza Mahkemesinin 2012/150 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yütürülmesine, Samsun 1. Ağır Ceza Mahkemesinin 17/01/2013 gün ve 2012/150 Esas ve 2013/9 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/05/2013 tarihinde oybirliğiyle karar verildi.
