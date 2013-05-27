@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2013/13223 E. , 2013/19446 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Gaziantep 3. İcra Hukuk Mahkemesi
+TARİHİ : 18/09/2012
+NUMARASI : 2012/335-2012/509
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 26.02.2012 tarih, 30741/6105 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklının, genel haciz yoluyla başlattığı takibe, borçlunun itirazı üzerine, itirazın kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece itirazın kaldırılması isteminin reddine ve tazminata hükmedildiği görülmektedir.
+İİK.nun 68/son maddesinin ilk cümlesine göre; "İtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine tazminata mahkum edilir." İcra mahkemesince, alacaklının itirazın kaldırılması istemi, dayanak belgenin İİK 68 / I maddesinde sayılan belge niteliğinde olmadığı gerekçesiyle işin esası incelenmeksizin reddedildiğinden ve bu nedenle borçlu yararına tazminat verilmesi için aynı maddenin son bendinde öngörülen "talebin esasa ilişkin nedenlerle reddi" şeklindeki koşul oluşmadığından alacaklının tazminatla sorumlu tutulması isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekirken, Dairemizce onandığı anlaşıldığından, alacaklının bu nedene dayanan karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Alacaklının karar düzeltme itirazının kabulü ile Dairemizin 26/02/2013 tarih, 2012/ 30741 E. , 2013/ 6105 K. sayılı onama ilamının kaldırılmasına, yukarıda yazılı nedenlerle Gaziantep 3. İcra Hukuk Mahkemesi'nin 18/09/2012 tarih ve 2012/ 335 – 509 E. K. sayılı kararının, hüküm bölümünün tazminata ilişkin ikinci paragrafının karar metninden çıkarılarak düzeltilmesine, kararın düzeltilmiş bu şekli ile İ.İ.K. 366 ve H.U.M.K.’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, 27/05/2013 gününde oybirliğiyle karar verildi.
