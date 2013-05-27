@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2013/7039 E. , 2013/9995 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat.... tarafından, davalı ... ... aleyhine 02/03/2011 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 22/03/2012 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince;
+Dava, itirazın iptali istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+İcra takibine konu edilen uyuşmazlığın çözümü yargılamayı gerektirdiğinden tazminat tutarı belirgin (likid) değildir. Şu durumda, olayda uygulama yeri bulunmayan İİK'in 67/2. maddesi gereğince davalının icra inkar tazminatı ile sorumlu tutulmasına yasal olanak bulunmamaktadır. Mahkemece açıklanan yön gözetilmeyerek davalının icra inkar tazminatı ile sorumlu tutulmuş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının ikinci bendinde yer alan "Alacak belirlenebilir olduğundan alacağın %40'ı olan 3.832,42 TL icra inkar tazminatının davalıdan tahsili ile davacıya verilmesine" ibarelerinin silinerek yerine “Alacak likid olmadığından davacının %40 icra inkar tazminatı isteminin reddine” biçimindeki sözcük dizisinin yazılmasına; davalının diğer temyiz itirazlarının (1) nolu bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 27/05/2013 gününde oybirliğiyle karar verildi.
