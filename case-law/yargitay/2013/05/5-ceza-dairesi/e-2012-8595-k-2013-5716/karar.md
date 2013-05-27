@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2012/8595 E. , 2013/5716 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Suç tarihinde saat 09:00 sularında sanık ...'un ... merkezde alkollü olarak sevk ve idaresindeki araç ile tek yönlü yola ters yönden girerek hatalı park ettiği, kendisini ikaz eden vatandaşlara polis olduğunu söylediği ve bu olayın ihbarı üzerine trafik ekibince sanığın aracının takibe alındığı, dur ikazına uymayan sanığın aracı hızlı bir şekilde sürerek kaçtığı, daha sonra aracın park halinde bulunduğu, trafik ekibinin aracın sürücüsünü belirlemeye çalıştığı sırada olay yerine gelen hakkında hükmün açıklanmasının geri bırakılması kararı verilen sanık ...’in 54 35 nolu ekipteki polis memurlarına sinkaflı sözlerle hakaret ederek saldırdığı, iki müşteki polise vurarak yaraladığı, bu sırada olay yerine gelen diğer sanık ...’un, ...'i etkisiz hale getirmeye çalışan polislere müdahale ettiği, takviye ekip olarak gelen 48 18 nolu ekipteki polislere “bana vurdunuz, size soracağım, size göstereceğim, burası ... sizi teker teker bulup hesap soracağım...sizinle hesaplaşacağız siz benim kim olduğumu biliyor musunuz sürdüreceğim, işiniz bitti, ...’i bırakın” diyerek hakaret ve görevli memura direnme suçlarını işlediği iddia olunan olayda; olay yerine destek gücü olarak gelen 48 18 nolu asayiş ekibinden yeteri kadar tanık dinlenerek, sanık ...'un eylemlerinin diğer sanıkla fikir ve eylem birliği ile dayanışma içinde işleyip işlemedikleri, bu sanığın eylemlerinin ayrıca 54 35 nolu ekibe de yönelik olup olmadığının tespitiyle, sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken müştekilerin hazırlık beyanları ve suç tutanakları arasındaki çelişkiler de giderilmeden eksik inceleme ile yazılı şekilde karar verilmesi,
+Kabule göre de;
+Sanığın sabıkasına esas ... 1. Asliye Ceza Mahkemesinin 28/06/2005 tarih ve 2005/592 E. 510 K. sayılı kararına konu mahkümiyetinin kesinleştiği 03/07/2005 tarihinden itibaren deneme süresi içinde üzerine atılı suçu işlediği halde hakkında 5237 sayılı TCK'nın 58. maddesinde yer alan tekerrür hükümlerinin uygulanmaması,
+Sanığın birden fazla polis memuruna karşı direnme suçunu işlemesi nedeniyle TCK'nın 43/2. maddesinde düzenlenen zincirleme suç hükmü uyarınca cezasında artırım yapılmaması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326. maddeleri uyarınca BOZULMASINA, 27/05/2013 tarihinde oybirliğiyle karar verildi.
