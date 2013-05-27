@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/6656 E. , 2013/5732 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'ın yapılan yargılanması sırasında; Kütahya 1. Ağır Ceza Mahkemesiyle Kütahya 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kütahya 1. Ağır Ceza Mahkemesinin 20/02/2013 gün ve 2013/29 E. 2013/32 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/05/2013 tarihinde oybirliğiyle karar verildi.
