@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/2164 E. , 2013/8740 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : 213 sayılı VUK'nun 359/a-2 ve TCK'nun 51. maddelerinin uygulanması ile 6 ay hapis cezası ile cezalandırılmasına ve bu cezanın ertelenmesine
+
+I- Dosyada mevcut vergi suçu ve vergi inceleme raporlarından defter ve belgelerin ibrazı için çıkartılan yazının işyeri adresinde tebliğ edilmiş olması sebebiyle faaliyetini sürdürdüğü anlaşılan sanığa 213 sayılı Vergi Usul Yasasının 139/2. maddesinde öngörülen istisnalardan birinin varlığı önceden belirlenmeden yapılan tebligatın hukuki geçerliliği bulunmadığı cihetle, yüklenen suçun yasal unsurları itibariyle oluşmadığı gözetilmeden beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+II- Kabule göre de;
+1- 213 sayılı VUK’nun suç tarihinde yürürlükte bulunan 359/a-2. maddesinde yüklenen suçun cezası 6 aydan 3 yıla kadar hapis olarak öngörüldüğü ve 5728 sayılı Yasanın 276. maddesi ile yapılan değişiklikle 1 yıldan 3 yıla kadar hapis cezası ve hapis cezasının adli para cezasına çevrilmesinde asgari ücret esasından vazgeçildiği, ayrıca hükmolunan hapis cezasının ertelenmesinin her iki düzenlemede de mümkün olduğu gözetilip buna göre kararın gerekçe bölümünde 01.06.2005 günü yürürlüğe giren 5252 sayılı Yasanın 9/3. maddesi uyarınca suç tarihinde yürürlükte bulunan ve sonradan yürürlüğe giren yasa hükümleri olaya uygulanarak bulunacak sonuç cezaların karşılaştırılması suretiyle lehe hükmün tayini gerekirken, somut karşılaştırma yapılmadan yazılı şekilde karar verilmesi,
+2- Sanık hakkında düzenlenen vergi inceleme raporunda somut bir zarara yer verilmediğinden CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesinin uygulanmasına engel oluşturabilecek somut bir zararın ne olduğu kararda açıklanıp gösterilmeden sanığın kamu zararını karşılamadığı şeklindeki yerinde olmayan gerekçeyle yazılı şekilde CMK'nun 231. maddesinin uygulanmaması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 28.05.2013 gününde oybirliğiyle karar verildi.
