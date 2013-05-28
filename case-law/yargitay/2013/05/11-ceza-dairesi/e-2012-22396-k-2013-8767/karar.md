@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/22396 E. , 2013/8767 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : 213 sayılı Yasanın 359/b-2, 765 sayılı Yasanın 80, 59/2, 647 sayılı Yasanın 6. maddeleri uyarınca 17 ay 15 gün hapis cezası
+
+2005 takvim yılında KDV indiriminde kullanılan son faturanın 31.08.2005 olması karşısında, gerekçeli karar başlığında yanlış yazılan suç tarihinin 21.09.2005 olarak mahallinde düzeltilmesi mümkün görülmüş ve suç tarihine göre de tebliğnamedeki “zamanaşımından düşme kararı verilmesi gerektiği” yönündeki görüşe iştirak edilmemiş, hükmün gerekçe ve hüküm bölümünde uygulama maddesinin 213 sayılı Yasanın 359/b-l yerine 359/b-2. fıkrası olarak gösterilmesi mahallinde düzeltilmesi mümkün yazım hatası olarak kabul edildiğinden bozma nedeni yapılmamıştır.
+1- Sanığın yetkilisi olduğu şirket tarafından kullanılan ve sahte olduğu kabul olunan faturaları düzenleyen şirketler hakkındaki vergi tekniği raporları gereğince yapılan suç duyurusu nedeniyle adı geçen şirketlerin yetkilileri hakkında sahte fatura düzenlemek suçundan dava açılıp açılmadığı araştırılıp, açıldığının tespiti halinde dava dosyaları getirtilip incelenerek, bu davayı ilgilendiren ve kullanılan faturaların gerçek mal alım-satımı karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren ticari teamüle uygun kanıtlama yeteneğini haiz geçerli belgeler bulunup bulunmadığının, şirket banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler ve faturaları düzenleyen firmaya yeterli mal girişi veya üretimi olup olmadığı araştırılıp, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik soruşturmayla yazılı şekilde hüküm kurulması,
+2-Kabule göre de;
+Suç tarihinin 21.09.2005 olduğu gözetilmeden belirlenen suç tarihi itibariyle yürürlükten kalkan ve uygulama olanağı bulunmayan 765 sayılı TCK.nun 80, 59 ve 647 sayılı Kanunun 6. maddelerine göre ceza tayin edilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına, 28.05.2013 gününde oybirliğiyle karar verildi.
