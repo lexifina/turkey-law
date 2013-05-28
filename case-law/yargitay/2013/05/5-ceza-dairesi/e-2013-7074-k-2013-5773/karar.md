@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/7074 E. , 2013/5773 K.
+
+"İçtihat Metni"Tehdit, hakaret ve yaralama suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Çine Asliye Ceza Mahkemesiyle Çine Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Çine Sulh Ceza Mahkemesiyle Çine Asliye Ceza Mahkemesi arasında meydana gelen görev uyuşmazlığının çözüm yerinin CMK'nın 4/2. maddesine göre ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/05/2013 tarihinde oybirliğiyle karar verildi.
