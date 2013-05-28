@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2013/4307 E. , 2013/8087 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 04.02.2009 gününde verilen dilekçe ile inanç sözleşmesine ve muvazaa iddiasına dayalı tapu iptali ve tescil ikinci kademede tazminat istenmesi üzerine yapılan muhakeme sonunda; tapu iptali ve tescil isteminin reddine, ikinci kademedeki tazminat isteminin kısmen kabulüne dair verilen 29.03.2012 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili ile duruşmasız temyizi davalı ... vekili tarafından istenilmekle, tayin olunan 21.05.2013 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraftan davalı ... vekili Av. ...geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 990 TL Yargıtay duruşma vekalet ücretinin davacı ve davalı ...'dan karşılıklı alınarak birbirlerine verilmesine, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, 28.05.2013 tarihinde oybirliği ile karar verildi.
