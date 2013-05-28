@@ -1,0 +1,18 @@
+7. Ceza Dairesi 2013/7639 E. , 2013/11562 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : 02.01.2013 tarihli ek kararla müşteki Gümrük Müdürlüğünün temyiz talebinin reddine, Sanığın beraatine ve müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Gümrük İdaresi adına hazine vekilinin temyizine yönelik incelemede;
+Temyiz isteminin reddine dair mahkemenin 02.01.2013 gün ve 2012/188 E. 2012/1019 K. sayılı kararı usul ve yasaya uygun bulunduğundan gümrük idaresi adına hazine vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-Müşteki kurum davaya katılabilecek surette suçtan zarar gördüğünden, CMK.nun 260.maddesi uyarınca hükmü temyize hakkı bulunduğu gözetilerek müşteki kurum vekilinin temyizine yönelik yapılan incelemede;
+Açılan kamu davasına katılma hakkı bulunan Tütün ve Alkol Piyasası Düzenleme Kurumuna duruşma gününü bildirir davetiye tebliğ edilip, katılma olanağı tanınmadan, yokluklarında yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı olup, müşteki Tütün ve Alkol Piyasası Düzenleme Kurumu vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 28.05.2013 günü oyçokluğuyla karar verildi.
+KARŞI OY
+Sanığın eyleminin 4733 sayılı kanunun 8/4 maddesi kapsamında olması nedeni ile gümrük idaresinin temyiz talebinin reddine dair mahkeme kararının onanmasına ve TAPDK.nun müdahilliğini kabul eden sayın çoğunluğun kararına katılmıyorum.
+Zira, 5607 sayılı KMK nun 3/5 maddesi kapsamında bulunan dava konusu sigaraların aynı zamanda 4733 sayılı Kanunun 8/4 maddesinde sözü edilen ürünler kapsamına girmemektedir.
+4733 sayılı kanun kapsamında olan “ürünler” den maksat yerli üretilen ve yasal olarak yurda ithal edilen ürünlerdir. Diğer bir anlatımla yasal olarak üretilmiş ya da yasal olarak ithal edilmiş ürünler ifadesi, yine yasalara uygun olarak bandrol yapıştırılması zorunlu ve mümkün olan ürünleri kapsamaktadır. Aynı Kanunun 8. maddesinin 1. fıkrası ile 4. fıkrası hükmü birlikte değerlendirildiğinde görüşümüzün isabetli olduğu anlaşılacaktır. Yerli üretilen ürünler ile Gümrük mevzuatına uygun şekilde yurda ithal edilen ürünlerin de ambalajlarında bandrol, etiket, hologram, pul, damga veya benzeri işaret olmadan ticari amaçla bulundurulması, nakledilmesi, satışa arz edilmesi veya satılması halinde bu fiiller hakkında 4733 sayılı Kanunun 8/4 maddesi gereğince işlem yapılacaktır.
+Yurda yasal olmayan yollardan giren ve bu nedenle kaçağa kaldığı kabul edilen sigara ve tütün mamulleri ise 4733 sayılı Kanunun kapsamı dışındadır. Sanık da ele geçen sigara ise yurda yasal olarak değil yasalara aykırı olarak sokulmuş eşya olduğundan istense dahi yasal olarak bandrol yapıştırılması mümkün değildir. Özetle, kaçak eşyaya yasal olarak bandrol alınamaz ve yapıştırılamaz. Bu nedenle söz konusu eşyaların alımı-satımı konusunda 4733 sayılı Kanunun 8/4 maddesi hükmü uygulanamayacaktır. Söz konusu ürünlerin ticari amaçla alım-satımı fiilleri hakkında ise 5607 sayılı Kanunun 3/5 maddesi ile uygun maddesine göre işlem yapılacaktır.
+Bu nedenler ile sanığın eylemi 5607 sayılı kanuna muhalefet suçunun unsurlarını oluşturduğundan kamu davasına müdahil olma hakkı bulunan Gümrük İdaresi vekilinin temyiz istemine göre inceleme yapılması ve TAPDK.nun temyiz talebinin reddine karar verilmesini düşündüğümden sayın çoğunluğun kararına katılmıyorum.
