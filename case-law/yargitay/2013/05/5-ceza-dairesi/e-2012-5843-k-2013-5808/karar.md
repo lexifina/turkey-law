@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2012/5843 E. , 2013/5808 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırmak
+HÜKÜM : Düşme (değişen suç vasfıyla görevi kötüye kullanma suçundan, sanık ... hk.), beraet (sanık ... hk.)
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanıklar hakkında ihaleye fesat karıştırma suçundan kamu davası açıldığı, 3628 sayılı Yasanın 17 ve 18. maddelerine göre Hazinenin bu suçun zarar göreni olması sebebiyle davaya katılma ve Ceza Muhakemesi Kanununun mağdur ve katılanlar için öngördüğü haklardan yararlanma olanağına sahip bulunduğu gözetilerek CMK'nın 237/2. maddesi uyarınca Maliye Bakanlığının davaya müdahil olarak kabulüne karar verildikten sonra gereği düşünüldü:
+Sanık ... hakkında verilen beraet hükmünün incelenmesinde;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraet hükmü usul ve kanuna uygun olduğundan yerinde görülmeyen katılan ... ile katılan Maliye Bakanlığı vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Sanık ... hakkında verilen hükmün incelenmesinde ise,
+Dairemizce de benimsenen Yargıtay CGK'nın 11/06/1996 gün ve 1996/129 Esas, 1996/137 sayılı Kararında da belirtildiği üzere, memurların görevlerinden doğan veya görevlerini yaptıkları sırada işledikleri suçlardan dolayı yapılacak soruşturmalarda kural olarak 4483 sayılı Kanun hükümlerine göre ilgili makamdan soruşturma izni alınması gerekli ise de, ceza davasının konusunun iddianamede belirtilen maddi vakıalarla sınırlı olması ve mahkemenin de iddianamede yazılı hukuki nitelendirme ile bağlı olmayıp, değişen suç niteliğine göre ek savunma hakkı tanımak suretiyle hüküm kurma imkanına sahip bulunması karşısında, 3628 sayılı Kanunun 17. maddesinde belirtilen bir suçtan dolayı kamu davası açıldıktan sonra davanın yargılaması sırasında, suç niteliğinde değişme olsa dahi 4483 sayılı Kanun hükümlerine göre dava konusu suç için ilgili makamdan soruşturma izni alınmasına gerek bulunmadığı, bu açıklamalar çerçevesinde somut olaya baktığımızda, sanığa isnat olunan eylemin 3628 sayılı Kanunun 17. maddesinde belirtilen ihaleye fesat karıştırma suçuna ilişkin olup, 4483 sayılı Kanun hükümlerine tabi bulunmadığı ve Sincan Kaymakamlığı İlçe İdare Kurulunca verilen 25/09/2007 tarih ve 498/K-23 sayılı Kararının davaya konu ceza soruşturmasında hukuki değerden yoksun olduğu gözetilip, buna göre sanık ...'ın hukuki durumunun tayin ve takdiri gerekirken yazılı şekilde hüküm kurulması,
+Kanuna aykırı, katılan ... ile katılan Maliye Bakanlığı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 28/05/2013 tarihinde oybirliğiyle karar verildi.
