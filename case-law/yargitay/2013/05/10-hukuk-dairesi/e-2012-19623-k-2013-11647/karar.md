@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2012/19623 E. , 2013/11647 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+KARAR
+
+Dava, hak sahibi konumunda yer alan davalıya yersiz ödendiği ileri sürülen ölüm aylıklarının 5510 sayılı Kanun hükümleri gereğince yasal faiziyle birlikte tahsili istemine ve yaşlılık aylıklarının ve bunlara ilişkin faizlerinin iadesine ilişkin Kurum işleminin iptali istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı avukatı ile davalı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, delillerin taktirinde bir isabetsizlik bulunmamasına göre, davalının temyiz itirazlarının reddine,
+2-Davacı avukatının temyiz itirazlarının incelenmesine gelince; yersiz ödemelerin geri alınmasına ilişkin; 5510 sayılı Yasanın 96. maddesinin birinci fıkrasında; “Kurumca işverenlere, sigortalılara, isteğe bağlı sigortalılara gelir veya aylık almakta olanlara ve bunların hak sahiplerine, genel sağlık sigortalılarına ve bunların bakmakla yükümlü olduğu kişilere, fazla veya yersiz olarak yapıldığı tespit edilen bu Kanun kapsamındaki her türlü ödemeler;
+a) Kasıtlı veya kusurlu davranışlarından doğmuşsa, hatalı işlemin tespit tarihinden geriye doğru en fazla on yıllık sürede yapılan ödemeler, bu ödemelerin yapıldığı tarihlerden,
+b) Kurumun hatalı işlemlerinden kaynaklanmışsa, hatalı işlemin tespit tarihinden geriye doğru en fazla beş yıllık sürede yapılan ödemeler toplamı, ilgiliye tebliğ edildiği tarihten itibaren yirmidört ay içinde yapılacak ödemelerde faizsiz, yirmidört aylık sürenin dolduğu tarihten sonra yapılacak ödemelerde ise bu süre sonundan, itibaren hesaplanacak olan kanunî faizi ile birlikte, ilgililerin Kurumdan alacağı varsa bu alacaklarından mahsup edilir, alacakları yoksa genel hükümlere göre geri alınır. Alacakların yersiz ödemelere mahsubu, en eski borçtan başlanarak borç aslına yapılır, kanunî faiz kalan borca uygulanır.” denilmekle Kurumca yersiz ödemelerin geri alınmasına ilişkin esas ve usuller belirlenmiştir.
+Yukarıda açıklanan maddi ve hukuki ilkelere göre, davalının 21.10.2008-20.06.2011 tarihleri arasında almış olduğu yersiz ölüm aylıklarının ve faizine ilişkin iade borcunun kapsamı, 5510 sayılı Yasanın 96. maddesinin birinci fıkrasının (a) bendi hükmü uyarınca belirlenerek, yersiz aylıkların her bir ödemenin yapıldığı tarihten yasal faizi ile tahsiline karar verilmesi gerekirken, yazılı şekilde dava tarihinden yasal faizi ile tahsiline karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanun’un 30’uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3’üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438’inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ:Hüküm fıkrasında yer alan “dava tarihinden” sözcüklerinin silinerek, yerine “aylıkların ödeme tarihlerinden” sözcüklerinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 28.05.2013 gününde oybirliğiyle karar verildi.
