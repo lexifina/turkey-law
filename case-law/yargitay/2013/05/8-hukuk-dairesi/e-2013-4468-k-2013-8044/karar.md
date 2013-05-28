@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2013/4468 E. , 2013/8044 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+
+İİK'nun 361. maddesinde "icra dairelerince borçludan fazla para tahsil olunarak alacaklıya verildiği yahut yanlışlıkla bir tarafa para tediye olunduğu hesap neticesinde anlaşılırsa verilen para ayrıca hükme hacet kalmaksızın o kimseden geri alınır.” hükmü yer almaktadır.
+Somut olayda, Artvin İcra Müdürlüğü'nün 2012/1119 Esas sayılı dosyası ile yapılan ilamlı takipte, ilama konu borcun teminat mektubunun paraya çevrilerek tahsilinden sonra, borçlunun şikayeti üzerine İcra Mahkemesince, icra emrinin iptaline karar verilmesi nedeniyle borçlu vekili tarafından ödenen paranın İİK'nun 361.maddesi uyarınca alacaklıdan geri istendiği, paranın ödenmemesi üzerine Müdürlükçe alacaklının mallarına 05.12.2012 tarihinde haciz konulduğu, alacaklı vekilinin İcra Mahkemesine başvurusunda anılan Müdürlük işleminin iptaline karar verilmesini istediği, Mahkemece, icra emrinin iptali yönündeki mahkeme kararı kesinleşmeden ödenen paranın geri istenemeyeceği gerekçesiyle şikayetin kabulüne, 05.12.2012 tarihli kararın iptaline karar verilmesi üzerine hükmün, borçlu vekili tarafından temyiz edildiği anlaşılmaktadır.
+İcra Mahkemesi kararlarının infazı için kesinleşmeleri gerekmez. İcra Mahkemesince icra emrinin iptaline karar verilmiş olmakla, alacaklı vekiline mesnetsiz ödenen paranın İİK’nun 361. maddesi gereğince geri istenmesinde bir usulsüzlük yoktur. Bu durumda; ayrıca bir hükme hacet kalmaksızın para istenebileceğinden, paranın tahsili için Müdürlükçe haciz konulmasında bir isabetsizlik bulunmamaktadır. Mahkemece somut olayda uygulama yeri bulunmayan icra takibine dayanak yapılan ilamın bozulması halini düzenleyen İİK'nun 40. maddesinden bahisle şikayetin kabulü, anılan Müdürlük kararının kaldırılması doğru olmamıştır.
+SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine 28.05.2013 tarihinde oybirliğiyle karar verilmiştir.
