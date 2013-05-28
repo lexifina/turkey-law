@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/778 E. , 2013/9947 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, 4822 sayılı Kanunla değişik 4077 sayılı Yasa'nın 22. maddesi gereğince Tüketici Hakem Heyeti tarafından verilen kararın iptali isteğine ilişkindir. Anılan Yasa'nın 22. maddesinin 5. fıkrasında; “Değeri beş yüz liranın altında bulunan uyuşmazlıklarda tüketici sorunları hakem heyeti kararlarına karşı yapılan itiraz üzerine tüketici mahkemeleri tarafından verilen kararların kesin olduğu“ belirtilmiştir. Yasada öngörülen parasal sınır 1.1.2012 tarihinden itibaren 1.161,67 TL’ye çıkarılmıştır. Karar tarihi itibariyle dava değeri 24,99 TL olduğuna göre tarafların temyiz ... bulunmamaktadır. Bu nedenle davacının yerinde görülmeyen temyiz itirazlarının reddi ile davacının temyiz dilekçesinin reddine ilişkin kararın ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davacıdan alınmasına, 28.05.2013 gününde oybirliğiyle karar verildi.
