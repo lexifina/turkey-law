@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/11476 E. , 2013/8742 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : 5237 sayılı TCK'nun 203/1, 43/1, 62, 50/1-d maddeleri gereğince neticeten üç ay süreyle alkollü içki satışı yapan eğlence yerlerine gitmekten yasaklanması
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1-Hükümden önce 08.02.2008 günlü 26781 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK'nun 231 ve TCK'nun 7/2. maddeleri gereğince, "hükmün açıklanmasının geri bırakılmasına" karar verilip verilmeyeceğinin değerlendirilmemesi,
+2-Denetimli Serbestlik ve Yardım Merkezleri ile Koruma Kurulları Yönetmeliğinin 38/3. maddesinde yer alan "Belirli yerler ve etkinlikler; sanık veya hükümlünün suç işlemesinde, suça yönelmesinde ya da zararlı alışkanlıklar edinmesinde veya bağımlılık yapan maddeler kullanmasında; çevresel, psikolojik, sosyal veya ekonomik etkisi bulunan yada sanık veya hükümlünün yeniden suç işlemesine yol açan etkenleri tetikleyecek yerler veya etkinliklerdir." hükmü karşısında, gitmekten yasaklanmasına karar verilen alkollü içki satışı yapılan eğlence yerlerinin, ne suretle belirtilen yerler kapsamında değerlendirildiği ve hükmedilen seçenek yaptırımın, hangi nedenlerle sanığın işlediği suç ve kişisel durumuyla uyumlu olduğu açıklanıp gösterilmeden, sanık hakkında hükmolunan hapis cezasının, TCK'nun 50/1-d maddesi uyarınca alkollü içki satılan eğlence yerlerine gitmekten yasaklanması tedbirine çevrilmesi,
+3-Kabule göre de; TCK'nun 50/1-d maddesinde kısa süreli hapis cezasının, mahkûm olunan cezanın yarısından bir katına kadar süreyle belirli yerlere gitmekten veya belirli etkinlikleri yapmaktan yasaklanmaya çevrilebileceğinin öngörülmüş bulunduğu gözetilmeden, tedbir süresinin 3 ay 3 gün yerine 3 ay olarak eksik belirlenmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 28.05.2013 gününde oybirliği ile karar verildi.
