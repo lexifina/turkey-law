@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2013/786 E. , 2013/3989 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+ÖLDÜRÜLEN : ...
+KATILANLAR : ..., ..., ..., ...
+SUÇ : Olası kastla öldürme, iştirak halinde kasten öldürme, kasten öldürmeye teşebbüs, kasten yaralamaya teşebbüs
+HÜKÜM : 1- Sanık ...'ın 5237 sayılı TCK.nun 81/1, 21/2, 29, 31/3, 62/1, 54/1, 63. maddeleri uyarınca 10 yıl hapis cezası ile cezalandırılmasına; 81/1, 35/2, 29, 31/3, 62/1, 54/1, 63. maddeleri uyarınca 1 yıl 10 ay 6 gün hapis cezası ile cezalandırılmasına ve 5271 sayılı CMK.nun 231/5 maddesi uyarınca hükmün açıklanmasının geri bırakılmasına.
+2- Sanık ...'ın 5237 sayılı TCK.nun 37. maddesi delaletiyle 81/1, 29, 62/1, 53/1, 54/1, 63. maddeleri uyarınca 2 yıl 1 ay hapis cezası ile cezalandırılmasına; olası kastla öldürme suçundan beraatine; 5237 sayılı TCK.nun 81/1, 35/2, 29/1,62 ve 53/1-2-3. maddeleri uyarınca 2 yıl 1 ay hapis cezası ile cezalandırılmasına.
+3- Sanık Selahattin'in, 5237 sayılı TCK.nun 86/2, 86/3-e, 35/2, 29, 62/1, 63. maddeleri uyarınca 1 ay 20 gün hapis cezası ile cezalandırılmasına ve 5271 sayılı CMK.nun 231/5 maddesi uyarınca hükmün açıklanmasının geri bırakılmasına; olası kastla öldürme suçundan beraatine.
+.../...
+
+TÜRK MİLLETİ ADINA
+
+1- Sanık ...'ın mağdur ...'ı yaralama suçu yönünden; CMK'nun 231.maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar CMK'nun 231/12.maddesi uyarınca itiraz yoluna tabi olduğu ve itiraz merciince incelenme yapıldığı anlaşılmakla, bu suça yönelik kararın inceleme dışı tutulmasına karar verilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'ın maktül ...'i olası kasıt ile öldürme, sanık ...'ın mağdur ...'ı öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı tahrike ve takdire ilişen sebeplerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, sanıklar Cemal ve ... hakkında maktül ...'i olası kast ile öldürme suçundan elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınarak beraate hükmedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta, suç vasfına, tahrik indiriminin daha fazla olması gerektiğine ve sair nedenlere ilişen, sanık ... müdafiinin yasal savunma koşullarının bulunduğuna, tahrik indiriminin daha fazla olması gerektiğine ve sair nedenlere yönelen, müdahil Türkay'ın sanık ... yönünden bir sebebe dayanmayan, müdahiller Sevilay, Tarık ve Can vekilinin sanık ... ve Sebahattin için sübuta, sanık ... yönünden suç vasfına ve sair nedenlere yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık ... hakkındaki olası kast ile maktül ...'i öldürme, sanık ... Hakkında mağdur ...'ı öldürmeye teşebbüs suçlarından kurulan mahkumiyet ve sanıklar Cemal ile Sebahattin hakkında maktülü olası kast ile öldürme suçundan kurulan beraat hükümlerinin tebliğnamedeki düşünce gibi ONANMASINA, 28/05/2013 gününde oybirliği ile karar verildi.
