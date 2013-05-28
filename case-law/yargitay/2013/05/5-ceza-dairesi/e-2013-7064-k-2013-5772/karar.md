@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/7064 E. , 2013/5772 K.
+
+"İçtihat Metni"Yağmaya teşebbüs suçundan sanıklar ... ve ...'nun yapılan yargılanmaları sırasında; Trabzon 1. Ağır Ceza Mahkemesiyle Trabzon 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Trabzon 3. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon 1. Ağır Ceza Mahkemesinin 04/02/2013 gün ve 2013/15 E. 2013/14 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/05/2013 tarihinde oybirliğiyle karar verildi.
