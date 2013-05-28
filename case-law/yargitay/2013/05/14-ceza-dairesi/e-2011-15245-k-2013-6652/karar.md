@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/15245 E. , 2013/6652 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma ve tehdit suçlarından sanık ...'ın yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine, tehdit suçundan beraatine dair ... 2. Asliye Ceza Mahkemesinden verilen 16.10.2008 gün ve 2007/529 Esas, 2008/671 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan ... vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Kişiyi hürriyetinden yoksun kılma suçunun mağdurunun ... olduğu, katılan ...'in ...'ın kanuni temsilcisi sıfatının bulunmadığı anlaşılmakla, katılan ...'in bu suç bakımından katılan sıfatının bulunmaması nedeniyle hükmü temyiz etme ... da bulunmadığından vekilinin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİYLE, incelemenin sanık hakkında tehdit suçundan verilen beraat hükmüne yönelik temyiziyle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Katılan ...'in ve mağdur ...'ın aşamalardaki istikrarlı beyanları, olayların gelişimi ve tüm dosya içeriğinden, sanığın olay tarihinde telefonla katılan ...'i yeğeni olan mağdur ...'ı öldürmekle tehdit ettiği, bu şekilde atılı suçun sabit olduğu gözetilmeden mahkûmiyeti yerine yazılı gerekçeyle beraatine karar verilmesi,
+Kanuna aykırı, katılan ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 28.05.2013 tarihinde oybirliğiyle karar verildi.
