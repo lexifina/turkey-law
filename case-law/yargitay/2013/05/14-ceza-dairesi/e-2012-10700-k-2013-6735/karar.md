@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2012/10700 E. , 2013/6735 K.
+
+"İçtihat Metni"
+
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair..... Sulh Ceza Mahkemesinden verilen 22.01.2010 gün ve 2009/149 Esas, 2010/6 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 108. maddesi gereğince mükerrirler hakkında denetim süresi belirleme ve gerektiğinde uzatma görevi koşullu salıverme ile ilgili kararı verecek mahkemeye ait olmasına rağmen, mahkemece sanık hakkında 5237 sayılı TCK.nın 58/7. maddesi gereğince mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesiyle yetinilmesi gerekirken, ayrıca denetimlik serbestlik tedbirinin süresinin de belirlenmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılama yapılmaksızın düzeltilmesi mümkün bulunduğundan, aynı Kanunun 322. maddesinin verdiği yetkiye dayanarak, hüküm fıkrasında yer alan "1 yıl süre ile denetimli serbestlik tedbirinin uygulanmasına" bölümündeki "1 yıl süre ile" ibaresinin çıkartılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 28.05.2013 tarihinde oybirliğiyle karar verildi.
