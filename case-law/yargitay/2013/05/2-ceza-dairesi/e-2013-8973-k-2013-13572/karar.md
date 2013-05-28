@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2013/8973 E. , 2013/13572 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Elektrik enerjisi hakkında hırsızlık
+HÜKÜM : Ceza verilmesine yer olmadığına
+
+Dosya incelenerek gereği düşünüldü;
+Elektrik enerjisi hakkında hırsızlık suçundan, sanık hakkında, 14.12.2010 tarihinde verilen beraat kararının, katılan vekiline 28.01.2011 tarihinde tebliğ edildiği, katılan vekilinin, süresinden sonra 23.02.2011 tarihli temyiz istemi nedeniyle, dosyanın temyiz incelemesi yapılmak üzere Yargıtaya gönderilmesinden sonra, 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Dava ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin 1. fıkrası uyarınca aynı maddenin 2. fıkrasına göre işlem yapılması için dosya mahkemesine iade edilip, mahkemece 02.11.2012 gün ve 2012/2148-1904 kararla sanık hakkında ceza verilmesine yer olmadığına karar verilmiş ise de; yerel mahkemenin 14.12.2010 tarihli kararına yönelik temyizin, süresi içinde olmamasından dolayı, 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Dava ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin 1. fıkrası uyarınca yapılan işlemler ile 02.11.2012 tarihli ceza verilmesine yer olmadığına ilişkin kararının hukuken geçersiz olduğu belirlenerek, katılan vekilinin 14.12.2010 tarihli beraat hükmüne yönelik 23.02.2011 günlü temyiz istemi nedeniyle yapılan incelemede;
+28/01/2011 tarihinde tebliğ edilen hükmü 23/02/2011 günü temyiz eden katılan vekilinin, 1412 sayılı CMUK.nun 310 maddesi uyarınca yasal süresinde olmayan temyiz isteğinin aynı Kanunun 317.maddesi gereğince REDDİNE, 28/05/2013 tarihinde oybirliğiyle karar verildi.
