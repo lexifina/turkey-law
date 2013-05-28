@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/4528 E. , 2013/9961 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 28.05.2013 günü belirlenen saatte temyiz eden davalı ... vekili Av.... ve karşı taraftan davacı ... İletişim Hizm.A.Ş. vekili Av.... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle alacaklar bürüt olarak hüküm altına alındığından yasal kesintilerin infaz sırasında icra dairesince yapılmasının mümkün olduğunun anlaşılmasına göre, davalının yerinde olmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşmasında kendisini vekille temsil ettiren davacı taraf yararına takdir olunan 990,00 TL avukatlık ücretinin davalıdan alınarak davacıya verilmesine, aşağıda yazılı temyiz harcının davalıya yükletilmesine, 28.05.2013 gününde oybirliğiyle karar verildi.
