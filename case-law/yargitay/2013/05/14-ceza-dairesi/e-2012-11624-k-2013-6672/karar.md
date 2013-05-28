@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2012/11624 E. , 2013/6672 K.
+
+"İçtihat Metni"
+
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'ün yapılan yargılaması sonunda; atılı suçtan 22.05.2008 tarihinde verilip açıklanması geri bırakılan hükmün açıklanmasına dair ...Sulh Ceza Mahkemesinden verilen 15.08.2008 gün ve 2008/33 Esas, 2008/73 Ek Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Oluş ve dosya içeriğine göre; sanığın, 14 yıl 6 ay 24 günlük çocuk olduğu anlaşılan mağdureyi 2 gün süreyle rızasıyla ve cinsel amaçla evinde alıkoyması eyleminin TCK.nın 109/1 ve 109/5. maddelerinde düzenlenen kişiyi hürriyetinden yoksun kılma suçunu oluşturabileceği, bu suç yönünden yargılama yaparak delillerin değerlendirilmesi ve suç vasfının tayini görevinin üst dereceli asliye ceza mahkemesine ait olduğu dikkate alınarak 5235 sayılı Kanunun 11, ve CMK.nın 4. maddeleri gereğince görevsizlik kararı verilmesi gerektiği gözetilmeden, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321 ve 326. maddeleri uyarınca kazanılmış hak saklı kalmak kaydıyla BOZULMASINA, 28.05.2013 tarihinde oybirliğiyle karar verildi.
