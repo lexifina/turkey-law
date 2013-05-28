@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2012/22176 E. , 2013/8750 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Sanıkların mahkumiyetine
+
+1- Resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Sanıkların, sübutu kabul edilen sahte nüfus cüzdanı ve araç ruhsatnamesi ile başvurarak sahte noter vekaletnamesi ve araç satış sözleşmesi düzenlettirmek eylemlerinin zincirleme biçimde kanun hükmü gereği sahteliği sabit oluncaya kadar geçerli resmi belgede sahtecilik suçunu oluşturduğu ve lehe olan 5237 sayılı Yasanın 204/1-3, 43. maddeleri uyarınca cezalandırılmalarına karar verilmesi gerektiği gözetilmeden yazılı şekilde uygulama ile eksik ceza tayini isabetsizliği karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık ... ve müdafii ile sanık ...’un yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Ayrıntıları Ceza Genel Kurulu’nun 30.05.2006 gün ve 2006/5-147-149 sayılı kararında açıklandığı üzere; suç tarihinin ve tekerrüre esas alınan hükümlülüklerin 01.06.2005 tarihinden önce olduğu ve 5237 sayılı TCK’nun lehe bulunduğunun kabul edildiği durumlarda anılan Yasanın 58. maddesinin uygulanma koşullarının oluşmadığı gözetilmeden yazılı şekilde TCK'nun 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin ve infazından sonra denetimli serbestlik tedbirlerinin uygulanmasına karar verilmesi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından 5237 sayılı TCK'nun 58. maddesinin uygulanmasına ilişkin bölümlerin çıkartılması suretiyle sair yönleri eleştiri dışında usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2- Dolandırıcılık suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. madde hükümleri karşısında; yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK’nun 102/4 ve
+
+104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ... ve müdafii ile sanık ...’un temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında anılan suçtan açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 28.05.2013 gününde oybirliğiyle karar verildi.
