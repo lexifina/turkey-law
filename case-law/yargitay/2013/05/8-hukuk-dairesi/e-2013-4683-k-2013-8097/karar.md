@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2013/4683 E. , 2013/8097 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Takibin taliki veya iptali
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı ve davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Borçlu vekili, alacaklı tarafından ... 3. Asliye Hukuk Mahkemesi'nin 2011/439 Esas, 2012/508 Karar sayılı ipotek bedelinin arttırılmasına dair ilamına dayanılarak vekil edeni aleyhine başlatılan ilamlı icra takibine karşı yaptığı şikayetinde, alacaklının 6352 sayılı Yasanın 58. maddesi ile Değişik 2577 sayılı Yasanın 28'inci maddesinin (2) fıkrasına göre vekil eden idareye yazılı başvuruda bulunarak, alacağının ödenmesini talep edip, 30 günlük kanuni bekleme süresinden sonra ödeme yapılmaması halinde icra takibi yoluna başvurması gerekirken, bu husus dikkate alınmaksızın icra takibi yapılmasının usul ve yasaya aykırı olduğundan takibin iptalini talep etmiştir.
+Mahkemece, alacaklının idari başvuru yolunu kullanmadan başlattığı ilamlı icra takibinin iptaline karar verilmiştir.
+6352 sayılı Yasanın 58. maddesi ile Değişik 2577 sayılı Yasanın 28'inci maddesinin (2) fıkrasına göre “... Konusu belli bir miktar paranın ödenmesini gerektiren davalarda hükmedilen miktar ile her türlü davalarda hükmedilen vekalet ücreti ve yargılama giderleri, davacının veya vekilinin davalı idareye yazılı şekilde bildireceği banka hesap numarasına, bu bildirim tarihinden itibaren, birinci fıkrada belirtilen usul ve esaslar çerçevesinde yatırılır. Birinci fıkrada belirtilen süreler içinde ödeme yapılmaması halinde, genel hükümler dairesinde infaz ve icra olunur..." Ancak 2577 sayılı Yasanın 1. maddesi uyarınca; “Danıştay, Bölge İdare Mahkemeleri, İdare Mahkemeleri ve Vergi Mahkemeleri'nin görevine giren uyuşmazlıkların çözümü, bu Kanunda gösterilen usullere tabi ...” olup, Yasanın 28/2. maddesindeki anılan değişikliğin adli yargı mahkemeleri tarafından verilen ilamların infazında uygulanma olanağı bulunmamaktadır. Mahkemece bu yöndeki şikayetin reddi gerekirken, anılan gerekçeyle kabulü isabetsizdir.
+SONUÇ:Alacaklı vekilinin temyiz itirazının kabulü ile Mahkeme kararının yukarıda açıklanan nedenle İİK'un 366. ve HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK.nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 28.05.2013 tarihinde oybirliğiyle karar verildi.
