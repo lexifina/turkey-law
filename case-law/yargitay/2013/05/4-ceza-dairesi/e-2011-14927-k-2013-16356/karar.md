@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2011/14927 E. , 2013/16356 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre gerekçeli karar başlığından sanığın nüfusa kayıtlı olduğu yerin " Gündoğdu mah/köy" yerine "Sümer mah/köy" olarak yazılması mahallinde düzeltilebilecek yazım hatası olarak kabul edilerek dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Sanık ve müdafiinin hazır bulunduğu 30.04.2009 tarihli oturumda müştekinin katılma talebine karşı diyecekleri sorulmadan katılma kararı verilerek CMK’nın 238/3. maddesine aykırı davranılması,
+2-Tehdit fiili, kişinin ruh dinginliğini bozan, iç huzurunu, bilinç ve irade özgürlüğünü ihlal eden bir olgudur. Fiilin mağdur üzerinde ciddi bir korku yaratabilmesi açısından sonuç almaya objektif olarak elverişli, yeterli ve uygun olması gerekir. Ayrıca tehdidin somut olayda muhatap üzerinde etkili olması şart değildir. Bu nedenle mağdurun korkup korkmadığının araştırılması gerekmez.Tehdit suçunun manevi öğesi genel kasttan ibaret olup suçun yasal tanımındaki unsurlarının bilerek ve istenerek işlenmesini ifade eder. Olayda tasarlamanın varlığı aranmadığı gibi, saikin de önemi yoktur.Kavga ve tartışma sırasında haksız bir fiilin kendisinde husule getirdiği şiddetli öfke ve elemin (gazabın) failin iradesini etkileyen bir etken olarak kusur yeteneğinde meydana getirdiği azalma nedeniyle koşulları varsa ancak kanuni indirim nedeni olarak kabul edilebilmesi olanaklı ise de, önceden ilke boyutunda kastı kaldıran ve suçun oluşumunu engelleyen bir husus olarak kabulü mümkün değildir.
+Somut olayda; tanık ...'ın beyanı da alınıp iddia, savunma ve tanık beyanları irdelenerek, hangi anlatımlara neden üstünlük tanındığı açıklandıktan sonra, sanığın iddiaya konu tehdit sözlerini sarf ettiğinin belirlenmesi durumunda, atılı suça konu sözlerin objektif olarak tehdit suçunun oluşmasına elverişli ve yeterli olması nedeniyle sanığın cezalandırılması gerekeceği gözetilmeden, “iddianame düzenleniş şekline göre seni öldüreceğiz şeklindeki sözün söylenmesinden sonra hukuk mahkemesinde dava açıldığı da göz önüne alındığında sanığın katılanı ağır ve haksız bir harekete maruz bırakmadığı” biçimindeki kanuni ve yeterli olmayan gerekçe ve eksik kovuşturma ile beraat kararı verilmesi,
+Kanuna aykırı ve katılan ...'ın temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 28/05/2013 tarihinde oybirliğiyle karar verildi.
