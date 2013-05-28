@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2013/5097 E. , 2013/5811 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Karapınar Köyü çalışma alanında bulunan temyize konu 220 ada 7 parsel sayılı 401,30 metrekare yüzölçümündeki taşınmaz satın alma ve kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ... adına, 220 ada 11 parsel sayılı 553,77 metrekare yüzölçümündeki taşınmaz hibe ve kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ... adına tespit edilmiştir. Davacılar ... ve ... miras yolu ile gelen hakka dayanarak çekişmeli taşınmazların payları oranında ortak miras bırakan ... mirasçıları adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile 220 ada 7 parsel sayılı taşınmazın 1'er payının davacılar, iki payının davalı ... adına, 220 ada 11 parsel sayılı taşınmazın 1'er payının davacılar, iki payının davalı ... adına tesciline karar verilmiş; hüküm, davalılar ... ve ... tarafından temyiz edilmiştir.
+Mahkemece, davalı tarafın taksim anlaşmasını ispat edemediği kabul edilerek her bir çekişmeli taşınmaz için 1'er payın davacılar adına ve 2'şer payın tespit maliki davalılar adına tesciline karar verilmiş ise de; varılan sonuç dosya kapsamına uygun düşmemektedir. Davacılar miras yolu ile gelen hakları dışında başka bir hakları olduğunu iddia ve ispat edemediklerine göre davacılara ortak muris ... terekesi üzerindeki miras payları oranında pay vermek gerekirken daha fazla oranda pay verilmesi isabetsiz olup, davalılar ... ve ...'ın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edenlere iadesine, 28.05.2013 gününde oybirliği ile karar verildi.
