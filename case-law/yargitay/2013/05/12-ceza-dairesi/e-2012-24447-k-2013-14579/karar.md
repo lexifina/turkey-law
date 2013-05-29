@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/24447 E. , 2013/14579 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki arkasına tanker takılı traktörle gündüz vakti şehir içinde 3.5 metre genişliğinde iki yönlü kullanıma açık yolda ilerlerken 2002 doğumlu ...'ın bisikleti ile tankerin arka kısmına çarpması sonucu hayatını kaybetmesi şeklinde gelişen olayda, sanık beyanı, tanıkların beyanları ve bilirkişi raporları gözetilerek yapılan yargılamada mahkemenin kabülünde bir isabetsizlik bulunmamakla birlikte mahkemece sanığın taksirinin bulunmaması nedeniyle CMK'nın 232/2-c maddesi ile beraati yerine yüklenen suçun yasal unsurlarının oluşmadığından bahisle CMK'nın 232/2-e maddesi ile beraatine karar verilmesi
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, gerekçeli kararın gerekçe kısmındaki “ 223/2-a” ibaresinin “223/2-c” olarak düzeltilmesi, hüküm kısmının 1 nolu bendindeki “üzerine atılı suçun yasal unsurları itibariyle oluşmadığı anlaşıldığından CMK'nın 223/2-a maddesi uyarınca BERAETİNE," ibaresinin “üzerine atılı suçta taksirinin bulunmaması nedeni ile CMK'nın 223/2-c maddesi uyarınca sanığın BERAATİNE” şeklinde düzeltilerek diğer hususların aynen bırakılması suretiyle, usul ve kanuna uygun bulunan hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 29.05.2013 tarihinde oybirliği ile karar verildi.
