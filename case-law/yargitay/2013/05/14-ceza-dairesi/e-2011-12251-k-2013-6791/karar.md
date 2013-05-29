@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/12251 E. , 2013/6791 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 1. Asliye Ceza Mahkemesinden verilen 24.12.2008 gün ve 2007/71 Esas, 2008/371 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurenin aşamalardaki samimi anlatımları, bu beyanları destekler nitelikteki tanıklar ..., ... ile ...'in ifadeleri ve tüm dosya içeriği nazara alındığında, sanığın olay günü evinin önüne araçla geldiği mağdureyi evlenmek maksadıyla zorla araca bindirerek kaçırdığı sabit olduğundan tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiş ve eylemin cinsel maksatla işlenmesi karşısında, sanık hakkında eylemine uyan TCK.nın 109/2-3f. maddesi ile tayin edilen temel ceza üzerinden koşulları oluştuğu halde, aynı Kanunun 109/5. maddesi ile artırım yapılmaması suretiyle eksik ceza tayini ise karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle eleştiri dışında usul ve kanuna uygun olan hükmün ONANMASINA, 29.05.2013 tarihinde oybirliğiyle karar verildi.
