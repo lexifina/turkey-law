@@ -1,0 +1,9 @@
+(Kapatılan)13. Ceza Dairesi 2012/4710 E. , 2013/16356 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ...'nın yakalama emri üzerine ...Sulh Ceza mahkemesinde verdiği savunmasında; olayla bir ilgisinin olmadığını, evinde olduğunu, suçu teyzesinin oğlu...ile arkadaş...'in ile birlikte işlediğini, bunu da sonradan dayısı ...'ten öğrendiğini savunduğu, Cumhuriyet savcısına verdiği savunmasında ise, suç tarihinde cezaevinde olduğunu savunduğu, yapılan araştırmada cezaevinde olmadığının saptandığı, soruşturma aşamasında dinlenen sanık ...'nın üvey dayısı olan tanık ... ...'in ise, sanık ...'nın suç tarihi olan 19.04.2008 günü ve sonraki gün eşiyle birlikte Kırıkhan'a gelip evinde misafir olduktan sonra 20.04.2008 günü sabah eşiyle birlikte ayrıldığını beyan ettiği, diğer sanık ...'de, sanık ... ile birlikte mahkemede verdikleri ve sanık ...'nın yönlendirmesi ve onu kurtarmaya dönük sanık ...'nın savunmasına paralel savunması öncesinde, müdafii eşliğinde verdiği emniyet ve Cumhuriyet savcılığı ifadelerinde, sanık ...'nın sanık ...'ın atılı suçu ... ile birlikte işlediği iddiasını da yalanlayarak, atılı suçu teyzesinin oğlu sanık ... ile birlikte işlediklerini dair ısrarlı beyanları karşısında, ......tanık olarak dinlenip suç tarihinde Kırıkhan ilçesine gelip gelmediği ve suçun işlendiği gece evinden ayrılıp ayrılmadığı sorularak sanığın hukuki durumun değerlendirilmesi gerekirken eksik soruşturma ile yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye kısmen uygun olarak BOZULMASINA, 29.05.2013 gününde oy birliğiyle karar verildi.
