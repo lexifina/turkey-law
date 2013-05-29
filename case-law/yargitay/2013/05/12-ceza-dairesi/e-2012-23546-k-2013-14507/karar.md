@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/23546 E. , 2013/14507 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/2-3, 62, 50/1-a, 52/1-2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde gece 22:00 sularında, İlçe Emniyet Müdürlüğü 155 polis imdat telefonu 3-4 kez aranarak, bir aracın ilçe merkezinde Sinan-ı Ümmi türbesi sokağı ile Pınarbaşı Caddesi arasında devamlı gezdiği, yüksek sesle müzik dinleyip, tehlikeli şekilde ... kullandığının vatandaşça ihbar edilmesi üzerine, görevli polis memurlarının olay yerine intikal ederek bahsedilen aracı Sinan-ı Ümmi türbesi yanında seyir halinde iken durdurup aracı sanığın kullandığını ve otoda da 7 tane içilmiş boş bira şişesi bulunduğunu tespit etmeleri ve sanığın, ... ile ilçe merkezinde dolaşırken 3 veya 5 tane bira içtiğini beyan etmesi üzerine alkol muayenesi için götürüldüğü Devlet Hastanesi'nde alkolmetreyi üflemeyi kabul etmemesi üzerine muayenesini yapan hastane doktorunca genel durumu ile konuşma ve yürüyüşünden orta-ileri derecede alkollü olduğu kanaatine varılarak bu yönde rapor tanzim edilmesi, sanığın yakalanması işleminde görev alan ve duruşmada dinlenen tanık polis memurunun sanığın alkollü olduğunun dışa yansıyan davranışlarından da anlaşıldığını beyan etmiş olması birlikte değerlendirildiğinde, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın, bir nedene dayanmayan temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 29/5/2013 tarihinde oy birliğiyle karar verildi.
