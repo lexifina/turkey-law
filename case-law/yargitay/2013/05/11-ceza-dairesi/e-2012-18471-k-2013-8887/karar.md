@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/18471 E. , 2013/8887 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : 5237 sayılı TCK.nun 204/2, 3, 62. maddeleri uyarınca 3 yıl 9 ay hapis cezasına ve anılan Yasanın 53/1. maddesinde belirtilen haklardan yoksunluğa hükmedilmesine dair.
+
+Dairemizin 07.02.2008 gün ve 2006/1289 Esas, 2008/656 Karar sayılı bozma ilamıyla, sahtecilik suçlarında aldatıcılık yeteneğinin bulunup bulunmadığının tespitinin hakime ait olması nedeniyle suça konu belge getirtilerek, bu konuda gözlemde bulunulması, denetime olanak sağlayacak şekilde aslının dosya içerisinde bulundurulması ve suçun sübutu açısından önem arz eden tanıklar ... ve...'in dinlenilmelerinden vazgeçilmeleri konusunda bir karar verilmemiş olması isabetsizliklerinden bozulması üzerine, bozmaya uyulmasına karar verilmesi nedeniyle bozma ilamı doğrultusunda işlem yapma zorunluluğu bulunmasına karşın, suça konu sahte vekâletname duruşmada incelenerek, özellikleri tutanağa geçirilip, aldatıcılık kabiliyeti ile ilgili bir tespit yapılmadan ve suçun unsuru olan bu hususun nasıl oluştuğu karar yerinde gösterilmeden, yine suçun sübutu açısından önem arz eden tanıklar ... ve...'in adres kayıt sisteminden adresleri araştırılarak, duruşmaya çağırılıp beyanları tespit edilmeden, eksik soruşturmayla yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 29.05.2013 gününde oybirliğiyle karar verildi.
