@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/970 E. , 2013/8848 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İftira, resmi belgenin düzenlenmesinde yalan beyanda bulunmak
+HÜKÜM : -Resmi belgenin düzenlenmesinde yalan beyan suçundan; TCK.nun 206/1,53,58,63 maddeleri gereğince 6 ay hapis cezası ile cezalandırılması,hak yoksunluğuna, mahsuba, sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına ve suça konu belgenin dosyada delil olarak muhafazasına ilişkin.
+-İftira suçundan ; TCK.nun 268 maddesi del.267/1,53,58,63 maddeleri gereğince 2 yıl hapis cezası ile cezalandırılmasına,hak yoksunluğuna, mahsuba, sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına ilişkin.
+I-Sanığın iftira suçundan mahkumiyetine dair hükme yönelik temyiz itirazlarının incelenmesinde:
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Sanığın resmi belgenin düzenlenmesinde yalan beyanda bulunmak suçundan mahkumiyetine dair hükme yönelik temyiz itirazlarına gelince:
+5271 sayılı CMK.nun 225. maddesi uyarınca hükmün konusu, duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup, 21.01.2008 tarihli iddianame ile sanık hakkında suça konu 03.12.2007 tarihli sahte "nüfus cüzdanı kayıp değiştirme belgesini" kullandığından bahisle resmi belgede sahtecilik suçundan 5237 sayılı TCK.nun 204/1. maddesi gereğince cezalandırılması talebiyle kamu davası açıldığı gözetilmeden, dava konusu yapılmayan "resmi belgenin düzenlenmesinde yalan beyanda bulunmak" suçundan sanığın mahkumiyetine hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına, 29.05.2013 gününde oybirliğiyle karar verildi.
