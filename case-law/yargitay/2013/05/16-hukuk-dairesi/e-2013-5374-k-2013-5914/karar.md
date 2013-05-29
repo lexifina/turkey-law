@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2013/5374 E. , 2013/5914 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- ... Beldesi Doğukent Mahallesi 101 ada 38, 39, 40, 41, 42, 43, 44, 119 ada 1, 120 ada 1, 2, 3, 4, 5, 6 ve 7, 125 ada 1, 2, 3, 4, 5, 6, 11, 12 ve 13 parsel sayılı taşınmazlara ait kesinleşme durumlarını gösterir şekilde onaylı tutanak örnekleri ile varsa dayanak belgelerinin, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, hükmen kesinleşenler varsa mahkeme ilamlarının onaylı örneklerinin, davalı iseler düzenlenecek dosya inceleme tutanaklarının, temyiz incelemesi için Yargıtay'a gönderilmiş iseler onaylı karar örneklerinin getirtilerek dosyasına konulması,
+2- ... Beldesi Doğukent Mahallesi çalışma alanında bulunan 101 ada 38, 39, 40, 41, 42, 43, 44, 119 ada 1, 120 ada 1, 2, 3, 4, 5, 6 ve 7, 125 ada 1, 2, 3, 4, 5, 6, 11, 12 ve 13 parsel sayılı taşınmazları ve bu taşınmazları dıştan çevreleyen komşu parselleri (ada ve parsel numaralarını gösterir şekilde) bir arada gösterir geniş çaplı kadastro paftasının getirtilerek dosyaya konulması,
+3- ... Beldesi Yeniçevre Mahallesi çalışma alanında bulunan 511 ada 1 parsel sayılı taşınmazı ve bu taşınmazı dıştan çevreleyen komşu parselleri (ada ve parsel numaralarını gösterir şekilde) bir arada gösterir geniş çaplı kadastro paftasının getirtilerek dosyaya konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 29.05.2013 gününde oybirliğiyle karar verildi.
