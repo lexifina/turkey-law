@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/1821 E. , 2013/4053 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İştirak halinde babalarını silahla yaralama
+HÜKÜM : TCK.nun 37/1, 86/1, 86/3-a-e, 29, 62, 53/1, 63, 54.maddeleri uyarınca 2'şer sene 6'şar ay hapis cezası ile cezalandırılmalarına.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıklar Serkan ve Özkan'ın mağdur babaları ...'yı kasten silahla yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrik ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanıklar müdafiinin ceza miktarına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, her ne kadar suçta kullanılan ve sanık ... adına kayıtlı 09 E 5678 plakalı aracın 5237 sayılı TCK'nun 54. maddesi gereğince müsaderesine karar verilmiş ise de; 5237 sayılı TCK'nun 54/3.maddesinde belirtilen "suçta kullanılan eşyanın müsadere edilmesinin işlenen suça nazaran daha ağır sonuçlar doğuracağı ve bu nedenle hakkaniyete aykırı olacağı anlaşıldığında, müsaderesine hükmedilmeyebilir" hükmü gereğince hüküm fıkrasının müsadere ile ilgili bölümünün, "suçta kullanılan ve sanık ... adına kayıtlı 06 E 5678 plakalı aracın sahibine iadesine" olarak değiştirilmesine karar verilmek suretiyle CMUK'nun 322.maddesinin verdiği yetkiye dayanılarak (DÜZELTİLEN), diğer yönleri usul ve yasaya uygun olan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 29/05/2013 gününde oybirliği ile karar verildi.
