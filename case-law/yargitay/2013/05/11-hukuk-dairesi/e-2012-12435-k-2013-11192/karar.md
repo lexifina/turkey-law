@@ -1,0 +1,16 @@
+11. Hukuk Dairesi 2012/12435 E. , 2013/11192 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye Hukuk Mahkemesi’nce verilen 05.06.2012 tarih ve 2011/977-2012/562 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, Köln Sulh Hukuk Mahkemesi'nce verilen kararın kesinleştiğini ileri sürerek, anılan kararın MÖHUK'nun 34 vd. maddeleri uyarınca tenfizine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, olayda MÖHUK'nun 38. maddesinde belirtilen tenfiz şartlarının bulunmadığını, zira kamu düzenine ilişkin ve kesin bir yetki kuralı olan HUMK'nın 17. maddesi uyarınca ... Mahkemeleri'nin yetkili olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama ve dosya kapsamına göre, Köln Sulh Hukuk Mahkemesi'nce verilen kararın kamu düzenine aykırı bulunmadığı, tenfiz şartlarının oluştuğu gerekçesiyle, davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+1- Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2- Dava, yabancı mahkeme kararının tenfizi istemine ilişkin olup, mahkemece, davanın kabulüne karar verilmiş ise de, yabancı bir mahkeme kararının tenfiz edilmesi için öncelikle kararın usulünce kesinleşmiş olması gerekmektedir.
+Türkiye ile Almanya arasında 28.04.1972 tarihinde yürürlüğe giren 1965 tarihli Adli Yardımlaşmaya İlişkin Lahey Sözleşmesi hükümleri gereğince tebligatların diplomatik yolla yapılacağı kararlaştırılmış olup, davacı tarafça dosyaya tercümesi sunulan Almanya Köln Sulh Hukuk Mahkemesi ilamında kararın bir suretinin 17.12.2007 tarihinde postaya verilerek davalıya tebliğ edildiği belirtilmiş, davacı vekili 03.05.2012 tarihli duruşmada kararın posta yoluyla tebliğ edildiğini beyan etmiş, dosyada mevcut tebliğe ilişkin belgelerden de kararın posta yolu ile davalıya tebliğ edildiği anlaşılmaktadır Bu durumda, usulünce tebliğ edilmeyen kararın davalı yönünden kesinleşmiş olduğunun kabulü mümkün değildir. O halde, mahkemece, usulünce kesinleşmemiş bir kararın tenfizinin mümkün bulunmadığı göz önüne alınarak tenfiz isteminin reddine karar verilmesi gerekirken yazılı şekilde hüküm tesisi doğru olmamış, kararın bu nedenle bozulması gerekmiştir.
+
+3- Kabule göre de, Dairemizce tenfiz davaları nitelikleri itibariyle eda davası değil, tespit davası mahiyetinde kabul edilmesi nedeniyle maktu harca hükmedilmesi gerekirken, nisbi harca hükmedilmesi de doğru olmamış, kararın bu nedenle de bozulması gerekmiştir.
+SONUÇ: Yukarda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının reddine, (2) ve (3) nolu bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 29.05.2013 tarihinde oybirliğiyle karar verildi.
