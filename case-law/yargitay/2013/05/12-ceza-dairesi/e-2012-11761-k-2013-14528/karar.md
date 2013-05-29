@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/11761 E. , 2013/14528 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK' nın 85/2, 62, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 18.40 sıralarında, alacakaranlıkta, meskun mahal dışında, 7 metre genişliğinde, iniş eğimli, çift yönlü, zemini asfalt ve ıslak yolda, yağmurlu havada, yönetimindeki otobüsle seyir halinde olan sanığın, yol şartlarını göz önünde bulundurmadan tehlike arz edecek şekilde seyretmesi neticesinde direksiyon hakimiyetini kaybederek otobüsü yoldan çıkarıp, soldaki şarampole takla atarak yuvarlamasıyla, yolculardan birinin ölümüne ve katılan yolcunun da ağır (4.) derecede kemik kırığı oluşacak biçimde yaralanmasına neden olması şeklinde gerçekleşen olayda tam kusurlu olan sanık hakkında, iki sınır arasında temel ceza belirlenirken suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt sınırı ve sanığın tam kusurlu oluşu nazara alınmak suretiyle, adalet, hakkaniyet kurallarına uygun olarak asgari hadden daha fazla uzaklaşılması gerektiği gözetilmeden yazılı şekilde eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin, eleştirilen husus dışında kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, kusur durumuna, zararın kısmen giderildiğine ve cezanın adli para cezasına çevrilmesi gerektiğine ilişkin, yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 29/05/2013 tarihinde oy birliğiyle karar verildi.
