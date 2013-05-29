@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2013/5491 E. , 2013/11149 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece, tespit edilen kamulaştırma bedeli verilen süreler içerisinde yatırılmadığından davanın reddine karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.
+Kamulaştırma bedelinin bloke edilmesi için davacı idare vekiline 08.05.2012 tarihli celsede bir sonraki celse olan 05.06.2012 tarihine kadar süre verildiği, bedelin bloke edilmemesi sebebiyle 05.06.2012 tarihli celsede bir sonraki celse tarihi olan 26.06.2012 gününe kadar kesin süre verildiği, mahkemece verilen süreler içerisinde kamulaştırma bedeli yatırılmamış ise de, temyiz dilekçesi ekinde sunulan banka dekontuna göre davacı idarenin karar tarihinden sonra 28.08.2012 tarihinde depo kararını yerine getirdiği, davalılar vekilinin ise 25.02.2013 tarihli dilekçe ile idarece bloke edilen paranın ödenmesi talebi ile mahkemeye müracaat ettiği anlaşıldığından usul ekonomisi de gözetilerek işin esasına girilip dosyada mevcut bilirkişi kurulu raporları denetlenmek suretiyle bir karar verilmesi gerekir.
+Bu itibarla davacı idare vekilinin temyiz itirazları yerinde olduğundan, hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 29.05.2013 gününde oybirliğiyle karar verildi.
