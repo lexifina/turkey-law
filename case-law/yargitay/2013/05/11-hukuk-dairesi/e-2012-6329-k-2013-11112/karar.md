@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2012/6329 E. , 2013/11112 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce verilen 28.10.2008 tarih ve 2007/127-2008/323 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili banka ile davalılardan ... arasında genel kredi sözleşmesi düzenlendiğini, diğer davalıların müşterek borçlu ve müteselsil kefil sıfatıyla sözleşmeyi imzaladıklarını, borcun ödenmemesi sebebiyle hesabın kat edildiğini ve davalılar hakkında icra takibi başlatıldığını, açtıkları itirazın iptali davasının açılmamış sayılmasına karar verildiğini ileri sürerek, davalı ... için 8.101,35 TL diğer davalıların her biri için 3.000 TL borcun oluşum tarihinden itibaren uygulanacak yıllık %180 temerrüt faizi ve %5 oranında BSMV ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacı banka tarafından davalılar hakkında yapılan icra takibinde davalı borçluların alacağın 3.000 TL’lik kısmını kabul ettiklerini bildirdikleri, takibin bu miktar yönünden kesinleştiği, davalıların dava tarihi itibariyle itiraz ettikleri kısımla ilgili olarak davacı tarafın alacağının bilirkişi raporunda belirlendiği, icra dosyasında kabul edilen 3.000 TL’lik asıl alacak ve fer’ileri yönünden takip devam ettiğinden davacı tarafın bu miktar yönünden alacak davası açmakta hukuki yararının bulunmadığı gerekçesiyle, davanın kısmen kabulüyle 4.388,52 TL asıl alacağın 64.559,28 TL işlemiş faiz alacağının ve 3.227 TL BSMV alacağının davalı ...’den tahsili ile davacıya verilmesine, diğer davalıların işlemiş faizin 825 TL, BSMV nin 41,25 TL’lik kısmından müteselsilen sorumlu tutulmalarına karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+1- Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde değildir.
+2- Ancak mahkemece hüküm altına alınan ana para alacağına dava tarihinden itibaren faiz işletilmesine karar vermek gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiş, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarınını kabulü ile hükmün davacı yararına BOZULMASINA, 29.05.2013 tarihinde oybirliğiyle karar verildi.
