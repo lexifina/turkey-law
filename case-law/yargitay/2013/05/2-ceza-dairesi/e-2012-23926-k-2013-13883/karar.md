@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2012/23926 E. , 2013/13883 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCY.nın 145. maddesindeki “malın değerinin azlığı” kavramının, bu yasaya özgü ayrı ve yeni bir kavram olduğu, maddenin, "daha çoğunu alabilme olanağı varken, yalnızca gereksinmesi kadar değer olarak da az olan şeyi alma durumunda", olayın özelliği ve sanığın kişiliği de değerlendirilerek uygulanabileceği gözetilmeden, somut olayda uygulama yeri olmayan maddenin uygulanması ile hırsızlık suçundan eksik ceza tayini, yine sanığın Şereflikoçhisar Sulh Ceza Mahkemesinin 11/02/2005 tarih ve 2004/135-24 sayılı ilamı ile kasıtlı suçtan mahkumiyetinin 5237 Sayılı TCY.nın 58/1-2-b madde ve fıkraları gereğince tekerrüre esas olması nedeniyle hükmolunan cezanın aynı maddenin 6.fıkrası gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi gerektiğinin gözetilmemesi, karşı temyiz bulunmadığından bozma nedeni yapılmamış, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında konut dokunulmazlığını bozma ve hırsızlık suçlarından hükmolunan kısa süreli hapis cezalarının 5237 sayılı TCY.nın 51. maddesi uyarınca ertelenmesine karar verilmiş bulunmasına göre, aynı Yasanın 53/4. maddesi uyarınca sanık hakkında 53/1 maddesinin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “5237 sayılı TCY.nın 53. maddesinin uygulanmasına “ ilişkin bölümün hükümden çıkartılmasına karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 29/05/2013 tarihinde oybirliğiyle karar verildi.
