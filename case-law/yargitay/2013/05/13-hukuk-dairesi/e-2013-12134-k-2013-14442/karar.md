@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2013/12134 E. , 2013/14442 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki tüketiciyi koruma kanunundan kaynaklanan davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabul kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalıdan satın aldığı dairenin sözleşmede kararlaştırılan sürede teslim edilmediğini ileri sürerek 4.330,00-TL kira tazminatının davalıdan tahsilini istemiş, 07.09.2009 tarihli dilekçesi ile talebini 4.875,00-TL’ye yükseltmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabul kısmen reddi ile 4.700,00-TL gecikme tazminatının 4.330,00- TL'sinin dava tarihinden itibaren, 370,00-TL'sinin ise ıslah tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, fazlaya ilişkin talebin reddine, karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının yerinde görülmeyen bütün temyiz itirazlarının reddi gerekir.
+2-Mahkemece davanın kısmen kabulüne karar verilmiş, davalı kendisini vekil ile temsil ettirdiğinden davalı lehine 660,00-TL vekalet ücretine hükmedilmiştir. Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 12. maddesi “1) Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, (yedinci maddenin 2013/12134-14442
+ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirlenir.(2) Şu kadar ki asıl alacak miktarı 3.666,66 -TL’ye kadar olan davalarda avukatlık ücreti, tarifenin ikinci kısmının, ikinci bölümünde, icra mahkemelerinde takip edilen davalar için öngörülen maktu ücrettir. Ancak bu ücret asıl alacağı geçemez.” hükmünü içermektedir. Bu hükme göre, reddedilen kısım için davalı lehine 175,00-TL vekalet ücretine hükmedilmesi gerekirken yazılı şekilde karar vermesi usul ve yasaya aykırı olup bozmayı gerektirir.Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması HUMK.nun 438/2 maddesi hükmü gereğidir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenle davalının tüm temyiz itirazlarının reddine, 2.bentte açıklanan nedenle hüküm fıkrasının 5.bendinde yer alan “660,00-TL” rakamının “175,00-TL” olarak düzeltilmesine, kararın değiştirilmiş ve düzeltilmiş bu şekliyle ONANMASINA, aşağıda dökümü yazılı 41,85 TL kalan harcın davalıdan alınmasına, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 30.05.2013 gününde oybirliğiyle karar verildi.
