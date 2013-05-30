@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/8341 E. , 2013/5923 K.
+
+"İçtihat Metni"Tehdit ve kamu görevini usulsüz üstlenme suçlarından sanık ...'ın yapılan yargılanması sırasında; Çal Asliye Ceza Mahkemesiyle Denizli 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çal Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 2. Ağır Ceza Mahkemesinin 12/10/2010 gün ve 2010/364 E, 2010/330 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/05/2013 tarihinde oybirliğiyle karar verildi.
