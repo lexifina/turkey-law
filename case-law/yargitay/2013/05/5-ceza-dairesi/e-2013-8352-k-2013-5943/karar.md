@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/8352 E. , 2013/5943 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Uşak 1. Ağır Ceza Mahkemesiyle Sivaslı Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Uşak 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sivaslı Asliye Ceza Mahkemesinin 03/03/2011 gün ve 2010/175 E, 2011/50 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/05/2013 tarihinde oybirliğiyle karar verildi.
