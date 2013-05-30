@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/2729 E. , 2013/9121 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında nüfus cüzdanında fotoğraf değişikliği yapmak suretiyle resmi belgede sahtecilik suçunu işlediği iddiasıyla açılan davada; dosya içinde bulunan nüfus cüzdanı aslının heyetçe yapılan incelemesinde; iğfal kabiliyetinin bulunduğunun gözlemlenmesi, belge aslının mahkemece 26.06.2008 tarihli celseye getirtilip incelenerek özelliklerinin tutanağa geçirilmesi, belgenin ele geçiriliş biçimi, Adana Kriminal Polis Laboratuvarı Müdürlüğünce yapılan inceleme sonucu düzenlenen 07.11.2007 tarihli ekspertiz raporunda; inceleme konusu nüfus cüzdanında fotoğraf değişikliği yoluyla yapılan sahteciliğin ilk nazarda dikkat çekmeyeceğinden iğfal kabiliyetinin bulunduğu hususunun yeterli gerekçe ile açıklanması, raporda varılan sonucun dosyadaki bilgi/belgeler, olay/yakalama tutanağı ile de uyumlu olmasına göre tebliğnamedeki belge aslı üzerinde mahkemece gözlem yapılmamasına ilişen bozma düşüncesine iştirak edilmemiş, adli sicil kaydına göre tekerrüre esas geçmiş hükümlülüğü bulunan sanık hakkında 5237 sayılı TCK'nun 58. maddesinin uygulanmaması isabetsizliği aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 30.05.2013 gününde oybirliğiyle karar verildi.
