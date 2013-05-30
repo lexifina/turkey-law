@@ -1,0 +1,10 @@
+(Kapatılan)14. Ceza Dairesi 2011/15224 E. , 2013/6853 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma ve konut dokunulmazlığının ihlali suçlarından sanıklar ..., ... ile ...; kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ..., ... ve ...'in yapılan yargılamaları sonunda; üzerlerine atılı suçlardan mahkûmiyetlerine dair...Asliye Ceza Mahkemesinden verilen 12.06.2008 gün ve 2007/88 Esas, 2008/97 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar ..., ... ve Hatice hakkında konut dokunulmazlığının ihlali suçundan kurulan hükümlerin incelenmesinde;
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+Sanıklar hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükümlerin incelenmesinde ise;
+Sanıkların atılı suçu cinsel amaçla işlediklerinin anlaşılması karşısında, TCK.nın 109/5. maddesi gereğince cezalarından artırım yapılmaması, TCK.nın 109/2. maddesi gereğince temel cezanın tayininden sonra artırım nedenlerinin uygulanıp sonra da teşebbüs hükümlerinin uygulanması gerekirken TCK.nın 61/5. maddesinde öngörülen düzenlemeye aykırı şekilde 35. maddenin 109/2. maddeden hemen sonra uygulanması suretiyle 3 yıl yerine 2 yıl 12 ay hapis olarak eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan sanıklar ve sanık ... müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 30.05.2013 tarihinde oybirliğiyle karar verildi.
