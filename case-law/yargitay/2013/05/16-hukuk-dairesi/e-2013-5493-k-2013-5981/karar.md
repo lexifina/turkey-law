@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/5493 E. , 2013/5981 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : UYGULAMA KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Kadastro Kanunu'nun 22/a maddesi uyarınca yapılan uygulama kadastrosu sırasında Dereçepni Köyü çalışma alanında ve davalı ... adına tapuda kayıtlı bulunan eski 650 parsel sayılı 7500,00 metrekare yüzölçümündeki taşınmaz, 101 ada 75 parsel numarasıyla 7956,41 metrekare olarak tespit edilmiştir. Davacı Hazine, taşınmazın yüzölçümünün haklı bir nedene dayanılmaksızın artırıldığı ve mera olarak sınırlandırılan 101 ada 122 parsel sayılı taşınmazda azalma meydana geldiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli 101 ada 75 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 30.05.2013 gününde oybirliği ile karar verildi.
