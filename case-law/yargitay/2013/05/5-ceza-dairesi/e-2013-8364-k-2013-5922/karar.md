@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/8364 E. , 2013/5922 K.
+
+"İçtihat Metni"Tehdit, iş ve çalışma hürriyetinin ihlali ve kasten yaralamaya teşebbüs suçlarından sanık ...'ın yapılan yargılanması sırasında; Çanakkale Ağır Ceza Mahkemesiyle Biga Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çanakkale Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Biga Asliye Ceza Mahkemesinin 07/12/2012 gün ve 2012/539 E, 2012/852 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/05/2013 tarihinde oybirliğiyle karar verildi.
