@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/13374 E. , 2013/10050 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Ortadan Kaldırma
+
+Dosya incelenerek gereği düşünüldü:
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, başka bir suçtan yapılan soruşturma kapsamında kolluk güçlerince yakalanıp emniyete götürülmek için ekip otosuna bindirilmek istendiği sırada, ekip aracının camlarına tekme attığı, akabinde emniyete getirilen sanığın burada bulunan x-ray cihazına tekme ile vurduğu, nezarethaneye alındıktan sonrada buraya ait demirleri tekme atarak kırdığının iddia edildiği olayda, sanığa yüklenen kamu malına zarar verme suçunun gerektirdiği cezasının miktar ve nev’i itibariyle 765 sayılı TCK’nın 102/3. ve 104/2 maddeleri kapsamında 10 yıllık asli ve 15 yıllık kesintili dava zamanaşımına tabi olduğu, bu çerçevede suç tarihi olan 28/10/2004 ile 5/10/2011 olan hüküm tarihi arasında gerek asli gerekse kesintili dava zamanaşımı süresinin dolmadığı gözetilmeden, sanık hakkında müsnet suçtan yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, O Yer C. Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenle, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 30.5.2013 tarihinde oybirliğiyle karar verildi.
