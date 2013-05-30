@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/8471 E. , 2013/5948 K.
+
+"İçtihat Metni"Kaçakçılıkla Mücadele Kanununa muhalefet, belgede sahtecilik ve suç işlemek amacıyla örgüt kurma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Hatay 1. Asliye Ceza Mahkemesiyle Hatay 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz zımni görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Hatay 1. Ağır Ceza Mahkemesinin itiraz üzerine verdiği 29/03/2013 gün ve 2013/579 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 1. Asliye Ceza Mahkemesinin 20/02/2013 gün ve 2013/197 E, 2013/233 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/05/2013 tarihinde oybirliğiyle karar verildi.
