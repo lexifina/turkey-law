@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15312 E. , 2013/6872 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından sanıklar ..., ... ile kasten yaralama suçundan sanık ...'ın yapılan yargılamaları sonunda; sanıklar ... ve ...'in kişiyi hürriyetinden yoksun kılma ve kasten yaralama eylemlerinin bir bütün olarak kişiyi hürriyetinden yoksun kılma suçunu oluşturduğu kabul edilerek bu suçtan, sanık ...'ın ise atılı kasten yaralama suçundan mahkûmiyetlerine dair Tire Asliye Ceza Mahkemesinden verilen 01.04.2009 gün ve 2008/80 Esas, 2009/193 Karar sayılı hükümlerin Yargıtayca incelenmesi sanıklar ..., ... ve ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklardan ...'ın cezaevi aracılığı ile verdiği 22.06.2011 havale tarihli dilekçesi ile hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan mahkûmiyet hükmünü temyiz ettiği, ancak bu temyiz başvurusundan önce düzenlendiği anlaşılan 14.06.2010 gün ve 8-2010/113556 sayılı tebliğnamede, sanık ...'in temyiz talebi ile ilgili görüş bildirilmediği anlaşıldığından, bu noksanlığın tamamlanmasından sonra Dairemize iade edilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.05.2013 tarihinde oybirliğiyle karar verildi.
