@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/15589 E. , 2013/6838 K.
+
+"İçtihat Metni"
+
+Yalan tanıklık ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ... ile kişiyi hürriyetinden yoksun kılma ve yalan tanıklığa azmettirme suçlarından sanık ...'ın yapılan yargılamaları sonunda; sanık ...'ın üzerine atılı suçlardan beraatine, sanık ...'in üzerine atılı suçlardan mahkûmiyetine dair ... 3. Asliye Ceza Mahkemesinden verilen 23.07.2009 gün ve 2007/114 Esas, 2009/463 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... ve katılanlar vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanık ...'in yokluğunda 23.07.2009 günü verilen hüküm kendisine 19.08.2009 tarihinde tebliğ edildiği halde yasal süre geçtikten sonra 10.09.2009 tarihinde temyiz ettiği anlaşıldığından, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi gereğince reddiyle, incelemenin katılanlar vekilinin beraat eden sanık ...'a yönelik temyizi ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanunu uygun olduğundan, katılanlar vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle sanık ... hakkında verilen beraat hükümlerinin ONANMASINA, 30.05.2013 tarihinde oybirliğiyle karar verildi.
