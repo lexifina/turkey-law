@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2013/12162 E. , 2013/10075 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın mahkumiyetine dair Alaca Asliye Ceza Mahkemesi'nin 09/04/2008 tarihli ve 2006/25 esas, 2008/59 sayılı karar aleyhine vaki temyiz istemi üzerine onama talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 05/11/2010 gün ve 2010/273403 sayılı tebliğnamesiyle Dairemize gönderilmiş, Dairemizin 04/04/2013 gün ve 2011/21794 esas, 2013/6153 sayılı kararıyla hükmün Onanmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 Sayılı CMK.nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görüldüğünden KABULÜNE,
+Dairemizin 04.04.2013 gün ve 2011/21794 E; 2013/6153 sayılı kararının ... yönünden KALDIRILMASINA,
+Sanık ...'ın hüküm tarihinden sonra, temyiz incelemesi öncesinde 25.04.2011 tarihinde vefat ettiğinin (UYAP'tan) temin edilen 21.04.2013 tarihli nüfus kaydından anlaşılması karşısında; hakkında açılan kamu davasının 5237 sayılı TCK.nun 64/1.maddesi uyarınca düşürülmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen sanık ... hakkında verilen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 30.05.2013 tarihinde oybirliğiyla karar verildi.
