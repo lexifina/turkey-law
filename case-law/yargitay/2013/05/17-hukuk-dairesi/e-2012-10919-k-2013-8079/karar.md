@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2012/10919 E. , 2013/8079 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı ve davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalı borçlu ... Hırdavat Tic.Ltd.Şti.'nin alacaklılarından mal kaçırmak amacıyla adına kayıtlı taşınmazı 31.12.2008 tarihinde borçlu şirket ortağı ve müdürü davalı ...'e, onun da 21.5.2009 tarihinde davalı ...'e sattığını belirterek davalılar arasındaki tasarrufun iptalini talep etmiştir.
+Davalı borçlu ... Hırdavat Tic.Ltd.Şti. ile davalı ... vekili, tarafları ve konusu aynı olan mahkemenin 2010/291 Esas 2010/219 Karar sayılı dosyasından yetkisizlik kararı verildiğini ve kararın kesinleştiğini bu durumda kesin hüküm bulunduğundan bu davanın reddi gerektiğini, ikametgah ve taşınmazın bulunduğu yer itibarıyla Sarayönü Mahkemeleri yetkili olduğundan davanın yetki itirazı nedeniyle reddi gerektiğini, iptali istenen tasarrufun borçtan önce yapıldığını, satışların muvazaalı olmadığını belirterek davanın reddini savunmuştur.
+Davalı ... vekili, derdestlik nedeniyle davanın reddini savunmuştur.
+Mahkemece iddia, savunma toplanan delillere göre, HMK'nun 104/1-1 maddesi gereğince davanın derdestlik itirazı nedeniyle reddine karar verilmiş; hüküm, davacı ve davalı ... vekili tarafından temyiz edilmiştir.
+Dava İİK 277 ve devamı maddeleri gereğince açılmış tasarrufun iptali istemine ilişkindir.
+HMK'nun 114/1-ı,i fıkralarında aynı davanın, daha önceden açılmış ve halen görülmekte olmaması ve aynı davanın daha önceden kesin hükme bağlanmamış olması dava şartları arasında sayılmıştır.
+Somut olayda mahkemece Konya 3.Sulh Hukuk Mahkemesinin 2010/291 Esas 2010/219 Karar sayılı ilamının bu dosya yönünden derdestlik oluşturduğu gerekçesiyle davanın reddine karar verilmiş ise de varılan sonuç dosya kapsamı ve mevcut delil durumuna uygun düşmemektedir. Konya 3.Sulh Hukuk Mahkemesinin 2010/291 Esas 2010/219 Karar sayılı ilamına konu davada hukuki değerlendirme BK'nun 18.maddesinde düzenlenen muvazaa hukuksal nedenine dayalı tapu iptali tescil davası olarak değerlendirilmiş ve taşınmazın bulunduğu yer itibarıyla HUMK'nun 13.maddesi gereğince (HMK 12)yetkisizlik kararı verilmiştir.Eldeki dava ise İik 277 ve devamı maddeleri gereğince açılmış tasarrufun iptali istemine ilişkindir. Her iki davanın tarafları ve dava konusu taşınmaz aynı ise de her iki davada dayanılan hukuki sebep farklı olduğundan BK 18.maddesi gereğince muvazaa hukuksal sebebine dayalı olarak açılan tapu iptali tescil davası bu eldeki dava yönünden derdestlik oluşturmayacağından davanın esası incelenerek taraf delillerinin toplanması ve sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetli görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre davalı ... vekilinin temyiz itirazların şimdilik incelenmesine yerolmadığına, peşin alınan harcın istek halinde temyiz eden davacı ve davalı ...'e geri verilmesine 30.5.2013 gününde oybirliğiyle karar verildi.
