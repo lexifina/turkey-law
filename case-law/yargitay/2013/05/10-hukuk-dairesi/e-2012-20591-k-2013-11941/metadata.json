@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "10. Hukuk Dairesi",
+  "chamber_as_listed": "10. Hukuk Dairesi",
+  "esas_no": "2012/20591",
+  "karar_no": "2013/11941",
+  "decision_date": "2013-05-30",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=466148800",
+  "source_id": "466148800",
+  "source_sha256": "d3c3bdee9e78852cd0ecb5d9a074c5c7ddccc066b5a8a14618680de6eb69a01a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:466148800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
