@@ -1,0 +1,16 @@
+(Kapatılan) 13. Hukuk Dairesi 2013/5078 E. , 2013/14472 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabul kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalı şirkette uçucu personel olarak işe başladığını, davalı şirketin küçülmesi nedeni ile karşılıklı olarak sözleşmenin sona erdirildiğini ancak davalının taahhütname gereğince teminat olarak verdiği senet bedelinin tahsili için aleyhine takip yaptığını ileri sürerek, borçlu olmadığının tesbiti ile % 40 tazminata karar verilmesini istemiştir.
+Davalı, davacının haklı bir neden olmaksızın 17.3.2006 tarihi itibariyle görevinden istifa ettiğini, davacıya tip eğitimi verildiğini ve zorunlu çalışma süresine uymadan fesih nedeni ile eğitim bedelini ödemek zorunda olduğunu savunarak davanın reddini dilemiştir.
+Mahkemece, 16.528 dolar senetten dolayı borçlu olmadığının tesbitine karar karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin taktirinde bir isabetsizlik bulunmamasına göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2-Davacının davalı şirkette pilot olarak göreve başladığı, tüm masrafların davalı tarafından karşılanmak üzere davacıya tip uçak eğitimi verildiği, davacının bu eğitim ücreti karşılığında şirkette iki yıl çalışmayı taahhüt 2013/5078-14472
+ettiği, davacının sözleşmeyi 17.3.2006 tarihinde tek taraflı olarak feshettiği dosya kapsamı ile anlaşılmaktadır. Davacı tarafından imzalanan 5.4.2005 tarihli taahhütnamede; davacının tip eğitimi karşılığında iki yıl süre ile çalışmayı kabul ettiği, bu süreden önce işten ayrılması veya haklı nedenle ... akdinin feshine sebep olursa 25.000 dolar eğitim harcamalarını ödemeyi taahhüt ettiği düzenlenmiştir.
+Mahkemece, davacı tarafından sözleşmenin haksız olarak feshedildiği açıklanmış ve davalı şirket tarafından harcanması gereken eğitim bedelinin 17.143,08 dolar olduğu kabul edilmiş, ve çalıştığı süreye isabet eden kısmı indirilerek bakiyesinden borçlu olmadığının tesbitine karar verilmiştir.
+Anılan 5.4.2005 tarihli taahhünamenin sözleşme serbestisi ilkeleri çerçevesinde düzenlenen özel hukuk hükümlerine tabi olarak yapılan bir taahhütname olduğu gözetildiğinde, taraflar açısından bağlayıcı olduğu kabul edilmelidir. Bu nedenle eğitim gideri olarak belirtilen 25.000 dolar bedel tarafları bağlayıcıdır. O halde, davacı, fesih tarihinden itibaren sözleşme sonuna kadar çalışılmayan döneme isabet eden eğitim giderini ödemekle yükümlüdür. Aynı şekilde davalı tarafın da bu bedeli talebe hakkı vardır. Mahkemece, yanlış değerlendirme ile eğitim gideri olarak harcanabilecek tutar üzerinden hesap yapılması ve yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Yukarıda açıklanan 1. Bent gereğince davalının diğer temyiz itirazlarının reddine, 2. Bent gereğince temyiz edilen kararın davalı yararına bozulmasına peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 30.05.2013 gününde oybirliğiyle karar verildi.
