@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/8359 E. , 2013/5929 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve güveni kötüye kullanma suçlarından sanık ...'un yapılan yargılanması sırasında; İzmir 5. Ağır Ceza Mahkemesiyle Kemalpaşa Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesine ve Kemalpaşa Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 5. Ağır Ceza Mahkemesinin 06/02/2013 gün ve 2009/340 E, 2013/38 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/05/2013 tarihinde oybirliğiyle karar verildi.
