@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/8356 E. , 2013/5892 K.
+
+"İçtihat Metni"5682 sayılı Pasaport Kanununa aykırılık suçundan sanıklar ... ve ...’in yapılan yargılanmaları sırasında; Adana 5. Sulh Ceza Mahkemesiyle Silopi Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Silopi Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 5. Sulh Ceza Mahkemesinin 12/07/2007 gün ve 2007/753 E, 2007/687 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/05/2013 tarihinde oybirliğiyle karar verildi.
