@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2012/20596 E. , 2013/11945 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+KARAR
+
+Dava, rucüan tazminat istemine ilişkindir.
+Mahkeme, ilamında yazılı şekilde davanın kısmen kabulüne karar vermiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dava, iş kazası sonucu sürekli iş göremez duruma giren sigortalıya bağlanan gelir ve yapılan tedavi gideri ve geçici iş göremezlik ödemeleri nedeniyle uğranılan Kurum zararının ilk rücu davasından bakiye kusur karşılığı olan tutarının 506 Sayılı Yasa'nın 26. ve Borçlar Kanunu 50 ve 51. Maddeleri uyarınca Tahsili istemine ilişkin olup, ilk rücu davasında, davalı işverenin % 30, ... % 70 kusurlu olduğu, sigortalının ise kusursuz olduğu kesinleşmiştir.Mahkemece, eldeki davada teselsüle dayalı olarak 3. kişinin de bakiye kusur karşılığının talep edildiği gözetilmeksizin, salt davalı işverenin bakiye kusur karşılığına hükmetmek suretiyle eksik rücu alacağının hüküm altına alınmış olması usul ve yasaya aykırı olup bozmayı gerektirir.
+Ne var ki, bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Kanunun temyize dair hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ:Hükmün fıkrasının silinerek yerine '' Davanın kabulüne, 1-) Bağlanan gelir yönünden 34.617,12 TL nin tahsis onay tarihinden itibaren yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, 2-)Tedavi gideri yönünden 7,65 TL'nin sarf tarihinden yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine,3-)Geçici iş göremezlik ödemeleri yönünden 1.799,80 TL'nin ödeme tarihlerinden itibaren yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, 4-) Karar tarihinde yürürlükte olan AAÜT'e göre hesaplanan 4.256,70 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine 5-)Harçlar Kanunu uyarınca hesaplanan 2.163,61 TL harcın davalıdan tahsiline, 6-)Bu dava nedeniyle yapılan 299,30 TL yargılama giderinin davalıdan alınarak davacıya verilmesine '' yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, 30.05.2013 tarihinde oybirliğiyle karar verildi.
