@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/6550 E. , 2013/14769 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Her iki sanık hakkında; 765 sayılı TCK'nın 102/4, 104/2, 5271 sayılı CMK'nın 223/8 maddeleri uyarınca Düşme
+
+2863 sayılı Kanuna aykırılık suçundan sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle düşmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların, Taşınmaz Kültür ve Tabiat Varlıkları Yüksek Kurulu'nun 03/07/1987 gün ve 3492 sayılı kararı ile tescilli 3. derece arkeolojik sit alanında ve aynı zamanda Muğla Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 01/03/2003 gün ve 2283 sayılı kararı ile uygun bulunan Göltürkbükü Koruma Amaçlı İmar Planı kapsamında kalan bölgede izinsiz iskele inşa ettirdikleri iddia olunmuş ise de; dosya kapsamında mevcut 20/02/2008 ve 30/04/2009 tarihli bilirkişi raporlarında suça konu iskelenin yaklaşık 9-10 yıllık olduğunun belirtilmesi, sanıkların soruşturma aşamasında verdikleri benzer ifadelerde, iskeleyi 2002 yılı yaz aylarında yaptırdıklarını beyan etmeleri karşısında, iskelenin yapım tarihinin en geç 2002 yılı olduğu kabul edilmiş olup, bu tarihten, sanıklar hakkında kamu davasının açıldığı 26/05/2008 tarihine kadar, lehe olan 765 sayılı TCK'nın 102/4 maddesinde öngörülen 5 yıllık olağan zamanaşımı süresinin dolduğu anlaşılmakla, tebliğnamedeki düşme görüşüne iştirak edilmemiştir.
+Yapılan yargılama sonunda sanıklar hakkında açılan kamu davasının, zamanaşımının dolduğu gerekçe gösterilerek mahkemece düşmesine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin, suçun icrası devam ettiğinden sanıkların cezalandırılmalarına karar verilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, kamu davasının düşmesine ilişkin hükmün isteme aykırı olarak ONANMASINA, 30/05/2013 tarihinde oybirliğiyle karar verildi.
