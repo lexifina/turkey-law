@@ -1,0 +1,24 @@
+11. Hukuk Dairesi 2013/7202 E. , 2013/11271 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+ASIL VE BİRLEŞEN DAVADA
+BİRLEŞEN DAVA : ... 7. ASLİYE TİCARET MAHKEMESİ'NİN 2006/453 ESAS SAYILI DOSYASI
+BİRLEŞEN DAVADA
+
+Taraflar arasında görülen davada ... 1. Asliye Ticaret Mahkemesi’nce verilen 24/03/2011 gün ve 2004/483-2011/152 sayılı kararı bozan Daire’nin 19.11.2012 gün ve 2011/10046-2012/18428 sayılı kararı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili şirketin işyeri paket sigorta poliçesi ile sigortaladığı işyerinin, 24.12.2003 tarihinde Modern Çarşı'da meydana gelen yangın nedeniyle tamamen hasarlandığını, sigortalıya toplam 85.744,10 TL tazminat ödendiğini, davalı ... İdare Müdürlüğünün bina maliki olduğunu, davalı Tedaş’ın elektrik kesintisi nedeni ile jeneratör çalıştırmak zorunda kalınmasından dolayı yetersiz hizmet vermek ve imal edilen trafonun yetersizliği sebebi ile sorumlu olduğunu, yangının işyeri kiracısı ...'nin dükkanında başladığı ve yangına jeneratörü çalıştıran işçi ...'ın sebebiyet verdiğini, birleşen davada ise Büyükşehir Belediyesinin hizmet kusuru sebebi ile sorumlu olduklarını ileri sürerek, 85.774,10 TL tazminatın ödeme tarihinden itibaren reeskont faizi ile davalılardan tahsilini talep ve dava etmiştir.
+Davalı ..., davaya cevap vermemiştir.
+Diğer davalı vekilleri, ayrı ayrı davanın reddini savunmuşlardır.
+Mahkemece, asıl davada, ...'nin çalışanı olan ...'ın elektrik kesintisi sırasında çalışan jeneratöre benzin boşaltmak suretiyle yangının meydana gelmesine sebebiyet verdiği ve kusurlu bulunduğu, davalı ...'nin iş yerinde sağlıklı bir jeneratör sistemi kurmayarak ve gerekli tedbirleri almaması nedeniyle kusurlu olduğu, yangının meydana geldiği semtin elektriklerinin kesilmiş olması ile yangın arasında illiyet bağı bulunmaması nedeniyle davalı Tedaş'ın kusur ve sorumluluğunun bulunmadığı, İl Özel İdaresi'nin bina sahibi olması nedeniyle kusursuz sorumluluğu bulunmakta ise de, dava dışı kişinin eylemi ile yangının çıkması karşısında illiyet bağının kesildiğinden sorumluluğunun bulunmadığı, birleşen davada ise davalı ... Belediyesinin sorumluluğuna yönelik hizmet kusuru iddiası ve oluşan zararın tazmini talebi tam yargı davası niteliğinde olup idari yargının görev alanına girdiği gerekçesiyle asıl davada davalılar Tedaş ve ... Özel İdare Müdürlüğü aleyhine açılan davanın reddine, 85.744,10 TL’nın davalılar ... ve ...’den tahsiline, birleşen davada ... hakkında açılan davanın görevsizlik nedeniyle yargı yolu yönünden reddine dair verilen karar davacı vekili tarafından temyizi üzerine Dairemizin 19.11.2012 tarihli kararı ile bozulmuştur.
+Davalı ... vekili karar düzeltme isteminde bulunmuştur.
+
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı ... vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyen davalı ...'nden alınarak Hazine’ye gelir kaydedilmesine, 30/05/2013 tarihinde oyçokluğuyla karar verildi.
+
+KARŞI OY YAZISI
+
+Davacı, davalılardan ... İl Özel İdare Müdürlüğü'ne izafeten ... Valiliği aleyhine açtığı davada, bu davalının, bina sahibi sıfatıyla sorumlu olduğunu ileri sürmüştür.
+Borçlar Kanunu'nun 58. maddesine göre, bina sahibi, binanın yapım bozukluğu ve bakım eksikliğinden kaynaklanan zararlardan sorumludur. Ancak, mücbir sebep, zarar görenin veya üçüncü kişinin ağır kusurunun varlığı halinde, bina sahibi sorumluluktan kurtulabilir.
+Dava konusu zarara neden olan yangının, binanın yapım bozukluğu veya bakım eksikliğinden kaynaklanmadığı, üçüncü kişi durumunda bulunan davalı ...'ın ağır kusuru nedeniyle, zarararla yapım bozukluğu veya bakım eksikliği arasındaki illiyet bağının kesildiği anlaşıldığından, İl Özel İdare Müdürlüğü'ne izafeten ... Valiliği aleyhine açılan davanın reddine karar verilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin temyiz itirazlarının reddi gerekirken, Dairemizce karar davacı yararına bozulmuştur.
+Bu nedenle, davalı ... İdare Müdürlüğü'ne izafeten ... Valiliği vekilinin karar düzeltme talebinin kabulüne karar verilmesi gerektiği görüşünde olduğumuzdan, sayın çoğunluğun aksi yöndeki kararına katılmıyoruz. 30.05.2013
