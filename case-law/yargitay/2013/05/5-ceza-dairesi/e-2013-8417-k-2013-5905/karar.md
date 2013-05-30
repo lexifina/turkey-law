@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/8417 E. , 2013/5905 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan hakkında kovuşturma yapılmasına yer olmadığına karar verilen şüpheli ...'nın yapılan yargılanması sırasında; Tarsus 1. Ağır Ceza Mahkemesiyle Tarsus 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve Tarsus 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tarsus 2. Ağır Ceza Mahkemesinin 04/03/2013 gün ve 2013/422 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/05/2013 tarihinde oybirliğiyle karar verildi.
