@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2013/13303 E. , 2013/20051 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Saray (Tekirdağ) İcra Hukuk Mahkemesi
+TARİHİ : 14/03/2012
+NUMARASI : 2011/22-2012/10
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 03.09.2012 tarih, 23467/24550 sayılı daire ilamının müddeti içinde tashihen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK. nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK.nun 366. ve HUMK.nun 442. maddeleri uyarınca (REDDİNE), takdiren 220,00 TL para cezasının ve 43,90 TL karar düzeltme harcının mahsubuna bakiye 6,55 TL harcın karar düzeltme isteyenden alınarak hazineye gelir yazılmasına, 30.05.2013 gününde oybirliğiyle karar verildi.
