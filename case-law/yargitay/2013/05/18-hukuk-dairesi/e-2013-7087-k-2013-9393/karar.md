@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/7087 E. , 2013/9393 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, kayyım atanması istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Hazine vekili mahkeme kararını, temyiz etmiş ise de, dilekçenin süresinde temyiz defterine kaydının yapıldığını gösteren belge ya da bilgi dosya içerisinde bulunmamaktadır. Sözkonusu dilekçenin süresinde temyiz defterine kaydedilmediğinin inceleme sonucu anlaşılması halinde keyfiyetin tutanakla tespit edilip başkaca işlem yapılmadan; süresinde kayıt yapılmış ise kayıt tarihinin belirlenmesi ve ondan sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 30.05.2013 gününde oybirliğiyle karar verildi.
