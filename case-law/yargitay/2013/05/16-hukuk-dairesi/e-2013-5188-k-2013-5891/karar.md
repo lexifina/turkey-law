@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/5188 E. , 2013/5891 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda Hisarkaya Köyü çalışma alanında bulunan 129 ada 29 parsel sayılı 82,62 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı Hüseyin oğlu ... adına tespit ve tescil edilmiştir. Davacı ... kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın tapusunun iptali ile adına tapuya tesciline karar verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüyle 129 ada 39 parsel sayılı taşınmazın tapu kaydının iptaline 27,25 metrekare yüzölçümlü kısmının ayrı bir parsel numarası verilerek davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, davacı tarafından taşınmazın 27,25 metrekarelik bölümü hakkında dava açıldığına ve bu bölüm yönünden dava kanıtlandığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 29.05.2013 gününde oybirliği ile karar verildi.
