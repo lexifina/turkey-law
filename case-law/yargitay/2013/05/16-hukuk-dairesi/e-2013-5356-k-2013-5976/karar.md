@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/5356 E. , 2013/5976 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacı ... 'nın mirasçılarını gösterir nüfus aile kayıt tablosu getirtilmiş ise de kızları ...'nın nüfus kayıtlarının kapalı olduğu, verilen şerhe göre evli oldukları anlaşılmaktadır. Adı geçenlere Tebligat Kanunun 21. maddeye göre karar tebliği yapılmış ise de bu kişilerin sağ olup olmadığını gösterir şekilde nüfus kayıtlarının, ölmüş iseler verasete esas nüfus aile kayıt tablolarının getirtilerek dosyaya konulması, ölü olduklarının anlaşılması halinde mirasçılarına usulüne uygun olarak karar tebliğ edilerek temyiz sürelerinin beklenilmesi,
+2- Davalı ... mirasçısı ...'ya 7201 sayılı Tebligat Kanunu’nun 21. maddesine göre karar tebliğ edilirken kendisine haber verildiği belirtilen komşusunun isim ve imzasının da tebligat parçasında bulunmadığı gibi imzadan imtina ettiğinin de yazılmaması karşısında, bu şekilde yapılan tebligat usulsüz olup adı geçene Tebligat Kanunu'nun 21. ve Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 29. maddesi gereğince usulüne uygun karar tebliği yapılarak temyiz süresinin beklenilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 30.05.2013 gününde oybirliğiyle karar verildi.
