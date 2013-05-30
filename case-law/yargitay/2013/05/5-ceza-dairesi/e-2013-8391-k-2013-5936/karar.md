@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/8391 E. , 2013/5936 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Çanakkale Ağır Ceza Mahkemesiyle Gelibolu Asliye Ceza Mahkemesi arasında oluşan olumsuz zımni görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Çanakkale Ağır Ceza Mahkemesinin itiraz üzerine verdiği 18/03/2013 gün ve 2013/215 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çanakkale Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gelibolu Asliye Ceza Mahkemesinin 07/01/2013 gün ve 2012/405 E, 2013/1 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/05/2013 tarihinde oybirliğiyle karar verildi.
