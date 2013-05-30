@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/7149 E. , 2013/9414 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, davalının dükkanını genişletmek suretiyle ortak alana yapılan tecavüzün men'i istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava dilekçesinde, davalının dükkanını genişlettiği ve site ortak alanına müdahalede bulunması sebebiyle anayapının ortak yerlerine elatmanın önlenmesi ve onaylı mimari projesine aykırı değişikliklerin eski hale getirilmesi istenilmiş, mahkemece davanın kabulüne karar verilmiştir.
+Anataşınmazın ortak yerlerine elatmanın önlenmesine ve onaylı mimari projeye aykırılıkların eski hale getirilmesine ilişkin davalar mülkiyet hakkına dayanılarak açılır. Kat Mülkiyeti Kanununun 35. maddesi, yöneticinin görev ve yetkilerini belirlemiş olup bunların arasında mülkiyet hakkı ile sıkı sıkıya bağlantısı olan müdahalenin önlenmesi ve projeye aykırılıkların eski hale getirilmesi davası açma yetki ve görevi bulunmamaktadır. Ancak kat mülkiyetinin özelliği itibarıyla uygulamada kat maliki olmayan yönetici, kat malikleri kurulu tarafından özellikle yetkilendirilmiş olması halinde böyle bir davayı açabilir.
+Dosya içindeki bilgi ve belgeler ile özellikle tapu kayıtlarının incelenmesinden; davacı yönetici sıfatıyla avukata vekalet veren Tanın Şanlı'nın kat maliki olmadığı, Dairemizin 17.05.2012 tarihli geri çevirme kararı üzerine kat malikleri kurulu tarafından bu davayı açmak üzere kendisine açıkça yetki de verilmediği anlaşılmaktadır. Buna göre mahkemece, aktif husumet ehliyeti yokluğu nedeniyle davanın reddine karar verilmesi gerekirken, işin esasına girilerek yazılı gerekçe ile kabulü doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 30.05.2013 gününde oybirliğiyle karar verildi.
