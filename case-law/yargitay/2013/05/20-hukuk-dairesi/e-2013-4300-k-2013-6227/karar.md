@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2013/4300 E. , 2013/6227 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ve ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı dava dilekçesinde; sınırlarını bildirdiği ... Mahallesinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğunu iddia ederek, Medenî Kanunun 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece; davanın kısmen kabulüne ve 17.06.2010 günlü fen bilirkişi krokisinde (A) harfi ile gösterilen 5803,69 m²'lik taşınmazın davacı adına tapuya kayıt ve tesciline, (C, D, E ve F) harfleri ile gösterilen yerlerin orman sayılan yerlerden olduğu anlaşılmakla, bu yönlerden davanın reddine karar verilmiş, hüküm davalılar Hazine ve ... tarafından kabul edilen bölüm yönünden temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmüne göre taşınmazların tesciline ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 1966 yılında yapılan tapulama çalışmaları sırasında dava konusu taşınmaz tapulama harici bırakılmıştır. Bölgede 1976 yılında kesinleşen orman kadastrosu ve 2. madde uygulamaları ile 1989 yılında kesinleşen 2/B madde çalışmaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosuna, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda, çekişmeli taşınmazın (A) harfi ile gösterilen bölümün orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davacı yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Belediye Başkanlığına yükletilmesine, Hazineden harç alınmasına yer olmadığına 30/05/2013 gününde oy birliği ile karar verildi.
