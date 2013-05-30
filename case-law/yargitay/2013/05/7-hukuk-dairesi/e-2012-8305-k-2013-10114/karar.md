@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/8305 E. , 2013/10114 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacılar ..., ... ve ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 139 ada 1 parsel sayılı 19298,14 m2 yüzölçümündeki taşınmaz tapu kaydına dayanılarak davalı ... adına tespit edilmiştir. Davacı ... dava konusu taşınmazın şirket adına satın alındığını öne sürerek ... Toprak Sanayi Şirketi adına tescili istemiyle, davacı ... ve paydaşları ise davacı ... ile aynı nedenlere dayanarak ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davanın reddine, dava konusu 139 ada 1 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacılar ..., ... ve ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacılar ..., ... ve ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davacılardan alınmasına, 30.5.2013 tarihinde oybirliği ile karar verildi.
