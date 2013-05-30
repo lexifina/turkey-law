@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/6106 E. , 2013/6843 K.
+
+"İçtihat Metni"
+Kendiliğinden hak alma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan açılan kamu davalarının düşmesine dair Küçükçekmece 9. Asliye Ceza Mahkemesinden verilen 31.10.2012 gün ve 2008/678 Esas, 2012/1303 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tabliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevke ve Küçükçekmece 2. Sulh Ceza Mahkemesinin 23.05.2008 gün ve 2006/994 Esas, 2008/571 Karar sayılı görevsizlik kararındaki sevk ve nitelendirmeye, Yargıtay Kanununun 14. maddesine ve 18.02.2012 tarihli Resmî Gazete'de yayımlanarak 01.03.2012 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulunun 09.02.2012 tarih ve 2012/1 sayılı Kararına göre temyiz incelemesi yapma görevi Yüksek 6. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye TEVDİİNE, 30.05.2013 tarihinde oybirliğiyle karar verildi.
