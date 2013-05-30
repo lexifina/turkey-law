@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2011/66384 E. , 2013/10087 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet Nedeniyle Güveni Kötüye Kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+PTT Ümraniye Müdürlüğünün Tekel dışı postalarının dağıtımı işini üstlenen Işık Kargo isimli taşeron firmada dağıtıcı olarak çalışan sanıkların, dağıtmaları için kendilerine verilen posta evraklarını iş yoğunluğu nedeniyle süresi içinde dağıtımı işini yetiştiremeyecekleri evhamına kapılarak yakmaya karar verdikleri, bu maksatla 4 şişe tiner aldıkları, şehir dışına çıkarak Kurna köyü kenarında baraj havzasına gittikleri, bir kısım evrakları yakmaya başladıkları sırada doğal hayatı koruma timleri olarak adlandırılan sivil jandarma timleri tarafından yakalandıkları, sanıkların bu şekilde gerçekleşen eylemlerinin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğunun iddia edildiği olayda;
+1-Sanık ... hakkında kurulan beraat hükmüne yönelik katılan vekilinin temyiz isteminin incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Sanıklar ..., ... ve ... hakkında kurulan beraat hükmüne yönelik katılan vekilinin temyiz isteminin incelenmesinde;
+Sanıkların sivil jandarma ekipleri tarafından kendilerine dağıtmaları için tevdi ve teslim edilen bir kısım postaları yakarken yakalandıkları, sanık ...'ya dağıtım için teslim edilen 12 adet kayıtlı (tebligat ve taahhütlü) gönderinin, sanık ...'a ait 14 adet kayıtlı (tebligat ve taahhütlü) gönderinin bulunamayıp kayıtlı omayan gönderilere ilişkin bir tespit yapılmamadığının anlaşılması karşısında sanıkların eylemlerinin tamamlanmış olup 5237 sayılı TCK'nın 155/2 maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğu gözetilmeden tüm sanıkların mahkumiyeti yerine yazılı şekilde yasal olmayan gerekçe ile beraatlerine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, bu sebepten dolayı 5320 sayılı Yasa’nın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, 30.05.2013 tarihinde oybirliğiyle karar verildi.
