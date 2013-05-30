@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/9061 E. , 2013/10180 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 21.05.2013 günü belirlenen saatte taraflara tebligat yapıldığı halde gelmedikleri görülerek incelemenin evrak üzerinde yapılmasına karar verildi. Dosyadaki belgeler incelendi. Gereği görüşüldü;
+Dava niteliği ve içeriği itibariyle taşınmaz üzerinde bulunan muhtesatın aidiyetinin tespiti istemine ilişkindir.
+Tapuda kayıtlı ve taraflar arasında ortaklığın giderilmesi davasına konu olduğu belirlenen 1937 parsel sayılı taşınmaz üzerinde bulunan ve bilirkişi raporunda (A) harfi ile gösterilen üç katlı bina niteliğindeki muhtesatın davacılardan ..., (B) harfi ile gösterilen tek katlı bina niteliğindeki muhdesatın ise davacılardan ... tarafından meydana getirildiği, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davalılardan ...’ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin ödenen harcın mahsubu ile eksik ödenen 1.835,60 TL harcın temyiz eden davalıdan alınmasına, 30.05.2013 gününde oybirliği ile karar verildi.
