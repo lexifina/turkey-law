@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/3266 E. , 2013/10111 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 21.05.2013 günü belirlenen saatte temyiz eden davacı taraf gelmedi, karşı taraftan davalı AYDEM Elektrik Dağ.A.Ş. vekili Av.... geldi, Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+Dava abonelik sözleşmesinden kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davacı taraftan alınmasına, Yargıtay duruşmasında kendisini vekille temsil ettiren davalı Aydem EDAŞ yararına takdir ve tespit olunan 990,00 TL vekalet ücretinin davacı taraftan alınarak davalı tarafa verilmesine, 30.05.2013 gününde oybirliği ile karar verildi.
