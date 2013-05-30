@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/956 E. , 2013/10109 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 21.05.2013 günü belirlenen saatte temyiz eden davacı ... vekili Av.... ve karşı taraftan davalı ... vekili Av.... geldiler. Gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+Dava haksız tahsil edilen fatura bedellerinin istirdadı istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin ödenen harcın mahsubu ile eksik ödenen 3,15 TL harcın davacı taraftan alınmasına, Yargıtay duruşmasında kendisini vekille temsil etttiren davalı yararına takdir ve tespit olunan 990,00 TL vekalet ücretinin davacıdan alınarak karşı tarafa verilmesine, 30.05.2013 gününde oybirliği ile karar verildi.
