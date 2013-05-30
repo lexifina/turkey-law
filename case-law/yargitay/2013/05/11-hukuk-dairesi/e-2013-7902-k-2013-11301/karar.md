@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2013/7902 E. , 2013/11301 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Bodrum 4. Asliye Hukuk Mahkemesi’nce verilen 12/12/2012 tarih ve 2012/354-2012/354 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirketin davalı bankadan kredi kullandığını, ancak davalı bankanın yetkisi dışında kredi ödeme planında değişiklik yaptığını ve böylelikle davacıyı bilgilendirmeden değişime giderek menfaat sağladığını ileri sürerek, 2. ödeme planının ve buna bağlı olan 1. ödeme planının tedbiren durdurulmasına, bu nedenle temerrüde düştükleri iddiasıyla başlatılan icrai takiplerinin ve ipoteğin paraya çevrilmesine ilişkin icra takiplerinin tedbiren durdurulmasına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, ihtiyati tedbir talebinin ve davanın reddini talep etmiştir.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre, gerekçesiz olarak ihtiyati tedbir talebinin reddine karar verilmiştir.
+Kararı davacı vekili temyiz etmiştir.
+1-Dava dilekçesinde, davacı tarafından ihtiyati tedbir kararı talep edilmiş olup, bu istem mahkemece reddedilmiş, ancak ayrı bir gerekçeli karar yazılmamıştır.
+HMK'nın 391/3 ve 394. maddeleri ile ihtiyati tedbir talebinin reddi ve talebin kabulüne dair kararlara karşı kanun yoluna başvurma olanağı getirilmiştir. Ancak temyiz edilen bir kararın Yargıtay tarafından temyiz incelemesinin yapılabilmesi için öncelikle kararın taraflara usulüne uygun olarak tebliğ edilmesi ve süresi içerisinde temyiz edilmiş olması; ayrıca ihtiyati tedbir kararının HMK'nın 391/2 maddesi uyarınca gerekçeli karar şeklinde yazılması gerekmekte olup, esasen Yargıtay denetiminin de gerekçeli karar üzerinden yapılması mümkündür. 1982 Anayasası’nın 141. maddesine göre, tüm mahkeme kararlarının gerekçeli olması gerekmektedir. Temyiz edilen karar, bu hususları kapsamadığından, temyiz denetimi mümkün değildir. Bu durumda, mahkemece, ihtiyati tedbir talebinin reddine karar verilmesi üzerine, HMK.'nın 391/2 maddesine uygun olarak, gerekçeli karar yazılmamış olduğundan kararın bozulması gerekmiştir.
+2- Bozma neden ve şekline göre, davacı vekilinin diğer temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle kararın BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 30/05/2013 tarihinde oybirliğiyle karar verildi.
