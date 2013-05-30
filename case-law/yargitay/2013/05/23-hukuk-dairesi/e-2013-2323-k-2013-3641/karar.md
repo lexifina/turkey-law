@@ -1,0 +1,15 @@
+23. Hukuk Dairesi 2013/2323 E. , 2013/3641 K.
+
+"İçtihat Metni"MAHKEMESİ :... Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin kabulüne yönelik olarak verilen hükmün süresi içinde şikayet olunan tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Şikayetçi vekili, müvekkilinin borçlu aleyhine başlattığı kambiyo senetlerine mahsus haciz yolu ile takipte, ödeme emrinin 03.07.2012 tarihinde tebliğ edildiğini, ihtiyati haczin 02.07.2012 tarihinde, borçlunun ...’dan olan alacağına haczin ise 04.07.2012 tarihinde konduğunu, takibin 09.07.2012 tarihinde kesinleştiğini, bu duruma rağmen düzenlenen sıra cetvelinde şikayetçi takibi yanlış tarihte kesinleştirilerek, anılan kurumdan gelen paranın garameten paylaştırılması suretiyle şikayet olunana da pay ayrıldığını ileri sürerek, sıra cetvelinin iptaline karar verilmesini talep ve şikayet etmiştir.
+Şikayet olunan, şikayetin reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre; şikayetçi takibinin 09.07.2012 tarihinde kesinleştiği ve 02.07.2012 tarihli ihtiyati haczinin kesin hacze dönüştüğü, şikayet olunanın haciz tarihinin ise ....07.2012 tarihli olduğu gerekçesiyle, şikayetin kabulüne karar verilmiştir.
+Kararı, şikayet olunan temyiz etmiştir.
+Şikayet, sıra cetvelindeki sıraya yöneliktir.
+İİK'nın 168. maddesi uyarınca Kambiyo Senetlerine Özgü takip yolunda ödeme emrine karşı itiraz ve şikayet süresinin ... gün, ödeme süresinin ... gün olması, bu takip şeklinde ödeme süresi geçmeden kesin haciz (İİK m.78/...) konulamayacağı, henüz kesin haciz yetkisine sahip olmayan alacaklının ihtiyati haczinin ... günlük itiraz ve şikayet süresinin geçmesiyle değil, İİK'nın 264. maddesi uyarınca ... günlük ödeme süresinin geçmesiyle kesinleşerek, sıra cetveli açısından kesin haciz hüküm ve sonuçlarını doğuracağı nazara alınmalıdır.
+Somut olayda, şikayetçinin alacaklı olduğu ... .... ... Müdürlüğü’nün 2012/4580 E sayılı Kambiyo Senetlerine Özgü Haciz Yolu ile takibin, 04.07.2012 tarihinde uygulanan ihtiyati hacze dayandığı, ödeme emrinin 03.07.2012 tarihinde borçluya tebliğ edildiği, bu tebliğ tarihine göre kesin haciz tarihinin ....07.2012 olduğu kabul edilmelidir.
+Bu durumda, sıra cetvelini düzenleyen ... müdürlüğünce isabetli olarak tespit edildiği gibi, şikayetçinin ihtiyati haczinin ... günlük ödeme süresinin geçmesiyle kesinleşeceği nazara alınarak, düzenlenen sıra cetvelinde usul ve yasaya aykırılık bulunmaması nedeniyle, şikayetin reddine karar verilmesi gerekirken, takibin ... günlük itiraz süresinin geçmesiyle kesinleşeceği yolundaki bilirkişi görüşüne itibar edilmek suretiyle yazılı şekilde karar verilmesi doğru olmamıştır.
+SONUÇ: Yukarıda açıklanan nedenle, şikayet olunanın temyiz itirazlarının kabulü ile kararın şikayet olunan yararına BOZULMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere, ....05.2013 tarihinde oybirliğiyle karar verildi.
