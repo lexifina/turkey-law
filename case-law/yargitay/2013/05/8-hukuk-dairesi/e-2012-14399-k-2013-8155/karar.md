@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2012/14399 E. , 2013/8155 K.
+
+"İçtihat Metni"MAHKEMESİ :Aile Mahkemesi
+DAVA TÜRÜ : Katkı payı alacağı, tapu iptali ve tescil
+
+... ile ... aralarındaki katkı payı alacağı, tapu iptali ve tescil davasının kabulüne dair ... 8. Aile Mahkemesi'nden verilen 25.09.2012 gün ve 857/703 sayılı hükmün Yargıtay'ca incelenmesi davalı vekilleri tarafından süresinde istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller mahkemece takdir edilerek karar verildiğine ve taktirde bir isabetsizlik bulunmadığına, dava konusu taşınmaz, Mülga 743 sayılı TKM'nun 170. maddesi uyarınca mal ayrığı rejimi döneminde 2001 yılında edinildiğine, davalının bu taşınmazı kişisel malla aldığını kanıtlayamadığına, her ne kadar dava tarihi olan 16.11.2007 tarihindeki taşınmazın değeri, tarafların gelirleri ve kişisel harcamaları ile davalı bakımından TKM'nun 152. maddesi gereğince davalı bakımından evi geçindirme yükümlülüğünden doğan harcamaları esas alınarak hesabın yapılması gerektiği halde, keşif tarihindeki değerin esas alınmasının doğru olmadığı belirlenmiş ise de, davalının buna yönelik açık bir temyizinin bulunmadığı saptandığına, yine davalının TKM'nun 152. maddesinden doğan evi geçindirme yükümlülüğüne ilişkin harcaması düşük alınmış ise de, bu durumun davalı yararına olduğuna, davacının herhangi bir temyizi olmadığına, temyiz edenin sıfatı ve aleyhe bozma yasağı nedeniyle bu hususların bozma sebebi yapılmadığına, bu tür davalarda fedakarlığın denkleştirilmesi ve hakkaniyet kuralının da gözetilmesi gerektiğine göre yerinde olmayan temyiz itirazlarının reddi ile Usul ve Kanuna uygun bulunan hükmün ONANMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve HUMK'nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve aşağıda dökümü yazılı 462,00 TL peşin harcın onama harcına mahsubu ile kalan 1.659,02 TL'nin temyiz eden davalıdan alınmasına 30.05.2013 tarihinde oybirliğiyle karar verildi.
