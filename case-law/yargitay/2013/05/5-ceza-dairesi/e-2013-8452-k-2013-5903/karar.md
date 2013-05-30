@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/8452 E. , 2013/5903 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Konya 4. Ağır Ceza Mahkemesiyle Konya 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre Konya 4. Ağır Ceza Mahkemesinin görevsizlik kararına müşteki banka vekili tarafından 08/04/2013 havale tarihli dilekçeyle itiraz edilmiş olduğu, bu itirazın usulünce incelenerek kararın kesinleşmesi sağlanmadan dosyanın dairemize gönderildiği, bu haliyle henüz görev ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 30/05/2013 tarihinde oybirliğiyle karar verildi.
