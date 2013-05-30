@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/1109 E. , 2013/10176 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 21.05.2013 günü belirlenen saatte taraflara tebligat yapıldığı halde gelmedikleri görülerek incelemenin evrak üzerinde yapılmasına karar verildi. Dosyadaki belgeler incelendi. Gereği görüşüldü;
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına, dava konusu muhdesatın davacı tarafça tek başına meydana getirildiğinin kanıtlanamamasına göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile daire bozma kararı gereğine uygun bulunan hükmün ONANMASINA, peşin ödenen harcın mahsubu ile eksik ödenen 3,15 TL harcın davacıdan alınmasına, 30.05.2013 gününde oybirliği ile karar verildi.
