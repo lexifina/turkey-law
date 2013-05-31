@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2013/3675 E. , 2013/11319 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye Ticaret Mahkemesi’nce verilen 30.06.2010 gün ve 2009/336-2010/384 sayılı kararı onayan Daire’nin 30.10.2010 gün ve 2010/15104-2012/16863 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili davacının dava dışı Şerefoğlu İnşaat San. ve Tic. Ltd. Şti'nin % 51 hisseye sahip ortağı olduğunu ve ortaklar kurulunun 26.02.2009 tarih, 94 sayılı kararı ile "ana sözleşmenin 11. ve TTK'nın 537. maddesi hükümlerine göre şirket ortaklarından % 16 pay sahibi... ile % 33 pay sahibi ...'nun müdürlükten azline ve şirket ana sözleşmesi ile müdür olan % 51 pay sahibi ...nun müdürlük yetkisinin 26.02.2009'dan itibaren 15 yıl daha uzatılmasına, şirket merkezinin... Cad. N:29/A olarak değiştirilmesine" ilişkin karar aldığını, esas sözleşmenin 17. maddesine göre her ortağın oy hakkının sermayeye göre hesaplanacağını, her 1.000,00 TL'nin bir oy hakkı olduğunu, bir ortağın bütün ortakların sahip olduğu pay sayısının 1/3'ünden fazlasına sahip olamayacağının belirtildiği hükmün geçmişte TTK'nın 537/1'de yer aldığını, ancak 1995 yılında 559 sayılı KHK'nın 12. maddesi ile yürürlükten kaldırıldığını, bu nedenle anılan ortaklar kurulu kararının yasa ve ana sözleşme hükümlerine uygun olduğunu, söz konusu kararın tescili için davalı ... Sicil Memurluğu'na yapılan başvuru sonucunda TTK'nın 34/4'üncü maddesi uyarınca geçici olarak tesciline karar verildiğini ileri sürerek, kesin tesciline karar verilmesini talep ve dava etmiştir.
+Davalılar ... ve... vekili, davanın reddini istemiştir.
+Diğer davalı, davaya cevap vermemiştir
+Mahkemece, davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizin 2010/15104 E, 2012/16863 K sayılı ilamıyla onanmıştır.
+Davacı vekili bu defa karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 06,55 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 219,00 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak hazineye gelir kaydedilmesine, 31.05.2013 tarihinde oybirliğiyle karar verildi.
