@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2013/5145 E. , 2013/6056 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ...Köyü çalışma alanında bulunan 3176, 3177, 3178 ve 3179 parsel sayılı 2249.10, 1749.60, 1749.93 ve 1299.96 metrekare yüzölçümündeki taşınmazlar, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve 3176 ve 3178 sayılı parsellerin ... kızı ...; 3177 ve 3179 sayılı parsellerin ... oğlu ...’nın kullanımında olduğu şerhi verilerek Hazine adına tespit edilmiştir. Davacı Hazine vekili, beyanlar hanesindeki zilyetlik şerhinin iptali istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli taşınmazların beyanlar hanesindeki zilyetlik şerhinin iptaline, orman vasfı ile Hazine adına tescillerine karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dava, 3402 sayılı Yasa'nın Ek-4 maddesi uyarınca 6831 sayılı Yasa'nın 2/B maddesi uyarınca, orman sınırları dışına çıkarılan alanlarda 26.04.2012 tarih ve 28275 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6292 sayılı Kanun'un 9. maddesinin 2. bendi, "2/B alanlarında Hazine tarafından kişiler aleyhine açılan davalar durdurulur." hükmünü içermektedir. Hal böyle olunca, anılan Yasa maddesi uyarınca işlem yapılması zorunlu iken yazılı şekilde hüküm tesisi isabetsizdir. Davalılar vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edenlere iadesine, 31.05.2013 gününde oybirliğiyle karar verildi.
