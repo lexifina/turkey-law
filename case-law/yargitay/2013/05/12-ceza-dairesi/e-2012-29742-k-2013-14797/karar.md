@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/29742 E. , 2013/14797 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklar ... ... ve ...'nın, taşınmazın sahibi olan ve hakkında açılan davanın ölüm nedeniyle düşürülmesine karar verilen diğer sanık ...'nın talimatıyla, Adana Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'nun 15/09/2005 tarih ve 960 sayılı kararı ile korunması gerekli taşınmaz kültür varlığı olarak tescilli binanın çatı kiremitlerini ve ahşap parçalarını söktükleri, tabanını eştikleri iddiasıyla haklarında dava açıldığı, sanıkların aşamalardaki tutarlı beyanlarında dava konusu binanın korunması gerekli kültür varlığı olarak tescil edildiğini bilmediklerini, binanın sahibi olan ve Almanya'da yaşayan sanık ...'nın isteğiyle, yıkılmak üzere olan yapının mal ve can kaybına neden olmasını engellemek amacıyla yıkım işlemine başladıklarını, kolluk kuvvetlerinin olay yerine gelerek binanın koruma altında olduğunu bildirmeleri üzerine yıkım işlemini durdurduklarını beyan ettikleri, dosya kapsamında mevcut tüm bilgi ve belgeler birlikte değerlendirildiğinde, dava konusu taşınmaza ilişkin tüm yazışmaların sanık ... ile yapıldığının anlaşılması karşısında, mahkemece, diğer sanıkların yapı hakkındaki koruma kararından haberdar olmadıkları gerekçesi ile beraatlerine karar verilmesinde isabetsizlik bulunmadığı anlaşılmakla,
+Yapılan yargılama sonunda, sanıkların üzerlerine atılı suçu işlediklerine dair her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin sübuta ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 31/05/2013 tarihinde oybirliğiyle karar verildi.
