@@ -1,0 +1,19 @@
+17. Hukuk Dairesi 2012/11936 E. , 2013/8284 K.
+
+"İçtihat Metni" MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Davacı vekili, müvekkilinin yolcu olarak bulunduğu, davalıya trafik sigortalı otobüsün devrilmesi sonucu yaralandığını, uzun süre yatağa bağımlı kaldığını, müvekkilinin tedavi süresince yol ve tedavi gideri yapmak zorunda kaldığını belirterek 2.000,00 TL geçici işgöremezlik tazminatı ile 400,00 TL tedavi ve yol giderinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmişdir.
+Davalı vekili 6111 sayılı yasa gereği sorumluluklarının kalmadığını, davanın Sosyal Güvenlik Kurumu'na yöneltilmesi gerektiğini ileri sürerek davanın reddini savunmuştur.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre; 6111 sayılı yasanın 59. maddesi ile geçici 1. maddesi uyarınca tedavi giderlerinden davalı ... şirketinin sorumlu olmadığı gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle geçici işgöremezlik zararı ile tedavi ve yol gideri istemine ilişkindir.
+25/02/2011 tarihinde yürürlüğü giren ve 2918 sayılı yasanın 98.maddesinde değişiklik yapan 6111 sayılı Yasanın 59. maddesinde, “trafik kazaları nedeniyle üniversitelere bağlı hastaneler ve diğer resmi ve özel sağlık kuruluşlarının sundukları sağlık hizmet bedellerinin kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın "Sosyal Güvenlik Kurumu tarafından karşılanacağı" ve Yasanın geçici 1.maddesi
+ile de "Bu Kanunun yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerinin Sosyal Güvenlik Kurumu tarafından karşılanacağı, sözkonusu sağlık hizmet bedelleri için bu Kanunun 59 uncu maddesine göre belirlenen tutarın %20'sinden fazla olmamak üzere belirlenecek tutarın üç yıl süreyle ayrıca aktarılmasıyla anılan dönem için ilgili sigorta şirketleri ve Güvence Hesabının yükümlülüklerinin sona ereceği" öngörülmüştür.
+2918 sayılı Karayolları Trafik Kanununun 91. maddesi ve Zorunlu Mali Sorumluluk Sigortası Genel Şartları A-1.maddesinde, sigortacı poliçede belirtilen aracın işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olmasından dolayı 2918 sayılı Karayolları Trafik Kanununa göre işletene düşen hukuki sorumluluğu zorunlu sigorta limitlerine kadar temin edeceği, düzenlenmiştir. Karayolları Trafik Kanuna göre, zorunlu mali sorumluluk sigortası yaptırmak zorunludur.
+Sigorta poliçesinde belirtilen, motorlu aracın işletilmesinden kaynaklanan kaza nedeniyle sigorta şirketi zarar görenlerin tedavisi için ödenen giderleri zorunlu olarak teminat altına alır, sigorta şirketinin yasadan ve sözleşmeden doğan bu yükümlülüğü, 6111 sayılı Yasa ile getirilen düzenleme ile sona erdirilmiş bulunmaktadır.
+Yukarıda açıklanan yasal düzenlemelere göre, 2918 sayılı Yasanın 98.maddesinde belirtilen tedavi giderleri yönünden sorumluluk "Sosyal Güvenlik Kurumu'na" geçtiğinden eldeki davada yasal hasım "Sosyal Güvenlik Kurumu" olması gerekir.
+Bu durumda mahkemece, "Sosyal Güvenlik Kurumu" davaya dahil edilmeli, tarafların delilleri toplanmalı, davacı tarafından talep edilen 2918 sayılı Yasanın 98.maddesi kapsamında tedavi giderleri yönünden Sosyal Güvenlik Kurumu'nun sorumluluğu tespit edilmeli ve sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 3.6.2013 gününde oybirliğiyle karar verildi.
