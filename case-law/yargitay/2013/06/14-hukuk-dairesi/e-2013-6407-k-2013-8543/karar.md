@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2013/6407 E. , 2013/8543 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 09.12.2009 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulü ile ortaklığın satış suretiyle giderilmesine dair verilen 13.12.2012 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığının giderilmesi isteğine ilişkindir.
+Davalı ..., davanın kötüniyetli açıldığını ve davacılardan ...'un ... Sulh Hukuk Mahkemesinin 1999/155 Esas-1999/136 Karar sayılı ilamı ile mirası reddettiğini savunmuştur.
+Diğer davalılar davaya cevap vermemişlerdir.
+Mahkemece, davanın kabulü ile 2853 parsel sayılı taşınmazda 20 no'lu bağımsız bölümün ortaklığının satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalı ... temyiz etmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı ve elbirliği mülkiyeti hükümlerine tabi mallarda paydaşlar veya ortaklar arasındaki hukuki ilişkiyi sona erdiren, birlikte mülkiyetten ferdi mülkiyete geçmeyi sağlayan iki taraflı, taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın (ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HMK.'nun 27. maddesi hükmü uyarınca, davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi haklarıyla bağlı olarak hukuki dinlenilme hakkına sahiptirler. Bu itibarla, paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Somut olaya gelince, dava konusu taşınmazın muris ... adına kayıtlı olduğu, davalı mirasçılardan ...'un ... Sulh Hukuk Mahkemesinin 1999/155 esas-1999/136 karar sayılı ilamı ile mirası reddettiği anlaşılmaktadır. Mirasın açıldığı tarihte yürürlükte bulunan 743 sayılı Türk Kanunu Medenisi 551/1 maddesinde “Ölüme bağlı bir tasarrufta bulunmaksızın vefat eden kimsenin mirasçılarından biri, mirası reddederse bunun hissesi murisin vefatında hayatta değilmiş gibi diğer mirasçılara intikal eder.” hükmünü içermektedir. Bu nedenle ... Sulh Hukuk Mahkemesinin 1999/155 Esas-1999/136 Karar sayılı dosyası getirtilerek davacılardan ...'un mirası reddettiği anlaşılırsa mirasın açıldığı tarihte halefiyet kuralı nazara alınarak diğer mirasçıları belirlenip davaya dahil edilmesi ve sonucuna göre bir karar verilmesi gerekirken bu husus gözardı edilerek taraf teşkili sağlanmadan yazılı şekilde karar verilmesi doğru görülmemiş, bu nedenle kararın bozulması gerekmiştir.
+SONUÇ: Temyiz itirazlarının yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına, peşin yatırılan temyiz harcının yatıranlara iadesine, 03.06.2013 tarihinde oybirliği ile karar verildi.
