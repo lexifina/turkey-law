@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/11528 E. , 2013/7011 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ... 'ün yapılan yargılaması sonunda; atılı suçtan beraatine dair ... Sulh Ceza Mahkemesinden verilen 19.02.2010 gün ve 2007/593 Esas, 2010/142 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılanlar vekilleri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yaşı küçük çocuklar ... ve ...'in velisi olan suçun mağduru ...'ün dosya kapsamında vâki şikâyetinin bulunmaması karşısında, hükmü temyize hakkı bulunmayan mağdurlar vekilinin temyiz isteminin, 5320 sayılı Kanunun 8/1 maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 03.06.2013 tarihinde oybirliğiyle karar verildi.
