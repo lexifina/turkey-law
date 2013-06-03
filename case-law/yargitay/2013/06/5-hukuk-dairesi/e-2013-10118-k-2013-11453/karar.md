@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2013/10118 E. , 2013/11453 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Hak düşürücü süre nedeniyle davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacılar vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, hak düşürücü süre nedeniyle davanın reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelerden; üzerinde Cumhurbaşkanlığı ve ... bulunan dava konusu taşınmazlara, davacıların 1961 yılında onaylanıp, 1981 yılında tapuya tescili sağlanan imar uygulaması ile hissedar oldukları ve davacılar açısından kamulaştırmasız el atma olgusunun imar parsellerinin oluştuğu tarih olan 1981 yılında başladığı anlaşılmıştır.
+30.06.2010 tarihinde yürürlüğe giren 5999 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununa eklenen geçici 6. madde ile;
+"Kamulaştırma işlemleri tamamlanmış veya kamulaştırması hiç yapılmamış olmasına rağmen 09.10.1956 tarihi ile 04.11.1983 tarihi arasında fiilen kamu hizmetine ayrılan veya kamu yararına ilişkin bir ihtiyaca tahsis edilerek üzerinde tesis yapılan taşınmazlara veya kaynaklara kısmen veya tamamen veyahut irtifak hakkı tesis etmek suretiyle malikin rızası olmaksızın fiili olarak el konulması sebebiyle, bu maddenin yürürlüğe girmesinden önce, tazmin talebiyle dava açmış olanlar; bu madde hükümlerine göre uzlaşmaya gitmeyi isteyip istemediklerini bu maddenin yürürlüğe girmesinden itibaren üç ay içinde idareye ve mahkemeye verecekleri dilekçeler ile bildirebilirler. Uzlaşma talebi üzerine uzlaşma görüşmelerinin neticesine kadar dava bekletilir; uzlaşılmaması halinde, uzlaşmazlık tutanağının mahkemeye sunulmasından sonra davaya devam edilir." hükmü getirilmiş olup, söz konusu düzenleme doğrultusunda taraflar arasında uzlaşmanın gerçekleşip gerçekleşmediği araştırılıp, uzlaşma olmadığının tespit edilmesi halinde işin esasına girilerek talep hakkında bir karar verilmesi gerekirken yasal olmayan gerekçelerle davanın reddine karar verilmesi,
+Doğru görülmemiştir.
+Davacılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle ....nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 03.06.2013 gününde oybirliğiyle karar verildi.
