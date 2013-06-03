@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2012/8792 E. , 2013/6031 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme, hakaret
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanık hakkında kamu görevlisine hakaret suçundan verilen hükmün açıklanmasının geri bırakılmasına dair kararın, 5271 sayılı CMK'nın 231/12. maddesi karşısında itiraza tabi olup temyizi mümkün bulunmadığından, aynı Kanunun 264. maddesi de gözetilerek temyiz isteğinin itiraz mahiyetinde kabulü ile merciince değerlendirilip gerekli kararın verilmesi mümkün görüldüğünden, incelemenin sanık hakkında görevli memura direnme suçundan kurulan hüküme yönelik temyiz itirazları ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Milas Emniyet Müdürlüğü Trafik Tescil Denetleme Büro Amirliğinde polis memuru olan müştekilerin, maddi hasarlı trafik kazasına müdahale ettikleri sırada sanığın olaya müdahil olmak istemesi üzerine aralarında tartışma çıktığı, sanığın müştekilere karşı sinkaflı sözler söyleyip işleme engel olmak için müştekileri basit tıbbi müdahale ile iyileşir şekilde yaralayarak üzerine atılı görevi yaptırmamak için direnme suçunu işlediği suç tutanağı, tanık beyanları, müşteki beyanları, sanığın kaçamaklı ikrarı ve tüm dosya kapsamından anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5271 sayılı CMK'nın 231/6. maddesinde hükmün açıklanmasının geri bırakılması koşulunun gerçekleşmesi için, suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerektiği, Yargıtay Ceza Genel Kurulunun 03/02/2009 tarih ve 2008/11-250 Esas 2009/13 sayılı Kararında da zararın ''kanaat verici basit bir araştırma ile belirlenecek maddi zararların esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği'' şeklinde kabul edilmesi karşısında, sanığa yüklenen direnme suçunda mağdurun, suçla korunan hukuki yarar da gözetilerek ne şekilde maddi nitelikte bir zararının olduğu açıklanarak sanığın hukuksal durumunun, maddedeki yasal ölçütlere göre değerlendirilmesi yerine "katılanların zararının giderildiği yolunda dosyada bilgi ya da delil bulunmadığından'' şeklindeki yasal olmayan gerekçeyle CMK'nın 231/5. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Kanuna aykırı ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 03/06/2013 tarihinde oybirliğiyle karar verildi.
