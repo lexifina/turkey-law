@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2012/12068 E. , 2013/10544 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı... Gazetesi imtiyaz sahibi ... ve Yay. AŞ adına ... aleyhine 20/06/2008 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen dair verilen 24/04/2012 günlü kararın Yargıtay’ca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalılardan ... Gazetesi imtiyaz sahibi ... Gazetecilik ve Yayıncılık AŞ ile ...'nün temyiz itirazları reddedilmelidir.
+2-Davalılardan ...'nun temyiz itirazlarına gelince:
+Dava, basın yoluyla kişilik haklarının ihlaline dayalı manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dava konusu haberin yayınlandığı tarihte yürürlükte olan 5187 sayılı Basın Kanunu’nun 13. maddesinde “Basılmış eserler yoluyla işlenen fiillerden doğan maddi ve manevi zararlardan dolayı süreli yayınlarda, eser sahibi ile yayın sahibi ve varsa temsilcisi, süresiz yayınlarda ise eser sahibi ile yayımcı, yayımcının belli olmaması halinde ise basımcı müştereken ve müteselsilen sorumludur.” şeklindeki düzenleme ile Genel Yayın Yönetmeni sorumlular arasında sayılmamıştır. Bu nedenle davalı ... yönünden husumet nedeniyle davanın reddine karar verilmesi gerekirken sorumlu tutulmuş olması kararın bozulmasını gerektirmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen nedenlerle davalı ... yararına BOZULMASINA, davalılar ... Gazetesi imtiyaz sahibi ... Gazetecilik ve Yayıncılık AŞ ile ...'nün diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddine ve temyiz eden davalı ...'ndan peşin alınan harcın istek halinde geri verilmesine 03/06/2013 gününde oybirliğiyle karar verildi.
