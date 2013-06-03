@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2013/6509 E. , 2013/9094 K.
+
+"İçtihat Metni"
+MAHKEMESİ : HATAY 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 11/10/2012
+NUMARASI : 2007/242-2012/474
+
+Yanlar arasında birleştirilerek görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın, kabulüne ilişkin olarak verilen karar davalı N.Y. vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi .raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;Dava, muris muvazası hukuksal nedenine dayalı tapu iptali ve tescil isteğine ilişkin olup, mahkemece, davanın kabulüne karar verilmiştir.
+Dosya içeriği ve toplanan delillerden; davacı murisi S..Y.nın Hatay İli Samandağ İlçesinde bulunan 21, 27, 28, 18, 4695,4697 ve 4698 parsel sayılı taşınmazları davalı N.Y.ya Hatay İli, Antakya İlçesinde bulunan 12393, 173, 10662, 10663, 10664, 10665, 10669, 10670, 10671, 10672, 10672 ve 530 parsel sayılı taşınmazları da diğer davalılara temlik ettiğini, temlikin mirastan mal kaçırma amacıyla ve muvazaalı olarak yapıldığını ileri sürerek tapu iptali ve tescil isteğinde bulunduğu, mahkemenin davanın kabulüne karar verdiği, dava konusu taşınmazların farklı ilçelerin idari sınırları içerisinde yer aldığı, davalılar arasında zorunlu dava arkadaşlığıda bulunmadığı anlaşılmaktadır.
+Bilindiği üzere; Hukuk Usulü Muhakemeleri Kanununun 13/1. (6100 sayılı Hukuk Muhakemeleri Kanununun 12/1.) maddesi gereğince taşınmazın aynı ile ilgili davaların taşınmazın bulunduğu yer mahkemesinde çözüme kavuşturulması gerekeceği tartışmasızdır. Taşınmazın bulunduğu yerden maksat ise tapuda kayıtlı olduğu yer değil, fiilen içinde bulunduğu mülki sınırdır. Anılan yetki kuralı kesin ve kamu düzeniyle ilgili olup, davanın her aşamasında mahkemece re'sen (kendiliğinden) gözetilmesi gerekir.
+Hemen belirtilmelidir ki, tapu iptali ve tescil isteğine ilişkin dava da taşınmazın aynına ilişkin bir dava olup, Hukuk Usulü Muhakemeleri Kanununun 13/1. (6100 sayılı Hukuk Muhakemeleri Kanununun 12/1.) maddesinde öngörülen mahkemede açılmalıdır.
+Hal böyle olunca; yukarıda açıklanan ilke ve olgular doğrultusunda mahkemece öncelikle yetki bakımından bir karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı olduğu üzere hüküm tesisi isabetsizdir.
+Davalı N..Y.ı'nın temyiz itirazı açıklanan nedenlerden ötürü yerindedir. Kabulüyle, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK.'nın 428.maddesi gereğince BOZULMASINA, sair temyiz hususlarının şimdilik incelenmesine yer olmadığına, alınan peşin harcın temyiz edene geri verilmesine, 03.06.2013 tarihinde oybirliğiyle karar verildi.
