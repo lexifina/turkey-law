@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/24837 E. , 2013/14895 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/4, 62, 50/1-a, 52/4 maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusur durumuna, eksik incelemeye ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1- Sanık hakkında hükmedilen kısa süreli 5 ay hapis cezasının adli para cezasına çevrilmesi sırasında adli para cezasının belirlenmesine esas tam gün sayısının belirtilmemesi, keza bir gün karşılığı adli para cezasının belirlenmesine yasal dayanak oluşturan TCK'nın 52/2. maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine ve TCK'nın 52/2. maddesine aykırı davranılması,
+2- Hapis cezasından çevrilen adli para cezasının taksitlendirilmesi sırasında ödenmeyen adli para cezasının hapse çevrileceği hususundaki ihtarata hükümde yer verilmemesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 4. paragrafının hükümden çıkartılarak yerine “Sanığın şahsi, sosyal ve ekonomik durumu gözönüne alınarak sanığa verilen kısa süreli hürriyeti bağlayıcı cezanın TCK'nın 50/1-a maddesi gereğince adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 150 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince bir gün karşılığı adli para cezasının takdiren 20-TL olarak hesabıyla 3.000-TL adli para cezası ile cezalandırılmasına” ibaresinin, hükmün 5. paragrafında cümle sonuna “ ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına” ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 03.06.2013 tarihinde oybirliğiyle karar verildi.
