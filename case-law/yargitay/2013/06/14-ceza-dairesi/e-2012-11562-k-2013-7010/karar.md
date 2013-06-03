@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/11562 E. , 2013/7010 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan açılan kamu davasının şikâyetten vazgeçme nedeniyle düşürülmesine dair ... Sulh Ceza Mahkemesinden verilen 10.09.2009 gün ve 2009/119 Esas, 2009/105 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Şikâyetçinin vazgeçmesi nedeniyle çocuğun kaçırılması ve alıkonulması suçundan açılan davanın düşürülmesine dair sanığın yokluğunda verilen kararın tebliği üzerine, sanığın kanun yollarına başvurmaması, zımnen feragati kabul niteliğinde bulunduğundan, O Yer Cumhuriyet Savcısının bu husustaki temyiz itirazlarının reddiyle usul ve kanuna uygun hükmün ONANMASINA, 03.06.2013 tarihinde oybirliğiyle karar verildi.
