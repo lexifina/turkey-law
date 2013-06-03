@@ -1,0 +1,16 @@
+12. Hukuk Dairesi 2013/12357 E. , 2013/20410 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ayvalık İcra Hukuk Mahkemesi
+TARİHİ : 03/09/2012
+NUMARASI : 2012/143-2012/144
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından kira alacağının tahsili amacıyla genel haciz yoluyla başlatılan takibe karşı, borçlunun, ödeme emrinin usulüne uygun tebliğ edilmediğini ileri sürerek usulsüz tebliğin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, ödeme emrinin borçlu şirketin ortağına tebliğ edildiği gerekçesi ile istemin reddine karar verildiği anlaşılmaktadır.
+7201 Sayılı Tebligat Kanunu'nun 12. maddesine göre, hükmi şahıslara tebligat selahiyetli mümessillerine, bunlar birden fazla ise yalnız birine yapılır. Aynı Kanunun 13. maddesine göre de, tebliğ yapılacak bu kişiler, herhangi bir sebeple mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamayacak bir halde oldukları takdirde, tebliğ orada hazır bulunan memur veya müstahdemlerinden birine yapılır. Tebliğ tarihi itibariyle yürürlükte olan Tebligat Yönetmeliğinin 21. maddesinde ise, tüzel kişi adına tebligatı kabul edecek kişi herhangi bir sebeple mutad iş saatlerinde bulunmadığı veya o sırada evrakı bizzat alamayacak durumda olduğu takdirde tebliğin, orada hazır bulunan memur veya müstahdemlerinden birine yapılacağı, kendisine tebliğ yapılacak memur veya müstahdemin tüzel kişinin o yerdeki teşkilatı veya personeli içinde vazife itibariyle tüzel kişinin yetkilisinden sonra gelen kimse veya evrak müdürü gibi esasen bu kabil işlerle vazifelendirilmiş biri olması lazım geldiği, bunların da bulunmadığı tebliğ mazbatasında tespit edilmek şartıyla, o yerdeki diğer memur veya müstahdemlerinden birine yapılacağı hüküm altına alınmıştır.
+Somut olayda, borçlu şirkete yapılan ödeme emri tebliğine ilişkin belgenin incelenmesinde, tebligat sırasında şirket yetkilisinin bulunup bulunmadığı araştırılmaksızın şirket sahibi Ali Gürtunca'ya Tebligat Kanununun 12 ve 13.maddeleri ile Yönetmeliğin 21. maddesine aykırı şekilde ödeme emrinin tebliğ edildiği görülmektedir. Ödeme emrinin tebliğ edildiği Ali Gürtunca'nın borçlu şirketin ortağı olmasının sonuca bir etkisi bulunmamaktadır.
+O halde mahkemece, 7201 Sayılı Kanun'un 32. maddesinde yer alan "Tebliğ usulüne aykırı yapılmış olsa bile muhatabı tebliğe muttali olmuş ise muteber sayılır" düzenlemesi uyarınca ödeme emri tebliğ tarihinin düzeltilmesine ve buna göre takibin durdurulmasına karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+Öte yandan HMK’nun 297. maddesinin (1). fıkrası gereği hükümde “Türk Milleti Adına” ibaresinin yazılması zorunlu olup, kanunun bu emredici hükmüne aykırı davranılması
+da doğru bulunmamıştır.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03/06/2013 gününde oybirliğiyle karar verildi.
