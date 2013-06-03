@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/5758 E. , 2013/6092 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : 3402 SY'NIN 22.MD.Sİ UYARINCA YAPILAN MÜKERRER ... İŞLEMİNİN İPTALİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı, Kıbrıs Köyü sınırları dahilinde bulunan paydaşı olduğu 171 parsel sayılı taşınmaz ile Bayındır Köyü sınırları dahilinde bulunan 846 parsel sayılı taşınmazın bir bölümünün çakıştığını ve mükerrer ... şerhinin işlendiğini belirterek, tapulama tespit tutanağı önce düzenlenen 171 parsele öncelik tanınarak, mükerrer 846 parsel sayılı taşınmazın tespitinin iptaline karar verilmesi istemi ile dava açmıştır. Mahkemece usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın pasif husumet yokluğu nedeniyle reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 03.06.2013 gününde oybirliği ile karar verildi.
