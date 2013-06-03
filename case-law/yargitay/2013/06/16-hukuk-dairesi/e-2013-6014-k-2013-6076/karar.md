@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2013/6014 E. , 2013/6076 K.
+
+"İçtihat Metni"
+MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sırasında Özlüce Köyü çalışma alanında bulunan 136 ada 106 parsel sayılı 1151.60 metrekare yüzölçümündeki taşınmaz, Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tesbit edilmiştir. Davacı ... ... tarafından davalılar ... ve Köy Tüzel Kişiliği aleyhine Asliye Hukuk Mahkemesinde açılan tescil davası ile davacılar ...ve arkadaşları tarafından davalı ... aleyhine açılan müdahalenin men'i davası birleştirilerek davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle ... Mahkemesine aktarılmıştır. ... Mahkemesinde çekişmeli parsel tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda davacı ...'ın davasının kabulüne, diğer davacıların davasının reddine ve çekişme konusu 136 ada 106 sayılı parselin davacı ... adına tesciline karar verilmiş; hüküm, davacılar ...ve arkadaşları vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı nispi temyiz karar harcının talep halinde temyiz eden davacılara iadesine, 03.06.2013 gününde oybirliği ile karar verildi.
