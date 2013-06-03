@@ -1,0 +1,13 @@
+(Kapatılan)13. Ceza Dairesi 2013/10082 E. , 2013/17578 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Elektrik enerjisi hakkında hırsızlık, mühür bozma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık ... hakkında mühür bozma suçundan kurulan 26.10.2010 tarihli hükmün temyiz incelemesinde,
+Dosyada mevcut ... 3. Noterliği'nden verilme, 00131 yevmiye numaralı, 03/01/2008 tarihli vekaletname ile kendisini vekil ile temsil ettiren sanık hakkında beraat kararı verilmesine rağmen sanık lehine maktu vekalet ücretine hükmedilmemesi,
+Bozmayı gerektirmiş, katılan vekili ile sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasına sanığın beraatine karar verilen bölümden hemen sonra gelmek üzere “Karar tarihinde yürürlükte bulunan 2010 yılı Avukatlık Asgari Ücret Tarifesi gereğince 1.000,00 TL vekalet ücretinin hazineden tahsili ile kendisini vekil ile temsil ettiren ve beraat eden sanığa verilmesine” cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II-Sanıklar ... ve Tüncer Özkan haklarında elektrik enerjisi hakkında hırsızlık suçundan kurulan 04.12.2012 tarihli hükmün temyiz incelemesinde,
+02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanıklar hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanıkların kurumun zararını giderip gidermediği sorularak, giderilmediğinin tespiti halinde kurumun zararını gidermesi halinde hakkında ceza verilmesine yer olmadığına karar verileceğine dair bildirimde bulunularak sonucuna göre hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik inceleme ve araştırma ile yazılı şekilde beraatlerine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekili ile sanık ... müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 03.06.2013 gününde oybirliğiyle karar verildi.
