@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/1928 E. , 2013/9200 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK'nun 342/1, 59. maddeleri uyarınca 1 yıl 8 ay hapis cezası
+
+Sanığın suçlamaları kabul etmeyip, "Elif Trabzon Ekmek" isimli ve ... adına kayıtlı işyerinde çalıştığını, suça konu senedi de aldığı unlara karşılık, imzalayıp işyeri kaşesini basarak boş bir şekilde katılana verdiğini, işyerini kendisinin işlettiğini, bu durumdan işyeri sahibi Hamdi ve katılan ...'nın haberdar olduğunu savunup, temyiz dilekçesi ekinde kendisine işyeri sahibi ... tarafından, işyerlerinin sevk ve idaresi, adına çek hesabı açtırma, çek keşide etme yetkisi içeren 15.01.2003 tarihli vekaletname ibraz etmesi karşısında, gerçeğin kuşkuya yer vermeyecek şekilde tespiti için öncelikle suça konu senedin verildiği anda zorunlu unsurları ihtiva edip etmediği, senet üzerindeki yazı ve rakamların sanığa veya katılana ait olup olmadığı, ibraz edilen vekaletnamenin tanzim tarihi itibari ile geçerli olup olmadığı, katılandan alınan unların Elif Trabzon Ekmek isimli işyerinde kullanılıp kullanılmadığı gerekirse sanık, katılan ile unları teslim eden kişi ve işyeri sahibi .. dinlenmek suretiyle tespit edildikten sonra sanığın eyleminin gerçek bir durumun ispatı için sahtecilik suçunu oluşturup oluşturmadığı hususu da tartışılıp sonucuna göre hukuki durumunun takdir ve tayini gerekirken eksik soruşturma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 03.06.2013 gününde oybirliği ile karar verildi.
