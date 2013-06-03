@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2013/6422 E. , 2013/8544 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 21.09.2011 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulü ile ortaklığın satış suretiyle giderilmesine dair verilen 16.10.2012 günlü hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalılar vekili temyiz etmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın (ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HMK'nın 27. maddesi hükmü uyarınca, davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi haklarıyla bağlı olarak hukuki dinlenilme hakkına sahiptirler. Bu itibarla, paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Somut olaya gelince, dava konusu 3027 ada 1 parsel sayılı taşınmazın tapu kaydında ... oğlu ...'in 27/291 oranında, Mehmet oğlu ...'in 264/291 oranında paylı malik oldukları anlaşılmaktadır. Dosyaya
+ibraz edilen mirasçılık belgesi ise “... oğlu ...'e" ait olup, tapu kaydı ile mirasçılık belgesi arasında çelişki bulunmaktadır. Mahkemece “... oğlu ...” ile davacıların mirasbırakanı “... oğlu ...'in” aynı kişi olup olmadığı üzerinde durulmalı, gerekirse ilgilisine tapu kaydındaki yanlışlığın düzeltilmesi için dava açmak üzere süre verilerek sonucuna göre bir karar vermek gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
+Öte yandan mahkemece paydaşlığın (ortaklığın) satış suretiyle giderilmesine karar verilmesi halinde satışın nasıl yapılacağının ve satış bedelinin ne şekilde dağıtılacağının karar yerinde gösterilmesi gerekir. Satış bedelinin, satışına karar verilen taşınmaz paylı mülkiyet hükümlerine konu ise paydaşların tapudaki payları oranında, elbirliği halinde mülkiyet hükümlerine tabi olması halinde mirasçılık belgesindeki payları oranında hem paylı, hem de elbirliği mülkiyet halinin bir arada bulunması halinde ise tapudaki ve mirasçılık belgesindeki paylar nazara alınarak dağıtılmasına karar verilmesi gerekir. Dava konusu 3054 ada 7 parsel sayılı taşınmazda tapu paydaşlarından ... oğlu ...'in öldüğü ancak diğer paydaş ...'in hayatta olduğu anlaşılmakta olup taşınmazın satış bedelinin tapudaki ve mirasçılık belgesindeki paylar nazara alınarak dağıtılmasına karar verilmesi gerekirken sadece mirasçılık belgesindeki paylar oranında dağıtılmasına karar verilmesi de doğru görülmemiş, bu sebeplerle hükmün bozulması gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazlarının kabulüyle hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 03.06.2013 tarihinde oybirliği ile karar verildi.
