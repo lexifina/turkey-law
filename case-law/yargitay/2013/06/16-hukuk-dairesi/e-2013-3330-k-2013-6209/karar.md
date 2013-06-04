@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/3330 E. , 2013/6209 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vs. vekili Avukat ... ile aleyhine temyiz istenilen Tapu Müdürlüğü vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu GEREĞİ GÖRÜŞÜLDÜ:
+1- Mahkemece mahallinde yapılmış keşiflere katılmış fen bilirkişi kurulundan; Dairemizde aynı gün temyiz incelemesi yapılmış ... 2. Asliye Hukuk Mahkemesi'nin 2012/420, 421, 422, 423, 424, 426, 429, 435 ve 436 Esas sayılı dosyalarında dava konusu olan taşınmazların bulunduğu bölgeye ait; toprak tevzi komisyonu çalışmaları sonucunda oluşmuş dağıtım haritası ile Mezra ve Çamçavuş Köyleri kadastro haritalarını değişik renkte birlikte gösteren birleşik harita ile bu harita üzerinde mahkemenin 2012/420, 421, 422, 423, 424, 426, 429, 435 ve 436 Esas sayılı dosyalarında davalara konusu olan tüm taşınmazların yerlerini birlikte işaretlenmiş şekilde gösterir yeni kroki düzenlenmesi istenerek, düzenlenecek ek krokinin getirtilerek dosya içine konulması;
+2- Mezra Köyü 1962, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993 ve 1994 ile Çamçavuş Köyü 133 ada 46, 47, 48 ve 49; 135 ada 39, 40, 41, 42 ve 43 parsel sayılı taşınmazlara ait onaylı kadastro tutanağı örnekleri ile oluşumundan itibaren tüm tedavülleri ile kadastro sunucunda oluşmuş tapu veya ortamalları sicil kayıtlarının getirtilerek dosya içine konulması; bundan sonra temyiz incelemesi yapılmak üzere göderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 04.06.2013 gününde oybirliğiyle karar verildi.
