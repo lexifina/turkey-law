@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2012/14245 E. , 2013/10656 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... vdl. vekili Avukat ... tarafından, davalı ... vd. aleyhine 18/10/2011 gününde verilen dilekçe ile kişilik haklarının ihlaline dayalı manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 13/06/2012 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar vekili duruşmasız olarak davalılardan...... tarafından süresi içinde istenilmekle, daha önceden belirlenen 04/06/2013 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar vekili ... ile karşı taraftan davalı ... vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalı ... yararına takdir olunan 990,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının 24,30 TL'sinin davacılara, 342,00 TL'sinin de temyiz eden davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna 04/06/2013 gününde oybirliğiyle karar verildi.
