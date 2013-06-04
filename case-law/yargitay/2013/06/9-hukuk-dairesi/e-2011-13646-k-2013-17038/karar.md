@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2011/13646 E. , 2013/17038 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA :Taraflar arasındaki, kıdem tazminatı, izin ücreti ile fazla çalışma ücreti alacaklarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi taraflar avukatlarınca istenilmesi ve davalı avukatınca duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 04.06.2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı adına Avukat ... ile karşı taraf adına Avukat... geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-) Davacının temyizi açısından;
+5521 sayılı İş Mahkemeleri Kanunu'nun 5.maddesine göre iş mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren 8 gün içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale edildikten sonra temyiz defterine kaydının yaptırılması ve harcının yatırılması gerekir. Temyiz süresi içinde temyiz dilekçesi temyiz defterine kaydedilmiş, ancak harç yatırılmamış ise, harç ve temyiz giderlerinin yatırılması için ilgili tarafa HUMK.’432. madde yollaması ile aynı yasanın 426/D maddesi gereğince işlem yapılması ve 7 günlük kesin süre verilmesi gerekir. 8 günlük süre içinde temyiz edilmeyen(HUMK.432-426/F), temyiz defterine kaydı yapılmayan(HUMK. 432-426/C) veya verilen kesin süre içinde temyiz harç ve gideri yatırılmayan(HUMK. 432-426/D) kararlar kesinleşmiş olur.
+Karar davacı vekilinin yüzüne karşı 14.12.2010 tarihinde usulüne uygun olarak tefhim edilmiştir.
+Davacı vekili kararı 5521 sayılı İş Mahkemeleri Kanunu'nun 5.maddesinde belirtilen 8 günlük yasal temyiz süresi geçtikten sonra 28.02.2011 tarihinde “katılma yoluyla” temyiz etmiştir.
+Davacının temyizi süresinde olmayıp, 5521 sayılı İş Mahkemeleri Kanunu'nda “katılma yoluyla” temyiz usulü düzenlenmediğinden davacı vekilinin temyiz dilekçesinin HMK. nun 432.madde yollaması ile aynı kanunun 426/F maddesi gereğince süre aşımı nedeniyle REDDİNE,
+2-) Davalının temyiz itirazı yönünden;
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 04.06.2013 gününde oybirliğiyle karar verildi.
