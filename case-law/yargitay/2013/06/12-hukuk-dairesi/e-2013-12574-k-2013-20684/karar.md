@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2013/12574 E. , 2013/20684 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlunun, üçüncü kişinin işçisi olduğu ve haciz ihbarnamesinin maaş haczi için gönderildiği anlaşılmaktadır. Maaş haczinin ise ...nun 355.maddesi uyarınca yazılacak bir müzekrere ile yapılması mümkün olup ...nun 89.maddesi uyarınca haciz ihbarı gönderilmek suretiyle haczinin mümkün olmamasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının ...nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 24.30 TL onama harcı alındığından başkaca harç alınmnasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04.06.2013 gününde oybirliğiyle karar verildi.
