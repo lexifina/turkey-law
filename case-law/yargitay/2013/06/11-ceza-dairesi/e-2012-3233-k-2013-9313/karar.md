@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/3233 E. , 2013/9313 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanık hakkında suç tarihinde sahte olarak düzenlenmiş Rusya Federasyonuna ait sürücü belgesini tebdil işlemi için Kırşehir Emniyet Müdürlüğü'ne sunarak kullandığı iddiasıyla açılan davada; emniyet müdürlüğü görevlilerince ibraz edilen sürücü belgesi aslının fotokopisi alındıktan sonra sanığa iade olunduğunun anlaşılması, menşeinden yapılan araştırma sonucunda sürücü belgesinin sahteliğinin tespit edildiği ve tebdil işlemi için ibraz edilen belgenin gerçekliğinin araştırılmasının da mutad bir uygulama olmadığının bildirilmesi karşısında; sürücü belgesi aslının sanıktan sorulmak suretiyle araştırılması, temin edilmesi halinde getirtilip incelenmesi; belge aslının temin edilmemesi halinde dahi, idari birimlerin suça konu sürücü belgesinin gerçekliğini araştırma gerekçesi olarak; daha önce Rusya Federasyonundan alındığı belirtilen sürücü belgelerinin bir kısmının sahte olduğunun anlaşılması nedeniyle, suça konu belgeye ilişkin tedbiren yazışma yapıldığını belirtmeleri, belge aslının görevlilerce görülüp fotokopisi çekilerek suretinin evrakına eklenmesi hususu da gözetilerek, sürücü belgesinin aldatma yeteneği bulunup bulunmadığının belirlenmesi ve sonucuna göre sanığın hukuki durumunun takdir ve tayini yerine eksik soruştura ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 04.06.2013 gününde oybirliği ile karar verildi.
