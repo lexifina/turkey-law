@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/12066 E. , 2013/15043 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 3.585,56 TL maddi ve 8.000 TL manevitazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre; davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5271 sayılı CMK'nın 142/1. maddesine göre koruma tedbirleri nedeniyle tazminat istemlerinin hükmün kesinleştiğinin ilgilisine tebliğinden itibaren üç ay ve her halde hükmün kesinleşme tarihini izleyen bir yıl içinde dava konusu edilebileceği, tazminat davasına dayanak teşkil eden Adana 8. Ağır Ceza Mahkemesinin 20.04.2009 tarihli 2007/211 Esas - 2009/72 Karar sayılı beraat hükmünün 20.04.2009 tarihinde davacı müdafinin yüzüne karşı verildiği, dayanak ceza dava dosyasının UYAP ortamında yapılan incelemesinde hükmün davacı aleyhine temyiz edilmediğinin anlaşılması karşısında davacı açısından hükmün kesinleşme tarihi 28.04.2009 olarak kabul edilip ayrıca, davacının kefalet için yatırdığı paranın iade edilmesine yönelik olarak 04.11.2009 tarihinde Aksaray Cumhuriyet Başsavcılığına müzekkere yazıldığı davanın ise 19.04.2011 tarihinde açıldığının anlaşılması karşısında davanın kesinleşme tarihini izleyen 1 yıl içinde açılmadığı gözetilerek davanın reddine karar verilmesi gerekirken yazılı şekilde kısmen kabulüne karar verilmesi,
+Kabule göre de;
+Manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı,tutuklu kaldığı süre ve benzeri hususlar da gözetilmek suretiyle hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nesafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, 288 gün süreyle tutuklu kalan davacı için hükmedilen manevi tazminat miktarının bu ölçülere uymayıp fazla tayini,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince, isteme aykırı olarak, BOZULMASINA, 04.06.2013 tarihinde oy birliğiyle karar verildi.
