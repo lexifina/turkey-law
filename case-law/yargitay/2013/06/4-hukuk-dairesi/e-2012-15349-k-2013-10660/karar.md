@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2012/15349 E. , 2013/10660 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... vdl. vekili Avukat ... tarafından, davalılar ... vd. aleyhine 07/11/2005 gününde verilen dilekçe ile ölümlü trafik kazasına dayalı manevi tazminat istenmesi üzerine yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 04/06/2012 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılar vekili duruşmasız olarak davacılar vekili taraflarından süresi içinde istenilmekle, daha önceden belirlenen 04/06/2013 duruşma günü için yapılan tebligat üzerine temyiz eden davalılar vekili Avukat ... ile karşı taraftan davacılar vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA davacılar yararına takdir olunan 990,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının 5.465,00 TL' sinin davalılara, 24,30 TL' sinin de temyiz eden davacılara yükletilmesine, peşin alınan harçların bundan mahsubuna 04/06/2013 gününde oybirliğiyle karar verildi.
