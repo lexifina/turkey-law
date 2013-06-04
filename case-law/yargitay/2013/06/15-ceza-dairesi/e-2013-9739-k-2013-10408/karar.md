@@ -1,0 +1,15 @@
+(Kapatılan)15. Ceza Dairesi 2013/9739 E. , 2013/10408 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp,onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Dolandırıcılık suçunun dinî inanç ve duyguların istismar edilmesi suretiyle işlenmesi, bu suçun temel şekline göre daha ağır ceza ile cezalandırılmayı gerektiren bir durum olarak TCK.nun 158/1-a maddesinde düzenlenmiştir. Madde gerekçesine göre, burada dikkat edilmesi gereken husus, dinin bir aldatma aracı olarak kullanılmasıdır.
+Din, bir topluluğun sahip olduğu kutsal kitap, peygamber ve Allah kavramını da genellikle içinde bulunduran inanç sistemi ve bu sisteme bağlı olarak yerine getirmeye çalıştığı ahlaki kurallar bütünüdür. Dini inanç, dine inanan, belirli bir dine mensup kişinin duygularıdır. Bir insanın dini inanç ve duyguları ile, doğup büyüdüğü, terbiyesini aldığı ailesi, çevresi ve içinde bulunduğu toplum arasında çok sıkı bir ilişki bulunmaktadır.
+Bu nitelikli unsurun gerçekleşebilmesi ve suçun oluşabilmesi için, dini kurallara bağlı olanların, önem verdiği değerler, dini inanç ve duygular aldatma aracı olarak kötüye kullanılmalı, bu suretle gerçekleştirilen hile ile haksız bir yarar da sağlanmış olmalıdır.
+Kendilerini medyum ve hoca olarak tanıtan sanıklar ... ve ...'in katılanın bahçesinde toprak altında gömü olduğunu, bu gömü altını çıkarmak için çeşitli dualar ve törenler yapıp getirdiği ilaçla küp içerisindeki maddeyi altına çevirecekleri vaatleri ile katılanı kandırıp altın ve paralarını almaları şeklinde gerçekleşen olayda sanıklar ... ve ...'in eylemlerinin dini inanç ve duyguların istismar edilmesi suretiyle nitelikli dolandırıcılık suçunu, sanık ...'ün ise sanıklar ... ve ...'yi katılanla tanıştırması sanık ...'i hoca olarak tanıtması ve yanında bulunması şeklindeki eyleminin dini inanç ve duyguların istismar edilmesi suretiyle dolandırıcılık suçuna yardım etme suçunu oluşturduğuna yönelik mahkeme kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafiileri, sanıklar ..., ...'ün yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 04.06.2013 gününde oybirliğiyle karar verildi.
