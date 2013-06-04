@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2013/14479 E. , 2013/20728 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından başlatılan genel haciz yoluyla takibe karşı, borçlunun, İİK.nun 45.maddesi aykırı takip yapıldığını belirterek ödeme emrinin iptali ve ihalenin feshi istemi ile icra mahkemesine başvurduğu, mahkemece, şikayetin reddine karar verildiği anlaşılmaktadır.
+İİK.nun 4.maddesi gereğince, takip, hangi icra dairesinden başlamış ise bu takiple ilgili itiraz ve şikayetler, takibin yapıldığı yer icra müdürlüğünün bağlı olduğu icra mahkemesinde çözümlenir. Bu husus, kamu düzenine ilişkin kesin yetki niteliğindedir. Yasada, koşulları oluşması halinde İİK.nun 79. ve 360. maddeleri yetki ile ilgili istisnaları düzenler.
+İİK.nun 360. maddesi gereğince ihalenin talimat yolu ile yapılması halinde, artırma ve ihaleye ilişkin ihtilaflar kendisine talimat yazılan icra dairesinin tabi bulunduğu icra mahkemesince halledilir.
+Hukuk Genel Kurulu'nun 13.01.1982 tarih ve 263-16 sayılı ve yine 13.2.2002 tarih ve 2002/12-44 E.-2002/74 K. sayılı kararlarında da vurgulandığı üzere, İİK.nun 360. maddesinde öngörülen yetki kuralı kamu düzeni düşüncesi ile sevk edilmiş kesin yetki kuralı olup, mahkemece re' sen gözetilmesi gerekir.
+Somut olayda, alacaklının ... 1.İcra Müdürlüğünün 2008/1590 E.sayılı dosyası ile genel haciz yoluyla takibe başladığı, ihalenin anılan takip dosyasından yazılan talimat üzerine ... İcra Müdürlüğünün 2008/363 Talimat sayılı dosyası ile gerçekleştirildiği görülmektedir. Bu durumda, yukarıda açıklanan maddeler ve kurallar gereğince ihalenin feshine yönelik şikayeti inceleme yetkisi satışı gerçekleştiren talimat icra dairesinin bağlı olduğu ... İcra Mahkemesine aittir.
+Kamu düzenine ilişkin kesin yetki kuralı olması nedeniyle aleyhe bozma ilkesi nazara alınamayacağından, mahkemece, ihalenin feshi istemi yönünden yetkisizlik kararı verilmesi gerekirken esası incelenerek yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04/06/2013 gününde oybirliğiyle karar verildi.
