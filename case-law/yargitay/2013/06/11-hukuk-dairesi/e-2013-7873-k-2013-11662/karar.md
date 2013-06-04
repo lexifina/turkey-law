@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/7873 E. , 2013/11662 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... ... 2. Asliye Ticaret Mahkemesi’nce verilen 07.12.2009 gün ve 2007/527-2009/952 sayılı kararı bozan Daire’nin 17.01.2013 gün ve 2011/15949-2013/945 sayılı kararı aleyhinde davalı ... Grup Ltd. Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+HUMK'nın 5219 sayılı Kanun ile değişik 427/2. maddesi uyarınca 01.01.2013 tarihinden sonra karar düzeltme sınırı 11.100 TL'ye yükseltilmiştir. 17.01.2013 tarihinde temyiz incelemesi yapılan davada davacı vekili davasında 11.890.86 TL'nin tahsiline karar verilmesini istemiştir. Mahkemece, davalı ... Grup Ltd. Şti. yönünden 4.998.54 TL'nin tahsiline, diğer davalılar hakkındaki davanın reddine dair tesis edilen karar, anılan davalı ile davacı vekilinin temyizi üzerine, salt bekleme ücreti kaleminin araştırılmasının yetersizliği dolayısıyla bozulmuştur. O halde, karar düzeltme istemine konu miktar itibariyle davalı ... Grup Ltd. Şti. vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... Grup Ltd. Şti. vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalı ... Grup Ltd. Şti.'ye iadesine, 04.06.2013 tarihinde oybirliğiyle karar verildi.
