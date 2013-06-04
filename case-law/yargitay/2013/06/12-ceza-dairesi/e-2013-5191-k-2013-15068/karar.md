@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2013/5191 E. , 2013/15068 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : a)Sanık ... hakkında: TCK'nın 89/1, 2-d, 31/3, 62, 51.maddelerince mahkumiyet, b)Sanık ... hakkında: TCK'nın 459/1, 3, son, 59, 72; 647 sayılı Kanunun 4, 5, 6. maddelerince mahkumiyet
+
+Taksirle yaralama suçundan sanıkların mahkumiyetine ilişkin hüküm, sanıklar müdafileri tarafından temyiz edilmekle, dosya incelelenerek gereği düşünüldü:
+Sanıklara isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 765 sayılı TCK.'nın 459/2-3.maddesinde yaptırıma bağlanmış olup, anılan suç aynı Kanunun 102/4.maddesi uyarınca 5 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 104/2.maddesi uyarınca 5 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 104/2.maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 03.07.2004 tarihinden itibaren 765 sayılı TCK'nın 102/ ve 104/2.maddelerinde öngörülen 7 yıl 6 aylık zamanaşımı inceleme tarihinden önce gerçekleşmiş olmakla, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8.maddesi uyarınca halen uygulanmakta olan 1412 ayılı CMUK'un 321. Maddesi gereğince BOZULMASINA, aynı Kanunun 322.maddesinin verdiği yetkiye dayanılarak, 765 ayılı TCK'nın 102/4, 104/2 ve 5271 sayılı CMK'nın 223/8.maddeleri gereğince kamu davasının DÜŞMESİNE, 04.06.2013 tarihinde yapılan müzakerede isteme uygun olarak oybirliğiyle karar verildi.
