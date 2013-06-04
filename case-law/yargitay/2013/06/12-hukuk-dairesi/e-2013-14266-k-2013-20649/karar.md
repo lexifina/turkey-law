@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2013/14266 E. , 2013/20649 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 19.03.2013 tarih, 797/10435 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme istemi yerinde değildir.
+Takipten sonra açılan iflasın ertelenmesi davasında; .... Asliye Ticaret Mahkemesi 09.10.2012 tarihli tedbir kararının 1-A bendinde; "...6183 sayılı kanuna göre yapılan takipler de dahil olmak üzere ihtiyati tedbiren durdurulmasına ve yeni takip yapılmasının engellenmesine" karar verdiği, 2. bendinde ise "Davacı şirketin üçüncü kişilerdeki alacaklarının haczedilmemesi için üçüncü kişilere İİK'nun 89. maddesi gereği haciz ihbarnamesinin gönderilmesinin engellenmesine ilişkin talebinin maddi hukuk anlamında sonuç doğuracak tedbirler verilemeyeceğinden reddine" karar verildiği görülmektedir.
+Her ne kadar tedbir kararında takiplerin durdurulmasına karar verilmiş ise de; 3. kişilere İİK'nun 89. maddesi gereğince haciz ihbarnamesi gönderilmesinin engellenmesine yönelik bir tedbir bulunmadığı, borçlu şirketin buna yönelik talebinin de Ticaret Mahkemesince reddedildiği anlaşılmıştır.
+Bu durumda; alacaklının 3. kişilere 89/1 gönderilmesi talebinin icra müdürlüğünce kabulü gerekirken bu talebin reddi doğru olmayıp, müdürlük işleminin bu yönden kısmen düzeltilmesi gerekirken şikayetin tümden reddi isabetsiz olduğundan, mahkeme kararının bu nedenle bozulması gerekirken onandığı anlaşılmakla alacaklının karar düzeltme isteminin kısmen kabulü gerekmiştir.
+SONUÇ : Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 19.03.2013 tarih, 2013/797 E. -2013/10435 K. Sayılı Onama ilamının kaldırılarak, mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), 04.06.2013 gününde oybirliğiyle karar verildi.
