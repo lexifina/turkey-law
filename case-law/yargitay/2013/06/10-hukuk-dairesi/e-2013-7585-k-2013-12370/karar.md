@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2013/7585 E. , 2013/12370 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+İşkazası sonucu sürekli işgöremezlik durumuna giren sigortalıya bağlanan gelirler ile yapılan ödemelerin 506 sayılı Yasanın 10. maddesi uyarınca tazmini davasının bozmaya uyarak yapılan yargılaması sonunda; ilâmda yazılı nedenlerle davanın kabulüne ilişkin hükmün süresi içinde temyizen incelenmesi davalılardan .. A.Ş., ... Petrolcülük A.Ş., ... ile ... Gaz A.Ş. vekillerince istenilmesi ve davalı ...Ş. vekilince duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 04.06.2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü duruşmalı temyiz eden davalı adına Av. ... ile karşı taraf adına Av. ... ve temyiz eden davalılar ... Petrolcülük A.Ş. adına Av. ..., ... Yapı A.Ş. adına Av. ... . geldiler. Diğer davalı adına gelen olmadı, Duruşmaya başlanarak, hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davacı Avukatı yararına takdir edilen 990,00 TL duruşma avukatlık parasının temyiz eden davalılara yükletilmesine, 04.06.2013 gününde oybirliğiyle karar verildi.
