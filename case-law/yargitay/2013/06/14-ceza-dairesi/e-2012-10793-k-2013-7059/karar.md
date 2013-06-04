@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/10793 E. , 2013/7059 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan beraatine dair ... Sulh Ceza Mahkemesinden verilen 08.12.2009 gün ve 2009/132 Esas, 2009/1084 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan ... vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+TCK.nın 234/1. maddesinde düzenlenen suçun mağduru, kaçırılan ya da alıkonulan çocuğun kanuni temsilcisi olduğundan, suç tarihinde 6 yaşı içerisinde olduğu anlaşılan mağdur ...'un suçtan zarar görmediği, davaya katılmasına olanak bulunmadığı gözetilerek kendisine atanan zorunlu vekilin temyize hakkı olmadığından vekilin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi uyarınca yürürlükte olan CMUK.nın 317. maddesi gereğince REDDİNE, 04.06.2013 tarihinde oybirliğiyle karar verildi.
