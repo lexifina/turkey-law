@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2013/12594 E. , 2013/20659 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... İcra Hukuk Mahkemesi'nin 2011/1-8, 2011/2-9 ve 2011/3-10 sayılı kararları ile borçlulara yapılan ödeme emri tebliğ işleminin usulsüz olduğunun tespiti ile öğrenme tarihi olan 24.12.2010 tarihinin ödeme emri tebliğ tarihi olarak tespitine, icra müdürlüğünce takibin 01.01.2011 tarihinde kesinleştiği, bu tarihe kadar tatbik edilmiş hacizlerin kaldırılmasına, takibin kesinleştiği günden itibaren tatbik edilen hacizlerin devamına karar verildiği görülmektedir.
+İİK'nun 62. maddesi gereğince itiraz etmek isteyen borçlu, itirazını ödeme emrinin tebliği tarihinden itibaren yedi gün içinde icra dairesine bildirmeye mecburdur.
+Somut olayda icra mahkemesince ödeme emirlerinin tebliğ tarihi 24.12.2010 tarihi olarak tespit edilmesine rağmen borçlular vekilinin 03.01.2011 tarihli itaraz dilekçeleri yasal 7 günlük süreden sonra olup, icra müdürlüğünün 01.01.2011 tarihinde takibin kesinleştiğine yönelik işleminde yasaya aykırı bir yön yoktur. O halde mahkemece istemin reddi yerine somut olaya uygun düşmeyen itirazın 27.12.2010 tarihinde yapıldığından bahisle şikayetin kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04.06.2013 gününde oybirliğiyle karar verildi.
