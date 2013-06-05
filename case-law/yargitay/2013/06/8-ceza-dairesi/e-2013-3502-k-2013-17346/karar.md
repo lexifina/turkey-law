@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2013/3502 E. , 2013/17346 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Parada sahtecilik
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucun- da oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulaması- na, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçun sabit olmadığına, noksan araştırmaya yönelik temyiz itirazları yerinde görülmediğinden red- diyle hükmün (ONANMASINA), 05.06.2013 gününde oybirliğiyle karar verildi.
