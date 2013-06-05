@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2012/15734 E. , 2013/13021 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı yasaya aykırılık
+HÜKÜM : Sanık ... hakkında hükümlülük, müsadere, diğer sanık hakkında beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan vekilinin sanık ... hakkında kurulan hükme yönelik temyiz incelemesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA;
+Katılan vekilinin eylemin suç olduğuna ilişkin temyiz talebine, sanık ... müdafiinin idari para cezasına ilişkin itirazına yönelik 5326 sayılı kabahatler kanunu 27/7 maddesi uyarınca yapılan temyiz incelemesinde;
+09.01.2002 gün ve 24635 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 4733 sayılı Kanunun 8.maddesinin ikinci fıkrası "Satış belgesi almadan satış yapanlar, ellerindeki mamülata el konulmakla birlikte ruhsat harcının on katı tutarında ağır para cezası ile cezalandırılır" hükmü izinsiz alkollü içki satışına ilişkin olarak adli yaptırımı öngörmekte olup, maddenin yürürlüğe girmesiyle aynı fiili düzenleyen 4250 sayılı Kanunun 28.maddesini de örtülü olarak yürürlükten kaldırmıştır. Buna göre ruhsatsız içki satışı yapmaktan sanık hakkında 4250 sayılı Kanunun 28.maddesini uygulama olanağı bulunmamaktadır.
+Anayasa Mahkemesinin 20.07.2006 gün ve 26234 sayılı Resmi Gazetede yayımlanan 19.01.2006 gün ve 2005/99-2006/8 sayılı kararı ile 4733 sayılı Tütün, Tütün Mamulleri, Tuz ve Alkol İşletmeleri Genel Müdürlüğünün yeniden yapılandırılması ile Tütün ve Tütün Mamullerinin Üretimine, İç ve Dış Alım ve Satımına, 4046 sayılı kanun ve 233 sayılı KHK'da değişiklik yapılmasına dair kanunun 8.maddesinin 2.fıkrasının "ruhsat harcının on katı tutarında ağır para cezası ile cezalandırılır." bölümünün Anayasa'ya aykırı olduğuna ve iptaline, iptal hükmünün kararın Resmi Gazetede yayımlanmasından başlayarak altı ay sonra yürürlüğe girmesine karar verildiği ve karar tarihinde anılan
+Anayasa Mahkemesi iptal kararının yürürlüğe girmiş olması ve anılan madde fıkrasındaki eylem için iptal kararının yürürlüğe girdiği tarihe kadar yeniden bir düzenleme yapılamaması sonucu müeyyidesiz kaldığından, sanık hakkında beraat kararı verilmesinin gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin ve katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden mahkumiyet hükmünün BOZULMASINA, 5237 sayılı TCK.nun 7/1.maddesi ve 5320 sayılı yasanın 8.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca suç oluşturmayan atılı fiilden sanığın BERAATİNE, 05.06.2013 günü oybirliğiyle karar verildi.
