@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/9817 E. , 2013/10465 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün temyiz itirazlarının REDDİNE ilişkin olarak daireden verilen 03.12.2012 gün ve 2012/8429-8722 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davalı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 219,00 TL para cezasının ve 50,45 TL red harcının karar düzeltme isteğinde bulunan davalı ...'tan alınmasına, 05.06.2013 gününde oybirliği ile karar verildi.
