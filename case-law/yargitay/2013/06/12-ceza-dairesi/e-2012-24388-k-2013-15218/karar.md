@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/24388 E. , 2013/15218 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62/1. maddeleri gereğincemahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, katılan vekili ve sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre sanık müdafi ve katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Olay tarihinde saat: 14.00 sıralarında ölenin, arkadaşı olan ...'un evinde sanık ile birlikte alkol alırken, sanıktan, o an yanında taşıdığı tabancayı istemesi üzerine, sanığın tabancasının şarjörünü çıkartıp sürgüsünü çektikten sonra ölene verdiği, ölenin tabancaya baktıktan sonra tekrar sanığa verdikten sonra sanığın, tabancanın şarjörünü tekrar takıp sürgüyü indirdikten sonra ölenin, tekrar tabancaya dokunmaya çalışması sebebiyle, sanığın tetiğe bastığı ve tabancadan çıkan merminin ölenin başına isabet etmesi üzerine, ölenin 2 gün hastanede tedavi gördükten sonra vefat ettiği olayla ilgili olarak, ölenin eşi katılan ...'ın, hastanede, ölenin kendisine, sanığın şaka amaçlı olarak tabancasını doğrultup, “vurayım mı seni” şeklinde sözler söylediği sırada tabancanın ateş aldığını söylediğine ilişkin beyanları da dikkate alındığında, sanığa atılı eylemin olası kastla öldürme suçunu oluşturabileceği ve delilleri değerlendirme yetkisinin 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkındaki Kanun'un 12. maddesi hükmüne göre, Ağır Ceza Mahkemesi ait olduğu ve görevsizlik kararı verilmesi gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi,
+İsabetsiz olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 05/06/2013 tarihinde oybirliğiyle karar verildi
