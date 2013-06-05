@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/5034 E. , 2013/7164 K.
+
+"İçtihat Metni"Şantaj ve kişilerin huzuru ve sükununu bozma suçlarından sanık ...'ın yapılan yargılaması sonunda; şantaj suçundan mahkûmiyetine, kişilerin huzur ve sükununu bozma suçunun şantaj suçu kapsamında değerlendirilmesi gerektiğinden bu suç yönünden karar verilmesine yer olmadığına dair ... Asliye Ceza Mahkemesinden verilen 23.07.2010 gün ve 2010/90 Esas, 2010/512 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ve O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevke ve hükmün içeriğine, temyizin kapsamına ve Yargıtay Kanunun 14. maddesine göre temyiz incelenmesini yapma görevi Yüksek ... Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye TEVDİİNE, 05.06.2013 tarihinde oybirliğiyle karar verildi.
