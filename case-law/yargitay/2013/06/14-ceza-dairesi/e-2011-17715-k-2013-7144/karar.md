@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/17715 E. , 2013/7144 K.
+
+"İçtihat Metni"Reşit mağdureyi zorla kaçırıp alıkoyma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Ağır Ceza Mahkemesinden verilen 17.09.2009 gün ve 2009/233 Esas, 2009/251 Karar sayılı hükmün Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın yüzüne karşı verilen 17.09.2009 tarihli hükmü CMUK.nın 310/1. maddesinde öngörülen bir haftalık kanunî süreden sonra 25.11.2009 tarihinde temyiz eden sanık müdafiin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 05.06.2013 tarihinde oybirliğiyle karar verildi.
