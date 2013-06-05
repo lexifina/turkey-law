@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/2162 E. , 2013/9390 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK'nun 204/1, 62/1, 53/2-1, 63, 58/1, 2-a, 6. maddeleri uyarınca 2 yıl 1 ay hapis cezası ile cezalandırılmasına, hak yoksunluğuna, mahsuba, suça konu belgenin delil olarak dosyada saklanmasına, sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezasının infazından sonra denetimli serbestlik tedbiri uygulanmasına
+
+Sanık ...’nun, ...’nin işyerinden çalınan çeki ele geçirerek şikayetçi ...'na arazi alışverişi karşılığı 27/07/2005 keşide tarihli 3.600 TL bedelli olarak düzenleyip verdiğinden bahisle açılan davada, sanığın mahkemede alışveriş karşılığı suça konu çekin arka yüzünde ciranta gözüken ...'den, sanık müdafiinin ise ...'dan aldığına dair savunmaları, dosyadaki bilirkişi raporlarında incelemenin çek üzerindeki keşideci imzasına ilişkin olması, üzerindeki yazı ve rakamlar yönünden inceleme yapılmaması, ayrıca çekin arka yüzündeki telefon numaralarının araştırılmadığının anlaşılması karşısında, savunmada adı geçen kişilerin tanık sıfatıyla dinlenmesi, suça konu çekin arka yüzünde adları yazılı cirantaların ve telefon numaralarının araştırılıp gerektiğinde sanıkla birlikte bu kişilerin de yazı, rakam ve imza örnekleri alınıp bilirkişi incelemesi yaptırılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik incelemeye dayanarak yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 05.06.2013 gününde oybirliğiyle karar verildi.
