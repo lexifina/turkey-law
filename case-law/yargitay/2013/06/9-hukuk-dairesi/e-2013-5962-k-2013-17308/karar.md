@@ -1,0 +1,8 @@
+9. Hukuk Dairesi 2013/5962 E. , 2013/17308 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA :Taraflar arasındaki, kıdem tazminatı, ihbar tazminatı ile ücret alacaklarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davacı ile davalılardan ... Mesken San. A.Ş. avukatlarınca istenilmesi ve davacı avukatınca duruşma talep edilmesi üzerine üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 18.12.2012 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı adına Avukat ... ile karşı taraf ... İmalat San. Tic. A.Ş. adına Avukat .... ile ... Mesken San. A.Ş. adına Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları ve Tetkik Hakimi tarafından düzenlenen rapor dinlenildikten sonra, dosya incelenmiş ve Dairemizin 2010/32657 E. 2012/43061 K. gereğince eksikliklerin giderilmesi için dosya geri çevrilmiştir.
+İşlem tamamlandıktan sonra Tetkik Hakimi ... tarafından düzenlenen rapor dinlendi, dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, iki tarafın yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, davalılardan ... Mesken San. A.Ş. yararına takdir edilen 900.00 TL.duruşma avukatlık parasının karşı tarafa yükletilmesine, 05.06.2013 gününde oybirliğiyle karar verildi.
