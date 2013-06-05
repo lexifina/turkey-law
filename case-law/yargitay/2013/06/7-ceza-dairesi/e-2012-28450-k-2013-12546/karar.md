@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2012/28450 E. , 2013/12546 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Petrol Kaçakçılığı
+HÜKÜM : Sanığın hükümlülüğüne, ertelemeye, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında bir daha suç işlemeyeceği hususunda mahkemeye olumlu kanaat gelmediği gerekçesiyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, cezanın ertelenmesi halinde bir daha suç işlemeyeceği hususunda mahkemeye olumlu kanaat geldiğinden bahisle hapis cezasının ertelenmesine karar verilmek suretiyle çelişkili gerekçe ile hükmün açıklanmasının geri bıkarılmasına yer olmadığına dair karar verilmiş ise de, kaçakçılık suçundan doğan ve kamu zararı olarak kabul edilen "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarının sanık tarafından giderilmemiş" olması nedeniyle sanık hakkında 5271 sayılı CMK.nun 231.maddesinin uygulanma imkanı bulunmadığından hükmün açıklanmasının geri bırakılmasına yer olmadığına dair yazılı gerekçe ile karar verilmesi bozma nedeni yapılmamıştır.
+Ancak, sanık ...'in eylemine iştirak ettiğinden bahisle malen sorumlu ... hakkında mahkemece suç duyurusunda bulunulması karşısında, nakil vasıtası aracın müsaderesi kararının bu hükmün sonucuna bağlı olduğu ve malen sorumlu hakkında açılacak davada bu konuda bir karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, malen sorumlu vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün BOZULMASINA, 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca bu husus yeniden yargılamayı gerektirmediğinden hükümdeki müsadere ile ilgili fıkradan "..ve sanığın suçta kullandığı ve malen sorumlu katılan ... Turizm Gıda Nak.İth. İhracaat San.ve Tic A.Ş.ye ait olduğu anlaşılan ... plakalı tankerin" ibarelerinin hükümden çıkartılarak, sair kısımlarının aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 05.06.2013 günü oybirliğiyle karar verildi.
