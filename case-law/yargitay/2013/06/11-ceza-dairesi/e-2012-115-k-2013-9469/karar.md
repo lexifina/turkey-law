@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/115 E. , 2013/9469 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartının kötüye kullanılması, görevi yaptırmamak için direnme, hakaret
+HÜKÜM : Sanıkların yüklenen suçlardan mahkumiyetlerine
+Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 22.11.2011 gün ve 2011/9-192-241 sayılı kararında açıklandığı üzere; alt sınırı beş yıldan az hapis cezasını gerektiren bir suçtan yargılanan sanık ...’ın istinabe suretiyle sorgusu yapılırken savunmasını esas mahkemesi huzurunda vermek istediğine ilişkin bir talebinin olmaması karşısında; tebliğnamedeki bozma isteyen düşünceye iştirak olunmamıştır.
+1)Sanık ...’ın görevli memura etkin direnme ve hakaret suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarına gelince;
+Toplanan deliller karar yerinde incelenip, yüklenen suçların sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıflarını tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış ve incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2)Sanıklar ... ve ...'ın banka veya kredi kartlarının kötüye kullanılması suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarına gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıkların yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5237 sayılı TCK'nun 54. maddesi uyarınca iyiniyetli kişilere ait olmamak koşuluyla kasıtlı bir suçun işlenmesinde kullanılan veya suçun işlenmesine tahsis edilen ya da suçtan meydana gelen eşyanın müsadere edilebileceği, yine aynı Yasanın 55. maddesi gereğince kazanç müsaderesinin ise, maddi menfaatin suçun mağduruna iade edilememesi halinde mümkün olabileceği cihetle, yüklenen kredi kartının kötüye kullanılması suçunda mağdura ait kredi kartı ile satın alınan cep telefonlarının suçun mağduruna iadesinin gerektiği gözetilmeden yazılı şekilde müsaderesine karar verilmesi,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, müsadereye ilişkin hüküm fıkrasında yer alan “TCK'nun 55/1. maddesi uyarınca müsaderesine” ilişkin kısım hükümden çıkartılarak yerine "katılan ...'a iadesine" yazılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.06.2013 gününde oybirliğiyle karar verildi.
