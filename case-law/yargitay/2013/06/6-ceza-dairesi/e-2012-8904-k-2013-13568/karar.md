@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2012/8904 E. , 2013/13568 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Ayrıntıları Ceza Genel Kurulunun 18.03.2008 günlü 2008/9-7-56 ve 13.05.2008 günlü 2008/10-101-113 sayılı kararlarında açıklandığı üzere, “Kendisine zorunlu savunman atandığından sanığın haberdar edilmediği durumlarda, zorunlu savunmana yapılan tefhim veya tebliğ kendisine bağlanan hukuki sonuçları doğurmaz. Bu durumda zorunlu savunman velev ki sanığın lehine gibi görünen bazı işlemler yapmış olsa; örneğin temyiz dilekçesi vermiş olsa dahi, hükmün sanığın kendisine de tebliğ edilmesi ve sanık tarafından temyiz dilekçesinin verilmesi halinde, temyiz isteminin kabul edilmesi gerektiğinin” anlaşılması karşısında;
+
+Edremit 2.Asliye Ceza Mahkemesinin 24.11.2009 günlü hükmü hükümlü ... 'ün uyarlama yargılaması sırasında mahkemenin istemi üzerine atanan savunmanı Av. ...’ın yüzüne karşı verilip, adı geçen savunman tarafından süresi içerisinde temyiz edildiği atanan bu savunmandan hükümlünün haberdar olmadığı anlaşıldığından, adı geçen hükümlüye savunmanın temyizine muvafakatı olup olmadığı sorulup, yokluğunda verilen Edremit 2.Asliye Ceza Mahkemesinin 24.11.2009 günlü kararın anılan hükümlüye tebliğine ilişkin belgeye de dosya içerisinde rastlanılamadığından varsa eklenmesi, yoksa hükümlü ...'e T.C. Anayasası'nın 40/2, 5271 sayılı CMK'nın 34/2, 232/6 ve 291.maddelerinde öngörülen yöntemlere uygun olarak ihtaratları taşıyacak biçimde kararın tebliğ edilmesi ya da bu konuda “7 gün içinde savunmanın temyiz dilekçesine onay verip vermediği veya kendisinin temyiz etmek isteyip istemediği hususunda dilekçeyle veya zabıt katibince tutanağa geçirilmek suretiyle bildirimde bulunması gerektiği; onay verdiği takdirde temyiz incelemesinin yapılacağı, onay vermediği takdirde ise, temyiz incelemesinin yapılmadan dosyanın mahalline iade edileceği” açıklamasını içerir biçimde ihtaratlı olarak yeniden tebligat yapıldıktan sonra incelenmek üzere gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 05.06.2013 tarihinde karar verildi.
