@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/4080 E. , 2013/9410 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+Gerekçeli karar başlığında yanlış yazılan suç tarihinin, isteme yazısının tebliğinden itibaren 15. günden sonraki gün olan 27.05.2007 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+213 sayılı Kanunun 139/2. maddesinde incelemenin dairede yapılmasını gerektiren nedenlerden birinin varlığı önceden belirlenmeden faaliyetini sürdüren mükelleflere defter ve belgelerin ibrazı için yapılan tebligatların hukuken geçerli olmayacağı, vergi suçu raporunda defter ve belge istem yazısının tebliğ edildiği tarihte ticari faaliyetin sürdürüldüğünün belirtilmesi ve belge isteme yazısının sanığın işyeri adreslerine gönderilmesine rağmen "muhtarlık kayıtlarında rastlanılmadığı ve başka adresi de bilinmiyor" gerekçesiyle tebliğ edilemediği ve son olarak ikametgah adresindeki işçisine tebligatın yapıldığı, sanığın işyeri faaliyetine son verdiğine ilişkin bir yoklama fişinin de bulunmaması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi açısından, işyerinin tebligat tarihinde faal olup olmadığı araştırılarak, 213 sayılı Yasa'nın 139/2. maddesindeki istisnalardan birinin varlığının önceden belirlenip belirlenmediğinin incelemeyi yapan vergi denetmeninden sorulup, buna ilişkin bir tespiti varsa belgesini dosyaya ibrazının istenmesi, yapılacak araştırma sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme sonucu yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 05.06.2013 gününde oybirliğiyle karar verildi.
