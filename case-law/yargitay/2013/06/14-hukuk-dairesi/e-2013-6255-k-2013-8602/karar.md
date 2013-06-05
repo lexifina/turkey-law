@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2013/6255 E. , 2013/8602 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 12/09/2012 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 26/12/2012 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Davalı vekili, dava konusu taşınmaz üzerinde müvekkili tarafından yapılan binanın mevcut olduğunu belirterek dava açmak üzere süre talep etmiştir.
+Mahkemece, dava konusu taşınmazın ortaklığının satış suretiyle giderilmesine, satış bedelinin %23,84'lük kısmının davalı ...'e verilmesine, kalan miktarın taraflar arasında tapudaki payları oranında paylaştırılmasına karar verilmiştir.
+Hükmü, davalı vekili temyiz etmiştir.
+Paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç vs gibi bütünleyici parça (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar (ortaklar) ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesi bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+Somut olayda, davalının dava konusu taşınmaz üzerindeki muhdesat iddiası davacı tarafından kabul edildiğinden muhdesata isabet eden kısma ilişkin oranın davalıya ödenmesine karar verilmiş ise de hükümdeki oranın hatalı hesaplandığı anlaşılmaktadır. Mahkemece, yargılama esnasında alınan 23.12.2012 tarihli ek rapora göre davalıya ait binanın değeri 40.690,00 TL olarak belirlenmiş, buna göre muhdesatın taşınmazın tüm değerine oranı % 29,279 olması gerekirken hükümde % 23,84 olarak belirtilmesi doğru görülmemiş, bu sebeplerle hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 05.06.2013 gününde oybirliği ile karar verildi.
