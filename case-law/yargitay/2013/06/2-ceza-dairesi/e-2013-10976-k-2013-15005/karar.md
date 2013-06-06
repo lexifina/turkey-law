@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2013/10976 E. , 2013/15005 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceaz tayinine yer olmadığına
+
+Dosya incelenerek gereği düşünüldü;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 06/06/2013 gününde oybirliğiyle karar verildi.
