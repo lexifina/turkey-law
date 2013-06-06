@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/20809 E. , 2013/12628 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... İnş. Taah. Nak. San. Tic. Ltd. Şti. Yetkilisi ... 2-... ... İnş. Elekt. Nak. İth. İhr. Ltd. Şti. adına Av. ... arasındaki dava hakkında ... 2. İş Mahkemesinden verilen 12.07.2012 günlü ve 2011/712-2012/370 sayılı hükmün, davacı ve davalılardan ... ... İnş. Elekt. Nak. İth. İhr. Ltd. Şti. avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davalı ... İnş. Taah. Nak. San. Tic. Ltd. Şti. yokluğunda verilen kararın usulüne uygun tebliğ edilemediği anlaşıldığından, tebligata yarar açık adresi araştırılarak varsa bu adrese Tebligat Kanunu hükümlerine göre yöntemince, yoksa Ticaret Sicil Memurluğu'ndaki adresine Tebligat Kanunu 21. maddeye göre tebliğ edilerek dosya içine konulduktan ve temyiz süresinin geçirildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 06.06.2013 gününde oybirliğiyle karar verildi.
