@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/5724 E. , 2013/7283 K.
+
+"İçtihat Metni"Şantaj, özel hayatın gizliliğini ihlal, kişilerin huzur ve sükununun bozma ve tehdit suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan beraatine dair ... Asliye Ceza Mahkemesinden verilen 01.02.2012 gün ve 2011/408 Esas 2012/31 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılanlar vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, Yargıtay Kanununun 14. maddesine ve Yargıtay Büyük Genel Kurulunun 09.02.2012 tarih ve 2012/1 sayılı Kararına göre temyiz incelemesini yapma görevi Yargıtay Yüksek ... Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye TEVDİİNE, 06.06.2013 tarihinde oybirliğiyle karar verildi.
