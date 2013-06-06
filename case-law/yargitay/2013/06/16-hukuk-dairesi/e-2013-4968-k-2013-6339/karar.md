@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2013/4968 E. , 2013/6339 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dava konusu 151 ada 27, 28 ve 32 parsel sayılı taşınmazlar ile davacı ... İdaresine ait 151 ada 31 parsel sayılı taşınmazlara revizyon gören tapu kayıtlarının iktisap sebeplerini açıkça gösterecek şekilde tapu kayıtları ve dayanak belgelerinin, kayıtların dayanağı olan iskan belgelerinin (kayıtlarının), ilgili taşınmazlara ait kadastro tespit tutanaklarında taşınmazlara ait tapu kayıtlarının haritaları olduğu belirtildiğinden iskan kayıtlarının dayanağı olan bu haritaların ilgili dairelerden araştırılarak dosya içine konulması, harita ve belgelerin bulunamaması halinde tutanakların edinme sebebi sütununda sözü edilen tescil krokilerinin ne şekilde temin edildiği ve tapu kayıtlarının hudutlarının ne şekilde belirlendiği konusunda Kadastro Müdürlüğünden bilgi alınarak ilgili cevabın da dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 06.06.2013 gününde oybirliğiyle karar verildi.
