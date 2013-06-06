@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2013/12112 E. , 2013/21057 K.
+
+"İçtihat Metni"
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK.nun 68/son maddesi uyarınca itirazın kaldırılması isteminin esasa ilişkin nedenlerle reddi halinde, borçlunun talebi varsa, alacaklı aleyhine %40 tazminata karar verilir.
+Somut olayda, mahkemece, alacaklının itirazın kaldırılması talebi, İİK.nun 68/son maddesi hükmüne göre esasa ilişkin nedenlerle reddedilmediğinden, bir başka anlatımla, sadece takip dayanağı belgenin İİK.nun 68/1. maddesinde belirtilen belge niteliğinde olmadığından bahisle işin esası incelenmeksizin alacaklı istemi reddedildiğinden, İİK.nun 68/son maddesi gereğince alacaklı aleyhine tazminata hükmedilmesi doğru olmayıp mahkeme kararının bu nedenle bozulması gerekir ise de, yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ: Alacaklının temyiz itirazlarının kısmen kabulü ile Bingöl İcra Hukuk Mahkemesi'nin 14.02.2013 tarih ve 2012/56 Esas, 2013/16 Karar sayılı kararının hüküm bölümünün (2). maddesinde yazılı "davalı borçlu lehine asıl alacağın %40'ı oranındaki tazminat takdirine" sözcüklerinin silinerek karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 06/06/2013 gününde oybirliğiyle karar verildi.
