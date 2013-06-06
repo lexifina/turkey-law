@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2012/18972 E. , 2013/15396 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya kapsamında mevcut 03/12/2009 havale tarihli bilirkişi raporunda, Trabzon Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 19/05/1998 tarih ve 3148 sayılı kararı ile 1. derece doğal sit alanı olarak tescil edilen bölgede bulunan sanığa ait yayla evinin 20 yıllık bir yapı olup, inşasından sonra herhangi bir tadilat, tamirat ve eklenti yapılmadığının belirtilmesi karşısında, mahkemece atılı suçtan sanığın beraatine karar verilmesinde isabetsizlik bulunmadığı anlaşılmakla; Yapılan yargılama sonunda yüklenen fiilin kanunda suç olarak tanımlanmadığı, sanığın üzerine atılı suçun unsurları itibariyle oluşmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin bir nedene dayanmayan temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 06/06/2013 tarihinde oybirliğiyle karar verildi.
