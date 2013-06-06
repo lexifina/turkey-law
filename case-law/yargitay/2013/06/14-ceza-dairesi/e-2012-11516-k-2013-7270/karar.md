@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2012/11516 E. , 2013/7270 K.
+
+"İçtihat Metni"Kötü muamele suçlarından sanık ...'un yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair ... Sulh Ceza Mahkemesinden verilen 07.03.2011 gün ve 2010/1026 Esas, 2011/188 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre, yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanığın yargılama sürecindeki davranışları nedeniyle pişmanlık duyduğu ve cezasının ertelenmesi halinde tekrar suç işlemeyeceği konusunda kanaat oluştuğundan bahisle cezasının ertelenmesine karar verilmesine ve sanığın ''ceza verilecek ise hükmün açıklanmasının geri bırakılmasına karar verilmesini istiyorum'' demesine karşın, dosya içeriğine uygun düşmeyecek şekilde istemediğinden bahisle sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 06.06.2013 tarihinde oybirliğiyle karar verildi.
