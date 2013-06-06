@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/6882 E. , 2013/10034 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı vekili davalı borçlu hakkında kira bedelinin tahsili için başlattığı icra takibinin itiraz edilmeksizin kesinleşmesi üzerine icra mahkemesinden kiralananın tahliyesini istemiştir. Mahkemece kiralanan taşınmazın otopark olması nedeniyle hasılat kirasına tabi bulunduğu ödeme emrinde otuz günlük ödeme süresi veridiğinden istemin reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+İcra takibinde dayanılan ve hükme esas alınan 24.02.2010 başlangıç tarihli ve 3 yıl süreli kira sözleşmesi hususunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Bu sözleşme ile arsa niteliğindeki taşınmaz otopark olarak kiraya verilmiştir. Borçlar Kanununun 270 ve devam maddelerinde düzenlenen hasılat kirasından söz edilebilmesi için hasılat getiren bir taşınır ya da taşınmaz mal, ticari işletme ya da hakkın kira ilişkisinin konusunu oluşturması ve kiralananın demirbaşları ve işletme ruhsatı ile birlikte kiraya verilmesi gerekir. Kira sözleşmesindeki özelliklerine göre kiraya verilen yerin Borçlar Kanununun adi kiraya ilişkin (Türk Borçlar Kanunu genel) hükümlerine tabi olduğu anlaşılmaktadır. Kiralanan adi kira hükümlerine tabi bulunduğundan ödeme emrinde otuz günlük ödeme süresi verilmesinde bir usulsüzlük bulunmamaktadır. Mahkemece işin esası hakkında karar verilmesi gerekirken, yazılı gerekçe ile sözleşmenin nitelendirilmesinde yanılgıya düşülerek istemin reddine karar verilmesi usul ve yasaya aykırıdır.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 06.06.2013 tarihinde oybirliğiyle karar verildi.
