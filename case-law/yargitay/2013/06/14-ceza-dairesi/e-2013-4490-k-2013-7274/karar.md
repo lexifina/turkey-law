@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/4490 E. , 2013/7274 K.
+
+"İçtihat Metni"Konut donunulmazlığını ihlal suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Sulh Ceza Mahkemesinden verilen 17.01.2013 gün ve 2012/685 Esas, 2013/47 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık ..., katılanlar ... ve ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, Yargıtay Kanununun 14. maddesine ve Yargıtay Büyük Genel Kurulunun 21.01.2013 tarih ve 2013/1 sayılı Kararına göre temyiz incelemesi yapma görevi Yargıtay Yüksek ... Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.06.2013 tarihinde oybirliğiyle karar verildi.
