@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20320 E. , 2013/7227 K.
+
+"İçtihat Metni"Reşit mağdureyi zorla kaçırmaya teşebbüs suçundan sanıklar ..., ... ve ...'in bozma üzerine yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... Ağır Ceza Mahkemesinden verilen 09.09.2009 gün ve 2009/254 Esas, 2009/295 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 06.06.2013 tarihinde oybirliğiyle karar verildi.
