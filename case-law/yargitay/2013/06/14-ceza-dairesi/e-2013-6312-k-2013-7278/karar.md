@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/6312 E. , 2013/7278 K.
+
+"İçtihat Metni"Görevi kötüye kullanma ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'un yapılan yargılaması sonunda; atılı suçlardan beraatine dair ... Ağır Ceza Mahkemesindne verilen 07.02.2013 gün ve 2012/330 Esas, 2013/25 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevke ve hükmün içeriğine, temyiz kapsamına, Yargıtay 4. Ceza Dairesinin 03.07.2012 tarih ve 2011/15098 Esas, 2012/15911 Karar sayılı bozma ilamındaki kabule ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek ... Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriet Başsavcılığına TEVDİİNE, 06.06.2013 tarihinde oybirliğiyle karar verildi.
