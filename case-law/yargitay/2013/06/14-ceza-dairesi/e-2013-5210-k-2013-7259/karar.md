@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/5210 E. , 2013/7259 K.
+
+"İçtihat Metni"Kasten basit yaralama suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan şikâyetten vazgeçme nedeniyle kamu davasının düşmesine dair ... Sulh Ceza Mahkemesinden verilen 24.05.2010 gün ve 2008/95 Esas, 2010/279 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, Yargıtay Büyük Genel Kurulunun 21.01.2013 gün ve 2013/1 sayılı Kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek ... Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye TEVDİİNE, 06.06.2013 tarihinde oybirliğiyle karar verildi.
