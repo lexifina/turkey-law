@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/7922 E. , 2013/9608 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK'nun 204/1,53/1 maddeleri gereğince 3 yıl hapis cezası
+Tekerrüre esas teşkil eder nitelikte sabıkası bulunan sanık hakkında TCK'nun 58. maddesinin uygulanmaması isabetsizliği karşı temyiz bulunmadığından bozma nedeni yapılmamış, mahkemece, sanık hakkında alt sınırdan uzaklaşılarak ceza tayini yasal ve yeterli gerekçe ile açıklanmış bulunduğundan tebliğnamedeki bu yönden bozma isteyen düşünceye iştirak edilmemiştir.
+1- Sanığın kendi adına düzenlenmiş ancak sahte olduğu belirtilen sürücü belgesini kullanmak suretiyle resmi belgede sahtecilik suçunu işlediğinin iddia olunması, sanığın, belgeyi, açık kimlik bilgilerini bilmediği bir şahıstan para verip aldığını savunması, soruşturma aşamasında alınan bilirkişi raporunda, belgedeki fotoğraf üzerinde soğuk mühür izi bulunmakta ise de mühürdeki yazıların okunmadığının belirtilmesi karşısında; belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri mahkemeye ait olduğu cihetle, emanette kayıtlı sürücü belgesi getirtilip incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması, gerekçeli kararda aldatma kabiliyetine haiz olup olmadığının tartışılması ve denetime olanak verecek şekilde dosya arasında bulundurulması gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Kabule göre de,
+2- 5237 sayılı Yasanın 53. maddesinin 3. fıkrası uyarınca aynı maddenin 1. fıkrasının c bendinde yer alan hak yoksunluğunun sanığın sadece kendi alt soyu üzerindeki yetkileri açısından koşullu salıverilmeye, 1. fıkrada yer alan diğer hak yoksunluklarının ise cezanın infazı tamamlanıncaya kadar uygulanabileceğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 06.06.2013 gününde oybirliğiyle karar verildi.
