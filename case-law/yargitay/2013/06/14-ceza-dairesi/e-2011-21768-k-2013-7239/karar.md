@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/21768 E. , 2013/7239 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan sanık ...'ın yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine dair ... Ağır Ceza Mahkemesinden verilen 27.12.2005 gün ve 2005/360 Esas, 2005/645 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 06.06.2013 tarihinde oybirliğiyle karar verildi.
