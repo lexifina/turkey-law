@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2012/20998 E. , 2013/12768 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile 1-... 2- ... Anonim Türk Sigorta A.Ş. adına Av. ... arasındaki dava hakkında ... Asliye Hukuk (İş) mahkemesinden verilen 2011/411E. 2012/295 K. sayılı hükmün, davacı SGK Başkanlığı avukatı ve davalı ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davalı ... Anonim Türk Sigorta A.Ş davada usulüne uygun vekaletname uyarınca vekille temsil edildiği halde ... hükmün vekili yerine davalı şirkete teblig edildiği, dolayısla, gıyabi hükmün usulüne uygun teblig edilmediği anlaşılmakla; gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, Davalı ... Anonim Türk Sigorta A.Ş vekiline usulüne uygun tebliğinin sağlanmasına takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 06.06.2013 gününde oybirliğiyle karar verildi.
