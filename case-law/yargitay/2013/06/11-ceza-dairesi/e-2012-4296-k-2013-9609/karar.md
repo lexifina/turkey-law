@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/4296 E. , 2013/9609 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK 204/1,62,51/1,53/1 maddeleri uyarınca erteli 1 yıl 8 ay hapis cezası ve hakkında hak yoksunlukları uygulanmasına ilişkin.
+
+I- Belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının ve suçun unsurlarının gerçekleşip gerçekleşmediğinin belirlenmesi açısından, Adli Emanetin 2008/365 sırasında kayıtlı çekin duruşmaya getirtilip incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması, gerekçeli kararda aldatma kabiliyetine haiz olup olmadığının tartışılması ve denetime olanak verecek şekilde dosya arasında bulundurulması gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması,
+II- Kabule göre de;
+1- 5252 sayılı Türk Ceza Kanunun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca suç tarihinde yürürlükte bulunan 765 sayılı Yasa ile sonradan yürürlüğe giren 5237 sayılı Yasanın ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe yasanın tespiti gerektiği ve temel cezanın alt sınırdan tayin olunmasına göre 765 sayılı TCK’nun 342/1 ve 5237 sayılı TCK’nun 204/1. maddeleri uyarınca uygulama yapıldığında her ne kadar hükmolunan sonuç cezalar eşit ise de 5237 sayılı TCK’nun 53. maddesinde düzenlenen ve hapis cezasına mahkûmiyetinin kanuni sonucu olarak uygulanan hak yoksunluğuna ilişkin güvenlik tedbirlerinin 765 sayılı Kanunda bulunmadığı ve 647 sayılı Yasanın 6. maddesi ile 765 sayılı TCK'nun 95/2. maddesi uyarınca deneme süresi içerisinde suç işlenmemesi halinde "cezası tecil edilmiş olan mahkumiyetin esasen vaki olmamış sayılacağı" nazara alındığında 5237 sayılı TCK’nun aleyhe olduğu gözetilmeden yazılı şekilde uygulama yapılması,
+2- Uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK’nun 53. maddesinin 3. fıkrası uyarınca aynı maddenin 1. fıkrasının c bendinde yer alan hak yoksunluğunun sanığın kendi alt soyu üzerindeki yetkileri açısından hiç bir şekilde uygulanmayacağının gözetilmemesi,
+3- Ankara Adli Emanetinin 2008/365 sırasında kayıtlı suça konu belgenin akıbeti hakkında bir karar verilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 06.06.2013 gününde oybirliğiyle karar verildi.
