@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/710 E. , 2013/9555 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : 213 sayılı Yasanın 359/a-2, TCK.nun 51/1, 3. maddeleri gereğince 6 ay hapis cezası, erteleme 1 yıl denetim süresi
+
+1-Vergi mükellefi sanıktan defter ve belgelerin ibrazının istendiği yazının 12.02.2007 tarihinde işyerinde sanık imzasına tebliğ edildiğinin anlaşılması karşısında; defter ve belgelerin ibrazı için çıkartılan tebligat tarihinde sanığın iş yerinin faaliyette olup olmadığı araştırılıp faaliyetini sürdürdüğünün anlaşılması halinde 213 sayılı Yasanın 139/2. maddesinde incelemenin dairede yapılmasına imkân veren istisnalardan birinin varlığı önceden belirlenmeden yapılan tebligatın hukuki geçerliliği bulunmayacağı gözetilmeden yazılı şekilde mahkumiyet kararı verilmesi,
+2-Kabule göre de;
+Sanık hakkında düzenlenen vergi inceleme raporlarında somut bir zarara yer verilmediği, ancak defter ve belgelerin incelemeye ibraz edilmemesinden dolayı, geçmiş dönemlere ilişkin gelir vergisi ile katma değer vergisi beyanları yeniden hesaplanmak suretiyle, bu vergiler tarh edilerek, bunlara bağlı bir kısım cezalara hükmedildiği, bir başka ifade ile tarh edilen bu vergi ve cezaların eylemden doğan zarar niteliğinde bulunmadıkları anlaşılmaktadır. Şu halde sanık hakkında “defter ve belgeleri gizleme” eylemi nedeniyle CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesinin uygulanmasına engel oluşturabilecek somut bir zararın meydana geldiğinin kanıtlanamadığı gözetilmeden, sanığın (idari yaptırım niteliğindeki özel usulsüzlük cezası nedeniyle oluşan) vergi borcunu ödenmediğinden bahisle yerinde olmayan gerekçeyle yazılı şekilde CMK’nun 231. maddesinin uygulanmaması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 06.06.2013 gününde oybirliğiyle karar verildi.
