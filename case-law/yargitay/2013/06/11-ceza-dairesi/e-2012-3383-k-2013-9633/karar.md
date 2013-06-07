@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/3383 E. , 2013/9633 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmemek
+HÜKÜM : 213 sayılı Yasanın 359/a-2, TCK.nun 62/1, 51/1-3-6-7 maddeleri gereği 5 ay hapis cezası ile cezalandırılmasına, cezasının ertelenmesine,1 yıl süre ile denetim süresi belirlenmesine, bu sürede herhangi bir yükümlülük yüklenmesine veya uzman kişi görevlendirilmesine yer olmadığına ilişkin.
+
+Gerekçeli karar başlığına yanlış ve eksik yazılan suç tarihinin 05.11.2007 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+İncelenen dosya içeriğine göre; 2004 takvim yılına ilişkin defter ve belgelerini vergi incelemesine esas olmak üzere vaki istem üzerine merciine teslim etmediğinden bahisle eylemine uyan 213 sayılı Vergi Usul Kanununun 359/a-2. maddesi uyarınca cezalandırılması istemiyle kamu davası açılan sanık hakkında düzenlenen vergi suçu ve inceleme raporlarında somut bir zarara yer verilmediği, ancak defter ve belgelerin incelemeye ibraz edilmemesinden dolayı, geçmiş dönemlere ilişkin vergi beyanları yeniden hesaplanmak suretiyle, bu vergiler tarh edilerek, bunlara bağlı bir kısım cezalara hükmedildiği, bu vergi ve cezaların eylemden doğan zarar niteliğinde bulunmadığı ve sanığın eylemi nedeniyle CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesinin uygulanmasına engel oluşturabilecek somut bir zararın meydana geldiğinin kanıtlanamadığı gözetilmeden katılan kurumun zararının giderilmemiş olmasından bahisle objektif ve subjektif diğer koşullar değerlendirilmeksizin yazılı şekilde CMK'nun 231. maddesinin uygulanmaması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 07.06.2013 gününde oybirliği ile karar verildi.
