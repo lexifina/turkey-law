@@ -1,0 +1,41 @@
+(Kapatılan)22. Hukuk Dairesi 2012/23997 E. , 2013/13828 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, ücret alacağının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı işçi, 13.08.2010 tarihinde davalı şirket ile bir yıllık yazılı hizmet sözleşmesi imzaladığını, 14.08.2011 tarihinde Libya'nın büyük Sahra Çölündeki yapay nehir projesinde çalışmak üzere davalı şirketin Al Kufra Ana Kampında işe başladığını, 12.02.2011 tarihinde davalı işveren tarafından iş sözleşmesinin tek taraflı olarak haksız yere feshedildiğini ileri sürerek, bakiye ücret alacaklarını istemiştir.
+Davalı Cevabının Özeti:
+Davalı, davacının izne ayrılıp bir daha Libya’ya geri dönmediğini, istifa etmek suretiyle işten ayrılmış kabul edilmesi gerektiğini, herhangi bir bakiye alacaktan söz edilemeyeceğini belirterek, davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davalının iş sözleşmesini fesihte haksız olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı taraflar temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacının temyiz itirazları yerinde değildir.
+2-Davalının temyizine gelince;
+Uyuşmazlık taraflar arasındaki ilişkinin belirli süreli iş sözleşmesinin unsurlarını taşıyıp taşımadığı noktasında toplanmaktadır.
+Belirli süreli iş sözleşmesinden söz edilebilmesi için sözleşmenin açık veya örtülü olarak süreye bağlanması ve bunun için objektif sebeplerin varlığı gerekir.
+Taraflar arasındaki sözleşmenin yapıldığı tarihte yürürlükte bulunan 818 sayılı Borçlar Kanunu'nun 338. maddesinde, “Hizmet akdi, muayyen bir müddet için yapılmış yahut böyle bir müddet işin maksut olan gayesinden anlaşılmakta bulunmuş ise, hilafı mukavele edilmiş olmadıkça feshi ihbara hacet olmaksızın bu müddetin müruriyle, akit nihayet bulur.” kuralı mevcuttur. Anılan hükme göre tarafların belirli süreli iş sözleşmesi yapma konusunda iradelerinin birleşmesi yeterli görüldüğü halde, 1475 sayılı İş Kanunu'nun uygulamasında, Yargıtay kararları doğrultusunda belirli süreli iş sözleşmelerine sınırlama getirilmiş ve sürekli yenilenen sözleşmeler bakımından ikiden fazla yenilenme halinde, sözleşmenin belirsiz süreli hale dönüşeceği kabul edilmiştir.
+İş güvencesi hükümlerinin yürürlüğe girmesiyle belirli-belirsiz süreli iş sözleşmesi ayrımının önemi daha da artmıştır. 4857 sayılı İş Kanunu'nun 11. maddesinde “İş ilişkisinin bir süreye bağlı olarak yapılmadığı halde sözleşme belirsiz süreli sayılır. Belirli süreli işlerde veya belli bir işin tamamlanması veya belirli bir olgunun ortaya çıkması gibi objektif koşullara bağlı olarak işveren ile işçi arasında yazılı şekilde yapılan iş sözleşmesi belirli süreli iş sözleşmesidir. Belirli süreli iş sözleşmesi, esaslı bir neden olmadıkça, birden fazla üst üste (zincirleme) yapılamaz. Aksi halde iş sözleşmesi başlangıçtan itibaren belirsiz süreli kabul edilir. Esaslı nedene dayalı zincirleme iş sözleşmeleri, belirli süreli olma özelliğini korurlar.” şeklinde düzenleme ile bu konudaki esaslar belirlenmiştir. 818 sayılı Kanun'daki düzenlemenin aksine iş ilişkisinin süreye bağlı olarak yapılmadığı hallerde sözleşmenin belirsiz süreli sayılacağı vurgulanarak ana kural ortaya konulmuştur.
+Öte yandan değinilen 11. madde, 18 Mart 1999 tarihli 1999/70 EC Konsey Yönergesi ile birlikte ele alınmalıdır. Çerçeve sözleşmesinin 4. maddesinde ayrım gözetmeme ilkesi vurgulanmıştır. Buna göre iş şartları açısından, belirli süreli iş sözleşmesi ile çalışan işçilere yapılacak farklı muamele esaslı sebeplere dayandırılmadığı sürece, yalnızca belirli süreli iş sözleşmesi ve iş ilişkisi ile çalışmasından dolayı, emsal kadrolu işçilerden farklı davranılmayacaktır.
+Sözleşmenin 5. maddesinde ise kötü niyete karşı önlem konusu ele alınmıştır. Birbirini takip eden belirli süreli iş sözleşmeleri veya istihdam ilişkisinden kaynaklanan istismarların önlenmesini amaçlayan kanuni düzenlemelerin bulunmaması halinde; üye devletlerin, sosyal taraflara danıştıktan sonra uluslararası kurallar, toplu sözleşmeler veya uygulamaya göre belli başlı bazı sektörlerin ihtiyaçlarını da dikkate alarak, aşağıdaki tedbirlerden bazılarını alma zorunluluğu vardır.
+1.(a) Bu türden akit veya istihdam ilişkilerinin yenilenmesini haklı kılacak nesnel gerekçeler tespit edilmesi,
+1.(b) Yinelenen belirli süreli iş sözleşmeleri veya istihdam ilişkilerinin azamî toplam süresini belirlenmesi,
+1.(c) Bu türden sözleşme veya istihdam ilişkisin kaç kez yenilenebileceğinin saptanması.
+1.2. Sosyal taraflara danıştıktan sonra, üye devletler elverişli olan durumlarda belirli süreli iş sözleşmesi veya istihdam ilişkisinin,
+1.(a) Yenilenmiş sayılacağına,
+2.(b) Belirsiz süreli iş sözleşmesi veya istihdam ilişkisi sayılacağına dair koşullar belirleyeceklerdir.
+Öte yandan, 1999/70 sayılı Konsey Direktifinin önsözünde, Essen Konseyi sonuç bildirgesinde “Çalışanların istemleri ve rekabetin gereklerini karşılayacak daha esnek bir iş örgütlenmesini özellikle göz önünde tutan istihdam yoğun büyüme” anlayışına uygun olarak alınması gerekli önlemler vurgulanmaktadır. 1999 yılı İstihdam Politikası Ana Hatları Hakkında 9 Şubat 1999 tarihli Konsey Tavsiye Kararı, “Sosyal tarafları işletmeleri daha verimli ve rekabetçi kılmak ve esneklik ile iş güvenliği arasında gereken dengeyi sağlayabilmek amacıyla, bulundukları her düzeyde esnek çalışma düzenlemeleri dahil, iş örgütlenmesinin modernize edilmesi için sözleşme görüşmeleri yapmaya” davet etmiştir. Ayrıca, Hizmet ilişkisine İşveren Tarafından Son Verilmesi Hakkında 158 sayılı Uluslararası Çalışma Sözleşmesine göre; bu sözleşmenin koruyucu hükümlerinden kaçınmak amacıyla belirli süreli iş sözleşmesi yapılmasına karşı yeterli güvenceler alınması gerektiği vurgulanmıştır.
+Gerek 158 sayılı İLO Sözleşmesi gerekse 1699/70 sayılı Konsey Direktifi, bir taraftan esnek çalışmayı özendirirken diğer taraftan güvenliğe önem vererek bir denge amaçlamıştır. Başka bir anlatımla esnek çalışma modellerinin kötüye kullanılmaması gerektiğini özenle vurgulamıştır.
+Sözü edilen normatif dayanaklar uyarınca, işçinin niteliğine göre sözleşmenin belirli ya da belirsiz süreli olarak değerlendirilmesi imkânı ortadan kalkmıştır. Buna karşın, yapılan işin niteliği belirli süreli iş sözleşmesi yapılabilmesi için önem arzetmektedir. Belirli bir işin tamamlanması veya belirli bir olgunun ortaya çıkması gibi objektif şartları bağlı olarak “belirli süreli iş sözleşmesi” yapılabilecektir.
+4857 sayılı Kanun'un 11. maddesinde, esaslı bir sebep olmadıkça belirli süreli iş sözleşmelerinin birden fazla üst üste (zincirleme) yapılamayacağı kuralı ile bir ölçüde koruma sağlanmak istenilmiştir. Belirli süreli iş sözleşmesinin yapılması ve yenilenmesi, işçinin iş güvencesi dışında kalması sonucunu doğurmamalıdır. Belirli süreli iş sözleşmelerinde, 4857 sayılı Kanun'nun 15. maddesinde değinilen sürenin aşılmaması şartıyla deneme süresi konulabilir.
+Somut olayda davacı, davalı şirketin Libya'daki inşaat şantiyesinde kalıpçı ustası olarak görev yapmaktadır. Her ne kadar taraflar arasında bir yıl süreli iş sözleşmesi düzenlenmiş ise de, davacının yaptığı işin belirli süreli bir iş veya belli bir işin tamamlanması veya belirli bir olgunun ortaya çıkması gibi objektif şartlara bağlı bulunmadığı anlaşıldığından sözleşmenin süresinin belirsiz olduğunun kabulü gerekir. Davacının belirli süreli iş sözleşmesiyle çalışmasını gerektirir objektif sebeplerin bulunmadığı, sözleşmenin başından itibaren belirsiz süreli olduğunun kabulü ile bunun sonucu olarak, bakiye ücret alacağı isteğinin reddine karar verilmesi gerekirken, yazılı gerekçe ile kısmen kabulüne karar verilmesi bozmayı gerektirmiştir.
+Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgileye iadesine 07.06.2013 tarihinde oybirliğiyle karar verildi.
