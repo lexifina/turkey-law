@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2013/7829 E. , 2013/12109 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın tapudan terkini davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtay’ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş, davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 19.02.2013 günü temyiz eden davalı vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davacı idare vekilinin yokluğunda duruşmaya başlanarak, davalı vekilinin sözlü açıklamaları dinlendikten ve Dairemizin geri çevirme kararı üzerine gelen dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın tapudan terkini istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Arazi niteliğindeki dava konusu taşınmaza gelir metodu esas alınarak değer biçilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davacı idare vekilinin tüm, davalı vekilinin ise aşağıdaki bent kapsamı dışında kalan temyiz itirazları yerinde değildir. Şöyle ki;
+1) Tapuda 15.000 m² yüzölçümlü olarak kayıtlı bulunan dava konusu taşınmazın tamamı davacı idare tarafından kamulaştırılmış olup, tamamının tapu kaydı iptal edildiği halde, kamulaştırma bedeli tespit edilirken gerekçesi gösterilmeden 5000 m² üzerinden hesaplama yapılması,
+2) 6459 sayılı Yasanın 6. maddesi ile 2942 sayılı Kamulaştırma Kanununun 10. maddesine 8. fıkrasından sonra gelmek üzere “Kamulaştırma bedelinin tespiti için açılan davanın dört ay içinde sonuçlandırılamaması halinde, tespit edilen bedele bu sürenin bitimi tarihinden itibaren kanuni faiz işletilir.” hükmü eklenmiş olup, dava dört ay içinde sonuçlandırılamadığından tespit edilen bedele 15.03.2012 tarihi ile karar tarihi olan 10.04.2012 tarihi arasında yasal faiz işletilmesi gerektiğinin düşünülmemesi,
+3) Davacı ... 02.11.2011 tarihinde yürürlüğe giren 662 sayılı KHK.'nun 58. maddesi uyarınca genel bütçeli idareler arasından çıkartılarak özel bütçeli idareler arasına alınmış olup, yargı harcından muaf olmadığı halde, mahkemece harca ilişkin hüküm kurulmaması,
+Doğru görülmemiştir.
+Davalı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle HUMK’nun 428.maddesi gereğince BOZULMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine, davacının temyiz harcı ile tarafların temyize başvurma harçlarının Hazineye irad kaydedilmesine, temyiz eden davalı yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 990,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 10.06.2013 gününde oybirliğiyle karar verildi.
