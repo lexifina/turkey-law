@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/17348 E. , 2013/10772 K.
+
+"İçtihat Metni" İstanbul 6. İş Mahkemesinden verilen 18.12.2012 günlü ve 2010/1263 - 2012/869 E.K. sayılı kararı Dairenin 26.03.2013 günlü ve 2013/4514-2013/4625 E.K. sayılı kararı ile ONANMASINA karar verilmiştir. Davalı vekilince kararın maddi hataya dayandığı gerekçesiyle ortadan kaldırılması istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+Dosya içeriğine göre, Dairemizce temyiz incelemesi sonucunda verilen kararda maddi hata saptanamadığı gibi, maddi hataya dayandığı ileri sürülen hususun hukuki takdire ilişkin olduğu, ayrıca İş Mahkemeleri Kanununun 8.maddesi gereğince iş mahkemelerinin kararları ile ilgili Yargıtay kararlarına karşı karar düzeltme istenemeyeceği de dikkate alınarak davalı vekilinin dilekçesinin REDDİNE, peşin alınan harcın istek halinde maddi hata talebinde bulunana iadesine, 10.6.2013 gününde oybirliğiyle karar verildi.
