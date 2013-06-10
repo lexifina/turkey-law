@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/6985 E. , 2013/9688 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter veya belgeleri gizlemek
+HÜKÜM : Beraat
+
+Defter ve belgeleri ibraz etmeme suçunun varlığı noter tasdik kayıtları veya sair suretle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili kimselere ibraz edilmemesi ile oluştuğu, ibraz için verilen sürenin bitimini izleyen tarihin suç tarihi olduğu cihetle; sanığa 16.03.2005 tarihinde tebligat yapıldığı ve ibraz için 15 gün süre verildiği gözetildiğinde suç tarihinin 01.04.2005 olduğu nazara alınarak gerekçeli karar başlığına 09.11.2005 olarak yanlış yazılan suç tarihinin 01.04.2005 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "defter ve belgeleri gizlemek" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 10.06.2013 gününde oybirliği ile karar verildi.
