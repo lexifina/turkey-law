@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2013/4383 E. , 2013/10796 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Yaralama, Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, gece yarısından sonra alkollü bir şekilde babası ..., annesi ... ve eşi ...'ün birlikte bulundukları eve gittiği, babası ile tartışmaya başladığı, sanığın eşi ve annesinin araya girdikleri, bunun üzerine sinirlenen sanık ...'in evde bulunan sandalye ve masaları devirip, mutfak camını kırdığı, bu esnada "hepinizi öldüreceğim, sizi geberteceğim" şeklinde tehdit içeren sözler söylediği, akabinde cebinden çıkardığı Adli Emanetin 2009/63 sırasında kayıtlı bulunan bıçakla eşi ...'e ve babası ...'ye saldırmaya çalıştığı ancak vuramadığı, sanık ...'ın eline geçirdiği bir odunla oğlu ...'in koluna vurmak suretiyle elindeki bıçağı yere düşürerek aldığı, sanık ...'in daha sonra olay yerine gelen polis memurlarınca etkisiz hale getirildiği, babası ...'nün bıçağı polis
+memurlarına teslim ettiği, hep birlikte Fındıklı İlçe polis merkezine götürüldükleri, sanık ...'in burada polis merkezine getirilmesinin vermiş olduğu kızgınlıkla avukat görüşme odasındaki camı yumruk atmak suretiyle kırdığı olayda, kamu malına zarar verme ve yaralamaya teşebbüs suçlarının oluştuğu yönündeki kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 10/06/2013 tarihinde oybirliğiyle karar verildi.
