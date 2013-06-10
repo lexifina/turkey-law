@@ -1,0 +1,10 @@
+(Kapatılan)14. Ceza Dairesi 2012/10724 E. , 2013/7310 K.
+
+"İçtihat Metni"Kumar oynaması için yer ve imkan sağlama suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Sulh Ceza Mahkemesinden verilen 23.12.2009 gün ve 2009/83 Esas, 2009/71 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanıkların dosyada bulunan adli sicil kaydındaki 500 TL ve 200 TL'lik adli para cezası içeren ilamların ceza miktarı itibarıyla kesin hükümler olduğu ve 1412 sayılı CMUK.nın 305/son maddesi uyarıca tekerrüre esas alınamayacağının gözetilmemesi,
+Sanık hakkında hapis cezasına mahkûmiyetinin kanuni sonucu olarak 5237 sayılı TCK.nın 53/3. maddesine göre 53/1-c madde ve bendinde yer alan kendi alt soyu üzerindeki velâyet, vesayet ve kayyımlık yetkileri ile ilgili hak yoksunluğun koşullu salıvermeye kadar uygulanacağı, alt soyu haricindekiler yönünden ise bu hak yoksunluğunun hapis cezasının infazı tamamlanıncaya kadar devam edeceği gözetilmeden yazılı şekilde karar verilmesi,
+Kabule göre de;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 108. maddesi gereğince mükerrirler hakkında denetim süresi belirleme ve gerektiğinde uzatma görevi koşullu salıverme ile ilgili kararı verecek mahkemeye ait olmasına rağmen, mahkemece sanıklar hakkında 5237 sayılı TCK.nın 58/7. maddesi gereğince mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesiyle yetinilmesi gerekirken, ayrıca denetimlik serbestlik tedbirinin süresinin de belirlenmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 10.06.2013 tarihinde oybirliğiyle karar verildi.
