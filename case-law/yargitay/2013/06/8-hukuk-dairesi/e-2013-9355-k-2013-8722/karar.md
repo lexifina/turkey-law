@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2013/9355 E. , 2013/8722 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+K A R A R
+1-İşin niteliği bakımından temyiz tetkikatının duruşmalı olarak yapılmasına HMK'nun 438. ve İİK'nun 366. maddeleri hükümleri müsait bulunmadığından bu yoldaki isteğin reddi oybirliğiyle kararlaştırıldıktan sonra işin esası incelendi;
+2-Taraf vekillerinin temyiz itirazlarının REDDİYLE,
+İİK.nun 150/1. maddesinde, krediyi kullanan tarafa ait cari hesabın kesilmesine veya kısa orta uzun vadeli kredi hesabının muaccel kılınmasına ilişkin hesap özetinin veya gayri nakdi kredinin ödenmiş olması nedeniyle tazmin talebinin veya borcun ödenmesine ilişkin ihtarın noter aracılığı ile krediyi kullanan tarafa kredi sözleşmesinde yazılı ya da ipotek akit tablosunda belirtilen adrese gönderilmek suretiyle tebliğ edildiğini veya 68/b maddeleri gereğince tebliğ edilmiş sayıldığını gösteren noterden tasdikli bir suretini icra müdürüne ibraz ederse icra müdürünün 149. madde uyarınca işlem yapabileceğinin düzenlenmiş bulunmasına, somut olayda anılan madde kapsamında gösterilen niteliklere uygun ihtar veya hesap özeti tebliğ edilmediğinin anlaşılmasına, Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz sebeplerinin reddiyle usul ve kanuna uygun Mahkeme kararının İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca ONANMASINA, taraflarca HUMK'nun 388/4. (HMK m. 297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 24,30 TL onama harcın temyiz edenlerden alınmasına,10.06.2013 tarihinde oybirliğiyle karar verildi.
