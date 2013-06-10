@@ -1,0 +1,19 @@
+9. Hukuk Dairesi 2011/4127 E. , 2013/17575 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA :Davacı vekili, davacı işçinin kıdem tazminatı ile yıllık ücretli izin, fazla mesai, hafta tatili ile ulusal bayram genel tatil çalışmaları karşılığı alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hüküm süresi içinde davalı ve birleşen dosya davalısı avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-4857 sayılı İş Kanununun 46 ncı maddesinde, işçinin tatil gününden önce aynı Yasanın 63 üncü maddesine göre belirlenmiş olan iş günlerinde çalışmış olması koşuluyla, yedi günlük zaman dilimi içinde yirmidört saat dinlenme hakkının bulunduğu belirtilmiş, işçinin hafta tatili gününde çalışma karşılığı olmaksızın bir günlük ücrete hak kazanacağı da 46 ncı maddenin ikinci fıkrasında hüküm altına alınmıştır.
+Hafta tatili izni kesintisiz en az yirmidört saattir. Bunun altında bir süre haftalık izin verilmesi durumunda, usulüne uygun şekilde hafta tatili izni kullandığından söz edilemez. Hafta tatili bölünerek kullandırılamaz. Buna göre hafta tatilinin yirmidört saatten az olarak kullandırılması halinde hafta tatili hiç kullandırılmamış sayılır.
+2429 sayılı Ulusal Bayram ve Genel Tatiller Hakkında Kanunun 3 üncü maddesine göre, hafta tatili Pazar günüdür. Bu genel kural mutlak nitelikte olmayıp, hafta tatili izninin Pazar günü dışında da kullandırılması mümkündür.
+Hafta tatili gününde çalıştığını iddia eden işçi, norm kuramı uyarınca bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda yer alan hafta tatili ücreti ödemesinin yapıldığı varsayılır. Bordroda ilgili bölümünün boş olması ya da bordronun imza taşımaması halinde, işçi hafta tatilinde çalışma yaptığını her türlü delille ispat edebilir.
+Hafta tatillerinde çalışıldığının ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları, yazılı delil niteliğindedir. Ancak, sözü edilen çalışmanın bu tür yazılı belgelerle kanıtlanamaması durumunda tarafların dinletmiş oldukları tanık beyanları ile sonuca gidilmesi gerekir. Bunun
+dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. Hafta tatili çalışmalarının yazılı delil ya da tanıkla ispatı imkân dahilindedir. İşyerinde çalışma düzenini bilmeyen ve bilmesi mümkün olmayan tanıkların anlatımlarına değer verilemez.
+Dosya içeriğine göre davacının çalıştığı davalı asıl işverene ait hastane işyerinde haftanın bir günü tatil yapılmaktadır. Tanıklar nöbet durumuna göre Cumartesi veya Pazar günleri çalışma yapıldığını belirtmişlerdir. Hükme esas bilirkişi raporunda bu çalışmaya göre hafta tatili ücret hesaplanmıştır. İşçinin Cumartesi veya Pazar günü nöbet tutması ve bu şekildeki çalışmış olması, hafta tatili ücretine hak kazanacağı anlamına gelmez. Yukarda belirtilen hükümlere göre 45 saatlik haftalık çalışma esasında 24 saat dinlenmiş olması, kısaca haftanın diğer günlerinde bir gün izin kullanması halinde hafta tatilini kullandığı kabul edilmelidir. Nöbet tutulan hafta davacının haftanın tüm günleri çalıştığı açıklığa kavuşturulmadan hafta tatil ücret alacağına karar verilmesi hatalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 10.06.2013 gününde oybirliğiyle karar verildi.
