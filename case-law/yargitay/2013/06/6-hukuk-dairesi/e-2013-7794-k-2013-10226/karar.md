@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/7794 E. , 2013/10226 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın kaldırılması ve tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, itirazın iptali ve tahliye istemine ilişkindir. Mahkemece, itirazın iptali ile 10.370,00 TL asıl alacak üzerinden takibin devamına, taşınmaz tahliye edildiğinden bu konuda karar verilmesine yer olmadığına karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili, davalı borçlu aleyhine kira alacağının tahsiline yönelik tahliye talepli takip başlattığını, davalı borçlunun haksız yere takibe itiraz ettiğini beyan ederek itirazın iptali ile takibin devamına ve tahliyeye karar verilmesini istemiştir. Davalı vekili, birden fazla kiralayan bulunduğundan davacı alacaklının tek başına takip başlatamayacağını, kira bedellerinin ödendiğini, taşınmazın temmuz ayında tahliye edildiğini beyanla davanın reddini savunmuştur. Mahkemece, itirazın iptaline 10.370,00 tl asıl alacak üzerinden takibin devamına, taşınmaz tahliye edildiğinden bu konuda karar verilmesine yer olmadığına karar verilmiştir.
+Takipte dayanılan ve karara esas alınan 25.10.2002 başlangıç tarihli ve 1 yıl süreli yazılı kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşmede kiraya verenler olarak ... ve ... olmak üzere iki kişinin ismi ve imzası bulunmaktadır. Davaya dayanak icra takibi ise kiralayanlardan sadece ... tarafından başlatılmış, dava da yine aynı kişi tarafından açılmıştır. Davacı ...'nun sözleşmedeki iki kiralayandan birisi olması nedeniyle kira alacağından payına düşen 1/2 payı isteyebileceğinden tamamını istemesinin mümkün olmadığı gözetilmeksizin alacağın tamamı üzerinden itirazın kaldırılmasına karar verilmiş olması doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 10.06.2013 tarihinde oybirliğiyle karar verildi.
