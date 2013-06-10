@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/7443 E. , 2013/10227 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı ve davacılar tarafından süresi içinde druşmalı olarak temyiz edilmiş, ancak davanın nitelik ve mahiyetine göre duruşmaya tabi olmadığından duruşma isteğinin reddine karar verildikten sonra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, işyeri ihtiyacı nedeniyle tahliye istemine ilişkindir. Mahkemece, davanın kabulü ile tahliyeye ve 6.850,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davacı ve davalı vekili tarafından temyiz edilmiştir.
+1- Dosya kapsamına toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre, davalı vekilinin temyiz itirazları yerinde değildir.
+2- Davacının vekalet ücretine yönelik temyiz itirazlarına gelince; Karar tarihi itibariyle yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 9. maddesinin 1.fıkrası gereğince davacı vekiline 14.458,00 TL vekalet ücretinin takdir edilmesi gerekirken, davacı vekili lehine 6.850,00 TL vekalet ücretine hükmedilmesi doğru değil ise de, bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden, hüküm fıkrasının 3.paragrafındaki “6.850,00 TL” ibaresi çıkarılarak yerine “14.458,00 TL ” ibaresinin eklenmek sureti ile hükmün 6100 sayılı HMK.na 6217 sayılı kanunla eklenen geçici 3. madde hükmü gözetilerek HUMK.nun 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA, istek halinde peşin alınan temyiz harcının davacıya iadesine ve aşağıda yazılı bakiye temyiz harcının davalıdan tahsiline, 10.06.2013 tarihinde oybirliğiyle karar verildi.
