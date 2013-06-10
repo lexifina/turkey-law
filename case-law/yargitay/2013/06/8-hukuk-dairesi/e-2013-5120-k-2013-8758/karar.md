@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2013/5120 E. , 2013/8758 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+KARAR
+Üçüncü kişi, ... . İcra Müdürlüğü’nün 2012/27378 sayılı takip dosyasında yazılan talimat uyarınca ... . İcra Müdürlüğü’nün 2012/1498 sayılı talimat dosyasında yapılan 18.12.2012 günlü hacizle ilgili İİK’nun 99. maddesinin uygulanması gerektiği yönünde yaptıkları şikayet başvurusunun Mahkemece kabul edildiğini, bu durumda haczedilen eşyaların muhafaza altına alınamayacağını belirterek bu durumun tespiti ile yatırdıkları teminatın iadesine karar verilmesi istemi ile şikayet başvurusunda bulunmuştur.
+Somut olayda üçüncü kişinin İİK’nun 96. vd. maddeleri gereğince açtığı bir istihkak davası ya da hacze yönelik hangi maddenin uygulanması gerektiği yönünde yapılmış bir şikayet başvurusu bulunmamaktadır. Kaldı ki bu yönde yapılan başvuru ... . İcra Hukuk Mahkemesi’nin 24.12.2012 gün, 2012/349–153 sayılı kararı ile üçüncü kişi lehine sonuçlandırılmış olup, bu durumda istihkak iddiasının reddi davasını açma yükü alacaklı tarafa düşmektedir. Bir başka anlatımla üçüncü kişinin istihkak davası açmakta hukuki yararının bulunmadığı zaten belirlenmiştir.
+Bu koşullarda yapılan başvurunun İcra Müdürlüğü’nün İİK’nun 99. maddesine aykırı olarak yaptığı muhafaza işlemine karşı İİK’nun 16. maddesi uyarınca yöneltilen şikayet başvurusu niteliğinde olduğunun kabulü gerekir ki bu tür şikayetleri temyizde inceleme görevi 2797 sayılı Yargıtay Yasası’nın 14. maddesi ile Başkanlar Kurulu'nun 26.01.2009 tarih ve 1 sayılı kararı uyarınca Yargıtay 12. Hukuk Dairesi’ne aittir. Bununla birlikte anılan Dairece gönderme kararı verildiğinden temyiz inceleme yerinin belirlenmesi için dosyanın Hukuk Daireleri Başkanlar Kurulu’na sunulmak üzere Yargıtay Birinci Başkanlığı’na GÖNDERİLMESİNE 10.06.2013 gününde oybirliğiyle karar verildi.
