@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/3878 E. , 2013/7316 K.
+
+"İçtihat Metni"Tehdit ve kasten yaralama suçlarından sanık ...'in yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen 11.05.2010 gün ve 2009/126 Esas, 2010/92 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevk maddelerine ve temyizin kapsamına göre, Resmî Gazete'nin 26.01.2013 gün ve 28540 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek ... Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli Daireye TEVDİİNE, 10.06.2013 tarihinde oybirliğiyle karar verildi.
