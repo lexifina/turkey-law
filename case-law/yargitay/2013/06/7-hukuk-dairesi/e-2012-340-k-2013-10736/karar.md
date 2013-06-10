@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/340 E. , 2013/10736 K.
+
+"İçtihat Metni" Temyiz incelemesine konu 1997/1 E. sayılı dosyası ile birleştirilen ancak dosya içerisinde bulunmadığı anlaşılan ... Kadastro Mahkemesinin 1997/2, 1997/3, 1997/4, 1997/5, 1997/6, 1997/7, 1997/8 ve 1997/9 esas sayılı dosyalarının getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 10.06.2013 gününde oybirliği ile karar verildi.
