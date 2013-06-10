@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/21763 E. , 2013/7394 K.
+
+"İçtihat Metni"Aralarında resmi evlenme olmaksızın evlenmesin dinsel törenini yaptırma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... Sulh Ceza Mahkemesinden verilen 27.05.2009 gün ve 2009/77 Esas, 2009/172 Karar sayılı hükümlerin Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 10.06.2013 tarihinde oybirliğiyle karar verildi.
