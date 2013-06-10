@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2013/8620 E. , 2013/11033 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı ... Ltd. Şti. vekili Avukat ... tarafından, davalı ... aleyhine 19/04/2012 gününde verilen dilekçe ile menfi tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; mahkemenin yetkisizliğine dosyanın yetkili ve görevli Bakırköy Asliye Ticaret Mahkemesine gönderilmesine dair verilen 04/12/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, İİK'nun 89. md.den kaynaklanan menfi tesbit istemine ilişkindir. Mahkemece, yetkisizlik nedeniyle dava dilekçesinin reddine karar verilmiş, kararı davacı temyiz etmiştir.
+Mahkemece; icra takibinin yapıldığı yer mahkemesi veya davalı alacaklının ikametgahının bulunduğu yer olan Bakırköy Asliye Ticaret Mahkemelerinin yetkili olduğu gerekçesiyle yetkisizlik kararı verilmiş; karar, davacı tarafından temyiz edilmiştir.
+İİK'nun 89/3. maddesinde "...İkinci ihbarnameye süresi içinde itiraz etmeyen ve zimmetinde sayılan borcu icra dairesine ödemeyen veya yedinde sayılan malı icra dairesine teslim etmeyen üçüncü şahsa onbeş gün içinde parayı icra dairesine ödemesi veya yedinde sayılan malı teslime zorlanacağı bildirilir. Bu bildirimi alan üçüncü şahıs icra takibinin yapıldığı veya yerleşim yerinin bulunduğu yer mahkemesinde süresi içinde menfi tespit davası açtığına dair belgeyi bildirimin yapıldığı tarihten itibaren yirmi gün içinde ilgili icra dairesine teslim ettiği takdirde, hakkında yürütülen cebri icra işlemleri menfi tespit davası sonunda verilen kararın kesinleşmesine kadar durur..." düzenlemesine yer verilmiştir.
+Anılan maddedeki yetkiye ilişkin düzenleme aynı Yasanın 72. maddesine göre özel bir düzenleme olup İİK'nun 89. maddesi uyarınca açılan davalarda üçüncü kişi konumunda bulunan davacının ikametgahının bulunduğu yer mahkemesi de yetkilidir.
+Yukarıda açıklanan yasal düzenleme uyarınca icra takibinde üçüncü kişi durumunda olan davacının açtığı menfi tespit davasında ikametgahının bulunduğu yer mahkemesi de yetkilidir. Mahkemece işin esasına girilerek bir karar verilmesi gerekirken bu durumun gözden kaçırılarak yetkisizlik kararı verilmesi doğru olmamıştır. Açıklanan nedenlerle kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 10/06/2013 gününde oybirliğiyle karar verildi.
