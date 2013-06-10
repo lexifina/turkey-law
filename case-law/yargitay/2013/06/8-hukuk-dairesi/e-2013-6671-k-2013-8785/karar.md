@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2013/6671 E. , 2013/8785 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İpoteğin kaldırılması (fekki)
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+KARAR
+Şikayetçi İcra Mahkemesine başvurusunda; kendisine ait ... ili, ... ilçesi, ... 227 ada 5 nolu parselde bulunan taşınmaz üzerinde 24.02.1998 tarih 283 yevmiye ile alacaklı lehine ipotek bulunduğunu, ipotek alacaklısına borcu ödemek isteği halde almaktan kaçındığını İİK'nun 153. maddesi uyarınca ... İcra Müdürlüğü'nün 2010/1584 sayılı dosyasına ipotek borcunu depo ettiklerinden ipoteğin terkinini istemiştir. Mahkemece istem gibi İİK'nun 153. maddesi uyarınca ipoteğin terkinine karar verilmiştir.
+Tapu Sicil Müdürlüğü tarafından dosyaya ibraz edilen şikayet konusu ipoteğin ve eklerinin incelenmesinde; ipoteğin 3194 sayılı Yasa'nın 18. maddesi gereğince imar uygulaması sonucu oluştuğu, tarafların özgür iradesiyle düzenlenmiş ipotek akit tablosunun bulunmadığı görülmektedir. Bu durumda İİK'nun 148. ve sonraki maddelerinde öngörülen nitelikte bir hukuki ilişkinin varlığından söz edilemeyeceği için olayda İİK'nun 153/2. maddesinin uygulanması mümkün bulunmamaktadır. Mahkemece ihtilafın çözümü yargılamayı gerektirdiğinden şikayetin reddine karar verilmesi gerekirken istemin kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ: Davalı ...'in temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4 (HMK. m. 297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine 10.06.2013 tarihinde oybirliğiyle karar verildi.
