@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/5405 E. , 2013/10707 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, silahla basit kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Katılan ve sanığın ekmek fırınlarının bulunduğu, ekmeğin bayilere dağıtılmasıyla ilgili olarak aralarında husumet geliştiği, olay günü katılanla sanığın çocuklarından ...'nin bu mesele nedeniyle yeniden tartıştıkları, ...'nin durumu babası olan sanığa bildirdiği, sanığın da, yanına diğer çocukları ve yeğenini alarak katılanın aracının önünü kestikleri, bu kişilerin hep birlikte katılana silahtan sayılan sopalarla saldırarak basit tıbbi müdahale ile giderilebilecek şekilde yaraladıkları, aynı şekilde sopalarla katılanın aracının camlarını kırarak maddi zarara yol açtıkları, böylece sanığın mala zarar verme ve silahla kasten yaralama suçlarını işlediğinin iddia edildiği olayda, alınan rapor, tanık beyanları, görgü ve tespit tutanağı ile dosya kapsamına göre suçların sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin temyiz itirazlarının reddiyle hükümlerin ayrı ayrı ONANMASINA, 10/06/2013 gününde oybirliğiyle karar verildi.
