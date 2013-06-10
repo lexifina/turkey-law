@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/12855 E. , 2013/15795 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : Davanın kısmen kabulü ile 3.775,82 TL maddi, 1.500 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Davanın açıldığı tarihte tazminat talebine esas beraat kararı henüz kesinleşmediğinden, dava açma süresi başlamamış ise de, yargılama safhasında tazminat talebine esas Diyarbakır 5. Ağır Ceza Mahkemesinin 2010/271 esas, 2011/176 karar sayılı beraat hükmünün davacı (sanık) yönünden kesinleştiğinin anlaşılması karşısında, dava açma şartının yargılama aşamasında gerçekleşmiş olması ve davaların en az giderle ve mümkün olan süratle sonuçlandırılmasını yargıya bir görev olarak yükleyen Anayasanın 141/son maddesi hükmü gereğince, yargılamaya devamla esas hakkında karar verilmesinde isabetsizlik bulunmadığından tebliğnamedeki bozma düşüncesine iştirak edilmemiş, nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar da gözetilmek suretiyle, hak ve nesafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacı lehine bu ölçütlere uymayacak miktarda az manevi tazminata hükmolunması temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 10.06.2013 tarihinde oybirliğiyle karar verildi.
