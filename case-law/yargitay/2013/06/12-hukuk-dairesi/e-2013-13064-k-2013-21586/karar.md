@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2013/13064 E. , 2013/21586 K.
+
+"İçtihat Metni"
+
+ESAS NO : 2013/13064
+KARAR NO : 2013/21586
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi arafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine 20.06.2012 tarihinde genel haciz yoluyla ilamsız takip başlatıldığı, yine aynı borçlu hakkında takip tarihinden önce İzmir 3. Asliye Ticaret Mahkemesi'nin 14.04.2009 tarih ve 2009/228 Esas sayılı dosyasından ihtiyati tedbir yoluyla İİK'nun 179/1 ve devamı maddeleri uyarınca; “Dava tarihine kadar yapılmış takiplerin bulundukları aşamada durdurulmasına, bundan sonra yapılacak takiplerde takip aşamasında kalmasının ihtiyati tedbir yolu ile sağlanmasına” karar verildiği, borçlu vekilinin belirtilen ihtiyati tedbir kararını takip dosyasına sunması sonucu, 18.09.2012 tarihinde takibin icra müdürlüğünce ihtiyati tedbire uygun olarak durdurulduğu, daha sonra borçlu vekilinin 25.09.2012 tarihinde icra mahkemesine başvurarak, ihtiyati tedbir kararı uyarınca takibin iptalini, mümkün olmadığı takdirde durdurulmasını istediği, mahkemece istemin, İİK'nun 62. maddesi uyarınca borca itiraz olarak nitelendirildiği ve takibin türü itibariyle icra dairesine yapılması gerektiği gerekçesi ile reddine karar verildiği anlaşılmaktadır.
+Borçlunun icra mahkemesine yaptığı başvuru borca itiraz olmayıp, ihtiyati tedbir kararı uyarınca takibin iptali veya durdurulmasına yönelik şikayet olduğu, borçlu aleyhine başlatılan takibin, 18.09.2012 tarihinde icra müdürlüğünce tedbire uygun olarak durdurulduğu anlaşıldığından, istemin bu sebeple reddine karar verilmesi gerekirken, yazılı gerekçe ile reddi doğru değil ise de, sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), 24,30 TL onama harcı temyiz edenden alındığından başkaca harç alınmasına mahal olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10/06/2013 gününde oybirliğiyle karar verildi.
