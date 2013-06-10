@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2012/12424 E. , 2013/11076 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 11/04/2008 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 28/12/2011 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddolunmalıdır.
+2-Davalının diğer temyiz itirazlarına gelince;
+Dava, trafik kazası nedeniyle desteklerinin ölümünden dolayı uğranılan maddi ve manevi zararların ödetilmesi istemlerine ilişkindir. Yerel mahkemece istemin kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dosya incelendiğinde, davalı sürücünün, sevk ve idaresindeki araç ile tam kusurlu bir şekilde neden olduğu kaza sonucu, araçta yolcu olarak bulunan davacının eşinin ölümüne neden olduğu, dava dışı sigorta şirketi tarafından dava açılmadan önce 03/02/2003 tarihinde davacının oğluna ödeme yapıldığı, destek tazminatının hesaplanması için alınan bilirkişi raporunda, sigorta ödemesi düşülmediğinden dolayı, bu ödemenin hesaplanan tazminattan güncelleme yapılmadan mahkemece hükümle birlikte mahsup edildiği anlaşılmaktadır.
+Sigorta şirketi tarafından verilen parayı tazminat hesabının yapıldığı günden önce alan davacı, bu paranın tazminat hesabının yapıldığı güne kadar işleyen yasal faizi kadar kazanım sağlamış olacağından; zarar ve yararın denkleştirilmesi ilkesi gereğince, sigorta şirketi tarafından yapılan ödemenin, tazminat hesabının yapıldığı güne kadar geçen süreye ilişkin yasal faizinin hesaplanması suretiyle güncelleme yapılarak hesaplanan tazminattan indirilmesi gerekir.
+Yerel mahkemece, sigorta şirketi tarafından davacıya ölüm nedeniyle yapılan ödemenin yukarıda belirtilen şekilde güncellenerek hesaplanan destekten yoksun kalma tazminatından indirilmesi gerekirken, davalının daha yüksek bir tazminattan sorumlu tutulmuş olması doğru görülmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle BOZULMASINA; davalının diğer temyiz itirazlarının (1) sayılı bentte açıklanan nedenle reddine ve peşin alınan harcın istek halinde geri verilmesine 10/06/2013 gününde oybirliğiyle karar verildi.
