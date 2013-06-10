@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/13850 E. , 2013/11966 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye Ticaret Mahkemesi’nce verilen 14.12.2004 tarih ve 2000/414-2004/1126 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirkete sigortalı dava dışı firmanın İtalya'dan ithal ettiği mobilya kesim makinalarında taşıma sırasında hasar oluştuğu, bu durumun 14.07.1999 tarihi tutanak ile tesbit edildiği, 3.344,42 TL hasar bedelinin 20.10.1999 tarihinde ödendiğini, davalı taşıyıcının kusuru ile meydana gelen hasardan sorumlu olduğunu ileri sürerek 3.344,42 TL'nin davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, husumet itirazında bulunmuş ve ayrıca da hasarın hatalı yüklemeden kaynaklandığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, dava dışı sigortalı ile davacı arasındaki sigorta poliçesinin geçerli olduğu, hasarın poliçe teminatları içinde yer aldığı, emtianın İtalya'dan, ...'ya taşınmak üzere davalıya teslimi sırasında yüke ve ambalaja ilişkin bir çekincenin yer almadığı, emtianın aynı şekil ve miktar ile varma yerinde alıcıya teslimin gerektiği, davalının CMR Konvansiyonu hükümleri gereği sorumluluğun sınırlı olduğu, buna göre davalının 3.344,42 TL zarardan sorumlu bulunduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 183,25 TL temyiz ilam harcının temyiz edenden alınmasına, 10.06.2013 tarihinde oybirliğiyle karar verildi.
