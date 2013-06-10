@@ -1,0 +1,11 @@
+(Kapatılan)13. Ceza Dairesi 2012/7777 E. , 2013/17877 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dairemizce de benimsenen ve Yargıtay CGK'nın 26.03.2013 günlü, 2012/6-1232 esas ve 2013/106 karar sayılı içtihadında belirtildiği üzere, çalınan malın 3. kişiye satılması halinde; 5237 sayılı TCK'nın 168. maddesinin uygulanabilmesi için hırsızlık suçunun failinin, sattığı yeri veya kişiyi söyleyerek çalınan malın, hırsızlık suçunun mağduruna iadesini sağlamasının tek başına yeterli olmadığı failin bizzat pişmanlık göstererek, satın alan iyiniyetli ise; sattığı yeri veya kişiyi söyleyerek çalınan malın hırsızlık suçunun mağduruna iadesini sağlaması yanında aynen geri verme veya tazmin suretiyle satın alanın zararını da gidermesi, kötü niyetliyse; satın alandan elde ettiği para veya sağladığı menfaati, kazanç müsaderesine konu edilmek üzere soruşturma makamlarına teslim etmesi gerekir. Esasen iyiniyetli olan satın alanda bulunan ve hırsızlık suçuna konu olan eşyaya el konulamaz. Hırsızlık suçuna konu eşyaya el konulmasına rağmen, failin satın alandan aldığı para veya sağladığı menfaatin satına alana iade edilmemesi halinde, satın alana Devlet eliyle haksızlık yapılmış olur.
+Somut olayda, satın alan hakkında TCK'nın 165. maddesinden işlem dahi yapılmadığına göre, iyiniyetli olarak kabul edilmesi gereken satın alana ödediği paranın da iade edilmesi halinde, etkin pişmanlık hükümleri uygulanabileceği için tebliğnamedeki bozma isteyen “1” numaralı düşünce ile;
+Dairemizin istikrar kazanmış kararlarında da belirtildiği üzere yol kenarına park edilen ancak kapısı kilitlenmeyen aracın mütemmim cüzü olarak kabul edilebilecek oto teybinin çalınması fiilinin TCK'nın 142/1-e madde ve bendi kapsamında değerlendirilmesinde isabetsizlik bulunmadığından tebliğnamedeki bozma isteyen “2” numaralı görüşe iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ... müdafiinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA, 10/06/2013 tarihinde oy birliği ile karar verildi.
