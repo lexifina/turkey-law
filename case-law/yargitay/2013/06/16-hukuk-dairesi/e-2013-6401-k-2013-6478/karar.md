@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/6401 E. , 2013/6478 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda .... Köyü çalışma alanında bulunan 206 ada 46 parsel sayılı 5.954,14 metrekare yüzölçümündeki taşınmaz, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle dava dışı ... adına tespit ve tescil edilmiş, daha sonra satış yoluyla davalı ...’e intikal etmiştir. Davacı, kazandırıcı zamanaşımı zilyetliğine dayanarak, adına tapuda kayıtlı 206 ada 47 parsel sayılı taşınmazın bir bölümünün çekişmeli taşınmaz içerisinde kaldığı iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 206 ada 46 parsel sayılı taşınmazın fen bilirkişilerinin 30.05.2011 tarihli rapor ve krokisinde sarı renk ile gösterilen 681,31 metrekare yüzölçümündeki bölümünün tapu kaydının iptali ile davacı adına tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, 10.06.2013 gününde oybirliği ile karar verildi.
