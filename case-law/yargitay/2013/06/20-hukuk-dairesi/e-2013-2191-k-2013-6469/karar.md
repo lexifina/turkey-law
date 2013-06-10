@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2013/2191 E. , 2013/6469 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili ile davalılardan Ramazan ve ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Yörede 2008 yılında yapılıp 22.12.2008 ile 20.01.2009 tarihleri arasında ilân edilerek kesinleşen arazi kadastrosu sırasında , 129 ada 230 parsel sayılı 2289,50 m² yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliğiyle davalı gerçek kişiler adına tesbit edilmiştir.
+Davacı Hazine, taşınmazın Devletin hüküm ve tasarrufu altındaki yerlerden olmakla birlikte mütegayip eşhastan kalan yani kayıp ve yitik kişilerden Hazineye intikal eden tapulu yer olduğu iddiasıyla kadastro mahkemesinde tesbite itiraz davası açmıştır. Askı ilân süresi içerisinde dava açılmadığı gerekçesiyle kadastro mahkemesince verilen görevsizlik kararı üzerine davacı yanın başvurusu ile dosya, sulh hukuk mahkemesine intikal ettirilmiştir.
+Orman Yönetimi ise, 12.11.2010 tarihli harçlı dilekçesiyle taşınmazın orman sayılan yerlerden olduğu iddiasıyla davaya katılmıştır.
+Mahkemece, davacı Hazinenin davasının reddine, katılan davacı ... Yönetiminin açtığı davanın ise, kabulüne ve dava konusu 129 ada 230 parsel sayılı taşınmazın tapu kaydının iptali ile taşınmazın orman vasfıyla Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı Hazine vekili ile davalılardan .... ve ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, taşınmazın Devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayalı tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu, 5304 sayılı Kanun ile değişik 3402 sayılı Kanunun 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın ibreli ağaç rumuzlu bölmede, orman sayılan yerlerden olduğu anlaşıldığına ve Hazinenin dayandığı tapu kaydının kaya, kaya, ... sınırlı olup her yere uyabilecek nitelikte kayıt olduğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, davacı Hazine ve davalı gerçek kişilerin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 16. maddesi ile 3402 sayılı Kanuna eklenen 36/A madde gereğince temyiz eden davalılardan onama harcı alınmasına yer olmadığına ve yatırdıkları temyiz harcının istek halinde iadesine, Hazineden harç alınmasına yer olmadığına 10/06/2013 günü oy birliği ile karar verildi.
