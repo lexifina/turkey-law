@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2013/4650 E. , 2013/8711 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalının işleteni olduğu ve müvekkili şirkete trafik sigortalı aracın dava dışı ehliyetsiz sürücü idaresinde iken kusurlu olarak sebebiyet verilen trafik kazasında 3.kişi aracında hasar meydana geldiğini, müvekkilince karşı taraf zararının ödendiğini ve davalıya rücu hakkının doğduğunu ileri sürerek, 3.906,00 TL.nın ödeme tarihinden itibaren işleyecek faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan delillere göre, davanın kısmen kabulüyle 2.929,50 TL.nın ödeme tarihinden itibaren yasal faiziyle davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dava, davacı sigortacının 3. kişiye ödediği tazminatın dava dışı sürücünün ehliyetinin olmaması sebebine dayanılarak davalıdan rücuen tazmini istemine ilişkindir.
+2918 sayılı KTK'nun 95/2.maddesi uyarınca, sigorta sözleşmesinden veya sözleşmeye ilişkin kanun hükümlerinden doğan nedenlerle sigortacının tazminat yükümlülüğünün azaltılması ve kaldırılmasına ilişkin haller sigortacı tarafından 3.kişilere karşı ileri sürülemeyeceğinden, sigortacı zarar görene ödeme yaptıktan sonra tazminatın kaldırılması yada indirilmesini sağlayabileceği oranda kendi sigorta ettirenine rücu edebilecektir.
+ZMSS poliçesi genel şartlarının 4/c maddesi hükmü uyarınca da ehliyet belgesine sahip olmayan kişi tarafından aracın kullanılması sırasında kazanın oluşması halinde, sigortacı 3.kişinin zararını karşıladıktan sonra akidi olan kendi sigortalısına rücu edebilir. Davacı sigortacının aracın ehliyetsiz kullanılmış olması nedeniyle bu aracın neden olduğu kaza sonucu 3.kişiye ödenen sigorta tazminatını talebe hakkı bulunmaktaysa da, bu talebi sigortalı araç sürücüsünün kusur oranına isabet eden miktarla sınırlıdır.
+Somut olayda, davalının sigorta ettireni olup, davacıya trafik sigortalı aracın dava dışı ehliyetsiz sürücü yönetiminde iken meydana gelen kazada 3.kişiye ait aracın hasarlandığı anlaşılmaktadır.
+O halde, mahkemece, dosyanın HUMK.nın 275. (HMK.md.266) maddesi uyarınca, seçilecek kusur ve hasar uzmanı bilirkişiye tevdii ile kaza tespit tutanağı içeriği, oluş şekli ve tüm dosya kapsamı birlikte irdelenerek tarafların kusur oranının ve ayrıca, hasar dosyası, ekspertiz raporu, fatura vs. birlikte değerlendirilerek 3.kişi aracında oluşan gerçek zarar miktarının duraksamaya yer vermeyecek şekilde belirlenmesi yönünden ayrıntılı, gerekçeli ve denetime açık rapor alınması, ondan sonra dosyadaki tüm deliller birlikte değerlendirilerek varılacak sonuca göre karar verilmesi gerekirken, uzman olmayan bilirkişinin düzenlediği kusur oranlarını göstermeyen rapora göre ve tazminat yönünden de davacı tarafın tek taraflı olarak dosyaya ibraz ettiği belgelere bağlı kalınarak eksik incelemeyle yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ; Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 10.6.2013 gününde oybirliğiyle karar verildi.
