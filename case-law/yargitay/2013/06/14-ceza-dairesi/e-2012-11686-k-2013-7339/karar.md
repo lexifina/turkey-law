@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/11686 E. , 2013/7339 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanıklar ..., ..., ... ve ...'nın yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair ... Sulh Ceza Mahkemesinden verilen 21.02.2012 gün ve 2010/294 Esas, 2012/112 Karar sayılı hükümlerin ve 29.02.2012 gün ve aynı sayılı temyiz talebinin reddine dair Ek Kararın süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair Ek Karar usul ve kanuna uygun olduğundan, mağdure vekilinin yerinde görülmeyen temyiz itirazlarının 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca reddiyle Ek Kararın ONANMASINA, 10.06.2013 tarihinde oybirliğiyle karar verildi.
