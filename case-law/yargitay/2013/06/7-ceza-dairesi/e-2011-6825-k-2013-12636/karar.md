@@ -1,0 +1,18 @@
+7. Ceza Dairesi 2011/6825 E. , 2013/12636 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne, ertelemeye, iadeye, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Suça konu ele geçen 1773 karton bandrolsüz sigaraların miktarına göre, meydana gelen zararın ve sanıkların suç işleme kastının ağırlığı karşısında 5237 sayılı TCK.nun 61. maddesine göre temel ceza tayin edilirken alt sınırdan uzaklaşılması gerektiği halde yazılı şekilde hüküm kurulması,
+2- Ele geçen kaçak eşyanın miktarı ve değerine göre suçta kullanılan nakil aracının müsaderesi yerine yazılı şekilde sanığa iadesine karar verilmesi,
+Kabule göre de;
+3- Sanıklar hakkında erteli 1 yıl 8 ay hapis cezasına hükmolunduğu halde, verilen hapis cezasının kısa süreli olduğundan bahisle TCK 53/1.maddesi gereğince hak yoksunluklarına hükmedilmemesi,
+4- 5237 sayılı TCK.nun 51/3-son maddesine göre cezası ertelenen sanıklar hakkındaki denetim süresinin, hükmolunan hapis cezasından az olmayacağı gözetilmeyerek 1 yıl olarak eksik tayini,
+5- Suç tarihinden önce 01.03.2008 tarihinde yürürlüğe giren 5739 sayılı yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı yasanın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip, 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde doğrudan verilen adli para cezasının ödenmemesi durumunda 5275 sayılı yasanın 106/3. maddesi uyarınca hapse çevrileceğinin belirtilmesi,
+6- 5271 sayılı CMK.nun 232/2-b maddesi gereğince katılan TAPDK vekili ve Katılan ... Gümrük Müdürlüğünün, aynı madde ve fıkranın d bendi uyarınca ise sanığın gözaltında kaldığı sürenin karar başlığında gösterilmemesi,
+Yasaya aykırı, o yer ve üst Cumhuriyet Savcısı ile sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 10/06/2013 günü oyçokluğuyla karar verildi.
+KARŞI OY
+4733 sayılı yasanın 8/4 fıkrasında "ambalajlarında bandrol, etiket, hologram, pul, damga veya benzeri işaret bulunmayan ürünleri yada taklit işaretleri taşıyan ürünleri ticari amaçla bulunduran, nakleden, satışa arz eden veya satanlar ile ambalajlar üzerinde bulunan ürün bilgileri ile bandrol, etiket, hologram, pul, damga veya benzeri işaretleri içerdiği bilgilerin farklı olması halinde bu ürünleri üreten veya ithal edenlere" müeyyide getirilmiş olup bu fıkranın uygulanabilmesi için ürünün yurt içinde üretilmesi veya yurt dışından yasal olarak ithal edilmesi gerekir. Yurt dışından kaçak getirilen eşyaya bandrol, etiket, pul, hologram vs konması mümkün değildir. Dolayısıyla 4733 sayılı yasa yönünden işlenemez suç söz konusu olduğundan kaçak sigara bulunduranlar için ancak 5607 sayılı kaçakçılık yasası uygulanabilir. Ayrıca,
+Gümrükler Genel Müdürlüğü'nün 18157 sayı ve 22/07/2008 tarihli yazısı ile eşyanın müsaderesinin mümkün olmaması halinde gümrüklenmiş değer ya da kaim değeri eşit tutarda zararın sanıktan tahsili ile kamu zararının karşılanacağı benzer dosyalarda bildirilmiş olması nedeniyle mevcut davada da suç eşyasına el konulmuş ve zoralımına karar verilmiş olmasına göre zoralım nedeniyle idarenin zararı olmamasına rağmen "zararın giderilmediği" gerekçesiyle ayrıca CMK 231/9.fıkraya göre tazminatın denetim süresince de giderilmesi mümkün olduğundan CMK 231.maddenin uygulanmaması usul ve yasaya aykırı olup hükmün bu nedenle de bozulması gerektiği düşüncesindeyim.
