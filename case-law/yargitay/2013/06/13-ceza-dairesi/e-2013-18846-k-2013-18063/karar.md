@@ -1,0 +1,8 @@
+(Kapatılan)13. Ceza Dairesi 2013/18846 E. , 2013/18063 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Elektrik hırsızlığı
+HÜKÜM : Ortadan kaldırma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yüzüne karşı verilen 16.10.2012 tarihli hükmü, 1412 sayılı CMUK'un 310. maddesinde öngörülen bir haftalık yasal süreden sonra 08.11.2012 tarihinde temyiz eden katılan vekilinin temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 317. maddesi uyarınca tebliğnameye uygun olarak REDDİNE, 10.06.2013 tarihinde oybirliğiyle karar verildi.
