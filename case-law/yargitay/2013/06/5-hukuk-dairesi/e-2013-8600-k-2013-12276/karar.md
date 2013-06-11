@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2013/8600 E. , 2013/12276 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı karşılığının tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacı idare ile davalılardan ... ve ... vekilleri yönünden verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı karşılığının tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, uyulan bozma kararı uyarınca inceleme ve işlem yapılarak hüküm verilmiş, karar davacı idare vekili ile davalılar ... ve ... vekillerince temyiz edilmiştir.
+Arazi niteliğindeki taşınmaza gelir metoduna göre değer biçilmesinde, taşınmaz malın niteliği, tamamının yüzölçümü, geometrik durumu ve boru hattı güzergahı dikkate alınarak değer düşüklüğü oranı belirtilmek suretiyle irtifak hakkı karşılığının tespit edilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davacı idare vekilinin tüm, davalılardan ... ve ... vekillerinin ise aşağıdaki bent dışında kalan temyiz itirazları yerinde değildir. Şöyle ki;
+6459 sayılı Yasanın 6. maddesi ile 2942 sayılı Kamulaştırma Kanununun 10. maddesine 8. fıkrasından sonra gelmek üzere “Kamulaştırma bedelinin tespiti için açılan davanın dört ay içinde sonuçlandırılamaması halinde, tespit edilen bedele bu sürenin bitimi tarihinden itibaren kanuni faiz işletilir.” hükmü eklenmiş olduğundan,
+Gerekçeli kararın hüküm fıkrasının 2. bendinin sonuna ( acele el koyma kararı ile tespit edilen 15.090,24-TL miktarın ilk karar ile belirlenen 40.606,00 bedelden mahsubundan sonra kalan 25.515,76 fark bedele 21.07.2008 tarihinden ilk karar tarihi olan 25.03.2010 gününe kadar, bu karar ile belirlenen 9.336,20 TL fark bedele ise, 21.07.2008 tarihinden son karar tarihi olan 27.06.2012 gününe kadar geçen süreler için yasal faiz işletilmesine) ibaresinin eklenmesine,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, temyiz edenlerden peşin alınan temyiz harçlarının istenildiğinde ödeyenlere iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 11.06.2013 gününde oybirliğiyle karar verildi.
