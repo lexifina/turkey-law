@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2013/4257 E. , 2013/10967 K.
+
+"İçtihat Metni" Dosya içerisinde, ... İl Emniyet Müdürlüğü ve bağlı işyerlerinin 17 nolu ”ticaret büro, eğitim ve güzel sanatlar” işkoluna girdiğine ilişkin 13.04.2013 tarih ve 28263 sayılı Resmi Gazete'de yayımlanan işkolu tespit kararına ilişkin prosedür dosyası ile ... İl Emniyet Müdürlüğü ve bağlı işyerlerinden 13 nolu “metal” işkoluna giren işyerlerine ilişkin (varsa) işkolu tespit kararı ve prosedür dosyasına rastlanmamış olmakla, ilgili yerlerden istenip eklendikten sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 11.06.2013 gününde oybirliğiyle karar verildi.
