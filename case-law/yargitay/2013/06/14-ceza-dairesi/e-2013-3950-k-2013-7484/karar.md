@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/3950 E. , 2013/7484 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan hükümlü ... hakkında 5237 sayılı TCK.nın uygulanıp uygulanamayacağı ile ilgili olarak ... Ağır Ceza Mahkemesinden bozma üzerine verilen 22.01.2013 gün ve 2000/403 Esas, 2001/294 Ek Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi hükümlü ve müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamenin içeriğine, sevke, temyizin kapsamına, sanıklar hakkında kurulan ilk hükümlerin Yargıtay 6. Ceza Dairesince işin esasına girilerek incelenmiş olmasına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek ... Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye TEVDİİNE, 11.06.2013 tarihinde oybirliğiyle karar verildi.
