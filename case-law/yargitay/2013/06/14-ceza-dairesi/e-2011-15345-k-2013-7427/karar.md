@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/15345 E. , 2013/7427 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... Asliye Ceza Mahkemesinden verilen 24.04.2008 gün ve 2006/127 Esas, 2008/27 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükmün temyiz incelemesinde;
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükmün temyiz incelemesine gelince;
+Tüm dosya içeriğinden, mağdurelerin korkarak minibüsten indikten sonra sanığın herhangi bir kısıtlamasına maruz kalmaksızın yürüyerek yollarına devam ettikleri ve bu sırada bulundukları yerden geçmekte olan bir meslektaşlarının aracına binerek ... iline ulaştıkları, akabinde sanıklar hakkında suç duyurusunda bulundukları ve olayla ilgili olarak soruşturma başlatıldığı anlaşıldığından, sanık hakkında TCK.nın 110. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının tartışılmaması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 11.06.2013 tarihinde oybirliğiyle karar verildi.
