@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/4918 E. , 2013/6530 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- ...'in mirasçıları olan davacılar ..., ..., ..., ..., ..., ..., ..., ..., ..., ... kendilerini vekil ile temsil ettirdikleri ve dosyada vekalet ilişkisinin sona erdiğine dair herhangi bir bilgi ve belge de bulunmadığı halde mahkeme kararının davacılar vekiline tebliğine ilişkin tebliğ belgesi bulunmamaktadır. Hüküm vekillere tebliğ edilmiş ise tebliğ belgesinin eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması, tebligat yapılmamış ise kararın yöntemine uygun şekilde vekile tebliği ile temyiz süresinin beklenmesi,
+2- 174, 175, 176, 177, 183, 184, 186 ve 187 parsel sayılı taşınmazlara ait tespitlerin dayanağı olan tapu ve vergi kayıtlarının ilk tesisinden itibaren iktisap sebeplerini de gösterir şekilde tüm tedavüllerinin, oluşum belgelerinin, varsa haritasının onaylı örneklerinin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşmiş iseler mahkeme ilamlarının onaylı örneklerinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 11.06.2013 gününde oybirliğiyle karar verildi.
