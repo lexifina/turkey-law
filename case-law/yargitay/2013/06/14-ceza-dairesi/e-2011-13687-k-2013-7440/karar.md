@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/13687 E. , 2013/7440 K.
+
+"İçtihat Metni"Reşit mağdureyi zorla kaçırıp alıkoyma suçundan hükümlü ... hakkında 5237 sayılı TCK.nın uygulanıp uygulanmayacağı ile ilgili olarak ... Ağır Ceza Mahkemesinden bozma üzerine verilen 28.10.2009 gün ve 2009/234 Esas, 2009/333 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle 5237 sayılı TCK.nın lehe olması nedeniyle hükümlünün cezasının yeniden belirlenmesine dair karar usul ve kanuna uygun olduğundan, hükümlü müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 11.06.2013 tarihinde oybirliğiyle karar verildi.
