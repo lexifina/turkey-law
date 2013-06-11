@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2013/1728 E. , 2013/8835 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+... (...) ve müşterekleri ile ... ve müşterekleri, dahili davalı ... (...) aralarındaki tapu iptali ve tescil davasının kısmen kabulüne ve kısmen reddine dair ... . Asliye Hukuk Mahkemesi'nden verilen 28.02.2008 gün ve 98/50 sayılı hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davacılar vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 02.10.2012 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davacı ... ve müşterekleri vekili Avukat ... geldi. Başka kimse gelmedi. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosyanın incelenmesi sonucu görülen eksikliklerin ikmali için dosyanın mahal mahkemesine iadesine karar verilmesini takiben eksiklik tamamlanmış olmakla dosya yeniden incelendi gereği düşünüldü:
+K A R A R
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu Dairesinde hüküm tesis edildiğine göre yerinde olmayan temyiz itirazlarının reddi ile Usul, Kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve HUMK'nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve aşağıda dökümü yazılı 18,40 TL peşin harcın onama harcına mahsubu ile kalan 5,90 TL'nin temyiz eden davacılardan alınmasına,11.06.2013 tarihinde oybirliğiyle karar verildi.
