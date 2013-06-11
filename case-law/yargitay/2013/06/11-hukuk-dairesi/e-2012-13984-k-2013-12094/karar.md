@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/13984 E. , 2013/12094 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 3. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 28.02.2012 tarih ve 2010/856-2012/64 sayılı kararın Yargıtayca incelenmesi davalılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili asıl ve birleşen davasında, müvekkilinin davalı şirketin iki ortağından birisi olduğunu, davalı gerçek kişinin anasözleşme ile şirket müdürü olarak atandığını, ancak şirket sermayesini amacına uygun kullanmadığını, şirketle ilgili olmayan kişilere ödeme yaptığını, şirket defterlerini usulüne uygun tutmadığını, faaliyetlerini durduğunu ve şirketi zarara uğrattığını ileri sürerek, davalı şirketin feshini, şirkete kayyum atanmasını, 1.000 TL tazminatın davalıdan tahsilini talep ve dava etmiştir.
+Davalılar vekili, şirketin faaliyetlerinin durmasına davacının neden olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda, şirket ortağı olan davacı ve davalının birbirlerine karşı güven ve itimadı zedeleyici hareketlerde bulundukları, ortak menfaate aykırı davrandıkları ve bu olaylarda her ikisinin eşit kusurlu olduğu, TTK 549 ve devamı maddelerinde belirtilen fesih sebebinin oluştuğu ancak tazminat şartları oluşmadığı gerekçesiyle, davalı şirketin feshine, tasfiye memuru atanmasına, tasfiye memuruna 500 TL ücret takdirine, diğer taleplerin reddine karar verilmiştir.
+Kararı, davalılar vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,15 TL temyiz ilam harcının temyiz edenden alınmasına, 11.06.2013 tarihinde oybirliğiyle karar verildi.
