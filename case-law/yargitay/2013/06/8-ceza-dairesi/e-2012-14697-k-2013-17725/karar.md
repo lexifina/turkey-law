@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2012/14697 E. , 2013/17725 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık ...'ın, suçun unsurlarının oluşmadığına, suç kastı bulunmadığına, TCK.nun 154. maddesinin Anaya- saya aykırı olduğuna, hükmün açıklanmasının geri bırakılmamasına; sanık ...'nun suçun unsurlarının oluşmadığına, eksik araştırmaya, lehe hükümlerin uygulan- madığına yönelik yerinde görülmeyen temyiz itirazlarının reddine, ancak:
+
+Sanıklara tayin edilen kısa süreli hapis cezasının TCK.nun 50/1b madde- sindeki tedbire çevrilirken, suçtan önceki hale getirme suretiyle zararın giderilmesine karar verilmesiyle yetinilmesi gerekirken, infazı kısıtlar şekilde karar verilmesi,
+
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkralarından sırasıyla, ''sosyal ve ekonomik durumu dikkate alınarak verilen kısa süreli hapis cezasının TCK’nun 50/1b. maddesi uyarınca fen bilirkişisi ...’ın 01.07.2010 havale tarihli rapor ve krokisinde gösterdiği toplam 78,20 m²'lik iki katlı tuğladan örülü kalıcı nitelikteki bina ve eklentisi niteliğindeki garaj olmak üzere köy yaylasına tecavüzünü tamamen ortadan kaldırarak suçtan önceki hale getirmek suretiyle zararın tamamen giderilmesi şeklindeki seçenek yaptırıma çevrilmesine" ve "sosyal ve ekonomik durumu dikkate alınarak verilen kısa süreli hapis cezasının TCK.nun 50/1b. maddesi uyarınca fen bilirkişisi ...’ın 01.07.2010 havale tarihli rapor ve krokisinde gösterdiği 47,95 m²'lik tek katlı duvarları tuğla kalıcı nitelikteki bina olmak üzere köy yaylasına tecavüzünü tamamen ortadan kaldırarak suçtan önceki hale getirmek suretiyle zararın tamamen giderilmesi şeklindeki seçenek yaptırıma çevrilmesine" ibareleri çıkarılarak yerlerine " hakkında tayin edilen kısa süreli hapis cezasının TCK.nun 50/1b maddesi uyarınca suçtan önceki hale getirilmesi suretiyle mağdurun uğradığı zararın giderilmesi seçenek tedbirine çevrilmesine" yazılmak suretiyle hükümlerin (DÜZELTİLEREK ONANMASINA), 11.06.2013 gününde oybirliğiyle karar verildi.
