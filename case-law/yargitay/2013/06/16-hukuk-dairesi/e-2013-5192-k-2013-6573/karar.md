@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/5192 E. , 2013/6573 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ (KAPATILAN
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "çekişmeli 2692 ada 3 parsel sayılı taşınmazın malik hanesinin açık bırakılmak suretiyle tespit edildiği hal böyle olunca gerçek malikin belirlenerek adına tescil hükmü kurulması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli parselin ... Kilisesi Vakfı adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı Hazine vekilinin sair temyiz itirazları yerinde değildir. Ancak, hükme çekişmeli taşınmazın yüzölçümünün yazılmaması isabetsiz olup bozma nedeni ise de; bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden kararın hüküm fıkrasının 2. satırındaki “adına ” ibaresinden hemen sonra gelecek şekilde "29 metrekare yüzölçümüyle" ibaresinin yazılması suretiyle ve hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, 18.06.2013 gününde oybirliği ile karar verildi.
