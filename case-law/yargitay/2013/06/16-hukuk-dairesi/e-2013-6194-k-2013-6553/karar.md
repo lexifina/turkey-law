@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/6194 E. , 2013/6553 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda 475 ada 4 parsel sayılı 887.57 metrekare yüzölçümündeki taşınmaz, ham toprak niteliği ile davalı Hazine adına tespit ve tescil edilmiştir. Davacı ..., adına kayıtlı 475 ada 9 parsel sayılı taşınmazının bir bölümünün çekişmeli taşınmaz içerisinde bırakıldığı iddiasına dayanarak bu bölümün adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın fen bilirkişileri ... ve ... tarafından düzenlenen 12.12.2012 tarihli harita ve raporunda (B) harfi ile gösterilen 625,23 metrekare yüzölçümündeki bölümünün bu parselden ifrazı ile aynı ada son parsel numarası verilmek suretiyle davacı adına, arta kalan 262,34 metrekare yüzölçümündeki bölümünün ise davalı Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 11.06.2013 gününde oybirliği ile karar verildi.
