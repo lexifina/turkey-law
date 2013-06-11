@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/3237 E. , 2013/9781 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nun 204/1, 62/1, 53. maddeleri uyarınca 2 yıl 1 ay hapis cezası, hak yoksunluğu
+
+Ayrıntıları Ceza Genel Kurulunun 14.10.2003 gün ve 232-250 sayılı ve 09.10.2012 gün 2011/8-335 Esas 2012/1804 sayılı kararlarında da açıklandığı üzere, belgenin nesnel olarak aldatıcılık yeteneğinin bulunması ve aldatma keyfiyetinin belgeden objektif olarak anlaşılması gerektiği, muhatabın hatasından, dikkatsizlik veya özensizliğinden kaynaklanan fiili iğfalin, aldatma yeteneğinin varlığını göstermeyeceği cihetle; Kayseri Kriminal Polis Laboratuvarının 27.10.2008 tarihli ekspertiz raporunda, suça konu sürücü belgesi üzerindeki mevcut fotoğrafın fotoğraf yuvasına uyum sağlamadığının, kenarlarının düzensiz kesilmiş olduğunun belirtildiği de dikkate alınarak, belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdir ve tayini mahkemeye ait olduğundan, suça konu sahte sürücü belgesinin getirtilip incelenmek suretiyle özellikleri duruşma tutanağına yazıldıktan ve denetime olanak verecek şekilde dosyada bulundurulduktan sonra belgenin aldatma yeteneğinin ne şekilde gerçekleştiği belirlenerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 11.06.2013 gününde oybirliğiyle karar verildi.
