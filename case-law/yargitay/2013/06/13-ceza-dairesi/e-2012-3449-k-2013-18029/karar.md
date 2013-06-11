@@ -1,0 +1,13 @@
+(Kapatılan)13. Ceza Dairesi 2012/3449 E. , 2013/18029 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında 5237 sayılı TCK'nın 53. maddesi ile uygulama yapılırken, her bir suç nedeniyle verilen cezanın yasal sonucu olarak ayrı ayrı anılan maddenin uygulanması gerekirken bir defa hüküm kurulmuş ise de, hükümlülüğün yasal sonucu olup, infaz aşamasında gözetilmesi olanaklı görüldüğünden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+... 2 Sulh Ceza Mahkemesinin 18.06.2008 tarih 2008/15-366 sayılı ilamının 2873 SK’nın 21 ve 5237 sayılı TCK'nın 52. maddesi uyarınca doğrudan hükmolunan 500 TL adli para cezasının kesin olup 1412 sayılı CMUK'un 305/1-son maddesi gereğince tekerrüre esas alınamayacağı ancak sanığın adli sicil kaydına esas ve onaylı sureti getirtilen ... 1 Sulh Ceza Mahkemesinin 29.07.2008 tarih, 2007/489-2008/473 sayılı ilamının tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün "Sanığın ... 1 Sulh Ceza Mahkemesinin 29.07.2008 gün ve 2007/489-2008/473 sayılı hükmü ile mükerrir olduğu anlaşıldığından 5237 sayılı TCK'nın 58. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına, 5320 sayılı Yasanın 8. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK'un 326/son maddesi uyarınca sanığın aleyhe değiştirmeme ilkesi gözetilerek 5275 sayılı Yasanın 108/2. maddesi gereğince mükerrir olan
+sanık hakkında koşullu salıverme süresine eklenecek miktarın ... 2 Sulh Ceza Mahkemesinin 18.06.2008 gün ve 2008/15-366 sayılı ilamına konu olan 500 TL adli para cezası esas alınarak belirlenmesine" şeklinde değiştirilmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11.06.2013 tarihinde oybirliğiyle karar verildi.
