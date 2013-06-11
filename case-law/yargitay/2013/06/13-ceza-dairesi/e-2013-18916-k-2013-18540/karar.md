@@ -1,0 +1,10 @@
+(Kapatılan)13. Ceza Dairesi 2013/18916 E. , 2013/18540 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Elektrik hırsızlığı
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında elektrik enerjisi hakkında hırsızlık ve mühür bozma suçlarından açılan kamu davası neticesinde mahkemece 09.03.2010 tarihinde sanığın atılı suçlardan beraatine karar verildiği, katılan vekilinin 12.04.2010 tarihli temyiz dilekçesinin sadece elektrik enerjisi hakkında hırsızlık suçuna yönelik olması nedeni ile mühür bozma suçundan verilen beraat kararının kesinleştiği, 6352 sayılı Kanunun geçici 2. maddesinin 2. fıkrası uyarınca dosyanın iadesinin sadece elektrik enerjisi hakkında hırsızlık suçundan kurulan hükümle ilgili olup, mühür bozma suçundan kurulan ilk hüküm geçerli olduğundan, iade kararından sonra mühür bozma suçu yönünden kurulan 05.11.2012 tarihli ikinci kararın yok hükmünde olması nedeni ile katılan vekilinin elektrik enerjisi hakkında hırsızlık suçundan kurulan 05.11.2012 tarihli hükme yönelik temyiz talebinin incelemesinde,
+Katılan kurumun zararını tazmin etmiş olan sanık hakkında, 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları ile tebliğnamedeki düşünce bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, 6352 sayılı Yasanın Geçici 2/2 ve 5271 sayılı CMK'nın 223/4-(a) maddeleri uyarınca sanık hakkında CEZA VERİLMESİNE YER OLMADIĞINA, 11.06.2013 gününde oy birliğiyle karar verildi.
