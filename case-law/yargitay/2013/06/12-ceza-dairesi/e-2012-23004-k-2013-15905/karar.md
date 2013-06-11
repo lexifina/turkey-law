@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/23004 E. , 2013/15905 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5237 sayılı TCK'nın 179/3-2, 62, 53/1. maddeleri gereğince mahkumiyet.
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanunu'nun 179/3 yollaması ile 179/2, 62 ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddeleri gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Karaman 1. Sulh Ceza Mahkemesinin 03.2.2009 gün ve 2008/787-2009/134 sayılı kararının kesinleşmesinden sonra, sanığın deneme süresi içerisinde yeni bir suç işlemesi nedeniyle hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair aynı Karaman 1. Sulh Ceza Mahkemesi’nin 30/05/2011 tarihli ve 2011/334 esas, 2011/609 sayılı ek kararını kapsayan dosya incelendi, gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair itirazlarının reddine, ancak;
+Hükmün açıklanmasının geri bırakılması nedeniyle tartışılamayan 5237 sayılı TCK'nın 50/3. maddesine göre daha önce hapis cezasına mahkum edilmemiş bulunan onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş sanıkların kısa süreli, diğer sanıkların ise otuz gün ve daha az süreli hapis cezalarının aynı maddenin birinci fıkrasında yazılı yaptırımlara çevrilmesi zorunlu olup, adli sicil kaydı bulunmayan sanık hakkındaki 1 ay hapis cezasının aynı maddenin birinci fıkrasında yazılı seçenek yaptırımlara çevrilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince tebliğnamedeki isteme uygun olarak BOZULMASINA, 11/06/2013 tarihinde oybirliğiyle karar verildi.
