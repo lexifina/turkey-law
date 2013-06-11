@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2013/8582 E. , 2013/12256 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı ve pilon yeri bedelinin tesbiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare ile davalılardan ... vd. vekilleri yönünden verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Mahkemece bozma kararına uyularak davanın kabulüne karar verilmiş; hüküm, davacı idare ile davalılardan ... vd. vekillerince temyiz edilmiştir.
+Uyulan bozma ilamı gereğince, arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde, taşınmaz malın niteliği, tamamının yüzölçümü, geometrik durumu ve enerji nakil hattı güzergahı dikkate alınarak değer düşüklüğü oranı belirtilmek suretiyle mülkiyet kamulaştırmasına konu olan pilon yeri bedelinin tespit edilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davacı idare vekilinin temyiz itirazları yerinde değildir.
+Davalılardan ... vd. vekilinin temyizine gelince;
+1) Dairemizin 20.03.2012 tarih ve 2011/18757 -5273 sayılı bozma ilamının birinci bendinde taşınmaz üzerinde bulunan 1 nolu binanın zemin üstü 1. katı kat kaloriferli olarak yapıldığı iddia edildiği halde, bilirkişi raporunda bu katın sobalı olduğu belirtildiğinden bu husus araştırılmadan binanın sobalı olduğu kabul edilmek suretiyle eksik bedele hükmedildiği gerekçesi ile de hükmün bozulduğu gözetilmeden ,bu durum araştırılmadan eksik inceleme ile karar verilmesi,
+2) 2942 sayılı Kamulaştırma Kanununun 10.maddesine 6459 sayılı Yasanın 6.maddesi ile eklenen hüküm uyarınca, dava dört ay içinde sonuçlandırılamadığından, acele elkoyma kararından sonra davalı adına bankaya bloke edilen miktarın tespit edilen kamulaştırma bedelinden mahsubundan sonra kalan fark bedele 14.08.2010 tarihinden itibaren faiz yürütülmemiş olması,
+Doğru görülmemiştir.
+Davalılardan ... vd. vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, davalılardan ... vd. den peşin alınan temyiz harcının istenildiğinde iadesine, davacı idareden peşin alınan temyiz ve temyiz edenlerden peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 11.06.2013 gününde oybirliğiyle karar verildi.
