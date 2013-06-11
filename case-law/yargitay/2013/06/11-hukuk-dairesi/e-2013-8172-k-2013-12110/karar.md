@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/8172 E. , 2013/12110 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 51. Asliye Ticaret (... Denizcilik İhtisas) Mahkemesi’nce verilen 13/07/2010 gün ve 2009/44-2010/324 sayılı kararı bozan Daire’nin 22.11.2012 gün ve 2010/13370-2012/18961 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili nezdinde taşıma poliçesiyle sigortalanmış olan cam emtiasının davalılar tarafından ... ’dan Türkiye’ye gemi ile taşındığını, varış limanında yapılan incelemelerde sözkonusu emtianın taşınması ve tahliyesi sırasında hasarlandığının tespit edilmesi üzerine müvekkili tarafından sigortalısına poliçe teminatı dahilinde 34.443,66 TL hasar tazminatı ödendiğini, bu suretle müvekkilinin sigortalısının haklarına halef olduğunu ileri sürerek, ödenen miktarın 19.03.2008 ödeme tarihinden itibaren avans faiziyle birlikte tahsilini talep ve dava etmiştir.
+Davalı finansal kiralama şirketi vekili, davanın reddini istemiştir.
+Davalı Gemiciler ...Nak. Spor Yapı Tesisleri ve Tic. Ltd. Şti. vekili, davanın reddini istemiştir.
+Mahkemece davalı ... Leasing Anonim Ortaklığı hakkındaki davanın husumetten reddine, diğer davalı M/V Rapsodi Gemisi taşıyanı ve/veya işleteni ... Denizcilik Nak. Spor Yapı Tesisleri ve Tic. Ltd. Şti. hakkındaki davanın ise kabulüne dair verilen karar davalı M/V Gemisi Taşıyanı ve/veya İşleteni Gemiciler Denizcilik Nak. Spor Yapı Tesisleri ve Tic. Ltd. Şti. vekilinin temyizi üzerine Dairemizce mümeyyiz yararına bozulmuştur.
+Bu kez davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine’ye gelir kaydedilmesine, 11.06.2013 tarihinde oybirliğiyle karar verildi.
