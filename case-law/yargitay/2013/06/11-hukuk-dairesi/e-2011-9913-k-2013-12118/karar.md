@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2011/9913 E. , 2013/12118 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 22/02/2011 tarih ve 2008/120-2011/45 sayılı kararın duruşmalı olarak incelenmesi asıl ve birleşen davada davalı vekili tarafından istenmiş olup, duruşma için belirlenen 11/06/2013 günü hazır bulunan davacı vekili Av. ... ile davalı vekili Av. ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili asıl davada, davalı adına tescilli futbol topu ve yumurta şekilli çikolata ambalajına ilişkin tasarımın yeni ve ayırt edici özelliğinin bulunmadığını, bu tasarımın davalıdan önce kamuya sunulduğunu ileri sürerek, davalı adına tescilli 2006/5833 nolu tasarım tescil belgesine konu 1. ve 7. sıradaki tasarımların hükümsüzlüğünü talep ve dava etmiş; birleşen davada ise, davalı adına tescilli ... ibareli markanın müvekkili adına tescilli ... ibareli marka ile iltibasa neden olacak şekilde benzer olduğunu ileri sürerek, davalı adına tescilli 2005/36829 sayılı markanın hükümsüzlüğünü talep ve dava etmiştir.
+Davalı vekili, asıl ve birleşen davanın reddini istemiştir.
+Mahkemece, iddia savunma, bilirkişi raporu ve tüm dosya kapsamına göre, asıl ve birleşen davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, asıl ve birleşen davada davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, asıl ve birleşen davada davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, takdir olunan 990,00 TL duruşma vekalet ücretinin davalıdan alınarak davacıya verilmesine, aşağıda yazılı bakiye 30,20 TL temyiz ilam harcının temyiz edenden alınmasına, 11/06/2013 tarihinde oybirliğiyle karar verildi.
