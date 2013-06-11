@@ -1,0 +1,20 @@
+12. Hukuk Dairesi 201312935 E. , 2013/21855 K.
+
+"İçtihat Metni"
+MAHKEMESİ: BANRDIRMA İCRA HUKUK MAHKEMESİ
+
+NUMARASI: 2012-381/ 2013-98
+
+TARİH: 22/04/2013
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla takibe karşı borçlunun, ödeme emrinin usulüne uygun tebliğ edilmediğini ve dayanak senetteki imzanın kendisine ait olmadığını belirterek takibin durdurulması istemi ile icra mahkemesine başvurduğu, mahkemece, tebligatın usulsüz olduğuna ilişkin şikayet kabul edilerek tebliğ tarihinin düzeltildiği; imzaya itirazın ise reddine karar verildiği anlaşılmaktadır.
+6102 Sayılı T.T.K.’nun 776/1-f (6762 Sayılı TTK.nun 688/6).maddesi gereğince, senette düzenleme yerinin yazılı olması gereklidir. Aynı Kanunun 777/4 (eski 689/son) maddesine göre ise, düzenlendiği yer gösterilmeyen bir bononun, düzenleyenin adının yanında yazılı olan yerde düzenlenmiş sayılacağı hükme bağlanmıştır. Düzenleme yeri olarak, idari birim adı (kent, ilçe, bucak, köy gibi) yazılması yeterli olup, ayrıca adres gösterilmesi zorunluluğu bulunmamaktadır. Senette bulunması zorunlu olan düzenleme yeri ve düzenleyenin adresi senet keşidecisi için geçerli olup, 6102 Sayılı T.T.K.nun 702 6762 Sayılı TTK.nun 614).maddesi hükmüne göre, kimin için taahhüt altına girmiş ise tıpkı onun gibi senetteki borçtan sorumlu olan avalistin adresinin senette yazılı olması hali yukarıda açıklanan zorunluluğu gidermez.
+Somut olayda, takibe dayanak olarak gösterilen 25/08/2010 vadeli 6.000,00 TL bedelli; 15/09/2010 vadeli 3.000,00 TL bedelli ve 25/09/2010 vadeli 3.000,00 TL bedelli üç adet senette düzenleme yerinin yazılmadığı ve yine düzenleyenin adının yanında da düzenleme yeri olarak kabul edilebilecek bir idari birimin yazılmadığı görülmektedir. Takibe konu bu üç senette düzenleme yeri bulunmadığından kambiyo vasfında olduğunun kabulü mümkün değildir ve bu husus mahkemece re'sen gözetilir.
+O halde, mahkemece, itiraz süresinde kabul edildiğine göre, yukarıda belirtilen üç adet senet yönünden düzenleme yeri bulunmadığından bu durum re'sen dikkate alınarak İİK.nun 170/a maddesi gereğince, itiraz dilekçesinde takibin durdurulması talep edilmiş olmakla HMK.nun 26.maddesinde düzenlenen taleple bağlılık ilkesi gözetilerek, takibin durdurulmasına karar verilmesi gerekirken yazılı gerekçe ile istemin tamamen reddi isabetsizdir.
+Diğer yandan;
+İİK.nun 170/3. maddesine göre, icra mahkemesi, 68/a maddesinin 4. fıkrasına göre yapacağı, inceleme sonunda inkar edilen imzanın borçluya ait olmadığına kanaat getirirse itirazın kabulüne karar verir. İnkar edilen imzanın borçluya ait olduğu anlaşılırsa ve itiraz ile
+birlikte takip ikinci fıkraya göre durdurulmuşsa, borçlu sözü edilen senede dayanan takip konusu alacağın yüzde yirmisinden aşağı olmamak üzere inkar tazminatına ve takip konusu alacağın yüzde onu oranında para cezasına mahkum edilir ve itiraz reddedilir.
+Somut olayda, takibin geçici olarak durdurulmasına karar verilmiş ise de, yukarıda özetlenen açık yasa hükmüne göre, mahkemece İİK.68/a maddesinin 4. fıkrasına göre yapılacak bir imza incelemesi neticesinde tarafların tazminatla sorumlu tutulacakları düzenlendiğinden ve mahkemece herhangi bir imza incelemesi yapılmaksızın Cumhuriyet Başsavcılığının soruşturma dosyasındaki bilirkişi raporuna dayanılarak sonuca gidildiği anlaşıldığından borçlunun inkar tazminatı ve para cezası ile sorumlu tutulması doğru değildir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11/06/2013 gününde oybirliğiyle karar verildi.
