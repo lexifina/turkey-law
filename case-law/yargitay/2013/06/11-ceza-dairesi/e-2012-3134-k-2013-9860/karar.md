@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/3134 E. , 2013/9860 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Sanıkların beraatine
+
+Istıl İnşaat Taahhüt...Ltd. Şti. sahibi sanıklar hakkında, Per-pe Gıda Turizm ...Ltd. Şti. adına sahte şekilde keşide edilmiş çekte şirketlerinin lehtar olarak yer alıp cirosu bulunduğu gerekçesiyle resmi belgede sahtecilik suçundan cezalandırılmaları talebiyle açılan davada; sanıkların savunmalarında çekte şirketleri adına yer alan cironun kendilerine ait olmadığı, çekte adı geçen keşideci ve diğer cirantalarla ticari ilişkileri bulunmadığını söylemeleri karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenebilmesi amacıyla; çekte yer alan sanıkların şirketinden sonraki cirantalar "Numbertek.." ve "Promis.." kaşeli şirket yetkililerinin tanık sıfatıyla dinlenip, dava konusu çeki kimden hangi ticari ilişkiye dayanarak aldıklarının, varsa dayanak belgelerinin sorularak temin edilmesi, suçun sübutu halinde sanık ...'ın savunmalarında Istıl İnşaat Taahhüt..Ltd. Şti.'de sadece ortak olup, imza yetkisi bulunmadığı yönündeki beyanı ve dosyada mevcut 23.11.2001 tarihli Antalya Ticaret Sicil Memurluğu yazı cevabı içeriği de dikkate alınarak toplanan delillerin sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerektiği gözetilmeden, eksik araştırma sonucu yazılı şekilde beraat kararı verilmesi;
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 11.06.2013 gününde oybirliğiyle karar verildi.
