@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/6453 E. , 2013/10213 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Davalı idare tarafından, dava konusu taşınmazın bazı malikleri açısından kamulaştırma işlemlerine başlandığı bildirilmiş olduğuna göre davacının hissesi açısından da herhangi bir kamulaştırma kararı alınıp alınmadığının, davacının Kamulaştırma Kanunu'nun 8. maddesine göre uzlaşmaya davet edilip edilmediğinin, edilmiş ise uzlaşma sağlanıp sağlanmadığının davalı idareden,
+2-Herhangi bir kamulaştırma kararı bulunmadığı anlaşıldığı takdirde, dava konusu taşınmaza yol yapılmak suretiyle hangi tarihte (gün, ay, yıl olarak) el atıldığının davalı idareden,
+3-El atma tarihi tespit edildikten sonra dava konusu taşınmazın el atma tarihi itibariyle imar planı içinde kalıp kalmadığı, imar planı içinde ise ilk olarak imara alınış tarihi, ölçeği ve türü (nazım-uygulama), belediye ve diğer altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskûn bulunup bulunmadığı, nazım imar planı içinde ise bu plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezine uzaklığı, belediye sınırları içinde bulunup bulunmadığı, beldenin gelişme yönünde olup olmadığı hususlarının ilgili belediye başkanlığından,
+4-Davacının dava açılmadan önce 30.06.2010 tarihinde yürürlüğe giren 5999 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununa eklenen Geçici 6. madde ve 25.02.2011 tarihinde yürürlüğe giren 6111 sayılı Kanun ile Kamulaştırma Kanununa eklenen Geçici 2. maddede öngörülen uzlaşma yoluna gitmek üzere başvuruda bulunup bulunmadığının ilgili idareden,
+5-Dava konusu ... Mahallesi 120 ada 56 parsel sayılı taşınmazın 26.04.2012 olan değerlendirme, somut emsal alınarak incelenen ... Mahallesi 523 ada 335 parsel sayılı taşınmazın ise değerlendirmeye esas alınan 20.10.2004 olan satış tarihleri itibariyle imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıkları, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediği, düşüldü ise ne oranda düşüldüğünün belediye başkanlığı imar ve tapu müdürlüklerinden,
+6-Dava konusu taşınmaz ile somut emsal alınan taşınmazların değerlendirme tarihi olan 2012 yılındaki emlak vergisine esas m² değerlerinin (belediyenin cadde, sokak itibariyle belirlediği m² değeri) belediye başkanlığından,
+7- Dava konusu taşınmaza ait tapu kaydının tapu müdürlüğünden,
+Sorularak alınacak cevap yazılarının ve belgelerinin dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 11.06.2013 gününde oybirliğiyle karar verildi.
