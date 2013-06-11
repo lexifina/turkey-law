@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/6231 E. , 2013/6563 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, dava konusu ... köyü 434 parsel sayılı 27900,00 metrekare yüzölçümündeki taşınmaz vergi kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle, 86 parsel sayılı 20600,00 metrekare yüzölçümündeki taşınmaz farklı vergi kaydı, pay satışı ve kazandırıcı zamanaşımı zilyetliği nedeniyle eşit paylarla davacı ... ve davalı Hazine adına tespit ve tescil edilmiştir. Davacı ..., dava konusu taşınmazların tamamının kendi zilyetliğinde olduğunu ileri sürerek, Hazine adına olan 1/2 payın iptali ile adına tapuya tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve kadastro öncesi zilyetlik iddiası yönünde de kadastro tespitinin kesinleştiği tarih ile dava tarihi arasında 3402 sayılı Kanun'un 12/3. maddesinde yazılı 10 yıllık hak düşürücü süre geçtiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 11.06.2013 gününde oybirliği ile karar verildi.
