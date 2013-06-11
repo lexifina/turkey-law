@@ -1,0 +1,20 @@
+10. Hukuk Dairesi 2013/11253 E. , 2013/13152 K.
+
+"İçtihat Metni"......
+
+Dava, 13.11.2001 tarihli trafik-iş kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan gelirlerin 506 sayılı Yasanın 26. Maddesi uyarınca tazminine karar verilmesini istemiştir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalılardan ... vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+5510 sayalı Kanunun 01.10.2008 tarihinde yürürlüğe giren 21. Maddesinde iş kazası ve meslek hastalığı, hastalık bakımından işverenin ve üçüncü kişinin sorumluluğu konusunda yeni düzenlemesi getirilmiş ise de, söz konusu düzenlemenin anılan kanunda, yürürlüğü öncesinde gerçekleşen olaylardan kaynaklanan rücuan tazminat davalarında uygulanmasına olanak veren bir düzenleme bulunmadığı ve genel olarak Kanunların geriye yürümemesi kuralı karşısında, davanın yasal dayanağı bulunmadığı ve genel olarak Kanunların geriye yürümemesi kuralı karşısında, davanın yasal dayanağı 506 sayılı Kanunun 26. maddesidir.
+Zararlandırıcı sigorta olayına neden olan 3. şahıslar yönünden; üçüncü kişi ile sigortalı arasında akdi bir ilişki söz konusu olmayıp 506 sayılı Kanunun 26/2 maddesi ile Borçlar Kanunununa yollamada bulunulduğundan, Borçlar Kanunun 60. maddesinde öngörülen bir ve on yıllık haksız fiil zamanaşımı süresinin uygulaması gerekir. 2918 sayılı Karayolları Trafik Kanunu'nun 109. maddesi hükmüne göre, motorlu araç kazalarından doğan zararların tazminine ilişkin taleplerde ise, iki ve her halde kaza gününden başlayarak on yıllık zamanaşımı süresinin uygulanması gerektiğinde tereddüt yoktur.
+Kurum ceza davasına müdahil olarak katılamadığından rücu davalarından Borçlar Kanununun 60. maddesindeki ceza zamanaşımı ise uygulanmamaktadır.
+Maddedeki zamanaşımı süresi, zararın ve eylemi gerçekleştirenin (failin) öğrenildiği tarihten itibaren işlemeye başlamakta olup, Kurumca zararın öğrenilme
+./..
+-2-
+
+tarihinin, giderlerin sarf ve ödeme günü olduğu açıktır. Tazminat yükümlüsünün öğrenilme tarihine ilişkin olarak ise, Kurumun yetkili organının faili öğrendiği tarih isas alınmalıdır. Bu kapsamda; ceza mahkemesince yargılanıp hakkında cezalandırma kararı verilen üçüncü kişi yönünden, Kurumun, ceza kararının kesinleştiği tarihte faili öğrendiği kabul edilmeli, cezalandırma kararının söz konusu olmadığı durumlarda ise, yöntemince yapılacak araştırma sonunda tazminat yükümlüsünün kim olduğunun öğrenilme tarihi açıklıkla saptanmalıdır. Önemle belirtilmelidir ki, zamanaşımı süresinin, hem zararın, hem de tazminat yükümlüsünün öğrenildiği tarihten itibaren, bir başka anlatımla, ancak, her iki olgu gerçekleştikten sonra işlemeye başlayacağı dikkate alınmalıdır.
+Somut olayda; sigorta olayının 13.07.2001 tarihinde meydana geldiği, zarara ıttıla tarihi olan, sigortalının hak sahiplerine bağlanan gelirin tahsis onay tarihinin 19.07.2002 olduğu, faile ıttıla tarihi olan, ceza mahkemesindeki davalı ... Hakkındaki mahkumiyet hükmü kurulan kamu davasının 03.07.2006 tarihinde kesinleştiği, rücu davasının 25.03.2010 tarihinde açıldığı, davalılardan ... vekilinin, ilk oturum tarihi olan 03.06.2010 tarihinde Hakim havalesi bulunan cevap dilekçesinde zamanaşımını ileri sürdüğü savunması bulunduğu ve 2918 sayılı Yasanın 109. maddesinde öngörülen 2 ve 10 yıllık zamanaşımı süresi gözetildiğinde, davalılardan ... 2 yıllık zamanaşımı süresinin geçtiğinden davanın reddine karar verilmesi gerekirken, anılan davalı yönünden davanın kabulüne karar verilmesi, usul ve yasaya aykırı olup, bozma sebebidir.
+O halde, davalılardan ... vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ...'e iadesine, 11.06.2013 gününde oybirliğiyle karar verildi.
+
+.........
