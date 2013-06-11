@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2012/18159 E. , 2013/10243 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Elbirliği mülkiyetinin paylı mülkiyete çevrilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı elbirliği mülkiyetinin paylı mülkiyete çevrilmesi davasına dair karar, davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, banka mevduatı üzerindeki elbirliği mülkiyetinin paylı mülkiyete çevrilmesi istemine ilişkindir. Mahkemece davanın kabulüne, elbirliği mülkiyetinin paylı mülkiyete çevrilmesine karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Elbirliği mülkiyetinin paylı mülkiyete çevrilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama gideri ve vekalet ücretinin her iki tarafa yükletilmesi gerekir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına, takdirde de bir isabetsizlik bulunmamasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir.
+2-Davalılar vekilinin vekalet ücretine yönelik temyiz itirazlarına gelince;
+Elbirliği mülkiyetinin paylı mülkiyete çevrilmesi davalarının niteliği gereği yargılama giderleri ve vekalet ücretinin taraflara payları oranında yükletilmesi gerekir. Mahkemece davada davalılar kendisini vekille temsil ettirmesine rağmen davalılar yararına da vekalet ücreti takdir edilmesi gerekirken, yazılı şekilde sadece davacı yararına vekalet ücreti verilmesi doğru değil ise de, bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasına gerek görülmediğinden hüküm fıkrasından vekalet ücretine ilişkin bendin çıkarılarak yerine "davada kendisini vekille temsil ettiren davacı ve davalılar yararına 600.-'er TL maktu vekalet ücreti takdiri ile payları oranında taraflardan tahsiline" ibarelerinin eklenmesi suretiyle hükmün 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nun 438.maddesi uyarınca düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 11.06.2013 tarihinde oybirliğiyle karar verildi.
