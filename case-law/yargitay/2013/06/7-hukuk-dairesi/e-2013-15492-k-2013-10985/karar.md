@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/15492 E. , 2013/10985 K.
+
+"İçtihat Metni" Alacaklı vekilinin ihtiyati haciz kararı verilmesine ilişkin talebinin reddine ilişkin karara karşı yapılan itirazın reddine ilişkin olarak verilen hükmün Yargıtayca incelenmesi alacaklı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre alacaklı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, temyiz harcı peşin alındığından yeniden alınmasına yer olmadığına, 11.06.2013 gününde oybirliğiyle KESİN olarak karar verildi.
