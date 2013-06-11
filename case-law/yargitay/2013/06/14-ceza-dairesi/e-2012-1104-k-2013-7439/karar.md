@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/1104 E. , 2013/7439 K.
+
+"İçtihat Metni"Aralarında resmî evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanık ... ile aralarında resmî evlenme olmaksızın evlenmenin dinsel törenini yapma suçundan sanık ...'ın yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair ... Sulh Ceza Mahkemesinden verilen 06.05.2009 gün ve 2007/102 Esas, 2009/49 Karar sayılı hükümlerin Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yokluğunda verilen ve 23.06.2009 tarihinde usulüne uygun olarak tebliğ edilen hükmü CMUK.nın 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra 10.07.2009 tarihinde temyiz eden sanık ...'ın temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE,
+Sanık ... hakkında aralarında resmî evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan kurulan hükme yönelik temyize gelince;
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık ...'in yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 11.06.2013 tarihinde oybirliğiyle karar verildi.
