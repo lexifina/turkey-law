@@ -1,0 +1,13 @@
+3. Hukuk Dairesi 2013/8795 E. , 2013/9883 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen alacak davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davacı vekili dilekçesinde, 5283 sayılı kanun uyarınca davacı kurumda çalışmaya başlayan davalıya 2006, 2007, 2008 yıllarında ödenen fark tazminatlara döner sermaye katkı paylarının dahil edilmemesi sonucu fazladan ödeme yapıldığını, ödemenin iadesi konusunda yapılan tebligata rağmen iade edilmeyen 2.109,50 TL 'nin ödeme tarihlerinden itibaren işleyecek yasal faiziyle birlikte tahsiline karar verilmesini istemiştir.
+Davalı, alacağın zamanaşımına uğradığını bildirerek, davanın reddini dilemiştir.
+Mahkemece, alacağın BK.nun 66.maddesine göre 1 yıllık zamanaşımına uğradığından davanın reddine karar verilmiş, hüküm, davacı tarafından temyiz edilmiştir. Verilen hüküm dairemizin 18.01.2012 tarih 2011/17952 E.- 2012/1067 K.sayılı ilamıyla davacı, haksız olarak 2006, 2007, 2008 yıllarında ödenen döner sermaye katkı paylarının davalıdan tahsilini istemiştir. Sebepsiz zenginleşmede 1 yıllık zamanaşımı süresi, zarar görenin mal varlığındaki eksilmeye yol açan eylem veya işlemin haksız olduğuna dair kesin olarak haksız edineni tam olarak öğrendiği tarihten işlemeye başlar. Kurum için zamanaşımının başlangıcı ise, dava açmaya yetkili makamın dava açılması emrini verdiği tarihte başlar. Somut olayda, davacı kurumun öğrenme tarihi üzerinde durulmamış, bir araştırma yapılmamıştır. Mahkemece, işin esasına girilip öğrenme tarihi tam olarak tespit edilerek ortaya çıkacak sonuca uygun bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi usul ve yasaya aykırıdır denilerek bozulmuş, mahkemece; daire bozmasına uyularak, dava açmaya yetkili makam olan davacının zarar ve faili 29.07.2009 tarihinde öğrendiğini belirterek, 1 yıllık zamanaşımı süresinin dolduktan sonra 09.11.2010 tarihinde açılan davanın reddi cihetine gidilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Somut olayda; dava açmaya yetkili makam, ... Defterdarlığı (Muhakemat Müdürlüğünün) 1302 sayılı ve 28.09.2010 tarihli yazı ile öğrendiği anlaşıldığından davanın zamanaşımı nedeniyle reddi doğru görülmemiş, bozmayı gerektirmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 11.06.2013 tarihinde oybirliğiyle karar verildi.
