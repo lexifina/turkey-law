@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2012/21837 E. , 2013/13311 K.
+
+"İçtihat Metni".......
+
+Dava, iş kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan gelirler ile yapılan ödemeler nedeniyle oluşan Kurum zararının tazmini istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın reddine karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanunî gerektirici sebeplere ve özellikle; 506 sayılı Kanunun 26. maddesindeki “Halefiyet” ilkesi uyarınca, Kurumun rücu alacağı, hak sahiplerinin tazmin sorumlularından, isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken; Anayasa Mahkemesi'nin 23.11.2006 gün ve 2003/10 Esas ve 2006/106 sayılı kararı ile anılan yasa maddesinin birinci fıkrasında yer alan “...sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere...” bölümünün Anayasa’ya aykırılık nedeniyle iptalinden sonra bu madde uyarınca açılan davalarda artık “halefiyet ilkesi’ne” dayanılamayacağı, kurumun rücu hakkının hukuki temelinin (halefiyet değil) bundan böyle; yasadan doğan, sigortalı ya da hak sahibi kimselerin alacaklarından bağımsız, kendine özgü “Basit Rücu” hakkına dönüşmüş olması gözetildiğinde; sigortalı veya hak sahipleri tarafından tazmin sorumluları aleyhine açılan tazminat davalarında alınan kusur tespitine ilişkin bilirkişi raporunun, rücu davasında bağlayıcı niteliği bulunmamakla birlikte güçlü delil olduğunun kabulü gerektiği halde, mahkemece yanılgılı değerlendirme sonucunda, halefiyet ilkesi gereğince hem Kurumu hem de işvereni bağlayacağının belirtilmiş olması isabetsiz ise de, anılan isabetsizliğin sonuca etkili olmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle, usul ve kanuna uygun olan hükmün ONANMASINA, 12.06.2013 gününde oybirliğiyle karar verildi.
+
+......
