@@ -1,0 +1,11 @@
+(Kapatılan)13. Ceza Dairesi 2012/4886 E. , 2013/18204 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı hakkındaki Yasanın 108/2. maddesi uyarınca tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın, tekerrüre esas alınan ilamın en ağırının olması gerektiğinin anlaşılması karşısında; ... 13. Sulh Ceza Mahkemesi'nin 24.03.2004 kesinleşme tarihli 2001/484 esas ve 2001/1658 karar sayılı ilam dosyasındaki hükümlülüğün tekerrüre esas alınması gerektiği halde, sanığın daha az cezaya mahkum edildiği ... Sulh Ceza Mahkemesi'nin 20.03.2001 tarihli 2000/1002-364 sayılı kararıyla hükmolunan 3 ay 3 gün hapis cezasının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından ‘‘TCK’nın 58/1. maddesinin uygulanmasına’’ ilişkin bölüm çıkarılarak, yerine sanık hakkında ''... 13. Sulh Ceza Mahkemesi'nin 24.03.2004 kesinleşme tarihli 2001/484 esas ve 2001/1658 karar sayılı ilamı ile hırsızlık suçundan verilen 1 yıl 15 ay 33 gün süreli hapis cezası dikkate alınarak, sanık hakkında hükmolunan cezanın, 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” cümleleri yazılmak suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, cezanın infazı sırasında tekerrür nedeni ile eklenecek miktar açısından sanığın kazanılmış hakkının korunmasına 12.06.2013 tarihinde oybirliği ile karar verildi.
