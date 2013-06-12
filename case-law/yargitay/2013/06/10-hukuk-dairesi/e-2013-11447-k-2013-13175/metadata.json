@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "10. Hukuk Dairesi",
+  "chamber_as_listed": "10. Hukuk Dairesi",
+  "esas_no": "2013/11447",
+  "karar_no": "2013/13175",
+  "decision_date": "2013-06-12",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=530942900",
+  "source_id": "530942900",
+  "source_sha256": "cec34cf516dc3bff119b682b49e8723a6dcd668cc6fda413c5677dd5b70120fc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:530942900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
