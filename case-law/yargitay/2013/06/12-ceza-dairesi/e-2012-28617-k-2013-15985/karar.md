@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/28617 E. , 2013/15985 K.
+
+"İçtihat Metni"Mahkemesi :Ağır ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 1- Sanık ... hakkında; 5237 sayılı TCK'nın 85/2, 62, 51/1-3-7. maddeleri uyarınca mahkumiyet
+2- Sanık ... hakkında Beraat
+
+Taksirle öldürme suçundan sanık ...'nun mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından, katılan sanık ...'un beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+Sanık ... idaresindeki kamyonla gece vakti yerleşim yeri dışında aydınlatmanın olmadığı tek yönlü kullanıma açık biri güvenlik şeridi olan dört şeritli otoyolda güvenlik şeridinin yanındaki sağ şeritte giderken, ...'nin kullandığı araçla sanığın kamyonunun sol arka kısmına aracının sağ ön kısmı ile çarpması üzerine olay yerinde durdukları sanığın beyanına göre kendisinin aracının dörtlülerini yaktığı, ...'ye de yakmasını söylediği bu esnada katılan sanık ...'un idaresindeki arkasında dorse takılı çekici ile sağ şeritten giderken otoban içinde duran araçlara arkadan çarpması sonucu, çarpma anında aracının içinde olan...'nin ölümüne, kendisinin de vücudunda kemik kırığı meydana gelecek şekilde yaralanmasıyla sonuçlanan olayda, ilk kazanın meydana geliş şekli kazaya karışan araçların otoyoldaki konumları, ölen ve sanık ...'nun ilk kazadan sonra davranışları ilk kaza ile ikinci kazanın arasındaki süre, olayın meydana geldiği yer ve zaman gözetildiğinde Adli Tıp Kurumu Ankara Grup Başkanlığı Trafik İhtisas Dairesince tanzim edilmiş 11/01/2011 tarihli raporun olaya uygun düştüğü görülmekle tebliğnamedeki düşünceye iştirak edilmemiştir.
+Katılan sanık ... hakkında yapılan yargılama sonunda yüklenen suçta failin taksirinin bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan,
+Sanık ... hakkında yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafii ve katılan vekilinin kusur durumuna ve ceza uygulamasına ilişkin temyiz itirazlarının reddiyle, katılan sanık ... hakkındaki beraat, sanık ... hakkındaki mahkumiyet hükümlerinin isteme aykırı olarak ONANMASINA, 12.06.2013 tarihinde oybirliği ile karar verildi.
