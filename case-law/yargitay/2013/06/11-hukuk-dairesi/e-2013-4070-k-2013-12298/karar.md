@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/4070 E. , 2013/12298 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye Hukuk Mahkemesi’nce verilen 18.05.2012 tarih ve 2011/271-2012/158 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalıya, taraflar arasında düzenlenen 2 ayrı sözleşme gereği güvenlik hizmeti verdiğini, müvekkili şirketin edimlerini tam ve eksiksiz olarak yerine getirdiğini, ancak 5510 sayılı Kanunu'nun 81. maddesindeki sigortalı çalıştıran özel sektör işverenlerinin, bu maddenin 1. fıkrasının (a) bendinde malullük, yaşlılık ve ölüm sigortaları primlerinden, işveren hissesinin beş puanlık kısmına isabet eden tutarın Hazinece karşılanır hükmüne rağmen, davalının haksız bir şekilde müvekkilinin hak edişlerinden toplam 35.747,21TL kesinti yaptığını ileri sürerek, bu meblağın kesinti tarihlerinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davalının davacının hak edişlerinden haksız olarak toplamda 35.747,21 TL kesinti yaptığı gerekçesiyle davanın kabulü ile anılan miktarın 17.342,58 TL'nin 18/05/2011 tarihinden, 18.404,63 TL'nin ise dava tarihinden itibaren işleyecek yasal faizi ile tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.911,00 TL temyiz ilam harcının temyiz edenden alınmasına, 12.06.2013 tarihinde oybirliğiyle karar verildi.
