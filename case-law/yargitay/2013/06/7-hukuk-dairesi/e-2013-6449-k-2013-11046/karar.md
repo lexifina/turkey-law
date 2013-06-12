@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2013/6449 E. , 2013/11046 K.
+
+"İçtihat Metni" Dava dosyası içerisinde, 14.07.2012 tarihli Olağanüstü Genel Kurul Seçimlerine ve ... Şubesi Genel Kurul Seçimlerine ait belgelerin tamamına (genel kurul seçimleri öncesi yapılan delege seçimlerine ait belgeler dahil vs.) rastlanmamıştır. Bundan başka dosya eki klasör içerisinde sendika tarafından ... Valiliği'ne yazılan 12.07.2012 tarihli yazı içerisinde bahsedilen Olağanüstü Genel Kurul Seçimi ile ilgili açılan dava dosyaları sonuçlarına ve bu olağanüstü genel kurul seçimi iptali için açılan başka dava dosyaları var ise bunlara ilişkin belgelere rastlanmamış olmakla ilgili yerlerden istenip eklenerek gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 12.06.2013 gününde oybirliğiyle karar verildi.
