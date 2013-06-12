@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/2911 E. , 2013/4003 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında Görülen sıra cetveline itiraz davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin ....01.2013 gün ve 2012/6726 Esas, 2013/34 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı vekilince istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Davacı vekili, dava dışı borçluya ait aracın satışından sonra düzenlenen sıra cetvelinde .... sırada yer alan davalının alacağının muvazaalı olduğunu ileri sürerek, davalı alacağının sıra cetvelinden çıkartılmasına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin, bedeli paylaşıma konu aracı dava dışı...'den satın aldığını, bedeli ödediğini, daha sonra bu aracı ....600,00 TL bedelle borçlu...'a sattığını, ....000,00 TL'nin peşin alındığını, kalan ....600,00 TL için ........2011 tarihinden başlayan 880,00 TL bedelli ... adet senet düzenlendiğini, alacağın teminatı olarak da araç kaydına haciz konulması konusunda borçlu ile anlaştıklarını, bunun aracın ....kişiye satışı halinde alacağın tehlikeye girmemesi için yapıldığını, müvekkili tarafından başlatılan takip üzerine alacağın kabul edilerek araç kaydına ........2010 tarihinde haciz konulduğunu, aracın kayıt maliki tarafından ........2010 tarihinde kayden satıldığını, müvekkili tarafından daha önce takip başlatıldığını, davacı alacağının dayanağı bonoların tanzim ve vade tarihlerinde aracın borçluya ait olmadığını, alacağın araç satış bedelinden kaynaklandığını, ilk haczin müvekkiline ait olması nedeniyle sıra cetvelinde ilk sırada gösterilmesinde yasaya aykırılık bulunmadığını savunarak, davanın reddi istenmiştir.
+Mahkemece, davanın kabulüne dair verilen karar davalı vekilinin temyiz istemi üzerine Dairemizin ....01.2013 tarih ve 2012/6726-2013/ 34 E-K sayılı ilamıyla bozulmuştur.
+Bu kez, davalı vekili karar düzeltme isteminde bulunmuştur.
+... ilamında belirtilen gerektirici sebeplere göre, HUMK'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme isteminin REDDİNE, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına ve takdiren 219,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, ....06.2013 tarihinde oybirliğiyle karar verildi.
