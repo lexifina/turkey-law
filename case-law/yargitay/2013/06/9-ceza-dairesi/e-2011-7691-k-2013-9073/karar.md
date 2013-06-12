@@ -1,0 +1,16 @@
+9. Ceza Dairesi 2011/7691 E. , 2013/9073 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü:
+1- Sanıklar ..., ..., ... ve ... hakkında kurulan hükümlere yönelik yapılan incelemede;
+Sanıkların suç tarihinde 12-15 yaş grubunda olduğu anlaşılmakla, hüküm tarihinde yürürlükte bulunan ancak 6008 sayılı Kanunla ilga edilen 5532 sayılı Kanunun 8. maddesi ile ekli 3713 sayılı Kanunun 9. maddesinin 2. cümlesi hükmü karşısında, 5271 sayılı CMK’nın 250. maddesi uyarınca yetkili Ağır Ceza Mahkemesinde yargılanamayacağı ve görevsizlik kararı verilmesi gerektiği gözetilmeden, yargılamaya devamla yazılı biçimde hüküm kurulması,
+2- Sanıklar ..., ..., ..., ..., ... ve ... hakkında kurulan hükümlere yönelik yapılan incelemede;
+a) Silahlı terör örgütünün propagandasını yapma suçundan kurulan hükmün incelemesinde;
+Sanıklara yüklenen suçun tarihi, işlenme yöntemi ve temel şekli itibariyle gerektirdiği cezanın süresine göre; hükümden sonra 05.07.2012 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6352 sayılı Kanunun geçici 1. maddesi kapsamında kaldığı ve anılan maddenin birinci fıkrasının "b" bendinde yer alan "kovuşturma evresinde, kovuşturmanın ertelenmesine karar verilir" şeklindeki düzenleme karşısında; sanıkların hukuki durumunun yeniden takdir ve tayininin gerekmesi,
+b) Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme ve mala zarar verme suçlarından kurulan hükümlere yönelik temyize gelince;
+Sanıkların örgüt adına işlediği TCK'nın 151. maddesine aykırılık suçunun, hükümden sonra yürürlüğe giren 6008 sayılı Kanunun 3. maddesiyle ekli 2911 sayılı Kanunun 34/A maddesi ve 30.04.2013 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6459 sayılı Kanunun 8. maddesi ile 3713 sayılı Kanunun 7. maddesine eklenen 4. fıkra kapsamında sayılan suçlardan olmadığı belirlenerek yapılan incelemede;
+Hükme dayanak yapılan 3713 sayılı Kanunun 2/2. maddesindeki "örgüt mensubu gibi cezalandırılır" ibaresi, hükümden sonra 05.07.2012 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6352 sayılı Kanunun 74. maddesiyle yürürlükten kaldırılmış ise de; anılan maddenin yürürlükten kaldırılmasına ilişkin madde gerekçesi ile suç tarihinde ve halen yürürlükte olan ve genel hüküm niteliğinde bulunan 5237 sayılı TCK'nın 220/6. madde hükmü karşısında bu husus sonuca etkili görülmemiştir.
+Hükümden sonra 25.07.2010 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6008 sayılı Kanunun 4. maddesiyle 3713 sayılı Kanunun 5. maddesine eklenen 3. fıkra hükmü ile 05.07.2012 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6352 sayılı Kanunun 85. maddesiyle 5237 sayılı TCK'nın 220/6. maddesinde yapılan değişiklik ve aynı Kanunun 105/2-b maddesi uyarınca 3713 sayılı Kanunun 13. maddesinin yürürlükten kaldırılması karşısında sanıkların hukuki durumunun yeniden takdir ve tayininin gerekmesi,
+c) Hükümden sonra yürürlüğe giren 6008 sayılı Kanunun 8. maddesi ile CMK'nın 250. maddesine eklenen 4. fıkra hükmü ile 6352 sayılı Kanunun 75. maddesiyle değişik 3713 sayılı Kanunun 10. maddesinin usul ve görev hususuna ilişkin son fıkrası hükmünün gözetilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı BOZULMASINA, 12.06.2013 tarihinde oybirliğiyle karar verildi.
