@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/8617 E. , 2013/11001 K.
+
+"İçtihat Metni" 1-Hükmü temyiz eden davacı ... vekili Av....’e hükmün tebliğ edildiğine dair tebligat belgesi dosyada bulunmadığından temyiz isteminin süresinde olup olmadığı anlaşılamamaktadır. Adı geçene hükmün tebliğine ilişkin belgenin evraka eklenmesi ya da tebliğ tarihinin belgelendirilmesi,
+2-... dışındaki davalılar ..., ...’a kendi adına ve ...’un yasal danışmanı olarak ve ... mirasçıları kayyımı ... Defterdarı vekili Av....’a aleyhlerindeki mahkeme hükmünün tebliğine ilişkin belgeler dosyada bulunmamaktadır. Tebliğ edilmiş ise tebliğ evraklarının dosyaya eklenmesi, aksi takdirde aleyhlerindeki mahkeme hükmünün 7201 sayılı Tebligat Yasası ve Tüzüğüne uygun şekilde adı geçenlere tebliği, temyiz süresinin beklenmesi,
+3-Denizli 3. Sulh Hukuk Mahkemesinin 2009/337 Esas sayılı ortaklığın giderilmesi davasına ilişkin dava dosyasının aslı ya da onaylı örneğinin ilgili mahkemeden getirtilerek dosya içerisine konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 12.06.2013 gününde oybirliği ile karar verildi.
