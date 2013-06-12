@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/4722 E. , 2013/11085 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı vekili ve davalı ... Trafo Kazanları San.ve Tic.AŞ.vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davacı vekili ile davalı ... Trafo Kazanları San.ve Tic.AŞ.vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, peşin alınan harcın mahsubu ile fazla alınan harcın istek halinde davacıya iadesine, aşağıda yazılı temyiz harcının davalıya yükletilmesine, 12.06.2013 gününde oybirliğiyle karar verildi.
