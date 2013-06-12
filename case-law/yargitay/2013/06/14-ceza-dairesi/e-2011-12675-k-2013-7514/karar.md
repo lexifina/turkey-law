@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/12675 E. , 2013/7514 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçuna teşebbüsten sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen 19.03.2009 gün ve 2008/185 Esas, 2009/208 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın adli sicil kaydında yer alan ... Sulh Ceza Mahkemesinin 2004/226 Esas, 2006/262 Karar sayılı ilamın 07.08.2006 tarihinde kesinleştiği ve tekerrüre esas olduğu halde sanık hakkında 5237 sayılı TCK.nın 58. maddesinin uygulanmaması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 12.06.2013 tarihinde oybirliğiyle karar verildi.
