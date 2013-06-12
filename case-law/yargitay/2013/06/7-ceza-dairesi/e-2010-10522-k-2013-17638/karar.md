@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2010/10522 E. , 2013/17638 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı yasaya aykırılık
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Soruşturma evresinde, 4926 sayılı yasanın 34.maddesi uyarınca sanığa 01.09.2005 tarihinde yapılan ön ödeme önerisi üzerine sanığın 10 gün içerisinde ödeyeceğini yazılı olarak bildirmediği gerekçesiyle anılan maddedeki yasal 30 günlük süre beklemeden dava açılmış olup, yasa ile konulmuş sürenin sanığın iradesi ile değiştirilemeyeceği gözetilerek ve 4926 Sayılı yasanın 34.maddesinin son fıkrasında öngörülen "bu maddenin uygulanmasında para cezasına esas alınacak değer, gümrük idaresince belirlenen değerdir." düzenlemesindeki "gümrük idaresince" ibaresinin hükümden sonra 30.12.2008 gün ve 27096 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 18.09.2008 gün ve 2006/47 Esas, 2008/144 karar sayılı kararı ile Anayasaya aykırı görülerek iptal edildiği de dikkate alınmak suretiyle, ödeme önerisinin gereğinin yerine getirilmemesi nedeniyle açılan kamu davasının yargılaması sırasında alınan bilirkişi beyanına göre daha düşük hesaplanan CİF değer üzerinden yeniden gümrük idaresine hesaplattırılacak gümrüklenmiş değerin daha lehe olması nedeniyle sanığa yeniden usulüne uygun ön ödeme önerisi yapılarak sonucuna göre hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan idare temsilcisinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. Maddesi uyarınca BOZULMASINA, 12.06.2012 günü oybirliğiyle karar verildi.
