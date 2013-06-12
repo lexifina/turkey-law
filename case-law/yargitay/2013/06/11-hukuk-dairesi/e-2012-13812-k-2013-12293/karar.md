@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/13812 E. , 2013/12293 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 8. Asliye Ticaret Mahkemesi’nce verilen 14.02.2012 tarih ve 2011/618-2012/59 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının müvekkiline olan sigorta prim borcunu ödemediğini, alacaklarının tahsili için başlattıkları icra takibine haksız olarak itiraz ettiğini ileri sürerek itirazın iptalini ve %40 icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, sigorta sözleşmelerinin davacı acentesiyle yapıldığını bu nedenle davacının aktif dava ehliyeti bulunmadığını, sigorta primlerinin davacı acentesine ödendiğini, borçlu olmadıklarını savunarak davanın reddini istemiştir.
+Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; taraflar arasında düzenlenen sigorta sözleşmelerinden kaynaklanan ve icra takibine konu prim borcunun davalı tarafından ödenmediği gerekçesiyle davanın kabulü ile icra takibinin 3.569,75 Euro asıl alacak, 156,20 Euro işlemiş faiz olmak üzere toplam 3.725,95 Euro üzerinden devamına, 3.569,75 Euro'ya ... Bankası'nın euro cinsinden dövize uyguladığı mevduat faizi uygulanmasına, 3.569,75 Euro asıl alacağın TL karşılığı olan 6.816,38 TL üzerinden %40 icra inkar tazminatının tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 336,45 TL temyiz ilam harcının temyiz edenden alınmasına, 12.06.2013 tarihinde oybirliğiyle karar verildi.
