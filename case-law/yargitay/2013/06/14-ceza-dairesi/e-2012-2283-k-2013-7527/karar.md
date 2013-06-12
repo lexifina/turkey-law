@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/2283 E. , 2013/7527 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanıklar ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair ... Sulh Ceza Mahkemesinden verilen 10.06.2009 gün ve 2008/1137 Esas, 2009/1247 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya kapsamına göre, sanık ...'in 16 yaşında olan mağdureyi sanık ...'ın bilgisi dahilinde sanık ...'ın evine götürürek burada mağdure ile bir gece kalması şeklinde gerçekleşen olayda çocuğun kaçırılması ve alıkonulması suçunun oluştuğu gözetilmeden, sanık ...'in TCK.nın 234/3. maddesi ve sanık ...'ın TCK.nın 39/2-c ve 234/3. maddeleri uyarınca mahkûmiyetleri yerine beraatlerine karar verilmesi,
+Kanuna aykırı, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 12.06.2013 tarihinde oybirliğiyle karar verildi.
