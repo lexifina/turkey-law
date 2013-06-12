@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2011/27818 E. , 2013/15585 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Davanın ortadan kaldırılmasına
+TEMYİZ EDENLER : Katılan vekili, O yer Cumhuriyet savcısı
+
+Dosya incelenerek gereği düşünüldü;
+5187 sayılı Basın Yasasının, suç tarihinde yürürlükte bulunan 26. maddesinin 1.fıkrasında, basılmış eserler yoluyla işlenen suçlarla ilgili ceza davalarının günlük süreli yayınlar yönünden iki ay, diğer basılmış eserler yönünden dört ay içinde açılmasının zorunlu olduğu, aynı maddenin 2.fıkrasında ise bu sürelerin, basılmış eserlerin Cumhuriyet Başsavcılığına teslim edildiği tarihten başlayacağı, teslim edilmemesi halinde suçu oluşturan fiilin Cumhuriyet Başsavcılığı tarafından öğrenildiği tarihin esas alınacağı, maddenin 5.fıkrasında ise kovuşturulması şikayete bağlı suçlarda dava açma süresinin, suç için kanunun öngördüğü dava zamanaşımı süresini aşmamak şartıyla, suçun işlendiğinin öğrenildiği tarihten başlayacağı ve 5271 sayılı CMK'nun 175.maddesinde iddianamenin kabulüyle kamu davasının açılmış olacağı düzenlenmiştir. Şikayete konu haberin yer aldığı Hür Fikir Gazetesinin günlük süreli yayınlardan olması karşısında, iki aylık hak düşürücü süre içerisinde dava açılması gerekeceği hususunda tereddüt bulunmayıp, gazetenin 15.09.2006 tarihli nüshasında yer alan şikayete konu haberin, Cumhuriyet Başsavcılığınca, daha önce öğrenildiğine ilişkin belge ya da bilgi bulunmaması karşısında, katılan vekilinin 02.11.2006 tarihli şikayeti üzerine haberin Cumhuriyet Başsavcılığınca öğrenildiği, iki aylık hak düşürücü dava açma süresinin de bu tarihten başlayacağı dikkate alınarak, 18.04.2007 tarihinde iddianamenin kabulüyle açılmış sayılan kamu davasının, kovuşturma koşulunun oluşmaması nedeniyle 5271 sayılı CMK.'nun 223/8.maddesi uyarınca düşürülmesi gerekirken, davanın ortadan kaldırılmasına karar verilmesi,
+Bozmayı gerektirmiş, O yer Cumhuriyet savcısı ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, 1412 sayılı
+CMUK'nun 322.maddesinin verdiği yetkiyle, sanık hakkındaki kamu davasının, kovuşturma koşulunun oluşmaması nedeniyle 5271 sayılı CMK'nun 223/8.maddesi uyarınca DÜŞÜRÜLMESİNE, 12.06.2013 tarihinde oybirliğiyle karar verildi.
