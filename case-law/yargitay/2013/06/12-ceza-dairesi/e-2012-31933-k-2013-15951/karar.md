@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/31933 E. , 2013/15951 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK' nın 89/4, 62, 50/1-a, 52/2, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü gündüz saatlerinde, meskun mahal dışı, 11 m genişliğinde, orta refüj ile bölünmüş, tek yönlü, düz yolda, yönetimindeki traktör ve ona takılı römork ile seyri sırasında olay mahalli olan kontrolsüz T kavşağa geldiğinde, refüj aralığından sola dönüşe geçmeden önce yolu kontrol etmesi, karşı yönden gelen araçların hız ve yakınlık durumunu dikkate alarak, doğru seyreden araçlara ilk geçiş hakkını vermesi ve dönüşünü uygun ortamda yapması gerekirken, karşı yönden gelen ve doğru seyreden diğer sürücünün idaresindeki otoya kavşakta ilk geçiş hakkını bırakmayarak kontrolsüz şekilde sola dönüşe geçmesi sonucu, aracının sağ yan ön kısımlarıyla, bölünmüş yolda karşı yönden gelen katılan sürücü ...'ın yönetimindeki otomobille kavşak içinde çarpışması neticesi, diğer otodaki 4 katılanın da üçü ağır olmak üzere yaralanmalarına, aldırılan tüm bilirkişi raporlarına göre asli kusurlu şekilde neden olduğu anlaşılan sanık hakkında, temel cezanın tayininde alt sınırdan uzaklaşılması gerektiği gözetilmeyerek yazılı şekilde eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin eleştirilen husus dışında kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 12/06/2013 tarihinde oybirliğiyle karar verildi.
