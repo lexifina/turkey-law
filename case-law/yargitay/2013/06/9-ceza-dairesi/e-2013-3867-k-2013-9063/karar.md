@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2013/3867 E. , 2013/9063 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Göçmen kaçakçılığı
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık ... müdafii ile sanık ...'ın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Suçtan elde edildiğine dair yeterli delil bulunmamasına rağmen sanık ...'un üzerinden çıkan 1.400 TL'nin, sanık ...'dan ele geçirilen 5.500 İran Riyalinin müsaderesine karar verilmesi,
+2- Mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirinin ne şekilde uygulanacağı, süresi ve bu konuda karar verecek mercii 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 108. maddesinde düzenlenmiş olup aynı maddenin 5. fıkrası ile de tekerrür dolayısıyla belirlenen denetim süresinde koşullu salıverilmeye ilişkin hükümlerin uygulanacağı hükme bağlanmıştır. Bu nedenlerle denetimli serbestlik tedbirinin süresinin infaz aşamasında 5275 sayılı Kanun hükümleri uyarınca tayin ve tespiti gerektiği gözetilmeden, sanık ... hakkında kurulan hükümde infazı kısıtlar biçimde 3 yıl süre ile denetimli serbestlik tedbiri uygulanmasına karar verilmesi,
+Kanuna aykırı olup hükmün bu nedenlerle BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkralarının “...’dan ele geçirilen 1400 TL para ile sanık ...’dan ele geçirilen 5.500 İran Riyalinin müsaderesine ilişkin bölüm ile cezanın infazının tamamlanmasından sonra başlamak üzere cümlesinden sonra gelen 3 yıl süre ile" ibarelerinin karardan çıkarılarak, müsadareye ilişkin bölüme "Suçtan elde edildiğine dair yeterli delil bulunmayan 1400 TL ve 5.500 İran Riyalinin sahiplerine İADESİNE" ibaresi eklenmek suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12.06.2013 tarihinde oybirliğiyle karar verildi.
