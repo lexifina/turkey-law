@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/7993 E. , 2013/10327 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, irtifak kamulaştırma bedelinin tespiti ve taşınmaz malın irtifak hakkının idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Mahkemenin ilk kararında tespit edilip idarece davalı adına bankaya yatırılan bedel ile bozmadan sonra saptanıp hüküm altına alınan bedel arasındaki farkın (idarece fazladan yatırılmış olan paranın) davalı tarafça bankadan çekilmesine kadar varsa işlemiş mevduat faizi ile birlikte davacı idareye ödenmesine karar verilmesi gerekirken, mahkemece infazda duraksama yaratacak şekilde tespit edilen kamulaştırma bedelinin davalıya ödeme tarihinden hesaplanacak mevduat faiziyle yeniden ödenmesi yolunda hüküm kurulması doğru değil ise de, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm fıkrasının üçüncü satırında yer alan "2.075,15 TL" rakamından sonra gelen "nin ödeme tarihinden hesaplanacak mevduat faiziyle irtifak bedeli olarak davalı tarafa ödenmesine" sözcüklerinin metinden çıkartılarak yerine "olarak tespitine, davacı idare tarafından bozmadan önce bankaya yatırılan 4.725,15 TL bedel ile bozma sonrası hüküm altına alınan 2.075,15 TL bedel arasındaki (2.650 TL) farkın davalıya ödenmesine kadar geçen sürede varsa işlemiş mevduat faizi ile birlikte davacı idareye iadesine, tespit edilen kamulaştırma bedelinin (2.075,15 TL) davalıya ödenmemiş ise bu bedelin davalıya ödenmesine" sözcükleri yazılmak suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 13.06.2013 gününde oybirliğiyle karar verildi.
