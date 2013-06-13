@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2012/13475 E. , 2013/11071 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanmak
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi,failin kendisine verilen malı,veriliş gayesinin dışında,zilyedi olduğu malda malikmiş gibi satması,rehnetmesi tüketmesi,değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; sanığın döviz bürosunda çalıştığı, katılan ...'ın, sanığın çalıştığı döviz bürosuna bir miktar dövizi emaneten bıraktığı, bir süre sonra paranın bir kısmını geri aldığı halde,sanığın kalan parayı katılana iade etmeyerek tasarrufta bulunmak suretiyle güveni kötüye kullanmak suçunu işlediğine yönelik kabulde bir isabetsizlik görülmemiştir.
+Hizmet nedeniyle güveni kötüye kullanma suçu bakımından, 5237 sayılı Kanun'un 51/2 maddesinde yer alan "Cezanın ertelenmesi, mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hâle getirme veya tazmin suretiyle tamamen giderilmesi koşuluna bağlı tutulabilir. Bu durumda, koşul gerçekleşinceye kadar cezanın infaz kurumunda çektirilmesine devam edilir. Koşulun yerine getirilmesi hâlinde, hâkim kararıyla hükümlü infaz kurumundan derhâl salıverilir" hükmünün, aynı zamanda etkin pişmanlık başlığı altında, 5237 sayılı Türk Ceza Kanunu'nun 168. maddesi gereğince cezadan indirim sebebi olduğu, kanunî bir indirim sebebinin aynı zamanda hapis cezasının infaz edilmiş sayılmasını gerektirecek şekilde erteleme şartı olarak belirlenmesinin mümkün olmadığı gözetilmeyerek, etkin pişmanlık hükümlerinden yararlanmayan sanık hakkında ertemenin, katılanın uğradığı zararın giderilmesi şartına tabi tutulması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazlarının reddiyle hükmün ONANMASINA, 13.06.2013 gününde oybirliğiyle karar verildi.
