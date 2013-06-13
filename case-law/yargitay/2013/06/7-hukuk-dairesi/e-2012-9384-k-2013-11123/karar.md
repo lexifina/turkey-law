@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/9384 E. , 2013/11123 K.
+
+"İçtihat Metni" Dava taşınmaz üzerindeki muhdesatlarla birlikte taşınmazın zemininin belli bir bölümünde mülkiyetinin tespiti istemine ilişkin olup, yerel mahkemece davanın reddine ilişkin hüküm davacı tarafından her iki isteme yönelik temyiz edilmiştir.
+Davanın açıklanan bu niteliğine göre, verilen hükmün temyiz inceleme görevi 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yargıtay Yüksek (8). Hukuk Dairesine ait bulunduğundan dosyanın ilgisi yönünden anılan Daire Başkanlığına GÖNDERİLMESİNE, 13.06.2013 tarihinde oybirliğiyle karar verildi
