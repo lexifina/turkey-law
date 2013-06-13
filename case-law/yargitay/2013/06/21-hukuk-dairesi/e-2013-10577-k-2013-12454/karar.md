@@ -1,0 +1,11 @@
+21. Hukuk Dairesi 2013/10577 E. , 2013/12454 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, 31/05/1991-14/07/1992 tarihleri arası SSK.'lı çalışmaları dışında Tarım Bağ-Kur sigortalısı olduğunun tespitine, 1479 sayılı Yasaya tabi 0486435789 numaralı Esnaf Bağ-Kur dosyasından 01/09/2009 tarihi itibariyle emekliliğe hak kazandığının tespitine, bu tarihten itibaren aylık bağlanmasına karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+Dava,31.5.1991-14.7.1992 tarihleri arasında SSK ‘ya tabi zorunlu sigortalı olduğu süreler dışında tarım Bağ-kur sigortalısı olduğunun ve tahsis talep tarihi olan 4.8.2009 tarihini takip eden ay başı olan 1.9.2009 tarihinden itibaren yaşlılık aylığına hak kazandığının tespiti istemine ilişkin olup ilişkin olup mahkemece davanın kabulüne karar verildiği, Hükmün Dairemizce 2012/6191 E, 2012/17212 K. ve 11.10.2012 günlü ilamı ile Bozulduğu, 05/07/2012 gün ve 6352 sayılı Yasa ile 5521 sayılı Yasaya eklenen geçici 2.maddesi uyarınca yapılan incelemeye ve temyiz incelemesi sırasında dosyada bulunmayan askerlik borçlanmasına ilişkin evrakların bozma sonrası dosyaya eklenmiş olması ile birlikte sonucu itibariyle doğru olan hükmün onanması gerektiği anlaşılmakla mahkemenin direnme hükmünde dayandığı gerekçeye göre Dairemize ait anılan bozma ilamının ortadan kaldırılması gerektiği anlaşılmıştır.
+SONUÇ: 1- Mahkemece verilen direnme hükmünün yerinde bulunduğu anlaşıldığından Dairemizin mahkemenin anılan kararının bozulmasına ilişkin 11.10.2012 gün 2012/6191 E,2012/17212 K Sayılı ilamının KALDIRILMASINA,
+2-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan direnme hükmünün ONANMASINA, 13/06/2013 gününde oybirliğiyle karar verildi.
