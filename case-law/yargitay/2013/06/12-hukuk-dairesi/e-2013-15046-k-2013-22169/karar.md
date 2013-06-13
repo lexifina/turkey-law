@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2013/15046 E. , 2013/22169 K.
+
+"İçtihat Metni"
+
+ESAS NO : 2013/15046
+KARAR NO : 2013/22169
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi Kemal Kaçmaz tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçi K.K"ya yapılan satış ilanı tebliğ işleminin, şikayetçinin mernis adresine Tebligat Kanunu'nun 21/1 hükmüne göre tebligat yapılmadan doğrudan TK'nın 21/2. maddesi hükmüne göre yapılmış olması sebebi ile usulsüz olduğu sabit ise de, şikayetçinin 20.04.2011 tarihinde Antalya 1.İcra Müdürlüğü'nün 2009/2413 E. sayılı dosyasına dilekçe vererek dosyanın fotokopisini talep ettiği, satış ilanına dair evrakın ise, bu talepten önce 13.06.2011 günü ilgili dosyaya girdiği görülmekle, 20.04.2011 günü ihaleden haberinin olduğu anlaşıldığından sair temyiz itirazları yerinde değil ise de;
+Şikayetçilerin ayrı ayrı dava açmalarına rağmen mahkemece birleştirilen ihalenin feshi davasının reddi halinde ihale bedelinin %10 u tutarında tek para cezasına hükmedilmesi gerekirken her bir şikayetçi için ayrı ayrı para cezasına hükmedilmesi isabetsiz olup kararın bu nedenle bozulması gerekir ise de bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından hükmün düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Şikayetçi K.K" nın temyiz itirazlarının kısmen kabulü ile Alanya 1. İcra Hukuk Mahkemesinin 08.05.2012 tarih, 2011/549 E. - 2012/258 K. sayılı kararının hüküm bölümünün para cezaları ile ilgili “a” ve “b” bentlerinin para cezaları ile ilgili ikinci parağraflarında yer alan cümlelerin tamamen silinerek karar metninden çıkartılmasına, İİK.nun 134/2.maddesi gereğince her iki dosyanın davacıları K.K ve C.K" nın ihale bedelinin %10 oranındaki 14.610,00 TL para cezalası ile müştereken ve müteselsilen cezalandırılmalarına" cümlesinin yazılmasına, mahkeme kararının düzeltilmiş bu şekli ile İİK. 366 ve HUMK.’nun 438. maddeleri uyarınca (ONANMASINA), 24.30 TL onama harcı alındığından başkaca harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13.06.2013 gününde oybirliğiyle karar verildi.
