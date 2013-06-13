@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/25683 E. , 2013/16101 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62/2, 50/4-1a, 52/2-4-son. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, kusurlu olmadığına, yeterli delil bulunmadığına, lehe hükümlerin uygulanması gerektiğine, katılan vekilinin, ölen çocuğun asli kusurlu olmadığına, eksik inceleme yapıldığına ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saik" gerekçesine dayanılamayacağının gözetilmemesi,
+2) Sanık hakkında hükmedilen 1 yıl 8 ay hapis cezasından çevrilen gün para cezasının adli para cezasına çevrilmesine karar verilmesi sırasında, hapis cezasının kaç gün üzerinden çevrildiğinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine ve TCK'nın 52/3 maddesine aykırı davranılması,
+3) Hükmolunan sonuç adli para cezasının 18.150 TL olarak belirlenmesi gerekirken, hesap hatası yapılması nedeniyle 18.000 TL olarak eksik cezaya hükmolunması,
+Kanuna aykırı olup, sanığın ve katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olduğundan, hüküm fıkrasının 1. bendinde yer alan “failin kastı ve amacı” ibaresinin karardan çıkartılmasına, 3. bendindeki "göz önünde bulundurularak" ibaresinden sonra gelmek üzere "605 gün karşılığı" ibaresinin eklenmesine, 4. bentte yer alan "18.000 TL" ibaresinin "18.150 TL" olarak değiştirilmesine, diğer hususların aynen bırakılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün kısmen isteme uygun olarak DÜZELTİLEREK ONANMASINA, 13.06.2013 tarihinde oybirliğiyle karar verildi.
