@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2013/7993 E. , 2013/12349 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Ticaret Mahkemesi’nce verilen 15/04/2011 gün ve 2010/85-2011/136 sayılı kararı bozan Daire’nin 24.01.2013 gün ve 2011/12619-2013/1079 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili sigorta şirketi nezdinde “Nakliyat emtia sigorta poliçesi” ile sigortalı bulunan dava dışı sigortalısına ait taze mantar emtiasının Türkiye’den Bulgaristan’a nakliyesini davalı şirketin gerçekleştirdiğini, nakliye sırasında emtianın -2 derecede taşınması sonucunda donarak hasara uğradığını, ortaya çıkan zarardan davalının sorumlu olduğunu ve hasar nedeniyle dava dışı sigortalıya 16.822,00 TL ödendiğini, TTK’nın 1301. maddesine göre dava dışı sigortalısının haklarına halef olduğunu ileri sürerek, bu bedelin ödenmesi talebini içeren icra takibine davalı tarafından yapılan haksız itirazın iptali ile takibin devamına, davalının %40 icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, zamanaşımı definde bulunarak davanın reddini istemiştir.
+Mahkemece, dava dışı sigortalı gönderenin ön soğutmayı yapmadığı için %25, davalının aracının soğutma sistemin düzgün çalışmaması nedeniyle %75 oranında kusurlu olduğu gerekçesiyle, davanın kısmen kabulüne, davalının icra takibine yönelik itirazının 12.024,66 TL’lik kısmının iptaline, bu miktar asıl alacağı takip tarihinden itibaren faiz uygulanmasına, iptal edilen asıl alacak miktarı üzerinden davalının icra inkâr tazminatına mahkûm edilmesine dair verilen karar davalı vekili tarafından temyizi üzerine Dairemizin 24/01/2013 tarihli kararı ile bozulmuştur.
+Davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 13.06.2013 tarihinde oybirliğiyle karar verildi.
