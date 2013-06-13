@@ -1,0 +1,18 @@
+13. Hukuk Dairesi 2013/14354 E. , 2013/16113 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+İHBAR OLUNAN : Axa Sigorta İnş. vekili avukat ...
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı asıl ... ve vekili avukat ... ile ... vekili avukat ..., İhbar Olunan ...in gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, gözlerindeki miyop rahatsızlığı nedeni ile davalı hastaneye müracaat ettiğini, yapılan tetkik ve muayene sonucunda ameliyatla gözlükten kurtulacağının söylendiğini ve 31.1.2009 tarihinde diğer davalı doktor tarafından lasik,lazek ameliyatı yapıldığını, ancak ameliyat sonrasında görme kusurunun giderilemediği gibi, miyobunun daha da arttığını, bu nedenle uzun süre ışın tedavisi uygulandığını ancak sonuç alınamadığını ve sol gözde % 84 ve sağ gözde % 60 görme kaybının oluştuğunu ileri sürerek, davalıların kusuru nedeni ile maddi ve manevi tazminatın olay tarihinden yasal faizi ile müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalılar, operasyonun başarı ile sonuçlandığını ancak lasik sonrası kornealektazi denilen hastalığın geliştiğini , bu hastalığın sağlıklı gözlerde de gelişebildiğini ve gerekli tedavinin uygulandığını savunarak, davanın reddini dilemişlerdir.
+Mahkemece , davanın reddine karar verilmiş, hüküm, davacı tarafından temyiz edilmiştir.
+Davacının, davalı doktor tarafından diğer davalıya ait hastanede 31.1.2009 tarihinde miyop rahatsızlığı nedeniyle lazer yöntemi ile ameliyat edildiği ve sonrasında oluşan görme kusuru 2013/14354-16113
+nedeni ile eldeki davanın açıldığı anlaşılmaktadır. Hükme esas alınan bilirkişi kurulu raporunda; her iki göze yapılan lasik uygulamasının sonrasında keratokonus hastalığının ortaya çıktığı, lasik uygulaması sonrası ortaya çıkan bu durumun komplikasyon olduğu, ortaya çıkan komplikasyon ile sağ gözde gözlük düzelmesi ile % 90, sol gözde % 40 çıktığı , davalıların gerek ameliyat endikasyonları gerekse uygulama tekniği açısından kusurunun bulunmadığı açıklanmıştır.
+Mahkemece, davacının bilgilendirme formunun yasal olarak düzenlenmesi gereken standart bir belge olup, tek başına davalıların sorumluluğuna engel olmayacağı ancak bilirkişi raporu ile davalıların kusurlarının bulunmadığının belirlendiği gerekçesi ile yazılı şekilde karar verilmiştir.
+Davalının ameliyat öncesi muhtemelen hasıl olabilecek sonuç ve komplikasyonlar hakkında hastasını bilgilendirmesi BK.md.357.maddesine göre bir zorunluluktur. Mahkemenin de kabulünde olduğu gibi, dosyaya ibraz edilen onam formu matbu olup, davalı tarafın, davacıyı bu konuda bilgilendirdiği ve gerekçeli açıklamaları yaparak uyardığı hususu ve davacının yeterli derecede aydınlatılıp aydınlatılmadığı, operasyonun kopmlikasyonlarının bilinmesi halinde dahi bu operasyona davacının rıza gösterip göstermeyeceği konuları dosya içeriği ile anlaşılamamaktadır. O halde bu konudaki davalı delillerinin toplanarak sonucuna göre bir karar verilmesi gerekirken eksik inceleme ile hüküm kurulması usul ve yasaya aykırı olup bozma gerektirir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın temyiz eden davacı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 990,00 TL duruşma avukatlık parasının davalılar ve ihbar olunandan alınarak davacıya ödenmesine, peşin alınan harcın istek halinde iadesine, 13.06.2013 gününde oybirliğiyle karar verildi.
