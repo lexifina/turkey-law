@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/2540 E. , 2013/10040 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK'nun 204/1, 204/3, 62 ,53. maddeleri gereğince 2 yıl 6 ay hapis cezası, belirtilen sürelerde belirtilen haklardan yoksun bırakılmaYapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanığın, ortağı olduğu şirketteki temsil ve imzaya ilişkin yetkisinin uzatıldığına dair şikayetçinin yerine imza atmak suretiyle 23.12.2008 günlü şirket kararını tanzim ederek, Ankara 26. Noterliğinin 23.12.2008 gün ve 18828 yevmiye numarası ile onaylatmaktan ibaret eyleminde; suça konu belgenin 1512 sayılı Noterlik Kanununun 84 ve devamı maddelerinde belirtilen düzenleme şeklindeki işlemlerden bulunmadığı, Noter tarafından yapılan onay işleminin belge içeriğini kapsamayacağı cihetle somut olayda noter onay bölümünde herhangi bir sahteciliğin söz konusu olmaması nedeniyle belgenin hukuki niteliğinin değişmeyeceği bu halde sanığın eyleminin TCK'nun 207/1. maddesindeki suçu oluşturacağı gözetilmeden yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 13.06.2013 gününde oybirliğiyle karar verildi.
