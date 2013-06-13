@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2013/2426 E. , 2013/6612 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında .... Köyü, 101 ada 1 parsel sayılı 2840 hektar 8569,84 m² yüzölçümündeki taşınmaz, belgesizden orman niteliği ile davalı Hazine adına tespit edilmiştir. Davacı, orman parseli içerisinde köye ait yayla ve meranın kaldığı iddiasıyla dava açmıştır. Mahkemece; davanın kabulüne ve 101 ada 1 nolu parselin fen bilirkişi krokisinde (A) harfi ile gösterilen 84375,31 m² alanının tespitinin iptaliyle yayla vasfı ile Hazine adına özel siciline kayıt ve tesciline karar verilmiş, hüküm, davalılar Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 sayılı Kanunun 5304 sayılı Kanunla değişik 4. maddesi hükümlerine göre yapılan orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın (A) harfi ile gösterilen bölümünün orman sayılmayan yerlerden olduğu, kadimden beri köylüler tarafından yayla olarak kullanıldığı anlaşıldığına göre, mahkemece, davanın kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; kadastro hâkimi düzenli sicil oluşturmak zorunda olduğundan, dava konusu ....Köyü 101 ada 1 sayılı orman parselinin kalan bölümü hakkında sicil oluşturulmamış olması doğru değil ise de; bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün 1. bendinin ikinci paragrafında yer alan “…..kayıt ve tesciline” cümlesinden sonra gelmek üzere “dava konusu Koman Köyü 101 ada 1 sayılı orman parselinin kalan bölümünün tespit gibi Hazine adına tapuya kayıt ve tesciline” cümlesinin eklenmesi suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.’nun 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA, alınan temyiz harcının Orman Yönetimine iadesine 13.06.2013 günü oy birliği ile karar verildi.
