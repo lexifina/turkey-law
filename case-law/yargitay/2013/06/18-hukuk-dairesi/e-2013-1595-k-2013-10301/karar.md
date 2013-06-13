@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/1595 E. , 2013/10301 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, 60.000 TL alacağın davalılardan müteselsilen tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Dava dilekçesi, davalılardan ...'a (... Cad. Yeni Mah. No:40 ...) yöntemince tebliğ edildiği halde gerekçeli karar ve davacı tarafa ait temyiz dilekçesi başka bir yere (Mevkii No:404 İç Kapı No:6 ... Merkez/... adresine) Tebligat Yasasının 21. maddesi uyarınca tebliğ edilmiştir. Tebligat Yasası'nın 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri gözetilerek Tebligat Yasası'nın 21.maddesi gereğince tebligat yapılmışsa da; tebligat yapılan adresin adı geçen davalının adres kayıt sistemindeki adresi olduğuna dair belgesi dosyada bulunmamaktadır. Nüfus Müdürlüğünden adı geçen davalının adresi sorulup belgesinin dosya içerisine konulmasından, bildirilen adres tebligat yapılan adres ise başkaca bir işlem yapılmadan, farklı bir adres ise o adrese gerekçeli karar ile temyiz dilekçesinin tebliğinin sağlanmasından veya davalının nüfus müdürlüğünde kayıtlı adresi yoksa tebligata yarar açık adresinin ilgili kurum ve zabıtadan araştırılarak gerekçeli karar ile davacı tarafın temyiz dilekçesinin yöntemince tebliği ile temyiz ve cevap sürelerinin beklenmesinden,
+2-Müfettiş ... tarafından hazırlanan 09.03.2009 tarih 1 nolu denetim raporunun 46, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96 ve 97 sayılı eklerinin onaylı birer örneğinin Vakıflar Genel Müdürlüğünden,
+3-... İlçesi Sosyal Yardımlaşma ve Dayanışma Vakfı'nın 06.11.2007 gün 12 sayılı kararına istinaden yapılan yardımın onayına ilişkin varsa bilgi ve belgelerin Başbakanlık Sosyal Yardımlaşma ve Dayanışma Genel Müdürlüğünden,
+Sorularak alınacak cevap yazılarının dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 13.06.2013 gününde oybirliğiyle karar verildi.
