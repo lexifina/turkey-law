@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/10265 E. , 2013/11126 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen kararın BOZULMASINA ilişkin 4.12.2012 gün ve 2012/3457-8821 E.K sayılı ilamın karar düzeltme yoluyla incelenmesi davacı tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 5219 sayılı Kanunla değiştirilen 440/III-1 maddesi hükmünce miktar ya da değeri Yargıtay kararının verildiği günü itibarıyla karar düzeltmeye esas parasal sınır olan 10.300,00 TL'den az olan davalarla ilgili onanma ve bozmaya ilişkin Yargıtay kararına karşı karar düzeltme yoluna gidilemez. Belli edilen değer (9.645,73 TL) bu miktarın altındadır ve kısmi davada açılmamıştır. Bu nedenle, davacı tarafın karar düzeltme isteminin REDDİNE, peşin ödenen 50,45 TL harcın istek halinde davacıya iadesine, 13.6.2013 gününde oybirliği ile karar verildi.
