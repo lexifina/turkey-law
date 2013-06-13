@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2012/35832 E. , 2013/18039 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+Hükmolunan ceza miktarına göre sanık ... müdafiinin duruşmalı inceleme isteminin CMUK.nun 318. maddesi uyarınca oybirliğiyle (REDDİNE),
+
+Dosya üzerinde yapılan incelemede;
+
+Sanıklardan ele geçen silahlarla ilgili Söke Jandarma Bölge Kriminal Laboratuarı, İzmir Kriminal Polis Laboratuarı ve Adli Tıp Kurumu Fizik İhtisas Dairesi Balistik Şubesinden alınan raporlar arasında bazı silahlar konusunda çelişki bulunduğu gibi bir kısım silahlarla ilgili yeterli değerlendirmelerin bulunmadığı, sanıklar müdafii- lerinin kurusıkı tabir edilen silahların orjinalliklerini korudukları yönündeki savunmaları, raporlarda bu silahların namluları içerisinde bulunan gaz ayırıcı parçalarının bulunmasına rağmen katı bir cisim atmasını engelleyen tahdit parçalarının bulunmadığı, bu haliyle saçma ihtiva eden özel şekil ve nitelikteki fişeklerin geçebileceği yönündeki görüşlerde dikkate alınarak adli emanette kayıtlı suç eşyalarının ele geçirildikleri sanıklara göre ayrı ayrı tasnif edilerek, denetime olanak verecek şekilde her bir silah yönünden ayrı ayrı rapor alınması, ayrıca kuru-sıkı olduğu belirtilen silahların, Bilim, Sanayi ve Teknoloji Bakanlığından marka, model ve üretim yılı itibariyle mevcut haliyle üretilmesine izin verilip verilmediği sorulup, bu silahların üretim şeması getirtilip, üretim şemasının temin edilememesi halinde ise suça konu silahların gaz ayırıcı parçalarının fotoğrafları ve dosyadaki Söke Jandarma Bölge Kriminal Laboratuarı, İzmir Kriminal Polis Laboratuarı ve Adli Tıp Kurumu Fizik İhtisas Dairesi Balistik Şubesinden alınan raporlar eklenip üretici firmadan gaz ayırıcı parçanın mevcut şekli ile imal edilip edilmediği, üretim iznine uygun imalattan sonra gaz ayırıcı parça üzerinde mermi çekirdiği geçişine imkan verecek şekilde tadilat yapılıp yapılmadığı sorulup, gelen yazı cevabı ile birlikte dosya kül halinde tekrar Adli Tıp Kurumu'na gönderilerek silahların üretim izni verilen orjinal haline uygun şekilde bilye geçişine imkan verecek nitelikte gaz ayırıcı parçasının tadil edilip edilme- diğine dair alınacak bir rapor ile belirlenmesi, çelişkinin giderilememesi halinde ise Adli Tıp Kurumu Genel Kurulundan alınacak rapor ile silahların 6136 sayılı Yasa kapsamında kalıp kalmadıkları hususu kesin olarak saptandıktan sonra sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ile yazılı biçimde hüküm kurulması,
+
+Yasaya aykırı, Cumhuriyet Savcısı ile sanıklar müdafilerinin temyiz iti- razları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 13.06.2013 gününde oybirliğiyle karar verildi.
