@@ -1,0 +1,16 @@
+21. Hukuk Dairesi 2013/10517 E. , 2013/12553 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, ödeme emri ve yapılan takibin iptaline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, davanın açılmamış sayılmasına karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+Dava, ödeme emrinin iptali istemine ilişkindir.
+Mahkemece, HMK'nın 150/5 maddesine göre davanın süresinde yenilenmediği gerekçesiyle açılmamış sayılmasına karar verilmiştir.
+HMK'nın 150.maddesine göre usulüne uygun şekilde davet edilmiş olan taraflar, duruşmaya gelmedikleri veya gelip de davayı takip etmeyeceklerini bildirdikleri takdirde dosyanın işlemden kaldırılmasına karar verilir. İşlemden kaldırıldığı tarihten başlayarak üç ay içinde yenilenmeyen davalar, sürenin dolduğu gün itibarıyla açılmamış sayılır ve mahkemece kendiliğinden karar verilerek kayıt kapatılır.
+Tebliğ imkansızlığı ve tebellüğden imtina hallerinde tebliğin yapılma yöntemini düzenleyen 7201 sayılı Yasa'nın 21.maddesinin 1.fıkrası gereğince "Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır." Tebligat Tüzüğü'nün 28.maddesinde aynı hüküm tekrarlanmış olup Yasa'nın 21/1 maddesine göre tebliğin geçerli olabilmesi için tebliğ memurunun tebliğ yapılacak kimsenin adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar kurulu veya meclisi üyeleri, zabıta amir ve memurlarından tahkik ederek beyanlarını tebliğ tutanağına yazıp altını imzalatması, imzadan çekinmeleri halinde bu durumu yazarak imzalaması gerekir.
+Somut olayda, duruşma gün ve saatinin davacıya tebliğine yönelik davetiyenin 7201 sayılı Yasa'nın 21.maddesine göre tebliğ edildiğine dair tebliğ mazbatasına şerh düşülmüş ise de davacının adreste bulunmama nedeni yöntemince araştırılmadığı gibi durumdan haberdar edilen komşusunun imzası alınmamış olup imzadan imtina edip etmediği de tebliğ şerhine yazılmadığından davetiyenin tebliğ yöntemi anılan Yasa hükmüne aykırıdır.
+Mahkemece bu maddi ve hukuki olgular gözönünde tutulmaksızın, yöntemince duruşmaya çağrılmayan davacının davasını takip etmediği gerekçesiyle HMK 150/5 maddesi gereğince davanın açılmamış sayılmasına karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 13.06.2013 gününde oybirliğiyle karar verildi.
