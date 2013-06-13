@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/6381 E. , 2013/7582 K.
+
+"İçtihat Metni"Kasten öldürmeye teşebbüs suçundan sanık ...'ın yapılan yargılaması sonunda; değişen suç vasfına göre kasten yaralama suçundan mahkûmiyetine dair ... Ağır Ceza Mahkemesinden verilen 29.02.2012 gün ve 2010/299 Esas, 2012/41 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine ve Yargıtay Büyük Genel Kurulunun 09.02.2012 gün ve 2012/1 sayılı Kararına göre temyiz incelemesini yapma görevi Yüksek ... Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye TEVDİİNE, 13.06.2013 tarihinde oybirliğiyle karar verildi.
