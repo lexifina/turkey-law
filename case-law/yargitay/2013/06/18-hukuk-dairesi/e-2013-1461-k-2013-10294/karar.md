@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/1461 E. , 2013/10294 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, vakfın tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm ... vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+4721 Sayılı Türk Medeni Kanununun 103.maddesinin birinci fıkrasına göre, mahkeme kararı tebliğ tarihinden başlayarak bir ay içinde başvuran veya ... tarafından temyiz edilebilir. Davada vakfın tesciline karar ...'ne 28.09.2012 tarihinde tebliğ edilmiş, karar harcı da yatırılmak suretiyle ... tarafından 30.10.2012 tarihinde süresi içinde temyiz edildiğinden; mahkemenin kararının kesinleşmesine ilişkin 26.07.2012 günlü şerhinin kaldırılmasına karar verildikten sonra temyiz isteminin süresinde olduğu anlaşıldığından dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Dava kabul edildiği halde uygulamada duraksama ve karışıklığa sebep olacak şekilde, açıkça vakfın kurulmasına esas noter senedinin tarih ve yevmiye numarasının kararda yazılmamış ve Türk Medeni Yasasının 105.maddesinin ikinci fıkrası uyarınca vakfedilen taşınmaz malların vakıf tüzel kişiliği adına tescil edilmesinin tapu idaresine bildirilmesine karar verilmemiş olması doğru değil ise de; bu eksikliklerin giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, hüküm fıkrasının ikinci paragrafının sonundaki "tesciline" sözcüğünden önce gelmek üzere "Nazilli 4. Noterliği'nce düzenlenen 09.02.2012 tarih ve 000618 yevmiye numaralı senediyle" ibaresinin ve aynı fıkranın sonuna gelmek üzere "ve tesciline karar verilen bu senette ayrıntıları belirtilen ve vakfa özgülenen taşınmaz malların vakıf tüzel kişiliği adına tescili için ilgili yerlere ve kurumlara müzekkere yazılmasına," ibaresinin eklenmesi suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 13.06.2013 gününde oybirliğiyle karar verildi.
