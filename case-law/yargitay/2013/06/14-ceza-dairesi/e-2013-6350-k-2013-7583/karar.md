@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/6350 E. , 2013/7583 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ..., ... ve ...'nın yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair ... Asliye Ceza Mahkemesinden verilen 27.09.2011 gün ve 2010/322 Esas, 2011/522 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine ve Yargıtay Büyük Genel Kurulunun 21.01.2013 gün ve 2013/1 sayılı Kararına göre temyiz incelemesini yapma görevi Yüksek ... Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye TEVDİİNE, 13.06.2013 tarihinde oybirliğiyle karar verildi.
