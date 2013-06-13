@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/11859 E. , 2013/7660 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen 03.03.2009 gün ve 2008/700 Esas, 2009/107 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sanık müdafiin yerinde görülmeyen sair temyiz itirazlarının reddine;
+Ancak;
+Nüfus kaydında mağdurenin doğum tarihinin 15.11.1991 ve tescil tarihinin 07.08.1995 olduğu, suç tarihinde mağdurenin 16 yıl 10 aylık olduğu ve reşit olmasına az bir süre kaldığı, bu nedenle mağdurenin suç tarihindeki yaşının tereddüte yer bırakmayacak şekilde tespiti amacıyla mağdurenin doğum kaydının celbi ve gerektiği takdirde Adli Tıp Kurumu ilgili ihtisas dairesine sevkinin yapılarak sanığın hukuki durumunun takdir ve tayini gerektiği halde eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kabule göre de;
+Sanığın geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın sanığın geleceği üzerindeki olası etkileri tartışılmadan ''şartları oluşmadığından başkaca artırım ve indirim maddelerinin uygulanmasına takdiren yer olmadığına'' denilmek suretiyle gerekçe gösterilmeksizin sanık hakkında TCK.nın 62. maddesinin uygulanmaması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 13.06.2013 tarihinde oybirliğiyle karar verildi.
