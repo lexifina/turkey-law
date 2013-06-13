@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/2323 E. , 2013/7665 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'nun yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... Asliye Ceza Mahkemesinden verilen 29.11.2010 gün ve 2010/85 Esas, 2010/772 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklara 12.08.2011 ve 16.08.2011 tarihlerinde tebliğ edilen hükmü, sanıklar müdafiin kanuni bir haftalık süreden sonra 04.11.2011 havale tarihli dilekçeyle temyiz ettiğinden, süresi içinde yapılmayan temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 13.06.2013 tarihinde oybirliğiyle karar verildi.
