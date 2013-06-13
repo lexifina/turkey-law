@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/13321 E. , 2013/7589 K.
+
+"İçtihat Metni"Aralarında resmî evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Sulh Ceza Mahkemesinden verilen 09.10.2009 gün ve 2009/625 Esas, 2009/903 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 13.06.2013 tarihinde oybirliğiyle karar verildi.
