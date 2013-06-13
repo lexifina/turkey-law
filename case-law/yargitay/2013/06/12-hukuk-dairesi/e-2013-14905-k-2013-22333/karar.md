@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/14905 E. , 2013/22333 K.
+
+"İçtihat Metni"
+ESAS NO : 2013/14905
+KARAR NO : 2013/22333
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 25/02/2013 tarih, 2012/33229-2013/5763 sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair itirazlar yerinde değil ise de;
+Borçlu vekili 17.07.2012 tarihinde icra mahkemesine başvurusunda, icra dosyasında vekil olarak bulunmalarına rağmen taraflarına satış ilanı tebliğ edilmediğini ileri sürerek 05.07.2012 tarihinde yapılan ihalenin feshini talep etmiş, mahkemece; vekaletnamenin icra dosyasında yer almadığı gerekçesiyle ihalenin feshi isteminin reddine ve davacının ihale bedelinin % 10' u oranın da para cezası ile cezalandırılmasına karar verilmiştir.
+İİK’nun 134.maddesinin 2.fıkrası uyarınca “…Talebin reddine karar verilmesi halinde icra mahkemesi davacıyı feshi istenilen ihale bedelinin yüzde onu oranında para cezasına mahkum eder. Ancak işin esasına girilmemesi nedeniyle talebin reddi halinde para cezasına hükmolunamaz.”
+Somut olayda, Mahkemece borçluya yapılan satış ilanı tebligatının usulüne uygun olduğu kabul edildiğine göre göre, istemin süre aşımı nedeniyle reddi ile bu durumda işin esasına girilmediğinden para cezasına hükmedilmemesi gerekirken, borçlunun ihale bedelinin %10'u oranında para cezasına mahkum edilmesi isabetsizdir. Mahkeme kararının bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması gerekirken onandığı anlaşıldığından, borçlunun karar düzeltme isteminin kısmen kabulü gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kısmen kabulü ile, Dairemizin 25.02.2013 tarih ve 2012/3329 E., 2012/5763 K. sayılı onama ilamının kaldırılarak;Gemlik İcra Hukuk Mahkemesi'nin 02.10.2012 tarih ve 2012/69 E.-2012/84 K. sayılı kararının hüküm bölümünde ikinci bendinde yer alan “Davacı aleyhine ihale bedeli olan 2.001.000,00 TL nin %10 oranı oranında para cezasının hazine lehine tahsiline, ” cümlesinin karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, 13.06.2013 gününde oybirliğiyle karar verildi.
