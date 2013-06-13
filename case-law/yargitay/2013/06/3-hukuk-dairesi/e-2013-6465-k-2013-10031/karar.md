@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2013/6465 E. , 2013/10031 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Uyuşmazlık, asıl davada davacı şirkete ait sondaj makinesinin motor tamirinin ayıplı ifa edilmiş olması nedeniyle uğranılan zararın tazmini, birleşen davada ise; meydana gelen bu zararın bir bölümünü sigorta poliçesi kapsamında ödeyen davacı sigorta şirketinin açtığı rücuen tazminat istemlerine ilişkindir.
+Yargıtay Büyük Genel Kurulunun Yargıtay İşbölümüne ilişkin 21/01/2013 Tarihli ve 2013/1 Sayılı Kararı uyarınca; Dairemizin inceleme görevi, araç tamirine ilişkin davalar nedeniyle verilen hüküm ve kararlar ile sınırlıdır. Araç ise; 2918 sayılı Karayolları Trafik Kanununun 3.maddesinde karayolunda kullanılabilen motorlu, motorsuz ve özel amaçlı taşıtlar ile iş makinaları ve lastik tekerlekli traktörlerin genel adı olarak tanımlanmıştır. Uyuşmazlığa konu edilen sondaj makinesinin ise, yukarıda açıklanan yasa hükmü ile tanımlanan araç kavramına dahil olmadığı ortadadır. Davanın bu niteliğine göre inceleme görevi Yargıtay 15.Hukuk Dairesinindir. Nitekim, Yargıtay 15.Hukuk Dairesi 12.11.2002 günlü ve 2012/1666 E. - 2012/7020 K. Sayılı ilamı ile sondaj makinesine ilişkin eser sözleşmesinden kaynaklanan uyuşmazlığın inceleme görevi içersinde olduğunu belirlemiştir.
+Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 15.Hukuk Dairesine gönderilmesine, 13.06.2013 gününde oybirliğiyle karar verildi.
