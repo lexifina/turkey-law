@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/24999 E. , 2013/16339 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62/1, 50/4, 52/4, 63, 53/6. maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sanığın kusuru bulunmadığına, erteleme ve hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine,sanığın şöför olması nedeniyle ehliyetinin uzun süreli geri alınmasının hukuka aykırı olduğuna, katılan vekilinin sanığın ağır kusurlu olduğuna, alt sınırdan ceza tayininin ve cezanın paraya çevrilmesinin hukuka aykırı olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmolunan 1 yıl 8 ay süreli hapis cezasının adli para cezasına çevrilmesi ve bir gün karşılığının belirlenmesi sırasında yasal dayanak olan 5237 sayılı TCK'nın 50/1-a, ve 52/2. maddelerinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine ve esas alınan tam gün sayısının belirtilmemesi suretiyle 5237 sayılı TCK'nın 52/3. maddesine muhalefet edilmesi,
+2- Katılanlardan yalnızca ... kendisini vekaletnameli vekil ile temsil ettirdiği halde hüküm fıkrasında vekalet ücretinin katılanlara verilmesine karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 4 numaralı bendindeki ''TCK'nun 50/4. maddesi'' ibaresinin çıkarılarak yerine ''5237 sayılı TCK'nın 50/4,50/1-a ve 52/2. maddeleri'' ibaresinin, yine aynı benddeki ''12.100 TL'' ibaresinin başına ''605 gün karşılığı'' ibaresinin yazılması, hükmün 9 numaralı bendindeki ''katılanlara'' ibaresinin çıkarılarak yerine ''katılan ...'a'' ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 14.06.2013 tarihinde oybirliğiyle karar verildi.
