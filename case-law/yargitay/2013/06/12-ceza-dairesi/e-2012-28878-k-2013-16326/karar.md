@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/28878 E. , 2013/16326 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : İade
+
+2863 sayılı Kanuna aykırılık suçundan sanıkta ele geçirilen eserlerin sanığa iadesine ilişkin ek karar, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık hakkında, 2863 sayılı Kanuna aykırılık suçundan Samsun 1. Asliye Ceza Mahkemesi'nin 20/12/2006 tarih ve 2006/593 esas 2006/784 sayılı kararı ile beraat kararı verildiği, anılan kararın 23/09/2010 tarihinde kesinleştiği, hazine vekilinin 18/02/2011 havale tarihli dilekçe ile hakkında karar verilmeyen dava konusu eserlerin müsaderesine karar verilmesini talep ettiği, mahkemece 01/03/2011 tarihli ek kararda, “Samsun Müze Müdürlüğü'ne teslim edilen ve işyerinde ele geçirilen 6 adet eserin sanığa iadesine” karar verildiği, dosya kapsamında mevcut 17/07/2006 tarihli bilirkişi raporunda sanıkta ele geçirilen amphora ve su künkünün 2863 sayılı Kanun kapsamında korunması gerekli taşınır kültür varlığı olduğunun belirtildiği anlaşılmakla,
+Suça konu kültür varlıklarının 2863 sayılı Kanunun 75. maddesi uyarınca müzeye teslimine karar verilmesi gerektiği gözetilmeksizin sanığa iadesine dair hüküm tesisi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının ilk paragrafının, “26/10/2005 tarihli tutanakla Samsun Müze Müdürlüğüne teslim edilen iş yerinde ele geçirilen 6 adet eserin 2863 sayılı Kanunun 75. maddesi uyarınca müzeye teslimine” şeklinde düzeltilerek hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 14/06/2013 tarihinde oybirliğiyle karar verildi.
