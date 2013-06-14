@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2012/14429 E. , 2013/12471 K.
+
+"İçtihat Metni"
+MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Büyükçekmece 1. Sulh Hukuk Mahkemesi’nce verilen 24/10/2011 gün ve 2009/1101-2011/1226 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+5219 Sayılı Kanun ile yapılan değişiklik sonucu karar tarihinde yürürlükte bulunan Hukuk Usulü Muhakemeleri Kanunu (HUMK)'nun 427. maddesinde öngörülen kesinlik sınırı, 5236 sayılı Kanun'un 19. maddesiyle HUMK'na eklenen Ek- Madde 4'te öngörülen yenilen değerleme oranı da dikkate alındığında, 2011 yılı için 1.540,00 TL'dir.
+Davacılar vekili, dava dilekçesi ile müvekkillerinden... Otomasyon Tekn. Mak. İth. İhr. San. Tic. Ltd. Şti. için toplam 1.900.00 TL, ... için 1.440,00 TL alacağın tahsilini talep etmiş, mahkemece davacı şirket tarafından açılan davanın kısmen kabulü ile 1.211,25 TL alacağın davalıdan tahsiline, davacı gerçek kişi tarafından açılan davanın da kısmen kabulü ile 918,00 TL alacağın davalıdan tahsiline karar verilmiştir. Davacılar ihtiyari dava arkadaşı olup, herbiri için kabul edilen dava değerleri bakımından, verilen karar temyiz talebinde bulunan davalı yönünden karar tarihindeki temyiz kesinlik sınırının altında kalmaktadır. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden, davalı vekilinin temyiz isteminin mahkeme hükmünün davalı yönünden kesin olması nedeniyle miktardan reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin miktardan REDDİNE, istek halinde aşağıda yazılı 7.70 TL harcın temyiz edene iadesine, 14/06/2013 tarihinde oybirliğiyle karar verildi.
