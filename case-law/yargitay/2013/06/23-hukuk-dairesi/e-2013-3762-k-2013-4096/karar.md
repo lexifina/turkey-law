@@ -1,0 +1,8 @@
+23. Hukuk Dairesi 2013/3762 E. , 2013/4096 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-KARAR-
+
+Dairemiz'in 09.....2012 tarihli geri çevirme kararında davacı vekiline sicilden terkin edilen asıl davada davalı-birleşen davada davacı şirketin ihyası için dava açmak üzere süre verilmesi istenmiş olup, davacı vekilince, ihya davası açılmayacağının belirtildiği, sicilden terkin edilen anılan şirketin sağ kalan diğer ortağının vekili olan Av. ... tarafından verilen dilekçede, süre verilmesi halinde şirketin ihyası için dava açmaya hazır olduklarının belirtildiği görülmüştür. Bu defa, Av. ...'e vekili olduğu ortak... tarafından Ticaret Sicil Memurluğu ve ölen ortak ... mirasçılarını hasım göstererek ... İnşaat Mobilya Dekorasyon Ticaret ve Sanayi Tic. Ltd. Şti.'nin ihyası için dava açmak üzere süre verilmesi, ihyasının sağlanması halinde Dairemiz'in 09.....2012 tarihli geri çevirme kararı doğrultusunda gerekçeli kararın ve karşı tarafın temyiz dilekçesinin kooperatif tüzel kişiliğine tebliğe çıkarılarak, Tebligat Kanunu'nun ... ve .... maddeleri ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik'in ... ve .... madde hükümleri uyarınca tasfiye memurlarından ya da koşulları oluştuğu takdirde memur veya müstahdemlerinden birine kooperatif adına tebliği ile temyiz ve temyize cevap süresinin beklenmesi ve hükmü temyiz etmeleri halinde temyiz dilekçesinin, anılan vekilin temyiz dilekçesini benimsediklerini yazılı olarak bildirmeleri halinde bu dilekçenin eklenmesi için dosyanın ikinci kez yerel mahkemesine geri çevrilmesi gerekmiştir.
+Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine ikinci kez GERİ ÇEVRİLMESİNE, ....06.2013 tarihinde oybirliğiyle karar verildi.
