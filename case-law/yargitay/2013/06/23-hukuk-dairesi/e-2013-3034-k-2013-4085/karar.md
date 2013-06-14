@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/3034 E. , 2013/4085 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki sözleşmenin feshi, tapu iptali ve tescil davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı temsilcilerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkili ile davalı yüklenici arasında noterde düzenleme şeklinde yapılan ....02.2007 tarihli arsa payı karşılığı inşaat sözleşmesinde, inşaatın yapı ruhsatı alındığı tarihten itibaren ... yıl içerisinde bitirileceği kararlaştırıldığı halde, aradan ... yıl geçmesine rağmen, yüklenicinin, halen yapı ruhsatını almadığını ve inşaata henüz başlamadığını, kooperatifin borçları nedeniyle taşınmaz üzerine hacizlerin konulduğunu ileri sürerek, müvekkili ile davalı arasındaki arsa payı karşılığı inşaat sözleşmesinin feshini ve davalıya devredilen taşınmazın tapu kaydının iptali ile müvekkili adına tescilini talep ve dava etmiştir.
+Davalı temsilcisi, arsa üzerinde alt yapı çalışmalarının tamamlandığını, inşaat ruhsatı alınabilmesi için ihtiyaç duyulan paranın krediyle temini yoluna gidileceğini savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, taraflar arasında imzalanan sözleşmede dairelerin ... yıl içinde bitirilmesi taahhüt edildiği halde aradan ... yıl geçmesine rağmen halen inşaatlara başlanmadığı, davalı kooperatifin 2007 yılından beri üyelerinden aidat toplayamadığı ve sadece ... ortağının kaldığı, bu haliyle anasözleşmede belirlenen hedefine ulaşmasının mümkün olmadığı gerekçesiyle, davanın kabulü ile ....02.2007 tarihli arsa payı karşlığı inşaat sözleşmesinin feshine ve sözleşmeye konu 3018 ada, ... no'lu parselin tapu kaydının iptali ile davacı adına tesciline karar verilmiştir.
+Kararı, davalı temsilcileri temyiz etmiştir
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı temsilcilerinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı temsilcilerinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere, ....06.2013 tarihinde oybirliğiyle karar verildi.
