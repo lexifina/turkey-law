@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2013/19090 E. , 2013/16058 K.
+
+"İçtihat Metni"
+
+Konut dokunulmazlığını bozma suçundan sanık ... hakkında Asliye Ceza Mahkemesinin 30/03/2010 tarih ve 2009/14 esas – 2010/180 karar sayılı ilamının, sanık tarafından temyizi üzerine, dairemizce yapılan temyiz incelemesi sonunda; 24/12/2012 gün, 2012/26503 - 48894 sayılı ilam ile sanık hakkında konut dokunulmazlığını bozma suçundan kurulan hükmün onanmasına karar verilip, Yargıtay Cumhuriyet Başsavcılığının, sanık hakkındaki onama hükmünün kaldırılarak, hükmün zamanaşımı nedeniyle düşürülmesine yönelik 30/05/2013 gün, 2013/157439 sayılı itirazı üzerine, dosya dairemize gönderilmekle, 5271 sayılı Ceza Muhakemesi Kanununun 308.maddesinin, 6352 Sayılı Yasanın 99.maddesi ile eklenen 3.fıkrası uyarınca yapılan incelemede;
+GEREĞİ DÜŞÜNÜLDÜ;
+765 sayılı TCK.nun 493/1. maddesine uyan sanığın eyleminin, 5237 sayılı TCK.nun 142/1-b ve 116. maddelerinde düzenlenen suçlarıda oluşturduğu ve her iki kanuna göre de zamanaşımının gerçekleşmediği, bu nedenle dairemizin onama kararında bir isabetsizlik bulunmadığı anlaşılmakla, Yargıtay C.Başsavcılığı’nın itirazı yerinde görülmediğinden, 6352 Sayılı Yasanın 99.maddesi ile değişik, 5271 Sayılı CMK.nın 308/3.maddesi uyarınca itiraz konusunda bir karar verilmek üzere dosyanın Yargıtay Ceza Genel Kuruluna sunulmak üzere Yargıtay C.Başsavcılığı’na GÖNDERİLMESİNE, 17.06.2013 gününde oybirliğiyle karar verildi
