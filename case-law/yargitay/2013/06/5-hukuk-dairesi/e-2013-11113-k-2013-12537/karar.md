@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2013/11113 E. , 2013/12537 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 13.11.2012 gün ve 2012/20802 Esas - 2012/22403 Karar sayılı ilama karşı davalılardan ... vd. vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın terkini davasının kabulüne dair verilen hüküm, davacı idare ile davalılardan ... vd. vekillerinin temyizi üzerine Dairemizce DÜZELTİLEREK ONANMIŞ bu karara karşı davalılardan ... vd. vekilince karar düzeltme isteminde bulunmuştur.
+Davalılardan ... vd. vekilinin aşağıdaki bent dışındaki sair karar düzeltme istemleri HUMK'nun 440. maddesinde yazılı nedenlerin hiçbirine uymadığından yerinde değildir. Ancak;
+6459 sayılı Yasanın 6. maddesi ile 2942 sayılı Kamulaştırma Kanununun 10. maddesinin 8. fıkrasının sonuna "Kamulaştırma bedelinin tespiti için açılan davanın dört ay içinde sonuçlandırılamaması halinde, tespit edilen bedele bu sürenin bitimi tarihinden itibaren kanuni faiz işletilir." hükmü eklenmiş olduğundan, kararın bu yönüyle de düzeltilmesi gerekirken sadece harç yönünden düzeltilerek onama yapıldığı anlaşıldığından;
+Davalılardan ... vd. vekilinin karar düzeltme isteminin kabulüne, Dairemizin 13.11.2012 gün ve 2012/20802-22403 sayılı DÜZELTİLEREK ONAMA kararının kaldırılmasına karar verildikten sonra işin esasının incelenmesinde,
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkindir.
+Bilirkişi incelemeleri yaptırılmıştır. Taşınmazın tarım arazisi niteliğinde kabulü ile olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tespit edilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1) Resmi kuruluşların yargı harcından bağışık tutulabilmesi için özel kanunlarında yargı harcından muaf olduğunun açıkça belirtilmesi gerekir. Diğer harçlardan bağışık tutulmanın yargı harcını kapsamadığı, davacı idarenin yargı harçlarından sorumlu olduğu dikkate alınmaksızın yazılı şekilde hüküm kurulması doğru olmadığı gibi,
+2) 6459 sayılı Yasanın 6. maddesi ile 2942 sayılı Kamulaştırma Kanununun 10. maddesine 9. fıkra olarak eklenen "Kamulaştırma bedelinin tespiti için açılan davanın dört ay içinde sonuçlandırılamaması halinde, tespit edilen bedele bu sürenin bitimi tarihinden itibaren kanuni faiz işletilir." hükmü gözönünde tutulduğunda faize hükmedilmesi gerektiğinden gerekçeli kararın hüküm fıkrasının,
+a) Bedelin ödenmesine ilişkin 3. bendin sonuna (Tespit edilen bedele 24.12.2011 tarihinden karar tarihi olan 13.10.2011 gününe kadar yasal faiz işletilmesine) cümlesinin yazılmasına,
+b) Hüküm fıkrasının 6. bendinin çıkartılmasına, yerine (Alınması gerekli 18,40-TL harçtan peşin alınan 17,15-TL'nin mahsubu ile bakiye 1,5-TL'nin davacıdan tahsili ile Hazineye irad kaydına) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalı ... vd'den peşin alınan karar düzeltme harcının istenildiğinde iadesine, 17.06.2013 gününde oybirliğiyle karar verildi.
