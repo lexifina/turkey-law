@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2013/16202 E. , 2013/22561 K.
+
+"İçtihat Metni"
+ESAS NO : 2013/16202
+KARAR NO : 2013/22561
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+24.01.2013 tarihli Resmi Gazetede yayınlanan Hakimler Ve Savcılar Yüksek Kurulunun 15.01.2013 tarih ve 8 sayılı kararı ile Altınova ilçesinin adli yönden Karamürsel Adliyesi yargı alanından çıkartılarak Yalova Ağır Ceza Mahkemesi yargı alanına bağlanmasına karar verilmiştir.
+Karamürsel İcra Dairesine Yalova 1. İcra Dairesinin 2006/5047 sayılı dosyasından gönderilen satış talimatının tarihi ise 13.11.2012 olup Karamürsel İcra Dairesi satış talimatının kendisine ulaşmasından itibaren satış işlemlerine başlamış 28.12.2012 tarihinde aldığı satış kararı ile birinci ve ikinci ihalenin yapılacağı günleri belirleyerek ilgililere satış ilanını tebliğe çıkarmış ve yine satış ilanı yurt çapında yayın yapan tirajı 50.000 üzerinde gazetelerden birinde 13.01.2013 tarihinde ilan ettirilmiştir. Tüm bu hususlar gözetildiğinde satış talimatının gönderildiği ve satış kararının alınıp hazırlık işlemlerine başlanıldığı ve artık ihalenin beklendiği bir ortamda 24.01.2013 tarihli Resmi Gazetede yayımlanan ve az yukarıda belirtilen HSYK'nın ilgili kararı ile Altınova ilçesinin adli yönden Karamürsel Adliyesi yargı alanından çıkartılması nedeni ile artık Karamürsel İcra Dairesinde yapılan ihalenin feshine karar verilemez. İhalenin feshi sebebi olacak başka bir usulsüzlük de bulunmamakla talebin reddine karar verilmesi gerekirken kabulü isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17.06.2013 gününde oybirliğiyle karar verildi.
