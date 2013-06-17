@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/15645 E. , 2013/12477 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 3. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 07.06.2012 tarih ve ... sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı bankanın ... Şubesi'nde kredili mevduat hesabı bulunduğunu, 31.03.2008 tarihinde 1.168,51 TL kredi kartı borcunun destek kredi hesabından bankaca ödendiğini ve ödenen miktarın müvekkilince 04.04.2008 tarihinde 1.200,00 TL olarak ödenmesine rağmen bankaca müvekkilinin hesabının tasfiye edilecek alacaklar listesine eklenerek müvekkilinin kredi riski olan müşteri olarak ... Bankasına bildirildiğini, müvekkilinin bankalarda büyük miktarda kredi kullanarak ticari faaliyetlerini yürüttüğünü ve yapılan işlem nedeniyle ciddi şekilde kredi ve itibar kaybına uğradığını, borcun tasfiye edilecek alacaklar listesine alınmasında yasal kriterlere uyulmadığını ileri sürerek, 30.000,00 TL manevi tazminatın faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının müvekkili banka şubesindeki kredili mevduat hesabındaki borç bakiyesini 90 günden fazla ödememesi nedeniyle sistem tarafından otomatik olarak Merkez Bankasına tasfiye edilecek alacak olarak bildirildiğini, yapılan işlemin yönetmelik ve genelgeye uygun olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, bozmaya uyularak yapılan yargılama sonucunda davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,15 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 17.06.2013 tarihinde oybirliğiyle karar verildi.
