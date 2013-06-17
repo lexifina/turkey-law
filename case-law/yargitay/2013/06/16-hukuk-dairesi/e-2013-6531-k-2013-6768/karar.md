@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/6531 E. , 2013/6768 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 106 ada 9 parsel sayılı 162,45 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı şerhi verilerek davalı Hazine adına tespit ve tescil edilmiştir. Davacı ..., taşınmazın beyanlar hanesinde adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın HMK'nun 150. maddesi uyarınca açılmamış sayılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Mahkemece; davalı Hazine aleyhine açılan davanın açılmamış sayılmasına karar verilmiş ancak kendisini vekille temsil eden davalı lehine vekalet ücretine hükmedilmemiştir. Davanın, açılmamış sayılması kararı ile sonuçlanması nedeniyle Avukatlık Asgari Ücret Tarifesinin 7/1. maddesi uyarınca kendisini vekille temsil eden davalı lehine vekalet ücretine hükmedilmesi gerekirken, mahkemece yazılı olduğu şekilde karar verilmesi isabetsiz olup, davalı Hazine vekilinin temyiz itirazlarının açıklanan nedenle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, 17.06.2013 gününde oybirliğiyle karar verildi.
