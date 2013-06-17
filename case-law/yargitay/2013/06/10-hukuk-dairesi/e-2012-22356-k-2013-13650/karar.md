@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2012/22356 E. , 2013/13650 K.
+
+"İçtihat Metni"... Başkanlığı adına Av.... ile ... Tekstil San. Tic. Ltd. Şti. adına Av. ... arasındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 26.06.2012 günlü ve 2010/468-2012/289 sayılı hükmün temyizen incelenmesi davalı ... Tekstil San. Tic. Ltd. Şti. avukatı tarafından istenilmesi üzerine dosyası incelendi, gereği konulup düşünüldü:
+
+“Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadi Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.”
+
+Mahkemece, davalı ... Tekstil San. Tic. Ltd. Şti’nden maktu temyiz harcının alındığı anlaşılmakla, nisbi ¼ temyiz karar harcından eksik kalan 1060 TL’lik kısmını ödemesi için muhtıra çıkarılarak, Hukuk Usulü Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür işletildikten, şayet temyiz dilekçesinin reddi yönüne gidilirse anılan ret kararının hükmü temyiz eden davalıya tebliğ edilerek, temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan iade edilmek üzere;
+Dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.06.2013 gününde oybirliğiyle karar verildi.
