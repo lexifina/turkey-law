@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2011/67770 E. , 2013/11281 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni Kötüye Kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanık ...’un, suç tarihinden sonra vefat eden ... ile birlikte şikayetçi ...’nın aracını satın almak istediği, bu şekilde aralarında protokol yapıldığı, sanık ...'in protokol yapıldıktan sonra şikayetçiye “Aracın motoruna ve kaportasına baktıralım” diyerek ... ile birlikte olay yerinden ayrıldığı ve bir daha geri dönmediği gibi, telefonlarını da kapattığının iddia ve kabul edildiği olayda; başlangıçtan itibaren hileli hareketlerle kendisine haksız menfaat sağlamak isteyen sanığın eyleminin, 5237 sayılı Türk Ceza Kanunu’nun 157.maddesinde öngörülen dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Asliye Ceza Mahkemesine ait olduğundan bahisle görevsizlik kararı verilmesi gerektiği gözetilmeden, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, O Yer Cumhuriyet Savcısı ile sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı sair yönleri incelenmeksizin 5320 sayılı Kanun’un 8/1.maddesine istinaden uygulanması gereken 1412 Sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 17.06.2013 tarihinde oybirliğiyle karar verildi.
