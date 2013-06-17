@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/4755 E. , 2013/11302 K.
+
+"İçtihat Metni" Taraflar arasındaki alacak davasının yapılan yargılaması sonunda; hüküm davalılar vekilleri tarafından temyiz edilmiş, davalı ...Yapı Endüstrisi ve Tic.A.Ş. vekili tarafından duruşma istenmiş ise de; HUMK'nun 435.maddesi gereğince duruşma isteğinin süreden reddine ve incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz isteğinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü:
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalıların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harçlarının temyiz eden davalılara ayrı ayrı yükletilmesine, 17.06.2013 gününde oybirliğiyle karar verildi.
