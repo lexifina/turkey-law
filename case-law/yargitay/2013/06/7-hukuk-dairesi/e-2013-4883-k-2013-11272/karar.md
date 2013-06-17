@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2013/4883 E. , 2013/11272 K.
+
+"İçtihat Metni" Davalı vekili temyiz dilekçesinde davalı şirkete kayyum atandığını belirtmekle, Ankara 7. Asliye Ticaret Mahkemesinin 2008/671 Esas sayılı dosyasının onaylı suretinin ve yine davalı vekili davacının 25.9.2003-2.5.2005 tarihleri arasında başka bir şirkette çalışması bulunduğunu ileri sürmekle, davacının SGK hizmet döküm cetvelinin ve eğer Mahkemece davacının çalıştığı süre olarak kabul edilen tarih aralığında davacının başka bir işveren yanında çalışması görünüyorsa bu işverence SGK verilen işe giriş ve işten ayrılma bildirgelerinin eklendikten sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 17/6/2013 gününde oybirliğiyle karar verildi.
