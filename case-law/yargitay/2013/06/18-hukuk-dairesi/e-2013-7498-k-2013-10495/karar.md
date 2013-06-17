@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/7498 E. , 2013/10495 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, dava konusu taşınmaz üzerindeki muhdesatın ve kamulaştırma bedelinin tespiti istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı idare vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve yasaya uygun olan hükmün ONANMASINA, 17.06.2013 gününde oybirliğiyle karar verildi.
