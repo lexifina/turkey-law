@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2013/15818 E. , 2013/22516 K.
+
+"İçtihat Metni"
+ESAS NO : 2013/15818
+KARAR NO : 2013/22516
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK.nun 170/3.maddesine göre icra mahkemesi aynı kanunun 68/a maddesine göre yapacağı inceleme sonunda inkar edilen imzanın borçluya ait olmadığı kanaatine varırsa itirazın kabulü birlikte takibin durdurulmasına ve 4.fıkra uyarınca alacaklının senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde, borçlu yararına takip konusu alacağın %20’sinden aşağı olmamak üzere tazminata ve alacağın %10’u oranında para cezasına karar verir.
+Somut olayda, alacaklının çeki ciro yoluyla devralan yetkili hamil olup, borçlu ciranta ile arasında başka cirantaların bulunması nedeniyle, ciranta borçlu ile doğrudan ilişki içinde bulunmadığının kabulü zorunludur. Bu durumda adı geçenin çeki takibe koymada ne surette kötü niyetli veya ağır kusurlu olduğu kanıtlanmadan tazminat ve para cezası ile sorumlu tutulması ve yukarıda belirtilen madde hükmüne aykırıdır.
+O halde mahkemece alacaklı aleyhine tazminata ve para cezasına hükmedilmesi isabetsiz olup, hükmün bu nedenlerle bozulması gerekir ise de anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile Bursa 4. İcra Mahkemesi'nin 22.01.2013 tarih ve 2012/816 E. – 2013/49 K.sayılı ilamının hüküm bölümündeki “asıl alacağın %20'si oranında tazminatın davalıdan alınarak davacıya verilmesine, asıl alacağın %10'u oranında 3.540,00-TL para cezasının davalıdan tahsili ile hazineye gelir kaydına” sözcüklerinin silinerek karar metninden çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17/06/2013 gününde oybirliğiyle karar verildi.
