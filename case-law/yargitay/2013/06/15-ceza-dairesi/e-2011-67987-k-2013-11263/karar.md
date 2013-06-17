@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2011/67987 E. , 2013/11263 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehin etmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın, salatalık ticareti ile uğraşan katılanın yanında işçi olarak çalıştığı, katılanın ...’de şirket adına mal alımı yapan ... ...’ye verilmek üzere sanığa 2.500 TL parayı verdiği, ancak sanığın parayı ilgilisine teslim etmeyip kaçtığı olayda; sanığın yargılamanın tüm aşamalarında parayı almadığı yönündeki savunması, katılan ... ve tanık ...’ın savcılık aşamasında alınan beyanlarında parayı katılanın kardeşi ...’ın teslim ettiğini beyan etmesine karşın mahkemede parayı katılanın teslim ettiği yönündeki çelişkili beyanları karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti için katılanın yöneticisi olduğu ... Konserve Gıda San ve Tic. Anonim Şirketinin ticari defter ve kayıtları getirtilip sanığa ve ... ’a ödeme yapılıp yapılmadığı hususunda bilirkişi incelemesi yaptırılması, sanığa ödeme yapılırken yazılı bir belge bulunup bulunmadığının araştırılması ve ödemeyi yaptığı iddia edilen şirket müdürü ... ’un beyanı alınarak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321.maddesi uyarınca BOZULMASINA, 17/06/2013 gününde oybirliği ile karar verildi.
