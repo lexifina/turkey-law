@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2012/13877 E. , 2013/10181 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Sanıkların 765 sayılı TCK'nun 342/1, 80, 59/2. maddeleri gereğince 2 yıl 1 ay hapis cezası
+
+1- Katılan vekilinin, 26.11.2010 tarihinde yüze karşı tefhim olunan hükmü, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 310. maddesinde öngörülen 1 haftalık yasal süre geçtikten sonra 23.12.2010 tarihinde temyiz ettiği anlaşıldığından, temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca istem gibi REDDİNE,
+2- Sanıklar ..., ... ve ... müdafilerinin resmi belgede sahtecilik suçundan kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Sanıkların yenilenen kastla birden çok kişiyi farklı tarihlerde sahte belgelerle emekli yapmak şeklindeki eylemlerinin ayrı suçları oluşturduğu gözetilmeden zincirleme suç hükümleri uygulanmak suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyulmak suretiyle yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunmalar inandırıcı gerekçelerle reddedilmiş, 01.06.2006 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+3- Sanık ... müdafiinin resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Sanık ...'nin, UYAP kanalıyla mernis üzerinden temin edilen nüfus kayıt örneğine göre, hükümden sonra 12.03.2013 tarihinde öldüğü anlaşıldığından, 5237 sayılı TCK'nun 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 17.06.2013 gününde oybirliğiyle karar verildi.
