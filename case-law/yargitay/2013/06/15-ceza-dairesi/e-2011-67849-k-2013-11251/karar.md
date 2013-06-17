@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2011/67849 E. , 2013/11251 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanığın, 02/04/2008 günü İl Sağlık Müdürlüğü Yeşilkart Bürosuna kart yenileme işlemi için müracaat ettiği, kendi adına düzenlemiş sağlık karnesinin 08/07/2006 tarihinden sonrasına ait vize dosyası bulunmadığı halde karne kapaklarında 2007 ve 2008 yılına ait üçüncü ve dördüncü vize işlemlerinin yazılı olduğunun görülmesi üzerine vize işlemlerindeki sahteciliğin büro görevlileri tarafından fark edildiği, sanığın tespit edilemeyen suç ortağına sahte şekilde vize işlemini yaptırarak 08.07.2007-02.04.2008 tarihleri arasında sağlık karnesini kullandığı ve toplam 1.145,59 TL menfaat temin ettiği iddia edilen olayda; suça konu yeşil kartın vize işlemlerinin yapıldığı tarihte sanığın
+ve aile bireylerinin yeşil kart alma koşullarını yitirmemiş oldukları ve o sırada kanuni yollardan başvuru yapılması halinde vize işlemlerinin yapılacağı yine yeşil kart vize işlemleri için Yeşil Kart Bürosunca herhangi bir ücret alınmadığı, buna göre sanığın sahtecilik yapmasını gerektirir bir hal bulunmadığından sahte vize işlemlerini sanığın yaptırdığı hususunda her türlü şüpheden uzak cezalandırmaya yeterli delil elde edilemediği gerekçesiyle resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 17/06/2013 tarihinde oybirliğiyle karar verildi.
