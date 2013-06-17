@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/13684 E. , 2013/7734 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen 22.01.2009 gün ve 2007/151 Esas, 2009/7 Karar sayılı hükmün Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Oluş ve kabule göre, sanığın mağdureyi ...'da bulunan evine bırakacağını belirtip hile ile ikna etmek suretiyle arabasına aldıktan sonra ... beldesindeki eve götürmesi şeklinde gerçekleşen eyleminin TCK.nın 109/2. maddesinde düzenlenen kişiyi hürriyetinden yoksun kılma suçunun nitelikli halini oluşturduğu anlaşıldığı halde aynı Kanunun 109/1. maddesinden hüküm kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sanığın ceza miktarı yönünden kazanılmış hakkı saklı kalmak kaydıyla, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321 ve 326. maddeleri uyarınca BOZULMASINA, 17.06.2013 tarihinde oybirliğiyle karar verildi.
