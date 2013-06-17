@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/30468 E. , 2013/16559 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ... hakkında, 2863 sayılı Kanunun 6. maddesi kapsamında kalan suça konu taşınmazda, izinsiz olarak kazı yaptığı iddia edilerek 2863 sayılı Kanunun 74/2 maddesi uyarınca cezalandırılması istemi ile dava açıldığı, sanığa isnat olunan kültür varlıkları bulmak amacıyla izinsiz kazı yapma suçunun 2863 sayılı Kanunun 6. maddesi kapsamında kalan bir yerde işlenmesi nedeniyle eylemin sübutu halinde aynı Kanunun 74/1. cümlesine temas eden suçu oluşturacağı, 2863 sayılı Kanunun 5728 sayılı Kanun ile değişik 74/2 maddesinin, izinsiz kazı yapılması halinde uygulanmayıp, 2863 sayılı Kanun kapsamında tescilli veya 6. madde uyarınca tescile gerek olmadan korunması gerekli yerlerde icra edilmek kaydıyla araziye fiziki müdahale teşkil etmeyen yüzeysel araştırma faaliyetlerinde bulunulması durumunda mevzu bahis olacağı, bu bakımdan sanığın soruşturma ve kovuşturma aşamasındaki beyanları ile diğer tüm deliller birlikte değerlendirilerek yargılama yapma görevinin 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 10, 11 ve 12. maddeleri uyarınca Asliye Ceza Mahkemesine ait olduğu gözetilmeksizin, yargılamaya devamla davanın sonuçlandırılması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 17/06/2013 tarihinde oybirliğiyle karar verildi.
