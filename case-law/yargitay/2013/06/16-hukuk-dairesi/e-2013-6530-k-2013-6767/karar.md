@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/6530 E. , 2013/6767 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., 10.12.2012 tarihli dilekçesi ile Kadastro Mahkemesinin 2007/437 Esas, 2010/47 Karar sayılı ilamı ile verilen, temyiz ve karar düzeltme yolları tüketilerek kesinleşen kararında mahkemece, 107 ada 2, 120 ada 4 ve 10 parsel sayılı taşınmazlar yönüden davasının reddine, tespit gibi tescile karar verildiğini ancak tespit bilirkişilerinin taşınmazları bilmediklerini ve tutanakların taşınmazlar başında düzenlenmediğini, satış senetlerine ve tanık beyanlarına itibar olunmadığını, öne sürerek yargılamanın yenilenmesi talebinde bulunmuştur. Mahkemece yapılan yargılama sonunda ...nun 375/1. maddesinde belirtilen şartların gerçekleşmediği kabul edilerek davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+İstek, yargılamanın yenilenmesine ilişkin bulunmaktadır. Hukuk Muhakemeleri Kanunu'nun 375. maddesinde yargılamanın yenilenmesi nedenleri sınırlı olarak belirtilmiştir. İleri sürülen hususlar bu nedenlerden hiçbirine uymamaktadır. Hükümde açıklanan diğer gerekçelere göre de temyiz itirazları yerinde olmadığından reddi ile usul ve Yasaya uygun bulunan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 17.06.2013 gününde oybirliği ile karar verildi.
