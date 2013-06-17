@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/23543 E. , 2013/10211 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : 1- Tüm sanıkların 2002 ve 2004 yılları suçu nedeniyle; beraat
+
+Katılan idare vekilinin temyizinin, sanıklar hakkında kurulan beraat hükümlerine yönelik olduğu kabul edilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklar ... ve ...'a yüklenen "2002, 2003, 2004 ve 2005 takvim yıllarında sahte fatura düzenlemek" suçları ile sanık ...'a yüklenen "2002 ve 2004 takvim yıllarında sahte fatura düzenlemek" suçlarının yasada gerektirdiği cezalarının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihlerinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık ... müdafii ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar ... ve ... hakkında "2002, 2003, 2004 ve 2005 takvim yıllarında sahte fatura düzenlemek", sanık ... hakkında ise "2002 ve 2004 takvim yıllarında sahte fatura düzenlemek" suçlarından açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 17.06.2013 gününde oybirliğiyle karar verildi.
