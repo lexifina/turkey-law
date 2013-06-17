@@ -1,0 +1,30 @@
+1. Hukuk Dairesi 2013/6475 E. , 2013/10135 K.
+
+"İçtihat Metni"
+MAHKEMESİ : UŞAK 1. SULH HUKUK MAHKEMESİ
+TARİHİ : 29/01/2013
+NUMARASI : 2012/387-2013/97
+
+Yanlar arasında görülen tapu kaydında düzeltim davası sonunda, yerel mahkemece davanın, reddine ilişkin olarak verilen karar davacı tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+Dava, tapu kaydına yanlış yazılan kimlik bilgilerinin düzeltilmesi isteğine ilişkindir.
+Davalı Tapu Müdürlüğü, davanın reddini savunmuştur.
+Mahkemece, kayıt maliklerinin bir kısım mirasçılarının verilen süre içerisinde davaya dahil edilmediği gerekçesiyle davanın reddine karar verilmiştir.
+Hükmü, davacı temyiz etmiştir.
+Taşınmazların, kadastro tespiti ya da tapuya tescili sırasında mülkiyet hakkı sahibinin adı, soyadı, baba adı gibi kimlik bilgilerinin kayda eksik ya da hatalı işlenmesi, kayıt düzeltme davalarının kaynağını oluşturur. Bu tür davalarda kimlik bilgileri düzeltilirken, taşınmaz malikinin değişmemesi, diğer bir anlatımla mülkiyet aktarımına neden olunmaması gerekir.
+Bu tür işler, 6100 sayılı HMK’nin 382/9-ç maddesi gereğince çekişmesiz yargı usulüne göre sulh hukuk mahkemesinde ve taşınmazın aynına ilişkin bulunduğundan, aynı Kanunun 12. maddesi uyarınca taşınmazın bulunduğu yer mahkemesinde görülür.
+Tapuda kayıt düzeltilmesi ve tespit taleplerini, tapu maliki ile mirasçıları isteyebilir.
+Bunun yanı sıra, 01.01.2002 tarihinde yürürlüğe giren Türk Medeni Kanununun 702. maddesinin son fıkrası gereğince ortaklardan her birinin topluluğa giren hakların korunmasını sağlayabileceği ve bu korumadan bütün ortakların yararlanabileceği öngörüldüğünden elbirliği mülkiyetinde, ortaklardan her hangi biri de tek başına tapuda murisin kimlik bilgileri ilgili olarak düzeltme isteyebilir. Ayrıca bu işlerin, bir başka dava nedeniyle verilen yetkiye dayanılarak açılması da mümkündür. Böyle bir yetki verildiğinde yetkiye dayanarak talep eden kişinin aktif dava ehliyeti vardır
+HMK'nin geçici birinci maddesi gereğince “Bu Kanunun yargı yolu ve göreve ilişkin hükümleri, Kanunun yürürlüğe girmesinden önceki tarihte açılmış olan davalarda uygulanmayacağından” kanunun yürürlüğe girdiği 01.10.2011 tarihinden sonra yapılan taleplerin tapu müdürlüğüne ilgili sıfatıyla yöneltilerek yapılması gerekir.
+Bu tür işlerde mahkemece sağlıklı bir inceleme yapılmalı ve kayıt maliki ile ismi düzeltilecek kişinin aynı kişi olduğu kuşkuya yer vermeyecek şekilde saptanmalıdır. Bu saptama yapılırken de aşağıda açıklanan yöntem izlenmelidir:
+1-Kimlik bilgilerinde düzeltme yapılması veya tespiti istenen dava konusu taşınmazların tapu kayıtları (ilk tesis ve tedavülleriyle) ve kadastro tutanakları (tespit ve tescile esas alınan tüm dayanak belgeleriyle) ayrıca taşınmazlar
+kadastrodan sonra edinilmişse buna ilişkin tüm belgeler ile birlikte getirtilmelidir.
+2-Nüfus müdürlüğünden, dava konusu taşınmazların tapu kayıtlarında malik olarak görünen kişi ile aynı kimlik bilgilerine sahip bir başka kişi veya kişilerin nüfus kayıtlarının bulunup bulunmadığı araştırılmalı, mevcut ise bu kişi veya kişiler duruşmaya çağrılarak talep konusu taşınmazlarda mülkiyet hakkı iddiaları bulunup bulunmadığı kendilerinden sorulmalı, kaydı düzeltilecek kişilerin nüfus kayıtları, tapu kayıtları ve dayanakları ile bağlantı kurulacak şekilde incelenmelidir.
+3-Taşınmazın bulunduğu yerleşim yerinde zabıta aracılığı ile kayıt maliki ile aynı ismi taşıyan başka kişi veya kişilerin bulunup bulunmadığı da araştırılmalıdır.
+4-İstem konusunda tanıklar dinlenmelidir.
+5-Tüm bu araştırmalar sonucu hâlâ kesin bir kanaat oluşmamış ise mahallinde keşif yapılarak; tanıklar ve varsa tespit bilirkişileri taşınmaz başında dinlenmelidir.
+Açıklanan bu hususlar çerçevesinde yapılacak inceleme ve araştırma sonucu, tapu ve nüfus bilgileri arasında bağlantı ve tutarlılık sağlandığında talebin kabulü yoluna gidilmelidir.
+Talebin niteliği gereğince, yargılama harcı ve vekâlet ücreti maktu olarak belirlenmelidir.
+Tapu müdürlüğü ilgili sıfatıyla yasal hasım olduğundan yargılama giderlerinden (ve yargılama giderlerinden olan vekalet ücretinden) sorumlu tutulmamalıdır.
+Bu ilkeler ışığında somut olaya bakıldığında;davacı şirket tarafından bir başka dava nedeniyle verilen yetkiye dayanılarak davanın açılmış bulunmasına göre davada aktif dava takip yetkisi (HMK'nın 53) mevcut olup, belirtilen gerekçe ile yazılı şekilde karar verilmesi doğru değildir. Ne var ki hüküm kurmaya yeterli düzeyde araştırma ve inceleme yapıldığını söyleme olanağı da yoktur. Davacı şirket 2242 parsel sayılı taşınmaz paydaşlarından olan '' Halime Güçlü'' ile '' Dudu İnce'nin ''isimlerinin nüfus kayıtlarına uygun şekilde düzeltilmesine karar verilmesini istemiş, yargılama sırasında 03.04.2012 tarihli celsede tapu malikleri hakkında başka taşınmazlar yönünden aynı nedenlerle açılıp karara bağlanan dosyalar bulunduğu belirtilmiştir. Öncelikle davacıdan talep sonucunu tam olarak açıklanması istenmeli, tapu maliklerinin isim düzeltme davalarının görüldüğü diğer dava dosyalarının birer fotokopilerinin dosyaya eklenmeli,gerek kolluk araştırması ile gerekse nüfus müdürlüğünden araştırma yapılarak aynı yerde, aynı isimlerde başka şahısların
+bulunup bulunmadığını tespit edilip, tapu maliklerinin hakları etkilenmeyeceğinden ilgili sıfatıyla dinlenmek üzere davet edip diyeceklerinin sorulmalı, son olarak mahallinde keşif yapıp, tarafların gösterdikleri tanıkların ve sağ iseler tespit bilirkişileri taşınmazın başında dinlenmeli, ondan sonra toplanan deliller birlikte değerlendirilerek sonucu uyarınca karar verilmesi gerekirken, yanılgılı değerlendirme ve eksik araştırma ile yazılı şekilde karar verilmesi doğru değildir.
+Davacının, temyiz itirazları yerindedir. Kabulü ile, hükmün açıklanan nedenlerden ötürü (6100 sayılı yasanın geçici 3. maddesi yollaması ile) 1086 sayılı HUMK 'nun 428. maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 17.06.2013 tarihinde oybirliğiyle karar verildi.
