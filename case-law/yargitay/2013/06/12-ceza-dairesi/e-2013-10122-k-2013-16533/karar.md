@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/10122 E. , 2013/16533 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : Davanın kısmen kabulü ile 1.438,90 TL maddi, 3.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Davanın açıldığı tarihte tazminat talebine esas beraat hükmü henüz kesinleşmediğinden, dava açma süresi başlamamış ise de, yargılama safhasında tazminat davasının dayanağı olan İzmir 10. Ağır Ceza Mahkemesinin 2007/389 esas, 2009/324 karar sayılı beraat hükmünün davacı (sanık) yönünden kesinleştiğinin anlaşılması karşısında, dava açma şartının yargılama aşamasında gerçekleşmiş olması ve ''Davaların en az giderle ve mümkün olan süratle sonuçlandırılmasını yargıya bir görev olarak yükleyen Anayasanın 141/son maddesi hükmü gereğince, yargılamaya devamla esas hakkında karar verilmesinde isabetsizlik bulunmadığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Dava dilekçesinde beraat kararının verildiği tarihten itibaren faiz talebinde bulunulması karşısında, taleple bağlılık ilkesine aykırı olarak tutuklama tarihinden itibaren yasal faize hükmedilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 1.bendinde hükmolunan maddi ve manevi tazminatlara ilişkin bölümlerde yasal faize ilişkin kısımda yer alan ve tutuklama tarihi olan ''05/07/2007 tarihinden'' ibaresi yerine, ''beraat kararının verildiği tarihi olan 28/12/2009 tarihinden'' ibaresinin yazılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 17.06.2013 tarihinde oybirliğiyle karar verildi.
