@@ -1,0 +1,14 @@
+7. Hukuk Dairesi 2013/4717 E. , 2013/11257 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi taraf vekillerince istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının tüm davacının aşağıdaki aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine.
+2-Davacı vekili, iş sözleşmesinin işverence haklı bir sebebe dayanmaksızın feshedildiğini sürerek,kıdem ve ihbar tazminatı ile asgari geçim indirimi, fazla çalışma, genel tatil, yıllık izin ve işçilik ücreti alacaklarının tahsilini talep etmiştir.
+Davalı vekili, iş akdinin davacının ciddiyetle çalışmaması ve performans düşüklüğü sebebiyle feshedildiğini, davacının davalıdan herhangi bir alacağı bulunmadığı savunarak, davanın reddini istemiştir.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davalının iş sözleşmesini fesihte haksız olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Mahkemece ihbar tazminatı, asgari geçim indirimi ile genel tatil, fazla çalışma, yıllık izin ve işçilik ücreti alacaklarına faizin hangi tarihten itibaren işletileceği belirtilmemiş olup bu durum bozma sebebi ise de, anılan eksikliğin giderilmesi yeniden yargılamayı gerektirmediğinden hüküm bozulmamalı HMK’nun 370/2. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın hüküm fıkrasının 2. bendine “...488,94 TL genel tatil ücret alacağının...” kelimelerinden sonra gelmek üzere “...temerrüt tarihi olan 7.10.2011 tarihinden işletilecek...” kelimelerinin yazılmasına,
+hüküm fıkrasının 3. bendine “1.021,36 TL ihbar tazminatı alacağının” kelimelerinden sonra gelmek üzere “...temerrüt tarihi olan 7.10.2011 tarihinden işletilecek...” kelimelerinin yazılmasına,
+hüküm fıkrasının 4. bendine “...454,12 TL yıllık izin ücreti alacağının ...” kelimelerinden sonra gelmek üzere “...temerrüt tarihi olan 7.10.2011 tarihinden işletilecek...” kelimelerinin yazılmasına,
+hüküm fıkrasının 5. bendine “...5.799,75 fazla çalışma ücret alacağının...” kelimelerinden sonra gelmek üzere “...temerrüt tarihi olan 7.10.2011 tarihinden işletilecek...” kelimelerinin yazılmasına,
+hüküm fıkrasının 6. bendine “...520,00 TL ücret alacağının...” kelimelerinden sonra gelmek üzere “...dava tarihi olan 12.12.2011 tarihinden işletilecek...” kelimelerinin yazılmasına,
+hüküm fıkrasının 7. bendine “...637,00 TL asgari geçim indirimi alacağının ...” kelimelerinden sonra gelmek üzere “...dava tarihi olan 12.12.2011 tarihinden işletilecek...” kelimelerinin yazılmasına ve hükmün bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı temyiz giderinin temyiz eden davalıya yükletilmesine, temyiz harcının istek halinde davacıya iadesine, 17.06.2013 gününde oybirliğiyle karar verildi.
