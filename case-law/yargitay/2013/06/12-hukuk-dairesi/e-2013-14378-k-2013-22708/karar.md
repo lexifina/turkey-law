@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2013/14378 E. , 2013/22708 K.
+
+"İçtihat Metni"
+
+ESAS NO : 2013/14378
+KARAR NO : 2013/22708
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı vekili, borçlu ile üçüncü kişi Milli Savunma Bakanlığı arasındaki davanın borçlu lehine sonuçlanmasına rağmen, İİK.nun 89/1.maddesi gereğince Milli Savunma Bakanlığı’na gönderilen birinci haciz ihbarnamesine yapılan itirazın gerçeğe aykırı olduğunu ileri sürerek İİK'nun 89/4. maddesi gereğince Milli Savunma Bakanlığı’nın 42.060,65 TL tazminata mahkum edilmesini talep etmiş, mahkemece, borçlu ile Milli Savunma Bakanlığı arasında görülen davada verilen kararın henüz kesinleşmediği, dolayısıyla Milli Savunma Bakanlığı’nın borçluya ödemek zorunda olduğu doğmuş bir borç bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+HMK'nun 367. maddesi gereğince kararın temyiz edilmesi icrasını durdurmaz. Somut olayda borçlu ile Milli Savunma Bakanlığı arasında görülen davada tesis edilen Ankara 17. Asliye Hukuk Mahkemesi'nin 09.10.2012 tarih ve 2006/21 Esas sayılı ilamında, 317.479,25 TL tazminatın Milli Savunma Bakanlığı’ndan alınıp borçluya verilmesine karar verildiği görülmektedir. Davada hükmedilen tazminat alacağı, HMK'nun 376/1. maddesi gereğince, kesinleşmeden takip konusu yapılabilecek alacaklardandır. Bu itibarla birinci haciz ihbarnamesinin Milli Savunma Bakanlığı’na tebliğ tarihi itibariyle Milli Savunma Bakanlığı aleyhine açılan dava sonuçlanmış, hükmedilen tazminat takip edilebilir yani doğmuş bir alacak haline gelmiştir. Dolayısıyla Milli Savunma Bakanlığı’nın birinci haciz ihbarnamesine yapmış olduğu itiraz bu nedenle yerinde olmadığından mahkemece istemin kabulü gerekirken reddine karar verilmesi doğru değildir.
+SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17.06.2013 gününde oybirliğiyle karar verildi.
