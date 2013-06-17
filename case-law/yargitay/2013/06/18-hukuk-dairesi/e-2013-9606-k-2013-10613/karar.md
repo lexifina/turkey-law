@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/9606 E. , 2013/10613 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-10.12.2003 tarih ve 5018 sayılı Yasaya 5436 sayılı Yasa ile eklenen (1) sayılı cetvelin 41.sırasında Karayolları Genel Müdürlüğü genel bütçe kapsamındaki kamu idareleri arasında gösterilmiş olup, bu yasal düzenleme 5436 sayılı Yasanın 18.maddesinin (f) bendi uyarınca 01.01.2006 tarihinde yürürlüğe girmiş bulunmaktadır. Buna göre, genel bütçe kapsamında kalan Karayolları Genel Müdürlüğünün 492 sayılı Harçlar Yasasının 13/J maddesi hükmüne göre (1) sayılı tarifedeki yargı harçlarından müstesna tutulduğu gözetilmeden yine Kamulaştırma Yasası'nın 29. maddesine göre yargılama giderlerinin davacı üzerinde bırakılması gerektiği ve davacı idarenin harçtan muaf olduğu dikkate alınmadan “Alınması gerekli 21,15 TL karar ve ilam harcından peşin alınan 18,40 TL harcın mahsubu ile 2,75 TL karar ve ilam harcının davalılardan alınarak hazineye irat kaydına” şeklinde karar verilmesi,
+2-Kamulaştırma bedelinin tespiti ve taşınmazın idare adına tescili davasının bu niteliğine göre vekille temsil edilen taraflar yararına maktu avukatlık ücretine hükmedilmesi gerekirken, davacı idare lehine avukatlık ücreti verilmemesi,
+Doğru değil ise de, bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden, gerekçeli kararın (5) numaralı bendinde yer alan “Alınması gerekli 21,15 TL karar ve ilam harcından peşin alınan 18,40 TL harcın mahsubu ile 2,75 TL karar ve ilam harcının davalılardan alınarak hazineye irat kaydına”
+ibaresinin yerine “Davacı idare harçtan muaf olduğundan harç alınmasına yer olmadığına” ibaresi yazılması suretiyle, yine gerekçeli kararın (6) numaralı bendinde yer alan "2942 Sayılı Yasanın 4650 Sayılı Yasa ile değişik 29. maddesi gereğince davacı lehine vekalet ücreti takdirine yer olmadığına,” ibaresinin yerine ”Davacı idare kendisini vekille temsil ettirdiğinden 1.200,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine" ibaresi yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 17.06.2013 gününde oybirliğiyle karar verildi.
