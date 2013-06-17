@@ -1,0 +1,20 @@
+8. Hukuk Dairesi 2013/4195 E. , 2013/9316 K.
+AVUKATIN CMK ALACAKLARINA KONULAN HACİZ
+
+İCRA VE İFLAS KANUNU (İİK) (2004) Madde 83
+
+İCRA VE İFLAS KANUNU (İİK) (2004) Madde 355
+
+İCRA VE İFLAS KANUNU (İİK) (2004) Madde 356
+
+AVUKATLIK KANUNU (1136) Madde 164
+
+"İçtihat Metni"Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+Borçlu şikayetinde; icra takibinde avukat olduğu için doğması muhtemel CMK ücret alacaklarına haciz konulduğunu ancak doğması muhtemel bir alacağın haczedilemeyeceğini bu nedenle CMK ücret alacaklarına uygulanan haczin iptali ile kesilen paraların tarafına iadesine karar verilmesini talep etmiştir.
+Mahkemece CMK uyarınca, ileride doğacak avukatlık ücreti alacaklarının haczinin mümkün bulunmayacağından ve ayrıca Avukatlık Kanunu'nun 164/son maddesinin avukatlık ücretleri haczedilemez, şeklindeki hükmüne göre de, CMK alacaklarına konulan haczin kaldırılmasına karar verilmiştir.
+1136 sayılı Avukatlık Kanunu'nun 164/son maddesi uyarınca, "Dava sonunda, kararla tarifeye dayanılarak karşı tarafa yüklenecek vekalet ücreti avukata aittir. Bu ücret, iş sahibinin borcu nedeniyle takas ve mahsup edilemez, haciz edilemez" (HGK'nun 07.04.2004 tarih ve 2004/12-213 Esas, 2004/215 sayılı Kararı) Bu madde avukat olan borçlunun kendi borcu için değil üçüncü kişi olan işverenin borcu için avukata ait vekalet ücretinin haczedilemeyeceğini düzenlemiştir.
+Ayrıca kural olarak, iki kişi arasında mevcut olan bir hukuki ilişkiye (temele) dayanan, henüz doğmamış olmakla birlikte ilerde doğması muhtemel bulunan alacaklara müstakbel alacak denir. Müstakbel (beklenen) ya da doğacak alacaklar için haciz ihbarı ya da haciz yazısı gönderilebilmesi, üçüncü kişi ile borçlu arasında süregelen bir hukuki ilişkinin varlığına bağlıdır. Hukuki münasebetin varlığı ve bu ilişki nedeniyle borçluya ödenecek ve devamlılık arz eden bir alacağın bulunduğu hallerde, üçüncü kişiye haciz yazısı gönderilebilir. Müstakbel (beklenen) bir alacaktan bahsedilebilmesi için, bir hukuki ilişkinin (temelin) mevcut olması, bu hukuki ilişkiden doğacak alacağın cinsinin ve borçlunun (olayda borçlunun çalıştığı kurumun) belli olması yeterlidir. Alacağın miktarının belli olup olmaması veya böyle bir alacağın doğmama ihtimalinin bulunması önemli değildir. İşçiler ve memurların işveren nezdinde işleyecek ücret alacakları, müstakbel alacaklara örnek olarak gösterilebilir. (Baki Kuru İcra ve İflas Hukuku El Kitabı-sh 428 vd.) Kanun, ücret hacizlerinde, bu anlamdaki müstakbel alacakların haczedilebileceğini açıkça kabul etmektedir (İİK 83, 355, 356).
+Somut olayda, H.. Ç.. aynı zamanda avukat olmasına rağmen kendisinin taraf olduğu kira sözleşmesinden kaynaklı alacak nedeniyle takip borçlusu konumundadır. CMK'nun zorunlu müdafilik hükümleri gereğince, avukatların zorunlu müdafi olarak girdikleri davalardan tarifeye göre vekalet ücret alacaklarının, yukarıda açıklandığı üzere yasa gereği rutin olarak Çanakkale Barosu tarafından görevlendirilmesi ile süregelen bir hukuki ilişki sonucunda doğacağı bellidir. Böylece borçlunun mesleğinin avukatlık olması nedeniyle Çanakkale Barosu tarafından görevlendirme sonucu CMK'ndan kaynaklı vekalet ücreti alacaklarına haciz konulmasında yasaya aykırılık söz konusu değildir. Sonuç olarak şikayetin reddi gerekirken yazılı gerekçe ile borçlunun CMK alacaklarına konulan haczin kaldırılmasına karar verilmesi isabetsizdir.
+SONUÇ: Alcaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine 17.06.2013 tarihinde oybirliğiyle karar verildi.
