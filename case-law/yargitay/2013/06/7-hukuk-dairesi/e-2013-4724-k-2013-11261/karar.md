@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/4724 E. , 2013/11261 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi taraf vekillerince istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davacının bilirkişi raporunda yıllık iznin hesabı konusunda bir itirazda bulunmaması nedeniyle davalı yararına usuli kazanılmış hak oluştuğundan mahkemece yıllık izin hususundaki değerlendirmenin dosya kapsamına uygun olmasına göre taraf vekillerinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, peşin alınan harcın mahsubu ile fazla alınan harcın istek halinde davacıya iadesine, aşağıda yazılı temyiz harcının temyiz eden davalıya yükletilmesine, 17/6/2013 gününde oybirliğiyle karar verildi.
