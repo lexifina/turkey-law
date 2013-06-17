@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/6843 E. , 2013/6825 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 183 ada 76, 187 ada 8 ve 189 ada 7 parsel sayılı 910.68, 6607.14 ve 6445.64 metrekare yüzölçümündeki taşınmazlar, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle; 183 ada 76 parsel sayılı taşınmaz davalı ..., 187 ada 8 ve 189 ada 7 parsel sayılı taşınmazlar ise, eşit paylarla davalılar ... ve ... adına tespit edilmiştir. Davacı, mirastan gelen hakka dayanarak ve miras payı oranında tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 183 ada 76, 187 ada 8 ve 189 ada 7 parsel sayılı taşınmazların tespitinin iptali ile Dereli Sulh Hukuk Mahkemesi’nin 2013/48 Esas, 2013/53 Karar sayılı veraset ilamındaki payı oranında davacı adına tesciline, kalan payların tespit malikleri üzerinde bırakılmasına karar verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 17.06.2013 gününde oybirliği ile karar verildi.
