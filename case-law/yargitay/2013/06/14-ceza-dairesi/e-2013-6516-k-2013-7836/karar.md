@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/6516 E. , 2013/7836 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma (3 kez) ve iftira (3 kez) suçlarından sanık ...'ün yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen 25.01.2012 gün ve 2011/378 Esas, 2012/40 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının hükümleri CMUK.nın 310. maddesine göre yasal bir aylık süreden sonra 28.02.2012 havale tarihli dilekçeyle temyiz ettiğinden, süresi içinde yapılmayan temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 18.06.2013 tarihinde oybirliğiyle karar verildi.
