@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2011/67924 E. , 2013/11408 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; hurdacılık işiyle uğraşan katılanın, 22.980 kg hurdayı nakliyecilik yapan sanığa ait kamyona yüklettiği, sanığın hurdaları teslim etmesi gereken yere götürmeyerek sattığı ve kendi ihtiyaçları için kullandığı sabit olmakla hizmet nedeniyle güveni kötüye kullanma suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+5237 sayılı TCK’nın 168. maddesi uyarınca etkin pişmanlık hükümlerinden yararlanmayan sanık hakkında verilen hapis cezasının aynı kanunun 50/1-b maddesi uyarınca katılanın uğradığı zararın giderilmesi tedbirine dönüştürülmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ve müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, Ancak;
+Yargıtay Ceza Genel Kurulunun 2007/10-108 E.,2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamasına rağmen, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 30 gün olarak tayin edilmesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan,hüküm fıkrasından adli para cezasına ilişkin sırasıyla "30 gün", "25 gün" ve "500 TL" adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 gün", "4 gün" ve "80 TL" adli para cezası ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.06.2013 gününde oybirliğiyle karar verildi.
