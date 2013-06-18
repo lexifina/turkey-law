@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/5946 E. , 2013/6840 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davalı tarafın dayanağı olan 29.6.2000 tarih 87 sıra ve 02.02.1983 tarih 18 sıra numaralı tapu kayıtlarının, tesisinden itibaren iktisap sebebi belirtir, okunaklı ve birbirini takip eder şekilde tüm tedavülleri ile oluşum belgelerinin ve varsa haritasının,
+2- Çekişmeli taşınmazın çevresinde bulunan 107 ada 14, 19, 20 ve 40 parsel sayılı taşınmazların kesinleşme durumlarını gösterir şekilde kadastro tutanaklarının onaylı örnekleri ile varsa tespitlerin dayanağı olan belgeler ile birlikte tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, hükmen kesinleşmişler ise mahkeme ilamlarının onaylı örneklerinin,
+3- Davalı tarafın dayanağı olan 29.6.2000 tarih 87 sıra ve 02.02.1983 tarih 18 sıra numaralı tapu kayıtları ve tedavüllerinin, kadastro sırasında revizyon görüp görmediği, revizyon görmüş ise revizyon gördüğü parsellere ait tespitlerin kesinleşip kesinleşmediğinin araştırılarak revizyon gördükleri parsellere ait onaylı tutanak örneklerinin ve mahkeme kararı ile kesinleşmiş olanlar var ise bunlara ilişkin onaylı karar örnekleri ile Yargıtay denetiminden geçenlere ait ilgili Yargıtay kararlarının onaylı örneklerinin getirtilerek dosya içerisine konulması, bu işlemler tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 18.06.2013 gününde oybirliğiyle karar verildi.
