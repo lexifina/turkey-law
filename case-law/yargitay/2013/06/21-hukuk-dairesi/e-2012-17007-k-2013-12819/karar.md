@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2012/17007 E. , 2013/12819 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle 32.647,39-TL maddi ve manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalılar vekillerince istenilmesi ve davalılardan TTK Gen. Müd. vekilince de duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 18/06/2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü TTK Gen. Müd. vekili Avukat ... geldi. Karşı taraf adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü, ve aşağıdaki karar tespit edildi.
+K A R A R
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davacıya atfedilen kusur oranının somut olaya uygun bulunmasının davalılar arasındaki kusur dağılımının kendi aralarındaki rücu davasında yeniden değerlendirilmesinin mümkün bulunmasına göre davalılar vekillerinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalılara yükletilmesine 18/06/2013 gününde oybirliğiyle karar verildi.
