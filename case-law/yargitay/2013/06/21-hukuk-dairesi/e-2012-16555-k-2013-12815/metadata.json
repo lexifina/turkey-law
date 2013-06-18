@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "21. Hukuk Dairesi",
+  "chamber_as_listed": "21. Hukuk Dairesi",
+  "esas_no": "2012/16555",
+  "karar_no": "2013/12815",
+  "decision_date": "2013-06-18",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=572041900",
+  "source_id": "572041900",
+  "source_sha256": "d71ac46d365c40ed5b009f4ab78ed24c24b4a1f58ffc3e9e2bfd6f60b381bdf2",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:572041900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
