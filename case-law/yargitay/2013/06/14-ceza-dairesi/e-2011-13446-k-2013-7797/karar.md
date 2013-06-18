@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/13446 E. , 2013/7797 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen 11.02.2009 gün ve 2008/110 Esas, 2009/57 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya içeriğinden, evlenmek amacıyla mağdurenin ittirilerek zorla arabaya bindirilip kaçırıldığı anlaşıldığı halde, hakkında TCK.nın 109/2, 109/3-b-f, 109/5. maddeleri ile mahkûmiyetine karar verilmesi gerekirken, suç vasfında yanılgıya düşülerek yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün ceza miktarı itibarıyla kazanılmış hak saklı kalmak kaydıyla 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321 ve 326. maddeleri uyarınca BOZULMASINA, 18.06.2013 tarihinde oybirliğiyle karar verildi.
