@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2013/8564 E. , 2013/6779 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık ve sahte resmi evrak düzenlemek suçlarından sanık Ersin Yıldız ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 4. Ağır Ceza Mahkemesiyle İstanbul Anadolu 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, İstanbul 4. Ağır Ceza Mahkemesinin 2012/265 esas sayılı dava dosyası ile İstanbul Anadolu 5. Ağır Ceza Mahkemesinin 2012/180 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, İstanbul 4. Ağır Ceza Mahkemesinin 19/09/2012 gün ve 2012/265 Esas sayılı birleştirme kararının KALDIRILMASINA, davaların İstanbul 4. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/06/2013 tarihinde oybirliğiyle karar verildi.
