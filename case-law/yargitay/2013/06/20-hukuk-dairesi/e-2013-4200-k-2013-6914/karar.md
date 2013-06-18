@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2013/4200 E. , 2013/6914 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyü, ...Mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek, Medeni Kanunun 713. maddesi hükmüne göre adına tescilini istemiştir. Yargılama sırasında Orman Yönetimi çekişmeli taşınmazın 19/12/2008 tarihli bilirkişi rapor ve krokisinde (B) ve (C) harfiyle işaretli bölümlerinin orman sayılan yerlerden olduğu iddiasıyla davaya katılmıştır. Mahkemece, davanın kısmen kabulüne, 04/1/2009 tarihli orman mühendis ve kadastro bilirkişilerinin raporlarında (A) harfi ile işaretli, orman sayılmayan yerlerden olduğu belirtilen 4160,73 m² yüzölçümündeki taşınmazın davacı adına tapuya tesciline, aynı raporda (B) harfiyle işaretli ve orman sayılan yerlerden olduğu belirtilen 5374,25 m² yüzölçümündeki taşınmazın orman niteliğiyle Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı Hazine tarafından (A) harfiyle işaretli bölümü yönelik temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Kanunun 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada, çekişmeli taşınmazın orman sayılmayan yerlerden olduğu ve halen çekişmeli taşınmazların zeytin bahçesi olarak kullanıldığı anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 18/06/2013 günü oy birliği ile karar verildi.
