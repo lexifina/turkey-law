@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2013/6101 E. , 2013/6886 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içeriğinden, Av. ... ve Av. ...'in 26.04.2006 tarihinde ... ve arkadaşları adına, 02.05.2006 tarihinde ise ... ve ... adına dava açtıkları ve dava dosyalarının birleştirildiği anlaşılmaktadır. Ne var ki; ..., ..., ... ve ... ile birleşen dosya davacısı ... tarafından adı geçen avukatlara verilen vekaletnameye dosya arasında rastlanılmamıştır. Bu kişiler tarafından vekalet verilmiş ise vekaletnamenin dosyaya konulması ve vekilleri vekillikten çekildiğini yargılama sırasında bildirmiş olduğundan ..., ..., ..., ..., ... ve ...'e mahkeme kararının 7201 sayılı Tebligat Kanunu ve Tebligat Kanunu'nun uygulanmasına dair yönetmelik hükümleri uyarınca tebliği ile temyiz sürelerinin beklenilmesi, vekaletname verilmemiş ise durumun belgelendirilerek bildirilmesi ve mahkeme kararının sadece ... ve ...'e az yukarıda belirtilen yöntemle tebliği ve temyiz süresinin beklenilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 18.06.2013 gününde oybirliğiyle karar verildi.
