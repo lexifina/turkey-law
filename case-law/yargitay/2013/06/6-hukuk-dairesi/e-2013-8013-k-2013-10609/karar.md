@@ -1,0 +1,16 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/8013 E. , 2013/10609 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından, davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibi nedeniyle düzenlenen ödeme emrine davalı borçlu tarafından itiraz edilmesi üzerine, davacı alacaklı icra mahkemesinden itirazın kaldırılması, tahliye ve % 40 icra tazminatı isteminde bulunmuştur. Mahkemece davanın kabulüne karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+1- Dosya kapsamına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz temyiz itirazları yerinde değildir.
+2- Davalı vekilinin faize yönelik temyiz itirazlarına gelince;
+Takibe ve davaya dayanak yapılan 01.10.2011 başlangıç tarihli ve 10 yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Kira sözleşmesinde 1. yıl aylık sabit kira bedeli 3.987,50.- EURO + KDV, 2. yıl 5.075.- EURO + KDV olduğu, her ayın 5. gününe kadar ödeneceği, sözleşmenin B bölümünün 13/5. maddesinde ise tarafların ödenmesi gereken aylık kira bedellerine EURO bazında aylık % 2 üzerinden hesaplanacak temerrüt faizinin temerrüdün devam ettiği her gün için uygulanmasını kabul ettikleri hükmüne yer verilmiştir. Davacı icra takibinde bu düzenlemeye dayanak 439,31.- EURO karşılığı 1.045,56.- TL işlemiş faiz talebinde bulunmuştur.
+1.7.2012 tarihinde yürürlüğe giren 6098 sayılı TBK.nun 120. maddesinde temerrüt faizi düzenlenmiştir. Anılan madde hükmüne göre; "Uygulanacak yıllık temerrüt faiz oranı, sözleşmede kararlaştırılmamışsa, faiz borcunun doğduğu tarihte yürürlükte olan mevzuat hükümlerine göre belirlenir.
+Sözleşme ile kararlaştırılacak yıllık temerrüt faizi oranı, birinci fıkra uyarınca belirlenen yıllık faiz oranının yüzde yüz fazlasını aşamaz.
+Akdi faiz oranı kararlaştırılmakla birlikte sözleşmede temerrüt faizi kararlaştırılmamışsa ve yıllık akdi faiz oranı da birinci fıkrada belirtilen faiz oranından fazla ise, temerrüt faiz oranı hakkında akdi faiz oranı geçerlidir."
+6101 sayılı TBK.nun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun 7. maddesinde; "TBK.nun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76. faize ilişkin 88. temerrüt faizine ilişkin 120. ve aşırı ifa güçlüğüne ilişkin 138. maddesi görülmekte olan davalara da uygulanır." hükmü öngörülmüştür.
+Bu durumda mahkemece, karar tarihinden sonra yürürlüğe giren ve görülmekte olan davalara da uygulanması gereken az yukarıda açıklanan Kanun hükümleri uyarınca inceleme ve araştırma yapılarak sonucu dairesinde karar verilmek üzere, kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 18.06.2013 tarihinde oybirliğiyle karar verildi.
