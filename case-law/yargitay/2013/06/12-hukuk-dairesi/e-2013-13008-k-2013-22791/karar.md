@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2013/13008 E. , 2013/22791 K.
+
+"İçtihat Metni"
+
+ESAS NO : 2013/13008
+KARAR NO : 2013/22791
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1581 Sayılı Kanunun 12.maddesi; "kooperatiflerin kredi ile ilgili alacak senetleri, kayıtları ve her türlü taahütname ve sözleşmeler ortağın oturduğu veya kooperatifin bulunduğu köy ve mahalle ihtiyar heyetleri tarafından parasız olarak tasdik olunur. Bu suretle tasdik olunan senetler ve belgeler İİK.nun 38.maddesinde yazılı belgeler hükmündedir." açıklamasını getirmiştir. İİK.nun 38.maddesine ise; "mahkeme huzurunda yapılan sulhler-kabuller ve para borcu ikrarını havi resen tanzim edilen noter senetleri ve temyiz kefalet nümuneleri ile icra dairelerindeki kefaletler ilamların icrası hakkındaki hükümlere tabidir." hükümlerini içerdiğinden takip dayanağı 1581 Sayılı Tarım Kredi Kooperatifi borç senedi ilam niteliğindedir.
+İİK.nun 68/1. maddesi gereğince; talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tastik edilen "borç ikrarını" içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenit ise, alacaklı itirazın kaldırılmasını isteyebilir.
+Somut olayda takibin ilam niteliğindeki belgeye dayandığı ve bu belgenin anılan madde kapsamında kaldığı mahkemece nazara alınarak, itirazın kaldırılması talebinin kabulü yerine, yazılı gerekçeyle reddine karar verilmesi isabetsizdir.
+Diğer yandan;
+Borçlu kooperatif yetkilisi itirazın kaldırılması isteminin mahkemede incelenmesi sırasında 18.09.2012 tarihli celsede “biz krediyi çektik, kooperatif olarak inşaat yaptık, hayvanların birçoğu öldü, borcumuzu ödemeye çalışacağız” şeklinde beyanda bulunmakla alacaklının artık İİK'nun 68/1 maddesinde belirtilen bir belgesinin mevcut olup olmadığı üzerinde durulmasına gerek ve yer yoktur. Çünkü anılan maddede yazılı belgelerle ispatlanacak olan "hukuki ilişki ve borçtur." Borçlu hukuki ilişki ve borcu kabul edip borcu ödemeye çalışacaklarını ileri sürdüğüne göre kabul edilen bir hususun ayrıca İİK'nun 68/1 maddesinde yazılı belgelerle ispatına yer olmadığı kabul edilmelidir (H.G.K. 04.12.1985 tarih ve 1984/12-527 E. 984. K.). Mahkemece anılan nedenle de itirazın kaldırılması isteminin kabulüne karar verilmesi gerekirken reddi yönünde hüküm tesisi doğru görülmemiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18/06/2013 gününde oybirliğiyle karar verildi.
