@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2013/6573 E. , 2013/10467 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK(TÜKETİCİ) MAHKEMESİ
+
+Taraflar arasında görülen alacak davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hükmün temyiz incelemesinin duruşmalı olarak yapılması davalı vekili tarafından istenilmekle; taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalı vek.Av.... geldi. Aleyhine temyiz olunan davacılar vek.Av. ... geldi. Gelen vekillerin sözlü açıklamaları dinlendikten sonra işin incelenerek karara bağlanması için 18.06.2013 gününe bırakılması uygun görüldüğünden, belli günde dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü.
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.
+HGK.nın 2012/12-1072 E.-2013/496 K.sayılı ilamında "Alacaklının, Borçlar Kanunu'nun 83 ve TTK.nun 623.maddesi uyarınca seçimlik hakkını, fiili ödeme tarihindeki kur üzerinden ödeme yapılması yönünde kullanması halinde, dava konusu alacak tahsil tarihine kadar yabancı para alacağı olarak değerlendirileceğinden, alacaklı, bu alacağa 3095 Sayılı Kanunun 4/a maddesi gereğince vade tarihinden fiili ödeme tarihine kadar devlet bankalarının o para birimi ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiz oranına göre faiz isteyebilir.
+Bu kurallar ışığında somut olayın incelenmesinde: Alacaklının dava dilekçesinde alacağı yabancı para olarak gösterdiği ve toplam yabancı para alacağının faiziyle birlikte tahsilini istediği, bu haliyle fiili ödeme günündeki kur üzerinden ödeme yapılmasını talep ettiği anlaşılmaktadır.
+
+Bu durumda; alacaklı, yabancı para olan alacağı için 3095 Sayılı Kanun'un 4/a maddesi gereğince dava tarihinden fiilen ödeme tarihine kadar devlet bankalarının o yabancı para ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiz oranı üzerinden işlemiş faiz talep edebilir.
+Davalı, 47.072,44...'nun aynen veya fiili ödeme günündeki rayice göre Türk parası ile ödemek suretiyle borcundan kurtulabilir. Burada davacının gerçek isteği alacağına yabancı para olarak kavuşmaktır. Mahkemece, ... Bankalarının 1 yıl vadeli... mevduatına verdikleri faiz ile birlikte davalıdan tahsiline şeklinde hüküm kurulması doğru değil ise de; bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden, hükmün 1.fıkrasındaki 47.072.44...'nun fiili ödeme tarihinde ... Bankası Efektif Satış Kuru üzerinden hesaplanacak TL karşılığı ile... Bankalarının 1 yıl vadeli... mevduatına verilen en yüksek faiz ile birlikte tahsiline ifadeleri eklenmek suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 18.06.2013 tarihinde oybirliği ile karar verildi.
