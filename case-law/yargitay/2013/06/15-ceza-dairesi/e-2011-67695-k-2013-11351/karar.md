@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2011/67695 E. , 2013/11351 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması,rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda;Katılanın, kendisine ait dört tekerlekli traktör römorkunu Polatlı ... Köyünden arkadaşı tanık ...'a kullanması için verdiği, birlikte Polatlı şehir merkezinde römorkta domates sattıkları, akşamları şehir merkezinde kalan römorkun Polatlı İlçe Emniyet Müdürlüğü'nce uygunsuz park nedeniyle çekilerek ... Otoparkında görevli sanık ...'ya yediemin tutanağı tanzim edilmeden teslim edildiği, katılanın parktan römorkunu almak için geldiğinde, sanığın römorkun parkta kalabileceğini, diledikleri zaman alabileceklerini, park ücretinin de sorun olmayacağını söylediği, bunun üzerine katılanın muhafaza sorunu da olmadığı için römorkunu otoparktan almadığı, 2007 yılı Mayıs ayında müdahilin sanıktan römorkunu istediğinde; sanığın, römorku kullanması için bir arkadaşına verdiğini, en kısa sürede teslim edeceğini söylediği, şikayet tarihine kadar da römorku teslim etmediği, daha sonra sanığın, katılana ait römorku tanık ...'ya katılanın rızası dışında sattığının anlaşıldığı sanığın böylece hizmet nedeniyle güveni kötüye kullanma suçunu işlediğine yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 18.06.2013 günü oybirliğiyle karar verildi.
