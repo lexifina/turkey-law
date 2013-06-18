@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2011/67771 E. , 2013/11409 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılana ait şirkette sigortalı olarak çalışan sanığın, "www.internetspor.com" adlı internet sitesine yazılım programı hazırlamak için katılanla anlaşmaya varmasına rağmen, programı hazırladığı halde teslim etmediği ve bu şekilde güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda; sanık savunması ve bilirkişi raporuna göre sanığın eylemleri nedeniyle katılanın bir zarara uğramadığı gibi, katılan tarafından sanığa zilyetliği devredilen ve sanık tarafından da bu zilyetliğin devir amacı dışında tasarrufta bulunulan bir maldan söz edilemeyecek olması karşısında, sanık ile katılan arasındaki eser sözleşmesinden kaynaklanan hukuki ihtilaf mahiyetindeki eylem nedeniyle unsurları itibariyle oluşmayan güveni kötüye kullanma suçundan verilen beraat kararında bir isabetsizlik görülmemiş, bilirkişi listesinde bulunup bulunmadığı belirli olmayan bilirkişinin kimlik tespiti ve yemini yapılmadan rapor aldırılmış ise de, çözümü uzmanlığı, özel veya teknik bilgiyi gerektirmeyen bu hususta bilirkişi raporu aldırılmasının sonuca tesiri olmayacağından tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 18.06.2013 gününde oybirliğiyle karar verildi.
