@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/6544 E. , 2013/6880 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Kadastro Kanunu'nun 22/a maddesi uyarınca yapılan uygulama kadastrosu sırasında Dereçepni Köyü çalışma alanında bulunan eski 655 parsel sayılı 25250 metrekare yüzölçümündeki taşınmaz yeni 101 ada 80 parsel numarasıyla ve 26022,40 metrekare olarak tespit edilmiştir. Davacı Hazine, dava konusu taşınmazın yüzölçümünde 772,40 metrekarelik bir artış olmasına karşın, çekişmeli taşınmaza komşu ve Hazine’ye ait eski 930 yeni 101 ada 122 sayılı parselin yüzölçümünde azalma meydana geldiğini ileri sürerek, dava konusu taşınmazda meydana gelen 772,40 metrekarelik artışın iptali ile Hazine adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, dava konusu taşınmazın uygulama tespiti gibi tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 18.06.2013 gününde oybirliği ile karar verildi.
