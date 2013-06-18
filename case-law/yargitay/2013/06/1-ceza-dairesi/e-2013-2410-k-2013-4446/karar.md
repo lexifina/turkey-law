@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2013/2410 E. , 2013/4446 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İştirak halinde eşini tasarlayarak öldürme, tasarlayarak öldürme.
+HÜKÜM : 1- Sanık ... için; Maktul ...'u tasarlayarak öldürme suçundan TCK.nun 82/1-a maddesi uyarınca ağırlaştırılmış müebbet hapis cezası ile cezalandırılmasına.
+2- Sanık ... Kurt: Resmi nikahlı eşi maktul ...'u tasarlayarak öldürme suçundan TCK.nun 37/1 madde fıkrası delaleti ile TCK.unn 82/1-a-d, 62/1.maddeleri uyarınca neticeten müebbet hapis cezası ile cezalandırılmasına.
+İTİRAZ EDEN : Yargıtay Cumhuriyet Başsavcılığı
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında "tasarlayarak öldürme" suçundan yapılan yargılama sonunda mahkumiyetine ilişkin Bolvadin Ağır Ceza Mahkemesinden verilen 24.08.2011 gün ve 180/93 sayılı hükmün, sanık müdafiinin temyizi üzerine, Dairemizin 01.04.2013 gün ve 2012/1318 esas, 2013/2674 karar sayılı ilamı ile hükmün "olayın aydınlatılmasına ve ikrarı ile diğer sanık ...'ın cezalandırılmasına katkı sağlayan, olay öncesi ve sonrasında TCK'nun 62/2. maddesinin uygulanma şartlarına uygun tutum sergileyen sanık hakkında hakkaniyet ve objektif koşullar dikkate alındığında TCK'nun 62.maddesi uyarınca takdiri indirim hükümlerinin uygulanması gerektiğinin düşünülmemesi"gerekçesiyle bozulmasına karar verildiği, Dairemizin bu yönündeki kararına karşı Yargıtay Cumhuriyet Başsavcılığınca hükmün onanması doğrultusunda itirazda bulunulduğu; Yargıtay Ceza Genel Kurulunun 10.07.2012 gün, 2012/280, 2012/928 sayılı karar ile 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı "Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında" Yasanın 99.maddesiyle, 5271 sayılı Yasanın 308.maddesinde yapılan değişiklik ve 101. maddesiyle, 5320 sayılı Yasaya eklenen Geçici 5.madde uyarınca itiraz hakkında karar verilmek üzere dosya dairemize gönderilmekle, 5271 sayılı Ceza Muhakemesi Kanununun 308.maddesinin, 6352 sayılı Yasanın 99.maddesi ile eklenen 3.fıkrası uyarınca yapılan incelemede;
+Dairemizce verilen bozma kararı usul ve Kanuna uygun olup, Yargıtay Cumhuriyet Başsavcılığının itiraz gerekçeleri yerinde görülmediğinden İTİRAZIN REDDİNE, dosyanın itiraz konusunda karar verilmek üzere Yargıtay Ceza Genel Kurulu'na gönderilmesi amacıyla Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18/06/2013 gününde oybirliğiyle karar verildi.
