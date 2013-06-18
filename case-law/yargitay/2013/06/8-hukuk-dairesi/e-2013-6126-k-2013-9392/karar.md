@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2013/6126 E. , 2013/9392 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki temyiz eden tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü: K A R A R
+Davacı "üçüncü kişi" Şirket temsilcisi, ... . İcra Müdürlüğü'nün 2011/10235 sayılı takip dosyasında yapılan 26.06.2012 tarihli hacze konu seperatörün üçüncü kişi Şirkete ait olduğunu, faturasının olmadığını, ancak demirbaş kaydının bulunduğunu, ortağın şahsi borcu nedeni ile haczinin mümkün olmadığını belirterek istihkak iddasının kabulü ile haczin kaldırılmasına karar verilmesini istemiştir.
+Davalı (alacaklı) vekili, dava konusu haczin üçüncü kişi Şirketin temsilcisi olan takip borçlusu ... mernis adresinde yapıldığını, aynı yerde yapılan önceki tarihli hacizde adı geçen borçlunun gösterdiği menkullerin haczedildiğini, İİK'nun 97/a maddesindeki mülkiyet karinesinin borçlu, dolayısıyla alacaklı yararına olduğunu, ispat yükü altında olan üçüncü kişinin istihkak iddiasını kanıtlamaya elverişli delilleri sunamadığını belirterek davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece toplanan delillere göre: "üçüncü kişinin, 26.06.2012 tarihli hacze konu seperatörün kendisine ait olduğunu iddia ettiği, ancak istihkak iddiasının kanıtlanmasına yönelik fatura, vb. bir delilin sunulamadığı" gerekçesi ile davanın reddine karar verilmiş; hüküm, davacı üçüncü kişi temsilcisi tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, Mahkeme kararının gerekçesinde dayanılan delillerin tartırılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı üçüncü kişi temsilcisinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve 24,30 TL peşin harcın onama harcına mahsubuna 18.06.2013 tarihinde oybirliğiyle karar verildi.
