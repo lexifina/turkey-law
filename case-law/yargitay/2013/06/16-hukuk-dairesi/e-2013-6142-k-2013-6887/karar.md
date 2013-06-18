@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/6142 E. , 2013/6887 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Kızık Köyü çalışma alanında bulunan dava ve temyize konu 119 ada 290 parsel sayılı 16.616,50 metrekare yüzölçümündeki taşınmaz miras yoluyla gelen hak, paylaşma ve kazandırıcı zamanaşımı zilyetliği nedeniyle eşit paylarla davalılar... ve ... adına tespit edilmiştir. Davacı ..., vergi kaydına, satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Yargılama sırasında davacılar Hazine ve Kızık Köyü Tüzel Kişiliği; dava ve temyize konu taşınmazın kamu malı niteliğinde mera olduğunu öne sürerek ayrı ayrı davaya katılmışlardır. Mahkemece yapılan yargılama sonunda davacı ...'in davasının reddine, dava ve temyize konu 119 ada 290 parsel sayılı taşınmazın mera olarak sınırlandırılmasına ve mera özel siciline yazılmasına karar verilmiş; hüküm, davacı ... vekili ve davalılar ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden ayrı ayrı alınmasına, 18.06.2013 gününde oybirliği ile karar verildi.
