@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/6543 E. , 2013/6879 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Kadastro Kanunu'nun 22/a maddesi uyarınca yapılan uygulama kadastrosu sırasında ... Köyü çalışma alanında buluna eski 897 parsel sayılı 3040 metrekare yüzölçümündeki taşınmaz yeni 122 ada 1 sayılı parsel olarak 3078,58 metrekare yüzölçümü ile tespit edilmiştir. Davacı Hazine, yasal süresi içinde, dava konusu taşınmazın yüzölçümünde 38,58 metrekarelik bir artış olmasına karşın, çekişmeli taşınmaza komşu olan ve devletin hüküm ve tasarrufu altında bulunan tescil harici yerin yüzölçümünde azalma meydana geldiğini ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın uygulama kadastrosu tespiti gibi tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 18.06.2013 gününde oybirliği ile karar verildi.
