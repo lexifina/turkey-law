@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2011/68083 E. , 2013/11327 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, Özel Belgede Sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Yukarıdaki ilkeler ışığında somut olay incelendiğinde;
+Sanığın sahte sürücü belgesi ibraz ederek, otomobil kiralama işiyle iştigal eden katılan ile otomobil kiralama sözleşmesi imzalayıp, iki gün kullanmak üzere teslim aldığı otomobili Aydın ilinde karıştığı bir hırsızlık olayında kullanması nedeniyle kolluk görevlilerince otomobilin muhafaza altına alınıp, yargılamayı yapan mahkemece olaydan iki ay kadar sonra ruhsat sahibine iade edilmesi şeklinde gelişen olayda, Emniyet Genel müdürlüğünün maddi varlıklarından sayılan sürücü belgesinin suçta kullanılmış olması nedeniyle, eylemin 5237 sayılı TCK.nun 158/1-d maddesinde öngörülen “kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık” suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilip görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, diğer yönleri incelenmeksizin, 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 18.06.2013 tarihinde oybirliğiyle karar verildi.
