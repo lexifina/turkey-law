@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/11834 E. , 2013/7796 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'nun bozma üzerine yapılan yargılamaları sonunda; atılı suçtan (2'şer kez) mahkûmiyetlerine dair ... Ağır Ceza Mahkemesinden verilen 13.05.2009 gün ve 2009/95 Esas, 2009/132 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan mağdureler vekili ile sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, katılan mağdureler vekili ile sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 18.06.2013 tarihinde oybirliğiyle karar verildi.
