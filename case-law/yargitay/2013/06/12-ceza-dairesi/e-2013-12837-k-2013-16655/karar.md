@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/12837 E. , 2013/16655 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 783,65 TL maddi ve 1.000 TL manevi tazminatındavalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Davacının 02.03.2007 -27.04.2007 tarihleri arasında 56 gün süreyle tutuklu kaldığı, bu dönem içerisinde maddi zararlarını resmi bir belgeyle ispatlayamadığı nazara alınarak, davacının vasıfsız bir işçi gibi değerlendirilerek tutuklu kaldığı dönemde geçerli olan net asgari ücret üzerinden hesaplanan miktarın maddi tazminat olarak ödenmesine karar verilmesi nedeniyle tebliğnamenin 1. bendinde yer alan bozma düşüncesine iştirak edilmemiş,manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı,tutuklu kaldığı süre ve benzeri hususlar da gözetilmek suretiyle hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nesafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, 56 gün süreyle tutuklu kalan davacı lehine hükmedilen manevi tazminat miktarının bu ölçülere uymayıp eksik tayini ve asgari ücret üzerinden maddi tazminata hükmedilmiş olması karşısında hesaplamada hafta sonu, dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması, temyiz edenin sıfatına göre bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre davalı vekilinin temyiz itirazlarının reddiyle hükmün,isteme aykırı olarak, ONANMASINA, 18.06.2013 tarihinde oy birliğiyle karar verildi.
