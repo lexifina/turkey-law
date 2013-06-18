@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2013/8023 E. , 2013/12819 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4721 sayılı TMK.'nun 1007. Maddesi uyarınca açılan tazminat davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekilleri yönünden verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Mahkemece Bozma kararına uyulmuşsa da gerekleri tam olarak yerine getirilmemiştir. Şöyle ki;
+Dava konusu taşınmaz mal arsa niteliğinde olup, arsaların bedelinin değerlendirme gününden önceki özel amacı olmayan emsal satışlara göre hesaplanması zorunludur.
+Bu itibarla, emsal satışların değerlendirme tarihindeki karşılıklarının fiyat artış endekslerinin uygulanması suretiyle tespiti, bundan sonra emsal ile dava konusu taşınmazın eksik ve üstün yönlerinin neler olduğu ve oranları açıklanmak suretiyle değer biçilmesi gerekirken, bilirkişi raporunda bu yönteme uyulmadan değer biçilmiştir
+Bu nedenle, taraflara dava konusu taşınmaza yakın bölgeden, benzer yüzölçümlü ve yakın tarihli satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi ve yeniden oluşturulacak bilirkişi kurulu ile keşif yapılarak dava tarihine göre değer biçilmesi ve değerlendirme tarihi olan 2010 yılında dava konusu taşınmaz ile bilirkişi kurulunca emsal kabul edilecek taşınmazların, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından belirlenen emlak vergisine esas olan m2 değerleri, ilgili Belediye Başkanlığı Emlak Vergi Dairesinden istenip, dava konusu taşınmazın, emsal taşınmazlara göre üstünlük oranı yönünden bilirkişi kurulu raporu da denetlenerek, sonucuna göre hüküm kurulması gerekirken, taşınmaza, genel deyimlerle ve piyasa rayicinden söz ederek değer biçen geçersiz bilirkişi raporu esas alınarak karar verilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle BOZULMASINA, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 18.06.2013 gününde oybirliğiyle karar verildi.
