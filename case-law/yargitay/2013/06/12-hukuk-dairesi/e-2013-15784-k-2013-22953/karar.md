@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2013/15784 E. , 2013/22953 K.
+
+"İçtihat Metni"
+ESAS NO : 2013/15784
+KARAR NO : 2013/22953
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının bozulmasını mutazammın 28.02.2013 tarih ve 2012/29864- 2013/6681 E.K. sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine başlatılan kambiyo senetlerine mahsus haciz yoluyla takipte borçlu imza itirazında bulunmuş mahkemece talebin kabulü ile takibin iptaline karar verilmiştir.
+Her ne kadar dairemiz bozma ilamında maddi hataya dayalı olarak borçlunun itiraz dilekçesinde ödeme yaptığını ileri sürmesi nedeniyle borç kısmen kabul edildiğinden itirazın reddine karar verilmesi gerektiği belirtilmiş ise de ; İİK'nun imzaya itirazı düzenleyen 170. maddesine göre borcun kabul edilmesi imza itirazından vazgeçme anlamını taşımayacağından ve de İİK.'nun 170. maddesinde İİK.'nun 170/a maddesine paralel bir hüküm bulunmadığından mahkemece, imza itirazının esasının incelenmesi gerekir.
+Somut olayda; imza itirazının esasının incelenmesi ve talebin kabulü doğrudur. Ancak borçlunun imzaya itirazının kabul edilmesi halinde İİK.nun 4949 Sayılı Kanunla Değişik 170/3.maddesi uyarınca takibin durması yerine, iptaline karar verilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ :Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 28.02.2013 tarih ve 2012/29864-2013/6681 E.K. karar sayılı bozma kararının kaldırılmasına, Kozan 2. İcra Hukuk Mahkemesi'nin 07.09.2012 tarih ve 2010/71-2012/46 E.K. sayılı mahkeme kararının hüküm bölümünün 1.bendindeki "iptaline" kelimesinin karar metninden çıkartılmasına, yerine "durmasına" kelimesinin yazılarak kararın düzeltilmesine ve kararın düzeltilmiş bu şekliyle İİK.366. ve HUMK.438. maddeleri uyarınca (ONANMASINA), 18.06.2013 gününde oybirliğiyle karar verildi.
