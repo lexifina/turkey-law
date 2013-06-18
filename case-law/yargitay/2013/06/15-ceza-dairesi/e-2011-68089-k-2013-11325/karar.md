@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2011/68089 E. , 2013/11325 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, nüfus cüzdanında sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1) Hükümlü hakkında nüfus cüzdanında sahtecilik suçundan verilen mahkumiyet kararına yönelik temyiz isteğinin incelenmesinde;
+Yapılan uyarlama yargılamasına, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, hükümlü müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2) Hükümlü hakkında nitelikli dolandırıcılık suçundan verilen mahkumiyet kararına yönelik temyiz isteğinin incelenmesinde;
+Ceza Genel kurulunun 07/02/2006 tarih ve 11/12 sayılı kararında belirtildiği gibi; uyarlama yargılaması faaliyeti sonunda verilen ve hüküm niteliğine sahip olan yeni kararın, Ceza Yargılaması Yasasına göre hüküm fıkrasında bulunması zorunlu unsurları taşıması, bünyesinde noksan husus bırakmaması ve infaz sırasında karışıklığa meydan vermemesi gerekmekte olup, esasen sadece hükmün kesinleşmesinden önceki yargılama giderlerinden sorumlu bulunan ve CMK’nın 325/2. maddesinde öngörülen “hakkaniyet” ölçütünün bir gereği olarak, sınırlı, istisnai ve zorunlu bir yargılama faaliyeti olan mahkûmiyet hükmünde değişiklik yargılaması sırasında yapılan yargılama giderlerinden sorumlu tutulamayacak olan hükümlüden kesinleşme öncesindeki yargılama giderlerinin tahsil edilebilmesi bakımından, uyarlama yargılamasında verilen yeni kararda bu sorumluluğunun saptanması ve kesinleşen önceki hükümdeki yargılama giderlerinin infazda doğabilecek kuşku ve duraksamaları gidermek üzere uyarlama hükmünde de aynen gösterilmesi gerektiğinden, ilk kararda katılan lehine tayin olunan 17,25 TL maktu vekalet ücretinin hükümde karar altına alınmaması,
+Bozmayı gerektirmiş, hükümlü müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükme "17,25 TL vekalet ücretinin sanıktan alınarak katılana verilmesine" fıkrasının eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.06.2013 tarihinde oybirliğiyle karar verildi.
