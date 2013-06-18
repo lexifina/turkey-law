@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2011/67868 E. , 2013/11369 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Mahkumiyet, beraat
+
+Dosya incelenerek gereği düşünüldü;
+Sanık ...’un tekerrüre esas mahkumiyeti olmasına rağmen, hükmolunan cezanın 5237 Sayılı TCK.nun 58.maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanıkların, katılana ait şirkette çalıştıkları, sanık ...'un pazarlama elamanı olarak görev yaptığı, sanık ...'un ise muhasebe işlemlerini yapmakla görevli olduğu, sanık ...'ün müşterilerden tahsil ettiği paraları şirkete teslim etmemesi nedeni ile yapılan tahsilatlardaki eksikliğin ortaya çıktığı, katılanın talebi üzerine, sanık ...'ün toplam 20.000.TL. parayı katılana ait şirkete geri ödediği, 6000 TL değerinde de senet verdiği ancak katılanın beyanına göre sanığın ayrıca 18.000.TL. daha borcunun bulunduğu, sanık ...'ın ise diğer sanığın suçuna kendisine muhafaza etmesi için teslim edilen eski tahsilat fişlerini sanık ...’e vermesi sonucu iştirak ettiği ayrıca şirketin iki müşterisine ait tahsilatın
+parasını şirkete vermeyerek kendi hesabına aldığının iddia edildiği olayda; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi için, sanıkların tahsil edip şirkete teslim etmedikleri para bulunup bulunmadığı ve varsa bu para miktarının belirlenmesi için katılana ait şirkete ilişkin defterler, tüm belgeler ve ödeme fişlerinin getirtilerek Sayıştay denetçilerinden oluşacak bilirkişi heyetine tevdi edilip alınacak rapor ile tüm deliller birlikte değerlendirilmek suretiyle sanıkların hukuki durumunun belirlenmesi gerekirken eksik soruşturma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekili ve sanık ... müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 18.06.2013 gününde oybirliği ile karar verildi.
