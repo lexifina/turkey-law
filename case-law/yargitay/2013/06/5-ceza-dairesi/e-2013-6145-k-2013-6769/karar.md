@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2013/6145 E. , 2013/6769 K.
+
+"İçtihat Metni"
+
+Zimmet, iştirak halinde ihaleye fesat karıştırmak ve kamu görevlisinin resmi belgede sahteciliği suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bursa 1. Ağır Ceza Mahkemesiyle Bursa 3. Ağır Ceza Mahkemesi ve Bursa 2. Ağır Ceza Mahkemesinin arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Bursa 1. Ağır Ceza Mahkemesinin 2011/95 Esas sayılı dosyasıyla Bursa 3. Ağır Ceza Mahkemesinin 2012/379 Esas sayılı ve Bursa 2. Ağır Ceza Mahkemesinin 2012/475 ve 2011/265 Esas sayılı dosyalarının BİRLEŞTİRİLMESİNE, davanın Bursa 1. Ağır Ceza Mahkemesinin 2011/95 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/06/2013 tarihinde oybirliğiyle karar verildi.
