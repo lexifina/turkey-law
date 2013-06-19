@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2013/18778 E. , 2013/25739 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyetine dair,
+Dairemizin 06.03.2013 tarih ve 2012/3909 esas – 2013/9143 karar sayılı ilamındaki hakaret ve tehdit suçlarına ilişkin temyiz isteminin reddi kararına karşı Yargıtay Cumhuriyet Başsavcılığı tarafından 10.06.2013 tarih ve 2011/105528 sayılı itiraznamesi ile sanık ... hakkında, hakaret ve tehdit suçlarından 5237 sayılı TCK'nin 125/1, 125/4, 106/1-2. Cümle, 62, 52/2 maddeleri gereğince tesis olunan 1740 (iki defa) ve 500TL adli para cezalarından ibaret mahkumiyet hükümlerinin, kararın verildiği 12.11.2010 tarihinde Anayasa Mahkemesinin 1412 sayılı Kanun'un 305. maddesinin 2. fıkrasının 1.bendinin iptaline dair kararının yürürlüğe girmiş bulunması ve doğrudan hükmolunan üç bin liraya kadar (üç bin lira dahil) para cezalarına ilişkin hükümlere karşı temyiz yasa yoluna başvurulamayacağına dair 5230 sayılı Kanun'un geçici 2. maddesinin ise, henüz yürürlüğe girmemesi nedeniyle temyiz yasa yoluna tabi bulunduklarından Dairemizin 06.03.2013 tarih ve 2012/3909 esas – 2013/9143 karar sayılı ilamındaki hakaret ve tehdit suçlarına ilişkin red kararının kaldırılarak anılan suçlara ilişkin kurulan hükümlerin esastan incelenmesine karar verilmesi talebiyle dosyanın itirazen incelenmek üzere Dairemize gönderilmesi üzerine yapılan incelemede;
+Gereği görüşülüp düşünüldü:
+1) Yerinde görülen Yargıtay Cumhuriyet Başsavcılığının itirazının KABULÜNE,
+2) Dairemizin 06.03.2013 tarih ve 2012/3909 esas – 2013/9143 karar sayılı ilamındaki hakaret ve tehdit suçlarına ilişkin temyiz isteminin reddi kararının KALDIRILMASINA,
+3) Sanık hakkında hakaret ve tehdit suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 19.06.2013 gününde oybirliğiyle karar verildi.
