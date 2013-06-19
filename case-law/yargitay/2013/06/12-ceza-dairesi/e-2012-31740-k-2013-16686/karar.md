@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/31740 E. , 2013/16686 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK' nın 89/4, 62/1, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 15:00 sıralarında, meskun mahal dışında, yönetimindeki kamyon ile, iki yönlü yolda seyri sırasında olay mahalli viraja geldiğinde, kendi şeridinde virajı dönmeye özen göstermeyip, şerit ihlali yaparak, karşı istikametten gelip virajı kendi şeridinde dönmekte olan katılan sürücü ...'nın yönetimindeki otomobille otonun şeridinde çarpışmaları sonucu, katılan oto sürücüsünün hayati tehlike geçirerek 5. derece kemik kırığı ile, otoda bulunan katılan yolculardan birinin 3. derece kemik kırığı ile diğerinin ise basit tıbbi müdahaleyle giderilebilir şekilde yaralanmalarına neden olan sanığın, dosya arasındaki mahkemece hükme esas alınan ve oluşa uygun Adli Tıp Kurumu raporuna göre olayda tam kusurlu oluşu ve yaralanmaların derecesi dikkate alınarak, sanık hakkında temel cezanın tayininde alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, eksik inceleme ile hüküm kurulduğuna, katılanların zararlarının sigorta şirketi tarafından karşılandığına, hükmün açıklanmasının geri bırakılması şartlarının oluştuğuna ilişkin, yerinde görülmeyen temyiz itirazlarının reddiyle eleştirilen hususlar dışında sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak ONANMASINA, 19/6/2013 tarihinde oy birliğiyle karar verildi.
