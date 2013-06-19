@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/8241 E. , 2013/10734 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan icra takibine davalı-borçlu tarafından yapılan vaki itiraz üzerine, davacı-alacaklı icra mahkemesine başvurarak itirazın kaldırılması, alacağın %20 oranında inkar tazminatı ile kiralananın tahliyesine karar verilmesini istemiştir. Mahkemece davanın kabulüne karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+1-Dosya kapsamına toplanan delillere kararın dayandığı gerekçelere göre; davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde değildir.
+2-Davalının itirazın kaldırılması ve inkar tazminatına ilişkin temyiz itirazlarına gelince;
+Davacı alacaklılar ... ve Sevim Karataş tarafından davalı borçlu aleyhine 2.5.2012 tarihli haciz ve tahliye istemli yapılan icra takibinde 1.1.2008 başlangıç tarihli 10 yıl müddetli aylık 200-TL bedelli yazılı kira sözleşmesine göre 2012 yılı nisan ayı kira bedelinin tahsilini istemiştir. Ödeme emri borçlu davalıya 4.5.2012 tarihinde tebliğ edilmiş davalı-borçlu süresinde takibe itiraz etmiş, itirazında "borçlu bulunmadığını, nisan ayı kira bedelini 26.4.2012 tarihinde ödediğini" belirterek ödemeye ilişkin banka dekontunu dosya arasına ibraz etmiştir. 26.4.2012 tarihli banka dekontunun incelenmesinde Nisan ayı kira bedelinin 281,50- TL eksik olarak ödendiği anlaşılmıştır. Mahkemece takipten önce ödenen miktarın takipte istenen miktardan indirildikten sonra kalan miktar üzerinden itirazın kaldırılmasına ve bu miktar üzerinden icra inkar tazminatına karar verilmesi gerekirken yazılı şekilde alacağın tamamı üzerinden itirazın kaldırılması ve inkar tazminatına hükmedilmesi doğru değildir.
+SONUÇ: 1. bentte açıklanan nedenlerle tahliyeye ilişkin kararın ONANMASINA, 2. bentte yazılı gerekçe ile itirazın kaldırılması ve inkar tazminatına ilişkin kararın BOZULMASINA ve onanan kısım için temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 19.06.2013 tarihinde oybirliğiyle karar verildi.
