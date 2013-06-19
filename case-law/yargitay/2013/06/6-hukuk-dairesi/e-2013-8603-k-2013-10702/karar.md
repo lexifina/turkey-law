@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/8603 E. , 2013/10702 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılmış olan icra takibine davalı borçlunun itirazı üzerine davacı alacaklı İcra Mahkemesine başvurarak itirazın kaldırılmasını, kiralananın tahliyesini ve inkar tazminatına hükmedilmesini istemiştir. Mahkemece davanın reddine karar verilmesi üzerine karar davalı borçlu tarafından icra inkar tazminatına hasren temyiz edilmiştir.
+İİK.nun 68/son maddesinde “itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde alacaklı diğer tarafın talebi üzerine icra inkar tazminatına mahkum edilir.” hükmü yer almaktadır. Davalı vekili, davanın reddi istemi yanında davacının %20’den aşağı olmamak üzere haksız takip tazminatına hükmedilmesini de talep etmiştir. Mahkemece itirazın kaldırılması talebinin reddine karar verilmesine rağmen icra inkar tazminatı isteği hakkında olumlu olumsuz bir karar verilmemiştir. Talep edilmesine rağmen davacının % 20 tazminat isteği hakkında olumlu-olumsuz bir karar verilmemesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ:Yukarda açıklanan nedenle davalının temyiz isteğinin kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın icra inkar tazminatına hasren BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 19.06.2013 tarihinde oybirliğiyle karar verildi.
