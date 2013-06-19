@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/8442 E. , 2013/11492 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalılar ... ve ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Yerel mahkemece oluşturulan karar tarihine göre Hukuk Usulü Muhakemeleri Kanununun 3156 sayılı Kanunla değişik 432/I maddesi hükmünce temyiz yoluna başvurma süresi 15 gündür. Aleyhteki hükmün temyiz eden davalılardan ... vekiline 22.06.2012, ... vekiline 23.06.2012 günü tebliğ edildiği, tebliğ tarihi ile temyiz dilekçesinin mahkemeye verildiği 06.09.2012 günü arasında yasada öngörülen 15 günlük süre geçtiği dosya içeriğiyle belirlenmiştir. Bu itibarla davalılardan ... ve ...’nun temyiz isteminin süre yönünden REDDİNE, peşin alınan harcın istek halinde ilgililerine iadesine, 19.06.2013 gününde oybirliği ile karar verildi.
