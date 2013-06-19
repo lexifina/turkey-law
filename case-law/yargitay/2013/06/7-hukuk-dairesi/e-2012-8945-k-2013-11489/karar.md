@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/8945 E. , 2013/11489 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi taraflarca istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava niteliği ve içeriği itibariyle 1012 parsel sayılı taşınmaz üzerinde bulunan muhdesatların aidiyetinin tespitine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, tapuya kayıtlı ve ortaklığın giderilmesi davasına konu edilen 1012 parsel sayılı taşınmaz üzerindeki muhdesatın davacı tarafından kendi nam ve hesabına meydana getirildiğinin kanıtlanamamış olmasına, davada HMK.nun 329. maddesi hükmündeki koşulların bulunmamasına göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ... ile davalı ...’un yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15’er TL harcın taraflardan ayrı ayrı alınmasına, 19.06.2013 gününde oybirliği ile karar verildi.
