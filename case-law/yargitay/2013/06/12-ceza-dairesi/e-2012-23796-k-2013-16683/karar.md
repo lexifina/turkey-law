@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/23796 E. , 2013/16683 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK' nın 85/2, 62, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet , sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü :
+13.04.2007 gecesi saat 00.35 sıralarında, meskun mahal içi, 8.4 m genişliğinde, çift yönlü, hafif virajlı, aydınlatmanın mevcut, görüşü açık, yolda yönetimindeki otomobil ile seyretmekte olan sanığın, olay mahalline geldiğinde şerit ihlali yaparak karşı yönden gelen ölenin yönetimindeki kamyonet ile çarpışmaları sonucu, kamyonet sürücüsünün ölümü ve otomobil içerisinde yolcu olarak bulunan katılan ...’ın da hayati tehlike geçirecek ve 4. derece kafa kemik kırığı oluşacak şekilde yaralanması biçiminde gerçekleşen olayda, iki sınır arasında temel ceza belirlenirken suçun işleniş biçimi, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt sınırı, failin taksire dayalı kusurunun yoğunluğu ve bu bağlamda dosya arasındaki oluşa uygun Adli Tıp Kurumu raporuna göre olayda tam kusurlu oluşu nazara alınmak suretiyle, adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilerek asgari hadden daha fazla uzaklaşılması gerektiğinin gözetilmemesi suretiyle sanık hakkında eksik ceza tayini, aleyhe temyiz istemi bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin eleştirilen husus dışında kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, kazanın ölenin yaşlı olmasından ve görme kusurlu olmasından kaynaklandığına, eksik incelemeye, savunma hakkının kısıtlandığına ve verilen cezanın ağır olduğuna ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 19/06/2013 tarihinde oy birliğiyle karar verildi.
