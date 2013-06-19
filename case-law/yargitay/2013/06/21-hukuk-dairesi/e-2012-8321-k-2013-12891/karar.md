@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2012/8321 E. , 2013/12891 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+4956 sayılı Yasa'nın 47.maddesi ile 1479 sayılı Yasa'ya eklenen geçici 18.madde, sigortalılık niteliği taşıdıkları halde 4.10.2000 tarihine kadar kayıt ve tescilini yaptırmamış olan sigortalıların 4.10.2000 tarihinden itibaren sigortalı hak ve mükellefiyetlerine sahip olma imkanı sağlar. Ancak bu şekilde zorunlu sigortalı olarak tescil edilmiş olanların sigortalılıkları, bu Kanunun yürürlük tarihinden itibaren altı ay içinde Kuruma yazılı olarak başvurmaları ve 20.4.1982-4.10.2000 tarihleri arasındaki vergi kayıtlarını belgelemek ve belgelenen bu sürelere göre hesaplanacak prim borçlarının tamamını tebliğ tarihinden itibaren bir yıl içinde, ödeme tarihinde bulundukları gelir basamağının yürürlükte olan prim tutarı üzerinden ödemeleri kaydıyla geçerli olur.
+Davacının 20.4.1982-4.10.2000 tarihleri arasındaki 54 ay vergi mükellefiyet süresini borçlanmak istediği, ancak vergi borçlanmasının tamamını da ödemediği anlaşıldığından, davacının ödediği primlerin 4.10.2000 tarihinden sonraki sigortalılık süresine ilişkin cari primleri karşıladıktan sonra kalan tutarı tespit edilerek geçici 18.maddeye göre yaptığı vergi borçlanmasının ne kadarını karşıladığı ve bunun ne kadarlık bir sigortalılık süresine tekabül ettiği SGK dan sorularak cevabı eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 18/06/2013 gününde oybirliğiyle karar verildi.
