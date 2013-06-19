@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/4525 E. , 2013/11556 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle yıllık iznin kullandırılacağı zamanın tayini işverenin inisiyatifinde olup, yıllık izin kullandırılmamış olması işçiye haklı fesih sebebi oluşturmasa da, davacının hizmetlerinin sigortaya eksik bildirilmesi nedeni ile davacının iş akdinin haklı nedenle fesih ettiğinin anlaşılmasına göre davalılar vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalılara yükletilmesine, 19.06.2013 gününde oybirliğiyle karar verildi.
