@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2012/14074 E. , 2013/11830 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... vdl. vekili Avukat ... tarafından, davalı ... aleyhine 19/07/2011 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; ... için davanın kısmen kabulüne, diğer davacılar için reddine dair verilen 25/04/2012 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince istenilmekle süresinde olduğu anlaşılan davacılardan ... ile davalının temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Hukuk Usulü Muhakemeleri Yasası’nın 5236 sayılı Yasa ile eklenen Ek 4. madde gereğince HUMK’nun 427. maddesi uyarınca temyize konu bölümünün 1.690,00 TL’yi geçmemesi durumunda karar kesindir. Somut olayda temyize konu olan tutar, bu düzeye ulaşmadığından davacılardan ... ve ...'nün temyiz dilekçeleri reddedilmelidir.
+2-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine
+davalının tüm, davacılardan ...'nün aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+3-Davacılardan ...'nün diğer temyiz itirazlarına gelince: dava, haksız şikayet nedenine dayalı manevi tazminat istemine ilişkindir. Mahkemece davacılardan ...'nün istemi kısmen kabul edilmiş; diğer davacılar ... ve ...'nün istemleri ise reddedilmiştir. Karar, taraflarca temyiz edilmiştir.
+Dosya kapsamından ve özellikle dava dilekçesinden davacının birden çok sebeplerle değişik kurumlara davalı tarafından şikayet edildiğini belirterek manevi zararının tazminini istediği anlaşılmaktadır. Mahkemece, davacının dava dilekçesinde ileri sürdüğü tüm iddialar değerlendirilerek bir karar verilmesi gerekirken, yalnız hırsızlık şikayeti ile ilgili olarak bir karar verilip diğer şikayetlerin değerlendirilmemesi doğru görülmemiş ve kararın açıklanan bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (3) nolu bette açıklanan nedenlerle davacı yararına BOZULMASINA; davacılardan ... ve ...'nün temyiz itirazları (1) nolu bentte gösterilen nedenlerle reddine; davalının tüm, davacılardan ...'nün öteki temyiz itirazlarının (2) nolu bentte gösterilen nedenlerle reddine ve temyiz eden davacılardan peşin alınan harcın istek halinde geri verilmesine 19/06/2013 gününde oybirliğiyle karar verildi.
