@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/4516 E. , 2013/11564 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalılar vekilleri tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle karar başlığında davalı olarak Sağlık Bakanlığı adı yazılı olması gerekirken ... Başhekimliğinin adının yazılması hatalı ise de talep halinde bu maddi hatanın mahkemece herzaman düzeltilmesinin mümkün olduğunun anlaşılmasına göre davalılar vekillerinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davalı Sağlık Bakanlığı harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı temyiz harcının temyiz eden davalı şirkete yükletilmesine, 19.6.2013 gününde oybirliğiyle karar verildi.
