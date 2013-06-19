@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/10087 E. , 2013/10376 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nun 7/2. maddesi uyarınca 5237 sayılı TCK'nun 204/1, 43/1, 62/1, 53. maddeleri uyarınca 3 yıl 4 ay hapis cezası ile cezalandırılmasına, hak yoksunluğuna ve suça konu belgelerin delil olarak saklanmasına ilişkin.
+
+1- 18.06.2007 günlü iddianame ile sanık hakkında, 20.05.2004-15.04.2007 olan suç tarihleri arasında fotokopileri soruşturma evrakında, asılları da adli emanette olan toplam 241 adet istirahat, iş başı raporlarını Ankara Dışkapı Yıldırım Beyazıt Eğitim ve Araştırma hastanesinden (eski SSK hastanesi) almış gibi sahte olarak düzenleyip çalıştığı kurum olan Makina Kimya Endüstri Kurumuna teslim etmekten dolayı açılan davada, Makine Kimya Endüstri Kurumu Teftiş Kurulu'nun raporunda da belirtildiği üzere sahte olduğu iddia olunan ve Ankara Dışkapı Yıldırım Beyazıt Eğitim ve Araştırma Hastanesinden doktar ... tarafından düzenlenmiş gözüken (eski SSK hastanesi) 84 adet raporun gerçek olup olmadığının tespitine ilişkin 23.09.2010 tarihli bilirkişi raporunun mahkemesince karar tarihinden sonra 10.10.2010 günlü havale ile incelenmekte olan dosyaya gönderildiğinin anlaşılması karşısında, suça konu bir kısım belgelerle ilgili rapor beklenip karar yerinde irdelenerek sonucuna göre tüm deliller birlikte değerlendirilip sanığın hukuki durumunun takdir ve tayini gerekirken eksik incelemeye dayanarak yazılı şekilde hüküm kurulması,
+2-Kabule göre de; suç tarihi 01.06.2005 tarihinden sonra olup 5237 sayılı TCK.nun uygulanması gerektiğinin gözetilmeyerek lehe yasanın tespiti yönünden karşılaştırma yapılması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 19.06.2013 gününde oybirliği ile karar verildi.
