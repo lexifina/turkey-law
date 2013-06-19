@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2012/8766 E. , 2013/6873 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme, hakaret
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın birden fazla polis memuruna karşı direnme ve hakaret suçlarını işlemesi nedeniyle TCK'nın 43/2. maddesinde düzenlenen zincirleme suç hükmü uyarınca cezalarında artırım yapılmaması ve 5237 sayılı TCK'nın 50/2. madde ve fıkrasında belirtilen "suç tanımında hapis cezası ile adli para cezasının seçenek olarak öngörüldüğü hallerde, hapis cezasına hükmedilmişse; bu ceza artık adli para cezasına çevrilmez" hükmüne aykırı şekilde Mahkemece 5237 sayılı TCK´nın 125/3-a maddesinde düzenlenen suça özgü hapis cezası takdir ve tercih edilmesine rağmen bu cezanın daha sonra adli para cezasına çevrilmesi karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Suç tarihinde aldığı alkolün etkisiyle arkadaşları ile itişip kakışan ve nara atan sanığın, olay yerine gelen ve kendisinden kimliğini isteyen müşteki polis memuruna yönelik "kimliğimi ne verecem lan, a.... koyduğum" şeklinde hakaret ettiği ve yumrukla vurmak istediği, saldırgan hareketlerine devam eden sanığın olay yerine gelen takviye polis ekibinin yardımıyla kelepçe takılarak etkisiz hale getirildiği, ekip aracına bindirilmek istendiğinde kapıya dayanıp binmemek için direnen sanığın, İlçe Emniyet Müdürlüğüne getirildiğinde de burada bulunan polis memurlarına hitaben "benim babam zengin, ben hepinizin kafasına sıkar hapiste de koçlar gibi yatarım, siz düşünün, hepiniz köpeksiniz, hepinizi buradan sürdürürüm" diyerek tehdit ve hakaretlerine devam ettiği, bu suretle görevi yaptırmamak için direnme ve hakaret suçlarını işlediği iddia edilen olayda;
+Delillerle iddia ve savunma, duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 19/06/2013 tarihinde oybirliğiyle karar verildi.
