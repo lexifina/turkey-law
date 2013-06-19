@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/9676 E. , 2013/16823 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı kanuna aykırılık
+Hüküm : 2863 sayılı Kanun'un 65/b, 765 sayılı TCK'nın 59, 647 sayılı kanunun 5, 6. maddeleri gereğince mahkumiyet, erteleme
+
+2863 sayılı kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ile müşteki vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suçtan zarar gören Çanakkale Kültür ve Tabiat Varlıklarını Koruma Kurulu Müdürlüğü adına hazine vekilinin 08.12.2010 tarihli keşifte davaya katılma talebinin karara bağlanmadığı anlaşılmakla, anılan kurum adına yapılan temyiz istemi davaya katılma talebi olarak değerlendirilerek, müşteki kurumun 5271 sayılı CMK' nın 237/2 maddesi uyarınca kamu davasına katılan olarak kabulüne karar verilmiş olup;
+Dosya içerisinde mevcut, 18.02.2005 tarihli tespit tutanağına göre, suç tarihi olarak, 18.02.2005 tarihi esas alınarak inceleme yapılmıştır.
+Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem, 2863 sayılı Kanunun 65/b maddesinde yaptırıma bağlanmış olup, anılan suç 5237 sayılı TCK’nın 7/2 maddesi yollamasıyla lehe neticeler doğuran (mülga) 765 sayılı TCK'nın 102/4. maddesi uyarınca 5 yıllık zamanaşımına tabidir. Dava zamanaşımını kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 104/2. maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 18.02.2005 tarihinden itibaren 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımı inceleme tarihinden önce gerçekleşmiş ve 5271 sayılı CMK'nın 223/9. maddesindeki şartların da oluşmadığı anlaşılmakla, sanık müdafii ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 765 sayılı TCK’nın 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince kamu davasının isteme uygun olarak DÜŞMESİNE, 19.06.2013 tarihinde oybirliğiyle karar verildi.
