@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2012/30487 E. , 2013/16846 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle Öldürme
+Hüküm :TCK'nın 85/1, 62/1, 50/1-4, 52/2-4, 53/6, 63. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık müdafinin yüzüne karşı verilen kararda kanun yolu başvuru süresinin teftim tarihinden itibaren başlayacağının gösterilmesi gerekirken, ''hükmün açıklanmasından veya tebliğinden itibaren'' şeklinde gösterildiği, ancak Yargıtay Ceza Genel Kurulunun 27/12/2011 tarihli ve 2011/8-377 esas, 2011/301 sayılı ilamında da belirtildiği üzere, savunma ve yasa yollarına başvurma açısından yeterli düzeyde hukuki bilgiye sahip olan müdafiin temyiz süresinin, kararın yüze karşı verildiği hallerde tefhimden itibaren işlemeye başlayacağını ve başvurunun hangi mercie ne şekilde yapılacağını bilmemesi düşünülemeyeceğinden, yasa yolu bildirimindeki bu eksiklik müdafii açısından bir yanılgı ve bu bağlamda hakkın kullanılması yönünde bir engel oluşturmayacağı gibi sanık ya da müdafiinin eksikliğin kendisini temyiz süresinin başlangıcı konusunda yanılgıya düşürdüğüne ilişkin bir anlatıma da rastlanılmaması karşısında; sanık müdafinin yüzüne karşı 28.12.2010 tarihinde verilen hükmü CMUK’un 310/1. maddesinde öngörülen yasal bir haftalık süre geçtikten sonra 05.01.2011 tarihinde temyiz ettiği anlaşıldığından; 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 317. maddesi gereğince temyiz talebinin, isteme uygun olarak REDDİNE, 19.06.2013 tarihinde oybirliğiyle karar verildi.
