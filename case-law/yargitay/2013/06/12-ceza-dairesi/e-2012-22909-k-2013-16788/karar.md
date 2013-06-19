@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/22909 E. , 2013/16788 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişikin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın ''Trafik Güvenliğini Tehlikeye Sokma'' başlıklı 179. maddesinin 2. maddesinde kara, deniz, hava veya demiryolu ulaşım araçlarını kişilerin hayat, sağlık veya malvarlığı açısından tehlikeli olabilecek şekilde, 3. fıkrasında alkol ve uyuşturucu madde etkisiyle emniyetli bir şekilde ... sevk ve idare edemeyecek olan kişinin ... kullanma halinin suç olarak düzenlendiği, Kıbrıscık Cumhuriyet Başsavcılığı'nın 2009/115 Sor. No. 2009 /43 esas Nolu iddianamesinde sanığın eyleminin ... ile zigzaglar çizerek kişilerin hayatı, sağlığı veya malvarlığı bakımından tehlikeli olabilecek şekilde ... kullanmak olarak nitelendirildiği gözönüne alındığında;
+Dosya kapsamı ve tanıkların beyanları birlikte değerlendirildiğinde, sanığın olay günü alkollü vaziyette idaresindeki araçla yerleşim yeri içinde hızlı bir şekilde zigzaglar çizdiği, kendisini durdurmak isteyen kolluk kuvvetlerinin ihtarına rağmen aracını tehlikeli bir şekilde kullanmaya devam ettiği, kaçması nedeniyle alkol miktarının tespit edilememiş olmasının veya alkolsüz olmasının da oluşan suçu ortadan kaldırmayacağı görülmekle, sanığın aracını kişilerin hayat, sağlık veya malvarlığı açısından tehlikeli olabilecek şekilde kullanmak suretiyle TCK'nın 179/2. maddesinde yer alan trafik güvenliğini tehlikeye sokma suçunu işlediği gözetilmeyerek yazılı şekilde beraatine hükmedilmesi,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu nedenlerle yerinde görüldüğünden, sanık hakkındaki hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA , 19.06.2013 tarihinde oybirliği ile karar verildi.
