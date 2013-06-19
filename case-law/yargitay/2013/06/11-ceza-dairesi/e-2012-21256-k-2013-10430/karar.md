@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/21256 E. , 2013/10430 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Sanıklar hakkında; 765 sayılı Kanunun 342/1, 80. maddeleri uyarınca 2'şer yıl 11'er ay hapis cezası
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıklar müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Yargıtay Ceza Genel Kurulu’nun 08.06.2010 gün ve 98/143 sayılı kararı ve Dairemizin benzer bir çok kararında açıklandığı üzere; 5237 sayılı TCK'nun 43/1. maddesinde 765 sayılı Yasanın 80. maddesinden farklı olarak “değişik zamanlarda” denilmesi karşısında aynı anda işlenen eylemlerde zincirleme suça ilişkin hükümlerin uygulanma olanağının bulunmadığı cihetle, 5237 sayılı TCK'nun 43. maddesinin uygulama koşullarının oluşup oluşmadığının tespiti yönünden, suça konu çeklerin aynı anda veya hangi tarih ya da tarihlerde verildiğinin çeklerin verildiği Mepser Akaryakıt Ltd. Şirketi yetkililerinden sorulmak suretiyle araştırılıp, buna göre kararın gerekçe bölümünde denetime olanak verecek şekilde; 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca sanığın eylemine uyan suç tarihinde yürürlükte bulunan 765 sayılı TCK ile sonradan yürürlüğe giren 5237 sayılı TCK'nun ilgili maddelerinin olaya uygulanarak ortaya çıkan somut sonuçların birbirleriyle karşılaştırılması suretiyle lehe Yasanın tespiti gerektiği gözetilmeden, yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK' nun 321. maddesi uyarınca BOZULMASINA, 19.06.2013 gününde oybirliğiyle karar verildi.
