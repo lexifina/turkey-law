@@ -1,0 +1,6 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/9189 E. , 2013/10826 K.
+
+"İçtihat Metni"Davacı (karşı-davalı) Vakıflar Genel Müdürlüğü adına İzmir Vakıflar Bölge Müdürlüğü ile davalı (karşı-davacı) ... aralarındaki kamulaştırma bedelinin tespiti ile taşınmaz malın idare adına tescili ve maddi hataların düzeltilmesi davalarına dair Kula Asliye Hukuk Mahkemesinden verilen 07.06.2012 günlü ve 2009/223-2012/149 sayılı hükmün davalı (karşı-davacı) vekilinin temyiz istemi yönünden reddi, davacı (karşı-davalı) vekilinin temyiz istemi yönünden ise onanması hakkında Dairece verilen 12.03.2013 günlü ve 2013/1604-2013/3702 sayılı ilama karşı davalı-birleşen dosya davacısı tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Düzeltilmesi istenilen Yargıtay ilamında ve benimsenen mahkeme kararındaki gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK.nun 440. maddesindeki yazılı hallerden hiç birisine uymadığından vaki düzeltme isteğinin REDDİNE, takdiren 219,00 TL para cezasının düzeltme isteyenden alınarak hazineye gelir kaydettirilmesine, 20.06.2013 gününde oybirliğiyle karar verildi.
