@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/6432 E. , 2013/6979 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda ... Köyü çalışma alanında bulunan 158 ada 1 parsel sayılı 996.31 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ... adına tespit ve tescil edilmiştir. Davacı ..., 158 ada 2 parsel altında kendi adına tescil edilen taşınmazın yaklaşık 20 m2'lik bölümünün davalı taşınmaz içinde ölçüldüğü iddiası ile bu bölüme ilişkin tapu kaydının iptali ve adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, 158 ada 1 parsel sayılı taşınmazın tapu kaydının iptaline, 03.12.2012 tarihli fen bilirkişi rapor ve krokisinde (B) ve (C) harfi ile gösterilen bölümlerin 158 ada 2 parsele ilave edilmek sureti ile davacı adına tesciline, kalan bölümün davalı adına tesciline karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 20.06.2013 gününde oybirliği ile karar verildi.
