@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2011/67859 E. , 2013/11512 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi,failin kendisine verilen malı,veriliş gayesinin dışında,zilyedi olduğu malda malikmiş gibi satması,rehnetmesi tüketmesi,değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılanın, 15.1.2005 tarihinde satın aldığı 1012 gram altını istediği zaman geri almak üzere emanet olarak sanığa verdiği, 2007 yılında katılanın suça konu altınları geri istediği halde sanığın iade etmediğinin iddia edildiği olayda, katılanın tüm aşamalardaki beyanında sanığın kendisinden emanet olarak aldığı altınları vermediğini belirtmesi karşısında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, 4.2.2007 tarihli tutanağı tanzim eden görevliler ile ... İskenderkaptanoğlu'nun ve varsa taraflarca gösterilecek başkaca tanıkların dinlenilmeleri, delil olarak ibraz edilen kartvizitteki yazıların tamamının veya hangilerinin sanığa ait olduğu hususunda uzman bilirkişi vasıtasıyla imza ve yazı incelemesi yapılması ve bunun sonucuna göre kartvizitte yazılı telefon numaralarının sanığın savunmasında belirttiği 1988 yılı itibariyle kullanılıp kullanılmadıklarının araştırılması ve tüm delillerin birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri yerine yazılı şekilde eksik incelemeyle beraate hükmolunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUk'nın 321. maddesi uyarınca BOZULMASINA, 20.6.2013 gününde oybirliği ile karar verildi.
