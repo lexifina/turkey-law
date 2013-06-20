@@ -1,0 +1,98 @@
+20. Hukuk Dairesi 2013/1369 E. , 2013/6982 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Köy Tüzel Kişiliği ve ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Çekişmeli Arıtaş Köyü 101 ada;
+1) 4 sayılı parsel 8570.82 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliğine dayalı olarak Yusuf İzzettin Bektaş,
+2) 5 sayılı parsel 4532.42 m² miktarla çayır niteliğinde belgesizden, kazandırıcı zamanaşımı zilyetliğine dayalı olarak ...,
+3) 6 sayılı parsel 14337.11 m² miktarla ham toprak niteliğinde Hazine,
+4) 7 sayılı parsel 3240.99 m² miktarla çayır niteliğinde belgesizden, kazandırıcı zamanaşımı zilyetliğine dayalı olarak Abdurrahman ve ...,
+5) 8 sayılı parsel 4543.70 m² miktarla çayır niteliğinde belgesizden, kazandırıcı zamanaşımı zilyetliğine dayalı olarak ...,
+6) 9 sayılı parsel 5491.30 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliğine dayalı olarak ,...,
+7) 10 sayılı parsel 7308.60 m² miktarla çayır niteliğinde belgesizden, kazandırıcı zamanaşımı zilyetliğine dayalı olarak Nafiye ve ...,
+8) 11 sayılı parsel 1853.44 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliğine dayalı olarak ...,
+9) 12 sayılı parsel 2629.70 m² miktarla çayır niteliğinde belgesizden, kazandırıcı zamanaşımı zilyetliğine dayalı olarak ...,
+10) 13 sayılı parsel 7397.16 m² miktarla çayır niteliğinde belgesizden, kazandırıcı zamanaşımı zilyetliğine dayalı olarak ...,
+11) 14 sayılı parsel 3075.99 m² miktarla çayır niteliğinde belgesizden, kazandırıcı zamanaşımı zilyetliğine dayalı olarak ...,
+12) 15 sayılı parsel 8162.97 m² miktarla çayır niteliğinde belgesizden, kazandırıcı zamanaşımı zilyetliğine dayalı olarak ...,
+13) 16 sayılı parsel 9479.75 m² miktarla çayır niteliğinde belgesizden, kazandırıcı zamanaşımı zilyetliğine dayalı olarak .... ve ... adlarına tespit edilmiş,
+14) 17 sayılı parsel 108013.71 m² miktarla mera niteliğinde sınırlandırılmış,
+15) 18 sayılı parsel 1838.40 m² miktarla çayır niteliğinde belgesizden, kazandırıcı zamanaşımı zilyetliğine dayalı olarak ...,
+16) 19 sayılı parsel 1929.89 m² miktarla çayır nitelinde belgesizden kazandırıcı zamanaşımı zilyetliğine dayalı olarak ...,
+17) 20 sayılı parsel 3594.04 m² miktarla çayır niteliğinde belgesizden, kazandırıcı zamanaşımı zilyetliğine dayalı olarak ...,
+18) 21 sayılı parsel 3388.38 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliğine dayalı olarak ...,
+
+19) 22 sayılı parsel 1501.71 m² miktarla çayır niteliğinde belgesizden, kazandırıcı zamanaşımı zilyetliğine dayalı olarak ...,
+20) 23 sayılı parsel 5404.86 m² miktarla çayır niteliğinde belgesizden kazandırıcı zaman aşımı zilyetliği nedeniyle ...,
+21) 24 sayılı parsel 887.36 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+22) 25 sayılı parsel 1975.73 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+23) 26 sayılı parsel 2040.50 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+24) 27 sayılı parsel 6286.18 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+25) 28 sayılı parsel 1097.19 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+26) 29 sayılı parsel 1008.15 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+27) 30 sayılı parsel 2078.39 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+28) 31 sayılı parsel 2138.46 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle İlhami Bektaş,
+29) 32 sayılı parsel 2881.50 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+30) 33 sayılı parsel 5843.76 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+31) 34 sayılı parsel 4377.38 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+32) 35 sayılı parsel 17863.00 m² miktarla ham toprak niteliğinde Hazine,
+33) 36 sayılı parsel 2079.26 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+34) 37 sayılı parsel 1785.93 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+35) 38 sayılı parsel 3170.10 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+36) 39 sayılı parsel 11005.54 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+37) 40 sayılı parsel 4560.91 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+38) 41 sayılı parsel 3039.97 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+39) 42 sayılı parsel 1328.16 m² miktarla ham toprak niteliğinde Hazine,
+40) 43 sayılı parsel 2554.50 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+41) 44 sayılı parsel 1933.50 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+42) 45 sayılı parsel 2462.86 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+43) 46 sayılı parsel 1095.60 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+44) 47 sayılı parsel 1508.79 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+45) 48 sayılı parsel 2133.52 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+
+46) 49 sayılı parsel 4117.03 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+47) 50 sayılı parsel 1152.00 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+48) 51 sayılı parsel 1888.00 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+49) 52 sayılı parsel 1960.16 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+50) 53 sayılı parsel 1945.00 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+51) 54 sayılı parsel 3342.53 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+52) 55 sayılı parsel 3474.50 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+53) 56 sayılı parsel 1320.16 m² miktarla ham toprak niteliğinde Hazine,
+54) 57 sayılı parsel 1732.50 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+55) 58 sayılı parsel 4419.40 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+56) 59 sayılı parsel 847.19 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+57) 60 sayılı parsel 5485.06 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+58) 61 sayılı parsel 6635.89 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+59) 62 sayılı parsel 7669.00 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+60) 63 sayılı parsel 36958.68 m² miktarla ham toprak niteliğinde Hazine,
+61) 64 sayılı parsel 13022.99 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ..., ... ve ...,
+62) 65 sayılı parsel 2593.50 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+63) 66 sayılı parsel 2618.50 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+64) 67 sayılı parsel 9478.69 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+65) 68 sayılı parsel 12501.44 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+66) 69 sayılı parsel 1851.00 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+67) 70 sayılı parsel 5573.14 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+68) 71 sayılı parsel 4986.22 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+69) 72 sayılı parsel 1864.80 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+70) 73 sayılı parsel 12798.94 m² miktarla ham toprak niteliğinde Hazine,
+71) 74 sayılı parsel 5031.17 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+72) 75 sayılı parsel 10323.06 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+
+73) 76 sayılı parsel 7170.99 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+74) 77 sayılı parsel 3076.00 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+75) 78 sayılı parsel 4305.00 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+76) 79 sayılı parsel 4884.16 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+77) 80 sayılı parsel 4641.65 m² miktarla ham toprak niteliğinde Hazine,
+78) 81 sayılı parsel 8689.27 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+79) 82 sayılı parsel 9382.53 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+80) 83 sayılı parsel 5665.50 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...,
+81) 84 sayılı parsel 3637.24 m² miktarla çayır niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ... adlarına tespit edilmişlerdir.
+Orman Yönetimi, bu parsellerin tümüne ayrı ayrı davalar açarak 101 ada 1 numaralı orman parselinin devamı durumunda ve orman olduklarından bahisle, orman niteliği ile Hazine adına tescillerini istemiştir.
+Mahkemece; bu parsellerin tamamının tespitlerinin iptali ile orman niteliğiyle Hazine adına tapuya tescillerine karar verilmiş, hüküm davalılar Köy Tüzel Kişiliği tarafından 17 parsele ve ... tarafından da 78 ve 79 parsellere yönelik olarak temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yörede 5304 sayılı Kanun ile değişik 3402 sayılı Kanunun 4. maddesine göre orman kadastrosu yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda memleket haritası ve kadastro paftasındaki konumları gözetildiğinde, temyize konu çekişmeli taşınmazların, toprağının humuslu orman toprağı niteliğinde ve 6831 sayılı Kanunun 17/2. madde hükmüne göre orman içi açıklık niteliğinde orman sayılan yerlerden olduğu ve bu tür yerlerin 15.07.2004 günlü Resmî Gazetede yayımlanan Orman Kadastro Yönetmeliğinin 26. maddesi gereğince orman olarak sınırlandırılmasının zorunlu olduğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde olmayan temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 16. maddesi ile 3402 sayılı Kanuna eklenen 36/A madde gereğince, davalılar Köy Tüzel Kişiliği ile Veli Çakmak’tan onama harcı alınmasına yer olmadığına ve yatırdıkları temyiz harçlarının istek halinde iadesine 20/06/2013 gününde oy birliği ile karar verildi.
