@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2013/5486 E. , 2013/10325 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı....Asliye Hukuk Hakimliğinden verilen 21.7.2011 gün ve 2010/47 çesas 2011/228 sayılı hükmün onanmasına ilişkin olan 25.09.2012 gün ve 4197-10071 sayılı kararın düzeltilmesi süresinde taraflar vekilleri tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Dosya kapsamı ile, çekişme konusu 66 ada 28 parsel sayılı taşınmazın 2613 sayılı Kanun hükümleri gereğince 8.7.1934 tarihinde yapılan şehir kadastrosu sırasında İstanbul Belediyesi adına tespit edildiği ve tutanağın beyanlar hanesine " .... Vakfı" şerhinin düşüldüğü ve bu şekilde şerhli olarak Belediye adına çap kaydının oluştuğu, İstanbul 1 Nolu Kültür ve Tabiat Varlıklarını Koruma Kurulunun 2.8.1993 tarih, 4802 Sayılı kararı ile tarihi kalıntıların bulunması nedeniyle Belediye malı olan 66 ada 28 parsel sayılı taşınmazın satışının mümkün olmadığına yönelik karar alındığı, taşınmaz sicilinin beyanlar hanesine 16.2.1994 tarihinde "eski eser" namı ile şerh düşüldüğü, aynı kurulun 12.7.1995 tarih ve 6848 sayılı kararı ile de; taşınmazda Bizans devrine ait "... Sarayı"nın kalıntıları yer aldığından 1. derece kentsel ve arkeolojik sit alanında kaldığına yönelik karar verildiği, yukarıda değinilen vakıf şerhinin ise, 31.10.1997 tarih, 58/357599 nolu makbuzla 2.650.000.000 TL taviz bedelinin İstanbul Vakıflar Bölge Müdürlüğüne ödenmesi nedeniyle 2762 sayılı Vakıflar Kanununun 27. maddesi uyarınca 5.11.1997 tarihinde tapu kaydından silindiği ve Belediye Meclis kararına dayalı olarak İstanbul Belediye Encümeni kararı ile 20.11.1997 tarihinde davalı ...'a satıldığı anlaşılmaktadır.
+Bu durumda, arzın tabii maliki Hazine olduğu, Koruma kurulu kararı ile 1. derece kentsel ve arkeolojik sit alanında kaldığı ve halen anılan kurul kararı hukuki varlığını koruduğuna göre Hazine tarafından açılan davanın kabulüne karar verilmiş olması doğru olduğundan, karar düzeltme istemli dilekçede gösterilen nedenler 6100 sayılı HMK.nun 3. maddesi aracılığıyla 1086 sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birine uygun düşmediğinden karar düzeltme isteğinin REDDİNE, 20.06.2013 tarihinde oybirliğiyle karar verildi.
