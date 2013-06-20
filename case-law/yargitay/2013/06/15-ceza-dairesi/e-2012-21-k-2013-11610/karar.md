@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/21 E. , 2013/11610 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması,rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın Erdemli Kargıpınarı Kasabasında trafik takip işlemleri ile uğraştığı, katılanın kendisine ait ... plaka sayılı kamyonun fenni muayenesini yaptırması için sanık ile telefonda konuşup anlaştığı, sanığın, katılana aracının 2.250 TL vergi borcunun olduğunu söylemesi üzerine PTT havalesi ile 1500 TL gönderdiği, kalanını da daha sonra göndereceğini söylediği, sanığın kalan parayı cebinden ödeyerek aracın temiz kağıdını ile ruhsatını katılana gönderdiğini ancak adrese ulaşmayan kargonun geri geldiğini söylediği, kovuşturma aşamasında ise işlemleri bir dönem birlikte çalıştığı ...'ın takip ettiğini, onun parayı yatırarak temyiz kağıdını aldığını söylediği, kolluk tarafından yapılan araştırmada ... isimli şahsın olay tarihinden 6-7 yıl önce ilçeden ayrıldığının tespit edildiği, vergi dairesinin cevabi yazasından aracın vergi borcunun ödenmediğinin bildirildiği somut olayda; eylemin TCK'nın 155/1 maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu gözetilmeden suçun hukuki vasfında hataya düşülerek yazılı şekilde hizmet nedeni ile güveni kötüye kullanma suçundan hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA 20.06.2013 gününde oybirliği ile karar verildi.
