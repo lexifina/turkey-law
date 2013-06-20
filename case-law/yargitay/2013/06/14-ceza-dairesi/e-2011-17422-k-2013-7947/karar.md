@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/17422 E. , 2013/7947 K.
+
+"İçtihat Metni"Reşit mağdureyi zorla kaçırıp alıkoyma suçundan sanıklar ... ve ... (...)'in bozma üzerine yapılan yargılamaları sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair ... Ağır Ceza Mahkemesinden verilen 16.12.2009 gün ve 2009/237 Esas, 2009/394 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 20.06.2013 tarihinde oybirliğiyle karar verildi.
