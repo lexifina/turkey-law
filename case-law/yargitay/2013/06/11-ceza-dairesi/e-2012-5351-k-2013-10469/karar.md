@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/5351 E. , 2013/10469 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1 ve 62 maddesince 1 yıl 8 ay hapis cezası, ayrıca TCK.nun 53/1 maddesi
+
+Sanığın ... adına düzenlenmiş üzerinde kendi fotoğrafı bulunan sürücü belgesini kullanmak suretiyle resmi belgede sahtecilik suçunu işlediğinin iddia olunması, sanığın, taksicilik yaptığını, bir müşterisine ait sürücü belgesini ele geçirdikten sonra üzerindeki fotoğrafı çıkarıp kendi fotoğrafını yapıştırdığını savunması, soruşturma aşamasında alınan 17.02.2011 tarihli bilirkişi raporunda, sahtecilik eyleminin belgedeki orijinal fotoğrafın çıkarılıp yerine sanığın fotoğrafının konulması suretiyle gerçekleştirildiğinin, belgedeki fotoğrafın sağ tarafında, sol alt köşesinde ve altında belge hizası boyunca kırılmaların olup fotoğrafın yerleştirildiği hazne etrafında da kesiklerin bulunduğunun, EGM mührünün fotoğraf üzerinde yer almadığının belirtilmesi karşısında; belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri mahkemeye ait olduğu cihetle, emanette kayıtlı sürücü belgesi getirtilip incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması, gerekçeli kararda aldatma kabiliyetine haiz olup olmadığının tartışılması ve denetime olanak verecek şekilde dosya arasında bulundurulması gerektiği gözetilmeden eksik incelemeyle yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 20.06.2013 gününde oybirliğiyle karar verildi.
