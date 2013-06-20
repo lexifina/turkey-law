@@ -1,0 +1,16 @@
+(Kapatılan) 13. Hukuk Dairesi 2013/3908 E. , 2013/16907 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki tüketici tarafından açılan devre tatil sözleşmesinden kaynaklanan davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalı şirket elemanlarınca aldatıcı vaad ve taahhütler ile psikolojik baskı uygulanarak 8.6.2010 tarihinde devre tatil sözleşmesi imzalandığını, kendisine cayma bildirim belgesi verilmediğini, sözleşmenin haksız şartlar içerdiğini bu nedenlerle fesih koşullarının oluştuğunu, ileri sürerek, sözleşmenin feshi ile yapılan ödeme tutarı 3.165 TL.nin davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davacının tesisi görerek sözleşmeyi imzaladığını, kapıdan satışın söz konusu olmadığını süresinde cayma hakkını kullanmadığını savunarak, davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, davalı şirket elemanlarınca aldatıcı vaad ve taahhütler ile psikolojik baskı uygulanarak 8.6.2010 tarihli devre tatil sözleşmesini imzaladığını, davalının cayma hakkını ortadan kaldırmak için hediye tatil kullandırıldığını, sözleşmenin feshi ile, ... olduğu bedelin iadesi istemiyle eldeki davayı açmış, davalı ise devre tatil sözleşmesinin kapıdan satış şeklinde yapılmadığını, davacının tesisleri bizzat görerek sözleşmeyi imzaladığını savunmuştur.
+4822 Sayılı Yasa ile değişik 4077 Sayılı TKHK'nun 8/1 maddesinde, “kapıdan satış, işyeri, fuar, panayır gibi satış mekânları dışında önceden mutabakat olmaksızın yapılan tecrübe ve muayene koşullu satışlardır.” şeklinde tanımlanmış olup, davalının sözleşmede belirtilen işyeri adresi olduğundan davacının, hediye tatil kazandığı belirtilerek davet üzerine gitmiş olduğu otelde, daha önceden düşünmediği ve devre tatil satın almak için de gitmediği halde, yapılan tanıtımlar üzerine hazırlıksız bulunduğu bir sırada imzalamış olduğu sözleşmenin, kapıdan satış şeklinde yapıldığının kabulü gerekir. Bu tip satışlar, tecrübe ve muayene koşullu satışlardan olduğundan, cayma hakkı ancak hizmetin ifasından sonra, başka bir ifade ile tatil hakkı kullanıldıktan sonra işlemeye başlayacak olup, bu süre içinde sözleşme askıdadır.
+Konaklama belgesinde, 181 nolu odada 5.6.2011-11.6.2011 tarihleri arasında davacının tatil hakkını kullandığı anlaşılmaktadır. Devre tatil sözleşmesinde, tatil döneminin 20.02-27.02 olduğu ve 62 nolu ünitenin tahsis edildiği anlaşılmaktadır. Cayma hakkının kullanılabilmesi için davacının sözleşmeye uygun kullanımının bulunması gerekir. O halde, kullanılan tatilin sözleşmeye uygun olup olmadığının araştırılarak , sözleşmeye uygun kullanım yoksa cayma hakkını kullanma süresinin henüz başlamadığı kabul edilerek sonucuna uygun karar verilmesi gerekir. Mahkemece, eksik inceleme ve yanlış değerlendirme ile yazılı şekilde davanın reddine karar verilmiş olması, usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ:Yukarıda açıklanan nedenle temyiz edilen kararın davacı yararına BOZULMASINA, 20.6.2013 gününde oybirliğiyle karar verildi.
