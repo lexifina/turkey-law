@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2013/7868 E. , 2013/11545 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki ipoteğin kaldırılması davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı ... yönünden davanın HMK'nun 150/5 mad. göre açılmamış sayılmasına, diğer davacının davasının reddine yönelik olarak verilen hükmün süresi içinde davacılardan ... vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkillerinden ...'in davalı bankadan 50.000,00 TL kredi aldığını, bu kredinin teminatı olarak ...'in ... Merkez ... köyünde bulunan 401 parsel sayılı taşınmazının ve diğer davacı ...'in aynı köyde bulunan 404-476-403-1403 ve 309 parsel sayılı taşınmazlarının tapu kayıtları üzerine alacaklı lehine ipotek konulduğunu, müvekkilinin alacaklıya olan borcunun tamamını 19.08.2009 tarihinde ödemesine rağmen, davalının taşınmazların tapu kayıtları üzerine konulan ipotekleri kaldırmadığını, bu nedenle tapu kayıtları üzerine konulan ipoteklerin kaldırılmasına karar verilmesini istemiştir.
+Davalı bankayı temsilen duruşmalara katılan olmamıştır.
+Mahkemece, incelenen banka kayıtları, tapu kayıtları, ipotek akit tablosu ve diğer belgelerden, davacılardan ...'in davalı bankadan aldığı tarım kredisi karşılığında davacılara ait dava konusu edilen taşınmazların tapu kayıtları üzerine davalı (alacaklı) banka lehine ipotek konulduğunun anlaşıldığı, alınan bu 50.000,00 TL'lik kredi kapatılmış ise de, davacı ...'in dava dışı ...'a kullandırılan 100.000,00 TL'lik kredinin kefili olduğu, ...'un henüz kredi borcunun tamamını ödemediği, 04.03.2011 tarihi itibarıyla henüz 5.186,00 TL borcunun olduğu gerekçesiyle davacılardan ... yönünden açılan davanın reddine karar verilmiş, davacılar vekilinin müvekkillerinden ... yönünden davayı takip etmeyeceğini belirttiği, onun yönünden 19.11.2010 tarihinde müracaata bırakılan davanın bir daha yenilenmediği gerekçesiyle davacılardan ... yönünden davanın HMK'nun 150/5 maddesine göre açılmamış sayılmasına karar verilmiş olup, mahkeme kararı süresi içinde davacı ... vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılardan ... vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 20.06.2013 gününde oybirliğiyle karar verildi.
