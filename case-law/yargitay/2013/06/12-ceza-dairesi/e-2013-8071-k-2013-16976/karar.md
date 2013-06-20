@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/8071 E. , 2013/16976 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : Davanın reddi
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında açılan kamu davasının reddine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık hakkında 23/02/2011 tarihli iddianame ile Aksaray ili, Güzelyurt ilçesi, Yaprakhisar köyünde, Konya Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 10/10/1991 tarih ve 1150 sayılı kararı ile 3. derece arkeolojik ve doğal sit alanı olarak tescilli bölgede kalan 102 ada 2 nolu parselde izinsiz tek katlı betonarme bina yapmak suretiyle inşai ve fiziki müdahalede bulunduğu iddiasıyla kamu davası açıldığı, 11/10/2011 tarihli duruşmada Aksaray Asliye Ceza Mahkemesinin 2011/448 esas sayılı dava dosyası getirtilerek yapılan incelemesinde, sanık ... hakkında aynı eylemi nedeniyle dava açıldığı, 2011/448 esas sayılı dosya ile 2011/253 esas sayılı dosyadaki suç tarihlerinin aynı olduğu, her iki dava konusunun aynı ev olduğu, 2011/448 esas sayılı dosyada sanık hakkında yargılamanın devam ettiğinin anlaşıldığı ve yapılan yargılama sonunda sanık hakkında aynı eylemi nedeniyle dava açıldığı gerekçesiyle davanın reddine karar verildiği, Aksaray Asliye Ceza Mahkemesinin 2011/448 esas sayılı dava dosyası Yargıtay arşivinden getirtilerek yapılan incelemede, her iki dava dosyasının da aynı sanık hakkında, aynı eyleme ilişkin ve suç tarihlerinin de aynı olduğu anlaşılmakla,
+Yapılan yargılama sonunda, sanık hakkında açılan kamu davasının, aynı eylem nedeniyle önceden açılmış bir dava bulunduğu gerekçe gösterilerek, mahkemece reddine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin, eksik araştırma ile hüküm verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, kamu davasının reddine ilişkin hükmün isteme uygun olarak ONANMASINA, 20/06/2013 tarihinde oybirliğiyle karar verildi.
