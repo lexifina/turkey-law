@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2013/10390 E. , 2013/13186 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 19.12.2012 gün ve 2012/21853 Esas - 2012/27523 Karar sayılı ilama karşı davacı idare vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R –
+Dosyada bulunan delil ve belgelere,kararın dayandığı gerekçelere göre, davacı idare vekilinin aşağıdaki bent kapsamı dışında kalan sair karar düzeltme istemleri H.U....nun 440. maddesinde yazılı nedenlerden hiçbirine uymadığından yerinde değildir. Ancak;
+6459 sayılı Yasanın 6.maddesi ile 2942 sayılı Kamulaştırma Kanununun 10.maddesinin 9.fıkra olarak eklenen "Kamulaştırma bedelinin tespiti için açılan davanın dört ay içinde sonuçlandırılamaması halinde, tespit edilen bedele bu sürenin bitimi tarihinden itibaren kanuni faiz işletilir." hükmü nazara alınarak davacı idare vekilinin karar düzeltme isteminin kabulüne,Dairemizin 19.12.2012 gün ve 2012/21853-27523 sayılı bozma kararının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Mahkemece bilirkişi incelemesi yaptırılmıştır. Alınan rapor geçersizdir. Şöyle ki;
+1) Dosyada bulunan Belediye Başkanlığı yazısı ve bilirkişi raporu dikkate alındığında, dava konusu taşınmazın belediye sınırları içerisinde yer aldığı, etrafının meskun mahal olduğu ve belediye hizmetlerinden faydalandığı anlaşılmıştır. Bu niteliğine göre taşınmaz, arsa vasfındadır.
+Bu itibarla taşınmazın arsa niteliğine göre emsal karşılaştırması yapılarak değer biçilmesi gerektiği gözetilerek, taraflara emsal bildirmeleri için imkan tanınıp, gerektiğinde re'sen emsal celp edilerek, yeniden oluşturulacak bilirkişi kurulu eşliğinde keşif yapıldıktan sonra alınacak rapor sonucuna göre karar verilmesi gerekirken, arazi olarak değer biçen geçersiz rapora dayanılarak hüküm kurulması,
+2) 2942 sayılı Kamulaştırma Kanununun 10.maddesine 6459 sayılı Yasanın 6.maddesi ile eklenen hüküm uyarınca, dava dört ay içinde sonuçlandırılamadığından, tespit edilen bedele, bu sürenin bitim tarihi olan 16.11.2011 tarihinden karar tarihine kadar geçen süre için faiz işletilmesi gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan, hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 20.06.2013 gününde oybirliğiyle karar verildi.
