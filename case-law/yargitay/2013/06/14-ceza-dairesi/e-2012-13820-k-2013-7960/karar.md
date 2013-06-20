@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/13820 E. , 2013/7960 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Asliye Ceza Mahkemesinin 22.09.2008 gün ve 2007/349 Esas, 2008/375 Karar sayılı hükme karşı sanığın temyiz talebinin reddine ilişkin 09.04.2011 günlü Ek Kararın süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın dilekçesi içeriğinden 22.09.2008 günlü hükme yönelik temyiz talebinin reddine dair 09.04.2011 günlü Ek Kararı süresinde temyiz ettiğinin anlaşılması karşısında, CMUK.nın 315/2. maddesi gereğince temyiz incelemesine tâbi bulunan bu hüküm hakkında tebliğnamedeki görüşe iştirak edilmemiştir.
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair Ek Karar usul ve kanuna uygun olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 20.06.2013 tarihinde oybirliğiyle karar verildi.
