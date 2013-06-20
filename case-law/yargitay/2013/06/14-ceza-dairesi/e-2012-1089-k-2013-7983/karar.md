@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/1089 E. , 2013/7983 K.
+
+"İçtihat Metni"Hırsızlık malını bilerek satın almak suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan beraatine dair ... Asliye Ceza Mahkemesinden verilen 14.04.2009 gün ve 2004/39 Esas, 2009/33 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevke, hükme temyizin kapsamına ve Yargıtay Kanununun 14. maddesine ve Yargıtay Büyük Genel Kurulunun 21.01.2013 tarih ve 2013/1 sayılı Kararına göre temyiz incelemesini yapma görevi Yargıtay Yüksek ... Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye TEVDİİNE, 20.06.2013 tarihinde oybirliğiyle karar verildi.
