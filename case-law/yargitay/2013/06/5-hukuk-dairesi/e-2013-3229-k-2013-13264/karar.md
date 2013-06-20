@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2013/3229 E. , 2013/13264 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının ... Belediye Başkanlığı yönünden reddine, diğer davalı ... hakkındaki davanın ise kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi davacılar ve davalı ... vekillerince verilen dilekçeler ile istenilmiş, davalı ... vekili de demyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 11.06.2013 günü temyiz eden davacılar vekili ile aleyhine temyiz olunan davalı ... Başkanlığı vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalı ... vekilinin yokluğunda duruşmaya başlanarak davacılar ve davalı ... Başkanlığı vekillerinin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davacı vekili ile davalılardan ... vekilince temyiz edilmiştir.
+Taraf vekillerinin sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak;
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7. fıkrası uyarınca; harç ve vekalet ücretinin bedel tespiti davalarında öngörüldüğü şekilde maktu olarak belirlenmesi gerektiğinden,
+a)Gerekçeli kararın hüküm fıkrasının 5. bendinin hükümden çıkarılmasına, yerine (Peşin alınan 41.615,40-TL harçtan, alınması gereken 21,15-TL. harcın mahsubu ile bakiye 41.594,25-TL.'nin talebi halinde yatırana iadesine) cümlesinin yazılmasına,
+b)Gerekçeli kararın hüküm fıkrasının 6. bendinde geçen (86.076,25-TL.) rakamlarının çıkarılmasına, yerlerine (1200,00-TL) rakamlarının yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, temyiz edenlerden peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, aleyhine temyiz olunan davalı ... Başkanlığı yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 990,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 20.06.2013 gününde oybirliğiyle karar verildi.
