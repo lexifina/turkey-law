@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/23261 E. , 2013/16928 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+20.03.2010 günü saat 22.45 sıralarında 155 polis imdat telefonunu arayan Mehmet Ali Yıldırım'ın mavi renkli bir otomobilin çevre yolu bulvarı üzerinde yolun ortasında durduğu, içindeki şahısların yüksek sesle müzik dinleyip alkol aldıkları bu nedenle çevreyi rahatsız ettiklerinin ihbarı üzerine olay yerine giden kolluk kuvvetlerinin söz konusu aracın yanına gelip ekip aracından inerek müdahale etmeye kalkıştıkları sırada otomobilin harekete geçerek defalarca dur ihtarı ve ışıklı uyarı yapılmasına rağmen uyarılara aldırmayarak bulunduğu yerden uzaklaştığı, aynı aracın 21.03.2010 günü saat 00.30 sıralarında Şafak mahallesi Kaya sokak üzerinde park halinde olduğu içerisinde üç erkek şahıs olup sanığın şoför mahallinde oturduğu belirlenip aşırı alkollü olmaları nedeniyle şahısların emniyete götürüldüklerinin anlaşılması, aracın trafikte sanık adına kayıtlı olduğu, sanığın mahkemedeki ifadesinde aracı kendisinin kullanmadığını savunması, aracı kullananı yanlarında bulunan Muhammet Güler'in bildiğini söylemesine rağmen aracın içinde bulunan tanıklar Muhammet Güler ile Umut Gürkan Ersoy dinlenerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırmayla yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 20/06/2013 tarihinde oybirliğiyle karar verildi.
