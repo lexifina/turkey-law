@@ -1,0 +1,18 @@
+(Kapatılan)17. Hukuk Dairesi 2013/6846 E. , 2013/9447 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde, davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili asıl ve birleştirilen davada davalının trafik sigortacısı olduğu aracın neden olduğu kaza sonucunda müvekkilinin yaralandığını ileri sürerek toplam 4.872,00 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili davanın reddini savunmuştur.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda iddia, savunma ve benimsenen bilirkişi raporuna göre, davanın kabulüne karar vermiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dava Borçlar Kanunu'nun 46. maddesi (6098 sayılı TBK md. 54) gereğince çalışma gücünün kaybı nedeniyle maddi ve manevi tazminat istemine ilişkindir.
+Yargılama sırasında yürürlüğe giren ve 2918 sayılı yasanın 98. maddesinde değişiklik yapan 6111 sayılı Yasanın 59. maddesinde, “trafik kazaları nedeniyle üniversitelere bağlı hastaneler ve diğer resmi ve özel sağlık kuruluşlarının sundukları sağlık hizmet bedellerinin kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın "Sosyal Güvenlik Kurumu tarafından karşılanacağı", Yasanın geçici 1. maddesi ile de "Bu Kanunun yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerinin Sosyal Güvenlik Kurumu tarafından karşılanacağı, sözkonusu sağlık hizmet bedelleri için bu Kanunun 59. maddesine göre
+belirlenen tutarın %20'sinden fazla olmamak üzere belirlenecek tutarın üç yıl süreyle ayrıca aktarılmasıyla anılan dönem için ilgili sigorta şirketleri ve Güvence Hesabının yükümlülüklerinin sona ereceği" öngörülmüştür.
+2918 sayılı Karayolları Trafik Kanununun 91. maddesi ve Zorunlu Mali Sorumluluk Sigortası Genel Şartları A-1. maddesinde, sigortacı poliçede belirtilen aracın işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olmasından dolayı 2918 sayılı Karayolları Trafik Kanununa göre işletene düşen hukuki sorumluluğu zorunlu sigorta limitlerine kadar temin edeceği, düzenlenmiştir. Karayolları Trafik Kanuna göre, zorunlu mali sorumluluk sigortası yaptırmak zorunludur.
+Sigorta poliçesinde belirtilen, motorlu aracın işletilmesinden kaynaklanan kaza nedeniyle sigorta şirketi zarar görenlerin tedavisi için ödenen giderleri zorunlu olarak teminat altına alır. Sigorta şirketinin yasadan ve sözleşmeden ... bu yükümlülüğü, 6111 sayılı Yasa ile getirilen düzenleme ile sona erdirilmiş bulunmaktadır. Bununla birlikte sözkonusu Yasal düzenleme haksız fiil sorumluları (işleten ve ... gibi) yönünden her hangi bir ayrıksı düzenleme getirmemiş olduğundan bu kişiler yönünden tedavi giderlerine ilişkin sorumluluk devam edecektir.
+Yukarıda açıklanan yasal düzenlemelere göre, 2918 sayılı Yasanın 98. maddesinde belirtilen tedavi giderleri yönünden sorumluluk "Sosyal Güvenlik Kurumu'na" geçtiğinden eldeki davada yasal hasmın "Sosyal Güvenlik Kurumu" olması gerekir.
+Mahkemece, davacı tarafından sunulan hastane faturaları dikkate alınarak 2918 sayılı Yasanın 98. maddesi kapsamında Sosyal Güvenlik Kurumunun sorumluluğuna karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... A.Ş. vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı ... AŞ'ye geri verilmesine 20.06.2013 gününde oybirliğiyle karar verildi.
