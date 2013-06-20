@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2011/68004 E. , 2013/11517 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı,veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi,değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+... isimli şirketin ortağı olan sanığın, katılanın temsilcisi olduğu Çankırı Un Sanayi Tarım Ürünleri Ticaret Limited Şirketi'nden mal alıp karşılığında çek verdiği, sanığın ödeme tarihinde çeklerin rızası dışında elinden çıktığını muhatap bankaya beyan etmesi üzerine katılanın alacağını tahsil edemediği, akabinde katılan ile sanığın kardeşi ... arasında borcun yeniden yapılandırılması konusunda protokol yapıldığı, bu protokol uyarınca sanığın kardeşi ...'in borca karşılık olarak 16 adet bonoyu ... adına tanzim edip şirketin kaşesini basarak imzalayıp katılana verdiği, ancak katılanın bonolardaki bu imzayı yeterli görmeyerek şirketin diğer ortağı olan sanık tarafından da imzalanmasını istediği, bunun üzerine sanığın senetleri alıp imzalamayarak üzerlerine iptal yazısını yazıp katılana geri vermediği olayda, imza atma bahanesiyle alınıp üzerlerine iptal yazısı yazılan ve iade edilmeyen suça konu bonoların TTK'nın 688. maddesinde tanımlı resmi belge niteliğinde olduğu, bu nedenle sanığın eyleminin
+5237 sayılı TCK'nın 210. madde yollamasıyla 205. maddesi kapsamında kalan resmi belgeyi bozmak, yok etmek veya gizlemek suçunu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek güveni kötüye kullanma suçundan hüküm kurulması,
+Bozmayı gerektirmiş,katılan vekili ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK' nın 321. maddesi uyarınca BOZULMASINA, 20.06.2013 gününde oybirliği ile karar verildi.
