@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/32623 E. , 2013/16979 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : 2863 sayılı Kanunun 67/1, TCK'nın 62, 51maddeleri uyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kolluk kuvvetleri tarafından Denizli-Manisa karayolunda icra edilen yol kontrol çalışmaları sırasında sanığa ait aracın durdurulduğu, şüpheli hareketleri üzerine yapılan üst aramasında 1 adet ışıklı inceleme merceği, 1 adet tarihi eser temizleme fırçası, araçta yapılan aramada, sağ ön koltuk paspası altında naylon içerisinde kağıda sarılmış vaziyette 25 adet sikke, bagajda ise 1 adet şamdan ele geçirildiği, bağımsız bilirkişi raporlarında şamdan ve sikkelerin 2863 sayılı Kanun kapsamında olduklarının belirlendiği, sanığın savunmasında, bagajda bulunan şamdanı hurdacıdan süs eşyası olarak satın aldığını, paspas altında bulunan sikkelerin varlığından ise haberdar olmadığını beyan ettiğinin anlaşılması karşısında, sanığın eylemine uyan 2863 sayılı Kanunun 70. maddesi gereğince cezalandırılması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın hükmün açıklanmasının geri bırakılması kararı verilmemesine ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Dava konusu sikkelerin akıbeti hakkında karar verilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, yeniden yargılama gerektirmeyen bu hususun CMUK'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, “sanıkta ele geçirilen ve 2863 sayılı Kanun kapsamında oldukları belirlenen 25 adet sikkenin müzeye teslimine” cümlesinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20/06/2013 tarihinde oybirliğiyle karar verildi.
