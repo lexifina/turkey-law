@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/22552 E. , 2013/17003 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5237 sayılı TCK'nın 179/3-2, 62/1, 50/1-a, 52/2. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında 27/10/2009 tarihinde işlediği suçtan ötürü Seyitgazi Sulh Ceza Mahkemesi'nin 2009/80 Esas, 2010/18 Karar sayılı 05/02/2010 tarihli kararı ile trafik güvenliğini tehlikeye sokma suçundan hükmün açıklanmasının geri bırakılmasına karar veridiği ve 5 yıllık denetim süresi öngörüldüğü, bu kararın 08/03/2010 tarihinde kesinleştiği, bu karardan sonra sanık hakkında 29/03/2009 tarihinde işlediği suçtan ötürü Seyitgazi Sulh Ceza Mahkemesi'nin 2010/45 Esas, 2010/202 Karar sayılı 03/12/2010 tarihli kararı ile trafik güvenliğini tehlikeye sokma suçundan mahkumiyetine karar verildiği, 5 yıllık denetim süresi içersinde suç işlediği gerekçesiyle hükmün açıklanmasının geri bırakılmasına karar verilen dosyaya ihbarda bulunulduğu, bunun üzerine Seyitgazi Sulh Ceza Mahkemesince duruşma açılmaksızın 27/01/2011 tarihli ek karar ile sanık hakkındaki hükmün açıklandığı anlaşılmakla, sanık hakkında verilen 05/02/2010 tarihli karardaki suç tarihinin, 03/12/2010 tarihinde verilen karardaki suç tarihinden önce olduğu dikkate alındığında, sanığın denetim süresi içersinde suç işlemediğinin gözetilmemesi,
+Kanuna aykırı olup, mahalli Cumhuriyet Savcısı'nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 20/06/2013 tarihinde oybirliği ile karar verildi.
