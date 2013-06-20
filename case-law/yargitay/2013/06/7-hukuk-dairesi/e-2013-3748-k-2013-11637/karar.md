@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2013/3748 E. , 2013/11637 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava taşınmaz üzerinde bulunan muhdesatın aidiyetinin tespiti istemine ilişkindir.
+Mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Davacı tarafça gösterilen ve yargılama sırasında toplanan deliller dava konusu muhdesatın davacı tarafından tek başına kendi nam ve hesabına yapıldığını kanıtlamaya yeterli görülmemiştir. Bu nedenler ve hüküm yerinde gösterilen diğer gerekçelere göre davacı tarafın sair temyiz itirazları yerinde değildir. Ne var ki; davacı tarafın delil listesinde sair deliller demekle yemin deliline de dayandığı anlaşılmaktadır.
+Hal böyle olunca davacıya yemin teklifi hakkını kullanıp kullanmayacağı hatırlatılıp, kullanmak istediği takdirde 1086 sayılı HMUK’nun 337. ile 6100 sayılı HMK’nun 225. ve takip eden maddeleri gereğince işlem yapılarak sonucuna uygun bir karar verilmelidir.
+Mahkemece bu olgu gözardı edilerek eksik araştırma ve soruşturma ile hüküm verilmesi isabetsiz olduğu gibi, kabule göre de, taşınmazda davacı tarafın da paydaş olduğu, bu nedenle yargılama sonunda hükmedilecek avukatlık ücretinin taşınmazdaki davalı taraf payına isabet eden muhdesat değeri üzerinden belirlenmesi gerektiği gözardı edilerek davacı aleyhine fazla miktarda avukatlık ücretine hükmedilmesi dahi isabetsiz, davacı tarafın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin ödenen harcın istek halinde davacıya iadesine, 20.06.2013 gününde oybirliği ile karar verildi.
