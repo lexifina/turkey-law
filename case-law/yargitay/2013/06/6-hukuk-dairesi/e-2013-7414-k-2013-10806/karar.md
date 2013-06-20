@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/7414 E. , 2013/10806 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde duruşmalı olarak temyiz edilmiş, ancak davanın mahiyetine göre duruşmaya tabi olmadığından duruşma isteğinin reddine karar verildikten sonra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, iktisap ve konut ihtiyacı nedeniyle tahliye istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Davacı vekili, dava dilekçesinde, davacının, davalının oturduğu daireyi 17.11.2011 tarihinde satın aldığını, davalıya satın almanın bildirildiğini, bu yeri davacının kendi konut ihtiyacı nedeniyle satın aldığını, belirterek 6570 sayılı yasanın 7/d maddesi gereğince ihtiyaç nedeniyle tahliyeye karar verilmesini istemiştir. Davalı ise, yapılan satışın muvazaalı olduğunu, samimi ihtiyaç iddiasının bulunmadığını ileri sürerek davanın reddini istemiştir. Mahkemece davanın kabulüne karar verilmiştir.
+Davacı 6570 sayılı yasanın 7/d maddesine dayanarak yeni malik sıfatıyla kendi mesken ihtiyacı nedeniyle kiracı olduğunu iddia ettiği davalının taşınmazdan tahliyesini talep etmiştir. Davalı duruşmada, davacının davasından feragat ettiğine ilişkin 15.11.2012 tarihli protokol sunarak davanın reddini istemiştir. Mahkemece; davacı iktisap eden tarafından düzenlenen borçlu kiracıyı ibra ettiği ve tahliye isteminden feragat ettiğine yönelik 15.11.2012 tarihli belge üzerinde durularak hasıl olacak sonuca göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 20/06/2013 tarihinde oybirliğiyle karar verildi.
