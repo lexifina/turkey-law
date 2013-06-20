@@ -1,0 +1,17 @@
+(Kapatılan)15. Ceza Dairesi 2011/67537 E. , 2013/11585 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında “dolandırıcılık” suçundan kurulan mahkumiyet hükmüne yönelik yapılan incelemede;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+1-Sanığın, mağdura ait otomobilin alımı konusunda onunla pazarlık yaptığı, tarafların 4.800 TL'ye anlaştıkları, sanığın mağdura “aracı evdekilere gösterip getireyim” diyerek anahtar ve ruhsatı istediği, mağdurun ise sanığa anahtarları verdiği, ruhsatı vermediği, sanığın olay yerinden ayrıldıktan 1-2 saat sonra mağduru arayarak arızalı gaz doldurma kafasını değiştirdiğini söylediği, mağdurun ise masrafa girmemesini gerekli malzemelerin kendisinde olduğunu ifade ettiği, aradan bir süre geçtikten sonra sanığın aracı getirmemesi üzerine
+mağdurun polise müracaat ettiği olayda, suça konu aracın zilyetliğinin belirli bir süre için sanığa devredilmiş olması nedeniyle, eylemin hırsızlık suçunu oluşturacağı gözetilmeksizin suç vasfında yanılgıya düşülerek yazılı şekilde dolandırıcılık suçundan hüküm kurulması,
+2-Kabule göre de,
+5237 sayılı TCK'nın 157. maddesinde hapis ve adli para cezaları birlikte öngörüldüğü halde sadece hapis cezasına hükmolunması suretiyle eksik ceza tayini ve sanığın Adli Sicil kaydındaki en ağır cezayı içeren mahkumiyeti yerine daha az cezayı gerektiren hükümlülüğünün tekerrüre esas alınması aleyhe temyiz olmadığından bozma sebebi yapılmamıştır. Ancak;
+Mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirinin ne şekilde uygulanacağı, süresi ve bu hususta karar verecek mercii 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanun'un 108. maddesinde düzenlenmiş olup, aynı maddenin 5. fıkrası ile tekerrür dolayısıyla belirlenen denetim süresinde koşullu salıvermeye ilişkin hükümlerin uygulanacağının belirtilmesi karşısında, denetimli serbestlik tedbirinin süresinin infaz aşamasında 5275 sayılı Kanun hükümleri uyarınca belirlenmesinin gerektiği gözetilerek 5237 sayılı TCK'nın 58. maddesinin 7. fıkrası gereğince hükümlü hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının belirtilmesiyle yetinilmesi gerekirken, infazı kısıtlar biçimde 5275 sayılı Kanun'un 108/4. maddesi uyarınca sanık hakkında bir yıl süreyle denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı yasanın 8.maddesi uyarınca uygulanması gereken CMUK'nın 321.maddesi gereğince BOZULMASINA, 20/06/2013 tarihinde oybirliğiyle karar verildi.
