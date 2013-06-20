@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2013/2518 E. , 2013/6939 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ..., katılan ... Yönetimi ve davalı Hazine tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Dava konusu taşınmazların içinde bulundukları geniş pafta örneği,
+2) Çekişmeli taşınmazlara komşu olan...Köyü 758 nolu ve Tahiriye Köyü 575 ve 139 sayılı parsellere ait kadastro tutanağı ve ekleri, davalı iseler dava dosyaları, varsa dayanak tapu ve vergi kayıtlarının tüm tedavülleriyle birlikte, kesinleştilerse kadastroca oluşan tapu kayıt örnekleri,
+3) Fen bilirkişi raporuna göre dava konusu yerlerin bir kısmının 759 nolu Hazine adına kayıtlı taşınmaz içerisinde kaldığı bildirildiğinden 759 sayılı parsele ait kadastro tutanağı ve ekleri, davalı ise dava dosyası, varsa dayanak tapu ve vergi kayıtlarının tüm tedavülleriyle birlikte, kesinleştiyse kadastroca oluşan tapu kayıt örneği,
+4) Mahkemece, dava konusu taşınmazlar ve etrafını gösterir en eski tarihli memleket haritası ve hava fotoğrafları ile dava tarihinden 15 - 20 yıl öncesine ait iki ayrı tarihte çekilmiş stereoskopik hava fotoğrafları ve bu fotoğraflara dayanılarak üretilmiş orijinal renkli memleket haritaları bulunduğu yerlerden istenerek dosya içine konulduktan sonra,
+5) Dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek en eski tarihli memleket haritası ve hava fotoğrafları ile dava tarihinden 15 - 20 yıl öncesine ait iki ayrı tarihte çekilmiş stereoskopik hava fotoğrafları ve bu fotoğraflara dayanılarak üretilmiş orijinal renkli memleket haritaları (1/5000, 1/25000 ölçekli olarak ayrı ayrı) ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de en eski tarihli memleket haritası ve hava fotoğrafları ile dava tarihinden 15 - 20 yıl öncesine ait iki ayrı tarihte çekilmiş stereoskopik hava fotoğrafları ve bu fotoğraflara dayanılarak üretilmiş orijinal renkli memleket haritaları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazların konumunu çevre parsellerle birlikte haritalar üzerinde gösterecekleri müşterek imzalı açıklamalı ek rapor kendilerinden alınarak dosya içine konulması,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 20/06/2013 günü oy birliği ile karar verildi.
