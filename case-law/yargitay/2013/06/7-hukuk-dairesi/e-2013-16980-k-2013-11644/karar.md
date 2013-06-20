@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/16980 E. , 2013/11644 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalılardan ... Genel Müdürlüğü tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı . Dosya incelendi. Gereği görüşüldü:
+Dava haksız fiilden kaynaklanan maddi tazminat alacağının tahsili istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere,davalılar arasındaki yapım sözleşmesinde davalı ... Genel Müdürlüğü’nün diğer davalı yüklenici şirket üzerinde işin devamı süresince daimi denetim ve kontrol yetkisinin bulunmasına göre,davalı ... Genel Müdürlüğünün yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden harç alınmasına yer olmadığına,20.06.2013 gününde oybirliği ile karar verildi.
