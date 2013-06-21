@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2013/4816 E. , 2013/12970 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 12. Asliye Ticaret Mahkemesi’nce verilen 29/04/2009 gün ve 2008/386-2009/201 sayılı kararı bozan Daire’nin 28/06/2012 gün ve 2010/2511-2012/11354 sayılı kararı aleyhinde davacı vekili ve davalı banka iflas idaresi vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin Almanya’da çalışarak biriktirdiği paraları gurbetçiler için Türk gazetelerinde verdiği Dövize Yüksek Faiz başlıklı ilanına aldanarak İmar Bankası'na yatırdığını ve hesap cüzdanı aldığını, bankanın 03.07.2003 tarihli kararla ...’ye devredildiğini, ayrıca BDDK tarafından Off Shorre’ye para yatıranlara paranın ödenmeyeceğinin belirtildiğini, oysa ki müvekkilinin parayı Off Shore’ye değil bankaya yatırdığını, cüzdan üzerine Off Shore yazılmasının müvekkilinin talimatı dışında olduğunu, paranın İmar Bankası A.Ş. bünyesinde bulunduğunun ve Off Shore’ye aktarılmadığının tespitine, 109.520,75 Euro karşılığı olan 210.104,61 TL’nin davalılardan faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılardan ... dışında kalan davalılar vekilleri davanın reddini istemişlerdir.
+Mahkemece Bankacılık Denetleme ve Düzenleme Kurumu hakkında açılan davada mahkemenin görevsizliğine ... hakkında davanın husumet nedeniyle reddine, müflis T.İmar Bankası T.A.Ş., ..., ... hakkında açılan davanın ise erken açılmış dava olması nedeniyle reddine, Off Shore hakkında eda davası açılması gerekir iken tespit davası açıldığından ... hakkında açılan davanın da reddine dair verilen kararın davacı,davalı banka ve ... vekillerince temyizi üzerine karar Dairemizin 2010/2511 E,2012/11354 K sayılı ilamıyla ilamda yer alan gerekçelerle bozulmuştur.
+Davacı ve davalı banka iflas idaresi vekili karar düzeltme isteminde bulunmuştur.
+
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekili ve davalı banka iflas idaresi vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekili ve davalı banka iflas idaresi vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 06,55 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca takdiren 219,00 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak hazineye gelir kaydedilmesine, davalı harç ve cezadan muaf olduğundan harç ve ceza alınmasına mahal olmadığına, 21/06/2013 tarihinde oybirliğiyle karar verildi.
