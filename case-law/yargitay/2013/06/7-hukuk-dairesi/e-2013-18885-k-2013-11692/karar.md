@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2013/18885 E. , 2013/11692 K.
+
+"İçtihat Metni" Davalı ... Denizcilik Gemi Bakım Onarım Gıda Turz.San.Tic.Ltd.Şti.nin yokluğunda karar verildiği ancak gerekçeli kararın davalıya tebliğ edildiğine ilişkin tebliğ belgesinin dosyada bulunmadığı anlaşılmakla, tebliğ edilmiş ise tebliğ belgesinin eklenmesine, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432.maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 21.06.2013 gününde oybirliğiyle karar verildi.
