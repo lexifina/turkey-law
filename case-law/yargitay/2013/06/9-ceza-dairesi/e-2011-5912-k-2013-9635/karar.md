@@ -1,0 +1,15 @@
+9. Ceza Dairesi 2011/5912 E. , 2013/9635 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne yardım etme
+Hüküm : 1- Sanıklar ... ve ... hakkında; Beraat 2- Sanıklar ... ve ... hakkında; TCK'nın 314/3 ve 220/7. maddelerinin yollamasıyla 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53/1-2-3, 58/6, 63, 54. maddeleri uyarınca mahkumiyet, müsadere
+Temyiz edenler : 1- Sanıklar ... ve ... müdafileri, 2- Cumhuriyet savcısı
+
+Dosya incelenerek gereği düşünüldü:
+1- Sanıklar ... ve ... hakkında kurulan hükme yönelik incelemede;
+Yakalama, el koyma, iletişim takibine ilişkin tutanaklar ile tüm dosya kapsamından, silahlı terör örgütünün kırsalında faaliyet gösteren ... Kod adlı ...'ın talimatları doğrultusunda terör örgütü mensuplarına teslim edilmek üzere telefon, sim kart, ayakkabı ve gıda malzemelerini satın alan, örgütün kırsalına gidecek olan kişilerle ilgili bilgi toplayan ve belirlenen kişileri kırsala gönderen, güvenlik güçleri hakkında bilgi toplayan sanık ... ile ... Kod adlı...ile irtibatlı olan ve ... Kod adı ile güvenlik güçlerinin faaliyetlerine ilişkin istihbari bilgileri telefon ile bağlandığı örgütün kontrolündeki yayın kuruluşu aracılığı ile örgüte ve örgütün kırsaldaki elemanlarına güncel olarak aktaran sanık
+...'ın eylemlerinin işleniş biçimi ve niteliğinden hareketle terör örgütünün hiyerarşik yapısına dahil üyesi olarak kabul edilip TCK'nın 314/2. maddesi uyarınca cezalandırılmaları gerekirken yazılı şekilde uygulama yapılması, TCK'nın 314/3. maddesindeki atfın ve 220/7. maddesindeki düzenlemenin niteliği karşısında sonuca etkili görülmeyip bozma nedeni yapılmamıştır.
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanıkların suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde suç vasfı tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2- Sanıklar ... ve ... hakkında kurulan hükme yönelik temyize gelince;
+25.06.2008 tarihinde ... ilçesinde güvenlik güçleri ile girdiği çatışmada ölü olarak ele geçirilen terör örgütü üyesi ...adlı...'in üzerinde ele geçen ve saklanan silahların, yerini ve mevkiini bilen kişinin sanık ... olduğunu belirtilen el yazılı örgütsel döküman ile öldürülen örgüt üyesi tarafından saklanan silahların örgüte teslimine yönelik olarak sanıklar arasındaki iletişim tespitine ilişkin tutanaklar ile tüm dosya kapsamına göre sanıkların sübut bulan ve unsurları itibariyle oluşan silahlı terör örgütüne yardım etme suçundan TCK'nın 314/3 ve 220/7. maddeleri yollamasıyla 314/2. maddesi uyarınca mahkumiyetleri yerine delillerin takdirinde yanılgıya düşülerek yazılı gerekçe ile beraatlerine karar verilmesi,
+Kanuna aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 21.06.2013 tarihinde oybirliğiyle karar verildi.
