@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2013/10964 E. , 2013/9736 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+K A R A R
+HUMK.nun 443/4 (HMK'nun 367/2) maddesi gereğince gayrimenkul ile ilgili ayni haklara ilişkin kararlar kesinleşmedikçe icra edilemez. Bu nedenle aynı ilamda yazılı eklentilerin de infazının istenebilmesi için ilamın kesinleşmesi zorunludur. Buna karşılık, gayrimenkulün aynına ilişkin olmayan (gayrimenkul üzerindeki kişisel "şahsi" haklara ilişkin olan) ilamların icraya konulabilmesi için bunların kesinleşmesine gerek yoktur. (Prof.Dr.Baki Kuru, İcra İflas Hukuku, 3.cift sayfa 2212)
+Somut olayda, ... . Asliye Hukuk Mahkemesi'nin 22.11.2012 tarih ve 2010/299 Esas, 2012/975 Karar sayılı ilamının incelenmesinde; Mahkemece alacaklıların müdahalenin önlenmesi ve ecrimisile ilişkin taleplerinin kısmen kabulüne karar verildiği görülmektedir. İlamın içeriğinin incelenmesinde taşınmazların aynı ihtilaflı olmadığı (gayrimenkulün alacaklılara aidiyeti hususunda ihtilaf olmadığı) anlaşıldığından, ilamın infazı için kesinleşmesine gerek bulunmadığı gibi, ilamın ferilerinden olan vekalet ücreti ve yargılama giderleri ile ecrimisil alacağı yönünden de takip başlatılması için kararın kesinleşmesi koşulu bulunmamaktadır.
+O halde, hüküm kesinleşmeden icra takibine konulamayacağından bahisle şikayetin kabulüne karar verilerek diğer şikayet hakkında karar verilmemesi isabetsizdir.
+SONUÇ : Alacaklı vekilinin temyiz itirazının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle 6100 sayılı HMK. nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK.nun 428. ve İİK.nun 364 .maddeleri uyarınca BOZULMASINA, taraflarca HUMK. nun 388/4. (HMK m.297/ç) ve İİK.nun 366/3.maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 21.06.2013 gününde oybirliğiyle karar verildi.
