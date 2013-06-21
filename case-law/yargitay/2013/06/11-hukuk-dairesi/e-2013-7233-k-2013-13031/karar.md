@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/7233 E. , 2013/13031 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Isparta 1. Asliye Hukuk Mahkemesi’nce verilen 27/10/2011 gün ve 2008/199-2011/299 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Davacı vekilince 04.03.2013 tarihli dilekçe ile karar düzeltilmesi isteminde bulunulmuş ise de daha sonra karar düzeltilmesi isteminden vazgeçildiğine ilişkin dilekçe dosyaya ibraz edilmiş olup dilekçeyi veren kişinin kimlik tespiti yapılmadığı gibi anılan dilekçeyi veren vekilin vekaletnamesinde karar düzeltilmesi isteminden vazgeçme yetkisi de bulunmamaktadır. Bu durumda, davacı vekili tarafından yapılan vazgeçme isteminin değerlendirilmesi için vekilin kimlik tespitinin yapılması gerekli olup, mahkemece davalı vekiline bu konuda uygun süre tanınarak ihtarda bulunulması, ayrıca dilekçeyi veren vekile karar düzeltilmesi talebinden vazgeçme yetkisini içerir vekaletname sunması için de süre verilmesi, açıklanan eksiklikler giderildikten sonra her halükarda davalı ... vekilinin karar düzeltme istemi konusunda inceleme yapılmak üzere dosyanın Dairemize gönderilmesi gerektiğinden dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.06.2013 tarihinde oybirliğiyle karar verildi.
