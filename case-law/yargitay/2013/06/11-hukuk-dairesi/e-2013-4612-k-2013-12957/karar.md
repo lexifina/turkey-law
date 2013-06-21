@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2013/4612 E. , 2013/12957 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 8. Asliye Ticaret Mahkemesi’nce verilen 23.09.2010 gün ve 2009/811-2010/484 sayılı kararı bozan Daire’nin 20.12.2012 gün ve 2011/507-2012/21289 sayılı kararı aleyhinde davalı şirket vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili şirketin Toprakbank A.Ş.'den kullandığı krediye diğer müvekkilinin müşterek borçlu müteselsil kefil olarak imza attığını, şirketin borçlarını ödemede güçlük çekmesi üzerine 28.10.1998 tarihinde imzalanan protokol ile şirketin borçlarının belirlendiğini ve belirlenen borcun 745.000 DM’lik kısmını ödemeyi davalıların taahhüt ettiklerini, protokolde belirtilen ödeme planına göre 7 taksidi ödeyen davalıların bakiye 3 takside tekabül eden 223.500 DM'yi ödemediklerini, yıllarca ödenmeyen borcun Toprakbank A.Ş.'nin TMSF' ye devri üzerine yeniden gündeme getirildiğini ve TMSF ile davacı ... arasında imzalanan 20.04.2005 tarihli protokol çerçevesinde davacıların ve davalı şirket tarafından devralınan borcun %71.11'lik kısmının ödendiğini, oysa ödenen kısmın içinde davalıların üstlendikleri borcun da bulunduğunu ileri sürerek, 08.08.2005 tarihi itibarıyla 185.948 YTL'ye tekabül eden ödemenin temerrüt tarihinden itibaren avans faizi ile birlikte davalılardan rucuen tahsilini istemiştir.
+Davalılar vekili davanın reddini istemiştir.
+Mahkemece davalı Sezbay A.Ş.’ye açılan davanın reddine, davacı Sezin A.Ş. ile davalı ... hakkında verilen kararın bozma kapsamı dışında kalarak kesinleşmiş olmakla anılan taraflar hakkında yeniden hüküm tesisine yer olmadığına dair verilen kararın davacı ... vekilince temyizi üzerine karar Dairemizin 2011/507 E, 2012/21289 K sayılı ilamıyla ilamda yer alan gerekçelerle bozulmuştur.
+Davalı şirket vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı şirket vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı şirket vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken
+
+50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyen davalı şriketten alınarak Hazine’ye gelir kaydedilmesine, 21.06.2013 tarihinde oybirliğiyle karar verildi.
