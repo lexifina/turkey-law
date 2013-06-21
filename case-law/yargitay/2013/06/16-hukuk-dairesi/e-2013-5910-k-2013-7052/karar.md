@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/5910 E. , 2013/7052 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 102 ada 45 ve 46 parsel sayılı 568.46 ve 41.76 metrekare yüzölçümündeki taşınmazlar irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar ... ve ... adlarına 1/2'şer oranda, 102 ada 47 parsel sayılı 3180.70 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak 102 ada 46 parselin tamamının, 45 ve 47 parsellerden 20 metrekarelik kısmının adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda 102 ada 45 ve 47 sayılı parseller yönünden davanın reddi ile tespit gibi tesciline, 102 ada 46 sayılı parsel yönünden davanın kabulü ile davacı ... adına tesciline karar verilmiş; hüküm, davacı vekili ile davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 21.06.2013 gününde oybirliği ile karar verildi.
