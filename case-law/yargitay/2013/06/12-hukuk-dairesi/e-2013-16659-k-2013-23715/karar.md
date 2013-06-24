@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2013/16659 E. , 2013/23715 K.
+
+"İçtihat Metni"
+SAS NO : 2013/16659
+KARAR NO : 2013/23715
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, borçlu vekilinin süresinde icra mahkemesine yaptığı başvurusunda, bono altındaki imzanın bono düzenleme yetkisine haiz şirket temsilcisi olan M.Ö.A’a ait olmadığını diğer şirket temsilci M.T. E ’a ait olduğunu belirterek borca itiraz ettiği, diğer şikayet sebeplerini de ileri sürerek icra mahkemesinden takibin iptalini istediği anlaşılmıştır.
+Takip dayanağı bonoda borçlu şirket adına atılan keşideci imzasının M. T. E ait olduğu tartışmasızdır. 13.10.2011 tarihli Ticaret Sicil Gazetesi’nde ilan edilen ortaklar kurulu kararı ile M. T. E.’ın 10 yıl süreyle şirketi geniş anlamda ve münferiden temsil ve ilzama yetkili kılındığı görülmüştür. Borçlar Kanunu'nun 449. maddesine göre ticari mümessil, bir ticarethane veya fabrika ve ticari şekilde işletilen diğer müessese sahibi tarafından, işlerini idare ve müessesenin imzasını kullanarak vekaleten imza koymak üzere sarih veya zımni kendisine mezuniyet verilen kimsedir. Aynı kanunun 450/1. maddesinde de ticari mümessilin, hüsnüniyet sahibi 3. şahıslara karşı, müessese sahibi hesabına kambiyo taahhüdünde bulunmak ve onun namına müessesenin gayesine dahil olan bütün tasarrufları yapmak salahiyetini haiz sayıldığı belirtilmiştir. Dolayısıyla, ticari mümessilin kambiyo senedi düzenlemesi için ayrıca yetki verilmesi gerekmediğinden, M. T. E’ın imzaladığı bonodan dolayı takip borçlusu şirket sorumludur.
+O halde, mahkemece, itirazın reddi yerine yazılı gerekçe ile kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24.06.2013 gününde oybirliğiyle karar verildi.
