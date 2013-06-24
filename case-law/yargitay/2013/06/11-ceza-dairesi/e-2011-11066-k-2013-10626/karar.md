@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2011/11066 E. , 2013/10626 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun resmi evrakta sahteciliği
+HÜKÜM : 765 sayılı TCK.nun 339/1-1, 59. maddeleri gereğince 2 yıl 6 ay hapis cezası
+
+I-Katılan vekilinin temyiz itirazlarının incelenmesinde:
+Sanığa yüklenen resmi belgede sahtecilik suçundan suça konu belge kendisine karşı kullanılmayan PTT İl Müdürlüğünün doğrudan zarar görmediği, usulsüz olarak verilen ve hukuken geçerliliği bulunmayan katılma kararının da hükmü temyiz yetkisi vermeyeceği cihetle söz konusu kurum vekilinin vaki temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gerekli 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II-Sanık müdafiinin temyiz itirazlarının incelenmesine gelince;
+1-Belgede sahtecilik suçlarında kast, zarar vermek bilinç ve iradesi olup, olay tarihinde Kocaköy PTT şubesinde posta dağıtıcısı olarak görev yapan sanığın şifai olarak orada bulunan personelin rahatsız olması nedeniyle Bağlar şubesinde görevlendirildiği, Diyarbakır Gökalp Vergi Dairesi Müdürlüğünce ... adına çıkartılan tebligatı şüphelinin 12.12.2004 tarihinde bizzat alıcısına tebliğ edilmediği halde "bizzat ... imzasına tebliğ edildi." şeklinde şerh düşerek tebliğ mazbatasını sunduğunun iddia olunması, sanığın savunmasında olay tarihinde asıl görevli olan ... ve ...'a yardım için gittiğini, tebligat adresinin üç katlı bir ev olduğunu, muhatap evde olmadığı için kimsenin tebligatı almadığı, daha sonra muhatabın kardeşi olduğunu söyleyen bir kişinin tebligatı almak istemis üzerine görevli arkadaşların tebligatı ona verdiğini ve yanlışlıkla bizzat kaşesini vurduğunu ifade etmesi karşısında, sanığın beyanlarında adları geçen ve dağıtıcı olarak görev yapan ..., ... ile adına tebligat çıkarılan ...'in olaya ilişkin bilgi ve görgüsüne başvurularak sanığın iddia ettiği hususların doğruluğu araştırılarak tebligat yapılacak muhatabın kardeşi olduğunu söyleyen şahsa gerçekten tebligat evrakının verilip verilmediği hususu da açıkça tespit edildikten sonra hukuki durumunun takdir ve tayini gerekirken eksik soruşturma ile yazılı şekilde hüküm kurulması,
+2-Sanık hakkında hüküm kurulurken dava ile ilgisi olmayan ..., ... ve ... isimli şahısların da sanık olarak hükme dahil edilerek hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 24.06.2013 gününde oybirliğiyle karar verildi.
