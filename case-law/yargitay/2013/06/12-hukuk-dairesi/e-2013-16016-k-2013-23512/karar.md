@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2013/16016 E. , 2013/23512 K.
+
+"İçtihat Metni"
+
+ESAS NO : 2013/16016
+KARAR NO : 2013/23512
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Borçlu icra mahkemesine yaptığı başvuruda; 3.kişi ..... Dış Tic. AŞ.'de bulunan hisse haczinin usule uygun yapılmadığını bu nedenle geçersiz haciz işlemine dayanarak kıymet takdiri yapılması, bilanço ve ticari defterlerin ibrazı yönünde 3.şahıs ....... San ve Dış. Tic. AŞ'ne muhtıra gönderilmesinin usulsüz olduğunu belirterek şikayette bulunduğu anlaşılmıştır.
+Borçlunun şikayeti bu haliyle; hisse haczinin yasaya aykırı olduğu nedeniyle haczin geçersiz olduğuna ilişkindir.
+Anonim şirketlerde hisse senedi çıkarılması zorunluluğu yoktur. Hisse senedi çıkarılmış ise, bunlar İcra İflas Kanunu'nun menkul mallarla ilgili haciz ve muhafaza hükümlerini düzenleyen 88.maddesi uyarınca icra müdürlüğünce haczedilebilir ve muhafaza altına alınır. Hisse senedi çıkarılmamış ise, borçlunun üçüncü kişi nezdinde bulunan ve henüz kıymetli evraka bağlanmamış hisse hakları İİK.nun 94.maddesi gereğince şirkete haciz yazısı tebliğ olunarak haczedilir. Borçlunun hissesinin haczedildiğinin tebliği üzerine, anonim şirketçe, haczin şirket pay defterine işlenmesi zorunlu olmakla birlikte, haciz, şirket pay defterine işlenmemiş olsa bile şirkete tebliğ tarihinde yapılmış sayılır. Öte yandan icra müdürü mahalline (şirket merkezine) bizzat giderek, haczi şirkete tebliğ etmek suretiyle ve bu hususu tutanakla tespit ederek çıplak pay haczini yapabilir. Bu durumda da, haczin şirkete tebliğ edildiği tarih haciz tarihi sayılır. Anonim ve hisseli komandit şirketlerin henüz kıymetli evrak niteliğinde senede bağlanmamış hisselerinin haczinde İİK.nun 94.maddesi doğrultusunda yapılan tebliğden sonra şirket idaresi itirazda bulunmamış veya itiraz reddedilmiş ise hisselerin borçlu adına ve hesabına şirket nezdinde ve mamelekinde bulunduğu kesinleşir.
+Bu durumda mahkemece şirket hisse haczinin usulüne uygun yapılıp yapılmadığı yönünde İİK 88 ve İİK 94.maddeleri uyarınca araştırma yaparak oluşacak sonuca göre karar vermesi gerekirken, yazılı gerekçe ile muhtıranın iptali yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24/06/2013 gününde oybirliğiyle karar verildi.
