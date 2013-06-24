@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2013/7451 E. , 2013/9719 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 29.12.2010 gününde verilen dilekçe ile önalım hakkından kaynaklanan tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 12.03.2013 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_K A R A R_
+Dava, önalım hakkından kaynaklanan tapu iptali ve tescil istemine ilişkindir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı vekili dava konusu taşınmazın paydaşları arasında fiilen taksim edilerek kullanıldığı, dava konusu 297 parsel sayılı taşınmazın toplulaştırma sonucu 110 ada 5 parsel sayılı taşınmaza ifraz gördüğü, yeni 110 ada 5 parsel sayılı taşınmazda davalının payının mevcut olduğu ancak davacının payının ise bulunmadığı gerekçesi ile temyiz etmiştir.
+Önalım hakkı paylı mülkiyet hükümlerine tabi taşınmazlarda bir paydaşın payını kısmen veya tamamen 3. kişiye satması halinde diğer paydaşlara bu satılan payı öncelikle satın alma yetkisi veren bir haktır.
+Önalım davasına konu payın ilişkin bulunduğu taşınmaz paydaşlarca özel olarak kendi aralarında taksim edilip her bir paydaş belirli bir kısmı kullanırken bunlardan biri kendisinin kullandığı yeri ve bu yere tekabül eden payı bir üçüncü şahsa satarsa, satıcı zamanında bu yerde hak iddia etmeyen davacının tapuda yapılan satış nedeniyle önalım hakkını kullanması 4721 sayılı TMK’nın 2. maddesinde yer alan dürüstlük kuralı ile bağdaşmaz. Kötü niyet iddiası 14.02.1951 gün ve 17/1 sayılı İçtihadı Birleştirme Kararı uyarınca davanın her
+aşamasında ileri sürülebileceği gibi mahkemece de kendiliğinden nazara alınması gerekir. Bu gibi halde savunmanın genişletilmesi söz konusu değildir. Eylemli paylaşmanın varlığı halinde davanın reddi gerekir.
+Somut olayda, önalıma konu payın bulunduğu 973.000 m2 yüzölçümlü 297 parsel sayılı taşınmazda davalı 2.000,00 TL bedel karşılığı 5/973 pay satın almıştır. Davacı bu paya karşı önalım hakkını kullanmak istediğini belirtmiş, davalı vekili ise temyiz dilekçesinde fiili taksimin mevcut olduğu ve toplulaştırma sonucu ifraz gören 110 ada 5 parsel sayılı taşınmazda davacının payının mevcut olmadığı savunmasında bulunmuştur. Bu durumda mahkemece dava konusu 297 parsel sayılı taşınmazın tüm tedavüllerini gösteren tapu kaydının getirtilmesi, 297 parsel sayılı taşınmazın toplulaştırmaya konu olup olmadığı, olmuş ise yeni oluşan parsellerde tarafların paydaşlığının devam edip etmediğinin belirlenmesi, tarafların paydaşlığının devam ettiğinin anlaşılması halinde davalı fiili taksim savunmasında bulunduğuna göre bu konuda davalıya delillerini sunması için mehil verilmesi, delil bildirildiği takdirde toplanması, varsa davacı delillerinin de toplanarak varılacak sonuca göre bir karar verilmesi gerekirken eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeplerle kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz harcının istek halinde yatırana iadesine, 24.06.2013 gününde oybirliği ile karar verildi.
