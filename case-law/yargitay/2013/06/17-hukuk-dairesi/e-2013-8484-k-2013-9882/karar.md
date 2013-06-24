@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2013/8484 E. , 2013/9882 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalı şirkete ait, trafik sigortası bulunmayan aracın neden olduğu kaza sonucu vefat edenin hak sahiplerine müvekkili tarafından ödeme yapıldığını, davalı araç sürücüsünün alkollü olduğunun tespit edildiğini, ödenen bedelin rücuan tahsili için davalıya yönelik başlatılan icra takibine davalının itiraz ettiğini belirterek itirazın iptaline ve takibin devamına karar verilmesini talep etmiştir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, davalıya ait aracın 6 ay süreyle başka bir şirkete kiralandığı, buna göre davalının işleten sıfatının bulunmadığı gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-2918 sayılı Karayolları Trafik Kanunu'nun 3. ve 19. maddeleri hükümlerine göre trafik kaydı "işleteni" kesin olarak gösteren bir karine değilse de, kimliğini belirleyen güçlü bir kanıt niteliğindedir. Ancak trafik kayıt maliki, işleten konumunda olmadığını işletenin bir üçüncü kişi olduğunu kanıtladığında, malik olmasına karşın, işleten
+sıfatıyla sorumlu tutulamaz. Bununla birlikte, zarar gören kişi, davasını açmadan önce işletenin trafik kaydında adı yazılı kişi olup olmadığı konusunda bir araştırma yapmakla yükümlü kılınamaz. Olağan olanı, davanın trafik kaydında adı yazılı kişiye yöneltilmesidir. Somut olayda da davacı, trafik kaydına dayanarak bu davayı davalı şirket aleyhine açmış ve onun işleten olmadığı davalının ileri sürdüğü kanıtlarla doğrulanmıştır. Bu nedenle davanın açılmasında davacının bir kusuru bulunmadığından davanın husumet nedeniyle reddi üzerine davalı yararına vekalet ücretine hükmedilmesi doğru değil bozma nedeni ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı HMK'nin geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK'nin 438/7 maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile, hüküm fıkrasındaki “Davalı kendisini vekille temsil ettirdiğinden AAÜT'ne göre hesap edilen 2.676,00 TL nispi vekalet ücretinin davacıdan tahsili ile davalı verilmesine” bendinin hükümden çıkarılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 24.6.2013 gününde oybirliğiyle karar verildi.
