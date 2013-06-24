@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "5. Ceza Dairesi",
+  "chamber_as_listed": "5. Ceza Dairesi",
+  "esas_no": "2012/11595",
+  "karar_no": "2013/6965",
+  "decision_date": "2013-06-24",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=1016072900",
+  "source_id": "1016072900",
+  "source_sha256": "34884c36ac80a8905abd40e8d7ab464c0d29b84c689885348af06aa2470a2723",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:1016072900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
