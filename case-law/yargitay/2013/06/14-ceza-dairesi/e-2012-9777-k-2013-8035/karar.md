@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/9777 E. , 2013/8035 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen 16.06.2011 gün ve 2010/520 Esas, 2011/494 Karar sayılı hükmün Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın hükümden sonra 10.06.2013 tarihinde öldüğünün Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla temin edilen nüfus kaydından anlaşılması karşısında, mahkemece mahallinde gerekli araştırma yapıldıktan sonra 5237 sayılı TCK.nın 64/1. maddesi göz önüne alınarak bir değerlendirme yapılması lüzumu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5271 sayılı CMK.nın 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, 24.06.2013 tarihinde oybirliğiyle karar verildi.
