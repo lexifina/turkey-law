@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/7795 E. , 2013/11852 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi taraf vekillerince istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre taraf vekillerinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davacıdan harç peşin alındığından yeniden alınmasına yer olmadığına, davalı Bakanlık harçtan muaf olduğundan harç alınmasına yer olmadığına, 24.6.2013 gününde oybirliğiyle karar verildi.
