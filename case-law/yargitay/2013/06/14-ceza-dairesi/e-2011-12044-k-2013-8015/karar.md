@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/12044 E. , 2013/8015 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve hakaret suçlarından sanık ...'nın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair ... Çocuk Mahkemesinden verilen 10.03.2009 gün ve 2008/111 Esas, 2009/281 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii ve katılan mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan sanık müdafii ve katılan mağdure vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 24.06.2013 tarihinde oybirliğiyle karar verildi.
