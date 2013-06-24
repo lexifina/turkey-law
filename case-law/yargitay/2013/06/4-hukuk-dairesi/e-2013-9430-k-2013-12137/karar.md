@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/9430 E. , 2013/12137 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 07/12/2012 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 29/03/2013 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiil nedeniyle uğranılan zararın tazmini istemine ilişkindir. Mahkemece dava kabul edilmiş, kararı davalı temyiz etmiştir.
+Davacı idare, davalının Devlet Ormanı sınırları içinde kalan ormanlık yerde açma yapıp, orman örtüsünü tahrip ederek idarenin zarara uğramasına neden olduğunu ileri sürerek uğradığı zararın ödetilmesini istemiştir.
+Dosya arasındaki bilgi ve belgelerden; 04.06.2009 günü tanzim edilen suç zabıt varakası uyarınca orman alanı içinde 3600m2 alanda ağaç kesmek yoluyla açma yaptığı ve boşluk alana fidan diktiği iddiası ile davalı hakkında kamu davası açılmış ise de, bilirkişi raporuna göre, açma yapıldığı iddia olunan saha içinde kesilen orman ağaçlarının dip kuturları incelendiğinde suç tarihinden önce ve kesildiği ve dip kısımların çürüdüğü, boşluk alandaki fındık fidanlarının da 5-6(keşif tarihinde 7-8)yaşlarında olduğu anlaşıldığından davalı sanığın eyleminin işgal ve faydalanma olarak değerlendirilerek mahkumiyetine ve hükmün açıklanmasının geri bırakılmasını karar verildiği , itiraz reddedilerek kararın 11/09/2012 tarihinde kesinleştiği anlaşılmıştır. Dava konusu edilen tazminat tutarı ise ağaç kesilerek açıldığı iddia olunan sahanın yeniden ağaçlandırılması için gerekli olan ağaçlandırma giderine ilişkindir.
+Şu durumda, dava konusu yerde davalı tarafından herhangi bir ağaç kesilmediği ve orman örtüsünün tahrip edilmediği anlaşıldığından ağaçlandırma gideri istemine ilişkin olan davanın reddi yerine kabulü doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 24/06/2013 gününde oybirliğiyle karar verildi.
