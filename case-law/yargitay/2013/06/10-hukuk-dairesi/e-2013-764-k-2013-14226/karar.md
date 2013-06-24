@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2013/764 E. , 2013/14226 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, iş kazası sonucu sürekli iş göremezlik durumuna giren sigortalıya bağlanan gelirler ile yapılan harcama ve ödemelerden oluşan Kurum zararının rücuan tahsili istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak davanın kısmen kabulüne karar verilmiştir.
+Hükmü, davacı ile davalı vekillerinin temyiz etmeleri üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkeme kararlarında nelerin yazılacağı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297’nci maddesinde belirtilmiştir. Hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.
+Aynı kural Hukuk Muhakemeleri Kanunu'nun 298’inci maddesinde de tekrarlanmıştır. Keza anılan Kanunun 321’inci maddesinde kararın tefhimi, mahkemece hükme ilişkin tüm hususların gerekçesi ile birlikte açıklanması suretiyle olacağı belirtilmiştir. Bu biçim yargıda açıklık ve netlik prensibinin gereğidir. Aksi hal, yeni tereddüt ve ihtilaflar yaratır. Hatta giderek denebilir ki, dava içinden davalar hedefine ulaşmasını engeller. Kamu düzeni ve barışı oluşturulamaz. Ayrıca bozma kararı ile ilk hüküm hayatiyetini yitirdiğinden ona atıf suretiyle hüküm tesisinin yukarıda açıklanan kurallara uygun düşmeyeceği de aşikârdır. (Hukuk Genel Kurulu'nun 19.06.1991 gün 323/391 sayılı, 10.09.1991 gün 281-415 ayılı, 25.09.1991 gün 355-440 ve 28.01.2004 gün 25-48 sayılı kararları).
+Mahkemenin, davanın kabulüne ilişkin bozulan ilk hükmünün, davalılardan ... vekilinin temyizi üzerine, Dairemizin 02.07.2012 günlü ilamıyla bozulmasının ardından, bozmaya uyularak yapılan yargılama sonucunda kurulan eldeki hükümde; ilk hükmü temyiz etmeyen diğer davalılar yönünden yeniden hüküm tesis edilmeksizin bozma ile hayatiyetini yitiren ilk hükme atıf suretiyle hüküm tesisi yukarıda açıklanan hukuki olgularla, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı ile davalı vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem halinde davalıya iadesine, 24.06.2013 gününde oybirliğiyle karar verildi.
