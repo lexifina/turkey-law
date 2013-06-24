@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2013/6966 E. , 2013/7125 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin, 26.11.2012 tarihli geri çevirme kararı gerekleri tam olarak yerine getirilmemiştir. Dava konusu ... Köyü 1204 parsel sayılı taşınmaza ve komşusu 1208 parsel sayılı taşınmaza ait Toprak Tevzi evrakları istendiği halde, dava konusu olmayan 486, 1582 ve 491 parsel sayılı taşınmazların kadastro tutanakları ve dayanağı belgeler getirtilmiş, davacının dayandığı tapu kaydı ise tesisinden itibaren getirtilerek dosyaya konulmamıştır. Bu nedenle,
+1- 2 nolu ...Komisyonu tarafından yapılan çalışmalar sırasında 486 ve 1582 parsel numarası ile belirtmesi yapılan taşınmazların belirtmelik tutanakları ve tutanaklarda ilgili parsel kısmında taşınmaza uygulandığı belirtilen tapu ve vergi kaydı olması halinde bu kayıtların tesisinden itibaren tüm tedavülleri ile ve varsa haritası ile birlikte getirtilmesi,
+2- Yine 2 nolu ...Komisyonu tarafından yapılan çalışmalar sırasında 491 parsel numarası ile belirtmesi yapılan taşınmazın belirtmelik tutanağı ve tutanakta ilgili parsel kısmında taşınmaza uygulandığı belirtilen tapu ve vergi kaydı olması halinde bu kayıtların ilk tesisinden itibaren tüm tedavülleri ile ve varsa haritası ile birlikte getirtilmesi,
+3- Davacı tarafın dayandığı Nisan 1949 tarih 24 nolu tapu kaydının ilk tesisinden itibaren tüm tedavülleri ile ve sınır ve miktarlardaki değişiklik sebeplerini açıklar şekilde ve varsa haritası ile birlikte getirtilerek dosyaya konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 24.06.2013 gününde oybirliğiyle karar verildi.
