@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2013/7669 E. , 2013/11712 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala Zarar Verme, Hırsızlık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Hırsızlık suçu, bir başkasının taşınır malının, rızası olmaksızın alınması ile oluşur. Rızanın geçerli olabilmesi için bulunması gereken koşulların varlığı hâlinde zilyedin rızası bir hukuka uygunluk nedeni teşkil edecek ve suç oluşmayacaktır. Failin kendisine veya başkasına bir yarar sağlamak maksadıyla hareket etmesi yeterli olup, bunun fiilen temini şart değildir. Bu yarar, maddi veya manevi olabilir. Almak fiilinden maksat, suçun konusunu oluşturan mal üzerinde mağdurun zilyetliğine son verilmesi, mağdurun suç konusu eşya üzerinde zilyetlikten ... tasarruf haklarını kullanmasının olanaksız hâle gelmesidir. Bu tasarruf olanağı ortadan kaldırılınca suç da tamamlanır.
+Sanık ...’in, TRT verici istasyonu binasının dış demir kapı kilidini kırarak içeri girdiği ve binada bulunan üç adet uydu alıcısını alarak götürdüğünün iddia
+edildiği olayda; sanığın aşamalardaki tüm savunmalarında üzerine atılı suçlamaları kabul etmemesi, tanıklar ... ve ...'ın beyanlarının sanık savunmasını desteklemesi, yapılan aramalarda suç unsurlarına rastlanılmaması hususları gözetilerek, sanığın cezalandırılmasına yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gerekçesiyle verilen beraat kararlarında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin temyiz itirazlarının reddiyle, mala zarar verme ve hırsızlık suçlarından verilen beraat hükümlerinin ONANMASINA, 24.06.2013 gününde oybirliğiyle karar verildi.
