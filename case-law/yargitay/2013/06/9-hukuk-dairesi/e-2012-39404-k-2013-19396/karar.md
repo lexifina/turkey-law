@@ -1,0 +1,11 @@
+9. Hukuk Dairesi 2012/39404 E. , 2013/19396 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Davacı, hafta tatili, fazla çalışma, gece çalışma ücreti alacağı, genel tatil, izin ücreti, yol parası alacağı, ikramiye alacağı ve ... gereği yapılması gereken ücret zamlarının yapılmamasından kaynaklanan ücret farkı alacağının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ....tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 24.06.2013 gününde oybirliği ile karar verildi.
