@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2012/14013 E. , 2013/12205 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı PTT Genel Müdürlüğü vekili Avukat ... tarafından, davalı ... aleyhine 20/01/2011 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 22/05/2012 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince:
+Dava, itirazın iptali istemine ilişkindir. Yerel mahkemece, davanın kabulüne, % 40 oranında icra inkar tazminatına karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Takibe konu alacak, üvey annesini usulsüz olarak sağlık hizmetlerinden yararlandırdığı tespit edilen davalının, sağlık hizmet bedelini ödememesinden kaynaklanmaktadır. Alacak miktarı başlangıçta belirli olmayıp, çözümü bilirkişi incelemesi ve yargılamayı gerektirmiştir. Bu nedenle, likit bir alacaktan söz edilemez. Şu halde, olayda uygulama yeri bulunmayan İİK'nun 67/2. maddesi gereğince davalının icra inkar tazminatı ile sorumlu tutulmasına yasal olanak bulunmamaktadır.
+Yerel mahkemece, açıklanan yön gözetilmeyerek davalının icra inkar tazminatı ile sorumlu tutulmuş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de, belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, 6100 sayılı HMK'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan 1086 sayılı HUMK’nun 438/7. maddesi uyarınca karar düzeltilerek onanmalıdır.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle, hüküm kısmının icra inkar tazminatına ilişkin (2) sayılı bendinin tümden silinerek yerine “Alacak likit olmadığından davacının icra inkar tazminatı isteminin reddine” biçimindeki sözcük dizisinin yazılmasına, davalının diğer temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 24/06/2013 gününde oybirliğiyle karar verildi.
