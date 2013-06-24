@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/20587 E. , 2013/17247 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna Aykırılık
+Hüküm : 2863 sayılı Kanunun 65/b, 5237 sayılı TCK'nın 62, 52/2-4, 51, 53. maddeleri uyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Nevşehir Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'nun 12/11/1999 gün ve 1123 sayılı kararı ile 1. derece arkeolojik ve doğal sit alanı olarak tescil edilen bölgede bulunan sanığın 2002 yılında ölen babasına ait olup sanık tarafından kullanılan 7979 parsel sayılı arazi üzerine lokanta yaptırdığı, dosya kapsamında mevcut 11/11/2009 tarihli bilirkişi raporunda söz konusu arazi üzerinde 10,80mt x 6,10mt uzunluğunda ahşap malzemeden duvar ve pvc kaplamadan cam yapılıp çatısının saç malzeme ile kapatılıp tabanına seramik döşenerek inşai ve fiziki müdahalede bulunulduğunun sübuta erdiği anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan, katılan vekilinin cezanın ertelenmemesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Hükümde sanık hakkında asgari hadden ceza tayin edildiği bildirilmesi ve hapis cezası alt sınırdan belirlenmesine rağmen, adli para cezasının alt sınırdan uzaklaşılarak belirlenmesi suretiyle çelişkiye düşülmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının birinci paragrafındaki adli para cezası miktarının “5 tam gün”, ikinci paragrafındaki adli para cezası miktarının “4 gün ” ve 4. fıkradaki para cezası miktarı "80 TL adli para cezası" olarak düzeltilmesi ile hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 24/06/2013 tarihinde oybirliğiyle karar verildi.
