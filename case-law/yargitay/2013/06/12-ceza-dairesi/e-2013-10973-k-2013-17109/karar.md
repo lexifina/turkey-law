@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/10973 E. , 2013/17109 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : Davanın kısmen kabulü ile 8.218,01 TL maddi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı ve davacı vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5721 sayılı CMK'nın 141. maddesinin 1. fıkrasının ( j ) bendinde malvarlığı değerlerine koşulları oluşmadığı halde el konulan kimselerin tazminat isteyebilecekleri düzenlenmekte olup, davacıya ait araca Petrol Kaçakçılığı, Hizmet Nedeniyle Güveni Kötüye Kullanma ve Suç Uydurma suçlarından yapılan soruşturma kapsamında Petrol Kaçakçılığında kullanıldığı iddiasıyla ... sürücüsü ... hakkında yapılan soruşturma sırasında el konulduğu, 5271 sayılı CMK'nın 128/2. maddesi uyarınca taşınmaz, hak, alacak ve diğer malvarlığı değerlerinin başka kişilerin zilyetliğinde bulunması halinde de elkoyma tedbiri uygulanabileceği yönündeki düzenleme ve Viranşehir Asliye Ceza Mahkemesinin 24.02.2009 tarih 2008/142 esas, 2009/48 sayılı kararıyla davanın sanığı ve aracın sürücüsü olan ... hakkında Petrol Kaçakçılığı suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği ve ... iyiniyetli üçüncü kişiye ait olduğundan müsaderesine karar verilmediği dikkate alındığında, sanık ile ... maliki olan davacı arasında genel hükümlere göre açılacak tazminat davasına konu edilmesi ve açılan maddi tazminat davasının reddi gerekirken yazılı gerekçelerle kabulü ile davacı lehine tazminata hükmedilmesi,
+Kanuna aykırı olup, davalı ve davacı vekillerinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 24.06.2013 tarihinde oybirliğiyle karar verildi.
