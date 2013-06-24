@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/7199 E. , 2013/17207 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Beraat
+
+Taksirle yaralama suçundan sanıkların beraatlerine ilişkin hükümler, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Cumhuriyet savcılarının nezdinde görev yaptıkları Asliye Ceza Mahkemesi kararlarına karşı, 5271 sayılı CMK'nın 260/2 ve 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 310. maddesi uyarınca tefhimden itibaren bir hafta içinde kanun yollarına başvuru hakkı mevcut iken, 14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Kanunun 26. maddesi ile 5320 sayılı Kanuna eklenen Geçici 3. maddesi ile 01.01.2014 tarihine kadar Asliye Ceza Mahkemesinde yapılan duruşmalarda Cumhuriyet savcısının bulunmayacağı, ancak verilen hükümlere karşı kanun yollarına başvurabilmesi amacıyla dosyanın Cumhuriyet Başsavcılığına gönderileceği hüküm altına alınmıştır. Bu açık yasal düzenlemeler uyarınca, Cumhuriyet savcılarının nezdinde görev yaptıkları asliye ceza mahkemesi kararlarına karşı hükümlerin Cumhuriyet Başsavcılığına gönderildiği tarihten itibaren bir hafta içinde kanun yollarına başvuru haklarının bulunduğunun kabulünde zorunluluk bulunmaktadır. Bu itibarla, Kocaeli 5. Asliye Ceza Mahkemesince verilen 06.10.2011 tarihli hükmün 20.11.2011 tarihinde görüldüsünü yapan Cumhuriyet Savcısının 22.11.2011 tarihli temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Yapılan yargılama sonunda yüklenen suç açısından sanıkların kusurlarının bulunmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, mahalli Cumhuriyet savcısının suçun oluştuğuna ilişkin temyiz itirazının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 24.06.2013 tarihinde oybirliğiyle karar verildi.
