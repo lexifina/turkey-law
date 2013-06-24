@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2013/14271 E. , 2013/23537 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından iki adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlanmıştır. Borçlular tarafından hamilin yetkili hamil olmadığı ve borcun ödendiği belirtilerek borca itiraz edilmiştir.
+İİK. nun 168/1. maddesinin 3, 4 ve 5. bentleri hükmüne göre, borçlunun borçlu olmadığını veya borcun itfa edildiğini, mehil verildiğini, alacağın zamanaşımına uğradığını, imzaya itirazını ve takibin müstenidi olan senedin kambiyo senedi vasfına haiz olmadığına yönelik şikayetini yasal 5 günlük süresi içerisinde icra mahkemesine yapması zorunludur.
+Somut olayda, 10 örnek ödeme emrinin, itiraz eden borçlulardan ... ve ...'e 22/03/2013 tarihinde tebliğ edildiği, borçluların ise yasal beş günlük süreden sonra (01/04/2013 tarihinde) icra mahkemesine itirazlarını bildirdikleri görülmektedir. Mahkemece borçlular ... ve ... yönüyle istemin süre aşımı sebebiyle reddine karar vermek gerekirken işin esası incelenerek yazılı şekilde ret kararı verilmesi doğru değil ise de; sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ: Borçluların temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), 24,30 TL onama harcı peşin alındığından başkaca harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24/06/2013 gününde oybirliğiyle karar verildi.
