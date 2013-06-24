@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2013/430 E. , 2013/16057 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kaçakçılık ve sahtecilik
+HÜKÜM : Beraatlerine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+... Motorlu Araçlar Tic. ve San. AŞ. adına, tescilli 27.09.2005 gün ve 76167 sayılı Gümrük Giriş Beyannamesi ile ithal edilen lastiklerin gümrük memuru tarafından yapılan muayenesi sonucu, lastiklerin üzerinde "made in taiwan" yazılarının bulunduğu ve gümrük beyannamesi eki belgelerinin beyana uygun olduğu, ancak gümrük beyannamesi eki menşe belgesinin üzerindeki imza ve yazıların gerçek olup olmadığının tespiti için Gümrük Müdürlüğünce Tayvan ülkesinden istenilen bilgiye cevaben Tayvan Türk Ticaret Ofisi tarafından 04.04.2006 tarihli yazısı ile, menşe belgesinin üzerindeki mührün Tayvan Ticaret Odası mührü ile aynı olmadığı ve menşe belgesinin Tayvan Ticaret Odası tarafından düzenlenmediğinin bildirildiği ve ithale konu lastiklerin elde bulunmadıkları cihetle; mahkemece, daha önce Gümrük soruşturmasında gelen belgeler ve gümrük beyanname eki menşe belgesi de eklenip Tayvan ilgili makamlarından sorularak, menşe belgesinin kendileri tarafından düzenlenip düzenlenmediğinin belirlenmesi ile ... ... Inc. şirketinin ticaret merkezinin neresi olduğu, Tayvan ve Çin'de üretim yapıp yapmadığı ve ithale konu lastiklerin üretim yerinin belirlenmesinin istenmesi ile sonucuna göre delillerin takdiriyle sanıkların hukuki durumlarının tayini gerekirken, eksik araştırmaya dayalı olarak yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 24.06.2013 günü, oybirliğiyle karar verildi.
