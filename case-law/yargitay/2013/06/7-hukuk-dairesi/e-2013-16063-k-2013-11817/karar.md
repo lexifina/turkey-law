@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/16063 E. , 2013/11817 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 14.01.2013 gün ve 2012/9002-2013/50 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Yerel mahkemece oluşturulan karar tarihine göre HUMK 3156 Sayılı Kanunla değişik 440/1 madddesi hükmünce karar düzeltme yoluna başvurma süresi 15 gündür. Karar düzeltme isteyen davacı ... vekili Av....'a Yargıtay ilamının tebliğ edildiği 25.02.2013 günü ile karar düzeltme dilekçesinin mahkemeye verildiği 14.03.2013 günü arasında yasada öngörülen 15 günlük süre geçmiştir. Bu durumda süre aşımından sonra verilen dilekçe inceleme konusu yapılamaz. Bu nedenlerle HUMK.'nun 440. maddesi hükmünce isteğin REDDİNE, peşin alınan red harcının istek halinde davacıya iadesine, 24.06.2013 gününde oybirliği ile karar verildi.
