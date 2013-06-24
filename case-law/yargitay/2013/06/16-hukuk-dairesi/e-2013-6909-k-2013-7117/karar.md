@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/6909 E. , 2013/7117 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Kadastro Kanunu'nun 22/a maddesi uyarınca yapılan uygulama kadastrosu sırasında Çamlık Köyü çalışma alanında ve TCDD adına tapuda kayıtlı bulunan eski 720 parsel sayılı 76.400 metrekare yüzölçümündeki taşınmaz 116 ada 16 parsel numarasıyla ve 78.351,4 metrekare olarak tespit edilmiştir. Davacı Hazine, 22/A madde uygulaması ile dava konusu taşınmazın sınırında bulunan eski 931 yeni 117 ada 8 parsel sayılı taşınmazın yüzölçümünün eksildiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, hükme dayanak yapılan fen bilirkişisi raporunda (A) harfi ile gösterilen 37,07 metrekarelik bölümün eski 931 yeni 117 ada 8 parsel sayılı taşınmaza eklenmesine, dava konusu taşınmazın 78.314,33 metrekare yüzölçümü ile tesciline karar verilmiş; hüküm, davalı TCDD tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına,24.06.2013 gününde oybirliği ile karar verildi.
