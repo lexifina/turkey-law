@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2012/4036 E. , 2013/10559 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında hükmolunan kısa süreli hapis cezasının seçenek yaptırıma çevrilmesine rağmen uygulama maddesi olarak TCK'nun 50/1-a maddesinin hüküm fıkrasında gösterilmemesi sonuca etkili olmayan yazım hatası kabul edilmiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1-5237 sayılı TCK.nun 58/6. maddesinde tekerrür halinde hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirileceği ve ayrıca mükerrirler hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağı öngörülmektedir. Aynı yasanın 7. fıkrası uyarınca da hükümlülük kararında bu durumun belirtilmesi gerekmektedir.
+Mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirlerinin yer aldığı 5275 sayılı Kanunun 108. maddesinde ise yalnızca mükerrirler hakkında tayin olunan özgürlüğü bağlayıcı ceza olan hapis cezalarının ne şekilde infaz edileceği belirtilmiş olup, bu maddede adli para cezasının infazı konusunda herhangi bir düzenleme bulunmamaktadır. 5275 sayılı Kanunun 106. maddesinde adli para cezasının infazı düzenlenmiş olup, bu maddede mükerrirler hakkında hükmolunan “adli para cezasının” infazına ilişkin bir düzenlemeye yer verilmemiştir.
+Bu durumda, 5237 sayılı Kanunun 58, 5275 sayılı Kanunun 106 ve 108. maddeleri birlikte değerlendirildiğinde, sanık hakkında adli para cezasına hükmedildiği için, hükümlülük kararında, mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanamayacağının belirtilemeyeceği sonucu ortaya çıkmaktadır.
+Yukarıda açıklanan nedenlerle sanık hakkında hükmolunan cezanın niteliği itibariyle 5237 sayılı Kanunun 58. maddesinin 6. fıkrası uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilemeyeceği gözetilmeden, yazılı şekilde karar verilmesi,
+2-5237 sayılı TCK'nun 53/1. maddesindeki hak yoksunluklarının ancak kasten işlenmemiş suçtan dolayı hapis cezasına mahkûmiyetin kanuni sonucu olarak uygulanabileceği sanığa hükmolunan netice cezanın adli para cezası olması nedeniyle hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından 5237 sayılı Yasanın 58 ve 53. maddelerinin uygulanmasına ilişkin bölümler çıkartılarak sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.06.2013 gününde oybirliğiyle karar verildi.
