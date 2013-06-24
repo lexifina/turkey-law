@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2012/2304 E. , 2013/8045 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Sulh Ceza Mahkemesinden verilen 02.07.2009 gün ve 2008/636 Esas, 2009/927 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Nüfus kayıtlarına göre müşterek çocuk ..., suç tarihinde 12 yaşından küçük olduğu halde, sanık hakkında TCK.nın 234/2. maddesi uyarınca cezasında arttırım yapılmaması,
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 03.02.2009 gün ve 2008/11-250 Esas, 2009/13 Karar sayılı ilamında da belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararın maddi zarar olduğu, manevi zararı kapsamadığı ve olayda katılanın dosyaya yansıyan maddi bir zararının da bulunmadığı gözetilmeden, 5271 sayılı CMK.nın 231. maddesinde öngörülen diğer koşullar tartışılarak cezası da ertelenen sanık hakkındaki hükmün açıklanmasının geri bırakılmasına yer olup olmadığına karar verilmesi gerektiğinin düşünülmemesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321 ve 326. maddeleri uyarınca kazanılmış hak saklı kalmak kaydıyla BOZULMASINA, 24.06.2013 tarihinde oybirliğiyle karar verildi.
