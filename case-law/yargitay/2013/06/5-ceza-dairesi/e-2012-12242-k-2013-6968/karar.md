@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2012/12242 E. , 2013/6968 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme, hakaret
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Anayasa Mahkemesinin; 07/10/2009 tarih ve 27369 sayılı Resmi Gazete'de yayımlanan 23/07/2009 gün ve 2006/65 E. ve 2009/114 K. sayılı, iki milyar liraya kadar (iki milyar dahil) para cezalarına dair hükümlerin temyiz olunamayacağına ilişkin 1412 sayılı CMUK'nın 305. maddesinin değişik (1) numaralı bendinin Anayasa'ya aykırı olması nedeniyle iptaline ilişkin kararının 07/10/2010 tarihi itibariyle yürürlüğe girmiş olması, Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 21/06/2005 gün ve 61/82 sayılı Kararında vurgulandığı üzere, hükmün temyiz edilebilir olup olmadığını belirleme bakımından hüküm tarihindeki yasal düzenlemenin dikkate alınmasının gerekmesi, 07/10/2010 tarihine kadar 5237 sayılı TCK’ya göre verilen doğrudan veya hapis cezasından çevrilmiş olması fark etmeden verilen 2000 TL ve altındaki adli para cezalarının kesin olması karşısında; trafik güvenliğini tehlikeye sokma suçundan sanık ... hakkındaki mahkümiyet hükmüne yönelik temyiz ve tayin olunan ceza miktarlarına göre de duruşmalı inceleme istemlerinin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek aynı Kanunun 317 ve 318. maddeleri uyarınca REDDİNE, incelemenin görevi yaptırmamak için direnme ve hakaret suçlarından sanıklar ... ve ... hakkındaki mahkümiyet hükümleriyle sınırlı ve duruşmasız olarak yapılmasına karar verildikten sonra gereği düşünüldü;
+Delillerle iddia ve savunma, duruşma gözönünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 24/06/2013 tarihinde oybirliğiyle karar verildi.
