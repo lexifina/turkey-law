@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/8260 E. , 2013/10982 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali ve tahliye
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali ve tahliye davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı vekilinin temyiz üzerine davalı vekilinin 30.04.2013 havale tarihli dilekçesinde katılma yolu ile kararı temyiz ettiği anlaşılmıştır. Katılma yolu ile kararı temyiz eden davalı vekilinden temyiz harcı alındığına ve temyiz dilekçesinin hangi tarihte temyiz defterine kaydedildiğine ilişkin bir belge ve kayda dosya içinde rastlanamamıştır. Temyiz harcı yatırılmış ise harç tahsil makbuzunun evraka eklenmesi ve temyiz dilekçesi temyiz defterine kaydedilmiş ise kayıt tarihinin tespit edilmesi, temyiz defterine kayıt tarihi itibariyle temyizin süresinde yapılıp yapılmadığının belirlenmesi, temyiz süresinde yapılmış, ancak temyiz harcı yatırılmamış ise davalıya muhtıra gönderilerek temyiz harcının ve giderlerinin tamamlattırılması, ayrıca davacı vekiline temyiz dilekçesinin tebliğ edildiğine dair dosyada bir belge bulunmadığından, belirtilen tebligat yapılmışsa tebliğ belgelerinin dosyaya konulması, tebliğ edilmemişse eksiğinin tamamlanması ve ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 24.06.2013 tarihinde oybirliğiyle karar verildi.
