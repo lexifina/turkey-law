@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/6308 E. , 2013/7158 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 103 ada 2 ve 3 parsel sayılı 7259,61 ve 4096,43 metrekare yüzölçümündeki taşınmazlar, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve 2 parsel ile üzerindeki fındık ağaçlarının 1991 yılından beri ...'ın, 3 parsel ile üzerindeki fındık ağaçlarının ise 1991 yılından beri ...'ın kullanımında olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit edilmişlerdir. Davacı ..., çekişmeli taşınmazların bir bütün olarak kabul edilip eşit hisselerle kendisi ve davalı ... adına zilyetlik şerhi verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın hukuki yarar yokluğu nedeniyle reddine ve çekişmeli taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan, harç alınmasına yer olmadığına, 24.06.2013 gününde oybirliği ile karar verildi.
