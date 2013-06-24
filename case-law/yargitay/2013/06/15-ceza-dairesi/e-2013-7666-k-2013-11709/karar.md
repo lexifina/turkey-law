@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2013/7666 E. , 2013/11709 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala Zarar Verme, Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Hırsızlık suçu, bir başkasının taşınır malının, rızası olmaksızın alınması ile oluşur. ... geçerli olabilmesi için bulunması gereken koşulların varlığı hâlinde zilyedin rızası bir hukuka uygunluk nedeni teşkil edecek ve suç oluşmayacaktır. Failin kendisine veya başkasına bir yarar sağlamak maksadıyla hareket etmesi yeterli olup, bunun fiilen temini şart değildir. Bu yarar, maddi veya manevi olabilir. Almak fiilinden maksat, suçun konusunu oluşturan mal üzerinde mağdurun zilyetliğine son verilmesi, mağdurun suç konusu eşya üzerinde zilyetlikten ... tasarruf haklarını kullanmasının olanaksız hâle gelmesidir. Bu tasarruf olanağı ortadan kaldırılınca suç da tamamlanır.
+Somut olayda; sanık ...’in, temyiz dışı ... ile birlikte Gemlik Belediyesi'ne ait temizlik deposundan hırsızlık yapmak amacıyla deponun doğu cephesinin
+duvarını 70x100 cm ebadında kırmak suretiyle zarar verip, içeriden birer adet kaynak makinesi, akü, metal kova, 80 metre ara kablo, temizlik aracına ait devir daim parçası, ikişer adet büyük küresel vana ile demir havalandırma çerçevesini alarak uzaklaştığı anlaşıldığından, eyleminin mala zarar verme ve hırsızlık suçlarını oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Kamu kurum ve kuruluşlarında bulunan eşya hakkındaki hırsızlık suçundan 5237 sayılı TCK'nın 142/1-a maddesi ile uygulama yapılması gerekirken, aynı kanunun 142/1-b maddesinin uygulanmasının sonuca bir etkisi görülmediğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 24.06.2013 gününde oybirliğiyle karar verildi.
