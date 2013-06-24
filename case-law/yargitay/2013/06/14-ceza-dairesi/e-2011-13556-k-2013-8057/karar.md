@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/13556 E. , 2013/8057 K.
+
+"İçtihat Metni"Çocuklara müstehcen görüntü izletmek suçundan sanık ...'ün yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Sulh Ceza Mahkemesinden verilen 30.09.2009 gün ve 2008/96 Esas, 2009/440 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Temyiz dilekçesinde psikolojik rahatsızlıklarının bulunduğu ifade edilen ve ekinde ibraz edilen ... Sağlık Uygulama ve Araştırma Merkezinin 16.01.2007 tarihli heyet raporu suretinde şizofreni tanısı konulduğu bildirilen sanık hakkında, TCK.nın 32. maddesi kapsamında işlediği fiilin hukuki anlam ve sonuçlarını algılayıp algılamadığı veya bu suça ilişkin davranışlarını yönlendirme yeteneğinin azalmış olup olmadığı konusunda rapor alındıktan sonra hukuki durumunun belirlenmesinde zorunluluk bulunması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 24.06.2013 tarihinde oybirliğiyle karar verildi.
