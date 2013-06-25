@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2011/1354 E. , 2013/14242 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 sayılı kanuna muhalefet
+HÜKÜM : Beraat, hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın izinsiz çoğaltılmış ve bandrolsüz CD/DVD satmak şeklindeki eylemi, Yargıtay Ceza Genel Kurulunun 2005/7-67 Esas, 2005/97 Karar ve 19.07.2005 tarihli kararında da belirtildiği üzere 5846 sayılı yasanın "manevi, mali veya bağlantılı haklara tecavüz" suçunu düzenleyen 71 ve "bandrolsüzlüğü" düzenleyen 81.maddede tanımlanan suçları oluşturduğundan, sanık hakkında katılanlar vekilinin hak sahipliği belgeleri sunduğu ve katılan olarak kabul edildikleri gözetilerek, 5846 sayılı yasanın 81/13.madde yollamasıyla sanık hakkında aynı yasanın 71.madde uyarınca hüküm kurulması gerekirken suç vasfında hata yapılarak sanığın yazılı şekilde 5846 sayılı yasanın 81/4 maddesi uyarınca cezalandırılmasına karar verilmesi aleyte temyiz olmadığından bozma nedeni yapılmamıştır.
+5237 sayılı TCK.nun 58/7. maddesi uyarınca mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi ile yetinilmesi gerekirken, infazı kısıtlar biçimde denetimli serbestlik tedbirinin süresi de belirtilmek suretiyle hüküm tesisi,
+Yasaya aykırı, sanığın temyizi istemi bu itibarla yerinde görüldüğünden, hükmün 1412 Sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Yasanın 322. maddesi uyarınca, "mükerrir olan sanık hakkında 5275 Sayılı Yasanın 108/4. maddesi gereğince cezanın infazının tamamlanmasından sonra başlamak üzere verilen hapis cezasının miktarı da nazara alınarak takdiren 1 yıl denetim süresi belirlenmesine" ilişkin kısmın hüküm fıkrasından çıkartılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 25.06.2013 günü oybirliği ile karar verildi.
