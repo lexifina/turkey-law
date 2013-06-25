@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2013/6055 E. , 2013/7217 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli 114 ada 33, 36 ve 38 parsel sayılı taşınmazlara ait uygulama tutanaklarının asıllarının getirtilerek dosyaya konulması;
+2- Çekişmeli 114 ada 33, 36 ve 38 parsel sayılı ve davacıya ait 114 ada 39 parsel sayılı taşınmazlar hakkında açılmış temyize konu dava haricinde başka dava olup olmadığının araştırılarak, varsa dava dosyalarının, Yargıtay incelemesine gönderilmiş iseler mahkeme ilam örneklerinin dosyaya konulması;
+3- Çekişmeli 114 ada 33, 36 ve 38 parsel sayılı ve davacıya ait 114 ada 39 parsel ve komşu 114 ada 40 parsel sayılı taşınmazlara ilişkin ada raporunun getirtilerek dosyaya konulması;
+4- 1983 yılında yapılan tesis kadastrosu sırasında çekişmeli 114 ada 33, 36 ve 38 parsel ile davacıya ait 114 ada 39 parsel sayılı taşınmaz ve komşu 114 ada 40 parsel sayılı taşınmaza uygulanan sırasıyla, 16.04.1940 tarih ve 4 sayılı, 25.08.1958 tarih ve 18 sayılı ve 25.08.1958 tarih 19 sayılı ve 19.10.1970 tarih 19 sayılı, 14.10.1970 tarih ve 19 sayılı ve 13.12.1965 tarih ve 7 sayılı tapu kayıtlarının tesislerinden itibaren tüm tedavülleri ve varsa haritaları ile taşınmazların tesis kadastrosu sonucu oluşan son tedavül durumunu da gösterir tapu kayıtlarının getirtilerek dosyaya konulması,
+5- Çekişmeli 114 ada 33, 36 ve 38 parsel sayılı ve davacıya ait 114 ada 39 parsel sayılı taşınmazlara yönelik 1983 yılında yapılan tesis kadastrosundan başka 1940 yılında kadastro çalışmaları yapılıp yapılmadığı araştırılarak, varsa taşınmazlara ait Türkçeye çevirisi yapılmış 1940 yılı tapulama tutanak örnekleri ve dayanağı belgeler ile tesis kadastrosu paftasının dosyaya konulması,
+6- Davacıya ait 114 ada 39 (eski 736 parsel) ve çekişmeli 114 ada 38 parsel (eski 737 parsel) sayılı taşınmazın 3 pafta 19 parselden ifrazen oluştuğu anlaşıldığından bahsi geçen ifraz haritasının getirtilerek dosyaya konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için Mahkemesine GERİ ÇEVRİLMESİNE, 25.06.2013 gününde oybirliği ile karar verildi.
