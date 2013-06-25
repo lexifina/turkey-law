@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/16340 E. , 2013/23834 K.
+
+"İçtihat Metni"
+ESAS NO : 2013/16340
+KARAR NO : 2013/23834
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından 28.04.2010 tarihinde kambiyo senetlerine mahsus haciz yoluyla toplam 40.270,03 TL alacağın tahsili için icra takibi yapıldığı, borçlu tarafından Tekirdağ 1. Asliye Hukuk Mahkemesinin 2011/374 esas sayılı dosyası ile İİK. nun 72/3. maddesi koşullarında açılan menfi tespit davasında %15 teminat karşılığında takip dosyasına yatacak paranın alacaklıya ödenmemesi konusunda ihtiyati tedbir kararı verildiği, borçlu tarafından 57.321,35 TL yatırıldığı anlaşılmıştır.
+Kural olarak, borçlu İİK’nun 72/3. madde koşullarında menfi tespit davası açması halinde alacağın %15’inden aşağı olmamak üzere teminat karşılığında mahkemeden ihtiyati tedbir yoluyla icra veznesindeki paranın alacaklıya ödenmemesi istenebilir. Borçlu, Mahkemece tayin edilen teminattan ayrı olarak icra müdürlüğüne talep anına kadar icra dosyasında ferileri ile birlikte hesaplanan dosya borcunun tamamını karşılar ve her an paraya çevrilebilir muteber kesin banka teminat mektubu vermesi halinde alacaklı tarafından takibe devam edilemez.
+Somut olayda borçlu tarafından mahkemece belirlenen teminat yatırıldıktan sonra, 19/12/2012 tarihinde icra müdürlüğüne müracaat edilerek dosya borcunun ödendiği ve hacizlerin kaldırılmasının talep edildiği, talebin icra müdürlüğünce reddedildiği görülmüştür.
+Bu durumda mahkemece, borçlunun hacizlerin kaldırılmasını talep ettiği 19/12/2012 tarihi itibari ile tüm dosya alacağının gerektiğinde bilirkişi incelemesi yaptırılmak suretiyle hesaplanarak borçlunun yatırdığı miktarın dosya alacağının tamamını karşılayıp karşılamadığı belirlendikten sonra oluşacak sonuca göre bir karar verilmesi gerekirken, şikayet tarihinden sonra 06.03.2013 tarihi esas alınmak suretiyle hesaplama yapılarak yazılı şekilde hüküm kurulması isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25.06.2013 gününde oybirliğiyle karar verildi.
