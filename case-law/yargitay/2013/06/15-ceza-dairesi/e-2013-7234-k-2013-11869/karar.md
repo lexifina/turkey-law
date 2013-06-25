@@ -1,0 +1,15 @@
+(Kapatılan)15. Ceza Dairesi 2013/7234 E. , 2013/11869 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala Zarar Verme, Yaralama
+HÜKÜM : Mahkumiyet, Hükmün Açıklanmasının Geri Bırakılması
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanıklar hakkında yaralama suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik temyiz itirazlarının incelenmesinde;
+5271 sayılı CMK'nın 231.maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "Hükmün açıklanmasının geri bırakılmasına" ilişkin kararlara karşı aynı kanunun 231/12.maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığından 5271 Sayılı CMK'nın 264.maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda merciin belirlenmesinde yanılma, başvuranın haklarını ortadan kaldırmayacağından temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile görevli ve yetkili ilk derece mahkemesince itiraz konusunda inceleme yapılması için, dosyanın incelenmeksizin MAHALLİNE İADESİNE,
+2-Sanıklar hakkında mala zarar verme suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Mala zarar verme suçu, başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanılış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; minibüsle yolcu taşımacılığı yapan katılanlar ve sanıklardan Beyazıt Bestami arasında yolcu alma konusunda tartışma yaşandığı, olay günü sanıkların birlikte katılanlara ait ... plaka sayılı aracı yolda durdurarak ellerine aldıkları taşlarla araca zarar verdikleri sabit olmakla mala zarar verme suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, Ancak;
+Sanıkların, katılan ...'in şoförlüğünü yaptığı, katılan ...'in ise muavinliğini yaptığı ... plaka sayılı araca zarar verdiklerinin kabulü karşısında; mala zarar verme suçundan bir kez cezalandırılmalarına karar verilmesi gerektiği gözetilmeden katılan sayısınca ikişer kez cezalandırılmalarına karar verilmesi,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, 5320 sayılı kanunun 8/1.maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321.maddesi gereğince hükmün BOZULMASINA, 25/06/2013 gününde oybirliğiyle karar verildi.
