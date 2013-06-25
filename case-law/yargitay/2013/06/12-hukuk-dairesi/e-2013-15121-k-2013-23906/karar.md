@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2013/15121 E. , 2013/23906 K.
+
+"İçtihat Metni"
+ESAS NO : 2013/15121
+KARAR NO : 2013/23906
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından faturaya dayalı olarak başlatılan genel haciz yoluyla takibe karşı borçlunun, takibe süresinde itiraz ettiği halde kendisine borç muhtırası tebliğ edildiğini belirterek muhtıranın iptali istemi ile icra mahkemesine başvurduğu, mahkemece, istemin reddine karar verildiği anlaşılmaktadır.
+Genel haciz yoluyla takipte, İİK.nun 62. maddesi uyarınca borçlunun süresinde itiraz etmesi halinde aynı kanunun 66. maddesi gereğince takip durur. Bu durumda, alacaklı İİK'nun 67. maddesi gereğince genel mahkemeden itirazın iptalini ya da aynı kanunun 68.maddesi uyarınca icra mahkemesinden itirazın kaldırılmasını isteyip takibin devamı yönünde karar almadıkça takibe devam edemez.
+Somut olayda, alacaklının 29/12/2010 tarihinde faturaya dayalı olarak başlattığı genel haciz yoluyla takipte ödeme emrinin borçluya 04/01/2011 tarihinde tebliğ edildiği ve borçlunun yasal yedi günlük sürede takibe itiraz ettiği, takibin durduğu görülmektedir.
+Takibin durmasından sonra, alacaklı vekilinin, Silivri 1.İcra Mahkemesinin 27/06/2012 tarih ve 2012/182 E.- 236 K.sayılı kararını ibrazla icra vekalet ücreti ve icra masraflarının ödenmesi için borçluya muhtıra gönderilmesi talebi itirazın kaldırıldığına dair bir karar getirilmediğinden icra müdürlüğünce reddedilmiştir. İcra müdürlüğünün iş bu ret işlemine karşı alacaklı vekilinin başvurusu Silivri 1. İcra Mahkemesinin 18/12/2012 tarih ve 2012/409 E. - 404 K. sayılı kararı ile kabul edilerek işlemin iptaline karar verilmiş, iptal kararı üzerine borçluya ödeme muhtırası gönderilmiştir.
+Şikayete konu icra dosyasında, her ne kadar, Silivri 1. İcra Mahkemesinin 18/12/2012 tarih ve 2012/409 E. - 404 K. sayılı kararı üzerine borçluya ödeme muhtırası gönderilmiş ise de anılan dosyada borçlu belediye başkanlığının taraf gösterilmediği, savunma hakkı tanınmadığı anlaşılmaktadır. Bu durumda, yukarıda da açıklandığı şekilde, genel haciz yoluyla takipte, süresinde yapılan itiraz üzerine duran takipte alacaklı tarafından takibin devamı yönünde bir karar sunulmadıkça takibe devam edilip bir işlem yapılamayacağından, mahkemece, şikayete konu muhtıranın iptaline karar verilmesi gerekirken yazılı gerekçe ile reddi isabetsizdir.
+
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25.06.2013 gününde oybirliğiyle karar verildi.
