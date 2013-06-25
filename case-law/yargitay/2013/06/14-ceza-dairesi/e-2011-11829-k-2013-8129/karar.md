@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/11829 E. , 2013/8129 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Ağır Ceza Mahkemesinden verilen 12.05.2009 gün ve 2007/325 Esas, 2009/247 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanık müdafiin duruşmalı inceleme talebinin, sanığa tayin olunan cezanın miktarı nazara alınarak, 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 318. maddesi uyarınca reddiyle, incelemenin duruşmasız yapılmasına karar verilerek gereği düşünüldü:
+Sanık hakkında atılı suçtan hüküm kurulurken ilk uygulama maddesi olan TCK.nın 109/1. maddesi hükümde gösterilmemiş ise de, gerekçeli kararda bu kanun maddesi belirtildiğinden, bu husus mahallinde düzeltilebilecek bir yazım eksikliği olarak kabul edilerek bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 25.06.2013 tarihinde oybirliğiyle karar verildi.
