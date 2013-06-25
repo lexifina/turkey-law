@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/5842 E. , 2013/7175 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Çınar Köyü çalışma alanında bulunan 158 ada 13 ve 31 parsel sayılı 6461,03 ve 226901,85 metrekare yüzölçümündeki taşınmazlar, devletin hüküm ve tasarrufu altında bulunan ve tarım alanına dönüştürülmesi mümkün olan yerlerden olması nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli 158 ada 13 parsel sayılı taşınmazın tamamı ile 158 ada 31 parsel sayılı taşınmazın bilirkişi raporunda (A) harfi ile gösterilen 22287,84 metrekarelik bölümünün davacı adına susuz tarla niteliği ile tesciline, 158 ada 31 parsel sayılı taşınmazın geri kalan bölümünün tespit gibi tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 25.06.2013 gününde oybirliği ile karar verildi.
