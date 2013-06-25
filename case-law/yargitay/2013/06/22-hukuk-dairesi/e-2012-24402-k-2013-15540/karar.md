@@ -1,0 +1,37 @@
+(Kapatılan)22. Hukuk Dairesi 2012/24402 E. , 2013/15540 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, kıdem tazminatı, ihbar tazminatı, yıllık izin, fazla mesai, genel tatil, hafta tatili ücret alacaklarının tahsiline karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, 06.05.2006-22.09.2008 tarihleri arasında aralıksız olarak davalı şirketin yurt dışında bulunan şantiyesinde personel ve idari işler görevlisi olarak çalıştığını, iş sözleşmesinin haklı sebep olmadan işverence feshedildiğini, işçilik alacaklarının ödenmediğini beyanla, kıdem tazminatı, ihbar tazminatı, yıllık izin, fazla çalışma, ulusal bayram ve genel tatil alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı vekili, 06.05.2006-22.09.2008 tarihleri arasında üç ayrı projede çalıştığını görevlerinin projenin bitmesi sebebiyle sona erdiğini bu sebeple kıdem ve ihbar tazminatı talep edemeyeceğini ve 6,54 $ saat ücreti ile çalıştığını, aylık ücretinin 2.250,00 $ olduğuna dair iddianın doğru olmadığını, ödenmemiş sair işçilik alacağının bulunmadığını beyanla davanın reddini savunmuştur.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davalının iş sözleşmesini fesihte haksız olduğu gerekçesiyle davacının 6,54 $ saat ücreti ile çalıştığı kabul edilerek yapılan hesaplamaya itibarla davanın kısmen kabulüne karar verilmiştir.
+Karar davacı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasındaki uyuşmazlık, davacının aldığı ücret miktarının doğru olarak tespit edilip edilmediği noktasında toplanmaktadır.
+4857 sayılı İş Kanununda 32. maddenin ilk fıkrasında, genel anlamda ücret, bir kimseye bir iş karşılığında işveren veya üçüncü kişiler tarafından sağlanan ve para ile ödenen tutar olarak tanımlanmıştır.
+Ücret kural olarak dönemsel (periyodik) bir ödemedir.
+Kanunun kabul ettiği sınırlar içinde tarafların sözleşme ile tespit ettiği belirli ve sabit aralıklı zaman dilimlerine, dönemlere uyularak ödenmelidir. Yukarıda değinilen Kanun maddesinde bu süre en çok bir ay olarak belirtilmiştir.
+İş sözleşmesinin tarafları, asgarî ücretin altında kalmamak kaydıyla sözleşme özgürlüğü çerçevesinde ücretin miktarını serbestçe kararlaştırabilirler.
+İş sözleşmesinde ücretin miktarının açıkça belirtilmemesi, taraflar arasında iş sözleşmesinin bulunmadığı anlamına gelmez. Böyle bir durumda dahi ücret, Borçlar Kanunun 323 üncü maddesinin ikinci fıkrasına göre tespit edilmelidir. İş sözleşmesinde ücretin kararlaştırılmadığı hallerde ücretin miktarı, işçinin kişisel özellikleri, işyerindeki ya da meslekteki kıdemi, meslek unvanı, yapılan işin niteliği, iş sözleşmesinin türü, işyerinin özellikleri, emsal işçilere o işyerinde ya da başka işyerlerinde ödenen ücretler, örf ve adetler göz önünde tutularak belirlenir.
+4857 sayılı Kanun'un 8. maddesinde, işçi ile işveren arasında yazılı iş sözleşmesi yapılmayan hallerde en geç iki ay içinde işçiye çalışma koşullarını, temel ücret ve varsa eklerini, ücret ödeme zamanını belirten bir belgenin verilmesi zorunlu tutulmuştur.
+Aynı Kanun'un 37. maddesinde, işçi ücretlerinin işyerinde ödenmesi ya da banka hesabına yatırılması hallerinde, ücret hesap pusulası türünde bir belgenin işçiye verilmesinin zorunlu olduğu hükme bağlanmıştır. Usulünce düzenlenmiş olan bu tür belgeler, işçinin ücreti noktasında işverenden sadır olan yazılı delil niteliğindedir. Kişi kendi muvazaasına dayanamayacağından, belgenin muvazaalı biçimde işçinin isteği üzerine verildiği iddiası işverence ileri sürülemez. Ancak böyle bir husus ileri sürülsün ya da sürülmesin, muvazaa olgusu mahkemece res'en araştırılmalıdır.
+Çalışma belgesinde yer alan bilgilerin gerçek dışı olmasının da yaptırıma bağlanması, belgenin ispat gücünü arttıran bir durumdur.
+Kural olarak ücretin miktarı ve ekleri gibi konularda ispat yükü işçidedir. Ancak bu noktada, 4857 sayılı Kanun'un 8. ve 37. maddelerinin, bu konuda işveren açısından bazı yükümlülükler getirdiği de göz ardı edilmemelidir.
+Bahsi geçen kurallar, iş sözleşmesinin taraflarının ispat yükümlülüğüne yardımcı olduğu gibi, çalışma yaşamındaki kayıt dışılığı önlenmesi amacına da hizmet etmektedir. Bu yönde belgenin verilmemesi ispat açısından işveren lehine olmakla birlikte, belgenin düzenlenerek işçiye verilmemesi, işçinin ücret, sigorta primi, çalışma koşulları ve benzeri konularda kanuni güvencelerini zedeleyebilecek durumdadır.
+Çalışma belgesi ile ücret hesap pusulasının düzenlenerek işçiye verilmesi, iş yargısını ağırlıklı olarak meşgul eden, işe giriş tarihi, ücret, ücretin ekleri ve çalışma koşullarının belirlenmesi bakımından da önemli kolaylıklar sağlayacaktır. Bu bakımdan ücretin ispatı noktasında delillerin değerlendirilmesi sırasında, işverence bu konuda belge düzenlenip, düzenlenmediğinin de araştırılması gerekir.
+Çalışma yaşamında daha az vergi ya da sigorta pirimi ödenmesi amacıyla zaman zaman, iş sözleşmesi veya ücret bordrolarında gösterilen ücretlerin gerçeği yansıtmadığı görülmektedir.
+Bu durumda gerçek ücretin tespiti önem kazanır.
+İşçinin kıdemi, meslek unvanı, fiilen yaptığı iş, işyerinin özellikleri ve emsal işçilere ödenen ücretler gibi hususlar dikkate alındığında imzalı bordrolarda yer alan ücretin gerçeği yansıtmadığı şüphesi ortaya çıktığında, bu konuda tanık beyanları gözetilmeli ve işçinin
+meslekte geçirdiği süre, işyerinde çalıştığı tarihler, meslek unvanı ve fiilen yaptığı iş bildirilerek sendikalarla, ilgili işçi ve işveren kuruluşlarından emsal ücretin ne olabileceği araştırılmalı ve tüm deliller birlikte değerlendirilerek bir sonuca gidilmelidir.
+Dosya içeriğine göre davacının davalı şirkete ait işyerinde 06.05.2006-22.09.2008 tarihleri arasında personel ve idari işler görevlisi olarak çalıştığı, iş sözleşmesinin görevlendirildiği projenin bitmesi nedeniyle 22.09.2008 tarihinde sona erdiği anlaşılmaktadır.
+Davacı işyerinde son ücretinin aylık net 2.250.00 $ olduğunu, 500.00 $ kira yardımı ve yılda iki maaş tutarında ikramiye aldığını iddia etmiş, davalı işveren ise davacının 6,54 $ saat ücretle çalıştığını savunmuştur. Dosyaya sunulan ücret bordroları davacı tarafından imzasız olup 6,54 $ seviyesinden tahakkuk yapılmıştır. Dinlenen davacı tanıkları davacının ücret konusundaki iddialarını doğrulayan beyanlarda bulunmuşlardır.
+Mahkemece yukarıdaki ilkeler doğrultusunda davacı işçinin meslekte geçirdiği süre, işyerinde çalıştığı tarihler, meslek unvanı ve fiilen yaptığı iş bildirilerek sendikalarla, ilgili işçi ve işveren kuruluşlarından emsal ücretin ne olabileceği detaylı bir şekilde araştırılması davacının gerçek ücretinin tespit edilmesi ve gerekirse bilirkişiden ek rapor alınmak suretiyle karar verilmesi gerekirken sadece davalı tarafın beyanları esas alınarak yapılan hesaplamaya itibar edilmesi hatalı olup bu husus bozmayı gerektirmiştir.
+Mahkemece eksik inceleme ile yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 25.06 .2013 gününde oybirliğiyle karar verildi.
