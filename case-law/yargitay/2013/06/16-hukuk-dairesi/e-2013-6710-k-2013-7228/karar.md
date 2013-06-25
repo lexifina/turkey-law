@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2013/6710 E. , 2013/7228 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Tescil harici bırakılan ve uzman bilirkişi tarafından düzenlenen 23.09.2011 tarihli rapor ve eki haritada (A) harfi ile gösterilen niza konusu bölüme komşu 101 ada 1, 2 ve 3 parsel sayılı taşınmazlara ve aynı tarihli rapor ve eki haritada (B) harfi ile gösterilen niza konusu bölüme komşu 103 ada 2 ve 3 parsel sayılı taşınmazlara ve doğusundaki yoldan sonra gelen parsellerin ada ve parsel numarası belirlenerek bu taşınmazlara ait kesinleşme durumlarını gösterir şekilde onaylı tutanak örnekleri ile varsa dayanak belgelerinin, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, hükmen kesinleşenler varsa mahkeme ilamlarının onaylı örneklerinin, davalı iseler düzenlenecek dosya inceleme tutanaklarının, temyiz incelemesi için Yargıtay'a gönderilmiş iseler onaylı karar örneklerinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 25.06.2013 gününde oybirliğiyle karar verildi.
