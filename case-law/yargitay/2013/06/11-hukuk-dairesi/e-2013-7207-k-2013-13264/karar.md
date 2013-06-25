@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/7207 E. , 2013/13264 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İSTANBUL 4.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 4. Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 24.11.2010 gün ve 2006/507-2010/272 sayılı kararı onayan Daire’nin 17.01.2013 gün ve 2011/1124-2013/901 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin ambalaj şekli ile dalga şekli markalarının bulunduğunu, bu markaları özgün biçimde KİNDER BUENO ürün ambalajı üzerinde kullandığını, ayrıca müvekkilinin ürün şeklinin Dünya Fikri Mülkiyet Örgütü nezdinde yapılan başvuru sonucunda 40'a yakın ülkede marka olarak tescil edildiğini, davalıya ait ELVAN PLUS markalı 2 ayrı ürün ambalajının müvekkilinin şekil markalarına tecavüz teşkil ettiğini, ayrıca ambalaj kompozisyonu ile ürün şekli bakımından haksız rekabete yol açtığını, davalının kötü niyetli olduğunu ileri sürerek, davalının müvekkilinin marka haklarına tecavüz ve haksız rekabet oluşturan fiillerinin tespitini, önlenmesini, hüküm özetinin ilanını talep ve dava etmiş, 25.03.2010 tarihli ıslah dilekçesi ile davalının Elvan Plus ibareli yeni bir ürün daha piyasaya çıkardığını ileri sürerek, aynı taleplerini bu 3. ürün için de tekrarlamıştır.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar davalı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davalı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 25.06.2013 tarihinde oybirliğiyle karar verildi.
