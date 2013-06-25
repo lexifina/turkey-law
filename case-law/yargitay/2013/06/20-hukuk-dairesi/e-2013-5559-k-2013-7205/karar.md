@@ -1,0 +1,8 @@
+20. Hukuk Dairesi 2013/5559 E. , 2013/7205 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+- K A R A R -
+
+Dava dosyası yargı yeri belirlenmesi amacıyla Yargıtay’a gönderilmiştir.
+Yargıtay Büyük Genel Kurulunun 21.01.2013 gün ve 2013/1 kararı uyarınca Yargı yeri belirlenmesine ilişkin davaların inceleme görevi Yüksek Yargıtay 17. Hukuk Dairesine verilmiş olduğundan dosyanın anılan Daire Başkanlığına gönderilmesine 25/06/2013 günü oybirliği ile karar verildi
