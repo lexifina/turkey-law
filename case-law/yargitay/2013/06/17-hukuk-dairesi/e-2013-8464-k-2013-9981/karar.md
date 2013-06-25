@@ -1,0 +1,21 @@
+(Kapatılan)17. Hukuk Dairesi 2013/8464 E. , 2013/9981 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... Genel Sigorta A.Ş vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalıların malik/... ve trafik sigortacısı olduğu aracın, müvekkilinin sevk ve idaresindeki araca çarpması sonucu davacının yaralandığını belirterek 5.889,39-TL tedavi giderinin faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
+Davalı ..., duruşmaya gelmemiş ve davaya cevap vermemiştir.
+Davalı ... vekili, gerçek zarar ve kusur durumuna göre poliçe limitiyle sorumlu olduklarını, temerrüde düşmediklerini bildirerek davanın reddini savunmuştur.
+Mahkemece toplanan delillere, benimsenen bilirkişi raporuna ve kusur durumuna göre davanın kabulüne, 5.889.39 TL’nın faiziyle birlikte davalılardan tahsiline karar verilmiş; hüküm, davalı ... vekilince temyiz edilmiştir.
+1)Dava, trafik kazasından kaynaklanan tedavi giderleri alacağı istemine ilişkindir.
+2918 sayılı yasanın 98.maddesinde değişiklik yapan 6111 sayılı Yasanın 59. maddesinde, “trafik kazaları nedeniyle üniversitelere bağlı hastaneler ve diğer resmi ve özel sağlık kuruluşlarının sundukları sağlık hizmet bedellerinin kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın "Sosyal Güvenlik Kurumu tarafından karşılanacağı",
+Yasanın geçici 1.maddesi ile de "Bu Kanunun yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerinin Sosyal Güvenlik Kurumu tarafından karşılanacağı, sözkonusu sağlık hizmet bedelleri için bu Kanunun 59 uncu maddesine göre belirlenen tutarın %20'sinden fazla olmamak üzere belirlenecek tutarın üç yıl süreyle ayrıca aktarılmasıyla anılan dönem için ilgili sigorta şirketleri ve Güvence Hesabının yükümlülüklerinin sona ereceği" öngörülmüştür.
+2918 sayılı Karayolları Trafik Kanununun 91. maddesi ve Zorunlu Mali Sorumluluk Sigortası Genel Şartları A-1.maddesinde, sigortacı poliçede belirtilen aracın işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olmasından dolayı 2918 sayılı Karayolları Trafik Kanununa göre işletene düşen hukuki sorumluluğu zorunlu sigorta limitlerine kadar temin edeceği, düzenlenmiştir. Karayolları Trafik Kanuna göre, zorunlu mali sorumluluk sigortası yaptırmak zorunludur.
+Sigorta poliçesinde belirtilen, motorlu aracın işletilmesinden kaynaklanan kaza nedeniyle sigorta şirketi zarar görenlerin tedavisi için ödenen giderleri zorunlu olarak teminat altına alır. Sigorta şirketinin yasadan ve sözleşmeden ... bu yükümlülüğü, 6111 sayılı Yasa ile getirilen düzenleme ile sona erdirilmiş bulunmaktadır.
+Yukarıda açıklanan yasal düzenlemelere göre, 2918 sayılı Yasanın 98.maddesinde belirtilen tedavi giderleri yönünden sorumluluk "Sosyal Güvenlik Kurumu'na" geçtiğinden eldeki davada yasal hasmın "Sosyal Güvenlik Kurumu" olması gerekir.
+Bu durumda mahkemece, "Sosyal Güvenlik Kurumu"nun davaya dahil edilmesi, tarafların delillerinin toplanması, davacı tarafından talep edilen tedavi giderlerinden 2918 sayılı Yasanın 98.maddesi kapsamında kalanların ve Sosyal Güvenlik Kurumunun sorumluluğuna esas olanların belirlenmesi için uzman doktor bilirkişiden ayrıntılı, gerekçeli ve denetime açık rapor alınması, 2918 Sayılı Yasanın 98 maddesi kapsamında kalan tedavi giderleri yönünden Sosyal Güvenlik Kurumu'nun, yasa kapsamı dışında kalan giderlerden ise davalı ... şirketinin sorumlu tutulması gerekirken yazılı şekilde eksik inceleme ile hüküm kurulması doğru görülmemiştir.
+2) Kabule göre de, yürürlükteki avukatlık asgari ücret tarifesinin 12/1.maddesine göre davacı vekili lehine kabul edilen tazminatın %12'si oranında nısbi vekalet ücretine karar verilmesi gerekirken yazılı şekilde 1.320,00-Tl maktu vekalet ücretine karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda (1) ve (2) nolu bentte açıklanan nedenlerle davalı ... Genel Sigorta A.Ş vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı ...Ş'ye geri verilmesine 25.6.2013 gününde oybirliğiyle karar verildi.
