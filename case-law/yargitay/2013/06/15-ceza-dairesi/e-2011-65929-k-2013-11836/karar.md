@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2011/65929 E. , 2013/11836 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanıklardan ...’ın Eurobank Tekfen Ostim Şubesi portföy yönetmeni olarak görev yaptığı dönemde 2007 ve 2008 yılları içerisinde diğer sanıklar ... ve ... aracılığıyla tanıştırıldığı bilanço değeri düşük firma sahipleri ...,..., ... ve ...’e tahsis edilmemesi gereken kredinin tahsisini sağlamak suretiyle dolandırıcılık suçunu işlediklerinin iddia edildiği olayda, kredilerin tahsisi amacıyla bilanço kalitesi yüksek olmayan kredi kullanan adı geçen sanıklara ait firmaların kredi bilançosunu yüksek gösterir şekilde aldatıcı herhangi bir işlemin varlığının söz konusu olmaması, böyle bir iddiada da bulunulmaması, kredi bedellerinin sanıklarca ipotek gösterilerek ve çek verilmek suretiyle teminat altına alınmış olması ve bu teminatlarda da hile ve aldatıcı herhangi bir davranış ve unsurun bulunmaması, esasen ödenmeyen kredilerden ötürü ipoteklerin halen devam ettiğinin anlaşılması karşısında suçun manevi unsurunu oluşturan aldatmak ögesinin olayda bulunmadığı, bu durumda eylemin hukuki ihtilaf niteliğinde olduğu anlaşılmakla unsurları bakımından oluşmayan atılı suçtan tüm sanıkların ayrı ayrı beraatlerine dair kabulde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 25.06.2013 gününde oybirliğiyle karar verildi.
