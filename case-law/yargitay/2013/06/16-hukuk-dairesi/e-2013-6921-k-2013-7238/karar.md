@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/6921 E. , 2013/7238 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 108 ada 203 parsel sayılı 4323,62 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ... adına tespit ve tescil edilmiştir. Davacı, miras yolu ile gelen hak, taksim ve kazandırıcı zamanaşımı zilyetliği nedeni ile çekişmeli taşınmazın adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli taşınmazın teknik bilirkişi raporunda (A) harfi ile gösterilen bölümün tapu kaydının iptali ile davacı adına tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Hükmü temyiz eden tarafa kararın tebliğ edildiği 09.04.2013 tarihi ile temyiz tarihi olan 06.05.2013 tarihi arasında Hukuk Usulü Muhakemeleri Kanunu'nun 432/1. maddesinde öngörülen temyiz süresinin geçtiği belirlenmiştir. Yargıtay İçtihatları Birleştirme Büyük Genel Kurulu'nun 1.6.1990 tarih 1989/3 Esas ve 1990/4 sayılı kararı ile Hukuk Usulü Muhakemeleri Kanunu'nun 432/4. maddesi gereğince temyiz isteminin süre yönünden REDDİNE, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine, 25.06.2013 gününde oybirliğiyle karar verildi.
