@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/28329 E. , 2013/17280 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 22/6. maddesi gereğince ceza verilmesine yer olmadığına
+
+Taksirle öldürme suçundan sanık hakkında ceza verilmesine yer olmadığına ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın Orintaş isimli şirketin sahibi ve yetkilisi olduğu ölenin sanığın kardeşi olup bu şirkette ekip şefi olarak görev yaptığı, olay tarihinde sanığa ait şirket çalışanların ölen ile birlikte BOX AG dağıtım panosunda abone kabloları bağladıkları, bu nedenle şebekenin elektriğini kestikleri, ölenin aboneleri Box panoya monte ettiği esnada elektrik çarpması sonucu hayatını kaybettiği olayda, yapılan keşif neticesinde alınan 09.06.2010 tarihli bilirkişi raporunda kusur incelemesi yapılmamış ancak "kazanın iki sebepten olma ihtimali olduğu, birinci halde boxta çalışma yapılırken tedaş'ın elektriği kesmemiş olabileceği, ikinci ihtimalde ise tedaşın elektriği kesmesinden sonra sokaklarda kullanılan dükkanlara ait jeneratörlerin devreye girmiş olabileceği" bildirilmiş olmakla, maddi gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi ve sanığın olayda kusurlu olup olmadığının kesin olarak tespiti bakımından, teknik üniversitelerin konu ile ilgili kürsülerinden seçilecek öğretim üyeleri ya da iş güvenliği uzmanlarından oluşacak bilirkişi heyetinden alınacak rapor sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik soruşturma ile yazılı şekilde hüküm tesisi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 25/06/2013 tarihinde oybirliği ile karar verildi.
