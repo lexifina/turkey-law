@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/16390 E. , 2013/13230 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 10. Asliye Ticaret Mahkemesi’nce verilen 02/07/2012 tarih ve 2011/430-2012/396 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin 22.09.2006 tarihinde davalının işlettiği yolcu treninin tüm yolcuların inme-binme işlemi tamamlanmadan aniden hareket etmesi neticesinde trenle peron arasındaki boşluğa düşerek yaralandığını ileri sürerek 1.000,00 TL maddi, 10.000,00 TL manevi tazminatın olay tarihinden itibaren avans faiziyle birlikte davalıdan tahsilini talep ve dava etmiş, yargılama aşamasında davasını ıslah ederek 57.163,28 TL'nin kaza tarihinden itibaren avans faiziyle birlikte tahsili istemiştir.
+Davalı vekili, davacının kazanın meydana gelmesinde tam kusurlu olduğunu belirterek davanın reddini istemiştir.
+Mahkemece yapılan yargılama sonunda iddia, savunma, bilirkişi raporları ve tüm dosya kapsamına göre, davacının yolcu olarak trene binmek isterken trenle peron arasındaki boşluğa düşerek yaralandığı, olayın meydana gelmesinde davalının %25 oranında kusurlu bulunduğu, kaza sebebiyle davacının %39.2 oranında malüliyetinin oluştuğu, davacının maddi zararının 57.163,28 TL olduğu, manevi tazminat talep koşullarının oluştuğu gerekçesiyle maddi tazminat davasının kabulüne, 57.163,28 TL maddi tazminatın 22/09/2006 olay tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline; manevi tazminat talebinin kısmen kabulü ile, 4.000,00 TL manevi tazminatın 22/09/2006 olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsile karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 544,90 TL temyiz ilam harcının temyiz edenden alınmasına, 25/06/2013 tarihinde oybirliğiyle karar verildi.
