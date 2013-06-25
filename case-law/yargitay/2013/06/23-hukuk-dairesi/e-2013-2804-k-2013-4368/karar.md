@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2013/2804 E. , 2013/4368 K.
+
+"İçtihat Metni"MAHKEMESİ :... Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin reddine yönelik olarak verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Şikayetçi vekili, ... .... ... Müdürlüğü'nün 2007/8536 sayılı takip dosyasında hazırlanan bila tarihli sıra cetvelinde, müvekkilinin açtığı tasarrufun iptali davası nedeniyle davalıların ihtiyati haczinden daha önce ihtiyati hacizi işlendiği halde, şikayet olunanların açtığı tasarrufun iptali davasının ....04.2011 tarihinde kabul ile sonuçlandığından bahisle paylaştırmanın şikayet olunanların arasında garameten yapıldığı, müvekkiline pay ayrılmadığı, İİK'nın 100. maddesi gereği müvekkilinin de garameten paylaştırmaya dahil edilmesi gerektiğini ileri sürerek, sıra cetvelinin iptalini talep ve dava etmiştir.
+Şikayet olunan ... A.Ş. vekili, tasarrufun iptali davası sırasında verilen ihtiyati hacizlerin kendine özgü olup İİK'nın 100 ve 268. maddelerinde uygulanmaması gerektiğini sıra cetvelinin yasaya uygun olduğunu savunarak, şikayetin reddini istemiştir.
+Şikayet olunan ... Varlık Yönetimi A.Ş. vekili, şikayetçinin ihtiyati haczinin kesin hacze dönüşmediğini, İİK'nın 100. maddesi şartalarının oluşmadığını savunarak, şikayetin reddini istemiştir.
+Mahkemece, dosya kapsamı ve benimsenen bilirkişi raporuna göre; şikayetçinin açtığı tasarrufun iptali davasında konulan ....05.2008 tarihli ihtiyati haczin, davanın sonuçlanmaması nedeniyle kesinleşmediği, şikayet olunanların açtığı tasarrufun iptali davasında konulan ihtiyati hacizlerin ise şikayetin kabulüne dair ....04.2011 tarihli karar üzerine kesinleştiği, şikayetçinin alacağının İİK'nın 100. maddesindeki belgelere dayanmadığı, paylaştırmanın haczi kesinleşen davalılar arasında garameten yapılmasında yasaya aykırılık olmadığı gerekçesiyle şikayetin reddine karar verilmiştir.
+Kararı, şikayetçi vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, şikayetçi vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan ... Mahkemesi kararının İİK’nın 366.maddesi uyarınca ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere, ....06.2013 tarihinde oybirliğiyle karar verildi.
