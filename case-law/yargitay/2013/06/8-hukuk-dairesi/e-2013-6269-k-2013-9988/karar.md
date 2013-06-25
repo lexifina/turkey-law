@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2013/6269 E. , 2013/9988 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+K A R A R
+Borçlu vekili, vekil edeni aleyhine ilama dayalı başlatılan icra takibi nedeniyle İcra Mahkemesi'ne başvurusunda; dayanak ilamda misli eşyaların aynen tesliminin mümkün olmaması halinde 5.952,00 TL’nin tahsiline karar verildiği halde icra emrinde ilama aykırı olarak 16.562,78 TL’nin tahsilinin istendiğini, faiz başlangıç tarihinin yanlış gösterildiğini açıklayarak, icra emrinin itirazları doğrultusunda düzeltilmesine karar verilmesini istemiştir. Mahkemece, şikayetin kabulüne, asıl alacak yönünden takibin iptaline, diğer alacak kalemleri yönünden takibin devamına karar verilmesi üzerine; hüküm, alacaklı vekili tarafından temyiz edilmiştir.
+Alacaklı vekilinin sair temyiz sebepleri yerinde değil ise de;
+Takibe dayanak yapılan ... . Aile Mahkemesi’nin 01.12.2011 tarih 2009/7374 Esas-2011/1044 Karar sayılı ilamında hükmün 2 nolu kısmında "...aynen teslimin mümkün olmaması halinde ise bilirkişi ...’in 13.04.2011 tarihli raporunda yazılı değer olan toplam 5.952,00 TL’nin davalı ...’den alınarak davacı ...’a verilmesine" karar verilmiştir. ... . İcra Müdürlüğü’nün 2012/4946 Esas sayılı takip dosyasından borçluya gönderilen icra emrinde ise; ilama aykırı olarak, 16.572,78 TL asıl alacak isteminde bulunulduğundan Mahkemece, icra emrindeki asıl alacak kaleminin ilama uygun biçimde 5.952,00 TL olarak düzeltilmesine karar verilmesi gerekirken, talep de aşılarak, icra emrindeki asıl alacak kaleminin tamamının iptaline karar verilmesi isabetsizdir.
+SONUÇ: Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile Mahkeme kararının yukarıda açıklanan nedenle İİK'nun 366 ve HUMK'nun 428. maddeleri gereğince BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m. 297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 25.06.2013 tarihinde oybirliğiyle karar verildi.
