@@ -1,0 +1,9 @@
+(Kapatılan)13. Ceza Dairesi 2012/10927 E. , 2013/20377 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında 5237 sayılı TCK'nın 165/1 ve 21/2. maddeleri gereğince 3 ay hapis ve 25 gün karşılığı adli para cezası verildiği, hapis cezasının aynı kanunun 50/1-a ve 52/2 maddelerine göre günlüğü 20 TL'den adli para cezasına dünüştürülerek 1.800.00.TL ve gün karşılığı belirlenen 25 gün adli para cezasıda aynı Kanunun 52/2 maddesine göre günlüğü 20 TL'den olmak üzere 500 TL para cezasına çevrildiği, Ceza Genel Kurulunun Dairemizce de benimsenen 08.06.2010 gün ve 3/118-139 sayılı “bir suç nedeniyle verilen karar içerisinde yer alan cezalardan her biri ayrı bir hüküm oluşturmayıp, bu cezaların tamamı tek bir hükmü meydana getirmektedir. Sanık hakkında doğrudan tayin olunan adli para cezası ile özgürlüğüü bağlayıcı cezadan çevrilen adli para cezasının toplamı 2.625 TL olup, temyiz sınırının belirlenmesinde bu miktar esas alınacağından 1412 sayılı CMUK'un 305. maddesi uyarınca hükmün temyizi olanaklıdır” şeklindeki kararında da belirtildiği üzere, temyiz sınırının belirlenmesinde bir suç için verilen adli para cezalarının toplamının esas alınması gerektiği, inceleme konusu kararda da doğrudan verilen adli para cezası ve hapisten çevrilen adli para cezalarının toplamının 2.300.00 TL olup temyiz sınırının üzerinde olduğu anlaşılmakla yapılan inceleme sonunda gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...'in temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 26.06.2013 gününde oybirliğiyle karar verildi.
