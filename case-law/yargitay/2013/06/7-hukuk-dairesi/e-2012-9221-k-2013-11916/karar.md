@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/9221 E. , 2013/11916 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacılar ... ve arkadaşları tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, taşınmaz üzerinde bulunan muhdesatın aidiyetinin tespiti istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, taşınmaz üzerinde daha önce mevcut bir muhdesata yeni bölümler ilave edilmesi, muhdesatın tamamlanması veya mevcut muhdesatın bakım ve onarımının yaptırılmasının bağımsız bir muhdesat meydana getirme niteliğinde olmamasına, davacı tarafın koşullarının varlığı halinde sebepsiz zenginleşmeden kaynaklanan eda nitelikli alacak davası açmalarının mümkün bulunmasına göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davacılardan alınmasına 26.06.2013 gününde oybirliği ile karar verildi.
