@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2013/6132 E. , 2013/11952 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala Zarar Verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; Bir cinayet olayının tarafı durumunda olmalarından endişelenen katılanların köyü terketmelerinden sonra köydeki evlerinin yıkılarak zarar verilmesi eyleminin sanıklar tarafından gerçekleştirildiğine ilişkin her türlü şüpheden uzak, somut ve kesin delil bulunmadığından beraatları yönündeki mahkeme kabul ve gerekçesinde bir isabetsizlik görülmemiştir.
+1136 Sayılı Kanunun 168 ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13.maddesinin 5.fıkrası uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılanlar vekili ve sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanıklar hakkındaki hükmün (1) numaralı bendinden sonra gelmek üzere, "sanıkların kendisini vekil ile temsil ettirdiği anlaşıldığından, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre 1.100,00 TL vekalet ücretinin hazineden anılarak sanıklara verilmesine" fıkrasının eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hüküm DÜZELTİLEREK ONANMASINA, 26.06.2013 tarihinde oybirliğiyle karar verildi.
