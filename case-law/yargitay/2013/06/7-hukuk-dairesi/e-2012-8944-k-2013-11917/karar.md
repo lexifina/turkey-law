@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/8944 E. , 2013/11917 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava niteliği ve içeriği itibariyle 337 parsel sayılı taşınmaz üzerinde bulunan muhdesatın aidiyetinin tespitine ilişkindir.
+Tapuda kayıtlı, taraflar arasında ortaklığın giderilmesi davasına konu olduğu belirlenen, 337 parsel sayılı taşınmaz üzerinde bulunan temyize konu, uzman bilirkişi tarafından düzenlenen 13.03.2012 günlü haritada pembe renge taralı evin davacıların miras bırakanı ... tarafından meydana getirildiği, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve kararda gösterilen diğer gerekçelere göre davalı ...’ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın hükmü temyiz eden davalı ...'dan alınmasına, 26.06.2013 gününde oybirliği ile karar verildi.
