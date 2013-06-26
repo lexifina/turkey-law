@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/6805 E. , 2013/7354 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda 127 ada 81 parsel sayılı 3913.89 metrekare yüzölçümündeki taşınmaz hali arazi niteliği ile davalı Hazine adına tespit ve tescil edilmiştir. Davacı ... kazandırıcı zamanaşımı zilyetliğine dayanarak davalı adına oluşan tapu kaydının iptaliyle adına tescili istemiyle dava açmıştır. Yargılama sırasında ... ve arkadaşları aynı nedenlerle davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacı ...'ün davasının reddine, müdahil davacılar ... ve arkadaşlarının davasının kabulüne, çekişmeli taşınmazın tapu kaydının kısmen iptali ile 02.05.2012 tarihli rapor ve haritada (B) harfi ile gösterilen 525,54 metrekare yüzölçümündeki bölümünün 1/7'şer paylı olarak davacılar ... ve arkadaşları adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 26.06.2013 gününde oybirliği ile karar verildi.
