@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/27415 E. , 2013/17463 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : 5271 sayılı CMK'nın 223/2-e maddesi gereğince beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, müşteki vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suçtan zarar gören Kültür ve Turizm Bakanlığı'nın 07.04.2009 tarihli iddianame ile açılan davadan haberdar edilmeksizin yokluğunda karar verildiği anlaşılmakla, anılan kurum adına hazine vekilinin temyiz istemi davaya katılma talebi olarak değerlendirilmiş olup, tebliğnamedeki bozma görüşüne iştirak edilmeyerek, müşteki kurumun 5271 sayılı CMK' nın 237/2. maddesi uyarınca kamu davasına katılan olarak kabulüne karar verilmek suretiyle yapılan incelemede;
+Eskişehir Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'nun 15.01.2005 tarih ve 218 sayılı kararıyla, 2. derece arkeolojik sit alanı olarak tescil edilen yerde bulunan, Afyon İli, Dinar İlçesi, Yıprak Kasabası, 167 ada, 4 ve 6 parsellerde izinsiz inşai ve fiziki müdahalede bulunulduğu gerekçesiyle, sanıklar ile temyize gelmeyen sanık hakkında kamu davası açılmış ise de, koruma altına alınan yerde inşaat yaptırmak için, ilgili koruma kurulundan izin alması gereken kişinin inşaat sahibi olduğu, sanıklar, ..., ..., ..., ...'un işçi oldukları, anılan sanıkların izin almak gibi bir sorumluluklarının bulunmadığı, kaldı ki, inşaat sahibinin ilgili yerlere müracaat edip, izin alıp almadığını bilebilecek durumda olmamaları karşısında, mahkemece atılı suçtan sanıkların beraatlerine karar verilmesinde isabetsizlik bulunmadığı anlaşılmakla;
+Yapılan yargılama sonunda yüklenen suç açısından, sanıkların suçu işledikleri sabit olmadığı, suçu işlediklerine ilişkin kesin delil elde edilemediği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, kararın usul ve Kanuna aykırı olduğuna ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme aykırı olarak ONANMASINA, 26.06.2013 tarihinde oybirliğiyle karar verildi.
