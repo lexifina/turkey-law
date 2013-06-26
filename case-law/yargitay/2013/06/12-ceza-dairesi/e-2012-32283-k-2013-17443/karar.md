@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/32283 E. , 2013/17443 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/4, 50/1-a, 52/1-2, 52/4, 53/6, 63. maddeleri gereğince mahkumiyet,sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, katılanlar vekili ve sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, olayda ölenin kusurlu olduğuna, lehe hükümlerin uygulanması gerektiğine; katılanlar vekilinin, bilinçli taksir hükümlerinin uygulanması, cezada indirim yapılmaması ve hapis cezasının paraya çevrilmemesi gerektiğine ilişkin, yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Olay günü gece saat 23:45 sıralarında, 7 m genişliğinde, bölünmüş, düz, aydınlatması bulunan, meskun mahal içi Isparta–Beyşehir bölünmüş karayolunda, yönetimindeki kamyonetle seyir halindeki sanığın, yolun sağındaki park ettiği yerden harekete geçip yolun solundaki olay mahalli refüj aralığından sola dönmek istediğinde, gidiş istikametine göre yolun solundan sağına geçmeden önce arkasından gelen trafiği yeterince ve gereği biçimde kontrol etmemesi, uygun yer ve mesafeden sol şeride girmeyerek hatalı, tehlikeli ve kurallara aykırı biçimde sola dönüşe geçmek suretiyle, sol arkasından yaklaşan ölen sürücü yönetimindeki motosikletin önünü kapatıp onunla çarpışmasıyla motosiklet sürücüsünün ölümüne neden olması şeklinde gerçekleşen olayda, dosya arasındaki mahkemece hükme esas alınan ve oluşa uygun Adli Tıp Kurumu raporuna göre asli kusurlu olan sanık hakkında temel cezanın tayininde alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmekle, hükmün bu nedenle, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 26/06/2013 tarihinde oybirliğiyle karar verildi.
