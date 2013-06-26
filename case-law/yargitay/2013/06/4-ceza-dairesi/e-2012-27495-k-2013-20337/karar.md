@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2012/27495 E. , 2013/20337 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İmar kirliliğine neden olma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler, gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Sabıkasız olan sanığa yükletilen kendi arsasına bina yapmak suretiyle imar kirliliğine neden olma suçunda, kamunun uğradığı somut (maddi) bir zararın bulunmadığı, TCK'nın 184/5. maddesinde yer alan etkin pişmanlık ve CMK'nın 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılmasına ilişkin hükümlerin uygulama imkanının birbirinden bağımsız olarak ele alınıp değerlendirilmesi gerektiği gözetilmeden, kanuni olmayan gerekçe ile CMK’nın 231. maddesinin uygulanmamasına karar verilmesi,
+Kanuna aykırı ve sanık ...'in temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 26/06/2013 tarihinde oybirliğiyle karar verildi.
+
+...
