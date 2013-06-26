@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/32426 E. , 2013/17459 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : 5271 sayılı CMK'nın 223/2-b maddesi gereğince beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+İstanbul İli, Üsküdar İlçesi, Kandilli Mahallesi, Göksu Mezarlık Sokak, 938 ada, 3 parsel sayılı, mülkiyeti ...'ne ait olan taşınmazın, Boğaziçi Doğal ve Tarihi Sit Alanı Öngörünüm Bölgesinde kaldığı ve bu taşınmazın, İstanbul Vakıflar Bölge Müdürlüğü ile yapılan kira sözleşmesi gereğince, 20.03.2008 tarihinden itibaren 31.12.2008 tarihine kadar İstanbul Ticaret Sicil Memurluğu'nun 442753 sicil numarası ile kayıtlı Albanian Gardens Peyzaj Bakım Organizasyon Ticaret Limited Şirketi'ne kiralandığı, bu yerde, moloz ve hafriyat yığınlarının dökülü olduğuna dair, Üsküdar Belediyesi Zabıta Müdürlüğü'nce 16.06.2008 tarihli tutanak tutulması üzerine, adı geçen şirketin ortakları olan sanıklar hakkında kamu davası açılmış ise de, aynı görevlilerce düzenlenen 03.09.2008 tarihli ikinci tutanak ile moloz ve hafriyatın kaldırılarak görünümün eski haline getirildiğinin belirlendiği, yine 05.10.2010 tarihli inşaat yüksek mühendisi bilirkişi raporuna göre, söz konusu parselin eski hale getirilerek, iddianameye konu molozların kaldırıldığının bildirilmesi karşısında, mahkemece, atılı suçtan sanıkların beraatlerine karar verilmesinde isabetsizlik bulunmadığı anlaşılmakla;
+Yapılan yargılama sonunda yüklenen suç açısından, suçun unsurlarının oluşmadığı, eylemin kanuna aykırılık teşkil etmediği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, kararının usul ve kanuna aykırı olduğuna ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 26.06.2013 tarihinde oybirliğiyle karar verildi.
