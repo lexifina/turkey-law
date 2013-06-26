@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2013/3914 E. , 2013/4424 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Ticaret Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki kooperatif üyeliğinden ihraç kararının iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı, davalı kooperatif yönetim kurulunun ....02.2011 tarihli kararıyla ihraç edildiğini, oysa ilk ihtardan sonra 100,00 TL, ikinci ihtardan sonra 200,00 TL tutarında ödeme yaptığını, kooperatife ....808,31 TL borcu bulunmadığını ileri sürerek, hakkında alınan ....02.2011 tarihli ihraç kararının iptalini talep ve dava etmiştir.
+Davalı vekili, davalının birinci ve ikinci ihtarnamelerde belirtilen sürede borcunu yatırmadığından, üyelikten ihraç edildiğini savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, dosya kapsamı ve benimsenen bilirkişi raporuna göre; davacının aidat ve faiz borcu olmak üzere davalı kooperatife toplam ....500,00 TL borcu bulunduğu, her ne kadar ihtarnamelerde borç miktarı ....808,31 TL olarak gösterilmişse de, gerçek borç ile ihtar edilen borç miktarı arasında fahiş bir fark bulunmadığı, davacının ihtarnameler sonrasında yaptığı 300,00 TL tutarındaki ödemenin esasa etkili olmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı temyiz etmiştir.
+Dava, kooperatif üyeliğinden ihraç kararının iptali istemine ilişkindir.
+Ödeme yükümlülüğünü yerine getirmeyen ortağa tebliğ edilen ihtarnamelerde, kısmi ödeme yapılması durumunda, bu husus açıklanarak ihtarlardan önce ödemenin borçtan düşülmesi ve ortağın borç miktarında tereddüte düşürülmemesi gereklidir. Buna göre, mahkemece hükme esas alınan bilirkişi raporunda davacı tarafça ileri sürüldüğü gibi birinci ihtardan sonra 09.07.2010 tarihinde 100,00 TL ödeme yapıldığı tespit edilmiş olup, kısmi de olsa ödenen meblağ ikinci ihtarda bildirilen borçtan düşülmediğinden ortağın 1163 sayılı Kooperatifler Kanunu'nun .... ve .... maddelerine uygun olarak temerrüde düştüğünün kabulü mümkün olamayacağından, usulsüz ihtarnamelere dayanılarak verilen ihraç kararının iptaline karar verilmesi gerekirken, yazılı şekilde yanılgılı gerekçeye dayalı olarak hüküm kurulması doğru olmamıştır.
+Öte yandan, davalı kooperatifin unvanı ticaret sicilindeki ilana göre “... Motorlu Taşıyıcılar Kooperatifi” olduğu halde, gerekçeli karar başlığında “.... Birlik Motorlu Taşıyıcılar Kooperatifi” şeklinde yazılması doğru değilse de, bu husus mahallinde düzeltilebilecek, maddi hata niteliğinde görülmekle, ayrıca bozma nedeni yapılmamıştır.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere ....06.2013 tarihinde oybirliğiyle karar verildi.
