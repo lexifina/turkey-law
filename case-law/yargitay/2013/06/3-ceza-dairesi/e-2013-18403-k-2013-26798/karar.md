@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2013/18403 E. , 2013/26798 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 86/2 ve 52/2. maddeleri uyarınca 2400 Türk Lirası adli para cezası ile cezalandırılmasına dair İzmir 10. Sulh Ceza Mahkemesinin 05/03/2013 tarihli ve 2012/1323 esas, 2013/187 sayılı kararına karşı Adalet Bakanlığı'nın 10.05.2013 tarih ve 2013/7696-30519 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 23.05.2013 tarih ve 2013/171292 sayılı tebliğnamesiyle Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, genel vekaletname ile sanığın müdafiliğini üstlenen Avukat ... 26.02.2013 tarihli celsede son savunma yapmak için süre istediği,bu nedenle duruşmanın 05.03.2013 tarihine talik edildiği,sanık müdafiinin 04.03.2013 tarihinde müdafiilik görevinden kendi isteği ile istifa ettiği, istifa kararı sanığa bildirilmeksizin ve son savunma hakkı verilmeksizin hüküm kurulmak suretiyle savunma hakkının kısıtlanmasında isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; İzmir 10.Sulh Ceza Mahkemesinin 05.03.2013 tarih ve 2012/1323 esas, 2013/187 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesinin ( b ) bendi gereğince kanun yararına BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.06.2013 tarihinde oybirliğiyle karar verildi.
