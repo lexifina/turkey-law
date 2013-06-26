@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/62 E. , 2013/8164 K.
+
+"İçtihat Metni"Hayasızca hareketlerde bulunma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... Sulh Ceza Mahkemesinden verilen 13.05.2011 gün ve 2011/271 Esas, 2011/347 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 26.06.2013 tarihinde oybirliğiyle karar verildi.
