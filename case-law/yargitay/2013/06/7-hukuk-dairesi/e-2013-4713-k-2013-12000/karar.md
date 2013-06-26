@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/4713 E. , 2013/12000 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekilinin tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle işçinin hizmet süresinin 5510 sayılı Yasaya göre belirleneceğine, anılan yasada yılın 360 gün, ayın 30 gün olarak kabul edilerek kıdem tazminatının hesaplanması gerekirse de bilirkişi tarafından yapılan hesaplama sonucu bulunan kıdem tazminatı tutarı ile yılın 360 gün, ayın 30 gün olduğu kabul edilerek yapılacak hesaplama sonucu bulunacak tutarın aynı miktar olduğunun anlaşılmasına göre davalı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz edene yükletilmesine, 26.06.2013 gününde oybirliğiyle karar verildi.
