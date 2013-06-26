@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/32259 E. , 2013/17453 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 22/6 ve CMK'nın 223/4-b maddeleri gereğince ceza verilmesine yer olmadığına, TCK'nın 54/1. maddesi gereğince müsadere
+
+Taksirle öldürme suçundan, sanık hakkında ceza verilmesine yer olmadığına ilişkin hüküm, üst Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihi itibariyle 15 yaşını bitirmesine 1,5 ay kalmış olup, zihni bir engel veya geriliği de bulunmadığı anlaşılan ölenin, davranışlarının sonuçlarını ve av tüfeğinin tehlikeli ve ölümcül bir silah olduğunu rahatlıkla algılayabilecek bir yaş düzeyinde bulunması ve olayın gerçekleştiği bölgenin az gelişmiş kırsal bir bölge oluşu ve yöresel kültür ve olayda kullanılan tek kırma av tüfeğinin, salondan geçilerek ulaşılan, diğer odalara göre daha az kullanılan ve ev sakinlerince misafir odası olarak kullanıldığı ifade edilen odanın duvarında asılı şekilde bulundurması dikkate alındığında, ölenin öz babası olan sanığa isnat olunan, ölenin dosya kapsamına göre intihar olduğu hususunda tereddüt bulunmayan eyleminde kullandığı av tüfeğini onun kolayca ulaşabileceği bir yerde bulundurmaktan ibaret eyleminde atılı taksirle öldürme suçunun unsurlarının oluşmadığı gözetilerek sanığın beraatine ve olayda kullanılan adli emanetteki av tüfeğinin ruhsat sahibine iadesine karar verilmesi gerekirken, sanığın suçunun sübut bulduğu kabulüyle yazılı şekilde hakkında ceza verilmesine yer olmadığına ve av tüfeğinin -taksirli suçlarda uygulanma imkanı da bulunmayan- TCK'nın 54/1. maddesi gereğince müsaderesine karar verilmesi ,
+Kanuna aykırı olup, mahalli cumhuriyet savcısının temyiz itirazı bu itibarla yerinde görüldüğünden, hükmün bu nedenle, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 26/6/2013 tarihinde oybirliğiyle karar verildi.
