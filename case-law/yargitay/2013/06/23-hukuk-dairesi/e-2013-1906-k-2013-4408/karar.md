@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2013/1906 E. , 2013/4408 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen itirazın iptali davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin 08.....2012 tarih ve 2012/3453 Esas 2012/6562 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalılardan kooperatif vekilince istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Davacı vekili, müvekkili ile davalılardan kooperatifi temsilen davalılardan Av. ... ve ikinci başkan ... arasında 05.....2004 tarihli ... ... Sitesi E/... Blok ... no'lu dairenin ....000,00 TL bedelle satışına dair sözleşme yapıldığını, satış bedelinin nakten ödendiğini, bu dairenin daha önceden dava dışı... isimli kooperatif üyesine tahsisli ve bu kişi tarafından kullanılmakta iken, hakkında üyelikten ihraç kararı alındığını, müvekkilinin söz konusu daireyi almaya ikna edildiğini, taahhütname gereğince müvekkiline en geç 07.01.2005 günü teslim edilmesi gereken dairenin teslim edilmemesi üzerine, ....05.2006 tarihli ihtarname gönderdiğini ancak devir ve teslim yapılmadığı gibi ödeme de yapılmaması üzerine satış bedeli olarak ödenen ....000,00 TL asıl ....850,00 TL işlemiş faiz toplamı ....850,00 TL’nın tahsili amacıyla ....02.2008 tarihinde başlatılan ... takibine davalıların haksız itiraz ettiklerini ileri sürerek, itirazlarının iptaliyle ... inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalılardan kooperatif ve ... vekili, sözleşmenin yasalara uygun olmadığını, davacının ortaklığa kabulüne ilişkin karar bulunmadığını, kooperatifin davacıdan tahsilat yapmadığını savunarak, davanın reddini istemiştir.
+Davalı ..., davaya yanıt vermemiştir.
+Mahkemece, davanın kısmen kabulü ile takibin ....000 TL asıl alacak üzerinden iptaline ve % 40 ... inkar tazminatının davalı kooperatiften tahsiline dair verilen karar davalılardan kooperatif ve katılma yoluyla davacı vekilleri tarafından temyiz istemi üzerine Dairemizin 08.....2012 tarih ve 2012/3453-2012/6562 E-K sayılı ilamıyla onanmıştır.
+Bu kez, davalılardan kooperatif vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip ... ilamında benimsenen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalılardan kooperatif vekilinin karar düzeltme isteminin REDDİNE, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına ve takdiren 219,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, ....06.2013 tarihinde oybirliğiyle karar verildi.
