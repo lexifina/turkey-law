@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/22967 E. , 2013/17475 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, Mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sürücü belgesi bulunmadığı anlaşılan sanığın, olay günü, saat 19:00 sıralarında, gece vakti, yerleşim yeri sınırlarında, tek yönlü, buzlu ve çamurlu yol üzerinde, sevk ve idaresindeki aracı ile seyri sırasında, olay mahalline geldiğinde, aracının kayması nedeniyle bir anda direksiyon hakimiyetini kaybedip, istikametine göre sol tarafta, orta refüj üzerinde bulunan elektrik direğine çarparak durabildiği olayda, sanığın 22 yaşından beri ... kullandığına ilişkin beyanının aksine dosya kapsamında herhangi bir delil bulunmaması ve olay sonrası düzenlenen kaza tespit tutanağından da anlaşılacağı üzere, olayın meydana geldiği yolun buzlu ve kaygan olması karşısında, sanığın ... kullanmayı bilmediği halde idaresindeki ... ile trafiğe çıkıp, trafik güvenliğini tehlikeye soktuğuna ilişkin bir tespit bulunmadığından, mahkeme tarafından hakkında beraat kararı verilmesinde bir isabetsizlik görülmemiş, bu sebeple tebliğnamedeki 1 numaralı, olay sonrasında Zara Çedaş İşletme Şefinin kolluk görevlileri tarafından alınan 02/03/2011 tarihli ifadesinde, olay nedeniyle herhangi bir maddi zarar olmadığından dava ve şikayetinin bulunmadığını belirtmiş olması karşısında, tebliğnamedeki 2 numaralı, bozma öneren düşüncelere iştirak edilmemiştir.
+Yapılan yargılama sonunda yüklenen suç açısından sanığın kastının bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan Mahalli Cumhuriyet savcısının, sanığın atılı suçtan mahkumiyetine karar verilmesi gerektiğine ilişkin, yerinde görülmeyen temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme aykırı olarak ONANMASINA, 26/06/2013 tarihinde oybirliğiyle karar verildi.
