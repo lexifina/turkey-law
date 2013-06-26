@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/29104 E. , 2013/17515 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 22/3, 62, 51/1-3-7, 53/1, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+İki sınır arasında temel ceza belirlenirken, cezanın alt ve üst sınırını oluşturan ceza miktarları, suçun işleniş biçimi, kusur durumu, meydana gelen zarar ve tehlikenin ağırlığının dikkate alınması esas olup, sanığın idaresindeki araçla 3.36 promil alkollü seyrederken yerleşim yeri içindeki kırmızı ışıkta bekleyen 4 araca çarpması sonucu katılanlar ... ve ...'in basit tıbbi müdahale ile iyileşebilecek şekilde, katılanlar ..., ..., ...'in ise vücutlarında kemik kırığı meydana gelecek şekilde yaralanmasıyla sonuçlanan olayda, kusur durumu, suçun işleniş şekli, sanığın suçtan sonraki davranışları suçtan meydana gelen zararın ağırlığı maddede öngörülen cezanın alt sınırı da nazara alınmak suretiyle, TCK'nın 61/1. maddesi uyarınca adalet, hakkaniyet ve nesafet kurallarına uygun bir şekilde temel cezanın belirlenmesinde alt sınırdan daha fazla uzaklaşılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik inceleme yapıldığına ilişkin temyiz itirazlarının reddine, ancak;
+Taksirli suçlarda 5237 sayılı TCK'nın 53/1. maddesinde yazılı hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından, TCK'nın 53. maddesindeki haklardan yoksun bırakılmasına ilişkin 10. ve 11. nolu paragrafların çıkartılarak, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 26.06.2013 tarihinde oybirliği ile karar verildi.
