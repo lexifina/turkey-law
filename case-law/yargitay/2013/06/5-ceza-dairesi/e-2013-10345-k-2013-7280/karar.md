@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2013/10345 E. , 2013/7280 K.
+
+"İçtihat Metni"
+
+Sanıklar ..., ... , ... , ... , ... , ... , ... , ... , ... , ... ,... ve ... (Müslüm oğlu, 22/08/1977 doğumlu) haklarında kan gütme saikiyle adam öldürme, kan gütme saikiyle adam öldürmeye teşebbüs ve 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanuna muhalefet suçlarından Şanlıurfa 3. Ağır Ceza Mahkemesinde görülmekte olan 2011/331 Esas sayılı kamu davasının CMK'nın 19/2. maddesi uyarınca kamu güvenliği gerekçesi ile başka bir yer ağır ceza mahkemesine nakli istemini içeren Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 14/06/2013 günlü ve 75723908-104-0428-2013/2278/33326 sayılı yazısı ve ekindeki evrak Yargıtay C.Başsavcılığının 25/06/2013 günlü ve ND/2013-225151 sayılı yazısı ile Dairemize gönderilmekle incelenerek gereği düşünüldü:
+Davanın başka bir yere naklinin uygun olacağı yolundaki görüş ve Adalet Bakanlığının bu husustaki istemi nazara alınarak kamu güvenliği gerekçesiyle CMK'nın 19/2. maddesi uyarınca Şanlıurfa 3. Ağır Ceza Mahkemesinin 2011/331 Esasında kayıtlı kamu davasının Isparta Ağır Ceza Mahkemesine NAKLİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 27/06/2013 tarihinde oybirliğiyle karar verildi.
