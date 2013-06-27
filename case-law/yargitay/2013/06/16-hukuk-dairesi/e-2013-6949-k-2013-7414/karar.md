@@ -1,0 +1,5 @@
+(Kapatılan)16. Hukuk Dairesi 2013/6949 E. , 2013/7414 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davada, kadastro öncesi nedenlere dayalı olarak tapu iptali ve tescil isteğinde bulunulduğu gerekçesi ile dava dosyası Yargıtay 8. Hukuk Dairesi Başkanlığı tarafından 05.06.2013 tarih, 2013/10630-8514 sayılı kararı ile Dairemize gönderilmiştir. Ne var ki Mahkemece kadastro tespit gününden sonra ortaya çıkan hukuki durum gerekçe gösterilmek sureti ile karar verildiğine ve dava zilyetliğe dayalı tapu iptali ve tescil talebi olduğuna göre Yargıtay Daireleri arasındaki iş bölümüne ilişkin Yargıtay Büyük Genel Kurulu'nun 21.01.2013 gün ve 1 sayılı kararının yürürlüğe girdiği 09.02.2013 tarihi itibarı bu iş bölümü kararının ortak hükümler bölümünün 1. maddesi uyarınca hükmün temyiz incelemesini yapmak görevi Yargıtay 8. Hukuk Dairesine ait bulunmaktadır. Ancak, dava dosyasının Yargıtay 8. Hukuk Dairesi Başkanlığı tarafından Dairemize gönderildiği anlaşılmakla, görevli Dairenin belirlenmesi için dosyanın Yargıtay Hukuk Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, 27.06.2013 gününde oybirliğiyle karar verildi.
