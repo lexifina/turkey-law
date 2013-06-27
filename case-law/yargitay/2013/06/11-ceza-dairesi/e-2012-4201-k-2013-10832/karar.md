@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/4201 E. , 2013/10832 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1- ... hakkında dolandırıcılık suçu nedeniyle; Beraat
+2- ... hakkında, a- Sahtecilik suçu nedeniyle; TCK 204/1, 62, 51. maddeleri gereğince 1 yıl 8 ay hapis cezası ve erteleme b- Dolandırıcılık suçu nedeniyle; 157/1, 62, 52. maddeleri gereğince 10 ay hapis cezası 100 TL apc ve hapis cezasının ertelenmesi
+
+I- Dolandırıcılık suçundan kurulan hükümlere yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihi olan 20.11.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında anılan suçtan açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE,
+II- Sanık ... hakkında resmi belgede sahtecilik suçundan kurulan hükümlere yönelik katılan vekilinin temyiz itirazlarına gelince,
+Sanığın suça konu senetlerde sahtecilik yaptığı iddiasıyla Mudanya Cumhuriyet Başsavcılığının 23.01.2008 gün ve 2008/33 Esas, 29.05.2005 gün ve 2005/364 esas sayılı iddianameler ile açılan kamu davalarında sanığın sorgusu yapılmadan hüküm kurulmak suretiyle savunma hakkı kısıtlanarak CMK’nun 191/3-b maddesine aykırı davranılması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27.06.2013 gününde oybirliğiyle karar verildi.
