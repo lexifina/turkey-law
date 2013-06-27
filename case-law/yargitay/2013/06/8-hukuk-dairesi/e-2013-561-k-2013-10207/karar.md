@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2013/561 E. , 2013/10207 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+K A R A R
+1- Dava, ...'e vekaleten Av. ... tarafından açılmıştır. Dava dilekçesinde davacının adresi, ... İlçesi Yukarıçatma Köyü olarak belirtilmiştir. Avukatın vekillikten çekildiğine dair dilekçesi, davacının aynı adresine usulüne uygun olarak 03.09.2008 tarihinde tebliğ edilmiştir. Davacı daha sonraki yargılama oturumlarına katılmamış vekil ile temsil edilmemiştir. Bu nedenle gerekçeli kararın davacının Yukarıçatma köyü adresine tebliğe çıkarılması gerekir. Mahkemece hükmün vekaletnamede yeralan ... Mah. No:94 ... Apt. Kat:3 Daire 10 ... adresine tebliğe çıkarılması, davacının tanınmadığı açıklanarak iadesi üzerine bu kez Tebligat Kanununun 35. maddesi uyarınca tebligat yapılması doğru olmamıştır. Davacının Mernis adresi tespit edilerek belirlenen bu adrese, Mernis adresi mevcut değilse ... Köyü adresine yöntemine uygun şekilde gerekçeli kararın tebliği ile temyiz süresinin beklenmesi,
+2- Son yargılama oturumundaki ara karar ile işlemden kaldırılarak mahkemenin ayrı bir esas numarasına kaydedilmesine karar verilen davacılar ..., ..., ... ve ... hakkındaki davanın, bitmişse dosyasının, bitmemişse tensip tutanağı, duruşma tutanakları ve gerekçeli kararının onaylı örneklerinin dosyaya eklenmesi,
+3- Önceki geri çevirme yazısında istenilen eksikliklerin tam olarak giderilmediği görülmekle; dava konusu 731, 732, 733, 734 parsellerin ilk oluştuğu günden itibaren tüm intikallerini, pay sahiplerini ve ifrazları gösterir kayıtların Tapu Müdürlüğü'nden getirtilerek dosya arasına konulması,
+4- Davaya konu 732 ve 733 parsellerin kanal niteliğiyle şahıslar adına tapuda kayıtlı bulunduğundan tescile esas tüm ifraz belgeleri ile haritaların ve varsa kararların Tapu Müdürlüğü'nden getirtelerek dosyaya eklenmesi,
+5- Kanal niteliği taşıyan taşınmazların kamulaştırma sonucu oluşup oluşmadığının ... ile İl ve İlçe Özel İdare Müdürlüklerinden sorularak kamulaştırmaya ilişkin belgelerin ilgili kurumdan istenilerek dosyaya eklenmesi, geri çevirme kararının ikmal edilip edilmediğinin hakim tarafından denetlenmesi, üçüncü bir yazışmaya sebebiyet verilmemesi, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın Yerel Mahkeme'ye İADESİNE, 27.06.2013 tarihinde oybirliğiyle karar verildi.
