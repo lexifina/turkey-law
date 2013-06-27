@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/7006 E. , 2013/7417 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 116 ada 3, 37, 123 ada 11 ve 125 ada 14 parsel sayılı 5.119,91, 1.241,33, 900,04 ve 4.071,59 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik haneleri boş bırakılarak kadastro mahkemesine tevdi edilmiştir. Davacı ... tarafından davalı ... aleyhine Asliye Hukuk Mahkemesinde açılan müdahalenin men'i davası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda davanın reddine, çekişme konusu taşınmazların dahili davalı ... adına tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına,27.06.2013 gününde oybirliği ile karar verildi.
