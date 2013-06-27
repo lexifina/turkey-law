@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2013/409 E. , 2013/12127 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava taşınmaz üzerindeki muhdesatın bağımsız bölümünün aidiyetinin tespiti istemine ilişkindir.
+Mahkemece davanın reddine karar verilmiş ise de, varılan sonuç dosyada toplanan delillere uygun düşmemiştir. Taşınmaz üzerindeki muhdesatın kim tarafından meydana getirildiğinin tespitine ilişkin davalarda mahkemece araştırılması gereken husus muhdesatın kim tarafından, hangi gelirlerle, kimin adına ve hesabına yaptırıldığıdır.
+Toplanan delillerden dava konusu taşınmaz üzerindeki bina niteliğindeki muhdesatın zemin üstü birinci katının davacının oturması için onun nam ve hesabına yapıldığı, davacının kayınbabasının dahi gelip evin yapımında çalıştığı, evin yapıldığı tarihten itibaren de davacının dava konusu muhdesatta oturduğu anlaşılmaktadır. Tarafların ortak miras bırakanı ...’in davacıya maddi anlamda katkıda bulunması muhdesatın davacının nam ve hesabına yapıldığı sonucunu değiştirmez.
+Hal böyle olunca; mahkemece davanın kabulüne karar verilmesi gerekirken delillerin takdirinde yanılgıya düşülerek yazılı şekilde hüküm kurulması isabetsiz, davacı tarafın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin ödenen harcın istek halinde davacıya iadesine, 27.06.2013 gününde oybirliği ile karar verildi.
