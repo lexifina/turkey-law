@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/606 E. , 2013/4461 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen birleştirilen kayıt kabul davasına dönüştürülen itirazın iptali ve tazminat davaları sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 08...2012 gün 2012/3877 Esas 2012/5815 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı müflis ... Boya San. A.Ş. iflas idaresi vekilince istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Davacı vekili, müvekkili ile davalı ... A.Ş. arasında imzalanan oto kiralama sözleşmesine diğer davalının kefil olarak katıldığını, ancak davalının kira bedellerini ödememesi üzerine aktin feshedildiğini, ödenmeyen kiralama bedeli, birleşen dosyada ise kiralanan araçlardaki hasar bedellerini trafik ve köprü geçiş cezaları nedeni takiplere geçtiklerini, ancak itiraz nedeni ile takiplerin durduğunu ileri sürerek, itirazların iptali ile ... inkar tazminatına karar verilmesini talep ve dava etmiş, birleşen diğer davada ise oto kiralama sözleşmesinin davalılar tarafından yerine getirileceğine güvenilerek kaçırılan fırsatlara ilişkin 88.600,00 € kira alacağının tahsilini talep ve dava etmiştir.
+Davalı müflis ... Boya Kimya San. A.Ş. iflas idaresi vekili, yargılama sırasında müvekkili şirketin iflas ettiğini, davaya kayıt kabul davası olarak bakılması gerektiğini, faturaların sözleşmeye uygun olmadığını savunarak, davanın reddini istemiş, diğer davalı vekili ise sözleşmede kefalet limitinin yazılı olmadığını, ayrıca munzam zarar oluşmadığını belirterek, davanın reddini talep etmiştir.
+Mahkemece, yapılan yargılama sonunda; davanın ve birleşen davaların kısmen kabulüne karar verilmiş, hükmün davalı müflis .... A.Ş. iflas idaresi memurlarınca temyiz edilmesi üzerine Dairemizin 08...2012 gün 2012/3877 Esas 2012/5815 Karar sayılı ilamı ile asıl ve birleşen 2004/677 Esas sayılı dosyaya yönelik temyiz itirazlarının reddine, hükmün birleşen 2004/545 Esas sayılı dosya nedeni ile bozulmasına karar verilmiştir.
+Bu kez, davalı müflis ... Boya San. A.Ş. iflas idaresi vekili karar düzeltme isteminde bulunmuştur.
+... ilamında belirtilen gerektirici sebeplere göre, HUMK'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı müflis ... Boya San. A.Ş. iflas idaresi vekilinin karar düzeltme isteminin REDDİNE, 57,00 TL harç ve takdiren 219,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, ....06.2013 tarihinde oybirliğiyle karar verildi.
