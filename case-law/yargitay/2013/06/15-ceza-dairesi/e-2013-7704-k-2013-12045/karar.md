@@ -1,0 +1,16 @@
+(Kapatılan)15. Ceza Dairesi 2013/7704 E. , 2013/12045 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Yaralama, Mala Zarar Verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1- Sanık hakkında mala zarar verme suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyiz isteminin incelenmesinde;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, bir süre yanında çalıştığı katılan ...'den alacağını istemek için işyerine gittiği, katılanın alacağını almak için daha sonra gelmesini söylemesi üzerine sinirlenerek levye ile katılan ...'e ve oğlu olan katılan ...'e vurarak basit tıbbi müdahale ile giderilebilecek şekilde yaraladığı, katılanlara ait işyerinin camlarını kırıp araçlarına vurarak zarar verdiğinin anlaşıldığı olayda, eyleminin mala zarar verme suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre;
+sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Sanık hakkında yaralama suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyiz isteminin incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, yerinde görülmeyen sair temyiz itirazlarının reddine ancak;
+5271 sayılı CMK'nın 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, aynı maddenin 6. fıkrası gereğince "Sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işleyip işlemeyeceği hususunda bir kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilip giderilmediği" hususlarını irdeleyen gerekçeye dayandırılması gerektiği ve şikayetçilerin bir tazminat istemi bulunmadığı gibi dosyaya yansıyan bir zararında belirlenemediği gözetilmeden sanık hakkında kasten yaralama suçundan hüküm kurulurken sanığın şikayetçilerin zararını karşılamadığı ve şartları oluşmadığı biçimindeki dosya içeriğine uygun olmayan gerekçe ile sanık hakkında 5271 sayılı CMK'nın 231/5.maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 27.06.2013 tarihinde oybirliğiyle karar verildi.
