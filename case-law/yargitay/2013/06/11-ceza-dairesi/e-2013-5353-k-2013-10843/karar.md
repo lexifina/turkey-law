@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/5353 E. , 2013/10843 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura basmak
+HÜKÜM : Beraat
+
+Sanık ...'ın, işyeri ve gelir vergisi mükellefi olmadığı halde sanki 674 032 8554 numarada kayıtlı gelir vergisi mükellefiymiş gibi diğer sanık ... adına 60951-61050 numaraları arası 2 cilt sahte fatura bastığının iddia olunmasına göre; eylemlerinin 213 sayılı Vergi Usul Kanunu’nun 359/b-1 madde ve fıkrası kapsamında kaldığı ve anılan Yasanın 367. maddesine göre dava şartı olan mütaala alınması gerektiği gözetilmeden yazılı şekilde hüküm kurulması, yasaya aykırı ise de;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; değişen suç vasfına göre sanıklara yüklenen “sahte fatura basmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, 17.12.2004 suç tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 27.06.2013 gününde oybirliği ile karar verildi.
