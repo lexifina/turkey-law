@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/5593 E. , 2013/7458 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 108 ada 23 parsel sayılı 474.15 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı, bahçe ve üzerindeki iki katlı ve 1 katlı kargir binanın 15 yıldan beri ... evladı ...'in kullanımında olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı ..., taşınmazın kendi kullanımında olduğunu belirterek adına zilyetlik şerhi verilmesi için dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın bahçe ve üzerindeki 2 katlı ve 1 katlı kargir bina 15 yıldan beri davacının fiili kullanımında olduğunun şerhine karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz eden davalı ...'den alınmasına, 27.06.2013 gününde oybirliği ile karar verildi.
