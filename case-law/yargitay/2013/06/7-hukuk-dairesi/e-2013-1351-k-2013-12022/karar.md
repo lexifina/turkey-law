@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/1351 E. , 2013/12022 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün BOZULMASINA ilişkin olarak daireden verilen 22.2.2011 gün ve 2010/3451-2011/952 E.K. Sayılı ilamın karar düzeltme yoluyla incelenmesi davalı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar Düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 219,00 TL para cezasının ve peşin alınan ret harcının mahsubu ile geriye kalan 38,20 TL harcın karar düzeltme isteğinde bulunan davalı ... Başkanlığından alınmasına, 27.6.2013 gününde oybirliği ile karar verildi.
