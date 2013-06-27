@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/8053 E. , 2013/12016 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi ihtiyati tedbire itiraz eden tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+492 sayılı Harçlar Kanunu hükümlerine göre yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemler yapılamaz. Harcın hiç veya eksik yatırılması halinde mahkemece ilgilisine harcın tamamlatılmasını müteakip işlemlerin daha sonra yapılması gerekir.
+Temyiz işleminin harca tabi olduğu, kararı temyiz eden ve yargı harçlarından muaf olmayan ihtiyati tedbir kararına itiraz eden ... Elektrik A.Ş.'nin temyiz harçlarını yatırması gerektiği kuşkusuzdur. Ne var ki, ... Elektrik A.Ş.'nin temyiz harçlarını yatırdığını kanıtlamaya yarar harç makbuzu dosya içinde bulunmamaktadır.
+Hal böyle olunca, ihtiyati tedbire itiraz eden ... Elektrik A.Ş. temyiz harcını yatırmış ise buna ilişkin harç makbuzunun dosya içine konulması, harç yatırılmamış ise meşruhatlı davetiye gönderilerek verilecek uygun süre içinde temyiz harcının yatırılmasının ve harç makbuzunun dosya içine konulmasının sağlanması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 27.06.2013 gününde oybirliğiyle karar verildi.
