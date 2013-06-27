@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/5811 E. , 2013/10859 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mükerrir açılan davanın reddi
+
+Sanıklar ... ve ... hakkında resmi belgede sahtecilik suçundan yapılan soruşturmanın 4483 sayılı yasa uyarınca işlem yapılmak üzere tefrik edilerek hazırlığın 2005/11483 sırasına kaydının yapıldığı, daha sonra 4483 sayılı yasa uyarınca gerekli soruşturma izni alındıktan sonra Üsküdar Cumhuriyet Başsavcılığının 04.04.2006 gün ve 2005/1679 Esas sayılı iddianamesi ile sanıklar ... ve ... hakkında resmi belgede sahtecilik suçundan açılan davanın Üsküdar 3. Ağır ceza Mahkemesinin 2009/368 esasına kaydının yapıldığı, Üsküdar Cumhuriyet Başsavcılığının 26.05.2005 gün ve 2004/19293 hazırlık sayılı iddianamesi ile açılan Üsküdar 3. Ağır Ceza Mahkemesinin 2005/435 Esas, 2006/343 Karar sayılı dava dosyasında ... ve ...'ın irtikap suçundan yargılandıkları ve o dosyada bu sanıklar bakımından sahtecilik suçundan açılmış bir dava ve verilmiş bir karar bulunmadığının dosya içeriğinden anlaşılması karşısında, anılan dosyanın Yargıtay'da temyiz incelemesi aşamasında olduğundan dönüşü beklenerek fiili ve hukuki irtibat nedeniyle dava dosyalarının birleştirilmesine karar verildikten sonra toplanan tüm kanıtlar birlikte değerlendirilip sanıkların hukuksal durumunun belirlenmesi gerektiği gözetilmeden eksik soruşturmayla, yazılı şekilde davanın mükerrer açıldığından bahisle reddine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazlarının bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 27.06.2013 gününde oybirliğiyle karar verildi.
