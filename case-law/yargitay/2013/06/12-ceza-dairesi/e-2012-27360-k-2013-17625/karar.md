@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/27360 E. , 2013/17625 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 50/4, 52/4, 53/6, 63. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, savunma hakkının kısıtlandığına, sanığın kusursuz olduğuna ve eksik inceleme yapıldığına, katılanlar vekilinin ise sanığın tamamen kusurlu olduğuna ve vekalet ücretinin eksik takdir edildiğine ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen 2 yıl 6 ay hapis cezası, TCK'nın 49/2. maddesi gereğince uzun süreli hapis cezası olup TCK 50/4-1a, 52/2. maddeleri gereğince adli para cezasına çevrilmesi yerine, sadece 50/4. maddesine göre çevrilmesi ile hapis cezasından çevrilen gün para cezasının adli para cezasına çevrilmesine karar verilmesi sırasında hapis cezasının kaç gün üzerinden çevrildiğinin belirtilmemesi suretiyle 5271 sayılı CMK'nın 232/6, 5237 sayılı TCK'nın 52/3. maddelerine aykırı davranılması,
+Kanuna aykırı olup, sanık müdafinin ve katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 4. bendinde yer alan "TCK 50/4 maddesi" ibaresinin "5237 sayılı TCK'nın 50/4-1a, 52/2. maddeleri" olarak değiştirilmesine, "gereğince" kelimesinden sonra gelmek üzere "910 gün karşılığı adli para cezasına çevrilmesine ve" ibaresinin eklenip, sair yönleri usul ve kanuna uygun bulunan hükmün kısmen isteme uygun olarak DÜZELTİLEREK ONANMASINA, 27.06.2013 tarihinde oybirliğiyle karar verildi.
