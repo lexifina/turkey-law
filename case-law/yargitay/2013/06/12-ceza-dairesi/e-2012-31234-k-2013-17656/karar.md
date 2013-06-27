@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/31234 E. , 2013/17656 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 62, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet.
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın asli ve tam kusurlu olduğunun teknik verilere dayalı olarak mahkemece de kabul edildiği somut olayda, sanığın taksirinin yoğunluğu gözetilerek, alt sınır aşılarak hak ve nasafete uygun bir ceza yerine alt sınırdan ceza tayini ile sanığın, sollama yasağını belirten düz çizginin bulunduğu olay yerine geldiğinde, önündeki aracı sollamaya kalkıştığı anda, karşı şeritten gelen araçla çarpışarak kazaya neden olduğu kabul edildiği halde sanık hakkında bilinçli taksirin koşullarının oluşması nedeniyle 5237 sayılı TCK'nın 22/3. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedenleri yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına ve oluşa göre, sanık müdafinin, bilirkişi raporunun eksi ve yetersiz olduğuna, sanık hakkında hükmün açıklanmasının geri bırakılması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 27.06.2013 tarihinde oybirliğiyle karar verildi.
