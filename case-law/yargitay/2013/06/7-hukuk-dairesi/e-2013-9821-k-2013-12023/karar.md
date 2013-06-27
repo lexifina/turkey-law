@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2013/9821 E. , 2013/12023 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi taraflarca istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Asıl ve birleşen davalar, davalıya ait elektrik hattından kaynaklanan yangında davacıların evlerinin yandığı iddiasına dayalı maddi ve manevi tazminat istemlerine ilişkindir. Mahkemece gerekçe belirtilmeden maddi tazminat istemleri kabul edilmiş, manevi tazminat istemleri reddedilmiştir. Kararı davacılar ve davalı temyiz etmiştir.
+Yargılama sırasında yürürlüğe giren 6100 Sayılı Hukuk Muhakemeleri Kanununun (HMK) 297. maddesinde "Hükmün Kapsam"ı düzenlenmiştir. 297/1-c bendinde hükmün "Tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebeplerini içermesi gerektiği belirtilmiştir. Ayrıca Anayasa uyarınca mahkeme kararları gerekçeli olmalıdır.
+Yukarıda anılan yasal ve Anayasal düzenlemeler gözetilmeksizin gerekçesiz karar verilmiş olması kararın bozulmasını gerektirmiştir.
+SONUÇ: Temyiz olunan kararın açıklanan nedenle taraflar yararına BOZULMASINA, bozma nedenine göre tarafların sair itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde ilgililerine iadesine, 27.06.2013 gününde oybirliği ile karar verildi.
