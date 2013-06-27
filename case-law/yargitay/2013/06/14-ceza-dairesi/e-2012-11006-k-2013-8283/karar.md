@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/11006 E. , 2013/8283 K.
+
+"İçtihat Metni"Kötü muamele suçundan sanık ... 'nın yapılan yargılaması sonunda; eylemin kasten yaralama suçunu oluşturduğu kabul edilerek mahkûmiyetine dair ... Sulh Ceza Mahkemesinden verilen 28.02.2011 gün ve 2009/516 Esas, 2011/324 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 27.06.2013 tarihinde oybirliği ile karar verildi.
