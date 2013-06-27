@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2013/8352 E. , 2013/9928 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 29.11.2010 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 29.05.2012 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacılar, dava konusu 52, 307, 570, 573 ve 1249 parsel sayılı taşınmazlar üzerindeki ortaklığın satış suretiyle giderilmesini istemişlerdir.
+Mahkemece, taşınmazlar üzerindeki ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+1- Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre davalı ...'ın 52, 307, 570, 573 parsellere ilişkin temyiz itirazları yerinde görülmemiş ve reddi gerekmiştir.
+2- Paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç vs. gibi bütünleyici parça (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar (ortaklar) ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının mehdesata isabet ettiği oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesinde bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+Bütünleyici parçanın (muhdesat) arzın paydaşlarına (ortaklarına) değil de üçünçü şahsa ait olduğunun anlaşılması halinde bu kimseyi muhdesat sahibi olarak davaya dahil etme ve ona satış bedelinden pay vermek mümkün değildir.
+Somut olaya gelince; dava konusu 1249 parsel sayılı taşınmaz üzerinde bulunan binanın davalılar ..., ..., ... ve ...'ın murisi ...'a ait olduğu hususunda taraflar arasında uyuşmazlık bulunmamaktadır. Bu durumda 1249 parsel sayılı taşınmaz üzerindeki binanın davalılar ..., ..., ... ve ...'a ait olacak şekilde oran kurulmak suretiyle satış bedelinin dağıtılmasına karar verilmesi gerekirken bu muhdesat yönünden oran kurulmadan satış bedelinin payları oranında tüm taraflara dağıtılması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda 1. bentte yazılı nedenle 52, 307, 570, 573 parsellere ilişkin temyiz itirazlarının reddi ile hüküm sonucunun ONANMASINA, 2. bentte yazılı nedenle 1249 parsele ilişkin hüküm sonucunun BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 27.06.2013 tarihinde oybirliği ile karar verildi.
