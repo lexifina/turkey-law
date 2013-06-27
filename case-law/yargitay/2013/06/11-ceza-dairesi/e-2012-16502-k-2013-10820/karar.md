@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/16502 E. , 2013/10820 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Beraat
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "sahte fatura kullanmak" suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 Sayılı TCK'nun 102/4, 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının "2002-2003 takvim yıllarında sahte fatura kullanmak" suçları bakımından suç tarihlerinden hüküm tarihine kadar gerçekleştiği ve bu takvim yılları bakımından açılan kamu davalarının zamanaşımı nedeniyle düşürülmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması yasaya aykırı olduğundan, "2004-2005 takvim yıllarında sahte fatura kullanmak" suçları yönünden ise suç tarihinden temyiz inceleme tarihine kadar olağanüstü zamanaşımının gerçekleştiği anlaşıldığından, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olup sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 27.06.2013 gününde oybirliğiyle karar verildi.
