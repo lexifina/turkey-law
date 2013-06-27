@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/22571 E. , 2013/17615 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç :Trafik güvenliğini tehlikeye sokma
+Hüküm :5237 sayılı TCK'nın 179/3-2, 62/1, 50/1-a, 52/4. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanığın, suçun oluşmadığına, cezanın ertelenmesi gerektiğine ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine,ancak;
+1) Sanık hakkında hükmedilen 5 ay hapis cezası, 5237 sayılı TCK'nın 49/2. maddesi gereğince kısa süreli hapis cezası olduğundan, TCK'nın 50/1-a, 52/2. maddeleri gereğince adli para cezasına çevrilmesi yerine, sadece 50/1-a. maddesine göre çevrilmesi ile hapis cezasından çevrilen gün para cezasının adli para cezasına çevrilmesine karar verilmesi sırasında hapis cezasının kaç gün üzerinden çevrildiğinin belirtilmemesi suretiyle 5271 sayılı CMK'nın 232/6, 5237 sayılı TCK'nın 52/3 maddelerine aykırı davranılması,
+2) 5237 sayılı TCK'nın 52/4. maddesi gereğince, taksit miktarının dörtten az olamayacağı dikkate alınmadan, sanığa verilen adli para cezasının üç taksitte ödenmesine karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 4. bendinde yer alan "TCK'nin 50/1-a maddesi" ibaresinin "5237 sayılı TCK'nın 50/1-a, 52/2. maddeleri" olarak düzeltilmesine, "gereğince" ibaresinden sonra gelmek üzere "150 gün karşılığı adli para cezasına çevrilmesine ve" ibaresinin eklenmesine, mahkemenin takdirini en az taksit miktarı yönünde kullandığı gözetilerek, 5. bendin 2. satırındaki "3" ibaresinin "4" olarak değiştirilmesine, diğer hususların aynen bırakılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün kısmen isteme uygun olarak DÜZELTİLEREK ONANMASINA, 27.06.2013 tarihinde oybirliğiyle karar verildi.
