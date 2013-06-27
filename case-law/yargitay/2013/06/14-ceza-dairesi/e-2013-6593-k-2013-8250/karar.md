@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/6593 E. , 2013/8250 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair ... Sulh Ceza Mahkemesinden verilen 21.12.2011 gün ve 2009/1425 Esas, 2011/1207 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdur vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Atılı suçla ilgili olarak, korunan hukuki yararın, velinin aile hukukundan kaynaklanan velâyet hakkına ilişkin olması karşısında, mağdur kabul edilen çocuğa tayin edilen zorunlu vekilin CMK.nın 237 ve devam maddelerine göre davaya katılma ve hükmü temyiz etme hakkının bulunmadığı anlaşıldığından, mağdur vekilinin temyiz isteminin 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK.nın 317. maddesi uyarınca REDDİNE, 27.06.2013 tarihinde oybirliğiyle karar verildi.
