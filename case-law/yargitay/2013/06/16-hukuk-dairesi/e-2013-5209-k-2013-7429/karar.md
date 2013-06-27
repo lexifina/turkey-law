@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/5209 E. , 2013/7429 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 162 ada 11 parsel sayılı 192.91 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın 1960 yılından 31.12.2011 tarihine kadar .... Köyü Tüzel Kişiliğinin kullanımında olup, aynı köye ait olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacı ..., taşınmazın kendisinin kullanımında olduğunu belirterek adına zilyetlik şerhi verilmesi için dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın Hazine adına tapuya tesciline, taşınmazın davalı köyün kullanımında olduğuna ilişkin şerhin iptali ile davacının kullanımında olduğunun beyanlar hanesine şerhine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 27.06.2013 gününde oybirliği ile karar verildi.
