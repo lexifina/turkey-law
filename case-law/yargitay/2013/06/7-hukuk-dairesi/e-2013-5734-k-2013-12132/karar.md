@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/5734 E. , 2013/12132 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, taşınmaz üzerinde bulunan muhdesatın aidiyetinin tespiti ile tapu kaydının beyanlar hanesine şerh verilmesi istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere,öte yandan taşınmazın kadastro tespitinin kesinleştiği 19.11.1992 tarih ile davanın açıldığı 09.04.2012 tarihi arasında 3402 sayılı Kadastro Kanununun 12/3.maddesinde öngörülen on yıllık hak düşürücü sürenin de geçmiş olmasına göre, mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA,peşin ödenen harcın mahsubu ile eksik ödenen 3,15 TL harcın davacıdan alınmasına, 27.06.2013 gününde oybirliği ile karar verildi.
