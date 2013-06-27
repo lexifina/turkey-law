@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/8952 E. , 2013/12130 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalılardan ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava haksız fiilden kaynaklanan maddi tazminat alacağının tahsili istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere,Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına, davalılar arasındaki yapım sözleşmesinde davalı ... başkanlığının diğer davalı yüklenici şirket üzerinde işin devamı süresince daimi denetim ve kontrol yetkisinin bulunmasına göre, davalılardan ... Büyükşehir Belediye Başkanlığının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin ödendiğinden yeniden harç alınmasına yer olmadığına, 27.06.2013 gününde oybirliği ile karar verildi.
