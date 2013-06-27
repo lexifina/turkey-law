@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2013/10109 E. , 2013/12475 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 19/03/2004 gününde verilen dilekçe ile 2330 sayılı rücuen tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 24/02/2012 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle, daha önceden belirlenen 09/04/2013 duruşma günü için yapılan tebligat üzerine temyiz eden davalı vekili Avukat .... ile karşı taraftan davacı hazine vekili Avukat .... geldiler. Açık duruşmaya başlandı ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyanın incelenmesinde, 09/04/2013 tarihinde dava konusu olayla ilgili Diyarbakır 1 Nolu Sıkıyönetim Askeri Mahkemesi'nin 1984/194 E. 1985/82 K. sayılı
+dosyası ile sonrasına da CMK 250 ile yetkili kılınan Ağır Ceza Mahkemesi tarafından bakılarak sonuçlandırılan ceza dosyasının eklenerek gönderilmesi için geri çevrildiği, istenen Diyarbakır 1. Ağır Ceza Mahkemesi'nin 2006/300 E. nolu dosyasının 120 klasörden fazla olması nedeniyle sadece hükmün davalı ile ilgili kısmının gönderildiği görülmüştür.
+Ancak yeniden yapılan incelemede gönderilen kararın yetersiz ve okunaksız olduğu anlaşıldığından; davalının hazırlık soruşturması ve son soruşturma aşamasında alınan ifadeleri, davalı ile ilgili tutanaklar, dosyada davalı ile ilgili suça etki eden belgeler, Diyarbakır 1 nolu Sıkıyönetim Askeri Mahkemesi'nin 1984/194 E. 1985/82 K. sayılı kararın tamamı, Diyarbakır 1. Ağır Ceza Mahkemesi'nin zamanaşımından düşmeye ilişkin kararın tamamının gönderilmesi için yeniden GERİ ÇEVRİLMESİNE 27/06/2013 gününde oybirliğiyle karar verildi.
