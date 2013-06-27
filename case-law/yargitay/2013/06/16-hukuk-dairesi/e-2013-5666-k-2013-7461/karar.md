@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/5666 E. , 2013/7461 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Kanlıçay Köyü çalışma alanında bulunan 153 ada 2 ve 154 ada 3 parsel sayılı 3211.12 ve 1306.51 metrekare yüzölçümündeki taşınmazlar, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca ... adına orman sınırları dışına çıkarıldıkları ve taşınmazdaki fındık ağaçlarının ... tarafından dikilmiş olup taşınmazın da aynı kişinin kullanımında olduğu şerhi verilerek bahçe niteliği ile ... adına tespit edilmiştir. Davacı ..., taşınmazların miras bırakanı Muharrem Kıral'dan kalmış olup kendisinin kullanımında olduğunu belirterek adına zilyetlik şerhi verilmesi için dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi ... adına tapuya tescillerine, taşınmazların davalı ...'ın kullanımında olduğunun beyanlar hanesine şerhine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 27.06.2013 gününde oybirliği ile karar verildi.
