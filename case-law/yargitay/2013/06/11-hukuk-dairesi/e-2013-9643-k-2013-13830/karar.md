@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2013/9643 E. , 2013/13830 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Büyükçekmece 3. Asliye Hukuk Mahkemesi’nce verilen 09/09/2009 gün ve 2009/569-2009/967 sayılı kararı onayan Daire’nin 18/12/2012 gün ve 2012/17881-2012/21060 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, asıl ve birleşen davada Frankfurt Mahkemesi'nin 2-14-0-71/04 numaralı ve 20.12.2007 tarihli kararının tenfizine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece davanın kabulüne dair verilen karar, davalı vekilinin temyiz istemi üzerine Dairemizin 18.12.2012 tarihli kararı ile onanmıştır.
+Davalı vekili, karar düzeltme isteminde bulunmuştur.
+1- Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacılar ..., Kader Halıcı, ...ve ...z yönünden kurulan hükme yönelik davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+2- Davacılar Abidin Yımaz ve Sevgi Soydaner yönünden kurulan hükme ilişkin karar düzeltme istemine gelince; Dava yabancı mahkeme ilamının tenfizi istemine ilişkin olup davacılar Abidin Yılmaz ve Sevgi Soydaner tarafından davalı aleyhine Almanya Frankfurt Eyalet Mahkemesi'nde açılan davanın reddine karar verildiği ve bu kararın kesinleştiği anlaşıldığından mahkemece anılan davacıların işbu davada aktif husumet ehliyetlerinin bulunmadığının ve bu durumun yargılamanın her aşamasında resen gözetileceğinin dikkate alınarak davanın reddine karar verilmesi gerekirken yazılı şekilde davanın kabulüne karar verilmesi doğru olmadığından davalı vekilinin karar düzeltme itirazının kabulü ile Dairemizin 18.12.2011 tarihli onama ilamının adı geçen davacılar yönünden kaldırılarak yerel mahkeme kararının davalı yararına bozulmasına karar vermek gerekmiştir.
+
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacılar ...,......ve ...z yönünden davalı vekilinin karar düzeltme isteğinin HUMK.'nun 442. maddesi gereğince REDDİNE, (2) nolu bentte açıklanan nedenlerle, davacılar Abidin Yılmaz ve Sevgi Soydaner yönünden davalı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 18.12.2012 gün ve 2012/17881 Esas, 2012/21060 karar sayılı onama kararının adı geçen davacılar yönünden kaldırılarak mahkeme kararının davalı yararına BOZULMASINA, ödediği temyiz peşin, temyiz ilam ve karar düzeltme harcının istek halinde karar düzeltme isteyenlere iadesine 28.06.2013 tarihinde oybirliğiyle karar verildi.
