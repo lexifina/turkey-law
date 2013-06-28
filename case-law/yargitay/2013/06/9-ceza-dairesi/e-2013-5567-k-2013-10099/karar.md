@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2013/5567 E. , 2013/10099 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Temyiz edenler : Sanıklar müdafileri
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ... hakkında patlayıcı madde bulundurma suçundan tayin olunan 166 gün adli para cezasının TCK'nın 52. maddesi uyarınca günlüğü 20 TL'den paraya çevrilmesi sırasında hesap hatası sonucu adli para cezasının 3320 TL yerine 1320 TL olarak ve sanıklar ..., ... ve ... hakkında TCK'nın 61. maddesindeki tertibe uygun olarak TCK'nın 152/1-a maddesi uyarınca tayin olunan hapis cezasının anılan Kanunun 152/2-a maddesi ve 3713 sayılı Kanunun 5/1. maddesine göre arttırılıp sonrasında TCK'nın 35/2. maddesi uyarınca indirilmesi gerekirken temel cezadan önce teşebbüs nedeniyle indirim yapılmak suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanık ...'nın örgüt adına işlediği patlayıcı madde bulundurma suçunun hükümden sonra 30.04.2013 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6459 sayılı Kanunun 8. maddesi ile 3713 sayılı Kanunun 7. maddesine eklenen 4. fıkra kapsamında sayılan suçlardan olmadığı ve yüzün
+kapatılması suretiyle terör örgütünün propagandasını yapma suçu için gereken saik de nazara alındığında; 3713 sayılı Kanunun 7. maddesinin 2. fıkrasına 6459 sayılı Kanunla yapılan değişiklikle, örgüt propagandası ile oluşacak tehlikeyi somutlaştırmak amacıyla getirilen unsurun, aynı fıkranın (a) bendinde düzenlenen suç için öngörülmediği belirlenerek yapılan incelemede;
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasıfları tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 28.06.2013 tarihinde oybirliğiyle karar verildi.
