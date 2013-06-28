@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/10214 E. , 2013/12293 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi taraf vekillerince istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve özellikle mahkemece karar başlığında davalı olarak Milli Eğitim Bakanlığı yerine ... Valiliği İl Milli Eğitim Müdürlüğünün gösterilmiş olması yanlış ise de bu maddi hatanın talep halinde mahkemece her zaman düzeltilmesinin mümkün olduğunun anlaşılmasına göre taraf vekillerinin sebepleri bildirilmiş olmayan temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davacıya yükletilmesine, davalı harçtan muaf olduğundan harç alınmasına yer olmadığına, 28.06.2013 gününde oybirliğiyle karar verildi.
