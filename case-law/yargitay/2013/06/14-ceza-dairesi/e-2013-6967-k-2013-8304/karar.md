@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/6967 E. , 2013/8304 K.
+
+"İçtihat Metni"Mala zarar verme suçundan (3'er kez) sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair ... Asliye Ceza Mahkemesinden verilen 06.07.2011 gün 2008/123 Esas, 2011/326 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamenin içeriğine, sevke, temyizin kapsamına, Yargıtay Büyük Genel Kurulunun 21.01.2013 gün ve 2013/1 Kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek ... Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye TEVDİİNE, 28.06.2013 tarihinde oybirliğiyle karar verildi.
