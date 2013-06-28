@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/6816 E. , 2013/8302 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan beraatine dair ... Ağır Ceza Mahkemesinden verilen 14.10.2011 gün ve 2011/196 Esas, 2011/264 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamenin içeriğine, sevke, temyizin kapsamına, Yargıtay Büyük Genel Kurulunun 21.01.2013 gün ve 2013/1 sayılı Kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek ... Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye TEVDİİNE, 28.06.2013 tarihinde oybirliğiyle karar verildi.
