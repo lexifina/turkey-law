@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/9826 E. , 2013/13699 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki dava, bayilik sözleşmesinden kaynaklanan maddi manevi tazminat istemine ilişkindir.
+Uyuşmazlığın niteliğine ve tarafların sıfatına göre, dosyanın temyiz incelemesi, Yargıtay 19. Hukuk Dairesinin görevine girmektedir.
+SONUÇ : Yukarıdaki açıklanan nedenlerle, dosyanın görevli Yargıtay 19. Hukuk Dairesi Başkanlığı’na GÖNDERİLMESİNE, 28/06/2013 tarihinde oybirliğiyle karar verildi.
