@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/7257 E. , 2013/8296 K.
+
+"İçtihat Metni" 6136 sayılı Kanuna muhalefet suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen 20.02.2012 gün ve 2009/1788 Esas, 2012/259 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, Yargıtay Büyük Genel Kurulunun 21.01.2013 gün ve 2013/1 sayılı Kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek ... Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye TEVDİİNE, 28.06.2013 tarihinde oybirliğiyle karar verildi.
