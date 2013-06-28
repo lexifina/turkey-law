@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/7228 E. , 2013/8292 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkân sağlama suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Sulh Ceza Mahkemesinden verilen 16.01.2012 gün ve 2011/418 Esas, 2012/27 Karar sayılı hükmün Yargıtayca incelenmesi Üst Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Üst Cumhuriyet Savcısının CMUK.nın 310. maddesine göre kanuni bir aylık süreden sonra 27.02.2012 havale tarihli dilekçeyle hükmü temyiz ettiğinden, süresi içinde yapılmayan temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 28.06.2013 tarihinde oybirliğiyle karar verildi.
