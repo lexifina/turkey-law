@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2011/12958 E. , 2013/15303 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı yasaya aykırılık
+HÜKÜM : Beraat ve iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ... Uztimur'un dava konusu çayları Mersin Gümrük Müdürlüğü'nün 31.05.2007 tarih ve 14275 sayılı gümrük giriş beyannamesi ile ithal ettiğini savunması ve çaylara ilişkin 27.11.2008 tarihli sevk irsaliyesini ibraz etmesi karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi açısından gümrük beyannamesine konu çayların ithalatçı firması Algan Kardeşler Gıda Züc. Teks. Çiçekçilik İnş. İth. İhr. San. ve Tic. Ltd. Şti.nin ve yetkililerinin adresleri, ticaret sicili, vergi dairesi gibi kurumlardan araştırılarak bulunduğunda yetkilisi dinlenilip, suça konu çayları sattıklarını kabul etmeleri halinde anılan firmanın defter ve belgeleri üzerinde inceleme yapılması, gerekirse dava konusu çaylara dayanak olduğu öne sürülerek ibraz edilen sevk irsaliyesinin ithaline kadar zincirleme menşei araştırması tamamlanıp, ithale ilişkin ilgili gümrük idarelerinden gümrük giriş beyannameleri tüm ekleriyle birlikte getirtilerek, temin edilecek tüm belgeler ve dava konusu çaylar birlikte konusunda uzman bilirkişiye tevdi edilip miktar, cins ve sair özellikleri itibariyle ayniyet tespiti yapılması ve çayların ithalatını yapan firma veya şahsın ithalat izninin olup olmadığının araştırılmasının ardından sonucuna göre bir karar verilmesi gerekirken yazılı şekilde eksik inceleme ile hüküm tesisi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 01.07.2013 günü oybirliğiyle karar verildi.
