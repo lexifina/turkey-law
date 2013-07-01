@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/3306 E. , 2013/11016 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık ...'e gerekçeli kararın 7201 sayılı Tebligat Kanunu'nun 35. maddesine göre tebliğ edildiği, ancak tebliğ mazbatası incelendiğinde, sanığın gerekçeli kararda 7/9 olarak belirtilen apartman ve daire numarasının silik bir şekilde 7 olarak göründüğü, sanığın tebligat adresinin açık bir şekilde belli olmadığı anlaşılmakla, yapılan tebligat usulüne uygun olmadığından, sanık ...'in öğrenme üzerine verdiği 14.09.2011 havale tarihli, içeriği itibariyle temyiz mahiyetinde olan dilekçesinin süresinde olduğu kabulüyle inceleme yapılmış, dosya içinde bulunan adli sicil kayıtlarına göre mükerrir oldukları anlaşılan sanıklar ... ve ... hakkında tekerrür hükümlerinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık ...'nın; olayla ilgisinin olmadığına, aleyhinde hiçbir delil bulunmadığına, suçsuz olduğu halde tanık polis memurlarının ifadesine göre ceza aldığına, sanık ...'ın; olayla ilgisinin olmadığına, cezanın adil olmadığına, sanık ...'in ise; diğer sanıkların temyizi üzerine bozma kararı verilmesi durumunda kendisinin de yararlanacağına ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Suça konu plaka ve belgelerin tamamının dosyada delil olarak saklanması yerine bunlardan bir kısmının yazılı şekilde müsaderesine hükmolunması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yazılı 'TCK. 54. MADDESİNCE MÜSADERESİNE" ibaresinin çıkartılıp yerine "dosyada delil olarak saklanmasına" yazılmak suretiyle eleştiri dışında sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 01.07.2013 gününde oybirliği ile karar verildi.
