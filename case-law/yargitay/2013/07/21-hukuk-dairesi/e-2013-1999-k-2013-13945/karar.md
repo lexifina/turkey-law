@@ -1,0 +1,17 @@
+21. Hukuk Dairesi 2013/1999 E. , 2013/13945 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, 31/07/1987 - 22/04/2011 tarihleri arasında zorunlu SSK'lı çalışmaları dışında Tarım Bağ-Kur sigortalısı olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+K A R A R
+Davacı, dava dilekçesinde 506 sayılı yasaya tabi olarak zorunlu sigortalı olduğu hizmetleri dışında 31.07.1987-22.04.2011 tarihleri arasında Tarım Bağ-Kur sigortalısı olduğunun tesbitini talep etmiştir.
+Mahkemece, bozma ilamına uyularak davanın reddine karar verilmiştir.
+Dosyadaki kayıt ve belgelerin incelenmesinden; davacının 01.01.1985 tarihinde tarım bağ-kur sigortalılığının Kuruma kayıt ve tescil edildiği, davacının 01.04.1986-30.04.1986 tarihleri arasında 30 gün ve 01.08.1987-31.12.1988 tarihleri arasında 510 gün 506 sayılı yasa kapsamında çalıştığı, davacının 506 sayılı yasa kapsamında çalışmaları nedeniyle tarım bağ-kur sigortalılığının 31.03.1986 tarihi itibariyle terkin edildiği, 01.05.1986 tarihinde yeniden başlatıldığı, 31.07.1987 tarihi itibariyle tekrar terkin edildiği, 22.04.2011 tarihi itibariyle yeniden başlatıldığı, davacı vekilinin dosyaya sunduğu 18.05.2011 tarihli Tarım Bağ-Kur Sigortalı Bilgileri başlıklı belgeye göre 22.03.2004 tarihinde prim ödemesi bulunduğu anlaşılmaktadır.
+Davanın yasal dayanağını oluşturan 2926 sayılı yasanın 6/b maddesi hükmüne göre, “diğer sosyal güvenlik kuruluşları kapsamına tabi bir işte çalışanların, çalışmaya başladıkları tarihten itibaren sigortalılıkları sona erer.” Ancak Dairemizin ve giderek Yargıtay’ın yerleşmiş görüşleri, Tarım Bağ-Kur sigortalısının kısa süreli olarak SSK’na tabi çalışmasının tarım faaliyetinin devamına engel olmayacağı ve dolayısıyla bu hizmetler dışında tarım faaliyetinin kanıtlanması durumunda sigortalığının kabulü gerekeceği yönündedir. Tarım Bağ-Kur sigortalılığının kısa süreli nitelikte olmayan SSK'na tabi çalışma ile kesilmesi halinde ise Kurumca tevkifat yolu ile prim kesilmesi halinde ilk tevkifat tarihini izleyen aybaşından itibaren tevkifat ve ürün teslimi bulunan yıllar için Tarım Bağ-Kur sigortalılığının tesbitine karar verilebilir.
+Dairemizin 13.01.2012 tarih 2011/17420 esas 2012/14 karar sayılı ilamında; davacının 506 sayılı yasa kapsamında uzun süreli çalışmalarının sona erdiği 31.12.1988 tarihinden sonra prim ödemesi veya kuruma başvurusu bulunmadığından istemin reddine karar verilmesi gerektiği belirtilmiş ise de, davacı vekilinin dosyaya sunduğu 18.05.2011 tarihli Tarım Bağ-Kur Sigortalı Bilgileri başlıklı belgeye göre 22.03.2004 tarihinde prim ödemesi bulunduğu anlaşılmıştır.
+Yapılacak iş; davacı vekilinin sunduğu belgeye göre 2004 yılında prim ödemesi bulunup bulunmadığı araştırılarak, yukarıda belirtilen ilkelere göre karar vermekten ibarettir.
+Mahkemece bu maddi ve hukuki olgular gözetilmeksizin yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle, BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 01.07.2013 gününde oybirliğiyle karar verildi.
