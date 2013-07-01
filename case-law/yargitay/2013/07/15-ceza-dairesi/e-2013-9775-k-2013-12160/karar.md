@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/9775 E. , 2013/12160 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala Zarar Verme, Kişilerin Huzur ve Sükununu Bozma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan,söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır.Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın sürekli olarak aracını komşusu katılanın evinin önüne parkederek yüksek sesle müzik dinlediği, olay günü katılanın kendisini uyarması üzerine eline aldığı tuğlayı katılanın evine fırlatıp kapının zarar görmesine ve camın kırılmasına sebebiyet vermek suretiyle kişilerin huzur ve sükununu bozma ve mala zarar verme suçlarını işlediğinin iddia edildiği somut olayda; sanığın savunmasında atılı suçlamaları reddetmesi, tanık ...'in ifadelerinde katılanın sürekli agresif davranışlar sergilediğini, olay günü sanık ile tartıştıktan sonra evinin kapısını sert bir şekilde kapatınca camın kırıldığını beyan etmesi karşısında, sanığın atılı suçları işlediğine dair katılanın soyut beyanı dışında, mahkumiyetini gerektirir kesin deliller elde edilemediğinden beraatine dair kabulde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 01.07.2013 tarihinde oybirliğiyle karar verildi.
