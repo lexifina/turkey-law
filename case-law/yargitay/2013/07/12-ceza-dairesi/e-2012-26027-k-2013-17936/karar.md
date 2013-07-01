@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2012/26027 E. , 2013/17936 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama, Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : 1- Taksirle Yaralama suçundan; TCK'nın 89/4, 22/3. maddeleri gereğince mahkumiyet
+2- Trafik Güvenliğini Tehlikeye Sokma suçundan; TCK'nın 179/3. maddesi delaletiyle 179/2, 53/1-a, b, c, d, e maddeleri gereğince mahkumiyet
+
+Taksirle yaralama ve trafik güvenliğini tehlikeye sokma suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Taksirle yaralama suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, eksik incelemeye, kusur durumuna, ertelemeye veya hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2- Trafik güvenliğini tehlikeye sokma suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeye, kusur durumuna, ertelemeye veya hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine ilişkin ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sürücü belgesiz ve 174 promil alkollü olan sanığın idaresindeki aracıyla trafik kazası yaparak yaralamaya sebebiyet vermesi şeklinde gelişen olayda, 5237 sayılı TCK'nın “Trafik Güvenliğini Tehlikeye Sokma'' başlıklı 179. maddesinin 3. fıkrasında alkol ve uyuşturucu madde etkisiyle emniyetli bir şekilde ... sevk ve idare edemeyecek olan kişinin ... kullanma halinin suç olarak düzenlendiği, maddede belirtilen suçun tehlike suçu olduğu, somut olayda ise katılan ve mağdurların yaralanmış olması sebebiyle zarar suçunun oluştuğu, sanığın sadece taksirle yaralama suçundan cezalandırılması ile yetinilmesi gerektiği gözetilmeden, ayrıca trafik güvenliğini tehlikeye sokma suçundan da mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükümden sanık hakkındaki trafik güvenliğini tehlikeye sokma suçuna ilişkin mahkumiyet içeren 2 nolu hükmün çıkartılarak yerine “Trafik güvenliğini tehlikeye sokma suçundan hüküm verilmesine yer olmadığına” karar verilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01.07.2013 tarihinde oybirliğiyle karar verildi.
