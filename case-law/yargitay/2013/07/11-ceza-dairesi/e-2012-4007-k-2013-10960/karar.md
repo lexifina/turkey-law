@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/4007 E. , 2013/10960 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5252 sayılı Yasanın 9/3. maddesi uyarınca lehe yasa belirlenirken suç tarihinde yürürlükte bulunan 765 sayılı TCK ile 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK’nun ilgili tüm hükümleri ayrı ayrı uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılmasında, sanığın adli sicil kaydındaki Ankara 16. Asliye Ceza Mahkemesinin 20.10.1994 tarih ve 1002/2246 sayılı 20.04.1998 tarihinde yerine getirilmiş ilamı nedeniyle 765 sayılı Yasanın uygulanması halinde tekerrür hükümleri uygulanacağından cezanın arttırılması gerekeceği; 01.06.2005 tarihinden önce işlenen suçlarda ise 5237 sayılı Yasanın tekerrüre ilişkin 58. maddesinin uygulanamayacağı cihetle; 5237 sayılı TCK’nun 204/1, 62/1. maddeleriyle yapılacak uygulamanın 765 sayılı TCK’nun olaya uyan 342/1, 59, 81/1. maddeleriyle yapılan uygulamaya göre açıkça sanık lehine olacağı gözetilmeden yazılı şekilde 765 sayılı TCK'nun 342/1, 59. maddeleri uygulanmak suretiyle hüküm kurulması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebeplerin nitelik ve derecesi takdir edilmiş, ertelemeye ve hükmün açıklanmasının geri bırakılmasına karar verilmeme gerekçeleri gösterilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 01.07.2013 gününde oybirliğiyle karar verildi.
