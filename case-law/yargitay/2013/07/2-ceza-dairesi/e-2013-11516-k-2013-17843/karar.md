@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2013/11516 E. , 2013/17843 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/52045
+MAHKEMESİ : Çorum 3. Asliye Ceza Mahkemesi
+TARİHİ : 01/11/2012
+NUMARASI : 2012/670 (E) ve 2012/802 (K)
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü:
+02/07/2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin 1. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, sanık hakkında ancak şikayetçi kurumun zararını tazmin etmesi halinde ceza verilmesine yer olmadığına dair karar verilebileceği gözetilerek, dosya içinde bulunan abonesiz kaçak kayıt sorgulama yazısına göre sanığın 731.34 TL tutarındaki tahakkuk toplamını ödemediği, sanık tarafından temyiz dilekçesi ekinde ibraz edilen ibranamenin Çorum 4. İcra Müdürlüğü' nün 2010/2215 Esas sayılı dosyasına yönelik olduğu anlaşıldığından, sanığın kurumun zararını giderip gidermediğinin sorularak, gidermediğinin tespiti halinde, adı geçen Çorum 4.İcra Müdürlüğü' nün 2010/2215 Esas sayılı dosyasının getirtilerek suça konu 30/06/2010 tarih ve 242 sayılı kaçak/usulsüz elektrik tespit tutanağı ile tahakkuk ettirilen bedele yönelik olup olmadığının tereddüte yer vermeyecek biçimde saptandıktan sonra sanığın hukuki durumunun değerlendirilmesi, şayet adı geçen Çorum 4.İcra Müdürlüğü' nün 2010/2215 Esas sayılı dosyaya konu alacağın suça konu tutanakla tahakkuk ettirilen borçla bir ilgisinin bulunmadığının tespiti halinde 6352 sayılı Yasanın Geçici 2. maddesinin birinci ve ikinci fıkraları gereğince bu Yasanın yürürlüğe girdiği tarihten itibaren, altı ay içinde zararı tamamen tazmin etmesi halinde, hakkında cezaya hükmolunamayacağı ve verilen cezanın da tüm sonuçları ile ortadan kalkacağı düzenlenmiş olup sanığın yasaca kendisine tanınan bu altı aylık süreden vazgeçemeyeceği anlaşıldığından 6 aylık sürenin dolmasının beklenerek sanığın hakaki durumunun belirlenmesi gerektiği gözetilmeden, eksik kovuşturma ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, 01/07/2013 gününde oybirliğiyle karar verildi.
