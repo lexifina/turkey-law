@@ -1,0 +1,23 @@
+(Kapatılan)22. Hukuk Dairesi 2012/25909 E. , 2013/15951 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, kıdem ve ihbar tazminatı ile fazla mesai ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, müvekkilinin 05.08.2006-18.04.2009 tarihleri arasında davalı işyerinde pres işçisi olarak çalıştığını, en son net ücretinin 775,00 TL olduğunu, ücretinin sigortaya gösterilen kısmının banka aracıyla geri kalan kısmının elden ödendiğini, sigorta kaydının hep onbeş gün üzerinden yapıldığını, davacının 20.03.2009 tarihinde ücretsiz izne çıkartıldığını, 13.04.2009 tarihinde iş başı yaptığını, 18.04.2009 tarihinde tekrar ücretsiz izne çıkartılmak istendiğini, davacının kabul etmemesi üzerine işbaşı yaptırılmadığını, bu durumun işveren tarafından iş sözleşmesinin feshi sayılacağını, müvekkilinin 08:00-18:00 saatleri arasında çalıştığını, Cumartesi günleri 08:00-13:00 saatleri arasında çalıştığını, 18:00'den sonra haftanın her günü 21:00-22:00'ye kadar çalıştığını belirterek kıdem tazminatı, ihbar tazminatı ve fazla mesai alacağının davalıdan tahsilini talep etmiştir.
+Davalı vekili, davacının vasıfsız eleman olarak çalıştığını, davacının istifa ederek işyerinden ayrıldığını, ekonomik kriz nedeniyle müvekkili şirketin ücretsiz izne çıkarttığını, davacının ücretsiz izne ayrılmayı kabul etmediğini, müvekkili işyerinde fazla mesai yapılmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, hükme esas alınan bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+Karar davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davacı işçinin fazla çalışma yapıp yapmadığı ve fazla mesai ücretlerinin ödenip ödenmediği konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille yapılabilir.
+Bordroların imzalı ve ihtirazi kayıtsız olması durumunda, işçinin bordroda belirtilenden daha fazla çalışmayı yazılı belge ile kanıtlaması gerekir. İşçiye bordro imzalatılmadığı halde, fazla çalışma ücreti tahakkuklarını da içeren her ay değişik miktarlarda ücret ödemelerinin banka kanalıyla yapılması durumunda, ihtirazi kayıt ileri sürülmemiş olması, ödenenin üzerinde fazla çalışma yapıldığının yazılı delille ispatlanması gerektiği sonucunu doğurmaktadır.
+Somut uyuşmazlıkta, davacı fazla mesai yaptığını ve ücretlerinin ödenmediğini belirtmiştir. Davalı taraf ise davalı işyerinde fazla mesai yapılmadığını beyan etmiştir. Hükme esas alınan bilirkişi raporunda davacı tanık beyanlarına göre fazla mesai süresi tespit edilerek hesaplama yapılmıştır. Davacı tanıkları beyanlarında davalı işyerinde fazla mesai yapıldığını ve ücretinin ödendiğini belirtmişlerdir. Hal böyle olunca davacı isticvap edilerek davacı tanıklarının fazla mesai ücretlerinin ödendiğine dair beyanlarına karşı diyeceklerinin sorulması ve bu beyanla birlikte tüm deliller yeniden değerlendirilerek karar verilmesi gereklidir.
+SONUÇ: Hükmün yukarıda açıklanan nedenle BOZULMASINA, peşin alınan temyiz harcının istek olması halinde ilgiliye iadesine, 01.07.2013 tarihinde oybirliği ile karar verildi.
