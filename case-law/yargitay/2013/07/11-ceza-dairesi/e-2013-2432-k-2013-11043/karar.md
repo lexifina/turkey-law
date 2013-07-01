@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/2432 E. , 2013/11043 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, özel belgede sahtecilik
+HÜKÜM : Asıl dosya ile birleşen 2010/409 esas sayılı ve birleşen 2010/157 esas sayılı dosyada: Beraat
+
+Sanığın yetkilisi olduğu şirketlerin başka bir ülkede üretilmesine rağmen menşei saptırmasıyla ithal edildiğinden bahisle sahte gümrük beyannameleri düzenledikleri ve bu belgelerin doğruluğuna ilişkin Bangladeş İhracatı Geliştirme Bürosundan temin edilen yazıların da sahte olduklarının iddia olunması karşısında gerçeğin kuşkuya yer bırakmayacak biçimde belirlenebilmesi bakımından, suça konu belgelerin asıllarının, temini ile ibraz ve onaylarındaki doğruluklarının Bangladeş, Endonezya, Malezya yetkili makamlarından sorulması, sanık hakkında kaçakçılık suçundan açılan davanın varlığının tespiti halinde dosyasının getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikalinin sağlanması ayrıca ithalat işlemine konu olan malların rayiç bedelleri konusu ile gümrük mevzuatına hakim uzman bilirkişilerden rapor aldıktan ve toplanan deliller bir bütün halinde değerlendirildikten sonra sonucuna göre hukuki durumun takdir ve tayini gerektiği gözetilmeden yetersiz bilirkişi raporuna dayanılarak, eksik soruşturmayla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 01.07.2013 gününde oybirliğiyle karar verildi.
