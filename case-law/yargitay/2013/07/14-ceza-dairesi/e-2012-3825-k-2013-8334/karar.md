@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/3825 E. , 2013/8334 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve konut dokunulmazlığının ihlali suçlarından sanıklar ..., ... ve ...'nın yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Ağrı 2. Asliye Ceza Mahkemesinden verilen 28.01.2010 gün ve 2009/542 Esas, 2010/63 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Nüfus kaydına göre 07.01.1991 doğumlu olup ve 28.01.2010 tarihli celsede 18 yaşını doldurmuş bulunan mağdurenin sanıklardan şikâyetçi olmadığını ve davaya katılmak istemediğini beyan etmesi karşısında, mağdure için CMK.nın 234/2. maddesi uyarınca baro tarafından görevlendirilen vekilin CMK.nın 237 ve devamı maddeleri uyarınca kamu davasına katılmaya ve kurulan hükmü temyize hakkı bulunmadığından, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMK.nın 317. maddesi uyarınca REDDİNE, 01.07.2013 tarihinde oybirliğiyle karar verildi.
