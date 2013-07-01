@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/7553 E. , 2013/7554 K.
+
+"İçtihat Metni"
+MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda Çamalanı Köyü 203 ada 3, 4 parsel sayılı 85.37 ve 175.26 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle 203 ada 3 parsel sayılı taşınmaz ..., 203 ada 4 parsel sayılı taşınmaz ise ... adına tespit ve tescil edilmiştir. 203 ada 3 parsel sayılı taşınmaz, 15.06.2010 tarihinde satın alma nedeniyle ...'a intikal etmiştir. Davacı-davalı ..., 203 ada 3 parsel sayılı taşınmazın bir bölümünün kendisine ait olduğunu, bir bölümünün ise kadim yol olarak kullanıldığını ileri sürerek tapu iptali ve tescil ile meni müdahale istemiyle dava açmıştır. Davacı-davalı ..., 203 ada 3 parsel sayılı taşınmazın bir bölümünün 203 ada 4 parsel sayılı taşınmaz içinde kaldığını ileri sürerek tapu iptal ve tescil davası açmıştır. Mahkemece dava dosyalarının birleştirilmesi suretiyle yapılan yargılama sonunda davacı ...'in davasının reddine, birleşen dosya davacısı ...'un davasının kabulüne ve 203 ada 4 parsel sayılı taşınmazın fen bilirkişi rapor ve krokisinde (C) harfi ile gösterilen 4.24 metrekare yüzölçümündeki bölümün tapusunun iptali ile davacı ... adına tapuda kayıtlı 203 ada 3 parsel sayılı taşınmaza eklenmek suretiyle tesciline karar verilmiş; hüküm, davacı-davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 01.07.2013 gününde oybirliği ile karar verildi.
