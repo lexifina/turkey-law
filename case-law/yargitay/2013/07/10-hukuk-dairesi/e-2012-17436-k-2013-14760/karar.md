@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2012/17436 E. , 2013/14760 K.
+
+"İçtihat Metni"
+Bitlis Belediye Başkanlığı adına Av. ... ile ...... Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ...... 10. İş Mahkemesinden verilen 20.04.2012 günlü ve 2009/973-2012/284 sayılı hükmün, temyizen incelenmesi taraflar avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Kararı temyiz eden davacı avukatının 26.04.2012 günlü temyiz dilekçesiyle nispi temyiz harcı yatırması gerekirken, maktu harç yatırması nedeniyle temyiz harcının eksik yatırıldığı anlaşılmaktadır.
+
+Hukuk Usulü Muhakemeleri Kanunu’nun 434’üncü maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı............ Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin ödenmemiş veya eksik ödenmiş olduğunun sonradan anlaşılması durumunda, karar veren hâkim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde ödenmesi veya eksikliğin tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak, temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.
+
+Davada ise, yukarıda sözü edilen kanun ve............ kararı hükmüne aykırı olarak, temyiz yoluna başvuran davacı avukatı tarafından temyiz dilekçesinin verildiği sırada ve yasal temyiz süresi içerisinde gerekli harç ve giderlerin tamamının ödenmediği anlaşılmaktadır. Hal böyle olunca, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3’üncü maddesi gereğince, Hukuk Usulü Muhakemeleri Kanunu’nun yukarıda anılan maddesinde öngörülen prosedür işletildikten, şayet temyiz dilekçesinin reddi yönüne gidilirse davacı avukatına tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan geri gönderilmek üzere mahalline, GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 01.07.2013 gününde oybirliğiyle karar verildi.
