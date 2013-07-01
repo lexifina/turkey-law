@@ -1,0 +1,6 @@
+13. Hukuk Dairesi 2012/22240 E. , 2013/18117 K.
+
+"İçtihat Metni"
+... vekili Avukat ... ile ... Sağlık Hiz ve Malz. A.Ş aralarındaki dava hakkında ... 7.Asliye Hukuk Mahkemesinden verilen 27.4.2012 gün ve 80-117 sayılı hükmün taraflar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili Avukat ... geldi davacı tarafından gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunan avukatın sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+K A R A R
+Kararı katılma yoluyla temyiz eden davacı ...'dan peşin temyiz harcının alındığına dair dosyada herhangi bir bilgi ve belgeye rastlanmamıştır. 26.1.1985 günlü 1984/5 esas ve 1985/1 sayılı Y.İ.B. kararı uyarınca temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmemiş olduğundan harca tabi olmasına rağmen harç alınmadan temyiz defterine kayıt edilen temyiz dilekçesi hakkında HUMK.nun 434/3 maddesi uyarınca işlem yapılması gerekir. Yukarıda açıklanan şekilde işlem yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 1.7.2013 gününde oybirliğiyle karar verildi.
