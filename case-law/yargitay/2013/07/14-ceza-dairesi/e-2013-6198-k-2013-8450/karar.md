@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/6198 E. , 2013/8450 K.
+
+"İçtihat Metni"
+Resmi evlenme olmaksızın evlenmenin dinsel törenini yapma suçundan sanıklar ... ve ...'in yapılan yargılamaları sonunda; evlenme nedeniyle ...hakkındaki kamu davasının düşmesine, sanık ... hakkında ise dava açılmadığından bahisle hüküm kurulmasına yer olmadığına dair Digor Sulh Ceza Mahkemesinden verilen 04.04.2011 gün ve 2007/81 Esas, 2011/25 Karar sayılı hükümlerin Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının, 04.04.2011 günlü hükümleri CMUK.nın 310. maddesinde yer alan bir aylık süre içinde temyiz etmesi gerektiği halde yasal süreden sonra 06.05.2011 tarihinde temyiz ettiği anlaşılmakla temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 02.07.2013 tarihinde oybirliğiyle karar verildi.
