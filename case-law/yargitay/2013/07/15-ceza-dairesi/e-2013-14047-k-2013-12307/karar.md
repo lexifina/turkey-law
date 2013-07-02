@@ -1,0 +1,19 @@
+(Kapatılan)15. Ceza Dairesi 2013/14047 E. , 2013/12307 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanığın katılanlar ve şikayetçiye kendisini değişik isimlerle tanıtıp, ...’da yaşadığını, ...’da işlerinin iyi olduğunu, bir kısım katılanlara da ... ordusunda görevli olduğunu söyleyerek güvenlerini kazandığı, katılan ... ...’a kendisini ... olarak tanıttığı ve evlilik hazırlığı içinde olduğu, bu şekilde katılanlar ..., ..., ..., ... ve ... ...’dan ...’dan telefon getirme karşısında değişik miktarda para aldığı, katılan ... ve şikayetçi ...’a ...’da yüklü miktarda tazminat kazandığını, parayı tahsil edebilmek için yardım etmesini söyleyerek kendilerinden bir miktar para aldığı, aldıkları paraları iade etmediği, bu şekilde hileli davranışlarla aldatıp kendisine yarar sağlamak suretiyle dolandırıcılık suçunu işlediği iddia edilen olayda;
+1-Sanık hakkında katılanlar ..., ... ve şikayetçi ...'a yönelik dolandırıcılık suçundan verilen mahkumiyet kararlarının temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2-Sanık hakkında şikayetçiler ..., ... ve ..., ... ...'a yönelik dolandırıcılık suçundan verilen mahkumiyet kararlarının temyiz incelemesinde;
+a-Şikayetçiler ..., ... ve ...'ya yönelik eylemler yönünden,
+Sanığın katılanlar ... ve ... ile aynı evde kaldıkları sırada kendilerine ...'dan cep telefonu getirebileceğini söylediği, katılan ...'nın da arkadaşı olan katılan ...'ya, sanıktan bahisle bir arkadaşının yurt dışından cep telefonu getireceğini kendisininde almak isteyip istemediğini sorduğu, katılan ...'ın da kabul ederek cep telefonu bedeli olan 1350 TL'yi ...'ya verdiği ,katılanlar ... ve...'un cep telefonlarının bedellerini sanığa verdikleri olayda; sanığın katılanlar ... ve...'a aynı zamanda hileli hareketleri gerçekleştirdiği, katılan ... ile ise görüşmediği dikkate alındığında sanığın eylemin tek olduğu ve zincirleme şeklinde gerçekleştiği, bu nedenle 5237 Sayılı TCK 157/1, 43. maddeleri gereğince cezalandırılması gerektiği gözetilmeden, her üç sanığa ayrı ayrı suç kabul edilerek fazla ceza tayini,
+b-Katılan ... ...'a yönelik eylemi yönünden,
+Hükümden sonra şikayetçi tarafından verilen dilekçe ile zararının karşılandığı ve şikayetten vazgeçtiğini bildirmesi karşısında, zararın hüküm verilmeden önce giderilip giderilmediği hususu araştırılarak buna göre sanığın etkin pişmanlık gösterip göstermediğinin de değerlendirilerek, sonucuna göre 5237 Sayılı TCK'nın 168/2 maddesinin uygulanması gerekip gerekmediğinin tartışılması zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 02.07.2013 tarihinde oybirliğiyle karar verildi.
