@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2013/3377 E. , 2013/15474 K.
+
+"İçtihat Metni"
+
+Bakaya kalmak eyleminden kabahatli ...'in, 1111 sayılı Askerlik Kanunu'nun 89.maddesi gereğince 250,00 Türk Lirası idari para cezası ile cezalandırılmasına dair Çaykara Sulh Ceza Mahkemesinin 25.05.2011 tarihli ve 2010/171 esas, 2011/178 sayılı kararına yönelik kabahatli tarafından yapılan itirazın reddine ilişkin TRABZON 2.Ağır Ceza Mahkemesinin 18.10.2012 tarihli ve 2012/606 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 30.01.2013 gün ve 7883 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 19.02.2013 gün ve KYB. 2013-37111 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre; 1111 sayılı Askerlik Kanunu'na, 08.02.2011 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6109 sayılı Kanun'un 1.maddesi ile eklenen ek madde 7 ve 2.maddesi ile eklenen geçici 44.maddeleri ile getirilen düzenlemeler karşısında bakaya kalmak eyleminden emniyet mensubu olan kabahatli hakkında idari yaptırım uygulanamayacağı gözetilerek itirazın kabulü yerine, yazılı gerekçe ile reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Trabzon 2.Ağır Ceza Mahkemesinin 18.10.2012 tarihli ve 2012/606 değişik iş sayılı kararının CMK.nun 309/4-d maddesi uyarınca BOZULMASINA, cezanın kaldırılmasına, 02.07.2013 günü oybirliğiyle karar verildi.
