@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/4168 E. , 2013/7645 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelen tarafın yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Mahkemece hakkında hüküm kurulan Küçükaltunbulak Köyü 101 ada 221 parsel sayılı taşınmazla ilgili kadastro tespitinin kesinleşip kesinleşmediği araştırılarak; kesinleşmisse kadastro sonucu oluşmuş sicil kaydı ile varsa kesinleşmesine esas olan ilamın onaylı örneğinin, kesinleşmemişse davalı olduğu dava dosyası ve tüm eklerinin getirtilerek dosya içine konulması,
+2 - Çekişmeli 101 ada 222 parsel sayılı taşınmaza komşu olan 101 ada 220 parsel sayılı taşınmazla ilgili kadastro tespitinin kesinleşip kesinleşmediği araştırılarak; kesinleşmişse kadastro sonucu oluşmuş sicil kaydı ile varsa kesinleşmesine esas olan ilamın onaylı örneğinin, kesinleşmemişse davalı olduğu dava dosyası üzerinde düzenlenecek dosya inceleme tutanağının dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 02.07.2013 gününde oybirliğiyle karar verildi.
