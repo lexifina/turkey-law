@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/3997 E. , 2013/11088 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Beraat
+
+Sanığın suç tarihinde Beşiktaş 5. Noterliği'nde imzaya yetkili olarak görev yaptığının 22.12.2000 tarih 50632 yevmiye numaralı limited şirket hisse devir sözleşmesini katılan yönünden sahte olarak düzenlediğinin ileri sürüldüğü olayda, bu sözleşmede temlik eden sıfatıyla imzası bulunan ...'in İstanbul Cumhuriyet Başsavcılığı'nın 2003/56368 Hazırlık sayılı dosyasında 29.09.2004 tarihinde alınan savunmasında sözleşme düzenlenirken orada olmadığını, imzanın kendisine ait olmadığını ancak sözleşmenin bilgisi dahilinde yapıldığını iddia etmesi, aynı soruşturmada alınan 16.12.2005 tarihli bilirkişi raporunda ise bu iddianın doğrulanması karşısında, gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılabilmesi için, anılan sözleşmede imzası bulunan ..., ... ve soruşturmada adı geçen ... dinlenilerek, atılı suça konu sözleşmede bulunanan imzaların katılan ile birlikte tüm bu kişilerin eli ürünü olup olmadığı ya da imzalarının benzerlik taşıyıp taşımadığı araştırılıp, sanığın sözleşme hazırlanırken tüm tarafların hazır olduğu iddiası da gözönünde bulundurularak sonucuna göre hukuki durumunun takdir ve tayin edilmesi gerekirken eksik inceleme ve yetersiz delille yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 02.07.2013 gününde oybirliğiyle karar verildi
