@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2013/2339 E. , 2013/11084 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, Dolandırıcılık ve Hizmet nedeniyle emniyeti suistimal
+HÜKÜM : Bütün suçlardan mahkumiyet
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “özel belgede sahtecilik, dolandırıcılık ve hizmet nedeniyle emniyeti suistimal” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçların işlendiği 30.05.2003, 22.03.2004 ve 28.02.2005 tarihlerinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, atılı suça konu muhtasar beyannamesi, dosya içinde aslı bulunan işten ayrılma bildirgesi ve işsizlik ödeneği talep belgesinin dosyada delil olarak saklanmasına, 02.07.2013 gününde oybirliği ile karar verildi.
