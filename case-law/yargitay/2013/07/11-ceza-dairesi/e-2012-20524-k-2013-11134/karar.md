@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/20524 E. , 2013/11134 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Sanıklar hakkında resmi belgede sahtecilik suçundan: Mahkumiyet, hükmün açıklanmasının geri bırakılması
+Nitelikli dolandırıcılık suçundan: Mahkumiyet
+
+I- Sanıklar ..., ..., ... ve ... hakkında "resmi belgede sahtecilik" suçundan kurulan hükme yönelen müdafilerinin temyiz itirazlarının yapılan incelemesinde,
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların 5560 sayılı Yasa ile değişik 5271 sayılı CMK'nun 231/12. maddesi uyarınca temyizi mümkün olmayıp, itiraz yasa yoluna tabi olduğu cihetle, sanıklar müdafilerinin vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE, istemlerin CMK'nun 264. maddesi uyarınca itiraz olarak kabulü ile dava dosyasının merciince karara bağlanmak üzere mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+II- Sanıklar ..., ..., ... ve ... hakkında "nitelikli dolandırıcılık" suçundan kurulan hükme yönelen müdafilerinin temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca sanıklara yüklenen "nitelikli dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 02.07.2013 gününde oybirliği ile karar verildi.
