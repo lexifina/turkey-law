@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/13962 E. , 2013/8405 K.
+
+"İçtihat Metni"
+Reşit mağdureyi zorla kaçırıp alıkoyma suçundan sanıklar ... ve ...'in bozma üzerine yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Bakırköy 3. Ağır Ceza Mahkemesinden verilen 06.07.2009 gün ve 2009/88 Esas, 2009/203 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 03.02.2009 gün ve 2008/11-250 Esas, 2009/13 Karar sayılı ilamında da belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararın maddi zarar olduğu, manevi zararı kapsamadığı ve somut olayda mağdurenin dosyaya yansıyan maddi bir zararının da bulunmadığı gözetilip CMK.nın 231. maddesinde öngörülen diğer koşullar tartışılarak hükümlerin açıklanmasının geri bırakılmasına yer olup olmadığına karar verilmesi gerekirken "mağdurenin zararının karşılanmadığı" şeklindeki kanuni ve yeterli olmayan gerekçe ile sanıklar haklarındaki hükümlerin açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanıklar müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 02.07.2013 tarihinde oybirliğiyle karar verildi.
