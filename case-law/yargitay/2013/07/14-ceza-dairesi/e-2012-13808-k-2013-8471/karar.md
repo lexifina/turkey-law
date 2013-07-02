@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/13808 E. , 2013/8471 K.
+
+"İçtihat Metni"
+Zorla kaçırıp alıkoyma suçundan sanık ...'ın bozma üzerine yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine dair Adıyaman 1. Ağır Ceza Mahkemesinden verilen 24.06.2010 gün ve 2010/67 Esas, 2010/157 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın olay tarihinde, daha önce gönül ilişkisi yaşadığı mağdureyi kendisiyle yeniden birlikte olmasını sağlamak için cinsel amaçla hürriyetinden yoksun kıldığının anlaşılması karşısında, cezasının TCK.nın 109/5. maddesi ile artırılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle eleştiri dışında usul ve kanuna uygun olan hükmün ONANMASINA, 02.07.2013 tarihinde oybirliğiyle karar verildi.
