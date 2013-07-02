@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/5487 E. , 2013/11058 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık, emniyeti suistimal ve 1163 sayılı Kanuna aykırılık
+HÜKÜM : Sanıkların beraatine
+
+I)Suçtan doğrudan doğruya zarar görmeyen şikayetçi ...'ın katılma isteminin reddine karar verilmesinde bir isabetsizlik görülmediğinden, katılan sıfatı ve hükmü temyiz yetkisi bulunmayan müşteki ...'ın vaki temyiz talebinin, 5320 sayılı Kanunun 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi uyarınca istem gibi REDDİNE,
+II)Katılan ... vekilinin, “resmi belgede sahtecilik” suçundan verilen beraat hükümlerine yönelik temyizi üzerine yapılan incelemede;
+l-)Elde edilen delillerin sanıkların “resmi belgede sahtecilik” suçundan hükümlülüklerine yeter nitelik ve derecede bulunmadığı mahkemece dosya içeriğine uygun olarak gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan “resmi belgede sahtecilik” suçundan beraatlerine ilişkin hükümlerin istem gibi ONANMASINA,
+III)Katılan ... vekilinin “dolandırıcılık, emniyeti suistimal ve 1163 sayılı Kanununa aykırılık” suçlarından verilen beraat kararlarına yönelik temyizine gelince;
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen "dolandırıcılık, emniyeti suistimal ve 1163 sayılı Kanuna aykırılık” suçlarının yasada gerektirdiği cezalarının türleri ve üst sınırları itibariyle tabi oldukları, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun son işlendiği 20.05.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan ... vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi
+uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkında “dolandırıcılık, emniyeti suistimal ve 1163 sayılı Kanuna aykırılık” suçlarından açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMUK.nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 02.07.2013 gününde oybirliğiyle karar verildi.
