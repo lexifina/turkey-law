@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/2309 E. , 2013/8475 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanıklar ... ve ...'nın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Fethiye 2. Sulh Ceza Mahkemesinden verilen 15.10.2009 gün ve 2008/868 Esas, 2009/603 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdure beyanı, sanıkların savunmaları ve tüm dosya kapsamına göre; kanuni temsilcileri olan anne ve babasının bilgi ve rızası dışında evden kaçan mağdure çocuk ... sanıkların yanına rızası ile giderek onlarla birlikte kalması, mağdurenin daha öncede sanık ...'nin yanına kaçmış olması ve suç tarihinde de mağdurenin anne ve babasının, mağdurenin sanık ...'nin yanında olduğunu bildiklerinin de anlaşılması karşısında atılı suç ve tebliğnamede belirtilen TCK.nın 234/3. maddesinde düzenlenen suçun unsurları itibarıyla oluşmadığından sanıkların beraati yerine yazılı şekilde mahkûmiyetine karar verilmesi,
+Kanuna aykırı, sanıkların temyiz itirazları bu bakımdan yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 02.07.2013 tarihinde oybirliğiyle karar verildi.
