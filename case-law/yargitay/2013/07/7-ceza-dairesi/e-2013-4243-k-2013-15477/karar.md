@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2013/4243 E. , 2013/15477 K.
+
+"İçtihat Metni"
+
+4922 sayılı Denizde Can ve Mal Koruma Hakkında Kanun'a aykırılık suçundan sanıklar ... ve ...'ın, anılan Kanun'un 5728 sayılı Kanun'la değişik 20. maddesi gereğince 5.000 yeni Türk lirası idarî para cezası ile cezalandırılmalarına dair Gölcük Sulh Ceza Mahkemesinin 29/12/2008 tarihli ve 2006/166 esas, 2008/611 sayılı kararına karşı yapılan itirazın reddine ilişkin Kocaeli 1. Ağır Ceza Mahkemesinin 18/03/2009 tarihli ve 2009/234 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 12.20.2013 gün ve 10309 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 05.03.2013 gün ve KYB. 2013/49538 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, Gölcük Sulh Ceza Mahkemesince sanıklar hakkında 5.000 yeni Türk lirası idarî para cezası uygulanmasına yönelik kararın verildiği tarihi itibarıyla, 5326 sayılı Kabahatler Kanunu'nun 20/2-c. maddesinin 5560 sayılı Kanunla değişiklikten önceki halinde öngörülen 2 yıllık soruşturma zamanaşımı süresinin tamamlandığı nazara alınmadan, itirazın bu yönden kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Kocaeli 1. Ağır ceza Mahkemesinin 18.03.2009 tarihli ve 2009/234 değişik iş sayılı kararının CMK'nın 309/4-d maddesi uyarınca BOZULMASINA, ilgili kişiler hakkındaki cezanın kaldırılmasına, 02.07.2013 günü oybirliğiyle karar verildi.
