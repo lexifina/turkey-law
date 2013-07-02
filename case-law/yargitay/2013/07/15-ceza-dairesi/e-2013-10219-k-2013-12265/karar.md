@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2013/10219 E. , 2013/12265 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala Zarar Verme, Kasten Yaralama
+
+Dosya incelenerek gereği düşünüldü:
+1- Sanık ... hakkında kasten yaralama suçundan kurulan hükme yönelik olarak yapılan temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2- Sanık ... hakkında mala zarar verme suçundan, sanık ... hakkında mala zarar verme ve kasten yaralama suçlarından kurulan hükümlere yönelik olarak yapılan temyiz incelemesinde;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanıkların trafikteki seyir nedeni ile tartıştıkları ve tartışmanın kavgaya dönüşmesi ile yumruk vurmak sureti ile katılanı basit tıbbı müdahale ile giderebilecek nitelikte yaralayıp, aracına zarar verdikleri olayda;
+1- Katılan'a ait araca zarar verildiği iddia edilmesine rağmen dosya içerisinde fax çıktısı ve okunamıyan olay yeri inceleme, görgü ve tespit tutanağı haricinde zararla ilgili delil olmadığı halde anılan tutanak aslı getirtilmeden eksik inceleme ile hüküm kurulması,
+2- Sanık ... hakkında kasten yaralama suçundan hüküm kurulurken ... Ceza Genel Kurulunun 03/02/2009 gün, 2008/11-250 esas, 2009/13 sayılı kararında da açıklandığı üzere, hükmün açıklanmasının geri bırakılması hususunda giderilmesi gereken zararın maddi zarar olup,söz konusu yaralama suçunda dosya kapsamı itibariyle müşteki tarafından talep edilen veya mahkemece belirlenip ortaya konulan bir zarar miktarı da bulunmadığı, giderilecek maddi bir zarardan da söz edilemeyeceğinden, zarar giderilmediği gibi eksik ve yetersiz gerekçeyle CMK'nın 231. maddesinin uygulanmamasına karar verilmesi,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 02.07.2013 tarihinde oybirliğiyle karar verildi.
