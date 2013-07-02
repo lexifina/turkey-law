@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/3849 E. , 2013/8464 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'un bozma üzerine yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Kumru Asliye Ceza Mahkemesinden verilen 27.03.2012 gün ve 2011/15 Esas, 2012/47 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar ve müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar Mustafa ve Aysel hakkında bozma öncesi mahkemece verilen 18.09.2007 gün ve 2007/2-56 sayılı hükümlerin Yargıtay Yüksek 5. Ceza Dairesinin 07.02.2011 günlü kararı ile kesinleştiği, bozma sonrası sanık ... hakkındaki yargılamada anılan sanıklar ile ilgili verilen hükümlerin de hukuki değerden yoksun olduğu anlaşılmakla sanıklar ve müdafilerinin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 02.07.2013 tarihinde oybirliğiyle karar verildi.
