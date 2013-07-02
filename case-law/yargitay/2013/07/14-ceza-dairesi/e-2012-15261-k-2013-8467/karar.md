@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/15261 E. , 2013/8467 K.
+
+"İçtihat Metni"
+Hürriyeti tahdit suçundan sanıklar ..., ... ve ...'ün bozma üzerine yapılan yargılamaları sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair Elbistan Ağır Ceza Mahkemesinden verilen 01.03.2012 gün ve 2011/182 Esas, 2012/57 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... müdafii ile sanıklar ... ve ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar hakkında bozma öncesi kazanılmış hakka konu olan ceza miktarlarının sanıklar ... ve ... için "2 yıl 2 ay 20 gün hapis ve 666 TL adli para cezası", sanık ... için ise "2 yıl 5 ay 10 gün hapis ve 732 TL adli para cezası" olduğu gözetilmeden, sanıkların bozma sonrası temyize konu hükümde verilen cezalarının "2 yıl 2 ay 20 gün hapis cezasına" indirilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık ... müdafii ile sanıklar ... ve ... müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 02.07.2013 tarihinde oybirliğiyle karar verildi.
