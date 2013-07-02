@@ -1,0 +1,8 @@
+(Kapatılan)13. Ceza Dairesi 2013/16312 E. , 2013/20999 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Mahkemece verilen 27.02.2006 günlü hükmün temyizi üzerine temyiz incelemesi Yargıtay 13. Ceza Dairesince yapılarak, 02.10.2012 gün ve 2011/18288 esas ve 2012/20271 karar sayılı ilam ile “Yargıtay Ceza Genel Kurulunun 27.12.2005 tarih, 2005/3-162-173 ve 11.07.2006 tarih, 2006/5-182/182 sayılı kararlarında; sonraki yasa ile suçun unsurlarının veya özel hallerinin değiştirilmesi, cezanın tayin ve takdiri ile artırım ve indirim oranlarının belirlenmesi, seçimlik cezalardan birinin tercihi ve seçenek yaptırımların ya da cezanın kişiselleştirilmesini gerektiren hallerde lehe Yasanın belirlenmesi amacıyla verilen uyarlama kararlarının duruşma açılarak verilmesi gerekirken yazılı şekilde dosya üzerinde karar verilmesi,” gerekçesiyle bozma kararı verildiği, yerel mahkemece bozma ilamına karşı herhangi bir işlem yapılmadan dosyanın 2013/934 Esas numarası ile yeniden Yargıtay 6.Ceza Dairesine gönderildiği, Yargıtay 6. Ceza Dairesince, Yargıtay 13.Ceza Dairesinin daha önce dosya hakkında bozma kararı verdiği gerekçesiyle görevsizlik kararı verilerek dosyanın, 2013/16312 Esas numarası ile yeniden Dairemize gönderildiği anlaşılmakla, Dairemizin 02.10.2012 gün ve 2011/18288 esas ve 2012/20271 karar sayılı bozma ilamında belirtilen eksikliklerin giderilerek, gereği yerine getirilmek üzerine, dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 02.07.2013 tarihinde oybirliğiyle karar verildi.
