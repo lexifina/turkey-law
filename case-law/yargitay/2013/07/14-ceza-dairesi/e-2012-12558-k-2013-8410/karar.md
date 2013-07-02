@@ -1,0 +1,10 @@
+(Kapatılan)14. Ceza Dairesi 2012/12558 E. , 2013/8410 K.
+
+"İçtihat Metni"
+
+Hürriyeti tahdit suçundan sanıklar ..., ... ve ...'ın bozma üzerine yapılan yargılamaları sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair Bursa 4. Ağır Ceza Mahkemesinden verilen 09.07.2010 gün ve 2010/222 Esas, 2010/234 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanıkların TCK.nın 53/3. maddesi uyarınca aynı Kanunun 53/1-c maddesinde düzenlenen kendi alt soyları üzerindeki velâyet, vesayet ve kayyımlık haklarından yoksunluğun koşullu salıverilmeye, diğerleri üzerindeki vesayet ve kayyımlık yetkileri yönüyle ise hak mahrumiyetinin infaz tamamlanıncaya kadar hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın 1412 sayılı CMUK.nın 322. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, TCK.nın 53. maddesinin uygulanmasına ilişkin bölümler hükümlerden çıkartılarak, yerlerine "sanığın TCK.nın 53/1. maddesinin (a), (b), (d), (e) bentlerinde belirtilen haklarından mahkûm olunan hapis cezasının infazı tamamlanıncaya kadar, (c) bendindeki haklarından yalnız kendi alt soyu üzerindeki velâyet, vesayet ve kayyımlık yetkileri yönünden koşullu salıverilmesine kadar, diğer kişiler yönünden ise hapis
+cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına" ibaresi eklenmek suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 02.07.2013 tarihinde oybirliğiyle karar verildi.
