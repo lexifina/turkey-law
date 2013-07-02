@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/9613 E. , 2013/12465 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, süresi içinde davalı vekili tarafından Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 02.07.2013 günü belirlenen saatte temyiz eden davalı T.Halk Bankası A.Ş. vekili Av. ... geldi, karşı taraftan gelen olmadı. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle İstanbul 6. İş Mahkemesi'nin 2008/524 Esas ve 2009/608 Karar sayılı dosyasında alacak miktarının tespit edilmiş ve mahkeme kararının onanmış olduğunun anlaşılmasına göre davalı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı harcın davalıya yükletilmesine, 02/07/2013 gününde oybirliği ile karar verildi.
