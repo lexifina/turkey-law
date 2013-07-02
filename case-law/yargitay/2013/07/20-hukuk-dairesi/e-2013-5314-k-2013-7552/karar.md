@@ -1,0 +1,14 @@
+(Kapatılan)20. Hukuk Dairesi 2013/5314 E. , 2013/7552 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, ... Köyünde 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. maddesi hükümlerine göre yapılan orman kadastrosunun kısmî ilâna çıkartıldığını, ancak; dava dilekçesinde gösterilen alanların orman sayılan yerlerden olduğu halde, orman sınırları dışında bırakıldığını belirterek, bu alanların orman sınırları içine alınması ve orman niteliğiyle Hazine adına tescili isteğiyle Hazine ve Köy Tüzel Kişiliğine husumet yönelterek dava açmıştır.
+Daha sonra yapılan kültür arazilerinin kadastrosu sırasında dava konusu taşınmazların tespit tutanakları kesinleştirilerek mahkemeye gönderilmiş, mahkemece; dava konusu yerlere ilişkin daha önce dava açıldığından tespit gören taşınmazların kadastro tespit tutanakları davalı hale getirilmiş, tespit malikleri davaya dahil edilerek, yargılama aşamasında dosya davalı adedince tefrik edildikten sonra; davalı ..., dava konusu 119 ada 15 parsel yönünden asli müdahil olarak davaya katılmış, mahkemece, 118 ada 21 parsel yönünden davanın reddine, dava konusu ... Köyü 118 ada 21 sayılı parselin tespit gibi davalı ... adına tapuya kayıt ve tesciline, 119 ada 15 sayılı parsel için asli müdahil Hazinenin talebinin kabulü ile davalı ... adına olan tespitin iptali ile hali arazi vasfıyla Maliye Hazinesi adına tapuya kayıt ve tesciline karar verilmiş, hüküm, davacı ... Yönetimi ve davalı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna ve kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. maddesi hükümlerine göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada 118 ada 21 ve 119 ada 15 parsel sayılı taşınmazların orman sayılmayan yerlerden olduğu ve 118 ada 21 parsel yönünden adına tescil kararı verilen kişi yararına 3402 sayılı Kanunun 14 ve 17. maddelerinde yazılı imar ve ihya ile
+kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek, yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 02/07/2013 gününde oy birliği ile karar verildi.
