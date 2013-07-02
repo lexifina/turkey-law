@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2012/3276 E. , 2013/11120 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1-Resmi belgede sahtecilik suçu nedeniyle; 765 sayılı TCK'nun 342/1. maddesi gereğince 3 yıl hapis cezası
+2- Dolandırıcılık suçu nedeniyle; 765 sayılı TCK'nun 503/1, 522. maddeleri gereğince 2 yıl 6 ay hapis cezası
+
+I- Sanığın "dolandırıcılık" suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, yüklenen suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında dolandırıcılık suçundan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+II- Sanığın "resmi belgede sahtecilik" suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesine gelince;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanık hakkında “resmi evrakta sahtecilik” suçunda uygulanan 765 sayılı TCK'nun 342/1. maddesinde öngörülen ceza 2 yıldan 8 yıla kadar ağır hapis cezası olup, 5237 sayılı TCK'nun 204/1. maddesinde 2 yıldan 5 yıla kadar hapis cezası şeklinde sanık lehine düzenleme yapıldığı, 765 sayılı TCK'nun 29. maddesinde yer alan ölçütlerin 5237 sayılı TCK'nun 61. maddesinde bu suçla ilgili olarak değişmediği, mahkemece 765 sayılı Yasa
+
+uygulanırken 2 yıldan 8 yıla kadar olan alt ve üst sınır ceza içinden 3 yılın tercih edildiği, 5237 sayılı Yasa ile üst sınırın aşağı çekilmesi nedeniyle Yasa koyucunun lehe yaptığı düzenleme de gözetilerek temel cezanın tayinindeki ölçütlerin değişmemesi nedeniyle önceki cezadan daha az bir cezanın takdir ve tayin olunması gerektiği ayrıca 765 sayılı TCK'nun uygulanması halinde tekerrüre esas mahkumiyet ilamının da bulunduğu dikkate alındığında, 5237 sayılı TCK. hükümlerinin sanık lehine olduğu gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 02.07.2013 gününde oybirliğiyle karar verildi.
