@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2011/6008 E. , 2013/20792 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Kozan Belediyesi meclis üyeleri olan sanıkların, iddianamede açıklanan 04.10.2006 tarih 109 sayılı Belediye Meclisi kararı ile 453 ada 155 parselin şehir imar planında işyeri olan sahanın konut alanına dönüştürülmesi, 1986 yılı revizyon imar planında otopark ve işyeri olarak belirtilen yerlerin konut alanı ve park yeri olarak değiştirilmesi sonucunda belirtilen alan kadar ve aynı parkın ihtiyacına cevap verecek miktarda otopark ve ticari alana şehir imar planında yer verilmemesi, ayrıca plan müellifinden gerekçeli uygun görüş alınmadan ve aynı bölge içerisinde eş değer yeni bir alan ayrılmadan şehir imar planının belirtilen koordinatlarında yer alan parkın ihtiyacını karşılamak amacı ile imar planında belirtilen otopark ve ticaret alanlarının konut alanına dönüştürülmesi, 05/04/2007 tarih 44 sayılı kararı ile ...'in mülk sahibi olduğu, E.2 lejantlı 211 ada 1,2 ve 3 nolu parsellerin bulunduğu konut alanı olan imar adasının akaryakıt istasyonu ve LPG oto gaz istasyonuna dönüştürülmesi, 05/04/2006 tarih ve 144 sayılı kararı ile şehir imar planındaki 287 (285,) ada 144 nolu parselin çekmesinin 5 metreden 3 metreye düşürülmesi, 03.05.2006 tarih ve 64 sayılı kararı ile şehir imar planındaki 673 ada 2 numaralı parselin Gamze sokağına bakan yoldan çekmesinin 5 metreden 2 metreye düşürülmesine karar vermeleri eylemlerinden dolayı, görevin gereklerine aykırı haraket etmek suretiyle, kişilerin mağduriyetine veya kamunun zararına neden olup olmadıklarına ya da kişilere haksız bir kazanç sağlayıp sağlamadıkları hususunda, alanında uzman bilirkişi heyetinden rapor alınarak sonucuna göre sanıkların hukuki durumlarının belirlenmesi gerekirken, eksik inceleme ile beraat kararı verilmesi,
+Kanuna aykırı ve O Yer Cumhuriyet Savcısının temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 02/07/2013 tarihinde oybirliğiyle karar verildi.
