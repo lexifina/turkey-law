@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2011/30989 E. , 2013/18002 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında mahkemece yapılan yargılama sonunda; 01.04.2009 tarihli hüküm ile hakaret suçundan beraat, tehdit suçundan ise hükmün açıklanmasının geri bırakılmasına karar verildiği, O yer Cumhuriyet Savcısının kararı temyiz ettikten sonra şikayetçinin şikayetten vazgeçmesi nedeniyle mahkemece 07/05/2009 tarihinde tensip yapıldığı ve 29/05/2009 gününe bırakılan duruşmada şikayetçinin sanık hakkında şikayetten vazgeçtiği aynı duruşmada sanığın da şikayetten vazgeçmeyi kabul ettiği ve mahkemece tehdit suçundan hükmün açıklanmasının geri bırakılmasına dair hüküm ortadan kaldırılırak tehdit suçundan şikayetten vazgeçme nedeni ile kamu davasının düşürülmesine karar verildiği anlaşılmakla, sanığa atılı 5237 sayılı TCK.nun 125/1. maddesinde düzenlenen hakaret suçunun soruşturulması ve kovuşturulması şikayete bağlı suçlardan olduğu, şikayetçinin 29/05/2009 tarihli celsede suçlar yönünden ayrım yapmadan sanık hakkındaki şikayetinden vazgeçtiği bu vazgeçmenin hakaret suçunu da içerdiği ve aynı celsede hazır olan sanığında şikayetten vazgeçmeyi kabul ettiğinden, bu suçtan açılan kamu davasının şikayetten vazgeçme nedeniyle düşürülmesine karar verilmesinde zorunluluk bulunması nedeniyle hükmün BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden ve davanın takip imkanı kalmadığından 5237 sayılı TCK.nun 73/4 ve 5271 sayılı CMK.nun 223/8 maddeleri uyarınca sanık hakkında hakaret suçundan açılan kamu davasının şikayetten vazgeçme nedeniyle DÜŞÜRÜLMESİNE, 02/07/2013 tarihinde oybirliğiyle karar verildi.
