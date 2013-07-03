@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2013/20944 E. , 2013/21143 K.
+
+"İçtihat Metni"
+Yargıtay Cumhuriyet Başsavcılığının 10/06/2013 gün ve 349808 sayılı maddi hatanın düzeltilmesi istemli yazısında;
+“İzmir 9.Asliye Ceza Mahkemesi'nin 2006/192 Esas, 2007/194 Karar sayılı dosyası, mahkemesince beraat hükmünün kesinleşme tarihinin 4. Ceza Dairesinin hükmü onama tarihi olan 28.11.2011 olmasına karşın, UYAP sistemine hükmün kesinleşme tarihinin sehven 28.06.2011 olarak girildiği ve mahallinde sistemden düzeltilemediğinden bahisle gönderilmiş olmakla, kesinleşme tarihinin UYAP sisteminden 28.11.2011 olarak düzeltilmesi hususunun takdiri, bilgilerinize arz olunur. ” denilmektedir.
+Gereği görüşüldü;
+5320 sayılı Ceza Muhakemesi Kanunu’nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 8/1 maddesine 5560 sayılı Kanun ile eklenen son cümlesinde "Yargıtay ceza daireleri ile Ceza Genel Kurulu kararlarındaki yazıma ilişkin maddi hataların düzeltilmesi için Yargıtay Cumhuriyet Başsavcısı, ilgili ceza dairesi veya Ceza Genel Kuruluna başvurabilir." hükmü yer almaktadır.
+İncelenen somut olayda, Yargıtay Cumhuriyet Başsavcılığının 2007/211652 sayılı tebliğnamesiyle temyiz incelemesi için Dairemize gönderilen, İzmir 9. Asliye Ceza Mahkemesinin 25/04/2007 gün ve 2006/192 esas, 2007/194 karar sayılı dosyasında, tebliğnamedeki istek yerinde görülerek, Dairemizin 28/06/2011 gün ve 2009/11915 esas, 2011/9070 sayılı kararı ile onama kararı verildiği, dosyanın UYAP kaydının da 21/07/2011 tarihinde kapatıldığı, ancak kararda maddi hata sonucu karar tarihinin “28/06/2011” yerine, “28/11/2011” olarak yanlış yazılmış olduğu anlaşılmıştır.
+Yargıtay Cumhuriyet Başsavcılığının düzenlediği tebliğnamedeki düşünce yukarıda açıklanan nedenlerle yerinde görüldüğünden, 5320 sayılı Yasanın 8/1 maddesi uyarınca,
+Dairemizin 28/06/2011 gün ve 2009/11915 esas, 2011/9070 karar sayılı ilamındaki karar tarihine ilişkin yazım hatasının, “28/11/2011” yerine, “28/06/2011” olarak DÜZELTİLMESİNE, kararın diğer yönlerinin olduğu gibi bırakılmasına, 03.07.2013 tarihinde oybirliğiyle karar verildi.
