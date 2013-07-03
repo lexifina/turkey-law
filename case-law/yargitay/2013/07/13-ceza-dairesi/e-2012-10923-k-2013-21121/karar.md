@@ -1,0 +1,11 @@
+(Kapatılan)13. Ceza Dairesi 2012/10923 E. , 2013/21121 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Sanık hakkında Turhal Asliye Ceza Mahkemesi'nin 17.10.2003 tarihli 2003/195 Esas, 2003/369 Karar sayılı, hırsızlık suçundan verilen ve 15.04.2004 tarihinde kesinleştiği anlaşılan 2.311,40 TL adli para cezasına ilişkin ilamın 5237 sayılı TCK'nın 58. maddesi uygulamasında esas alınması yerine; 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK’nın 191. maddesi ile denetimli serbestlik tedbiri yaptırımı öngörülen ve bu nedenle 5237 sayılı TCK’nın 58. maddesinin uygulanmasında esas olmayan uyuşturucu madde kullanmak suçuna ilişkin Alanya Asliye ceza mahkemesinin 2003/926 Esas - 2004/214 Karar sayılı ve 30.05.2005 tarihinde kesinleşip aynı tarihte infaz edilen ilamın tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanunun 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından TCK'nın 58. maddenin uygulanmasına ilişkin bölüm çıkarılarak, yerine “Turhal Asliye Ceza Mahkemesi'nin 17.10.2003 tarih 2003/195 Esas, 2003/369 Karar sayılı ilamının mükerrirliğe esas alınmasına, ancak karşı temyiz bulunmaması nedeniyle 1412 sayılı CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanunun 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, Alanya Asliye ceza mahkemesinin 2003/926 Esas - 2004/214 Karar sayılı ilamına konu 1.906,90 TL Adli para cezası esas alınarak belirlenmesine”, cümlesi eklenmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 03.07.2013 tarihinde oybirliği ile karar verildi.
