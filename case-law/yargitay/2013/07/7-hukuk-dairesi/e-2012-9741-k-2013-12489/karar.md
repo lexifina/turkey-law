@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/9741 E. , 2013/12489 K.
+
+"İçtihat Metni"
+Dava, 2778 parsel sayılı taşınmazın tapusunun iptali ile davacı adına tesciline, olmadığı takdirde kat mülkiyeti kurulmasına, bunun da mümkün olmaması halinde muhdesatın davacı tarafından yapıldığının tespiti ile bedelinin tazminine ilişkindir. Mahkemece davanın reddine karar verilmiş, hüküm taşınmaz üzerindeki muhdesat nedeniyle sebepsiz zenginleşmeden kaynaklanan alacak istemine yönelik olarak temyiz edilmiştir.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyize konu hükmün kapsam ve gerekçesi dikkate alındığında verilen hükmün temyiz inceleme görevi 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yargıtay Yüksek (3).Hukuk Dairesine ait bulunduğundan dosyanın ilgisi yönünden anılan Daire Başkanlığına GÖNDERİLMESİNE, 03.07.2013 tarihinde oybirliğiyle karar verildi.
