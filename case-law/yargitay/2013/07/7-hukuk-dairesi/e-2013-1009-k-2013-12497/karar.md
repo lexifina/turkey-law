@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/1009 E. , 2013/12497 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava niteliği ve içeriği itibariyle 25266 ada 6 parsel sayılı taşınmaz üzerinde bulunan muhdesatların aidiyetinin tespiti istemine ilişkindir.
+Tapuda kayıtlı, taraflar arasında ortaklığın giderilmesi davasına konu olduğu belirlenen, 25266 ada 6 parsel sayılı taşınmaz üzerinde bulunan temyize konu uzman bilirkişi tarafından düzenlenen 15.10.2012 günlü haritada (A ve a) harfleri ile işaretli muhdesatların davacılar ... ve ...’un miras bırakanı ...tarafından, (B ve b) harfleri ile işaretli muhdesatların ise davacılar ... ve arkadaşlarının miras bırakanları ...v...tarafından meydana getirildiği, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve kararda gösterilen diğer gerekçelere göre davalı Hazine’nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 03.07.2013 gününde oybirliği ile karar verildi.
