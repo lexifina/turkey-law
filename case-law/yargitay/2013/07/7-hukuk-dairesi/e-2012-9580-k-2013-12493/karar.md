@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2012/9580 E. , 2013/12493 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacılar ... ve Elmas Otomotiv Ltd. Şti. tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava taşınmaz üzerinde bulunan muhdesatların aidiyetinin tespiti istemine ilişkindir.
+Muhdesat aidiyetinin tespiti davasının doktrinde ve Yargıtay uygulamalarında hangi hallerde açılacağı açıklanmıştır. Bu tür bir davanın ancak taraflar arasında görülmekte olan ortaklığın giderilmesi davasının varlığı ya da kamulaştırma işlemine tabi tutulan taşınmaz üzerindeki muhdesatlar hakkında görülebileceği, öte yandan Hazine taşınmazları yönünden ise taşınmazın satışa çıkarılması halinde mümkün olacağı benimsenmiştir. Bu husus dava şartı olup bu tür bir olgunun bulunmaması halinde, hukuki yararın varlığından söz edilemez.
+Somut olaya gelince, dava konusu muhdesatın üzerinde bulunduğu taşınmazın Kağıthane Belediye Başkanlığı adına tapuda kayıtlı olduğu, davacı tarafın taşınmazda paydaş olmadığı gibi, dava konusu taşınmazla ilgili kamulaştırma işlemleri yapılmadığı dikkate alındığında, davacının aidiyet tespiti davası açmakta hukuki yararının bulunmadığı, bir başka deyişle dava şartının gerçekleşmediği dosyaya yansıyan bilgi ve belgelerle anlaşılmıştır.
+Hal böyle olunca; mahkemece hukuki yarar bulunmadığı gerekçesiyle davanın reddine karar verilmesi gerekirken, işin esası incelenerek yazılı gerekçelerle davanın reddine karar verilmesi isabetsiz ise de bu yanılgı
+sonuca etkili olmadığından, davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile gerekçesi bakımından yanılgılı ancak sonucu bakımından doğru olan hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davacıdan alınmasına, 03.07.2013 gününde oybirliği ile karar verildi.
