@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2013/9920 E. , 2013/12831 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+.
+
+Davacı ..... Genel Müdürlüğü vekili Avukat ... tarafından, davalı ... aleyhine 18/05/2010 gününde verilen dilekçe ile alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 06/03/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, rücuen alacak istemine ilişkindir. Mahkemece, görevsizlik kararı verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı vekili; bir aracın refüjde kalan elektrik direğine çapmasıyla meydana gelen kaza nedeniyle.... Müdürlüğü tarafından 1.712,60 TL tutarında trafik cezasının müvekkili kuruma kesildiğini, söz konusu trafik cezasının müvekkili tarafından itirazi kayıtla ödendiğini, kaza yapan kişi tarafından açılan tazminat davası sonucu Yargıtayca söz konusu kazadan dolayı müvekkilinin kusurlu bulunmadığı, ...'nın kusurlu olduğuna karar verildiğini belirterek, itirazi kayıtla ödemek durumunda kalınan trafik para cezasının davalıdan alınarak, müvekkili kuruma ödenmesini talep ve dava etmiştir.
+Davalı ... Belediyesi vekili, davanın reddine karar verilmesini savunmuştur.
+Mahkemece taraflar arasındaki uyuşmazlığın 3533 Sayılı Yasa kapsamında olduğu gerekçesi ile görevsizlik kararı verilmiştir.
+Bir uyuşmazlığın 3533 sayılı “Umumi Mülhak ve Hususi Bütçelerle İdare Edilen Daireler ve Belediyelerle Sermayesinin Tamamı Devlete veya Belediye veya Hususi İdarelere Ait Daire veya Müesseseler Arasındaki İhtilafların Tahkim Yolu ile Halli hakkındaki Kanun” çerçevesinde çözümlenebilmesi için, aynı Yasa'nın 1. maddesi gereğince uyuşmazlığın genel, katma ve özel bütçelerle idare edilen daireler ve belediyelerle sermayesinin tamamı devlete veya belediye veya özel idarelere ait olan daire ve müesseseler arasında çıkmış olması ve adli yargının görev alanı içerisinde bulunması gerekir. Aksi takdirde, davaya anılan Yasa gereğince zorunlu hakem olarak bakılamaz.
+Bir kamu kurumunun görevlerinden olan bir işi yapmayı kararlaştırması idari bir karar olduğu gibi, bu kararı yerine getirmek üzere yaptığı işlemler de verilen kararın neticesi olan birer idari eylemdir. Davacı, davalı idare tarafından yol güzergahının değiştirilmesi sonucu elektrik direğinin yolun ortasında kaldığı ve kazanın belediyenin kusuruna bağlı olarak gerçekleştiğini ileri sürerek davalının hizmet kusuru niteliğindeki eylemine dayandığına göre, bu tür isteklerin 2577 sayılı İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince, İdari Yargı yerinde tam yargı davası olarak ileri sürülmesi gerekir. Bu davalara bakma görevi İdari Yargı yerine aittir.
+Bu kapsamda mahkemece dava dilekçesinin yargı yolu bakımından reddine karar verilmesi gerekirken yazılı şekilde karar verilmiş olması doğru bulunmamış, kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 03/07/2013 gününde oybirliğiyle karar verildi.
