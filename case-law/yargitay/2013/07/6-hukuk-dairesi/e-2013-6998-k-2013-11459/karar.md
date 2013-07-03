@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/6998 E. , 2013/11459 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+DAVA TÜRÜ : Alacak
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Tebligat Yasasının 12 ve 13, Tebligat Tüzüğünün 17 ve 18.maddeleri tüzel kişilere yapılacak tebligat hususunu düzenlemiş olup, anılan madde hükümlerine göre tebligatın tüzel kişinin selahiyetli mümessillerine yapılması, tebligat yapılacak kimselerin herhangi bir sebeple mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamayacak bir halde oldukları takdirde tebliğin tüzel kişinin o yerdeki memur ve müstahdemlerinden birine yapılması gerekir.
+Dosyaya mübrez ... Gazetesi fotokopisinden davacı ... San.Tic.Ltd.Şti.'nin müdürlerinden ...'in münferit imzası ile şirketi temsil ve ilzama borç ve taahhüt altına sokmaya yetkili olduğu, diğer müdür ...'ın ise şirket kaşesi altına atacağı imzası ile şirketi temsil etmeye yetkili olduğu, karar düzeltme talebinden feragat eden ...'ın şirketi borç ve taahhüt altına sokan ilzam yetkisi bulunmadığı anlaşılmaktadır. Mahkemece davacı şirketin en son ticaret sicili adresinin tespiti yönünden ilgili Ticaret Sicili Müdürlüğünden ... gazetesi istenerek Dairemizin 29/05/2012 tarih ve 2012/3188-8002 sayılı temyiz isteminin feragat nedeniyle reddine ilişkin kararının davacı şirkete en son ticaret sicili adresinde yukarıda açıklandığı şekilde usulüne uygun olarak tebliğ edilerek karar düzeltme süresi beklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 03.07.2013 tarihinde oybirliğiyle karar verildi.
