@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2013/7068 E. , 2013/7698 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda Şirinköy Köyü çalışma alanında bulunan 136 ada 110 parsel sayılı 1980.17 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit ve tescil edilmiştir. Davacı adına kayıtlı dava dışı 136 ada 113 parsel sayılı taşınmazla dava konusu taşınmaz arasındaki sınırın yanlış hesaplandığını, kendi parseline ait bir bölüm yerin dava konusu taşınmazda kaldığını iddia ederek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına,
+03.07.2013 gününde oybirliği ile karar verildi.
