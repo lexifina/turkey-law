@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/928 E. , 2013/12488 K.
+
+"İçtihat Metni"
+Asıl dava 309 ve 311 parsel sayılı taşınmazlar üzerindeki muhdesatların aidiyetinin ve değerinin tespiti, birleşen dava ise ortaklığın giderilmesi davası sonunda satışına karar verilen taşınmazlar üzerindeki muhdesat nedeniyle sebepsiz zenginleşmeden kaynaklanan alacak istemine ilişkindir.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyize konu hükmün kapsam ve gerekçesi dikkate alındığında verilen hükmün temyiz inceleme görevi 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yargıtay Yüksek (3).Hukuk Dairesine ait olmakla birlikte anılan Dairece de aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla temyiz inceleme yerinin belirlenmesi için dosyanın YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULU'NA SUNULMASINA, 03.07.2013 tarihinde oybirliğiyle karar verildi.
