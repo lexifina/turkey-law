@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/7086 E. , 2013/7683 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda 137 ada 2 parsel sayılı 961,94 metrekare yüzölçümündeki taşınmaz, miras yoluyla gelen hak, paylaşma, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle eşit payla davalılar ... ve ... adına tespit ve tescil edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazın bir bölümünün tapusunun iptali ile adına tesciline, davalıların kendisine ait duvarı yıkarak kendi duvarlarını yapmak ve su arkını kendi taşınmazlarının içine almak şeklindeki müdahalelerinin men'ine ve duvarın kal'ine karar verilmesi istemiyle, birleşen dosyada ise davacı ..., davalı ... aleyhine davalı tarafından yapılan duvarın köy yoluna tecavüz ettiğini ileri sürerek yukarıdaki taleplerini tekrarla dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve temyiz edenin sıfatına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 03.07.2013 gününde oybirliği ile karar verildi.
