@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/12068 E. , 2013/12394 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala Zarar Verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Katılan ile sanığın komşu oldukları, komşuluk ilişkilerinden dolayı aralarında önceye dayanan husumet bulunduğu, olay tarihinde sanığın, katılana ait boş arazinin kapısını ve kapı kilidini kırdığının iddia edildiği olayda; sanığın, söz konusu araziye katılan tarafından hurda, çöp ve bir takım malzemeler dökülmesi nedeniyle oluşan çevre kirliliğinden rahatsız olduğunu beyan ederek belediyeye şikayette bulunduğu ve neticesinde bu atıkların söz konusu arsadan belediye tarafından yapılan işlemler neticesinde suç tarihinde kaldırıldığı, ancak suça konu kapı ve kapı kilidinin bulunduğuna dair bir tespitin yapılmadığı anlaşılmakla, sanığın savunmasınan aksine, atılı suçu işlediğine dair cezalandırılmasına yeter derecede somut, kesin ve inandırıcı delil bulunmadığı gerekçesiyle beraatine karar verilmesine yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 03.07.2013 gününde oybirliğiyle karar verildi.
