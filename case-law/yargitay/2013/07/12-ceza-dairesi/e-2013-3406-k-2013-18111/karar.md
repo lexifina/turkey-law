@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/3406 E. , 2013/18111 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 08/11/2011 tarih 2008/852 Esas-2010/1566 Karar sayılı erteli ilamın aynen infazı
+
+Taksirle yaralama suçundan verilen erteli cezanın deneme süresinde suç işlenmesi nedeniyle aynen infazına ilişkin karar, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın Alanya Sulh Ceza Mahkemesi'nin 08.11.2011 tarih 2008/852-2010/1566 E-K. sayılı ilamı ile taksirle yaralama suçundan 6 ay 20 gün hapis cezasıyla cezalandırılmasına, cezasının ertelenmesine ve bir yıl deneme süresine tabi tutulmasına ilişkin hükmün 11.03.2011 tarihinde kesinleşerek infaza verildiği, sanığın deneme süresi içinde 25.08.2011 tarihinde işlemiş olduğu kasten yaralama suçu nedeniyle Alanya 4. Sulh Ceza Mahkemesi' nin 06.03.2012 tarih 2011/1425 esas 2012/131 karar sayılı ilamı ile kesin nitelikte 1.500 TL adli para cezası ile cezalandırıldığı ve erteli mahkumiyeti nedeniyle mahkemesine ihbarda bulunulduğu, mahkemece de duruşma açılarak erteli ilam için 22.05.2012 tarih 2012/206 E. 2012/708 K sayılı aynen infaz kararı verildiği ve bu kararın sanık tarafından temyiz edildiğinin anlaşıldığı ,
+Aynen infaz kararının 5275 sayılı Kanunu'nun 98. maddesi kapsamında kalan ve aynı Kanunun 101/3. maddesi gereğince itiraza tabi bir karar olduğu ve 5271 sayılı CMK'nın 264. maddesi uyarınca kabul edilebilir bir başvuruda mercide yanılmanın başvuranın hakkını ortadan kaldırmayacağı nazara alınarak, sanığın temyiz isteminin itiraz mahiyetinde değerlendirilmesi suretiyle, CMK'nın 264/2 ve 267 ve devamı maddeleri uyarınca gereği merciinde yapılmak üzere, dosyanın incelenmeksizin mahkemesine iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03/07/2013 tarihinde oybirliğiyle karar verildi.
