@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2013/10568 E. , 2013/18291 K.
+
+"İçtihat Metni"
+
+... ve arkadaşları 22 kişi vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında ... 4. Tüketici Mahkemesinden verilen 13.10.2011 gün ve 2010/1321 2011/789 sayılı hükmün Dairemizin 18.1.2012 tarih ve 5927-20970 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde taraflar avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+K A R A R
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 440/III-1 maddesindeki karar düzeltme ile ilgili parasal sınır 6.000.000.000 TL’ye 5236 sayılı yasanın 19. maddesi uyarınca 01.01.2012 tarihinden itibaren 10.300.00 TL.ye çıkarılmıştır. Anılan yasalarda derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyiz incelemesi sonucunda Yargıtay daireleri tarafından verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Bu durumda 01.01.2012 tarihinden sonra verilen ve 10.300.00 TL den az olan hükümlerin onanması veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz.Karar düzeltme isteği dairemizin 25.9.2012 günlü kararına ilişkin olduğuna ve davacıların ihtyari dava arkadaşı olup,taleplerinin 10.300,00 TL'nin altında olduğunun anlaşılmasına göre,reddedilen mahkeme kararına karşı davacılar ve davalı tarafın karar düzeltme dilekçelerinin reddine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle karar düzeltme dilekçesinin REDDİNE, 3.7.2013 gününde oybirliğiyle karar verildi.
