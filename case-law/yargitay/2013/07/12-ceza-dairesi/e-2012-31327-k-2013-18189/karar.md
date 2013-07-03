@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/31327 E. , 2013/18189 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle Öldürme
+Hüküm :TCK'nın 85/1, 62, 53/1, 51/1-3, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Asli kusurlu olarak meydana getirdiği kaza sonucu bir kişinin ölümüne neden olan sanık hakkında, TCK'nın 3/1. maddesinde düzenlenen orantılılık ilkesi gözetilerek adalet ve hakkaniyet kuralları uyarınca asgari hadden uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurulmak suretiyle eksik cezaya hükmedilmesi aleyhe temyiz bulunmadığından bozma konusu yapılmamış; gerekçeli karar başlığında CMK’nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusura, bilirkişi raporuna, eksik incelemeye, sair nedenlere ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1.) Taksirli suçlarda uygulama olanağı bulunmadığı gözetilmeden, sanık hakkında TCK'nın 53/1. maddesi gereğince hak yoksunluğuna hükmedilmesi,
+2.) Sonuç olarak 1 yıl 8 ay hapis cezası ile cezalandırılmasına karar verilen ve cezası ertelenen sanık hakkında; denetim süresi içinde sanığın kasıtlı bir suç işlemesi halinde cezanın kısmen veya tamamen infazına ve denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılacağına karar verilirken uygulama maddelerinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 7. bendinin başına “TCK'nın 51/7. maddesi gereğince” ibaresinin ve hüküm fıkrasının 8. bendinin başına “TCK'nın 51/8. maddesi gereğince” ibaresinin eklenmesine, hükmün hak yoksunluğuna ilişkin 3. bendinin çıkarılarak, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün, isteme uygun olarak DÜZELTİLEREK ONANMASINA, 03.07.2013 tarihinde oybirliğiyle karar verildi.
