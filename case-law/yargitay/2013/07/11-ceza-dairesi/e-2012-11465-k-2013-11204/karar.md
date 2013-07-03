@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/11465 E. , 2013/11204 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : 5237 sayılı TCK'nun 203/1. maddesi uyarınca 6 ay hapis cezası ile cezalandırılması
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Ruhsatsız olduğu gerekçesiyle mühürlenmesine karşın, suç tarihinde mührü bozarak faaliyetine devam ettiği iddia olunan sanık hakkında açılan davada dosya içeriğine göre mühürleme tutanağının bulunmaması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenebilmesi için ilgili kurumdan tutanağa konu işyerinin suç tarihinden önce mühürlenip mühürlenmediği sorulup varsa mühürleme tutanağı getirtilerek, denetime olanak verecek şekilde dosyaya konulması, UYAP’tan yapılan araştırmaya göre Küplüpınar Mahallesi Yeni Yalova yolu No: 15 Osmangazi Bursa adresinde bulunan işyerinde meydana geldiği iddia olunan mühür bozma suçu ile ilgili olarak sanık hakkında birçok kamu davası açıldığı belirlenmekle; bu dosyalar getirtilip incelenerek özetlerinin duruşma tutanağına geçirilmesi, mümkün olması durumunda dosyaların birleştirilmesi cihetine gidilip, aksi halde bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikali sağlanarak, suçun teselsül edip etmediği, suç çokluğu bulunup bulunmadığı araştırılarak, sonucuna göre sanığın hukuki durumunun takdiri gerektiği gözetilmeden, eksik soruşturma ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 03.07.2013 gününde oybirliğiyle karar verildi.
