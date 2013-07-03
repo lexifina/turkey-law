@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2012/12293 E. , 2013/8498 K.
+
+"İçtihat Metni"
+Sarkıntılık (altı kez) suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan (altı kez) görülen kamu davalarının zamanaşımı nedeniyle ortadan kaldırılmasına dair Eskişehir 5. Asliye Ceza Mahkemesinden verilen 14.12.2010 gün ve 2005/423 Esas, 2010/921 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan mağdureler ..., ..., ..., ..., ..., ... vekilleri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazlarının reddine,
+Ancak;
+Kamu davalarının zamanaşımı nedeniyle 5271 sayılı CMK.nın 223/8. maddesi uyarınca düşmesi yerine yazılı şekilde ortadan kaldırılmasına karar verilmesi,
+Kanuna aykırı, katılan mağdureler vekillerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nın 322. maddesinin verdiği yetkiye dayanılarak hükümde yer alan “...765 sayılı TCK 102/4. maddesi gereğince açılan kamu davasının zamanaşımı nedeniyle ORTADAN KALDIRILMASINA” ibaresinin çıkartılıp, yerine “...5271 sayılı CMK.nın 223/8. maddesi gereğince kamu davalarının zamanaşımı nedeniyle DÜŞMESİNE” yazılması suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 03.07.2013 tarihinde oybirliğiyle karar verildi.
