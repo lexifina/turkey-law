@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/7247 E. , 2013/7726 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Bey Köyü çalışma alanında bulunan 119 ada 1 ve 4 parsel sayılı 818,42 ve 1.610,92 metrekare yüzölçümündeki taşınmazlar, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca "Hazine adına orman sınırları dışına çıkarıldığı ve ... oğlu ...'ın kullanımında olduğu" şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacı ..., taşınmazlarının yüzölçümlerinin eksik olduğu kendi kullanımında olan bazı bölümlerin çalılık olarak yazıldığı iddiasıyla beyanlar hanesindeki şerhin düzeltilmesi için dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine dava konusu 119 ada 1 ve 119 ada 4 parsel sayılı taşınmazların tespit gibi tesciline, beyanlar hanesindeki şerhin de aynen yazılmasına karar verilmiş; hüküm, davacı ... ve davalı ... İdaresi vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 04.07.2013 gününde oybirliği ile karar verildi.
