@@ -1,0 +1,6 @@
+(Kapatılan)15. Ceza Dairesi 2013/13998 E. , 2013/12532 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+20.02.2007 tarihinde hükümlünün yüzüne karşı verilen mahkumiyet hükmünün süresinde temyiz edilmediğinden kesinleştirilerek infaza verildiği, hükümlü cezaevine girdikten sonra tarihsiz ve havalesiz dilekçesi ile Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'ne hitaben kanun yolu bildiriminin usule uygun olmadığından bahisle eski hale getirme talebinde bulunduğu, Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 13/05/2011 tarihli yazısı ile dilekçenin Denizli Cumhuriyet Başsavcılığı'na gönderildiği, bu hali ile eski hale getirme dilekçesinin 2011 yılı içerisinde verildiğinin kabul edilerek yapılan temyiz incelemesinde;
+Hükümlüye tefhim olunan mahkumiyet hükmüne ilişkin kanun yolu bildirimde " tefhim tarihinden itibaren Yargıtay yolu açık olmak üzere" denilmek suretiyle temyiz merciinin Yargıtay olduğu ve temyiz süresinin tefhim ile başlayacağının açıkça belirtildiği anlaşılmakla, hükümlünün eski hale getirme talebi yerinde görülmediğinden, hükümlünün süresinden sonra yaptığı temyiz isteğinin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK'un 317. maddesi uyarınca REDDİNE,04.07.2013 gününde oybirliğiyle karar verildi.
