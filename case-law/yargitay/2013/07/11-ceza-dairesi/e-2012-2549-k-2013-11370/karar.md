@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/2549 E. , 2013/11370 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun resmi belgede sahteciliği
+HÜKÜM : 5237 sayılı TCK'nun 204/2, 62/1, 53. maddeleri gereğince sanığın 2 yıl 6 ay hapis cezası ile cezalandırılmasına, sanık ...'un yüklenen eylemi 5237 sayılı TCK'nun 53/1-a. maddesindeki hak ve yetkileri kullandığı sırada gerçekleştirmesi nedeniyle 5237 sayılı TCK'nun 53/5. maddesi uyarınca ayrıca cezasının infazından sonra işlenmek üzere takdiren 2 yıl 6 ay süre ile 5237 sayılı TCK'nun 53/1-a. maddesindeki hak ve yetkileri kullanmaktan yoksun bırakılmasına
+
+1- Sanığın tüm aşamalardaki, katılanın bizzat başvurduğunu, huzurunda suça konu belgeleri imzaladığını ve birlikte yediemin deposuna gittiklerine ilişkin ısrarlı beyanları ile bunu doğrulayan tanıklar ... ve ...'ın ifadeleri karşısında, gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından, katılanın imzalarını taşıyan dosyada mevcut özel ve resmi kurumlardan getirtilen farklı tarihli tüm belgeler üzerinde değişik imza kullanıp kullanmadığı yönünden bilirkişi incelemesi yaptırılması ve somut olayda sanığın herhangi bir menfaati de bulunmaması karşısında suç işleme kastı da değerlendirilerek sonucuna göre hukuki durumunun takdir ve tayini yerine eksik inceleme sonucu yazılı şekilde karar verilmesi,
+2- Kabule göre;
+Tanık ...'ın sanık ile katılanın birlikte geldiklerini ve katılanın yediemin deposundan eşyalarını teslim alacağını söylediğini ancak o tarih itibariyle eşyaları götürecek aracı olmadığından gelip almadığına ilişkin ifadesi ile eşyaların depoda olup bu durumun mahkemece yapılan araştırma sonucunda da tespit edilmesi karşısında; olayda TCK'nun 211. maddesinin uygulanma şartlarının gerçekleşip gerçekleşmediği tartışılmadan yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 04.07.2013 gününde oybirliğiyle karar verildi.
