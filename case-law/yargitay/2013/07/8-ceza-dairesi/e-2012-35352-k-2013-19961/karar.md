@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2012/35352 E. , 2013/19961 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+
+Dosyada mevcut ekspertiz raporunda, dava konusu tabancanın “... çapına uygun ses ve gaz fişeklerini istimal edebildiği, mevcut durumu itibarıyla bilinen ateşli silah fişeklerini istimale elverişli olmadığı, ancak namlusu içerisinde bulunan gaz ayırıcı parçasının dairesel (ortasında boşluk bulunan) yapıda olduğu, bu haliyle de özel şekil ve nitelikteki fişeklerin ucunda bulunan kurşun küre veya saçma tanelerinin geçebileceği kadar bir boşluk sağladığı, tadil edilerek özel nitelik kazandırılmış fişekleri istimale elverişli olduğu, mekanik aksamında özellikle namlu içerisinde ve ortasında boşluk bulunan gaz ayırıcı parçası gibi teknik özelliklerinde sonradan değişiklik yapıldığını gösterir nitelikte herhangi bir bulgu ve emare görülmediği...” belirtilmiş olmakla; davaya konu ses ve gaz tabancasının marka, model ve üretim yılı tespit olunup Bilim, Sanayi ve Teknoloji Bakanlığından marka, model ve üretim yılı itibariyle bu silahların mevcut haliyle üretilmesine izin verilip verilmediği sorulup, üretim şeması getirtilip, üretim şemasının temin edilememesi halinde suça konu silahın gaz ayırıcı parçasının fotoğrafları, varsa faturası ve dosyadaki bilirkişi raporu eklenip üretici firmadan gaz ayırıcı parçanın mevcut şekli ile imal edilip edilmediği, üretim iznine uygun imalattan sonra gaz ayırıcı parça üzerinde mermi çekirdeği geçişine imkan verecek şekilde tadilat yapılıp yapıl- madığı sorulup dosya kül halinde bir kez de Adli Tıp Kurumu'na gönderilerek silahın üretim izni verilen orijinal haline uygun şekilde bilye geçişine imkan verecek nitelikte gaz ayırıcı parçasının tadil edilip edilmediğine dair alınacak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptandıktan sonra sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ile yazılı biçimde mahkumiyet hükmü kurulması,
+
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 321. maddesi gereğince (BOZULMASINA), 4.7.2013 gününde oybirliğiyle karar verildi.
