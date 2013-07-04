@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/6859 E. , 2013/7705 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Yavuz Sultan Selim mahallesi çalışma alanında bulunan 2324 ada 9 parsel sayılı 9.179,75 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca "Hazine adına orman sınırları dışına çıkarıldığı ve 2007 yılından beri Körfez Belediyesi tarafından stabilize taş ocağı ve toprak döküm sahası olarak kullanıldığı" şerhi verilerek ham toprak niteliği ile Hazine adına tespit edilmiştir. Davacı ... ve arkadaşları, irsen intikal nedeniyle taşınmazın kendi kullanımlarımda olduğu iddiasına dayanarak beyanlar hanesindeki şerhin düzeltilmesi için dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine, 2324 ada 9 parsel sayılı taşınmazın tespit gibi tapuya kayıt ve tesciline karar verilmiş; hüküm, davacılardan ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 04.07.2013 gününde oybirliği ile karar verildi.
