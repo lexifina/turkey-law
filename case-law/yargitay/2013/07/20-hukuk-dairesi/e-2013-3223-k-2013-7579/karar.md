@@ -1,0 +1,17 @@
+(Kapatılan)20. Hukuk Dairesi 2013/3223 E. , 2013/7579 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... Yönetimi, .... Köyü, 37 parsel sayılı taşınmazın yörede ilk kez yapılan ve 20/10/1998 - 20/04/1999 tarihleri arasında ilân edilerek kesinleşen orman kadastro sınırları içinde kaldığını ileri sürerek, davalı adına olan tapu kaydının iptali ile orman niteliğiyle Hazine adına tescili ve elatmanın önlenmesi istemiyle dava açmıştır.
+Mahkemece, davanın kabulüne; dava konusu parselin krokide (A) harfi ile gösterilen 832,82 m² ve (B)harfi ile gösterilen 2367,18 m²'lik kısımlarının tapu kaydının iptali ile orman niteliğinde Hazine adına tesciline, davalının bu alanlara elatmasının önlenmesine karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman kadastrosu sınırları içinde kalan taşınmazın tapu kaydının iptali ve tescili ile elatmanın önlenmesi istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 13.10.1998 - 13.04.1999 tarihleri arasında ilânı yapılarak kesinleşen orman kadastrosu bulunmaktadır.
+1) Davalı ...’nin, tapu iptali ve tescil davası yönündeki temyiz itirazları bakımından;
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada, çekişmeli taşınmazın orman tahdit hattı içinde kaldığı anlaşıldığına göre, mahkemece davanın kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; dava konusu taşınmazın tamamı tahdit hattı içinde kaldığı halde, mahkemece çekişmeli yeri (A) ve (B) olarak ayırarak tapusunun iptaline hükmedilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün 1. bendinde yer alan “... dava konusu parselin krokide (A) harfi ile gösterilen 832,82 m² ile (B) ile gösterilen 2367,18 m²'lik kısımlarının” ifadesinin kaldırılarak, bunun yerine “... dava konusu taşınmazın tamamının” ifadesinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 438/7. maddesine göre düzeltilmiş bu şekliyle onanması gerekmiştir.
+2) Davalının, elatmanın önlenmesi davasına yönelik temyiz itirazlarına gelince;
+Dava konusu taşınmazın, davalılar tarafından dava tarihine kadar tapu kaydına dayanılarak tasarruf edildiğinden ve bu tarihe kadar davalılar tarafından çekişmeli taşınmaza haksız elatma söz konusu olmadığından, Orman Yönetiminin elatmanın önlenmesine ilişkin talebinin reddine karar verilmesi gerekirken, mahkemece, davalıların taşınmaza yönelik elatmasının önlenmesine karar verilmiş olması, usûl ve kanuna aykırı olup, bozma nedenidir.
+SONUÇ: 1) Yukarıda birinci bentte açıklanan nedenlerle; davalı ...’nin tapu iptali ve tescil davası yönünden hükmün DÜZELTİLEREK ONANMASINA,
+2) İkinci bentde açıklanan nedenlerle; davalı ...'nin elatmanın önlenmesi davası yönünden temyiz itirazlarının kabulü ile hükmün BOZULMASINA, temyiz harcının istek halinde iadesine 04.07.2013 gününde oy birliği ile karar verildi.
