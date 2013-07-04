@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2013/8702 E. , 2013/11574 K.
+
+"İçtihat Metni"MAHKEMESİ :AİLE MAHKEMESİ
+
+Taraflar arasında görülen tazminat davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hükmün temyiz incelemesinin duruşmalı olarak yapılması davalı(k.davacı) tarafından istenilmekle; taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalı-karşı davacı vek.Av.... geldi. Aleyhine temyiz olunan davacı-karşı davalı vek.Av. ... geldi. Gelen vekillerin sözlü açıklamaları dinlendikten sonra işin incelenerek karara bağlanması için 04.07.2013 gününe bırakılması uygun görüldüğünden, belli günde dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü.
+
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.
+Ancak, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre (asıl davada kabul edilen karşı davada reddedilen miktarlar dikkate alınarak ayrı ayrı hesap edilen) davacı taraf lehine "3.660 TL" vekalet ücretine hükmedilmesi gerekirken "4.440 TL" vekalet ücretine hükmedilmesi doğru değilse de, bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden; hüküm fıkrasının 6-a bendinde yer alan "(1.320 TL+3.120 TL) toplam 4.440 TL" rakamları ve ifadesi silinerek yerine "(900 TL+1800 TL+960 TL) toplam 3.660 TL" rakamları ve ifadesi yazılmak suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, Yargıtay duruşmasında vekille temsil edilen davacı taraf için duruşma tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre takdir edilen 990 TL vekalet ücretinin davalıdan alınıp davacı tarafa verilmesine, 04.07.2013 tarihinde oybirliği ile karar verildi.
