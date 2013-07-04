@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/5391 E. , 2013/11339 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+Gerekçeli Karar başlığında yanlış ve eksik yazılan suç tarihinin 26.12.2002 olarak mahallinde düzeltilmesi olanaklı görülmüş, 23.07.2007 gün, VDENR-2007-1170/18 sayılı Vergi Suçu Raporunun “ sahte fatura kullanmak” suçuna ilişkin olduğu halde, 27.09.2007 tarih, 2007/19088 esas sayılı iddianame ile vergi incelemesi ve mütalaa konusu yapılmayan “sahte fatura düzenlemek” suçundan açılan davaya devam edilerek ve 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “sahte fatura kullanmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 26.12.2002 tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden, yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının, hüküm tarihi itibariyle gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 04.07.2013 günü oybirliğiyle karar verildi
