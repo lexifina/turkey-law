@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2012/24252 E. , 2013/18502 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İşyeri dokunulmazlığını bozmak
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-) Sanık ... hakkında, işyeri dokunulmazlığını bozmak suçundan kurulan hükme yönelik temyiz itirazının incelenmesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+2-) Sanık ... hakkında, işyeri dokunulmazlığını bozmak suçundan kurulan hükme yönelik temyiz itirazının incelenmesine gelince;
+Yargıtay Ceza Genel Kurulunun 03/02/2009 tarih ve 20008/11-250 esas, 2009/13 karar sayılı kararında da kabul edildiği gibi, hükmün açıklanmasının geri bırakılmasına karar verilmesinde mahkemece kanaat verici basit bir araştırma ile belirlenecek maddi zararların esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği, olayda müştekinin bir tazminat talebi bulunmadığı gibi, sanığa yüklenen işyeri dokunulmazlığını bozmak suçunun da zarar oluşumuna elverişli bulunmadığı, ayrıca Yargıtay Ceza Genel Kurulunun 03/06/2008 tarih ve 2008/2-149, 2008/163 sayılı ilamında da belirtildiği üzere koşullu bir düşme nedenini oluşturan hükmün açıklanmasının geri bırakılması kurumunun, objektif koşulların varlığı halinde, diğer kişiselleştirme hükümlerinden önce değerlendirilmesi gerektiği, ayrıca 5271 sayılı CMK'nın 231. maddesinin 5. fıkrasının son cümlesi gereğince hükmün açıklanmasının geri bırakılması, kurulan hükmün sanık hakkında bir hukuki sonuç doğurmamasını ifade edeceğinden, hükmolunan hapis cezasının ertelenmesine ilişkin düzenlemeye göre daha lehe olduğu gözetilmeden, adli sicil kaydına göre sabıkasız olduğu anlaşılan sanık hakkında 5271 sayılı CMK'nun 231. maddesinin 6. fıkrasının (b) bendinde belirtilen "sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması" koşulunun oluşup oluşmadığı değerlendirilerek, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken "sanık hakında verilen hapis cezasının ertelenmiş olması nedeniyle " biçiminde yasal olmayan gerekçeyle sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 04.07.2013 tarihinde oybirliğiyle karar verildi.
