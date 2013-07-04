@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2013/9299 E. , 2013/14230 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Konya 3. Asliye Ticaret Mahkemesi’nce verilen 31/01/2012 gün ve 2011/301-2012/28 sayılı kararı onayan Daire’nin 18/03/2013 gün ve 2012/5236-2013/5176 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı şirket temsilcilerinin yüksek faiz verileceği ve parasını istediği zaman geri alabileceği taahhüdünde bulunmaları üzerine müvekkilinin belge karşılığında davalılara 86.075 DM verdiğini, kısa bir süre sonra müvekkilinin parasını istediğini, ancak bu güne kadar kendisine ödeme yapılmadığını, hisse senetlerinin izinsiz olarak halka arz edildiğini, kanuna uygun bir ortaklık ilişkisinin kurulmadığını, davalı ... ile yönetim kurulu üyesi olan diğer davalıların zarardan sorumlu olduklarını ileri sürerek, şimdilik 8.000,00 TL’nin faizi ile birlikte müvekkiline ödenmesine ve geçerli bir ortaklık ilişkisinin bulunmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, davanın reddini savunmuştur.
+Diğer davalılar vekili, zamanaşımı defi ile birlikte husumet itirazında bulunmuş, aynı zamanda davanın esastan da reddini istemiştir.
+Mahkemece, davacının davalı şirkete para ödediğinin ve buna göre şirket ortağı olup olmadığının, ayrıca şirket yöneticisi olan davalı gerçek kişilerin iddia edilen zarardan dolayı sorumluluklarının bulunup bulunmadığının davalı şirketin defter ve kayıtları üzerinde bilirkişi incelemesi yaptırılmak suretiyle belirleneceği, bilirkişi incelemesi için gerekli masrafın kesin süre içinde davacı tarafça yatırılmadığı gerekçesiyle ispat edilemeyen davanın reddine dair verilen kararın davacı vekili ile davalı ... dışındaki davalılar vekili tarafından temyiz edilmesi üzerine karar Dairemizin 18.03.2013 günlü ilamıyla onanmıştır.
+Davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 04/07/2013 tarihinde oybirliğiyle karar verildi.
