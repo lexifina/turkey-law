@@ -1,0 +1,15 @@
+(Kapatılan)15. Ceza Dairesi 2013/9761 E. , 2013/12447 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu Malına Zarar Verme, Trafik Güvenliğini Tehlikeye Sokma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanık ...'in, 307 promil alkollü olarak sevk ve idaresinde bulundurduğu araç ile seyir halinde olduğu esnada kırmızı ışık ihlali yaparak ışıkta ... iki aracın arasından geçerken birinin aynasına çarpıp maddi hasarlı trafik kazasına neden olduğu, akabinde olayı öğrenen kolluk güçlerinin sanığı yakalayıp hakkında işlem yapmak üzere karakola getirdikleri, burada taşkınlık yapan sanığın karakol nezarethanesinin kapısına kafa atarak camını kırdığı olayda, mahkemenin kamu malına zarar verme ve trafik güvenliğini tehlikeye sokma suçlarının oluştuğuna ilişkin kabulünde bir isabetsizlik görülmemiştir.
+1-Kamu malına zarar verme suçundan kurulan hükme yönelik temyiz itirazlarının incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Trafik güvenliğini tehlikeye sokma suçundan kurulan hükme yönelik temyiz itirazlarının incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında tayin olunan kısa süreli hapis cezasının adli para cezasına çevrilmesi sırasında uygulanan kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6.maddesine muhalefet edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümdeki kısa süreli hapis cezasının adli para cezasına çevrilmesine ilişkin fıkranın başına "5237 sayılı TCK'nın 50/1-a maddesi gereğince" yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 04.07.2013 tarihinde oybirliğiyle karar verildi.
