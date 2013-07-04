@@ -1,0 +1,7 @@
+(Kapatılan)15. Ceza Dairesi 2013/9588 E. , 2013/12524 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Somut olayda; sanık hakkında ... C. Başsavcılığının 01.10.2009 tarih ve 2009/20094 soruşturma numaralı iddianamesi ile mala zarar verme ve tehdit suçlarından ... .... Asliye Ceza Mahkemesinde kamu davası açıldığı, yargılama sonucunda 28.02.2001 tarih ve 2010/541 esas 2011/148 k sayılı ilamıyla sanığın mahkumiyetine hükmedildiği, kararın temyiz edilmeksizin 21.09.2001 tarihinde kesinleştiği, sanığın aynı eylem nedeniyle 22.11.2010 tarihli iddianame ile açılan ve ... .... Asliye Ceza Mahkemesinde görülen davada mükerrer olarak yargılanarak mahkum olduğundan bahisle her iki mahkemeye yargılamanın yenilenmesi talebinde bulunduğu, ... .... Asliye Ceza Mahkemesinin 22.01.2013 tarih ve 2010-1087 E, 2012-379 K. sayılı ek kararıyla, talebi uygun görülerek ... .... Asliye Ceza Mahkemesince verilen 02.05.2012 tarihli mahkumiyet hükmünün iptaline karar verildiği anlaşıldığından, ... .... Asliye Ceza Mahkemesinin 28.02.2001 tarih ve 2010/541 E, 2011/148 K sayılı ilamının onaylanmasına dair ... .... Asliye Ceza Mahkemesinin 18.12.2012 tarihli ek kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 04.07.2013 gününde oybirliğiyle karar verildi.
