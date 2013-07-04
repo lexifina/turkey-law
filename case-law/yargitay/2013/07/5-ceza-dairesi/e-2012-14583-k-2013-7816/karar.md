@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2012/14583 E. , 2013/7816 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme, hakaret
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların bir fiil ile birden fazla kamu görevlisine karşı görevi yaptırmamak için direnme suçunu işlemeleri nedeniyle TCK'nın 43/2. maddesi uyarınca cezalarında arttırım yapılmamış olması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Olay günü 4207 sayılı Tütün Ürünlerinin Zararlarının Önlenmesi ve Kontrolü Hakkında Kanun kapsamında Malkara ilçesinde inceleme ve denetleme yapmak üzere daha önce kurumları tarafından görevlendirilmiş olan müştekilerin Atatürk Bulvarı üzerinde bulunan Bahane Bar isimli iş yerine denetleme yapmak için gittikleri, iş yerinin içerisinde yanık vaziyette sigaranın bulunduğunun, masa etrafında müşterilerin oturduğunun görülmesi üzerine sigara içenler ve işletmesinde sigara içiren ... hakkında tutanak tanzim etmek istedikleri, bu sırada iş yerinde bulunan sanık ...’ın müştekilere “bu iş yerine işlem yapamazsınız, başka bir iş yeri bulamadınız her zaman bize geliyorsunuz şerefsizler, çekin defolun gidin buradan, bize ceza yazamazsınız, size işlem yaptırmam, sorduğunuz sorulara cevap vermeyeceğim, ben sigara içirtmeye mecburum, bu kanunu kim çıkardı, böyle kanun olmaz” diyerek hakaretlerde bulunduğu ve görevlilerin tutanak düzenlemelerini engellemek için onların üzerlerine yürüdüğü, araya ...’ın girerek sanığı tuttuğu ve görevlilere vurmasını engellediği tüm dosya kapsamından anlaşılmakla, sanığın hakkında tutanak tutulmasını engellemek amacıyla müştekilere karşı görevi yaptırmamak için direnme suçunun unsurlarından olan cebri kullanması karşısında, tebliğnamede bu nedenle bozma isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanıkların temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 04/07/2013 tarihinde oybirliğiyle karar verildi.
