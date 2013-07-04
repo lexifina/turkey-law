@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2013/8914 E. , 2013/10203 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 05.10.2010 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan muhakeme sonunda; davacı ... tarafından açılan davanın açılmamış sayılmasına diğer davacılar tarafından açılan davanın kabulüne dair verilen 18.12.2012 günlü hükmün Yargıtayca incelenmesi davacılar ... ve ... vekilleri ile davalılar ..., ... ... vekilleri tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne, duruşma isteminin davanın niteliği gereği reddine karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece, dava konusu taşınmazın ortaklığının satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davacılar ... ve ... ile davalılar... ile ... vekilleri temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre davacılar ... ve ... vekillerinin tüm, davalılar ... ile ... vekillerinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2- 492 Sayılı Harçlar Yasasının Genel Tebliğinin 1 sayılı tarifesine göre, taşınmazların satış bedeli üzerinden hüküm tarihi itibariyle (binde 9,9)
+nispi karar harcı alınması gerekir. Ayrıca, açılan dava ortaklığın giderilmesi istemine ilişkin olup satış bedelinin icra takip dosyasındaki borçlara mahsup edilmesi yönünde hüküm kurulamaz. Bu nedenle mahkemece, yazılı şekilde satış bedeli üzerinden (binde 9) harç alınması ve satış bedelinden borçluya düşen miktarın icra takip dosyasına mahsup edilmesi doğru görülmemiş ise de bu hususlar kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nın 438/7 maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar ... ve ... vekilinin tüm davalılar... ile ... vekillerinin diğer temyiz itirazlarının reddine, (2) numaralı bent uyarınca davalılar ...le ... vekillerinin temyiz itirazlarının kabulü ile hüküm sonucunun ikinci bendinde "Satış bedelinin davacı ve davalılara veraset ilamındaki payları oranında paylaştırılmasına" ibaresinden sonra gelmek üzere " hisselerine düşen miktarın icra takip dosyasındaki borçlarına mahsup edilmesine" ibaresinin çıkarılması, hüküm sonucunun üçüncü bendinde " %09" olan ibarenin kaldırılarak yerine " %09,9" ibaresinin eklenmesi suretiyle düzeltilmesine, hükmün DÜZELTİLMİŞ ve değiştirilmiş bu şekli ile ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 04.07.2013 gününde oybirliği ile karar verildi.
