@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/28260 E. , 2013/18365 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 62, 52/2-4, 53/6. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında 1.500 TL adli para cezasının yanısıra sürücü belgesinin de geri alınmasına karar verilmesi nedeniyle temyizi kabil olmasına karşın, hükmün kanun yolunun açıklandığı kısmında kesin olduğu belirtilmek suretiyle taraflar yanıltıldığından, temyiz talebinin öğrenme üzerine süresinde yapıldığı kabul edilerek yapılan incelemede;
+Olay tarihinde sanığın sevk ve idaresindeki kamyonuyla Bigadiç'ten Balıkesir istikametine seyri sırasında olay mahalli olan korkuluksuz sert viraja geldiğinde, yolun karşı yön bölümüne geçerek nizami şeridinde seyreden katılan ...'ın kullandığı minibüs ile çarpışmaları sonucunda, katılanın basit tıbbi müdahale ile giderilebilecek biçimde yaralandığı olayda; tamamen kusurlu olduğu kabul ve tespit edilen sanık hakkında, 5237 sayılı TCK'nın 22/4, 61. maddelerine göre temel cezanın belirlenmesi ve bireyselleştirilmesi şartları dikkate alınarak; temel cezanın asgari hadden uzaklaşılmak suretiyle tayin edilmesi gerektiği ile yol zemini boyunca sollama yasağını gösteren devamlı çizgi bulunduğu halde, şerit ihlali yapması nedeniyle bilinçli taksir hükmünün uygulanma koşulunun oluştuğu gözetilerek, TCK'nın 22/3. maddesi gereğince cezada artırım yapılması yerine, yazılı şekilde eksik cezaya hükmedilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, cezayı ödediğine, ehliyetinin geri alınması halinde işsiz kalarak mağdur olacağına, başka türde güvenlik tedbiri uygulanması gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 04.07.2013 tarihinde oybirliğiyle karar verildi.
