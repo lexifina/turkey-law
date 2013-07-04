@@ -1,0 +1,16 @@
+8. Ceza Dairesi 2013/9303 E. , 2013/20061 K.
+
+"İçtihat Metni"
+İhbarname No : KYB - 2013/128476
+
+Ruhsatsız silâh bulundurmak suçundan hükümlü ...'un, 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'un 13/1. maddesi uyarınca 1 yıl hapis ve 1.500,00 Türk lirası adlî para cezaları ile cezalandırılmasına dair Bakırköy 22. Asliye Ceza Mahkemesinin 04/03/2010 tarihli ve 2009/872 esas, 2010/130 sayılı kararının infazı sırasında, hükümlünün 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 17. maddesi gereğince cezasının 6 ay süreyle ertelenmesi yönündeki talebinin reddine ilişkin Bakırköy Cumhuriyet Başsavcılığının 02/01/2013 tarihli ve 2012/2-8466 ilamat sayılı kararına yönelik itirazın kabulüne, hükümlünün cezasının 6 ay süre ile ertelenmesine dair Bakırköy 22. Asliye Ceza Mahkemesinin 08/01/2013 tarihli ve 2009/872 esas, 2010/130 sayılı ek kararına keza itiraz üzerine karar verilmesine yer olmadığına ilişkin (BAKIRKÖY) 11. Ağır Ceza Mahkemesinin 22/01/2013 tarihli ve 2013/500 değişik iş sayılı kararını kapsayan dosyası ile ilgili olarak;
+
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un "Hükümlünün istemiyle infazın Ertelenmesi" başlıklı 17. maddesinde kesinleşmiş mahkûmiyet cezalarının hangi şartlarda ertelenebileceği hüküm altına alınmış olup, erteleme veya infaza ara verme konusunda karar verme yönünden infazı yürüten Cumhuriyet Başsavcılığına tamamen takdir hakkı verildiği, infazı yürüten Cumhuriyet başsavcılığının hükümlünün infazın ertelenmesi yönündeki istemini olumlu veya olumsuz şekilde karara bağlamış ise bu karara karşı yasa yolu öngörülmediğinden, asıl mahkemesince hükümlünün itirazı üzerine infazın ertelenmesine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 26.03.2013 gün ve 20028 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığının 09.07.2013 gün ve KYB/2013-128476 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un "Hükümlünün istemiyle infazın Ertelenmesi" başlıklı 17. maddesi erteleme ve infaza ara verme konusunda karar verme yönünden infazı yürüten Cumhuriyet Başsavcılığına takdir hakkı tanımış olup, infazı yürüten Cumhuriyet Başsavcılığı tarafından infazın erte- lenmesi yönündeki istem hakkında verilen olumlu veya olumsuz karara karşı yasa yolu öngörülmediğinden, Bakırköy 22. Asliye Ceza Mahkemesinin itirazı inceleme yetkisi ol- madığı cihetle, talebin reddi gerekirken yazılı şekilde ''bir karar verilmesine yer olmadı- ğına'' karar verilmesi,
+
+Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görüldüğünden Bakırköy 11. Ağır Ceza Mahkemesinin 22/01/2013 gün, 2013/500 deği- şik iş sayılı kararının CMK.nun 309. maddesi uyarınca (BOZULMASINA), müteakip işlemlerin mahkemesince yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına tevdiine, 04.07.2013 gününde oybirliğiyle karar verildi.
