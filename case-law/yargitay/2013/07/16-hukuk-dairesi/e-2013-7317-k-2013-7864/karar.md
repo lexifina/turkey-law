@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/7317 E. , 2013/7864 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Menderes (....) Mahallesi çalışma alanında bulunan 28467 ada 1 parsel sayılı 4846,50 metrekare yüzölçümündeki taşınmaz beyanlar hanesinde "6831 sayılı Kanunun 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı" şerhi verilerek Hazine adına tespit edilmiştir. Davacı ... ve arkadaşları taşınmazda kendilerinin fiilen zilyet bulunmaları nedeniyle beyanlar hanesine adlarına zilyetlik şerhi verilmesi istemiyle,......ve ... aleyhine dava açmış; yargılama sırasında Hazine davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davalılar İbrahim, Menderes ve ... aleyhine açılan davanın husumet yönünden reddine, davanın 6100 sayılı HMK'nın 114 ve 115. maddeleri uyarınca reddine ve çekişme konusu 28467 ada 1 sayılı parselin Hazine adına tesciline, çalılık ve kullanımsız olduğunun tespitine karar verilmiş; hüküm, davalılar ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, hükmü temyiz edenlerin bağımsız hak talebi ile usulüne uygun müdahaleleri bulunmadığına ve temyiz edenin sıfatına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 05.07.2013 gününde oybirliği ile karar verildi.
