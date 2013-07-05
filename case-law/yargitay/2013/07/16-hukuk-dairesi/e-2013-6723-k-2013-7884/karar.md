@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/6723 E. , 2013/7884 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Kılaban Mahallesi çalışma alanında bulunan 607 ada 4 parsel sayılı 295,82 metrekare yüzölçümündeki taşınmaz ..., 607 ada 6 parsel sayılı 207,98 metrekare yüzölçümündeki taşınmaz ..., 607 ada 7 parsel sayılı 241,32 metrekare yüzölçümündeki taşınmaz ..., 607 ada 8 parsel sayılı 359,77 metrekare yüzölçümündeki taşınmaz ..., 607 ada 9 parsel sayılı 371,20 metrekare yüzölçümündeki taşınmaz ..., 608 ada 1 parsel sayılı 1292,28 metrekare yüzölçümündeki taşınmaz ... adlarına kazandırıcı zamanaşımı zilyetliği nedeniyle tespit edilmiştir. Hazine, adına tespit gören 607 ada 10 parsel sayılı taşınmazın yüzölçümünün 6299 metrekare olmasına rağmen 360 metrekare eksik yazıldığı ve eksik kısmın davalılar adına tespit edilen çekişmeli taşınmazlarda kaldığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 05.07.2013 gününde oybirliği ile karar verildi.
