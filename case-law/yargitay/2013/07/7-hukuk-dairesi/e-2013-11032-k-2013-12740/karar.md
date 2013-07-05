@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/11032 E. , 2013/12740 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, süresi içinde davacı ve davalı vekili tarafından temyiz edilmesi, Yargıtayca duruşmalı olarak incelenmesi de davalı vekili tarafından istenilmekle, duruşma için tebliğ edilen 05.07.2013 günü belirlenen saatte temyiz edenler davalı Türker Uluslararası Nak....İhr.ve Tur.Tic.A.Ş. vekili Av....ve davacı ... vekili Av.... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi, gereği görüşüldü:
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davacı ve davalıya yükletilmesine, 05.07.2013 gününde oybirliğiyle karar verildi.
