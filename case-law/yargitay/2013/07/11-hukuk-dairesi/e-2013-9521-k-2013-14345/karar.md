@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/9521 E. , 2013/14345 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Bakırköy 2. Asliye Ticaret Mahkemesi’nce verilen 11/01/2012 gün ve 2011/484-2012/12 sayılı kararı bozan Daire’nin 25.02.2013 gün ve 2012/3427-2013/3388 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin kargo taşımacılığı işi ile uğraştığını, davalı ile müvekkili arasında 15/04/2002 tanzim tarihli cari hesap ve fiyat uygulama sözleşmesinin düzenlendiğini, bu sözleşme kapsamında davalıya ait gönderilerin taşındığını, davalı borçlu şirketin 12/11/2010-29/01/2011 tarihleri arasında Avusturalya'ya gönderdiği 8 adet alıcı ödemeli gönderilere ait gönderi ücretlerinin gönderilerin alıcısı tarafından ödenmediğini, bu sözleşmeye dayalı olarak 41.293,95 TL nin tahsili için fatura düzenlendiğini, fatura bedelinin ödenmemesi üzerine Bakırköy 6 İcra Müdürlüğünün 2011/6416 Esas sayılı takip dosyası ile davalı hakkında takip yaptıklarını, davalı borçlunun haksız ve kötü niyetli olarak takibe itiraz ettiğini, aralarındaki sözleşmenin 7. maddesi uyarınca alıcı ödemeli gönderi yapılması halinde ücretin alıcı tarafından ödenmemesi halinde gönderici tarafından ödeneceğinin düzenlendiğini, ileri sürerek itirazın iptalini ve davalının icra inkar tazminatına mahkum edilmesini talep ve davaetmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Davalı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 05.07.2013 tarihinde oybirliğiyle karar verildi.
