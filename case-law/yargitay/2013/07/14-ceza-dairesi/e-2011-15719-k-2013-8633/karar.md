@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15719 E. , 2013/8633 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ..., ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Alanya 5. Asliye Ceza Mahkemesinden verilen 05.03.2009 gün ve 2007/209 Esas, 2009/165 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar ..., ..., ..., ..., ..., ..., sanıklar ... ve ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıkların aksi kanıtlanamayan savunmaları, mağdurun aşamalardaki çelişkili ve tutarsız anlatımları, sanıkları tanımadığına ilişkin beyanları ve tüm dosya içeriğine göre sanıkların inkâra yönelik savunmalarının aksine atılı suçu işlediklerine dair şüpheden öte kesin ve inandırıcı kanıt elde edilemediği gözetilmeyerek beraatlerine karar verilmesi gerekirken yazılı şekilde mahkûmiyetlerine hükmedilmesi,
+Kanuna aykırı, sanıklar ..., ..., ..., ..., ..., ... ile sanıklar ... ve ... müdafiin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1 maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 05.07.2013 tarihinde oybirliğiyle karar verildi.
