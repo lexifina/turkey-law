@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/20817 E. , 2013/18526 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, haklarında hükmün açıklanmasının geri bırakılması kararı verilen diğer sanıklar ... ve ... ile Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulu'nun 11/07/1982 tarih ve 14051 sayılı kararı ile korunması gerekli kültür varlığı olarak tescilli binanın taşıyıcı sistemini betonarmeye dönüştürmek suretiyle izinsiz inşai faaliyette bulunduğu iddiasıyla hakkında dava açıldığı, 05/03/2007 tarihli yapı tatil tutanağında, basit onarım izni ile faaliyet gösteren yerde yapılan kontrolde, mevcut bodrum+zemin+1 normal katlı yapının tamamında yığma taşıyıcı sistemin betonarmeye tahvili sureti ile statik sisteme müdahale edildiği, arka bahçede bodrum kat tabanı seviyesinde 1. derece arkeolojik sit alanı olduğu halde kaçak kazı yapıldığı tespit edilerek yapının mühürlendiği ve faaliyetin durdurulduğunun belirlendiği, sanığın savunmasında, dava konusu müdahalelerin, kendisinin kafeteryayı sorumlu müdür olarak devralmasından önce yapıldığını beyan ettiği, dosya kapsamında mevcut 24/04/2007 tarih ve 6793 sayılı Ticaret Sicili Gazetesi incelendiğinde, şirket hissedarlarından ...'nın hissesinin tamamını 13/04/2007 tarih ve 3105 sayılı tasdikli hisse devir ve temlik sözleşmesi ile sanık ...'a devretmiş olduğundan, beraat kararı verilmesinde isabetsizlik bulunmadığı anlaşılmakla,
+Yapılan yargılama sonunda, sanığın atılı suçu işlemediği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik inceleme ve araştırma ile beraat kararı verildiğine ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 05/07/2013 tarihinde oybirliğiyle karar verildi.
