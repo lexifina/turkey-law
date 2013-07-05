@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/32855 E. , 2013/18530 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık, Hakkı olmayan yere tecavüz etme
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık ve hakkı olmayan yere tecavüz etme suçlarından sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, Manavgat ilçesi, Bozyaka köyünde devletin hüküm ve tasarrufu altında bulunan 400 metrekare yüzölçümündeki alan üzerine, Side Rafting Restaurant adında işyeri ve müştemilatını yapmak suretiyle işgal ederek tasarrufta bulunduğu iddiasıyla hakkında dava açıldığı, yapılan yargılama sırasında dosyanın Manavgat Cumhuriyet Başsavcılığına tevdi edildiği ve sanık hakkında, 1. derece doğal sit alanında izinsiz işyeri ve müştemilat yaptığı iddiasıyla ek iddianame tanzim edildiği, sanığın savunmasında aynı dava konusu yere ilişkin daha önce Ağır Ceza Mahkemesinde yargılandığını ve ceza aldığını, anılan karardan sonra söz konusu yerde başkaca müdahalede bulunmadığını beyan ettiği, dosya kapsamında mevcut inşaat bilirkişi raporunda, davaya konu tesisin bir bütün olarak 15-20 yıllık bir yapı olduğunun, Antalya 1. Ağır Ceza Mahkemesinin 2002/880 Esas numaralı dosyasında yapılan yargılamadaki yapı ve konunun, dava konusu yapı ile aynı olduğunun, anılan dosyada icra edilen 12/07/2003 tarihli keşiften itibaren herhangi bir değişikliğin ve inşai faaliyetin bulunmadığının belirlendiği anlaşılmakla,
+Yapılan yargılama sonunda, sanığın, hakkı olmayan yere tecavüz etme suçunun yasal unsurlarının oluşmadığı, 2863 sayılı Kanuna aykırılık suçunun ise sanık tarafından işlendiğinin sabit olmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik inceleme ve araştırma ile beraat kararı verildiğine ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 05/07/2013 tarihinde oybirliğiyle karar verildi.
