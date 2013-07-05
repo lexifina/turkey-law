@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/5608 E. , 2013/7840 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ..... Köyü çalışma alanında bulunan 101 ada 93 ve 104 ada 424 parsel sayılı 3251099.06 ve 6612237.38 metrekare yüzölçümündeki taşınmazlar, devletin hüküm ve tasarrufu altındaki yerlerden olmaları nedeniyle ham toprak vasfıyla davalı Hazine adına tespit edilmişlerdir. Davacı ..., tapu kayıtları ve kazandırıcı zamanaşımı zilyetliğine dayanarak murisi adına tespit edilen 101 ada 73,91; 104 ada 170 ve 104 ada 35 sayılı parsellerin bir bölümünün dava konusu parsellerde kaldığı iddiasına dayanarak Hacı mirasçıları adına tescil istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, dava konusu 101 ada 93 sayılı parselin fen bilirkişi raporunda (B) harfi ile gösterilen 6148.75 metrekarelik bölümünün ... mirasçıları adına, geri kalan 3244950.31 metrekarelik bölümü ile 104 ada 424 sayılı parselin tespit gibi tescillerine karar verilmiş; hüküm, davacı ... ve davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, davacı tarafından temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 05.07.2013 gününde oybirliği ile karar verildi.
