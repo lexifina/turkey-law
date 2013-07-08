@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2009/1416 E. , 2013/16418 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 1918 sayılı yasaya muhalefet
+HÜKÜM : Davanın düşürülmesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Tekirdağ Gümrük Müdürlüğü tarafından 18.10.1996 ile 19.11.1997 tarihleri arasında tescilli toplam 6 adet gümrük çıkış beyannamesi ile Mardin ve Derince Gümrük Müdürlüğünce işlem görmeyen sadece tescil işlemi yapılan 30.12.1997 ile 07.07.1998 tarihleri arasında 5 adet gümrük çıkış beyannamesi ile dahilde işleme rejimi çerçevesinde yurt dışı edilmiş gibi gösterilerek, dava konusu ayçiçek tohumu ve türevlerinin amacı dışında kullanıldığı iddiası ile sanıklar hakkında kaçakçılık suçundan dava açılmış olup, suçun sübutu halinde sanıkların devamlılık arzeden eylemlerinin teşekkül halinde kaçakçılık suçunu oluşturacağı ve olayda dava zamanaşımı süresinin dolmadığı gözetilerek yargılamaya devamla sonucuna göre sanıkların hukuki durumlarının tayin ve takdirinin gerektiği gözetilmeden, suç vasfında yanılgı ile fiilin toplu kaçakçılık suçunu oluşturduğu kabul edilerek yazılı şekilde hüküm tesisi,
+Yasaya aykırı, müdahil idare vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, dosya kapsamına göre suç tarihi olan 18.10.1996-07.07.1998 günü itibarıyla temyiz inceleme gününde, suç tarihinde yürürlükte bulunan ve lehe hükümler içeren 765 sayılı TCK.nun 102/3 ve 104/2 maddelerinde öngörülen zamanaşımı tahakkuk ettiğinden anılan maddeler uyarınca sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 08.07.2013 günü oybirliğiyle karar verildi.
