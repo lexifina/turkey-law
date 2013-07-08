@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2013/3324 E. , 2013/21204 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Düşme
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Yöntemince kamu davasına katılmadığı,
+Anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca müşteki ... Çimento A.Ş vekilinin tebliğnameye uygun olarak, TEMYİZ İSTEĞİNİN REDDİNE, 08/07/2013 tarihinde oybirliğiyle karar verildi.
