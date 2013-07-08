@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/28402 E. , 2013/18590 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 62/1, 50/4, 50/1-a, 52/2-4, 63
+maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafii ve katılanlar vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Sanık hakkında tayin edilen 2 yıl 1 ay hapis cezasının paraya çevrilmesi sırasında bir yılın 365 gün yerine 360 gün olarak kabulüyle, sanık hakkında 15.200 TL yerine 15.000 TL adli para cezasına hükmolunarak eksik ceza tayin edilmesi,
+2- 5320 sayılı Kanunun 5560 sayılı Kanunla değişik 13. maddesinin "Ceza muhakemesi Kanunu gereğince soruşturma ve kovuşturma makamlarının istemi üzerine baro tarafından görevlendirilen müdafii ve vekile, avukatlık ücret tarifesinden ayrık olarak, Türkiye Barolar Birliğinin görüşü de alınarak Adalet ve Maliye Bakanlıkları tarafından birlikte tespit edilecek ücret, Adalet Bakanlığı bütçesinde bu amaçla yer alan ödenekten ödenir. Bu ücret, yargılama giderlerinden sayılır" yönündeki açık hükmü karşısında katılanlar vekilinin CMK'nın 239. maddesi uyarınca Baro tarafından atanmış olması nedeniyle katılanlar yararına avukatlık ücretine hükmedilemeyeceği, bu miktarın sanıktan yargılama gideri olarak tahsili gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasından sonuç ceza miktarını gösteren “15.000 TL” ibaresinin çıkartılarak, yerine, “15.200 TL” ibaresinin eklenmesi, vekalet ücreti tayinine ilişkin 9. paragrafın çıkartılarak, yargılama giderleri bölümüne " 254 TL zorunlu vekil ücreti" ibaresi eklenerek "toplam 1011,10 TL" ibaresinin " 1265,10 TL" olarak değiştirilmesi, suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 08.07.2013 tarihinde oybirliğiyle karar verildi.
