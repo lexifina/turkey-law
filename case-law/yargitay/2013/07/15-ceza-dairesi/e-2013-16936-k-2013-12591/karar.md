@@ -1,0 +1,4 @@
+(Kapatılan)15. Ceza Dairesi 2013/16936 E. , 2013/12591 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ..., ... ve ...'in yapılan yargılaması sonucunda mahkumiyetlerine karar verildiği, ...'a temyize gönderildiği, ... C.Başsavcılığının 2010/218122 sayılı tebliğnamesiyle dairemize gönderildiği, dairemizin 26.03.2012 gün ve 2011/21086 Esas, 2013/5535 kararıyla düzeltilerek onama ve bozma kararları verildiği ve mahkemesine gönderildiği anlaşılmakla;
+Mahkemesinden gerekli işlemler yapılması gerekirken, sehven yeniden ...'a temyiz incelemesine gönderildiği anlaşılmakla, mahkemesinden yanlışlığın farkedilerek dosyanın acele iadesi istendiğinden, dosya daha önce karara bağlanmakla Dairemizce yapılacak işlem bulunmadığından dosyanın incelenmeksizin mahalline gönderilmesi için ... C.Başsavcılığına İADESİNE, 08.07.2013 tarihinde oy birliğiyle karar verildi.
