@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2013/10331 E. , 2013/7911 K.
+
+"İçtihat Metni"
+
+Nitelikli yağma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Anadolu 7. Ağır Ceza Mahkemesiyle ... Anadolu 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... Anadolu 7. Ağır Ceza Mahkemesinin 2012/77 Esas sayılı dava dosyası ile ... Anadolu 1. Ağır Ceza Mahkemesinin 2013/173 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, iddianame tarihi ve geçirdiği safahat dikkate alınarak ... Anadolu 1. Ağır Ceza Mahkemesinin 2013/173 Esas, 2013/245 Karar sayılı birleştirme kararının KALDIRILMASINA, davanın ... Anadolu 1. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/07/2013 tarihinde oybirliğiyle karar verildi.
