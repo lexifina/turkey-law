@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/9454 E. , 2013/8644 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair İzmir 26. Asliye Ceza Mahkemesinden verilen 06.03.2009 gün ve 2008/386 Esas, 2009/155 Karar sayılı hükme karşı sanığın vaki temyiz talebinin reddine dair 26.01.2011 gün ve aynı sayılı Ek Kararının süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın yokluğunda verilen mahkûmiyet hükmünün, 20.01.2008 havale tarihli dilekçeyle mahkemeye bildirmiş olduğu adresine usulüne uygun olarak tebliğ edildiğinin anlaşılması karşısında, gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA, 08.07.2013 tarihinde oybirliğiyle karar verildi.
