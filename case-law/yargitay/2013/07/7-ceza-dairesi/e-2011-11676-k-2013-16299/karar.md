@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2011/11676 E. , 2013/16299 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Müsadere
+HÜKÜM : 06 ... 52 plakalı Mercedes izoleli tanker somon kırmızı 1998 model kara tankeri, ... plaka sayılı Mercedes Benz marka kara yakıt tankeri, ... 95 plakalı Mercedes 98 kırmızı renkli akaryakıt tankeri, ... plakalı Mercedes Benz marka 1998 model ahu dudu kırmızı renkli tanker, ... plakalı 98 model Mercedes beyaz renkli izoleli tankerin araç sahiplerine iadesine; Uslu Petrolede yedek tank içinde bulunan 16.060 kg mineral baz yağı ile Dinç Petrolde 6 nolu mazot tankında ve pompada bulunan 4500 kg mazot ile 780 kg baz yağı karışımının müsaderesine, Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+CMK.nun 256 ve 257. maddeleri hükümleri uyarınca müsaderesi talep edilen eşya ile ilgili müsadere ya da iade kararlarının, duruşma açılarak taraflar çağrıldıktan sonra verilmesi gerektiği gözetilmeden, dosya üzerinden yapılan inceleme sonucunda yazılı şekilde hüküm tesisi,
+Yasaya aykırı olup, katılan vekili ile sanıklar Abdulhakim Dinç, ... ve ... müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükmün 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321 maddesi uyarınca BOZULMASINA, 08.07.2013 günü oybirliğiyle karar verildi.
