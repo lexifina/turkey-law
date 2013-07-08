@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2013/10332 E. , 2013/7874 K.
+
+"İçtihat Metni"
+
+Silahlı tehdit, kasten öldürmeye teşebbüs ve 6136 sayılı Yasaya muhalefet suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 12. Ağır Ceza Mahkemesiyle ... 13. Ağır (TMK'nın 10. maddesiyle görevli) Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte ... 12. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesinde yarar görüldüğünden, ... 12. Ağır Ceza Mahkemesinin 2011/142 Esas sayılı dava dosyası ile ... 13. Ağır (TMK'nın 10. maddesiyle görevli) Ceza Mahkemesinin 2013/21 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, ... 12. Ağır Ceza Mahkemesinin 22/05/2013 gün ve 2011/142 Esas sayılı birleştirme kararının kaldırılmasına, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/07/2013 tarihinde oybirliğiyle karar verildi.
