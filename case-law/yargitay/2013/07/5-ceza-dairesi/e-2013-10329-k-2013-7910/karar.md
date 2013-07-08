@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2013/10329 E. , 2013/7910 K.
+
+"İçtihat Metni"
+
+Zimmet, dolandırıcılık ve görevi kötüye kullanma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 2. Ağır Ceza Mahkemesiyle ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriklerine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine, sanıklar hakkındaki ana davanın ... 2. Ağır Ceza Mahkemesine açılmış olmasına ve dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 2. Ağır Ceza Mahkemesinin 22/03/2013 gün ve 2008/333 Esas, 2013/155 Karar sayılı birleştirme KARARININ KALDIRILMASINA, ... 3. Ağır Ceza Mahkemesinin 2008/7 Esas sayılı dava dosyası ile BİRLEŞTİRİLMESİNE, davanın ... 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/07/2013 tarihinde oybirliğiyle karar verildi.
