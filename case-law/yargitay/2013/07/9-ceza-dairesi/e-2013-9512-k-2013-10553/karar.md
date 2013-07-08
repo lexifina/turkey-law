@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2013/9512 E. , 2013/10553 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Hükümlünün kaçması
+Hüküm : TCK'nın 292/1, 293, 62, 50/1-a, 52/2. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+
+Sanığın yasal süreden sonra olan temyiz isteminin CMUK'nın 317. maddesi gereğince REDDİNE, 08.07.2013 tarihinde oybirliğiyle karar verildi.
