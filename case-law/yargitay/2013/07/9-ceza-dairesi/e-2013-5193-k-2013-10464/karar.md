@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2013/5193 E. , 2013/10464 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma, 2911 sayılı Kanuna aykırılık, terör örgütünün propagandasını yapma
+Hüküm : Sanık ... hakkında: 1- TCK'nın 314/2, 62/1, 53/1, 58/9, 63, 3713 sayılı Kanunun 5/1. maddeleri uyarınca mahkumiyet 2- 31.07.2010 ve 09.08.2010 tarihli eylemleri nedeniyle; a- 2911 sayılı Kanunun 32/1, TCK'nın 62/1, 53/1, 58/9, CMK'nın 231/5. maddeleri uyarınca mahkumiyet (2 kez), hükmün açıklanmasının geri bırakılmasına b- 3713 sayılı Kanunun 7/2, 6352 sayılı Kanunun geçici 1/1. maddesi uyarınca kovuşturmanın ertelenmesine Sanık ... hakkında; 1- TCK'nın 314/2, 62/1, 53/1, 58/9, 63, 3713 sayılı Kanunun 5/1. maddeleri uyarınca mahkumiyet 2- 19.04.2011, 25.04.2011 ve 17.05.2011 tarihli eylemleri nedeniyle; a- 2911 sayılı Kanunun 32/1, TCK'nın 62/1, 53/1, 58/9, CMK'nın 231/5. maddeleri uyarınca mahkumiyet (3 kez), hükmün açıklanmasının geri bırakılmasına 3- 15.11.2011 tarihli eylemi nedeniyle: 3713 sayılı Kanunun 7/2, 6352 sayılı Kanunun geçici 1/1. maddesi uyarınca kovuşturmanın ertelenmesine
+
+Dosya incelenerek gereği düşünüldü:
+
+1- Hükmün açıklanmasının geri bırakılmasına ilişkin kararlar 5271 sayılı CMK'nın 231/12 ve 253. maddeleri uyarınca itiraza tabi olup temyiz kabiliyeti bulunmadığından 6352 sayılı Kanunun geçici 1. maddesinin 1. fıkrasına göre verilen kovuşturmanın ertelenmesine ilişkin kararlar ise anılan maddenin 4. fıkrası ile CMK'nın 223. maddesinin 8. fıkrası 2. cümlesi hükmü karşısında durma kararı niteliğinde olup CMK'nın 223/1. maddesinde sayılan hüküm niteliğindeki kararlardan olmadığından, temyiz incelemesine yer olmadığına, gereğinin itiraz merciince yerine getirilmesine,
+2- Sanıklar hakkında silahlı terör örgütüne üye olma suçundan kurulan hükümlere yönelik yapılan temyize gelince;
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanıkların suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, sanıklar hakkında cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanıklar ve müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 08.07.2013 tarihinde oybirliğiyle karar verildi.
