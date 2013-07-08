@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2012/19605 E. , 2013/18680 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suçtan zarar gören “Kültür ve Turizm Bakanlığı” adına davaya katılma talebinde bulunulduğu ve yapılan talebe atfen şikayetçi kurumun katılan olarak kabulüne karar verildiği gözetilmeksizin, gerekçeli karar başlığında “...”nün katılan olarak gösterilmesi, mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+Dosya kapsamına göre; sanığın, Antalya ili, Manavgat ilçesi, Side Beldesi, Selimiye Mahallesinde bulunan, Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulunun 13.03.1976 tarih ve 8994 sayılı kararı ile 1. derece arkeolojik sit alanı olarak belirlenen, mülkiyeti hazineye ait 284 parselde ve devletin hüküm ve tasarrufu altında olan Büyük Plaj Mevkiindeki kumsal alanda kafe-bar olarak işletilmek üzere tesis yapmak suretiyle arkeolojik dokuya zarar verdiği iddiasına konu olayda,
+Mahkemece icra edilen keşfe dayalı olarak düzenlenen fen ve arkeolog bilirkişisi raporlarıyla, halen bar ve kamelya, tuvalet ile sahil boyunca doğu-batı istikametinde şezlong alanı tesis edilmek suretiyle işletilmeye devam edilen söz konusu işletmenin, Koruma Yüksek Kurulunun 03.05.2006 tarihli ve 715 sayılı ilke kararı doğrultusunda hazırlanan, 284 parselde ve Büyük Plaj Mevkiinde, arkeolojik sit alanı sınırları içerisinde bulunan kıyı kenar çizgisinin deniz tarafındaki bölümünde, Antalya Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun 08.03.2007 tarih ve 1445 sayılı kararıyla onaylı projesinde yer alan 7 günü birlik tesisten 6 numara ile belirtilen işletme olduğunun belirtilmesi karşısında, sanık tarafından yapılan uygulamaların, onaylı projesine uygun olarak yapılıp yapılmadığı konusunda ilgili Kuruldan görüş alınarak, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeksizin, eksik soruşturmaya dayalı olarak yazılı şekilde karar verilmesi,
+Kabul ve uygulamaya göre de:
+Kendi içerisinde çelişki oluşturacak biçimde, “suçun sanık tarafından işlendiğine dair hakkında mahkumiyet hükmü kurulmaya yeter derecede, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği” şeklindeki gerekçeye dayalı olarak, sanık hakkında CMK'nın 223/2-b ve 223/2-e maddeleri gereğince beraat hükmü kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 08.07.2013 tarihinde oybirliğiyle karar verildi.
