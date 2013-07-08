@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2013/6479 E. , 2013/7956 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dairemizin önceki geri çevirme kararında dava konusu 160 ada 59 parsel sayılı taşınmazın tespit maliklerinin mirasçıları olup davaya dahil edilen ..., ... (1965 d.lu), .... (1969 d.lu) ve ....'a mahkeme ilamının tebliği istendiği halde mahkemece dosyaya aynı isimdeki diğer davalıların tebliğ belgelerinin konulduğu; ... ve ...'nin ise adresinin meçhul sayılmasını gerektirecek araştırma yapılmadan ilanen tebliğ yapıldığı gibi 7201 sayılı Yasa'nın 28/son fıkrası gereğince işlem yapılmadığıdan ilanların geçerli olmadıkları anlaşılmakla; .... ve ....kızı ..... ve ..... kızı 1965 doğumlu ..., ....ve ...... oğlu 1969 doğumlu ..... ve ... kızı........ ve ... oğlu ......, .... ve .... oğlu ...'ye 7201 sayılı Tebligat Yasası ve Tebligat Yasası'nın Uygulanmasına Dair Yönetmeliğe uygun biçimde gerekçeli kararın tebliği ve temyiz sürelerinin beklenilmesi,
+2- Çekişmeli 160 ada 125 parselin dayanağı olan 1596 sayılı toprak tevzi parselini gösterir belirtmelik tutanağı ile teblandikatifin onaylı ve okunaklı sureti ile 1596 sayılı parsel hakkında tapu kaydı oluşmuş ise tüm tedavülleriyle tapu kaydının, oluşmamış ise sebebinin bildirir yazı cevabının,
+3- Çekişmeli taşınmaza uyduğu kabul edilen 1929 tarih ve 1 ada 9 parsel sayılı tapu kaydının iktisap sebeplerini de gösterir tüm tedavülleri ile varsa haritasının,
+4- Davacının dava dayanağı 1929 tarih ve 1 ada 8 parsel sayılı tapu kaydının iktisap sebeplerini de gösterir tüm tedavülleri, oluşum belgeleri ve varsa haritası ile kadastro sırasında revizyon görmüş ise revizyon gördüğü parsellere ait onaylı tutanak örnekleri, tutanakları kesinleşmiş ise tapu kayıtlarının, getirtilerek dosya arasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.07.2013 gününde oybirliğiyle karar verildi.
