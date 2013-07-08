@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2013/4737 E. , 2013/16258 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : İhtiyati tedbir kararın muhalefet
+HÜKÜM : Sanığın hükümlülüğüne
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+04.02.2011 tarih ve 27836 sayılı Resmi Gazetede yayımlanan ve 01.10.2011 tarihinde yürürlüğe giren 12.01.2011 gün ve 6100 sayılı Hukuk Muhakemeleri Kanununun 450.maddesi ile 18.06.1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu ek ve değişiklikleri ile birlikte tümüyle yürürlükten kaldırıldığı, aynı yasanın 398.maddesi ile tedbire muhalefet eyleminin yaptırımının ve görevli mahkemenin yeniden düzenlendiği dikkate alınıp, 5237 sayılı TCK.nun 7.maddesi gözetilerek, yeni yasal düzenlemelere göre sanığın hukuki durumunun yeniden değerlendirilmesinin gerekmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmü sair yönleri incelenmeksizin BOZULMASINA, 08.07.2013 gününde oybirliğiyle karar verildi.
