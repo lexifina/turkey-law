@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2012/16503 E. , 2013/14412 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Babaeski Asliye Hukuk Mahkemesi’nce verilen 20.03.2012 tarih ve 2010/227-2012/101 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvvekkili şirkete sigortalı olan biçerdöver makinesinin 01/07/2009 tarihinde çalışması esnasında imalat hatası nedeniyle alev alması sonucu hasarlandığını, sigorta konusu emtianın davalıdan satın alındığını, davalının sigorta konusu emtiada mevcut her türlü üretim hatasından kaynaklanan hasar ve zararlardan satıcı olarak sorumlu olduğunu, hasarın 24.12.2009 tarihinde hak sahiplerine ödendiğini ve TTK 1301. maddesi uyarınca müvekkili şirketin hak sahiplerine halef olduğunu, ileri süerek 128.597,00 TL'nin ödeme tarihinden itibaren işleyecek olan reeskont faizi ile birlikte tahsilini, talep ve dava etmiştir.
+Davalı vekili, müvekkili şirketin dava konusu biçerdöverin imalatçısı veya ithalatçısı olmadıklarını, ayrıca biçerdöverin 1999 model olduğunu, 10 yıllık biçerdöverde imalat hatasının ve böyle bir tespitin yapılmış olmasının gerçekleri yansıtmadığını, savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve benimsenen bilirkişi raporuna göre, davacı ... şirketi tarafından sigorta konusu biçer döverin imalat hatası nedeniyle yandığı ve davalı satıcının bu ayıptan sorumlu olduğu beyan ve iddia edilmiş ise de, imalat hatası ve ayıbın varlığına ilişkin yeterli delil ve emare dosya kapsamında ileri sürülmediği gibi, 1999 yılında imal edilip, davalı şirket tarafından ikinci el olarak davacının sigortalısına satılan ve bu süre zarfında imal edilişinden 10 yıla yakın bir süre geçen biçerdöverin bu süreden sonra herhangi bir imalat hatasından kaynaklanan nedenle yanarak pert olmasının mümkün olmadığı, gerekçesi ile davanın reddine, karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,15 TL temyiz ilam harcının temyiz edenden alınmasına, 08.07.2013 tarihinde oybirliğiyle karar verildi.
