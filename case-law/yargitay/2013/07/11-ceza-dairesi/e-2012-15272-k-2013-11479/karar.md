@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/15272 E. , 2013/11479 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet, Beraat
+
+Bir kısım sanıklar müdafilerinin duruşmalı inceleme isteminin hükmolunan cezaların türü ve süresine göre koşulları bulunmadığından 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 318. maddesi uyarınca reddine oybirliğiyle karar verildikten sonra gereği görüşüldü:
+Sanıklar ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında toplanan deliller karar yerinde incelenip, sanıkların suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK.nun 7 ve 5252 sayılı Kanunun 9/3.maddeleri uyarınca uygulanması gereken 765 ve 5237 sayılı TCK.nun hükümleri olaya uygulanarak ortaya çıkan sonuçlar denetime olanak verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş; sanık ... hakkında ise elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan; sanık ... ve diğer sanıklar müdafilerinin beraat etmeleri gerektiğine, suç vasfına, eksik inceleme ile hüküm kurulduğuna katılan vekilinin ise cezanın az olduğuna ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle sanıklar hakkındaki hükümlerin istem gibi ONANMASINA, 08.07.2013 gününde oybirliğiyle karar verildi.
