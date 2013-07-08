@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2012/14943 E. , 2013/12456 K.
+
+"İçtihat Metni"Davacı ... Bankası T.A.O. vek. Av. ... ile davalılar 1) ... Halıcılık Tic. San. Ltd. Şti. 2) ... vek. Av. ... Temlik Alan davacı: ... vek. Av. ... aralarındaki itirazın iptali davası hakkında Isparta 1. Asliye Hukuk Mahkemesinden verilen 12.06.2012 gün ve 2009/353 E- 2012/ 192 K. Sayılı hükmün davalılar vekilice duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalılar vek. Av. ... ile Temlik alan (davacı) vek. Av. ... gelmiş, diğer davacı tarafından kimse gelmemiş olduğundan, onun yokluğuna duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Heyetçe incelenmesine gerek görülen takip dayanağı 18.12.2007 tarihli Genel Kredi Sözleşmesinin aslı ile; dava konusu icra takip alacağının davacı ...'ya temlikine ilişkin temlikname aslı veya tasdikli bir sureti ve dava dışı ...'nın taşınmazı üzerinde takip konusu 18.12.2007 tarihli GKS'nin teminatı olarak ipotek kurulduğu ve daha sonra fekkedildiği ididası kapsamında böyle bir ipoteğin tesis edilip edilmediğinin davacı bankadan sorularak, tesis edilmiş ise ipotek akit tablosunun tasdikli bir örneği ile daha sonra fekkedilmiş ise fekke dair talep yazısının onaylı örneğinin ve güncel tapu kaydının ilgili tapu sicil müdürlüğünden istenerek gönderilmesi için dosyanın mahaline GERİ ÇEVRİLMESİNE, 08.07.2013 gününde oybirliğiyle karar verildi.
