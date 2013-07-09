@@ -1,0 +1,20 @@
+(Kapatılan)22. Hukuk Dairesi 2012/26073 E. , 2013/16965 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, harcırah alacağının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, davalı işverenlik bünyesinde 03.04.1990 tarihinden itibaren Devrek Osman İşletme Müdürlüğünde greyder operatörü olarak çalışmakta olduğunu, Devrek Orman İşletme Müdürlüğü sınırları dışında, başka bir orman işletme müdürlüğünde geçici olarak görevlendirildiği dönemlerde kendisine 6245 sayılı Kanun'un 14. maddesi kapsamında harcırah ödenmesi gerekir iken bu ödemelerin yapılmadığını ileri sürerek harcırah alacaklarının tahsilini istemiştir
+Davalı vekili, Orman Genel Müdürlüğü taşra teşkilatının Türkiye genelinde 27 ayrı bölgeye ayrıldığını, her bölgede birden fazla İşletme Müdürülüğü bulunduğunu, davacının aynı Orman Bölge Müdürlüğü içerisinde yer alan farklı işletme müdürlüklerinde geçici olarak görevlendirilmesi halinde 6245 sayılı Kanun'un 14. maddesine göre geçici görevlendirme harcırahına hak kazanmayacağını, aynı kanunun 49. maddesine göre bu görevlendirilmeler için hak kazandığı seyyar görev tazminatların eksiksiz ödendiğini savunarak, davanın reddini talep etmiştir .
+Mahkemece, her İşletme Müdürlüğü ayrı birer işyeri olarak kabul edilmesi gerektiği, davacının görevlendirildiği İşletme Müdürlüklerinin aynı ... bünyesinde bulunmasının, yapılan görevlendirmenin geçici sayılmasına engel olmayacağı davacının Devrek Orman İşletme Müdürlüğü dışında geçen hizmetleri için geçici görev harcırahına hak kazandığı gerekçesi ile davanın kısmen kabulüne karar verilmiştir.
+Kararı davalı taraf temyiz etmiştir.
+1-Davacının, Devrek Orman İşletme Müdürlüğünde görev yaptığı ve 2007- 2011 yılları arasında görev yapmakta olduğu İşletme Müdürlüğünde dışında, çok sayıda ve farklı Orman İşletme Müdürlüğünde görevlendirildiği, dosya içerisinde belgeler ile sabittir Davalı işveren tarafından, bu görevlendirmeler için 6245 sayılı Harcırah Kanunun 49. maddesi gereğince seyyar görev tazminatı ödenmiştir. Uyuşmazlık davacının bu görevlendirmeler için geçici görev tazminatına hak kazanıp kazanmayacağı noktasında toplanmaktadır .
+6245 sayılı Harcırah Kanun'un 14. maddesinde ise "Birinci maddede yazılı kurumlara ait bir vazifenin ifası maksadıyla muvakkaten yurt içinde veya dışında başka bir yere görevlendirilenlere " geçici görev harcırahı ödeneceği belirtilmiş ise de aynı kanunun 49. maddesinde “Asli görevleri gereği memuriyet mahalli dışında ve belirli bir görev bölgesi (Merkez veya il kuruluşuna dahil birimlerde il sınırı, bölge şeklinde çalışan birimlerde bölge sınırı) içinde fiilen gezici olarak görev yapan memur ve hizmetlilere gündelik ve (Aşağıda unvanları sayılanlar hariç) yol masrafı ödenmez.” yönünde düzenleme bulunmaktadır .
+Davalı kurum, bölge şeklinde çalışan birimlere sahip bulunmaktadır. İşyerinde greyder operatörü olarak görev yapmakta olan davacının, asli görev gereği memuriyet mahalli dışında, ancak belirli bir görev bölgesi içerisinde görevlendirilmesi halinde 6245 sayılı Harcırah Kanunu'nun 49. maddesine göre seyyar görev tazminatına hak kazanacağının kabulü gerekir. Bu durumda, uyuşmazlık konusu dönemde davacının aynı Orman Bölge Müdürlüğü sınırları içerisinde kalan yerlerdeki görevlendirmeler için, 6245 sayılı Harçlar Kanunu'nun 14. maddesine görev geçici görev tazminatına hak kazanamayacağı dikkate alınarak varsa asli olarak görev yaptığı Orman Bölge Müdürlüğü dışındaki diğer Bölge Müdürlükleri içerisinde görevlendirilmeler yönünden hesaplama yapılmalı ve sonucuna göre hüküm kurulmalıdır. Bu hususun dikkate alınmaması ve eksik incelemeye dayalı karar verilmesi hatalı olup bu husus bozmayı gerektirmiştir .
+SONUÇ
+Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 09.07.2013 tarihinde oy birliğiyle karar verildi.
