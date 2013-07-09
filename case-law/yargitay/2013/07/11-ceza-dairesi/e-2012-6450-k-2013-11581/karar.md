@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/6450 E. , 2013/11581 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; ayrıntıları Yargıtay Ceza Genel Kurulu'nun 27.05.2008 gün ve 87/150 sayılı kararında da açıklandığı üzere; sanığın başkasına ait kimlik bilgileri ile bankaya başvurarak sahte kredi kartını alıp bu kartla alışveriş yapması biçiminde gerçekleşen eylemlerinin, suç tarihinde yürürlükte bulunan 765 sayılı TCK’nun 504/3. maddesinde öngörülen "nitelikli dolandırıcılık" suçunu oluşturduğu, bu suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, yüklenen suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 09.07.2013 gününde oybirliğiyle karar verildi.
