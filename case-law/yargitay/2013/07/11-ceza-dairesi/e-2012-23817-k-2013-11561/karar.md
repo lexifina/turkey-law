@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/23817 E. , 2013/11561 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine; ancak:
+Resmi belgede sahtecilik suçunun cezası, 765 sayılı TCK'nun 342/1. maddesinde 2 yıldan 8 yıla kadar hapis, 5237 sayılı TCK'nun 204/1. maddesinde ise 2 yıldan 5 yıla kadar hapis olmasına rağmen, temel cezanın alt sınırdan tayini halinde, 5237 sayılı TCK'nun 53. maddesinde düzenlenen ve hapis cezasına mahkumiyetinin kanuni sonucu olarak uygulanan güvenlik tedbirlerinin 765 sayılı Kanunda bulunmaması lehe olduğu gözetilmeden, 5237 sayılı TCK'nun 204/1. maddesindeki cezanın üst sınırı itibariyle lehe olduğunun kabulüyle yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, hüküm fıkrasının birinci bendindeki “5237 sayılı TCK'nun 204/1.”, ikinci bendindeki “5237 sayılı Yasanın 62.” beşinci bendindeki “TCK'nun 50.”, altıncı bendindeki “TCK'nun 51.” ibarelerinin çıkartılarak yerlerine sırası ile “765 sayılı TCK'nun 342/1.”, “TCK'nun 59/2.”, “647 sayılı Kanunun 4” ve “647 sayılı Kanunun 6." ibarelerinin yazılmasına, 5237 sayılı TCK'nun 53. maddesinin uygulanmasına dair hüküm fıkrasının dördüncü bendinin karardan tamamen çıkartılmasına, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.07.2013 gününde oybirliğiyle karar verildi.
