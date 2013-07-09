@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2013/8561 E. , 2013/10410 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 13.09.2012 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 08.11.2012 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, satış vaadi sözleşmesine dayalı tapu iptali ve tescil isteğine ilişkindir.
+Davalılar, duruşmalara katılmamış, davaya cevap vermemiştir.
+Mahkemece, taşınmaz elbirliğine konu olduğundan davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre dava konusu 353, 354 ve 355 sayılı parseller yönünden; tapu kaydında davalıların murisinin veya mirasçılarının her hangi bir payının bulunmadığı anlaşılmakla bu parsellere ilişkin temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Dava konusu 35 parsel sayılı taşınmaza ilişkin temyiz itirazlarına gelince;
+Kaynağını Borçlar Kanununun 22. maddesinden alan taşınmaz satış vaadi sözleşmeleri, Borçlar Kanununun 213. maddesi ile Türk Medeni Kanununun 706. ve Noterlik Kanununun 89. maddesi hükümleri uyarınca noter önünde re’sen düzenlenmesi gereken, bir başka anlatımla geçerliliği resmi şekil şartına bağlı kılınan, tam iki tarafa borç yükleyen ve kişisel hak sağlayan sözleşme türüdür. Vaat alacaklısı, taşınmaz satış vaadi sözleşmesi ile mülkiyet devir borcu yüklenen satıcıdan edim yerine getirilmediğinde Türk Medeni Kanununun 716. maddesi uyarınca açacağı tapu iptali ve tescil davasında borcun hükmen yerine getirilmesini isteyebilir.
+Satış vaadi sözleşmesinden kaynaklanan davaların kabulüne karar verebilmek için sözleşmenin ifa olanağı bulunmalıdır. Elbirliği mülkiyetine (TMK m.701) konu bir taşınmazda elbirliği (iştirak halinde) ortaklarından birinin, ortaklık dışı bir kişiye satım vaadinde bulunması halinde, sözleşme bir taahhüt muamelesi olarak geçerli olmakla birlikte elbirliği ortaklığı çözülünceye kadar sözleşmenin ifa olanağının varlığından söz edilemez. Bu durum, satışı vaat edilen taşınmazın tapusunda temliki tasarrufu engelleyen bir kaydın bulunması veya 5578 sayılı Kanunla değiştirilen 5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanununun 8. maddesi hükmüne aykırı şekilde taşınmaz satışı vaat edilmesi ya da vaade konu taşınmazın bir başka mahkemede mülkiyet uyuşmazlığına konu olması halinde de geçerlidir.
+Somut olayda; dava konusu 35 parsel sayılı taşınmazda davacıya pay satışında bulunan davalıların murisi ..., taşınmazın elbirliği ortaklarından birisi değil paylı maliklerindendir. Paylı malik ...'nın mirasçılarının tamamı davalı olarak gösterildiği halde mahkemece taşınmazın elbirliği mülkiyetine konu olduğundan söz edilerek davanın reddine karar verilmesi doğru görülmemiştir.
+Mahkemece, işin esasına girilerek 5578 sayılı Kanunla değiştirilen 5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanununun 8. maddesi hükmü de gözetilerek sonucuna göre bir karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiş, bu nedenle hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, hükmün (2) numaralı bentte yazılı nedenlerle hükmün BOZULMASINA, peşin yatırılan temyiz harcının istek halinde yatırana iadesine, 09.07.2013 tarihinde oybirliği ile karar verildi.
