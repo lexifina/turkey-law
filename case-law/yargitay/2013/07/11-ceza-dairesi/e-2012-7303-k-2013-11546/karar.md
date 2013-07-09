@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/7303 E. , 2013/11546 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanıklardan ... müdafiinin 29.01.2010 havale tarihli dilekçeyle vekillikten çekilmiş olması karşısında çekilme dilekçesinin sanık ...'e; aynı vekaletnameyle sanık ... ...'in de müdafii olan Av. ... ....'dan çekilme dilekçesinin bu sanığı da kapsayıp kapsamadığı açıklattırılıp, kapsadığını bildirmesi halinde bu dilekçenin de sanık ... ...'e; yalnızca ... yönünden çekildiğini bildirmesi halinde ise gerekçeli karar ... ... için müdafiine usulünce tebliğ edilmemiş olduğundan gerekçeli kararın bu müdafiiye tebliğ edilerek; yine Yargıtay Ceza Genel Kurulu'nun 18.03.2008 gün ve 7/56 sayılı kararında da açıklandığı üzere; yokluğunda verilen hüküm ile atanan zorunlu müdafiinin temyiz dilekçesinin, kendisine zorunlu müdafii atandığından haberdar olmayan sanıklara usulüne uygun olarak tebliğ olunması gerektiği halde, atanan zorunlu müdafilerin temyiz dilekçesinin sanıklara tebliğ olunduğuna dair dosyada belgeye rastlanmadığından, usulüne uyun tebligat yapılmışsa tebliğ belgesinin dosyaya konulması, aksi halde usulüncü tebligat yapılarak buna dair belgeler ile verilmesi halinde temyiz dilekçelerinin eklenerek iadesi için dosyanın mahalline gönderilmek ve bu dilekçe ile ilgili olarak ek tebliğname düzenlenmek üzere Yargıtay Cumhuriyet Başsavcılığına, TEVDİİNE, 09.07.2013 gününde oybirliğiyle karar verildi.
