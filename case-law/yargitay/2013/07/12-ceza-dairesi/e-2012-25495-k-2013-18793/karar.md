@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/25495 E. , 2013/18793 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihi olan 11.02.2010 günü gece 01:25 sıralarında, Ödemiş ilçesi ile Bülbüller köyü arasındaki jandarma trafik timinin kontrol noktasına doğru sanığın idaresindeki aracı ile seyrettiği, jandarma görevlilerinin aracın zigzag yaparak gelmekte olduğunu görmeleri ile şüphelendikleri sanığın aracını durdurdukları, gerek olay tutanağında gerekse de bilgi sahibi sıfatı ile dinlenen jandarma görevlilerinin ifadelerinden, sanığın alkol koktuğu, ayakta zorlukla durabildiği ve konuşmalarının anlamsız olduğu, alkolmetreyi üflemediği ve bir fırsatını bulup olay yerinden yaya olarak kaçtığının anlaşıldığı, olaydan 16 saat sonra alınan kan örneğinin analizi sonucunda alkol bulunamamış ise de, bu ölçümün olay anındaki alkol miktarını göstermediği ve aradan geçen 16 saatte vücuttan ortalama 240 promil alkolün temizleneceği, bu durumda 11.02.2010 tarihli olay tutanağı ile bilgi sahibi anlatımları karşısında, sanığın aldığı alkolün etkisi ile güvenli sürüş yeteneği bulunmadığı halde ... kullandığı ve üzerine atılı suçun yasal unsurlarının oluştuğu anlaşıldığından, sanığın mahkumiyetine karar verilmesi gerekirken yerinde olmayan gerekçelerle beraatine karar verilmesi,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 09.07.2013 tarihinde oybirliğiyle karar verildi.
