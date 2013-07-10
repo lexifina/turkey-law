@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2013/15498 E. , 2013/11636 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Beydağı Asliye Ceza Mahkemesi'nin 21.10.2009 gün ve 2009/30 esas, 2009/62 karar sayılı hükmüyle, sanığın resmi belgede sahtecilik suçundan 5237 sayılı TCK'nun 204/1 ve 62. maddeleri gereğince verilen 1 yıl 8 ay hapis cezasının 5271 sayılı CMK'nun 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına hükmolunduğu, sanığın temyizi üzerine Dairemiz tarafından 11.01.2013 gün ve 2012/28434 Esas 2013/421 Karar sayılı ilamında görüleceği üzere anılan hükmün temyize tabi olmayıp itiraz yolunun açık olduğundan temyiz isteminin reddine karar verilerek, gereğinin yerine getirilmek üzere mahalline gönderilen dosya, mahkemesi tarafından itirazen incelenmek üzere gönderildiği Ödemiş Ağır Ceza Mahkemesi'nce incelenip itirazın kabulüyle hükmün açıklanmasının geri bırakılmasına ilişkin kararın kaldırılmasına hükmolunduktan sonra sanık tarafından 29.03.2013 tarihli temyiz dilekçesi verildiği anlaşıldığı halde, tebliğname düzenlenmeden Yargıtay Cumhuriyet Başsavcılığının 05.06.2013 gün 2013/185900 numaralı yazısı ile 'noksan ikmal edilmekle' denilmek suretiyle dairemize gönderildiğinden 5320 sayılı Yasanın 8/2. madddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 316. maddesi uyarınca sanığın temyizi hakkında tebliğname düzenlendikten sonra iadesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 10.07.2013 gününde oybirliğiyle karar verildi.
