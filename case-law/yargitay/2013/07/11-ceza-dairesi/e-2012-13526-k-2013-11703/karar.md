@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/13526 E. , 2013/11703 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Sanığa ait "... Ltd. Şti." ne ait Rendering Tesislerinde 12.04.2007 günü yapılan kontrollerde, tesiste kurulu bulunan toplam 6 adet fırından 4 tanesinin ÇED Raporunun bulunmaması nedeniyle anılan fırınlardan batı yönünden ilk 4 adedinin, fırının tamburunun dönmesini sağlayan kasnağının hareketini engelleyecek şekilde mühürlenerek buna ilişkin mühürleme tutanağı düzenlendiği, aynı işyerinde 29.07.2009 günü yapılan kontrollerde mühürlenen fırınlardan 1 adedinin mühürünün bozularak bu fırının da içerisinde olduğu toplam 3 adet fırının faal durumda bulunduğunun tespit edilerek aynı tarihli mühür fekki tutanağının düzenlendiği, yargılama sırasında mahkemece mahallinde yapılan keşif sonucunda alınan 23.11.2010 havale tarihli bilirkişi raporunda 12.04.2007 günlü mühürleme tutanağıyla mühürlenen 4 adet fırından 3 tanesinin mühürlerinin yerinde ve sağlam oldukları, 1 tanesinin ise mühürünün ve fırın motorunun yerinde olmadığı, başka bir motor bağlanarak atıl durumda olan fırının her an aktif hale getirilebileceği cihetle mühürü yerinde bulunmayan bu fırınla ilgili mühür bozma eyleminin gerçekleşmiş olduğunun belirtilmesi karşısında sanığa yüklenen suçun tüm unsurlarıyla gerçekleştiği, sübuta erdiği ve mahkumiyetine karar verilmesi gerektiği gözetilmeden, dosya kapsamına uymayan yetersiz gerekçe ile yazılı şekilde beraatine hükmolunması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 10.07.2013 gününde oybirliğiyle karar verildi.
