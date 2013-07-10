@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2013/6257 E. , 2013/10831 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+
+Alacaklı, borçlu şirket ve ipotek veren ... ve ... üzerine ayrı ayrı tapuya kayıtlı taşınmazlar üzerindeki ipoteklerin paraya çevrilmesi yoluyla alacağının tahsilini talep etmiş, takibe konu taşınmazların kıymet takdirleri yapılmış, alacaklı vekili 09.02.2012 tarihinde borçlu şirket ve ipotekli taşınmaz maliki ... adına kayıtlı taşınmazların satışını istemiş, icra müdürlüğünün 10.02.2012 günlü kararıyla alacaklı vekilinin talebinin reddine karar verilmesi üzerine, alacaklı vekili ipotek veren ... adına kayıtlı ipotekli taşınmazın satılarak paraya çevrilmesi taleplerinin reddolduğundan bahisle İcra Müdürlüğü kararının iptali talebi ile İcra Mahkemesi'ne başvurmuş ve Mahkemece şikayetin reddine karar verilmiş, hüküm davacı-alacaklı vekili tarafından temyiz edilmiştir.
+Takip talebinde ipotek borçlusu ...’e ait olduğu belirtilen ve paraya çevrilmesi istenen ipotekli taşınmazın ... Merkez ... 179 ada 1 parsel 1.kat 3 numaralı mesken olduğu belirtilmiş, şikayete konu İcra Müdürlüğü'ne yapılan 09.02.2012 tarihli alacaklı talebinde ise borçlu şirkete ait ... Merkez ... Mahallesi 1593 ada 1 parselde kain B Blok 12 ve ipotek veren ...’ye ait aynı yer A Blok 13 numaralı taşınmazlardan bahsedilerek satılarak paraya çevrilmesi talebinin reddedildiği görülmektedir. Alacaklının İcra Mahkemesi'ne başvurusunda belirtildiği gibi, ...’e ait taşınmaz için İcra Müdürlüğü'nce verilmiş bir karar bulunmadığından şikayetin reddi bu nedenle doğru olup sonucu doğru olan Mahkeme kararının onanması yoluna gidilmiştir.
+SONUÇ: Davacı- alacaklı vekilinin temyiz itirazlarının reddi ile sonucu itibariyle doğru bulunan Mahkeme kararının yukarıda yazılı gerekçeyle ONANMASINA, taraflarca 6100 sayılı HMK'nun geçici 3.maddesi yollamasıyla 1086 sayılı HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 10.07.2013 tarihinde oybirliğiyle karar verildi.
