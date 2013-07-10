@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2013/8150 E. , 2013/14614 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İzmir 2. Asliye Ticaret Mahkemesi’nce verilen 28.10.2010 gün ve 2009/72-2010/576 sayılı kararı onayan Daire’nin 31.10.2012 gün ve 2012/10290-2012/16990 sayılı kararı aleyhinde davalı-karşı davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı-karşı davalı vekili, müvekkilinin deposunda davalıya ait emtiaların bulunduğunu, düzenlemiş oldukları faturalara rağmen borcun bir kısmının ödenmediğini, davalının yapılan takibe haksız olarak itiraz ettiğini ileri sürerek, itirazın iptalini, icra inkar tazminatının tahsilini talep ve dava etmiştir.
+Davalı-karşı davacı vekili, müvekkiline ait nar çiçeği yağlarının davacıya ait depoda muhafaza edildiğini, yaptıkları analizlerde yağların uygun olmayan koşullarda depolanması nedeniyle punisik asit değerlerinde azalma olduğunu tespit ettiklerini, yağların yaklaşık 100.000 TL değer kaybettiğini, depolama ücretinin bu miktardan takas edilmesi gerektiğini ileri sürerek, asıl davanın reddini, karşı dava olarak şimdilik 5.000 TL'nin davacı-karşı davalıdan tahsilini talep etmiştir.
+Mahkemece, davalının ibraz ettiği analiz sonuçlarının dava konusu ürüne ait olduğuna dair delil bulunmadığı, olayda davacı-karşı davalının herhangi bir kusurunun olmadığı, davacının depolamadan kaynaklanan alacağı bulunduğu gerekçesiyle asıl dava yönünden itirazın iptaline, icra inkar tazminatının davalı-karşı davacıdan tahsiline, karşı davanın ise reddine dair verilen kararın davalı-karşı davacı vekili tarafından temyiz edilmesi üzerine karar Dairemizin 31.10.2012 günlü ilamıyla onanmıştır.
+Davalı-karşı davacı ... Paz. A.Ş. vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı-karşı davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı-vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyen Ege Trade ve Paz. A.Ş.'den alınarak Hazine’ye gelir kaydedilmesine, 10.07.2013 tarihinde oybirliğiyle karar verildi.
