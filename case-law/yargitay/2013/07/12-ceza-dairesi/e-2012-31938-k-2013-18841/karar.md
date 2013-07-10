@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/31938 E. , 2013/18841 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 1-Sanık ... Bilgin hakkında; TCK' nın 85/1,62. maddeleri gereğince mahkumiyet
+2-Sanık ... hakkında; TCK'nın 85/2, 62, 50, 52, 52. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanık ... müdafi, katılanlar vekili ve sanık ... müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanlar vekilinin hükümden sonra verdiği 13/12/2010 tarihli dilekçesiyle sanık ... hakkındaki şikayetlerinden vazgeçtiklerini beyan ettiği, dolayısıyla bu sanık yönünden katılan sıfatlarının ortadan kalktığı gibi temyiz dilekçesinin içeriğinden temyiz isteminin sanık ... hakkındaki hükme yönelik olduğu, sanık ... müdafinin temyiz dilekçesi içeriğinden temyiz isteminin sanık sıfatıyla yapıldığı anlaşılmakla yapılan incelemede;
+05/04/2010 günü saat 15:00 sıralarında 6 mt genişliğnde, çift yönlü, asfalt kaplama, meskun mahal içi yolda, yönetimindeki otomobil ile seyir halinde olan sanık sürücü ...'un, olay yeri olan kontrolsüz T kavşağa hızını azaltmayarak geldiği sırada, sol tarafındaki tali toprak bahçe yolundan yolun karşı tarafına geçmek için kavşakta ilk geçiş hakkı kuralını ihlal edip kontrolsüzce kavşağa girerek yolunu kapatan sanık sürücü ...'in motosikletine çarpması neticesi, motosiklette yolcu olarak bulunan ...’in ölümüne neden olması şeklinde gerçekleşen olayda, mahkemece hükme esas alınan ve oluşa uygun bilirkişi raporlarına göre asli kusurlu olan sanık ... hakkında temel ceza tayininde alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere, mahkemenin eleştirilen husus dışında kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafinin, bir nedene dayanmayan; sanık ... müdafinin, sanığın kusursuz olduğuna ve hükmün açıklanmasının geri bırakılması gerektiğine; katılanlar vekilinin, olayda sanık ...'un asli kusurlu olduğuna ve bu sanık hakkındaki cezanın paraya çevirilmesinin isabetsiz olduğuna ilişkin, yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin isteme uygun olarak ONANMASINA, 10/7/2013 tarihinde oybirliğiyle karar verildi.
