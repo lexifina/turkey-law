@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2013/6464 E. , 2013/14610 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul Anadolu 3. Asliye Ticaret (Kadıköy 3. Asliye Ticaret) Mahkemesi’nce verilen 25/05/2010 gün ve 2008/315-2010/417 sayılı kararı bozan Daire’nin 16/11/2012 gün ve 2010/15876-2012/18392 sayılı kararı aleyhinde taraf vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili şirket ile davalı arasında 21.08.2006 tarihli 10 yıl süreli franchise sözleşmesi imzalandığını, sözleşmeye göre davalıya ait “komşu fırın” işletme adı ile davalının üretimini yaptığı unlu mamullerin müvekkili tarafından satışının kararlaştırıldığını, lisans bedelinin müvekkili tarafından davalıya ödendiğini, sözleşme gereği davalının uygun gördüğü şekilde kiralanan işyerinde tamir ve dekorasyon yapıldığını, müvekkilinin sözleşmeden doğan edimlerini yerine getirdiğini ve davalının ürünlerini “komşu fırın” işletme adı altında satışını yaptığını, ancak bir süre sonra davalı tarafından sözleşmenin haklı bir neden olmaksızın feshedildiğini ve müvekkilinin siparişlerini reddettiğini, oysa müvekkili şirketin sözleşmenin 10 yıl olması nedeniyle işletmeye yüksek miktarda yatırım yaptığını, davalının haksız feshi nedeniyle müvekkilinin zararlarının olduğunu ileri sürerek, 365.668,81 TL tazminatın temerrüt faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davalının sözleşmeyi haklı nedenle feshettiğinin ispat edilemediği, dolayısı ile sözleşmenin davalı tarafından haksız olarak feshedildiği, bu nedenle davacının menfi zararını isteme hakkının bulunduğu gerekçesiyle davanın kısmen kabulüne, 206.668,38 TL’nin temerrüt faizi ile birlikte davalıdan tahsiline dair verilen kararın davalı vekili tarafından temyiz edilmesi üzerine karar Dairemizin 16.11.2012 günlü ilamında açıklanan nedenlerle davalı yararına bozulmuştur.
+Taraf vekilleri karar düzeltme isteminde bulunmuştur.
+
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, taraf vekillerinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyen taraflardan ayrı ayrı alınarak Hazine’ye gelir kaydedilmesine, 10/07/2013 tarihinde oybirliğiyle karar verildi.
