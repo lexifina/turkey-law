@@ -1,0 +1,5 @@
+3. Ceza Dairesi 2013/12826 E. , 2013/28835 K.
+
+"İçtihat Metni"Yargıtay Cumhuriyet Başsavcılığının 2013/45303 sayı ve 29.03.2013 tarihli maddi hata konulu talebi ile ilgili olarak; Dairemizin 28.11.2012 tarihli ve 2012/33014 esas, 2012/40368 sayılı kararın “CMUK'un 310/1. maddesinde öngörülen bir haftalık süre geçtikten sonra hükmü temyiz ettiğinden, aynı kanunun 317. maddesi uyarınca, temyiz isteminin reddine karar verilmesi” talep edildiği,ancak dairemizce sehven dosyada bulunmayan ve temyize konu edilmeyen redde ilişkin 31.05.2012 tarih ve 2005/1086 Esas- 2008/741 sayılı ek kararın istem gibi onanmasına şeklinde karar verildiği anlaşılmakla;
+Gereği görüşülüp düşünüldü;
+Dairemizin 28.11.2012 tarihli ve 2012/33014 esas ve 2012/40368 sayılı kararı “Sanık müdafiine 31.03.2011 gününde tefhim edilen hükme karşı CMUK'un 310. maddesinde öngörülen süre geçtikten sonra sanık tarafından 16.12.2011 tarihli dilekçe ile yaptığı temyiz isteğinin aynı yasanın 317. maddesi uyarınca istem gibi REDDİNE”, şeklinde değiştirilmesine,dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.07.2013 tarihinde oybirliğiyle karar verildi.
