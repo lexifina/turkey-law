@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/13423 E. , 2013/11727 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Sanıkların beraatine
+
+13/12/2006 tarihinde mühürlenen işyerinde 27/01/2010 tarihinde yapılan denetimde mührün bozularak faaliyete devam ettiğinin belirlendiği iddiasıyla açılan kamu davasında, 13/12/2006 tarihli mühürleme tutanağına imza atan sanık ...’nın; suç tarihinden önce işyerini hakkında hükmün açıklanmasının geri bırakılması kararı verilen sanık ... ile birlikte işlettiğini, ancak o yılın sonunda trafik kazası geçirmesi nedeniyle sanık ...'nin tek başına faaliyetine devam ettiğini, sanık ...’nin daha sonra işyerini sanık ...’a kiraladığını, ruhsatın ise sanık ... adına olduğunu, halen de sanık ... tarafından işletildiğini, sanık ...’ın ise 2009 yılının Eylül ayında suça konu yeri bir ay süreyle işlettiğini, suç tarihi itibariyle buranın işletmesinin sanık ... tarafından yürütüldüğünü, sanık ...’ın ise işletmeyi sanık ...'dan devralmadan bir hafta kadar önce burada işçi olarak çalıştığını, 2010 yılı Ocak ayında sanık ...'dan devraldığını, daha sonra gelen görevlilerin mühür fekki tutanağı düzenlediklerini, oysa kendisinin mühürlemeden haberinin olmadığını savunmasına göre gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi açısından; 27.01.2010 tarihli mühür fekki tutanağını düzenleyen görevliler tanık sıfatıyla dinlenerek, sanıkların savunmalarının geçerliliği saptanmadan eksik soruşturmayla beraate hükmolunması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 10.07.2013 gününde oybirliği ile karar verildi.
