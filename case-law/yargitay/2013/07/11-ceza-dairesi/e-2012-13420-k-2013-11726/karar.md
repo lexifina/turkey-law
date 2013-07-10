@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/13420 E. , 2013/11726 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+06.10.2010 tarihinde mühürlenen işyerinde 20.12.2010 tarihinde yapılan denetimde mührün bozularak faaliyete devam ettiğinin belirlendiği iddiasıyla açılan kamu davasında, sanığın suça konu işyerini devralacağı sırada meydana gelen bu olay nedeniyle suçlu olmadığını, mühürlemeden haberinin bulunmadığını, fek tutanağı düzenlenmesi nedeniyle işyerini devralmaktan vazgeçtiğini savunmasına, mühürleme tutanağında imzası bulunan ve hakkında mahkumiyet kararı verilen diğer sanık ...’un ise sanık ...’un mühürlemeden haberi olmaksızın olay tarihinde işyerini yeni kiraladığını mührü de bozmadığını bildirmesine karşın, 20.12.2010 tarihli mühür fekki tutanağında imzası olan sanık ...'un işyerini yeni devraldığını, borçlarının bulunması nedeniyle açmak zorunda kaldığına dair beyanın bulunmasına göre gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi açısından; 20.12.2010 tarihli mühür fekki tutanağını düzenleyen görevliler tanık sıfatıyla dinlenerek, sanıkların savunmalarının geçerliliği saptanarak, suç tarihinde tutanaklara konu yerin kim tarafından işletildiği kesin suretle saptanarak, sonucuna göre sanığın hukuki durumunun takdiri gerektiği gözetilmeden eksik soruşturmayla beraate hükmolunması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 savılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 10.07.2013 gününde oybirliği ile karar verildi.
