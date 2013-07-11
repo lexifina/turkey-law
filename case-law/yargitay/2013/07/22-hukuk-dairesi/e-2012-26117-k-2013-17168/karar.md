@@ -1,0 +1,18 @@
+(Kapatılan)22. Hukuk Dairesi 2012/26117 E. , 2013/17168 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Adıyaman İş Mahkemesi
+NUMARASI : 2011/558-2012/257
+
+DAVA : Davacı, kıdem ve ihbar tazminatı, fazla mesai ücreti, tatil ücreti ve yıllık izin ücret alacağının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ...... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, müvekkilinin davalı iş yerinde 2006 yılından beri ustabaşı olarak çalıştığını, 2011 yılı Mayıs ayında davacının iş sözleşmesine haksız olarak son verildiğini, davacının kendi iş yerini açmayı düşündüğünü işverene beyan ettiğini ve bunun üzerine aynı gün davacının işine son verildiğini, davacının asgari ücretle çalıştığını, hafta tatili kullanmadığını, sadece dini bayramların ilk günü izin kullandığını, yıllık izin kullanmadığını, fazlaya ilişkin hakları saklı kalmak kaydıyla 20,00 TL kıdem tazminatı, 30,00 TL ihbar tazminatı, 50,00 TL fazla mesai ücreti, tatil ücreti, 50,00 TL yıllık izin ücreti olmak üzere 200,00 TL nin faizi ile birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili; davacının davalı iş yerinde çalışan ... adlı işçi ile birlikte iş yeri açmak için işten kendi isteği ile ayrıldığını, davacının dükkan sahibi ile kira konusunda anlaşarak işyerinden ayrıldığını, bu durumun dükkan sahibi ...dan sorulmasını talep ettiğini, davacının asgari ücretle çalıştığını ve izinlerini de kullandığını beyan ederek davanın reddini talep etmiştir.
+Mahkemece, davalının adresine tebligat yapılamaması sebebiyle davalı şirketin ticaret sicil memurluğundaki adresine Tebligat Kanunu'nun 35. maddesine göre tebligat çıkarıldığı ancak davalı tarafça süresinde cevap dilekçesi verilmediği, cevap dilekçesinin 10.01.2012 tarihinde verildiği, her ne kadar davalı taraf cevap süresinin uzatılması için süre talep etmiş ve davalı tarafa bu süre verilmiş ise de davalı tarafın talebinin davalının cevap verme süresi geçtikten sonra olduğu, davalı tarafın dosya bilirkişiye gönderildikten sonra ve delil bildirme süresi geçtikten sonra delil bildirme talebinde bulunduğu, davacının dava dilekçesi ve ıslah dilekçesiyle talep etmiş olduğu tazminat miktarlarına hak kazandığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Karar, davalı vekili tarafından temyiz edilmiştir.
+Dava dilekçesi davalının ticaret sicilinde yazılı adresine 7201 sayılıTebligat Kanunu 35. maddeye göre 18.12.2011 tarihinde tebliğ edilmiş, 27.12.2011 tarihinde davalının cevap süresinin iki hafta uzatılmasına karar verilmiştir. Davalıya tebligat çıkmadan davacı tanıkları 30.11.2011 tarihli duruşmada dinlenmiş ve 17.01.2012 tarihinde talimatla bilirkişi incelemesi için dosya Ankara Nöbetçi İş Mahkemesine gönderilmiştir. 6100 sayılı Hukuk Muhakemeleri Usulü Kanununa göre cevap dilekçesi verme süresi tebliğden itibaren iki hafta olup davalı vekili süre uzatma dilekçesini zamanında vermiştir. Mahkemece iki hafta sürenin uzatılmasına karar verilmiş davalı vekili 10.01.2012 tarihinde süresi içinde cevap dilekçesini ibraz etmiştir. Davalı vekilinin ibraz ettiği cevap dilekçesi süresindedir. Mahkemece davalıya tebligat yapılmadan davacı tanıkları dinlenerek, davalıya delillerini sunması için gerekli imkan tanınmadan dosya bilirkişiye gönderilerek davalının savunma hakkı kısıtlanmıştır. Eksik inceleme ile verilen karar hatalı olup bozmayı gerektirmiştir.
+SONUÇ:Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 11.07.2013 gününde oybirliği ile karar verildi.
