@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/14718 E. , 2013/18917 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'ın at çiftliğinin sahibi olup işlerinin kahya... tarafından yapıldığı, olay tarihinde çiftliğin dışındaki ölenin kayınpederine ait tarladan çiftliğe su getirilmesi işinin bu işleri yapan ve kepçeyi kullanan ...'e verildiği, her ne kadar olay tarihinden önce sanık ...'ın yurt dışına çıktığı ve olay günü döndüğü savunulmuş ise de, işi alan ...'in anlatımlarında su getirme işi ile ilgili olarak çiftlik sahibi ile anlaşıp parasını da çiftlik sahibinden aldığını, işle ilgili talimatları da ölenin verdiğini beyan etmesi ve tanıklar muhtar... , ..., ...'in beyanlarına göre de ölenin sanığın sahibi bulunduğu çiftlikte 1 aydan beri çalıştığı olay günü çiftliğe su götürmek üzere kazılan kuyuya naylon döşemek isterken toprak kayması neticesi ölümüyle sonuçlanan olayda, 200-300 metre öteden kanal kazılarak su getirilmesinin çiftlik sahibinin bilgisi dışında yapılacak işlerden olmadığı gibi 01.12.2011 tarihli oluşa ve dosya kapsamına uygun olan raporda iş sahibi olarak işi ehil kimselere yaptırmadığı, çalışanların iş güvenliğine uygun şartlarda çalışmalarını sağlamadığı ve denetimde ihmali bulunduğu nedeniyle kusurlu olduğu belirlenmesine rağmen sanığın mahkumiyeti yerine yazılı gerekçe ile beraatine karar verilmesi,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA. 15/07/2013 tarihinde oybirliğiyle karar verildi.
