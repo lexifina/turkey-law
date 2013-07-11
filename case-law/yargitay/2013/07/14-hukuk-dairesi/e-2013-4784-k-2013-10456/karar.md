@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2013/4784 E. , 2013/10456 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mah.Sıf.)
+
+Davacı vekili tarafından, davalılar aleyhine 07.07.2007 gününde verilen dilekçe ile tapu iptali ve tescil ile tazminat birleşen davada davacılar ... vd. ise tazminat istenmesi üzerine yapılan muhakeme sonunda; asıl davada tapu iptali ve tescil isteminin kabulüne birleştirilen davanın konusuz kalmasından karar vermeye yer olmadığına dair verilen 08.03.2012 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili ile duruşmasız olarak birleştirilen dava davacılar vekili tarafından istenilmekle, tayin olunan 18.06.2013 günü için yapılan tebligat üzerine duruşmalı temyiz eden davacı ... vekili Av. ... ile duruşmasız temyiz eden davalılar-davacılar vekili Av. ... geldi. Başka gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 990 TL Yargıtay duruşma vekalet ücretinin temyiz edenlerden alınarak birbirlerine verilmesine, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 11.07.2013 tarihinde oybirliği ile karar verildi.
