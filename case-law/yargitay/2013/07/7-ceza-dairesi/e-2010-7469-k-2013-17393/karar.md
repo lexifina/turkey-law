@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2010/7469 E. , 2013/17393 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı yasaya aykırılık
+HÜKÜM : Beraat ve iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I. Katılan ... A.Ş. Genel Müdürlüğü vekilinin temyiz talebine yönelik yapılan incelemede;
+Açılan kamu davasının niteliğine göre suçtan doğrudan doğruya zarar görmeyen Tekel A.Ş. Genel Müdürlüğü'nün davaya katılma ve hükmü temyize yetkisinin bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden vaki temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317.maddesi gereğince REDDİNE,
+II. Katılan Tütün ve Alkol Piyasası Düzenleme Kurumu vekilinin temyiz talebine yönelik yapılan incelemede;
+Anayasa Mahkemesi'nin 20.07.2006 gün ve 26234 sayılı Resmi Gazete'de yayımlanan 19.01.2006 gün ve 2005/99 - 2006/8 sayılı kararı ile 4733 sayılı Tütün, Tütün Mamulleri Tuz ve Alkol İşletmeleri Genel Müdürlüğünün Yeniden Yapılandırılması ile Tütün ve Tütün Mamullerinin Üretimine, İç ve Dış Alım ve Satımına, 4046 sayılı Kanun ve 233 sayılı Kanun Hükmünde Kararnamede Değişiklik Yapılmasına Dair Kanunun 8.maddesinin 2.fıkrasının "...ruhsat harcının on katı tutarında ağır para cezası ile cezalandırılır." bölümünün "Anayasaya aykırı olduğuna ve iptaline, ... iptal edilen bölümü nedeniyle uygulanma olanağı kalmayan kalan bölümünün de 2949 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanunun 29.maddesinin ikinci fıkrası gereğince iptaline, iptal edilen fıkranın doğuracağı hukuksal boşluk kamu yararını ihlal edici nitelikte görüldüğünden, iptal hükmünün, kararın Resmi Gazete'de yayımlanmasından başlayarak altı ay sonra yürürlüğe girmesine" karar verildiği, dolayısıyla anılan iptal kararının 20.01.2007 tarihinde yürürlüğe girdiği, böylece sanıklara atılı 4733 sayılı Kanunun 8.maddesinin 2.fıkrası kapsamında satış belgesi almadan tütün ve tütün mamulleri satmak eyleminin 23.01.2008 tarih ve 5728 sayılı Kanunla yeniden düzenlenip bu düzenlemenin yürürlüğe girdiği, 08.02.2008 tarihine kadar müeyyidesiz kaldığı gözetilerek yapılan incelemede;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılanlar vekillerinin yerinde görülmeyen temyiz itirazlarının reddiyle sonucu itibariyle doğru olan hükmün istem gibi ONANMASINA, 11.07.2013 gününde oybirliğiyle karar verildi.
