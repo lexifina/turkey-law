@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2013/16827 E. , 2013/11858 K.
+
+"İçtihat Metni"
+
+Resmi belgede sahtecilik suçundan sanıklar ... ve ...'in yapılan yargılamaları sonunda: her iki sanığın atılı suçtan mahkumiyetlerine dair Sincan 1. Asliye Ceza Mahkemesinden verilen 21.10.2010 gün ve 2009/810 Esas, 2010/595 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanıklar müdafii tarafından istenilmesi üzerine Dairemizden verilen 07.03.2013 gün ve 2011/5070-2013/3813 E.-K. sayılı kararına karşı Yargıtay Cumhuriyet Başsavcılığının 04.07.2013 gün ve KD-2013/186242 sayılı başvurusu ile, 5320 sayılı Yasanın 8. maddesinin 1. fıkrasına 5560 sayılı Yasanın 29. maddesiyle eklenen 2. cümle uyarınca anılan kararımızdaki maddi hatanın düzeltilmesi istemi üzerine, 07.03.2013 günlü kararımızdaki bozma kararı tarihinin sehven 07.03.2012 olarak yazıldığının anlaşılması nedeniyle yapılan yeniden incelemede gereği görüşüldü:
+07.03.2013 tarihli Dairemiz kararındaki "07.03.2012" olarak yanlış yazılan bozma karar tarihi çıkartılarak yerine 07.03.2013 tarihi eklenmek suretiyle düzeltilmesine, ilamın diğer kısımlarının aynen yerinde bırakılmasına, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 11.07.2013 gününde oybirliğiyle karar verildi.
