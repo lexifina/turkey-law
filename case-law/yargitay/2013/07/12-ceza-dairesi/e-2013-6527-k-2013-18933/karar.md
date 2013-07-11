@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/6527 E. , 2013/18933 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Tüm sanıklar hakkında; 765 sayılı TCK'nın 102/4, 5271 sayılı CMK'nın 223/8 maddeleri uyarınca Düşme
+
+2863 sayılı Kanuna aykırılık suçundan sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle düşmesine ilişkin hüküm, sanıklar ..., ... ve ... müdafii ile katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların, Yeşilköy köy içi kentsel sit alanı içerisinde yer alan, Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulu'nun 11/02/1972 tarih ve 6175 sayılı kararı ile korunması gerekli sivil mimarlık örneği olarak tescilli taşınmazdaki bağımsız bölümlerinde ruhsat ve eklerine aykırı imalatlar yaptırdıkları iddia olunmuş ise de; olay yerinde 23/06/2010 tarihinde icra edilen keşif sonrası düzenlenen bilirkişi raporunda, sanıklara ait olup dava konusu edilen bağımsız bölümlerde gerçekleştirilen inşai ve fiziki müdahalelerin, kullanılan malzemeler dikkate alındığında, keşif tarihi itibariyle yaklaşık 7 ve 12 yıllık olduğunun belirtilmesi karşısında, 2003 yılı Haziran ayı suç tarihi olarak kabul edilmiş olup, bu tarihten, sanıklar hakkında kamu davasının açıldığı 21/10/2008 tarihine kadar, lehe olan 765 sayılı TCK'nın 102/4 maddesinde öngörülen 5 yıllık olağan zamanaşımı süresinin dolduğu anlaşılmakla;
+Yapılan yargılama sonunda sanıklar hakkında açılan kamu davasının, zamanaşımının dolduğu gerekçe gösterilerek mahkemece düşmesine karar verilmesinde isabetsizlik bulunmadığından, sanıklar Coşkun, Kadriye ve Naciye müdafinin, sanıklar hakkında beraat kararı verilmesi mümkünken düşme kararı verildiğine; katılan vekilinin, sanıkların cezalandırılmalarına karar verilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, kamu davasının düşmesine ilişkin hükmün isteme uygun olarak ONANMASINA, 11/07/2013 tarihinde oybirliğiyle karar verildi.
