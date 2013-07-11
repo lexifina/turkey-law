@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "3. Ceza Dairesi",
+  "chamber_as_listed": "3. Ceza Dairesi",
+  "esas_no": "2013/17868",
+  "karar_no": "2013/28994",
+  "decision_date": "2013-07-11",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=944204600",
+  "source_id": "944204600",
+  "source_sha256": "386938accb5f0ae59c124e9089eecda04a80e54acfce00ec052701f966fc3ceb",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:944204600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
