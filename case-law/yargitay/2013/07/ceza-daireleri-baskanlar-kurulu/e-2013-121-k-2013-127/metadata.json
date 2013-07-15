@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Ceza Daireleri Başkanlar Kurulu",
+  "chamber_as_listed": "Ceza Daireleri Başkanlar Kurulu",
+  "esas_no": "2013/121",
+  "karar_no": "2013/127",
+  "decision_date": "2013-07-15",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=465420100",
+  "source_id": "465420100",
+  "source_sha256": "434a622a8785196c3c275c5396c379e9ca12a0649fb9a7e65f55d8117d3204d6",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:465420100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
