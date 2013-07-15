@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2013/11257 E. , 2013/8170 K.
+
+"İçtihat Metni"
+
+Sanık ... hakkında kasten adam öldürme, ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma, sanık ... ... hakkında neticesi sebebiyle ağırlaşmış yaralama, kasten yaralama ve ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma suçlarından ... 1. Ağır Ceza Mahkemesinde görülmekte olan 2013/137 Esas sayılı kamu davasının CMK’nın 19/2. maddesi uyarınca kamu güvenliği gerekçesi ile başka bir yer ağır ceza mahkemesine nakli istemini içeren Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 04/07/2013 günlü ve 75723908-104-0570-2013/2542/39223 sayılı yazısı ve ekindeki evrak Yargıtay C.Başsavcılığının 10/07/2013 günlü ve ND/2013-242968 sayılı yazısı ile Dairemize gönderilmekle incelenerek gereği düşünüldü:
+Davanın başka bir yere naklinin uygun olacağı yolundaki görüş ve Adalet Bakanlığının bu husustaki istemi nazara alınarak kamu güvenliği gerekçesiyle CMK’nın 19/2. maddesi uyarınca ... 1. Ağır Ceza Mahkemesinin 2013/137 Esasında kayıtlı kamu davasının Kütahya Ağır Ceza Mahkemesine NAKLİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 15/07/2013 tarihinde oybirliğiyle karar verildi.
