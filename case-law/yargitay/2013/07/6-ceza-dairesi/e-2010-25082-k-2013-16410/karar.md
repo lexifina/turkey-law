@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2010/25082 E. , 2013/16410 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay Cumhuriyet Başsavcılığının 01.10.2010 tarihli kenar yazısı ile Dairemize gönderilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Uyarlama kararının hükümlü ...'un önceki yargılama aşamasındaki vekaletnameli savunmanı Av. ...'e tebliğ edilerek anılan savunman tarafından temyiz edildiğinin anlaşılması karşısında, Yargıtay Ceza Genel Kurulu'nun 06.03.2007 gün ve 2007/6-13- 2007/54 sayılı kararı ile, avukatlık sözleşmesinin kesin hüküm elde edilince sona ereceğinin, kesinleşme sürecinden sonraki işlemler için aynı avukatın işe devam etmesi isteniyorsa ayrı bir avukatlık sözleşmesi yapılması gerektiğinin hükme bağlanmış olması nedeniyle; yokluğunda verilen hükmün hükümlü ...'a tebliği ile buna ilişkin belge ve sunarsa temyiz dilekçesi de eklenerek, önceki yargılama aşamasında atadığı vekili Av. ... ile aralarındaki avukatlık sözleşmesinin devam edip etmediği ve adı geçen avukatın temyizine olur verip vermediği de saptanarak, hükmü temyiz etmesi durumunda da bu konuda ek tebliğname düzenlenerek incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na iadesine karar verildiği, mahkemece iade kararına uyularak, hükümlüye ihtaratlı tebliğin yapılmasına rağmen hükümlünün temyiz isteminde bulunmadığı gibi, önceki yargılama aşamasında atadığı vekilinin temyiz talebini kabul ettiğini de bildirmediği anlaşılmakla, yukarıda açıklanan nedenle, hükümlü ... savunmanının temyiz yasa yoluna başvurma hak ve yetkisi bunmadığından, bu konudaki isteğinin, 5320 sayılı Yasanın 8/1. maddesi yollaması ile 1412 sayılı CMUK'nın 317. maddesi gereğince isteme aykırı olarak REDDİNE, 15.07.2013 tarihinde oybirliğiyle karar verildi.
