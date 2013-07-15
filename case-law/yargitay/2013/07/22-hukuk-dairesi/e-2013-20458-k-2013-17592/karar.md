@@ -1,0 +1,10 @@
+(Kapatılan)22. Hukuk Dairesi 2013/20458 E. , 2013/17592 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Yargıtay Büyük Genel Kurulunun dairelerin iş bölümüne ilişkin 21.01.2013 tarihli ve 2013/1 sayılı kararı, 26.01.2013 tarihli ve 28540 sayılı Resmi Gazete'de yayınlanarak 01.02.2013 tarihinde yürürlüğe girmiştir.
+Taraflar arasındaki uyuşmazlığın niteliğine ve Yargıtay Büyük Genel Kurulunun anılan kararına göre, 4857 sayılı İş Kanununa göre işçi sayılan kimselerle işverenler arasında işçilik alacağı istemine ilişkin, ortak hükümlerin 15. maddesinde yer alan ve iş hukuku dairelerine özgü birinci grup illerin merkez ilçelerinde bulunan mahkemelerce verilen hüküm ve kararların temyiz incelenmesi Yargıtay 7. Hukuk Dairesinin görev alanı içerisine girmektedir.
+SONUÇ: Taraflar arasındaki uyuşmazlığın niteliğine ve Yargıtay Büyük Genel Kurulunun anılan kararına göre, dosyanın Yargıtay 7. Hukuk Dairesine GÖNDERİLMESİNE, 15.07.2013 gününde oybirliği ile karar verildi.
