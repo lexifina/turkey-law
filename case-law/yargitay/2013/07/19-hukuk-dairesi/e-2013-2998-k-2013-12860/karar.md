@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2013/2998 E. , 2013/12860 K.
+
+"İçtihat Metni"Davacı ... Gıda San.ve Tic ...vek.Av.... ile davalı ... Danışmanlık Araş.Turz.Org.ve Rekl.Hizm.İç ve Dış Tic. Ltd.Şti vek.Av.... aralarındaki alacak davası hakkında Tokat 2. Asliye Hukuk Mahkemesinden (Ticaret Mahkemesi Sıfatıyla) verilen 12.11.2012 gün ve 2007/163-2012/342 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Mahkeme hükmünü duruşma istemli olarak temyiz eden davalı vekilinin temyiz dilekçesi ile yeterli miktarda temyiz posta gideri yatırmaması üzerine mahkemece, Hukuk Usulü Muhakemeleri Kanunu’nun 434/3. maddesi gereğince çıkarılan (7) gün kesin süreli muhtıra temyiz eden vekilince 05.02.2013 günü tebliğ edilmiş, davalı vekilinin masrafları PTT kanalı ile 08.02.2013 tarihinde gönderilmesi üzerine 13.02.2013 tarihinde süre geçtikten sonra mahkemeye ulaşmıştır. Temyiz eden vekilinin gönderilen muhtırada açıkça belirtildiği üzere Hukuk Usulü Muhakemeleri Kanunu’nun 434/3. maddesinde açıklanan süre postaya verme süresi olmayıp, mahkeme veznesine yatırma süresi olmasına göre davalı yanın masrafları kanunda gösterilen sürede yatırdığının kabulü mümkün değildir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi 01.06.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da karar verilebileceğinden süresinden sonra yapılan temyiz isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin süre yönünden REDDİNE, peşin harcın istek halinde iadesine, 15.07.2013 gününde oybirliğiyle karar verildi.
