@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/5603 E. , 2013/13555 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Gaziantep Cumhuriyet Başsavcılığının 2011/41849 ve 2011/41857 hazırlık numaralı soruşturma dosyaları (davacı tarafça davalı işveren hakkında anılan dosyalar dışında yapılan başkaca bir şikayet söz konusu ise bu ilgili dosyalar da dahi olmak üzere) ve davacı için işçilik ücretlerinin ödenmesi bakımından açılmış bir banka hesabı var ise ilgili hesabın hesap hareketlerini ayrıntılı şekilde gösteren hesap döküm cetvelleri temin edilip eklendikten sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 02/09/2013 gününde oybirliğiyle karar verildi.
