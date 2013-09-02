@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2013/21340 E. , 2013/13440 K.
+
+"İçtihat Metni" Trabzon 1.İş Mahkemesinin 2011/484 Esas, 2012/922 Karar sayılı dosyası, davacı vekilinin temyizi üzerine Dairemize gönderilmiş, Dairemizce yapılan temyiz incelemesi üzerine 24.05.2013 tarih 2013/17031-9648 E.K. sayılı bozma kararı verilerek dosya mahkemesine gönderilmiştir. Anılan bozma ilamı elektronik ortamda imzalandığı için sistem üzerinden elde edilebileceğinden ıslak imzalı ilam dosyaya konulmamıştır. Mahkemece dosyanın bozma sonrasında yeniden Dairemize gönderildiği ve esasa alındığı anlaşılmakla, 24.05.2013 tarihli ilamın elektronik imzalı örneğinin fiziken dosyaya eklenerek DOSYANIN MAHKEMESİNE İADESİNE, Dairenin esas kaydının bu şekilde kapatılmasına 02.09.2013 gününde oybirliği ile karar verildi.
