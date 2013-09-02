@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2013/15086 E. , 2013/13435 K.
+
+"İçtihat Metni" Verilen kararın temyiz edilmesinden sonra davalı vekili olduğu belirtilen avukat Av.... ... tarafından verilen 13.05.2013 tarihli feragat dilekçesi Dairemize gönderilmiş ise de usulüne uygun olarak kimlik tespitinin yapılmadığı, dosyada mevcut vekaletnamede isminin bulunmadığı gibi bu avukat adına düzenlenmiş bir yetki belgesinin de olmadığı anlaşıldığından Av.... ...'in usulüne uygun olarak kimlik tespitinin yapılıp varsa vekaletname veya yetki belgesinin eklenip gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 02.09.2013 gününde oybirliğiyle karar verildi.
