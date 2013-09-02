@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2013/13333 E. , 2013/10911 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+KARAR
+
+Dava, inançlı işlemden kaynaklanan tapu iptali ve tescil, ayrıca aynı taşınmazdaki muhdesatın aidiyetinin tespiti isteğine ilişkindir. Mahkemece de, uyuşmazklık bu şekilde nitelendirilerek çözüme kavuşturulduğuna göre; Yargıtay Başkanlar Kurulu'nun 10.01.2013 tarih ve 1 sayılı Kararı ile hazırlanıp Yargıtay Büyük Genel Kurulu'nun 21.01.2013 tarih 1 sayılı Kararı ile aynen kabul edilen ve 26.01.2013 tarih 28540 sayılı Resmi Gazete de yayımlanarak yürürlüğe giren Hukuk Dairelerine ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (14.) Hukuk Dairesi'ne ait olması icap eder. Mahkemenin tapu iptali ve tescil isteğinin reddine yönelik kararının davacı, muhdesatın tespitine ilişkin kararının davalılar tarafından temyizi üzerine; Yargıtay 1. Hukuk Dairesi'nin 14.05.2013 tarih 2013/6766 Esas ve 2013/7559 Karar sayılı kararı ile; davanın inançlı işlemden kaynaklanan tapu iptali ve tescil istemine ilişkin olduğu açıklanarak dosya Yargıtay 14. Hukuk Dairesi'ne gönderilmiştir. Bu kez anılan Daire'nin 17.06.2013 tarih, 2013/7682 Esas, 2013/9223 Karar sayılı kararında, davanın muhtesatın aidiyetinin tespiti istemine ilişkin olduğu açıklanmış, görevsizlik kararı verilmek suretiyle dava dosyası Dairemize gönderilmiş bulunduğundan, hükme yöneltilen temyiz itirazlarını inceleyecek Daire'nin Yüksek Başkanlar Kurulu'nca belirlenmek üzere dosyanın Yüksek Yargıtay Birinci Başkanlığı'na GÖNDERİLMESİNE, 02.09.2013 tarihinde oybirliğiyle karar verildi.
