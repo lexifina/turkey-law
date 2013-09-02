@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2013/21828 E. , 2013/20812 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalı bankanın... İlçesindeki şubesinden 45.000 TL konut kredisi kullandığını, dosya masrafı adı altında 2.250,00 TL kesinti yapıldığını ileri sürerek davalı tarafından haksız olarak kesilen 2.250 TL'nin tahsiline karar verilmesini istemişştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Davacı, davalı bankadan aldığı kredi nedeniyle kedisinden haksız olarak kesilen bedelin tahsili istemi ile eldeki davayı açmıştır.Mahkemece, taraflar arasında imzalanmış olan 22.04.2010 tarihli sözleşme öncesi bilgi formu ve 27.04.2010 tarihli sözleşmede davacı tüketiciden kullanacağı kredi nedeniyle alınacak masraf, komisyon vb. kesintiler ve miktarları belirtilmemiş olduğundan bahis ile davanın kabulüne karar verilmiştir. Bankacılık Düzenleme ve Denetleme Kurumu'nun 01 Kasım 2006 Tarihli 26333 sayılı Resmi Gazete'de yayımlanan "Bankalara Değerleme Hizmeti Verecek Kuruluşların Yetkilendirilmesi ve Faaliyetleri Hakkında Yönetmelik"in geçici 1. maddesi uyarınca, bankalarca verilen kredinin teminatı olarak Konut ve diğer gayrimenkul değerleme işlemlerinin kimler tarafından ve ne şekilde yerine getirileceği hususu ayrıca ve açıkça düzenlenmiş olup, dairemizin yerleşik kararlarında da vurgulandığı üzere, bankaların ancak davaya konu kredinin verilmesi için zorunlu,
+makul ve belgeli masrafları tüketiciden isteyebileceğinin kabulü gerekir. Hal böyle olunca davalı banka tarafından bir değerleme şirketine ya da dava dışı herhangi bir firmaya ekspertiz işlemine ilişkin olarak ödenen tutara ilişkin ispatlayıcı bir belgenin bulunup bulunmadığı hususu araştırılarak sonucuna göre hüküm tesisi gerekir.
+Ayrıca, kesilen bedeller içinde hayat sigortası için kesilen bedel de bulunmakta olup, bir sözleşme hükmünün haksız şart olarak kabulü için gerekli bulunan açık ve haksız oransızlık unsurunun gerçekleşen somut olayda bulunmadığı anlaşılmaktadır, zira sözleşmenin bir hükmünün, tüketicinin bir menfaatini ihlâl etmekle birlikte, ona önemli avantajlar da sağladığı anlaşılıyor ise artık bu kaydın tüketicinin zararına olduğunu söylemek olanaklı değildir. Davacı bankanın kredi borçlusuna hayat sigortası yaptırmasındaki asıl amacının, kredi borcunu teminat altına almak olduğu ve hayat sigortası nedeni ile kredi borçlusunun belli bir prim ödeme borcu altına girdiği anlaşılmakla birlikte, hayat sigortası kapsamına alınmasında davacı sigortalının da bir menfaatinin olduğu açıktır. Hal böyle olunca, sözleşme kapsamında davacıdan tahsil edilen sigorta primlerine ilişkin ödenen primlerin davalıdan tahsiline karar verilmesi usul ve yasaya aykırı olup bozma gerektirir.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda 1.bentte açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA, 2.bentte açıklanan nedenle davalının sair temyiz itirazlarının incelenmesine yer olmadığına peşin alınan harcın istek halinde iadesine, 02.09.2013 gününde oybirliğiyle karar verildi.
