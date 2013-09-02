@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/3693 E. , 2013/13540 K.
+
+"İçtihat Metni" Dava, Asliye Hukuk Mahkemesinde açılan tescil davası olup aktarılmakla kadastro tespitine itiraz davasına dönüşmüştür. Dava konusu taşınmazların sınırında orman bulunduğundan orman araştırmasının yapılması gerekmektedir. Davada ...taraf olduğu gibi hükmü de orman iddiası ile temyiz etmiştir.
+Davanın açıklanan bu nitelendirmesine göre verilen hükmün temyiz inceleme görevi 6110 Sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yargıtay Yüksek (20). Hukuk Dairesine ait bulunduğundan dosyanın ilgisi yönünden anılan Daire Başkanlığına GÖNDERİLMESİNE, 02.09.2013 gününde oybirliğiyle karar verildi.
