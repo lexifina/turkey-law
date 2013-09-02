@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2013/20430 E. , 2013/13439 K.
+
+"İçtihat Metni" Davacı tarafından açılan işe iade davası neticesinde verilen kararın davalı vekili tarafından temyizi üzerine, yerel mahkemesince ek karar ile HMK. 434. Maddesi uyarınca muhtıraya rağmen posta giderinin süresinde yatırılmaması nedeni ile temyiz isteminin reddine karar verildiği, temyizin reddine dair ek kararın davalı tarafından temyiz edilmediği anlaşıldığından, usulüne uygun bir temyiz talebi bulunmadığından bir karar verilmesine yer olmadığına, dosyanın mahkemesine İADESİNE, Dairemiz esasının bu şekilde kapatılmasına 02.09.2013 tarihinde oybirliği ile KESİN olarak karar verildi.
