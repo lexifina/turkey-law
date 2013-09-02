@@ -1,0 +1,20 @@
+7. Hukuk Dairesi 2013/7641 E. , 2013/13539 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı vekili, müvekkilinin davalıların penye ihracatı yaptıkları iş yerinde Ocak 1997-01.03.1998 tarihleri arasında sigortasız, 01.07.2010 tarihine kadar da sırasıyla ... ... ..., ... ve ... yanında sigortalı gösterilerek overlokçu makineci olarak çalıştığını, iş yerinde kesimhane dışında bütün bölümlerin kapatılacağı gerekçesiyle ve hiçbir uyarı yapılmadan çıkışı verilmek suretiyle müvekkilinin iş akdinin haksız feshedildiğini ancak haklarının ödenmediğini iddia ederek kıdem tazminatı ile fazla çalışma alacağı, yıllık izin ücreti, ulusal ... genel tatil alacağının davalılardan tahsiline karar verilmesini talep etmiştir.
+Davalılar vekili, davacının davalılar bünyesinde hiçbir zaman çalışmadığını, davanın husumet yokluğundan reddine karar verilmesi gerektiğini beyan ederek açılan davanın reddini savunmuştur.
+Mahkemece davanın kısmen kabulü ile kıdem tazminatı ile fazla çalışma alacağı, yıllık izin ücreti, ulusal ... genel tatil alacağının davalılardan müşterek ve müteselsilen tahsiline karar verilmiştir.
+Bir kişinin belli bir davada gerçekten davacı veya davalı sıfatına sahip olup olmadığı hususu usul hukuku değil, dava konusu hakkın özüne ilişkin bir maddi hukuk meselesidir. Bir davanın tarafları o davada gerçekten taraf sıfatına sahip değilse, mahkeme dava konusu hakkın esasına girip karar veremez. Davayı sıfat yokluğundan reddetmesi gerekir.Davacı olma sıfatı dava konusu hakkın sahibine davalı sıfatı ise subjektif hak
+kendisinden istenebilecek kişiye aittir. Kuşkusuz bu hak sözleşmeden,haksız fiilden, sebepsiz iktisaptan veya kanundan doğabilir.
+Bir alacak davasında davalı olma sıfatı o alacağın gerçek borçlusuna aittir. Alacak davası, o alacağın gerçek borçlusundan başka bir kişiye karşı açılırsa, dava konusu alacağın mevcut olmadığından dolayı değil, davalının davalı sıfatına sahip olmadığından dolayı reddedilir. (Hukuk Muhakemeleri Usulü, Prof. Dr. Baki Kuru, I. Cilt, s. 1159)
+Taraf sıfatı dava şartı değildir. Ancak taraf sıfatı itiraz niteliğinde olduğundan hakim diğer itirazlar gibi dosyadan anlaşılabildiği sürece resen dikkate alır. (Prof. Dr.Baki Kuru, Hukuk Muhakemeleri Usulü, I.Cilt, s.1195; Prof. Dr.... Pekcanıtez - Prof.Dr.... Atalay - Prof.Dr.... Özekes Medeni Usul Hukuku ... Bilgiler, s.214)
+Somut olayda, davacının hizmet cetvelinin tetkikinden tasfiye halinde bulunan ... Tekstil Konfeksiyon Ürünleri İthalat İhracat Sanayi Ticaret Limited Şirketi, yine tasfiye halinde bulunan ... Tekstil Sanayi ve Ticaret Limited Şirketi üzerinden sigortalı olarak gösterildiği,dosyadaki ticaret sicili gazetelerine göre davalılardan ...'in ... Tekstil Konfeksiyon Ürünleri İthalat İhracat Sanayi Ticaret Limited Şirketinin ortağı ve tasfiye memuru ve davalı ... ... ...'in de ... Tekstil Sanayi ve Ticaret Limited Şirketinin ortağı ve tasfiye memuru oldukları anlaşılmıştır.
+Davacı davasını açarken hasmın seçiminde hata yapmış davayı doğrudan tasfiye memuru ortaklara yöneltmiştir.
+Yapılacak iş, davacıya dava dışı Tasfiye Halinde ... Tekstil Konfeksiyon Ürünleri İthalat İhracat Sanayi Ticaret Limited Şirketini temsilen tasfiye memuru ...'e ve Tasfiye Halinde ... Tekstil Sanayi ve Ticaret Limited Şirketini temsilen tasfiye memuru ... ... ...'e davayı yöneltmesi için önel vermek, taraf teşkili sağlandıktan sonra alınacak sonuca göre bir karar vermektir.
+Mahkemece taraf teşkili sağlanmadan işin esasına girilerek karar verilmesi isabetsiz olup bozma nedenidir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA,peşin alınan temyiz harcının istek halinde davalılara iadesine bozma nedenine göre davalıların sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, 02.09.2013 tarihinde oybirliğiyle karar verildi.
