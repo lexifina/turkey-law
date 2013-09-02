@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/7650 E. , 2013/13529 K.
+
+"İçtihat Metni" Davacı vekili tarafından açılan davada mahkeme tarafından verilen 09.06.2011 tarihli karar Yargıtay 22. Hukuk Daires'inin 02.02.2012 tarih 2011/14473 Esas 2012/1003 Karar sayılı kararı ile davanın usulden reddi gerektiği gerekçesi ile bozulmuştur.
+Mahkeme tarafından bozma ilamı ile ilgili olumlu olumsuz bir ara karar oluşturulmaksızın 20/12/2012 tarihli kararı ile davanın kabulüne karar verilmiştir. Bu hali ile mahkemenin eylemli olarak bozma ilamına direndiği anlaşılmakla 6352 sayılı Kanununun 40.maddesi ile eklenen 5521 sayılı İş Mahkemeleri Kanununun geçici ikinci maddesi uyarınca dosyanın bir karar verilmek üzere Yargıtay (22). Hukuk Dairesi'ne GÖNDERİLMESİNE, esasın bu şekilde KAPATILMASINA, 02.09.2013 gününde oybirliği ile karar verildi.
