@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/23709 E. , 2013/12020 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+01.06.2009 gün, 2009/4006-2006 sayılı iddianame ile sanığın, 2005 yılı Kasım ve Aralık aylarında Demi Temizlik Malz, Gıda Teks. Kır. İnş. San. Tic. Ltd. Şti.ne ait 6 (altı) adet faturayı Çiğli Vergi Dairesi mükellefi ... adına sahte olarak düzenlediği en son fatura tarihi olan 29.12.2005 tarihinin, suç tarihi olarak gerekçeli karara mahallinde yazılması mümkün görülmüştür.
+Demi Temizlik Malz. Gıda Teks. Kır. İnş. San. Tic. Ltd. Şti.yetkilisi olan sanığın, 2005 yılı Kasım ve Aralık aylarında Çiğli Vergi Dairesi mükellefi ... adına düzenlediği 6 (altı) adet faturanın gerçek bir mal ve hizmet ifasına dayanmadan düzenlenen sahte fatura olduğu iddiasından ibaret olayda; gerçeğin kuşkuya yer vermeyecek şekilde belirlenebilmesi amacıyla, adına fatura düzenlenen mükellef ile sanığın yetkilisi olduğu şirkete ait defter ve belgeler üzerinde inceleme yapılarak, mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri ile kasa mevcudu ve banka hesapları ile uyumlu, ticari teamüle uygun ödeme belgelerinin bulunup bulunmadığının tespiti, gerekirse adına fatura düzenlenen mükellef ile savunmada ismi geçen muhasebeci ... tanık olarak dinlenerek, suça konu faturaların kim ya da kimler tarafından düzenlendiğinin kendilerinden sorulmasından sonra sanığın hukuki durumunun takdir ve tayini gerekirken, eksik soruşturmayla ve bilirkişinin yetersiz raporu esas alınarak yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan idare vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 03.09.2013 gününde oybirliği ile karar verildi.
