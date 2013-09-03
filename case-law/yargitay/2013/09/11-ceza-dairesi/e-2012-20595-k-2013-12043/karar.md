@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/20595 E. , 2013/12043 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : 1-Sahtecilik suçundan: Beraat 2-Dolandırıcılık suçundan: 5237 sayılı TCK.nun 158/1-d, 35/2 ve 52/2. maddelerince 1 yıl 6 ay hapis cezası ve 180 YTL a.p.c.
+
+11.12.2007 havale tarihli dilekçe ile davaya katılma isteğinde bulunan şikayetçi kurumun talebi konusunda herhangi bir karar verilmemiş ise de, suçtan doğrudan doğruya zarar gören ve usulüne uygun talepte bulunan ... adına İstanbul Muhakemat Müdürlüğünün 5271 sayılı CMK.nun 237/2. maddesi gereğince müdahilliğine karar verilerek yapılan incelemede;
+1-)Katılan idare vekilinin “resmi belgede sahtecilik” suçundan verilen beraat kararına yönelik temyizi üzerine yapılan incelemede;
+Yüklenen suçun unsurlarının oluşmadığı mahkemece dosya içeriğine uygun biçimde gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan resmi belgede sahtecilik suçundan verilen beraat kararının ONANMASINA,
+2-)Katılan vekili ile sanık müdafiinin, “dolandırıcılık” suçundan verilen mahkumiyet hükmüne yönelik temyizlerine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suçun işlendiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan idare vekili ile sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, “dolandırıcılık” suçundan açılan kamu davasının 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 03.09.2013 gününde oybirliğiyle karar verildi.
