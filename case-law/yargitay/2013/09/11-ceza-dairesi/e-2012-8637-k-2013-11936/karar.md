@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/8637 E. , 2013/11936 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Asıl Karar; mahkumiyet
+Ek Karar; temyiz isteminin reddi
+
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 29.05.2007 gün ve 114-113 sayılı kararında açıklandığı üzere, gerek yüze karşı, gerekse gıyapta verilen hüküm ve kararlarda, başvurulacak yasa yolunun, süresinin, başvuru yapılacak merci ile başvuru şeklinin belirtilmesi gerekmekte olup, yokluğunda verilen 16.09.2010 günlü hükümde, başvuru ve temyiz merci ile başvuru şekli gösterilmediğinden hükmün henüz kesinleşmediği belirlenerek, sanığın 04.10.2010 tarihinde öğrenme ile yapmış olduğu temyiz talebinin süresinde olduğu kabul edilip mahkemenin temyizin reddine dair ek kararı kaldırılarak yapılan incelemede gereği görüşüldü;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2002-2003 takvim yılında sahte fatura kullanmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihlerinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanan 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 03.09.2013 gününde oybirliği ile karar verildi.
