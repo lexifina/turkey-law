@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/23679 E. , 2013/12032 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek fiiline iştirak etmek
+HÜKÜM : Beraat
+
+31.03.2008 gün, VDENR-2008-1856/12 sayılı Vergi Tekniği Raporundan, sanığın ortak ve yetkilisi olduğu şirkete ait KDV beyannamelerinin matrahlı olarak, en son 2005 yılının 4. ayında verilmiş ve sahte olarak düzenlenmiş faturaların ele geçirilememiş olması nedeniyle, 2005 takvim yılında sahte fatura düzenlemek suçunun işlendiği tarihin sanık lehine olarak 30.04.2005 olduğunun kabulüyle yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2005 takvim yılında sahte fatura düzenlemek fiiline iştirak etmek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 30.04.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan idare vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nm 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 321. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında “2005 takvim yılında sahte fatura düzenlemek fiiline iştirak etmek” suçundan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 03.09.2013 gününde oybirliğiyle karar verildi.
