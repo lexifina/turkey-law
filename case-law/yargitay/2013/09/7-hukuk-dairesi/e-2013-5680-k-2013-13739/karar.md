@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/5680 E. , 2013/13739 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davacının ihbar tazminatı talebi bulunmadığı halde mahkeme kararının gerekçe kısmında ihbar tazminatı talebinin yerinde olmadığı yönündeki gerekçesinin yazılması yanlış ise de bu yanlışlığın sonuca etkisi bulunmadığının anlaşılmasına göre davalının yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz edene yükletilmesine 03.09.2013 gününde oybirliğiyle karar verildi.
