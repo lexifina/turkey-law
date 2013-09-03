@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/19531 E. , 2013/13707 K.
+
+"İçtihat Metni" Davacı vekili tarafından açılan davada mahkemece verilen karar 22. Hukuk Daires'inin 26.02.2013 tarih 2012/14953 Esas 2013/3825 Karar sayılı kararı ile işyeri devri sözkonusu olup davacının ara vermeksizin devralan şirkete bağlı olarak aynı işverene ait işyerinde çalışmaya devam etmesi nedeni ile feshe bağlı kıdem ve ihbar tazminatı ile yıllık izin alacağı talep edemeyeceği, bu taleplerin reddi gerektiği gerekçesi ile bozulmuştur.
+Mahkeme tarafından bozma ilamı yerinde bulunmayarak önceki kararda direnilmiştir. Bu nedenle 6352 sayılı Kanununun 40.maddesi ile eklenen 5521 sayılı İş Mahkemeleri Kanununun geçici ikinci maddesi uyarınca dosyanın bir karar verilmek üzere Yargıtay (22). Hukuk Dairesi'ne GÖNDERİLMESİNE, Esasın bu şekilde KAPATILMASINA, 03/09/2013 gününde oybirliğiyle karar verildi.
