@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/17535 E. , 2013/12265 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Karar verilmesine yer olmadığına
+
+Dairemizin 15.09.2009 gün ve 2007/8697-2009/10095 sayılı bozmasına karşı direnme kararı verilmesi nedeniyle, dosyanın Yargıtay Yüksek Ceza Genel Kuruluna gönderildiği, Ceza Genel Kurulu 16.04.2013 gün, 2012/11-1255 Esas ve 2013/148 Karar sayıyla, yerel mahkemenin son uygulaması direnme olmayıp, yeni bir hüküm niteliğinde olduğundan temyiz incelemesinin Yargıtay 11. Ceza Dairesince yapılması gerektiğine karar vererek dosya Dairemize gönderilmekle yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezalarının türleri ve üst sınırları itibariyle tabi oldukları, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen asli dava zamanaşımının, kesici en son işlem olan sanığın sorgusunun yapıldığı 22.06.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 04.09.2013 gününde oybirliğiyle karar verildi.
