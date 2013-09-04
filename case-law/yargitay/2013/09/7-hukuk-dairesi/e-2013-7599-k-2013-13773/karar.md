@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/7599 E. , 2013/13773 K.
+
+"İçtihat Metni" Taraflar arasındaki alacak davasının yapılan yargılaması sonunda; hüküm taraflarca süresi içinde temyiz edilmiş, davalı vekili tarafından duruşma istenmiş ise de; duruşma gününün taraflara tebliği için davetiyeye yapıştırılacak posta pulu bulunmadığından duruşma isteğinin reddine ve incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı harçların temyiz eden davacı ve davalıya yükletilmesine, 04.09.2013 gününde oybirliğiyle karar verildi.
