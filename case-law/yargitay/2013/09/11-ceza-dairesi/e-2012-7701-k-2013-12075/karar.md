@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/7701 E. , 2013/12075 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge gizlemek
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddine, ancak:
+1) Suç tarihinde yürürlükte olan 5904 sayılı Yasanın 23. maddesiyle değişik 213 sayılı Vergi Usul Kanununun 359/a-2. maddesi uyarınca, yüklenen "defter belge gizlemek” suçuyla ilgili olarak 18 aydan 3 yıla kadar hapis cezasına hükmedilmesi gerekirken yazılı şekilde sanık hakkında eksik ceza tayini,
+2) 5271 sayılı CMK'nun 5728 sayılı Yasa ile değişik 231/5. maddesi uyarınca 2 yıl veya daha az süreli hapis veya adli para cezasına ilişkin mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. İncelenen dosyada sanığa yüklenen "defter belge gizlemek" suçu neticesinde meydana gelen somut bir zarar bulunmadığı da gözetilerek, suç tarihi itibarıyla engel sabıkası da bulunmayan sanığın hukuksal durumu belirtilen yasal ölçütlere göre değerlendirilerek hakkında 5271 sayılı Yasanın 231. maddesinin 6. maddesi uyarınca hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun karar yerinde tartışılmaması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMK.nun 231. maddesi uyarınca istem gibi BOZULMASINA, 04.09.2013 gününde oybirliğiyle karar verildi.
