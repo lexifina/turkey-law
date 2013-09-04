@@ -1,0 +1,27 @@
+7. Hukuk Dairesi 2013/6376 E. , 2013/13757 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalılar vekilleri tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalıların aşağıdaki bentlerin kapsamı dışındaki temyiz itirazlarının reddine,
+2-Davacı, 01.04.2007-31.12.2010 tarihleri arasında davalılardan Osmangazi Belediyesine bağlı olarak ... Temizlik İnşaat Petrol Ürünleri San.Tic.Ltd.Şti., ... ... Er Katı Atık Yönetimi San.Tic.A.Ş. ve ... Katı Atık Yönetimi Ltd.Şti. unvanlı işyerlerinde temizlik işçisi olarak çalıştığını, 31/12/2010 tarihinde de hiçbir sebep gösterilmeksizin ihbarsız olarak iş akdinin feshedildiğini ileri sürerek ihbar ve kıdem tazminatı ile fazla mesai, ... tatili, genel tatil ve yıllık izin ücreti alacaklarının tahsilini istemiştir.
+Davalı ..., davacının çalışma süresinin kıdem ve ihbar tazminatı kazanmasına yeter sürede olmadığını, davacının belirli süreli iş akdi ile diğer davalı firmada çalıştığını, diğer işyerleri ile Belediyenin bir ilgisinin bulunmadığını, davalı ... Katı Atık Yönetimi San. ve Tic.Ltd.Şti., davanın reddini savunmuşlardır.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Taraflar arasındaki uyuşmazlık, davacıya ihbar öneli verilip verilmediği ve davacının son brüt ücretinin belirlenmesi noktalarındadır.
+İş sözleşmesi taraflara sürekli olarak borç yükleyen bir özel hukuk sözleşmesi olsa da, taraflardan herhangi birinin iş sözleşmesini bozmak için karşı tarafa yönelttiği irade açıklamasıyla ilişkiyi sona erdirmesi mümkündür.
+Fesih hakkı iş sözleşmesini derhal veya belirli bir sürenin geçmesiyle ortadan kaldırabilme yetkisi veren bozucu yenilik doğuran ve karşı tarafa yöneltilmesi gereken bir haktır.
+Maddede düzenlenen bildirimli fesih, belirsiz süreli iş sözleşmeleri için söz konusudur. Başka bir anlatımla belirli süreli iş sözleşmelerinde fesheden tarafın karşı tarafa bildirimde bulunarak önel tanıması gerekmez.
+Fesih bildirimi bir yenilik doğuran hak niteliğini taşıdığından ve karşı tarafın hukukî alanını etkilediğinden, açık ve belirgin biçimde yapılmalıdır. Yine aynı nedenle kural olarak şarta bağlı fesih bildirimi geçerli değildir.
+Fesih bildiriminde "fesih" sözcüğünün bulunması gerekmez. Fesih iradesini ortaya koyan ifadelerle eylemli olarak işe devam etmeme hali birleşirse bunun fesih anlamına geldiği kabul edilmelidir. Bazen fesih işverenin olumsuz bir eylemi şeklinde de ortaya çıkabilir, işçinin işe alınmaması, otomatik geçiş kartına el konulması buna örnek olarak verilebilir. Dairemizce, işverenin tek taraflı olarak ücretsiz izin uygulamasına gitmesi halinde, bunu kabul etmeyen işçi yönünden "işverenin feshi" olarak değerlendirilmektedir.
+Fesih bildiriminin yazılı olarak yapılması, 4857 sayılı İş Kanunu'nun 109. maddesinin bir sonucudur. Ancak yazılı şekil şartı, geçerlilik koşulu olmayıp ispat şartıdır. Fesih bildirimi karşı tarafa ulaştığı anda sonuçlarını doğurur. Ulaşma, muhatabın hâkimiyet alanına girdiği andır.
+İhbar tazminatı, belirsiz süreli iş sözleşmesini haklı bir neden olmaksızın ve usulüne uygun bildirim öneli tanımadan fesheden tarafın, karşı tarafa ödemesi gereken bir tazminattır. Buna göre, öncelikle iş sözleşmesinin Kanunun 24 ve 25 nci maddelerinde yazılı olan nedenlere dayanmaksızın feshedilmiş olması ve 17 nci maddesinde belirtilen şekilde usulüne uygun olarak ihbar öneli tanınmamış olması halinde ihbar tazminatı ödenmelidir. Yine haklı fesih nedeni bulunmakla birlikte, işçi ya da işverenin 26 ncı maddede öngörülen hak düşürücü süre geçtikten sonra fesih yoluna gitmeleri durumunda, karşı tarafa ihbar tazminatı ödeme yükümlülüğü doğar.
+Yasada ihbar tazminatının miktarı "bildirim süresine ait ücret" olarak belirlenmiştir. Buna göre ihbar
+tazminatı, yasadan ... götürü tazminat olarak nitelendirilebilir. Bu niteliği itibarıyla Borçlar Kanununun 125 inci (6098 sayılı TBK 146) maddesine göre on yıllık zamanaşımı süresine tabidir.
+İşçiye bildirim süresi içinde yeni iş arama izninin kullandırılmamış olması, tanınan ihbar önelinin geçersiz olduğu sonucunu doğurmaz.
+Dosyadaki bilgi ve belgelere göre davacının iş sözleşmesi ihale süresinin bitimi nedeniyle sona erdirilmiştir. Davacıya tebliğ edilen 10.10.2010 tarihli fesih bildiriminde, "taahhüt işi sona erdiğinden 31.12.2010 tarihinde çıkışının verileceği" bildirilmek suretiyle usulüne uygun ihbar öneli verildiği anlaşılmaktadır. Bu itibarla, ihbar tazminatı talebinin reddi yerine kabulüne karar verilmesi hatalıdır.
+Kıdem tazminatı en son giydirilmiş brüt ücret üzerinden hesaplanır. Davacının 2010 yılı Aralık ayı bordrosundaki son brüt ücreti 760,50 TL'dır. Hükme esas alınan bilirkişi raporundaki hesaplama davacının daha önce çalıştığı dava dışı ... ... ... Müteahhitlik Şirketinin 2010 yılı Nisan ayında ödediği son brüt ücret olan 801,90 TL üzerinden yapılmıştır. Davacının kıdem tazminatı hesabının 31.12.2010 tarihindeki ücreti üzerinden yapılarak çıkacak sonuca göre karar verilmelidir.
+O halde davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve karar bozulmalıdır.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenlerle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalılara iadesine, 04.09.2013 tarihinde oybirliğiyle karar verildi.
