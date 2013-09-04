@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/17609 E. , 2013/12276 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Yasal defter ve belgeleri gizlemek
+HÜKÜM : Mahkumiyet
+
+Dairemizin 28.11.2012 gün ve 2012/22312-20556 sayılı karar düzeltmeye yer olmadığına ilişkin kararla incelenmek üzere dosyanın Yargıtay Yüksek Ceza Genel Kuruluna gönderilen ve Ceza Genel Kurulu 07.05.2013 gün, 2012/11-1582 Esas ve 2013/243 Karar sayıyla, gerekçeli kararı ve tebliğnamenin sanığa usulüne uygun tebliğ edilmesi gerektiğine karar vererek dosya Dairemize gönderilmiş ise de;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “yasal defter ve belgeleri gizlemek’' suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 04.09.2013 gününde oybirliğiyle karar verildi..
