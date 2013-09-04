@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/17534 E. , 2013/12047 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : 765 sayılı TCK.nun 342/1. maddesince 2 yıl hapsi cezası
+
+Suça konu bononun beraat eden sanık ... tarafından vekili aracılığı ile Ankara 20. İcra Müdürlüğünün 2002/451 Esas sayılı dosyasında icra takibine konulması, belge üzerindeki imza ve yazıların kime ait olduğuna dair bilirkişi incelemesinin belgenin aslı araştırılmadan icra dosyası içerisinde mevcut fotokopisi üzerinde yaptırılmış olması karşısında; maddi gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi açısından, bono aslının Ankara 20. İcra Müdürlüğününde veya beraat eden sanık ...'ın elinde olup olmadığı araştırılıp, belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığına ilişkin takdirin mahkemeye ait olduğu göz önüne alınıp bono aslı elde edildiği takdirde getirtilip incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması, imza ve yazı yönünden yeniden bilirkişi incelemesi yaptırılması, denetime olanak verecek şekilde dosya arasında bulundurulması ve toplanan deliller bir bütün halinde değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden eksik inceleme sonucu ve fotokopi belge üzerinden yapılan yetersiz bilirkişi raporu esas alınmak suretiyle yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 04.09.2013 gününde oybirliğiyle karar verildi.
