@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/24071 E. , 2013/12084 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığında hatalı gösterilen suç tarihinin 02.08.2002 olarak mahkemesince düzeltilmesi olanaklı görülmüştür.
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığın, şikayetçi şirket tarafından satın alınmamış limonlar için alınmış ve depoya girmiş gibi sahte içerikli özel belge niteliğinde emtia giriş fişleri düzenleyip, icraya koymak biçiminde gerçekleştirdiği iddia olunan eyleminin suç tarihinde yürürlükte olan 765 sayılı TCK’nun 345. (5237 sayılı TCK’nun 207/1) maddesinde düzenlenen özel belgede sahtecilik suçunu oluşturacağı anlaşılmakla; sanığa yüklenen değişen suç vasfına göre özel belgede sahtecilik suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiğinin belirlendiği 02.08.2002 tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafıinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 04.09.2013 gününde oybirliğiyle karar verildi.
