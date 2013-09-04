@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/11470 E. , 2013/12227 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+26.05.1935 gün, 111/7 sayılı İçtihadı Birleştirme Kararına göre, yargılama giderleri, ceza davalarında hükmün tamamlayıcı parçası olup Yargıtay incelemesine tabidir. Katılanın vekalet ücretine hak kazanabilmesi için katılan tarafın suçtan doğrudan zarar görmesi ve ayrıca sanığın yargılama süreci sonucunda mahkum olması gerektiğinden temyiz konusunun sadece katılan tarafın vekalet ücretiyle sınırlı olması durumunda bile davanın esasına girilmesi gerektiği belirlenerek yapılan incelemede gereği görüşüldü:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2004 ve 2005 takvim yıllarında sahte fatura düzenlemek” suçlarının tabi olduğu suç tarihinde yürürlükte bulunan ve sanığın lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, 31.12.2004 ve 30.04.2005 suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri gereğince istem gibi DÜŞÜRÜLMESİNE, 04/09/2013 gününde oybirliğiyle karar verildi.
