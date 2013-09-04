@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/23172 E. , 2013/12254 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, görevi ihmal
+HÜKÜM : 1-Sanıklar ..., ..., ..., ..., ..., Kazım Kaya ve ... haklarında görevi ihmal suçundan; kamu davasının 765 sayılı TCK.nun 102/4 ve 104/2. maddeleri gereğince zamanaşımı nedeniyle ortadan kaldırılmasına,
+
+Gümrük muayene memuru ve kolcuları olan "memur” sanıklar ..., ..., ..., ..., ...'ün görevleri nedeniyle "sahte gümrük beyannamesi” düzenledikleri, memur olmayan diğer sanıkların ise bu suça "iştirak" ettikleri iddia olunarak dava açılmış olması karşısında; memur sanıklar açısından 4483 sayılı Yasa hükümleri uyarınca dava şartı olarak "soruşturma izni" alınması ve oluşacak duruma göre sanıkların hukuki durumlarının değerlendirilmesinin gerektiği, gümrük görevlisi olan sanıkların eylemlerine bağlı olarak iddianamede tavsifi yapılan suçun olay tarihinde yürürlükte bulunan 765 sayılı TCK’nun 339. maddesi kapsamında memurun resmi belgede sahteciliği suçunu oluşturacağı ve aynı Yasanın 102/3 ve 104/2. maddelerinde belirtilen zamanaşımı sürelerine tabi olduğu gözetilmeden suç vasıflarında yanılgı sonucu memur sanıkların eylemleri aynı Yasanın 230. maddesi, diğer sanıkların ise aynı Yasanın 342. maddesi kapsamında kabul edilerek haklarındaki kamu davalarının 765 sayılı TCK'nun 102/4, 104/2 ve 5237 sayılı TCK.nun 66/l-e, 67/4. maddeleri uyarınca düşürülmesine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 04.09.2013 gününde oybirliğiyle karar verildi.
