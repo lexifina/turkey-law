@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2013/8021 E. , 2013/8723 K.
+
+"İçtihat Metni"
+
+Resmi belgede sahtecilik, kişiyi hürriyetinden yoksun kılma ve iftira suçlarından sanık ...’in yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Batman 2. Asliye Ceza Mahkemesinden verilen 10.06.2011 gün ve 2010/473 Esas, 2011/229 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevklere, hükümlere, temyizin kapsamına, resmi belgede sahtecilik suçunun kişiyi hürriyetinden yoksun kılma suçundan daha ağır ceza içermesine, Yargıtay Büyük Genel Kurulunun 21.01.2013 gün ve 2013/1 sayılı kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 11. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, daha önce görevsizlik kararı veren Yüksek 11. Ceza Dairesi ile Dairemiz arasında doğan görev uyuşmazlığının giderilmesi için dosyanın Yargıtay Ceza Daireleri Başkanlar Kuruluna iletilmesi için Yargıtay Birinci Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.09.2013 tarihinde oybirliğiyle karar verildi.
