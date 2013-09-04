@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/24869 E. , 2013/12080 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1, 43/1, 62, 53 maddeleri gereğince sanığın 2 yıl 1 ay hapis cezası ile cezalandırılmasına.
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- Suça konu çeklerin/arkasında görülen ilk cirantaların farklı olması karşısında; çeklerin değişik tarihlerde düzenlenip kullanıldığının anlaşılması nedeniyle iki ayrı sahtecilik suçu yerine yazılı şekilde zincirleme biçimde tek suçtan mahkumiyet hükmü kurulması,
+2- Kabule göre de resmi belgede sahtecilik suçunun cezası, 765 sayılı TCK’nın 342/1. maddesinde 2 yıldan 8 yıla kadar, 5237 sayılı TCK’nın 204/1. maddesinde ise 2 yıldan 8 yıla kadar hapis olmasına rağmen, temel cezanın alt sınırdan tayini halinde, eşit olacağı ancak 5237 sayılı TCK’nun 53. maddesinde düzenlenen ve hapis cezasına mahkumiyetinin kanuni sonucu olarak uygulanan güvenlik tedbirlerinin 765 sayılı Kanunda bulunmadığı da gözetilerek, 5237 sayılı Kanunun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca; 765 ile 5237 sayılı TCK’nun olaya ilişkin tüm hükümleri uygulanıp, cezalar kişiselleştirilerek, sonuç cezaların birbirleriyle karşılaştırılması suretiyle lehe Yasanın belirlenmesi gerektiği gözetilmeden ve gerekçesi de gösterilmeden 5237 sayılı Yasanın uygulanması suretiyle yazılı şekilde uygulama yapılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ceza süresi itibariyle kazanılmış hakkın saklı tutulmasına, 04.09.2013 gününde oybirliği ile karar verildi.
