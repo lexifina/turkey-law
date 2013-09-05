@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2013/14287 E. , 2013/12352 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+1-Sanık ...'in, yokluğunda verilen ve 01.11.2011 tarihinde usulüne uygun olarak tebliğ edilen hükmü 1412 sayılı CMUK’nun 310. maddesinde öngörülen bir haftalık yasal süresinden sonra 15.11.2011 havale tarihli dilekçe ile temyiz ettiğinden vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 317. maddesi uyarınca istem gibi REDDİNE,
+2-Sanık ... hakkında kurulan hükme ilişkin temyiz itirazlarının incelenmesine gelince;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında plaka, araç tescil ve trafik belgelerinde sahtecilik suçundan hüküm kurulurken 5237 sayılı Yasanın 43. maddesinin, “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi durumunda” uygulanabileceği gözetilmeksizin, farklı tarihlerde düzenlendiğine dair dosyada delil olmayan aynı araca ait plakalar, motorlu araç tescil ve trafik belgelerinin aynı anda kullanılması nedeniyle şartları bulunmadığı halde 5237 sayılı TCK'nun 43. maddesi gereğince sanığın cezasında artırım yapılması,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen yukarıda yazılı hususların 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanık hakkında plaka, araç tescil ve trafik belgelerinde sahtecilik suçundan dolayı kurulan hüküm fıkrasından TCK'nun 43. maddesinin uygulanmasına ilişkin kısım çıkarılarak bu eylem yönünden sonuç cezanın “1 yıl 8 ay” hapis cezasına indirilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan “suç eşyasının satın alınması veya kabul edilmesi” suçundan kurulan mahkumiyet hükmünün DOĞRUDAN, “resmi belgede sahtecilik” suçundan kurulan mahkumiyet hükmünün ise DÜZELTİLEREK ONANMASINA, 05/09/2013 gününde oybirliği ile karar verildi.
