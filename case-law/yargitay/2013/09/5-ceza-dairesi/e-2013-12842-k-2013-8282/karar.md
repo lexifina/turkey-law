@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/12842 E. , 2013/8282 K.
+
+"İçtihat Metni"
+Sanıklar ..., ...,..., ve .... haklarında kasten ev yakmak suretiyle birden çok kişinin ölümüne sebebiyet vermek suçundan ... Ağır Ceza Mahkemesinde görülmekte olan 2013/180 Esas sayılı kamu davasının CMK.nın 19/2. maddesi uyarınca kamu güvenliği gerekçesi ile başka bir yer ağır ceza mahkemesine nakli istemini içeren Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 16/08/2013 günlü ve 75723908-104-0762-2013/3300/47585 sayılı yazısı ve ekindeki evrak Yargıtay C.Başsavcılığının 27/08/2013 günlü ve ND/2013-283803 sayılı yazısı ile Dairemize gönderilmekle incelenerek gereği düşünüldü:
+Davanın başka bir yere naklinin uygun olacağı yolundaki görüş ve Adalet Bakanlığının bu husustaki istemi nazara alınarak kamu güvenliği gerekçesiyle CMK.nın 19/2. maddesi uyarınca ... Ağır Ceza Mahkemesinin 2013/180 Esasında kayıtlı kamu davasının ... Ağır Ceza Mahkemesine NAKLİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 05/09/2013 tarihinde oybirliğiyle karar verildi.
