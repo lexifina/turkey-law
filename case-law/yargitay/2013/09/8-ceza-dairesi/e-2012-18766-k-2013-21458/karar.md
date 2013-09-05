@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2012/18766 E. , 2013/21458 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık ve genel güvenliği tehlikeye sokacak şekilde silahla ateş etme
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Sanığın, mağdurla tartışması sırasında tabancasını çekerek havaya ateş etmesi şeklinde gerçekleşen eyleminin silahla tehdit suçunu oluşturup oluşturmayacağının tartışılmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, hükme daya- nak yasa maddelerinin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiş ve sanık hakkında TCK.nun 62. maddesinin uygulanması ve CMK.nun 231. maddesinin uygulanmaması gerekçeleri arasında çelişki bulunmadığı gibi adli sicil kaydından anlaşılan Eyüp 2. Ağır Ceza Mahkemesi kararının silinme koşullarının gerçekleşmediği ve sanığın yargılama sürecindeki tutum ve davranışlarını gözeterek edindiği kanaate göre dosya içeriğine uygun şekilde, takdirde zaafiyete düşmeden, CMK.nun 231. maddesini uygulamayan mahkemenin takdirinde bir isabetsizlik görülmediğinden, mahkemece sanık hakkında yasal gerekçelerle CMK.nun 231. maddesinin uygulanmamasına karar verildiği için sanığa mahkumiyet kararı verilmesi halinde hükmün açıklanmasının geri bırakılmasını isteyip istemediğinin sorulmaması sonuca etkili görülmediğinden tebliğnamedeki bozma düşüncelerine iştirak edilmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, hükmün açıklanmasının geri bırakılması gerektiğine yönelik temyiz itirazlarının reddiyle hükümlerin (ONANMASINA), 05.09.2013 gününde oybirliğiyle karar verildi.
