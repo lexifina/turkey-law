@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/9798 E. , 2013/13901 K.
+
+"İçtihat Metni" 1-Davacı ...'ya mahkeme hükmünün tebliğini içeren belgeler dosyada bulunmamaktadır. İlgiliye mahkeme hükmü tebliğ edilmiş ise tebliğ belgesinin getirtilerek dosyaya konulması, aksi halde davacı ...'ya mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Tüzüğü uyarınca yöntemine uygun şekilde tebliği, temyiz süresinin beklenilmesi,
+2-Davalı ... vekiline mahkeme hükmünün tebliğinin kime yapıldığı tebligat parçasına yazılmadığı dikkate alındığında yapılan tebligat geçersizdir. Bu nedenle davalı ... vekiline mahkeme hükmünün 7201 Sayılı Tebligat Yasası ve Tüzüğü'ne uygun şekilde tebliği, temyiz süresinin beklenilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 05.09.2013 gününde oybirliğiyle karar verildi.
