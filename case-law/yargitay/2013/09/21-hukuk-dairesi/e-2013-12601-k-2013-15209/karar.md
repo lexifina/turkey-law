@@ -1,0 +1,18 @@
+(Kapatılan)21. Hukuk Dairesi 2013/12601 E. , 2013/15209 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, yurtdışında çalışmaya başladığı 29.11.1971 tarihinin Türkiye içinde sigortalılık başlangıç tarihi olduğunun ve yurtdışı borçlanma hakkı bulunduğunun tesbitine, aksi yöndeki Kurum işleminin iptaline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün taraf vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere ve temyiz nedenlerine göre davalı Kurumun tüm, davacının ise aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava, davacının yurtdışında Türk vatandaşı olarak geçen süreyi borçlanma talep tarihinde Türk vatandaşı olma şartı aranmaksızın 5510 sayılı Kanun'un 4/1-(a) bendi kapsamında borçlanma hakkı bulunduğunun ve borçlanma bedelinin 31.05.2012 borçlanma başvuru tarihine göre belirlenmesi gerektiğinin tespiti ile davacının yurt dışındaki çalışması nedeniyle ülkemizdeki sigortalılık başlangıç tarihinin 29.01.1971 olarak kabulü istemine ilişkindir.
+Mahkemece, davanın kısmen kabulü ile davacının 31.5.2012 tarihli talebini reddeden Kurum işleminin yersiz olduğunun ve davacının 3201 sayılı Yasa'ya göre yaptığı borçlanma talebinin geçerli olduğunun tespitine, davacının talep tarihinde Türk Vatandaşı olma şartı aranmaksızın Türk vatandaşlığında geçen yurtdışı çalışma sürelerini borçlanma hakkı bulunduğunun tespiti ile davacının Türk-Alman Sosyal Güvenlik Sözleşmesinin 29/4 maddesi gereğince Alman Rant Sigortasına giriş tarihi olan 29.1.1971 tarihinin Türkiye hizmet başlangıcı olarak kabul edilmesi gerektiğinin tespitine ve davacı tarafın talep tarihindeki borçlanma bedelini alt sınırından ödeme yapma hakkının bulunduğu yolundaki isteminin ise yerinde bulunmadığından reddine karar verilmiştir.
+
+3201 sayılı Yurt Dışında Bulunan Türk Vatandaşlarının Yurt Dışında Geçen Sürelerinin Sosyal Güvenlikleri Bakımından Değerlendirilmesi Hakkında Kanun'un "Borçlanma Tutarı ve Borçlanma Tutarının İadesi" başlıklı 4.maddesine göre borçlanılacak her bir gün için tahakkuk ettirilecek borç tutarı, başvuru tarihindeki 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun 82 nci maddesinde belirtilen prime esas asgari ve azamî günlük kazanç arasında seçilecek günlük kazancın % 32'sidir.
+Somut olayda, davacının yurtdışında Türk vatandaşı olarak geçen süreyi borçlanma isteminin "borçlanma talep tarihinde Türk vatandaşı olmadığı" gerekçesiyle hukuka aykırı bir biçimde reddedilmesi nedeniyle davacının 5510 sayılı Kanun'un 4/1-(b) bendi kapsamında 31.05.2012 başvuru tarihine göre belirlenecek tutar üzerinden yurt dışı borçlanması yapma hakkı bulunduğunun tespitine karar verilmesi gerekirken yazılı biçimde bu istemin reddine karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK’un 438/7. maddesi uyarınca hüküm bozulmamalı, düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının (4.) bendinin tümüyle silinerek yerine "Davacının 5510 sayılı Kanun'un 4/1-(b) bendi kapsamında 31.05.2012 başvuru tarihine göre belirlenecek tutar üzerinden yurt dışı borçlanması yapma hakkı bulunduğunun tespitine" rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, 05.09.2013 gününde oybirliğiyle ile karar verildi.
