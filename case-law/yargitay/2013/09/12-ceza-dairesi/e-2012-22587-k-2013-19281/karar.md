@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/22587 E. , 2013/19281 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : Sanıklar hakkında ayrı ayrı 5237 sayılı TCK'nın 179/1, 62/1, 50/1-a, 52/4. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanıkların mahkûmiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklar ... ve ... hakkındaki hükmün açıklanmasının geri bırakılması kararlarına yönelik temyiz istemi bulunmadığından; sanıklar ... ve ...'a ilişkin mahkûmiyet hükümleriyle sınırlı olarak inceleme yapılmıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların, eksik inceleme yapıldığına ve yeterli delil bulunmadığı halde mahkûmiyet hükmü verildiğine ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanıklar hakkında ayrı ayrı hükmedilen 10 ay hapis cezaları, TCK'nın 49/2. maddesi gereğince kısa süreli hapis cezası olduğundan, 5237 sayılı TCK'nın 50/1-a, 52/2. maddeleri gereğince adli para cezasına çevrilmeleri yerine, sadece 50/1-a. maddesine göre çevrilmesi ile hapis cezasından çevrilen gün para cezalarının adli para cezasına çevrilmesine karar verilmesi sırasında hapis cezasının kaç gün üzerinden çevrildiğinin belirtilmemesi suretiyle 5271 sayılı CMK'nın 232/6, 5237 sayılı TCK'nın 52/3. maddelerine aykırı davranılması,
+Kanuna aykırı olup, hükümlerin bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün sanık ... hakkındaki (3) ve sanık ... hakkındaki (4) numaralı fıkralarının 5. bentlerinde yer alan "TCK'nın 50/1-a maddesi" ibarelerinin "5237 sayılı TCK'nın 50/1-a, 52/2. maddeleri" olarak değiştirilmelerine, "uyarınca" kelimelerinden sonra gelmek üzere "300 gün karşılığı adli para cezasına çevrilmesine ve" ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin kısmen isteme uygun olarak DÜZELTİLEREK ONANMASINA, 05.09.2013 tarihinde oybirliğiyle karar verildi.
