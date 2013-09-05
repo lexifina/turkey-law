@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2012/29192 E. , 2013/19585 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Sanıklardan ...'in mahkumiyetine dair 07.12.2009 tarihli hükmün sanığın yokluğunda verildiği 20.04.2010 günü usulüne uygun tebliğ edildiği bu sanık açısından süresinde temyiz edilmediği gerekçesi ile hükmün kesinleştirilerek infaza verildiği diğer sanıklar ... ve ...'nin temyiz talepleri değerlendirilmek üzere dosyanın dairemize gönderildiği, ancak dosya içerisinde bulunan Antalya 14.Asliye Ceza Mahkemesinin Antalya Cumhuriyet Başsavcılığına gönderildiği 07.04.2011 tarihli yazı da, sanık ... hakkındaki kararın adı geçen sanık tarafından temyiz edilmekle Yargıtay ilgili Ceza Dairesine gönderilmek üzere 03.05.2010 tarihinde Antalya Cumhuriyet Başsavcılığına teslim edildiğinin belirtilmiş olması ve dosya içerisinde sanık ...'in dilekçesinin bulunmadığı anlaşılmakla adı geçen sanığın yapılmış bir temyiz başvurusunun bulunup bulunmadığı hususu araştırılarak temyiz edilmiş ve deftere kaydı varsa temyiz defterinin ilgili sayfasının onaylı fotokopisinin eklenerek iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 05.09.2013 tarihinde oybirliğiyle karar verildi.
