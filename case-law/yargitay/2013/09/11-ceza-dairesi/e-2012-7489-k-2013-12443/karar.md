@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/7489 E. , 2013/12443 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 1)Sanık ... hakkında; Mahkumiyet
+2)Sanık ... hakkında: Mahkumiyet, temyiz isteminin reddi
+
+1- Sanık ...'nin temyiz isteminin reddine dair ek karara yönelik temyiz itirazlarının incelenmesinde;
+Sanığın, yokluğunda verilip 06.04.2011 tarihinde usulüne uygun olarak tebliğ edilen hükmü 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 310. maddesinde öngörülen bir haftalık yasal süresinden sonra 28.04.2011 havale tarihli dilekçesi ile temyiz ettiği anlaşılmakla, yasal süresi geçtikten sonra vaki temyiz talebinin reddine dair mahkemenin 10.05.2011 gün ve 2010/843 esas, 2011/129 sayılı ek kararında bir isabetsizlik görülmediğinden, sanığın bu karara yönelik temyiz itirazlarının reddiyle temyiz isteminin reddine ilişkin ek kararın istem gibi ONANMASINA,
+2- Sanık ... hakkında ''resmi belgede sahtecilik'' suçundan kurulan hükme yönelik sanığın temyiz itirazlarına gelince;
+Sanığın aşamalardaki tüm ifadelerinde suçlamayı kabul etmediği ve temyiz dilekçesinde 02.06.2010 tarihinden beri cezaevinde bulunduğunu savunduğu, diğer sanık ...'nin kollukta alınan ifadesinde aracının muayenesini Kemal isimli ... numaralı telefonu kullanan tanımadığı bir şahsa yaptırdığını beyan etmesine rağmen Cumhuriyet Savcılığında ve mahkemede alınan beyanlarında ise muayene işlemini ismini bilmediği 5383480123 numaralı telefonu kullanan tanımadığı bir şahsa yaptırdığını, bu şahsı görse tanıyabileceğini ve olay sırasında yanında yeğeni...'ın da bulunduğunu ifade etmesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi açısından ismi geçen...'ın olayla ilgili tanık sıfatı ile ifadesinin alınması ve sanığın duruşmaya getirtilerek ismi geçen... ve ... ile yüzleştirilmesi, sahte muayene işlemine ait el yazıları ve imzanın sanığın eli mahsülü olup olmadığının araştırılması ve sanığın hangi tarihten itibaren cezaevinde bulunduğu saptanıp toplanan tüm deliller birlikte değerlendirilerek sonucuna göre hukuki durumun belirlenmesi gerektiği gözetilmeden, eksik soruşturmayla yazılı şekilde mahkumiyetine hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 06.09.2013 gününde oybirliğiyle karar verildi.
