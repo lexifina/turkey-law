@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/304 E. , 2013/12417 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet
+
+Katılan idare vekilinin, T.C. Maliye Bakanlığı Baş Hukuk Müşavirliği ve Muhakemat Genel Müdürlüğünün 27.07.2009 gün ve 27842 sayılı “olur”una dayanarak 17.08.2009 havale tarihli dilekçeyle temyiz isteminden vazgeçtiği, sanıklar müdafinin 06.06.2009 havale tarihli temyiz dilekçesinin içeriğinden sanık ... yönünden temyiz isteminin bulunmadığı, sanık ... hakkındaki mahkumiyet kararını temyiz ettiği anlaşılmakla, buna hasren yapılan incelemede gereği görüşüldü;
+5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri hükmü uyarınca; sanığa yüklenen “resmi belgede sahtecilik” suçunun 01.06.2005 tarihinde yürürlüğe giren ve lehe olan 5237 sayılı TCK’nun 204/1. maddesinde öngörülen cezasının üst sınırı itibariyle tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nun 66/1-e, 67/4 ve 5271 sayılı CMK’nun 223/8.maddeleri uyarınca DÜŞÜRÜLMESİNE, suça konu belgelerin dosyada delil olarak saklanmasına 06.09.2013 gününde oybirliği ile karar verildi.
