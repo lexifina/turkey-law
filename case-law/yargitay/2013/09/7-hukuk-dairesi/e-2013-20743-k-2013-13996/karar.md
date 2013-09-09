@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/20743 E. , 2013/13996 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle Ticaret Sicil Memurluğu yazısından davalı şirketin nevinin 20.4.2009 tarihli yönetim kurulu kararı ile ... Turizm Seyahat A.Ş. olarak değiştirilmesine rağmen mahkemece karar başlığında ... Turizm Seyahat Ltd. Şirketi olarak yazılması yanlış ise de bu maddi hatanın mahkemece her zaman düzeltilmesinin mümkün olduğunun anlaşılmasına göre davacı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, temyiz harcı davacıdan peşin alındığından yeniden alınmasına yer olmadığına, 09.09.2013 gününde oybirliğiyle karar verildi.
