@@ -1,0 +1,6 @@
+(Kapatılan)15. Ceza Dairesi 2013/9583 E. , 2013/12751 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Hükmolunan cezanın miktar ve türüne göre karar tarihi itibariyle; 5320 sayılı Ceza Muhakemesi Kanunun Yürürlük ve Uygulama Şekli Hakkındaki Kanuna, 6217 sayılı Yargı Hizmetlerinin Hızlandırılması Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 26. maddesiyle eklenen geçici 2. maddesi uyarınca, doğrudan verilen 3.000 TL ve altında kalan adli para cezalarının temyizinin mümkün olmaması nedeniyle 1412 sayılı CMUK’un 315. maddesi uyarınca sanığın temyiz talebinin reddine karar verilmesi gerekirken, henüz yürürlükte bulunmayan 5271 sayılı CMK’nın 296. maddesi uyarınca ret kararı verilmesi kanuna aykırı ise de; bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan, ek karara ilişkin hükümde yer alan “temyiz talebinin CMK’nın 296. maddesi gereğince reddine” ibaresinin çıkarılarak yerine “temyiz isteminin 5320 sayılı Kanun’un 8/1 maddesine istinaden uygulanması gereken 1412 sayılı CMUK’un 315. maddesi uyarınca reddine” denilmesi suretiyle, diğer yönleri usul ve kanuna aykırı olan ek kararın DÜZELTİLEREK ONANMASINA, 09.09.2013 tarihinde oybirliğiyle karar verildi.
