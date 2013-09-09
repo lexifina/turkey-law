@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2013/5631 E. , 2013/7603 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan yargılaması sonunda kurulan 03.05.2012 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi Hazine tarafından istenilmekle, tayin olunan 20.11.2012 günü için yapılan tebligat üzerine, temyiz eden davalı Hazine vekili Av. ... ile davalı ... Yönetimi vekili Av. ... ve davacı ... geldiler, başka gelen olmadı, açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten sonra, gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Daha sonra dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+K A R A R
+
+Davacı gerçek kişi, ... Merkez İlçesi, ... Mahallesi, ... Mevkiinde bulunan dava dilekçesinde sınırlarını bildirdiği, 15410 m2 yüzölçümündeki taşınmazı ...'den 07.10.1971 tarih ve 5580 yevmiye sayılı zilyetlik devir sözleşmesi ile satın aldığını ve zilyet ettiğini, yararına zilyetlikle edinme koşullarının oluştuğunu iddia ederek, Medenî Kanunun 713. maddesi hükmüne göre adına tescilini istemiştir.
+Mahkemece, davanın kabulü ile ... Mevkiinde bulunan ve bilirkişi krokisinde (a) ile gösterilen 14987,50 m2 yüzölçümündeki taşınmazın davacı ... adına tapuya tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tescili istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 1996 yılında başlanıp 16.07.1999 tarihinde ilân edilerek 16.01.2000 tarihinde kesinleşen orman kadastrosu bulunmaktadır. Genel arazi kadastrosu ise 1974 yılında yapılmış ve sonuçları 24.04.1975 ilâ 24.06.1975 tarihleri arasında ilân edilmiş ve kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosuna, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 09/09/2013
+gününde oy birliği ile karar verildi.
