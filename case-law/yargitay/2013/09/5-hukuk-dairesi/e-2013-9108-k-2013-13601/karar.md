@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2013/9108 E. , 2013/13601 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4721 sayılı TMK.nun 1007. maddesi uyarınca tazminat davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacı vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 4721 sayılı TMK.nun 1007. maddesi uyarınca tazminat istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelerden; davacının 07.02.2008 tarihinde 29200 m2 yüzölçümlü olarak satın aldığı Topaklı Köyü 690 parsel sayılı taşınmazın, .... Kadastro Müdürlüğü tarafından 3402 sayılı Yasanın 22. maddesi uyarınca uygulamaya tabi tutularak, taşınmazın 22.079,02 m2'lik kısmının İkizce Köyü 1 nolu parsele binmeli (mükerrer) olması nedeni ile yüzölçümü ve sınırları düzeltilerek, 7120,98 m2 olarak yeniden davacı adına tescil edildiği, yapılan bu işlemin ilan edilerek kesinleşmesi üzerine, davacının tazminat istemli iş bu davayı açtığı anlaşılmıştır.
+4721 sayılı TMK.nun sorumluluk kenar başlığını taşıyan 1007. maddesinde "Tapu sicilinin tutulmasından doğan bütün zararlardan Devlet sorumludur. Devlet zararın doğmasında kusuru bulunan görevlilere rücu eder." hükmü yer almakta olup, tapu işlemleri, kadastro tespiti işlemlerinden başlayarak birbirini takip eden sıralı işlemler olup, tapu kütüğünün oluşumu aşamasındaki kadastro işlemleri ile tapu işlemleri bir bütün oluşturduğundan, bu kayıtlarda yapılan hatalardan da TMK.nun 1007. maddesi anlamında Devlet sorumludur. (HGK.nun 16.06.2010 gün ve 2010/4-349/318 sayılı kararı)
+Hal böyle olunca; 1950 yılında yapılan tapulama çalışmalarında 29200 m2 olarak tespit ve tescile tabi tutulan taşınmazın, sonradan yüzölçümü ve sınırlarının Kadastro Kanununun 22/a maddesi uyarınca, başka bir parsele binmeli olması nedeniyle düzeltilmesi sırasında oluşan zararın da kadastro işlemlerinden kaynaklandığı ve TMK.nun 1007. maddesi anlamında tazmini gerektiği muhakkak olup, işin esasına girilerek, taşınmazın niteliği tespit edilip, arazi ise gelir metodu esas alınarak; arsa ise emsal incelemesi yapılarak davacının zararının kapsamı belirlenerek talebin kabulüne karar verilmesi gerekirken, yasal olmayan gerekçelerle davanın reddine karar verilmesi,
+Doğru görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 09.09.2013 gününde oybirliğiyle karar verildi.
