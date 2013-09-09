@@ -1,0 +1,14 @@
+(Kapatılan)17. Hukuk Dairesi 2013/3510 E. , 2013/11619 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+Hükmüne uyulan bozma ilamında, dava konusu tasarrufun satış bedeli ile gerçek değeri arasında fahiş farkın mevcut olduğu, ayrıca 6183 S.K’nun 30. maddesi hükmüne göre de borçlunun malı bulunmadığı veya borca yetmediği takdirde amme alacağının bir kısmının veya tamamının tahsiline imkan bırakmamak maksadiyle borçlu tarafından yapılan bir taraflı muamelelerle borçlunun maksadını bilen veya bilmesi lazımgelen kimselerle yapılan bütün muamelelerin tarihleri ne olursa olsun hükümsüz olduklarının belirtilmiş olması ve somut olayda da davalı ...’in eşinin, borçlu ... ile eskiye dayanan tanışıklık ve arkadaşlıklarından dolayı onun amme alacağının bir kısmının veya tamamının tahsiline imkan bırakmamak maksadiyle hareket ettiğini bilen veya bilmesi lazımgelen kimselerden olduğunun kabulü gerektiği ve açıklanan maddi ve hukuksal olgular karşısında davanın kabulüne karar vermek gerektiğine değinilmiştir.
+Mahkemece bozmaya uyularak yapılan yargılama sonunda davanın kabulüne karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+1-Dosya içeriğine, bozmaya uygun karar verilmiş olmasına kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, bozma ile kesinleşmiş hususlarda yeniden inceleme yapılmasının mümkün olmamasına ve kararda yazılı diğer gerekçelere göre davalı ... vekilinin temyiz itirazlarının reddi gerekmiştir.
+2013/3510
+2013/11619
+2-1136 sayılı Avukatlık Kanunu’nun 168. maddesinde 16/6/2009 tarihinde ve 5904 sayılı Kanun’un 35. maddesi ile yapılan değişiklik sonucu hazırlanan Avukatlık Asgari Ücret Tarifesinde 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun uygulanmasından doğan her türlü davalar için avukatlık ücreti tutarının maktu olarak belirlenmesi gerektiğinin yazılmış olmasına karşın mahkemece nisbi vekalet ücreti tayini isabetli değildir. Ne var ki bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden 6100 Sayılı HMK.nin geçici 3/2. maddesi delaletiyle HUMK.nin 438/VII. maddesi uyarınca hükmün düzeltilerek onanması gerekmiştir.
+SONUÇ : Yukarıda açıklanan (1) numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle hüküm fıkrasının 3 numaralı bendinde yer alan "7.833,00 TL.” ibaresinin çıkarılarak yerine “1.200,00 TL maktu” ibaresinin yazılmasına ve hükmün bu hali ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalı ...'ye geri verilmesine, karar düzeltme yolu açık olmak üzere 09/09/2013 tarihinde oybirliği ile karar verildi.
