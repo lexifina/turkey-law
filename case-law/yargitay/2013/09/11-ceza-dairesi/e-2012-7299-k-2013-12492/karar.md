@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/7299 E. , 2013/12492 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Mahkumiyet, temyiz isteminin reddi
+
+I)Sanık ... hakkında resmi belgede sahtecilik ve dolandırıcılık suçlarından, sanıklar ..., ... ve ... hakkında ise resmi belgede sahtecilik suçundan kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde:
+Sanık ...’nın, 04.05.2010 günü usulüne uygun tebliğ olunan kararı yasal süresinden sonra 13.08.2010 tarihinde temyiz ettiği anlaşıldığından, vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 315. maddesi uyarınca reddine ilişkin 03.12.2010 günlü aynı sayılı ek karar usul ve yasaya uygun bulunduğundan,
+Sanık ..., ..., ... hakkında toplanan deliller karar yerinde incelenip yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı bir sebebin bulunmadığı, azaltıcı sebeplerin ise nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan,
+Sanıklar ... müdafii ile sanıklar ..., ... ve ...'nın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+II) Nitelikli dolandırıcılık suçundan sanıklar ..., ... ve ... hakkında verilen kararlara karşı temyiz itirazlarına gelince:
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “nitelikli dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 04.04.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ... müdafii ile sanıklar ... ve ...'ün temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 09.09.2013 gününde oybirliği ile karar verildi.
