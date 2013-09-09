@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2013/7249 E. , 2013/11069 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 30.03.2010 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 12.12.2012 günlü hükmün Yargıtayca incelenmesi davalılar ..., ... ve ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Davalılardan ... ve ... davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile taşınmaz üzerindeki ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hüküm, davalılar ..., ... ve ... vekili tarafından temyiz edilmiş, Yargıtay 6. Hukuk Dairesinin 09.05.2012 tarihli ve 2012/4219-6965 sayılı kararı ile tapu maliki .. kızı ... ... ait veraset ilamının temini için dosyanın mahkemesine geri çevrilmesine karar verilmiştir. Mahkemece temyiz eden davalılar vekiline davetiye gönderilerek ... ...'a ait veraset ilamını iki hafta içerisinde dosyaya sunmadığı takdirde temyiz talebinden vazgeçmiş sayılacağı ihtar edilmiş ve adı geçene ait veraset ilamı sunulmadığı gerekçesi ile temyiz istemi reddedilmiş, anılan ret kararı da davalılar vekili tarafından temyiz edilmiştir.
+Davada taraf teşkilinin sağlanıp sağlanmadığının denetlenebilmesi için İsa kızı ... ...'a ait veraset ilamının temin edilmesi zorunlu olup bu hususta temyiz edenler vekiline kesin süre verilerek süreye uymadığından bahisle temyiz talebinin reddine karar verilmesi doğru olmamıştır. Bu nedenle mahkemenin 19.12.2012 tarihli temyiz talebinin reddine dair ek kararının kaldırılmasına karar verilerek davanın esasının incelenmesine geçilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır.
+Paydaşlığın giderilmesi davasını paydaşlardan biri veya birkaçı diğer paydaşlara karşı açar. HMK'nın 27. maddesi uyarınca davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birinin ölümü halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Somut olaya gelince; dava konusu taşınmazda paydaş olan İsa kızı ... ... ölü olup dosya içerisinde mevcut Kadirli Sulh Hukuk Mahkemesinin 23.05.2012 tarihli ve 2010/301 E 2012/428 K sayılı “Mirasçılık Belgesinin İptali” kararına göre ... ... mirasçılarının tamamı davada yer almamıştır.
+Bu durumda, İsa kızı ... ... mirasçıları davaya dahil edilerek taraf teşkili sağlandıktan sonra işin esası hakkında bir karar verilmelidir. Mahkemece bu husus gözardı edilerek taraf teşkili sağlanmadan yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin yatırılan harcın istek halinde yatıranlara iadesine, 09.09.2013 tarihinde oybirliği ile karar verildi.
