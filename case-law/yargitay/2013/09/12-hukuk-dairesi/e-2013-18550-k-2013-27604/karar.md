@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2013/18550 E. , 2013/27604 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu aleyhine kambiyo senetlerine mahsus haciz yoluyla başlatılan takipte borçlu, ... 1. İcra Hukuk Mahkemesinin 2012/926 E. 2013/239 K. sayılı kararı ile takibin iptaline karar verilmesi üzerine hacizlerin kaldırılması için icra müdürlüğüne başvurmuş, müdürlükçe iptal kararı uyarınca talep kabul edilerek hacizlerin kaldırılmasına karar verilmiştir. İcra müdürlüğünün bu işlemine karşı alacaklı, takibin iptaline ilişkin icra mahkemesi kararının kesinleşmediğini ileri sürerek şikayet yoluna başvurmuş, mahkemece şikayetin kabulüne karar verilmiştir.
+İİK.nun 364/3.maddesi uyarınca icra mahkemesi kararlarının temyizi satış dışında icra takip işlemlerini durdurmaz. Bu nedenle icra mahkemesi kararlarının uygulanması için kesinleşmesi gerekmez. Buna göre ... 1. İcra Hukuk Mahkemesi'nin 2012/926 E.- 2013/239 K. sayılı kararı ile takibin iptaline karar verildiğine göre, icra müdürlüğünün hacizlerin kaldırılmasına ilişkin işlemi hukuka ve usule uygundur.
+O halde mahkemece şikayetin reddine karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09/09/2013 gününde oybirliğiyle karar verildi.
