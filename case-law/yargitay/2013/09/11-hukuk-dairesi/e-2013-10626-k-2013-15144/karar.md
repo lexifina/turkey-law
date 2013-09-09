@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/10626 E. , 2013/15144 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Tokat 1. Asliye Hukuk Mahkemesi’nce verilen 15.04.2013 tarih ve 2013/107-2013/107 sayılı kararın Yargıtayca incelenmesi davacılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacılar vekili, davalı şirketin 06.02.2013 tarihli genel kurul kararlarının hukuka aykırı olduğunu ileri sürerek, anılan genel kurul kararının iptalini ve davacı müvekkillerinin ileride doğması muhtemel telafisi güç ya da imkansız zararlarının önlenmesi amacı ile tensiple birlikte dava konusu genel kurul kararının yürütülmesinin tedbiren geri bırakılmasını talep etmiştir.
+Mahkemece, dosya üzerinden yapılan inceleme sonucunda, HMK'nın 389 ve devamı maddeleri ile TTK'nın 449. maddesi nazara alınarak dosyaya sunulan bilgi ve belgeler, davanın niteliği ve mahiyeti nazara alınarak davacı tarafça talep edilen genel kurul kararlarının yürütülmesinin tedbiren durdurulması talebinin reddine karar verilmiştir.
+Kararı, ihtiyati tedbir isteyen davacılar vekili temyiz etmiştir.
+Dava, anonim şirket genel kurul kararının uygulanmasının durdurulması yolunda ihtiyati tedbir istemine ilişkindir.
+Mahkemece, dosya üzerinden yapılan inceleme sonucunda, istemin içeriği ve dosya kapsamına göre tedbir talebinin reddine karar verilmiştir. Ancak talep tarihi itibariyle yürürlükte bulunan 6102 sayılı TTK'nın 449. göre, genel kurul kararı hakkında iptal ya da butlan davası açıldığı takdirde mahkeme, yönetim kurulu üyelerinin görüşünü aldıktan sonra dava konusu kararın yürütülmesinin geri bırakılmasına karar verebilir. Bu itibarla, davalı şirketin yönetim kurulu üyeleri dinlenilmeden karar verilmesi doğru olmayıp bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati tedbir isteyen davacılar vekilinin temyiz itirazlarının kabulü ile hükmün anılan taraf yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 09.09.2013 tarihinde oybirliğiyle karar verildi.
