@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2013/1358 E. , 2013/5191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen kooperatif üyeliğinden ihraç kararının iptali davası sonucunda verilen hükmün düzeltilerek onanmasına ilişkin Dairemizin ........2012 gün ve 2012/5369 Esas, 2012/7446 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+
+- KARAR -
+
+Davacılar vekili, müvekkillerinden ...'nın davalı kooperatifin denetim kurulu üyesi, diğer davacıların da yönetim kurulu üyesi oldukları dönemde yapılan müfettiş incelemesinde pay borçlarının olduğunun tespit edildiğini, davacıların pay borçlarını ödemelerine rağmen davalı kooperatif yönetim ve denetim kurulu üyeliğinden ihraç edildiklerini ileri sürerek, ....07.2008 gün ve 264 sayılı kararının iptaline, davacıların yönetim kurulu üyeliği görevlerine iadesine karar verilerek muarazanın giderilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, anasözleşme gereğince davacıların mevcut görevlerine son verilmesi kararının alındığını savunarak, davanın reddine karar verilmesini istemiştir.
+Mahkemece, iddia, savunma, toplanan kanıtlar ve tüm dosya kapsamına göre; davanın reddine dair verilen kararın davacılar vekili tarafından temyiz edilmesi üzerine Dairemizin ....07.2011 tarih, 2011/315 Esas ve 2011/177 Karar numaralı ilamıyla, davacılara en az onbeş gün önce yükümlülüklerinin bildirilip yerine getirmelerinin istenmesinin gerektiği, somut olayda ise, bu hususla birlikte aksi halde görevlerine son verileceğini de bildiren ihtarname gönderilmeden davacıların görevlerine son verildiği gerekçesiyle, davanın reddine ilişkin karar bozulmuş; davalı vekilinin karar düzeltme talebi üzerine Dairemizin ........2011 tarih, 2011/1904 Esas ve 2011/2085 Karar sayılı ilamı ile bu kez bozma gerekçesi kısmen değiştirilerek mahkeme kararı bozulmuş; mahkemece bozma ilamına uyularak yargılama sonunda da, bozma ilamında belirtilen gerekçelerle davalı kooperatifin yönetim kurulunca verilen ....07.2008 tarih ve 264 sayılı ihraç kararının iptaline, davacıların yönetim kurulu üyeliği görevlerine iadesine dair verilen karar, Dairemizin ........2012 tarih ve 2012/5369 Esas, 2012/7446 Karar sayılı ilamı ile düzeltilerek onanmıştır.
+Bu kez, davalı vekili karar düzeltme isteminde bulunmuştur.
+... ilamında belirtilen gerektirici sebeplere göre, HUMK'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme isteminin REDDİNE, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, takdiren 219,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 09.09.2013 tarihinde oybirliğiyle karar verildi.
