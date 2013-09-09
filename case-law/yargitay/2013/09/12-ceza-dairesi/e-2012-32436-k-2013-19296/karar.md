@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/32436 E. , 2013/19296 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle Yaralama
+Hüküm :TCK'nın 89/4, 62/1, 51/1-3-7-8, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii, katılan ... vekili ve katılan ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında CMK’nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiş; 29.06.2008 olan suç tarihinin “26.09.2008” şeklinde yazılması, mahallinde düzeltilebilir yazım yanlışlığı olarak değerlendirilmiş;sürücü belgesinin onaylı örneği getirtilmeden TCK'nın 53/6. maddesi uyarınca geri alınmasına karar verilmesi, UYAP sisteminden temin edilen ve dosya içine konulan, sanığa ait sürücü belgesinin, suç tarihi itibariyle ve halen geçerli olduğunun anlaşılması sebebiyle bozma konusu yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, zararların karşılandığına, lehe hükümlerin uygulanması gerektiğine, sair nednlere; katılan ... vekilinin, sanık hakkında tayin olunan hapis cezasının ertelenmesininin hakkaniyete aykırı olduğuna; katılan ...'in, az ceza verildiğine, takdiri indirimin yasal şartlarının gerçekleşmediğine, eksik incelemeye, sair nedenlere ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sonuç olarak 1 yıl 8 ay hapis cezasına mahkum edilen ve bu cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 51/3. maddesi uyarınca tayin edilecek denetim süresinin, ceza süresinden az olamayacağının gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 4. bendinde yer alan “1 YIL” ibaresinin “1 YIL 8 AY” şeklinde değiştirilerek, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 09.09.2013 tarihinde oybirliğiyle karar verildi.
