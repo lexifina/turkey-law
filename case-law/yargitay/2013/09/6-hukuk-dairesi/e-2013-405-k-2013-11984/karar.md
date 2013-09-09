@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/405 E. , 2013/11984 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Alacak
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak davasına dair karar, davacılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, hor kullanma alacağı istemine ilişkindir. Mahkemece, davanın zamanaşımı nedeniyle reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili, kiracının kira süresi içerisinde sözleşmeye aykırı olarak gayrimenkulde hasar meydana gelmesine neden olduğunu belirterek, 10.000 TL hasar masrafı ile 1.500 TL hasar tespit masrafının tahsiline karar verilmesini istemiştir. Davalı vekili, zamanaşımı def'i ileri sürerek davanın reddini savunmuştur. Mahkemece, zamanaşımı nedeniyle davanın reddine karar verilmiştir.
+Taraflar arasında 01.01.2000 başlangıç tarihli, bir yıl süreli kira akdinin varlığı ve akdin 18/06/2010 tarihinde feshedilerek kiralananın aynı tarihte kiraya veren tarafa teslim edildiği, davanın ise 12/08/2011 tarihinde açıldığı konusunda taraflar arasında bir uyuşmazlık yoktur. Uyuşmazlık, zamanaşımı süresinin ne olması gerektiği noktasında toplanmaktadır. Davacının alacak iddiası, kiralananın hor kullanımından doğan tazminat alacağı olup, zarar yalın bir haksız eylemden kaynaklanmayıp taraflar arasında düzenlenen kira sözleşmesine bağlı olarak gerçekleşmektedir. Bu nedenle zamanaşımı süresinin tesbitinde uygulanması gereken Kanun hükmü Borçlar Kanununun 60.maddesi olmayıp, 125. maddesi hükmüdür. Bu durumda dava sözleşmeden kaynaklanan on yıllık zamanaşımı süresine tabi olduğundan ve dava tarihi itibariyle 10 yıllık süre dolmadığından işin esası hakkında bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ;Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 09/09/2013 tarihinde oybirliğiyle karar verildi.
