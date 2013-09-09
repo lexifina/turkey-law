@@ -1,0 +1,7 @@
+(Kapatılan)15. Ceza Dairesi 2012/13358 E. , 2013/12708 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+5411 sayılı Bankacılık Kanunu'un 92. maddesine göre; “...'nun (TMSF) Başkan yardımcıları, daire başkanları, müdürler, başkanlık müşavirleri ve meslek personeli kadro karşılığı sözleşmeli statüde istihdam edilir. Kadro karşılığı sözleşmeli çalışan Kurum personeli ücret, mali ve sosyal haklar dışında, diğer personel ise her türlü hak ve yükümlülükleri yönünden; 657 sayılı Devlet Memurları Kanunu'na tabidir” hükmünü içerdiği, bu madde hükmüne göre, adı geçen kişilerin 657 sayılı Kanun'a tabi oldukları, sanıklar ..., ... ve ...'un, TMSF personeli olmaları ve kayyımlık faaliyetinin icrası kapsamında görev üstlenen kamu görevlisi sayılmaları karşısında, kamu görevlisi sayılan genel müdürün ve diğer sanıkların, görevi nedeniyle zilyetliği kendisine devredilmiş olan, koruma ve gözetimiyle yükümlü olduğu mallar üzerinde görevinin gerekleriyle bağdaşmayan bir surette tasarrufta bulunduğu iddia edilmekle, eylemlerinin 5237 sayılı TCK'nın 247. maddesi kapsamında zimmet suçu kapsamında kalacağı anlaşılmakla,
+İddianamedeki anlatım ve sanıklar ..., ... ve ...'un kamu görevlisi olmaları karşısında, Yargıtay Kanunu'nun Değişik 14.maddesi gereğince temyiz incelemesinin Yüksek ( 5.) Ceza Dairesinin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 09/09/2013 gününde oybirliğiyle karar verildi.
