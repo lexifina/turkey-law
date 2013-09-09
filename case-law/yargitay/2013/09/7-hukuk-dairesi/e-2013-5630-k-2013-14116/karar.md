@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/5630 E. , 2013/14116 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi taraf vekillerince istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle hüküm altına alınan kıdem tazminatı alacağı için fesih tarihi olan 22.12.2009 tarihinden itibaren faiz yürütülmesi gerekirken hüküm fıkrasında 22.12.2011 tarihinden faiz yürütülmüş olması hatalı ise de daktilo hatası olan bu yanlışlığın talep halinde mahkemece her zaman düzeltilmesinin mümkün olduğunun anlaşılmasına göre taraf vekillerinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davacı ve davalıya yükletilmesine, 9.9.2013 gününde oybirliğiyle karar verildi.
