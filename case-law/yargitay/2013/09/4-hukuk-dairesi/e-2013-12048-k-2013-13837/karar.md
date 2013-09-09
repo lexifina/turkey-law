@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/12048 E. , 2013/13837 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 10/06/2010 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 21/03/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle uğranılan maddi ve manevi zararın giderilmesi istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, sahibi olduğu cins dişi köpeğine altı aylıkken kalça çıkıklığı teşhisi konduğunu, her iki ayağının kalçadan bağlarının kopması ve sentetik bağ yerleştirilmesi gerektiğinin söylenmesi üzerine tedavisi için köpeğini davalı ...., tedavi sürecinden sonra köpeğinin ayağında felç meydana geldiğini belirterek uğradığı maddi ve manevi zararın davalıya ödetilmesi isteminde bulunmuştur. Davalı ise, davanın reddini savunmuştur.
+Davalı belediye bir kamu tüzel kişisidir. İşlem ve eylemleri kural olarak kamusal nitelik taşır. Davalı Belediye Başkanlığı'na ait Sahipsiz Hayvanlar Doğal Yaşam ve Tedavi Merkezinde görevli veteriner hekimleri tarafından yapılan tedavi sonrasında zarara uğranıldığı savunulduğuna göre; istemin idare hukuku kuralları çerçevesinde ve idari yargı yerinde değerlendirilmesi gerekmektedir. İdare’nin hizmet kusuru niteliğindeki eylemi sonucu meydana gelen zararlardan dolayı; İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince İdare’ye karşı, idari yargı yerinde tam yargı davası açılması gerekir. Görev sorunu, açıkça veya hiç ileri sürülmese de kendiliğinden (re’sen) dikkate alınır. Mahkemece, davalı belediye yönünden yargı yolu bakımından dava dilekçesinin reddine karar verilmesi gerekirken işin esasının incelenmesi usul ve yasaya aykırı bulunduğundan kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda açıklanan nedenle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 09/09/2013 gününde oybirliğiyle karar verildi.
