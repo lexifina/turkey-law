@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/20365 E. , 2013/14098 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle davacıya isnat edilen eylemin niteliği itibariyla taraflar arasındaki ... ilişkisinin tamamen ortadan kalktığı, davacının işverene yönelik sadakat ve özen yükümlülüğünü ağır şekilde ihlal ettiği, davacının doğruluk ve bağlılıkla bağdaşmayan davranışlarıyla neden olduğu feshin haklı nedene dayandığının anlaşılmasına göre davacı vekilinin yerinde olmayan tüm temyiz itirazlarının reddiyle sonucu itibariyle doğru olan hükmün bu gerekçe ile ONANMASINA, davacıdan harç peşin alındığından yeniden alınmasına yer olmadığına, 09.09.2013 gününde oybirliğiyle KESİN olarak karar verildi.
