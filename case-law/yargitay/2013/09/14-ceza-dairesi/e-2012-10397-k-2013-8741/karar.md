@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2012/10397 E. , 2013/8741 K.
+
+"İçtihat Metni"KARAR
+
+Kişiyi hürriyetinden yoksun kılma suçuna teşebbüsten sanıklar ... ve ...'un bozma üzerine yapılan yargılamaları sonunda; sanık ...'in atılı suçtan mahkûmiyetine, sanık ... hakkında atılı suçtan kurulan mahkûmiyet hükmünün açıklanmasının geri bırakılmasına dair ... Asliye Ceza Mahkemesinden verilen 08.06.2010 gün 2010/533 Esas, 2010/887 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanık ... hakkında kurulan hükmün açıklanmasının geri bırakılmasına dair kararın, 5271 sayılı CMK.nın 231/12. maddesine göre itiraza tâbi olup temyizi mümkün bulunmadığından, CMK.nın 264. maddesi de gözetilerek temyiz isteğinin itiraz mahiyetinde kabulü ile mahallinde merciince değerlendirilip gerekli karar verilebileceğinden, incelemenin sanık ... hakkında kurulan hükümle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık ... müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 09.09.2013 tarihinde oybirliğiyle karar verildi.
