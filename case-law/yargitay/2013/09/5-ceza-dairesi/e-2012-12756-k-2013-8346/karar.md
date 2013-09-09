@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2012/12756 E. , 2013/8346 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme, görevli memura hakaret
+HÜKÜM : Mahkümiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıkların tekrar suç işlemeyeceğine dair subjektif koşula ilişkin takdir hakkının yargılamayı yürüten ve sanıkları huzurda gözlemleyen mahkeme tarafından sanıklar lehine kullanılmadığına ilişkin gerekçe ve hakaret suçundan takdire dayalı olarak hapis cezasının tercih edilmesi gözetilerek tebliğnamedeki 1 ve 2 nolu bozma düşüncelerine iştirak edilmemiş, sanıkların birden fazla kamu görevlisine karşı direnme ve hakaret suçlarını işlemesi nedeniyle zincirleme suç hükümleri uyarınca TCK'nın 43/2. maddesinin, ayrıca hakaret suçunun alenen işlendiği halde TCK'nın 125/4. maddesinin uygulanmaması ise karşı temyiz bulunmadığından bozma nedeni sayılmamış, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sanık ... hakkındaki hükümlere yönelik sair temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanık ...'ın adli sicil kaydındaki ... 2. Asliye Ceza Mahkemesinin 18/07/2006 gün 2006/331 Esas, 2006/692 Karar sayılı hükümlülüğünün kesin nitelikte 2.000 TL adli para cezasına ilişkin olması karşısında tekerrüre esas alınamayacağının gözetilmemesi,
+Kanuna aykırı ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden yargılama yapılmaksızın düzeltilmesi mümkün bulunduğundan aynı Yasanın 322. maddesinin verdiği yetkiye dayanılarak her iki suç yönüyle hüküm fıkrasındaki “Sanık ...'ın celp olunan mahkümiyet ilamlarında ilk kez tekerrüre esas mahkümiyeti bulunduğu anlaşıldığından sanığın cezasının infaz ederken TCK'nın 58. maddesi gereğince mükerirlere özgü infaz rejimine tabi tutulmasına ve hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına, ceza infaz olunur iken 5275 sayılı yasanın 108/2. maddesinin gözetilmesine” ibarelerinin tümüyle çıkartılması suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK, diğer sanıklar hakkındaki hükümlerin ise doğrudan ONANMASINA, 09/09/2013 tarihinde oybirliğiyle karar verildi.
