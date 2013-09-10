@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/11292 E. , 2013/8374 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ün yapılan yargılanması sırasında; Gönen Asliye Ceza Mahkemesiyle Çan Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çan Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gönen Asliye Ceza Mahkemesinin 08/02/2013 gün ve 2013/45 E. 2013/73 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2013 tarihinde oybirliğiyle karar verildi.
