@@ -1,0 +1,10 @@
+21. Hukuk Dairesi 2013/2889 E. , 2013/15630 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle 43.946.73.TL. maddi ve manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün davacı vekilince süresinde duruşmalı olarak davalı vekilince de süresi dışında temyiz edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 10/09/2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı vekili Avukat ... geldi. Karşı taraf adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+1-Hüküm, İş Mahkemesinden verilmiştir. 5521 sayılı İş Mahkemeleri Kanununun 8.maddesi hükmüne göre ise İş Mahkemelerinden verilmiş bulunan nihai kararların 8 gün içinde temyiz olunması gerekir.
+Olayda hüküm 10.01.2013 tarihinde, temyiz eden davalı, ... Emaye Mamulleri Sanayi AŞ vekiline tebliğ edilmiş, temyiz ise 21.01.2013 tarihinde vuku bulmuştur. Bu duruma göre davada 8 günlük temyiz süresi fazlası ile geçmiştir.
+O halde, 01.06.l990 Tarih ve l989/3 E. 1990/4 K. sayılı Yargıtay İçtihadı Birleştirme kararı da göz önünde tutularak, davalı ... Döküm Emaye Mamulleri Sanayi AŞ vekilinin, temyiz dilekçesinin, süre aşımı yönünden reddine
+2-Davacı ... vekilinin temyizine gelince; Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı ... vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, temyiz harcının istek halinde temyiz eden davalıya iadesine, aşağıda yazılı temyiz harcının temyiz eden davacıya yükletilmesine 10.09.2013 gününde oybirliğiyle karar verildi.
