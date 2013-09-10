@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/11304 E. , 2013/8362 K.
+
+"İçtihat Metni"Haksız tahrik altında silahla basit yaralamaya teşebbüs, hakaret, silahla tehdit, hukuki ilişkiye dayanan alacağı tahsil amacıyla yağma suçlarından sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Tokat Ağır Ceza Mahkemesiyle Niksar Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Niksar Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tokat Ağır Ceza Mahkemesinin 14/05/2013 gün ve 2013/131 E. 2013/143 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2013 tarihinde oybirliğiyle karar verildi.
