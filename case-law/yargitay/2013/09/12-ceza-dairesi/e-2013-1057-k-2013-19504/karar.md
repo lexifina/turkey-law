@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/1057 E. , 2013/19504 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 74/1, 5237 sayılı TCK'nın 35/2, 62, 51/1 maddeleri uyarınca mahkumiyet ve hapis cezasının ertelenmesi
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık müdafinin duruşmalı inceleme isteminin, hükmedilen cezanın on yıl hapis cezasından aşağı olması nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 318 ve 5271 sayılı CMK'nın 299. maddeleri gereğince reddine karar verilerek yapılan incelemede;
+Suçtan zarar gören ve davaya katılmasına karar verilen Kültür ve Turizm Bakanlığının gerekçeli karar başlığında katılan olarak gösterilmemesi mahallinde düzeltilebilir eksiklik olarak değerlendirilmiş olup,
+Suç tarihinde, sanık ...'in, haklarında hükmün açıklanmasının geri bırakılmasına karar verilen sanıklar.... ve ... ile define aramak amacıyla fikir ve eylem birliği içerisinde bir araya gelerek adı geçen sanıklar tarafından Konya Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun 09/10/1997 tarih ve 3008 sayılı kararı ile tescil edilen 2. derece arkeolojik sit alanı içerisinde yer alan Konya İli, Selçuklu İlçesi, Eğribayat Köyü, Kum Ocakları mevkiinde, arazinin muhtelif yerlerinde toplam 13 adet, her biri yaklaşık 30 cm derinliğinde, 50 cm genişliğinde olmak üzere izinsiz olarak gerçekleştirilen kazı eylemine, ... içerisinde bekleyerek gözcülük yapmak suretiyle katıldığı, kazı çukurlarının boyutlarının, ülkemizde toprak işleme derinliği olarak kabul edilen 40 cm'yi aşmaması nedeniyle eylemin teşebbüs aşamasında kaldığı anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sanığın üzerine atılı suçu işlemediğine, suça konu yerin sit alanı içerisinde olmadığına, eksik kovuşturma ile karar verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 10/09/2013 tarihinde oybirliğiyle karar verildi.
