@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/11289 E. , 2013/8377 K.
+
+"İçtihat Metni"Basit yaralama suçundan sanık ...'ın yapılan yargılanması sırasında; Diyarbakır 4. Sulh Ceza Mahkemesi tarafından verilen görevsizlik kararına karşı temyiz istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Diyarbakır 4. Sulh Ceza Mahkemesi tarafından verilen görevsizlik kararına karşı sanık müdafii tarafından 03/06/2013 havale tarihli dilekçeyle temyiz talebinde bulunulduğu, CMK'nın 5/2. maddesi uyarınca görevsizlik kararına karşı ancak itiraz yoluna başvurulabilmesi mümkün olup, temyiz istemiyle Yargıtay'a gönderilmesi isabetsiz olduğundan, gereği için incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2013 tarihinde oybirliğiyle karar verildi.
