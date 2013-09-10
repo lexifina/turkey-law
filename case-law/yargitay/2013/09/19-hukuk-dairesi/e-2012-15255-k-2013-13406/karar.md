@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2012/15255 E. , 2013/13406 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Ticaret Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vek. Av. ... gelmiş diğer taraftan kimse gelmemiş olduğundan, onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-KARAR-
+
+Davacı vekili, davalı kuruma ait çay ürünlerini 1985 yılı Şubat ayından itibaren Bulancak, Praziz, Tirebolu, Görele, Çanakçı ve Eynesil bölgesine pazarlayan ve satan bayisi olduğunu davalının Genel Müdürlüğünün 12.01.2010 tarihli yazılarına göre bayilik sözleşmesinin gerekçe gösterilmeden feshedildiğini, feshin haksız olduğunu ileri sürerek, muarazanın men'i yönünde fesih kararının iptali, sözleşmenin geçerli olduğunun tespiti ile sözleşmenin aynen ifasına, şimdilik 50.000 TL tazminatın 12.01.2010 fesih tarihinden itibaren reeskont faizi ile, 20.000 TL manevi tazminatın fesih tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, bayi olan davacı şirketin kendi bölgesi dışına çıkarak Samsun, Ordu ve Trabzon Bölgesine kuru çay sattığını, defalarca uyarıldığı halde tekrar ettiğini, davacının durumu ikrar ettiğini, haklı nedenle bayilik sözleşmesinin feshedildiğini belirterek, davanın reddini istemiştir.
+Mahkemece, dosya kapsamı, sözleşme, uyarı yazıları karşısında davacının üç kez yetkili olduğu bölge dışında çay satışı yaparak sözleşmeye aykırı davrandığı için davalının sözleşmeyi haklı nedenle feshettiği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı yararına takdir edilen 990,00 TL. duruşma vekalet ücretinin davacıdan alınarak davalıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 10.09.2013 gününde oybirliğiyle karar verildi.
