@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/154 E. , 2013/15894 K.
+
+"İçtihat Metni"... adına Av. ... ile 1- ..., 2-..., adlarına Av. ... 3- ... arasındaki dava hakkında ... 11. İş Mahkemesinden verilen 10.10.2012 günlü ve 2010/270 E., 2012/908 K. sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılar ... ve ... avukatına hükmün tefhiminin, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 489. maddesinin yollamada bulunduğu, aynı Kanunun 388. maddesindeki unsurları içerir biçimde yapılmadığı gibi tebliğ de edilmediği anlaşıldığından, gerekçeli kararın anılan davalılar vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosya mahalline geri çevrilmelidir.
+SONUÇ : Yukarıda açıklanan nedenlerle dava dosyasının mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 10.09.2013 gününde oybirliğiyle karar verildi.
