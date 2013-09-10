@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2012/17670 E. , 2013/17855 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 7258 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülüğüne ve müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın adli sicil kaydına konu olan Şırnak Ağır Ceza Mahkemesinin 1997/88-52 Esas- Karar ve 07.07.1997 tarihli ilamı ile tayin olunan 8 yıl 4 ay hapis cezasının iki ayrı suç nedeni ile verildiği ve içtima edildiği anlaşılmakla; tekerrür hükümleri uygulanırken ayrı suçlar nedeni ile tayin olunan hapis cezalarının ayrı ayrı değerlendirilmesi gerekirken , yazılı şekilde içtima edilen toplam ceza üzerinden uygulama yapılarak süresi içerisinde yeniden suç işlediğinden bahisle 5237 sayılı TCK 58/2-a fıkrasının tatbiki suretiyle, hatalı olarak sanık hakkında mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca, "Sanığın daha evvel Şırnak Ağır Ceza Mahkemesinin 1997/88-52 esas karar sayılı kararı ile 8 yıl 4 ay hapis cezası ile cezalandırılmasına karar verildiği bu cezanın 30.9.2005 tarihinde infaz edildiği , sanığın tekerrür süresi içinde yeniden suç işlediği anlaşılmakla sanığa verilen hapis cezasının TCK nun 58/1-6 maddesi gereğince mükerrire özgü infaz rejimine göre ÇEKTİRİLMESİNE, cezanın infazından sonra TCK.nun 58/6-7 maddesi gereğince hakkında denetimli serbestlik tedbiri uygulanacağının sanığa bildirilmesine (bildirildi)" dair paragrafın hükümden çıkartılarak diğer hükümlerin aynen bırakılmasına karar verilmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 10.09.2013 günü oybirliğiyle karar verildi.
