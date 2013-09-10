@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/20466 E. , 2013/27868 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Denizli 3. İcra Hukuk Mahkemesi
+TARİHİ : 06/09/2012
+NUMARASI : 2012/431-2012/498
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından şikayetçi borçlu aleyhine çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, borçlunun icra mahkemesine şikayet yoluna başvurarak dayanak çeke ilişkin zamanaşımı süresinin dolduğu gerekçesi ile icranın geri bırakılmasını talep ettiği görülmektedir.
+TTK.nun 730/18. maddesi göndermesiyle çeklerde de uygulanması gereken aynı Kanunun 662. maddesinde; dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi sebepleri ile zamanaşımının kesileceği belirtilmiştir. Öte yandan, alacaklı tarafından yapılan icra takip işlemleri de zamanaşımını keser. TTK. nun 663/2.maddesine göre ise, zamanaşımının kesilmesi ile kesildiği tarihten itibaren yeni bir süre işlemeye başlar.
+Somut olayda, örnek 10 ödeme emrinin tebliği ile takibin kesinleştiği, takibin kesinleşmesinden sonra alacaklı vekilinin şikayetçi borçlu hakkında haciz talebinde bulunduğu görülmektedir. 30.03.2010 tarihli haciz işleminden sonra 06.09.2010 tarihinde borçluların doğmuş ve doğacak hak ve alacaklarının haczi için Akbank Denizli şubesine İİK.m. 89/1 uyarınca haciz ihbarnamesi gönderilmesinin talep edildiği, icra müdürlüğünce talepte imza bulunmadığından talebin reddine karar verildiği görülmüştür. Alacaklı vekilince geçerli bir takip işlemi yapılmadığından bu talebin zamanaşımını kesmediğinin anlaşılması karşısında mahkemece bu hususta bir değerlendirme yapılarak oluşacak sonuca göre bir karar verilmesi gerekirken yazılı şekilde eksik inceleme ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10.09.2013 gününde oybirliğiyle karar verildi.
