@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2012/19228 E. , 2013/17925 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5490 sayılı yasaya aykırılık
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+... Cumhuriyet Başsavcılığınca düzenlenen iddianamedeki , "şüphelilerden...'ın annesi ...'ın 12/07/2001 tarihinde ölmesine rağmen bu ölümün Nüfus Müdürlüğüne bildirilmediği, bilahare şüphelilerden...'ın 01/12/2008 tarihinde ... Nüfus Müdürlüğüne müracaat ederek annesi ...'nın 12/07/2006 tarihinde öldüğünü beyan ettiği, şüphelinin bu beyanı doğrultusunda ... Kaymakamlığınca ... İlçe Jandarma Komutanlığına tahkikat yaptırıldığı, İlçe Jandarma Komutanlığının yaptığı tahkikatta bilgi sahibi olarak beyanları alınan şüpheliler ... ve .... diğer şüpheli...'ın talebi doğrultusunda .... ölüm tarihinin 12/07/2001 olduğunu bilmelerine rağmen 12/07/2006 olarak beyan ettikleri, ...'ın ölüm tarihinin nüfusa 12/07/2006 olarak tescil edildiği" yönündeki anlatıma, mahkemenin eylemi nitelemesine göre eyleminin sübutu halinde TCK'nun 204. maddesinde düzenlenen sahtecilik suçunu oluşturacak olmasına ve Yargıtay Kanunu'nun 14.maddesi ile Yargıtay Büyük Genel Kurulunun iş bölümüne ilişkin 12/05/2011 tarihli 2011/1 sayılı, 09/02/2012 tarihli 2012/1 sayılı ve 21.01.2013 tarihli 2013/1 sayılı kararlarına göre, temyiz inceleme görevi Yargıtay Yüksek 11. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın anılan Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11/09/2013 günü oybirliğiyle karar verildi.
