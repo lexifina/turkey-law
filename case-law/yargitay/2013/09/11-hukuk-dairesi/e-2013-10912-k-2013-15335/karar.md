@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/10912 E. , 2013/15335 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İZMİR FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İzmir Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 15/02/2011 gün ve 2010/86-2011/24 sayılı kararı onayan Daire’nin 11.03.2013 gün ve 2011/5792-2013/4652 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin “DENGE” ibareli seri markaların 1999’dan beri maliki olduğunu, süt ve süt ürünlerinde uzun zamandır kullana geldiklerini ve ayırt edici kıldıklarını; davalının yaptığı 2006/28981 sayılı “dengetat+şekil” ibareli başvuruya ilişkin yapılan itirazın TPE’ce haklı bularak davalı başvurusundan süt ve süt ürünlerinin çıkarıldığını; ancak davalının etiket, ambalaj ve ürün açısından “dengetat” markasını tescilli olmadığı süt ve süt ürünlerinde kullanarak müvekkilinin tanınmışlığından haksız kazanç sağladığını, itibarını zedelediğini ileri sürerek, markaya tecavüz ve haksız rekabet oluşturan eylemlerin tespitini, durdurulmasını, tedbir kararı verilerek tecavüzlü ürün ve ekipmana el konulmasını ve kararın ilanını talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kabulüne ilişkin verilen karar davalı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Bu kez, davalı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebepler ve uyuşmazlığın HUMK'nın 438/1. maddesinde belirtilen davalardan olmadığı gibi anılan maddenin 3. fıkrası uyarınca da duruşma yapılmasına gerek görülmemiş olmasına göre, davacı vekilinin HUMK'nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme isteminin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 10.09.2013 tarihinde oybirliğiyle karar verildi.
