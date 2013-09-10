@@ -1,0 +1,7 @@
+14. Ceza Dairesi 2012/3329 E. , 2013/8870 K.
+
+"İçtihat Metni"
+
+Reşit mağdureyi zorla kaçırıp alıkoyma suçundan sanık ...'ın bozma üzerine yapılan yargılaması sonunda; kasten yaralama suçundan mahkûmiyetine dair Eskişehir 1. Ağır Ceza Mahkemesinden verilen 30.03.2010 gün ve 2009/113 Esas, 2010/113 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan vekili ve sanık müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Oluşa uygun şekilde sanığın işlediği kabul olunan kasten yaralama suçunun düzenlendiği 765 sayılı TCK.nın 456/4. maddesinde öngörülen cezanın üst sınırı itibarıyla aynı Kanunun 102/4 ve 104/2. maddelerine göre, 7 yıl 6 aylık asli ve ilave zamanaşımına tâbi olduğu ve suç tarihi olan 27.08.2002'den karar tarihi olan 30.03.2010 tarihine kadar bu sürenin geçtiği gözetilmeden yazılı şekilde mahkûmiyet hükmü kurulması,
+Kanuna aykırı, katılan vekili ve sanık müdafilerinin temyiz itirazları bu itibarla yerinde görüldüğünden, 5237 sayılı TCK.nın 7/2 ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında açılan kamu davasının aynı Kanunun 322 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca zamanaşımı sebebiyle DÜŞMESİNE, 10.09.2013 tarihinde oybirliğiyle karar verildi.
