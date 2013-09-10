@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2011/32450 E. , 2013/20091 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü:
+1- Tehdit suçundan hükmolunan cezanın miktar ve türüne göre hükmün; 21.7.2004 tarihinde yürürlüğe giren 5219 sayılı Kanunun 3-B maddesiyle değişik 1412 sayılı CMUK’nun 305/1 maddesi gereğince hüküm tarihine göre temyizi mümkün olmadığından, sanık müdafinin temyiz isteminin aynı Kanunun 317. maddesi gereğince istem gibi REDDİNE,
+II- Hakaret suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+a) Ceza yasasında, hapis cezası ile adli para cezasının seçenekli yaptırım olarak öngörüldüğü durumlarda mahkemece, öncelikle hapis ya da adli para cezasının neden seçildiğine ilişkin yasal ve yeterli gerekçe gösterilmeli, daha sonra ise alt ve üst sınırları arasında yasal ve yeterli gerekçe gösterilerek ... ceza belirlenmelidir.
+Somut olayda sanığa yüklenen suç kamu görevlisine karşı görevinden dolayı hakaret suçu olup, hakaret suçunun düzenlendiği 5237 sayılı TCK'nun 125/1 maddesinde hapis ve adli para cezası olarak öngörülen seçenekli yaptırım, aynı maddenin 3-a fıkrasında yer ... görevliye hakaret suçunu da kapsadığından, kamu görevlisine karşı hakaret suçundan, seçenekli yaptırımlardan neden hapis ya da adli para cezasına hükmedildiğinin yasal ve yeterli gerekçesi gösterilip, daha sonra hükmedilen hapis ya da adli para cezasının alt ve üst sınırı arasında ... cezanın belirlenmesinde yasal ve yeterli gerekçe gösterilmesi gerekirken, yalnızca hapis cezasının alt ve üst sınırları arasında ... cezanın belirlenmesine ilişkin gerekçe gösterilmesi,
+b) Yargıtay Ceza Genel Kurulu’nun 03.02.2009 tarih ve 2008/11 - 250 2009/13 sayılı kararında da kabul edildiği gibi hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararın
+
+mahkemece yapılacak basit bir araştırma sonucu belirlenen maddi zarar olduğu, manevi zararı kapsamadığı, katılanın maddi bir tazminat talebi bulunmadığı gibi, dosya içindeki bilgi ve belgelerin incelenmesinde, katılanın sanığa yüklenen hakaret suçundan ... maddi bir zararının bulunmadığının anlaşılması karşısında; adli sicil kaydında yer ... önceki erteli hükümlülüklerinin yasal silinme koşulları bulunan sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işleyip işlemeyeceği hususundaki kanaat ile hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesi gerekirken “sanığın karşı tarafın manevi zararını karşılamadığı” şeklindeki gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık ... müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 10.09.2013 tarihinde oybirliğiyle karar verildi.
