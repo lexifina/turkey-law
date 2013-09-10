@@ -1,0 +1,22 @@
+(Kapatılan)17. Hukuk Dairesi 2013/8842 E. , 2013/11735 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... Anonim Türk Sigorta Şirketi vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-KARAR-
+Davacı vekili dava dilekçesinde, davalıların sürücüsü, işleteni ve zorunlu mali mesuliyet sigortacısı oldukları aracın sebebiyet verdiği kazada müvekkillerine sağlık sigorta poliçesi ile sigortalı ...'ın yaralandığını, müvekkilinin ...'ın tedavi masrafları olan 4.875,75 TL'yi 23.12.2008 tarihinde ödediğini, bu paranın davalılardan rücuen tahsili amacıyla başlattıkları takibe davalıların haksız olarak itiraz ettiklerini ileri sürerek davalıların itirazlarının iptali ile icra inkar tazminatına hükmedilmesini talep etmiştir.
+Davalı ... şirketi vekili cevap dilekçesinde, müvekkilinin tedavi giderleri ile ilgili sorumluluğunun 6111 Sayılı Yasa çerçevesinde sona erdiğini ileri sürerek davanın reddini savunmuştur.
+Diğer davalılar davaya cevap vermemişlerdir.
+Mahkemece, iddia, savunma ve toplanan delillere göre; davanın kısmen kabulü ile davalıların İstanbul 11. İcra Müdürlüğü'nün 2010/18017 sayılı dosyasında 4.875 TL asıl alacak, 708,09 TL işlemiş faiz olmak üzere toplam 5.583,09 TL alacak için yaptıkları itirazların iptaline, asıl alacak olan 4.875 TL'ye takip tarihinden itibaren yasal faiz uygulanarak takibin devamına, davacının icra inkar tazminatı talebinin reddine karar verilmiş; hüküm, davalı ... Anonim Türk Sigorta Şirketi vekili tarafından temyiz edilmiştir.
+2013/8842
+2013/11735
+Dava, trafik kazasından kaynaklanan ve davacı sağlık sigortacısı tarafından karşılanan tedavi giderlerinin, kazaya sebep olan aracın trafik sigortacısı olan davalıdan rücuen tahsili istemine ilişkindir.
+Yargılama sırasında yürürlüğe giren ve 2918 sayılı yasanın 98.maddesinde değişiklik yapan 6111 sayılı Yasanın 59. maddesinde, “trafik kazaları nedeniyle üniversitelere bağlı hastaneler ve diğer resmi ve özel sağlık kuruluşlarının sundukları sağlık hizmet bedellerinin kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın "Sosyal Güvenlik Kurumu tarafından karşılanacağı",
+Yasanın geçici 1.maddesi ile de "Bu Kanunun yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerinin Sosyal Güvenlik Kurumu tarafından karşılanacağı, sözkonusu sağlık hizmet bedelleri için bu Kanunun 59 uncu maddesine göre belirlenen tutarın %20'sinden fazla olmamak üzere belirlenecek tutarın üç yıl süreyle ayrıca aktarılmasıyla anılan dönem için ilgili sigorta şirketleri ve Güvence Hesabının yükümlülüklerinin sona ereceği" öngörülmüştür.
+2918 sayılı Karayolları Trafik Kanununun 91. maddesi ve Zorunlu Mali Sorumluluk Sigortası Genel Şartları A-1.maddesinde, sigortacı poliçede belirtilen aracın işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olmasından dolayı 2918 sayılı Karayolları Trafik Kanununa göre işletene düşen hukuki sorumluluğu zorunlu sigorta limitlerine kadar temin edeceği, düzenlenmiştir. Karayolları Trafik Kanuna göre, zorunlu mali sorumluluk sigortası yaptırmak zorunludur.
+Sigorta poliçesinde belirtilen, motorlu aracın işletilmesinden kaynaklanan kaza nedeniyle sigorta şirketi zarar görenlerin tedavisi için ödenen giderleri zorunlu olarak teminat altına alır. Sigorta şirketinin yasadan ve sözleşmeden doğan bu yükümlülüğü, 6111 sayılı Yasa ile getirilen düzenleme ile sona erdirilmiş bulunmaktadır.
+Yukarıda açıklanan yasal düzenlemelere göre, 2918 sayılı Yasanın 98.maddesinde belirtilen tedavi giderleri yönünden sorumluluk "Sosyal Güvenlik Kurumu'na" geçtiğinden eldeki davada yasal hasmın "Sosyal Güvenlik Kurumu" olması gerekir.
+2013/8842
+2013/11735
+Bu durumda mahkemece, "Sosyal Güvenlik Kurumu"nun davaya dahil edilmesi, tarafların delillerinin toplanması, davacı tarafından talep edilen faturalı tedavi giderlerinin 2918 sayılı Yasanın 98.maddesi kapsamında kaldığı dikkate alınarak karar verilmesi gerekirken yazılı şekilde eksik inceleme ile hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... Anonim Türk Sigorta Şirketinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı ... şirketine geri verilmesine 10.9.2013 gününde oybirliğiyle karar verildi.
