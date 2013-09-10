@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2013/19531 E. , 2013/27888 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Gebze İcra Hukuk Mahkemesi
+TARİHİ : 15/11/2012
+NUMARASI : 2012/303-2012/824
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Borçlu vekili, ihalenin feshini talep etmiş, mahkemece tebligatların usule uygun olduğu gerekçesi ile davanın reddine karar verilmiştir.
+7201 Sayılı Tebligat Kanunun 12. maddesine göre, hükmi şahıslara tebligat selahiyetli mümessillerine, bunlar birden fazla ise yalnız birine yapılır. Aynı kanunun 13. maddesine göre de, tebliğ yapılacak bu kişiler, herhangi bir sebeple mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamayacak bir halde oldukları takdirde, tebliğ orada hazır bulunan memur ve müstahdemlerinden birine yapılır. Tebligat Tüzüğünün 18. maddesinde de, tüzel kişi adına, tebligatı kabul edecek kişi herhangi bir sebeple mutad iş saatlerinde bulunmadığı veya o sırada evrakı bizzat alamayacak durumda olduğu takdirde tebliğin, orada hazır bulunan memur veya müstahdemlerinden birine yapılacağı, kendisine tebliğ yapılacak memur veya müstahdemin tüzel kişinin o yerdeki teşkilatı veya personeli içinde vazife itibariyle tüzel kişinin yetkilisinden sonra gelen kimse veya evrak müdürü gibi esasen bu kabil işlerle vazifelendirilmiş biri olması lazım geldiği, bunların da bulunmadığı tebliğ mazbatasında tespit edilmek şartıyla, o yerdeki diğer memur veya müstahdemlerinden birine yapılacağı hüküm altına alınmıştır.
+Somut olayda, satış ilanı tebligatı, muhatapla birlikte çalışan M.A. imzasına tebliğ edilmişse de, Tebligat Kanunu'nun uygulanmasına dair Yönetmeliğin 21. maddesinde (Tebligat Tüzüğü m. 18.) belirtildiği şekilde, evrakı almaya yetkili bir kişinin olup olmadığı araştırılmaksızın ve yetkili kişi yok ise bu husus tebliğ evrakına şerh edilmeksizin tebliğ işlemi gerçekleştiğinden yapılan tebligat usulsüzdür.
+Dairemizin süreklilik arzeden içtihatlarına göre, borçluya satış ilanının usulsüz tebliğ edilmesi başlı başına ihalenin feshi sebebidir. Öte yandan zarar unsurunun da gerçekleştiği anlaşılmakta olup şikayetçinin isteminin kabulü ile ihalenin feshine karar verilmesi gerekirken bu hususun gözardı edilmesi doğru değildir.
+SONUÇ :Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10.09.2013 gününde oybirliğiyle karar verildi.
