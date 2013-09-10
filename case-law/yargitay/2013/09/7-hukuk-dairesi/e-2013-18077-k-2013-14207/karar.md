@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/18077 E. , 2013/14207 K.
+
+"İçtihat Metni" Davacı vekili tarafından açılan davada mahkemece verilen karar 9.Hukuk Dairesi'nin 13.06.2011 tarih 2009/17395 Esas 2011/17396 Karar sayılı kararı ile ilave tediye alacak talebinin reddi gerektiği gerekçesi ile bozulmuştur. Bozma kararına yönelen maddi hata talebi de 9.Hukuk Dairesinin 30.10.2012 tarihli ilamı ile reddedilmiştir.
+Mahkemece 01.05.2006 tarihine kadar ilave tediye ücret alacağı saklı kalmak kaydı ile bozma kararına uyulmasına rağmen bozma ilamında ilave tediye alacak talebinin tamamen reddi gerektiği belirtildiğinden bozmaya eylemli olarak direnilmiştir. Bu nedenle 5521 Sayılı İş Mahkemeleri Kanununun geçici ikinci maddesi uyarınca dosyanın bir karar verilmek üzere Yargıtay (9).Hukuk Dairesine GÖNDERİLMESİNE, Esasın bu şekilde KAPATILMASINA, 10.09.2013 gününde oybirliğiyle karar verildi.
