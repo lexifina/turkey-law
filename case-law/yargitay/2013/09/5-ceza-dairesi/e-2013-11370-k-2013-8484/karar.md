@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/11370 E. , 2013/8484 K.
+
+"İçtihat Metni"
+Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, bilişim sistemindeki verileri bozma, yoketme, erişilmez kılma, sisteme veri yerleştirme suçlarından sanık ...'nın yapılan yargılanması sırasında; Şanlıurfa 4. Asliye Ceza Mahkemesi ve Suruç Asliye Ceza Mahkemesiyle Şanlıurfa 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Suruç Asliye Ceza Mahkemesinin 13/09/2011 gün ve 2011/415 E. 2011/415 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/09/2013 tarihinde oybirliğiyle karar verildi.
