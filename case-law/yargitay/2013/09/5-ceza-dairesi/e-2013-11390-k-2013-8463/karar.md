@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/11390 E. , 2013/8463 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik ve bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçlarından sanık ...'un yapılan yargılanması sırasında; ... 2. Ağır Ceza Mahkemesiyle Üsküdar 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Üsküdar 1. Ağır Ceza Mahkemesinin 31/12/2012 gün ve 2012/432 E. 2012/176 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın HSYK'nın 07/11/2012 gün ve 606 sayılı Kararı uyarınca İstanbul Anadolu 5. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 11/09/2013 tarihinde oybirliğiyle karar verildi.
