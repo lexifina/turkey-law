@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/7681 E. , 2013/12680 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı VUK'na muhalefet
+HÜKÜM : 213 sayılı VUK'nun 359/a-2. maddesi ve 5237 sayılı TCK'nun 62, 52/4. maddeleri gereğince 42.187,00 TL adli para cezası, bu cezanın birbirini izleyen aylarda eşit alınmak kaydıyla 24 eşit taksitte tahsiline,
+
+1- Sanığın aşamalardaki savunması dikkate alınarak gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması bakımından, sanık tarafından onaysız sureti dosyaya ibraz olunan Adana ..... Noterliğinin 21.10.2005 gün 20295 yevmiye nolu hisse devri sözleşmesinin ilgili noterlikten araştırılıp onaylı suretinin dosyaya celbi ile, suç tarihinde sanığın ".... Gıda Ltd. Şti.'ni temsil yetkisinin devam edip etmediği, anılan şirketin yasal defter ve belgelerinin sanıkta bulunup bulunmadığının kesin olarak tespiti bakımından suç tarihinde şirketin sanık dışındaki ortaklarının ve sanığın hissesini devrettiğini iddia ettiği .....’ın da tanık sıfatıyla dinlenilerek belirlenmesinden sonra sanığın hukuki durumunun takdir ve değerlendirilmesi gerektiği gözetilmeden eksik incelemeyle yazılı şekilde mahkumiyet hükmü tesis edilmesi,
+Kabule göre de;
+2- 213 sayılı VUK'nun suç tarihinde yürürlükte bulunan 359/a-2. maddesinde yüklenen suçun cezası 6 aydan 3 yıla kadar hapis olarak öngörüldüğü ve 5728 sayılı Yasanın 276. maddesi ile yapılan değişiklikle 1 yıldan 3 yıla kadar hapis cezası ve hapis cezasının adli para cezasına çevrilmesinde asgari ücret esasından vazgeçildiği, hükmolunan hapis cezasının ertelenmesinin her iki düzenlemede de mümkün olduğu gözetilip buna göre kararın gerekçe bölümünde suç tarihinde yürürlükte bulunan ve sonradan yürürlüğe giren yasa hükümleri olaya uygulanarak bulunacak sonuç cezaların karşılaştırılması suretiyle lehe hükmün tayini gerekirken, somut karşılaştırma yapılmadan yazılı şekilde karar verilmesi,
+3- Tekerrüre esas hükümlülüğü bulunan sanık hakkında 5237 sayılı TCK'nun 58. maddesinin uygulanmaması,
+Yasaya aykırı, katılan vekilleri ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 11.09.2013 gününde oybirliğiyle karar verildi.
