@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/11369 E. , 2013/8483 K.
+
+"İçtihat Metni" Kaçakçılığa konu eşyayı bu özelliğini bilerek ticari amaçla satmak suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul Anadolu 1. Asliye Ceza Mahkemesiyle Ankara 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 1. Asliye Ceza Mahkemesinin 14/01/2013 gün ve 2013/168 E. 2013/15 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/09/2013 tarihinde oybirliğiyle karar verildi.
