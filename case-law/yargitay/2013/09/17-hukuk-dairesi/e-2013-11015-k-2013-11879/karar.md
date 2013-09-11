@@ -1,0 +1,21 @@
+(Kapatılan)17. Hukuk Dairesi 2013/11015 E. , 2013/11879 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Tapu kaydının düzeltilmesi davasının yapılan yargılaması sonunda Keşan 2. Asliye Hukuk ve Keşan Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm Belgeler incelendi, gereği düşünüldü:
+- K A R A R -
+Dava, davacının tapu kaydındaki adının, soyadının, baba adı ve doğum tarihinin düzeltilmesi istemine ilişkindir.
+Keşan 2. Asliye Hukuk Mahkemesince, davanın çekişmesiz yargı işi niteliğinde olup sulh hukuk mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı vermiştir.
+Keşan Sulh Hukuk Mahkemesi ise, davacının asıl talebinin taşınmazın mülkiyetinin kendisine ait olduğunun tespiti olduğu, malvarlığı haklarına ilişkin davalarda görevli mahkemenin asliye hukuk mahkemesi olduğu gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+Somut olayda davacı, gerçek babasının Salih Palabıyık olmasına ve doğum tarihinin 1959 olmasına rağmen küçük yaşta yeni doğmuş gibi nüfusta anne-babası olarak görünen kişiler adına ve 1960 doğumlu olarak kaydedilmiş olduğunu, dava konusu taşınmazda belirtilen malikin aslında kendisi olduğunu belirterek dava konusu taşınmazda '...' olan isminin '...', '...' olan soyadının (evlenmekle) '...', 'Salih' olan baba adının 'Kazım' ve '1959' olan doğum tarihinin '1960' olarak düzeltilmesini düzelmesini talep etmiştir.
+Tapu kayıtlarında kimlik bilgilerinin düzeltilmesi davalarında Tapu Sicil Tüzüğünün 25. maddesinde belirtilen ve kütükte bulunması zorunlu olan kimlik bilgilerinden tapu malikinin adı ile soyadı, baba adındaki yanlışlıkların düzeltilmesi istenebilir.
+Kanunda çekişmesiz yargı işlerinin neler olduğu 6100 sayılı Hukuk Muhakemeleri Kanununun 382/1 maddesine göre; "Çekişmesiz yargı, hukukun, mahkemelerce, aşağıdaki üç
+2013/11015
+2013/11879
+ölçütten birine veya birkaçına göre bu yargıya giren işlere uygulanmasıdır..." hükmü ile "ilgililer arasında uyuşmazlık olmayan haller, ilgililerin ileri sürebileceği herhangi bir hakkın bulunmadığı haller ve hakimin re’sen harekete geçtiği haller ... " olmak üzere bu üç ölçütle çekişmesiz yargının genel çerçevesi belirlenerek mümkün olduğunca çekişmesiz yargı işleri sayılarak belirtilmiştir. Ancak bu sayma sınırlı olmadığından yasa maddesinde sayılmayan fakat çekişmesiz yargı ölçütlerini taşıyan diğer işlerin de çekişmesiz yargı işi olarak kabulü gerekir. Yani, 382. maddede sayılmamakla beraber çekişmesiz yargının ölçütlerinden birini veya birkaçını taşıyan bir iş de çekişmesiz yargı işi olarak değerlendirilmelidir.
+Tapu kayıtlarında kimlik bilgilerinin düzeltilmesi davasında, davacı taraf tapu kayıtlarındaki kimlik bilgilerinin nüfus kayıtlarına uygun hale getirilmesini talep etmekte olup bu tür davalarda hasım gösterilen Tapu Sicil Müdürlüğü (Hazine) ile aralarında bir uyuşmazlık yoktur. Tapu Sicil Müdürlüğü (Hazine) davada sadece yasal hasım olarak yer almaktadır. Gerçekte davada taraf değil, sadece ilgilidir. İlgililerin uzlaşması halinde çekişmenin ortadan kalktığından söz edilemez veya bu davalarda ilgili tarafın davayı kabulü sonuç doğurmaz. Taraflar arasında bu anlamda gerçek bir çekişmenin varlığı söz konusu değildir.
+Ayrıca, bu davanın sonucunda verilen kararlar kesin hüküm sayılmamakta, kararın haksız veya hatalı görülmesi halinde ileri sürülen delillere göre yeniden düzeltme talebinde bulunulabilmesi, hükmün değiştirilebilmesi mümkün olmaktadır.
+Bu değerlendirmelere göre, davacının talebinin kabulü halinde taşınmazda malik adının düzeltilmesi değil tamamen değiştirilmesi ve taşınmaz üzerinde taraf oluşturulması söz konusu olacağından uyuşmazlık çekişmesiz yargı işlerinden sayılamayacaktır. Kaldı ki, 382. maddenin 2-ç/1 fıkrasında “Taşınmaz üzerinde taraf oluşturulmasına ve hak ihlaline sebebiyet vermeyecek düzeltmelerin yapılması” çekişmesiz yargı işi sayılmıştır. Bu durumda uyuşmazlık, çekişmesiz yargı işi niteliğinde olmadığından asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+2013/11015
+2013/11879
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 Sayılı HMK.'nın 21. ve 22. maddeleri gereğince Keşan 2. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 11.9.2013 gününde oybirliğiyle karar verildi.
