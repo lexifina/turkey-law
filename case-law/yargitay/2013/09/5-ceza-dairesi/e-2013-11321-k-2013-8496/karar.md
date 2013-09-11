@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/11321 E. , 2013/8496 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; İzmir 7. Asliye Ceza Mahkemesiyle Adana 12. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 12. Asliye Ceza Mahkemesinin 24/11/2010 gün ve 2010/794 E. 2010/833 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/09/2013 tarihinde oybirliğiyle karar verildi.
