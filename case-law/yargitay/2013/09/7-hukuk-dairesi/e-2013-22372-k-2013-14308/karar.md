@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2013/22372 E. , 2013/14308 K.
+
+"İçtihat Metni" Dava konusu 108 ada 27 parsel sayılı taşınmaza komşu aynı ada 28, 29, 30, 31, 32, 33, 34, 35, 36 ve 37 parsel sayılı taşınmazlara ait kesinleşme durumlarını gösterir şekilde onaylı tutanak örnekleri ile varsa dayanak belgelerinin, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, hükmen kesinleşenler varsa mahkeme ilamlarının onaylı örneklerinin, davalı iseler düzenlenecek dosya inceleme tutanaklarının, temyiz incelemesi için Yargıtay'a gönderilmiş iseler onaylı karar örneklerinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 11.09.2013 gününde oybirliğiyle karar verildi.
