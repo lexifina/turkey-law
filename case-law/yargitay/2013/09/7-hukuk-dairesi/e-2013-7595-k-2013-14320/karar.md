@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/7595 E. , 2013/14320 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davalı vekili cevap dilekçesinde davacının 2009 yılında emekli olacağını beyan etmek suretiyle iş yerinden ayrıldığını bildirdiğinden mahkemece faizin başlangıç tarihinin fesih tarih olarak belirlenmesinin doğru olduğunun anlaşılmasına göre davalının yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz edene yükletilmesine, 11.09.2013 gününde oybirliğiyle karar verildi.
