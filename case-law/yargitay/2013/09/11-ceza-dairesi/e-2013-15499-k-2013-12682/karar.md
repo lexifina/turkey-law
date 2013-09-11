@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/15499 E. , 2013/12682 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+21.09.2005 tarihinde vefat eden şikayetçi ...’nın şikayet dilekçesi ve soruşturma aşamasındaki beyanı, sanıkların aşamalardaki beyanları, sanık ...'nun Serik Asliye Hukuk Mahkemesinin 2004/351 esas nolu dosyasındaki beyanı, Poyraz Ayakkabıcılık isimli işyerinin sahibi ...'ın Serik 2. Asliye Hukuk Mahkemesindeki dilekçesi ve tanık sıfatıyla alınan beyanı, Serik 2. Asliye Hukuk Mahkemesinin 17.02.2005 gün 2004/354 esas, 2005/58 karar sayılı Senet İptali kararı ve anılan dosyada serbest muhasebeci mali müşavir ... tarafından düzenlenen bilirkişi raporu ve tüm dosya kapsamına göre, şikayetçi ...'nın Poyraz Ayakkabıcılık isimli işyerinden yaptığı alışveriş karşılığında işyeri sahibi ...'a imzalı ancak boş olarak verdiği teminat senedini borcu ödeyerek bu işyerinden alan şikayetçinin birlikte yaşadığı sanık ...’nun, kendisiyle fikir ve eylem birliği içerisinde hareket eden yeğeni sanık ...’na verdiği, senedin bu sanık tarafından 25.000 TL bedelli bir bono vasfına dönüştürüldükten sonra şikayetçi aleyhine icra takibine konu edildiği cihetle sanıklara yüklenen "resmi belgede sahtecilik" suçunun tüm unsurlarıyla oluştuğu ve sübuta erdiği gözetilmeden, mahkumiyetleri yerine dosya kapsamına uymayan yetersiz gerekçeyle beraatlerine hükmolunması,
+Yasaya aykırı, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 11/09/2013 gününde oybirliğiyle karar verildi.
