@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2012/12566 E. , 2013/8999 K.
+
+"İçtihat Metni"
+Hürriyeti tahdit suçundan sanıklar ... ve ...'nın bozma üzerine yapılan yargılamaları sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair Samsun 1. Ağır Ceza Mahkemesinden verilen 09.12.2010 gün ve 2010/161 Esas, 2010/264 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii ve katılan mağdur vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazlarının reddine,
+Ancak;
+Suç tarihinden önce hakkında atılı suçtan kurulan mahkûmiyet hükmünün açıklanmasının geri bırakılmasına karar verilen yaşı küçük ...nın aynı okulda öğrenci olan mağdur ... tarafından dövülmesinin ardından olay gecesi anılan durumdan haberdar olup ...in akrabası olan sanıklar ... ve ...'in ...le birlikte araçla evinden aldıkları mağduru ağaçlık alana götürüp anılan kavga olayından dolayı zorla alıkoyarak darp etmeleri şeklinde gerçekleşen olayla ilgili olarak sanıklar lehine haksız tahrik hükümlerinin uygulanması gerekirken yazılı şekilde hüküm kurulmak suretiyle sonuç cezaların fazla tayini,
+Kanuna aykırı, katılan vekili ve sanıklar müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 11.09.2013 tarihinde oybirliğiyle karar verildi.
