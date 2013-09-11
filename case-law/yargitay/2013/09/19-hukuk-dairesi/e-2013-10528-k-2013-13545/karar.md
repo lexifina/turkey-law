@@ -1,0 +1,14 @@
+19. Hukuk Dairesi 2013/10528 E. , 2013/13545 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Ticaret Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili; davalı ile dava dışı 3. kişi arasında imzalanan ticari kredi sözleşmesinde müvekkilinin kefil olarak yer aldığını, müvekkiline ihtarname tebliğ edilmeden aleyhine faiz ve BSMV alacağı için takip başlatıldığını belirterek takip dosyasında müvekkilinin faiz ve BSMV'den sorumlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece; kefil olan davacı hakkında temerrüde düşürülmediği halde asıl borca faiz işletilerek hakkında takip yapıldığı, asıl borçlu temerrüde düşürülse dahi kefil temerrüde düşürülmeden temerrüt faizinin işlemeye başlamayacağı ve işlememiş faiz için de BSMV işletilemeyeceği gerekçesiyle davanın kabulüne, davacının takip nedeniyle 13.914,10 TL faiz ve 695,70 TL BSMV'den borçlu olmadığının tespitine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı yan kredi sözleşmesi nedeniyle düzenlenen hesap kat ihtarının kendisine tebliğ edilmediği halde aleyhine işlemiş faiz ve BSMV alacağının tahsili için de takip başlatıldığını, temerrüde düşürülmediğini iddia etmiş, davalı yan ise, kefil olan davalının kredi sözleşmesindeki adresine gönderilen kat ihtarının bila tebliğ olduğunu, davacının kredi kullandıran bankaya yeni bir adres bildirmediğini, tebligatın geçerli olduğunu savunmuştur.
+İİK.nun 68/b maddesi “Borçlu cari hesap veya kısa, orta ve uzun vadeli kredi şeklinde işleyen kredilerde krediyi kullandıran taraf, krediyi kullanan tarafın kredi sözleşmesinde belirttiği adresine, borçlu cari hesap sözleşmesinde belirtilen dönemleri veya kısa, orta, uzun vadeli kredi sözleşmelerinde yazılı faiz tahakkuk dönemlerini takip eden onbeş gün içinde bir hesap özetini noter aracılığı ile göndermek zorundadır. Sözleşmede gösterilen adresin değiştirilmesi, yurt içinde bir adresin noter aracılığıyla krediyi kullandıran tarafa bildirilmesi halinde sonuç doğurur; yeni adresin bu şekilde bildirilmemesi halinde hesap özetinin eski adrese ulaştığı tarih tebliğ tarihi sayılır.” hükmünü içemektedir. Mahkemece, açıklanan iddia ve savunma karşısında, İİK.nun 68/b maddesi üzerinde yeterince durulup, davacının kredi sözleşmesinde yer alan adresi dışında başka bir adresi davalı bankaya bildirip bildirmediği araştırılarak sonucuna göre bir hüküm kurulması gerekirken eksik inceleme ile yazılı şekilde hüküm kurulmasında isabet görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 11.09.2013 gününde oybirliğiyle karar verildi.
