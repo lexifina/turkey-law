@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2012/31883 E. , 2013/22132 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+TCK.nun 245/1. maddesindeki suçun oluşabilmesi için haksız olarak ele geçirilen banka veya kredi kartının ya da kart bilgilerinin kullanılması suretiyle haksız menfaat temin edilmesi ya da kullanılmaya yönelik icra hareketlerine başlanması, engel nedenlerle menfaatin temin edilemeyerek suçun teşebbüs aşamasında kalması gerektiği, kartın hukuka aykırı olarak ele geçirilmesi eyleminin ise ayrı bir suçu oluşturacağı cihetle; somut olayda ihbar üzerine takibe alınan sanık ve diğer suç ortaklarının, önceden hazırladıkları düzeneği ATM cihazına yerleştirdikten sonra gizlenerek beklemeye başladıkları sırada, görevli polis memuru tarafından ATM cihazına takılan kartın sıkışması üzerine, yardım etme bahanesiyle yaklaşıp bankamatik kartının şifresini de öğrenmek ve görevli polis memurunun ATM cihazından ayrılmasını müteakip kartı alet yardımıyla çıkardıktan sonra, ele geçirilen kartla para çekme veya alışverişte kullanma ya da bunlara teşebbüse başlamadan yakalanmalarından ibaret fiilin, TCK.nun 245/1. maddesindeki banka veya kredi kartının kötüye kullanılması suçunun icra hareketlerine başlanılmamış olması nedeniyle, TCK.nun 141/1. maddesindeki hırsızlığa teşebbüs suçunu oluşturacağı gözetilmeden, yazılı şekilde banka veya kredi kartlarının kötüye kullanılması suçuna teşbbüs etmekten hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 11.09.2013 gününde oybirliğiyle karar verildi.
