@@ -1,0 +1,8 @@
+14. Ceza Dairesi 2011/15372 E. , 2013/8995 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Düzce 1. Asliye Ceza Mahkemesinden verilen 10.06.2008 gün ve 2007/693 Esas, 2008/371 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanıklarla ilgili olarak TCK.nın 53/1. maddesi gereğince uygulama yapılırken aynı maddenin 3. fıkrası gözetilmeksizin 53/1-c madde ve bendinde sayılan velâyet hakkı, vesayet veya kayyımlığa ait bir hizmette bulunmaktan yoksunluğun sadece kendi altsoyu yönünden koşullu salıverilme tarihine kadar süreceği, altsoyu haricindekiler yönünden ise yoksunluğun hapis cezasının infazı tamamlanıncaya kadar devam edeceği gözetilmeden yazılı şekilde karar verilmesi, kanuna aykırı olduğundan hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Kanunun 322. maddesi uyarınca TCK.nın 53. maddesinin uygulanması ile ilgili bölümler hükümlerden çıkartılarak yerlerine “Sanık hakkında TCK.nın 53. maddesinin 1. ve 2 fıkrası ile 3. fıkrasının 1. cümlesinin uygulanmasına” ibaresinin yazılması suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 11.09.2013 tarihinde oybirliğiyle karar verildi.
