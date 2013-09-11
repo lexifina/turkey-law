@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/90 E. , 2013/19717 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/2, 62, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre sanık müdafii ve katılanlar vekilinin, eksik inceleme ile karar verildiğine ve kusur durumuna ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Olay günü saat 21:40 sıralarında, gece vakti, yerleşim yeri sınırları dışında, bölünmüş tek yönlü yolda, ölen sürücü ... sevk ve idaresindeki aracı ile seyrederken olay mahalline geldiğinde, istikametine göre sağ tarafta bulunan tali yoldan karşısına çıkıp dönmek için refüj boşluğunda bulunan, sanığın idaresindeki kamyonetin, arka sol kısmına çarpması şeklinde meydana gelen olayda, sanığın sabıkasız geçmişi, dosyaya olumsuz bir kişiliğinin yansımamış olması ve hükümden sonra sanık tarafından dosyaya sunulan, Cumhuriyet Üniversitesi Sağlık Araştırma ve Uygulama Hastanesi tarafından düzenlenen 25/05/2012 tarihli raporda, sanığın 15 yıldır Ankilozan Spondilit hastası olduğu ve 06/06/2011 tarihinde yutma ve yürüme güçlüğü şikayetleri nedeni ile ... Numune Hastanesinde yapılan Chiari Malformasyonu+Siringomyeli ameliyatından sonra yutma ve solunum güçlüğünün düzeldiği ancak yürüyemediği, 3 yıldır idrar ve gaita inkontinansı bulunduğu ve sonuç olarak % 93 oranında özürlü olduğunun belirtilmiş olması karşısında, TCK'nın 50. maddesinin dosya kapsamıyla örtüşmeyecek şekilde, yetersiz gerekçeyle uygulanmasına yer olmadığına karar verilmesi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün belirtilen sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 11/09/2013 tarihinde oybirliğiyle karar verildi.
