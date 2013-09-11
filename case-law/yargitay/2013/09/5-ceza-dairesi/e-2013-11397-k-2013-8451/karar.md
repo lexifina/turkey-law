@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/11397 E. , 2013/8451 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu ve uyarıcı madde satın almak suçundan sanıklar ... ve ....'ın yapılan yargılanmaları sırasında; Aydın 2. Ağır Ceza Mahkemesinde devam ederken bu dosya ile irtibatlı olduğu iddia edilen Aydın 1. Ağır Ceza Mahkemesinin 2012/48 Eses sayılı dosyası ile birleştirme talepli olarak gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Aydın 1. Ağır Ceza Mahkemesinin 16/05/2013 tarihli ve 2012/48 Esas sayılı yazısı ile birleştirme hususunda muvafakat verildiği, bu nedenle Yargıtay'ca çözümlenmesi gereken bir uyuşmazlık bulunmadığı anlaşılmakla, bu aşamada ortada çözümü gereken bir uyuşmazlık bulunmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/09/2013 tarihinde oybirliğiyle karar verildi.
