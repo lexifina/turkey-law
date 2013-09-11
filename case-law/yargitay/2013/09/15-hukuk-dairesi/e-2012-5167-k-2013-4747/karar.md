@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2012/5167 E. , 2013/4747 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, ilâmsız icra takibine itirazın iptâli, takibin devamı ve %40 icra İnkâr tazminatının tahsili istemine ilişkindir. Mahkemece davanın kabulüne dair verilen karar, davalı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmişitir.
+2-İİK'nın 67/II. maddesi gereğince itirazın iptâli davalarında borçlunun icra inkâr tazminatıyla sorumlu tutulabilmesi için, alacağın likid ve borçlunun itirazında haksız olması gerekir. Somut olayda alacağın varlığı ile miktarı yapılan yargılamada alınan bilirkişi raporuyla saptandığından alacak likid ve borçlu itirazında tamamen haksız değildir. Bu sebeple koşulları oluşmayan icra inkâr tazminatı isteminin reddi yerine kabulü doğru olmamıştır. Kararın bu sebeple bozulması gerekmekte ise de; yapılan hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla uygulanması gereken HUMK'nın 438/VII. maddesi gereğince düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, 2.bent uyarınca kabulü ile mahkeme kararının hüküm kısmı 1. maddesi ikinci satırında iptaline kelimesinden sonra gelen “asıl alacak üzerinden %40 inkâr tazminatının davalıdan alınıp davacıya verilmesine” kelimelerinin karar metninden çıkartılarak yerine “davacının koşulları oluşmayan icra inkâr tazminatı isteminin reddine” cümlesinin yazılmasına, kararın değiştirilen bu şekliyle DÜZELTİLEREK ONANMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 11.09.2013 gününde oybirliğiyle karar verildi.
