@@ -1,0 +1,12 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/9611 E. , 2013/12172 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için tahliye istemli olarak başlatılan icra takibine vaki itirazın iptali istemine ilişkindir. Mahkemece, davanın kısmen kabulüne, icra inkar tazminatı isteminin şartları oluşmadığından reddine karar verilmesi üzerine karar davacı vekili tarafından temyiz edilmiştir.
+1-Dosya kapsamına toplanan delillere hükmün dayandığı gerekçelere göre davacı vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde değildir.
+2-Davacı vekilinin icra inkar tazminatına ilişkin temyizine gelince: İcra ve İflas Kanunu’nun 67/2. maddesinde düzenlenen icra inkar tazminatının amacı alacağın tahsilini geciktirmeye yönelik haksız itirazları önlemektir. İtirazın iptali davasında borçlunun itirazının haksızlığına karar verilirse istek halinde alacaklı yararına, eğer davalı borçlu haklı çıkar ve dava reddedilirse takibinde haksız ve kötü niyetli olması koşulu ile yine istek halinde borçlu yararına tazminata hükmedilir. Yasa ile güdülen amaç borçlu olduğu miktarı bilebilecek durumda olan borçlunun ödeme emri üzerine icra borcunu inkar etmesini önlemek, gerçekte alacaklı olmayan alacaklının da borçluya zarar vermesini engellemektir.
+Olayımızda, davacı vekili dava dilekçesinde kiracı olan davalı hakkında ödenmeyen 2007,2008, 2009 yılları kira bedeli 20.479 TL, ile 3.999,34 TL faizin tahsili için icra takibi başlattıklarını, davalının kira bedellerini ödemediği gibi, takibe de itiraz ettiğini belirterek haksız itirazın iptalini, taşınmazın tahliyesini ve asıl alacağın % 40 oranında icra inkar tazminatına hükmedilmesini istemiştir. Mahkemece davanın kısmen kabulüne karar verilmiştir. Alacak miktarı sözleşme ile belirlenebilir nitelikte olduğundan asıl alacak üzerinden icra inkar tazminatına hükmedilmesi gerekirken, icra inkar tazminatı isteminin şartları oluşmadığından bahisle reddine karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 11.09.2013 tarihinde oybirliğiyle karar verildi.
