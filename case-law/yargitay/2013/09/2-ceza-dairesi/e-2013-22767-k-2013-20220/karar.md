@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2013/22767 E. , 2013/20220 K.
+
+"İçtihat Metni"
+
+Kendiliğinden hak alma suçundan sanık ...'ın, 765 sayılı Türk Ceza Kanunu'nun 64, 308/3, 81/1-3, 72 ve 647 sayılı Cezaların İnfazı Hakkında Kanun'un 4. maddeleri gereğince 662.337.000 Türk lirası ağır para cezası ile cezalandırılmasına dair Bayburt Ağır Ceza Mahkemesinin 16/04/2003 tarihli ve 2002/20 esas, 2003/42 sayılı kararının Yargıtay 6. Ceza Dairesinin 26/01/2007 tarihli ve 2004/6224 esas, 2007/587 sayılı ilamıyla 576 ... Türk lirası olarak düzeltilip onanması sonrası kararın infazını müteakip, hükümlünün 26/01/2012 tarihli dilekçesi ile yaptığı arşiv kaydının silinmesi talebi üzerine, adlî sicil ve arşiv kaydının silinmesine ilişkin Trabzon 2. Ağır Ceza Mahkemesinin 05/03/2012 tarihli ve 2012/127 değişik iş sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 03/06/2013 ... ve 2013/9048-35205 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 24/06/2013 ... ve 2013/199412 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, cezanın yerine getirme tarihi olan 22/07/2007 tarihi itibarıyla geçmesi gereken 5 yıllık kanunî sürenin henüz tamamlanmaması sebebiyle karar tarihinde yürürlükte bulunan 5352 sayılı Kanunun geçici 2. maddesi uyarınca mahkûmiyet hükmünün arşiv kaydından çıkarılmasının mümkün olmadığı gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Hükümlünün arşiv kaydında yer ... mahkumiyetine konu suçun, iddianamedeki sevk ve nitelendirmesine göre kanun yararına bozma istemini inceleme görevi 6.Ceza Dairesine ait olduğundan, dairemizin GÖREVSİZLİĞİNE, dosyanın temyiz incelemesini de yapan Yargıtay 6.Ceza Dairesine sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 11.09.2013 tarihinde oybirliğiyle karar verildi.
