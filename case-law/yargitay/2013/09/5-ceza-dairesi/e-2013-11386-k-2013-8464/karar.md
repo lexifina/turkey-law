@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/11386 E. , 2013/8464 K.
+
+"İçtihat Metni"Kaçakçılık suçundan sanık ...'in yapılan yargılanması sırasında; Siverek 1. Asliye Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Siverek 1. Asliye Ceza Mahkemesinin yetkisizlik kararından sonra ... 1. Asliye Ceza Mahkemesince verilmiş bir karşı yetkisizlik kararı bulunmamasına rağmen dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/09/2013 tarihinde oybirliğiyle karar verildi.
