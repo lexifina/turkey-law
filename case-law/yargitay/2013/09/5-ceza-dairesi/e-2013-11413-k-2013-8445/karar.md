@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/11413 E. , 2013/8445 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve kamu kurum ve kuruluşları, tüzel kişiliklerin araç olarak kullanılması suretiyle dolandırıcılık suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 33. Asliye Ceza Mahkemesiyle ... 13. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 33. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 13. Ağır Ceza Mahkemesinin 27/06/2012 gün ve 2012/248 E. 2012/327 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/09/2013 tarihinde oybirliğiyle karar verildi.
