@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2013/7530 E. , 2013/9041 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ün yapılan yargılaması sonunda; eyleminin kasten yaralama suçunu oluşturduğunun kabulü ile mahkûmiyetine dair Isparta 3. Asliye Ceza Mahkemesinden verilen 18.10.2010 gün ve 2010/105 Esas, 2010/453 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılanlar vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Katılan vekilinin temyiz dilekçesinin içeriğine göre vekâlet ücreti ile ilgili olarak yapılan incelemede;
+Kendisini vekille temsil ettiren katılan ... lehine vekâlet ücreti tayin edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihetin yeniden duruşma yapılmaksızın 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan “katılan ... kendisini vekâletnameli vekil ile temsil ettirdiğinden, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca, 1.000 TL. maktu vekâlet ücretinin sanık ...'den alınarak katılan ...'e verilmesine” ibaresinin karara eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 12.09.2013 tarihinde oybirliğiyle karar verildi.
