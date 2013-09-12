@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2013/11433 E. , 2013/18009 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı yasaya aykırılık
+HÜKÜM : Hükümlülük ve erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 5015 sayılı Yasaya muhalefet iddiasıyla 31/10/2007 tarihli iddianame ile açılan kamu davasının yapılan yargılaması neticesinde 21/10/2009 tarihli karar ile hükmün açıklanmasının geri bırakılmasına karar verildiği, bu karara karşı İstanbul Gümrükler Başmüdürlüğü vekilinin yapmış olduğu itiraz üzerine kararın kaldırıldığı ve mahkemece yapılan yargılama neticesinde bu kere 15/02/2011 tarihli hükmün kurulduğu, suç tarihi de nazara alındığında suçtan doğrudan zarar görenin Enerji Piyasası Düzenleme Kurumu olduğu, İstanbul Gümrükler Başmüdürlüğünün davaya katılma hakkının bulunmadığı ve mahkemece katılma kararı verilmiş olmasının da yasa yollarını kullanma hakkını vermeyeceği, bu anlamda hükmün açıklanmasının geri bırakılmasına ilişkin 21/10/2009 tarihli hükme yönelik itiraz hakkının da bulunmadığı, itiraz üzerine verilen karar ile karar sonrası yapılan yargılama neticesi verilen hükmün hukuki değerden yoksun olduğu gözetilerek hükmün açıklanmasının geri bırakılmasına dair kararın duruşmadan haberdar edilmeyen suçtan zarar gören Enerji Piyasası Düzenleme Kurumuna tebliği ile gereği mahallinde değerlendirilmek üzere dosyanın incelenmeksizin iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12/09/2013 günü oybirliğiyle karar verildi.
