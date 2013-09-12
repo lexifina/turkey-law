@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2013/1321 E. , 2013/14441 K.
+
+"İçtihat Metni" Dava, Tüketici Sorunları Hakem Heyeti Kararına itiraz istemine ilişkindir. İtirazın reddine dair verilen kararı davacı temyiz etmiş, mahkemece asıl kararın kesin verildiği gerekçesiyle temyiz isteminin reddine karar verilmiştir. Davacı bu defa temyiz isteminin reddi kararı ile asıl kararı temyiz etmiştir. 27.7.2012 günlü asıl kararın davacıya tebliğine dair dosyada bilgi ve belge bulunmamaktadır. 27.7.2012 günlü karara yönelik temyiz isteminin süresinde olup olmadığının denetlenmesi açısından söz konusu kararın davacıya tebliğine dair belgenin eklenmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 12.9.2013 gününde oybirliğiyle karar verildi.
