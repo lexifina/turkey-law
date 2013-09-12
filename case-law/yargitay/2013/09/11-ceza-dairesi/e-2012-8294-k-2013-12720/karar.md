@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2012/8294 E. , 2013/12720 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizlemek, 2003 takvim yılında sahte fatura kullanmak
+HÜKÜM : Her iki suç nedeniyle ayrı ayrı mahkumiyet
+
+I- Defter ve belgeleri gizlemek suçundan kurulan hükme yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Tekerrüre esas ve ertelemeye engel geçmiş hükümlülüğü bulunan sanık hakkında, cezanın ertelenmesine karar verilmesi ve tekerrür hükümlerinin uygulanmaması isabetsizlikleri karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Mahkum olduğu kısa süreli hapis cezası ertelenen sanık hakkında; 5237 sayılı TCK'nun 53/4. maddesi uyarınca anılan Yasanın 53/1. maddesindeki hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından 5237 sayılı Yasanın 53. maddesinin uygulanmasına ilişkin bölümün çıkartılarak eleştiri dışında sair yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA,
+II- 2003 takvim yılında sahte fatura kullanmak suçundan kurulan hükme yönelik sanık müdafiinin temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "2003 takvim yılında sahte fatura kullanmak" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihi olan 26.11.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 12.09.2013 gününde oybirliği ile karar verildi.
