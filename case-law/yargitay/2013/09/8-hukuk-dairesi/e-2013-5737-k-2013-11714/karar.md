@@ -1,0 +1,20 @@
+8. Hukuk Dairesi 2013/5737 E. , 2013/11714 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İcra takibine itirazın kaldırılması
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+
+İİK.nun 149/b maddesinde "149. maddede yazılı haller (ipoteğin kayıtsız şartsız bir para borcu ikrarını ihtiva ettiği haller) dışındaki muaccel alacaklar için icra müdürü, borçluya ve varsa taşınmaz sahibi 3.şahsa .... ödeme emri gönderir." hükmü
+İİK.nun 150. maddesinde "Borçlu ve üçüncü şahıs ödeme emrinin tebliğinden itibaren 7 gün içinde itirazda bulunabilirler" hükmü,
+İİK.nun 150/a maddesinde "Ödeme emrine itiraz hakkında 62'den 72. maddeye kadar hükümler uygulanır. Ancak; ipotek, bir cari hesap veya işleyecek kredi vesaire gibi bir mukavelenin teminatı olarak verilmişse, icra mahkemesi bu mukavele ve bununla ilgili sair belge makbuzları 68.maddedeki esaslara göre incelemek yetkisini haizdir..." hükmü
+İİK.nun 68.maddesinde ise "Talebine itiraz edilen alacaklının takibi imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse alacaklı itirazın kaldırılmasını isteyebilir." hükmü yer almaktadır..
+İpoteğin paraya çevrilmesi yoluyla ilamsız takipte ödeme emrine itirazın icra mahkemesi kararı ile kaldırılabilmesi koşullarını gösteren bu hükümlerden anlaşılacağı üzere alacağın dayandığı belgenin icra mahkemesinde itirazın kaldırılmasını sağlayabilmesi için kayıtsız şartsız para borcu ikrarını içermesi yanında takip konusu borcun ipotek teminatının kapsamındaki borç ilişkisinden doğduğunu da göstermesi gerekir. Aksi halde icra mahkemesinden itirazın kaldırılması istenilemez. Bu durumda itirazın hükümden düşürülebilmesi genel mahkemelerde açılacak itirazın iptali davası ile sağlanabilecektir.
+Somut olayda takipte paraya çevrilmesi istenilen ipotek "...kullandığı ve kullanacağı her türlü kredinin teminatını teşkil etmek üzere'' verilmiş bu kredi borcu nedeniyle yapılan takiplere ilişkin borç, alacaklı banka tarafından ibra edildikten sonra
+bankanın hamil olarak edindiği çekler nedeniyle alacaklı olduğu iddiası ile takip yapıp ipoteğin paraya çevrilmesini istediği görülmektedir. Borçluya ödeme emri tebliğ edilmiş, anılan alacak için ipoteğe dayalı takip yapılamayacağı itarazında bulunulmuş, alacaklı itirazın kaldırılması talebi ile icra mahkemesine başvurmuştur.
+Yukarıda da belirtildiği üzere, İİK'nun 150/a maddesinde ödeme emrine itiraz halinde icra mahkemesinin inceleme yapabilme yetki ve sınırları belirlenmiş ve ancak ipoteğin bir cari hesap veya işleyecek kredi vs. gibi bir mukavelenin teminatı olması halinde bununla ilgili makbuzları 68. maddedeki esaslara göre belirleme yetkisi verilmiştir. Her ne kadar ipotek akit tablosunun 2. sayfasında çekler, kambiyo senetleri vs. nedenlerle yapılan borçlanmalar da ipotek kapsamına alınmış ise de, bu durum İİK 150/a maddesi kapsamında kalmadığından ve icra mahkemesi sınırlı yetkisi nedeniyle bu hususlarda inceleme yapamayacağından çekler nedeniyle alacağın varlığı, tahsil edilebilir olup olmadığı genel mahkemelerde yargılamayı gerektirir.
+O halde icra mahkemesince itirazın kaldırılması isteminin reddi gerekirken yazılı şekilde hüküm kurulması isabetsizdir.
+SONUÇ: Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca BOZULMASINA taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve
+21,15 TL peşin harcın onama harcına mahsubu ile kalan 3,15 TL'nin temyiz edenden alınmasına, 12.09.2013 gününde oybirliğiyle karar verildi.
