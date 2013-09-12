@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/11745 E. , 2013/12278 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılmış olan icra takibine davalı borçlunun itirazı üzerine davacı alacaklı İcra Mahkemesine başvurarak itirazın kaldırılmasını, kiralananın tahliyesini ve inkar tazminatına hükmedilmesini istemiştir. Mahkemece istemin kısmen kabulüne , kiralananın tahliyesine ve inkar tazminatına karar verilmesi üzerine karar davalı borçlu tarafından temyiz edilmiştir.
+Takipte dayanılan ve karara esas alınan 15.5.2010 başlangıç tarihli ve üç yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Davacı tarafından 20.10.2011 tarihinde başlatılan icra takibinde 14.400 TL kira parasının tahsili talep edilmiş olup bu istek üzerine düzenlenen 13 örnek ödeme emri kiracıya tebliğ edilememiştir. İ.İ.K’nun 269. Maddesinde ödeme emrinin tebliğinden sonra borçlunun itiraz sebeplerini icra dairesine bildirip yasal ödeme süreleri geçtikten sonra alacaklının merciden itirazın kaldırılması ve tahliye isteyebileceği öngörülmüştür. Ödeme emri tebliğ edilmediğinden henüz itiraz hakkı doğmamış olup anılan maddedeki süreler işlemez. Borçlunun haricen icra takibini öğrenip, icra dairesine itiraz etmesi yasanın emredici hükümleri karşısında sonuca etkili değildir. Bu durumda mahkemece, bu nedenle istemin reddine karar verilmesi gerekirken yazılı gerekçe ile kabulüne karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 12/09/2013 tarihinde oybirliğiyle karar verildi.
