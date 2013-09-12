@@ -1,0 +1,11 @@
+(Kapatılan)13. Ceza Dairesi 2012/11341 E. , 2013/24057 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında mahkumiyetin kanuni sonucu olarak 5237 sayılı TCK'nın 53/1 maddesinin uygulanması gerektiğinin gözetilmemesi, bu hususun infaz sırasında resen nazara alınması olanaklı olduğundan bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanığın tekerrüre esas alınan hükümlülüğünün 26.01.2007 tarihinde yerine getirildiği ve ceza süresi bakımından 5237 sayılı TCK'nın 58/2-b. maddesi gereğince tekerrüre esas alınamayacağı, ancak sabıka kaydında bulunan diğer hükümlülüğün tekerrüre esas alınması gerektiğinin karar yerinde gösterilmemesi suretiyle infazda duraksamaya neden olunması,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye kısmen aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 Sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hükümden tekerrür ile ilgili bölümler çıkartılarak, yerine “5237 sayılı TCK’nın 58/6-7. maddesi gereğince,sanık hakkında hükmolunan cezanın, Karşıyaka 5. Asliye Ceza Mahkemesi’nin 26.04.2006 gün ve 2005/219 esas 2006/197 karar sayılı ilamındaki hükümlülüğü nedeni ile mükerrirlere özgü infaz rejimine göre çektirilmesine, infazdan sonra sanık hakkında denetimli serbestlik tedbirinin uygulanmasına” cümleleri yazılmak suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'un 326/son maddesi uyarınca, tekerrür uygulamasında mahkemece yanlış uygulanan Karşıyaka 1. Asliye Ceza Mahkemesi’nin 08.03.2006 gün ve 2005/1000 esas 2006/84 karar sayılı ilamındaki ceza miktarı bakımından kazanılmış hakkının gözetilmesine, 12.09.2013 tarihinde oybirliği ile karar verildi.
