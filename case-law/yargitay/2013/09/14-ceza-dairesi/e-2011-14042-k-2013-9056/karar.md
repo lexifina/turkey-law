@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/14042 E. , 2013/9056 K.
+
+"İçtihat Metni"KARAR
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Bergama Asliye Ceza Mahkemesinden verilen 30.10.2009 gün ve 2005/628 Esas, 2009/871 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... 'a mahkemece atanan Av. ...'ın 15.07.2008 havale tarihli dilekçesi ile sanığın müdafiliğinden istifa ettiğini bildirdiği, müdafilikten çekilme dilekçesinin sanık ...'e tebliğ edildiği, kararın sanık ...'in gıyabında verildiği ancak mahkemece, müdafilik görevi çekilme ile sona eren Av. ... 'a hükmün tebliği üzerine, adı geçen vekilin sanık ... adına temyiz ettiği anlaşıldığından, hükmün sanık ... 'a tebliği ile tebellüğ belgeleri ile verildiği takdirde temyiz dilekçesinin eklenmesinden ve temyiz gerçekleşirse ek tebliğname düzenlendikten sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.09.2013 tarihinde oybirliğiyle karar verildi.
