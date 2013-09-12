@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2013/7879 E. , 2013/11774 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İcra emrine itiraz
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+Borçlu vekili, İcra Mahkemesine başvurusunda; takibe dayanak ilamda hükmedilen 18.508,30 TL alacağın 09.10.2012 tarihinde alacaklı vekilinin borçlu idareye yaptığı başvuruda bildirdiği hesaba yatırıldığı halde, anılan borç miktarı bakımından takip başlatılmasının yasaya aykırı olduğunu açıklayarak icra emrinin iptalini istemiştir.
+İİK'nun 33/2.maddesi gereğince, "İcra emrinin tebliğinden sonraki devrede tahakkuk etmiş itfa, imhal veya zamanaşımına dayanan geri bırakma istekleri her zaman yapılabilir. Bunlardan itfa veya imhale dayanan istekler mutlaka Noterlikçe re'sen yapılmış veya tasdik olunmuş belgelere veya icra zaptına istinat ettirilmelidir.” Borçlu takibin kesinleşmesinden sonraki dönemde borcun ve fer'ilerinin itfa edildiğini yahut alacaklının kendisine bir mühlet verdiğini noterden tasdikli veya imzası ikrar edilmiş bir belge ile ispat ederse, takibin iptal veya talikini her zaman İcra Mahkemesinden isteyebilir.
+Borçlu aleyhine ilamların icrası yoluyla 08.10.2012 tarihinde başlatılan icra takibinde; icra emri, borçluya 10.10.2012 tarihinde tebliğ edilmiştir. Dosyanın incelenmesinde, takibe konu ilamda hükmedilen alacağa ilişkin 18.508,30 TL'nin 11.10.2012 tarihinde, icra emrinin tebliğinden sonra alacaklının borçlu idareye bildirdiği hesaba yatırıldığı anlaşılmıştır. Bu durumda; Mahkemece borçlunun, itirazının İİK'nun 33/2. maddesinde öngörülen ve her zaman ileri sürülebilecek itirazlardan olduğu gözetilerek, itirazın esası incelenip sonucuna göre bir karar verilmesi gerekirken yazılı gerekçeyle süre aşımı nedeniyle istemin reddi isabetsizdir.
+Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 12.09.2013 tarihinde oybirliği ile karar verildi.
