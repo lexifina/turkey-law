@@ -1,0 +1,21 @@
+(Kapatılan)22. Hukuk Dairesi 2013/23005 E. , 2013/18601 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Davalı vekili tarafından mahkemesince gemi siciline şerh verilen ihtiyati tedbir kararının kaldırılması veya tedbirin 400,00 TL teminat üzerine kaydırılması talep edilmiştir. Mahkemesince gemi sicil kaydı üzerinine satış ve devrin önlenmesi için konan tedbirin davalılar tarafından 30.000,00 TL teminat mektubu ibraz etmeleri halinde teminat mektubu üzerine tedbirin kaydırılmasına karar verilmiş ve söz konusu karar davalı vekilince temyiz edilmiştir.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun “ihtiyati tedbir” kenar başlıklı 391. maddesinin (3) numaralı fıkrasında “İhtiyati tedbir talebinin reddi hâlinde, kanun yoluna başvurulabilir. Bu başvuru öncelikle incelenir ve kesin olarak karara bağlanır” ve 6100 sayılı Kanun'un “İhtiyati tedbir kararına karşı itiraz” başlıklı 394. maddesinin (5) numaralı fıkrası ise “İtiraz hakkında verilen karara karşı, kanun yoluna başvurulabilir. Bu başvuru öncelikle incelenir ve kesin olarak karara bağlanır. Kanun yoluna başvurulmuş olması, tedbirin uygulanmasını durdurmaz” hükmüne yer verilmiştir.
+6100 sayılı Kanun'un “Kanun Yolları” başlıklı sekizinci kısmının birinci bölümünde “istinaf” kanun yolu düzenlenmiş ve 341. maddesinin (1) numaralı fıkrasında “İlk derece mahkemelerinden verilen nihai kararlar ile ihtiyati tedbir, ihtiyati haciz taleplerinin reddi ve bu taleplerin kabulü hâlinde, itiraz üzerine verilecek kararlara karşı istinaf yoluna başvurulabilir” hükmünü içermektedir. 6100 sayılı Kanun'un 341. maddesinde mahkemelerce verilen ihtiyati tedbirin teminat karşılığı değiştirilmesi veya kaldırılması kararlarına karşı kanun yoluna gidileceğine ilişkin düzenleme bulunmamaktadır.
+6100 sayılı Kanun'un " Teminat karşılığı tedbirin değiştirilmesi veya kaldırılması" kenar başlıklı 395. maddesinde"(1) Aleyhine ihtiyati tedbir kararı verilen veya hakkında bu tedbir kararı uygulanan kişi, mahkemece kabul edilecek teminatı gösterirse, mahkeme, duruma göre tedbirin değiştirilmesine veya kaldırılmasına karar verebilir.(2) Teminatın tutarı, tedbirin değiştirilmesi veya kaldırılmasına göre; türü ise 87 nci maddeye göre tayin edilir.(3) İtiraza ilişkin 394 üncü maddenin üçüncü ve dördüncü fıkrası, kıyas yoluyla uygulanır." hükmünü içermektedir.
+6100 sayılı Kanun'un 395. maddesinin 3 fıkrası yollama yaptığı aynı kanunun 394. maddesinin (3) ve (4) numaralı fıkralarındaki düzenleme" (3) İhtiyati tedbir kararının uygulanması sebebiyle menfaati açıkça ihlal edilen üçüncü kişiler de ihtiyati tedbiri öğrenmelerinden itibaren bir hafta içinde ihtiyati tedbirin şartlarına ve teminata itiraz edebilirler. (4) İtiraz dilekçeyle yapılır. İtiraz eden, itiraz sebeplerini açıkça göstermek ve itirazının dayanağı olan tüm delilleri dilekçesine eklemek zorundadır. Mahkeme, ilgilileri dinlemek üzere davet eder; gelmedikleri takdirde dosya üzerinden inceleme yaparak kararını verir. İtiraz üzerine mahkeme, tedbir kararını değiştirebilir veya kaldırabilir." şeklindedir.
+6100 sayılı Kanun'un 395. maddesinde aynı kanunun 394. maddesinin (5) numaralı fıkrasında düzenlenen kanun yoluna başvurunun kıyasla uygulanacağına ilişkin atıf olmadığı madde metninden anlaşılmaktadır.
+Açıklanan sebeplerle, söz konusu karara temyiz başvuru imkânı bulunmadığından davalı vekilinin ihtiyati tedbirin teminat karşılığında değiştirilmesine ilişkin ilk derece mahkemesinin ara kararına yönelik temyiz isteminin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin REDDİNE, peşin alınan harcın istek halinde ilgiliye iadesine, 12.09.2013 gününde oyçokluğuyla karar verildi.
+
+KARŞI OY
+
+İşçilik alacağı davasında gemi üzerine konan ihtiyati tedbirin kaldırılması talebine karşılık verilen mahkeme kararının temyizine ilişkindir. İhtiyati tedbir kararının kaldırılması istemi mahkemece reddedilmiştir.
+Yapılan temyiz üzerine Dairemizce söz konusu mahkeme kararına karşı temyiz yolunun kapalı olması gerekçesi ile temyiz isteğinin reddine oyçokluğu ile karar verilmiştir.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 394/5 ve 341/1 maddelerindeki düzenlemeler karşısında ihtiyati tedbir taleplerine ilişkin mahkeme kararlarına karşı kanun yolunun açık olduğu kanısı ile sayın çoğunluğun aksi yöndeki görüşüne katılamıyorum.12.09.2013
