@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2013/14202 E. , 2013/16088 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1- ... İnş. San. Tic. Ltd. Şti 2- İlci İnş. San. Tic A.Ş adlarına Av. ... 3- ... Sigorta A.Ş adına Av. ... 4-... arasındaki dava hakkında .... İş Mahkemesinden verilen 26.04.2013 günlü ve 2009/439 E. 2013/381 K. sayılı hükmün, davacı ...Başkanlığı vekili ve davalı ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davalılar ... İnş. San. Tic. Ltd. Şti ve İlci İnş. San. Tic A.Ş vekilinin istifa etmiş olmasına rağmen Mahkemece, gıyabi kararın davalı şirketler vekiline tebliğ edildiği anlaşılmakla; gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, davalılar ... İnş. San. Tic. Ltd. Şti ve ... İnş. San. Tic A.Ş'ye usulüne uygun tebliğin sağlanması ile takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip, dosya geldikten sonra incelenmesine, 12.09.2013 gününde oybirliğiyle karar verildi.
