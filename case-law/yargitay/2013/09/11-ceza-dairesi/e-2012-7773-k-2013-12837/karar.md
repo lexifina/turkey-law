@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/7773 E. , 2013/12837 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : Ticareti usulüne aykırı terk etmek
+HÜKÜM : Sanıkların beraatlerine
+
+1- Şikayetçisi, sanıkları ve olayları aynı olan atılı suçtan dolayı Mahkemenin 2011/97 esas sayılı dosyasından da yargılama yapıldığının anlaşılması karşısında; mükerrer cezalandırılmaya neden olunmaması açısından dosyaların mümkünse birleştirilmesi, olmazsa anılan dosyalardan bu davayı ilgilendiren belgelerin onaylı suretlerinin alınarak denetime imkan verecek şekilde incelenip tutanağa geçirilmesi gerektiğinin düşünülmemesi,
+2-Şikayete konu Konya 14. İcra Müdürlüğünün 2009/7962 sayılı takipteki 03.11.2009 tarihli hacizde, borçlunun adresinden taşınmasının tek başına ticareti terk anlamına gelmeyeceği cihetle; ayrıntıları, Yargıtay Ceza Genel Kurulunun 14.02.2012 tarih ve 2011/505, 509, 513 esas sayılı kararlarında da açıklandığı üzere, İİK.nun 337/a maddesinde düzenlenen "ticareti usulüne aykırı terk etmek” suçunun ticaret şirketleri müdür ve yetkililerince de işlenmesinin mümkün olduğundan, sanığa isnat edilen suçun oluşabilmesi için tacirin fiili olarak ticareti terk etmesi bu durumu on beş günlük süre içerisinde kayıtlı olduğu ticaret siciline bildirmemesi, bütün aktif ve pasifi ile alacaklılarının isim ve adreslerini içeren bir mal beyannamesi vermemesinin gerekmesi nedeniyle, borçlu şirketin ticareti terk edip etmediği yönünde zabıta araştırması yaptırılarak ve kayıtlı olduğu Vergi Dairesi Müdürlüğünden mükellefiyetlerinin devam edip etmediğinin tespitinden sonra hukuki durumunun takdir edilmesi gerekirken, eksik inceleme ile yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, şikayetçi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 12.09.2013 gününde oybirliği ile karar verildi.
