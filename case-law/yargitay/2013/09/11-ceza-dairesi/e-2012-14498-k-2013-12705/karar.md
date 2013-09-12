@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/14498 E. , 2013/12705 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : 5237 sayılı TCK'nun 203/1, 62, 53, 58. maddeleri uyarınca 10 ay hapis, hak yoksunluğu, mükerrirlere özgü infaz rejimi.
+
+Sanık hakkında iş yerine konulan mührü bozduğu iddiasıyla yapılan yargılamada; UYAP sisteminden yapılan kontrolde sanığın aynı iş yerinde muhtelif tarihlerde mühür bozma suçunu işlediği iddiasıyla çok sayıda dava dosyasından ve özellikle Bursa 4. Asliye Ceza Mahkemesi'nin 09.02.2011 gün ve 2010/721, 2011/180 sayılı, 10.06.2010 gün, 2010/546, 2010/1171 sayılı dosyalarından da mahkumiyet hükümleri verilmişse de; ilk iddianame tarihine kadar tespit edilen eylemlerin zincirleme biçimde işlenmiş tek suç olacağı da gözetilerek, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi ve mükerrer yargılama yapılmaması açısından; sanık hakkında açılan ilgili diğer dava dosyalarının araştırılıp celbi sağlanarak, derdest olması halinde birleştirilmesi, aksi takdirde ilgili dosyaların bu davayı ilgilendiren kısımlarının onaylı örnekleri dosya içerisine konulup suç tarihleri de nazara alınarak zincirleme suç hükümlerinin uygulanıp uygulanmayacağının karar yerinde tartışılması ve sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden yargılamaya devamla yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 12.09.2013 gününde oybirliğiyle karar verildi.
