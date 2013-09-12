@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2012/21439 E. , 2013/15995 K.
+
+"İçtihat Metni"
+... Başkanlığı adına Av. ... ile 1-... İnş. San. ve Tic. A.Ş. adına Av. ... 2-... Müh. Harita ve İnş. A.Ş. adına Av. ... 3-... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 11.09.2012 günlü ve 2011/647-2012/473 sayılı hükmün, davacı ve davalılardan İlker İnş. San. ve Tic. A.Ş. avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-) 11.09.2012 tarihli hükmün aleyhine hüküm kurulan davalılardan ... Mühendislik Harita İnşaat ve Ticaret Ltd. Şti. vekiline/vekillerine yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3’üncü maddesi gereğince uygulanan Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra,
+2-) 13.05.2010 tarihli iş kazasında yaşamını yitiren sigortalı İsmail Küdük'ün hak sahipleri tarafından ... İş Mahkemesi'nin 2010/732 Esas sayılı dosyası ile açılan tazminat dosyasının akıbetinin araştırılarak aslının ya da onaylı suretinin de, eklendikten sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 12.09.2013 günü oybirliği ile karar verildi.
