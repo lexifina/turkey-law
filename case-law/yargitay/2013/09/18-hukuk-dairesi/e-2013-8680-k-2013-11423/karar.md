@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/8680 E. , 2013/11423 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl dava ve ıslah dilekçesinde, eğitim ve öğretim giderlerinden kaynaklanan 121.482,12 TL borçtan davacı ...'in 46.332,82 TL, ...'in 86.656,59 TL, davacı ...'ün 113.167,30 TL borçlu olmadığının tespiti, birleşen dava dilekçesinde ise, 63.680,91 TL alacağın sarf tarihinden itibaren işleyecek yasal faizi ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece asıl davanın kabulüne, birleşen davanın kısmen kabulüne karar verilmiş, hüküm davalı-birleşen dosya davacısı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacılar vekili dava ve ıslah dilekçesinde; davacılardan ...'in Kara Harp Okulu öğrencisi iken disiplinsizlik nedeniyle okulla ilişiğinin kesildiğini belirterek, davacılar adına tahakkuk ettirilen 121.482,12 TL borçtan, davacı ...'in 46.332,82 TL, davacı ...'in 86.656,59 TL, davacı ...'ün 113.167,30 TL borçlu olmadıklarının tespitini istemiş, birleşen dava dilekçesinde ise, davalı ...'e öğrenim giderleri nedeniyle yapılan 63.680,91 TL masrafın sarf tarihinden itibaren faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini istemiş, mahkemece; asıl davanın kabulüne ve birleşen davanın kısmen kabulüne karar verilmiştir.
+Asıl dava ve birleşen dava, 4566 Sayılı Harp Okulları Kanunu'ndan kaynaklanan eğitim ve öğretim borcunun tahsili ve bir kısmından borçlu olunmadığının tespiti istemine ilişkin olup, taraflar arasındaki uyuşmazlığın 12.07.2012 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan 6353 sayılı Bazı Kanun Ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun'un Geçici 1. maddesi ile yapılan düzenleme çerçevesinde değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmek üzere mahkeme hükmünün bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 12.09.2013 gününde oybirliğiyle karar verildi.
