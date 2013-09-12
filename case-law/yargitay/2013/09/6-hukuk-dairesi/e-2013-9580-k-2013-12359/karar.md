@@ -1,0 +1,12 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/9580 E. , 2013/12359 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, iktisap ve işyeri ihtiyacı nedeniyle kiralananın tahliyesi istemine ilişkindir. Mahkemece, davanın süresinde açılmadığından bahisle reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+6570 Sayılı Yasa kapsamına giren bir taşınmazı iktisap eden kimse dilerse eski malik ile kiracı arasında yapılmış sözleşmeye dayanarak sözleşmenin sonunda, dilerse 6570 Sayılı Yasanın 7/d maddesinde öngörülen sürelerden yararlanarak ihtiyaç nedeniyle tahliye davası açabilir. Yeni malikin bu seçeneklerden hangisi yararına ise onu tercih etme hakkı vardır. 6570 sayılı Yasanın 7/d maddesine dayanması halinde yeni malikin iktisap günü de dahil olmak üzere iktisap tarihinden itibaren bir (1) ay içinde kiralananı satın aldığını ve ihtiyacı olduğunu kiracıya bildirmesi ve yine iktisaptan itibaren iktisap günü dahil altı (6) ayın sonunda dava açması gerekir. Davanın altı (6) ayın sonunda hemen açılması şart olmayıp sözleşme sonuna kadar açılması mümkündür. Ancak iktisabı izleyen bir ay içerisinde ihtar tebliği zorunlu olup, bu eksikliğin sonradan giderilmesi mümkün değildir.
+6570 sayılı Yasanın 7/d maddesine göre açılacak davada tahliyeye karar verilebilmesi için ihtiyacın varlığının kanıtlanması gerekir.
+Olayımıza gelince; Davacı dava konusu taşınmazı 28.01.2011 tarihinde iktisap etmiş, 23.02.2011 keşide ve 25.02.2011 tebliğ tarihli ihtarname ile ihtiyacını davalıya bildirmiş ve 6 aylık sürenin sonunda 04.08.2011 tarihinde iş bu davayı açmıştır. Dava; önceki malik ile yapılan sözleşmeye göre ve 6570 Sayılı Yasanın 7/d maddesi uyarınca süresinde açılmış olup, mahkemece işin esasının incelenerek sonucuna göre bir karar verilmesi gerekirken dosya içeriğine uygun olmayan gerekçe ve eksik inceleme ile davanın süresinde açılmadığı gerekçesi ile reddine karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 12.09.2013 tarihinde oybirliğiyle karar verildi.
