@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2013/13135 E. , 2013/13158 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanıklar ..., ..., ..., ... ve ... haklarında verilen hükmün açıklanmasının geri bırakılması kararlarına yönelik temyiz itirazlarının incelemesinde;
+5271 sayılı CMK'nın 231.maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "hükmün açıklanmasını geri bırakılmasına" ilişkin karara karşı aynı kanunun 231/12. maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığı, sanıklar hakkında 9.4.2012 tarihinde verilen, hükmün açıklanmasının geri bırakılmasına ilişkin karara karşı O Yer Cumhuriyet Savcısının, 9.4.2012 havale tarihli dilekçe ile yaptığı itiraz üzerine, ... 4. Ağır Ceza Mahkemesinin yaptığı inceleme sonucunda verdiği red kararı ile verilen hükmün kesinleştiği anlaşıldığından, o yer Cumhuriyet savcısının temyiz isteminin, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317.maddesi gereğince REDDİNE,
+2-Sanıklar ..., ..., ..., ..., ... ( ... ), ..., ... ..., ..., ..., ... Kuru, ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında kurulan beraat ve mahkumiyet hükümlerine yönelik temyiz itirazlarının incelemesinde;
+15.4.2005 olan suç tarihinden temyiz inceleme gününe kadar 765 sayılı TCK’un 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık dava zamanaşımının dolduğu anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321.maddesi uyarınca hükmün BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322.maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’nın 223/8.maddesi gereğince sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE,
+3- Sanık ... hakkında kurulan beraat hükmüne yönelik temyiz itirazlarının incelemesinde;
+Sanığın hüküm tarihinden sonra 25.4.2013 tarihinde öldüğünün UYAP'tan temin edilen nüfus kaydından anlaşılması karşısında, hakkında açılan kamu davasının 5237 sayılı TCK’nın 64/1.maddesi uyarınca düşürülmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321.maddesi uyarınca BOZULMASINA, 12.09.2013 tarihinde oybirliğiyle karar verildi.
