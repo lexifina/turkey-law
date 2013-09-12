@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/10286 E. , 2013/9031 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve kasten basit yaralama suçlarından sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda; kasten basit yaralama eylemlerinin kişiyi hürriyetinden yoksun kılma suçunun unsuru olduğunun kabulü ile kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair Bodrum 1. Asliye Ceza Mahkemesinden verilen 13.04.2010 gün ve 2007/156 Esas, 2010/530 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya kapsamına göre sanıkların mağduru hürriyetinden yoksun kıldıklarına ilişkin delillerin mahkûmiyetleri için yeterli olmadığı gözetilmeden, dosya içeriğinde bulunan mağdura ait doktor raporuna göre sanıkların yaralama suçundan mahkûmiyetleri yerine kişiyi hürriyetinden yoksun kılma suçundan hükümlülük kararı verilmesi,
+Kanuna aykırı, sanıklar ve sanık ... müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 12.09.2013 tarihinde oybirliğiyle karar verildi.
