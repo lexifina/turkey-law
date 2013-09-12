@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/9313 E. , 2013/11375 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Dava konusu taşınmazın üzerindeki mevcut şerhler ile birlikte idare adına tesciline karar verilmiş olması, mahkeme hüküm fıkrasının 4 no’lu bendinde eksik alınan harcın davalılardan alınmasına şeklinde hüküm kurulması ve kendisini vekille temsil ettiren davalı ... vekili lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücreti verilmesi gerektiğinin düşünülmemesi doğru değil ise de; bu hususların düzeltilmesi yeniden yargılamayı gerektirmediğinden gerekçeli kararın hüküm fıkrasının (1) numaralı bendinin sonunda yer alan "TEİAŞ adına tapuya kayıt ve tesciline" sözcüğünden önce gelmek üzere "taşınmaz üzerindeki mevcut şerhler ile birlikte" ibaresi eklenmek, 4 nolu bendinde yer alan “Eksik alınan 2.75 TL harcın davalılardan müştereken ve müteselsilen alınarak hazineye irat kaydına" ifadesinin yerine "eksik alınan 2.75 TL harcın davacıdan alınarak hazineye gelir kaydına" ibaresi yazılmak ve hüküm fıkrasının (5) numaralı bendinin sonuna gelmek üzere "karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1 200,00 TL maktu vekalet ücretinin davacıdan alınarak kendisini vekille temsil ettiren davalı ...'a verilmesine" tümcesi eklenmek suretiyle kararın düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 12.09.2013 gününde oybirliğiyle karar verildi.
