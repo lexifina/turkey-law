@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/7703 E. , 2013/8061 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Hacıkışla Köyü çalışma alanında bulunan 155 ada 11 parsel sayılı 9143.87 metrekare yüzölçümündeki taşınmaz beyanlar hanesinde “6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı şerhi verilerek Hazine adına tespit ve tescil edilmiştir. Davacı ... taşınmazı fındıklık olarak kullandığı iddiasına dayanarak beyanlar hanesine kendisi lehine zilyetlik şerhi verilmesini talep etmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişme konusu 155 ada 11 sayılı parselin fen bilirkişisinin raporunda gösterdiği taşınmaz üzerinde bulunan fındık ağaçlarının davacı ...'un kullanımında olduğu, halen kendisine ait bulunduğunun tespitine, taşınmazın vasfının fındıklık olarak tesciline, bu hususun taşınmazın beyanlar hanesine şerh verilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 12.09.2013 gününde oybirliği ile karar verildi.
