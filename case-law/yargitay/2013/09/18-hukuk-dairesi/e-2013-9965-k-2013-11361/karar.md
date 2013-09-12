@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/9965 E. , 2013/11361 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, yeniden kat irtifakı tesisi istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılardan ... vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Dosya içerisindeki bilgi ve belgelerin incelenmesinden, davalılardan ...'a mahkeme kararının mernis adresi olduğu iddiası ile "... Sokak No: 3/8 Merkez /Tekirdağ” adresine yapılmış olup dosyada ilgilinin bu adresinin mernis adresi olduğuna ilişkin bilgi ve belgelerin bulunmadığı anlaşılmaktadır. Adı geçen davalıya mahkeme kararının tebliğ edildiği adresin mernis adresi olduğuna ilişkin varsa belgelerin dosya içerisine konularak işlemsiz olarak, mernis adresinin olmadığının anlaşılması halinde ise, tespit edilen mernis adresine mahkeme kararı tebliğ edilip temyiz süresinin beklenmesinden,
+2-Davalılar ..., ..., ..., ..., ..., ... ve ...'a mahkemenin gerekçeli kararı tebliğinin aynı adrese yapıldığı ve bu adreste “aynı konut altında daimi oturan yönetici ...” tarafından tebliğ alındığı anlaşılmıştır. Bu kişilerin tamamının aynı adreste birlikte oturmaları hayatın olağan akışına uygun bulunmadığından tebligatların gerçekçi olmadığı izlenimi uyanmaktadır. Adı geçenlerin aynı çatı altında oturup oturmadıklarının, oturmuyorlarsa tebliğe elverişli adreslerinin araştırılarak gerekçeli kararın tebliğinin sağlanması ve temyiz süresinin beklenmesi ile tebligatların yöntemince yapıldığının mahkeme hakimince denetlenmesinden,
+3-Dava konusu taşınmazın 19 no'lu bağımsız bölümünün tapu kaydında yer alan tedbir şerhine ilişkin Tekirdağ Sulh Hukuk Mahkemesinin 2005/447 E ve Tekirdağ 1. Asliye Hukuk Mahkemesinin 2009 /213 E sayılı dosyalarında karar verilmiş ise kararın onaylı sureti, karar verilmemiş ise dosyanın onaylı suretinin dosyaya konulmasından,
+4-Dava konusu taşınmazda kat irtifakının yeniden tesisi yönünde alınmış bir kat malikleri kurul kararının bulunup bulunmadığı yönetimden araştırılarak varsa bu kararın ilgili yönetimden ve ayrıca bu kararın alındığı tarih itibariyle tüm bağımsız bölümleri gösterir şekilde tapu kaydının ilgili tapu müdürlüğünden getirtilip dosyaya konulmasından,
+5-Dava konusu taşınmazın tadilat projesinin ilgili belediyeden getirtilip dosyaya konulmasından,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 12.09.2013 gününde oybirliğiyle karar verildi.
