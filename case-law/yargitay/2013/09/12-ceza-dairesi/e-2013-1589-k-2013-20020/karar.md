@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/1589 E. , 2013/20020 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK 89/1, 62, 51/1. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+02.08.2010 tarihinde katılanın, mağdur kızı ile birlikte Galeria İş Merkezinde bulunan Migros Alışveriş Merkezine alışverişe gittikleri ve aracı Migros önündeki otoparka park ettiği, kızı olan mağdur arabadan indiği ve park alanında bulunan elektrik direğinin açıkta bulunan kablolarına dokunması üzerine mağdurun hayati tehlike geçirmeden basit tıbbi müdahale ile giderilebilecek şekilde yaralanması ile sonuçlanan olayda; dosya içerisindeki Adana Büyükşehir Belediye Başkanlığı Fen İşleri Müdürlüğünün yazılarında olayın olduğu yerin işletmeciliğinin Galeria Alışveriş Merkezi yönetimi olduğu, otoparktaki armatürlerin değiştirilmesi ve direklerin bakımının Galeria Alışveriş Merkezi Yönetimine ait olup yönetimin bu hususta uyarıldığı anlaşılmakla, sanığın yetkilisi olduğu Migros AŞ. ile Galeria alış veriş merkezi yönetimi arasındaki sözleşmeler getirtilerek Migros A.Ş. dışındaki otopark ile aydınlatma direklerinin bakım yükümlülüğünün kime ait olduğu kesin biçimde saptanıp sanık dışında sorumlu tespit edildiği takdirde dava açılması sağlanıp, dava açıldığı takdirde her iki dosya birleştirilerek hüküm kurulması gerekirken eksik inceleme ve yetersiz bilirkişi raporuna itibar edilerek yazılı şekilde hüküm kurulması
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8.maddesi gereğince halen uygulanmakta olan 1412 sayılı Kanunun 321.maddesi gereğince isteme aykırı olarak BOZULMASINA, 12.09.2013 tarihinde oybirliğiyle karar verildi.
