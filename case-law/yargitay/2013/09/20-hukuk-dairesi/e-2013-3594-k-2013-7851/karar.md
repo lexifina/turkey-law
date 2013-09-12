@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2013/3594 E. , 2013/7851 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı vekili 09/11/2012 tarihli dava dilekçesi ile dava konusu ... Köyü 114 ada 28 parsel sayılı, 2416,69 m2 yüzölçümlü taşınmazın kadastro çalışmaları sonucu davalı adına tespit edildiğini, buna karşın; taşınmazın öncesinin taşlık, kayalık, çalılık ve makiliklerle kaplı olup Devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunu ve zilyetlikle kazanılmasının mümkün olmadığını ileri sürerek, davalı adına yapılan tespitin iptali ile dava konusu taşınmazın Hazine adına tapuya tescil istemiyle dava açmıştır.
+Mahkemece, davanın kabulü ile, dava konusu 114 ada 28 parsel sayılı taşınmazın kadastro tespitinin iptaline taşınmazın tamamının tarla vasfı ile Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm, davalı gerçek kişi tarafından esasa yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 3402 sayılı Kanuna 5831 sayılı Kanun ile eklenen geçici 8. madde gereği yapılan kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde, 1956 tapulama çalışmaları yapılmış ve dava konusu taşınmaz tespit harici bırakılmıştır. 25.12.1975 tarihinde ilân edilen, 6831 sayılı Kanuna göre orman kadastrosu ve 1744 sayılı Kanuna ile değişik 2. madde çalışmaları ve 1986 yılında yapılan 6831 sayılı Kanunun değişik 2/B madde uygulama çalışmaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve davalı yararına 3402 sayılı Kanunun 14 ve 17. maddelerinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluşmadığı, belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak; dava konusu taşınmaz .... Köyü 114 ada 28 parsel olduğu halde, hüküm kısmında taşınmazın parsel numarası 128 parsel olarak yazılmış olup, bu yanılgının giderilmesi, hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün 2. bendinde yer alan parsel numarasının 28 olarak düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.M.U.K.'nun 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA, temyiz harcının istek halinde iadesine 12/09/2013 günü oy birliğiyle karar verildi.
