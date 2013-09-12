@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2012/10702 E. , 2013/9048 K.
+
+"İçtihat Metni"
+Hürriyeti tahdit ve şantaj suçlarından sanık ...'nun bozma üzerine yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma ve şantaj suçlarından mahkûmiyetine dair Karşıyaka 1. Ağır Ceza Mahkemesinden verilen 06.07.2009 gün ve 2009/146 Esas, 2009/288 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Şantaj suçundan kurulan hükmün incelenmesinde;
+Sanığa atılı şantaj suçunun 765 sayılı TCK.nın 192/1. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanunun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık asli ve ilave zamanaşımına tâbi olduğu, suç tarihi olan 08.10.2002 tarihinden inceleme gününe kadar bu sürelerin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nın 7/2 ile 5320 sayılı Kanunun 8/1. maddeleri gözetilmek suretiyle hükmün CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, sanık hakkında açılan kamu davasının aynı Kanunun 322 ve 5271 sayılı CMUK.nın 223/8. maddeleri uyarınca zamanaşımı nedeniyle DÜŞMESİNE,
+Kişiyi hürriyetinden yoksun kılma suçundan kurulan hükmün incelenmesine gelince;
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 12.09.2013 tarihinde oybirliğiyle karar verildi.
