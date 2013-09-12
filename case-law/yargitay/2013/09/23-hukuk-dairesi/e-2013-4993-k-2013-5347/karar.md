@@ -1,0 +1,8 @@
+23. Hukuk Dairesi 2013/4993 E. , 2013/5347 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki iflas davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Mahkemece iflâs talebi hakkında verilen hüküm temyiz eden davalı vekiline ....04.2013 günü tebliğ edildiği halde, temyiz dilekçesi İİK'nın 164. maddesinde öngörülen ... günlük yasal süre geçirildikten sonra ....05.2013 tarihinde verilmiştir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 1989/... esas, 1990/... karar sayılı İçtihadı Birleştirme Kararında ... tarafından da karar verilebileceği kabul edilmiş olmakla, temyiz isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle, davalı vekilinin temyiz isteminin süre yönünden REDDİNE, peşin harcın istek halinde iadesine, ....09.2013 tarihinde oybirliğiyle kabul edildi.
