@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/1166 E. , 2013/12895 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1, 43, 62/1, 53. maddeleri gereğince sanığın 2 yıl 1 ay hapis cezası ile cezalandırılmasına
+
+1- 16.02.2005 tarihli ihbar mektubu ve dosya içindeki diğer bilgi ve belgelerden sanığın üzerine atılı suçu 5237 sayılı TCK.nun yürürlüğe girdiği 01.06.2005 tarihinden önce işlediğinin anlaşılmasına göre, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca suç tarihinde yürürlükte bulunan 765 sayılı Yasa ile sonradan yürürlüğe giren 5237 sayılı Yasanın ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe hükmün belirlenmesi gerektiği gözetilmeden, lehe yasa değerlendirmesi yapılmadan yazılı şekilde hüküm kurulması,
+2- Aynı olay hakkında Adana 6. Kolordu Komutanlığı Askeri Savcılığınca soruşturma yürütüldüğü, suça konu hasta taburcu teskere asıllarının ... Başkanlığınca Askeri Savcılığa gönderildiği ve sahtecilik suçlarında aldatıcılık özelliğinin tespitinin hakime ait olduğu cihetle, belge asıllarının getirtilerek duruşmada incelenip özellikleri duruşma tutanağına yazıldıktan ve denetime olanak verecek şekilde dosyada bulundurulduktan sonra iğfal kabiliyeti bulunup bulunmadığı nın tespit edilmesi, yine Adana 6. Kolordu Komutanlığı Askeri Savcılığınca yürütülen soruşturma akıbetinin araştırılarak sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 13.09.2013 gününde oybirliğiyle karar verildi.
