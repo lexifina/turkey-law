@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/14166 E. , 2013/20102 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Karar tarihi : 17.04.2012
+
+Karşılıksız çek düzenleme eyleminden kabahatli Gün Tavukçuluk ve Gıda Üretim Pazarlama San. Tic. Ltd. Şti hakkında, 5941 sayılı Çek Kanunu'nun 6273 sayılı Kanun ile değişik 5. maddesi uyarınca iki kez çek düzenleme ve çek hesabı açmaktan yasaklanmasına dair Adana 2. Sulh Ceza Mahkemesinin 17/04/2012 tarihli ve 2012/2-1407 sayılı kararını kapsayan dosya incelendi.
+Sanık Seydali Pörklü hakkında Adana Cumhuriyet Başsavcılığınca düzenlenen 30/12/2011 tarihli iddianamede, karşılıksız çek düzenleme suçundan 5941 sayılı Kanun'un 5/1. maddesi gereğince sanığın cezalandırılması talep edildiği halde, iddianamede gösterilen sanık hakkında hüküm kurulmamış olmasının, mahallinde zamanaşımı süresi içerisinde mahkemesince verilecek bir kararla giderilebilecek bir eksiklik olduğu düşünülerek yapılan incelemede,
+Dosya kapsamına göre; Anadolu Bank Balgat Şubesine ait 07/07/2011 keşide tarihli, 27.550,00 Türk lirası bedelli çek ile, 12/07/2011 keşide tarihli, 30.178,00 Türk lirası bedelli çekin karşılığı olmadığından bahisle sanık Seydali Pörklü hakkında 5941 sayılı Çek Kanunu'nun 5/1. maddesi uyarınca cezalandırılması istemiyle dava açılmış olması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu'nun "Hüküm, ancak iddianamede unsurları gösterilen suça ilişkin fiil ve fail hakkında verilir." şeklindeki 225/1. maddesine aykırı olarak, hakkında dava ve talep bulunmayan Gün Tavukçuluk ve Gıda Üretim Pazarlama San. Tic. Ltd. Şti. hakkında idarî yaptırım kararı verilmesinde, isabet görülmediğinden bahisle,
+5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 18/04/2013 gün ve 94660652-105-01-3125-2013/6105/25176 sayılı yazılı istemlerine müsteniden ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine atfen düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Adana 2. Sulh Ceza Mahkemesi'nin 17/04/2012 tarihli ve 2012/2 esas, 2012/1407 sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.09.2013 tarihinde oybirliğiyle karar verildi.
