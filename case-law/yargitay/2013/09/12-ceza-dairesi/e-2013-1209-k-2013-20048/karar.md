@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/1209 E. , 2013/20048 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK.'nın 89/1-2-b, 62/1, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre, sanığın gündüz, meskun mahal, açık, kuru, 3 yönlü Y kavşak olan yolda iş yerinin önüne park ettiği kamyoneti geri manevra yaparak park yerinden çıkmak istediği sırada, yolda karşıya geçip 3 metre genişliğindeki toprak banket içinde yürüyen katılana tam kusurlu şekilde çarparak, katılanın vücudunda hayat fonksiyonlarını 4. derecede etkileyecek kırık oluşacak şekilde yaralanmasına neden olduğu olayda, temel ceza belirlenirken suçun işleniş şekli, meydana gelen zararın ağırlığı, failin taksire dayalı kusurunun yoğunluğu da nazara alınmak suretiyle, adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği gözetilmeden, sanık hakkında alt sınırdan ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sanığın tam kusurlu olmadığına, cezanın ağır olduğuna, erteleme ve hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (f) bendinde yer alan "failin kasta dayalı kusurunun ağırlığı" gerekçesine dayanılamayacağının gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK’un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 1 numaralı bendindeki ''suç kastının yoğunluğuna'' ibaresinin çıkartılarak diğer hususların aynen bırakılması suretiyle, usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.09.2013 tarihinde oybirliğiyle karar verildi.
