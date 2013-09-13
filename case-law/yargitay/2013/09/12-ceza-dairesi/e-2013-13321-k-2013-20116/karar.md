@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/13321 E. , 2013/20116 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+
+Karşılıksız çek düzenleme eyleminden kabahatli ... Teks. Mobilya Otomotiv Tur. Day Tük. Mal. İnş. Nak. San. ve Tic. Ltd. Şirketi hakkında, 5941 sayılı Çek Kanunu'nun 6273 sayılı Kanun ile değişik 5/1 maddesi uyarınca dört kez çek düzenleme ve çek hesabı açmaktan yasaklanmasına dair Adana 2. Sulh Ceza Mahkemesinin 07/03/2012 tarihli ve 2011/618 esas, 2012/933 sayılı kararını kapsayan dosya incelendi.
+Sanık ... hakkında Adana Cumhuriyet Başsavcılığınca düzenlenen 04/03/2011 tarihli iddianamede, karşılıksız çek düzenleme suçundan 5941 sayılı Kanunun 5/1-4 maddeleri gereğince sanığın cezalandırılması talep edildiği halde, iddianamede gösterilen sanık hakkında hüküm kurulmamış olmasının mahallinde zamanaşımı süresi içerisinde mahkemesince verilecek bir kararla giderilebilecek eksiklik olduğu düşünülerek yapılan incelemede,
+Dosya kapsamına göre; 5271 sayılı Ceza Muhakemesi Kanunu'nun "Hüküm, ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilir." şeklindeki 225/1. maddesine aykırı olarak, hakkında açılmış kamu davası bulunmayan tüzel kişi ... Teks. Mobilya otomotiv Tur. Day Tük. Mal. İnş. Nak. San. ve Tic. Ltd. Şirketi hakkında idarî yaptırım kararı verilmesinde isabet görülmediğinden bahisle,
+5271 sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 01/04/2013 gün ve 94660652-105-01-2611-2013/5115/21562 sayılı yazılı istemlerine müsteniden ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine atfen düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Adana 2. Sulh Ceza Mahkemesi'nin 07/03/2012 tarihli ve 2011/618 esas, 2012/933 sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.09.2013 tarihinde oybirliğiyle karar verildi.
