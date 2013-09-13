@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/8515 E. , 2013/12859 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet
+
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine: ancak;
+Yargıtay Ceza Genel Kurulu ile Dairemizin yerleşmiş kararlarında açıklandığı üzere, yasa metninin tekrarı gerekçe olmadığı gibi yasalarda yer alan hükümler uygulanırken gösterilen gerekçelerde çelişkiye, zafiyete düşülmemesi gerektiği cihetle suç tarihi itibariyle sabıkası ve dosyaya yansıyan hiçbir olumsuz davranışı bulunmayan sanık hakkında temel ceza alt sınırdan belirlenirken “sanığın geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri göz önüne alınarak” TCK’nun 59. maddesi ile cezalarından indirim yapılmış, “sanığın geçmişteki durumu ve suç işleme eğilimleri göz önüne alınarak cezasının ertelenmesi durumunda ileride suç işlemekten çekineceği yolunda kanaata ulaşıldığı” gerekçesi ile 647 sayılı Yasanın 6. maddesi uyarınca cezanın ertelenmesine karar verilerek olumlu kanaat ile lehe değerlendirildiği halde CMK.nun 231. maddesinin uygulanıp uygulanmayacağına ilişkin değerlendirme yapılırken benzer gerekçelerin olumsuz kanaat ile sanık aleyhine değerlendirme yapılarak hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmek suretiyle çelişkiye düşülerek uygulama yapılması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 13.09.2013 gününde oybirliği ile karar verildi.
