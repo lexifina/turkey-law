@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2013/3168 E. , 2013/9095 K.
+
+"İçtihat Metni"
+
+Evi terk eden çocuğu, ailesini veya yetkili makamları durumdan haberdar etmeksizin yanında tutmak suçundan (2 kez) sanık ...'ın yapılan yargılaması sonunda; atılı suçtan ( 2 kez) mahkûmiyetine dair Diyarbakır 3. Sulh Ceza Mahkemesinden verilen 22.11.2011 gün ve 2010/1108 Esas, 2011/1297 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dava konusu suçtan korunan hukuki yarar, velinin aile hukukundan kaynaklanan velâyet hakkı ile ilgili bulunup, mağdur ...'ın velisi Ayhan Duran'ın 13.07.2010 tarihli beyanında davacı ve şikâyetçi olmadığını beyan ettiği, mağdur ... velisinin ise şikâyetçi olduğunu belirtir herhangi bir beyanının bulunmadığı anlaşılmakla hükümlerin BOZULMASINA, ancak bu husus yeniden duruşma yapılmasını gerektirmediğinden 1412 sayılı CMUK.nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davalarının TCK.nın 234/3 CMK.nın 223/8. maddeleri gereğince şikâyet yokluğundan DÜŞMESİNE, 13.09.2013 tarihinde oybirliğiyle karar verildi.
