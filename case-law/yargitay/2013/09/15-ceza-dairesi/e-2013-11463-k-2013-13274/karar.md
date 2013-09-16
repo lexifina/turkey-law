@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2013/11463 E. , 2013/13274 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi,bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur.Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur.Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder.Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır.Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; Sanığın, bir alt katında oturan ve aralarında önceye dayalı husumet bulunan katılanın evde bulunmadığı bir sırada, katılana ait evin balkonunda bulunan ve çamaşır ipine asılı bir vaziyette ... giysilerinin üzerine, çamaşır suyu dökmek suretiyle zarar vermesi şeklinde gerçekleştiği iddia olunan eylem ile ilgili olarak; tüm dosya kapsamı birlikte değerlendirildiğinde, eylemin sanık tarafından gerçekleştirildiğine ilişkin şikayetçinin iddiasından başkaca kesin ve açık bir delil elde edilmemesi kaşısına "kuşkudan sanık yaralanır" (in dubio pro reo) ilkesi gereğince sanığın beraati yerine, yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1.maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi gereğince hükmün BOZULMASINA, 16.09.2013 tarihinde oybirliğiyle karar verildi.
