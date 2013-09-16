@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2013/7535 E. , 2013/9128 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Balıkesir 1. Ağır Ceza Mahkemesinden verilen 03.12.2008 gün ve 2008/352 Esas, 2008/410 Karar sayılı hükmün sanık müdafii tarafından temyizi üzerine, Dairemizin 15.04.2013 gün ve 2011/10346 Esas, 2013/4454 Karar sayılı ilamı ile onama yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 5-2009/136755 sayılı itiraznamesi ile 5271 sayılı CMK.nın 308. maddesinin 2 ve 3. fıkraları gereğince itiraz etmesi üzerine dosya Daireye gönderilmekle sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hüküm ile sınırlı olarak yapılan incelemede gereği düşünüldü:
+Dairemizin 26.03.2013 gün ve 2013/597 Esas, 2013/3349 Karar sayılı onama kararı, usul ve kanuna uygun olup, Yargıtay Cumhuriyet Başsavcılığı tarafından ileri sürülen itiraz nedenleri yerinde görülmediğinden, CMK.nın 308/2 ve 3. maddeleri uyarınca itirazın Yargıtay Ceza Genel Kurulunca incelenmesi için dosyanın Yargıtay 1. Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.09.2013 tarihinde oybirliğiyle karar verildi.
