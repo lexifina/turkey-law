@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/32922 E. , 2013/20206 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62, 53/6. maddeleri gereğince mahkumiyet ve sürücü belgesinin geri alınmasına.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+12/07/2009 günü saat 20:30 sıralarında sanık sürücü ...’ın yönetimindeki otomobil ile Komando Caddesini takiben Zincirlidere istikametinden Talas Bulvarı istikametine seyri sırasında, olay mahalli kavşağa geldiğinde, seyrine göre sağdan İncilli sokağı takiben gelerek kendisine hitap eden “DUR” levhasına uymayarak kavşağa giren sürücü ...'ın kullandığı otomobilin sol arka çamurluk ve teker kesimine aracının ön kesimiyle çarpması sonucu ...'ın öldüğü, aracında yolcu olarak bulunan Nuh Mehmet kızı ... ve Mehmet kızı ...'ın yaralandıkları olayda tali kusurlu olan sanık hakkındaki ceza tayinine ilişkin mahkemenin takdirinde bir isabetsizlik bulunmadığından tebliğnamedeki (1) nolu bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanık müdafini ve katılanlar vekilinin sair temyiz itirazlarının reddine, ancak;
+Kendisini vekil ile temsil ettiren katılanlar lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerde dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükme “Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1.100,00 TL maktu vekalet ücretinin sanıktan alınarak katılanlara ödenmesine” paragrafının ilave edilmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16/09/2013 tarihinde oybirliğiyle karar verildi.
