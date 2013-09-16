@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2013/8153 E. , 2013/14694 K.
+
+"İçtihat Metni" Davacı ... ile ... ...'ın davalı ... aleyhine 112 ada 7 parsel sayılı taşınmaz hakkında açtıkları dava dilekçesi, dava dosyası ve feragat beyanlarını gösterir belgelerin dosyasına eklenmesi, dava dosyasının bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 16.09.2013 gününde oybirliğiyle karar verildi.
