@@ -1,0 +1,10 @@
+(Kapatılan)22. Hukuk Dairesi 2013/28824 E. , 2013/18923 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Yargıtay Büyük Genel Kurulunun dairelerin iş bölümüne ilişkin 21.01.2013 tarihli ve 2013/1 sayılı kararı, 26 Ocak 2013 tarih 28540 sayılı Resmi Gazete'de yayımlanarak 01.02.2013 tarihinde yürürlüğe girmiştir.
+Taraflar arasındaki uyuşmazlığın niteliğine ve Yargıtay Büyük Genel Kurulunun anılan kararma göre 506 sayılı Sosyal Sigortalar Kanunu'ndan kaynaklanan davalar sonucu verilen hüküm ve kararların temyiz incelemesi Yargıtay 10. Hukuk Dairesinin görev alanı içerisine girmektedir.
+Taraflar arasındaki uyuşmazlığın niteliğine ve Yargıtay Büyük Genel Kurulunun anılan kdrarına göre, dosyanın Yargıtay 10. Hukuk Dairesine GÖNDERİLMESİNE, 16.09.2013 tarihinde oybirliği ile karar verildi.
