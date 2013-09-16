@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2013/10902 E. , 2013/14259 K.
+
+"İçtihat Metni"...
+Taraflar arasındaki manevi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 13/03/2013 gün ve 2012/5076-2013/4590 sayılı ilamıyla bozulmasına karar verilmiştir. Davalılardan...vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hukuk Usulü Muhakemeleri Yasası’nın 5236 sayılı Yasa ile eklenen Ek Madde 4’e göre karar düzeltmeye konu bölümünün 11.100,00 TL’den az olması durumunda karar düzeltilmesi yoluna gidilemez. Somut olayda karar düzeltmeye konu olan tutar bu düzeye ulaşmadığından dilekçenin reddine ve peşin alınan harcın istek halinede geri verilmesine 16/09/2013 gününde oybirliğiyle karar verildi.
+...
