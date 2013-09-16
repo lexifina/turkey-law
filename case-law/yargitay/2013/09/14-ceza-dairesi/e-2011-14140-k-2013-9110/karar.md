@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/14140 E. , 2013/9110 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetleri ile sanıklar Sinan ve Mahmut hakkındaki hükümlerin açıklanmasının geri bırakılmasına dair Tokat 2. Asliye Ceza Mahkemesinden verilen 23.03.2009 gün ve 2008/423 Esas, 2009/196 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanık ... müdafiin duruşmalı inceleme isteminin ceza miktarı itibarıyla 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca reddine, sanıklar Sinan ve Mahmut hakkında kurulan hükmün açıklanmasının geri bırakılmasına dair kararların, 5271 sayılı CMK.nın 231/12. maddesine göre itiraza tabi olup temyizi mümkün bulunmadığından, CMK.nın 264. maddesi gözetilerek temyiz isteklerinin itiraz mahiyetinde kabulü ile mahallinde merciince değerlendirilip gerekli karar da verilebileceğinden, incelemenin sanık ... hakkında kurulan hükümle sınırlı olarak duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanığın eylemini cinsel amaçla işlediği halde cezasında TCK.nın 109/5. maddesi ile artırım yapılmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 16.09.2013 tarihinde oybirliğiyle karar verildi.
