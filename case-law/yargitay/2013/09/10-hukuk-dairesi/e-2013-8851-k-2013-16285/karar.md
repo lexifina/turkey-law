@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2013/8851 E. , 2013/16285 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, muris ...adına hizmet tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde isteğin kabulüne karar verilmiştir.
+Hükmün, davalı SGK. Başkanlığı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davada taraf olabilmek ancak Medeni Kanun gereğince gerçek veya tüzel kişiliğe sahip olmakla mümkündür. Bu nedenle husumetin, işveren sıfatıyla tüzel kişiliği haiz Orman Genel Müdürlüğüne yöneltilmesi gerekirken, tüzel kişiliği ve aktif husumet ehliyeti bulunmadığı anlaşılan Göle Orman İşletme Müdürlüğüne yöneltilmiş olması; Orman Genel Müdürlüğü avukatının davayı takip etmesi nedeniyle sonuca etkili bulunmayarak bozma nedeni yapılmamıştır.
+Öte yandan, 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 7. maddesi uyarınca davanın yasal dayanağı 506 sayılı Kanunun 79/10. maddesidir. Anılan Kanunun 6. maddesinde ifade edildiği üzere, “sigortalı olmak hak ve yükümünden kaçınılamaz ve vazgeçilemez.” Anayasal haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi gözetildiğinde, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin davalar, kamu düzenine ilişkin olduğundan, özel bir duyarlılık ve özenle yürütülmesi zorunludur.Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde re’sen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+Kamu kurum ve kuruluşlarında çalıştırılanların kayıtlara geçirilip, ücret ödemelerinin belgelere dayandırılması asıldır. Kamu kurum ve kuruluşlarında gerçekleşen hizmete ilişkin olarak, Kuruma aktarılmasa dahi işveren tarafından ödenen ücret/maaş üzerinden sigorta primi kesintisi yapılması halinde hak düşürücü süre işlemez.
+Bu çerçevede, davacıların murisine ödenen ücretlere ilişkin ücret ödeme bordroları davalı idareden celbedilerek, ücret ödenmesine ve prim kesilmesine karşın murisin davalı Kuruma bildirimi yapılmayan çalışması olup olmadığı belirlendikten sonra yapılacak değerlendirme sonucuna göre karar verilmesi gerekirken, maddi veri ve vakıalarla uyuşmayan bilirkişi raporu dayanak alınarak yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı SGK. Başkanlığı avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 16.09.2013 gününde oybirliğiyle karar verildi.
