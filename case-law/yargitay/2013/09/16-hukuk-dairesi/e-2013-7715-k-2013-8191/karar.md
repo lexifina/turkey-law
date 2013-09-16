@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/7715 E. , 2013/8191 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda Bozlar Köyü çalışma alanında bulunan 157 ada 109 parsel sayılı 131.177,54 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altındaki yerlerden olduğundan söz edilerek hali arazi vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazın bir bölümünün adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 157 ada 109 parsel sayılı taşınmazın 06.08.2012 tarihli fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen 2.943,44 metrekare yüzölçümündeki bölümünün tapu kaydının iptali ile davacı adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 16.09.2013 gününde oybirliği ile karar verildi.
