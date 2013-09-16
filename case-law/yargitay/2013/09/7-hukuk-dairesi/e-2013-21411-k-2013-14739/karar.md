@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/21411 E. , 2013/14739 K.
+
+"İçtihat Metni" Davacı ... adına Avukat ... ile ... Şirketi adına Avukat ... arasındaki dava hakkında İstanbul 3. İş Mahkemesinden verilen 12.06.2012 günlü 2012/444 E., 2012/859 K. sayılı kararının Dairenin 07.03.2013 günlü 2013/21414 E., 2013/2354 K. sayılı kararı ile ONANMASINA karar verilmiştir. Davacı avukatınca kararın maddi hataya dayandığını ileri sürerek, maddi hatanın giderilmesi isteğinde bulunmuştur.
+Dosya içeriğine göre, Dairemizce temyiz incelemesi sonucunda verilen kararda maddi hata saptanamadığı gibi, İş Mahkemeleri Kanununun 8.maddesi gereğince iş mahkemelerinin kararları ile ilgili Yargıtay kararlarına karşı karar düzeltme istenemeyeceği de dikkate alınarak davacı vekilinin dilekçesinin REDDİNE, 16.09.2013 gününde oybirliğiyle KESİN olarak karar verildi.
