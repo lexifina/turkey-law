@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "5. Hukuk Dairesi",
+  "chamber_as_listed": "5. Hukuk Dairesi",
+  "esas_no": "2013/12369",
+  "karar_no": "2013/13836",
+  "decision_date": "2013-09-16",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=265830900",
+  "source_id": "265830900",
+  "source_sha256": "0ac2cc6d83b80687553d3a2494a68c06eb16382ceb73573f4d757043452033cf",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:265830900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
