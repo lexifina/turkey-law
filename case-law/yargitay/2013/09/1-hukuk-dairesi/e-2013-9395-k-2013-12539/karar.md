@@ -1,0 +1,16 @@
+1. Hukuk Dairesi 2013/9395 E. , 2013/12539 K.
+
+"İçtihat Metni"
+MAHKEMESİ : YAHYALI ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 28/03/2013
+NUMARASI : 2012/143-2013/91
+
+Yanlar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın, kabulüne ilişkin olarak verilen karar davalılar tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+Dava, hile hukuksal nedenine dayalı iptal ve tescil isteğine ilişkindir.
+Mahkemece, işlemlerin hile ve muvazaa nedeniyle geçersiz olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Dosya içeriği ve toplanan delillerden; 2008 yılında yapılan imar uygulaması sonucu dava konusu 1026 ada 3 parsel sayılı taşınmazın 1603/2400 payının davacı, kalan payların ise dava dışı Yahyalı Belediyesi ve O... B... adına tescil edildiği, 28.05.2012 tarihinde davacının kendisine ait payı bizzat 32.000.00-TL bedelle davalı H... B...'e temlik ettiği, davalı H... B...'in de davacı ve dava dışı O... B...'ndan satın aldığı payları 07.06.2012 tarihinde 37.000.00-TL bedelle diğer davalı A... S...'ya satış suretiyle devrettiği anlaşılmaktadır.
+Bilindiği üzere, hile (aldatma), genel olarak bir kimseyi irade beyanında bulunmaya, özellikle sözleşme yapmaya sevk etmek için onda kasten hatalı bir kanı uyandırmak veya esasen var olan hatalı bir kanıyı koruma yahut devamını sağlamak şeklinde tanımlanır. Hata da yanılma, hilede ise yanıltma söz konusudur. 6098 s. Türk Borçlar Kanununun (TBK) 36/1. (818 s. Borçlar Kanunun (BK) 28/1.) maddesinde açıklandığı üzere taraflardan biri diğer tarafın kasıtlı aldatmasıyla sözleşme yapmaya yöneltilmişse yanılma (hata) esaslı olmasa bile aldatılan taraf için sözleşme bağlayıcı sayılamaz. Değinilen koşulların varlığı halinde aldatılan taraf hakkını kullanmak suretiyle hukuki ilişkiyi geçmişe etkili (makable şamil) olarak ortadan kaldırabilir ve verdiği şeyi geri isteyebilir.
+Öte yandan, hile her türlü delille ispat edilebileceği gibi iptal hakkının kullanılması hiç bir şekle bağlı değildir. Aldatmanın öğrenildiği tarihten itibaren bir yıllık hak düşürücü süre içerisinde karşı tarafa yöneltilecek bir irade açıklaması, defi yahut dava yoluyla da kullanılabilir.
+Somut olaya gelince; davacının payının dava konusu taşınmazın yarısından fazlasına tekabül ettiği, senin payın küçük küçük parçalara isabet ediyor, taşınmaz işine yaramaz denilerek hile yapıldığı iddiasının gerçeği yansıtmadığı, zira taşınmazın yarısından fazlasının sahibi olan kişinin payın küçük küçük parçalara isabet ediyor söylemine inanmasının hayatın olağan akışına aykırı olduğu, nitekim tanıkların da davacının satış iradesini taşıdığı ancak bedel konusunda tarafların ihtilafa düşmeleri nedeniyle eldeki davanın açıldığı şeklinde beyanda bulundukları, bu olgular ve yukarıda değinilen ilkeler birlikte değerlendirildiğinde hile iddiasının kanıtlanamadığı anlaşılmaktadır.
+Hal böyle olunca, davanın reddine karar verilmesi gerekirken, yazılı olduğu üzere hüküm kurulmuş olması doğru değildir.
+Davalı tarafın temyiz itirazları yerindedir. Kabulüyle, hükmün açıklanan nedenlerden ötürü (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'nun 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 16.9.2013 tarihinde oybirliğiyle karar verildi.
