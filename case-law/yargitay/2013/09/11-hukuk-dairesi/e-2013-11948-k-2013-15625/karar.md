@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2013/11948 E. , 2013/15625 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı İstanbul Anadolu 5. Asliye Ticaret (Kadıköy 5. Asliye Ticaret) Mahkemesi’nce verilen 09/09/2011 gün ve 2010/1163-2011/556 sayılı hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dairemizde 2013/11348 Esas numarası ile kayıtlı İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'ne ait dava dosyasında, davacılar vekili Av. ...'in 12.07.2013 tarihli dilekçesi ile mürafalı olarak temyiz edilmesine rağmen yapılmayan mürafanın icrasını ve Dairemizce verilen kararların kaldırılmasını talep etmiştir. Yapılan incelemede dosyanın davacı vekili tarafından 11.10.2011 tarihli dilekçe ile mürafalı incelenmesi talebiyle temyiz edilmek suretiyle dairemize gönderildiği temyize incelemesi mürafasız olarak yapılıp kararın onandığı, karar düzeltme isteminin de reddine karar verildiği anlaşılmıştır. Dosya gönderme formunda dosyada mürafa masraf avansı gönderildiğine dair herhangi bir ibare bulunmadığı gibi dosya içerisinde tebligat için gerekli pulların olmadığı anlaşıldığından dava dosyası mürafasız olarak incelenip sonuca bağlanmıştır.
+Bu nedenle başvuru ile ilgili yapılacak bir işlem bulunmadığından davacı vekiline durumun bildirilmesine, esasın kapatılmasına, dosyanın yerel mahkemeye geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle başvuru sahibi olan davacılar vekili Av. ...'e durum hakkında bilgi verilmesine, Daire esasının bu şekilde kapatılarak dosyanın yerel mahkemeye GERİ ÇEVRİLMESİNE, 16.09.2013 tarihinde oybirliğiyle karar verildi.
