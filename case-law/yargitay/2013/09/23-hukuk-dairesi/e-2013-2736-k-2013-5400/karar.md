@@ -1,0 +1,9 @@
+23. Hukuk Dairesi 2013/2736 E. , 2013/5400 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+- K A R A R -
+
+7201 sayılı Tebligat Kanunu'nun 35. maddesinin .... fıkrasında; kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecbur olduğu, bu takdirde bundan sonraki tebliğlerin bildirilen yeni adrese yapılacağı, ....01.2011 tarihinde 6099 sayılı Kanun’un .... maddesiyle değişik Tebligat Kanunu’nun 35. maddesinin .... fıkrasında ise, adresini değiştiren kimsenin yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresinin de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshasının eski adrese ait binanın kapısına asılacağı ve asılma tarihinin tebliğ tarihi sayılacağı öngörülmüştür.
+Somut olayda, davalı ...'ın MERNİS (adres kayıt sistemine kayıtlı) adresi dosya kapsamında anlaşıldığı ve buna göre belirli olduğu ve dava dilekçesi usulüne uygun olarak tebliğ edilmeden, 35. maddeye göre tebliğ edildiği halde gerekçeli kararın ve davacılar vekilinin temyiz dilekçesinin adı geçene Tebligat Kanunu'nun 35. maddesine göre eski adrese tebliği usulsüz olmuştur. Buna göre gerekçeli kararın ve temyiz dilekçesinin, davalı ...'a Tebligat Kanunu'nun 6099 sayılı Kanun'un .... maddesi ile değişik .../.... maddesince ve Yönetmeliğin ilgili hükümlerine uygun olarak MERNİS adresine tebliğ edilmesi, yasal temyiz ve temyize cevap sürelerinin beklenmesi, hükmün temyiz edilmesi halinde temyiz dilekçesinin eklenmesi sonrasında dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, ....09.2013 tarihinde oybirliğiyle karar verildi.
