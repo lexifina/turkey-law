@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/8211 E. , 2013/13001 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Sanığın 765 sayılı TCK'nun 342/1, 59/2. maddeleri uyarınca 2 yıl 6 ay hapis cezası ile cezalandırılması.
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 342/1. maddesindeki cezanın 2 yıldan 8 yıla kadar, sonradan yürürlüğe giren 5237 sayılı TCK.nun 204/1. maddesindeki cezanın ise 2 yıldan 5 yıla kadar hapis olduğu, lehe yasanın belirlenmesi amacıyla yapılan karşılaştırmada, cezaların alt ve üst sınırları birlikte değerlendirilerek temel cezanın tespiti gerektiği, üst sınırı 8 yıl hapis olan 342/1. maddesine göre temel ceza 3 yıl olarak takdir ve tayin edildiğine göre, üst sınırı 5 yıl hapis olan 204/1. maddesine göre temel cezanın 3 yıldan daha az olması gerekeceği de gözetilerek, 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; 765 sayılı TCK ile 5327 sayılı TCK.nun olaya ilişkin tüm hükümleri uygulanıp, cezalar kişiselleştirilerek, sonuç cezaların birbirleriyle karşılaştırılması suretiyle lehe yasanın belirlenmesi gerektiği gözetilmeden, her iki yasaya göre de 3 yıl hapis cezası verileceği, buna göre 765 sayılı TCK.nun lehe olduğundan bahisle yazılı şekilde uygulama yapılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 16.09.2013 gününde oybirliği ile karar verildi.
