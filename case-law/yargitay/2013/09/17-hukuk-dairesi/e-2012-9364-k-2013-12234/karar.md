@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2012/9364 E. , 2013/12234 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+Davacı vekili, müvekkili şirkete kasko sigortalı aracın 14.10.2007 tarihinde Tavukçu Deresi'nin taşması sonucu hasarlandığını, derenin ıslah çalışmasını yürüten davalının zarardan sorumlu olduğunu, hasar bedelinin davacı tarafından ödendiğini ileri sürerek, 13.872,00 TL. tazminatın (tahsilde tekerrür olmamak kaydıyla) ödeme tarihinden itibaren işleyecek ticari faizi ile davalıdan rücuen tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, müvekkili şirketin dere ıslah işini yapılan ihale sonucu üstlendiğini, aşırı yağış nedeniyle derenin taştığını, meydana gelen hasarda müvekkilinin kusur ve sorumluluğunun bulunmadığını bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan delillere göre; davanın kabulü ile tahsilde tekerrür olmamak kaydıyla (aynı olay nedeniyle İdare Mahkemesince verilen hükmün infazı için İstanbul 34.İcra Müdürlüğünün 2010/52492 sayılı dosyasında dava dışı İSKİ ve İstanbul Büyükşehir Belediye Başkanlığı aleyhine yürütülen takip dosyasındaki alacak yönünden) 13.872,00 TL. nın ödeme tarihinden itibaren işleyecek ticari avans faiziyle birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+2012/9364
+2013/12234
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, aynı olaya ilişkin Yargıtay 3. Hukuk Dairesi’nin 2010/8610 E.,2010/10844 K. sayılı, Yargıtay 7. Hukuk Dairesi’nin 2010/3380 E.,2010/6319 K. sayılı kesinleşen ilâmlarıyla, Yargıtay 11.Hukuk Dairesi'nin 2011/14531 E., 2012/21553 K. sayılı, 2011/13335 E., 2013/80 K. sayılı ilamları ve Dairemizin yine aynı olaya ilişkin değişik dosyalarında yapılan temyiz incelemeleri üzerine verilen kararlarda davalı yüklenici şirketin zarardan sorumlu olduğunun kabul edilmiş olmasına, davalı yüklenici şirketin taraf olmamasına karşın idare mahkemesinin kesinleşen dava dosyasında belirlenip hükmedilen tazminat miktarının bu dava yönünden güçlü delil niteliğinde bulunmasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 741,59 TL kalan onama harcının temyiz eden davalıdan alınmasına 16.9.2013 gününde oybirliğiyle karar verildi.
