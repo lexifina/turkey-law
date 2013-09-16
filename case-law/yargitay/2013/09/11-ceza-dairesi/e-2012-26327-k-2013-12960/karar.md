@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/26327 E. , 2013/12960 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Antalya 10. Asliye Ceza Mahkemesinin 17.07.2009 gün ve 2008/534 Esas 2009/881 sayılı mahkumiyet kararının, sanığın 20.07.2009 tarihli temyizi üzerine Dairemizin 26.10.2010 gün ve 2010/4264 Esas 2010/11842 karar sayılı ilamı ile sanık ... hakkında şikayetçiler ..., ..., ..., ...'den çalınan araçlar ve 34 GM 628 plaka sayılı araç için düzenlenmiş sahte plaka ve motorlu araç trafik ve tescil belgeleri ile ilgili resmi belgede sahtecilik suçlarından kurulan mahkumiyet hükümlerinin onanmasına; şikayetçi ...’dan çalınan araç için düzenlenmiş sahte plaka ve motorlu araç trafik ve tescil belgeleri ile ilgili resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmünün ise beraat kararı verilmesi gerektiğinden bahisle bozulmasına karar verildiği, bozulan hükme yönelik yapılan yargılama sonunda sanığın beraatine karar verildiği, sanık müdafileri tarafından verilen 13.06.2011 havale tarihli dilekçe ile beraat kararının onanması, daha önce verilen mahkumiyet hükümlerinin ise bozulması talep edildiği anlaşılmakla; beraat kararına yönelik temyiz talepleri bulunmadığından, Yargıtay tarafından önceden temyizen incelenip onanarak kesinleşen hükümlerin ise temyizi mümkün bulunmadığından temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi gereğince istem gibi REDDİNE, 16.09.2013 gününde oybirliğiyle karar verildi.
