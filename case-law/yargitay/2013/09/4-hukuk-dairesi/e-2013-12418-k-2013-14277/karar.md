@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2013/12418 E. , 2013/14277 K.
+
+"İçtihat Metni"...
+
+Davacı ....tarafından, davalı .... aleyhine 14/10/2009 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; idari yargının görevli olması nedeniyle mahkemenin görevsizliğine dair verilen 31/10/2012 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 16/09/2013 gününde oybirliğiyle karar verildi.
+....
+
+...
