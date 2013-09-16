@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2013/14918 E. , 2013/12740 K.
+
+"İçtihat Metni"MAHKEMESİ :AİLE MAHKEMESİ
+
+Dava, ecrimisil istemine ilişkindir.
+Davanın bu niteliğine göre inceleme görevi Yargıtay 1.Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 1.Hukuk Dairesine gönderilmesine, 16.09.2013 gününde oybirliğiyle karar verildi.
