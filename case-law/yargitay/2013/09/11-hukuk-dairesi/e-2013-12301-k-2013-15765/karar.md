@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2013/12301 E. , 2013/15765 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki uyuşmazlık, işyeri sigortasından kaynaklanmakadır.
+Uyuşmazlığın niteliğine ve tarafların sıfatına göre, dosyanın temyiz incelemesi, Yargıtay 17. Hukuk Dairesinin görevine girmektedir.
+SONUÇ : Yukarıdaki açıklanan nedenlerle, dosyanın görevli Yargıtay 17. Hukuk Dairesi Başkanlığı’na GÖNDERİLMESİNE, 16/09/2013 tarihinde oybirliğiyle karar verildi.
