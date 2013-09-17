@@ -1,0 +1,12 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/10156 E. , 2013/12514 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, 21 adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece taşınmazların satılarak ortaklığın giderilmesine karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına, taşınmazların cinsi, yüzölçümü, pay oranları, paydaş sayısı, 3194 sayılı İmar Yasası ve 5403 sayılı Toprak Koruma Kanunu hükümleri uyarınca aynen taksim edilemeyeceğinin anlaşılmasına göre davalı vekilinin ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... parsellere yönelik temyiz itirazları yerinde değildir.
+2-Satışına karar verilen ... ada ... nolu parsele yönelik temyiz itirazlarına gelince;
+Yargılama usulüne egemen olan tasarruf ilkesi uyarınca hakim iki taraftan birinin talebi olmaksızın kendiliğinden bir davayı inceleyemez ve karara bağlayamaz (6100 Sayılı Yasanın HMK.nun m.24). Hakim tarafların talep sonuçlarıyla bağlıdır. Ondan fazlasına veya başka bir şeye karar veremez.
+Somut olayda; ... ada ... nolu parsel hakkında açılmış bir dava yoktur. Dava konusu edilmediği halde mahkemece HMK.’nun 24.maddesi hükmü ihlal edilerek ... ada ... nolu parselin de satışına karar verilmesi hatalı olup hüküm bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... nolu parsellere yönelik temyiz itirazlarının reddi ile hükmün bu parseller yönünden ONANMASINA, 2 nolu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün ... ada ... nolu parsele ilişkin bölümünün BOZULMASINA, onanan kısım için taşınmaz malın satış bedelinden payına düşecek paranın %011.38 oranında hesaplanacak onama harcından peşin alınan 18.40.-TL’nın mahsubu ile bakiyesinin temyiz edenlerden alınmasına, 17.09.2013 tarihinde oybirliğiyle karar verildi.
