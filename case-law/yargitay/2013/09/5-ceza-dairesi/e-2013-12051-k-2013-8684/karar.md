@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12051 E. , 2013/8684 K.
+
+"İçtihat Metni"Basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Antalya 2. Ağır Ceza Mahkemesiyle Bursa 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 3. Ağır Ceza Mahkemesinin 18/11/2011 gün ve 2011/460 E. 2011/509 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/09/2013 tarihinde oybirliğiyle karar verildi.
