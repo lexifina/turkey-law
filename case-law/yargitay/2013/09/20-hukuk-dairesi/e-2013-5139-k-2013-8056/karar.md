@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2013/5139 E. , 2013/8056 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacılar vekili 29.03.2011 tarihli dilekçesiyle .... Köyü 514 sayılı parselin müvekkillerine ait olduğunu, taşınmazın orman ile ilgisi olmadığı halde, davalı Yönetim tarafından 2000 yılında yapılıp 27.04.2001 ila 27.10.2001 tarihleri arasında ilân edilen orman kadastrosunda orman olarak sınırlandırıldığını iddia ederek, bu işlemin iptalini istemiştir.
+Mahkemece davanın kabulüne, çekişmeli taşınmazın orman olarak sınırlandırılmasına ilişkin 81 nolu Orman Kadastro Komisyonunun işleminin iptaliyle orman sınırları dışına çıkarılmasına karar verilmiş hüküm davalı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, tapuya dayanılarak, 10 yıllık süre içinde açılan orman kadastrosuna itiraza ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve eski tarihli memleket haritası, amenajman planı ve hava fotoğrafları ile arazi kadastro paftasının uygulanmasına dayalı araştırma, inceleme ve keşif sonucu düzenlenen uzman bilirkişi kurulu raporuyla, çekişmeli parselin öncesi itibariyle orman sayılmayan yerlerden olduğu, 1950 yılında gerçek kişiler adına tapulama tesbitinin kesinleşerek tapuya kayıt edildiği, gerçek kişiler adına tapulu olduğu gözetilmeden, etrafındaki sahipsiz devletin hüküm ve tasarrufu altındaki yerler ve Hazine adına kayıtlı parseller ile bir bütün olduğu sanılarak 1986 yılından sonra yeşil kuşak projesi kapsamında ağaçlandırıldığı, ağaçlandırmanın kısmen başarılı olduğu, tapu sahibi gerçek kişilerin onayı alınmadan, tapuda adlarına kayıtlı taşınmazın kısmen ağaçlandırılmasının hukuken sonuç doğurmayacağı, davacı gerçek kişi adına tapuda kayıtlı taşınmazı orman haline dönüştürmeyeceği, ancak, bu yerin ağaçlandırılan bölümlerinin davalı ... Yönetimi tarafından orman olarak kullanılmak üzere kamulaştırılması olanağı bulunduğu gibi, Hazine tarafından Hazine adına kayıtlı taşınmazlarla değiştirilmesi yoluna gidilebileceği gözetilerek davanın kabulüne karar verilmesinde isabetsizlik bulunmadığına göre, davalı ... Yönetiminin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 17/09/2013 günü oybirliği ile karar verildi.
