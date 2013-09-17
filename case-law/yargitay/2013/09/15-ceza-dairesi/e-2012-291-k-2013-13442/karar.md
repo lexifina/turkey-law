@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2012/291 E. , 2013/13442 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın, S.S İlk Doğuş Konut Yapı Kooperatifinde hissesi bulunmadığı halde, adı geçen kooperatifin ... 3578 ada, 6 parsel üzerinde yapılan A blok inşaatının 12. katındaki 23 nolu dairenin kendisine ait olduğunu söyleyerek, buna ilişkin hak ve hissesini noterlikçe düzenlenen kooperatif hisse devir senedi ile 14.000 TL karşılığında katılana devrettiği iddiasıyla yapılan yargılama sonucunda;
+Yargıtay Ceza Genel Kurulu'nun 14.10.2008 gün ve 49/219 sayılı kararında da açıklandığı üzere ceza yargılamasının amacı, somut gerçeğin ortaya çıkarılması olup bunun için başvurulan kanıtlama araçlarından biri de belgelerdir. Yargılama makamları suç isnadı nedeniyle oluşan uyuşmazlığı çözümlerken ele geçirilen ve kendiliklerinden getirtilen ya da iddia ve savunma doğrultusunda sunulan belgelerin güvenirliğini de denetlemek durumundadırlar. Güvenilirliğin denetlenebilmesi için, belgenin aslının veya bunun olanaklı olmaması halinde de aslına uygunluğu yetkili makam veya kişilerce onanmış örnek ya da kopyalarının dosyaya konulması gerekir.
+Hükme esas alınan ... 27. Noterliğinin 30/11/2006 tarih ve 15848 yevmiye nolu kooperatif hisse devir senedinin onaysız fotokopisinin katılan vekili tarafından dosyaya ibraz edildiğinin anlaşılması karşısında; bu belgenin onaylı sureti getirtilip dosya içerisine konulmadan, onaysız evraka dayanılarak yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 17/09/2013 tarihinde oy birliğiyle karar verildi.
