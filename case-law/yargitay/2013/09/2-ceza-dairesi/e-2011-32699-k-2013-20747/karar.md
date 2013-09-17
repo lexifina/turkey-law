@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2011/32699 E. , 2013/20747 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+I-Sanık hakkında tehdit suçundan verilen hükme yönelik temyiz isteminin incelenmesinde;
+Sanık hakkında tehdit suçundan hükmolunan cezanın miktar ve türüne göre hükmün 21.07.2004 tarihinde yürürlüğe giren 5219 Sayılı Kanunun 3-B maddesi ile değişik 1412 Sayılı CMUK’un 305/1.maddesi gereğince hüküm tarihine göre temyizi mümkün olmadığından sanık müdafiinin temyiz isteğinin aynı kanunun 317.maddesi uyarınca istem gibi REDDİNE,
+II-Sanık hakkında hakaret suçundan verilen hükme yönelik temyiz isteminin incelenmesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+I-Alkollü araç kullanmaktan hakkında işlem yapılmak üzere karakola getirilen sanığın, aracının görevli polis memuru tarafından ... edilmesi sırasında "Arabada 10.000TL vardı, siz aldınız. Siz benim canımı yaktınız bende sizin canınızı yakacağım" ve Jandarmaya haber verileceğinin söylenmesi üzerine de "...tamam para yoktu, Jandarmaya haber vermeyin" dediği, taksi şoförü olan sanığın bu sözlerinin ehliyetine el konulmasını engellemeye ve görevliye işini yaptırmamaya yönelik olduğu, hakaret kastının bulunmadığı gözetilmeden yazılı şekilde karar verilmesi,
+II-Kabule göre de;
+1-Ceza yasasında, hapis cezası ile adli para cezasının seçenekli yaptırım olarak öngörüldüğü durumlarda mahkemece, öncelikle hapis ya da adli para cezasının neden seçildiğine ilişkin yasal ve yeterli gerekçe gösterilmeli, daha sonra ise alt ve üst sınırları arasında yasal ve yeterli gerekçe gösterilerek ... ceza belirlenmelidir.
+
+Somut olayda sanığa yüklenen suç kamu görevlisine karşı görevinden dolayı hakaret suçu olup, hakaret suçunun düzenlendiği 5237 sayılı TCK.nun 125/1 maddesinde hapis ve adli para cezası olarak öngörülen seçenekli yaptırım, aynı maddenin 3-a fıkrasında yer ... görevliye hakaret suçunu da kapsadığından, kamu görevlisine karşı hakaret suçundan, seçenekli yaptırımlardan neden hapis ya da adli para cezasına hükmedildiğinin yasal ve yeterli gerekçesi gösterilip, daha sonra hükmedilen hapis ya da adli para cezasının alt ve üst sınırı arasında ... cezanın belirlenmesinde yasal ve yeterli gerekçe gösterilmesi gerekirken, yalnızca hapis cezasının alt ve üst sınırları arasında ... cezanın belirlenmesine ilişkin gerekçe gösterilmesi,
+2-Suç için, yasada, kısa süreli özgürlüğü bağlayıcı ceza (hapis cezası) ve para cezası seçenekli olarak öngörülmüş olup da, mahkemece özgürlüğü bağlayıcı cezaya (hapis cezasına) hükmedilmişse, bu ceza artık adli para cezasına çevrilemez (... TCY.m.50/2) Bu durumda, yasada yalnızca adli para cezasına çevrilemeyeceği belirtildiği için, önlemlere çevrilebilir.
+TCY.nın 125/3-a maddesindeki suç tanımında, hapis cezası ile adli para cezası seçenekli olarak öngörülmüştür. Mahkemece hapis cezasına hükmedilmesine karşın, bu cezanın artık adli para cezasına çevrilemeyeceği gözetilmeden, hapis cezasının adli para cezasına dönüştürülmesi suretiyle aynı Yasanın 50/2. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 5320 sayılı Yasanın 8/1 maddesi yollamasıyla 1412 sayılı CMUK.nun 326/son maddesi uyarınca ... hüküm kurulurken bozma öncesi hükmolunan yaptırımın (cezanın) ve sonuçlarının ağırlaştırılamayacağı kuralının gözetilmesine, 17/09/2013 tarihinde oybirliğiyle karar verildi.
