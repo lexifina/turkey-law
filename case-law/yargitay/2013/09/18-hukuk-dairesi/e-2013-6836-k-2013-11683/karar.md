@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/6836 E. , 2013/11683 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin tahsili istenilmiştir. Mahkemece davanın davalı ... yönünden kabulüne, diğer davalı yönünden husumetten reddine karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7. ve 10. fıkralarında “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir” ve “Bu fıkra hükmü, bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” hükmü getirilmiştir. Bu düzenlemeler karşısında davacı lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücretine ve Harçlar Tarifesi uyarınca maktu harca hükmedilmesi gerekirken yazılı şekilde hüküm kurulması doğru değil ise de, bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden gerekçeli kararın 5. bendinde yer alan "492 SHK uyarınca alınması gereken 18.797,38 TL nisbi karar harcından peşin alınan 4.189,60 TL'nin mahsubuyla bakiye 14.607,78 TL'nin davalı ... Belediyesinden alınmasına" cümlesinin metinden tamamen çıkarılarak yerine "24,30 TL maktu karar harcının peşin alınan 4.189,60 TL harçtan mahsubuyla bakiye 4.165,30 TL'nin talep halinde davacı tarafa iadesine" ibaresi, 6.bendinde yer alan "20.960,65 TL"nin metinden çıkartılarak yerine "1.320,00 TL", 7. bendinde yer alan "237,60 TL peşin harç, 3.952,00 TL ıslah harcının tamamı" ibaresinin metinden çıkartılarak yerine "24,30 TL maktu karar harcı" ibaresi yazılmak suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı fazla alınan temyiz peşin harcının istek halinde temyiz edene iadesine, 17.09.2013 gününde oybirliğiyle karar verildi.
