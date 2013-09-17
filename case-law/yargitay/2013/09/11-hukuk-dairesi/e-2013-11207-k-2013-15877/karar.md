@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2013/11207 E. , 2013/15877 K.
+
+"İçtihat Metni"
+MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+2- TÜRK PATENT ENSTİTÜSÜ BAŞKANLIĞI
+
+Taraflar arasında görülen davada Ankara 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 24.01.2012 gün ve 2010/182-2012/3 sayılı kararı onayan Daire’nin 12.03.2013 gün ve 2012/5577-2013/4715 sayılı kararı aleyhinde davalı şirket vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı şirketin 2008/47600 sayılı ''PAREX'' ibareli marka başvurusuna müvekkiline ait 196946 sayılı ''PARMEX'' ibareli marka gerekçe gösterilerek itiraz edilmiş ise de, YİDK kararı ile itirazın kısmen kabul edildiğini, oysa müvekkili markası ile davalı başvurusunun ayırt edilemeyecek derecede benzer olup, iltibas tehlikesi bulunduğunu, başvurunun devamına karar verilen emtiaların sağlıkla ilgili temizlik ve bakım ürünleri olup, ürünlerin aynı yerlerde pazarlandığını, hedef tüketicinin aynı olduğunu, iltibas tehlikesi bulunduğunu belirterek YİDK kararının iptaline karar verilmesini talep ve dava etmiştir.
+Davalı TPE vekili,YİDK kararının usul ve yasaya uygun olduğunu belirterek davanın reddini istemiştir.
+Davalı şirket vekili, davanın reddini talep etmiştir.
+Mahkemece, toplanan kanıtlara göre, taraf markalarının benzer olduğu, yine, markaların ilgili olduğu emtiaların 05/03. alt gruptaki "Diş hekimliği için ürünler (aletler/cihazlar hariç) emtiaları haricinde benzer olduğu gerekçesi ile davanın kısmen kabulü ile YİDK kararının, 05/01 grupta ''insan hayvan sağlığı için ilaçlar, tıbbi amaçlı kimyasal ürünler, elementler", 05/02 grupta ''tıbbi amaçlı diyet maddeleri, zayıflatıcı ürünler, bebek mamaları, tıbbi amaçlı bitkiler ve bitkisel içeçekler", 05/05 grupta ''zararlı bitkileri, hayvanları ve mantarları imha edici maddeler '' yönünden iptaline dair tesis edilen karar, davalılar vekillerinin temyizi üzerine, Dairemizce onanmıştır.
+Davalı şirketi vekili, karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı şirket vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı şirket vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 17.09.2013 tarihinde oybirliğiyle karar verildi.
