@@ -1,0 +1,22 @@
+(Kapatılan)17. Hukuk Dairesi 2012/13218 E. , 2013/12371 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+BİRLEŞTİRİLEN DAVA
+MAHKEMESİ : Salihli 2.Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı asıl ve birleştirilen davanın kısmen kabulüne dair verilen hükmün süresi içinde davacılar vekili ile davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+Davacılar vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada davacıların yaralandığını açıklayıp, fazlaya dair haklarını saklı tutarak davacı ... için 1.000 TL maddi, 30.000 TL manevi ve Orhan için 1.000 TL maddi, 5.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte, davalıdan tahsiline karar verilmesini istemiş, birleştirilen dava ile de aynı kazadan dolayı; Hatice için 30.420 TL, Orhan için 34.807,75 TL iş göremezlik tazminatının kaza tarihinden yasal faizi ile davalı ... şirketinden tahsiline karar verilmesini talep etmiştir.
+Davalılar vekilleri, davanın reddini savunmuştur.
+2012/13218
+2013/12371
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; asıl davanın kısmen kabulü ile, davacı ... ve Orhan için 1.000'er TL iş göremezlik ve Hatice için 15.000 TL, Orhan için 3.000 TL manevi tazminatının kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline, birleştirilen davanın kısmen kabulü ile, davacı ... için 30.420 TL, Orhan için 34.807,75 TL iş göremezlik tazminatının birleşen dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden tahsiline karar verilmiş; hüküm, davacılar vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+1-Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre davalı vekilinin tüm, davacılar vekilinin ise aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir. Mahkemece manevi tazminat isteminin kısmen kabulüne karar verilmiştir. Borçlar Kanunu’nun 47. maddesi hükmüne göre hakimin özel halleri göz önüne alarak manevi tazminat adı ile hak sahibine verilmesine karar vereceği para tutarının adalete uygun olması gerekir. Tazminatın amacı zarara uğrayanda bir huzur duygusu doğurmaktır. Somut olayda, tarafların kusur oranı, davacı ...’ın yaralanma derecesi, tarafların ekonomik ve sosyal durumu, duyulan acı gibi nedenler dikkate alındığında, davacı ... için hükmedilen manevi tazminat miktarı, duyulan acıyı, çekilen sıkıntıyı hafifletebilecek düzeyde değildir. Hükmedilen manevi tazminat miktarı davacı ... yönünden az olup daha üst düzeyde manevi tazminat takdiri gerekir.
+3-2918 sayılı Karayolları Trafik Kanunun 99/1 maddesi ile Zorunlu Mali Mesuliyet Sigortasının Genel Şartlarının B-2 maddelerinde sigortacının zarar giderim yükümlülüğü, zararın ihbarı ve gerekli belgelerin sigortacıya bildirildiği tarihten itibaren 8 iş günü içinde zorunlu mali sorumluluk sigortasının poliçe limiti dahilinde tazminatı ödemekle yükümlü olup, bu sürenin sonunda ödeme yapılmadığı takdirde temerrüt gerçekleşeceği öngörülmüştür. O halde, davalı ... şirketine davacılar tarafından dava tarihinden önce
+2012/13218
+2013/12371
+yapılmış bir ihbar bulunup bulunmadığının tespiti ile yukarıda açıklanan ilkeler doğrultusunda temerrüt tarihinin belirlenmesi, ihbar bulunmadığı taktirde dava tarihinde temerrüde düşürülmüş olduğunun kabulü gerekirken,davacı tarafından davadan önce kısmi ödemde yapıldığını beyan etmiş olmasına rağmen yazılı olduğu şekilde davalı ... şirketinin temerrüt tarihi araştırılıp tespit edilmeden dava tarihinden itibaren işleyecek yasal faizden sorumlu tutulması doğru değildir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı ... Sigorta A.Ş vekilinin tüm, davacılar vekilinin sair temyiz itirazlarının reddine, 2 ve 3 numaralı bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, aşağıda dökümü yazılı 3.956,20 TL kalan onama harcının temyiz eden davalı ... Sigorta A.Ş'den alınmasına, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 17.9.2013 gününde oybirliğiyle karar verildi.
