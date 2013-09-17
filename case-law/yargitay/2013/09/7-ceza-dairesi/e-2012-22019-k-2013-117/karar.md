@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2012/22019 E. , 2013/117 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Hükümden önce 08.02.2008 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 5728 sayılı yasa ile 5846 sayılı yasanın 75/son maddesinde düzenlenen özel tekerrür uygulaması yürürlükten kaldırıldığından ve anılan maddenin yeni düzenlenmesinde yer almadığı gözetilmeden sanık hakkında lehe yasanın belirlenmesi sırasında 5846 sayılı Yasanın 75/son maddesinin de gözönünde bulundurulmak suretiyle hatalı değerlendirme yapılması,
+2- 5846 sayılı Yasanın 5101 sayılı Yasa ile değişik 81/9-1-a maddesinde "Bu maddenin yedinci fıkrasında sayılan yerlerde, bandrol almaksızın satanlar hakkında 3 aydan 2 yıla kadar hapis veya beşmilyar liradan elli milyar liraya kadar ağır para cezasına veya zararın ağırlığına göre her ikisine birden hükmolunur." denilmek suretiyle hapis veya adli para cezasının seçimlik ceza olarak öngörüldüğü, aynı Yasanın 08.02.2008 tarih ve 26781 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5728 sayılı Yasa ile değişik 81.maddesinin 4.fıkrasının ise "Bandrol yükümlülüğüne aykırı ya da bandrolsüz olarak bir eseri çoğaltıp satışa arz eden, satan, dağıtan veya ticari amaçla satın alan ya da kabul eden kişi bir yıldan beş yıla kadar hapis ve beşbin güne kadar adli para cezasıyla cezalandırılır." düzenlenmesinde hapis ile birlikte adli para cezasını içerdiği gözetilerek;
+Adli para cezası, hapis cezasına göre lehe olduğu halde, mahkemece 5846 sayılı Yasanın 5101 sayılı yasa ile değişik 81/9-1-a maddesinin tatbik edilmesi halinde tercih edilecek para cezasının aleyhe olacağı şeklindeki gerekçeyle aynı Yasanın 5728 sayılı Yasa ile değişik 81/4 maddesine göre hapis cezası ve adli para cezasının tatbiki suretiyle yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, CMUK 325 maddesi uyarınca sanığın kazanılmış haklarının saklı tutulmasına, 17.09.2012 tarihinde oybirliğiyle karar verildi.
