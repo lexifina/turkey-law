@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2012/37638 E. , 2013/30747 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Düşme
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Müştekinin olay tarihinde zabıta olarak pazar yerinde görevli olduğuna dair görev belgesi mahallinden getirtilerek, sonucuna göre müştekinin kamu görevlisi olması nedeniyle sanık hakkında TCK'nin 86/2, 86/3-c maddeleri gereğince hüküm kurulması gerektiği gözetilmeden, eksik inceleme ile hüküm tesisi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, 17.09.2013 gününde oybirliğiyle karar verildi.
+
+...
+...
+...
+...
+...
+...
+
+.
