@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/11466 E. , 2013/8694 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik, bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bursa 4. Ağır Ceza Mahkemesiyle Yalova Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yalova Ağır Ceza Mahkemesinin 19/04/2013 gün ve 2013/106 E. 2013/90 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/09/2013 tarihinde oybirliğiyle karar verildi.
