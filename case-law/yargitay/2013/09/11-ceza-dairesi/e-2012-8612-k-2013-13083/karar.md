@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/8612 E. , 2013/13083 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmemek
+HÜKÜM : Beraat
+
+Gerekçeli karar başlığında yanlış yazılan suç tarihinin, isteme yazısının tebliğinden itibaren 15. günden sonraki gün olan "16.05.2008" olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Şirket yetkilisi olan sanıklardan ...'a usulünce yapılan tebliğe rağmen şirkete ait istenilen; 2003 takvim yılına dair defter ve belgeler ile 2006 takvim yılına dair bir kısım yasal belgeleri şirket temsilcisi olan her iki sanığın süresinde ibraz etmediğinin ileri sürülmesi, mahkemece sanık ...’ın savunması doğrultusunda anılan belgelere başka soruşturma kapsamında el konulup konulmadığının araştırılması neticesinde; şirkete ait numaraları bildirilen bazı faturalar ve 2005 yılı fatura ve beyannamelere el konulduğunun bildirilmesi, suç duyurusu ekindeki raporda ise; şirkete ait 2006 takvim yılına ait bazı evrakların ilgili Cumhuriyet Başsavcılığından temin edilmesine rağmen; anılan yıla ait bazı yasal belgeler ile 2003 takvim yılına ait defter ve belgelerin ibraz edilmediğinin belirtilmesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenebilmesi amacıyla; ilgili Cumhuriyet Başsavcılığından şirkete ait suç duyurusuna konu, anılan takvim yıllarına ilişkin defter ve belgelere el konulup konulmadığı, varsa el konulma tarihi ve belgelerin akıbetleri sorulduktan sonra, belirlenen suç tarihi de dikkate alınarak toplanan delillerin sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerektiği gözetilmeden eksik soruşturma ile yazılı gerekçelerle beraatlerine dair hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 17.09.2013 gününde oybirliği ile karar verildi.
