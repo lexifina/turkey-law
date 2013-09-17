@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/11546 E. , 2013/9207 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Siirt 1. Asliye Ceza Mahkemesinden verilen 10.03.2011 gün ve 2009/372 Esas, 2011/133 Karar sayılı hükümlerin Yargıtayca incelenmesi sanık ...'ın eşi ... ve diğer sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+10.03.2011 tarihli kararın usulüne uygun olarak sanıklardan ... ve ... 12.04.2011, sanık ...'a ise 23.05.2011 tarihinde tebliğ edildiği, kararı 1412 sayılı CMUK.nın 310/2. maddesinde belirtilen kanuni bir haftalık süreden sonra sanıklardan ... ve ... 20.05.2011 tarihinde, sanık ...'ın eşinin ise 23.05.2011 tarihinde temyiz ettikleri anlaşıldığından, süresinde yapılmayan temyiz istemlerinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 17.09.2013 tarihinde oybirliğiyle karar verildi.
