@@ -1,0 +1,6 @@
+6. Ceza Dairesi 2013/25325 E. , 2013/17407 K.
+
+"İçtihat Metni" KÜTAHYA 1. Asliye Ceza Mahkemesince verilen 12.07.2007 gün ve 2006/16 esas, 2007/348 karar sayılı hükmünün sanıklar ..., ... ve ... savunmanının temyizi üzerine, Dairemizin 14.05.2013 gün ve 2010/15312 esas, 2013/11017 karar sayılı ilamı ile bozma-düzelterek onama yolundaki kararına karşı, Yargıtay Cumhuriyet Başsavcılığı'nın 20.08.2013 gün ve KD-2013/265675 sayılı yazısı ile;
+İlamda yer alan mahkeme isminin Kütahya 1. Asliye Ceza Mahkemesi yerine Kütahya 2. Asliye Ceza Mahkemesi olarak yanlış yazılarak maddi hata yapıldığından bahisle kararın düzeltilmesi isteminde bulunulması üzerine dosya 26/08/2013 tarihinde Daireye gönderilmekle gereği görüşülüp düşünüldü.
+T Ü R K M İ L L E T İ A D I N A
+Yargıtay Cumhuriyet Başsavcılığı'nın 20.08.2013 gün ve KD-2013/265675 sayılı yazısı ile maddi hatanın düzeltilmesi isteği yerinde görüldüğünden, kabulü ile; Dairemizin 14.05.2013 gün ve 2010/15312 esas, 2013/11017 karar sayılı ilamının başlığındaki mahkemesi bölümünde yer alan “Kütahya 2. Asliye Ceza Mahkemesi” cümlesinin “Kütahya 1. Asliye Ceza Mahkemesi” olarak düzeltilmesine, diğer yönlerinin aynen korunmasına, 17.09.2013 tarihinde oybirliğiyle karar verildi.
