@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/24889 E. , 2013/13075 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Değişen suç vasfına göre özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya içerisinde okunaklı ve onaylı örneği bulunan suça konu çekte, Türk Ticaret Kanunu hükümlerine göre bulunması zorunlu unsurlardan olan “keşide yerinin” bulunmaması, ayrıca keşide edenin adı yanında da herhangi bir yer yazılmamış olması karşısında, sanığın eyleminin özel belgede sahtecilik suçuna uygun bulunduğu gözetilmeyerek, yazılı şekilde resmi belgede sahtecilik suçundan hüküm kurulması yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA,
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen değişen suç vasfına göre “özel belgede sahtecilik” suçunun yasada gerektirdiği cezalarının türü ve üst sınırı itibariyle tabi oldukları, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, yeniden yargılama yapılmasını gerektirmeyen bu hususta 1412 sayılı CMUK’nun 322. maddesi uyarınca karar verilmesi mümkün görüldüğünden sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 17.09.2013 gününde oybirliği ile karar verildi.
