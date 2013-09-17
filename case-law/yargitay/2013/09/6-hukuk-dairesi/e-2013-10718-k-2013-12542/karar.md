@@ -1,0 +1,14 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/10718 E. , 2013/12542 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye, itirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye, itirazın iptali davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili amacıyla yapılan icra takibine vaki itirazın iptali ve tahliyesi istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, hükmün dayandığı iddia ve savunmalarının dayandıkları belgelere temyiz olunan gerekçelere göre davalının alacağa ilişkin temyiz itirazları yerinde değildir.
+2-Davalının tahliyeye ilişkin temyiz itirazlarına gelince;
+Türk Borçlar Kanununun 315.maddesi hükmü uyarınca temerrüt nedeniyle tahliyeye karar verilebilmesi için istenen kira parasının veya yan giderin muaccel(istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Kira parası götürülüp ödenmesi gereken borçlardan olduğundan kiralayana götürülüp elden ödenmesi veya gideri kiracıya ait olmak koşuluyla konutta ödemeli olarak PTT kanalıyla gönderilmesi gerekir. Bundan ayrı, sözleşmede özel bir koşul kabul edilmişse bu hususta gözönünde tutulmalıdır.Açıklanan şekilde yapılmayan ödemeler yasal ödeme olarak kabul edilemez. Ancak teamül haline gelmiş bir ödeme şekli varsa bu şekilde yapılan ödemede geçerlidir.
+Olayımıza gelince;
+Davaya dayanak yapılan ... 3.İcra Müdürlüğünün 2012/3344 esas sayılı takip dosyasında, davacı 02/08/2012 tarihinde başlatmış olduğu icra takibindeki takip talebinde tahliye isteminde bulunmamış, icra müdürlüğünce düzenlenen Örnek No:13 ödeme emrinde de bu sebeple, davalı borçluya yasal 30 günlük ödeme süresi yerine 7 günlük süre verilmiştir. Bu durumda takip talebi, tahliye açısından davacıya bir hak vermediğinden, mahkemece tahliye isteminin reddine karar verilmesi gerekirken yazılı şekilde kiralananın tahliyesine karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda (1) No'lu bentte yazılı hükmün alacağa ilişkin bölümünün ONANMASINA, (2) No'lu bentte yazılı nedenle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3. madde hükmü gözetilerek HUMK.nın 428. maddesi uyarınca hükmün tahliyeye ilişkin kısmının BOZULMASINA, onanan kısım için aşağıda yazılı temyiz giderinin temyiz edenden alınmasına, 17/09/2013 tarihinde oybirliğiyle karar verildi.
