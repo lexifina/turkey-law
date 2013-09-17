@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/33540 E. , 2013/20396 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/2, 62/1, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerektiği gözetilmeden, sanığın aracının hızını çevre ve yol şartlarına göre ayarlamadan seyri sırasında direksiyon hakimiyetini kaybederek orta kaldırıma çıktığı trafik levhasına çarptıktan sonra karşı yola geçtiği ve karşı yoldan gelmekte olan motosiklete çarparak iki kişinin ölümüne sebebiyet verdiği ve kazanın oluşumunda asli ve tam kusurlu olduğu anlaşılan sanık hakkında, 2 yıl ile 15 yıl arasında hapis cezası tayin ve takdir etmek durumunda olan yerel mahkemece, temel cezanın asgari hadden daha fazla ayrılarak tayini gerektiği gözetilmeden 2 yıl 6 ay hapis cezası olarak belirlenmesi suretiyle adalet ve hakkaniyete uygun olmayacak şekilde sanığa az ceza tayini,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 17.09.2013 tarihinde oybirliğiyle karar verildi.
