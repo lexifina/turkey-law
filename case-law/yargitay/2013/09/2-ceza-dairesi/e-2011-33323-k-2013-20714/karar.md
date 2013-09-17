@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2011/33323 E. , 2013/20714 K.
+
+"İçtihat Metni"Tebliğname No : 4 - 2009/220308
+MAHKEMESİ : İskenderun 2. Asliye Ceza Mahkemesi
+TARİHİ : 13/03/2009
+NUMARASI : 2007/568 (E) ve 2009/437 (K)
+SUÇ : Hakaret
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre suça konu haberin yayımlandığı “İskenderun Olay” gazetesinin günlük süreli yayımlardan olduğu, 5187 sayılı Basın Kanunu'nun 6352 sayılı Yasa'nın 77. maddesi ile yapılan değişiklik öncesinde yürürlükte bulunan 26. maddesi uyarınca “Basılmış eserler yoluyla işlenen veya bu Kanunda öngörülen diğer suçlarla ilgili ceza davalarının günlük süreli yayınlar yönünden iki ay, diğer basılmış eserler yönünden dört ay içinde açılması zorunludur. Bu süreler basılmış eserlerin Cumhuriyet Başsavcılığına teslim edildiği tarihten başlar. Basılmış eserlerin Cumhuriyet Başsavcılığına teslim edilmemesi halinde yukarıdaki sürelerin başlama tarihi, suçu oluşturan fiilin Cumhuriyet Başsavcılığı tarafından öğrenildiği tarihtir. Ancak bu süreler, Türk Ceza Yasasının dava zamanaşımına ilişkin maddesinde öngörülen süreleri aşamaz" ve 5271 sayılı CYY.nın 175/1. maddesinde “İddianamenin kabulüyle, kamu davası açılmış olur ve kovuşturma evresi başlar” hükümlerinin öngörülmesi karşısında;
+Davaya konu günlük süreli yayın yapan “İskenderun Olay” gazetesinin 18.06.2007 tarihinde basılan nüshasının şikayet tarihinden önce Cumhuriyet Savcılığına teslim edildiğine dair dosya içerisinde bir bilgi bulunmadığı, bu nedenle günlük süreli yayınlarda hak düşürücü nitelikte olan iki aylık sürenin, katılanın şikayet dilekçesini verdiği ve İskenderun Cumhuriyet Başsavcılığının suçtan haberdar olduğu 29.06.2007 günü başlayacağı, 16.08.2007 tarihinde düzenlenen iddianamenin 20.08.2007 tarihinde kabul edildiği ve kamu davasının da bu tarihte açılmış sayılacağı gözetildiğinde, günlük süreli yayın hakkında kamu davasının 5187 sayılı Yasanın 26/1-2. maddesinde belirtilen iki aylık süre içinde açıldığının anlaşılması karşısında tebliğnamedeki (1) numaralı bozma düşüncesine iştirak edilmemiştir.
+02/07/2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 1.maddesinin 1.fıkrasının (b) bendi uyarınca kovuşturmanın ertelenmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri inclenmeyen hükmün bu sebepten dolayı BOZULMASINA, 17.09.2013 tarihinde oybirliğiyle karar verildi.
