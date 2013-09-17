@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/2592 E. , 2013/20412 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Suç tarihinde, Bursa Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun 11.02.1990 gün ve 969 sayılı kararı ile 2. derece arkeolojik sit alanı olarak tescilli, İznik İlçesi, Elbeyli Beldesi, Dörttepe Mevkiinde kaçak kazı yapıldığının ihbarı üzerine olay yerine intikal eden jandarma ekiplerinin kazı mahallinde kimsenin bulunmadığını, olay yerinde adli emanette kayıtlı bulunan kazı aletlerini ve ayrıca siyah bir mont içerisinde sanığa ait nüfus cüzdanının ele geçirildiğini tespit ettikleri, sanığın aşamalarda değişmeyen savunmasında, İznik’e hiç gelmediğini, nüfus cüzdanını 28/01/2011 tarihinde Bursa’da kaybettiğini beyan ettiği, suç tarihi ile öncesi ve sonrasına ait Telekomünikasyon İletişim Başkanlığından gelen telefon görüşme kayıtlarından, sanığa ait cep telefonu numarası ile yapılan görüşmelerde İznik İlinde yer alan baz istasyonlarından servis alınmadığının belirlendiği, tüm dosya kapsamı itibarıyla, sanık ...'nin üzerine atılı izinsiz kazı yapma suçunu işlediğine dair mahkumiyetine yeterli kesin ve inandırıcı delil mevcut olmadığı, mahkemece sanığın beraatine karar verilmesinde bir isabetsizlik bulunmadığı anlaşılmakla,
+Yapılan yargılama sonunda, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı, sanığın mahkumiyetine yeterli kesin ve inandırıcı delil elde edilemediği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin eksik inceleme ile beraat kararı verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 17/09/2013 tarihinde oybirliğiyle karar verildi.
