@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/22128 E. , 2013/14901 K.
+
+"İçtihat Metni" Davacı vekili Av.... ile Davalı vekili Av.... aralarındaki dava hakkında İstanbul 12. İş Mahkemesinden verilen 18.12.2012 günlü ve 2012/304-2012/622 E.K. sayılı kararının Dairenin 27.03.2013 günlü ve 2013/3995-4743 E.K. sayılı kararı ile BOZULMASINA karar verilmiştir. Davacı vekilince kararın maddi hataya dayandığı gerekçesiyle ortadan kaldırılması istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+Dosya içeriğine göre, Dairemizce temyiz incelemesi sonucunda verilen kararda maddi hata saptanamadığı gibi, maddi hataya dayandığı ileri sürülen hususun hukuki takdire ilişkin olduğu ve İş Mahkemeleri Kanununun 8.maddesi gereğince iş mahkemelerinin kararları ile ilgili Yargıtay kararlarına karşı karar düzeltme istenemeyeceği de dikkate alınarak davacı vekilinin dilekçesinin REDDİNE, 17.09.2013 gününde oybirliğiyle KESİN olarak karar verildi.
