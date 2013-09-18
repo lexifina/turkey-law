@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/2273 E. , 2013/20622 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 62/1, 51/1-3-7-8 maddeleri gereğince
+mahkumiyet, erteleme
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü yönetimindeki otoyla tali yoldan, yanyana iki devamlı çizgi ve kavşak alanı içerisi yanyana plastik yol dubaları ile bölünmüş ana yola giriş yapıp, olay mahalli olan kontrolsüz kavşak girişine geldiğinde yolun karşı devamına veya sola dönecek araçlar için yol orta kısmı plastik dubalar ile kapatıldığından mecburen sağa dönen ve 25 m. ilerledikten sonra dubaların bittiği noktada sola doğru yol üzerinde U dönüşü yapmak isteyen sanığın, sola dönüş niyetini belli etmesi ve sol gerisinden gelen trafik akımını gözeterek düz seyreden araçların geçiş önceliğini sağladıktan sonra trafik güvenliğini tehlikeye düşürmeden kontrollü şekilde dönüşe geçmesi gerekirken, aksine hareketle sola doğru hatalı şekilde doğrultu değiştirme manevrası yaparak sol gerisinden gelen ve düz ilerleyen katılan yönetimindeki motosikletin seyir yolunu kapatmak suretiyle araçların çarpışmasına ve sonucunda katılan motosiklet sürücüsünün basit tıbbi müdahaleyle giderilebilir şekilde yaralanmasına asli ve tam kusurlu şekilde sebep olduğu anlaşılan sanık hakkında, TCK'nın 61/1. maddesinde yer alan ölçütler nazara alınmak suretiyle, asgari hadden uzaklaşılarak adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiğinin gözetilmeden alt sınırdan ceza tayin edilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, kusur durumuna ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 18/09/2013 tarihinde oybirliğiyle karar verildi.
