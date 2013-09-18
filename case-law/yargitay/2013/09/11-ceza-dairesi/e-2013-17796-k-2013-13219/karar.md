@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/17796 E. , 2013/13219 K.
+
+"İçtihat Metni"
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 24.03.2013 gün ve 2013/10440/40203 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 04.07.2013 gün ve KYB 2013/232232 sayılı ihbarnamesi ile;
+Ticareti usulüne aykırı terk etmek suçundan sanıklar ... ve ...'ın 2004 sayılı İcra ve İflas Kanunu'nun 337/a maddesi gereğince ayrı ayrı 3 ay hapis cezası ile cezalandırılmalarına dair Antalya 3. İcra Ceza Mahkemesinin 06/02/2009 tarihli ve 2008/2885 esas, 2009/111 sayılı kararını kapsayan dosyanın incelenmesinde;
+Yargıtay 11. Ceza Dairesinin 18/04/2013 tarihli ve 2012/12983 esas, 2013/6600 karar sayılı ilamında da belirtildiği üzere, sanıkların terk ettikleri ileri sürülen adreslerine dava dilekçesi ve duruşma günü tebliğe çıkarılarak sanıkların davadan haberdar edilmedikleri, bu suretle savunma haklarının kısıtlanarak haklarında yazılı şekilde mahkumiyet kararı verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istenilmiş olmakla, dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Antalya 3. İcra Ceza Mahkemesinin 06.02.2009 tarih, 2008/2885 esas ve 2009/111 sayılı kararının 5271 sayılı CMK'nun 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde takdir ve ifasına, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, l8.09.2013 gününde oybirliğiyle karar verildi.
