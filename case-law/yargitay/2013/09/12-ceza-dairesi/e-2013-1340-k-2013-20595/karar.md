@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/1340 E. , 2013/20595 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1,2-b; 62/1, 52/2-4, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü :
+İki sınır arasında temel ceza belirlenirken suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt sınırı, sanığın asli kusurlu oluşu nazara alınmak suretiyle, olay gecesi saat 01:35 sıralarında, yönetimindeki oto ile, meskun mahal içi, 10 m. genişliğindeki, bölünmüş, bulvar vasıflı yolda seyir halinde iken, olay yeri olan Müftü Köprüsü üzerine geldiğinde sevk ve idare hatasıyla direksiyon hakimiyetini kaybederek, aracının sol arka kısmı ile solunda aynı yönde seyreden katılan yönetimindeki otonun sağ yan tarafına çarparak savrulup orta refüjdeki ağaca çarparak durabilen ve katılan oto sürücüsünün vücudunda orta derece kemik kırığı oluşacak nitelikte yaralanmasına sebebiyet veren sanık oto sürücüsünün, mahkemece hükme esas alınan ve oluşa uygun bilirkişi raporuna ve kaza tesbit tutanağına göre tam kusurlu olması ve katılanın yaralanmasının ağırlığı dikkate alınarak, asgari hadden uzaklaşılıp adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, bilirkişi ve doktor raporlarına, kusur durumuna ve eksik incelemeye ilişkin,yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 18/09/2013 tarihinde oy birliğiyle karar verildi.
