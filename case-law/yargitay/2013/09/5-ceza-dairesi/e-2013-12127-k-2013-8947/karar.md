@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12127 E. , 2013/8947 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'in yapılan yargılanması sırasında; Akhisar 1. Sulh Ceza Mahkemesiyle Akhisar Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Akhisar Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akhisar 1. Sulh Ceza Mahkemesinin 12/03/2013 gün ve 2013/200 E. 2013/205 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/09/2013 tarihinde oybirliğiyle karar verildi.
