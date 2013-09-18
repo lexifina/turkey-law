@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12152 E. , 2013/8882 K.
+
+"İçtihat Metni" Görevi kötüye kullanma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Tokat Ağır Ceza Mahkemesiyle Reşadiye Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tokat Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Reşadiye Sulh Ceza Mahkemesinin 08/02/2013 gün ve 2011/54 E. 2013/20 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/09/2013 tarihinde oybirliğiyle karar verildi.
