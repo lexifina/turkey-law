@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/17779 E. , 2013/13215 K.
+
+"İçtihat Metni"
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 04.07.2013 gün ve 2013/11024/43555 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 12.07.2013 gün ve KYB.2013/243497 sayılı ihbarnamesi ile;
+Ödeme şartını ihlâl suçundan sanık ...'nun 2004 sayılı İcra ve İflâs Kanunu'nun 340. maddesi gereğince 3 aya kadar tazyik hapsi ile cezalandırılmasına dair Kütahya İcra Ceza Mahkemesinin 26/06/2012 tarihli ve 2012/443-936 sayılı kararına karşı yapılan itirazın, itiraz harcının yatırılmadığından bahisle reddine ilişkin Kütahya 2. Asliye Ceza Mahkemesinin 31/08/2012 tarihli ve 2012/490 değişik iş sayılı kararını kapsayan dosyanın incelenmesinde;
+İtiraz harcının yatırılması için sanığa gönderilen muhtıranın 17/08/2012 tarihinde tebliği üzerine, sanık tarafından, muhtırada belirtilen 7 günlük süre içinde 22/08/2012 tarihinde itiraz harcının yatırıldığı hâlde, bu husus araştırılmadan yazılı gerekçeyle ret kararı verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istenilmiş olmakla, Dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Kütahya 2. Asliye Ceza Mahkemesinin 31.08.2012 tarihli ve 2012/490 değişik iş sayılı kararının 5271 sayılı CMK'nun 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde takdir ve ifasına, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.09.2013 gününde oybirliğiyle karar verildi.
