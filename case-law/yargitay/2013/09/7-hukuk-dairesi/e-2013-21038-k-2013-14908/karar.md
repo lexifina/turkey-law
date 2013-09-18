@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/21038 E. , 2013/14908 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 25.02.2013 gün ve 2012/6221-2013/1543 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı-... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesi gereğince REDDİNE, aynı Kanun'un 442.maddesi hükmünce 219,00 TL para cezasının karar düzeltme isteğinde bulunan davacı-...'dan alınmasına, red harcı peşin alındığından yeniden alınmasına yer olmadığına, 18.09.2013 gününde oybirliğiyle karar verildi.
