@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/17802 E. , 2013/13222 K.
+
+"İçtihat Metni"
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 24.06.2013 gün ve 2013/10519/40544 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 03.07.2013 gün ve KYB.2013/231190 sayılı ihbarnamesi ile;
+Ödeme şartını ihlâl suçundan sanıklar ... ve ... haklarında yapılan yargılama sonucunda beraatlerine dair Antalya 5. İcra Ceza Mahkemesinin 13/12/2011 tarihli ve 2011/1522 esas, 2011/1813 sayılı kararına şikâyetçi vekilinin yaptığı itirazın kabulü ile anılan kararın kaldırılmasına ilişkin Antalya 1. icra Ceza Mahkemesinin 19/03/2012 tarihli ve 2012/178 değişik iş sayılı kararını kapsayan dosyanın incelenmesinde;
+Antalya 5. İcra Ceza Mahkemesince verilmiş bulunan karara karşı yapılan itirazın kabul edilmiş olması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu'nun 271/2. maddesi uyarınca, itirazı yerinde gören merciin, aynı zamanda itiraz konusu hakkında da bir karar vermesi gerektiği gözetilmeden yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istenilmiş olmakla, Dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Antalya 1. İcra Ceza Mahkemesinin 19.03.2012 tarihli ve 2012/178 değişik iş sayılı kararının 5271 sayılı CMK'nun 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde takdir ve ifasına, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.09.2013 gününde oybirliğiyle karar verildi.
