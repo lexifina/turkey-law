@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12076 E. , 2013/8917 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'ın yapılan yargılanması sırasında; Akhisar Ağır Ceza Mahkemesiyle Soma Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Akhisar Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Soma Sulh Ceza Mahkemesinin 07/11/2007 gün ve 2006/399 E. 2007/316 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/09/2013 tarihinde oybirliğiyle karar verildi.
