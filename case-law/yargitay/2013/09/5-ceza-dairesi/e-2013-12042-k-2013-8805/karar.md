@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12042 E. , 2013/8805 K.
+
+"İçtihat Metni"Kanun dışı yakalanan veya tutuklanan kişilere tazminat verilmesi istemi hakkında yapılan yargılama sırasında; Hakkari Ağır Ceza Mahkemesiyle İstanbul 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, iddianamede olayın anlatılış biçimine göre Hakkari Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 5. Ağır Ceza Mahkemesinin 13/02/2012 gün ve 2012/77 E. 2012/22 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/09/2013 tarihinde oybirliğiyle karar verildi.
