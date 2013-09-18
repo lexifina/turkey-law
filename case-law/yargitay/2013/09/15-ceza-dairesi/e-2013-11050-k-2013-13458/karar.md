@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2013/11050 E. , 2013/13458 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Yukarıdaki ilkeler ışığında somut olay incelendiğinde;
+Yargıtay CGK'nun 19/02/2013 tarih ve 2012/9-1473 E, 2013/62 K sayılı ilamında belirtildiği gibi, mala zarar verme suçu genel kastla işlenebilen bir suç olup, suçun oluşması için failin belirli bir amaç yada saikle (özel kast) hareket etmesine gerek bulunmadığı, katılanın diğer hak sahipleri ile iştirak halinde malik bulunduğu taşınmaz üzerindeki zeytin ağaçlarını sanığın hukuki yollara başvurup aidiyetini belirleme yerine, ağaçların imar uygulaması öncesi kendilerince dikildiği ve kendilerinin hak sahibi olduğu iddiası ile kesmesi şeklinde gelişen olayda, mahkemenin "nitelikli mala zarar verme" suçunun oluştuğuna yönelik kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 18.09.2013 tarihinde oybirliğiyle karar verildi.
