@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/33265 E. , 2013/20660 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/1, 62 , 51/1. maddeleri gereğince mahkumiyet,erteleme
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusuru bulunmadığına ilişkin temyiz itirazlarının reddine ancak,
+Hüküm fıkrasında temel ceza tayini ile hapis cezası ertelenen sanık hakkında denetim süresi belirlenmesi sırasında ve ertelemeye dair TCK' nın 51. maddesinin 7. ve 8. fıkralarındaki ihtar ve açıklamalara ilişkin uygulanan kanun maddesinin hüküm fıkrasında yer verilmemesi, suretiyle CMK'nın 232/6. maddesine muhalefet edilmesi,
+Kanuna aykırı olup hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’un 322. maddesi gereğince hüküm fıkrasında yer alan, temel cezanın tayin edildiği 3.paragrafın başına 5237 sayılı TCK'nın 89/1. maddesinin; hükmün denetim süresi belirlenmesine ilişkin 4. paragrafının başına 5237 sayılı TCK'nın 51/3. maddesinin yazılması, 8.paragrafta “deneme süresi içinde kasıtlı suç işlemesi halinde ertelenen hapis cezanın infaz kurumunda çektirileceğinin ihtarına” cümlesinin hükümden çıkarılarak yerine ''5237 sayılı TCK’nın 51/7. maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin sanığa bildirilmesine '' ve devamındaki cümlenin başına da TCK'nın 51/8 maddesinin yazılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18/09/2013 tarihinde oybirliğiyle karar verildi.
