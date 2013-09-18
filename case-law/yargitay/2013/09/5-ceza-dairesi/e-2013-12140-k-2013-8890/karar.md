@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12140 E. , 2013/8890 K.
+
+"İçtihat Metni"Yaralama suçundan sanık ...'ün yapılan yargılanması sırasında; Dinar Ağır Ceza Mahkemesiyle Dinar Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Dinar Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Dinar Ağır Ceza Mahkemesinin 05/04/2013 gün ve 2013/29 E. 2013/37 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/09/2013 tarihinde oybirliğiyle karar verildi.
