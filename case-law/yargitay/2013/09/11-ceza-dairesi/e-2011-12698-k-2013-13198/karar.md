@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/12698 E. , 2013/13198 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahetciliği, dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Antalya 3. Ağır Ceza Mahkemesi’nin 2010/437 numaralı talimatı üzerinden 04.11.2010 tarihinde beyanı alınan hükümlünün duruşmadan bağışık tutulmayı talep ettiği anlaşılmakla tebliğnamedeki bozma isteyen görüşe iştirak edilmemiştir.
+Bozma üzerine yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre önceki mahkumiyet hükmünün kesinleşmesinden sonra 01.06.2005 tarihinde yürürlüğe giren, 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece duruşma açılarak daha önce uygulanan hüküm ile sonradan yürürlüğe giren 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbirleriyle karşılaştırılması suretiyle lehe yasa belirlendiğinden hükümlünün yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Uyarlama üzerine yeniden hüküm kurulduğunda kesinleşen kararın infaza esas alınacak hüküm bölümü ortadan kalkıp geçerliliği sona ereceği için, önceki kesinleşen hükümdeki yargılama gideri ve emanet eşyalarının infazda doğabilecek kuşku ve duraksamaları gidermek üzere uyarlama kararında da aynen gösterilmesi gerektiği gözetilmeden yazılı şekilde anılan hususlarda bir karar verilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususlarda 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, hüküm fıkrasının sonuna “Suça konu belge ile çeklerin dosyada delil olarak saklanmasına” - "0,12 TL (120,300 TL) yargılama giderinin sanıktan tahsiline" paragrafının eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.09.2013 gününde oybirliği ile karar verildi.
