@@ -1,0 +1,15 @@
+23. Hukuk Dairesi 2013/4300 E. , 2013/5514 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-KARAR-
+...-7201 Sayılı Tebligat Kanunu'nun .../.... maddesinde, '' Hükmi şahıslara tebliğ, salahiyetli mümesillerine, bunlar birden ziyade ise, yalnız birine yapılır.'' hükmüne, .... maddesinde, '' Hükmi şahıslar namına kendine tebliğ yapılacak kimseler her hangi bir sebeple mutad ... saatlerinde ... yerinde bulunmadıkları veya o sırada evrakı bizzat alamıyacak bir halde oldukları takdirde tebliğ, orada hazır bulunan memur ve müstahdemlerinden birine yapılır'' hükmüne yer verilmiştir.
+Mahkemece, gerekçeli karar, davalı kooperatif tüzel kişiliğine tebliğe çıkarılmış ise de, temsil yetkisinde olduğu gibi, temyiz yetkisi de 1163 sayılı Kooperatifler Kanunu'nun 60. ve anasözleşmenin 44/.... ve 46. maddesine göre belirlenmelidir.
+Gerekçeli karar "davalı ... Köyü Tarımsal Amaçlı Kalkındırma Kooperatifi Başkanı" olduğu belirtilerek.... tarafından temyiz edilmiş ise de dosyada davalı kooperatifin temsilcilerini gösterir belge bulunmadığından, kooperatif yetkilisi tarafından temyiz edilip edilmediği hususunda tereddüte düşülmüştür. Davalı kooperatifi temsilen duruşmalara katılan ve hükmü temyiz eden ....'ün tebliğ ve temyiz tarihi itibariyle davalı kooperatifin Başkanı ....'ün münferiden temsile yetkili olduğuna ilişkin herhangi bir yönetim kurulu kararı ya da imza sirküleri dosyada bulunmamaktadır.
+Mahkemece, ilgili Ticaret Sicil Memurluğu'ndan gerekçeli kararın tebliğ ve temyiz tarihi itibariyle anılan kooperatifin yetkili temsilci ya da temsilcilerinin kimler olduğu sorularak ve imza sirküleri getirtilerek, hükmü temyiz eden şahsın münferiden yetkili olduğunun belirlenmesi halinde işlem yapılmaksızın; anılan şahıs dışında başka bir yetkilinin de birlikte imzası gerektiğinin belirlenmesi halinde yetkili diğer kişi ya da kişilere temyiz dilekçesi ve işbu geri çevirme kararı tebliğ edilerek temyize muvafakat edip etmedikleri hususunda imzalı yazılı dilekçeleri alınıp, usulüne uygun kimlik tespiti de yapılarak bir tutanakla belirlendikten sonra, dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi; temyiz eden kişinin yetkililerden birinin olmadığının anlaşılması halinde temyiz isteminin mahkemece HUMK'nın 432/.... maddesi uyarınca reddedilmesinden,
+...- Temyiz dilekçesinin usulüne uygun olduğunun tespiti halinde, heyetçe incelenmesine gerek görülen;
+a-Davaya dayanak olan ...... ... Müdürlüğü'nün 2011/201 Esas sayılı takip dosyasının aslının ya da okunaklı, düzenli, dizi listesine bağlanmış ve onaylanmış fotokopilerinin eklenmesinden,
+b-Davalı kooperatiften veya ilgili Ticaret Sicil Memurluğu'ndan davalı kooperatif anasözleşmesinin getirtilmesinden,
+c-Davalı kooperatifin delil listesinde dayandığı karar defterinin 08.03.2010 tarih ve ... sayılı kararının okunaklı ve onaylanmış fotokopisinin davalı kooperatiften temin edilerek eklenmesinden,
+Sonra dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, ....09.2013 tarihinde oybirliğiyle karar verildi.
