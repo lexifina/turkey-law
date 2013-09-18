@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/6759 E. , 2013/14903 K.
+
+"İçtihat Metni" Dairemizin 07.12.2007 tarihli eksik iade kararının tam olarak gereği yerine getirilmemiştir.
+1- Davacı ... mirasçılarından ... ...'a, dahili davalılar ... ... ve ... ...'a mahkeme kararının tebliğine dair tebliğ belgeleri dosyada bulunmadığı gibi davacılardan ...'ye yapılan tebliğin de kime yapıldığı tebligat mazbatasında belirtilmediğinden usulsüzdür. Açıklanan nedenlerle davacı ... ... ve ... ile davalı ... ... ve ... ...'a 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği ile temyiz süresinin beklenilmesi,
+2- Hükmü temyiz eden davacı ...'ın babası ...'ın ve davacı 1932 doğumlu ...'nin kök miras bırakan ... ile adına tescil hükmü kurulan ...'ın mirasçıları olduğunu gösterir nüfus aile kayıt tablosunun Nüfus Müdürlüğünden getirtilerek dosyaya konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 18.09.2013 gününde oybirliğiyle karar verildi.
