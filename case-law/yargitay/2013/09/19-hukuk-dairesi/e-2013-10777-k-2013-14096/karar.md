@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2013/10777 E. , 2013/14096 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+1-Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan öteki temyiz itirazlarının reddi gerekmiştir.
+2-Dava, davalının kefili olduğu Genel Kredi Sözleşmesinden kaynaklanan borcun ödenmemesi nedeniyle başlatılan takibe vaki itirazın İİK'nın 67. maddesi gereği iptali istemine ilişkindir. Somut olayda Mahkemece 6098 sy. TBK'nın yürürlüğe girdiği 01.07.2012 tarihinden itibaren davacı banka alacağına TBK'nın 88. ve 120. maddelerinde öngörülen sınırları uygulanarak faiz yürütülmesine karar verilmiştir. 6101 sy. TBK'nın yürürlüğü ve uygulanma şekli bakımından Kanun'un 7. maddesine göre; TBK, kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76., faize ilişkin 88., temerrüt faizine ilişkin 120. ve aşırı ifa güçlüğüne ilişkin 138. maddesi görülmekte olan davalara da uygulanır. Bununla birlikte davacı banka ile imzalanan Genel Kredi Sözleşmesi bankacılık işi olup TTK'nın 4. maddesi gereği ticari iş niteliğindedir. Aynı Yasa'nın 8. maddesine göre; ticari işlerde temerrüt faizi oranı serbestçe belirlenecektir. Bu durumda TBK'ndaki 88. ve 120. maddelerindeki hükümlerin ticari işler bakımından uygulanabilirliği bulunmamaktadır. Mahkemece bu yönler ve taraflar arasındaki Genel Kredi Sözleşmesi'nde kararlaştırılan akdi ve temerrüt faiz oranları gözetilmeden yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ : Yukarıda (1) nol'lu bentte yer alan nedenlerle davacı vekilinin öteki temyiz itirazlarının reddine, (2) no'lu bentte açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 18.09.2013 gününde oybirliğiyle karar verildi.
