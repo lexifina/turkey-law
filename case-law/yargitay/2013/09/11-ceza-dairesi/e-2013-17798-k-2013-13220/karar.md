@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/17798 E. , 2013/13220 K.
+
+"İçtihat Metni"
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 21.06.2013 gün ve 2013/10418/40166 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 03.07.2013 gün ve KYB.2013/232125 sayılı ihbarnamesi ile;
+Ödeme şartını ihlal suçundan sanık ...'in, 2004 sayılı İcra ve İflas Kanunu'nun 340. maddesi gereğince 3 aya kadar tazyik hapsi ile cezalandırılmasına dair Denizli 3. icra Ceza Mahkemesinin 05/03/2013 tarihli ve 2013/62 esas, 2013/222 sayılı kararına yönelik sanık tarafından yapılan itirazın reddine ilişkin Denizli 1. İcra Ceza Mahkemesinin 17/04/2013 tarihli ve 2013/62 değişik iş sayılı kararını kapsayan dosyanın incelenmesinde;
+İcra kefili olan sanık hakkında, icra emri çıkarılarak hakkındaki takibin kesinleşmesi beklenmeden yapılan ödeme taahhüdünün geçerli olmayacağı gözetilmeden yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istenilmiş olmakla, Dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Denizli 1. İcra Ceza Mahkemesinin 05.03.2013 tarihli ve 2013/62 değişik iş sayılı kararının 5271 sayılı CMK’nun 309. maddesi uyarınca BOZULMASINA, bu konuda CMK'nun 309/4-d maddesi gereğince karar verilmesi mümkün olduğundan, sanık hakkında hükmolunan tazyik hapsi cezasının çektirilmemesine, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.09.2013 gününde oybirliğiyle karar verildi.
