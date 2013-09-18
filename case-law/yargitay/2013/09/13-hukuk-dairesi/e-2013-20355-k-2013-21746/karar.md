@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2013/20355 E. , 2013/21746 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davalı ... avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacılar vekili;davalıların tedavi esnası ve sonrası safhalarında, tıbbi müdahalenin, özen yükümlüğünün, aydınlatılmış olma yükümlülüğünün ağır ihmali ve kusurları nedeniyle, müvekkilinin uğradığı organ kaybı, malul duruma düşmesi, yarım insan haline gelmesi nedeni ile 10.000,00 TL maddi, davalıların yüzünden çektiği acı ve ıstıraplar, yaşadığı travmalar nedeni ile 100.000,00 TL manevi ve diğer müvekkil ...' nun da karısına bir yıl bebek gibi bakmak, pansumanlarını yapmak çektiği acıları paylaşmak gibi yaşadıkları travmalar nedeni ile 20.0000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
+Davalılar davanın reddini dilemiştir.
+Mahkemece,taraflar arasındaki uyuşmazlığın teşhis ve tedavi hizmetinden kaynaklandığı, davacıların yasada tanımlanan şekilde tüketici (tedavi alan alıcı) davalının ise satıcı (hizmet sunucusu) olduğu gerekçesiyle mahkemenin görevsizliğine,karar kesinleştiğinde ve talep halinde dosyanın görevli ... nöbetçi tüketici mahkemesine gönderilmesine karar verilmiş, hüküm davalı ... Bakın tarafından temyiz edilmiştir.
+Davacılar,yanlış tedavi sorucu organ kaybına nedin olunduğunu belirterek maddi ve manevi tazminat istemiyle eldeki davayı açmışlardır. Mahkemece, tüketici mahkemesinin görevli olduğundan bahisle görevsizlik karar verilmiş ise de;
+B.K. nun 502. maddesi hükmü uyarınca, diğer iş görme sözleşmeleri hakkındaki yasal düzenlemelere tabi olmayan işlerde, vekalet hükümleri geçerlidir. Somut olayda olduğu gibi, özel hastane ve onun tarafından istihdam edilen doktorlar ile hasta arasındaki uyuşmazlıkların vekalet sözleşmesine ilişkin hukuksal düzenlemelere göre çözülmesi gerektiği konusunda, öğreti ve Yargıtay’ın istikrar kazanmış uygulaması arasında paralellik bulunmaktadır. (Öğreti ve uygulamaya örnek olarak: Prof. Dr. Haluk Tandoğan, Borçlar Hukuku Özel Borç İlişkileri, Cilt: 2,Sevinç Matbaası, ... 1977, sayfa: 176 ve devamı; Dairemizin 4.3.l994 gün ve 1994/8557-2l38 sayılı kararı ve aynı doğrultudaki birçok başka karar.)
+Somut olayda, davacı ile davalı arasında vekil-müvekkil ilişkisi mevcut olup, davadaki talepler vekillerin vekalet görevini ifada ... borcuna aykırı davrandıkları iddiasına dayalı bulunmakla, uyuşmazlığa vekalet hükümleri uygulanmalı ve doğal olarak, uyuşmazlığın da bu çerçevede değerlendirilmesi gerekir.
+Yukarıda açıklandığı üzere, taraflar arasındaki hukuki ilişkinin 4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanun kapsamında değerlendirilmesi mümkün değildir. Tüketici yasası ile güdülen amaç tüketicinin tüketime yönelik satışlarda mal ve hizmetlerdeki ayıplara karşı korunması olduğundan, uyuşmazlığın genel mahkemede görülmesi gerekir. Hal böyle olunca,mahkemece işin esasına girilerek sonucuna uygun bir karar verilmesi gerekirken yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.Bozmayı gerektirir.
+SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin alınan 24.30 TL harcın istek halinde davalı ...'a iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 18.9.2013 gününde oybirliğiyle karar verildi.
