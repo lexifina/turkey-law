@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2013/12844 E. , 2013/13657 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, sahibi ve sorumlusu olduğu işletmenin bulunduğu yerdeki hortumdan akan suyu katılanın evinin çatısına bırakarak katılana ait eve zarar verdiğinin iddia edildiği olayda, katılanın aşamalarda değişmeyen beyanı, tanıklar ..., .. anlatımları, 10.5.2010 tarihli kolluk güçlerince tanzim edilen tutanak ile 05.02.2011 ve 24.12.2010 tarihli bilirkişi raporları içeriklerine göre sanığın eyleminin subuta erdiği gözetilmeden, mahkumiyeti yerine yazılı şekilde beraatına hükmolunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 19.9.2013 gününde oybirliği ile karar verildi.
