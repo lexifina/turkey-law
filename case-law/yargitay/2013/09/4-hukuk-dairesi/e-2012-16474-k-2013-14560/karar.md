@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2012/16474 E. , 2013/14560 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... vdl. aleyhine 14/07/2008 gününde verilen dilekçe trafik kazası nedeni ile yaralanmadan dolayı maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 24/05/2012 günlü kararın Yargıtay’ca incelenmesi davalılar ..., ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddolunmalıdır.
+2-Diğer temyiz itirazlarına gelince; Dava, trafik kazası nedeni ile yaralanmadan dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Mahkemece istemin bir bölümü kabul edilmiş; karar, davalılar ... ve ... vekilleri tarafından temyiz olunmuştur.
+Davacı, davalı sürücünün kusuru ile meydana gelen trafik kazasında yaralanmasından dolayı uğradığı zararın ödetilmesi isteminde bulunmuştur. Davalılar davanın reddi gerektiğini savunmuşlardır.
+Mahkemece, benimsenen bilirkişi raporları uyarınca davalı sürücünün kazanın meydana gelmesinde %100 kusurlu olduğu, davacının hatır için taşındığı, yaralanması nedeni ile %19 oranında malul kaldığı kabul edilmiş ve hesaplanan maddi tazminat tutarları ile birlikte manevi tazminat ödetilmesine karar verilmiştir.
+Dosya arasındaki bilgi ve belgelerden davacıya kaza nedeni ile sigorta ödemesi yapıldığına yönelik bir belge bulunmamasına karşın, temyiz eden davalılar ... ve ... tarafından temyiz dilekçesine eklenen ...04/08/2011 tarihinde davacıya 29.244,00TL ödeme yaptığının anlaşılmasına göre, davacıya daimi iş gücü eksikliği nedeni ile tazminat ödenip ödenmediği mahkemece araştırılarak sonucuna göre hüküm kurulması gerektiğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle davalılar ... ve ... yararına BOZULMASINA, davalıların öteki temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 19/09/2013 gününde oybirliğiyle karar verildi.
