@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/7651 E. , 2013/8489 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda Harmancık/Demirci Köyü çalışma alanında bulunan 156 ada 34 parsel sayılı 7.371,70 metrekare yüzölçümündeki taşınmaz malikinin kesin olarak belirlenememesi nedeniyle davalı Hazine adına tespit ve tescil edilmiştir. Davacı ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın adına tescili için dava açmıştır. Mahkemece; davanın kabulüne dair verilen kararın davalı Hazine tarafından temyizi üzerine Yargıtay 8. Hukuk Dairesince "davacı tarafa taşınmazın annesinden devir şeklinin açıklattırılması, bu hususta delillerin toplanması sonucuna göre karar verilmesi" gerektiği belirtilerek bozulmuştur. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, dava konusu taşınmazın tapu kaydının iptali ile davacı ... adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 19.09.2013 gününde oybirliği ile karar verildi.
