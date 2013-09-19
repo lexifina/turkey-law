@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/5207 E. , 2013/15019 K.
+
+"İçtihat Metni" Dava, 21.09.2010 günlü protokole aykırılıktan kaynaklanan alacak istemine ilişkin olup mahkemenin nitelendirmesi de bu şekildedir.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyizin kapsamı dikkate alındığında 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yüksek (13). Hukuk Dairesine ait olmakla birlikte anılan Dairece de aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla temyiz inceleme yerinin belirlenmesi için dosyanın YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULU'NA GÖNDERİLMESİNE, 19.09.2013 tarihinde oybirliğiyle karar verildi.
