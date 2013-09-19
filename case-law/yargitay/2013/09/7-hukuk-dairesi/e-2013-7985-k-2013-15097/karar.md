@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/7985 E. , 2013/15097 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davacı fazla mesai alacağının tahsilini talep ettiği halde karar gerekçesinde irdelenip fazla mesai alacağının reddedilmesi gerektiği açıklandıktan sonra hüküm fıkrasında bu alacakla ilgili hüküm kurulmaması hatalı ise de temyiz edenin sıfatına ve bu yanlışlığın davanın esasını etkilememesine göre davalının yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz edene yükletilmesine, 19.09.2013 gününde oybirliğiyle karar verildi.
