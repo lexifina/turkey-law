@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2013/9685 E. , 2013/14262 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkili banka ile dava dışı ... Mot...Ltd.Şti. arasında genel kredi sözleşmesi akdedildiğini, davalıların bu sözleşmeyi müşterek borçlu müteselsil kefil sıfatıyla imzaladıklarını, kredi borcunun ödenmemesi üzerine başlatılan icra takibine davalılarca haksız olarak itiraz edildiğini belirterek itirazın iptaline, takibin devamına ve icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, davacı bankanın usulüne uygun takip yapmadığını, bu nedenle usule aykırı ödeme emrinde belirtilen miktar ve şekilde borcun bulunmaması nedeniyle icra takibine itiraz edilerek takibin durduğunu, davacı bankanın 27.10.2004 ve 21.01.2004 tarihli genel kredi sözleşmelerine dayanarak bu davayı açtığını, talep edilen borcun bu sözleşmelere dayanmadığını, farklı ilişkilerden ileri geldiğini, davalıların ... Ltd. Şti'nin bu davaya konu borçlarına kefil olmadıklarını belirterek davanın reddini istemiştir.
+Mahkemece iddia, cevap, toplanan deliller ve alınan bilirkişi raporu doğrultusunda davacı bankanın dava dışı ... Motorlu Araçlar San Tic Ltd Şti'ne kullandırdığı kredinin geri ödenmediği, alacak tutarının bilirkişi raporunda belirlendiği şekilde toplam 22.943,31-TL olduğu,bununla birlikte 18.340-TL çek depo tutarının da bankaya yatırılması gerektiği, davalıların kredi sözleşmesinden dolayı müteselsil kefil olmaları sebebiyle borcun ödenmesinden ve çek bedelinin depo edilmesinden sorumlu olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiş hüküm davalılar vekilince temyiz edilmiştir.
+Dava konusu genel kredi sözleşmesinde, risk altındaki çek yaprakları nedeniyle bankanın Çek Kanunu uyarınca ödemesi gereken asgari miktarlarla ilgili olarak depo talebinin müteselsil kefilleri de kapsayıp kapsamayacağı hususunda açık bir hüküm bulunmadığından davalı kefiller aleyhine depo kararı verilmesi doğru olmadığı gibi davanın temelini oluşturan icra takibinde takipten itibaren alacağa %22,5 oranında temerrüt faizi talep edilmiş olmasına rağmen mahkemece talep aşılarak %75 oranında faize hükmedilmesi HMK'nun 26.maddesine aykırılık oluşturduğundan hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerden dolayı hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 19.09.2013 gününde oybirliğiyle karar verildi.
