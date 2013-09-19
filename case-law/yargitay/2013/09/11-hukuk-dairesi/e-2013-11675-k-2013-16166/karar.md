@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/11675 E. , 2013/16166 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 48. Asliye Ticaret Mahkemesi’nce verilen 09.12.2011 gün ve 2011/138-2011/82 sayılı kararı bozan Daire’nin 11.03.2013 gün ve 2012/3444-2013/4658 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, müvekkilinin ortağı olduğu davalı şirket tarafından Beyoğlu 7. Noterliği'nce gönderilen ihtarnamesi ile geçmişe yönelik kira bedelinin istenilmesine ilişkin yönetim kurulu kararının şirket anasözleşmesine aykırı olduğunu, şirket hissedarı ortakların mirastan gelen parası ile binanın yapıldığını, yönetim kurulunda alınan kararın kanuna, ana sözleşmeye, emredici hukuk kurallarına ve şahsiyet haklarına aykırı olduğunu ileri sürerek, 31.05.2010 tarihinde alınan şirket yönetim kurulu kararının yok hükmünde olduğunun tespiti ile iptalini talep ve dava etmiştir.
+Davalı şirket vekili, davanın reddini istemiştir.
+Mahkemece, binanın yapılmasından sonra kurulacak bir şirkete devredileceği konusunda anlaşmaya varıldığı, bunun şirket ana sözleşmesinde olmayıp taraflar arasındaki şirketin kurulması öncesinde yapılmış bir sözleşme olduğu, yönetim kurulu kararının iptalini ve yoklukla malul olduğunun tespitini gerektirir herhangi bir şartın oluşmadığı gerekçesiyle davanın reddine dair verilen kararın davacılar vekili tarafından temyiz edilmesi üzerine karar, Dairemizin 11.03.2013 günlü ilamında açıklanan nedenlerle davacılar yararına bozulmuştur.
+Davalı vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 19.09.2013 tarihinde oybirliğiyle karar verildi.
