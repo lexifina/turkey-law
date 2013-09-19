@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2012/37516 E. , 2013/31376 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Oluşa ve dosya içeriğine göre, sanığın tüm aşamalardaki savunmalarında, mağdurun kendisine küfür ettiğini beyan etmiş olması karşısında sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin uygulanıp uygulanmayacağının tartışılması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, 19.09.2013 gününde oybirliğiyle karar verildi.
+
+...
+...
+...
+...
+...
+...
+
+.
