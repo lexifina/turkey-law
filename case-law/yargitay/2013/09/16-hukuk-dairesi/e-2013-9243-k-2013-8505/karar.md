@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/9243 E. , 2013/8505 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Küçükkarasu Köyünde yapılan kullanım kadastrosu sırasında 130 ada 2 parsel sayılı 16.544,63 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve üzerindeki fındık ağaçlarının ... kızı ...'nın kullanımında olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı ... taşınmazın kendi kullanımında olduğu iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve dava konusu 130 ada 2 parsel sayılı taşınmazın tapu kaydının beyanlar hanesindeki kullanıcı kısmının iptali ile "parsel üzerindeki fındık ağaçları Aziz kızı ...'in kullanımında olup halen kendisine aittir" şerhinin eklenmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, 19.09.2013 gününde oybirliği ile karar verildi.
