@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/6659 E. , 2013/14984 K.
+
+"İçtihat Metni" 1-Davacı vekili tarafından temyizden feragate ilişkin olarak verilen 25.02.2013 havale tarihli dilekçede davacı vekilinin imzası bulunmadığından bu eksikliğin giderilmesi;
+2-Temyiz eden davalının peşin temyiz harcını yatırdığına dair dosyada belge olmadığı gibi davalı vekili tarafından verilen 02.01.2013 tarihli süre tutum dilekçesinde hakim havalesinin, davalı vekilinin imzasının ve temyiz defterine kayıt yapıldığına dair şerhin de olmadığı anlaşıldığından, davalı vekilinin temyiz dilekçesinin temyiz defterine kaydı yapılmış ise kayıt yapıldığına ilişkin belge ile temyiz harcını yatırdı ise harcın yatırıldığına dair belgenin eklenerek değinilen eksiklikler giderildikten sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 19.09.2013 gününde oybirliği ile karar verildi.
