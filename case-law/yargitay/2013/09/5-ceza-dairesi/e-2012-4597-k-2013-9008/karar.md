@@ -1,0 +1,17 @@
+5. Ceza Dairesi 2012/4597 E. , 2013/9008 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırmak, kasten yaralama
+HÜKÜM : Mahkumiyet, beraet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Kasıtlı suçtan tekerrüre esas sabıkası bulunan sanık ... hakkında CMK'nın 231. maddesinin uygulanamayacağı gözetilerek yapılan incelemede;
+Hükümden sonra 30/04/2013 tarihinde yürürlüğe giren 6459 sayılı Kanunun 12. maddesi ile 5237 sayılı TCK'nın 235. maddesinde düzenlenen ihaleye fesat karıştırma suçu için aynı maddenin 1. fıkrasında öngörülen hapis cezasının alt ve üst sınırları değiştirilmiş ve bu suç sonucunda ilgili kamu kurumu veya kuruluşu açısından bir zarar meydana gelmesi durumunda cezanın yarı oranında artırılmasını öngören 3. fıkra;
+"İhaleye fesat karıştırma suçunun:
+a) Cebir ve tehdit kullanmak suretiyle işlenmesi halinde temel cezanın alt sınırı beş yıldan az olamaz. Ancak, kasten yaralama veya tehdit suçunun daha ağır cezayı gerektiren nitelikli hallerinin gerçekleşmesi durumunda, ayrıca bu suçlar dolayısıyla cezaya hükmolunur.
+b) İşlenmesi sonucunda ilgili kamu kurumu veya kuruluşu açısından bir zarar meydana gelmemiş ise, bu fıkranın (a) bendinde belirtilen haller hariç olmak üzere, fail hakkında bir yıldan üç yıla kadar hapis cezasına hükmolunur." şeklinde yeniden düzenlenmiş ise de, bu düzenlemeye göre cebir-tehdit kullanılarak işlenen ihaleye fesat karıştırma eylemlerinin yaptırımının üst sınırı indirilmekle birlikte alt sınırının değiştirilmediği, Mahkemenin sanıklar hakkındaki temel cezayı alt sınırdan uygulaması da dikkate alındığında 6459 sayılı Kanun ile yapılan değişikliklerin sanıklar lehine sonuç doğurmadığı anlaşılmakla; yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Hükümden sonra 08/02/2008 tarihinde yayımlanarak yürürlüğe giren ve TCK'nın 7/2. maddesi uyarınca sanıklar yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK'nın 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, bu maddenin 6. fıkrasına 25/07/2010 tarihinde yürürlüğe giren 6008 sayılı Yasanın 7. maddesi ile eklenen cümle de değerlendirilerek sanıklar ... ve ...'e ilişkin hükümlerin açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+İcra takibi kapsamında yapılacak menkul satışına katılmak üzere olay yerine gelen katılan ...'i basit tıbbi müdahaleyle giderilebilecek şekilde darp eden sanık ...'ın eyleminin TCK'nın 235/2-c. maddesi kapsamındaki cebir niteliğinde olup bağımsız bir suç oluşturmadığı nazara alınmaksızın bu suçtan ayrıca beraet kararı verilmesi,
+Tekerrüre esas sabıkası bulunan sanık ... hakkında TCK'nın 58. maddesi gereğince mükerrirlere özgü infaz rejimi ve cezanın infazından sonra denetimli serbestlik tedbirine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanıklar müdafii ile katılanın temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin belirtilen nedenle 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 19/09/2013 tarihinde oybirliğiyle karar verildi.
