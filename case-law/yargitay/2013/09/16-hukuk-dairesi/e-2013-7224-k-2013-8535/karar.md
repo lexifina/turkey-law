@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/7224 E. , 2013/8535 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda Barıştepe Köyü çalışma alanında bulunan 112 ada 1016 parsel sayılı 150487.17 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altındaki yerlerden olduğundan söz edilerek davalı ... adına tespit edilmiş, ... tarafından açılan davanın kabul edilmesi sonucunda ifrazen 112 ada 1082 ve 1083 parseller oluşmuş, 112 ada 1083 parsel davalı ... adına tescil edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın davalıya ait bölümünün tapu kaydının iptali ve adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, dava konusu taşınmazın 06.03.2013 tarihli fen bilirkişisi rapor ve krokisinde (A) ve (B) harfleri ile gösterilen bölümlerinin tapu kaydının iptali ile davacı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 19.09.2013 gününde oybirliği ile karar verildi.
