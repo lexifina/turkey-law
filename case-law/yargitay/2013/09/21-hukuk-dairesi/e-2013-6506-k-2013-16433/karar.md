@@ -1,0 +1,21 @@
+(Kapatılan)21. Hukuk Dairesi 2013/6506 E. , 2013/16433 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde 08/07/1986 tarihinde 1 gün süreyle çalıştığının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, davalıya ait işyerinde 08/07/1986 tarihinde (1) gün çalıştığının tespiti istemine ilişkindir.
+Mahkemece, bozma ilamı doğrultusunda ölü kişiye karşı dava açılamayacağı gerekçesi ile davanın reddine karar verilmiştir.
+Uyuşmazlık, ölü kişi aleyhine dava açılması halinde, 6100 sayılı HMK m.124 uyarınca ölenin mirasçılarının davaya dâhil edilmesi suretiyle davaya devam edilip edilemeyeceği hususunda toplanmaktadır.
+Bir davada taraf ehliyeti dava şartlarından (HMK m. 114/1-d) olup taraf ehliyeti ise medenî haklardan yararlanma ehliyetine sahip olmakla mümkündür (HMK m. 50). Medeni haklardan yararlanma, yani hak ehliyeti tam ve sağ doğum koşuluyla ana rahmine düşme anında başlayıp, kişinin ölümüne kadar devam eder (TMK m. 28). Bu nedenle Hukuk Muhakemeleri Kanunu’nda taraflardan birinin ölümü hâlinde, mirasçılar mirası kabul veya reddetmemişse, bu hususta kanunla belirlenen süreler geçinceye kadar davanın erteleneceği; bununla beraber hâkimin, gecikmesinde sakınca bulunan hâllerde, talep üzerine davayı takip için kayyım atanmasına karar verebileceği öngörülmüştür (HMK m. 55; HUMK m. 41). Ne var ki, Kanun’da ölü kişiye karşı dava açılması halinde nasıl davranılacağı gösterilmemiştir.
+Kural olarak ölü kişi adına ve ölü kişiye karşı dava açılması olanağı bulunmamaktadır. Aynı şekilde kural olarak ölü kişi aleyhine dava açılması halinde davanın mirasçılara yöneltilmesine de olanak yoktur. Zira yukarıdaki açıklamalardan da anlaşılacağı üzere, ölü kişinin taraf ehliyeti bulunmamaktadır. Esasen dava açarken davacının davalının bu ehliyet durumunu araştırması beklenir. Ne var ki davacının davalının ölü olduğunu bilmemesi kimi zaman hataya dayalı olabilir. Nitekim HMK’nun 124.maddesinde; “ Bir davada taraf değişikliği, ancak karşı tarafın açık rızası ile mümkündür. Bu konuda kanunlarda yer alan özel hükümler saklıdır. Ancak, maddi bir hatadan kaynaklanan veya dürüstlük kuralına aykırı olmayan taraf değişikliği talebi, karşı tarafın rızası aranmaksızın hâkim tarafından kabul edilir. Dava dilekçesinde tarafın yanlış veya eksik gösterilmesi kabul edilebilir bir yanılgıya dayanıyorsa, hâkim karşı tarafın rızasını aramaksızın taraf değişikliği
+talebini kabul edebilir. Bu durumda hâkim, davanın tarafı olmaktan çıkarılan ve aleyhine dava açılmasına sebebiyet vermeyen kişi lehine yargılama giderlerine hükmeder” şeklinde düzenleme yer almaktadır. Bu maddenin gerekçesinde de vurgulandığı üzere, taraf değişikliğini mutlak olarak davalının rızasına bağlamak yargılama ilişkisini katı bir forma bağlayacaktır ki, bu da yargılamaya hakim olan ilkelerden “usul ekonomisi ilkesi” (HMK m. 30) ile bağdaşmaz.
+Her ne kadar bozma ilamı doğrultusunda karar verilmişse de, 6100 sayılı HMK'nın 124. maddesi uyarınca, dava dilekçesinde tarafın yanlış veya eksik gösterilmesi kabul edilebilir bir yanılgıya dayanıyorsa, hâkim karşı tarafın rızasını aramaksızın taraf değişikliğinin kabulü mümkün hale gelmiştir. HGK'nun 11.9.2013 gün 2013/14-612 E, 2013/1297 K sayılı kararı da bu doğrultadır.
+Somut olayda, mahkemece davacıya, HMK.m.124 gereğince davayı mirasçılara yöneltme imkanı tanınmadan ve yöneltmek istediği takdirde de mirasçılarının tespiti ile bunlara tebligat çıkartma fırsatı verilmeden hatalı değerlendirme sonucu ... şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Mahkemece bu maddi ve hukuki olgular gözetilmeksizin ... şekilde karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 19.09.2013 gününde oybirliğiyle karar verildi.
