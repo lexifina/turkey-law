@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2012/13406 E. , 2013/8969 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, Yargıtay Ceza Daireleri Başkanlar Kurulunun 15/07/2013 tarih ve 2013/Bşk–124 Esas, 2013/130 sayılı Kararında da kabul edildiği üzere; 2797 sayılı Yargıtay Kanununun 6110 sayılı Kanun ile değişik 14. maddesi uyarınca hazırlanarak 01/03/2012 tarihinde yürürlüğe giren ve tebliğname tarihine göre uygulanması gereken 09/02/2012 gün ve 2012/1 sayılı yeni iş bölümünün “Yargıtay Ceza Daireleri İş bölümü-Ortak Hükümler”in 1. maddesinde; “Bu iş bölümü; iş bölümünün yürürlüğe girdiği tarih dahil olmak üzere, tebliğnamesi bu tarihten sonra düzenlenen işler için geçerli olacaktır.” denildikten sonra 2. maddesinde; “İstisnalar dışında; bu iş bölümüne dayalı olarak dairelerce dosya devri yapılamayacağı gibi her daire önceki iş bölümü gereğince kendisine gelmiş olan işler ile daha önce kendisine gelmiş olmakla birlikte bozma veya herhangi bir nedenle daire dışına gönderdiği işlerden geri gelenlere bakmaya devam edecektir.” hükmünün getirilmiş olmasına göre, incelemeye konu dosyanın daha önce Yargıtay 4. Ceza Dairesince incelenerek 22/12/2009 gün ve 2009/27088 Esas, 2009/21205 Karar sayı ile bozulmasına karar verildiği, tebliğname tarihinin 05/11/2012 olduğu anlaşılmakla temyiz incelemesi yapma görevi yüksek Yargıtay 4. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/09/2013 tarihinde oybirliğiyle karar verildi.
