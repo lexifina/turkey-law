@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/127 E. , 2013/13605 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Gerekçeli kararın usulüne uygun bir şekilde tebliğine rağmen müştekinin temyiz isteminde bulunmaması karşısında, katılma talebi hakkında olumlu ya da olumsuz bir karar verilmemesi nedeniyle bozma isteyen tebliğnamedeki düşünceye iştirak edilmeyerek yapılan incelemede;
+Bedelsiz senedi kullanma suçunun oluşabilmesi için;sanığın elinde borçlusunca bedelinin tamamı yada kısmen ödenmiş bir senet olmalı ve bunu kısmen veya tamamen ödenmemiş gibi tahsile sokması veya bir başkasına devretmesi gerekmektedir. Borcun bir bölümü ödenmiş ve geri kalan miktar için elinde tuttuğu senedi, tümü veya kalandan fazla miktarı için kullanan sanığın fiili de bedelsiz senedi kullanma suçunu oluşturacaktır.
+Müştekinin, sanığın yetkilisi olduğunu beyan ettiği Radyo Dolunay ile yaptığı 06.12.2005 tarihli sözleşme gereğince, firmasının reklamını yapması için verdiği 10.03.2006 ve 10.04.2006 vade tarihli bonoların, reklam yayını yapılmamasına rağmen ..... isimli şahsa ciro edildiği ve bu şahsın da, müşteki aleyhine icra takibi başlattığı, bu şekilde sanığın bedelsiz senedi kullanma suçunu işlediğinin iddia edildiği somut olayda;
+Sanığın, bonoların verilmesinin sebebi olarak gösterilen 06.12.2005 tarihli sözleşmenin tarafı olmadığı gibi suça konu 10.03.2006 vade tarihli bonoda sanığın isim ya da cirosunun bulunmadığı, senedin doğrudan müşteki tarafından alacaklı ..... lehine tanzim edildiği, ayrıca sözleşme gereği edimin ifa edilmemesinin, sebepten mücerret olan bononun geçersizliğine neden olmayacağı, taraflar arasındaki anlaşmazlığın hukuki mahiyette bulunduğu gözetilmeden, sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 19.09.2013 tarihinde oybirliğiyle karar verildi.
