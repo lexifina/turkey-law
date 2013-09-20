@@ -1,0 +1,18 @@
+14. Hukuk Dairesi 2013/11642 E. , 2013/11914 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 27.08.2010 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 11.04.2013 günlü hükmün Yargıtayca incelenmesi davacı ve davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, 126 ada 28 parsel sayılı taşınmazda ortaklığın giderilmesi isteğine ilişkindir.
+Davalılar, dava konusu taşınmazdaki ortaklığın aynen olmadığı takdirde satış suretiyle giderilmesini istemişlerdir.
+Mahkemece, davanın kabulü ile 126 ada 28 parsel sayılı taşınmaz üzerindeki ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davacı ve davalı ... temyiz etmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalardır. Bu davalarda davalı da davacı gibi aynı haklara sahiptir. Bu nedenle davacının satış suretiyle paylaşma istemesi davalıların aynen paylaşma istemesine engel teşkil etmez.
+Paydaşlığın (ortaklığın) giderilmesi davalarında mahkemece malın aynen bölünerek paylaştınlmasına karar verilebilmesi için taşınmazın yüzölçümü, niteliği, pay ve paydaş sayısı ile imar mevzuatına göre aynen bölüşmenin mümkün olup olmadığının araştırılması gerekir. Taşınmazın önemli ölçüde bir değer kaybına uğraması söz konusu ise aynen bölünerek paylaştınlmasına karar verilemez. Keza paydaşlar rıza göstermedikleri takdirde taşınmazın bir bölümü paylı bırakılamaz.
+Aynen bölünerek paylaştırmanın (taksimin) mümkün olması durumunda bölünen parçaların değerlerinin birbirine denk düşmemesi halinde eksik
+değerdeki parçaya para (ivaz) eklenerek denkleştirme sağlanır. Davada paydaşlar arasında anlaşma olmadıkça hakim kendiliğinden bazı taşınmazların bir kısım paydaşlara, kalanın diğer paydaşlara verilmesi şeklinde aynen bölünerek paylaştırmaya karar veremez.
+Aynen bölünerek paylaştırma (taksim) halinde teknik bilirkişiye ifraz (taksim) projesi düzenlettirilerek bu projeye göre taşınmaz Belediye Veya mücavir alan hudutları içerisinde ise ' Belediye Encümeninden karar alınmak suretiyle belediyeden, Belediye dışında ise İl İdare Kurulundan İmar Yasası ve Yönetmeliğine göre bölüşmenin (taksimin) mümkün olup olmadığı sorulur. İfraz projesinde kimlere nerelerin verileceği konusunda paydaşlar anlaşamazlar ise hakim huzurunda kura çekilerek belirlenir.
+Onay makamından olumsuz cevap gelmesi halinde paydaşlığın (ortaklığın) satış suretiyle giderilmesine karar verilmesi gerekir.
+Somut olayda; mahkemece dava konusu 126 ada 28 parsel sayılı taşınmaz üzerindeki ortaklığın satış suretiyle giderilmesine karar verilmiş ise de dava konusu taşınmazın tapu kayıtları incelendiğinde davacı ve davalılar elbirliği mülkiyeti ile taşınmazda malik iken yargılama sırasında 22.05.2012 tarihinde davalılardan Ayşe Uslu ve Sabriye Alıç'ın paylarını davacıya sattıkları, karardan sonra 15.04.2013 tarihinde ise davalılardan Selime Yakşe'nin payını davacıya sattığı görülmektedir.Bu durumda mahkemece bu oluşan yeni duruma göre dava konusu taşınmazda ortaklığın aynen giderilmesinin mümkün olup olmadığı yukarda belirtilen açıklamalar doğrultusunda araştırılarak sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmediğinden hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda yazılı nedenlerle davacı ve davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 20.09.2013 tarihinde oybirliğiyle karar verildi.
