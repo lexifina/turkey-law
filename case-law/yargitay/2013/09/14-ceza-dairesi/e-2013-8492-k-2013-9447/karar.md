@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/8492 E. , 2013/9447 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan beraatine dair Karşıyaka 5. Asliye Ceza Mahkemesinden verilen 29.03.2010 gün ve 2006/1323 Esas, 2010/195 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan ... vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Katılan mağdur ...'un suç tarihinde 18 yaşından büyük olduğu ve kararı temyiz etmediği, katılan ... vekilinin 03.05.2010 tarihli dilekçesi ile kararı temyiz ettiği ancak sanık hakkında açılan davada, ...'un bu suçtan müdahil sıfatını alabilecek surette doğrudan zarar görmesi söz konusu olmadığından hükmü temyiz hakkı bulunmadığı, dolayısıyla Karşıyaka 5. Asliye Ceza Mahkemesi tarafından verilen katılma kararının yok hükmünde kabulü ile ... vekilinin vâki temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 20.09.2013 tarihinde oybirliğiyle karar verildi.
