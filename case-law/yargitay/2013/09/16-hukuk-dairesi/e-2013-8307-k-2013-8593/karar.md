@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/8307 E. , 2013/8593 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Sonucunda Aliceyrek Köyü çalışma alanında bulunan 137 ada 28 parsel sayılı 9358,42 metrekare yüzölçümündeki taşınmaz tapu kaydına dayanılarak tarla vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, 137 ada 28 nolu parselin fen bilirkişisinin rapor ve krokisinde (A) harfi ile gösterdiği ve kırmızı renkli kalemle taranmış olan 5609,43 m2 lik kısma ilişkin tapu kaydının iptali ile bu kısmın tamamı 1 hisse kabul edilerek aynı ada farklı parsel nosu altında davacı ... adına tapuya kayıt ve tesciline karar verilmiş; hüküm, Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 20.09.2013 gününde oybirliği ile karar verildi.
