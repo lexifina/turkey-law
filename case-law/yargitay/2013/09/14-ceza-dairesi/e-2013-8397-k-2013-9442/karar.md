@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/8397 E. , 2013/9442 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine ve hakkındaki hükmün açıklanmasının geri bırakılmasına dair Sincan 3. Sulh Ceza Mahkemesinden verilen 19.01.2012 gün ve 2011/341 Esas, 2012/55 Karar sayılı itiraza tâbi hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında verilen hükmün açıklanmasının geri bırakılmasına dair kararın 5271 sayılı CMK.nın 231/12. maddesine göre itirazı kabil nitelikte olması nedeniyle itiraz merciince anılan kanun hükmünde belirtilen yasal koşulların bulunup bulunmadığı değerlendirilip itiraz hakkında bir karar verilmesi gerekmekte olup, esasa ilişkin hususların bu aşamada gözetilemeyeceği nazara alınarak, dosyanın itiraz merciince CMK.nın 264. maddesi gözetilerek bir karar verilmek üzere mahalline iade edilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.09.2013 tarihinde oybirliğiyle karar verildi.
