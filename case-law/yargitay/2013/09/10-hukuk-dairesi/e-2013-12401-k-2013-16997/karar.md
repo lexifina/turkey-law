@@ -1,0 +1,20 @@
+10. Hukuk Dairesi 2013/12401 E. , 2013/16997 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+Dava, iş kazasında yaralanan sigortalının tedavisi için davacı işveren tarafından yapılan tedavi giderlerinin tahsili istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf avukatlarınca temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Davalı Kurum vekilinin temyiz itirazlarının incelenmesinde;
+21.07.2004 gün ve 25529 sayılı Resmi Gazete’de yayımlanarak, öngördüğü istisnalar dışındaki hükümleri yayım tarihinde yürürlüğe giren, 14.07.2004 tarih ve 5219 sayılı “Çeşitli Kanunlarda Değişiklik Yapılmasına Dair Kanun” ve ayrıca 5236 sayılı Kanun; katsayı artışı da uygulanmak suretiyle bu kanunların yürürlük tarihinden sonra yerel mahkemelerce verilen hükümler yönünden 2013 yılı için, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. Maddesindeki atıf gözetilerek, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427. maddesindeki temyiz (kesinlik) sınırını 1820,00 TL olarak değiştirmiştir.
+Alacağın bir kısmının dava edilmiş olması halinde temyiz (kesinlik) sınırının tespitinde alacağın tamamı gözetilmesi; tamamı dava edilen bir alacağın kısmen kabulünde ise temyiz (kesinlik) sınırının belirlenmesinde kabul ve reddedilen miktarların esas alınması, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki atıf gözetilerek, HUMK'nun 427. maddesi hükmü gereğidir.
+Somut olayda, yerel mahkemece, hüküm altına alınan 1350,12 TL alacak tutarı, yukarıda değinilen temyiz (kesinlik) sınırının altında bulunduğundan, anılan karara karşı temyiz yoluna baş vurulması hükmolunan miktar itibariyle mümkün değildir.
+Bu nedenle, davalı Kurum vekilinin temyiz dilekçesinin REDDİNE;
+2-Davacı vekilinin temyiz itirazlarının incelenmesine gelince;
+5510 sayılı Kanunun işverenin, genel sağlık sigortalısının ve üçüncü kişilerin sorumluluğunu düzenleyen 76. maddesinde; “İşveren, iş kazasına uğrayan veya meslek hastalığına tutulan genel sağlık sigortalısına sağlık durumunun gerektirdiği sağlık hizmetlerini derhal sağlamakla yükümlüdür. Bu amaçla işveren tarafından yapılan ve belgelere dayanan sağlık hizmeti giderleri ve 65 inci madde hükümlerine göre yapılacak masraflar Kurum tarafından karşılanır.
+Birinci fıkrada belirtilen yükümlülüklerin yerine getirilmesindeki ihmalinden veya gecikmesinden dolayı, genel sağlık sigortalısının tedavi süresinin uzamasına veya malûl kalmasına veya malûllük derecesinin artmasına sebep olan işveren, Kurumun bu nedenle yaptığı her türlü sağlık hizmeti giderini ödemekle yükümlüdür. ……
+İş kazası ile meslek hastalığı, işverenin kastı veya genel sağlık sigortalısının iş sağlığını koruma ve iş güvenliği ile ilgili mevzuat hükümlerine aykırı hareketi sonucu olmuşsa, Kurumca yapılan sağlık hizmeti giderleri işverene tazmin ettirilir. İşverenin sorumluluğunun tespitinde kaçınılmazlık ilkesi dikkate alınır.” düzenlemesine yer verilmiştir.
+Davaya konu iş kazası sonucu sigortalının sağ el işaret ve orta parmaklarının iş makinesinde kesilerek koptuğu; davacı işverenin, acil olarak sigortalıyı götürdüğü sözleşmesiz sağlık kuruluşunda yapılan tedavi ve ameliyat sonucu, kopan parmakların yerine dikildiği; tedavi için düzenlenen 26.513,41 TL fatura bedelinin davacı işveren tarafından ödendiği anlaşılmaktadır.
+Somut olayın özelliği de gözetildiğinde, acil ve derhal müdahale gerekmekte olup; 5510 sayılı Kanunun yukarıda belirtilen 76. maddesi gereğince, iş kazasına uğrayan sigortalının sağlık durumunun gerektirdiği sağlık hizmetlerini derhal sağlayan işveren tarafından yapılan sağlık giderlerinin Kurum tarafından karşılanması gerektiği gözetilmeksizin, resmi sağlık sunucusunun tarifesi esas alınarak sonuca gidilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 20.09.2013 gününde oybirliğiyle karar verildi.
