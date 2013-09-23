@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2013/12281 E. , 2013/12862 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+
+6100 sayılı HMK'nun 305. maddesinde; "Hüküm yeterince açık değilse veya icrasında tereddüt uyandırıyor yahut birbirine aykırı fıkralar içeriyorsa, icrası tamamlanıncaya kadar taraflardan her biri hükmün açıklanmasını veya tereddüt ya da aykırılığın giderilmesini isteyebilir.'' düzenlemesi mevcuttur.
+Somut olayda takip konusu ilam başlığında ihbar olunan olarak yer alan Sigorta Şirketi yönünden hüküm bölümünde maddi ve manevi tazminat borçlarından poliçe limitiyle sınırlı olarak sorumluluğuna karar verilmiştir. Bu ilama dayalı olarak alacaklı vekili tarafından, Sigorta Şirketi ve diğerleri yönünden takip başlatılmıştır. Sigorta Şirketi, icra emri tebliğinden sonra ilam mahkemesine başvurarak, ilamın hüküm bölümünün tavzihini talep etmiştir. Mahkemesince borçlu Sigorta Şirketi aleyhindeki kısım çıkartılarak hüküm tavzih edilmiş, borçlu Sigorta Şirketi tavzih kararını icra dairesine sunarak, icra emrinin kendileri yönünden iptalini talep etmiştir. İcra dairesince istem reddedilmiş, kararın iptali istemiyle İcra Mahkemesine şikayet yoluyla başvurulmuştur. Mahkemece, icra emrinin düzenlenmesinden sonra ilamın tavzih edilerek borçlunun sorumluluğunun hüküm bölümünden çıkartılmasının, icra emrinin iptalini gerektirmeyeceği, tavzih kararının ilk ilamın icrasına engel teşkil etmeyeceği belirtilerek, istemin reddine karar verilmiştir.
+Yukarıda yazılı yasal düzenlemede, hükmün tavzihinin ilamın icrasının tamamlanmasına kadar geçecek süre içinde istenebileceği ve verilen tavzih kararının hükmün bir parçası olduğu ve icrasında dikkate alınacağı anlaşılmaktadır.
+Bu durumda Mahkemece tavzih kararı nazara alınarak, Sigorta Şirketi yönünden hüküm bölümünde herhangi bir sorumluluğun bulunmadığı bu nedenle, takibin ve icra emrinin Sigorta Şirketi yönünden iptaline karar verilmesi gerekirken, yazılı şekilde şikayetin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile, Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine 23.09.2013 tarihinde oybirliğiyle karar verildi.
