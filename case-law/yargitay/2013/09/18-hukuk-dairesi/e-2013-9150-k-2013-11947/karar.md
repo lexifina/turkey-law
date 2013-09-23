@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/9150 E. , 2013/11947 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedeni ile tazminat istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Yargılama sonucu nispi harç ve vekalet ücretine hükmedilmişse de, 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7 ve 13. fıkralarında getirilen “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir.” ve “…. bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” şeklinde düzenleme getirildiği ve bu durumun düzeltilmesi de yeniden yargılama yapılmasını gerektirmediğinden; gerekçeli kararın hüküm fıkrasının 4 nolu bendinin hükümden çıkartılarak yerine "Davacılar kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca 1.320,00 TL vekalet ücretinin davalıdan alınarak davacılara verilmesine," 2 nolu bendinin hükümden çıkartılarak yerine "Alınması gereken 24,30 TL karar ilam harcının peşin alınan 510,35 TL harçtan mahsubu ile fazla alınan 486,05 TL'nin istek halinde davacılara iadesine," ve 3 nolu bendinin hükümden çıkartılarak yerine "Davacı tarafından yapılan 42,70 TL harç,10 TL posta gideri olmak üzere toplam 52,70 TL'den davanın kabul edilen oranı esas alınmak üzere 50,70 TL'nin davalıdan alınarak davacılara verilmesine, bakiye kısmın davacılar üzerinde bırakılmasına" ibareleri yazılmak suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı fazla alınan temyiz peşin harcının istek halinde temyiz edene iadesine, 23.09.2013 gününde oybirliğiyle karar verildi.
