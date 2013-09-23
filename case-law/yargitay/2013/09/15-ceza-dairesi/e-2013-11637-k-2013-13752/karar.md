@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/11637 E. , 2013/13752 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında “mala zarar verme” suçundan kurulan mahkumiyet hükmüne yönelik yapılan incelemede;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur.Bu bakımdan,söz konusu suç,seçimlik hareketli bir suçtur.Yıkma,yalnızca taşınmazlar için söz konusudur.Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder.Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır.Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+765 sayılı TCK'nın 516/3. maddesinin kamu hizmetine ayrılmış binalarla eklentilerine veya bunların mütemmim cüz'ünü teşkil eden taşınır nitelikteki eşya ve parçalarına zarar verilmesi halinde uygulanabileceği, sanığa yüklenen polis aracına ait sağ ön camını kırmaktan ibaret eyleminin suç tarihi itibariyle 765 sayılı TCK'nın 516/ilk maddesi kapsamında bulunduğu bu nedenle, sanığa yüklenen suçun gerektirdiği cezasının miktar ve nev’i itibariyle tabi olduğu 765 sayılı TCK’nın 102/4. maddesine göre hesaplanan beş yıllık asli dava zamanaşımının; sorgusunun yapıldığı 26/05/2005 ile mahkumiyet kararının verildiği 15/05/2012 tarihi arasında gerçekleştiği anlaşılmakla; 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412
+sayılı CMUK’'nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK’ un 223/8. maddesi uyarınca DÜŞMESİNE, 23/09/2013 tarihinde oybirliğiyle karar verildi.
