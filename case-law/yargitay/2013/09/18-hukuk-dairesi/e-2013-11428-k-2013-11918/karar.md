@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/11428 E. , 2013/11918 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, eski yönetimin geçersiz, yeni yönetimin geçerli olduğuna dair muarazanın giderilmesi istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde davalının 20.06.2012 tarihli kat malikleri kurul kararı ile yönetici seçildiğini, kendisinin ise 04.09.2012 tarihli yasaya uygun olarak yapılan kat malikleri kurul kararı ile yönetici seçildiğini, davalının yönetici seçildiği toplantının usul ve yasaya aykırı yapıldığını, bu nedenle davalının yöneticilik sıfatının geçersiz, kendisinin ise yöneticilik sıfatının geçerli olduğuna dair çekişmenin giderilmesi yönünde hakim müdahalesi talep etmiş, mahkemece davanın reddine karar verilmiştir.
+Dosya içerisindeki bilgi ve belgelerin incelenmesinde; dava konusu anataşınmazda kat mülkiyetinin kurulu olduğu, davacı ve davalının dava konusu anataşınmazda bağımsız bölüm maliki oldukları ve davalı kat malikinin 20.06.2012 tarihli kat malikleri kurul toplantısında yönetici seçildikten sonra anataşınmazda bulunan bir kısım bağımsız bölüm maliklerinin 04.09.2012 tarihinde yeniden kat malikleri kurul toplantısı yaparak davacıyı yönetici olarak seçtikleri anlaşılmıştır. Tüm dosya kapsamına göre davacının yönetici seçildiği 04.09.2012 tarihli kat malikleri kurul kararının iptali talep edilmediği gibi iptal edildiğine dair dosya kapsamına göre herhangi bir delil de bulunmadığına ve davacının yöneticilik sıfatının devam ettiği anlaşıldığına göre işin esasına girilerek oluşacak sonuca göre bir karar verilmesi gerekirken, yerinde olmayan gerekçeyle davanın reddine karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 23.09.2013 gününde oybirliğiyle karar verildi.
