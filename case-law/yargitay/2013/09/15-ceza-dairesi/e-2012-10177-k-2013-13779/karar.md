@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2012/10177 E. , 2013/13779 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni Kötüye Kullanma
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılanın 2006 yılının içerisinde kendisine ait olan muhtelif giyim eşyalarını çuvallar içerisinde sanıkların evine getirerek bir süreliğine evde muhafaza etmelerini sanıklardan istediği, sanıkların eşyaları teslim alarak evlerinde bir süre muhafaza ettikleri, katılanın daha sonra teslim ettiği söz konusu eşyalarını sanıklardan istediğinde eşyaların kendisine iade edilmediği iddia edilen olayda; sanıkların vermiş oldukları ifadelerinde; uzun bir süre katılan tarafından geri alınmayan eşyaların balkonda durması neticesinde kokması ve böceklenmesi üzerine katılana ulaşmaya çalıştıklarını; ancak ulaşamadıklarını, çevreyi ve hasta olan kızlarını ... açısından olumsuz etkileyen söz konusu eşyaların bir kısmını çöpe attıklarını, bir kısım sağlam olan eşyaları ise akrabaları olan Nilgün Kırdar'a verdiklerini savunmaları karşısında; Nilgün Kırdar'ın tanık sıfatıyla dinlenilmesinden sonra toplanan delillere göre sanıkların hukuki durumlarının tayin ve takdirinin gerektiği gözetilmeden eksik incelemeyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 23.09.2013 gününde oybirliğiyle karar verildi.
