@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2013/11643 E. , 2013/13759 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, yaralama
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık hakkında “yaralama” suçundan kurulan mahkumiyet hükmüne yönelik yapılan incelemede,
+Somut olayda; Suç tarihinde askeri cezaevinde bulunan sanığın, elinde bulunan ranza demiri ile aynı cezaevinde bulunan müştekiye vurarak onu basit tıbbi müdahale ile giderilebilecek şekilde yaraladığı olayda “yaralama” suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2-Sanık hakkında “mala zarar verme” suçundan kurulan mahkumiyet hükmüne yönelik yapılan incelemede,
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Suç tarihinde askeri cezaevinde bulunan sanığın, kaldığı tecrit oda kapısı ile mutfak ve koridor camlarını kırdığı iddia olunan olayda, .... Piyade Tümen Komutanlığı Askeri Mahkemesi'nce 2006/411 E, 2006/143 K sayılı 05/04/2006 tarihli görevsizlik kararı ile sanığın askerliğe elverişsiz olması nedeni ile asker kişi sayılmadığından bahisle “yaralama” ve “mala zarar verme” suçlarından dosyanın ... Asliye Ceza Mahkemesi'ne gönderilmesi için görevsizlik kararı verilmiş ise de, Askeri Yargıtay'ın 2007/26 E, 2007/26 K, 16/01/2007 tarihli kararı ile “yaralama” suçundan verilen görevsizlik hükmünün onamaması, “mala zarar verme” suçundan verilen görevsizlik hükmünün ise bozulması karşısında, ... 3.Asliye Ceza Mahkemesi'nce “mala zarar verme” suçundan açılmış bir dava bulunmadığı halde CMK'nın 225.maddesine aykırı bir şekilde sanığın cezalandırılmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 23/09/2013 tarihinde oybirliğiyle karar verildi.
