@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2012/20599 E. , 2013/13496 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık ve resmi belgede sahtecilik
+HÜKÜM : 1-765 sayılı TCY.nın 342/1, 59. maddeleri uyarınca 1 yıl 8 ay hapis cezası
+2-5237 sayılı TCY.nın 157/1, 168/1, 62, 52. maddeleri uyarınca 3 ay hapis ve 20 YTL adli para cezası
+
+1- Sanıklar ... ve ... müdafilerinin sanıklar hakkında 'dolandırıcılık' suçundan kurulan mahkumiyet hükümlerine yönelen temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen ‘dolandırıcılık’ suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar ... ve ... müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında 'dolandırıcılık' suçundan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+1-Sanıklar ... ve ... müdafiinin, sanıklar hakkında 'dolandırıcılık' ve 'resmi belgede sahtecilik' suçlarından, sanıklar ... ve ... müdafilerinin ise sanıklar hakkında 'resmi belgede sahtecilik' suçundan kurulan mahkumiyet hükümlerine yönelen temyiz itirazlarına gelince;
+a-Sanıklar ... ve ... hakkında her iki suçtan kurulan hüküm yönünden;
+UYAP kanalıyla Mernis üzerinden temin edilen 18.09.2013 tarihli nüfus kayıt örneklerine göre, sanık ...'in hükümden sonra 05.10.2012, sanık ......'ün ise yine hükümden sonra 04.02.2010 tarihinde vefat ettikleri anlaşıldığından, 5237 sayılı TCK'nun 64. maddesi uyarınca haklarındaki kamu davalarının düşürülmesinde zorunluluk bulunması,
+b-Sanıklar ... ve ... hakkında 'resmi belgede sahtecilik' suçundan kurulan mahkumiyet hükümleri yönünden ise;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıklar müdafilerinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Hüküm günü, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK’nun 231 ve TCK’nun 7/2. maddeleri gereğince, sanıklar hakkında 'hükmün açıklanmasının geri bırakılması' kararı verilip verilmeyeceği hususunun tartışılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ..., ..., ... ve ... müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan belirtilen hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 23.09.2013 gününde oybirliğiyle karar verildi.
