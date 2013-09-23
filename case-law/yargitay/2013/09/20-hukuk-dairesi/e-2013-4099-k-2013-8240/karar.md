@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2013/4099 E. , 2013/8240 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ...Köyü, 192 ada 2 ve 4 parsel sayılı sırasıyla 3253,30 m² ve 7980,11 m² yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliğine dayanılarak tarla niteliğiyle davalı gerçek kişiler adına tespit edilmiştir.
+Davacı Hazine vekili, dava konusu taşınmazların devletin hüküm ve tasarrufu altında olan yerlerden olduğu iddiasıyla her bir parsel yönünden ayrı ayrı dava açmıştır.
+Mahkemece, 1086 sayılı H.M.U.K.’nun 45. maddesi gereğince davalar birleştirilerek yapılan yargılama sonucunda, davalı gerçek kişiler yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu gerekçesiyle davacı Hazinenin davasının reddine ve dava konusu Karaağaç Köyü, 192 ada 2 ve 4 parsel sayılı taşınmazların tespit gibi davalı gerçek kişiler adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı Hazine vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tesbitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde tespit tarihinden önce 6831 sayılı Kanuna göre yapılıp 21.05.1993 tarihinde ilân edilerek kesinleşen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosu, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucu çekişmeli taşınmazların orman sayılmayan yerlerden olduğu, adına tescil kararı verilen davalı gerçek kişiler yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu anlaşıldığına göre, yazılı şekilde kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak, 3402 sayılı Kadastro Kanununun 31/3. maddesi gereğince davalı gerçek kişiler yararına yüksek vekâlet ücreti takdir edilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hükmün 3 ve 4 rakamlı bentlerde yer alan "1000.- TL" ifadesinin çıkarılarak bunun yerine ayrı ayrı "200.-TL" ifadesinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanununun geçici 3. maddesi atfıyla H.U.M.K.'nun 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA 23/09/2013 günü oy birliği ile karar verildi.
