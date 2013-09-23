@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2013/10421 E. , 2013/14489 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vek. Av. ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili; dava dışı ...'ın müvekkiline olan kira borcuna karşılık 10.000,00 TL bedelli bir çek verdiğini, ancak çekin karşılıksız çıkması üzerine müvekkiline bu kez 28.500,00 TL bedelli bir çek verildiğini, diğer çekin ise iade edildiğini, ancak borçtan fazla bir miktar için çek verilmiş olması nedeniyle baskı kurularak müvekkilinden 3.500,00 TL nakit para ve 10.000,00 TL bedelli bir bono alındığını, bu bononun ...'ın borcu olduğunu söylediği ve kendisini sahte bir isimle tanıtan davalıya verildiğini, ancak müvekkilinin daha sonra 28.500,00 TL bedelli çekin sahte olduğunu öğrendiğini, davalının 10.000 TL bedelli senette tahrifat ve değişiklikler yaparak haksız yere icra takibine konu ettiğini, zira davalının sahtecilik ve dolandırıcılık eyleminin içinde olduğunu, senetteki malen kaydının doğru olmadığını belirterek müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı, davaya cevap vermemiştir.
+Mahkemece toplanan delillere göre; davalının ceza soruşturması sırasında alınan ifadesinde dava dışı ...'dan olan alacağına mahsuben ...'un alacaklı olduğu davacıdan 10.000,00 TL bedelli bir senet aldığını belirttiği, dolayısıyla davacının senetteki malen kaydının doğru olmadığına ilişkin iddiasının davalı tarafça da kabul edildiği, bu durumda alacağın dayandığı temel ilişkinin senettekinden farklı olduğunu iddia eden alacaklı davalının savunmasını ispat etmesi gerektiği, ancak ispat edemediği gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dava konusu senedin düzenleme sebebi bölümünde ''malen'' ibaresi bulunmaktadır. Her iki taraf da senedin malen düzenlenmediğini iddia edip savunmaktadır. Bu durumda somut olayda çift taraflı tâlil söz konusudur. Çift taraflı tâlilde ise ispat külfeti yer değiştirmez. Hal böyle olunca mahkemece ispat külfetinin davacıda olduğu gözetilerek deliller sorulup toplandıktan sonra sonucuna göre bir karar verilmesi gerekirken ispat külfetinin tayininde yanılgıya düşülerek yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 23.09.2013 gününde oybirliğiyle karar verildi.
