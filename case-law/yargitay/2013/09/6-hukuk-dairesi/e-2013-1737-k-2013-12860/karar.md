@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/1737 E. , 2013/12860 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tazminat
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tazminat davasına dair karar, davacı ve davalı tarafından süresi içinde temyiz edilmiş, ancak duruşma günü tebliğ pulu bulunmadığından duruşma isteminin reddine karar verildikten sonra, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kiralanana yapılan faydalı masraf alacağının tahsili istemine ilişkindir. Mahkemece, davanın zamanaşımı nedeniyle reddine karar verilmiş, hüküm davacı ve davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili, kiralanana ait işletme ruhsatının alınamaması nedeniyle kiralananın belediyece mühürlendiğini,davalının kiralananı başkalarına kiraya verdiğini belirterek kiralanana yapılan 199,237,88 TL imalat bedelinin tahsiline karar verilmesini istemiştir. Davalı vekili, zamanaşımı def'i ileri sürerek davanın reddini savunmuştur. Mahkemece, zamanaşımı nedeniyle davanın reddine karar verilmiştir.
+15.08.2009 başlangıç tarihli, beş yıl süreli kira akdinin varlığı konusunda taraflar arasında bir uyuşmazlık yoktur. Uyuşmazlık, zamanaşımı süresinin ne olması gerektiği noktasında toplanmaktadır. Davacının alacak iddiası, kiralanana yapılan faydalı masraf alacağı olup, zarar yalın bir haksız eylemden kaynaklanmayıp taraflar arasında düzenlenen kira sözleşmesine bağlı olarak gerçekleşmektedir. Bu nedenle zamanaşımı süresinin tespitinde uygulanması gereken Kanun hükmü Borçlar Kanununun 60.maddesi olmayıp, 125. maddesi hükmüdür. Bu durumda dava sözleşmeden kaynaklanan on yıllık zamanaşımı süresine tabi olduğundan ve dava tarihi itibariyle 10 yıllık süre dolmadığından işin esası hakkında bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre davalının temyiz itirazlarının şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine 23/09/2013 tarihinde oybirliğiyle karar verildi.
