@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/14236 E. , 2013/13682 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek düzenleme eyleminden kabahatli ... hakkında 5941 sayılı Çek Kanunu'nun 6273 sayılı Kanun ile değişik 5/1. maddesi uyarınca çek düzenleme ve çek hesabı açmaktan yasaklanmasına dair ... 2. Sulh Ceza Mahkemesinin 02/03/2012 tarihli ve 2011/2265 esas, 2012/819 sayılı karar aleyhine Yüksek ... Bakanlığınca verilen gün 24/04/2013 ve 2013/6725/26975 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 20/05/2013 gün ve 2013/156077 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Sanık ... hakkında ... Cumhuriyet Başsavcılığınca düzenlenen 24/11/2011 tarihli iddianamede, karşılıksız çek düzenleme suçundan 5941 sayılı Kanun'un 5/1. maddesi gereğince sanığın cezalandırılması talep edildiği halde, iddianamede gösterilen sanık hakkında hüküm kurulmamış olmasının, mahallinde zamanaşımı süresi içerisinde mahkemesince verilecek bir kararla giderilebilecek bir eksiklik olduğu düşünülerek yapılan incelemede,
+Dosya kapsamına göre; 5271 sayılı Ceza Muhakemesi Kanunu'nun "Hüküm, ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilir." şeklindeki 225/1. maddesine aykırı olarak, hakkında açılmış kamu davası bulunmayan tüzel kişi ... hakkında idarî yaptırım kararı verilmesinde isabet görülmediğinden 5271 Sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden ... 2. Sulh Ceza Mahkemesi'nin 02/03/2012 tarih 2011/2265 esas, 2012/819 karar sayılı hükmünün 5271 sayılı CMK'nın 309. maddesinin 4. fıkrasının "d" bendi gereğince BOZULMASINA, bozma nedenine göre hükümdeki, Kayra Makine Elektrik Dış Ticaret Ltd. Şirketi hakkında verilen çek düzenleme ve çek hesabı açma yasağının KALDIRILMASINA, 23/09/2013 tarihinde oybirliğiyle karar verildi.
