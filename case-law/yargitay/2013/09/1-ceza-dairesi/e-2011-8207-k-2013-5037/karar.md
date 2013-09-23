@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2011/8207 E. , 2013/5037 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Çocuğu veya beden veya ruh bakımından kendisini savunamayacak durumdaki kimseyi öldürmeye teşebbüs, 6136 ... Yasaya aykırılık
+HÜKÜM : 1-Çocuğu veya beden veya ruh bakımından kendisini savunamayacak durumdaki kimseyi öldürmeye teşebbüs suçundan; 5237 ... TCK.nun 82/1-e, 35/2, 62/1 maddeleri gereğince 13 yıl 4 ay hapis cezası ile cezalandırılmasına.
+2-6136 ... Yasanın 13/1, 5237 ... TCK.nun 62/1, 52/2 maddeleri gereğince 1 yıl 3 ay hapis ve 600,00 TL adli para cezası ile cezalandırılmasına.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın çocuk mağdur ...'ı nitelikli öldürmeye teşebbüs ve 6136 ... Kanuna aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılmmış,savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle;
+Sanık hakkında nitelikli öldürmeye teşebbüs ve 6136 ... Kanuna aykırılık suçlarında tekerrüre esas alman Osmaniye 2.Asliye Ceza Mahkemesinin 09/11/2007 tarih ve 2006/308 Esas, 2007/578 Karar ... ilamıyla kasten yaralama ve tehdit suçlarından doğrudan verilen 80,00 TL adli para cezasına ilişkin mahkumiyet hükmünün miktar itibariyle kesin nitelikte bulunduğu bu nedenle TCK.nun 58. maddesinde düzenlenen tekerrür hükümlerinin uygulanamayacağının gözetilmemesi yasaya aykırı ise de; bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, hükmün nitelikli öldürmeye teşebbüs suçu yönünden (5) numaralı, 6136 ... Kanuna aykırılık suçu yönünden (6) numaralı bendinde yer alan "sanığın, Osmaniye Asliye Ceza mahkemesinin 2006/308 esas 2007/578 karar ... ilamı ile mükerrir olduğu anlaşılmakla; sanığa verilen cezanın 5237 ... TCK.nun 58/6-7 maddeleri gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına" ibareleri çıkartılmak suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 23/09/2013 gününde oybirliği ile karar verildi.
