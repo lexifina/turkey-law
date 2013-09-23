@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2013/8603 E. , 2013/15083 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 12.12.2012 gün ve 2012/18156 Esas - 2012/26375 Karar sayılı ilama karşı davalı idare vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+İmar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın artırılması istemine ilişkin davada mahkemece davanın kabulüne dair verilen karar Dairemizce bozulmuş, davalı idare vekilince karar düzeltme isteminde bulunulmuştur.
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 12. fıkrası uyarınca taşınmazın ipotek veya uygulama tarihindeki niteliği esas alınmak suretiyle bedele dönüştürülen davacılar payının o tarihteki karşılığı tespit edildikten sonra, bu bedele 3095 sayılı Kanunda belirtilen kanuni faiz oranı uygulanmak suretiyle, bedelin dava tarihine güncellenmesi ve aynı maddenin 7. fıkrası uyarınca; harç ve vekalet ücretinin bedel tespiti davalarında öngörüldüğü şekilde maktu olarak belirlenmesi gerektiğinden, karar düzeltme isteminin kabulüne, Dairemizin 12.12.2012 tarih ve 2012/18156-26375 sayılı bozma ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın artırılması istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+1) 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 12. fıkrası uyarınca taşınmazın ipotek veya uygulama tarihindeki niteliği esas alınmak suretiyle bedele dönüştürülen davacılar payının o tarihteki karşılığı tespit edildikten sonra, bu bedele 3095 sayılı Kanunda belirtilen kanuni faiz oranı uygulanmak suretiyle, bedelin dava tarihine güncellenmesi için bilirkişi kurulundan ek rapor alınıp sonucuna göre karar verilmesi gerekirken, yazılı şekilde hüküm kurulması,
+2) 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7. fıkrası uyarınca; harç ve vekalet ücretinin bedel tespiti davalarında öngörüldüğü şekilde maktu olarak belirlenmesi gerekirken, nispi harç ve vekalet ücretine hükmedilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harçlar ile davalının karar düzeltme harcının istenildiğinde iadesine ve tarafların temyize başvurma harçlarının Hazineye irad kaydedilmesine, 23.09.2013 gününde oybirliğiyle karar verildi.
