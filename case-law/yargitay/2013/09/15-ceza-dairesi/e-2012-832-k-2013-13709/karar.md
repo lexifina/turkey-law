@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2012/832 E. , 2013/13709 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+
+Dosya incelenerek gereği düşünüldü;
+Sanıkların...Firmasının ortakları olarak kendilerini tanıtmak suretiyle İstiklal Bayii olan işyerini, katılan ...'dan devralma karşılığında, ... Firmasının yetkili temsilcisi olmadıkları halde, firma adına üç adet her biri 7.000 TL'den olmak üzere toplam 21.000 TL'lik 18/03/2005, 20/04/2005 ve 22/05/2005 tarihli Troya firmasına ait çekleri düzenleyip katılanlara verdikleri, sanıkların, çeklerin rıza dışında elden çıkmamış olmasına rağmen ödemeden men yasağı koydurtarak nitelikli dolandırıcılık suçunu işlediklerinin iddia edildiği olayda, 18/03/2005 keşide tarihli çekin aynı tarihte, diğer çeklerin de 24/03/2005 tarihinde bankaya ibraz edildiği, bu tarihte, ödemen men talimatı gereği karşılıksızdır kaşelerinin vurulduğu, tebliğnamede yazan 26/07/2005 tarihinin şikayetin yapıldığı tarih olduğu, bu nedenle, suçun 24/03/2005 tarihinde işlendiği belirlenerek yapılan temyiz incelemesinde;
+24/03/2005 olan suç tarihinden temyiz inceleme gününe kadar 765 sayılı TCK'nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık dava zamanaşımının dolduğu anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükmün BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’nın 223/8. maddesi gereğince sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle DÜŞMESİNE,23/09/2013 tarihinde oybirliğiyle karar verildi.
