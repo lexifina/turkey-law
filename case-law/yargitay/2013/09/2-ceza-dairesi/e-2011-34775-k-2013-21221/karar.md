@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2011/34775 E. , 2013/21221 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık ... hakkında kasten yaralama ve hakaret suçlarından hükmolunan cezaların miktar ve türüne göre hükmün; 21.07.2004 tarihinde yürürlüğe giren 5219 Sayılı Kanunun 3-B maddesi ile değişik 1412 Sayılı CMUK’nun 305/1.maddesi gereğince hüküm tarihi itibariyle temyizi mümkün olmadığından sanığın temyiz isteminin aynı kanunun 317.maddesi uyarınca istem gibi REDDİNE,
+2-Sanık ... hakkında hakaret suçundan verilen beraat kararın temyiz incelemesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 23.09.2013 tarihinde oybirliğiyle karar verildi.
