@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2012/22909 E. , 2013/31641 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık ... hakkında kasten yaralama, sanık ... hakkında neticesi sebebiyle ağırlaşmış yaralama ve kasten yaralama suçlarından kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde:
+Sanıkların 30.06.2011 tarihinde tebliğ olunan kararları 1412 sayılı CMUK'un 310/1 maddesinde öngörülen bir haftalık yasal süreden sonra 08.07.2011 tarihinde temyiz etmeleri karşısında, sanıkların temyiz istemlerinin 5320 sayılı yasanın 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 317 maddesi uyarınca istem gibi REDDİNE,
+2) Sanık ... hakkında neticesi sebebiyle ağırlaşmış yaralama, sanık ... hakkında kasten yaralama ve neticesi sebebiyle ağırlaşmış yaralama suçlarından kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde:
+Yerinde görülmeyen diğer itirazların reddine, ancak;
+Sanık ...' ın 14/05/2010 tarihli Cumhuriyet Başsavcılığındaki savunmasında, olay sırasında yanında olduğunu söylediği ... ... ve ... ...'ın açık kimlik bilgileri tespit edilip yargılama aşamasında tanık sıfatıyla dinlenildikten sonra sanıkların hukuki durumlarının tayini gerekirken eksik araştırma ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, 23/09/2013 gününde oybirliğiyle karar verildi.
+
+...
+...
+...
+...
+...
+...
