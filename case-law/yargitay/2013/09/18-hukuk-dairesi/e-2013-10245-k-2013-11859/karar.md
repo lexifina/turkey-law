@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/10245 E. , 2013/11859 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, 30.09.2012 tarihli genel kurul kararının iptali, yöneticinin görevden alınması, yöneticinin yaptığı zararın kendisine ödettirilmesi istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu Uyumkent Sitesi'nin birden fazla parsel üzerinde kurulu olup olmadığı, kurulu ise diğer parsellerin ada ve parsel numaralarının tarafların açıklamalarına başvurulmak suretiyle düzenlenecek tutanakla tespit edilip sözü edilen sitenin üzerinde kurulduğu parsel ya da parsellerde kat mülkiyeti veya kat irtifakı kurulup kurulmadığı, site birden fazla parsel üzerine kurulu ise 5711 sayılı Yasa ile değişik 634 sayılı Kat Mülkiyeti Yasası hükümlerine göre toplu yapı yönetimine geçilip geçilmediği, geçilmiş ise tarihi, 5711 sayılı Yasa ile değişik Kat Mülkiyeti Yasasının 66 ve 67. maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantıları sağlanmak suretiyle irtibatlandırılıp irtibatlandırılmadığı sorularak buna ilişkin tapu kayıtlarının ve toplu yapı yönetim planı örneğinin, toplu yapı kurulmamış ise ilgili ada ve parsellere ait yönetim planı örneklerinin ilgili tapu müdürlüğünden getirtilerek dosya içerisine konulmasından,
+2-Davalılardan Mennan Kasımoğlu'na gerekçeli karar tebliği Tebligat Yasası'nın 21. maddesi hükmüne aykırı olarak komşunun imzası alınmadan tebliğ olunduğu anlaşılmıştır. Bu nedenle adı geçen davalıya 7201 sayılı Tebligat Yasası ile Yönetmelikte öngörülen yöntemlere uygun olarak ve 7201 sayılı Tebligat Yasası'nın 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri de gözetilerek gerekçeli kararın tebliği sağlanıp temyiz ve cevap sürelerinin beklenmesinden,
+3-Davalılardan ...'ye tebliğe çıkarılan gerekçeli karar tebligat mazbatasına "kızı ..." yazılarak tebliğ edilmiştir.
+Tebligat Yasası'nın 16. maddesine göre kendisine tebliğ yapılacak şahıs adresinde bulunmazsa tebliğ kendisi ile aynı konutta oturan ehil ve reşit kişilere veya hizmetçilerinden birine yapılır. Bu yasa hükmüne göre adı geçen kişilerin tebligatı almaya ehil ve reşit olup olmadıkları tebligat mazbatasında yazılmadığı için yapılan tebligat geçerli değildir. Bu nedenle yukarıda adı geçen davalıya gerekçeli kararın yöntemince tebliğ edilerek temyiz ve cevap sürelerinin beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 23.09.2013 gününde oybirliğiyle karar verildi.
