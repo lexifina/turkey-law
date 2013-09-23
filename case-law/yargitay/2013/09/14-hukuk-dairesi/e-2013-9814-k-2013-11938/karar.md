@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2013/9814 E. , 2013/11938 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 05.10.2010 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; dava konusu 656 parsel sayılı taşınmaz hakkındaki davanın davacı tarafça atiye terk edildiği anlaşıldığından bu konuda karar verilmesine yer olmadığına, diğer taşınmazlar yönünden davanın kabulü ile ortaklığın satış sureti ile giderilmesine dair verilen 18.07.2012 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, borçlu ortağın alacaklısı tarafından yapılan icra takibi sonucu alınan yetki belgesine dayanılarak açılan ve elbirliği mülkiyeti hükümlerine tabi taşınmazlarda ortaklığın satış suretiyle giderilmesi isteğine ilişkindir.
+Mahkemece, dava konusu ... ili, ... ilçesi, ... köyü, 656 parsel sayılı taşınmaz hakkındaki davanın davacı tarafça atiye terkedildiği anlaşıldığından bu konuda karar verilmesine yer olmadığına, davanın kabulü ile dava konusu ... ili, ... ilçesi, ... köyü, 253, 292, 704, 716 ve 819 parsel sayılı taşınmazların pay ve paydaş sayısına göre taksimi mümkün olmadığından borçlu davalı ... (... oğlu) payına düşecek hisse hacizli olmak üzere bu taşınmazlardaki ortaklığın satış sureti ile giderilmesine karar verilmiştir.
+Hükmü, davalı ... temyiz etmiştir.
+Borçlu ortağın alacaklısı İcra Hakimliğinden İcra İflas Kanununun 121. maddesine göre alacağı yetki belgesine dayanarak borçlunun ortağı olduğu taşınmaz için ortaklığın giderilmesi davası açabilir. Bunun için icra hakiminden yetki belgesi alması zorunludur. İcra hakiminden yetki belgesi almadan
+doğrudan doğruya veya yetkisi olmayan İcra Müdürünün verdiği yetki belgesine dayanılarak dava açılması halinde dava hemen reddedilmeyip, icra hakiminden yetki belgesi almak üzere önel verilmelidir.
+Bu şekilde açılacak davada borçlu ortak dahil tüm ortakların davaya dahil edilmeleri zorunludur.
+Borçlu ortağın alacaklısı tarafından açılan davada birden fazla taşınmaz dava konusu edilmiş ise icra takibine konu borç miktarına göre dava tarihi itibariyle taşınmazlardan borçlu ortağın payına düşecek değerin tespit edilerek borca yetecek miktarda taşınmazın ortaklığının giderilmesine karar verilmesi, fazlaya ilişkin istemin reddedilmesi gerekir.
+Somut olaya gelince; mahkemece her ne kadar dava konusu 5 adet taşınmazın tümünün satışı suretiyle ortaklığının giderilmesine karar verilmiş ise de, esasen yukarıda açıklandığı şekilde, en son borç miktarının belirlenmesi ve borçlu hissesi de nazara alınarak borca yeter miktarda taşınmazın satışına karar verilmesi ile yetinilmesi gerekirken, taşınmazların tamamının satışı suretiyle paydaşlığın giderilmesine karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 23.09.2013 tarihinde oybirliğiyle karar verildi.
