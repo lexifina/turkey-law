@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2013/20699 E. , 2013/29461 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kayseri 2. İcra Hukuk Mahkemesi
+TARİHİ : 20/02/2013
+NUMARASI : 2012/862-2013/135
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlunun icra mahkemesine başvurusunda, aleyhine yürütülen takipte haczedilen taşınmazı ile ilgili olarak İİK.nun 82. maddesinin 1. fıkrasının 12. bendi kapsamında meskeniyet şikayetinde bulunduğu, mahkemece şikayetin kısmen kabulüne karar verildiği anlaşılmıştır.
+Borçlunun daha önce ipotek ettiği taşınmazı hakkında sonradan haczedilmezlik şikayetinde bulunabilmesi için ipoteğin mesken kredisi, esnaf kredisi, zirai kredi gibi zorunlu olarak kurulmuş ipoteklerden olması gerekir. Bunun dışında, borçlunun serbest iradesi ile kurduğu ipotekler, adı geçenin daha sonra bu yerle ilgili olarak meskeniyet iddiasında bulunmasını engeller. Zira, evini kendi iradesi ile ipotek eden borçlunun artık ona ihtiyacı olmadığı kabul edilmelidir. Ancak, taşınmazın tapu kaydında ipotek bulunmasına rağmen haciz tarihinden önce ipoteğe konu borcun ödenmiş olması halinde, tapu kaydındaki mevcut ipotek şerhi, borçlunun meskeniyet şikayetinde bulunma hakkını ortadan kaldırmaz. Aksi takdirde, kurulan bir ipotek borcu ödenmiş olsa dahi, bundan sonraki tüm hacizler yönünden meskeniyet şikayetinin mümkün bulunmadığı gibi kabul edilemeyecek bir sonuç ortaya çıkar.
+Somut olayda 22.12.2011 tarihinde haczedilen taşınmazın tapu kaydında Mustafa Çataloğlu lehine 13.10.2010 tarihli ipoteğin mevcut olduğu görülmektedir. Bu durumda mahkemece ipoteğe konu borcun haciz tarihinden önce ödenip ödenmediği yöntemince araştırılıp, oluşacak duruma göre karar verilmesi gerekir.
+Öte yandan, borçlu tarafından şikayet dilekçesi ekinde emsal olarak gösterilen Kayseri 2. İcra Hukuk Mahkemesinin 2011/ 732 E. 2012/ 446 K. sayılı dosyası celp edilerek gerektiğinde yeniden keşif ve bilirkişi incelemesi de yaptırılmak suretiyle oluşacak sonuca göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23/09/2013 gününde oybirliğiyle karar verildi.
