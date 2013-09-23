@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2013/15882 E. , 2013/21010 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Haberleşmenin gizliliğini ihlal
+
+Haberleşmenin gizliliğini ihlal suçundan sanık hakkında TCK'nın 132/1-1, 62, 52, 52/4. maddeleri gereğince verilen 3000 TL adli para cezasını içerir mahkumiyet hükmünün CMK'nın 231/5. maddesi gereğince açıklanmasının geri bırakılmasına ilişkin 09.05.2012 tarihli kararın, sanık tarafından temyiz edilmesi üzerine, 3000 TL'ye kadar (3000 TL dahil) adli para cezalarına ilişkin kararların kesin nitelikte olduğu ve itiraz yasa yolunun da kapalı olduğu belirtilerek, sanığın temyiz isteminin reddine dair verilen 18.05.2012 tarihli ek karar, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların, CMK'nın 231/12. maddesi gereğince itiraz kanun yoluna tabi olup, temyiz kabiliyetleri bulunmadığı; ancak, itiraz yasa yoluna başvurabilmek için, açıklanması geri bırakılan hükümde tayin edilen cezanın tür ve miktarı ölçüt alınarak getirilmiş yasal bir sınırlama olmadığı ve sanığın isteminin CMK'nın 264. maddesi gereğince yasa yolunda yanılma olarak kabul edilip, dosyanın merciine gönderilmesi gerektiğinin gözetilmemesi nedeniyle 18.05.2012 tarihli ek kararın usul ve yasaya aykırı bulunduğu anlaşılmakla, sanığın istemi hakkında gereği merciince yapılmak üzere dosyanın mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.09.2013 tarihinde oybirliğiyle karar verildi.
