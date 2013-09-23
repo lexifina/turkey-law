@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/2600 E. , 2013/5632 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen kooperatif üyeliğinden ihraç kararının iptali davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 08.....2012 gün ve 2012/4533 Esas, 2012/6565 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı temsilcisi tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Davacı, üyesi olduğu davalı kooperatifin 01.08.2010 tarihli yönetim kurulu kararı ile üyelikten ihracına karar verildiğini, üyelikten ihraç kararının yönetim kurulunun teklifi ile genel kurul tarafından verilebileceğini ileri sürerek, söz konusu yönetim kurulu kararının yok hükmünde olduğunun tespitine ve iptali ile üyelik haklarının iadesine karar verilmesini talep ve dava etmiş; dava devam ederken ....06.2011 tarihli genel kurulda üyelikten ihracına karar verilmiş olması nedeniyle bu kez genel kurulda alınmış olan ihraç kararının iptalini talep ettiğini belirtmiştir.
+Davalı kooperatif temsilcisi, anasözleşme hükümlerine göre, ihraca ilişkin yönetim kurulu kararı, genel kurulda görüşülmeden, ihraç kararının iptali istemiyle dava açılamayacağını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre, kooperatif anasözleşmesine göre yönetim kurulunun, üyenin ihracına karar veremeyeceği, bu konuda genel kurula teklifte bulunabileceği, bu nedenle yönetim kurulunca alınan ihraç kararının geçersiz olduğu, ....06.2011 tarihli genel kurulda davacının ihracına karar verilmiş ise de bu kararın, davanın açılmasından sonra alındığı, görülmekte olan davada değerlendirilemeyeceği gerekçeleriyle, yönetim kurulunca verilen ihraç kararının iptaline ve davacının dava tarihi itibariyle kooperatif üyesi olduğunun tespitine; genel kurulda verilen ihraç kararının iptali talebinin ise reddine dair verilen karar, Dairemizin 08.....2012 tarih ve 2012/4533 Esas, 2012/6565 Karar sayılı ilamı ile bozulmuştur.
+Bu kez, davalı temsilcisi karar düzeltme isteminde bulunmuştur.
+... ilamında belirtilen gerektirici sebeplere göre, HUMK'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı temsilcisinin karar düzeltme isteminin REDDİNE, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, takdiren 218,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, ....09.2013 tarihinde oybirliğiyle karar verildi.
