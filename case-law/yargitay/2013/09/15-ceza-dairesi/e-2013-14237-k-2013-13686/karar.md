@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/14237 E. , 2013/13686 K.
+
+"İçtihat Metni"
+
+Özel belgede sahtecilik ve dolandırıcılık suçlarından şüpheliler ..., ..., ..., ..., ..., ... ve ... haklarında yapılan soruşturma evresi sonucunda, ... Cumhuriyet Başsavcılığınca verilen 28/09/2012 tarihli ve 2012/11961 soruşturma, 2012/28767 sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın reddine ilişkin mercii ... Ağır Ceza Mahkemesinin 14/12/2012 tarihli ve 2012/2581 müteferrik sayılı karar aleyhine Yüksek ... Bakanlığınca verilen 24/04/2013 gün ve 2013/6727/26977 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 24/04/2013 gün ve 2013/165204 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dolandırıcılık iddiasının taraflar arasında hukuki ihtilaf olduğu, sahtecilik iddiasının ise ispatlanamadığı bahsiyle kovuşturmaya yer olmadığına karar verilmiş ise de, şüphelilerden ... ve ... tarafından müşteki Osman ... Kayapalaoğlu'na devredilen işyeri nedeniyle çok kısa bir süre geçmesine rağmen müştekinin yüklü miktar da tazminat borcu altına sokulduğu, müştekinin iradesinin fesada uğratıldığı işlem kapsamında şüphelilerden ...'in savunmasına başvurulmadığı, dosyaya ibraz edilen adisyonların sahteliğinin araştırılmadığı, sahtecilik iddiası ile ilgili tanık ...'ın dinlenmediği, olayla ilgili tüm kanıtlar toplandıktan sonra gereği hakkında karar vermek gerekirken, kovuşturmaya yer olmadığına dair verilen karara karşı yapılan itirazın kabulü yerine yasal olmayan gerekçeyle reddine karar verilmesinde
+isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden; ... Ağır Ceza Mahkemesi”nin 14/12/2012 tarih ve 2012/2581 D. ... karar sayılı kararının 5271 sayılı CMK”nın 309. maddesi gereğince, BOZULMASINA, müteakip işlemlerin mahkemesince yerine getirilmesine 23/09/2013 tarihinde oy birliğiyle karar verildi.
