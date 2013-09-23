@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2013/10964 E. , 2013/17120 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-...Kurumu Başkanlığı adına Av. ... 2-Şoförler Odası Başkanlığı arasındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi tarafından verilen 12.03.2013 günlü ve 2012/266-2013/87 sayılı hükmün temyizen incelenmesi davacı vekili ve davalı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+Davacı tarafından açılan ve Mahkemenin 1997/125 Esasına kaydedildikten sonra Dairemizin bozma ilamı sonucu yeni esas numarası alan dava dosyası ile anılan dosya ile birleştirilen Kurumca açılan davaya ilişken dava dosyasındaki dava dilekçesi, cevap dilekçesi duruşma tutanakları ve benzeri belgelerin asıllarının, mümkün olmadığı takdirde onaylı suretlerinin iş bu dosya içine konulması, davacıya ait sigorta sicil dosyasının eksiksiz olarak Kurumdan celp edilerek, ayrıca ... Ağır Ceza Mahkemesinin 1999/87 ile ... Asliye Ceza Mahkemesinin 1997/71 esas sayılı dava dosyalarının onaylı suretlerinin celp edilerek iş bu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 23.09.2013 gününde oybirliğiyle karar verildi.
