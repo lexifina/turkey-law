@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/22239 E. , 2013/13490 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Suç işlemek amacıyla kurulan örgüte üye olmak, Kamu kurumları aleyhine dolandırıcılık, Resmi belgede sahtecilik
+HÜKÜM : 1- Suç işlemek amacıyla kurulan örgüte üye olmak suçu nedeniyle tüm sanıklar hakkında; beraat
+2- Kamu kurumları aleyhine dolandırıcılık suçu nedeniyle; tüm sanıklar hakkında; ortadan kaldırma,
+3- Resmi belgede sahtecilik suçu nedeniyle tüm sanıklar hakkında; mahkumiyet.
+
+Bakırköy Cumhuriyet Başsavcılığı'nın 28.07.2008 tarih 2008/31782 esas sayılı iddianamesi ile eczacı ve ilaç mümessili olan sanıkların 2002-2005 yılları arasında örgüt faaliyeti kapsamında tahrifat yaptıkları reçete bedellerini Emekli Sandığından tahsil ettikleri iddia olunarak 5237 sayılı TCK'nun 220/2, 204/1, 158/1-e maddeleri uyarınca cezalandırılmaları istemiyle kamu davası açıldığı, iddianameye dayanak müfettiş ve 28.03.2008 tarihli bilirkişi raporları kapsamında, sanıklardan ...'ya ait Emre Eczanesi tarafından kuruma fatura edilen bir kısım reçetelerin 01.06.2005 tarihinden sonra düzenlendiği ve dosyada mevcut ödeme belgelerine göre de kurumdan en son 23.07.2005 tarihinde tahsil edildiği, sanık ... yönünden iddianamede belirtilen suçların 01.06.2005 tarihinden sonra işlendiği ve eylemlerinin 5237 sayılı TCK'nun 204/1, 158//1-e, 220/2. maddeleri kapsamında kaldığı cihetle, iddianamedeki sevk ve tavsife temyizin kapsamına, Başkanlar Kurulu kararlarına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz inceleme görevi Yüksek 15. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, Dairemiz ile 15. Ceza Dairesi arasında doğan görev uyuşmazlığının giderilmesi için dosyanın Ceza Daireleri Başkanlar Kuruluna gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 23.09.2013 gününde oybirliğiyle karar verildi.
