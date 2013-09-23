@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/13634 E. , 2013/11946 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedeniyle tazminat istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı dava dilekçesinde, dava konusu taşınmazın idare tarafından usulüne uygun olarak kamulaştırma yapılmaksızın el atıldığını ve idare adına dava konusu taşınmazın tescil edildiğini beyan ederek 100.000 TL tazminatın yasal faizi ile birlikte tahsilini istemiş, mahkemece yapılan yargılama neticesinde dava konusu taşınmazın Afşin 1. Asliye Hukuk Mahkemesinin 21.02.1991 tarih 1990/540 Esas sayılı ilamı ile idare adına tesciline karar verildiği gerekçesi ile davanın reddine karar verilmiş, söz konusu karar Yargıtay 5. Hukuk 24.05.2012 tarihli 2012/4811 Esas sayılı ilamı ile “dava konusu taşınmazın tapu malikine kamulaştırma kararı usulüne uygun tebliğ edilmediğinden kamulaştırma işleminin yok hükmünde olduğu, bu nedenle davanın esası hakkında karar verilmesi" için bozulmuş, mahkemece bozma ilamına uyularak dava konusu taşınmazın kamulaştırma yapılmaksızın el atılması nedeniyle kamulaştırma bedelininin davalıdan tahsiline karar verilmiştir.
+Dosya içerisinde bulunan tapu kaydı, Afşin 1. Asliye Hukuk Mahkemesine ait 1990/540 Esas sayılı dosyası ve diğer bilgi ve belgelerden dava konusu taşınmazın kamulaştırıldığı ve 2942 sayılı Yasanın 17. maddesi gereğince davalı idare adına tescil edildiği anlaşılmaktadır.
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın 22. maddesi ile değişik 2942 sayılı Yasanın Geçici 7. maddesi olarak “Mülga 31.08.1956 tarihli ve 6830 sayılı İstimlak Kanununun 16 ve 17. maddeleri ile 2942 sayılı Kanunun Mülga 16 ve 17. maddeleri uyarınca mahkemelerce idare adına tescil kararı verilen kamulaştırmalarda tebligatlar ve diğer kamulaştırma işlemleri tamamlanmış sayılır. Bu kamulaştırma işlemleri sebebiyle hiçbir hak ve alacak talebinde bulunulamaz, kamulaştırmaya veya bedeline karşı itiraz davaları açılamaz, açılmış ve devam eden davalar bu madde hükmü uygulanarak sonuçlandırılır.” hükmü getirilmiştir.
+Dava konusu taşınmaz bu dava açılmadan önce idare adına Kamulaştırma Kanununun 17. maddesine göre tescil edildiğinden mahkeme kararından sonra 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın 22. maddesi ile değişik 2942 sayılı Yasanın Geçici 7. maddesi gereğince bir değerlendirme yapılmak üzere mahkeme kararının bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan nedenlerle temyiz itirazı yerinde görüldüğünden hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 23.09.2013 gününde oybirliğiyle karar verildi.
