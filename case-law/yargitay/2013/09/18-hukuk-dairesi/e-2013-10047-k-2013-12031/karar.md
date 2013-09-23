@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/10047 E. , 2013/12031 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, evlilik birliği içinde doğan Burçin'in ... tarafından tanınmasına ilişkin noter senedinin hükümsüz olması nedeni ile ...'nın nüfus kaydının iptaline karar verilmesi istenilmiş, mahkemece davanın kabulüne karar verilmiş, hüküm bir kısım davalılar vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava, tanımanın iptali istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiştir. Davacının talebi dosyanın içeriğine göre Türk Medeni Kanunu'nun 298. maddesine dayanmaktadır. Görev kamu düzenine ilişkin olup mahkemelerce yargılamanın her aşamasında kendiliğinden dikkate alınması gerekir. 4787 Sayılı Aile Mahkemelerinin Kuruluş, Görev ve Yargılama Usullerine Dair Kanun'un 4. maddesi; 4721 Sayılı Türk Medeni Kanunu'nun ikinci kitabından üçüncü kısım hariç olmak üzere (TMK m.118-395) kaynaklanan bütün davaların aile mahkemesinde bakılacağını hükme bağlamıştır. Şu halde aile mahkemesi kurulmayan yerlerde Hakimler ve Savcılar Yüksek Kurulunca belirlenen asliye hukuk mahkemelerinde davanın aile mahkemesi sıfatı ile görülüp karara bağlanması gerekir. Bu açıklama karşısında; davaya aile mahkemesi sıfatıyla bakılması gerekirken, bu husus düşünülmeden asliye hukuk mahkemesi olarak yargılamaya devam edilip, yazılı şekilde karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 23.09.2013 gününde oybirliğiyle karar verildi.
