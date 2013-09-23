@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/22037 E. , 2013/15188 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün DÜZELTİLEREK ONANMASINA ilişkin olarak Daireden verilen 16.04.2013 gün ve 2013/3781-6803 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı Hazine tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler Daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 219,00 TL para cezasının karar düzeltme isteğinde bulunan davacı Hazine'den alınmasına, davacı Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 23.09.2013 gününde oybirliği ile karar verildi.
