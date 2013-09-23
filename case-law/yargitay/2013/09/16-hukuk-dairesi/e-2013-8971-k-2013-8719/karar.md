@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2013/8971 E. , 2013/8719 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : 3402 S.Y'NIN 41. MD.Sİ UYARINCA YAPILAN DÜZELTME İŞLEMİNİN İPTALİ
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğünce 3402 sayılı Kadastro Kanunu'nun 41. maddesine göre re'sen yapılan düzeltme işlemi ile; Sözeri Köyü çalışma alanında bulunan ve davalılar ... ve müşterekleri adına tapuda kayıtlı ... parsel sayılı 908.750 metrekare yüzölçümlü taşınmazın, yüzölçümünün 1.150.047,94 metrekare olarak düzeltilmesine karar verilmiştir. Davacı Hazine, düzeltme işlemi ile ortaya çıkan 247.297,94 metrekare yüzölçümündeki miktar fazlasının Hazine adına tescili istemiyle tapu iptal ve tescil davası açmıştır. Mahkemece yapılan yargılama sonunda mahkemenin görevsizliğine, görevli mahkemenin Sulh Hukuk Mahkemesi olduğuna karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Davacı Hazine 17.04.2012 havale tarihli dilekçesinde; çekişmeli ... parsel sayılı taşınmazın eski yüzölçümü ile düzeltme işlemi sonucu belirlenen yüzölçümü arasında oluşan 247.297,94 metrekare miktar farkına ilişkin tapu iptal ve tescil istemiyle dava açmış olup, dava, Kadastro Müdürlüğü'nce 3402 sayılı Kadastro Kanunu'nun 41. maddesi gereğince yapılan işlemin iptali istemine ilişkin değildir. 6100 sayılı HMK'nın 2/1. maddesi gereğince aksine düzenleme bulunmadıkça genel görevli mahkemeler Asliye Hukuk Mahkemeleri olduğundan mahkemenin görevsizlik kararı isabetsizdir. Davacı Hazinenin temyiz itirazları açıklanan nedenle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, 23.09.2013 gününde oybirliğiyle karar verildi.
