@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2009/3779 E. , 2013/18401 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 Sayılı Yasaya Aykırılık
+HÜKÜM : Sanıkların hükümlülüklerine, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Karar tarihinde yürürlükte bulunan 4926 sayılı Kaçakçılıkla Mücadele Kanununda, atılı eylemin müeyyidesi adli para cezasını, hükümden sonra, 31.03.2007 gününde yürürlüğe giren, 5607 sayılı Kaçakçılıkla Mücadele Kanununda ise hürriyeti bağlayıcı cezanın yanında adli para cezasını da içermekte olduğu; kısa süreli hürriyeti bağlayıcı cezanın 5237 sayılı TCK.nun 50.maddesi gereğince adli para cezasına veya diğer seçenek yaptırımlara çevrilmesi halinde verilen sonuç ceza itibariyle 5607 sayılı yasanın sanık lehine olabileceği gözetilerek;
+Olaya, suç tarihinde yürürlükte bulunan 4926 sayılı Kaçakçılıkla Mücadele Kanunu ile karar tarihinden sonra 31.03.2007 tarihinde yürürlüğe giren 5607 sayılı Kaçakçılıkla Mücadele Kanununun ilgili bütün hükümleri uygulanarak elde edilecek sonuçların birbiriyle karşılaştırılması ve karar yerinde tartışılması suretiyle lehe olan yasanın belirlenmesi ve sonucuna göre hüküm kurulmasının gerekmesi,
+2- Hükümden sonra, 08.02.2008 tarih ve 26781 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 23.01.2008 gün ve 5728 sayılı Yasa'nın 562.maddesi ile değişik 5271 sayılı CMK.nun 231.maddesinin 5 ve 14.fıkraları uyarınca hükmün açıklanmasının geri bırakılması uygulamasının olanaklı hale gelmesi ve bu maddenin 6.fıkrasına 25.07.2010 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6008 sayılı Yasa'nın 7.maddesi ile bir cümle eklenmesi karşısında, 5237 sayılı TCK.nun 7.maddesi gözetilerek, sanık ... yönünden hükmün açıklanmasının geri bırakılmasının yasal koşullarının oluşup oluşmadığının mahkemesince saptanarak sonucuna göre uygulama yapılması zorunluluğu,
+Bozmayı gerektirmiş olup, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 23.09.2013 günü oybirliğiyle karar verildi.
