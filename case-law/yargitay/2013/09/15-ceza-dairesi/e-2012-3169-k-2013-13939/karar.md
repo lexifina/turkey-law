@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2012/3169 E. , 2013/13939 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜMLÜLER : ..., ...
+SUÇ : Dolandırıcılık, hüviyet cüzdanı, pasaport gibi belgelerde sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Yapılan uyarlama yargılamasına, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre, hükümlü müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun 2006/10-11 esas. 2006/12 karar sayılı ilamında da açıklandığı üzere; esasen sadece hükmün kesinleşmesinden önceki yargılama giderlerinden sorumlu bulunan ve CMK'nın 325/3. maddesinde öngörülen “hakkaniyet” ölçütünün bir gereği olarak, sınırlı ve zorunlu bir yargılama faaliyeti olan mahkumiyet hükmünde değişiklik yargılaması sırasında yapılan yargılama giderlerinin yargılamaya neden olmayan hükümlüye yüklenemeyeceği ve bu yargılama nedeniyle katılan lehine vekalet ücretine hükmolunamayacağı, ancak yeni hükmün kesinleşmesi üzerine önceki kararın infaza esas alınacak hüküm bölümü ortadan kalkıp geçerliliği sona ereceği için, önceki hükümdeki yargılama giderleri ile vekalet ücretinin infazda doğabilecek kuşku ve duraksamaları gidermek üzere uyarlama kararında da aynen gösterilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, hükümlüler müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. Maddesi uyarınca BOZULMASINA, ancak bu durum aynı kanunun 322.maddesi gereğince yeniden yargılamayı gerektirmediğinden hüküm
+fıkrasında yer alan "15,00 TL yargılama giderinin ....alınmasına" dair bölümlerin hüküm fıkrasından çıkartılarak yerlerine önceki hüküm gözönüne alınarak "uyarlama öncesi kararda ki dosyada yargılama gideri toplam 341,00 TL'den hükümlülerin her birinin payına düşen 48,7 TL'nin 765 sayılı TCK'nın 39. maddesi gereğince adı geçen iki hükümlüden tahsiline,” ve “uyarlama öncesi kararda katılan vekili için tayin edilen maktu vekalet ücretinden hükümlü ...'ın payına düşen 233,3 TL maktu vekalet ücretinin hükümlü ...'dan alınarak müdahile verilmesine" şeklinde eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.09.2013 tarihinde oybirliğiyle karar verildi.
