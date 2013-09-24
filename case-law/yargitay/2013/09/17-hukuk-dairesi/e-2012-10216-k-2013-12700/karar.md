@@ -1,0 +1,15 @@
+(Kapatılan)17. Hukuk Dairesi 2012/10216 E. , 2013/12700 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacı vekilince istenmiş olmakla duruşma için tayin edilen 24.09.2013 Salı günü davacı ... vekili Av. Gaye Çiftçi ve davalı ... vekili Av. Hazin Hurdu geldi. Davalı ... tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunanlar vekilleri dinlendikten sonra dosya incelendi, gereği düşünüldü.
+
+-K A R A R-
+Davacı vekili davalı ...'nun müvekkiline olan borcu nedeniyle hakkında yaptıkları icra takibi sırasında borcuna yetecek haczi kabil malının bulunmadığını ancak alacaklılardan mal kaçırmak amacı ile kendisine ait taşınmazı diğer davalıya sattığını öne sürerek yapılan tasarrufun iptalini talep etmiştir.
+Davalı ... davanın reddini savunmuş, diğer davalı cevap vermemiştir.
+Mahkemece kanıtlanamayan davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava İİK.nun 277 ve devamı maddeleri uyarınca açılan tasarrufun iptali isteğine ilişkindir. İptal davasından maksat İİK.nun 278, 279 ve 280. maddelerinde yazıldığı gibi alacağın tahsilini temin için borcun doğumundan sonra yapılan tasarruflarının iptaline hükmettirmektir. Bu davanın önkoşulu ise, borçlu hakkında alınmış kesin veya geçici aciz belgesinin bulunmasıdır. Ön koşulun bulunması halinde ise iptal şartlarının bulunup bulunmadığı araştırılmalıdır. İİK.nun 280/1 maddesinde malvarlığı borçlarına yetmeyen
+2012/10216
+2013/12700
+borçlunun alacaklılarına zarar vermek kastıyla yaptığı işlemlerin borçlunun içinde bulunduğu mali durumun ve zarar verme kastının işlemin diğer tarafınca bilindiği veya bilinmesini gerektiren açık emarelerin bulunduğu hallerde iptal edilebileceğinin, aynı maddenin 2. fıkrasında da maddede sözü edilen akrabaların borçlunun 1. fıkrada beyan olunan durumunu bildiğinin farz olunacağı öngörülmüş, yine aynı yasanın 279/son maddesinde ise borçlu ile tasarrufta bulunan ve borçlunun yakın akrabası olan üçüncü kişi bu karinenin aksini yani borçlunun alacaklılarına zarar verme kasdı ile hareket etmediğini kanıtlayabileceği öngörülmüştür. Somut olayda mahkemece kanıtlanamayan davanın reddine karar verilmiş ise de verilen karar toplanan delillere ve dosya içeriğine uygun düşmemektedir. Dava konusu taşınmazın çıplak mülkiyeti borçlu davalı tarafından üvey annesi olan ve 3. kişi konumundaki davalı ...'e satılmıştır. Bu durumda mahkemece olayda İİK.nın 280/1-2 maddelerinin uygulama yeri olup olmadığının irdelenmesi, tarafların varsa buna ilişkin delillerinin toplanması ondan sonra hasıl olacak sonuca göre bir karar verilmesi gerekirken yazılı olduğu üzere davanın reddine karar verilmesi doğru bulunmamıştır.
+SONUÇ : Yukarda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 990.00 TL vekalet ücretinin davalılardan alınarak duruşmada vekille temsil olunan davacıya verilmesine, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 24.09.2013 tarihinde oybirliğiyle karar verildi.
