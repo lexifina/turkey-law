@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2013/12074 E. , 2013/15530 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki İmar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 07.05.2012 gün ve 2012/3382 Esas - 2012/9073 Karar sayılı ilama karşı davalı idare vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R –
+İmar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması istemine ilişkin davada, davanın kabulüne dair verilen hüküm Dairemizce Onanmış, bu karara karşı davalı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre; davalı idare vekilinin aşağıdaki bentler kapsamı dışında kalan sair karar düzeltme istekleri H.U.M.K.'nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Ancak;
+1-11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen geçici 6. maddesinin 12. fıkrası uyarınca; taşınmazın ipotek veya uygulama tarihindeki niteliği esas alınmak suretiyle bedele dönüştürülen davacı payının o tarihteki karşılığı tespit edildikten sonra, bu bedel, 3095 sayılı Kanunda belirtilen kanuni faiz oranı uygulanmak suretiyle dava tarihine güncellenerek bedel tespiti için bilirkişi kurulundan ek rapor alınıp sonucuna göre karar verilmesi,
+2- Yukarıda sözü edilene Yasa maddesinin 7. fıkrası uyarınca; harç ve vekalet ücretinin bedel tespiti davalarında öngörüldüğü şekilde maktu olarak belirlenmesi,
+Ve hükmün bu nedenlerle bozulması gerektiği yapılan incelemede anlaşıldığından davalı idare vekilinin karar düzeltme isteminin kabulüne, Dairemizin 07.05.2012 gün ve 3382-9073 sayılı onama kararının kaldırılmasına, hükmün yukarıda açıklanan nedenle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının ve karar düzeltme harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 24.09.2013 gününde oybirliğiyle karar verildi.
