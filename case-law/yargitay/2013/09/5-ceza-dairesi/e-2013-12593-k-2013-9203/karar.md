@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12593 E. , 2013/9203 K.
+
+"İçtihat Metni"Silahla tehdit, kasten yaralama ve hakaret suçlarından sanık ...'in yapılan yargılanması sırasında; Tefenni Asliye Ceza Mahkemesiyle Burdur Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Burdur Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tefenni Asliye Ceza Mahkemesinin 31/01/2013 gün ve 2012/265 E. 2013/39 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/09/2013 tarihinde oybirliğiyle karar verildi.
