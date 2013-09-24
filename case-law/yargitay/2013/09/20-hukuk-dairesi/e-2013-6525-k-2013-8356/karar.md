@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2013/6525 E. , 2013/8356 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+3402 sayılı Kanunun Ek 4. maddesi gereğince yapılan kadastro çalışmalarında ... Köyü 165 ada 616 ve 617 nolu sırasıyla 313,74 m2 ve 237,24 m2 yüzölçümlü parseller, kullanım şerhi verilerek tarla vasfıyla Hazine adına tesbit edilmiştir.
+Davacı ... Yönetimi, 616 nolu parselin kısmen, 617 nolu parselin tamamının eylemli orman vasfında bulunduğunu, 2/B madde uygulama şartlarını kaybettiğini iddia ederek, belirtilen taşınmaz bölümlerinin orman vasfıyla Hazine adına tesciline karar verilmesini istemiştir.
+Mahkemece, çekişmeli 165 ada 616 ve 617 nolu parseller içinde eylemli orman varlığının bulunmadığı gerekçesiyle davanın reddine ve 165 ada 616 ve 617 nolu parsellerin tespit gibi tesciline karar verilmiş; davacı ... Yönetimi tarafından hüküm temyiz edilmekle, Yargıtay 20. Hukuk Dairesinin 24/04/2012 gün 2012/4616 - 6268 sayılı kararı ile bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; “Kadastro davaları, lehine tespit ya da kadastro komisyonlarınca adlarına tescile karar verilen gerçek veya tüzel kişilere karşı açılır. Dava, Orman Yönetimince 3402 sayılı Kanunun Ek 4. maddesi gereğince Hazine adına orman sınırları dışına çıkarılan taşınmazların kısmen eylemli orman vasfında bulundukları iddiasıyla açılan kullanım kadastro tespitine itiraz davası niteliğindedir. Davanın saptanan bu niteliğine göre husumetin, çekişmeli taşınmazların kadastro tutanaklarının beyanlar hanesinde ismi geçen zilyetlerine yöneltilmesi zorunludur. Bu durumun mahkemece re'sen gözetilmesi ve davada usûlünce taraf teşkilinin sağlanması için davacı yana olanak sağlanması gerekirken aksi düşünce ile yazılı şekilde hüküm kurulmasının usûl ve kanuna aykırı olduğu"na değinilmiştir.
+Mahkemece, bozma kararına uyulduktan sonra davanın reddine, 165 ada 616 ve 617 parsel sayılı taşınmazların tespit gibi tarla vasfı ile davalı Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi vekili tarafından temyiz edilmiştir.
+Dava, 5831 sayılı Kanunun 8. maddesi ile 3402 sayılı Kanuna eklenen Ek - 4 madde gereğince yapılan kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde 6831 sayılı Kanun gereğince yapılıp 22.08.1988 tarihinde ilân edilerek kesinleşen orman kadastrosu ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazların eylemli orman niteliğinde olmadığı anlaşıldığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine 24/09/2013 gününde oy birliği ile karar verildi.
