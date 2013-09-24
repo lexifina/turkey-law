@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2012/425 E. , 2013/13910 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için;failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli,kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanığın ... Turizm İnş. Tic. Ltd. Şirketi'nin münferiden yetkilisi bulunduğu şirketin İzmirdeki acentesi vasıtasıyla katılanın, isimlerini belirttiği otellerden birisinde 7 günlük rezervasyon yaptırma taahhüdünü içeren sözleşme yapıldığı ve katılandan 1007 Euro ve 100 TL olarak otel ücreti alınıp acente tarafından sanığa havale edildiği ve sanığın paraları aldığı halde rezervasyon yaptırmayarak haksız menfaat temin ettiği belirtilen somut olayda;
+Maddi gerçeğin ortaya çıkartılması açısından insanları şirketle sözleşme yapmaya davet eden bir reklam kampanyası bulunup bulunmadığı, varsa içeriğinin ne olduğu, emsallerinden çok düşük fiyat önerilip önerilmediğinin araştırılıp,
+katılanla sözleşme yaptığı belirtilen...'nün sanığın yetkilisi olduğu şirkette bir görevi olup olmadığı, şirketin acentesi olup olmadığı araştıralarak, beyanı alınıp, belirtilen şirketin sermaye ve kapasite olarak sanığın ifadesinde belirttiği binlerce kişiye rezervasyon sağlayıp yerine getirebilecek durumda olup olmadığı, kuruluş sermayesinin ne olduğu, kaç yıldır bu işi yaptığı, katılan adına sözleşmede belirtilen otellerde rezervasyon yapılıp yapılmadığı, yapılmışsa rezervasyon iptalinin şirketin otel ücretini ödememesinden kaynaklanıp kaynaklanmadığı tespit edilip, sanığın başka birçok kişiye karşı aynı eylemden yargılandığı anlaşılan ... Ağır Ceza Mahkemesinin 2007/247 esas sayılı dosyasının onaylı suretlerinin istenerek aralarında bağlantı olup olmadığının araştırılıp, elde edilecek sonuca göre sanığın hukuki durumunun tayini gerekirken sanığın ifadesi ile yetinilerek yazılı şekilde beraatına karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 24.09.2013 tarihinde oybirliğiyle karar verildi.
