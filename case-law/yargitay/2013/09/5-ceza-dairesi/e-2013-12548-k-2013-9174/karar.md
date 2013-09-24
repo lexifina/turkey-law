@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/12548 E. , 2013/9174 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Konya 3. Ağır Ceza Mahkemesiyle İzmir 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, İzmir 7. Ağır Ceza Mahkemesinin 2010/189 E. sayılı dosyasının 10/10/2011 tarihinde karara çıktığının anlaşılmasına, her iki dosyanın birleştirilmesinde usul ekonomisi ve maddi gerçekliğin tespiti yönünde fiili ve hukuki yarar görülmemesine göre Konya 3. Ağır Ceza Mahkemesinin 2011/44 E. 2011/321 K. sayılı BİRLEŞTİRME kararının KALDIRILMASINA, davaların her iki mahkemenin kendi dosyaları üzerinden yürütülmesine dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/09/2013 tarihinde oybirliğiyle karar verildi.
