@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/9066 E. , 2013/13559 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Sanıkların mahkumiyetlerine
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıklar müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+I- Resmi belgede sahtecilik suçunun cezası, 765 sayılı TCK'nun 342/1. maddesinde 2 yıldan 8 yıla kadar ağır hapis, 5237 sayılı TCK'nun 204/1. maddesinde ise 2 yıldan 5 yıla kadar hapis olarak öngörülmesine karşın, temel cezanın alt sınırdan tayini halinde 5237 sayılı TCK'nun 53. maddesinde düzenlenen ve kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanan güvenlik tedbirlerinin 765 sayılı TCK'nunda bulunmadığı ve 5252 sayılı Yasa'nın 6. maddesi uyarınca kanunlarda öngörülen “ağır hapis” cezalarının “hapis” cezasına dönüştürüldüğü dikkate alınarak 5237 sayılı TCK'nun aleyhe sonuç doğurduğu gözetilmeden, lehe yasanın belirlenmesi konusunda hiçbir değerlendirme de yapılmadan yazılı şekilde hüküm kurulması,
+II- Adli emanette kayıtlı suça konu çek hakkında karar verilmemesi,
+Yasaya aykırı görülmekle hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususlarda 5320 sayılı Yasa'nın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı Yasa'nın 322. maddesinde verilen yetkiye dayanılarak karar verilmesi mümkün olduğundan; hüküm fıkrasından “5237 sayılı TCK'nun uygulanmasına ilişkin ibarelerin çıkartılarak, yerlerine “765 sayılı Yasa'nın 342/1, 59/2 ve 647 sayılı Kanun'un 6. maddeleri ve adli emanetin 2003/444 sırasında kayıtlı suça konu çekin dosyasında delil olarak saklanmasına” ibarelerinin yazılması suretiyle usul ve yasaya uygun hükmün, DÜZELTİLEREK ONANMASINA, 24.09.2013 gününde oybirliğiyle karar verildi.
