@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12600 E. , 2013/9206 K.
+
+"İçtihat Metni"Tehdit ve hakaret suçlarından sanıklar ... ve .....'ün yapılan yargılanmaları sırasında; Bartın Asliye Ceza Mahkemesiyle Bartın Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bartın Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bartın Ağır Ceza Mahkemesinin 08/07/2011 gün ve 2011/195 E. 2011/154 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/09/2013 tarihinde oybirliğiyle karar verildi.
