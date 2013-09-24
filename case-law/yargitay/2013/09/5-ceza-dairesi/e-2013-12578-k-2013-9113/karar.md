@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12578 E. , 2013/9113 K.
+
+"İçtihat Metni"5683 sayılı Yasaya aykırılık suçundan sanık ...'ın yapılan yargılanması sırasında; Antalya 2. Sulh Ceza Mahkemesiyle Milas 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Milas 2. Sulh Ceza Mahkemesinin 26/01/2011 gün ve 2011/91 E. 2011/70 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/09/2013 tarihinde oybirliğiyle karar verildi.
