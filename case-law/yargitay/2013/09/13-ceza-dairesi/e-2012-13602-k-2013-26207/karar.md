@@ -1,0 +1,8 @@
+(Kapatılan)13. Ceza Dairesi 2012/13602 E. , 2013/26207 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal, mala zarar vermek
+HÜKÜM : Beraat
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun 26.06.2007 gün ve 2007/7-147-159 sayılı kararında belirtildiği üzere usulüne göre alınmış arama kararına dayanılarak herhangi bir hak ihlaline neden olunmadan yapılan arama sonunda ele geçen delillerin, sırf arama sırasında bulunması gereken kişilerin orada bulundurulmaması suretiyle usule aykırı hareket edildiğinden bahisle '' hukuka aykırı olarak elde edilmiş delil'' sayılamayacağı, bu nedenle nöbetçi Cumhuriyet Savcısı tarafından yasaya uygun olarak verilen arama kararı üzerine kolluk görevlileri tarafından sanıkların ikametlerinde yapılan arama sonucu katılana ait konuttan çalınan ve katılan tarafından teşhis edilen özel yapım iki adet yüzük ve bir çift altın küpenin bulunduğu, sanıklardan ...'in suça konu altınları tanımadığı bir kişiden kumarda kazandığına ilişkin beyanının da suçtan ve cezadan kurtulmaya yönelik olduğunun anlaşılması karşısında, sanıkların birlikte fikir ve eylem birliği içinde atılı suçu işledikleri ve yüklenen suçlardan hükümlülükleri yerine kanıtların takdirinde yanılgıya düşülerek yerinde ve yeterli olmayan gerekçeyle yazılı şekilde sanıkların beraatlerine karar verilmesi,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, 25.09.2013 tarihinde oybirliğiyle karar verildi.
