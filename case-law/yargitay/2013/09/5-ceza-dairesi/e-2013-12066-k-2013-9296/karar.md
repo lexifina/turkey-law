@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/12066 E. , 2013/9296 K.
+
+"İçtihat Metni"
+Sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul 21. Asliye Ceza Mahkemesiyle İstanbul 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden İstanbul 21. Asliye Ceza Mahkemesinin 2011/440 Esas sayılı dava dosyası ile İstanbul 3. Ağır Ceza Mahkemesinin 2012/43 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul 3. Ağır Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/09/2013 tarihinde oybirliğiyle karar verildi.
