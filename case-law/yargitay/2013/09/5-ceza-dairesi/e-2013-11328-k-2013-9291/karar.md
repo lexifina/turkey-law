@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/11328 E. , 2013/9291 K.
+
+"İçtihat Metni"
+Yağma suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Konya 2. Ağır Ceza Mahkemesiyle Adana 8. Ağır Ceza (TMK'nın 10. maddesiyle görevli) Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre dava dosyaları arasında hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Konya 2. Ağır Ceza Mahkemesinin 2012/73 Esas sayılı dava dosyası ile Adana 8. Ağır Ceza (TMK'nın 10. maddesiyle görevli) Mahkemesinin 2012/94 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Konya 2. Ağır Ceza Mahkemesinin 06/12/2012 gün 2012/73 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/09/2013 tarihinde oybirliğiyle karar verildi.
