@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2011/36230 E. , 2013/21752 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Dosyada bulunan 28/07/2009 tarihli tutanakta belirtildiği gibi sanık ...'na 27/05/2009 tarihinde yapılan tebligatın usulsüz olduğu, 11/01/2010 tarihli tutanak içeriğine göre de, yoklukta verilen kararın sanık Burat TOSUNOĞLU'na tebliğ edilmesi için askerlik görevini yaptığı birliğine tebliğ için 28/07/2009 tarihinde gönderildiği, ancak üç kez tekit edilmesine rağmen kararın sanık Burat TOSUNOĞLU'na tebliğ edildiğine veya edilemediğine dair bilgi verilmediği, bu haliyle dosyanın temyiz incelemesi için Yargıtay'a gönderildiği, dosyaya konulan sanığın 04/09/2009 ve 24/09/2009 tarihli dilekçelerinin aynı Mahkemenin 2007/2 Esas ve 2007/71 Karar sayılı ve 08/03/2007 tarihli karara ilişkin olduğu, sanığın 30/04/2009 tarihli, 2009/118 E. ve 2009/139 sayılı karara karşı verdiği bir temyiz dilekçesinin olmadığının anlaşılması karşısında, sanık ...'na gerekçeli kararın usulüne uygun olarak tebliğ edilerek verildiği takdirde temyiz dilekçesi eklendikten sonra incelenmek üzere iadesinin mahallince sağlanması için dosyanın incelenmeksizin mahalline İADE edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 25/09/2013 gününde oybirliğiyle karar verildi.
