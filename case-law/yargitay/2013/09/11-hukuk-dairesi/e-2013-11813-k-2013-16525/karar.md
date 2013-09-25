@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2013/11813 E. , 2013/16525 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Aksaray 1. Sulh Hukuk Mahkemesi’nce verilen 22/04/2013 tarih ve 2013/13-2013/13 D.İş sayılı kararın Yargıtayca incelenmesi ihtiyati haciz isteyen (alacaklı) vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati haciz isteyen alacaklı vekili, lehdarı olduğu, borçlulardan ...'in keşidecisi, diğer davalının kefili bulunduğu bononun vadesinde ödenmediğini ileri sürerek, müvekkilinin alacağı karşılığında borçluların taşınır ve taşınmaz malları ile 3. kişilerdeki hak ve alacakları üzerine ihtiyati haciz konulmasını talep etmiştir.
+Mahkemece, dosya üzerinden yapılan inceleme sonucunda, borçlu...yönünden ihtiyati haciz talebinin kabulüne, kefil olan diğer borçlu bakımından ihtar çekilmediği gerekçesiyle istemin reddine karar verilmiştir.
+Mahkemece borçlu ... hakkında verilen ihtiyati haciz isteminin reddine dair karar, ihtiyati haciz isteyen/alacaklı vekili tarafından temyiz edilmiştir.
+Talep, bonodan kaynaklanan ihtiyati haciz istemine ilişkindir. Mahkemece, dosya üzerinden yapılan inceleme sonucunda, asıl borçlu yönünden ihtiyati haciz talebinin kabulüne, kefil bakımından ise ihtiyati haciz talebinin reddine karar verilmiştir. Ancak TTK'nın 778/3. maddesinin atfıyla TTK'nın 701/3. ve 702. maddelerine göre, aval veren ...'in asıl borçlu ... gibi sorumlu olacağı dikkate alınmaksızın, ... yönünden ihtiyati haciz talebinin reddine karar verilmesi doğru olmamış, kararın bu nedenle ihtiyati haciz isteyen yararına bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati haciz isteyen vekilinin temyiz itirazlarının kabulü ile kararın ihtiyati haciz isteyen yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 25.09.2013 tarihinde oybirliğiyle karar verildi.
