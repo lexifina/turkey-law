@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2013/8052 E. , 2013/9650 K.
+
+"İçtihat Metni"
+
+Sanıklar ..., ..., ..., ... ve ... hakkında kişiyi hürriyetinden yoksun kılma suçundan yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Taşova Asliye Ceza Mahkemesinden verilen 19.02.2007 gün ve 2006/169 Esas, 2007/12 Karar sayılı hükümlerin sanıklar müdafii tarafından temyizi üzerine, Dairemizin 06.03.2013 gün ve 2011/9986 Esas, 2013/2302 Karar sayılı ilamı ile düzeltilerek onama yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 01.08.2013 gün ve 8-2007/150467 sayılı itiraznamesi ile 6352 sayılı Kanunun 99. maddesi ile eklenen 5271 sayılı CMK.nın 308. maddesinin 2 ve 3. fıkraları gereğince itiraz etmesi üzerine dosya Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 06.03.2013 gün ve 2011/9986 Esas, 2013/2302 Karar sayılı düzeltilerek onama kararı usul ve kanuna uygun olup, Yargıtay Cumhuriyet Başsavcılığı tarafından ileri sürülen itiraz nedenleri yerinde görülmediğinden CMK.nın 308/2 ve 3. maddesi uyarınca itirazın Yargıtay Ceza Genel Kurulunca incelenmesi için dosyanın Yargıtay 1. Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.09.2013 tarihinde oybirliğiyle karar verildi.
