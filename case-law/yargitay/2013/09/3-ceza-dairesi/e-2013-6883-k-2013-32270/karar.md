@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2013/6883 E. , 2013/32270 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Beraat, idari para cezasına dair,
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık ... hakkında kurulan hükme yönelen temyiz itirazlarının incelenmesinde,
+Katılan idare temsilcisinin temyiz itirazları, oluşa, yapılan yargılamaya, toplanan delillere, gerekçeye ve uygulamaya göre yerinde görülmediğinden, reddiyle hükmün ONANMASINA,
+2) Sanık ... hakkında kurulan hükme yönelen temyiz itirazlarının incelenmesinde ise,
+12.09.2013 günü UYAP'... alınan güncellenmiş nüfus kayıt örneğinden sanığın, hükümden sonra 20.10.2012 tarihinde vefat ettiği anlaşıldığından 5237 sayılı TCK'nin 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan idare temsilcisinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 25.09.2013 gününde oybirliğiyle karar verildi.
+
+...
+...
+...
+...
+...
+...
