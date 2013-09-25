@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2012/9532 E. , 2013/14001 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+... Ceza Genel Kurulu’nun 28.12.2004 gün ve 173/228 sayılı kararında da açıklandığı üzere, sanığın bankanın maddi varlıklarından olan çeki kullanmak suretiyle dolandırıcılık suçunu işlediğinin iddia olunması karşısında; eylemin 5237 sayılı TCK'nın 158/1-f maddesinde öngörülen “bankanın araç olarak kullanılması suretiyle dolandırıcılık” suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilip görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 25.09.2013 tarihinde oybirliğiyle karar verildi.
