@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2013/20984 E. , 2013/21798 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Büyükçekmece 2.Asliye Ceza Mahkemesinin 15.09.2005 ... ve 2004/762, 2005/944 sayılı kararı ile hırsızlık suçundan mahkumiyetine karar verilen sanıklardan ...'nın, süresi içerisinde temyiz isteminin, Yargıtay 13.Ceza Dairesince incelendiği ve HSYK kararı ile dosyanın devredildiği Büyükçekmece 7.Asliye Ceza Mahkemesince, dairenin 15.03.2012 ... ve 2012/2571-5994 sayılı bozma ilamına uyularak, 14.11.2012 günü bu sanık yönünden yeniden hüküm kurulduğu, sanık ile müdafiinin temyiz istemleri nedeniyle de dosyanın dairemize gönderildiği anlaşılmış olup, yerel mahkemenin 15.09.2005 günlü kararı ile aynı suçtan mahkumiyetine karar verilen ve sonradan temyiz isteminde bulunan diğer sanık ... ...'ın temyizi nedeniyle oluşturulan suret dosyanın ise incelenmek üzere halen Yargıtay 13.Ceza Dairesinin 2013/12144 sayılı esasında kayıtlı bulunduğu belirlenmekle, aynı suçtan hükümlülük kararlarının aynı daire tarafından incelenmesinin sağlanması yönünden, dosyanın, daha önceki temyiz incelemesini de yapan Yargıtay 13.Ceza Dairesine GÖNDERİLMESİNE, 25.09.2013 gününde oybirliğiyle karar verildi.
