@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/10953 E. , 2013/9304 K.
+
+"İçtihat Metni"
+Dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kartal 3. (İstanbul Anadolu 7.) Ağır Ceza Mahkemesiyle Kartal 2. (İstanbul Anadolu 2.) Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre davaların birlikte yürütülmesinde yarar görülmediğinden Kartal 3. (İstanbul Anadolu 7.) Ağır Ceza Mahkemesinin 2012/19 Esas sayılı dava dosyası ile Kartal 2. (İstanbul Anadolu 2.) Ağır Ceza Mahkemesinin 2012/400 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, Kartal 3. (İstanbul Anadolu 7.) Ağır Ceza Mahkemesinin 17/01/2013 gün ve 2012/19 Karar sayılı birleştirme kararının kaldırılmasına davaların ayrı ayrı kendi esasları üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/09/2013 tarihinde oybirliğiyle karar verildi.
