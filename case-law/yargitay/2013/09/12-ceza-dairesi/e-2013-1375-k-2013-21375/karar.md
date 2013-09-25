@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/1375 E. , 2013/21375 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62, 51/1- 3-6. maddeleri gereğince mahkumiyet, erteleme
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü alacakaranlıkta saat 20:00 sıralarında, yönetimindeki otomobiliyle, meskûn mahalde, 8 m genişliğinde, orta refüjle bölünmüş, tek yönlü, iki şeritli, sağında 2 m. genişliğinde yaya kaldırımı, solunda refüj bulunan, şerit çizgileri mevcut, aydınlatması olmayan, düz caddede seyir halinde olan sanığın, olay yeri olan, sinyalizasyon ışıkları çalışır vaziyetteki ışık kontrollü üç yönlü (T) kavşağa geldiğinde, sola dönüş yasağı trafik levhasına rağmen, ışık kontrollü kavşağı takiben refüj aralığını kullanarak sola dönüşle karşı yol bölümüne girdiğinde, karşı yol bölümünü takiben gelip, düz seyirle yeşil ışıkta kavşağa giriş yapan katılanların motosikletinin önünü kapatarak motosikletin aracına çarpmasına neden olması sonucu, katılan motosiklet sürücüsünün sol el bileğinden 2. (orta) derece kemik kırığı ile, arkasında yolcu olarak bulunan diğer katılanın ise basit tıbbi müdahale ile giderilebilir şekilde yaralanmasına neden olması şeklinde gerçekleşen olayda, dosya arasındaki mahkemece hükme esas alınan ve oluşa uygun tüm bilirkişi raporuna göre asli ve tam kusurlu olan sanık hakkında temel cezanın tayininde alt sınırdan uzaklaşılması gerektiği ile bilinçli taksirin koşullarının oluştuğunun gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusur durumuna ilişkin hükümler yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin isteme uygun olarak ONANMASINA, 25/09/2013 tarihinde oy birliğiyle karar verildi.
