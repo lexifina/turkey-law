@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12653 E. , 2013/9234 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Büyükçekmece 3. Asliye Ceza Mahkemesiyle ... 5. Asliye Ceza Mahkemesi ve ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev ve yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, ... 2. Ağır Ceza Mahkemesi ve ... 5. Asliye Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Büyükçekmece 3. Asliye Ceza Mahkemesinin 11/04/2013 gün ve 2012/2298 E. 2013/665 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/09/2013 tarihinde oybirliğiyle karar verildi.
