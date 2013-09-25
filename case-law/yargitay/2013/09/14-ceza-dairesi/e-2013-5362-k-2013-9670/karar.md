@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/5362 E. , 2013/9670 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Çorlu 1. Asliye Ceza Mahkemesinden verilen 18.10.2011 gün ve 2009/174 Esas, 2011/736 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Soruşturma aşamasında şikâyetçi olup kovuşturma aşamasında beyanları tespit edilemeyen suç tarihinde 14 yıl 4 ay 22 günlük olan mağdureye aramalara rağmen ulaşılamaması ve şikâyetin devam edip etmediğinin sorulamaması nedeniyle davaya katılmaması, mağdureye CMK.nın 234/2. maddesi uyarınca görevlendirilen vekilin de katılma talebinde bulunmadığı, bu itibarla mağdure vekilinin hükmü temyiz hakkı da olmadığından, mağdure vekilinin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 25.09.2013 tarihinde oybirliğiyle karar verildi.
