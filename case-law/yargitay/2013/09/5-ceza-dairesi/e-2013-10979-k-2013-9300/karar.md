@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/10979 E. , 2013/9300 K.
+
+"İçtihat Metni"
+Dolandırıcılık ve sahtecilik suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; İzmir 7. Ağır Ceza Mahkemesiyle İzmir 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve suç mağdurlarının farklı kişiler olmasına göre dava dosyaları arasında hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, İzmir 7. Ağır Ceza Mahkemesinin 2011/203 Esas sayılı dava dosyası ile İzmir 6. Ağır Ceza Mahkemesinin 2011/198 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İzmir 7. Ağır Ceza Mahkemesinin 14/12/2011 gün 2011/203 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/09/2013 tarihinde oybirliğiyle karar verildi.
