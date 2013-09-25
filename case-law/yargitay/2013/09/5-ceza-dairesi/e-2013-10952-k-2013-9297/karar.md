@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/10952 E. , 2013/9297 K.
+
+"İçtihat Metni"
+Kasten öldürme suçundan sanık ...'in yapılan yargılanması sırasında; İstanbul 23. Ağır Ceza (TMK'nın 10. maddesiyle görevli) Mahkemesiyle İstanbul 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden İstanbul 23. Ağır Ceza (TMK'nın 10. maddesiyle görevli) Mahkemesinin 2012/23 Esas sayılı dava dosyası ile, İstanbul 14. Ağır Ceza Mahkemesinin 2011/48 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul 14. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/09/2013 tarihinde oybirliğiyle karar verildi.
