@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2013/13557 E. , 2013/13656 K.
+
+"İçtihat Metni"
+
+Resmi belgenin düzenlenmesinde yalan beyan suçundan sanık ... hakkında yapılan yargılama sonucunda; mahkumiyetine ilişkin Şişli 9. Asliye Ceza Mahkemesi'nce verilen 16.10.2008 tarih ve 2007/683 Esas, 2008/1028 karar sayılı hükmün Dairemizin 03.04.2013 gün ye 2011/9777 esas, 2013/5580 karar sayılı bozma kararına karşı Yargıtay Cumhuriyet Başsavcılığının 01.06.2013 gün, 11-2009/151322 sayılı yazısı ile itirazda bulunulması üzerine dosyanın yeniden incelenmesi sonucunda, Yargıtay Cumhuriyet Başsavcılığının itirazının yerinde olduğu anlaşıldığından Dairemizin 03.04.2013 gün ve 2011/9777 esas, 2013/5580 kararı kaldırılarak yapılan incelemede gereği görüşülüp düşünüldü;
+İftira suçu yönünden kovuşturmanın her aşamasında müdahale yoluyla kamu davasına katılma hakkı bulunan mağdur ...'e iddianame ve duruşma günü usulen tebliğ edilmeden yargılama yapılarak hüküm kurulduğu anlaşılmakla; yüklenen suçtan zarar gören mağdura gerekçeli kararın usulünce tebliğ edilerek, buna dair belge ile verilmesi halinde temyiz dilekçesinin de eklenerek ek tebliğname düzenledikten sonra iadesinin temini için mahalline iletilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.09.2013 gününde oybirliğiyle karar verildi.
