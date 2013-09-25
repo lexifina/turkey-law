@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12649 E. , 2013/9335 K.
+
+"İçtihat Metni"Yağma suçundan sanık ...'in yapılan yargılanması sırasında; Bingöl 1. Asliye Ceza Mahkemesiyle Bingöl Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bingöl 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bingöl Ağır Ceza Mahkemesinin 04/04/2013 gün ve 2013/107 E. 2013/103 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/09/2013 tarihinde oybirliğiyle karar verildi.
