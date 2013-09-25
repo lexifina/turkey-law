@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/4912 E. , 2013/5743 K.
+
+"İçtihat Metni"MAHKEMESİ :... Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin kabulüne yönelik olarak verilen hükmün süresi içinde şikayet olunan vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Şikayetçi vekili, sıra cetvelinin birinci sırasında yer alan şikayet olunan alacaklının ihtiyati haczinin, dava dışı borçlunun itirazının iptaline karar verildiği tarihte kesin hacze dönüştüğünü, şikayet olunanın bu tarihten itibaren iki yıl içinde satış istemediğini, satış tarihi itibari ile haczin düştüğünü, geçerli bir haczi olmayan şikayet olunana pay ayrılamayacağını ileri sürerek, sıra cetvelinin iptalini talep ve şikayet etmiştir.
+Şikayet olunan vekili, şikayetçinin haczinin de süresinde satış talebinde bulunmamasından dolayı düştüğünü, müvekkilinin satış isteme süresinin itirazın iptaline karar verildiği tarihten değil, kararın kesinleştiği tarihten itibaren işlemeye başlayacağını, ayrıca müvekkilinin başka dosyasından yapılan talep sonucu taşınmazın paraya çevrilmesi nedeniyle satış isteme süresinin kesildiğini savunarak, şikayetin reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, şikayet olunan alacaklının ihtiyati haczinin, dava dışı borçlunun itirazının iptaline hükmolunduğu 05.....2005 tarihinde kesin hacze dönüştüğü, İİK'nın 106 ve 110. maddeleri gereğince satış isteme süresinin işlemeye başladığı ve 05.....2007 tarihinde dolduğu ancak şikayet olunanın bu süreden sonra satış talebinde bulunmasından dolayı ihale tarihi itibariyle haczinin düştüğü gerekçesiyle, şikayetin kabulü ile sıra cetvelinin iptaline karar verilmiştir.
+Kararı, şikayet olunan vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, şikayet olunan vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayet olunan vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan ... Mahkemesi kararının İİK’nun 366.maddesi uyarınca ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere ....09.2013 tarihinde oybirliğiyle karar verildi.
