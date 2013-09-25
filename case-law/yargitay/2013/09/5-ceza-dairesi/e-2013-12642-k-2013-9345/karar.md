@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12642 E. , 2013/9345 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'un yapılan yargılanması sırasında; Bayındır Asliye Ceza Mahkemesiyle İzmir 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bayındır Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 7. Asliye Ceza Mahkemesinin 01/02/2013 gün ve 2013/156 E. 2013/29 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/09/2013 tarihinde oybirliğiyle karar verildi.
