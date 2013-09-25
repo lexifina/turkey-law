@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2013/8061 E. , 2013/15504 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine.
+2-Davacı vekili, fazla mesai ücretinin tahakkuk ettiği tarihten itibaren en yüksek mevduat faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı fazla mesai ücreti talebinde bulunamayacağını, alacağın zamanaşımına uğradığını savunarak davanın reddine karar verilmesini istemiştir.
+Mahkemece davanın kabulüne karar verilmiştir.
+Fazla çalışmaların uzun bir süre için hesaplanması ve miktarın yüksek çıkması halinde Yargıtay’ca son yıllarda hakkaniyet indirimi yapılması gerektiği istikrarlı uygulama halini almıştır. Ancak fazla çalışmanın tanık anlatımları yerine yazılı belgelere ve işveren kayıtlarına dayanması durumunda böyle bir indirime gidilmemektedir.
+Somut olayda Çalışma ve Sosyal Güvenlik Bakanlığı Bölge Çalışma Müdürlüğü müfettişi raporunu iş yerinde tanık olarak dinlenen çalışanların beyanlarına dayanarak düzenle- miştir. Fazla çalışma alacağının tanık beyanlarına dayanarak hesaplanması raporun tanık beyanlarına göre düzenlenmesi halinde, işçinin raporlu mazeretli olup çalışamadığı günler olabileceği gözetilerek takdiri indirim yapılacağı Yargıtay'ın istikrarlı uygulaması haline gelmiştir. Bilirkişi tarafından belirlenen fazla çalışma alacağından uygun oranda takdiri indirim yapılarak sonucuna göre karar verilmesi gerekirken, indirim yapılmaksızın yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA, peşin alınan harcın istek halinde davalıya iadesine, 25.09.2013 gününde oy birliği ile karar verilmiştir.
