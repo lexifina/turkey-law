@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/12546 E. , 2013/9369 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu ve uyarıcı madde satın almak suçundan sanık ...'ın yapılan yargılanması sırasında; Kiğı Asliye Ceza Mahkemesiyle Bingöl Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bingöl Ağır Ceza Mahkemesinin itiraz üzerine verdiği 29/03/2013 gün ve 2013/112 Değişik İş sayılı Kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kiğı Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bingöl Ağır Ceza Mahkemesinin 29/03/2013 gün ve 2013/112 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/09/2013 tarihinde oybirliğiyle karar verildi.
