@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2013/5713 E. , 2013/14115 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, Hizmet nedeniyle güveni kötüye kullanma, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılana ait ... yerinde çalışan sanıkların, katılanın ortağı ve yetkilisi olduğu ... İletişim Sistemleri Tic. Ltd. Şti'ye ait olan telefonları, şirketin kaşesini kullanarak temsilci sıfatları olmaksızın, katılanın imzasını taklit ederek bilgi ve rızası dışında fatura ve sevk irsaliyesi düzenleyip dükkanı boşaltmak suretiyle hırsızlık, hizmet nedeniyle güveni kötüye kullanma ve özel belgede sahtecilik suçlarını işlediklerinin iddia edildiği olayda, sanıkların katılana ait işyerinde işçi olmayıp sanıklar ile katılanın 12.12.2007 tarihinde ortak olarak ...Elektronik Ltd. Şti. isimli bir şirket kurdukları, sanığın ayrıca ... İletişim Sistemleri Ltd. Şti.'nin de sahibi olduğu, bu ortaklık sonrası ... bulunan ... İletişim'in faaliyet gösterdiği işyerinin ...Elektroniğe kira kontratı ile kiraya verildiği, söz konusu telefonların da ... İletişim adına fatura ve sevk irsaliyeleri ile ...Elektronik şirketine devredildiğinin anlaşılması karşısında taraflar arasındaki
+uyuşmazlık ortaklığa dayalı hukuki mahiyette olup sanıkların müsnet suçlardan mahkumiyetlerine yeter nitelikte her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığından bahisle beraatlerine karar verilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 25.09.2013 tarihinde oybirliğiyle karar verildi.
