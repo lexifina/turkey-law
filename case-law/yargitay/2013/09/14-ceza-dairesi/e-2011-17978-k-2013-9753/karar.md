@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/17978 E. , 2013/9753 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...'in yapılan yargılamaları sonunda; sanıklar ... ve ...'in beraatlerine, diğer sanıkların atılı suçtan mahkûmiyetlerine dair Cumayeri Asliye Ceza Mahkemesinden verilen 22.04.2009 gün ve 2008/27 Esas, 2009/89 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı, sanıklar ..., ..., ... ile sanıklar ..., ... , ..., ..., ... ve ... müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... müdafiin sanık hakkındaki hükmü 08.06.2009 tarihinde temyiz ettiği, ancak tebliğnamede bu temyize ilişkin görüş bulunmadığı anlaşıldığından, bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.09.2013 tarihinde oybirliğiyle karar verildi.
