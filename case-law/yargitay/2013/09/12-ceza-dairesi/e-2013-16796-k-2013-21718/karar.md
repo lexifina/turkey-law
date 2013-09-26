@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2013/16796 E. , 2013/21718 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu'na Muhalefet suçundan sanıklar ... ve ...'ın, aynı Kanunun 74/1, 5237 sayılı Türk Ceza Kanunu'nun 62. maddeleri uyarınca ayrı ayrı 1 yıl 8 ay hapis cezası ile cezalandırılmalarına dair, Karaman 1. Asliye Ceza Mahkemesi'nin 10/02/2010 tarihli ve 2008/358 Esas, 2010/39 sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, sanıklar hakkında 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu'nun 74/2. maddesi gereğince cezalandırılmaları için iddianameyle kamu davası açıldığı hâlde, 5271 sayılı Ceza Muhakemesi Kanunu'nun 226. maddesi uyarınca sanıklara ek savunma hakkı tanınmadan, daha ağır cezayı gerektiren aynı Kanun'un 74/1. maddesi uyarınca mahkûmiyetlerine karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 13/06/2013 gün ve 2013/9678/37426 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 28/06/2013 gün ve 2013/225219 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Karaman 1. Asliye Ceza Mahkemesi'nin 10/02/2010 tarihli ve 2008/358 Esas, 2010/39 sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/09/2013 tarihinde oybirliğiyle karar verildi.
