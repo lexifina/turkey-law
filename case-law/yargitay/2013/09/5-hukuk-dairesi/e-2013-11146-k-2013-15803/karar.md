@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2013/11146 E. , 2013/15803 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması davasının kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 21.01.2013 gün ve 2012/22008 Esas - 2013/592 Karar sayılı ilama karşı davalı idare vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R –
+İmar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması istemine ilişkin davada mahkemece verilen kabul kararı Dairemizce onanmış, davalı idare vekilince bu karara karşı karar düzeltme isteminde bulunulmuştur.
+Davalı idare vekilinin karar düzeltme dilekçesinin ekinde taraflar arasında karar verildikten sonra yapılan 11.07.2012 günlü sulh protokolünü sunduğu anlaşılmaktadır. Sulh, HMK'nun 313 vd maddelerinde düzenlenmiştir. Sulh, görülmekte olan bir davada taraflar arasındaki uyuşmazlığı kısmen veya tamamen sona erdirmek amacıyla mahkeme huzurunda yapmış oldukları bir sözleşmedir ve hüküm kesinleşinceye kadar her zaman yapılabilir. Karar kesinleşinceye kadar yapılan her türlü sulh anlaşması mahkeme huzurunda yapılmış sulh olarak kabul edilir. Sulh, ilgili bulunduğu davayı sona erdirir ve kesin hüküm gibi hukuki sonuç doğrudur.
+Bu nedenle; taraflar arasında sulh sözleşmesi yapıldığı da gözetilerek, mahkemece HMK'nun 315. maddesi uyarınca işlem yapılıp sonucuna göre karar verilmek üzere hükmün bozulması gerektiğinden davalı idare vekilinin karar düzeltme isteminin kabulü ile Dairemizin 21.01.2013 gün 2012/22008-2013/592 sayılı onama ilamının kaldırılmasına, hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz ve karar düzeltme harçlarının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 26.09.2013 gününde oybirliğiyle karar verildi.
