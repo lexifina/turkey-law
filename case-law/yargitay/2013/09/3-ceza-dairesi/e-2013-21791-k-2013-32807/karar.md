@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2013/21791 E. , 2013/32807 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Dairemizin 04/03/2013 tarih ve 2012/13838 Esas- 2013/8512 Karar sayılı Onama ilamına karşı Yargıtay Cumhuriyet Başsavcılığı'nın 27/06/2013 tarih, 2013/213539 sayılı yazısı ile Asliye Ceza Mahkemesi'nin 29/06/2010 gün ve 2008/1064 Esas, 2010/674 sayılı hükmünde tekerrüre esas alınan ilamın inceleme konusu suçların işlendiği tarih olan 18/12/2007'den sonra 08/02/2008 tarihinde kesinleştiği bu nedenle tekerrüre esas alınamayacağı, ancak sanığa ait adli sicil kaydında yazılı Asliye Ceza Mahkemesi'nin 29/03/2007 gün ve 2006/343 E, 2007/164 K. sayılı TCK'nin 170/1-c, 62, 50/1-a, 52.maddeleri uyarınca 3000 TL adli para cezasına dair mahkumiyetin 05/04/2007 tarihinde kesinleşmesi nedeniyle tekerrüre esas alınabileceği anlaşılmakla,Asliye Ceza Mahkemesi'nin 2007/558 E, 2008/37 K. sayılı ilamının hükümden çıkartılarak yerine Asliye Ceza Mahkemesi'nin 2006/343 E, 2007/164 K.sayılı ilamının tekerrüre esas alınarak hükmün düzeltilerek onanmasına karar verilmesi itiraz isteminde bulunularak dosya dairemize gönderilmekle okunarak gereği görüşülüp düşünüldü:
+Yargıtay Cumhuriyet Başsavcılığının vaki talepleri yerinde görülmekle;
+1) Yargıtay Cumhuriyet Başsavcılığı'nın itirazının kabulüne;
+2) Dairemizin 04/03/2013 tarih ve 2012/13838 Esas- 2013/8512 Karar sayılı onama ilamının kaldırılmasına,
+Dosyanın yeniden incelenmesinde:
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan Kartal 4. Asliye Ceza Mahkemesi'nin 31/01/2008 tarih, 2007/558- 2008/37 Esas- Karar sayılı ilamının suç tarihi olan 18/12/2007 tarihinden sonra kesinleştiği, tekerrüre esas alınamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hükmün kasten yaralama ve 6136 sayılı Kanuna Muhalefet suçlarından kurulan hükümlerdeki tekerrüre ilişkin fıkraların “ Sanığın Kartal 7. Asliye Ceza Mahkemesi'nin 09/04/2007 tarihinde kesinleşen 29/03/2007 gün ve 2006/343- 2007/164 sayılı ilamı ile korku, kaygı ve panik yaratacak şekilde silahla ateş etmek suçundan hükmedilen 3.000 TL adli para cezası nedeniyle nedeniyle mükerrir olduğu anlaşılmakla hükmedilen cezanın 5237 sayılı TCK'nin 58. maddesi gereğince mükerrirlere özgü infaz rejimine göre yerine getirilmesine, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına ” şeklinde değiştirilmesi ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 26/09/2013 gününde oy birliğiyle karar verildi.
