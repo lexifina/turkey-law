@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2013/6202 E. , 2013/32786 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Dosya içerisinde bulunan Sultanhisar Sulh Ceza Mahkemesinin 23.03.2011 tarih ve 2010/74 Esas, 2011/15 Karar sayılı ilamının parsel ve bölmesi aynı olmadığı anlaşılmakla tebliğnamenin bu konuya ilişkin bozma düşüncesine iştirak edilmemiştir.
+Sanık hakkında 6831 sayılı Kanun 93/1. maddesi ile cezalandırılması istemi ile dava açıldığı halde ek savunma hakkı tanınmadan aynı Kanunun 93/2. maddesinin uygulanması suretiyle savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısı ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeksizin hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, 26.09.2013 gününde oybirliğiyle karar verildi.
+
+...
+...
+...
+...
+...
+...
+
+.
