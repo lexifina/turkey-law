@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/5453 E. , 2013/15547 K.
+
+"İçtihat Metni" Dava, davacı taraf adına kayıtlı büyükbaş hayvanların usulsüz satışı nedeniyle haksız fiilden kaynaklanan tazminat istemine ilişkin ise de davalı taraf (devredilmiş Ltd.Şti'nin önceki ortaklarının birbirleri arasındaki hukuki ilişki gözetildiğinde) tacir değildir.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyizin kapsamı dikkate alındığında 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yüksek (4). Hukuk Dairesine ait olmakla birlikte (13). ve (16). Daireceler de aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla temyiz inceleme yerinin belirlenmesi için dosyanın YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULU'NA SUNULMASINA, 26.09.2013 tarihinde oybirliğiyle karar verildi.
