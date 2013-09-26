@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/651 E. , 2013/14176 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli güveni kötüye kullanma
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Merkezi Yenimahalle-...’da şubesi-...’da bulunan Merkez Yangın Söndürme Cihazları Tic. Ltd şirketi yetkilisi olan sanığın, şirket elemanlarından Yılmaz soyadlı “dolum-satış görevlisini” katılan ... 4.......şubesine gönderek, banka şubesi operasyon yetkilisi tanık Mine’den şuça konu 9 adet yangın söndürme tüplerini bakım-dolumunu yapmak üzere imzalı 24.06.2005 tarihli “Dolum ve Bakım sözleşmesi” gereğince teslim almasını mütakip, bakım-dolum işlemi sonrası cihazlar banka şubesine getirildiğinde banka Genel Müdürlüğü’nün, ticari ünvanı yukarıda belirtilen firma ile sözleşmelerinin bulunmadığı ve istenilen fiyatın fahiş olduğu gerekçelerine dayanarak ödeme yapılmamasını istemesi, bu çekişme nedeniyle yangın söndürme cihazlarının iade olunmaması eyleminin “nitelikli güveni kötüye kullanma” suçunu oluşturduğu iddia olunan somut olayda;
+Yüklenen suçun unsurları itibariyle oluşmadığı, uyuşmazlığın hukuki ihtilaf boyutunda kaldığını takdir eden mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin eksik inceleme yapıldığına, suçun oluştuğuna ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 26.09.2013 tarihinde oybirliğiyle karar verildi.
