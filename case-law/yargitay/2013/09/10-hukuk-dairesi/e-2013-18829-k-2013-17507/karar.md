@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2013/18829 E. , 2013/17507 K.
+
+"İçtihat Metni"
+... adına. ... arasındaki dava hakkında.... verilen 04.10.2011 günlü ve 2009/97 E. 2011/459 K. sayılı hükmün, davacı.... ve davalılardan ....vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava dilekçesinde, davalı ...'in sevk idaresindeki aracın....plakalı olduğu ve....sigortalı olduğu belirtmiş, ancak kaza tespit tutanağında aracın plakası .... olarak gösterilmiştir.
+Geri çevirme kararımızda, kaza tespit tutanağında belirtile.... poliçe bilgileri ve tarihine göre poliçenin sorulması istenmesine rağmen mahkemece, yalnızca plakalar belirtilerek yazı yazıldığı gibi araç plakalarının da yanlış yazıldığı anlaşılmıştır.
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, kazaya karışan araçların plakalarının doğru bir şekilde tespit edilerek, okunaklı kaza tespit tutanağı eklenmek süretiyle, plaka ve kaza tarihi itibariyle kaza tespit tutanağında sigorta bilgileri belirtilen poliçelerin ilgili sigorta şirketlerinden sorularak, özellikle ...plakalı aracın kaza tarihinde hangi sigorta şirketinden zorunlu mali sorumluluk sigortası yaptırıldığı tespit edilip sigorta poliçesi istenerek eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 26.09.2013 gününde oybirliğiyle karar verildi.
