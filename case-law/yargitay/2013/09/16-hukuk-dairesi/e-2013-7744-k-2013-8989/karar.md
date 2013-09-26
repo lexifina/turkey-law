@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2013/7744 E. , 2013/8989 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Poyracık köyü çalışma alanında bulunan ... ada ..., ..., ..., ..., ..., ..., ... ve ... parsel sayılı 6152.54, 173.28, 5159.74, 1176.30, 677.47, 524.26, 5551.97 ve 2533.41 metrekare yüzölçümündeki taşınmazlar beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı, 230 parselin ..., 232 parselin ..., 233 parselin ..., 234 parselin ..., 235 parselin ..., ... parselin ..., ... parselin ...’ın kullanımında olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiş, kadastrodan önce Sulh Hukuk Mahkemesinde dava konusu olduğundan söz edilerek tutanaklar kesinleştirilmeksizin Kadastro Müdürlüğünce Kadastro Mahkemesine gönderilmiştir. Yargılama sırasında beyanlar hanesinde ismi geçenler davacı sıfatı ile, Hazine ve Orman İdaresi davalı sıfatı ile davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda, davacıların davasının reddine, tutanakların olağan usule göre kesinleştirme işleminin yapılması için Kadastro Müdürlüğüne gönderilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına aleyhine temyiz edilen davalılar tarafından dava açılmasına sebebiyet verilmemiş olmasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 26.09.2013 gününde oybirliği ile karar verildi.
