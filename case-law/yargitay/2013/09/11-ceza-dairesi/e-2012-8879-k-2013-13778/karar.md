@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/8879 E. , 2013/13778 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+UYAP üzerinden yapılan sorgulamada; sanığın mühür bozma suçundan yargılanıp mahkum olduğu ve Yargıtay 5. Ceza Dairesinin 18/12/2012 tarihli onama kararı ile kesinleşen Malatya 4. Asliye Ceza Mahkemesinin 30/12/2008 tarih 2008/386 Esas, 2008/830 Karar numaralı dosyasında, suç tarihinin 25/04/2008, iddianame tarihinin 24/06/2008 olması karşısında, bu davaya konu eylem ile anılan dava dosyasındaki eylem arasında hukuki kesinti olmaması nedeniyle eylemlerin bir bütün halinde zincirleme olarak işlenen mühür bozma suçunu oluşturacağı ve zincirleme suç ilişkisi içindeki eylemlerden bazılarının kesinleşmiş mahkumiyet hükmüne konu olmasının diğer eylemlerin dava konusu yapılmasına engel olmayacağı, bu kapsamda sonradan sübutu kabul edilen eylem nedeniyle münhasıran önceki cezada zincirleme suç hükümlerinin uygulaması nedeniyle ortaya çıkacak olan ilave cezaya hükmolunabileceği cihetle; 25/04/2008 tarihli eyleme ilişkin dava dosyasının getirilerek özetinin duruşma tutanağına geçirilip, bu davayı ilgilendiren onaylı örneklerinin intikal ettirilmesi, toplanan tüm belgeler birlikte değerlendirilip sonucuna göre hukuki durumunun takdir ve tayini gerekirken eksik inceleme sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 26.09.2013 gününde oybirliği ile karar verildi.
