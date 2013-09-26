@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2013/8019 E. , 2013/9007 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Battalgazi Mahallesi çalışma alanında bulunan ... ada ... parsel sayılı 289.98 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı şerhi verilerek bahçe niteliği ile Hazine adına tespit edilmiştir. ... tarafından Kadastro Mahkemesine açılan dava sonunda taşınmazın beyanlar hanesine ...’nun kullanımında olduğunun yazılmasına karar verilmiş, karar temyiz edilmeksizin 14.06.2012 tarihinde kesinleşmiştir. Davacı ..., taşınmazı 1994 yılında satın alıp o tarihten beri zilyet olduğu iddiası ile adına zilyetlik şerhi verilmesi istemi ile Hazineyi hasım göstererek dava açmıştır. Mahkemece ... davaya dahil edildikten sonra yapılan yargılama sonunda davanın kabulüne, taşınmazın tespit gibi Hazine adına tapuya kayıt ve tesciline, Sultanbeyli Kadastro Mahkemesinin 16.03.2012 tarih 2010/2571 Esas, 336 Karar sayılı ilamı ile dava konusu taşınmazın beyanlar hanesine ... lehine verilen zilyetlik şerhinin iptaline, beyanlar hanesine “taşınmazın 1994 yılından beri ...’ın fiili kullanımında olduğunun yazılmasına karar verilmiş; hüküm, dahili davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 26.09.2013 gününde oybirliği ile karar verildi.
