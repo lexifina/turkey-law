@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/9670 E. , 2013/13780 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, Nitelikli dolandırcılık
+HÜKÜM : 1) Beraet,
+2) 5237 sayılı TCK.nun 158/1-k, 62/1, 52/2, 53, 51/1, 51/3. maddeleri gereğince 1 yıl 8 ay hapis ve 1.500,00 TL adli para cezası, belirtilen sürelerde belirtilen haklardan yoksunluk, hapis cezasının ertelenmesi ve 2 yıl denetim süresi
+
+I- "Nitelikli dolandırıcılık" suçundan kurulan hükme yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen ''nitelikli dolandırıcılık'' suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 24.11.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE,
+II- "Resmi belgede sahtecilik" suçundan kurulan hükme yönelik katılan vekilinin temyiz itirazlarına gelince;
+24.11.2003 tarihinde gerçek plakası tespit edilemeyen, sahte oluşturulmuş 34 YK 9375 plakalı ve ruhsatlı aracı kullanan sanığın maddi hasarlı kazaya sebebiyet vermesi neticesinde trafik kazası tespit tutanağının içeriği itibariyle sahte düzenlenmesini sağladığı anlaşılmasına göre, yüklenen suçun tüm unsurları itibariyle oluşup sübuta erdiği ve mahkumiyetine karar verilmesi gerektiği gözetilmeden, yazılı şekilde beraatına karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 26.09.2013 gününde oybirliği ile karar verildi.
