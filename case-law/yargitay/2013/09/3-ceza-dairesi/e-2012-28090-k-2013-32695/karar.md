@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2012/28090 E. , 2013/32695 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyetlerine dair.
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanıklar ... ve ... hakkında kasten yaralama suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanıkların temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,
+2) Sanıklar ..., ... ve ... hakkında kasten yaralama suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Sanıkların talimat mahkemesince sorgularının yapıldığı 18/04/2008 ve 16/05/2008 tarihli celselerde, iddianame okunmadan sanıkların sorgusunun yapılması suretiyle 5271 sayılı CMK'nin 191/3-b maddesine muhalefet edilmesi,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin bu sebepten 5320 Sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 Sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, 26.09.2013 gününde oybirliğiyle karar verildi.
+
+...
+...
+...
+...
+...
+...
