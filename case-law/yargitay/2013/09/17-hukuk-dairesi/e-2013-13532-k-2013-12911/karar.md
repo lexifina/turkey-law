@@ -1,0 +1,16 @@
+(Kapatılan)17. Hukuk Dairesi 2013/13532 E. , 2013/12911 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu tarafından verilen 22.03.2013 gün, 2012/2210-40 Esas, 2013/455 Karar sayılı kararın davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı başvuru dilekçesinde, davacının desteğinin davalıya zorunlu mali sorumluluk poliçesi ile sigortalı aracın sürücüsü olarak aracı sevki sırasında meydana gelen trafik kazasında vefat ettiğini belirterek fazlaya dair haklarını saklı tutarak eş ... için 90.000,00.-TL, ... için 10.000,00.-TL olmak üzere toplam 100.000,00.-TL destek tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile tahsilini talep etmiştir.
+Davalı ... Sigorta A.Ş. vekili, davalıya sigortalı araç sürücüsünün kusuruyla meydana gelen kaza sonucu davacıların tazminat talep etme haklarının bulunmadığını, davacıların 3. kişi sayılamayacağını belirterek davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Kararınca, iddia, savunma, toplanan kanıtlara ve benimsenen bilirkişi raporuna göre; başvurunun kabulüyle eş ... ve çocuk ... için toplam 200.000,00.-TL destek tazminatının temerrüt tarihi olan 28.06.2012 tarihinden itibaren işleyecek avans faiziyle tahsiline karar verilmiş; karar davacılar vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
+5684 sayılı Sigortacılık Kanunu'nun 30/17. maddesi “Talebi kısmen ya da tamamen reddedilenler aleyhine hükmolunacak vekalet ücreti, Avukatlık Asgarî Ücret Tarifesinde belirlenen vekalet ücretinin beşte biridir” hük-
+2013/13532
+2013/12911
+münü, karar tarihindeki Avukatlık Asgari Ücret Tarifesi'nin “Tahkimde Ücret” başlıklı 16. maddesi ise “Hakem önünde yapılan her türlü hukuki yardımlarda da bu Tarife hükümleri uygulanır” hükmünü içermektedir. Davacının talebi yönünden kısmi kabul sözkonusu olduğu ve Sigortacılık Kanunu'nun 30/17. maddesinin kısmen veya tamamen reddedilen talep bakımından davalı lehine hükmedilecek vekalet ücreti için uygulanması gerektiği gözönüne alınarak AAÜT'nin 12. maddesi gereğince tam nispi vekalet ücretine hükmedilmesi gerekirken, 1/5 oranında vekalet ücretine hükmedilmesi doğru görülmemiştir.
+Ne var ki, yukarıda belirtilen husus bozma nedeni ise de, bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı HMK'nın geçici 3/II. maddesi delaletiyle 1086 sayılı HMUK'nın 438/7. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile Sigorta Tahkim Komisyonu tarafından verilen 22.03.2013 gün, 2012/2210-40 Esas, 2013/455 sayılı kararın hüküm fıkrasının c.bendindeki “5684 sayılı Sigortacılık Kanunu'nun 30. maddesine 6327 sayılı Kanun ile eklenen 17. maddesi ve bu hüküm hakkında TC Başbakanlık Hazine Müsteşarlığı tarafından Komisyona iletilen görüş uyarınca 1/5'nin alınması sonucu bulunan 3.290,00.-TL” ibarelerinin çıkartılmasına ve hükmün DÜZELTİLEREK ONANMASINA ve peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 26.9.2013 gününde oybirliğiyle karar verildi.
