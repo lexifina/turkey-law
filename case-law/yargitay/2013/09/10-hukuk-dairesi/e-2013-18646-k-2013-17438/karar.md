@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2013/18646 E. , 2013/17438 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+İstem; hak sahibi tarafından açılan dava yönünden, ölüm aylığının kesilmesi yönündeki SGK Başkanlığı işleminin iptali ile kesilme tarihi itibarıyla aylığın yeniden bağlanarak yasal faiziyle birlikte ödenmesine, Kurumca açılan dava yönünden ise yersiz ödendiği ileri sürülen ölüm aylıklarının yasal faiziyle birlikte hak sahibinden geri alınmasına ilişkindir.
+Mahkemece uyulan bozma ilamı sonrasında; hak sahibi tarafından açılan dava reddedilip, Kurumca açılan davada istem aynen hüküm altına alınmıştır.
+Hükmün, hak sahibi avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okundu. Temyiz konusu hükme ilişkin dava, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesinde sayılı ve sınırlı olarak gösterilen hâllerden hiçbirine uymadığından, temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Mahkemece yapılan yargılama sonunda verilen ilk hüküm, Dairemizce yapılan temyiz denetimi üzerine bozulmuş olup, 21.06.2012 gün ve 10648/11922 sayılı anılan ilama uyulmasına karşın bozma gereklerinin tam anlamıyla yerine getirilmediği belirgindir. Bu bakımdan; hak sahibi ile boşandığı eşinin fiili beraberliğinin ortaya konulmasına ilişkin olarak yargılamada ortaya çıkan çelişki ve belirsizliğin giderilmesi için, ilgili Nüfus Müdürlüğü’nden ilgililerin adres hareketleri tarihleriyle birlikte getirtilmeli, .... Mahalle .... Mahallesi yönünden geniş kapsamlı, uyuşmazlık konusu dönemi aydınlatmaya
+yönelik Emniyet Müdürlüğü araştırması yapılmalı, böylelikle “boşanılan eşle eylemli olarak birlikte yaşama” olgusunun gerçekleşip gerçekleşmediği, toplanan kanıtlar ışığı altında değerlendirildikten sonra elde edilecek sonuca göre hüküm kurulmalıdır.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece eksik inceleme ve araştırma sonucu yazılı şekilde karar verilmesi isabetsiz olduğu gibi, kabule göre, Kurumun açtığı davaya ilişkin olarak karar ve ilam harcının nispi yerine maktu olarak belirlenmesi de usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, hak sahibi vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının isteği durumunda hak sahibine geri verilmesine, 26.09.2013 gününde oybirliğiyle karar verildi.
