@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/14147 E. , 2013/15562 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün BOZULMASINA ilişkin olarak daireden verilen 3.4.2012 gün ve 2011/6652-2012/2413 sayılı ilamın karar düzeltme yoluyla incelenmesi davalı ... Türk A.Ş. tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 219,00 TL para cezası ile peşin alınan ret harcının mahsubu ile geriye kalan 6,55 TL harcın karar düzeltme isteğinde bulunan davalıdan alınmasına, 26.9.2013 gününde oybirliğiyle karar verildi.
