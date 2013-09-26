@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/10543 E. , 2013/13150 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, kira alacağının tahsili için tahliye istemli olarak başlatılan icra takibine vaki itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece davanın görev yönünden reddine karar verilmesi üzerine karar davacı tarafından temyiz edilmiştir.
+Davacı alacaklı tahliye istemli olarak davalı borçlu aleyhine başlattığı icra takibi ile kira alacağının tahsilini istemiştir. Borçlunun 07.09.2012 tarihli itirazı üzerine duran takibin devamı için davacı 01.10.2012 tarihinde icra mahkemesine başvurarak itirazın kaldırılmasını ve kiralananın tahliyesini istemiştir.Davacı alacaklı seçimlik hakkını kullanarak dilerse İ.İ.K'nın 68. maddesi gereğince icra mahkemesinden itirazın kaldırılması ve tahliye isteminde bulunabileceği gibi İ.İ.K'nın 67. maddesi gereğince genel mahkemeden itirazın iptali ve tahliye isteminde de bulunabilir. Bu nedenle alacaklının icra mahkemesinde dava açmasında bir usulsüzluk bulunmamaktadır. Dava dilekçesinde itirazın iptali tabiri kullanılması davacı alacaklının tercihini icra mahkemesinde dava açmak suretiyle kullanması karşısında sonuca etkili olamaz. İlamsız tahliye takibi üzerine icra mahkemesinden tahliye isteminde bulunulması halinde bu husus İ.İ.K'nın 269. ve devamı hükümlerine icra mahkemesi görevine girdiğinden işin esası hakkında bir karar vermek gerekirken yazılı şekilde karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 26.09.2013 tarihinde oybirliğiyle karar verildi.
