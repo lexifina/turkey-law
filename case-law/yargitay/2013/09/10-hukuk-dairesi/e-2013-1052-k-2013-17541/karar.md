@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/1052 E. , 2013/17541 K.
+
+"İçtihat Metni"...adına Av. ... ile..... adına Av. ... aralarındaki dava hakkında... Mahkemesinden verilen 18.10.2012 günlü ve 2011/909 esas 2012/896 sayılı hükmün, temyizen incelenmesi davacı ve davalı avukatları tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+...sayılı esas sayılı dava dosyası Mahkemesinden, 2005/17 sayılı müfettiş raporuna istinaden yapılan 21.10.2011 tarihli ek prim tahakkukuna ve tebliğine ilişkin belge ile ek prim tahakkukuk nedeniyle doğan prim alacağı için 6183 sayılı Yasa kapsamında icra takibi yapılıp yapılmadığı, bu borç nedeniyle 5458 sayılı Yasa uyarınca yapılandırma talebi varsa buna ilişkin belgeler, 2011/19207 esas ve 2011/19208 sayılı takip dosyaları Kurumdan celbedildikten gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 26.06.2013 gününde oybirliğiyle karar verildi.
