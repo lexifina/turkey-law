@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2013/1415 E. , 2013/32847 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer itirazların reddine, ancak;
+17.07.2010 tarihli suç tutanağında 125 nolu bölmede 840 m2 alanda örtü yangını olduğunun belirtilmesine göre, orman bilirkişisinin katılımı ile suça konu yerde keşif yapılarak yanan sahanın orman olup olmadığı ve zararın tespitinden sonra, yangının meydana gelmesinde kusuru saptanan sanık hakkında sonucuna göre bir hüküm kurulması gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 26.09.2013 gününde oybirliğiyle karar verildi.
+
+...
+...
+...
+...
+...
+...
+
+.
