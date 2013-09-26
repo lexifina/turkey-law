@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2013/1120 E. , 2013/17542 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+Dava, isteğe bağlı sigortalılık süresinin tespiti ve yaşlılık aylığı bağlanması istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı 1479 sayılı Yasanın 79, 35 ve devamı maddeleri ile geçici 10. maddesidir. Geçici 10.maddenin 2. fıkrasının (f) bendi gereğince yaşlılık aylığı tahsisi için, 25 tam yıl primi ödenmiş sigortalılık ve 49 yaş şartına tabi olup, yaşlılık aylığı tahsisi için 1479 sayılı Yasanın 35. maddesi gereği davacının “Yazılı talepte bulunması, talepte bulunduğu tarihte prim ve her türlü borçlarını ödemiş olması” gerektiği gözetildiğinde tahsis talep tarihi itibariyle 25 tam yıl prim ödeme şartının gerçekleşmediği anlaşılmakta ise de; usul ekonomisi gözetilerek, dava dilekçesi tahsis talebi olarak kabul edilmeli ve dava tarihi itibariyle tahsis koşullarının oluşup oluşmadığı irdelenmelidir.
+5510 sayılı Yasa'nın 52. maddesinde; (Değişik madde: 17/04/2008-5754 S.K./32.mad) İsteğe bağlı sigorta primi, 82 nci maddeye göre belirlenen prime esas kazancın alt sınırı ile üst sınırı arasında, sigortalı tarafından belirlenen prime esas aylık kazancın % 32'sidir. Bunun % 20'si malûllük, yaşlılık ve ölüm sigortaları primi, % 12'si genel sağlık sigortası primidir. 51 inci maddenin üçüncü fıkrasında belirtilenler için 82 nci maddeye göre belirlenen prime esas kazancın alt sınırı ile üst sınırı arasında olmak kaydıyla belirlenen günlük kazanç ve gün sayısı üzerinden malûllük, yaşlılık ve ölüm sigortaları ile genel sağlık sigortası primi alınır.
+İsteğe bağlı sigortalı olanlar, bakmakla yükümlü olunan kişi olsa dahi, 60 ıncı maddenin birinci fıkrasının (b) bendi kapsamında genel sağlık sigortalısı sayılır ve genel sağlık sigortası primini de ödemekle yükümlüdürler. Yabancı ülke vatandaşlarından .... yerleşik olma hali bir yılı doldurmadıkça genel sağlık sigortası primi alınmaz ve bu kişiler genel sağlık sigortalısı sayılmaz.
+Ait olduğu aydan itibaren en geç 12 ay içinde 89 uncu maddenin ikinci fıkrasına göre hesaplanacak gecikme cezası ve gecikme zammıyla birlikte primi ödenmeyen süreler, sigortalılık süresinden sayılmaz. Bu 12 aylık süreden sonra ödenen primler 89 uncu maddenin üçüncü fıkrası hükümlerine göre iade edilir.
+İsteğe bağlı sigortalıların zorunlu sigortalılık nedeniyle prim borcunun bulunması halinde, isteğe bağlı sigortaya tâbi ödenen primler öncelikle zorunlu sigortalılık nedeniyle Kuruma olan borçlarına mahsup edilir.'' hükmü öngörülmüştür.Anılan düzenleme de gözetilerek tahsis talebinden sonra 29.9.2011 tarihi ve sonrasında ödendiği anlaşılan primlerin davacıya ne kadar isteğe bağlı sigortalılık süresi kazandırdığı Kurum'dan sorulmalı ve sonucuna göre tahsis koşulları irdelenmelidir.
+Yukarıda belirlenen maddi ve hukuki olgular gözetilmesi gerekirken eksik inceleme ve yanılgılı değerlendirme sonucu, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 26.09.2013 gününde oybirliğiyle karar verildi.
+
+.....
