@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2012/7657 E. , 2013/15511 K.
+
+"İçtihat Metni" Davacı ... ... ile davacı ... mirasçısı ... ... (...)’e mahkeme hükmünün tebliğini içeren belgeler dosyada bulunmamaktadır. İlgililere mahkeme hükmü tebliğ edilmiş ise tebliğ belgelerinin getirtilerek dosyaya konulması, aksi halde davacı ... ... ile davacı ... mirasçısı ... ... (...)’e mahkeme hükmünün 7201 sayılı Tebligat Kanunu ve Tüzüğü uyarınca yöntemine uygun şekilde tebliği, temyiz süresinin beklenilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 26.09.2013 gününde oybirliğiyle karar verildi.
