@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/8304 E. , 2013/15589 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davacının çalışma süresi bir yıldan az olmakla yıllık izin ücretine hak kazanamadığından mahkemece yıllık izin ücreti alacağına hükmedilmiş olması hatalı ise de kararın davalı tarafından temyiz edilmemesi nedeniyle bu hususun bozma nedeni yapılamayacağının anlaşılmasına göre, davacı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davacıya yükletilmesine, 26.09.2013 gününde oybirliğiyle karar verildi.
