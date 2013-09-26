@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2013/7087 E. , 2013/15858 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 2942 sayılı Kamulaştırma Kanununun 12. maddesine dayanan baraj için yapılan kamulaştırma sonucu sosyal, ekonomik ve yerleşme düzeninin bozulması nedeniyle, taşınmazlardan ekonomik ve sosyal yönden yararlanma olanağı kalmadığı iddiasına dayanan taşınmazlar bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 2942 sayılı Kamulaştırma Kanununun 12. maddesine dayanan baraj için yapılan kamulaştırma sonucu sosyal, ekonomik ve yerleşme düzeninin bozulması nedeniyle, taşınmazlardan ekonomik ve sosyal yönden yararlanma olanağı kalmadığı iddiasına dayanan taşınmazlar bedelinin tahsili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Arazi niteliğindeki taşınmazlara net gelirleri esas alınarak değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1) Baraj kamulaştırması sebebiyle taşınmazların bulunduğu bölgede yerleşme düzeninin bozulduğu, sosyal ve ekonomik yönden yararlanma olanaklarının ve ulaşım imkanlarının kısıtlandığı anlaşıldığından, taşınmazlar üzerinde bulunan muhtesatlara el atılmaması sebebiyle muhtesat bedeline hükmedilmeyip, taşınmazların tespit edilen değerlerinde, taşınmazların yüzölçümleri de nazara alınarak 1100 nolu parselde % 40, 1101 nolu parselde % 60, 1104 nolu parselde % 55, 1119 nolu parselde % 40 azalma olacağı dikkate alınıp, bu konuda bilirkişi kurulundan ek rapor alınıp sonucuna göre karar verilmesi gerekirken, yazılı şekilde taşınmazların tamamının bedeline hükmedilmesi,
+2).... Genel Müdürlüğü, 02.11.2011 tarihli 662 sayılı K.H.K.'nin 58. maddesi uyarınca genel bütçeli idareler arasından çıkartılarak özel bütçeli idareler arasına alındığından, 492 sayılı Harçlar Kanunu'nun 13/j maddesi uyarınca harçtan muaf olmadığı halde mahkemece harç alınmasına yer olmadığına dair hüküm kurulması,
+3)11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7. fıkrası uyarınca; harç ve vekalet ücretinin bedel tespiti davalarında öngörüldüğü şekilde maktu olarak belirlenmesi gerekirken, nisbi olarak belirlenmesi,
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 26.09.2013 gününde oybirliğiyle karar verildi.
