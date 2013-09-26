@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/20971 E. , 2013/30167 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kütahya İcra Hukuk Mahkemesi
+TARİHİ : 03/05/2013
+NUMARASI : 2013/169-2013/150
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklının talebi üzerine icra müdürlüğünce S.T.S. İşletmesi'ne yazılan tarihsiz yazı ile borçlunun emekli olması halinde alacağı emekli ikramiyesi üzerine haciz konulduğu, borçlunun doğmamış bir hakkın haczinin mümkün olmadığını ileri sürerek haczin kaldırılması istemi ile icra mahkemesine başvurduğu anlaşılmıştır.
+Kural olarak iki kişi arasında mevcut olan bir hukuki ilişkiye (temele) dayanan, henüz doğmamış olmakla birlikte ilerde doğması muhtemel bulunan alacaklara müstakbel alacak denir. Müstakbel (beklenen) yada doğacak alacaklar için haciz ihbarı yada haciz yazısı gönderilebilmesi, üçüncü kişi ile borçlu arasında süregelen bir hukuki ilişkinin varlığına bağlıdır. Hukuki münasebetin varlığı ve bu ilişki nedeniyle borçluya ödenecek ve devamlılık arzeden bir alacağın bulunduğu hallerde, üçüncü kişiye haciz yazısı gönderilebilir. Müstakbel (beklenen) bir alacaktan bahsedilebilmesi için, bir hukuki ilişkinin (temelin) mevcut olması, bu hukuki ilişkiden doğacak alacağın cinsinin ve borçlunun (olayda borçlunun çalıştığı kurumun) belli olması yeterlidir. Alacağın miktarının belli olup olmaması veya böyle bir alacağın doğmama ihtimalinin bulunması önemli değildir. İşçiler ve memurların işveren nezdinde işleyecek ücret alacakları, müstakbel alacaklara örnek olarak gösterilebilir (Baki Kuru İcra ve İflas Hukuku EI Kitabı-sh 428 vd .. ). Kanun, ücret hacizlerinde, bu anlamdaki müstakbel alacakların haczedilebileceğini açıkça kabul etmektedir (İİK. 83,355,356.). Dolayısıyla borçlunun çalıştığı kurumdan ileride emekli olması halinde alacağı emekli ikramiyesine haciz konulması mümkün bulunmaktadır.
+O halde mahkemece şikayetin reddine karar verilmesi gerekirken yazılı gerekçeyle hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26.09.2013 gününde oybirliğiyle karar verildi.
