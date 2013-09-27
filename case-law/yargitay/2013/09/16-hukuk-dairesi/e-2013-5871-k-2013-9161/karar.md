@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2013/5871 E. , 2013/9161 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... ada ... parsel, ... ada ... parsel, ... ada ... parsel, ... ada ... parsel, ... ada ... parsel ve ... ada ... parsel sayılı 535.17, 1020.50, 991.87, 422.40, 3335.38 ve 355,45 metrekare yüzölçümündeki taşınmazlar ... adına tespit edilmiş, Asliye Hukuk Mahkemesinin yazısına istinaden kadastro komisyonunca çekişmeli parsellerin tutanakları Kadastro Mahkemesine gönderilmiştir. Davacılar tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan muris muvazaası nedeniyle tapu kaydının iptali ve tenkis istemine ilişkin dava, davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda tenkis talebine yönelik davanın tefrikine, davacılar ... ve diğerlerinin davasının feragat nedeniyle, davacı ...’ın davasının ispatlanamadığından reddi ile çekişmeli ... ada ... parsel, ... ada ... parsel, ... ada ... parsel, ... ada ... parsel, ... ada ...parsel sayılı taşınmazların ... adına, ... ada ... sayılı parselin ... adına tespit ve tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 27.09.2013 gününde oybirliği ile karar verildi.
