@@ -1,0 +1,20 @@
+14. Hukuk Dairesi 2013/7922 E. , 2013/12271 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 22.04.2010 gününde verilen dilekçe ile TMK'nın 723. maddesi uyarınca tazminat istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 05.11.2012 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Dava, Türk Medeni Kanunun 723. maddesi uyarınca zararın tahsili istemine ilişkindir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+Bilindiği üzere başkasının taşınmazına temelli ve kalıcı nitelikte yapı inşa edilmesi durumunda, Türk Medeni Kanununun 684. ve 718. maddelerinin hükümleri gereğince yapı üzerinde bulunduğu taşınmazın mütemmim cüzü (tamamlayıcı parçası) haline geleceğinden ana taşınmazın mülkiyetine tabi olur. Bu konumdaki taşınmazın maliki ile yapıyı yapan kişi arasındaki ilişki Türk Medeni Kanununun 722, 723. ve 724. maddelerinde düzenlenmiştir.
+Türk Medeni Kanununun 722. maddesi, taşınmaz malikine rızası olmaksızın yapılmış ve yıkımı aşırı zarar doğurmayan yapının yıkımını isteme hakkı tanımış, yıkım masrafının yapı malikine ait olacağını hükme bağlamıştır. Ne var ki, yasada “aşırı zarar” kavramı tanımlanmadığından yasa koyucunun bu yöndeki asıl amacı gözönünde tutulmalıdır. Değinilen maddenin düzenlemesine yol açan neden, meydana getirilen yapının korunmasındaki mevcut olan genel iktisadi yarardır. Diğer bir söyleyişle dava tarihine göre yapının yıkımı halinde objektif ölçüler içerisinde tespit edilecek zararın çok fazla olması aşırı zararın varlığını gösterir. Bununla birlikte gerektiğinde özel ve teknik hususlarda uzman bilirkişilerin bilgisine başvurulmak suretiyle taşınmaz
+sahibinin o yapıdan yararlanma derecesi, arsanın bütünlüğünün bozulup bozulmaması, taşınmazın değerinde doğacak noksanlık gibi sübjektif durumlar da dikkate alınmalıdır.
+TMK’nun 723. maddesindeki düzenlemede ise;
+a) Malzeme sahibinin iyiniyetli olması halinde; aşırı zarar doğması sebebiyle yapı yıkılamadığı takdirde taşınmaz malikinin malvarlığında sebepsiz bir zenginleşme meydana geleceğinden, taşınmaz malikinin malzeme sahibine muhik (haklı) bir tazminat vermesi gerektiği,
+b) Malzeme sahibi iyiniyetli değilse; tazminat miktarının, levazımın en az kıymetini geçemeyeceği belirtilmiştir.
+Bu durumda, 4.3.l953 tarihli ve 10/3 sayılı Yargıtay İçtihatları Birleştirme Kararının gerekçesinde benimsenen ve uygulamada kararlılık kazanmış ilke uyarınca aşırı zarar nedeniyle yapı yıkılamıyorsa veya ağaçlar sökülemiyorsa, iyi veya kötüniyete göre, muhik tazminat veya en az levazım bedelini ödeyip ödemeyeceği arsa malikinden sorulmalı, kabul ettiği takdirde bu bedel karşılığı yapının taşınmaz malikine aidiyetine karar verilmeli, aksi halde yıkım isteği reddedilmelidir.
+Yargıtay’ın artık kurumsallaşmış bu uygulaması ile başkaca bir dava açılmasına gerek kalmaksızın taraflar arasındaki uyuşmazlık daha az giderle, daha çabuk ve kolay, daha sağlıklı şekilde çözülecektir. Yargıtay Hukuk Genel Kurulunun 19.10.1983 tarihli ve 1980/1-2348 Esas ve 1983/971 Karar sayılı, 19.11.2003 tarihli, 2003/1-718 Esas ve 2003/709 Karar sayılı kararları da bu yöndedir.
+Somut olayda, mahkemece, yukarda belirtilen ilkeler çerçevesinde gerekli araştırmalar yapılarak, ... 1. Asliye Hukuk Mahkemesinin 2007/512 esas ve 2008/391 karar sayılı kesinleşmiş kararı ile temlik isteyen malzeme sahibi davacının kötüniyetli olduğu kabul edildiğine göre davalıya asgari levazım değeri üzerinden kendisine yapılacak ödemeyi kabul ederek temellüke razı olup olmadığının sorulması, sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde davanın reddine karar verilmesi doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde yatırana iadesine, 27.09.2013 tarihinde oy birliği ile karar verildi
