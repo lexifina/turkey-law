@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/17088 E. , 2013/17727 K.
+
+"İçtihat Metni".... adına Av. ... ile 1-...adına Av. ... 2-... arasındaki dava hakkında .....verilen 28.05.2013 günlü ve 2011/776-2013/341 sayılı hükmün, davacı Kurum ve davalılardan....avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-Önceki hüküm sonucu.... sayılı takip dosyasında, takibe konu alacağın tahsil edilip-edilmediği ilgili icra müdürlüğünden;
+2-Davalılar arasında menfaat çatışması bulunmakta olup, davalılardan ... hakkındaki gıyabi hükmün, diğer davalı şirketin çalışanına verilmek suretiyle tebliği usulsüz olup; Mahkemece, gıyabi hükmün, tebligat evrakına bu husus yazılarak, davalılardan ...’e usulünce tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki atıf gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 27/09/2013 gününde oybirliğiyle karar verildi.
