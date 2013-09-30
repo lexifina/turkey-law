@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2013/26146 E. , 2013/22046 K.
+
+"İçtihat Metni"
+Hırsızlık suçundan sanık ... ... ... hakkında Kahramanmaraş 2.Asliye Ceza Mahkemesinin 28/02/2013 tarih ve 2013/21 E 2013/110 K. sayılı kararının, sanık ile o yer C.Savcısı tarafından temyizi üzerine, dairemizce yapılan temyiz incelemesi sonunda; 08/07/2013 ..., 2013/17372 E, 2013/18743 K. sayılı ilam ile sanık hakkında hırsızlık suçundan kurulan hükmün onanmasına karar verilip, Yargıtay Cumhuriyet Başsavcılığının, sanık yönünden onama kararının kaldırılarak,düzeltilerek onanmasına yönelik 04/09/2013 ..., 2013/144824 sayılı itirazı üzerine, dosya dairemize gönderilmekle, 5271 sayılı Ceza Muhakemesi Kanununun 308.maddesinin, 6352 Sayılı Yasanın 99.maddesi ile eklenen 3.fıkrası uyarınca yapılan incelemede;
+GEREĞİ DÜŞÜNÜLDÜ;
+Sanık ... ... ... hakkında hırsızlık suçundan kurulan hükmün onanmasına ilişkin dairemiz ilamının kaldırılarak, hükmün düzeltilerek onanmasına ilişkin Yargıtay Cumhuriyet Başsavcılığı itirazının KABULÜNE,
+Dairemizin 08/07/2013 ..., 2013/17372 E, 2013/18743 K. sayılı onama ilamının KALDIRILMASINA karar verilerek yapılan incelemede;
+Dosya incelenerek gereği düşünüldü;
+01.03.2008 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 5739 sayılı Kanunun 5. maddesi ile değişik 5275 sayılı Kanunun 106/4. maddesi hükmüne aykırı olarak sanık hakkında hükmolunan adli para cezasının ödenmemesi halinde hapse çevrileceğinin ihtarına karar verilmesi,
+Bozmayı gerektirmiş, sanık ile o yer C.Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasından “ ödenmeyen adli para cezasının hapse çevrileceğine” ilişkin kısmın karardan çıkartılması suretiyle sair yönleri usul ve yasaya uygun hükmün DÜZELTİLEREK ONANMASINA, 30.09.2013 gününde oybirliğiyle karar verildi.
