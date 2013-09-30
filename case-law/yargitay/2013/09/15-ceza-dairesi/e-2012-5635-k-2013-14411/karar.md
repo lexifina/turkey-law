@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2012/5635 E. , 2013/14411 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre, hükümlünün yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun 2006/10-11 esas, 2006/12 karar sayılı ilamında da açıklandığı üzere: esasen sadece hükmün kesinleşmesinden önceki yargılama giderlerinden sorumlu bulunan ve CMK'nın 325/3 maddesinde öngörülen “hakkaniyet” ölçütünün bir gereği olarak, sınırlı ve zorunlu bir yargılama faaliyeti olan mahkumiyet hükmünde değişiklik yargılaması sırasında yapılan yargılama giderlerinden sorumlu tutulamayacakları gözetilmeden, uyarlama yargılaması giderlerinin hükümlüye yüklenmesi, bunun yanında ilk hüküm ortadan kalkmakla kesinleşme öncesi yargılama giderlerinin yeni hükümde aynen gösterilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, hükümlünün temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak bu durum aynı kanunun 322. maddesi gereğince yeniden yargılamayı gerektirmediğinden hüküm fıkrasında yer alan “1 çağrı kağıdından ibaret (sadece uyarlama yargılaması aşamasında yapılan) 5,00 TL yargılama giderinin sanıktan tahsili ile hazineye gelir yazılmasına” ibaresinin çıkarılarak yerine “Uyarlama yargılamasında yapılan yargılama giderinin hazine üzerinde bırakılmasına ve
+08/09/2000 tarihli hükümle alınmasına karar verilen 0,40 TL müzekkere giderinden oluşan yargılama giderinin hükümlüden tahsiline” ibaresinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30.09.2013 tarihinde oy birliğiyle karar verildi.
