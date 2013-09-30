@@ -1,0 +1,12 @@
+3. Hukuk Dairesi 2013/10393 E. , 2013/13479 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen itirazın iptali davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davacı vekilleri tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Dava; icra takibine vaki itirazın iptali istemine ilişkin olup, mahkemece davanın kısmen kabulü cihetine gidilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+7201 Sayılı Tebligat Kanunu'nun bilinen adrese tebligatı düzenleyen 10.maddesinin 1.fıkrasına göre tebligat, muhatabın bilinen en son adresinde yapılır. 6099 Sayılı Yasanın 3.maddesi ile eklenen aynı maddenin 2. fıkrasına göre ise, bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat bu adrese yapılır.
+Diğer taraftan, 7201 Sayılı Tebligat Kanunu'nun 35.maddesinde; "Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Adresini değiştiren kimse yenisini bildirmediği ve yeni adres tebliğ memurunca da tespit edilemediği takdirde tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi, tebliğ tarihi sayılır. Bundan sonra eski adrese çıkarılan tebliğler muhataba yapılmış sayılır." hükmü düzenlenmiştir.
+Somut olayda; davalı şirket temsilcisi ödeme emrine itiraz dilekçesinde;icra dairesinin yetkisine itiraz etmiş, şirketlerinin ...'dan Edirne'ye taşındığını, bu nedenle icra takibinin başlatıldığı icra dairesinin yetkili olmadığını belirtmiştir.
+Davalı şirketin yeni adresi ödeme emrine itiraz dilekçesinde bildirilmiş olmasına rağmen mahkemece ilamın, davalının eski adresi olan "..." adresine çıkarılması, "taşınıldığı" gerekçesi ile tebligatın bila tebliğ edilmesi üzerine de, aynı adrese Tebligat Kanunu'nun 35.maddesine göre tebliğ çıkarılması yukarıda açıklanan ilkelere açıkça aykırı olup, davalıya yapılan 35'e göre ilam tebliği bu nedenle usulsüzdür.
+Hal böyle olunca; ilam ile davacı vekilinin temyiz dilekçesinin; davalı şirketin itiraz dilekçesinde belirtilen Edirne adresine tebliğ edilmesi ve temyiz süresi beklendikten sonra temyiz incelemesi yapılmak üzere dosyanın dairemize yeniden gönderilmesi için mahal mahkemesine GERİ ÇEVRİLMESİNE, 30.06.2013 gününde oybirliğiyle karar verilmiştir
