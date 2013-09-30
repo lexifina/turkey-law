@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2012/33812 E. , 2013/32888 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık ... hakkında kasten yaralama kurulan hükme yönelik temyiz itirazlarının incelenmesinde:
+Sanığın 04.05.2011 tarihinde tebliğ olunan kararı 1412 sayılı CMUK'un 310/1 maddesinde öngörülen 1 haftalık yasal süreden sonra 24.05.2011 tarihinde temyiz etmesi karşısında, sanığın temyiz isteminin 5320 sayılı yasanın 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 317 maddesi uyarınca istem gibi REDDİNE,
+2) Sanık ... hakkında kasten yaralama suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde:
+Tekerrüre esas sabıka kaydı olan sanık hakkında 5237 sayılı TCK'nin 58/3.maddesine aykırı olarak seçimlik cezalardan hapis cezası yerine adli para cezasının tercih edilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın itirazlarının reddiyle hükmün istem gibi ONANMASINA, 30/09/2013 gününde oybirliğiyle karar verildi.
+
+...
+...
+...
+...
+...
+...
