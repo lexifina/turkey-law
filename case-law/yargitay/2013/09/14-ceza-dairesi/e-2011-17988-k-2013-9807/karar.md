@@ -1,0 +1,10 @@
+(Kapatılan)14. Ceza Dairesi 2011/17988 E. , 2013/9807 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'nın yapılan yargılamaları sonunda; sanık ...'in atılı suçtan mahkûmiyetine, sanık ...'ın beraatine dair Kayseri 2. Asliye Ceza Mahkemesinden verilen 30.03.2009 gün ve 2009/219 Esas, 2009/311 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında kurulan hükmün incelenmesinde;
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Sanık ... hakkında kurulan hükmün incelenmesine gelince;
+Sanık müdafiin sanık hakkında kurulan beraat hükmünü yalnızca vekâlet ücretine yönelik temyiz ettiği anlaşılmakla, bu yönde hükmün incelenmesine karar verilmekle gereği düşünüldü:
+1136 sayılı Avukatlık Kanunun 164 ve 168. maddeleri ile hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 5. fıkrası uyarınca beraat eden ve kendisini vekil ile temsil ettiren sanık yararına hazine aleyhine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, bu aykırılığın yeniden yargılamayı gerektiren bir hal teşkil etmemesi nedeni ile CMUK.nın 322. maddesi uyarınca hüküm fıkrasına "Sanığın kendisini vekil ile temsil ettirdiği anlaşılmakla, hüküm tarihindeki Avukatlık Asgari Ücret Tarifesi esas alınaak 575 TL maktu vekâlet ücretinin hazineden alınarak sanığa verilmesine" ibaresinin eklenmesi sureti ile hükmün DÜZELTİLEREK ONANMASINA, 30.09.2013 tarihinde oybirliğiyle karar verildi.
