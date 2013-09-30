@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/14519 E. , 2013/12422 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin ve ecrimisilin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7 ve 13. fıkralarında getirilen “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir.” ve “…bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” düzenlemeleri gereğince maktu vekalet ücreti yerine nispi vekalet ücreti takdir edilmesi ve maktu harç yerine nispi harç alınmasına karar verilmesi doğru değil ise de, bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden, gerekçeli kararın hüküm fıkrasının ikinci bendinde yer alan “kabul edilen miktar üzerinden hesaplanan 2.924,42 TL nispi karar harcından peşin alınan toplam 731,10 TL nin mahsubu ile bakiye kalan 2.193,32 TL harcın davalı idareden alınarak, hazineye irat kaydına" ibaresinin hükümden çıkartılarak yerine "alınması gereken 21,15 TL maktu karar harcının peşin alınan harçtan mahsubu ile fazla yatırılan harcın istem halinde davalıya iadesine, 21,15 TL harcın hazineye irad kaydına" ibaresinin yazılması; yine hüküm fıkrasının dördüncü bendinde yer alan “kabul edilen toplam miktar üzerinden hesaplanan 5.665,59 TL nispi ücreti vekaletin davalıdan alınarak davacıya verilmesine”ibaresinin hükümden çıkartılarak yerine "Davacı kendisini vekil ile temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesi Uyarınca takdir olunan 1.200,00TL ücreti vekaletin davalı ...'ndan alınarak davacıya verilmesine" ibaresinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı fazla alınan temyiz peşin harcının istek halinde temyiz edene iadesine, 30.09.2013 gününde oybirliğiyle karar verildi.
