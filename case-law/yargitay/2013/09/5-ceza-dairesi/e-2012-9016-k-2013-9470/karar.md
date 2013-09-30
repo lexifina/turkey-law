@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2012/9016 E. , 2013/9470 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme, mala zarar verme, kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+6217 sayılı Kanunla 5320 sayılı Kanuna eklenen geçici 2. madde gereğince cezaların miktarına göre kesin olan ve temyizi kabil olmayan sanık ... hakkında kasten yaralama, sanık ... hakkında ise mala zarar verme suçlarından verilen mahkumiyet hükümlerine yönelik temyiz istemlerinin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK’nın 317. maddesi uyarınca REDDİNE, temyiz incelemesinin sanık ... hakkında görevi yaptırmamak için direnme suçundan verilen mahkumiyet hükmü ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5271 sayılı CMK'nın 231/5. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması kararının verilebilmesi için, aynı maddenin 6. fıkrasında zararın ödenmesi koşulu öngörülmüş ise de, bu koşulun aranabilmesi için suçun niteliği veya işleniş biçimine ve doğurduğu sonuçlarına göre ortada maddi bir zararın bulunmasının zorunlu olduğu, buna karşın görevi yaptırmamak için direnme suçu kamu idaresine karşı suçlar arasında yer alıp, kamu idaresinin iradesine karşı işlenmesi nedeniyle, direnme eyleminin meydana getirdiği bir zarardan söz edilemeyeceği gözetilerek, daha önce işlediği kasıtlı bir suç bulunmayan sanığın kişilik özellikleri ve duruşmadaki tutum ve davranışları irdelenerek yeniden suç işleyip işlemeyeceği hususunda ulaşılacak kanaate göre, hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken, 231/6. maddedeki objektif ve subjektif koşullar değerlendirilmeksizin "aynen iade ya da tazmin suretiyle katılan sanık ...'ın zararını gidermemesi, katılan sanık ...'ın sanıktan ısrarla şikayetçi olması dikkate alınarak yasal koşulları bulunmadığından" şeklinde yasal ve yeterli olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına hükmedilmesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK’nın 321. maddesi uyarınca BOZULMASINA, 30/09/2013 tarihinde oybirliğiyle karar verildi.
