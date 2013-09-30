@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2013/11377 E. , 2013/16004 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 28.02.2013 gün ve 2012/25500 Esas - 2013/3372 Karar sayılı ilama karşı davalı vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+-K A R A R-
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemli davanın kabulüne dair karar davacı idare vekilinin temyizi üzerine Dairemizce bozulmuş bu bozma kararına karşı davalı vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre; davalı vekilinin aşağıdaki bent yapsamı dışında kalan sair karar düzeltme istekleri HUMK'nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Ancak;
+6459 sayılı Yasanın 6. maddesi ile 2942 sayılı Kamulaştırma Kanununun 10. maddesine 8. fıkradan sonra gelmek üzere “Kamulaştırma bedelinin tespiti için açılan davanın dört ay içinde sonuçlandırılamaması halinde, tespit edilen bedele bu sürenin bitimi tarihinden itibaren kanuni faiz işletilir.” hükmü eklenmiş olduğundan,
+Davalı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 28.02.2013 gün ve 2012/25500 esas 2013/3372 sayılı bozma kararının sonuna ayrı bir bent olarak (2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca dava dört aylık süre içinde sonuçlandırılamadığından tespit edilen bedele bu sürenin bitim tarihi olan 16.10.2012 tarihinden itibaren karar tarihine kadar geçen süre için faiz işletilmesi gerektiğinin düşünülmemesi) cümlesinin yazılmasına, diğer bozma nedenlerinin aynen muhafazasına, bu düzeltmenin Dairemizdeki karar aslına da İŞLENMESİNE, davalının karar düzeltme harcı ile davacının temyiz harcının istenildiğinde iadesine, temyize başvurma harcının Hazineye irad kaydedilmesine, 30.09.2013 gününde oybirliğiyle karar verildi.
