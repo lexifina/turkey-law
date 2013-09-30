@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2013/12700 E. , 2013/17001 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Erzurum 2. Asliye Hukuk Mahkemesi’nce verilen 29/03/2012 gün ve 2008/348-2012/149 sayılı hükmün Yargıtayca incelenmesi taraf vekilleri tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü
+Dairemiz'in 2012/15337 E. 2013/13122 K. Sayılı 25.06.2013 tarihli kararı ile, "Mahkemece verilen karar taraf vekilleri tarafından temyiz edilmiş olup, dosyanın yapılan ilk incelemesinde, aleyhine hüküm tesis edilen davalı tarafa ilamın tebliğ edildiğine dair PTT ekran çıktısının dosya arasında mevcut olduğu, ancak tebliğ mazbatasının aslının heyetçe incelenmesi gerekli görüldüğünden, davalı tarafa ilam tebliğ edilmiş ise tebliğ evrakının dosyaya konulması için dosyanın mahalline geri çevrilmesine" karar verilmiştir. Mahkemece belirtilen eksiklik giderilmeden ve hiçbir işlem yapılmadan dosyanın temyiz incelemesi için gönderildiği anlaşılmıştır.
+Bu itibarla, davalı tarafa yapılan tebliğ mazbatasının aslının araştırılması ile dosyaya konulması, gerekirse PTT ile yazışma yapılarak gerekçeli kararın davalı tarafa tebliğ tarihinin sorulması ile belirtilen eksikliğin titizlikle yerine getirildikten sonra dosyanın temyiz incelemesi için gönderilmesi, aksi halde ilgililer hakkında yasal sorumluluk doğuracağının unutulmaması, her halükarda davacı vekilinin temyiz itirazlarının incelenmesi amacıyla, Dairemiz'e gönderilmek üzere, dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan eksikliğin giderilmesi amacıyla, dosyanın mahalline GERİ ÇEVRİLMESİNE, 30.09.2013 tarihinde oybirliğiyle karar verildi.
