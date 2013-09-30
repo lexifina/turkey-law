@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/17986 E. , 2013/9811 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan (2'şer kez) sanıklar ... ve ...'nın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Muğla 2. Asliye Ceza Mahkemesinden verilen 26.05.2009 gün ve 2007/501 Esas, 2009/643 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... müdafileri ve sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümden sonra 25.02.2013 hakim havale tarihli ... imzalı dilekçe ile dosyada ... olarak belirtilen şahsın, aşamalarda kendisinin kimlik bilgilerini kullanarak savunma yaptığı, ibraz edilen kimlik belgesinin sahte olduğu, dava konusu olayla ilgisinin bulunmadığının belirtilmesi karşısında, belirtilen hususların gerekirse gerçek sanığa ilişkin teşhis işlemi de yaptırılmak suretiyle araştırılarak sonucuna göre hüküm kurulması lüzumu,
+Bozmayı gerektirmiş, sanık ... müdafileri ve sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 30.09.2013 tarihinde oybirliğiyle karar verildi.
