@@ -1,0 +1,17 @@
+7. Ceza Dairesi 2012/24692 E. , 2013/19739 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı yasaya muhalefet
+HÜKÜM : Hükümlülüğe, ertelemeye, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Şikayetçi Enerji Piyasası Düzenleme Kurumu kamu davasından usulüne uygun olarak haberdar edilmemiş ve davaya katılmamış ise de, 5271 sayılı CMK'nın 260.maddesi gereğince, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için yasa yollarının açık olduğu gözetilip, şikayetçi kurumun suçtan zarar görme olasılığına göre sanık hakkında kurulan hükmü temyize hakkı bulunduğu belirlenerek yapılan incelemede;
+Sair temyiz itirazları yerinde değilse de;
+1-Davaya katılma hakkı bulunmayan Gümrük İdaresinin katılan olarak kabulü hukuken geçersiz olup, lehine dilekçe yazım ücreti hükmedilemeyeceğinin gözetilmemesi,
+2-Gün adli para cezası paraya çevrilirken, uygulama maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nun 232/6. maddesine aykırı davranılması,
+3-5237 sayılı TCK'nun 53.maddesinin 3.fıkrası uyarınca, mahkum olduğu hapis cezası ertelenen sanık hakkında anılan maddenin 1.fıkrasının (c) bendinde yazılı kendi altsoyu dışında kalanlarla ilgili hak ve yetkilerden ise cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı olup. katılan vekilinin ve sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322.maddesi uyarınca, hükmün gümrük idaresine dilekçe yazım ücreti tayin edilmesine ilişkin 14.fıkrasının çıkartılması ile gün adli para cezasının belirlenmesine
+ilişkin hükmün 2.bendine "..4 gün para cezası..." ibaresinden sonra gelmek üzere "5237 sayılı TCK'nın 52/2.maddesi gereğince" ibaresinin eklenmesi ve sanık hakkında "5237 sayılı TCK.nun 53.maddesinin uygulanmasına ilişkin fıkra çıkarılarak yerine "5237 sayılı TCK.nun 53/1-a.b.d.e bentlerinde belirtilen haklarından aynı maddenin 2.fıkrası uyarınca hapis cezasının infazı tamamlanıncaya; 53/1-c maddesinde yazılı haklardan ise anılan maddenin 3.fıkrası gereğince, kendi altsoyu dışındaki diğer kişilere yönelik bu hakları bakımından da hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına" ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 30.09.2013 gününde oyçokluğuyla karar verildi.
+KARŞI OY
+1- EPDK'nın duruşmadan haberdar edilmemesi nedeniyle CMK 234. maddeye muhalefet edilmesi,
+2- Gümrükler Genel Müdürlüğü'nün 18157 sayı ve 22/07/2008 tarihli yazısı ile eşyanın müsaderesinin mümkün olmaması halinde gümrüklenmiş değer ya da kaim değeri eşit tutarda zararın sanıktan tahsili ile kamu zararının karşılanacağı benzer dosyalarda bildirilmiş olması nedeniyle mevcut davada da suç eşyasına el konulmuş ve zoralımına karar verilmiş olmasına göre aynı husus EPDK için de söz konusu olup, zoralım nedeniyle idarenin zararı olmamasına rağmen "zararın giderilmediği" gerekçesiyle ayrıca CMK 231/9.fıkraya göre tazminatın denetim süresince de giderilmesi mümkün olduğundan CMK 231.maddenin sanık ... bakımından uygulanmaması usul ve yasaya aykırı olup hükmün bozulması gerektiği düşüncesiyle, çoğunluğun düzeltilerek onama kararına katılmıyorum.
