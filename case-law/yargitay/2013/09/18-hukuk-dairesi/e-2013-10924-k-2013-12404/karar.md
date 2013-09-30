@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/10924 E. , 2013/12404 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece yapılan araştırma ve inceleme ile alınan bilirkişi raporu hüküm kurmaya yeterli değildir.
+Şöyle ki;
+2942 sayılı Kamulaştırma Yasası'nın 4650 sayılı Yasayla değişik11. maddesinin birinci fıkrasının (g) bendi gereğince arsalarda kamulaştırma gününden önceki özel amacı olmayan emsal satışlara göre değer tespiti gerekir. Dosyadaki belgelerden, bilirkişi kurulunca somut emsal olarak incelenen İstiklal Mahallesi 78 ada 47 parsel sayılı taşınmazın m²' si 185,95 TL olduğu belirtilerek bu bedel emsal olarak incelenmiş ise de; mertekare değerinin emsal taşınmazın emlak vergisi bildirim değeri üzerinden hesaplanmış olması ve bilirkişi raporuna esas alınan emsalin satışının olmadığı anlaşıldığından, bu nitelikteki taşınmazın bedeli yasanın öngördüğü “emsal satış” fiyatı anlamında kabul edilemez.
+Buna göre; emsal alınan taşınmazın, dava konusu taşınmazın değerinin tespitinde geçerli bir emsal olmadığı anlaşıldığından mahkemece, tarafların bildireceği ya da re'sen getirtilecek kayıtlar üzerinden yukarıda açıklanan ilkelere uygun taşınmaz satışları araştırılarak emsal olabilme niteliklerine uygun bulunanlar tespit edilip bu emsallerin 11. maddenin (d) bendinde öngörülen vergiye esas olmak üzere ilgili belediyelerce bulundukları cadde veya sokak için değerlendirme tarihindeki asgari m² değerleri getirtilip, dava konusu taşınmazın değerlendirme, emsal taşınmazların ise değerlendirmeye esas alınan satış tarihleri itibarıyla imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıkları da belediye imar müdürlüğü ve tapu müdürlüklerinden araştırılıp bu emsallere göre ve ayrıntılı olarak karşılaştırma yapan raporlar alınarak oluşacak duruma göre karar verilmesi gerektiğinin düşünülmemesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 30.09.2013 gününde oybirliğiyle karar verildi.
