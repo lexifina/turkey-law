@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2013/13215 E. , 2013/13003 K.
+
+"İçtihat Metni"Davacılar ... vd. ile davalılar ... Ltd. Şti., ... ve ... Sigorta A.Ş. arasındaki dava hakkında Kartal 1.Asliye Hukuk Mahkemesinden verilen 23.11.2011 gün ve 2010/182-2011/575 sayılı hüküm Dairemizin 19.2.2013 gün ve 2012/4237 E. ve 2013/1973 K. sayılı kararı ile düzeltilerek onanmasına karar verilmişti. Süresi içinde davalılar ... Ltd. Şti. ve ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 219,00 TL para cezasının davalılar Mandıra Süt Ür. Giy. San. Paz. ve Tic. Ltd. Şti ve ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 50,45 TL peşin harcın karar düzeltme harcına mahsubuna 30.9.2013 tarihinde oybirliğiyle karar verildi.
