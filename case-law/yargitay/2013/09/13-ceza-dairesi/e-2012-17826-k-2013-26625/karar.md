@@ -1,0 +1,15 @@
+(Kapatılan)13. Ceza Dairesi 2012/17826 E. , 2013/26625 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal etmek, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I- Sanık hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesinde;
+Dairemizce de benimsenen ve Yargıtay CGK'nın 26.03.2013 günlü, 2012/6-1232 esas ve 2013/106 karar sayılı içtihadında belirtildiği üzere, çalınan malın 3. kişiye satılması halinde; TCK'nın 168. maddesinin uygulanabilmesi için hırsızlık suçunun failinin, sattığı yeri veya kişiyi söyleyerek çalınan malın, hırsızlık suçunun mağduruna iadesini sağlamasının yetmeyeceği, failin bizzat pişmanlık göstererek, satın alan iyiniyetli ise; sattığı yeri veya kişiyi söyleyerek çalınan malın hırsızlık suçunun mağduruna iadesini sağlaması yanında aynen geri verme veya tazmin suretiyle satın alanın zararını da gidermesi, kötü niyetliyse; satın alandan elde ettiği para veya sağladığı menfaati, kazanç müsaderesine konu edilmek üzere soruşturma makamlarına teslim etmesi gerektiği, somut olayda, satın alan ... hakkında TCK'nın 165. maddesinden kovuşturma yapılmasına yer olmadığına karar verildiğine göre, iyiniyetli olarak kabul edilmesi gereken satın alana ödediği paranın da iade edilmesi halinde, sanık hakkında etkin pişmanlık hükümleri uygulanabileceği açıklanan nedenle TCK'nın 168/1. maddesinin uygulanma koşulları bulunmadığı anlaşılmakla tebliğnamede bozma isteyen düşünceye iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ... ...'ın temyiz itirazı yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin tebliğnameye kısmen uygun olarak ONANMASINA,
+II- Sanık hakkında konut dokunulmazlığını ihlal suçundan kurulan hükmün temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Katılanın, konut dokunulmazlığını bozma suçundan maddi olarak zararının bulunmadığının anlaşılması karşısında; CMK'nın 231/6-c maddesinde belirtilen koşulun gerçekleşmesi için suçun işlenmesiyle mağdurun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tamamen giderilmesinde, maddi zararın esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği dikkate alınarak hükmün açıklanmasının geri bırakılmasıyla ilgili olarak bir karar verilmesi gerekirken, katılanın zararının giderilmediğinden bahisle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık ... ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 30.09.2013 gününde oybirliğiyle karar verildi.
