@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2012/6055 E. , 2013/15895 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca duruşmalı olarak incelenmesi istenilmiş ve isteğin süresinde olduğu anlaşılmış ise de duruşma masrafları yatırılmadığından duruşma isteminin reddine, dosyanın duruşmasız olarak incelenmesine karar verildi. Gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kapsamı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına göre mahkemece oluşturulan kararda bir isabetsizlik bulunmadığından davalı ...'nın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 5,90 TL harcın davalı ...'dan alınmasına, 30.09.2013 gününde oybirliğiyle karar verildi.
