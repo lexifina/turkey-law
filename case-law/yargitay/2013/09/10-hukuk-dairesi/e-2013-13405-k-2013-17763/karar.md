@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2013/13405 E. , 2013/17763 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava rücuan tazminat istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak hükümde belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı Kurum vekilinin, sair temyiz itirazlarının reddi gerekir.
+2-Hüküm tarihinde yürürlükte bulunan Hukuk Muhakemeleri Kanununun 297. maddesinin 1. fıkrasının (b) bendinde, hükümde tarafların ve davaya katılanların kimlikleri ile ... Cumhuriyeti kimlik numarası, varsa kanuni temsilci ve vekillerinin ad ve soyadları ile adreslerinin gösterilmesinin gerektiği hüküm altına alınmıştır. Mahkemece, anılan yasal düzenlemenin amir hükmüne aykırı olarak, davalı ... (...) Madencilik Sanayi Yatırım İşletmeleri A.Ş.’nin ismine karar başlığında yer verilmesi isabetsizdir.
+3-Birleşen davada, davacı Kurumun davalı ... (...) Madencilik Sanayi Yatırım İşletmeleri A.Ş. hakkında asıl davadaki talep yönünden de dava açarak istemde bulunduğu gözetilmeksizin, Hukuk Muhakemeleri Kanununun 297. maddesinin 2. fıkrasının “Hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.” hükmüne aykırı olarak, anılan talep yönünden aleyhe veya lehe karar verilmemesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi, yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Mahkeme ilamının karar başlığına, “Davalı:... Madencilik A.Ş. ... Mevki No:1 Soma-... vekili:Av. ... ... Caddesi No:1 K:1 Soma-...” rakam ve sözcüklerinin yazılmasına, hüküm fıkrasının 1. bendinin 2. alt bendindeki “Ltd Şti” harflerinden sonra gelmek üzere “ve Tilega (Gürmin) Madencilik Sanayi Yatırım İşletmeleri A.Ş.” sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 30.09.2013 gününde oybirliğiyle karar verildi
