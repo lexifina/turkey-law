@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/6832 E. , 2013/13937 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Sanık ...'in ;765 sayılı TCK'nun 342/1, 59/2. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile
+
+I-Dolandırıcılık suçundan verilen mahkumiyet kararlarına yönelik sanıklar müdafiinin temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanıklara yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+II-Sanıklar müdafiinin resmi belgede sahtecilik suçundan verilen mahkumiyet kararlarına yönelik temyiz itirazlarının incelenmesine gelince;
+Resmi evrakta sahtecilik suçunu işlediklerinden bahisle açılan kamu davasında; sanıkların birbirini suçlayan çelişkili beyanlarda bulundukları ve aralarında menfaat çatışması olduğu gözetilerek 1136 sayılı Avukatlık Kanununun 38/1-b ve CMK.nun 152. maddeleri uyarınca ayrı müdafiiler atanması gerekirken her iki sanığa aynı müdafiin atanması suretiyle savunma haklarının kısıtlanması,
+Yasaya aykırı, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 30.09.2013 gününde oybirliğiyle karar verildi.
