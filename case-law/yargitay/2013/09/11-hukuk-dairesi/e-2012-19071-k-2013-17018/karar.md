@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2012/19071 E. , 2013/17018 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İSTANBUL 3.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 3.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce bozmaya uyularak verilen 05.07.2012 tarih ve 2012/108-2012/172 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, Galatasaray Profesyonel Futbol Takımı"nın posterini ayrı boy veya gazete sayfası olarak yayınlamanın kulüpten izin alınmasına veya sözleşme yapılmasına bağlı olduğu halde, davalı tarafından basımı ve yayımı gerçekleştirilen Fanatik Gazetesi'nin 29.04.2002 tarihli nüshasında futbol takımının posterini sözleşme yapmaksızın ve izin almaksızın yayınlandığını ileri sürerek, 50.000 USD telif hakkı bedelinin dava tarihindeki kur üzerinden hesaplanmak suretiyle Türk Lirası karşılığının dava tarihinden itibaren reeskont faizi ile tahsilini talep ve dava etmiştir.
+Davalı vekili, dava konusu fotoğrafın eser olmadığını, muhabirlerinin oyun sahasında çekilmiş ve günlük hadiseye ilişkin olan alelade fotoğrafların büyütülerek yayınlanması için izin alma yükümlülüğü bulunmadığını, fotoğrafların futbolculara ait olduğunu dolayısıyla davacının aktif dava ehliyeti olmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, bozmaya uyularak yapılan yargılama sonucunda, davanın 29.04.002 tarihli Fanatik Gazetesi'nde yayınlanan ve davacı tarafın şampiyonluğu ile ilgili haberin devamı niteliğindeki gazetenin 25. sayfasında tam boy verilen, takım oyuncularını gösterir fotoğrafın, takımın taraftarlarına yönelik ilgi çerçevesinde bulunduğu ve fotoğrafın yayınlanmasında kamu yararı olduğu, gazete dışında poster niteliğinde özel bir baskı yapılmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,15 TL temyiz ilam harcının temyiz edenden alınmasına, 30.09.2013 tarihinde oybirliğiyle karar verildi.
