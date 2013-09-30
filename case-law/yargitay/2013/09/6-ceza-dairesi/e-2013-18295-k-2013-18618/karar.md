@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2013/18295 E. , 2013/18618 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay Cumhuriyet Başsavcılığının 13.5.2013 günlü kenar yazısı ile Dairemize gönderilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+5252 sayılı Yasanın 9/3. maddesi uyarınca sanıklar yararına olan hükmün, önceki ve sonraki yasaların ilgili bütün maddelerinin olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı gözetilmeyip, 5237 sayılı Yasaya göre verilmesi gereken ceza denetime olanak sağlayacak biçimde belirlenmeden hüküm kurulmuş ise de, 765 sayılı Yasanın sanıklar lehe olduğu ve sanık ...'in adli sicil kaydına göre eski hükümlülüğünün bulunması, sanık ... yönünden erteleme ile ilgili yapılan değerlendirmede suç işlemeyeceği yönünde kanaat oluşmadığı gerekçesi ile talebin reddine karar verildiği ve bunun da 5271 sayılı CMK’nın 231/6-b maddesi uyarınca aranan subjektif şartlardan olduğu dikkate alındığında, sanıklar hakkında karar tarihinden sonra yürürlüğe giren 5271 sayılı CMK’nın 231.maddesinin uygulama olanağının bulunmadığı anlaşılmakla yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Yargılama giderlerinin her bir sanığın sebep olduğu tutar kadar ayrı ayrı yükletilmesi gerektiği gözetilmeden, “müteselsilen” alınmasına karar verilmesi suretiyle 5271 sayılı CMK’nun 326/2. maddesine aykırı davranılması,
+Bozmayı gerektirmiş,sanıklar ... ve ... savunmanlarının temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasındaki yargılama giderlerinin dayanışmalı alınmasına ilişkin bölüm çıkarılarak, “sanıklar için ortak yapılan 84,30 TL yargılama giderinin sanıkların payına düşen oranda ayrı ayrı alınmasına” cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün kısmen istem gibi DÜZELTİLEREK ONANMASINA, 30.09.2013 gününde oybirliğiyle karar verildi.
