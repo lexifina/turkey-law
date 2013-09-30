@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2012/25084 E. , 2013/18930 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülüğe, ertelemeye, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi ve ele geçen eşyanın niteliği itibariyle sanığın eyleminin 5752 sayılı Yasa ile değişik 4733 sayılı Yasa'nın 8/4. fıkrası kapsamında kaldığı düşünülmeden 5607 sayılı Yasa'ya muhalefetten yazılı şekilde hüküm kurulması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Suçtan zarar görmeyen ve davaya katılma hakkı olmayan gümrük idaresi lehine vekalet ücretine hükmedilmesi ve dava konusu eşyanın, nakil vasıtasının yüküne göre miktar ve hacim bakımından tamamını veya ağırlıklı bölümünü oluşturmadığı gibi nakil aracında zula bulunmadığı, ayrıca nakil vasıtasının müsaderesinin işlenen suça nazaran daha ağır sonuçları doğuracağı ve bu nedenle hakkaniyete de aykırı olacağı dikkate alınarak, nakil vasıtasının iadesi yerine yazılı şekilde müsaderesine karar verilmesi,
+Yasaya aykırı, sanıkların temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca, "Müdahil kendisini vekille temsil ettirdiğinde Avukatlık Asgari Ücret Tarifesinin 12.maddesine göre 500 TL maktu avukatlık ücretinin sanıklardan müteselsilen alınarak katılan idareye verilmesine," ile "Karar tarihi itibariyle yürürlükte olan 5607 sayılı yasanın 13/a-b maddeleri ve TCK.nun 54.maddesi gereği nakil aracının kaçak eşyanın taşıma aracı yüküne göre miktar veya hacim bakımından tamamını ve ağırlıklı bölümünü oluşturması veya naklinin bu aracın kullanılmasını gerekli kıldığı anlaşılmakla 22 KA 472 plakalı nakil aracının müsaderesine," kısmın hüküm fıkrasından çıkarılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, hükmün sair kısımlarının aynen bırakılmasına, 30.09.2013 günü oybirliğiyle karar verildi.
