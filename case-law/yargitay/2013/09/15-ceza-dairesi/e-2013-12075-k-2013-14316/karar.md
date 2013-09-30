@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2013/12075 E. , 2013/14316 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Yargıtay Büyük Genel Kurulunun 21/01/2013 gün ve 2013/1 sayılı kararının Yargıtay Ceza Daireleri İşbölümünü düzenleyen II nolu bölümün, ortak hükümler başlığının 2. bendinde, "İstisnalar dışında, bu ... bölümüne dayalı olarak dairelerce dosya devri yapılamayacağı gibi her daire önceki ... bölümü gereğince kendisine gelmiş olan işler ile daha önce kendisine gelmiş olmakla bozma veya herhangi bir nedenle daire dışına gönderdiği işlerden geri gelenlere bakmaya devam edecektir" hükmüne yer verilmiştir.
+İncelenen dosya içeriğine göre;
+... 3. Asliye Ceza Mahkemesi'nin 15/02/2007 tarih ve 2006/1 Esas, 2007/233 Karar sayılı kararı ile sanık hakkında verilen hüküm, Yargıtay 9. Ceza Dairesi'nin 04/11/2010 tarih, 2009/74 Esas ve 2010/11463 Karar sayılı kararı ile bozularak mahalline gönderilmiştir.
+Açıklanan nedenlerle Yargıtay Kanunu'nun Değişik 14. maddesi ve Yargıtay Büyük Genel Kurulu'nun 21/01/2013 gün ve 2013/1 sayılı kararı gereğince temyiz incelemesi Yüksek (9.) Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daire'ye gönderilmesine, 30/09/2013 tarihinde oybirliğiyle karar verildi.
