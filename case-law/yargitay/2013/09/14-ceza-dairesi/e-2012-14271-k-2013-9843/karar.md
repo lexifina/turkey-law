@@ -1,0 +1,10 @@
+14. Ceza Dairesi 2012/14271 E. , 2013/9843 K.
+
+"İçtihat Metni"
+
+Hürriyeti tahdit suçundan sanık ...'ın yapılan yargılaması sonunda, kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine dair Antalya 1. Ağır Ceza Mahkemesinden verilen 29.06.2010 gün ve 2004/720 Esas, 2010/257 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı TCK.nın 53/3. maddesine göre 53/1-c maddesinde yer alan sadece kendi alt soyu üzerindeki velâyet, vesayet ve kayyımlık yetkileri ile ilgili hak yoksunluğunun koşullu salıvermeden sonra uygulanamayacağı, kendi alt soyu üzerindeki vesayet ve kayyımlık yetkileri dışındaki vesayet ve kayyımlık yetkileri bakımından cezanın infazının tamamlanmasına kadar uygulanacağı gözetilmeden, 53/1-c maddesindeki hakların tamamından yoksunluğun koşullu salıverilme tarihine kadar uygulanmasına karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın CMUK.nın 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan 5237 sayılı TCK.nın 53. maddesi gereğince hükmedilen hak yoksunluğu ile ilgili bölüm hükümden çıkarılarak, yerine ''Sanığın 5237 sayılı TCK.nın 53/3. maddesine göre 53/1-c maddesinde yer alan kendi alt soyu üzerindeki velâyet, vesayet ve kayyımlık yetkileri ile haklarından koşullu salıverilme tarihine, 53/1. maddesinde yazılı diğer haklardan 53/2. maddesi gereğince hapis cezasının infazı
+tamamlanıncaya kadar yoksun bırakılmasına'' ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 30.09.2013 tarihinde oybirliğiyle karar verildi.
