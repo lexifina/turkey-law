@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2013/17525 E. , 2013/13804 K.
+
+"İçtihat Metni"MAHKEMESİ :........ Hukuk Mahkemesi
+DAVA TÜRÜ : Borca itiraz
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+KARAR
+
+Alacaklı tarafından başlatılan ilamlı takibe karşı borçlu ........ vekilinin ilamda yer alan vekalet ücreti, yargılama gideri ve harç alacaklarının davalılardan alınarak, davacıya verilmesine karar verilip, davalıların müşterek ve müteselsilen sorumluluğu yönünde hüküm kurulmadığı halde bu alacakların tamamının davalılardan biri olan borçlu ........den talep edildiğini ve ilamda yer almayan 482,00 TL karar tebliğ gideri istendiğini açıklayarak, takibin iptali istemi ile ........ Mahkemesi'ne başvurduğu, Mahkemece, davacı alacaklının ilam gereğince davalılardan herhangi birinden ilamda hükmedilen yargılama gideri ve vekalet ücretinin tahsilini talep edebileceği gerekçesiyle davacının bu yöndeki şikayetlerinin reddine, ancak takibe konu ilamda 482,00 TL karar tebliğ pulundan bahsedilmediğinden davacının bu yöndeki şikayetinin kabulü ile 482,00 TL karar tebliğ pulu yönünden takibin iptaline, kalan kısım yönünden takibin devamına karar verildiği anlaşılmaktadır.
+Takibin dayanağı ... 2. Asliye Hukuk Mahkemesi’nin 31.12.2012 tarih 2011/214 Esas ve 2012/524 Karar sayılı ilamında tahsiline karar verilen vekalet ücreti, yargılama gideri ve harç alacaklarının davalılardan müşterek ve müteselsilen tahsili yönünde hüküm tesis edilmediğinden davalılar arasındaki sorumluluğun eşit olduğunun kabulü gerekir. Mahkemece aksine düşünceyle yazılı şekilde sonuca gidilmesi doğru değildir.
+SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine 30.09.2013 tarihinde oybirliğiyle karar verildi.
