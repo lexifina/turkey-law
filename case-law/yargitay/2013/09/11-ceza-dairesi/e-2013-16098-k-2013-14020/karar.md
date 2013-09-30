@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2013/16098 E. , 2013/14020 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, İftira
+HÜKÜM : Mahkumiyet
+
+Tekerrüre esas sabıkası olan sanık hakkında TCK.nun 58. maddesinin uygulanmaması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+I- İftira suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Daha önce kasıtlı suçtan mahkûmiyeti bulunması nedeniyle 5728 sayılı Yasa ile değişik CMK’nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II- Resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazının incelenmesine gelince;
+Daha önce kasıtlı suçtan mahkûmiyeti bulunması nedeniyle 5728 sayılı Yasa ile değişik CMK’nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5237 sayılı TCK.nun 43. maddesinin uygulanabilmesi için “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” gerektiği sanığın suça konu nüfus cüzdanı ile sürücü belgesini aynı anda kullanmak şeklinde gerçekleşen eylemi nedeniyle sahte belgelerin farklı tarihlerde yapıldığına dair kesin delil bulunmayıp, fiilin aynı anda işlendiğinin kabul edilmesi gerekliliği karşısında zincirleme suç hükümlerinin uygulanamayacağı, eylemin kül halinde 5237 sayılı Yasanın 204/1 maddesinde öngörülen resmi belgede sahtecilik suçunu oluşturacağı gözetilmeden, yazılı şekilde, fazla ceza tayini,
+Yasaya aykırı; sanığın temyiz itirazı bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma
+yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasında yer alan 5237 sayılı TCK’nun 43. maddesinin uygulanmasına ilişkin bölümün çıkartılıp yerine sonuç cezanın “1 yıl 8 ay hapis” cezasına indirilmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30.09.2013 gününde oybirliği ile karar verildi.
