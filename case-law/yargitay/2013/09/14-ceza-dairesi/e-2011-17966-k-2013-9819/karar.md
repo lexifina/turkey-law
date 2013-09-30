@@ -1,0 +1,10 @@
+14. Ceza Dairesi 2011/17966 E. , 2013/9819 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından sanıklar ... ve ...'in yapılan yargılamaları sonunda; atılı suçlardan beraatlerine dair Vezirköprü Asliye Ceza Mahkemesinden verilen 20.01.2009 gün ve 2007/370 Esas, 2009/2 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... müdafii ve O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar hakkında kişiyi hürriyetinden yoksun kılma suçundan verilen hükümlerin incelenmesinde;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan, sanık müdafii ve O Yer Cumhuriyet Savcısının yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+Sanıklar hakkında kasten yaralama suçundan verilen hükümlerin incelemesinde;
+Mağdurenin aşamalardaki istikrarlı anlatımlarında sanıklar ile çamlık denilen yerde oturdukları sırada, sanık ...'ın kendisinin arkasına geçip kollarından tuttuğunu, sanık ...'ın da tişörtünü yırtıp birkaç kez yumrukla vurduğunu beyan etmesi, olaydan hemen sonra Uzunköprü Devlet hastanesince düzenlenen 11.04.2007 ve 12.04.2007 tarihli doktor raporlarında mağdurenin boyun kısmında çok sayıda ekimoz ve yüzeysel sıyrık, her iki periorbital bölgede hematom ve ekimoz bulunduğu, yaralanmanın basit tıbbi müdahele ile giderilebilecek düzeyde olduğu yönünde rapor tanzim edilmesi, tanık Sezai Eren'in de aşamalarda mağdurenin sanıklardan dayak yediğini anlatıp kendisinden yardım istediğini belirtmesi ve tüm dosya içeriğine göre; sanıkların iştirak halinde kasten yaralama suçunu işledikleri sabit olduğu halde bu suçtan mahkûmiyetleri yerine dosya kapsamına uygun düşmeyen ve yasal olmayan gerekçelerle yazılı şekilde beraatine karar verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 30.09.2013 tarihinde oybirliğiyle karar verildi.
