@@ -1,0 +1,7 @@
+14. Ceza Dairesi 2011/14309 E. , 2013/9862 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma, konut dokunulmazlığını ihlal ve trafik güvenliğini tehlikeye sokma suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Hakkari Asliye Ceza Mahkemesinden verilen 03.12.2009 gün ve 2009/366 Esas, 2009/454 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanık hakkında trafik güvenliğini tehlikeye sokma suçundan verilen cezanın miktar ve türüne göre hükmün 21.07.2004 gün ve 25529 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5219/3-B sayılı Kanunun ile değişik CMUK.nın 305. maddesi uyarınca hüküm tarihine göre temyizi mümkün olmadığından sanık müdafiin temyiz isteminin 5320 sayılı yasanın 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİYLE, incelemenin sanık hakkında kişiyi hürriyetinden yoksun kılma ve konut dokunulmazlığını ihlal suçlarından kurulan hükümlerle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 30.09.2013 tarihinde oybirliğiyle karar verildi.
