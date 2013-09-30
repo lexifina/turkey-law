@@ -1,0 +1,19 @@
+20. Hukuk Dairesi 2013/6011 E. , 2013/8539 K.
+
+"İçtihat Metni"
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı Orman Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Dairemizin 31.10.2011 gün ve 2011/8430 - 12345 sayılı iade kararı ile, yörede 1972 yılında yapılıp kesinleşen orman tahdidi ile 2005 yılında yapılmış orman kadastrolarının işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanaklarının eksiksiz bir biçimde tamamı ile belirtilen orman kadastrolarında taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı ve orijinalinden çekilmiş orman tahdit harita örnekleri ile parselin içinde yer aldığı orman parseline ilişkin olarak arazi kadastrosu sırasında tutanak düzenlenip düzenlenmediği, tutanak düzenlenmiş ise tutanak örneği ve tapu kayıt örneğinin, şayet 3402 sayılı Kanunun 22/son maddesine göre aktarma yapılarak tapuya tescil edilmişlerse buna ilişkin evrakın ve tapu kaydının temin edilerek dosya arasına konulması istenilmesine rağmen, gönderilen orman tahdit haritası renksiz olduğu gibi, tahdit haritasının yörede 1972 veya 2005 yılında yapılan hangi tahdide ilişkin olduğu da belli değildir. Ayrıca, çekişmeli taşınmazı ilgilendiren çalışma tutanakları gönderilmemiş ve Meriçler Köyü, 219 ada 174 parselin içinde yer aldığı orman parseline ilişkin olarak arazi kadastrosu sırasında tutanak düzenlenip düzenlenmediği hususlarında herhangi bir bilgi ve belge dosyaya konulmadan dosyanın gecikmeli bir şekilde 14.06.2013 tarihinde Daireye gönderildiği anlaşılmaktadır.
+İade kararlarının gereğinin aynen ve eksiksiz yerine getirilmesi zorunlu olup, aksi davranış işin sürüncemede kalmasına yol açacağından, ilgili personellerin sorumluluğunu doğurur. İade kararının gereğinin bu kez de aynen yerine getirilmemesi durumunda ilgililer hakkında görevi ihmal savıyla suç duyurusunda bulunulacaktır.
+Bu nedenle; 31.10.2011 gün ve 2011/8430 - 12345 sayılı iade kararında belirtildiği gibi,
+1) ıllarında yapılan orman tahditlerine ilişkin işe başlama, parsel sayılı taşınmaz ile ilgili çalışma tutanakları, işi bitirme ve mutlaka sonuçlarının askı ilan tutanaklarının eksiksiz bir biçimde tamamı ile belirtilen orman kadastrolarında parsel sayılı taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir (219 ada 174 parselin bulunduğu yerdeki Orman sınır noktalarını gösterir) onaylı ve orijinalinden çekilmiş (renksiz olmayan, orijinalinden çekilmiş olacak) orman tahdit harita örneklerinin,
+2) Ayrıca; parsel, bilirkişi krokisine göre dört tarafı orman ile çevrilidir. 219 ada 174 parseli dört yönden çevreleyen orman parseline ilişkin olarak arazi kadastrosu sırasında tutanak düzenlenip düzenlenmediği, tutanak düzenlenmiş ise tutanak örneği ve tapu kayıt örneğinin, şayet 3402 sayılı Kanunun 22/son maddesine göre aktarma yapılarak tapuya tescil edilmişlerse buna ilişkin evrakın ve tapu kaydı ile dava konusu 219 ada 174 parsel
+
+sayılı taşınmazı ve çevresini birlikte ada ve parsel sayılarını gösterir geniş kadastro paftası ve 65 numaralı Orman iç parseli içinde arazi kadastrosu sırasında tutanak düzenlenmiş ise, bu kadastro tutanaklarının onaylı örneklerinin,
+getirtilerek dosya arasına konulması,
+İade kararının bizzat mahkeme hâkimi tarafından titizlikle incelenerek ve önceki iade kararına gecikmeli cevap verildiği de dikkate alınarak bu kez geciktirilmeden ve dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin bütünü ile yerine getirilmesi,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 30.09.2013 günü oybirliği ile karar verildi.
