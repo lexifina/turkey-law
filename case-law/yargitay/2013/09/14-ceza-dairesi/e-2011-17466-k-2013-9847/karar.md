@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/17466 E. , 2013/9847 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan beraatine dair Konya 1. Asliye Ceza Mahkemesinden verilen 02.12.2009 gün ve 2008/728 Esas, 2009/876 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Katılanın tüm aşamalardaki ısrarlı beyanı, yaralanmaya ilişkin doktor raporu, tanık ...'nin “sanığın bir elinde parfüm şişesine benzer bir şişe tutup, diğer eliyle mağdurun bileğinden tutup, çekiştirdiğini gördük” şeklindeki anlatımı, savunma tanığı ...'un “müştekinin sanıktan kurtulmaya çalışırken yere düştüğünü gördüm” şeklindeki beyanları ile katılanın beyanlarının örtüşmesi, sanık ile katılanın daha önceden uzun yıllar gayri resmî birliktelikleri olması, tüm dosya kapsamındaki bilgi, belge ve beyanlardan sanığın katılana atılı hürriyetinden yoksun kılma suçuna teşebbüs eylemini işlediği gözetilmeden, sanık hakkında tanıkların anlatımları, katılanın istikrarlı beyanı reddedilmeden eksik ve yetersiz gerekçeyle beraat kararı verilmesi,
+Kanuna aykırı, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 30.09.2013 tarihinde oybirliğiyle karar verildi.
