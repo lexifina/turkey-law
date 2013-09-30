@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2012/8993 E. , 2013/9473 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgeyi yok etme
+HÜKÜM : Görevi ihmal suçundan mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında iddianamede resmi belgeyi yok etme suçlamasına ve TCK'nın 205/1. maddesine yer verildiği halde fiilin bölünmezliği ilkesine aykırı olacak şekilde eylem ihmali davranışla görevi kötüye kullanma olarak kabul edilip ek savunma hakkı tanınarak bu suçtan mahkumiyet, resmi evrakı yok etmek suçundan ise beraet kararı verilerek çelişki oluşturulması,
+Kabule göre de;
+Sanığa yüklenen suçun meydana getirdiği bir zarardan söz edilemeyeceği gözetilerek, kişilik özellikleri ve duruşmadaki tutum ve davranışları irdelenerek yeniden suç işleyip işlemeyeceği hususunda ulaşılacak kanaate göre, hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken, CMK'nın 231/6. maddesindeki objektif ve subjektif koşullar değerlendirilmeksizin ve Yargıtay Ceza Genel Kurulunun 03/06/2008 gün 2008/149-163, 13/11/2007 gün 2007/171-235 sayılı Kararlarında da belirtildiği üzere, hükmün açıklanmasının geri bırakılmasına karar verilip verilmeyeceğinin CMK'nın 231/5-6. maddesindeki şartlar gözetilmek suretiyle seçenek yaptırımlara çevirme ve erteleme gibi diğer kişiselleştirme nedenlerinden önce hakim tarafından, değerlendirilmesinin zorunlu bulunduğu gözetilmeden "...mağdurun kamu olması, ....mağdurun zararının tazmin edilemeyeceği kanaatiyle...” şeklinde yasal olmayan gerekçeyle ve cezanın ertelenmesi yönündeki uygulamayla çelişir biçimde 5271 sayılı CMK'nın 231/5. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Hükümden sonra 19/12/2010 tarihinde yürürlüğe giren 6086 sayılı Yasanın 1. maddesi ile TCK'nın 257/1-2. madde-fıkralarında yer alan “kazanç” sözcüğünün “menfaat” olarak değiştirilmesi, bu fıkralarda öngörülen cezaların alt ve üst sınırlarının indirilmesi ve 3. fıkra için yeni bir ceza ihdas edilmesi karşısında TCK'nın 7/2. madde-fıkrasındaki “suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur” hükmü gözetilerek, hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerle 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 30/09/2013 tarihinde oybirliğiyle karar verildi.
