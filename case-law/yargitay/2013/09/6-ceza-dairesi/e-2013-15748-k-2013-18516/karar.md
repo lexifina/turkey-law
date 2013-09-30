@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2013/15748 E. , 2013/18516 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanığın tutuklu bulunduğu Cezaevi İdaresi aracılığıyla mahkemeye gönderdiği 07.02.2013 günlü dilekçesinde, "Mahkemenizce 4 yıl 2 ay hapis cezası aldım, vermiş olduğunuz cezayı kabul ediyorum onanmasını istiyorum." şeklindeki ifadelerde geçen onama işleminin yerel mahkeme hükümlerinin Yargıtay tarafından incelenmesi sonucunda yerine getirdiği bir faaliyeti ifade ettiği, yasal düzenlemeye göre de, onama yetkisinin sadece Yargıtay'a ait olduğu ve anılan dilekçelerin temyiz iradesini ihtiva ettiği ve ayrıca temyiz hakkından açıkça feragat edildiğine ilişkin irade beyanını içermediğinin anlaşılmasıyla yapılan incelemede;
+Sanığın suç tarihinde 18 yaşından büyük olduğu ve dosyadaki bilgilerden yeterli gelirinin de bulunduğunun anlaşılması karşısında; tebliğnamedeki bozma düşüncesi benimsenmemiştir.
+5237 sayılı TCK.nın 150. maddesinin 2. fıkrasındaki “malın değerinin azlığı” kavramının, 765 sayılı TCK.nın 522. maddesindeki “hafif” ve “pek hafif” ölçütleriyle, her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliği bulunmadığı, “değer azlığının” 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, bunun, daha çoğunu alabilme olanağı varken, yalnızca gereksinmesi kadar değer olarak da az olan şeyi alma durumunda, olayın özelliği ve sanığın özgülenen kastı da değerlendirilip, yasal ve yeterli gerekçeleri de açıklanarak uygulanabileceği gözetilmeden, somut olayda koşulları bulunmadığı halde, TCK'nın 150/2.maddesinin düzenleniş amacının dışında yorumlar getirilerek cezadan indirim yapılması, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... savunmanı ve o yer Cumhuriyet Savcısının temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve yasaya uygun olan hükmün tebliğnameye aykırı olarak ONANMASINA, 30.09.2013 tarihinde oybirliğiyle karar verildi.
