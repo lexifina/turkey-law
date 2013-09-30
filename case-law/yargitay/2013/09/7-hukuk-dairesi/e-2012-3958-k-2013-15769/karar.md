@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/3958 E. , 2013/15769 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı tarafından istenilmekle, mahkemece verilen 17.10.2011 tarih 2010/244 esas 2011/288 karar sayılı davalı tarafın “temyiz isteminden vazgeçmiş sayılmasına ve kararın temyiz edilmemiş sayılmasına” kararının davalının temyiz harcını süresinde yatırıp temyiz isteminin de süresinde olduğu anlaşıldığından bu kararın ortadan kaldırılmasına karar verildi. Dosya incelendi, gereği görüşüldü:
+Dava, abonelik sözleşmesine dayalı menfi tespit istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın kabulüne karar verilmesinde bir isabetsizlik bulunmadığından davalının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davalıdan alınmasına, 30.09.2013 gününde oybirliğiyle karar verildi.
