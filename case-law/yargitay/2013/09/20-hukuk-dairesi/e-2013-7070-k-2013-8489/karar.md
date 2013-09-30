@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2013/7070 E. , 2013/8489 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacılar dava dilekçelerinde; .... 971 ada 1 nolu parselin bir bölümünün, Orman Yönetimince yapılan uygulama ile orman sınırları içine alındığını, çekişmeli taşınmazın da içinde bulunduğu .... Çiftliği hissedarlarından .... ve mirasçıları kızları tarafından, özel ormanın tespiti davasının yargılamasının devam ettiğini iddia ederek, bu davanın sonucunun beklenmesine, satın aldıkları 971 ada 1 nolu parselden ifraz edilerek orman sınırları içine alınan bölümün orman sayılmayan yerlerden olduğunun ve üzerindeki binalarla birlikte mülkiyetinin davacılara ait olduğunun tesbiti ile özel orman olarak davacılar adına tesciline karar verilmesi istemiyle dava açmışlardır. Mahkemece, çekişmeli taşınmazın 1940 yılında yapılan orman tahdidi ile orman sınırları içine alındığı, 4785 sayılı Kanunu gereğince devletleşen ormanlardan olduğu, halen orman sınırları içinde bulunduğu, orman sınırları dışına çıkarılmasını gerektirir bir durumun bulunmadığı, ormanlar üzerindeki muhdesatın da tespitinin isteremeyeceği gerekçesiyle davanın reddine karar verilmiş, hüküm davacılar tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu iptali ve tescile ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın Üsküdar Asliye Hukuk Mahkemesinin 1972/1000 E. - 1979/856 K. sayılı kararı ile hükmen orman olarak tescil edildiği, bu kararın eski H.U.M.K’nun 237. maddesi ve yeni H.M.K’nun 303. maddesi gereğince kesin hüküm oluşturduğu, kesin hükmün halefiyet yoluyla taşınmazın sonraki zilyetlerini de bağlayacağı belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 30/09/2013 günü oy birliği ile karar verildi.
