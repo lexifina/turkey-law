@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2013/10908 E. , 2013/12383 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 04.01.2008 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 19.03.2009 günlü hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_K A R A R_
+Davacılar, murisleri ...'un payından dolayı elbirliği halinde malik bulundukları dava konusu 271 parsel sayılı taşınmazın kadastro tespitinden sonra düzenlenen taksim sözleşmesi ve satış vaadi sözleşmesine dayanarak tapu kaydının iptali ile adlarına tescilini istemişlerdir.
+Mahkemece, 3402 sayılı Kadastro Kanununun 12/3 maddesinde öngörülen 10 yıllık hak düşürücü sürenin geçtiği gerekçesiyle davanın reddine karar verilmiştir.
+Hükmü, davacılar vekili temyiz etmiştir.
+Bilindiği gibi, kadastro ve tapulama işlemlerinin sona ermesinden sonra ortaya çıkan uyuşmazlıkların dava yolu ile giderilmesi olanağı vardır. 3402 sayılı Kadastro Kanununun getirdiği itiraz ve dava açma sürelerini kadastro işlemi kesinleşmeden kullanmamış ya da kullanamamış olan hak sahiplerinin hakları, kadastroya dayanılarak oluşturulan tapu sicili ve sicile yapılan tescil nedeniyle hemen ortadan kalkmaz. Her ne kadar kesinleşen kadastro hak sahibi olarak tespit edilen kimse yararına bir hak karinesi oluştursa da bu karinenin 3402 sayılı Kadastro Kanununun 12/3 maddesinde öngörülen 10 yıllık süre içerisinde açılacak dava ile çürütülmesi mümkündür.
+Anılan Kanunun 12/3 maddesi gereğince "bu tutanaklarda belirtilen haklara, sınırlandırma ve tespitlere ait tutanakların kesinleştiği tarihten 10 yıl geçtikten sonra, kadastrodan önceki sebeplere dayanılarak itiraz olunamaz ve dava açılamaz."
+Belirtmek gerekir ki, 10 yıllık süre içerisinde açılacak davada davacının mutlaka kadastro tespitinden önceki hukuki sebeplere dayanması zorunludur. Diğer bir anlatımla, davacı kadastrodan önceki bir hakka dayanmalıdır.
+Somut olaya gelince, dava konusu taşınmaza ait kadastro tespit tutanağının 11.10.1963 tarihinde düzenlendiği, Hazinenin itirazı üzerine hükmen 08.11.1988 tarihinde taraflar adına tescile karar verildiği, davacıların ise tespitten sonra düzenlendiği anlaşılan 16.05.1977 tarihli taksim sözleşmesi ve 19.01.1981 tarihli satış vaadi sözleşmesine dayanarak bu davayı açtıkları anlaşılmıştır. Bu durumda mahkemece, kadastrodan sonraki bir hukuki sebebe dayanılarak açılan bu davada işin esasının incelenmesi gerekirken hak düşürücü sürenin geçtiğinden bahisle davanın reddine karar verilmesi doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına, peşin yatırılan temyiz harcının istek halinde yatırana iadesine, 30.09.2013 tarihinde oybirliği ile karar verildi.
