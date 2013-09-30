@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/5509 E. , 2013/13903 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1, 204/3, 62/1, 53. maddeleri gereğince sanığın 2 yıl 6 ay hapis cezası ile cezalandırılmasına.
+
+Ayrıntısı Yargıtay Ceza Genel Kurulunun 22.01.2013 tarih 2012/3-1469 Esas ve 2013/19 Karar sayılı kararında açıklandığı üzere CMK'nun 216/3. maddesi uyarınca son söz hakkı sanığa ait olup duruşmada hazır olan sanık müdafiine son söz hakkının verilmemesinde hukuka aykırılık bulunmadığı anlaşılmakla, tebliğnamedeki bu hususa ilişkin bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine; ancak:
+Sanığın, babası... tarafından Samsun 4. Noterliğince düzenlenen 18/10/2004 tarihli vekaletname verildiğinin, ... tarafından bu kez sanığın Samsun 4. Noterliğinin 11/04/2006 tarihli azilnamesi azledilip vekaletnamenin geri alınmasına ve azilname sanığa tebliğ edilmesine karşın sanığın geçersiz hale gelen vekaletnameye dayanarak 15/02/2008 tarihinde Suluova Tapu Sicil Müdürlüğünde babası...'ın tanıklar ... ve ...'nin taşınmazları üzerine koydurduğu ipotekleri kaldırdığının iddia ve kabul edilmesi karşısında; azilname ile geçersiz hale gelen suça konu Samsun 4. Noterliğinin 18/10/2004 tarihli vekaletnamesinin sahteliğinden söz edilemeyeceği cihetle; sanığın eyleminin TCK'nun 204/1. maddesindeki “resmi belgede sahtecilik” suçunu oluşturduğu ve anılan Yasanın 204/3. maddesinin sanık hakkında uygulanamayacağı gözetilmeden yazılı şekilde fazla ceza tayini,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 30.09.2013 gününde oybirliğiyle karar verildi.
