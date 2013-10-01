@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2013/8531 E. , 2013/13958 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk (İcra) Mahkemesi
+DAVA TÜRÜ : İcra takibine itiraz
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+K A R A R
+Alacaklı vekili tarafından borçlu aleyhine işçilik alacaklarına ilişkin ilama dayalı takip başlatılmıştır. Borçlu İcra Mahkemesi'ne başvurusunda ilamdaki brüt alacağın nete çevrilmeden takibe konulduğu ve faizin fazla olduğu şikayetinde bulunmuştur. Mahkemece takip dayanağı ilamın onandığı ve şikayette ileri sürelen sebeplerin İİK'nun 33-33/a maddelerinde düzenlenen unsurları taşımadığı gerekçesiyle şikayetin reddine karar verilmiştir. Hüküm, borçlu vekili tarafından temyiz edilmiştir.
+Borçlunun şikayeti takip dayanağı ilamda brüt alacağa hükmedildiği, bu alacağın net miktarlar üzerinden istenebileceği halde, bu lazimeye uyulmadan takip başlatıldığı yönünde ilama aykırılık şikayeti olup, İİK'nun 33,33/a maddelerinde düzenlenen imhal, itfa ve zamanaşımı itirazı değildir. Bu durumda şikayetin esası incelenerek sonucuna göre bir karar verilmesi gerekirken yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK b. 297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karış 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 01.10.2013 tarihinde oybirliğiyle karar verildi.
