@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2013/15272 E. , 2013/33259 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyetine dair,
+Mahalli mahkemece bozmaya uyularak yapılan yargılama sonucu verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığın, müşteki ...e yönelik hakaret suçundan mahkemenin 01.05.2007 tarih ve 2006/44 esas-2007/70 karar sayılı ilamı ile 5237 sayılı TCK'nin 125/1-4, 62 ve 51. maddeleri gereğince 10 ay hapis cezasına mahkum edildiği, bozmadan önce verilen bu hükmün temyize konu edilmemesi nedeniyle temyiz incelemesi dışında bırakıldığı anlaşılmakla, Dairemizin 09.05.2012 tarih ve 2009/8752 esas-2012/19015 karar sayılı bozma ilamında anılan hüküm yönünden temyiz incelemesi yapılmadığı halde mahkemece temyiz edilmediği için kesinleşmiş bulunan sanık hakkındaki bu hüküm de bozulmuş gibi işlem yapılarak sanık hakkında yeniden hüküm kurulmuş ise de, Mahkemenin 29.11.2012 tarih ve 2012/474 esas-2012/824 karar sayılı ilamı ile sanık hakkında katılana yönelik hakaret suçundan 5237 sayılı TCK'nin 125/1, 125/3-a, 125/4 ve 53. maddeleri gereğince 1 yıl 2 ay hapis cezasına mahkumiyetine dair kurulan ikinci hüküm yok hükmünde olduğu belirlenerek, sanık hakkında müteveffa ...' yönelik kasten yaralama ve müşteki ...e yönelik kasten yaralamaya teşebbüs suçundan kurulan mahkumiyet hükümlerine hasren yapılan temyiz incelemesinde;
+Sanık hakkında müteveffa ...'a yaralama suçundan hükmolunan cezanın tür ve miktarı gözetilerek sanık müdafiinin duruşma isteminin 1412 sayılı CMUK'un 318. maddesi gereğince reddine karar verilerek yapılan incelemede;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA, 01.10.2013 gününde oybirliğiyle karar verildi.
