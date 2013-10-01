@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/21626 E. , 2013/30909 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Manisa 1. İcra Hukuk Mahkemesi
+TARİHİ : 11/09/2012
+NUMARASI : 2011/307-2012/232
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 26/04/2013 tarih, 2013/10234-16063 sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme itirazları yerinde değil ise de;
+İİK.nun 134/2.maddesi uyarınca "ihalenin feshini, Borçlar Kanununun 226.(6098 Sayılı Türk Borçlar Kanunu'nun 281.) maddesinde yazılı sebepler de dahil olmak üzere yalnız satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler yurt içinde bir adres göstermek koşuluyla icra mahkemesinden şikayet yolu ile ihale tarihinden itibaren yedi gün içinde isteyebilider." Aynı maddenin 6.fıkrasına göre ise; "satış ilanı tebliğ edilmemiş veya satılan malın esaslı vasıflarındaki hataya veya ihalede fesada bilahare vakıf olunmuşsa şikayet müddeti ıttıla tarihinden başlar. Şu kadar ki, bu müddet ihaleden itibaren bir seneyi geçemez."
+Somut olayda taşınmazın ihalesi 20.12.2010 tarihinde yapılmış olup, ihalenin feshi istemi 7 günlük hak düşürücü süre geçtikten sonra, 26.10.2011 tarihinde yapılmıştır. Mahkemece borçluya satış ilanı tebligatının usulüne uygun olarak yapıldığı kabul edildiğine ve şikayetçinin ihalenin feshi talebinde fesat iddiası da bulunmadığına göre istemin süreden reddi gerekir. Bu durumda işin esasına girilmediğinden % 10 para cezasına hükmedilmesi isabetsiz ise de anılan yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden kararın düzeltilerek onanması gerekirken onandığı anlaşıldığından, borçlunun karar düzeltme isteminin kısmen kabulü gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kısmen kabulü ile, Dairemizin 26.4.2013 tarih ve 2013/10234-16063 sayılı onama ilamının kaldırılarak; Manisa 1. İcra Hukuk Mahkemesi'nin 11.9.2012 tarih ve 2011/307 E.-2012/232 K. sayılı kararının hüküm bölümünün 6. bendinde yer alan “İİK' nun 134. maddesi gereğince ihale bedelinin % 20'si olan 15.400,00 TL nin davacıdan alınarak hazineye irad kaydına” cümlesinin karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle ONANMASINA, 01.10.2013 gününde oybirliğiyle karar verildi.
