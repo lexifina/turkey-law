@@ -1,0 +1,12 @@
+(Kapatılan)14. Ceza Dairesi 2011/19296 E. , 2013/9937 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ..., ..., ... ve ...'ın yapılan yargılamaları sonunda; sanıklar ... ve ...'ın atılı suçtan mahkûmiyetlerine, diğer sanıklar ...'ın atılı suçtan mahkûmiyetlerine ilişkin hükümlerin açıklanmasının geri bırakılmasına dair... Asliye Ceza Mahkemesinden verilen 14.04.2009 gün ve 2007/643 Esas, 2009/366 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ..., sanıklar ... müdafileri ile katılan ... vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanıklar ... hakkında kişiyi hürriyetinden yoksun kılma suçundan dolayı CMK.nın 231/5. maddesi uyarınca verilen hükümlerin açıklanmasının geri bırakılmasına dair kararların, 5271 sayılı CMK.nın 231/12. maddesine göre itirazı kabil nitelikte olduğu, katılan ... vekilinin bu sanıklar yönünden temyizi itiraz olarak kabul edilerek mahallinde merciince bu hususta karar verilmesi mümkün görüldüğünden, temyiz incelemesinin yalnızca sanıklar ...hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükümlerle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazlarının reddine,
+Ancak;
+Tüm dosya içeriğinden, mağdurenin annesi olan katılan ...'nin, kızının 04.02.2007 günü saat 00.30 sıralarında sanıklar tarafından kaçırıldığını olaydan yaklaşık bir saat sonra karakola müracaat ederek bildirmesi üzerine, soruşturmanın başladığının ve sanıklardan ...'ın da mağdure ile birlikte aynı gün sabah saatlerinde Cumhuriyet Başsavcılığına giderek mağdureyi serbest bıraktığının anlaşılması karşısında, sanıklar hakkında şartları oluşmadığı halde TCK.nın 110. maddesinin uygulanması suretiyle eksik ceza tayini,
+Sanıklar hakkında tekerrüre esas alınan ilamların onaylı örneklerinin temin edilmemesi,
+Hapis cezasına mahkûmiyetlerinin kanunî sonucu olarak 5237 sayılı TCK.nın 53. maddesinin uygulanması hususunda herhangi bir karar verilmemesi,
+Kanuna aykırı, sanık ..., sanıklar ... müdafileri ile katılan ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 01.10.2013 tarihinde oybirliğiyle karar verildi.
