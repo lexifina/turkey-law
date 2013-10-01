@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/7059 E. , 2013/22138 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, müşteki vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Suçtan zarar gören ... adına hazine vekilinin temyiz istemi davaya katılma talebi olarak değerlendirilmiş olup, müşteki kurumun 5271 sayılı CMK'nın 237/2 maddesi uyarınca kamu davasına katılan olarak kabulüne karar verilmek suretiyle yapılan incelemede;
+Almanya'nın Münih kentinde, Gorny&Mosch şirketince 12/12/2006 tarihinde yapılan müzayedede, "Anadolu'dan Sütunlu Lahit Parçası" başlığı ile satılan eserin Antalya Müze Müdürlüğü ve Ankara Üniversitesi Dil Tarih Coğrafya Fakültesi Arkeoloji Bölümü öğretim görevlilerinden oluşan bilirkişi kurulu tarafından düzenlenen raporlar ile Anadolu kökenli olduğunun tespiti üzerine başlatılan soruşturma kapsamında, söz konusu eserin adı geçen müzayede şirketine sanık ... tarafından 40.000 Avro karşılığında teslim edildiğinin belirlendiği, sanığın aşamalarda alınan savunmasında, dava konusu lahiti Almanya'nın Köln şehrinde yaşayan İran asıllı Schapur Katebi isimli kişiden 2006 yılında 12.000 Avro karşılığında satın aldığını ve müzayede şirketine verdiğini, Schapur Katebi'nin eserin 30 yıldır kendisinde bulunduğunu söylediğini beyan ettiği, söz konusu eserin İhsan Acar tarafından yasa dışı yollarla Münih kentine getirildiği yönündeki iddianın İhsan Acar tarafından inkar edildiği anlaşılmış olup, Schapur Katebi ile eşi Gertrud Sofie'nin eseri hangi tarihte ve ne şekilde edindiklerine dair uluslararası istinabe yoluyla ayrıntılı olarak beyanlarının tespiti ile sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeksizin eksik soruşturma sonucu yazılı şekilde karar verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 01/10/2013 tarihinde oybirliğiyle karar verildi.
