@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/21560 E. , 2013/30859 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Anadolu 11. İcra Hukuk Mahkemesi
+TARİHİ : 12/04/2013
+NUMARASI : 2012/186-2013/323
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+İcra mahkemesince imzaya itirazın kabulüne karar verilmesi halinde, İİK. nun 170/4. maddesinde, senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde, alacaklının takip konusu alacağın %20’sinden aşağı olmamak üzere tazminatla sorumlu tutulacağı hüküm altına alınmıştır.
+Somut olayda, icra takibinin dayanağı çek, hamiline düzenlenmiş olup, çekin ilk cirantası olan alacaklı tarafından, keşideci borçlu hakkında takip yapıldığı anlaşılmıştır. Bu durumda hamiline düzenlenmiş çekin ilk cirantası ile imzaya itirazı kabul edilen çek keşidecisi arasında doğrudan bir ilişki bulunduğu somut olarak belirlenemediğinden, ilk ciranta alacaklının, imzanın keşideci borçluya ait olup olmadığını bilebilecek durumda olduğunun kabulü mümkün değildir. Borçlu tarafından, alacaklının senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu da ispatlanamadığına göre, mahkemece alacaklının icra inkar tazminatı ile sorumlu tutulması isabetsiz olup hükmün bu nedenle bozulması gerekmekle beraber, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile İstanbul Anadolu 11.İcra Hukuk Mahkemesi'nin 12.04.2013 tarih ve 2012/186-2013/323 sayılı kararının hüküm bölümünün "2010/22487 esas sayılı dosyasında takibe konu asıl alacak 14.250 TL olduğundan %20'si 2.850 TL kötü niyet tazminatının ve 2010/22488 esas sayılı takibe konu asıl alacak 11.420 TL olduğundan %20'si olan 2.284 TL kötü niyet tazminatının davalı yandan alınarak davacı yana verilmesine" şeklindeki ikinci bendinin karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 01/10/2013 gününde oybirliğiyle karar verildi.
