@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2013/14968 E. , 2013/18018 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1 – ... Sigorta A.Ş. adına ..., 2 – ..., 3- ..., 4 –...Nakliyat San. Tic. A.Ş. adına Av. ... arasındaki dava hakkında... İş Mahkemesinden verilen 16.11.2011 günlü ve 2002/219 -2011/763 sayılı hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı .... Tic. A.Ş. vekili olarak duruşmalara katılan, kısa karar tefhim edilen Av.....’un adı geçen vekili olduğunu gösterir vekaletname veya yetki belgesinin aslı ya da onaylı örneğinin dosyada olmadığı anlaşılmakla;
+Hukuk Muhakemeleri Kanunu’nun 77. maddesi gereğince, anılan vekile vekaletname ibrazı için; bu yerine getirilmezse adı geçen davalı asile yapılan işlemleri kabul ettiğini dilekçe ile bildirmesi için kesin süre içerir muhtıra tebliğ edilip, ibrazı halinde dosyanın aynen, aksi halinde hükmün, anılan davacıya yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı HMK'nın geçici 3. maddesi gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesinde ki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 01.10.2013 gününde oybirliğiyle karar verildi.
