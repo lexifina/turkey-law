@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/9685 E. , 2013/14109 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın, başkasına ait diplomada değişiklikler yaptıktan sonra fotokopisini noterden onaylattıktan sonra, kendisinin düzenlemekle görevli olduğu, içeriği itibariyle sahte 02.11.2001 tarihli yazıyı yazarak intibak işlemini sağladığının anlaşılması karşısında; hakkında 765 sayılı TCK'nun 339/1, 80. (204/2, 43) maddeleri ile uygulama yapılması yerine yazılı şekilde karar verilmek suretiyle eksik ceza tayini isabetsizliği aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe Yasa belirlenerek sonucuna göre karar verilmiş, savunması inandırıcı gerekçelerle reddedilmiş, hükmün açıklanmasının geri bırakılmama nedenleri gösterilmiş ve incelenen dosyaya göre hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın davanın zamanaşımına uğradığına, erteleme hükümlerinin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 01.10.2013 gününde oybirliğiyle karar verildi.
