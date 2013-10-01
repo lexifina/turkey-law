@@ -1,0 +1,17 @@
+9. Hukuk Dairesi 2011/28592 E. , 2013/24784 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK (İŞ) MAHKEMESİ
+
+DAVA : Davacı, kıdem tazminatı, ihbar tazminatı, fazla mesai ücreti, hafta tatili ücreti, yıllık izin ücreti ile genel tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.Yerel mahkeme, isteği kısmen hüküm altına almıştır.Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+A) Davacı İsteminin Özeti:
+Davacı işçi, iş sözleşmesinin davalı tarafından haksız fesih edildiğini ileri sürerek, kıdem ve ihbar tazminatları ile fazla mesai, hafta tatili, ulusal bayram genel tatil ve yıllık izin ücreti alacaklarının ödenmesine karar verilmesini talep etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı işveren, sözleşmeyi haklı nedenle feshettiğini savunarak, davanın reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Karar, davalı tarafından temyiz edilmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle, kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davacının tahakkuk yapılan fazla mesai, hafta tatili, ulusal bayram genel tatil ve yıllık izin ücreti alacaklarının ödendiği savunulmuş olup, mahkemece ilgili bankadan hesap ekstresi getirtilerek tahakkuk yapılan bu ücretlerin ödenip ödenmediği denetlendikten sonra elde edilecek sonuca göre karar verilmesinin gözetilmemesi hatalı olup bozmayı gerektirmiştir.F) Sonuç:Temyiz olunan kararın, yukarıda yazılı nedenden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 01.10.2013 gününde oybirliği ile karar verildi.
