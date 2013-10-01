@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2012/1317 E. , 2013/14539 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Katılanın gazetede gördüğü satılık araç ilanınında yazılı telefonu arayıp sanık ... ile görüşerek işyerine gittiği, katılanı araç sahibi olan sanık ... ile sanık ...'ın karşıladıkları, pazarlık sonucu aracın satışı konusunda anlaştıkları, sanık ...'in aracın 1300 TL borcu olduğunu aracın borcunu temizleyip 05.02.2009 tarihinde aracı teslim etmek üzere katılandan 1500 TL kapora aldığı, 05/02/2009 tarihinde aracı almak üzere eşi ile birlikte sanıkların iş yerine gittiklerinde sanık ...'ın araç sahibi sanık ...'in alkollü yakalandığını ve aracın bağlandığını, avukat tutup aracı çözdürdükten sonra aracı
+verebileceğini söylemesi üzerine katılanın aracı almaktan vazgeçerek parasını istediği, sanık ...'ın parayı harcadığını 07.02.2009 tarihinde verebileceğini söylediği, sanık ...'in 07.02.2009 vade tarihli 1500 TL bedelli senet düzenleyip verdiği, senedi kefil olarak da ...'ın imzaladığı, senedin günü geldiğinde sanıkların, katılanı cep telefonundan arayarak "siz bugün parayı almaya gelmeyin aracı çözdürüyoruz, size 12.02.2009 günü vereceğiz" dedikleri, katılanın 09.02.2009 tarihinde gazete ilanlarına bakarken aynı araca ait ilanı yeniden gördüğü, arkadaşı olan tanık ...'e arattığında sanıkların aynı aracı satmaya çalıştıkları olayda; dolandırıcılık suçunun oluştuğu gözetilmeden delillerin taktirinde yanılgıya düşülerek yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenle 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 01.10.2013 tarihinde oybirliğiyle karar verildi.
