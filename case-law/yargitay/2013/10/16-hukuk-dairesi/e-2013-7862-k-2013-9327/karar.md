@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2013/7862 E. , 2013/9327 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Dava, Kadastro Mahkemesinde görülen kadastro tespitine itiraz davası olup, mahkemece esas hakkında daha önce verilen hükümler, Yargıtay 7. Hukuk Dairesinin 02.02.1976 tarih, 1975/883 Esas 1976/1630 Karar ve 14.04.2004 tarih, 2005/1123 Esas 2005/1148 Karar sayılı ilamlarıyla bozulmuş olmakla ve son bozmadan önceki dönem olan 27.11.2002 tarihinde çekişmeli taşınmaz hakkında yapılan yenileme kadastro çalışmasının yargılamanın hiçbir aşamasında dava konusu edilmediği ve mahkemece verilen hükmün, işin esasına yönelik olarak ve son bozma ilamı sonucu oluştuğu anlaşılmakla temyiz incelemesi Yargıtay 7. Hukuk Dairesine ait bulunmaktadır. Ancak, dava dosyasının 7. Hukuk Dairesi Başkanlığı tarafından 01.07.2013 tarih, 2012/3779 Esas 2013/12341 Karar sayılı ilamı ile Dairemize gönderildiği anlaşılmakla, görevli Dairenin belirlenmesi için dosyanın Yargıtay Hukuk Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, 01.10.2013 gününde oybirliğiyle karar verildi.
