@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/7225 E. , 2013/17968 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av..... ile 1-... 2-.... 4-... 5-Temel Kirli aralarındaki dava hakkında ... 2. İş Mahkemesi tarafından verilen 24.07.2007 günlü ve 2006/154-2007/302 sayılı hükmün, temyizen incelenmesi davalı ... tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+İlk Geri çevirme kararı üzerine düzenlenen..... Ağır Ceza Mahkemesinin 07.12.2009 tarihli müzekkere içeriğinden; davalı Volkan’ın 04.08.2009 tarihinde şartlı tahliye olduğunun, davalı ...’ın ise infazının halen devam ettiğinin anlaşılması karşısında, öncelikle ilgili infaz savcılığından adı geçen davalıların şartla tahliye tarihleri sorulup açıklığa kavuşturulduktan sonra, infazı devam eden davalı yönünden vasi kararı celp edilip vasiye gıyabi karar tebliği edilmesi, şartla tahliyesi gerçekleşen davalı yönünden ise bizzat kendisine yöntemince gıyabi karar tebliğ edilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı ...’ın temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 01.10.2013 gününde oybirliğiyle karar verildi.
