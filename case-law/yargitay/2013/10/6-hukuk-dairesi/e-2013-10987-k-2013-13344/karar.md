@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/10987 E. , 2013/13344 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Ortaklığın giderilmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece istemin kabulü ile taşınmazın satılarak ortaklığın giderilmesine karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Davaya konu ve satışına karar verilen parselde miras payı bulunan davalı ...’ın hükümden önce 25.09.2008 tarihinde öldüğü dosya içine bulunan adı geçene ait ... 24. Sulh Hukuk Mahkemesinin 2011/761 esas 2011/692 karar sayılı mirasçılık belgesinden anlaşılmaktadır. Hüküm tarihi itibariyle hayatta olmayan davalının mirasçıları davaya dahil edilmeksizin yokluklarında karar verilmiştir. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 27.maddesi hükmüne göre davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. Ortaklığın giderilmesi davasında bütün ortakların davada yer alması zorunludur. Ortaklardan birinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir. Bu durumda ölü olduğu anlaşılan davalı ... mirasçılarının usulüne uygun şekilde davaya dahil edilerek taraf teşkili sağlandıktan sonra işin esası hakkında bir karar verilmesi gerekirken savunma hakkı kısıtlanmak suretiyle yazılı şekilde karar verilmesi hatalı olmuştur.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre diğer temyiz nedenlerinin incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 01.10.2013 tarihinde oybirliğiyle karar verildi.
