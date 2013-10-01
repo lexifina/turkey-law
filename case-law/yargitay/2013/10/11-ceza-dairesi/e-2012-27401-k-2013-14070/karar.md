@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/27401 E. , 2013/14070 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nüfus cüzdanında sahtecilik, Memura yalan beyanda bulunmak
+HÜKÜM : Her iki suçtan mahkumiyet
+
+Sanığın, 21.03.2003 tarihinde nüfus müdürlüğünden sahte belgeyle aldığı nüfus cüzdanını, 06.09.2003 tarihinde uyuşturucu bulundurmak suçundan yapılan soruşturma sırasında kullandığı, yapılan yargılama ile de 24.12.2003 tarihinde sahte kimlik bilgilerine istinaden hakkında mahkumiyet kararı verildiği anlaşılmakla, suç tarihinin 24.12.2003 ve öncesi olarak mahallinde düzeltilmesi mümkün görülmüştür.
+5237 sayılı Türk Ceza Kanunu' nun 7 ve 5252 sayılı Türk Ceza Kanunu' nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "nüfus cüzdanında sahtecilik ve memura yalan beyanda bulunmak" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun en aleyhe işlendiği 24.12.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 01.10.2013 gününde oybirliğiyle karar verildi.
