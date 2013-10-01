@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2013/2790 E. , 2013/5387 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Eşini öldürme, 6136 sayılı Yasaya Muhalefet
+HÜKÜM : Yasaklanmış hakların geri verilmesi talebinin reddine
+
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında yasaklanmış hakların geri verilmesi isteminin reddine dair verilen hükmün incelenmesinde;
+Hükümlü hakkında kasten öldürme ve 6136 sayılı Kanuna muhalefet suçlarından 1995/118 esas, 1995/216 karar sayılı karar ile 765 sayılı TCK'nun 449/1, 51/1, 59/2, 31, 33, 6136 sayılı Yasanın 13/1 maddeleri gereğince cezalandırılmasına ve 2918 sayılı Yasanın 119. maddesi gereğince sürücü belgesinin daimi olarak geri alınmasına karar verildiği, hükmün Dairemizin 28/03/1996 tarihli 1996/125 esas, 1996/989 karar sayılı ilamı ile onanarak kesinleştiği, hükümden sonra yürürlüğe giren 5237 sayılı TCK'nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi gereğince yeniden duruşma açılarak yapılan uyarlama sonucu hükümlü hakkında kasten öldürme suçundan 5237 sayılı TCK'nun 82/1-d, 29, 62, 53/1 maddeleri uygulanarak hüküm kurulduğu, 6136 sayılı Kanuna muhalefet suçundan önceki verilen ceza lehe olduğundan uyarlama talebinin reddine karar verildiği, hükmün Dairemizin 27/10/2009 tarihli 2009/5506 esas, 2009/6374 karar sayılı ilamı ile onanarak kesinleştiği, hükümlü vekilinin 11/05/2012 havale tarihli dilekçesiyle sürücü belgesinin daimi olarak geri alınması kararının kaldırılarak iadesine karar verilmesini talep ettiği, hükümlünün sürücü belgesinin daimi olarak geri alınmasının dayanağı olan 2918 sayılı Yasanın 41. maddesinde 17/10/1996 tarihli 4199 sayılı Yasayla yapılan değişiklik ile kasten öldürme suçunun sürücü belgesinin geri alınmasını gerektiren suçlar arasında yer almaması, hükümlü hakkında yapılan uyarlama yargılaması sonucu lehe kabul edilen 5237 sayılı TCK'nun 53 maddesinde sadece taksirli suçlardan dolayı sürücü belgesinin geri alınabileceğinin düzenlenmesi karşısında, istemin kabulü ile hükümlünün sürücü belgesinin iadesi yerine, yazılı biçimde istemin reddine karar verilmesi,
+Bozmayı gerektirmiş olup, hükümlü vekilinin temyiz itirazları bu sebeple yerinde görüldüğünden, hükmün tebliğnamedeki düşünceye aykırı olarak (BOZULMASINA), 01.10.2013 gününde oybirliği ile karar verildi.
