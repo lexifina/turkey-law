@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/6762 E. , 2013/14098 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK'nun 342/1, 80. maddeleri uyarınca 2 yıl 4 ay hapis cezası ile cezalandırılmasına ilişkin.
+
+Suça konu dosya içerisinden sahteciliğin ilgili resmi kurumlardan alınan belge asılları kullanılarak işlendiğinin anlaşılması ve katılanın bilgilerini havi Gaziosmanpaşa nüfus idaresinden çıkarttırdığı sanığın resmini taşıyan V07 232681 seri numaralı sahte nüfus cüzdanının ve Gaziosmanpaşa 3. Asliye Ceza Mahkemesi dosyasının getirtilmesi dosyaya bir yenilik getirmeyeceğinden tebliğnamedeki düşünceye iştirak edilmemiş, sanığın kullandığı iddia edilen belgeler arasında sahte noter imza sirküleri de bulunmasına göre suça konu düzenleme şeklindeki imza sirkülerinin sahteliği sabit oluncaya kadar geçerli belgelerden bulunduğu ve sanığın eylemlerinin suç tarihinde yürürlükte bulunan 765 sayılı TCK’nun 342/2 (5237 sayılı TCK’nun 204/1-3) maddelerine uygun bulunan “kanun hükmü gereğince sahteliği sabit oluncaya kadar geçerli resmi belgede sahtecilik” suçunu oluşturacağı gözetilmeden, yazılı şekilde eksik ceza tayini isabetsizliği aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfları tayin, cezayı artırıcı ve azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre hükümde eleştiriler dışında bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 01.10.2013 gününde oybirliğiyle karar verildi.
