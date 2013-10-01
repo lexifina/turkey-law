@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "5. Hukuk Dairesi",
+  "chamber_as_listed": "5. Hukuk Dairesi",
+  "esas_no": "2013/20751",
+  "karar_no": "2013/16303",
+  "decision_date": "2013-10-01",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=268129100",
+  "source_id": "268129100",
+  "source_sha256": "dcacdab7c088c4ea3535a1566a84bc753efa74c37c9e8f2132f281f53f005540",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:268129100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
