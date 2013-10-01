@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/9150 E. , 2013/14103 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Bayındırlık ve İskan Bakanlığı Teftiş Kurulu Başkanlığının raporuna göre; İzmir Emniyet Müdürlüğü hizmet binası inşaatına yönelik başlatılan inceleme sırasında görevlendirilen bilirkişilerce, hakediş ödemelerine esas miktarların onaylı projelere göre yapılması gereken miktarlardan farklı olduğunun ve hakedişlerde fazla ödeme yapıldığının tespit edildiği iddiası ile açılan davada, aynı suça ilşkin Bayındırlık ve İskan Müdürlüğü görevlileri aleyhine açılan İzmir 5. Ağır Ceza Mahkemesinin 2010/429 E. 2010/383 K. sayılı dava mahkemece ara hakedişlerdeki fazla ya da eksik ödemenin kesin hesabın görülmesi sırasında giderilebileceğinden bahisle sahtecilik suçunu oluşturmayacağı gerekçesiyle sanıkların beraatine verilen kararının da dairemizin 2011-11188 Esas sayılı dosyasında incelenerek eksik soruşturma ve İzmir 7. Ağır Ceza mahkemesi dosyası ile birleştirilerek yargılamaya devam olunması yönünden bozulduğu görülmekle; dairemizin 2013/7868 karar sayılı ilamı ile bozulmasına karar verilen İzmir 5. Ağır Ceza Mahkemesinin 2010/429 E. 2010/383 K. sayılı dosyası getirtilip incelenerek birleştirme olanağının bulunması halinde davaların birleştirilmesi, deliller birlikte değerlendirilerek sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 01.10.2013 gününde oybirliği ile karar verildi.
