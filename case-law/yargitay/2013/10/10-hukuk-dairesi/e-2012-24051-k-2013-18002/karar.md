@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2012/24051 E. , 2013/18002 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında ... İş Mahkemesi’nden verilen 07.11.2012 gün ve 2012/569-2012/1088 sayılı hükmün temyiz yolu ile incelenmesi davalı Kurum vekilince istenilmesi üzerine dosya incelendi, gereği düşünüldü :
+Davacının, basamağının zorunlu Bağ-Kur sigortalılığı öncesi diğer sosyal güvenlik kuruluşlarından intikal eden çalışmaları nedeniyle 1.10.2004 tarihi itibariyle 12. basamak olarak tespit edilmesine istinaden prim ve gecikme zammı borcu olarak 13.12.2012 tarihi itibariyle 7.547,54 TL borç çıkartılmış ise de, dosya kapsamından çıkartılan borcun ne kadarının prim borcu, ne kadarının gecikme zammı olduğu anlaşılamamaktadır. Yine davacıya ait Tarım Bağ-Kur ve Bağ-Kur sicil dosyalarının dosya içerisinde bulunmadığı görülmektedir.
+Davalı Kuruma yazı yazılarak; çıkartılan prim ve gecikme zammı borcunun miktarları ayrı ayrı sorularak gelen cevabi yazı ile davacıya ait Tarım Bağ - Kur ve Bağ – Kur sicil dosyalarının dosya içerisine alındıktan sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklikler giderilip dosya geldikten sonra incelenmesine, 01.10.2013 gününde oybirliğiyle karar verildi.
