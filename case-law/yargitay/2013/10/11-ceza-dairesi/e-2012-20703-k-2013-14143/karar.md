@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/20703 E. , 2013/14143 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+I- Sanıklar hakkında “resmi belgede sahtecilik” suçundan kurulan hükme yönelik müdafilerinin temyiz itirazlarının yapılan incelemesinde;
+Hükmolunan ceza miktarı nedeniyle 5728 sayılı Yasa ile değişik CMK'nun 231. maddesinin uygulanma koşulları bulunmayan sanıklar hakkında, toplanan deliller karar yerinde incelenip, suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı nedenlerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanıklar müdafilerinin suçun unsurlarının oluşmadığına, mahkumiyete yeterli delil bulunmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+II- Sanıklar hakkında “nitelikli dolandırıcılık” suçundan kurulan hükme yönelen müdafilerinin temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “nitelikli dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 01.10.2013 gününde oybirliği ile karar verildi.
