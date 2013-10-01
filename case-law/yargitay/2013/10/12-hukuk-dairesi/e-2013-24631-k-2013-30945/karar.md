@@ -1,0 +1,20 @@
+12. Hukuk Dairesi 2013/24631 E. , 2013/30945 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya 3. İcra Hukuk Mahkemesi
+TARİHİ : 07/12/2010
+NUMARASI : 2009/98-2010/1461
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1- Borçlunun temyiz itirazlarının incelenmesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçlunun temyiz itirazlarının REDDİNE;
+2-Alacaklının temyiz itirazlarına gelince;
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından borçlu aleyhine başlatılan kambiyo senetlerine mahsus haciz yoluyla takipte borçlu meskeniyet şikayetinde bulunmuş, mahkemece şikayetin kabulüne karar verilmiştir.
+İİKnun 82. maddesinin 1. fıkrasının 12. bendi gereğince haczedilmezlik şikayeti, aynı kanunun 16/1. maddesine göre 7 günlük süreye tabidir. Şikayet süresi haczin öğrenildiği tarihten itibaren başlar.
+Borçlunun daha önce ipotek ettiği taşınmazı hakkında sonradan haczedilmezlik şikayetinde bulunabilmesi için ipoteğin mesken kredisi, esnaf kredisi, zirai kredi gibi zorunlu olarak kurulmuş ipoteklerden olması gereklidir. Aksi takdirde meskeniyet şikayetinden vazgeçilmiş sayılır.
+İİK'nun 82. maddesinin 1. fıkrasının 12. bendi gereğince, borçlunun "haline münasip" evi haczedilemez. Bir meskenin borçlunun haline uygun olup olmadığı adı geçenin haciz anındaki sosyal durumuna ve borçlu ile ailesinin ihtiyaçlarına göre belirlenir. Buradaki "aile" terimi, geniş anlamda olup, borçlu ile birlikte aynı çatı altında yaşayan, bakmakla yükümlü olduğu kişileri kapsar. İcra mahkemesince, borçlunun sözü edilenlerle birlikte barınması için zorunlu olan haline münasip meskeni temin etmesi için gerekli bedel bilirkişilere tespit ettirildikten sonra, İİK'nun 82/2. maddesi gereğince haczedilen yerin kıymeti bundan fazla ise satılmasına karar verilmeli ve satış bedelinden yukarıda nitelikleri belirlenen mesken için gerekli olan miktar borçluya bırakılmalı, kalanı alacaklıya ödenmelidir. Bu kıstasları aşan nitelik ve evsaftaki yerlerle, makul ölçüleri geçen oda ve salonu kapsayan ve ikamet için zorunlu öğeleri içeren bir meskenin dışındaki yerler, maddede öngörülen amaca aykırıdır. Borçlunun görev ve sıfatı kendisinin yukarıda belirlenenden daha görkemli bir meskende ikamet etmesini gerektirmez.
+Mahkemece yukarıda belirtilen ilkeler doğrultusunda; öncelikle borçluya takip dosyasından İİK.'nun 103. maddesine göre çıkartılan tebligatın akıbetinin araştırılmalı, araştırmanın sonucuna göre şikayetin süresinde olup olmadığı belirlenmeli, daha sonra
+şikayete konu 1441 ada 11 nolu parsel 3 bağımsız bölüm nolu taşınmazın üzerindeki ipoteğin niteliğinin ilgili bankadan sorulmalı, akabinde keşif yapılarak aldırılacak bilirkişi raporuna göre meskenin keşif tarihi itibariyle değeri tespit edilerek borçlunun haline münasip evi alabileceği değerin belirlenmesi gerekirken yöntemince inceleme yapılmaksızın yazılı şekilde hüküm tesisi isabetsizdir.
+O halde mahkemece; yukarıda belirtildiği şekilde inceleme yapılarak gerekli tespitlerden sonra borçlunun haline münasip ev alabileceği kıymet tespit edilmeli, İİK'nun 82/2. maddesi gereğince taşınmazın kıymetinin borçlunun haline münasip evin kıymetinden fazla olması halinde mahcuz taşınmaz satılarak borçlunun haline münasip ev alması için gerekli bedelin kendisine, artanın alacaklıya ödenmesine, satışın borçlunun haline münasip ev alabileceği miktardan az olmamak üzere yapılmasına karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 01/10/2013 gününde oybirliğiyle karar verildi.
