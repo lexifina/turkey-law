@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2012/800 E. , 2013/14633 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında,zilyedi olduğu malda malikmiş gibi satması,rehnetmesi tüketmesi,değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; yaptığı sözleşme ile katılan ...'nın bayiliğini yapan sanık ...'nin, elde ettiği 18.03.2008 ile 25.03.2008 tarihleri arasındaki 8.872,75 TL tutarındaki hasılatı komisyonunu aldıktan kuruma intikal ettirmediği ve bu şekilde hizmet nedeniyle güveni kötüye kullanma suçunu işlediğine yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Hapis cezası alt sınırdan tayin olunduğu halde, ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye düşülmesi,
+2- 5237 sayılı TCK'nın 53/4 maddesindeki "Kısa süreli hapis cezası ertelenmiş veya fiili işlediği sırada onsekiz yaşını doldurmamış olan kişiler hakkında birinci fıkra hükmü uygulanmaz." düzenlemesi karşısında aynı maddenin 1. fıkrasında belirtilen hak yoksunluğuna hükmedilemeyeceğinin gözetilmemesi,
+3- Sanık hakkında tayin edilen gün para cezası, adli para cezasına çevrilirken uygulama maddesinin gösterilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin "30 gün", "25 gün" ve "500 TL" adli para cezası teriminin tamamen çıkartılarak yerine, "5 gün", "4 gün" ve "80 TL" adli para cezası ibaresinin eklenmesi; adli gün cezasının para cezasına çevrilmesine ilişkin bölüme “25 gün karşılığı” ibaresinden sonra gelmek üzere “TCK'nun 52/2. maddesi gereğince” ibaresinin eklenmesi ve hükümden 5237 sayılı TCK'nın 53. maddesinin uygulanmasına ilişkin bölümün çıkartılması suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.10.2013 tarihinde oybirliğiyle karar verildi.
