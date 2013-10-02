@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12610 E. , 2013/9531 K.
+
+"İçtihat Metni"Tacir veya şirket yöneticileri ile kooperatif yöneticilerinin dolandırıcılığı suçundan sanık ...'nın yapılan yargılanması sırasında; Balıkesir 3. Asliye Ceza Mahkemesiyle Balıkesir 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Balıkesir 2. Ağır Ceza Mahkemesinin 05/10/2010 gün ve 2010/199 E. 2010/145 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/10/2013 tarihinde oybirliğiyle karar verildi.
