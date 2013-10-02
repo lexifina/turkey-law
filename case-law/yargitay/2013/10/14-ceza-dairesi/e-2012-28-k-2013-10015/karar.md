@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2012/28 E. , 2013/10015 K.
+
+"İçtihat Metni"
+
+Çocuğun basit cinsel, tehdit ve kişilerin huzur ve sükununu bozma suçlarından sanık ...'in yapılan yargılaması sonunda; atılı suçlardan beraatine dair ... Asliye Ceza Mahkemesinden verilen 27.12.2010 gün ve 2010/305 Esas, 2010/1014 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi mağdur vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+CMK.nın 260/1. maddesine göre katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolunun açık olduğu, suçtan zarar gören mağdure vekilinin de 27.12.2010 tarihli celsede sanığın cezalandırılmasını isteyip, mahkemece verilen hükmü temyiz ederek açıkça katılma iradesini ortaya koyduğu, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 19.10.2010 gün ve 2010/9-149 Esas, 2010/205 Karar sayılı ilamında da belirtildiği üzere mağdurun katılan sıfatını alabilecek surette suçtan zarar gördüğü konusunda araştırma yapmayı gerektirecek bir tereddüt bulunmadığı görülmekle, CMK.nın 237/2. maddesi uyarınca suçtan zarar gören mağdure ...'nın davaya katılmasına ve zorunlu vekil Av. ...'nin katılan vekili olarak kabul edilmesine karar verilerek yapılan incelemede;
+Delilleri takdir ve gerekçesi, gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, ... tarihinde oybirliğiyle karar verildi.
