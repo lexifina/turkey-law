@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/14380 E. , 2013/14159 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : 5237 sayılı TCK'nun 203/1, 53/1. maddeleri uyarınca 6 ay hapis cezası ile cezalandırılmasına
+
+Sanık hakkında iş yerine konulan mührü bozduğu iddiasıyla yapılan yargılamada; UYAP sisteminden yapılan kontrolde sanığın aynı iş yerinde muhtelif tarihlerde mühür bozma suçunu işlediği iddiasıyla Bursa 4. Asliye Ceza Mahkemesinin 09.02.2011 gün ve 2010/721 Esas, 2011/180 karar, Bursa 9. Asliye Ceza Mahkemesinin, 24.11.2010 gün ve 2010/251 Esas, 2010/1016 karar sayılı dosyalarından da mahkumiyet hükümleri verildiği anlaşılmış ise de; ilk iddianame tarihine kadar tespit edilen eylemlerin zincirleme biçimde işlenmiş tek suç olacağı da gözetilerek, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi ve mükerrer yargılamanın önlenmesi bakımından; sanık hakkında açılan ilgili diğer dava dosyalarının araştırılıp celbi sağlanarak, derdest olması halinde birleştirilmesi, aksi takdirde ilgili dosyaların bu davayı ilgilendiren kısımlarının onaylı örneklerinin dosya içerisine konulup suç tarihleri de nazara alınarak zincirleme suç hükümlerinin uygulanıp uygulanmayacağının karar yerinde tartışılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden yargılamaya devamla yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 02.10.2013 gününde oybirliğiyle karar verildi.
