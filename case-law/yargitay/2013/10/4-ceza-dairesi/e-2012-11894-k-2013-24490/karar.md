@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2012/11894 E. , 2013/24490 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Kötü muamele suçundan verilen hükmün açıklanmasının geri bırakılmasına ilişkin karara karşı yalnızca itiraz yolu açık ve dolayısıyla yapılan başvurunun bu doğrultuda değerlendirilmesinin gerekli bulunduğu,
+Anlaşıldığından, O Yer Cumhuriyet Savcısının tebliğnameye uygun olarak, temyiz davası isteği hakkında bir KARAR VERMEYE YER OLMADIĞINA,
+2-Tehdit suçundan kurulan hükmün temyizine gelince;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanığın kolluk tarafından alınan ifadesinde, mağdurun kendisine hakaret etmesi üzerine kendisinin de seni öldürürüm dediğini beyan etmesi, mahkemede de eşinin hakareti üzerine ona karşılık vermek için bazı sözler söylediğini ikrar etmesi karşısında, mahkumiyet yerine, beraat hükmü tesisi,
+Kanuna aykırı ve O Yer Cumhuriyet Savcısının temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 02.10.2013 tarihinde oybirliğiyle karar verildi.
