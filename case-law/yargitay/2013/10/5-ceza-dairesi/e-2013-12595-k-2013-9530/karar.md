@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12595 E. , 2013/9530 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'nın yapılan yargılanması sırasında; Adana 1. Ağır Ceza Mahkemesiyle Adana 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 1. Ağır Ceza Mahkemesinin 13/05/2013 gün ve 2013/168 E. 2013/231 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/10/2013 tarihinde oybirliğiyle karar verildi.
