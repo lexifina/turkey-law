@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12647 E. , 2013/9521 K.
+
+"İçtihat Metni"Dolandırıcılık, tehdit ve hakaret suçlarından sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Konya 6. Asliye Ceza Mahkemesiyle Bursa 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Konya 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 11. Asliye Ceza Mahkemesinin 26/03/2013 gün ve 2012/895 E. 2013/151 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/10/2013 tarihinde oybirliğiyle karar verildi.
