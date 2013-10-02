@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12967 E. , 2013/9615 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, resmi belgede sahtecilik, suç işlemek amacıyla örgüt kurma ve hırsızlık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ankara 1. Ağır Ceza Mahkemesiyle Sincan 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sincan 2. Ağır Ceza Mahkemesinin 13/05/2013 gün ve 2013/171 E. 2013/103 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/10/2013 tarihinde oybirliğiyle karar verildi.
