@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2013/9548 E. , 2013/9396 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Çekişmeli taşınmazlar kadastro tespiti sırasında Hazine adına tespit edilmiştir. Kadastro tespitinin öncesinde çekişmeli taşınmazlarla ilgili olarak davacı tarafca Asliye Hukuk Mahkemesi'nde açılmış men'i müdahale ve tescil davası kadastro mahkemesine devretmiştir. Çekişmeli taşınmazlar orman ile çevrili bulunmakla birlikte, uzman orman bilirkişisi 23.05.2013 tarihli bilirkişi raporunun 2. sayfasında da çekişmeli taşınmazların bulunduğu yerde orman kadastrosunun kesinleşmediği belirtilmiştir. Hal böyle olunca ihtilafın çözümü orman araştırma ve incelemesini zorunlu kıldığından Yargıtay Büyük Genel Kurulu'nun 21.01.2013 gün ve 1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca temyiz incelemesi görevi Yargıtay 20. Hukuk Dairesine ait bulunmaktadır. Bu nedenlerle dosyanın görevli Yargıtay 20. Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 02.10.2013 gününde oybirliği ile karar verildi.
