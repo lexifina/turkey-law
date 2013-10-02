@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/18015 E. , 2013/10027 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma (iki kez) ve iftira suçlarından sanıklar ... ve ...'nin, iftira suçundan sanık ...'ın yapılan yargılamaları sonunda; sanıklar ... ve ...'ın kişiyi hürriyetinden yoksun kılma suçlarından mahkûmiyetlerine, her üç sanığın iftira suçundan beraatlerine dair ... Asliye Ceza Mahkemesinden verilen 02.02.2009 gün ve 2006/26 Esas, 2009/41 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, O Yer Cumhuriyet Savcısının yerinde görülmeyen temyiz itirazlarının reddiyle sanıklar ... ve ... haklarında kişiyi hürriyetinden yoksun kılma suçlarından kurulan mahkûmiyet hükümleri ile delilleri takdir ve gerekçesi gösterilmek suretiyle sanıklar ... haklarında iftira suçundan verilen beraat hükümlerinin ONANMASINA, ... tarihinde oybirliğiyle karar verildi.
