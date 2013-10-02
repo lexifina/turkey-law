@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2013/12072 E. , 2013/14605 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme kasten yaralama
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç,seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Katılan ile sanıkların alı ... Ağır Ceza Mahkemesi'nin 2010/25 esas nolu dosyasının duruşmasına katılmak için ... Adliyesi'ne geldikleri, sanıkların, bu davada yargılanan sanığın yakınları, katılanın da mağdurun yakını olduğu, tartışma çıkmaması için içerisinde katılanın da bulunduğu mağdur yakınlarının adliye içinde bir müddet bekletilerek sanığın yakınları olan sanıkların adliyeden çıkarıldığı, bir müddet adliyede bekledikten sonra dışarı çıkan katılanın sanıkları dışarıya parketmiş olduğu aracının yanında gördüğü, sanıklar ile katılanın tartışmaya başladığı, tartışmanın kavgaya dönüştüğü, kavga esnasında katılanın, sanıklar tarafından basit tıbbi müdahale ile giderilebilir
+şekilde yaralandığı ve aracının kaportasının çizilerek zarar verildiği olayda; tüm sanıkların üzerlerine atılı mala zarar verme suçunu işlediklerine; sanıklar ..., ..., ... ve ...'in kasten yaralama suçunu işelediklerine dair savunmalarının aksine mahkumiyetlerine yeterli delil bulunmadığından bahisle verilen beraat kararlarında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle beraat hükümlerinin, ONANMASINA, 02.10.2013 tarihinde oybirliğiyle karar verildi.
