@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12559 E. , 2013/9528 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ün yapılan yargılanması sırasında; Yenipazar Asliye Ceza Mahkemesiyle Aydın 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Yenipazar Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen Aydın 1. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği, Aydın ilinde birden fazla Ağır Ceza Mahkemesi bulunduğu, bu nedenle kararın kanun yararına bozma yoluyla kaldırılmadığı sürece kesin nitelikte olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/102013 tarihinde oybirliğiyle karar verildi.
