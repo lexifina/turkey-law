@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12500 E. , 2013/9538 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bursa 4. Asliye Ceza Mahkemesiyle Bursa 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 4. Ağır Ceza Mahkemesinin 05/04/2013 gün ve 2013/65 E. 2013/108 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/10/2013 tarihinde oybirliğiyle karar verildi.
