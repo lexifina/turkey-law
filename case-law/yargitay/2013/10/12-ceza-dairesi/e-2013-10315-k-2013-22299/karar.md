@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/10315 E. , 2013/22299 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 223/2-e maddesi gereğince beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında, “izinsiz kazı yapma” suçundan kamu davası açılmış ise de, atılı suçu sanıkların işlediğine ilişkin kesin delil elde edilememesi karşısında, beraatlerine karar verilmesinde isabetsizlik bulunmadığı anlaşılmakla;
+Yapılan yargılama sonunda yüklenen suç açısından, sanıkların suçu işlediklerinin sabit olmadığı gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, beraat kararının usul ve kanuna aykırı olduğuna ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 02.10.2013 tarihinde oybirliğiyle karar verildi.
