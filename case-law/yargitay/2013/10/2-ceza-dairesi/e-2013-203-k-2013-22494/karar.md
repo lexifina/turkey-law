@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2013/203 E. , 2013/22494 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın, daha önce kasıtlı bir suçtan dolayı üç aydan fazla hapis cezasına mahkum edildiği, 5237 sayılı TCK.nun 51/1-a maddesinde belirtilen erteleme koşullarının oluşmadığı gözetilmeden yazılı biçimde karar verilmesi karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığa atılı suç eşyasının satın alınması veya kabul edilmesi suçu için 5237 sayılı TCK.nun 165/1. maddesinin suç tarihinde yürürlükte bulunan şekli ile altı aydan üç yıla kadar hapis ve on bin güne kadar adli para cezası yaptırımlarının, her ikisinin de birlikte öngörüldüğü, kanunda hapisle birlikte öngörülen adli para cezasının gün sayısının alt sınırının gösterilmediği hallerde aynı Kanunun 52/1. maddesi gereğince alt sınırın beş gün olduğu; somut olayda hükmün gerekçesinde sanık hakkında yüklenen suçtan dolayı temel cezanın alt sınırdan belirlenmesine karar verildiği belirtilerek ve bu karar doğrultusunda hapis cezası kanun maddesinde gösterilen alt sınırdan belirlendiği halde, adli para cezasının, gün sayısının 5 gün yerine, 60 gün olarak belirlenmesi suretiyle 5237 sayılı TCK.nun 165/1 ve 52/1. maddelerine açıkça aykırı davranılması sonucu, fazla adli para cezasına hükmedilmesi,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK.nun 321. Maddesi gereğince (BOZULMASINA), ancak bu aykırılığın aynı kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; “5237 sayılı TCK.nun 165/1. maddesi uyarınca hükmolunan temel adli para cezasının 5 gün olarak belirlenmesine, aynı Kanunun 62. maddesi uyarınca takdire göre 1/6 oranında indirim yapılarak,sanığın 4 gün adli para cezası ile cezalandırılmasına, aynı Kanunun 52/2. maddesi uyarınca mahkemenin takdiri gözetilerek bir gün karşılığı 20 TL kabul edilerek sonuç adli para cezasının 80 TL olarak belirlenmesine” karar verilmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 02/10/2013 tarihinde oybirliğiyle karar verildi.
