@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12975 E. , 2013/9637 K.
+
+"İçtihat Metni"İhaleye fesat karıştırmaya teşebbüs suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 4. Ağır Ceza Mahkemesiyle Gaziantep 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 3. Ağır Ceza Mahkemesinin 18/02/2013 gün ve 2013/82 E. 2013/86 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/10/2013 tarihinde oybirliğiyle karar verildi.
