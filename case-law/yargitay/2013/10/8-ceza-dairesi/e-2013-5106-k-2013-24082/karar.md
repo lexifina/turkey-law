@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2013/5106 E. , 2013/24082 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hak- kında 03.02.2011 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne ve ertelemeye dair; (SUNGURLU) Asliye Ceza Mahkemesinin 13.11.2012 gün, 2012/208 esas, 2012/558 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+CMK.nun 231/11. maddesi uyarınca; sanığın deneme süresi içerisinde kasıtlı bir suç işlemesi sebebiyle hükmün açıklanması halinde verilen hapis cezasının er- telenemeyeceğinin gözetilmemesi karşı temyiz bulunmadığından bozma nedeni yapılma- mıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, sair temyiz itirazı yerinde görül- mediğinden reddine, ancak:
+Kısa süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK.nun 53/4. maddesine aykırı şekilde 53/1. maddesindeki hak yoksunluklarına hükmedilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden "5237 sayılı TCK.nun 53. maddesinin uygulanmasına" yönelik kısmın çıkarılması suretiyle hükmün (DÜZELTİLEREK ONANMASINA), 02.10.2013 gününde oybir- liğiyle karar verildi.
