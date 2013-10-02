@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12628 E. , 2013/9534 K.
+
+"İçtihat Metni"Banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanık ...'nın yapılan yargılanması sırasında; Konya 4. Asliye Ceza Mahkemesiyle Konya 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 6. maddesi hükmüne aykırı olarak duruşmada görevsizlik kararı veren Konya 4. Ağır Ceza Mahkemesinin 24/01/2013 gün ve 2012/241 E. 2013/32 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/10/2013 tarihinde oybirliğiyle karar verildi.
