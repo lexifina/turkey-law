@@ -1,0 +1,20 @@
+7. Hukuk Dairesi 2013/8723 E. , 2013/16031 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı, davalı şirket bünyesinde çalışırken emekli olduğunu, emekli olduktan sonra yeniden aynı işyerinde çalışmaya başladığını, emekli olduğu için işverenin işe giriş bildirgesi vermediğini, işverenin 2009 yılı Aralık ayından itibaren ücretlerini ödenmediğini, belirterek ödenmeyen ücret alacağını talep etmiştir.
+Davalı, davacıya ücretinin ödendiğine ilişkin müvekkil şirketin kasa tahsil tediye fişlerini ibraz ettiklerini, davacının 2009-2010-2011 yıllarında ücretin ödenmediğini belirtmiş ise de 3 yıl gibi uzun bir süre ücret almadan çalışmanın hayatın olağan akışına aykırı olduğunu, belirterek davanın reddini istemiştir.
+Mahkemece, toplanan kanıtlara ve bilirkişi raporuna dayanılarak davanın kabulüne karar verilmiştir.
+İşçi ücretlerinin ödenmesi konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanununun 37 nci maddesine göre, işçiye ücretin elden ya da banka kanalıyla ödenmesi durumunda, ücret hesabını gösteren imzalı ve işyerinin özel işaretini taşıyan “ücret hesap pusulası” verilmesi zorunludur.
+Uygulamada çoğunlukla “ücret bordrosu” adı altında belgeler düzenlenmekte ve periyodik ödemelerde işçinin imzası alınmaktadır. Banka aracılığı ile yapılan ödemelerde banka kayıtları da ödemeyi gösteren belge niteliğindedir.
+Ücretin ödendiğinin ispatı işverene aittir. Bu konuda işçinin imzasını taşıyan bir ödeme belgesi yeterli ise de, para borcu olan ücretin ödendiğinin tanıkla ispatı mümkün değildir.
+4857 sayılı Yasanın 32 nci maddesinde, “Çalıştırılan işçilerin ücret, prim, ikramiye ve bu nitelikteki her çeşit istihkakının özel olarak açılan banka hesabına yatırılmak suretiyle ödenmesi hususunda; tabi olduğu vergi mükellefiyeti türü, işletme büyüklüğü, çalıştırdığı işçi sayısı, işyerinin bulunduğu il ve benzeri gibi unsurları dikkate alarak işverenleri veya üçüncü kişileri zorunlu tutmaya, banka hesabına yatırılacak ücret, prim, ikramiye ve bu nitelikteki her çeşit istihkakının, brüt ya da kanunî kesintiler düşüldükten sonra kalan net miktar üzerinden olup olmayacağını belirlemeye Çalışma ve Sosyal Güvenlik Bakanlığı, Maliye Bakanlığı ve Hazine Müsteşarlığından sorumlu Devlet Bakanlığı müştereken yetkilidir. Çalıştırdığı işçilerin ücret, prim, ikramiye ve bu nitelikteki her çeşit istihkakını özel olarak açılan banka hesapları vasıtasıyla ödeme zorunluluğuna tabi tutulan işverenler veya üçüncü kişiler, işçilerinin ücret, prim, ikramiye ve bu nitelikteki her çeşit istihkaklarını özel olarak açılan banka hesapları dışında ödeyemezler” şeklinde kurala yer verilmiştir. Anılan hükme göre, belli koşulların varlığı halinde ödemeler işçi adına açılacak banka hesabına yatırılmalıdır.
+Uzun süre ücretlerinin ödenmediği iddiası karşısında, işverence cevap dilekçesinde dayanılmak kaydıyla yemin teklifi hakkının olduğu hatırlatılmalı ve gerekirse bu yönde usulü işlemler tamamlandıktan sonra sonuca gidilmelidir.
+Somut olayda davalı kasa tediye fişlerine dayansa da, tediye makbuzlarında davacının imzası bulunmadığından mahkemece nazara alınmaması doğrudur. Ancak davacının Asya Katılım Bankasındaki hesabına maaş ödemesi adı altında 23/11/2009 ve 12/12/2009 tarihlerinde 546.00 TL, ödeme yapılmıştır. Bu ödemeler borcu sukut ettiren belge niteliğinde olduğundan yargılamanın her aşamasında dikkate alınması gerekir. Mahkemece bu ödemeler dikkate alınmadan sonuca gidilmesi isabetsiz olup bozma nedenidir.
+SONUÇ:Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalıya iadesine, 02.10.2013 gününde oybirliği ile karar verildi.
