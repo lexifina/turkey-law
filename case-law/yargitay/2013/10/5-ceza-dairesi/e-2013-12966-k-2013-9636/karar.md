@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12966 E. , 2013/9636 K.
+
+"İçtihat Metni"Görevi kötüye kullanmak suçundan sanık ...'ın yapılan yargılanması sırasında; Mardin 2. Ağır Ceza Mahkemesiyle Kızıltepe 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Mardin 2. Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye ve daha önce aynı gerekçeyle verilen Kızıltepe 2. Asliye Ceza Mahkemesinin 04/12/2009 tarihli görevsizlik kararının Mardin 2. Ağır Ceza Mahkemesinin 25/01/2010 tarih ve 2010/35 Değişik İş sayılı kararıyla kaldırılmış olmasına göre yerinde görülmeyen Kızıltepe 2. Asliye Ceza Mahkemesinin 07/03/2013 gün ve 2010/510 E. 2013/152 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/10/2013 tarihinde oybirliğiyle karar verildi.
