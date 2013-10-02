@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/540 E. , 2013/22377 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 1- Katılan sanık ... hakkında TCK'nın 85/2, 22/3, 62, 53/6. maddeleri uyarınca mahkumiyet
+2- Sanık ... hakkında beraat
+Mahalli Cumhuriyet Savcısı
+
+Taksirle öldürme suçundan katılan sanık ...'ın mahkumiyetine, sanık ...'ın beraatine ilişkin hükümler, katılan sanık ... müdafii, katılan vekili ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek, gereği düşünüldü:
+Katılan Sanık ...'ın idaresindeki araçla gece vakti yerleşim yeri içinde ışık sinyalizasyon sistemi ile kontrollü kavşağa geldiğinde, sağından kavşağa giren sanık ...'ın idaresindeki araçla çarpışmalarıyla, katılan sanığın aracında bulunan ... ve ...'ın hayatını kaybetmeleri şeklinde gelişen olayda katılan sanığın ışıkların sürekli fasılalı yanıp söndüğü 60-80 km arası hızla ilerleyerek kavşağa yaklaştığında, ışığın fasılalı yandığını bildiği için hızını azaltarak kavşağa girdiği, sağdan minübüs kavşağa girince fren yaptığı yönündeki 20.01.2010 tarihli ilk beyanı ile bu beyanı doğrulayan diğer anlatımlar, olay yerini gösterir yakındaki Renault servisine ait kameranın CD'ye aktarılmış fotoğraf görüntüleri ve internet ortamında maps.google ve harita.yandex (panoroma görüntüsü) sitelerinden incelenen olay yeri görüntüleri birlikte değerlendirildiğinde, katılan sanık müdafiince olay zamanı 06:41:48 olarak iddia edilmişse de bu anın hemen sonrasında katılan sanığın geldiği yönden vasıtaların durmadan kavşak içine girdiği söz konusu kazanın niteliğine göre bunun mümkün olamıyacağı, 26.01.2010 tarihli CD izleme tutanağındaki olayın anlatım şeklinin ve mahkemenin kabulünün dosya ile uyumlu olduğu değerlendirilmekle;
+Sanık ... hakkında yapılan yargılama sonunda yüklenen suç açısından failin taksirinin bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan,
+Katılan sanık ... hakkında yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre katılan sanık ... müdafinin katılan vekilinin ve mahalli Cumhuriyet savcısının eksik inceleme yapıldığına ilişkin temyiz itirazlarının reddiyle sanık ... hakkındaki beraat, katılan sanık ... hakkındaki mahkumiyet, hükümlerinin isteme aykırı olarak ONANMASINA, 02.10.2013 tarihinde oybirliği ile karar verildi.
