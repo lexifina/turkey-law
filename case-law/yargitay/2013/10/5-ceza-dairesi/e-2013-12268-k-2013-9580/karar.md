@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2013/12268 E. , 2013/9580 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma
+HÜKÜM : Hükmün açıklanmasının geri bırakılması, mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 12/02/2008 gün ve 2007/9-230 Esas, 2008/23 sayılı Kararı ve hükmolunan ceza miktarı gereğince sanıklar ... ve ... müdafiilerinin duruşmalı inceleme isteminin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 318. maddesi uyarınca reddine, sanıklar ... ve ... hakkında CMK'nın 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararların temyiz olanağı bulunmayıp, aynı Kanunun 5560 sayılı Kanun ile değişik 231/12. maddesine göre itiraza tabi olması karşısında C.Savcısının anılan karara yönelik talebinin mahallinde merciince değerlendirilmesi mümkün görüldüğünden, incelemenin sanıklar ..., ... ve ... haklarındaki hükümlere yönelik sanıklar müdafiilerin temyiz itirazları ile sınırlı ve duruşmasız olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Hükümlerden sonra 30/04/2013 tarihinde yürürlüğe giren 6459 sayılı Kanunun 12. maddesi ile 5237 sayılı TCK'nın 235. maddesinde düzenlenen ihaleye fesat karıştırma suçu için aynı maddenin 1. fıkrasında öngörülen hapis cezasının alt ve üst sınırlarının değiştirilmesi, bu suç sonucunda ilgili kamu kurumu veya kuruluşu açısından bir zarar meydana gelmesi durumunda cezanın yarı oranında arttırılmasını öngören 3. fıkranın ise;
+“İhaleye fesat karıştırma suçunun:
+a) Cebir ve tehdit kullanmak suretiyle işlenmesi halinde temel cezanın alt sınırı beş yıldan az olamaz. Ancak, kasten yaralama veya tehdit suçunun daha ağır cezayı gerektiren nitelikli hallerinin gerçekleşmesi durumunda, ayrıca bu suçlar dolayısıyla cezaya hükmolunur.
+b) İşlenmesi sonucunda ilgili kamu kurumu veya kuruluşu açısından bir zarar meydana gelmemiş ise, bu fıkranın (a) bendinde belirtilen haller hariç olmak üzere, fail hakkında bir yıldan üç yıla kadar hapis cezasına hükmolunur.” şeklinde yeniden düzenlenmesi karşısında; TCK'nın 7/2. madde-fıkrasındaki "suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur" hükmü nazara alınıp sanıkların hukuki durumlarının mahkemesince yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanıklar müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, esası incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 02/10/2013 tarihinde oybirliğiyle karar verildi.
