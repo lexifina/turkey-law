@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12955 E. , 2013/9625 K.
+
+"İçtihat Metni"Özel belgede sahtecilik ve kamu kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçlarından sanık ...'ün yapılan yargılanması sırasında; ... 33. Asliye Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesi hükmüne göre ... 2. Ağır Ceza Mahkemesinin 28/09/2012 gün ve 2012/104 E. 2012/333 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/10/2013 tarihinde oybirliğiyle karar verildi.
