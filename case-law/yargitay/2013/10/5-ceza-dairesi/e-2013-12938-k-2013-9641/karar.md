@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/12938 E. , 2013/9641 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılığa teşebbüs suçlarından sanıklar ... ve ...'nun yapılan yargılanmaları sırasında; İstanbul Anadolu 1. Ağır Ceza Mahkemesiyle Tuzla 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Tuzla 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 1. Ağır Ceza Mahkemesinin 31/07/2012 gün ve 2012/444 E. 2012/419 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/10/2013 tarihinde oybirliğiyle karar verildi.
