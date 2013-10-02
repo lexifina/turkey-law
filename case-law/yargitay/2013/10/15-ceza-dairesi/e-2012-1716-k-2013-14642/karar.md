@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2012/1716 E. , 2013/14642 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanık ... Nefes ile katılan ... Müdürlüğü arasında imzalanan sözleşme ile ... Mahallesi ... Sokak No:... ... adresinde faaliyet gösteren ... nolu Spor Toto bayiliğinin, sanık ...'e verildiği, söz konusu spor toto bayiliğinin eski eşi sanık ... tarafından işletildiği ve sanıkların sözleşme hükümlerine aykırı olarak 29.07.2005 tarihinde elde ettikleri 19.185,73 TL hasılat ücretini Spor Toto Teşkilat Müdürlüğü hesabına havale etmeyerek kendi menfaatlerine kullandıkları, böylece hizmet nedeniyle güveni kötüye kullanma suçunu işlediklerinin iddia edildiği olayda;
+1-Sanık ... Nefes hakkında kurulan hükme yönelik olarak yapılan temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Sanık ... hakkında kurulan hükme yönelik olarak yapılan temyiz incelemesinde;
+Sanıkların suç tarihinde evli oldukları, sanık ...'ün eşi olan diğer sanık ...'in kimlik bilgilerini kullanarak onun adına kira sözleşmesi imzalayıp, sabıka kaydı çıkartarak, katılan kuruma spor toto bayiliği için başvurduğu, sanık ...'ün herhangi bir vekaletname sunmadan Spor Toto Teşkilat Müdürlüğü ile eşi sanık ... adına düzenlenen bayilik sözleşmesini imzaladığı ve bayilik ile ilgili olarak eşi sanık ... adına gönderilen terminal ve kuponları sanık ...'in yerine imza atmak suretiyle teslim aldığı ve söz konusu spor toto bayiliğini işletmeye başladığı, 29.07.2005 tarihinde elde ettiği 19.185,73 TL hasılat ücretini katılan kurum hesabına havale etmeyerek kullandığının anlaşılması karşısında, eyleminin 5237 sayılı TCK'nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğu gözetilmeden mahkumiyeti yerine yazılı şekilde yasal olmayan gerekçe ile beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 02.10.2013 tarihinde oybirliğiyle karar verildi.
