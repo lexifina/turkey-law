@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2013/12499 E. , 2013/13298 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili, müvekkiline ait trafik levhasına davalıların işleteni sürücüsü ve trafik sigortacısı olduğu aracın çarpması sonucu hasarlandığını belirterek, 2.289,16.-TL hasar bedelinin olay tarihinden itibaren işleyecek yasal faizi ile tahsilini talep etmiştir.
+Davalı ... Kargo A.Ş. vekili, davanın reddini savunmuştur.
+Davalı .... vekili, kazada davalı sürücünün her hangi bir kusurunun bulunmadığını belirterek davanın reddini savunmuştur.
+Davalı ...'e usulüne uygun davetiye tebliğine karşın davaya cevap vermemiş ve duruşmalara katılmamıştır.
+Mahkemece, iddia, savunma, toplanan kanıtlara ve benimsenen bilirkişi raporuna göre; davalının meydana gelen kazada kusurunun bulunmadığı gerekçesi ile davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının hükme esas alınmasında bir usulsüzlük bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve 492 Sayılı Harçlar Yasası'nın 13/J maddesi uyarınca davacıdan harç alınmamasına 03.10.2013 gününde oybirliğiyle karar verildi.
