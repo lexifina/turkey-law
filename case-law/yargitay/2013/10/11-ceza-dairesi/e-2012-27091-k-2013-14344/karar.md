@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/27091 E. , 2013/14344 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 1-Sanık ...: Zamanaşımı nedeniyle düşme
+2-Sanıklar ..., ... hakkında; mahkumiyet
+
+5237 sayılı TCK'nun 67/2-a maddesi uyarınca sanıklardan biri hakkındaki tutuklama kararının dava zamanaşımını keseceği ve diğer sanıklarla ilgili verilen gıyabi tutuklama sonucu yapılan sorgu işleminin sanık ... hakkındaki asli dava zamanaşımını kestiği ve hüküm tarihinde de TCK'nun 66/1-e maddesindeki sürenin dolmadığı gözetilmeden anılan sanık hakkında kamu davasının düşürülmesine karar verilmesi yasaya aykırı ise de; 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “resmi belgede sahtecilik” suçunun karar tarihinden önce yürürlüğe giren ve sanıkların lehine olan 5237 sayılı Yasanın 204/1. maddesinde öngörülen cezanın miktarı itibariyle tabi bulunduğu TCK.nun 66/1-e ve 67/4. maddelerindeki dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekili ile sanıklar Hayri ve ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak; bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle TCK.nun 66/1-e, 67/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 03.10.2013 gününde oybirliği ile karar verildi.
