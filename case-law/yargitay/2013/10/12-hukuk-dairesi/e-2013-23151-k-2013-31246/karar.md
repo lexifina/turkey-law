@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2013/23151 E. , 2013/31246 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Anadolu 1. İcra Hukuk Mahkemesi
+TARİHİ : 19/03/2013
+NUMARASI : 2013/35-2013/283
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlunun icra mahkemesine başvurusunda, kendisine gönderilen ödeme emri tebligatının usulsüz olduğunu ileri sürerek öğrenme tarihinin tebliğ tarihi olarak kabulünü talep ettiği, mahkemece borçluya gönderilen ödeme emri tebligatının usulsüz olduğu gerekçesiyle öğrenme tarihinin tebliğ tarihi olarak tesbitine karar verildiği anlaşılmaktadır.
+Somut olayda, borçlunun bilinen “..... Merkez/İstanbul” adresine gönderilen ödeme emri tebligatının bila tebliğ iade edilmesi üzerine 26.09.2011 tarihinde mernis adresinin tespit edildiği ve iade edilen tebligattaki adresle aynı olduğu,alacaklının talebiyle mernis adresine tebligat çıkarıldığı, tebligat parçasının icra dosyasında bulunmadığı, PTT müdürlüğünün 29.11.2012 tarihli cevabına göre, adreste kimse bulunamaması nedeniyle muhatabın çarşıda olduğu imzadan imtina eden görevli M.K.tarafından beyan edildiği tebligatın 04.10.2011 tarihinde muhtarlığa teslim ediliği,2 nolu haber kağıdının kapıya yapıştırıldığı, muhataba haber vermek üzere M. K.'a bilgi verildiği şikayetçinin adresine çıkarılan ilk tebligat bila tebliğ iade edilmiş ise de aynı adrese yeniden çıkarılan tebligatın 04.10.2011 tarihinde Tebligat Kanunu'nun 21/1 ve Tebligat yönetmeliğinin 30. maddesine uygun olarak tebliğ edildiği görüldüğünden anılan tebligat işlemi usulüne uygundur. O halde mahkemece istemin reddine karar vermek gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03.10.2013 gününde oybirliğiyle karar verildi.
