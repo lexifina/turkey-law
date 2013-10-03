@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2013/14459 E. , 2013/14747 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç,seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur.Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanık ... ile katılanın arasında geçmişe dayalı bir nedenden ötürü husumet olduğu, sanık ... adına 11/06/2009 tarihinde tescil edilmiş görünen ... plakalı otomobille, katılanın ... mahallesinde bulunan ikametgâhının önüne birlikte gelen sanıkların, sokakta park halinde ... katılana ait ... plakalı araca yaklaşıp, kesici-delici alet yardımıyla otonun 23/07/2009 tarihli “Olay Yeri Krokisi”nde de gösterildiği gibi sağ ön ve arka lastiklerini kestikleri, böylece “mala zarar verme” suçunu işledikleri iddia olunan somut olayda;
+Katılanın 27/04/2010 havale tarihli dilekçesinde bildirdiği 2008/3856 ve 9738 hazırlık sayılı soruşturma dosyalarının intikalinin sağlanması, dosyalarda olması muhtemel bu davayı ilgilendiren bilgi ve belgelerin incelenip, irdelenmesi, her iki sanığın suç tarihinde kullandıklarını bildirdikleri ... ve .. no'lu cep telefonları esas alınarak “baz istasyonlarından hareketle” bulundukları yer tespitinin yapılıp yapılmayacağının araştırılması, toplanan deliller birlikte incelenerek varılacak sonuca göre sanıkların hukuki durumlarının takdir ve tayini gerekirken eksik soruşturmayla yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 03/10/2013 tarihinde oybirliğiyle karar verildi.
