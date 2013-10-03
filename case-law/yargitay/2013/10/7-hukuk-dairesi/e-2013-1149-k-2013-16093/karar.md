@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/1149 E. , 2013/16093 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 101 ada 63 parsel sayılı 2238800 m2 yüzölçümündeki taşınmaz mera niteliğiyle sınırlandırılmak suretiyle tespit edilmiştir. Davacı ... Köyü Tüzel Kişiliği tarafından ...Tüzel Kişiliği aleyhine Asliye Hukuk Mahkemesinde açılan el atmanın önlenmesi davası görevsizlik kararıyla Kadastro Mahkemesine aktarılmıştır. Mahkemece usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, dava konusu 101 ada 63 parsel sayılı taşınmazın tespit gibi mera olarak sınırlandırılmasına ve özel siciline kaydına karar verilmiş; hüküm, davacı ... Köyü Tüzel Kişiliği tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ... Köyü Tüzel Kişiliğinin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davacıdan alınmasına, 03.10.2013 gününde oybirliğiyle karar verildi.
