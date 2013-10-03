@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2013/10493 E. , 2013/12727 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 20.07.2007 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 06.11.2012 günlü hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Mahkemece, satış suretiyle ortaklığın giderilmesine karar verilmiş hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Paydaşlığın giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı, taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın giderilmesi davasını paydaşlardan bir veya birkaçı diğer paydaşlara karşı açar. HMK'nın 27. maddesi uyarınca davada bütün paydaşların veya ortakların yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçıların davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Öte yandan, 7201 Sayılı Tebligat Kanununun 28/son maddesi gereğince yabancı memleketlerde oturanlara ilanen tebligat yapılmasını icabettiren ahvalde tebliği çıkaran merci, tebliğ olunacak evrak ile ilan suretlerini yabancı memlekette bulunan kimsenin malüm adresine ayrıca iadeli taahhütlü mektupla gönderir ve posta makbuzunu dosyasına koyar. Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin ilanen tebligat usulünü düzenleyen 49/2.maddesinde de aynı düzenleme yeralmış olup adresi yabancı ülkede bulunanlara ilan yoluyla tebliğ yapılmasını gerektiren hallerde, tebliği çıkaran merci, tebliğ olunacak evrak ile ilan suretlerini yabancı ülkede bulunan kişinin varsa bilinen en son adresine ayrıca iadeli taahhütlü mektupla göndereceği ve posta makbuzunu dosyasında saklayacağı hüküm altına alınmıştır.
+Somut olayda; davalı ...'ın gaip olduğu belirtilerek Beykoz Asliye Hukuk Mahkemesi'nin 18.11.1970 günlü ve 1969/783 E.,1970/782 K. sayılı kararı ile gaplik kararı verilmiş ise de aynı mahkemenin 29.06.1973 günlü ve 1973/263 E., 1973/384 K. sayılı kararı ile halen sağ olduğu ve vekilleri tarafından verilen adresinin Newyork/Amerika Birleşik Devletleri olduğu belirtilerek gaiplik kararı kaldırılmıştır. Her ne kadar bu adrese dava dilekçesini içeren tebligat tanınmadığından iade edilmiş ise de yapılan ilanen tebligat yukarıda açıklanan yasa hükümlerine uygun değildir.
+Bu durumda, mahkemece, anılan davalıya duruşma gününü bildirir davetiyenin yöntemine uygun şekilde tebliğ edilerek taraf teşkili sağlandıktan sonra işin esası hakkında karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre davalı vekilinin diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, 03.10.2013 tarihinde oybirliği ile karar verildi.
