@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2012/23301 E. , 2013/14252 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : İİK'nun 333/a ve 345/a maddelerine muhalefet etmek
+HÜKÜM : Sanığın her iki suçtan ayrı ayrı beraatine dair
+
+Temyizin kapsamı sadece sanık ... hakkında kurulan hükümlere ilişkin olduğundan, bu sanık hakkında verilen beraat kararıyla sınırlı olarak yapılan incelemede;
+1- İİK'nun 333/a maddesindeki “ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastıyla ticari işletmenin borçlarını kısmen veya tamamen ödememek” suçundan kurulan hükme yönelik şikayetçi vekilinin temyiz itirazlarına ilişkin olarak;
+Yüklenen suçun takibi şikayete bağlı olup, suç tarihinin icra takibinin kesinleştiği 22.07.2008 tarihi olması ve şikayetçi vekilinin İİK’nun 347. maddesinde düzenlenen bir yıllık süre geçtikten sonra 26.10.2009 tarihinde şikayette bulunması nedeniyle şikayet hakkının düşürülmesi yerine yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, şikayetçi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, İİK'nun 347. maddesi uyarınca şikayet hakkının DÜŞÜRÜLMESİNE,
+2- İİK'nun 345/a maddesindeki “sermaye şirketlerinde idare ve temsil ile görevlendirilmiş kimselerin şirketin iflasını istememek” suçundan kurulan hükme yönelik şikayetçi vekilinin temyiz itirazlarının incelenmesine gelince;
+Sanığa atılı suçun oluşabilmesi için, aynı Yasanın 179 ve 6762 sayılı TTK’nun 324. maddesinde öngörülen koşullarda şikayet tarihi itibariyle şirketin aktif ve pasif durumunun belirlenerek sonucuna göre şirketin iflasının istenmesi şartlarının bulunup bulunmadığının tespit edilmesi gerektiği cihetle; öncelikle borçlu şirketin kayıtlı olduğu vergi dairesinden muhasebecisi belirlenip buradan veya zabıta marifetiyle araştırılıp, borçlu şirkete ait ticari defterler, bilançolar ve banka hesapları üzerinde bilirkişi incelemesi yaptırıldıktan sonra sanığın hukuki durumunun tayini gerekirken, yazılı şekilde eksik araştırma ile beraat kararı verilmesi,
+Yasaya aykırı, şikayetçi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 03.10.2013 gününde oybirliği ile karar verildi.
