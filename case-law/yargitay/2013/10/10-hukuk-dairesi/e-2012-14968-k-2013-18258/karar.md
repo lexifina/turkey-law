@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2012/14968 E. , 2013/18258 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, rücuen tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava; 13.06.2009 tarihli iş kazası nedeniyle 26,20 oranında sürekli iş göremez hale gelen sigortalıya bağlanan gelirler ve tedavi giderlerinin davalı işverenden tahsili istemine ilişkin olup, davanın yasal dayanağı olay tarihinde yürürlükte bulunan ve 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunudur.
+5510 sayılı Kanunun “İş Kazası ve Meslek Hastalığı İle Hastalık Bakımından İşverenin ve Üçüncü Kişilerin Sorumluluğu” başlıklı 21. maddesine göre; İş kazası ve meslek hastalığı, işverenin kastı veya sigortalıların sağlığını koruma ve iş güvenliği mevzuatına aykırı bir hareketi sonucu meydana gelmişse, Kurumca sigortalıya veya hak sahiplerine bu Kanun gereğince yapılan veya ileride yapılması gereken ödemeler ile bağlanan gelirin başladığı tarihteki ilk peşin sermaye değeri toplamı, sigortalı veya hak sahiplerinin işverenden isteyebilecekleri tutarlarla sınırlı olmak üzere, Kurumca işverene ödettirilir. Anılan madde ile tazmin sorumlularının Kurum karşısındaki sorumluluğu bir tavanla sınırlandırılmış olup, bu sorumluluk “...sigortalı veya hak sahiplerinin işverenden isteyebilecekleri tutarlarla sınırlı…” bulunmaktadır. Maddenin açık hükmü karşısında; ilk peşin sermaye değerli gelirin, Kurum yararına tazmini mümkün kısmının belirlenebilmesi için gerçek zarar tavan hesabı yapılması zorunluluğu bulunmaktadır.
+Somut olayda; gerçek zarar tavan hesabı yapılmadığı ayrıca, sigortalının 01.12.2012 tarihinde kontrol muayene kaydının bulunduğu halde, kesinleşmiş sürekli iş göremezlik oranının araştırılmadığı anlaşılmıştır.
+Yukarıda açıklanan maddi ve hukuki ilkeler uyarınca Mahkemece, sigortalının 01.12.2012 tarihli kontrol muayene kaydı nedeniyle, sürekli iş göremezlik kontrol muayene kaydının sonucu araştırılmalı, sürekli iş göremezlik oranının değişip değişmediği tespit edilerek sürekli iş göremezlik oranı kesinleştirilmeli, sürekli iş göremezlik oranı değişmiş ise, değişen sürekli iş göremezlik oranına göre ilk pesin sermaye değer tablosu kurumdan celb edilmeli, gerçek zarar miktarları hesaplanarak, gerçek zarar ile kusur karşılığı ilk peşin sermaye değerli gelir miktarlarının karşılaştırması sonucu Kurumun rücu alacağının belirlenmesinden sonra hasıl olacak sonuca göre karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular göz ardı edilerek yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmü BOZULMASINA, temyiz harcının istem halinde davalıya iadesine, 03.10.2013 gününde oybirliği ile karar verildi.
