@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2012/16615 E. , 2013/15726 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 02/11/2007 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 27/01/2012 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazına gelince; dava, haksız fiil nedeniyle maddi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Hüküm tarihinde geçerli Avukatlık Asgari Ücret Tarifesi'nin 12/1. maddesinde, tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu, para veya para ile değerlendirilebiliyor ise; avukatlık ücretinin, tarifenin üçüncü kısmına göre belirleneceği hüküm altına alınmıştır. Mahkemece, davanın esastan reddine karar verilmiş, reddedilen maddi tazminat istemine yönelik olarak da davalı yararına maktu vekâlet ücretine hükmedilmiştir. Ne var ki; bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden mahkeme kararının HUMK'un 438/son maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenle, hüküm fıkrasının 4. bendinde yer alan "...1.200,00 TL maktu..." ifadelerinin silinerek yerine "...3.712,28 TL nispi..." ifadelerinin yazılmasına, davalının diğer temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 03/10/2013 gününde oybirliğiyle karar verildi.
