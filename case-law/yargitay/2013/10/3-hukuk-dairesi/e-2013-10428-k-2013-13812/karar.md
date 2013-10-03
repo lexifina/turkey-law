@@ -1,0 +1,16 @@
+3. Hukuk Dairesi 2013/10428 E. , 2013/13812 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen tazminat davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davalının aşağıdaki bendin dışında kalan sair temyiz itirazları yerinde değildir.
+Davacı, davalıya ait elektrik trafosunun patlaması neticesinde ticari taksisinin tamamen yandığını, aracını otoparka çekmek zorunda kaldığını, aracı çalıştıramaması nedeniyle kazanç kaybına uğradığını öne sürerek, araç hasar bedeli, otopark ücreti ve kazanç kaybından oluşan ıslah ile artırılmış olarak toplam 11.324,50 TL’nin tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, bilirkişi raporu ve dosya kapsamına göre davanın kabulüne karar verilmiştir.
+Kardan yoksun kalma zararı malvarlığının fiilden sonraki durumu ile, çoğalma ihtimali gerçekleşmiş olsa idi ulaşabileceği varsayılan (farazi) durumu arasındaki fark göz önünde bulundurularak hesaplanır.
+Somut olaya gelince; mahkemece bilgilerine başvurulan makine mühendisi bilirkişi tarafından düzenlenen raporda, davacının dava konusu olaydan önceki yıllara ait ticari defterleri ve vergi dairesi kayıtları incelenmeden, ortalama geliri duraksamasız belirlenmeden, ticari taksiciler kooperatifinin bildirdiği aylık ciro üzerinden yapılan hesaplamaya göre, yoksun kalınan kâr kaybı belirlenmiştir. Mahkemece bu rapor benimsenerek karar verilmiş, davalının ıslah edilen bölüme ilişkin zamanaşımı defi hususunda olumlu veya olumsuz bir karar verilmemiştir. Kârdan yoksunluk zararının sağlıklı biçimde hesaplanabilmesi için davacının önceki yıllara ait ticari defterleri ile vergi kayıtlarının uzman bilirkişi kuruluna inceletilerek kazanç kaybının belirlenmesi gerekir.
+Hal böyle olunca, öncelikle davacı dava konusu olaydan önceki yıllara ait defterleri ile vergi kayıtlarının getirtilmesi, zararının kanıtlanması için taraflarca gösterilen ve gösterilecek tüm delillerin toplanması, daha sonra aralarında makine mühendisi ile mali müşavir bir bilirkişinin de bulunduğu yeni bir bilirkişi kurulu görevlendirilerek, ticari defterler ve vergi kayıtları inceletilmesi, kar-zarar durumunun, aracın çalışabileceği gün, muhtemel müşteri sayısı ile talep edilen hizmet bedelleri ve giderler dikkate alınarak net gelirin saptanması, bilirkişiden bu konuları açıklayıcı, muhtemel kârdan yoksunluk zararının ve araç onarım bedelinin hesap şeklini gösterir gerekçeli ve denetime elverişli rapor alınması, davalının ıslah edilen bölüme ilişkin zamanaşımı defi hususunda olumlu veya olumsuz bir karar verilmesi gerekirken, eksik araştırma ve soruşturma ile hüküm kurulması doğru görülmemiş, bozmayı gerektirmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 03.10.2013 tarihinde oybirliğiyle karar verildi.
