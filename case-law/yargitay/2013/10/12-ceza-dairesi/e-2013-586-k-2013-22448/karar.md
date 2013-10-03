@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2013/586 E. , 2013/22448 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Hüküm : Beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık, yönetimindeki kamyonet ile orta refüj ile bölünmüş yolda yağmurlu havada seyir halinde iken, olay mahalli ışık kontrollü kavşakta istikametine göre sol taraftaki orta refüj bölümünden yola girerek karşıya geçmeye çalışan yayaya kaplama üzerinde çarpması şeklinde oluşan olayda, sanığın olaydan hemen sonra alınan ayrıntılı ifadesinde, sevk ve idaresindeki ... ile 40-45 km hızla ışıklara yaklaşırken araçlara yeşil ışığın yandığını, bu sırada ölen yayayı sol tarafındaki orta refüjde dururken gördüğünü, yayanın yola ineceğini düşünerek korna çaldığını, yola sol şeritten devam ederken 10-15 m kala yayanın yola indiğini, kendisinin sağa yöneldiğini, yayanın şaşırarak ileri geri gittiğini, sol şeride yöneldiğinde aracının kayarak sağ farı ile yayaya çarptığını beyan etmesi ve ölenin ölü muayenesinde çok sayıda kırık tespit edilmesi karşısında, sanığın kullandığı aracın yük ve teknik özelliğine görüşyol hava ve trafik durumunun gerektirdiği şartlara uydurmak ve kavşaklara, yaya geçitlerine yaklaşırken hızlarını azaltmak kuralını ihlal ederek tali kusurlu olduğu gözetilmeden oluşa uygun düşmeyen Adli Tıp Kurumu raporu esas alınarak yazılı şekilde hüküm tesisi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 03/10/2013 tarihinde oybirliğiyle karar verildi.
