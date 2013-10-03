@@ -1,0 +1,15 @@
+23. Hukuk Dairesi 2013/6108 E. , 2013/6061 K.
+
+"İçtihat Metni"MAHKEMESİ :... Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin reddine yönelik olarak verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+
+Şikayetçi vekili, şikayet dışı borçluya ait taşınmazın satışından sonra düzenlenen sıra cetvelinde, şikayet olunanın haczinin iki yıllık sürede satış istenmemesi nedeniyle düştüğü halde birinci sırada yer verildiğini ileri sürerek, sıra cetvelinin iptalini talep etmiştir.
+Şikayet olunan vekili, şikayetin reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; şikayet olunanın takip dosyasında ....08.2009 günü bedeli paşlaşıma konu taşınmaza haciz konulduğu, 05.....2009 tarihinde satış avansı yatırılarak satış istendiği, bu talep üzerine ihale yapıldığı ancak ... .... ... Hukuk Mahkemesi'nin ....08.2010 tarih ve 2010/493 Esas, 2010/860 Karar sayılı ilamı ile ihalenin feshine karar verildiği, kararın ....08.2010 tarihinde kesinleştiği, ihalenin feshi davası nedeni ile satışın iki yıllık süre içinde yapılamadığı, bu durumun şikayet olunan açısından mücbir sebep olduğu gerekçesiyle, şikayetin reddine karar verilmiştir.
+Kararı, şikayetçi vekili temyiz etmiştir.
+İİK'nda, süresinde satış istendikten sonra haczi ve satışı düşüren sebepler öngörülmemiş, sadece aynı Kanun'un 129/son maddesinde, ikinci ihalede alıcı çıkmazsa ''satış talebinin'' düşeceği düzenlenmiştir. İİK'nın 106 ve 110. madde hükümleri alacaklının takibi sürüncemede bırakmaması amacıyla getirilmiş olup, bu amaca uygun olarak şikayetçi tarafından İİK'nın 106. maddesindeki ... yıllık süre içerisinde İİK'nın 59. maddesine uygun olarak satış talep edilerek avansı yatırılmış olmakla, bir daha satış istemesine gerek kalmaksızın, haczi ve satışının ayakta olduğunun kabulü gerekir. Satışın da aynı iki yıl içinde yapılmasının zorunlu olduğu, aksi halde haczin düşeceği yönünde yasada bir hüküm bulunmamaktadır. Alacaklıya yüklenen görev, süresinde satış isteyerek avansı yatırmaktır. İİK'nın 123. maddesinde satış görevi, ... dairesine yüklenmiş olup, satış ne zaman yapılırsa yapılsın, haciz ve satış talebi ayaktadır. Dairemizin son uygulaması bu yöndedir. İİK'nın kesinleşen kıymet takdirinin yapıldığı tarihten itibaren iki yıl geçmedikçe yeniden kıymet takdiri yapılamayacağını öngören 128/a-... fıkrası, varılan bu sonucu bertaraf eden bir düzenleme değildir.
+Bu açıklamalara ve dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, şikayetçi vekilinin tüm temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan ... Mahkemesi kararının İİK’nın 366. maddesi uyarınca ONANMASINA, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere, 03.....2013 tarihinde oybirliği ile karar verildi.
