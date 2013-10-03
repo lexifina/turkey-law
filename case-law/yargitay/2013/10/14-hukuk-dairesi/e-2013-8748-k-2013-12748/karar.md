@@ -1,0 +1,23 @@
+14. Hukuk Dairesi 2013/8748 E. , 2013/12748 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 25.06.2012 gününde verilen dilekçe ile suya elatmanın önlenmesi istenmesi üzerine yapılan duruşma sonunda; mahkemenin görevsizliğine dair verilen 23.01.2013 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+
+Davacı ..., dava konusu ... mevkiinde bulunan kaynağa yakın mesafede, davalı ... tarafından açılan foseptik çukurlarından meydana gelen sızıntıların içme suyuna karıştığını belirterek, suya elatmanın önlenmesini istemiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, idari yargının görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "İdari Dava Türleri ve İdari Yargı Yetkisinin Sınırı" başlıklı 2. maddesinde idari dava türleri sayılmıştır.
+Bu hükme göre, idari davalar; idari işlemler hakkında açılan iptal davaları, idari eylem ve işlemlerden dolayı kişisel hakları doğrudan muhtel olanlar tarafından açılan tam yargı davaları ve kamu hizmetlerinden birinin yürütülmesi için yapılan her türlü idari sözleşmelerden dolayı taraflar arasında çıkan uyuşmazlıklara ilişkin davalardan ibarettir.
+Gerçekten, idari eylem ve işlemlerden dolayı zarar gören kişiler tarafından açılacak "tam yargı" davaları idari yargı yerinde görülür ve çözümlenir.
+İdari eylem, kamu idare ve kurumlarının kamu görevine ilişkin, idare hukuku kural ve gereklerine göre yaptığı olumlu veya olumsuz davranış ve fiillerden ibarettir.
+İdari işlem ise, idari kanunlara dayanılarak yapılan muamelelerdir.
+İdarenin eylem ve işlemleri, onun kamu hukuku alanındaki kamu gücüne (kamu otoritesini) kullanarak, idare hukuku kural ve gerekleri uyarınca yaptığı faaliyetlerin, hukuki ve maddi hayattaki görünümleridir.
+Kamu tüzel kişilerinin, kamu hizmetlerine ilişkin olmakla beraber özel hukuk kuralları altında, özel hukuk tüzel kişisi gibi yaptığı eylem ve işlemler ise özel hukuk alanına ilişkin olduğundan, bunlar idari eylem ve işlem olarak nitelendirilemezler.
+Kamu idare ve kurumlarının, kamu otoritesinin (egemenlik hakkının) bir temsilcisi olarak yaptığı faaliyetlerinde veya ondan doğan eylemlerinde hizmet unsuru söz konusu olduğu halde, özel hukuk tüzel kişisi olarak yürütülen faaliyetler sırasında meydana gelen zararlardan ötürü ilgili kamu tüzel kişisinin sorumluluğunun özel hukuk hükümleri ve ilkeleri uyarınca belirlenmesi gerekir.
+Bir kamu hizmetinin yasa ile idareye görev olarak verilmiş olması, bir hakka yapılan müdahalenin önlenmesi, tazmini isteğiyle açılan her davanın idari yargı yerinde görülmesi için yeterli sayılamaz. 11.02.1959 tarih ve E.17, K.15 sayılı Yargıtay İçtihadı Birleştirme Kararında da açıklandığı gibi, yapılan işlerin plan veya projelere aykırı olması halinde ortada idari kararın tatbikine ilişkin bir fiil bulunmadığından, bu iddia ile açılmış bir dava ancak haksız fiilden doğan bir dava olarak ele alınacaktır.
+Somut olayda; davacı, dava konusu içme suyu temin ettikleri kaynağa yakın mesafede, davalı ... tarafından diğer davalı köyler yararına açılan foseptik çukurunda, gerekli önlemlerin alınmaması nedeniyle meydana gelen sızıntıların kaynağa zarar verdiğini belirterek, elatmanın önlenmesine karar verilmesini istemiştir. Dava dilekçesi dikkate alındığında, herhangi bir idari işlemin iptali istenilmemiştir.İdarece herhangi bir ayni hakka müdahalede bulunulduğu, özel mülkiyete konu taşınmaza kamulaştırmasız el atıldığı veya plan ve projeye aykırı iş görüldüğü iddiasıyla açılacak müdahalenin men'i ve meydana gelen zararın tazmini davalarının, mülkiyete tecavüzün önlenmesine ve haksız fiillere ilişkin özel hukuk hükümlerine göre adli yargı yerince çözümleneceği, yerleşik yargısal içtihatlarla da kabul edilmiş bulunmaktadır. Bu durumda uyuşmazlığın Medeni Kanun hükümleri uyarınca çözümünde adli yargı yeri görevlidir.
+Mahkemece, tarafların delilleri değerlendirilerek davanın esası hakkında bir karar verilmesi gerekirken idari yargının görevli olduğundan bahisle yazılı şekilde hüküm kurulması doğru görülmemiş, bu nedenle kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüyle hükmün BOZULMASINA, bozma nedeni göre diğer temyiz itirazlarının şimdilik incelenmesine yer olamadığına, peşin harcın istek halinde yatırana iadesine, 03.10.2013 tarihinde oybirliği ile karar verildi.
