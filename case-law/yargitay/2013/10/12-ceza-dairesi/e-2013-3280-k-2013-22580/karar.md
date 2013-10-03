@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2013/3280 E. , 2013/22580 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/2-d, 62, 52/2-4 maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1-Sanık ...'ın taksirle yaralama suçundan mahkumiyetine ilişkin hükme yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik inceleme ve kusur durumuna ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmolunan adli para cezasının bir gün karşılığı miktarının belirlenmesi sırasında yasal dayanak olan 5237 sayılı TCK'nın 52/2. maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine muhalefet edilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden , hükmün 1. bendinin 4. fıkrasındaki “göz önünde bulundurularak” ibaresinden sonra gelmek üzere “TCK'nın 52/2. maddesi gereğince” ibaresinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA,
+2- Sanık ...'ın taksirle yaralama suçundan mahkumiyetine ilişkin hükme yönelik temyiz itirazlarının incelenmesinde;
+Bilinçli taksirle işlenmediği anlaşılan sanığa atılı taksirle nitelikli yaralama suçunun 5237 sayılı TCK’nın 89/5. maddesi uyarınca takibinin şikayete tabi olduğu, şikayet süresinin de TCK'nın 73/1. maddesi uyarınca 6 ay olduğu, 23/09/2009 tarihinde meydana gelen olay nedeni ile katılanın şikayetçi olduğuna ilişkin ilk beyanının diğer sanık ...'e ilişkin olduğu, sanık ...'e yönelik mahkemedeki beyanının ise 25/04/2011 tarihinde ve yasal 6 aylık süre geçtikten sonra olduğu anlaşıldığından, şikayetin yasal süresinde yapılmadığı ve sanığın da mağdurun kendisinden şikayetçi olmadığını açıkça beyan etmesi karşısında şikayet yokluğu nedeni ile 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme uygun olarak BOZULMASINA ve aynı Kanunun 322. maddesine istinaden sanık hakkındaki davanın şikayet yokluğu nedeniyle 5237 sayılı TCK'nın 73 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca DÜŞMESİNE, 03/10/2013 tarihinde oybirliğiyle karar verildi.
