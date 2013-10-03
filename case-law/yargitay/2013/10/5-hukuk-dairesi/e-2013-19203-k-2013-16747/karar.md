@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2013/19203 E. , 2013/16747 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi taraf vekilleri yönünden verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Arazi niteliğindeki taşınmaza gelir metodu esas alınarak değer biçilmesi yöntem itibari ile doğrudur. Ancak;
+1) Dava konusu taşınmazın il merkezine yakınlığı nazara alındığında objektif değer artırıcı unsur ilavesi gerektiğinin düşünülmemesi,
+2) 2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca dava 4 ay içinde sonuçlandırılmadığından acele kamulaştırma dosyasında bloke edilen miktar düşüldükten sonra fark bedele dört ayı takip eden günden itibaren faiz yürütülmesi gerekirken, tüm kamulaştırma bedeli için faiz uygulaması,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle...nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harcının ... irad kaydedilmesine, 03.10.2013 gününde oybirliğiyle karar verildi.
