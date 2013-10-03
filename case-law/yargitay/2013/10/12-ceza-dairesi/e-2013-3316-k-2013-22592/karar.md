@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2013/3316 E. , 2013/22592 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Sanık ... hakkında TCK'nın 89/1, 89/2-b-e, 22/3, 62. maddeleri gereğince mahkûmiyet, Sanık ... hakkında beraat
+
+Taksirle yaralama suçundan sanık ...'ın beraatine, katılan sanık ...'ın mahkumiyetine ilişkin hükümler, katılana sanık ... müdafii ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1-Sanık ...'ın beraatine ilişkin hükme yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılama sonunda suçun sanık tarafından işlenmediğinin sabit olduğu gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, mahalli Cumhuriyet savcısının eksik incelemeye, katılan sanık müdafiinin, kazaya diğer sanığın sebep olduğuna ilişkin, yerinde görülmeyen temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme aykırı olarak ONANMASINA,
+2- Sanık ...'ın mahkumiyetine ilişkin hükme yönelik temyiz itirazlarının incelenmesine gelince;
+Oluşa ve kabulü göre; katılan sanık ...'ın kendisine ait otomobil ile olay gecesi ileri derecede alkollü olduğu halde tek yönlü asfalt kaplı yolda seyir halinde iken yol ayrımına geldiğinde direksiyon hakimiyetini kaybederek önce ön sol bariyerlere ve sonra da duvara çarpmak sureti ile yanında bulunan...'un hayati tehlike geçirecek ve kemik kırığı meydana gelecek şekilde yaralanmasına sebebiyet verdiği olayda, katılan sanık ...'ın aşamalardaki beyanı, ... ruhsat bilgileri, diğer sanığın savunmaları ve yaralanması, aracın çarpma noktaları gözönünde bulundurulduğunda, tebliğnamedeki bozma isteyen görüşe iştirak edilmemiş, TCK'nın 61/2. maddesi gereğince temel ceza tayin edildikten sonra bilinçli taksir hükümleri ile arttırım yapılması gerekirken, TCK'nın 89/2-b-e fıkraları gereğince arttırım yapılmasından sonra bilinçli taksir hükümlerinin uygulanması, sonuç ceza değişmediğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan sanık müdafinin, eksik inceleme yapıldığına, kazaya diğer sanığın neden olduğuna ilişkin diğer temyiz itirazlarının reddine, ancak;
+
+5237 sayılı TCK'nın 53/1. maddesindeki hak yoksunluklarının taksirli suçlarda uygulama olanağı bulunmadığı gözetilmeden anılan madde ile hak yoksunluğuna hükmedilmesi,
+Kanuna aykırı, katılan sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olup hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının hak yoksunluğu ile ilgili ikinci bendin beşinci paragrafında yer alan TCK'nın 53/1-2-3 maddesinin uygulanmasına ilişkin bölümün hükümden çıkartılıp hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 03/10/2013 tarihinde oybirliğiyle karar verildi.
