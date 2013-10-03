@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/8882 E. , 2013/9495 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dava konusu taşınmazın da bulunduğu Dağönü Köyü 194 ada içerisinde bulunan tüm taşınmazları bir arada ve komşu adalarla birlikte gösterir birleşik krokinin ve bu kroki içinde bulunan taşınmazların kadastro tespit tutanaklarının kesinleşme durumlarını gösterir şekilde tastikli suretleri ile varsa dayanağını oluşturan kayıtlar ile kadastro tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler bu hususta düzenlenecek dosya inceleme tutanağının, hükmen kesinleşmeler varsa mahkeme ilamları ile Yargıtay ilamlarının tasdikli suretlerinin,
+2- 194 adaya dıştan komşu olup, ada ve parsel numaraları belirlenecek taşınmazların kadastro tutanaklarının tasdikli suretleri ile varsa dayanağını oluşturan kayıtları ile kadastro tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler bu hususta düzenlenecek dosya inceleme tutanağının, hükmen kesinleşmeler varsa mahkeme ilamları ile Yargıtay ilamlarının tasdikli suretlerinin getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 03.10.2013 gününde oybirliğiyle karar verildi.
