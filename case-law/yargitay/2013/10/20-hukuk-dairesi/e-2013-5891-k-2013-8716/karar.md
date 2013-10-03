@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2013/5891 E. , 2013/8716 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü, 230 ada 18, 19, 20 ve 21 parsel sayılı sırasıyla 1571,39 m², 2538,78 m², 778,30 m² ve 6517,04 m² yüzölçümündeki taşınmazlar belgesizden ağaçlık niteliği ile davalı ... adına tespit edilmişlerdir.
+Davacı ... Yönetimi, dava konusu parsellerin orman sayılan yerlerden olduğu iddiasıyla dava açmıştır.
+Mahkemece; davanın kabulüne ve dava konusu taşınmazların orman niteliğiyle ... adına tapuya tescillerine karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 1979 yılında yapılarak kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve özellikle keşif sonucu düzenlenen orman bilirkişi kurulu raporunda, 2 Eylül 1986 tarihli Resmî Gazetede yayımlanan 6831 sayılı Orman Kanununa göre orman kadastrosu ve aynı Kanunun 2/B maddesinin Uygulanması Hakkındaki Yönetmeliğin 54. maddesi uyarınca hazırlanan Orman Kadastrosu Teknik İzahnamesinin 49. maddesinde yazılı “orman sınır noktası ve hatların uygulanmasında tutanaklardan, orman kadastro haritasından, hava fotoğraflarından, varsa ölçü karnelerinden, nirengi, poligon, röper noktalarından yararlanılır. Sınırlama tutanakları ile orman kadastro haritaları arasında çekişme olduğunda ölçü değerleri ve tutanaktaki ifadeler arazinin durumuna göre incelenir, hangisi daha çok uyum gösteriyorsa ve gerçek duruma uygun ise o esas alınır.” hükmü ile 15.07.2004 tarihli Resmî Gazetede yayımlanan Orman Kadastrosunun Uygulanması Hakkında Yönetmeliğin “Teknik İşler” başlıklı dokuzuncu bölümde yazılı esaslar gözönünde bulundurularak gerçek duruma uygun düşen tutanaklara değer verilerek yapılan uygulama sonucu çekişmeli taşınmazların orman tahdidi içinde kalan yerlerden oldukları anlaşıldığı gibi, dava konusu parsellerin eylemli biçimde orman oldukları da saptandığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 03/10/2013 günü oy birliği ile karar verildi.
