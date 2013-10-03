@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/20211 E. , 2013/14352 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM: Mahkumiyet
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık” suçu yönünden, suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde, “resmi belgede sahtecilik” suçu yönünden ise, 01.06.2005 tarihinde yürürlüğe giren ve sanık lehine olan 5237 sayılı TCK'nun 204/1. maddesinde öngörülen cezasının üst sınırı itibariyle tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımlarının, suçların işlendiği 11.02.2001 tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak, gerçekleşen zamanaşımları nedeniyle, sanık hakkında “dolandırıcılık” suçundan açılan kamu davasının 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8, “resmi belgede sahtecilik” suçundan açılan kamu davasının ise 5237 sayılı TCK'nun 66/1-e, 67/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 03.10.2013 gününde oybirliğiyle karar verildi.
