@@ -1,0 +1,11 @@
+(Kapatılan)14. Ceza Dairesi 2011/17366 E. , 2013/10038 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen ... gün ve 2008/466 Esas, 2009/82 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın evlenme teklifini kabul etmeyen mağdurenin zorla kaçırıldığı olayda, eylem cinsel amaçla işlenmesine rağmen TCK.nın 109/5. maddesinin uygulanmaması suretiyle eksik ceza tayini karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı TCK.nın 53/3. maddesine göre 53/1-c maddesinde yer alan sadece kendi alt soyu üzerindeki velâyet, vesayet ve kayyımlık yetkileri ile ilgili hak yoksunluğun koşullu salıvermeden sonra uygulanamayacağı, kendi alt soyu üzerindeki velâyet, vesayet ve kayyımlık yetkileri dışındaki velâyet, vesayet ve kayyımlık yetkileri bakımından cezanın infazının tamamlanmasına kadar uygulanacağı gözetilmeden, 53/1-c maddesindeki hakların tamamının koşullu salıverilme tarihine kadar uygulanması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, belirtilen nedenle 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu husus yeniden duruşma yapmaksızın CMUK.nın 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan 5237 sayılı TCK.nın 53. maddesi gereğince hükmedilen hak yoksunluğu ile ilgili bölümün çıkarılarak, yerine ''Sanığın 5237 sayılı TCK.nın 53/3. maddesine göre 53/1-c maddesinde yer alan kendi alt soyu üzerindeki velâyet, vesayet ve kayyımlık
+yetkileri ile haklarından koşullu salıverilme tarihine, 53/1. maddesinde yazılı diğer haklardan 53/2. maddesi gereğince hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına'' ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, ... tarihinde oybirliğiyle karar verildi.
