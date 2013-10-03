@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/14468 E. , 2013/14861 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder.Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanık ile katılan arasında, sanığın evinin bulunduğu arsanın mülkiyeti hususunda ihtilaf bulunması nedeniyle husumet oluştuğu, bu çerçevede sanığın katılanın ikametinin önüne gelip taş atmak suretiyle camını kırarak zarar verdiğinin iddia edildiği olayda, katılanın aşamalarda alınan beyanlarında, meydana gelen olayı eşi olan tanık ...'ya söylediğini belirtmesi, bu durumun tanık Niyazi anlatımları ile doğrulanması, sanık ile katılan arasında, sanığın evinin bulunduğu arsanın mülkiyeti hususunda ihtilaf olması nedeniyle husumet bulunması ve kollukça tanzim edilen 3.2.2010 tarihli görgü tespit tutanağı içeriğine göre sanığa ait evin camının zarar gördüğünün sabit olması karşısında, sanığın eyleminin sübuta erdiği gözetilmeden, mahkumiyeti yerine yetersiz gerekçeyle yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, üst C. savcısı ve katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 3.10.2013 tarihinde oybirliği ile karar verildi.
