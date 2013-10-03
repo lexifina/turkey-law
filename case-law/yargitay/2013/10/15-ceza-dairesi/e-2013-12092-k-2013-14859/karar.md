@@ -1,0 +1,17 @@
+(Kapatılan)15. Ceza Dairesi 2013/12092 E. , 2013/14859 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, trafik güvenliğini kasten
+tehlikeye sokma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanık ...'un kullandığı ... plakalı otomobille Kayseri-... karayolunda seyir halinde iken içinde müştekilerin bulunduğu ... plakalı aracı yolda sıkıştırdığı, aralarında yaşanan tartışma neticesinde sanığın arkadaşı olan tanıklar ve diğer sanık ...'i aracına alarak şikayetçilerin peşine düşüp bir süre sonra tekrar şikayetçileri sıkıştırdığı, sanık ...'in seyir halindeyken elindeki sopayla ... plakalı aracın arka camına vurarak kırdığı, daha sonra sanık ...'un sopayı alarak aracın ön kaputuna vurduğu, bu sırada ... plakalı aracın kaza tehlikesi atlattığı somut olayda;
+1- Sanık ... hakkında mala zarar verme ve trafik güvenliğini tehlikeye sokma suçlarından kurulan mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak
+oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 07.06.2011 tarih 2011/9-88esas, 2011/116 karar sayılı kararına göre sanığın tekerrüre esas başkaca mahkumiyeti bulunması karşısında kesin nitelikteki geçmiş hükümlülüğünün tekerrüre esas alınarak sanık hakkında hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümdeki 5237 sayılı Kanunun 58. maddesinin uygulanmasına ilişkin bölümün çıkarılarak yerine "sanığın Kayseri 4. Asliye Ceza Mahkemesinin 2005/86 Esas ve 2006/69 Karar sayılı ilamı ile mükerrir olduğu anlaşıldığından 5237 sayılı Kanunun 58.maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” cümlesinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+2- Sanık ... hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 03.10.2013 tarihinde oybirliği ile karar verildi.
