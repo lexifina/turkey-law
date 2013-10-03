@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2013/6150 E. , 2013/16871 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki imar uygulaması sırasında bedele dönüştürülen davacılar payına takdir edilen karşılığın artırılması davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 17.04.2012 gün ve 2011/20935 Esas - 2012/7967 Karar sayılı ilama karşı davalı idare vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+İmar uygulaması sırasında bedele dönüştürülen davacılar payına takdir edilen karşılığın artırılması istemine ilişkin davada, davanın kabulüne dair verilen karar davalı idare vekilinin temyizi üzerine Dairemizce onanmış, bu karara karşı davalı idare vekilince karar düzeltme isteminde bulunulmuştur.
+1-11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen geçici 6. maddesinin 12. fıkrası uyarınca; taşınmazın ipotek veya uygulama tarihindeki niteliği esas alınmak suretiyle bedele dönüştürülen davacılar payının o tarihteki karşılığı tespit edildikten sonra, bu bedel, 3095 sayılı Kanunda belirtilen kanuni faiz oranı uygulanmak suretiyle dava tarihine güncellendikten sonra yapılan ödemeler de dikkate alınarak bedel tespiti için bilirkişi kurulundan ek rapor alınıp sonucuna göre karar verilmesi gerektiği gibi,
+2-Davacılardan ..., ... 11. Noterliğinin 11.04.2006 tarih ve 10322 yevmiye nolu taahhütnamesiyle dava konusu ettiği 383 ada 3 no, 384 ada 1 no, 385 ada 1 ve 2 no, 390 ada 4 no, 393 ada 1 nolu taşınmazlar yönünden ipotek alacağını aldığını ve bununla ilgili dava açmayacağını bildirdiğinden bu davacı yönünden davanın reddi yerine kabulüne karar verilmesi, doğru olmadığı gibi,
+3- 2942 sayılı Kamulaştırma Kanununun geçici 6. maddesinde değişiklik yapan ve 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın 21.maddesi ile "kamulaştırmasız el atmadan kaynaklanan tazminat davalarında mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespit davalarında öngörülen şekilde maktu olarak belirlenir. ... açılan ve kesinleşmeyen davalarda da uygulanır." hükmünün getirilmiş olduğu gözetildiğinde, harç ve vekalet ücretinin maktu olarak hüküm altına alınması gerektiğinden;
+Davalı idare vekilinin karar düzeltme isteminin kabulü ile Dairemizin 17.04.2012 gün ve 2011/20935-2012/7967 sayılı onama kararının kaldırılmasına, hükmün açıklanan nedenlerle BOZULMASINA, peşin alınan temyiz ve karar düzeltme harçlarının istenildiğinde iadesine, 03.10.2013 gününde oybirliğiyle karar verildi.
