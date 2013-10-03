@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/21974 E. , 2013/31412 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Lüleburgaz İcra Hukuk Mahkemesi
+TARİHİ : 28/02/2013
+NUMARASI : 2012/252-2013/63
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 170/3. maddesine göre, icra mahkemesi, aynı kanunun 68/a maddesine göre yapacağı inceleme sonunda inkar edilen imzanın borçluya ait olmadığı kanaatine varırsa, itirazın kabulü ile birlikte takibin durdurulmasına ve 4.fıkra uyarınca alacaklının senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde, borçlu yararına takip konusu alacağın %20’sinden aşağı olmamak üzere tazminata ve alacağın %10’u oranında para cezasına hükmeder.
+Somut olayda, mahkemece imzaya itirazın kabulüne karar verildiğine göre takibin durdurulması yerine iptali yönünde hüküm tesisi isabetsiz olduğu gibi bilirkişi raporunda da; "inceleme konusu senette borçlu adına atılı imzaların teşhise götürecek önemli karakteristik materyal içermeyen çizgilerden ibaret, basit tersimli imzalar olmaları nedeniyle aidiyetinin bu meyanda sorulduğu üzere S.Ü.'in eli ürünü olup olmadığı hususunun tespit edilemediği" belirtilmiş olup bu durumda imzanın borçluya ait olup olmadığı hususunda kesin bir tespite gidilemediği anlaşıldığından, alacaklının tazminat ile sorumlu tutulması isabetsiz ve kararın bu nedenlerle bozulması gerekir ise de; yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Lüleburgaz İcra Hukuk Mahkemesi'nin 28/02/2013 tarih ve 2012/252 E. 2013/63 K. sayılı kararının hüküm bölümünün 2. paragrafında yer alan "takibin iptaline" sözcüklerinin karar metninden çıkartılarak yerine "takibin durdurulmasına" sözcüklerinin eklenmesine, tazminata ilişkin 3. paragrafının tamamının karar metninden çıkarılmasına, kararın düzeltilen bu şekliyle İİK. 366 ve HUMK.’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere 03/10/2013 gününde oybirliğiyle karar verildi.
