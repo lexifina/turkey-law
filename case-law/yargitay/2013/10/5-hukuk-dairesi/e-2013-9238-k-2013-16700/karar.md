@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2013/9238 E. , 2013/16700 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+Dava, imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması istemine ilişkindir.
+Mahkemece davanın reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA, temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 03.10.2013 gününde oybirliğiyle karar verildi.
