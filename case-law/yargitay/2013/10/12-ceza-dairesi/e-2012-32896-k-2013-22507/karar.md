@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/32896 E. , 2013/22507 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Haberleşmenin gizliliğini ihlal etme
+Hüküm : Beraat
+
+Haberleşmenin gizliliğini ihlal etme suçundan sanıkların beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya kapsamına göre; katılanla, hakkında ... CMK'nın 250. Maddesi ile görevli Cumhuriyet Başsavcılığınca yürütülen soruşturma kapsamında iletişiminin tespitine karar verilen,...Şeker Fabrikası Yönetim Kurulu Başkanı ...'ın telefonla görüştükleri sırada, teknik takibe takılan konuşma içeriklerinin, 07.12.2010 günü, sanık ...'nin genel yayın yönetmeni, sanık ...'ın ise sorumlu yazı işleri müdürü olduğu...Vizyon... isimli gazetede, “Emir Reisten” başlıklı haberin, “Genel Kurul öncesi rakipleri sindirmiş” alt başlıklı kısmında yayımlandığı olayda,
+Haber içeriğinin görünür gerçeğe uygun olması, konuşmanın taraflarının yürüttükleri kamu hizmetinin niteliği, meslekleri ve toplum içindeki konumları dikkate alındığında, söz konusu haberin yapılmasında kamu yararı ve toplumsal ilginin bulunması, haberi yapılan konunun güncel olması, haberde kullanılan ifadelerin, habere konu olayla fikri bağlantısının bulunması, haberin verilişinde tahkir edici bir dil kullanılmayıp, ölçülülük ilkesinin ihlal edilmemiş olması karşısında, yayımlanan haberin, basının haber verme hakkı sınırları içerisinde kaldığı ve konunun okuyucuya aktarılması sırasında hukuka uygun çerçevenin dışına çıkılmadığı anlaşılmakla,
+Yapılan yargılama sonunda, yüklenen suç açısından sanıkların kastlarının bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin sanıkların genel kastla hareket ettiklerine özel kastın aranmayacağına, habercilik yapma amacını taşımadıklarına, suçun unsurlarının oluştuğuna ve sanıkların cezalandırılmaları gerektiğine ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 03.10.2013 tarihinde oybirliğiyle karar verildi.
