@@ -1,0 +1,15 @@
+(Kapatılan)17. Hukuk Dairesi 2013/12680 E. , 2013/13407 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Tapu iptali ve tescil istemine ilişkin davada Ankara 2. Tüketici Mahkemesi ve Ankara 25. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Dava, harici taşınmaz satış sözleşmesi uyarınca satın alınan taşınmazın davalı adına olan tapu kaydının iptali ile davacı adına tescili istemine ilişkindir.
+Tüketici Mahkemesi'nce, davalı ile davacı arasındaki satış sözleşmesinin adi şekilde yapıldığı, bu nedenle 4077 sayılı yasanın uygulanamayacağı ve genel mahkemelerde çözülmesi gerektiği nedeniyle görevsizlik kararı vermiştir.
+Asliye Hukuk Mahkemesi ise, konut amaçlı taşınmaz mal satışlarında adi yazılı biçimde yapılan satışların genel mahkemelerde görüleceğine dair bir hüküm bulunmadığı, ihtilafın Tüketici Mahkemelerinde görülmesi gerektiği gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Dosya kapsamından, davacı ile davalı yüklenici arasında düzenlenen sözleşmede dava konusu bağımsız bölümle birlikte toplam 4 adet dairenin satışı konusunda tarafların anlaştığı, inşaatın tamamlanmasına rağmen dava konusu bağımsız bölümün diğer davalılar adına tescil edildiği anlaşılmaktadır. Davanın yukarıda belirtilen niteliği ve tarafların yargılama sırasındaki iddia ve savunmaları değerlendirildiğinde, Davacının 4077 sayılı Kanunda belirtilen “Tüketici” tanımına girmediği anlaşılmakla, Tüketicinin Korunması Hakkında Kanun kapsamında bulunmayan uyuşmazlığın Asliye Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; HMK.’nın 21. ve 22. maddeleri gereğince Ankara 25. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 04.10.2013 gününde oybirliğiyle karar verildi.
