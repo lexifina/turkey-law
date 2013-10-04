@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/12060 E. , 2013/17491 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İSTANBUL 3.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 3.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 28/02/2012 gün ve 2010/73-2012/55 sayılı kararı onayan Daire’nin 15/05/2013 gün ve 2012/12495-2013/10027 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalının İstanbul Deri Serbest Bölge Müdürlüğü'nden tescilli beyanname muhteviyatı ürünlerle ilgili olarak İ.D.S.B. Gümrüğü'ne ithal malların uygunluk değerlendirme sonuç belgesini sunduğunu, İstanbul Deri Serbest Bölge Müdürlüğü'nce de, davalı tarafından ibraz edilen söz konusu belgenin müvekkilince düzenlenip düzenlmediği hususunun sorulduğunu, yapılan araştırma neticesinde, davalının beyanname muhteviyatı eşyalarla ilgili müvekkiline herhangi bir başvurusunun bulunmadığının, ithal malların uygunlak değerlendirme sonuç belgesinin müvekkilince düzenlenmediğinin İ.D.S.B. Gümrük Müdürlüğü'ne bildirildiğini, davalı şirket yetkilileri hakkında gerçeğe aykırı belge düzenlemek suçundan ceza davası açıldığını, bu durumun müvekkilini maddi ve manevi zararlara uğrattığını ileri sürerek, 4.924,14 TL maddi ve 24.620,70 TL manevi tazminatın temerrüt faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı, davaya cevap vermemiştir.
+Mahkemece davanın kısmen kabulüne dair verilen karar, davacı vekilinin temyiz istemi üzerine Dairemizin 15.05.2013 tarihli kararı ile onanmıştır.
+Davacı vekili, karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 04/10/2013 tarihinde oybirliğiyle karar verildi.
