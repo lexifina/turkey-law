@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/1439 E. , 2013/14406 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM: Mahkumiyet
+
+Katılan ... vekilinin hükmü yasal süre içinde temyiz etmesinden sonra, hakim tarafından görülerek havale edilen 28/07/2011 havale tarihli dilekçesi ve Maliye Bakanlığı Başhukuk Müşavirliği ve Muhakemat Genel Müdürlüğü'nün 18/07/2011 tarih B.07.0.BHM.0.49.00.00/42202-17740 sayılı yazısı ile temyiz isteğinden vazgeçildiği anlaşıldığından, sanık müdafiinin temyizine hasren yapılan incelemede gereği görüşüldü;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen suçun kanundaki cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASI, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 04.10.2013 gününde oybirliği ile karar verildi.
