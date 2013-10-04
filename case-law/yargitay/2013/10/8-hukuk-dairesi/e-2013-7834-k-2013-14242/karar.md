@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2013/7834 E. , 2013/14242 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+DAVA TÜRÜ: Şikayet
+
+K A R A R
+1-...25. (eski Eyüp 1.) İcra Müdürlüğü'nün 2011/1233 Esas sayılı takip dosyasının sıralı, onaylı ve okunaklı bir örneğinin temin edilerek dosya arasına alınması,
+2-Borçlu ... Otomotiv Tic. Ltd. Şirketi vekili hükmü temyiz etmiş ise de; alınması gerekli temyiz harçlarının yatırıldığına ilişkin makbuza "iptal" şerhi düşülmüştür. Bu kapsamda, borçlu tarafça temyiz harçlarının yatırılıp yatırılmadığı konusunda tereddüt oluşmuştur. Bu nedenle, borçlu ...Otomotiv Tic. Ltd. Şirketi tarafından temyiz harçlarının yatırılıp yatırılmadığının araştırılması, temyiz başvuru ve karar harçları yatırılmış ise buna ait tahsilat, saymanlık ya da para makbuzunun bulunarak dosya arasına konulması; hiç yatırılmamış ise, temyiz eden borçlu vekiline HMK.nun 366. maddesi yollamasıyla aynı Kanunun 344. (HUMK.nun m.434/3.fıkrası) maddesi gereğince temyiz karar harcını yatırması için muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz başvuru ve karar harçlarının tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde istenen harçlar tamamlanmadığı taktirde mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenilmesi, bu konuda 10.05.1965 tarih 1965/1 Esas, 1965/1 Karar ve 25.01.1985 tarih ve 5/1 sayılı Yargıtay İçtihatları Birleştirme kararlarının kapsamının göz önünde bulundurulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın Mahal Mahkemesi'ne İADESİNE, 04.10.2013 tarihinde oybirliğiyle karar verildi.
