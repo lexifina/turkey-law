@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/1739 E. , 2013/18413 K.
+
+"İçtihat Metni"
+1-... 2-... ile ... Başkanlığı adına Av. ... aralarındaki dava hakkında .... İş Mahkemesinden verilen 03.12.2012 günlü ve 2012/368-2012/672 sayılı hükmün, davacılar tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, Hukuk Muhakemeleri Kanununun 321/2. maddesi gereğince, aynı Kanunun 297. maddesinde belirtilen unsurları (HUMK 489. maddesinin yollamada bulunduğu, aynı Kanunun 388. maddesindeki unsurları) içerir biçimde yapılmadığı gibi, davalı Kurum vekiline tebliğ de edilmediği anlaşıldığından; gerekçeli kararın davalı Kurum vekiline tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki atıf gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu noksanlıklar giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 04.10.2013 gününde oybirliğiyle karar verildi.
