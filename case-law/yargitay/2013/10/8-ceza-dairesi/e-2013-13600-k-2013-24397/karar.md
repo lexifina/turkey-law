@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2013/13600 E. , 2013/24397 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 29.05.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldı- rılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/5. madde ve fıkrası uyarınca hükümlülüğüne dair; (İSTANBUL) 25. Sulh Ceza Mahkemesinin 14.11.2012 gün, 2012/288 esas, 2012/1885 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanık hakkında denetim süresi içinde yeni bir suç işlemesi nedeniyle hükmün açıklanmasının geri bırakılması kararı kaldırılarak hükmün açıklanması duru- munda CMK.nun 231/11. maddesine aykırı olarak hapis cezasının seçenek yaptırıma çevrilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamış, hapis cezasının adli para cezasına çevrilmesi sırasında dayanak kanun ve maddesinin TCK.nun 50/1-a olarak mahallinde ilavesi mümkün görülmüştür.
+
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir nedene dayanmayan temyiz itirazlarının reddiyle hükmün (ONANMASINA), 07.10.2013 gününde oybirliğiyle karar verildi.
