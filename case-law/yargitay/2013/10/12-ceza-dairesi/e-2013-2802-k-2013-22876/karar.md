@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/2802 E. , 2013/22876 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Beraat
+
+Taksirle yaralama suçundan sanıkların beraatlerine ilişkin hüküm katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Karayolları Trafik Yönetmeliğinin 133. maddesinde çekilen ve çeken her iki ... için bağlantı yerinden çıkmayacak, kopmayacak şekilde çelik çubuk, çelik halat veya zincirle birbirine bağlanmış olması, birbirine bağlanan iki ... arasındaki açıklığın 5 metreyi geçmemesi, açıklık iki buçuk metreden fazla ise, bağlantının orta kısmına gündüz kırmızı yansıtıcı veya 20x20 cm. ebadında kırmızı bez, gece kırmızı ışık veya kırmızı yansıtıcı konulması, çekilen aracın freni bozuk ise, çeken ... ile arasındaki açıklığın 1 metreden fazla olmaması, bağlantının iki aracın birbirine yaklaşmalarını önleyecek şekilde (çeki demiri) olması, bu halde saatte 15, diğer hallerde 20 kilometreden fazla hızla sürülmemesi gerektiğinin belirtilmiş olması karşısında;
+Sanık ...'in yönetimindeki otomobiliyle, gündüz vakti, meskun mahalde, sanık ... yönetimindeki arızalı otomobili halat vasıtasıyla çekmek suretiyle seyrederlerken, olay mahalli yol bölümüne geldiklerinde, trafik kurallarına göre uygun bulunmayan yerden, yolun sağından kaplamaya girerek karşıya geçmek isteyen yayanın, belirtilen kurallara aykırı şekilde araçların 3,6 metre uzunluğunda bir halatla birbirine bağlanarak çekilmesi sırasında, araçlar arasındaki halata ayağının takılarak yere düşmesi ve arkadaki çekilen arızalı aracın kendisine çarpması sebebiyle yaralanması olayında sanıkların kusurlarının bulunduğu, hukuki durumlarının buna göre takdir ve tayini gerektiği gözetilmeden, yazılı gerekçeyle beraatlerine hükmedilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 07.10.2013 tarihinde oybirliği ile karar verildi.
