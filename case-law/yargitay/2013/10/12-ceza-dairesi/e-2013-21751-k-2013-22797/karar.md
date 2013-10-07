@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/21751 E. , 2013/22797 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK 89/4, 50/1-a, 52/2-4 maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve mağdur vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Dairemizin 03.06.2013 tarih ve 2012/24826 E. 2013/14882 K. sayılı kararı ile CMK'nın 234/2. maddesi uyarınca yaşı küçük mağdura vekil atanarak gerekçeli kararın vekile tebliği için dosyanın mahkemesine tevdiine karar verildiği, mağdura vekil atanarak, kararın atanan vekile tebliğ edildiği, mağdur vekilinin hükmü temyiz ettiği görülmekle, yaşı küçük mağdurun anne ve babası olan katılanların sanıktan şikayetçi olduğu ve davaya katıldıkları da gözetilerek, mağdurun 5271 sayılı CMK'nın 260. maddesi uyarınca katılan sıfatını alabilecek surette suçta zarar gören sıfatıyla temyiz hakkının bulunduğu kabul edilerek, yaralanması nedeniyle suçtan doğrudan zarar gördüğü anlaşılan ve vekili aracılığıyla hükmü temyiz etmek suretiyle katılma iradesini ortaya koyan mağdurun 5271 sayılı CMK'nın 237/2. maddesi uyarınca davaya katılmasına karar verilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın eksik inceleme ve araştırmaya, kusura ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın kazanın oluşumunda tam kusurlu olduğunun teknik verilere dayalı olarak mahkemece de kabul edildiği somut olayda, kaza nedeniyle bir kişinin basit, iki kişinin ise nitelikli yaralanmış olması ve sanığın taksirinin yoğunluğu gözetilerek, asgari hadden uzaklaşılarak hak ve nasafete uygun bir ceza yerine alt sınırdan ceza tayini,
+
+Kanuna aykırı olup, sanık ve mağdur vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 07.10.2013 tarihinde oybirliğiyle karar verildi.
