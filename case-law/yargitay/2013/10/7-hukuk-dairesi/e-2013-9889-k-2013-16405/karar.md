@@ -1,0 +1,13 @@
+7. Hukuk Dairesi 2013/9889 E. , 2013/16405 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı, Ocak 2000- 31.1.2011 tarihleri arasında davalı yanında rot-balans ustası olarak çalıştığını, iş akdinin davalı işveren tarafından haksız olarak sonlandırıldığını bildirerek kıdem ve ihbar tazminatı ile ücret alacağı, hafta sonu tatili, fazla mesai, Ulusal bayram genel tatil ve yıllık izin alacağının ödetilmesini istemiştir.
+Davalı, davacının hiçbir zaman kendi yanında işçi olarak çalışmadığını savunarak, davanın reddini talep etmiştir.
+Mahkemece, davacının, davalı yanında çalıştığı ve iş akdinin davalı tarafından haksız olarak sonlandırıldığı gerekçesiyle davacının hafta tatili alacağı talebinin reddine diğer taleplerinin kabulüne karar verilmiştir.
+Somut olayda, dinlenilen davacı tanıklarından hiçbiri davalı işyerinde davacı ile birlikte çalışan kişiler değildir. Davacının ne çalışma süresi, ne ücreti ne de iş akdinin sona ermesi konusunda bilgi sahibi değildirler. Davalı tanıkları ise bizzat davalı ile iş yapan bu nedenle işyerinin durumunu ve çalışanlarını bilebilecek durumda olan kişilerdir.
+Dosyaya sunulan resimler ve davacı adına olan araç kaydı birlikte değerlendirildiğinde davacının kendi adına bağımsız seyyar çay ocağı işlettiği anlaşılmaktadır. Üstelik, SGK kayıtlarına göre davacının, 1.7.2005-31.5.2006 tarihleri arasında ... isimli işyerinden 330 gün sigorta bildirimi yapılmıştır. Ancak davacı davanın tüm aşamalarında davalı yanında kesintisiz olarak çalıştığını beyan etmiş ve beyanında ısrarlı olmuştur.
+Davacının, Bölge Çalışma Müdürlüğüne yapmış olduğu şikayetinde işten ayırılış tarihini 13.1.2011 olarak bildirdiği ve yapılan denetimde davacının davalı işyerinde çalışmasını doğrulayan bir belgeye rastlanmadığı için müfettiş raporu ile dava açmasının önerildiği görülmüştür.
+Dosya bir bütün olarak değerlendirildiğinde, davacı, davalı işyerinde çalıştığını ispatlayan hiçbir belge, kayıt sunamamış, davacının soyut iddiası dışında davanın kabulüne gerektirir bir delile rastlanamamıştır. Bu durumda mahkemece, davanın reddine karar vermek gerekirken yanlış değerlendirme ile kabulüne karar verilmiş olması hatalı olup bozma nedenidir.
+O halde davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve karar bozulmalıdır.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenlerle BOZULMASINA, bozma nedenine göre davalının alacakların hesabına ilişkin temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde davalıya iadesine, 07.10.2013 tarihinde oybirliğiyle karar verildi.
