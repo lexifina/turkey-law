@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/7063 E. , 2013/22681 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Suç tarihinde bir ihbar üzerine jandarma görevlileri tarafından yapılan araştırma ve edinilen istihbari bilgiler çerçevesinde, temyize gelmeyen sanıklar Ahmet oğlu ..., Hüseyin oğlu ..., ..., ..., ... ve ... tarafından, sanıklardan ...'ye ait tarlada kepçe ile izinsiz olarak kazı yapıldığının, kazı sonucu ortaya çıkan iki adet... Dönemine ait lahit mezarın resimleri çekildikten sonra üzerinin tekrar kapatıldığının tespit edildiği olayda, tüm dosya kapsamı nazara alındığında, Alim oğlu ...'nin diğer sanıklar tarafından gerçekleştirilen kazı eylemine katıldığına dair, yine sanık ...'ın söz konusu tarlayı satın almak istemesi dışında, kazı fiiline iştirak ettiğine ilişkin mahkumiyetlerine yeterli kesin ve inandırıcı delil mevcut olmadığı, her ne kadar sanık ... oğlu ... aşamalarda alınan savunmasında, babası ...'nin kendisine sanık ...'in de kazıya katıldığını söylediğini beyan etmiş ise de sanık ...'nin sanık ...'i tanımadığını ifade ettiği, sonuç olarak sanık ...'in de atılı suçu işlediğine dair kesin ve inandırıcı delil mevcut olmadığı anlaşılmakla,
+Yapılan yargılama sonunda, sanıkların atılı suçu işlediklerinin sabit olmadığı, mahkumiyetlerine yeterli kesin ve inandırıcı delil elde edilemediği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin eksik inceleme ile beraat kararı verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 07/10/2013 tarihinde oybirliğiyle karar verildi.
