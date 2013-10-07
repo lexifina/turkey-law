@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "4. Ceza Dairesi",
+  "chamber_as_listed": "4. Ceza Dairesi",
+  "esas_no": "2013/28218",
+  "karar_no": "2013/24820",
+  "decision_date": "2013-10-07",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=972661800",
+  "source_id": "972661800",
+  "source_sha256": "acd5a10e2df4e0fee1ec76241c99f56bceb47ba6fbac1ef2ce9dc24bc142c47b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:972661800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
