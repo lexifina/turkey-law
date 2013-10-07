@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2013/15478 E. , 2013/17098 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+
+Davacı idare vekilinin temyiz dilekçesine dosya içerisinde rastlanılmamıştır.
+Bu noksanlık giderildikten sonra, birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 07.10.2013 gününde oybirliğiyle karar verildi.
