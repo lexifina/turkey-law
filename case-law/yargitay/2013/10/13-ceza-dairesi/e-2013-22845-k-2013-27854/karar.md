@@ -1,0 +1,8 @@
+(Kapatılan)13. Ceza Dairesi 2013/22845 E. , 2013/27854 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+CMK'nın 260/1. maddesine göre katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolunun açık olduğu, müşteki kurumun şikayet dilekçesi ile sanığın cezalandırılmasını istediği, davaya katılma talebinde bulunduğu ve 28.12.2010 tarihli dilekçeleriyle ve aynı tarihli celse de de açıkça katılma iradesini ortaya koyduğu, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 19.10.2010 gün ve 2010/9-149 Esas, 2010/205 Karar sayılı kararında da belirtildiği üzere mağdurun katılan sıfatını alabilecek surette suçtan zarar gördüğü konusunda araştırma yapmayı gerektirecek bir tereddüt bulunmadığı görülmekle, CMK'nın 237/2. maddesi uyarınca suçtan zarar gören müşteki Toroslar Elektrik Dağıtım A.Ş.'nin davaya katılmasına ve vekilinin katılan vekili olarak kabul edilmesine karar verilmekle, katılan vekilinin temyizi üzerine yapılan incelemede;
+Katılan kurum vekilinin, mühür bozma suçundan 10.03.2011 tarih, 2010/671 esas ve 2011/170 karar sayılı;hırsızlık suçundan 08.01.2013 tarih,2012/839 esas ve 2013/21 karar sayılı hükümlere yönelik temyiz taleplerinin incelemesinde,
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre katılan vekilinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 07.10.2013 gününde oy birliğiyle karar verildi.
