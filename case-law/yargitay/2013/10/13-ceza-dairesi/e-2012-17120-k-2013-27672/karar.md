@@ -1,0 +1,10 @@
+(Kapatılan)13. Ceza Dairesi 2012/17120 E. , 2013/27672 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın, katılana ait fabrikadaki odasının duvarı ile havalandırma boşluğundaki demiri kırarak malzemeleri çaldığının anlaşılması karşısında mala zarar verme suçundan zamanaşımı süresi içerisinde işlem yapılması olanaklı kabul edilmiş; sanık hakkında TCK'nın 43. maddesi uyarınca artırım yapıldığı sırada hesap hatası yapılarak eksik ceza tayin edilmiş olması ve hırsızlık suçuna konu eşyanın önem ve değeri, meydana gelen zararın ağırlığı dikkate alınarak TCK'nın 61. maddesi uyarınca hırsızlık suçundan temel ceza belirlenirken alt sınırdan hüküm kurulması aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Sanığın yakalama tutanağına göre 19:30'da yakalandığı, dosya içerisinde bulunan güneş doğuş batış çizelgesine göre güneşin 16:53'de batmış olması karşısında eylemin gece gerçekleştiğinin sabit olması ve tanık ...'in yeminli anlatımında, olaydan önce kendisinin de sanığın odasına 2-3 sefer pirinç takoz çıkardığını, başka arkadaşlarının da yardımda bulunduğunu beyan etmesi nedeniyle sanığın değişik zamanlarda da suçu işlediğinin anlaşılması nedeniyle TCK'nın 143 ve 43. maddelerinin uygulanmasında aykırılık görülmediğinden ayrıca sanığın fabrikada elektrik ustası olup, çalmış olduğu malzemelerin işi ile ilgisi olmadığı ve kendisine teslim edilmediğinin anlaşılması karşısında TCK'nın 155/2 maddesi değerlendirilmesi gerektiğine dair tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ... müdafiinin temyiz itirazı yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA, 07.10.2013 tarihinde oybirliği ile karar verildi.
