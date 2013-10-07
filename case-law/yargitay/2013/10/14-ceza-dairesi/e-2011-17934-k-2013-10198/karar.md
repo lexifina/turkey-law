@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/17934 E. , 2013/10198 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılmaya teşebbüs suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen 13.06.2008 gün ve 2008/47 Esas, 2008/575 Karar sayılı hükmün Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 07.11.2006 gün ve 2006/6-213 Esas, 2006/229 sayılı Kararında açıklandığı üzere; CMK.nın 34/2, 231/2 ve 232/6. maddeleri gereğince hükümde "başvurulacak kanun yolu, süresi, sürenin hangi tarihte başlayacağı, mercii ve şeklinin" açıkça gösterilmesi gerektiği, incelenen hükümde ise ".... tefhim veya tebliğinden itibaren bir hafta ...." denilerek sanık yönünden 7 günlük temyiz süresinin ne zaman başlayacağının açıkça belirtilmediği, bu nedenle kanun yolu bildiriminin eksik olduğu ve süresinden sonra yapılan istemin eski hale getirme yoluyla süresinde temyiz istemi sayılması gerektiği anlaşılmakla gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, ... tarihinde oybirliğiyle karar verildi.
