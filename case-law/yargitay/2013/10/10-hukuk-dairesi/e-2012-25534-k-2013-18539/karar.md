@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/25534 E. , 2013/18539 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına .... arasındaki dava hakkında.....Mahkemesinden verilen 16.11.2012 günlü ve 2011/395 Esas - 2012/1580 Karar sayılı hükmün, temyizen incelenmesi davalı kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya arasında haciz tatbikine konu olan ve kurumca davacı adına yapılan 2000/1968 sayılı takip dosyasının davacı adına çıkartılan ödeme emri, davacıya yapılan tebligat parçası, davacıya ilişkin yapılan ödemeler ve diğer belgeleri içerir okunaklı bir örneğinin kurumdan celbi ile dosya arasına alınarak, iş bu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine 07.10.2013 gününde oybirliğiyle karar verildi.
