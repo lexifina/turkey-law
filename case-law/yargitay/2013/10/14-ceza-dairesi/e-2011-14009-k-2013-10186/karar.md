@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/14009 E. , 2013/10186 K.
+
+"İçtihat Metni"
+
+Hürriyeti tahdit (2 kez) ve görevli memura hakaret suçlarından sanık ..., hürriyeti tahdit, (2 kere) görevli memura hakaret ve kasten yaralama suçlarından sanık ...'nın yapılan yargılamaları sonunda; sanıkların zorla kaçırıp alıkoyma, (2'şer kere) görevli memura direnme ve kasten yaralama suçlarından mahkûmiyetlerine dair ...Ağır Ceza Mahkemesinden verilen 27.07.2009 gün ve 2009/92 Esas, 2009/278 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar hakkında zorla kaçırıp alıkoyma suçlarından kurulan hükümlerin incelenmesinde;
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazının reddiyle hükümlerin ONANMASINA,
+Sanıklar hakkında kasten yaralama ve görevli memura mukavemet suçlarından kurulan hükümlerin incelenemsine gelince;
+Oluş ve kabule göre, sanıkların eylemlerine uyan görevli memura mukavemet ve kasten yaralama suçlarının 765 sayılı TCK.nın 258/1 ve 456/1. maddelerinde öngörülen cezalarının üst sınırları itibarıyla, aynı Kanunun 102/4 ve 104/2. maddelerine göre 7 yıl 6 aylık asli ve ilave zamanaşımına tâbi olduğu, suç tarihi olan ... ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükümlerin 5237 sayılı TCK.nın 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Kanunun 322/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca kamu davalarının zamanaşımı nedeniyle DÜŞMESİNE, 07.10.2013 tarihinde oybirliğiyle karar verildi.
