@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2013/1354 E. , 2013/22701 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+28/08/2007 tarihinde ... ilinde faaliyet gösteren ... Oteline müşteri olarak giriş yapan ...'ın, aynı gün saat 18:00 sularında otelin giriş kısmında tavan lambirlerini döşeyen işçi ...'in yanına gelerek bu işi iyi bildiğini söyleyip işi göstermek gayesiyle kurulu iskeleye tırmanarak ...'in çalıştığı yerin bir alt kısmında bulunan kalas üzerinden 3 - 3,5 metre mesafedeki yükseklikten yere düşerek yaralandığı ve hastaneye kaldırıldığı, ... Devlet Hastanesinde üç gün takip ve tedaviye alınarak taburcu edildiği; 31.08.2007 günü ileri tetkik ve tedavi için ...Üniversitesi Tıp Fakültesine yatışının yapıldığı, burada takip ve tedavi sırasında 06.10.2007 günü öldüğü, ölenin 30.08.2008 tarihinde kolluk tarafından tespit edilen beyanında kendisinin yapılan işle uğraştığından, işçiye işin nasıl yapılacağını ve tekniğini göstermek için iskeleye çıktığını, iskele üzerinde iken dengesini kayberek düştüğünü, olayda kimsenin kusurunun bulunmadığını belirttiği olayda otelin teknik işler müdürü olarak görev yapan sanığın kusurunun bulunmadığı anlaşılmakla, yapılan yargılama sonunda yüklenen suç açısından sanığın taksirinin bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, mahalli Cumhuriyet savcısının kusur durumuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 07/10/2013 tarihinde oybirliğiyle karar verildi.
