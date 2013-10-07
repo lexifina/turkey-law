@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2013/7483 E. , 2013/9577 K.
+
+"İçtihat Metni"MAHKEMESİ : KEŞAN İCRA MAHKEMESİ
+
+Alacaklısını zarara sokmak kastiyle mevcudunu eksiltmek suçundan sanık ...'nun İİK'nın 331, TCK'nın 62., 50. ve 52. maddeleri gereğince toplam 3.080,00 TL adli para cezası ile cezalandırılmasına ve hükmedilen adli para cezasının birer aylık eşit süreler ile 5 eşit taksit halinde ödenmek üzere taksitlendirilmesine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili ve sanık vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığı'nın red istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Her ne kadar 19.06.2013 tarih ve 2013/89820 sayılı tebliğnamede hükmün açıklanmasına ilişkin kararların 5560 sayılı Yasayla değişik 5271 sayılı CMUK’nın 231/12. maddesi uyarınca temyizinin mümkün olmayıp itiraza tabi olduğu gerekçesiyle temyiz istemlerinin reddine karar verilmesi şeklinde düşünce belirtilmiş ise de; temyize konu gerekçeli karar incelendiğinde, hükmün açıklanmasının geri bırakılmasına karar verilmediğinin anlaşılması nedeniyle, esas hakkında tebliğname düzenlenip düzenlenmeyeceği konusunda gereğinin takdiri için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.10.2013 gününde oybirliğiyle karar verildi.
