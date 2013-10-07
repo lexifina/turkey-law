@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2013/1647 E. , 2013/18449 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-.... Tanker İşl. Tic. Ltd. Şti. 2-... 3-... 4-... adlarına Av. ... 5-... adına Av. ... aralarındaki dava hakkında ... İş Mahkemesinden verilen 16.10.2012 günlü ve 2008/435-2012/954 sayılı hükmün, temyizen incelenmesi davacı Kurum ve davalılardan ... Avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ... vekili olarak davayı takip ve hüküm tefhim edilen Av. ...'na, anılan davalı tarafından verilmiş vekaletname veya yetki belgesi aslı/onaylı örneği dosya içerisinde bulunmamaktadır.
+Hal böyle olunca, Hukuk Muhakemeleri Kanunu’nun 77. maddesi gereğince, anılan avukata davalı ...'un vekili olduğunu gösterir vekaletname ibrazı, aksi takdirde anılan davalıya yapılan işlemleri kabul ettiğini dilekçe ile bildirmesi için kesin süre içerir muhtıra ile tebliğ edilip, ibrazı halinde dosyanın aynen, aksi halinde gıyabi hükmün, davalı ...'a yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı HMK'nın geçici 3. maddesi gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesinde ki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 07.10.2013 gününde oybirliğiyle karar verildi.
