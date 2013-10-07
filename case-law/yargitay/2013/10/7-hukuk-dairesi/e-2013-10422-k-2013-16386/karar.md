@@ -1,0 +1,13 @@
+7. Hukuk Dairesi 2013/10422 E. , 2013/16386 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle davalının temyiz nedenlerine göre davalının yerinde bulunmayan bütün temyiz itirazlarının reddine
+2-Davacı vekili, davacının davalıya ait dershane işyerinde Fen Bilgisi öğretmeni olarak çalışmakta iken davalı işveren tarafından yeni dönemde sözleşme yapılmayacağı ve kendilerine iş bulmaları gerektiğinin şifahen beyan edilmek suretiyle iş akdinin sona erdirildiğini ileri sürerek kıdem ve ihbar tazminatı ile bazı işçilik alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; davacının devamsızlık yapmak suretiyle sözleşmeyi tek taraflı feshettiğini savunarak davanın reddini istemiştir.
+Mahkemece ,davanın kabulüne dair hüküm kurulmuş ancak ihbar tazminatı talebine ilişkin olumlu veya olumsuz bir karar verilmemiştir.
+HMK'nın 297. maddesi uyarınca; "hükümde, hükmü veren mahkeme ile hâkim veya hâkimlerin ve zabıt kâtibinin ad ve soyadları ile sicil numaraları, mahkeme çeşitli sıfatlarla görev yapıyorsa hükmün hangi sıfatla verildiği, tarafların ve davaya katılanların kimlikleri ile Türkiye Cumhuriyeti kimlik numarası, varsa kanuni temsilci ve vekillerinin ad ve soyadları ile adresleri, tarafların iddia ve savunmalarının özeti, anlaştıkları ve anlaşamadıkları hususlar, çekişmeli vakıalar hakkında toplanan deliller, delillerin tartışılması ve değerlendirilmesi, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepler, hüküm sonucu, yargılama giderleri ile taraflardan alınan avansın harcanmayan kısmının iadesi, varsa kanun yolları ve süresinin yer alması gerektiği, hükmün sonuç kısmında da, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerektiği" belirtilmiştir.
+Buna göre; Mahkeme, davacının dilekçesinde yazılı olan tüm talepleri ile ilgili olumlu veya olumsuz bir karar vererek, bu konulardaki uyuşmazlığı sona erdirmelidir.
+Somut olayda, davacının ihbar tazminatı talebi ile ilgili olumlu veya olumsuz bir hüküm kurulmayarak bu konudaki uyuşmazlığın sonlandırılmaması hatalı olup bozma nedenidir.
+
+SONUÇ:Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalıya iadesine 07.10.2013 tarihinde oybirliğiyle karar verildi.
