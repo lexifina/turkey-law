@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2013/12659 E. , 2013/17006 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi davalı idare vekili tarafından verilen dilekçe ile istenilmiş olmakla duruşma için belirlenen 22.01.2013 günü temyiz eden davalı idare Vek.Av. ...'un yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden aleyhine temyiz olunan davacı vekilinin yokluğunda duruşmaya başlanarak davalı idare vekilinin sözlü açıklamaları dinlendikten ve Dairemizin geri çevirme kararı üzerine gelen dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor ve yapılan inceleme hüküm kurmaya elverişli değildir. Şöyle ki;
+1) Kamulaştırmasız el atmaya dayanan bedel davalarında Kamulaştırma Kanununun değer biçmeye ilişkin hükümleri kıyasen uygulanır. Kamulaştırma Kanununun 11/1-g maddesi uyarınca arsalara serbest alım satıma dayalı emsal satışlara göre değer biçilmesi, emsalin yakın tarihli bir satış olması, emsal ile dava konusu taşınmazın yakın bölgelerden ve benzer yüzölçümlü olması gerekir.
+Tapu kayıtlarına göre, dava konusu taşınmaz ve emsal farklı mahallelerde olduğu gibi, bilirkişilerce dava konusu taşınmaz ve emsalin konum itibariyle karşılaştırması yapılırken de tereddüt oluşturacak şekilde emsal taşınmazın Köyiçi Mahallesinde olduğu belirtilmiştir.
+Bununla birlikte, dava konusu taşınmaz ile raporu hükme esas alınan bilirkişi kurulunca emsal olarak kabul edilen taşınmazın Arsa Metrekare Rayiç Bedeli Takdir Komisyonunca belirlenen emlak vergisine esas m2 değerleri karşılaştırıldığında, emsalin dava konusu taşınmazdan daha değerli olduğu anlaşılmasına rağmen, bilirkişi kurulunca dava konusu taşınmazın emsalden daha değerli olduğu kabul edildiğinden rapor inandırıcı ve hüküm kurmaya elverişli değildir.
+Bu nedenle, taraflara dava konusu taşınmaza yakın bölgeden, benzer yüzölçümlü ve yakın tarihli satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi ve yeniden oluşturulacak bilirkişi kurulu ile keşif yapılarak sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi doğru olmadığı gibi,
+2) 2942 sayılı Kamulaştırma Kanununun geçici 6. maddesinde değişiklik yapan ve 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın 21.maddesi ile "kamulaştırmasız el atmadan kaynaklanan tazminat davalarında mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespit davalarında öngörülen şekilde maktu olarak belirlenir. ... açılan ve kesinleşmeyen davalarda da uygulanır." hükmünün getirilmiş olduğu gözetildiğinde, harç ve vekalet ücretinin maktu olarak hüküm altına alınması gerektiğinden;
+Mahkeme kararının açıklanan nedenlerle davalı idare vekilinin temyiz itirazları doğrultusunda BOZULMASINA, davalı idareden peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davalı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 990,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 07.10.2013 gününde oybirliğiyle karar verildi.
