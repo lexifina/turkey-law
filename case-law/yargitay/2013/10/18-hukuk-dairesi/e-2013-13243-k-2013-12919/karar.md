@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/13243 E. , 2013/12919 K.
+
+"İçtihat Metni"Davacı-k.davalı .... Genel Müdürlüğü ile davalılar-k.davacılar ..... vd. aralarındaki kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili ile birleşen davada kamulaştırmasız el atma tazminatı davasına dair Ermenek Asliye Hukuk Mahkemesinden verilen 08.10.2012 günlü ve 2011/628-2012/1096 sayılı hükmün onanması hakkında Dairece verilen 28.02.2013 günlü ve 2013/628-2013/2785 sayılı ilama karşı davalı-k.davacı ... .... vd. vekili Av. ... tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davalı-karşı davacılar ..... vd. vekilinin karar düzeltme istemi üzerine dosyanın yeniden incelenmesinde; mahkemece, birleşen 2011/526-2011/686 sayılı davada konusuz kaldığından karar verilmesine yer olmadığına karar verildiği dikkate alındığında ve davanın niteliği gereği davalı-karşı davacı .... Genel Müdürlüğü lehine vekalet ücretine hükmedilmemesi gerekirken, vekalet ücretine hükmedildiği anlaşılmakla bu yöne ilişkin karar düzeltme isteği yerinde görüldüğünden kabulü ile Dairenin 28.02.2013 günlü ve 2013/628 Esas 2013/2785 Karar sayılı onama kararının kaldırılmasına, yukarıda belirtilen hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın hüküm kısmının B bölümünün 4.bendinin metinden çıkartılmak suretiyle düzeltilmesine ve düzeltilmiş bu şekli ile hükmün ONANMASINA, peşin alınan karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 07.10.2013 gününde oybirliğiyle karar verildi.
