@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/9467 E. , 2013/14469 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Sanığın 213 sayılı VUK'nun 359/a-2, TCK'nun 62, 51. maddeleri gereği 10 ay hapis cezası ile cezalandırılmasına ve ertelemeye dair
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan vekili ile sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- 213 sayılı VUK'nun 5728 sayılı Yasa ile değişik 359. maddesinin (a) fıkrasındaki cezanın alt sınırının "bir yıldan”, "on sekiz ay"a yükseltilmesine ilişkin, 03/07/2009 tarih ve 27277 sayılı Resmi Gazete'de yayımlanan 16/06/2009 tarih ve 5904 sayılı Kanunun 23. maddesiyle yapılan değişiklik nazara alınarak suç tarihi itibariyle temel cezanın 18 ay olarak belirlenmesi gerekirken yazılı şekilde eksik ceza tayini,
+2- Sanık hakkında düzenlenen vergi inceleme raporlarında somut bir zarara yer verilmediği, ancak defter ve belgelerin incelemeye ibraz edilmemesinden dolayı, geçmiş dönemlere ilişkin katma değer vergisi beyanları yeniden hesaplanmak suretiyle, bu vergiler tarh edilerek, bunlara bağlı bir kısım cezalara hükmedildiği, bir başka ifade ile tarh edilen bu vergi ve cezaların eylemden doğan zarar niteliğinde bulunmadıkları anlaşılmaktadır. Şu halde sanığın vaki eylemi nedeniyle CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesinin uygulanmasına engel oluşturabilecek somut bir zararın meydana geldiğinin kanıtlanamadığı gözetilmeden katılan idarenin zararı karşılanmamış olduğundan bahisle objektif ve subjektif diğer koşullar değerlendirilmeksizin yazılı şekilde CMK'nun 231. maddesinin uygulanmaması,
+Yasaya aykırı, katılan vekili ile sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 07.10.2013 gününde oybirliği ile karar verildi.
