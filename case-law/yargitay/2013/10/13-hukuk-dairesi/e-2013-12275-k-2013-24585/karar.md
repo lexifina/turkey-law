@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2013/12275 E. , 2013/24585 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı tarafından inşa edilen daireyi 19.08.2010 tarihili sözleşmeye göre satın aldığını, dairenin geç teslim edildiğini ve imalatında ayıplar bulunduğunu ileri sürerek eksik ve kusurlu işler için 14.000,00 TL geç teslimden dolayı 2.100,00 TL ve yargılama gideri 446,00 TL olmak üzere toplam 16.546,00 TL'nin temerrüt tarihinden itibaren işleyecek faiziyle davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Mahkemece, davacının davaya konu bağımsız bölümün satışına ilişkin sözleşmenin tarafı olmadığı, bağımsız bölüm teslim tarihine ilişkin herhangi bir düzenlemenin yapılmadığı, sözleşmede inşaatın teslim tarihi hususunda belirlenen tarihte teslim edileceği şeklinde bir açıklamanın olmadığı, davacının kira kaybı tazminat talebinin başlangıç tarihi olan 2011/Mart ayından önce bağımsız bölümün teslim edilmesi hususunda davacı tarafından davalıya keşide edilmiş ihtarname de ibraz edilmediği, davacının, davalıdan kira kaybı tazminatı talebinde bulunamayacağına, ayrıca davacının, 2011/Mart ayında teslim aldığını kabul ettiği bağımsız bölümdeki ve ortak alanlardaki açık ayıplarla ilgili yasal haklarını saklı tuttuğuna dair davalının kabul beyanını içerir yazılı belge veya BK hükümlerine uygun olarak teslimden hemen sonra davacıya gönderdiği ihtar da bulunmadığı, davacının açık ayıp bedellerini de davalıdan talep edemeyeceği, davacının sadece gizli ayıplardan dolayı davalıdan talepte bulunabileceği şekilde kararın gerekçe bölümünde davanın hem esastan hem de usulden red sebepleri açıklanmış; hüküm kısmında ise, davanın kısmen kabulüne karar verilmiştir. Bir davada usul yönünden red sebepleri var ise, davanın usulden reddine karar verilmekle yetinilmesi gerekir. Bu durum işin esasının incelenmesine engel teşkil eder. Buna rağmen mahkemece davanın hem usulden hem esastan reddine karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre davacının sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenle temyiz edilen hükmün, BOZULMASINA, 2.bentte açıklanan nedenle davacının sair temyiz itirazlarının incelenmesine bu aşamada yer olmadığına, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere, 7.10.2013 gününde oybirliğiyle karar verildi.
