@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/30589 E. , 2013/14456 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, görevi ihmal
+HÜKÜM : Mahkumiyet
+
+Sanık ...'un "özel belgede sahtecilik", sanıklar ..., ..., ..., ... ve ...’ın ise "görevi ihmal suçu" nedeniyle Yeşilova Asliye Ceza Mahkemesi tarafından yapılan yargılama sonucunda 06.06.2006 gün ve 2006/50-82 sayılı karar ile hükümlülüklerine karar verildiği ve yüze karşı okunan hüküm sadece sanık ... tarafından süresinde temyiz edildiği, diğer sanıklar tarafından temyiz edilmemesi nedeniyle kararın bu sanıklar yönünden kesinleştiği, hükmün Yargıtay Yüksek 4. Ceza Dairesinin 08.07.2008 gün ve 2008/6778-15942 sayılı kararı ile temyiz eden sanık ... yönünden bozulması üzerine, Yeşilova Asliye Ceza Mahkemesi tarafından dosya hükmü temyiz etmeyen diğer sanıklar yönünden de yeniden esasa kayıt edilerek tüm sanıklar yönünden hüküm kurulmuş ise de; bozma sonrasında tekrar verilen mahkumiyet kararlarının hukuken yok hükmünde olup temyizi mümkün olmadığı cihetle, sanık ...’nın da yüzüne karşı okunan hükmü temyiz ettiğine ilişkin bir belgeye dosya içerisinde rastlanmadığı anlaşılmakla, adı geçen sanık .. hakkındaki bu hükme yönelik müdafii tarafından yapılan temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi uyarınca istem gibi REDDİNE, 07.10.2013 gününde oybirliği ile karar verildi.
