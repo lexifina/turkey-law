@@ -1,0 +1,11 @@
+(Kapatılan)13. Ceza Dairesi 2012/17317 E. , 2013/27982 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kilitlenmek suretiyle muhafaza altına alınan eşya hakkında hırsızlığa teşebbüs, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Tekerrür uygulamasına esas alınan Denizli 2.Asliye Ceza Mahkemesi'nin 2002/898 esas 2003/315 karar sayılı ilamında hükümlülüğün birden fazla suçtan verilen cezalardan oluşması karşısında, en ağır cezayı içeren hükümlülüğün tekerrüre esas alınması gerektiğinin gözetilmemesi
+Bozmayı gerektirmiş, sanık ... müdafinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “Sanığın dosyada mevcut Denizli 2.Asliye Ceza Mahkemesinin 2002/898 Esas ve 2003/315 Karar sayılı ve 25.08.2005 Tarihli kararının infaz edilmiş olduğu dosyada ki mevcut karar örneğinden anlaşılmakla sanığın cezasının infazında TCK'nın 58. maddenin göz önünde bulundurulmasına” cümlesi çıkarılarak, yerine “Sanığın Denizli 2.Asliye Ceza Mahkemesi'nin 2002/898 Esas ve 2003/315 Karar sayılı ve 25.08.2005 Tarihli birden çok suçtan verilen hükümlülük kararı nedeniyle mükerrir olduğu anlaşıldığından; 5275 sayılı Yasanın 108/2. maddesi gereğince, anılan ilamda 765 sayılı TCK'nın 516/3. maddesi gereğince verilen 1 yıl hapis cezası dikkate alınarak,hakkında hükmolunan cezanın, 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” cümleleri eklenmek suretiyle, eleştiri dışında, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08/10/2013 tarihinde oybirliği ile karar verildi.
