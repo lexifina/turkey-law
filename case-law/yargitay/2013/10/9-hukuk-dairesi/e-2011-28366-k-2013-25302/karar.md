@@ -1,0 +1,24 @@
+9. Hukuk Dairesi 2011/28366 E. , 2013/25302 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK (İŞ) MAHKEMESİ
+
+DAVA : Davacı, kıdem tazminatı, ücret alacağı, elbise yardımı ile ikramiye alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı katılma yolu ile davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+A) Davacı isteminin özeti:
+Davacı vekili, davalı işverende çalışmakta olan davacının emekli olduğunu ileri sürerek kıdem tazminatı, ücret, elbise yardımı ve ikramiye alacaklarını istemiştir.
+B)Davalı cevabının özeti:
+Davalı taraf davaya cevap vermemiştir.
+C)Yerel Mahkeme kararının özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davacının emekli olması sebebiyle iş akdini haklı nedenle fesh ettiği ve taleplerinin sübut bulduğu gerekçesi ile davanın kabulüne karar verilmiştir.
+D)Temyiz:
+Karar süresi içinde davalı vekili, katılma yolu ile davacı vekili tarafından temyiz edilmiştir.
+E)Gerekçe:
+1- 5521 sayılı İş Mahkemeleri Kanunu'nun 5.maddesine göre iş mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren 8 gün içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale edildikten sonra temyiz defterine kaydının yaptırılması ve harcının yatırılması gerekir. 6100 Sayılı HMK geçici 3. Madde 1. Fıkrasına göre; “Bölge adliye mahkemelerinin, 26/9/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2 nci maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur.” 2. Fıkrasına göre; Bölge adliye mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/09/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur. 5521 sayılı İş Mahkemeleri Kanunu'nun 5.maddesine göre iş mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren 8 gün içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale edildikten sonra temyiz defterine kaydının yaptırılması ve harcının yatırılması gerekir. Temyiz süresi içinde temyiz dilekçesi temyiz defterine kaydedilmiş, ancak harç yatırılmamış ise, harç ve temyiz giderlerinin yatırılması için ilgili tarafa HUMK.’nun 434/3. Maddesi gereği 7 günlük kesin süre verilmesi gerekir. 8 günlük süre içinde temyiz edilmeyen(HUMK.432/4), temyiz defterine kaydı yapılmayan(HUMK. 434/2) veya verilen kesin süre içinde temyiz harç ve gideri yatırılmayan(HUMK. 434/3) kararlar kesinleşmiş olur.Kısa karar yokluğunda tefhim edilen davacı vekiline gerekçeli kararın 14/02/2011 tarihinde tebliğ edildiği, davalı vekilinin temyiz dilekçesinin ise davacı vekiline 07/03/2011 tarihinde tebliğ edildiği, davacı vekilinin temyiz dilekçesini 8 günlük temyiz süresinin son günü olan 22/02/2011 tarihi geçtikten sonra 28/03/2011 havale tarihli katılma yolu ile temyiz dilekçesi ile süresini kaçırarak yaptığı ve iş yargılamasında katılma yolu ile temyiz usulü olmadığı anlaşıldığından, davacının temyiz talebinin HUMK. nun 432/4. maddesi gereğince süre aşımı nedeniyle REDDİNE,
+2- Davalının temyiz nedenleri açısından;
+a) Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+b)Davalı Kooperatif'in ... ESNAF VE SANATKARLAR KREDİ VE KEFALET KOOPERATİFİ" olan ünvanı gerekçeli kararda "..." olarak eksik yazılmış ise de bu, mahallinde düzeltilebilecek bir maddi hata olduğundan bozma sebebi yapılmamıştır.
+c) Hüküm fıkrasının 8inci bendinde davalı lehine vekalet ücretine hükmedilmesine rağmen, kararlaştırılan vekalet ücretinin "davalıdan alınıp davacıya verilmesine" şeklinde yazılması hatalı olup, bozma sebebi ise de,bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı HMK. nun geçici 3/1. maddesi yollaması ile HUMK. nun 438/7. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ;Hüküm fıkrasının davalı lehine vekalet ücretine hükmedilen 8inci bendi tamamen çıkartılarak, yerine;
+"8- Davalı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanan 2.105.00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine "bendinin yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz giderinin temyiz eden davalıya yükletilmesine, 08.10.2013 gününde oybirliği ile karar verildi.
