@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2012/22340 E. , 2013/18758 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, prim indiriminden yararlanması gerektiğinin tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanunî gerektirici sebeplere ve özellikle; işveren hissesine ait primlerin Hazinece karşılanabilmesi için, işverenlerin çalıştırdıkları sigortalılarla ilgili olarak bu Kanun uyarınca aylık prim ve hizmet belgelerinin yasal süresi içerisinde Sosyal Güvenlik Kurumuna vermeleri, sigortalıların tamamına ait sigorta primlerinin sigortalı hissesine isabet eden tutarı ile Hazinece karşılanmayan işveren hissesine ait tutarı yasal süresinde ödemeleri ve Sosyal Güvenlik Kurumuna prim, idari para cezası ve bunlara ilişkin gecikme cezası ve gecikme zammı borcu bulunmaması şartları aranması; yararlanamayacak olanların ise “yapılan kontrol ve denetimlerde çalıştırdığı kişileri sigortalı olarak bildirmediği tespit edilen işverenler” olarak belirtilmesi karşısında, Mahkemece, kurum tarafından yapılan denetim sonucu çalışanın sigortalı olarak bildirilmediğini tespit eden denetim raporunun aksinin ispat edilemediğinden bahisle, davacının 1 yıl süreyle sigorta primi işveren hissesi desteğinden yararlandırılmamasına yönelik kurum işleminin yasa ve mevzuata uygun olup davanın reddine karar verilmesinin sonuca etkili bulunmaması karşısında yerinde görülmeyen bütün temyiz itirazlarının reddiyle, usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 08.10.2013 gününde oy birliğiyle karar verildi.
