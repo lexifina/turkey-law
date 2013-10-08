@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2013/542 E. , 2013/23007 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Suç : Taksirle öldürme
+Hüküm : 1-Sanık ... hakkında 5237 sayılı TCK'nın 85/2, 62/1, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması.
+2-Katılan/sanık ... hakkında 5237 sayılı TCK'nın 85/2, 22/3, 62/1, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması.
+
+Taksirle öldürme suçundan sanık ... ile katılan sanık ...’ın mahkûmiyetlerine ilişkin hükümler, sanık müdafii, katılan sanık müdafileri ve katılanlar vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan sanık ... hakkındaki hükme yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan sanık müdafilerinin, katılan sanık hakkında fazla ceza verildiğine, bilinçli taksir koşullarının oluşmadığına ve katılan sanık hakkında TCK’nın 22/6. maddesi hükmünün uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA,
+Sanık ... hakkındaki hükme yönelik temyiz itirazlarının incelenmesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafii ve katılanlar vekillerinin yerinde görülmeyen sair itirazlarının reddine, ancak;
+Olaydan yarım saat sonra 149.3 promil alkollü olduğu tespit edilen katılan sanık ...’ın saat 20:30 sıralarında aracı ile iki yönlü, 6,30 metre genişliğinde, ... sollamanın serbest olduğu, görüş açısına sahip, geometrik olarak düz yolda ... istikametinde seyri sırasında yolun sağındaki tavuk çiftliği girişine geldiğinde, kısa bir süre önce kamyonu ile karşı istikametten gelerek, kendi solunda kalan tavuk çiftliği giriş yoluna girip, söz konusu tavuk çiftliği içindeki ... nedeni ile çiftliğe giremeyen ve kamyonunun kasa arka kısmı katılan sanığın seyir şeridinde 85 cm. kalacak şekilde bekleme yapmakta olan sanık sürücü ...’in idaresindeki kamyonun sağ yan arka köşe kısmına aracının direksiyonunu sol tarafa kırmasına rağmen çarpması ve yolun sol tarafındaki tarlaya yuvarlanması sonucu katılan sanığın aracında bulunan ..., ... ve ...’ın öldükleri, katılan sanığın ise yaşamsal tehlike geçirip, vücudunda kemik kırığı oluşacak derecede yaralandığı olayda, sanık ...’in asli derecede kusurlu olduğunun tespit ve kabul edilmesi karşısında; iki sınır arasında temel ceza belirlenirken adalet, hakkaniyet ve nasafet kurallarına uygun makul bir cezaya hükmedilmesi gerektiği gözetilmeden, asgari hadden çok az uzaklaşılarak ceza tayini,
+Kanuna aykırı olup, katılanlar vekillerinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince tebliğnamedeki isteme aykırı olarak BOZULMASINA, 08/10/2013 tarihinde oybirliğiyle karar verildi.
