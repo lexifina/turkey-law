@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2013/14577 E. , 2013/18691 K.
+
+"İçtihat Metni"
+Cafer Yeniay mirasçıları 1-... 2-... 3-... Yeniay adlarına ortak Av. ... ile 1-... Başkanlığı adına Av. ... 2-... adına Av. ... arasındaki dava hakkında...İş Mahkemesi tarafından verilen 29/05/2013 günlü ve 2012/891-2013/512 sayılı hükmün, davalı ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Yargıtay 10’uncu Hukuk Dairesinin iş bölümü alanı, özel Kanunlarda başkaca hüküm bulunmadığı takdirde, Yargıtay Kanununun 14’üncü maddesiyle sınırlıdır. Anılan madde hükmünde ise, Dairemizin hasren 506 ve 1479 sayılı Yasalardan doğan uyuşmazlıklara ilişkin olarak İş Mahkemelerinden verilen hüküm ve kararları inceleyeceği öngörülmüştür.
+İnceleme konusu karar, konut edindirme yardımı ve nemasından kaynaklanan alacağın yasal faiziyle tahsili istemli dava sonucu, Dairemizin 18.07.2012 tarihli bozma ilamı üzerine 29.05.2013 tarihinde tesis edilmiştir. 09.02.2012 yürürlük tarihli Yargıtay Büyük Genel Kurulu kararı uyarınca; 5664 sayılı Konut Edindirme Yardımı Hak Sahiplerine Ödeme Yapılmasına Dair Kanun kapsamındaki uyuşmazlıklara ilişkin davalar sonucunda verilen hüküm ve kararları inceleme görevi Yargıtay 21. Hukuk Dairesi’ne ait olup, temyize konu karar, niteliği bakımından Yargıtay 21. Hukuk Dairesinin iş bölümü alanı içine girmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı dava dosyasının Yargıtay 21. Hukuk Dairesi’ne GÖNDERİLMESİNE, 08.10.2013 gününde oy birliğiyle karar verildi.
