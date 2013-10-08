@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2012/10497 E. , 2013/9785 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Denetim görevini ihmal ederek zimmete neden olmak, görevi kötüye kullanmak
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Her ne kadar iddianame ve hükümde sanıklara atılı eylemler yönünden suç tarihi 2004, 2005 ve 2006 yılları olarak gösterilmiş ise de kooperatifin eski yönetim kurulu üyeleri olan ..., ... ve ...'nun görev sürelerinin 06/03/2005 tarihinde dolduğu, bu tarihte yeni yönetim kurulu üyelerinin göreve başladıkları dikkate alındığında yönetim kurulu eski üyeleri olan bu sanıklar ile o dönemde kooperatiften alınan avans parayı taşeron firma olan şirketin kayıtlarında göstermedikleri iddia edilen şirket ortakları ve temsilcisi olan diğer sanıklar ..., ... ve ...'a atılı görevi kötüye kullanma ve denetim görevini ihmal ederek zimmete neden olma eylemlerinin tamamının 5237 sayılı TCK'nın yürürlük tarihi olan 01/06/2005 tarihinden öncesine rastladığı, son suç tarihi olan 06/03/2005 itibariyle yürürlükte olan ve lehlerine olan 765 sayılı TCK'nın 102/4 ve 104/2. maddelerine göre 7 yıl 6 aylık eklemeli zamanaşımı süresinin inceleme tarihi itibariyle gerçekleştiği anlaşıldığından, hükümlerin 5237 sayılı TCK'nın 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca kamu davalarının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE, 08/10/2013 tarihinde oybirliğiyle karar verildi.
