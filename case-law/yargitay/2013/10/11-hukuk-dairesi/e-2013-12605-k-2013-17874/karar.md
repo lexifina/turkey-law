@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/12605 E. , 2013/17874 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İzmir 7. Asliye Ticaret Mahkemesi’nce verilen 16.02.2012 gün ve 2012/260-2012/21 sayılı kararı onayan Daire’nin 14.05.2013 gün ve 2012/10739-2013/9854 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı şirketin %10 oranındaki azlık payı sahibi olan müvekkillerinin 2009 yılı olağan genel kurul toplantısında yönetim kurulu üyeleri ve denetçi hakkında sorumluluk davası açılmasını talep ettiklerini, bu taleplerinin oyçokluğuyla reddedildiğini, %10 azınlık payı hak sahibi olarak müvekkillerinin dava açılması yönünde oy kullandığını, 1 ay içinde dava açılması gerekirken şirket tarafından dava açılmadığını belirterek davalı şirket yönetim kurulu ve denetçi aleyhine TTK'nın 341. ve 359. maddeleri uyarınca sorumluluk davası açılabilmesi için şirkete kayyım atanmasına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, şirketin yönetim kurulu üyeleri ve denetçisi hakkında ayrı ayrı dava açıldığını, bu nedenle yeniden dava açılmak üzere kayyım atanması halinde açılacak davaların derdest dava durumunda olacağını, davacıların dava açmakta hukuki menfaatleri bulunmadığını belirterek davanın reddini istemiştir.
+Mahkemece, davanın kabulüne ilişkin verilen karar davalı vekilinin temyiz üzerine Dairemizce onanmıştır.
+Bu kez, davalı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 08.10.2013 tarihinde oybirliğiyle karar verildi.
