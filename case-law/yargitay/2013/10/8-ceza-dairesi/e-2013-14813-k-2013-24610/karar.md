@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2013/14813 E. , 2013/24610 K.
+
+"İçtihat Metni" Genel güvenliği tehlikeye sokacak şekilde silahla ateş etme suçundan sanık ... hakkında 03.01.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 170/1-c madde ve fıkrası uyarınca hükümlülüğüne ve müsadereye dair; (KARŞIYAKA) 2. Asliye Ceza Mahkemesinin 26.12.2012 gün, 2012/741 esas, 2012/937 karar sayılı hük- mün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Denetim süresi içinde yeni bir suç işlemesi sebebiyle açıklanan hükümde CMK.nun 231/11. maddesine aykırı olarak verilen hapis cezasının para cezasına çevrilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, verilen kararın haksız olduğuna yönelik temyiz itirazlarının reddiyle hükmün (ONANMASINA), 08.10.2013 gününde oybirliğiyle karar verildi.
