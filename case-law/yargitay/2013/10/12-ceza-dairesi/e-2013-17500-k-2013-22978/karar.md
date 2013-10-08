@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/17500 E. , 2013/22978 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hükümler : 1- ... için; tazminat davasının reddi
+2- ... için; 749,50 TL maddi ve 1.500 TL manevi tazminatın davalıdan alınarak davacıya verilmesine.
+
+Davacı ...’nin tazminat talebinin reddine, davacı ...’ın tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Davacı ... yönünden, asgari ücret üzerinden maddi tazminata hükmedilmiş olması karşısında hesaplamada hafta sonu, dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması, temyiz edenin sıfatına göre bozma sebebi yapılmamış, manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar da gözetilmek suretiyle hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nesafet kurallarına uygun makul bir miktar olarak tayin ve tespit edildiğinden tebliğnamenin 2. bendindeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre; davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Davacı ...’nin açtığı davanın tümüyle reddedilmesi karşısında, davalı hazine yararına Avukatlık Asgari Ücret Tarifesine göre maktu vekalet ücretine hükmedilmesi gerekirken bu konuda hüküm kurulmaması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazı bu itibarla yerinde görüldüğünden, hükmün bu sebepten 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince, isteme uygun olarak, BOZULMASINA, bu cihetin yeniden yargılama yapılmaksızın aynı Kanun'un 322.maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1. bendinde yer alan 2. paragrafın hükümden çıkartılarak bunun yerine 2. paragraf olarak "Avukatlık Asgari Ücreti Tarifesine göre karar tarihinde geçerli olan 2.400 TL vekalet ücretinin davacı ...’den alınarak davalı hazineye verilmesine" ibaresinin eklenmesi suretiyle, diğer yönleri usul ve kanuna uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 08.10.2013 tarihinde oy birliğiyle karar verildi.
