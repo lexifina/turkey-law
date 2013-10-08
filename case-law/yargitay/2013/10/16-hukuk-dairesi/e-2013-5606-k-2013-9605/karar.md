@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2013/5606 E. , 2013/9605 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vs. vekili Avukat ... ile aleyhine temyiz istenilen ... vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Atgeçmez Köyü 101 ada 18 parsel sayılı 21.253,36 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle eşit paylarla ... ve ölü olduğu tutanağın beyanlar hanesinde açıklanarak ... adına, 101 ada 32 parsel sayılı taşınmaz aynı nedenlerle ölü olduğu tutanağın beyanlar hanesinde açıklanarak ... adına tespit edilmiştir. Davacılar ... ve ..., yasal süresi içinde satın alma, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 101 ada 18 ve 32 parsel sayılı taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacılar ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 990,00 TL vekalet ücretinin temyiz eden taraftan alınarak, duruşmada kendisini vekil ile temsil ettiren davalı ...'e verilmesine,
+temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 08.10.2013 gününde oybirliği ile karar verildi.
