@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/3025 E. , 2013/22928 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1-3-b, 62/1, 51/1-3. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Soruşturma ve kovuşturma aşamalarında tarafların uzlaşma konusundaki beyanları alınmamış ise de; katılanın, zararlarının sanık tarafından giderilmediğini beyan ettiği, suç tarihi ile karar tarihi arasında 4 yıllık bir süre geçmesine rağmen zarar giderimi yönünden bir iradenin ortaya konulmadığı, kendisini müdafii ile temsil ettiren sanığın hukuki bilgi eksikliğinden de söz edilemeyeceği sonucuna ulaşılmakla, CMK'nın 253-254. maddelerince uzlaşma işlemlerinin yapılması gerektiğine ilişkin bozma düşüncesine iştirak edilmemiştir.
+Oluşa ve dosya kapsamına göre katılanın kasık fıtığı ameliyatı sonrasında gelişen testis kanlanma bozukluğunun ameliyattan sonraki ilk günde testis ağrısı ile belirti vermiş olmasına rağmen, bu durumun gözönüne alınmayarak hastaya medikal tedavi uygulandığı, zamanında tanı konulmadığı, testis ile ilgili pataloji raporunda kanlanma eksikliğine bağlı doku ölümü tespit edildiğinin belirtildiği, yine yapılan ameliyat sırasında kasık fıtığında ayrı bir hastalık saptandığı, bu rahatsızlığa yönelik varikoselektomi yapıldığı, ancak bu tür fıtık operasyonlarında aynı kesiden varikoselektomi girişiminin yapılmayıp, gerekirse ikinci seansta daha yüksek bağlamanın yapılmasının daha uygun olduğu, böylelikle testisin damarsal beslenmesinin tehlikeye atılmamasının mümkün olabileceği alınan bilirkişi raporlarında belirtilmiş ve toplanan tüm kanıtlarla sanığın kusurlu olduğu anlaşıldığından,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin sanığın kusurunun bulunmadığına ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 08.10.2013 tarihinde oybirliğiyle karar verildi.
