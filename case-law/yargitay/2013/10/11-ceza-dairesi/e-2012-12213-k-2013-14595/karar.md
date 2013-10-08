@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/12213 E. , 2013/14595 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM: TCK.nun 203/1, 52/2-4. maddeleri uyarınca 3600 TL APC ile cezalandırılmasına,taksitlendirilmesine
+
+Tekerrüre esas sabıkası bulunan sanık hakkında 5237 sayılı TCK'nun 203/1. maddesinde yer alan seçimlik cezalardan hapis cezasının seçilmesi ve aynı Yasanın 58/7. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi isabetsizliği karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak:
+UYAP ortamında yapılan sorgulamada sanık hakkında Dairemizin 2013/10230 esasına kayıtlı dosyasının bulunduğu görülerek birlikte yapılan incelemede; 28.12.2005 tarihli tutanak nedeniyle 27.02.2006 tarihli iddianame ile Bakırköy 24. Asliye Ceza Mahkemesinin 2007/898 esasına kayıtlı kamu davasının açıldığı, temyize konu Bakırköy 22. Asliye Ceza Mahkemesinin 2008/789 Esasına kayıtlı bu dosyanın ise 14.06.2005 tarihli tutanak nedeniyle 13.11.2008 tarihli iddianame ile dava açıldığı, davalara konu edilen 14.06.2005 ve 28.12.2005 tarihli tutanakların 27.02.2006 tarihli ilk iddianameden önce düzenlendiği dolayısıyla Bakırköy 24. Asliye Ceza Mahkemesinin 2007/898 esas sayılı davası ile bu dava birleştirilerek, 28.12.2005 tarihli tutanakla tespit edilen fiil ile 14.06.2005 tarihinde düzenlenen tutanak nedeniyle sanık hakkında zincirleme suç hükümlerinin uygulanması gerekip gerekmediğinin tartışılmaması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 08.10.2013 gününde oybirliği ile karar verildi.
