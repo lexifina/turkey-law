@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/8302 E. , 2013/14603 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi ve özel belgede sahtecilik ile sahte nüfus cüzdanını kullanmak
+HÜKÜM: Beraat, ortadan kaldırma
+
+1-)Katılan vekilinin, “resmi belgede sahtecilik” suçundan kurulan hükme yönelik temyizi üzerine yapılan incelemede;
+Beraat hükmünün konusu olan "nüfus talep belgesi"nin sahte olarak düzenlenmesi ya da kullanması suçundan doğrudan doğruya zarar görmeyen müşteki ...nin, davaya katılma hakkının bulunmadığı, müdahillik kararının bu suçu da kapsayacak şekilde verilmiş olması hukuken yok hükmünde olup, hükmü temyiz etme hak ve yetkisi bahşetmeyeceği cihetle, şikayetçi ...vekilinin resmi belgede sahtecilik suçundan verilen beraat hükmüne yönelik temyiz isteminin, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi uyarınca REDDİNE,
+2-)Katılan vekilinin, “dolandırıcılık, özel belgede sahtecilik ve sahte nüfus cüzdanını kullanmak” suçlarından verilen hükme yönelik temyizine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık, özel belgede sahtecilik ve sahte nüfus cüzdanını kullanmak” suçlarının yasada gerektiği cezalarının türleri ve üst sınırları itibariyle tabi oldukları, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımının, suçun işlendiği 07.01.2004 tarihinden, iddianameninin düzenlendiği 24.02.2010 tarihine kadar gerçekleştiğinin gerekçeleri mahkemece dosya içeriğine uygun biçimde gösterilerek kabul ve takdir kılınmış olduğundan, katılan idare vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, “dolandırıcılık, özel belgede sahtecilik ve sahte nüfus cüzdanını kullanmak” suçlarından açılan kamu davasının zamanaşımı nedeniyle düşürülmesine ilişkin hükmün istem gibi ONANMASINA, 08.10.2013 gününde oybirliğiyle karar verildi.
