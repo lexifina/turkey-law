@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2012/10389 E. , 2013/9752 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, görevi kötüye kullanma, 1163 sayılı Kanuna muhalefet
+HÜKÜM : Beraet (sanıklar ..., ..., ..., ..., ..., ... ve ... haklarında zimmet suçundan), mahkumiyet (diğer atılı suçlardan), hükmün açıklanmasının geri bırakılması (... hakkında kurulan hüküm dışında diğer mahkumiyet hükümleri için)
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... haklarında görevi kötüye kullanma suçundan, ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... haklarında 1163 sayılı Yasaya muhalefet suçundan kurulan mahkumiyet hükümlerinin CMK'nın 231/5. maddesi uyarınca açıklanmasının geri bırakıldığı ve bu kararlara katılan vekilinin yaptığı itirazın Denizli 2. Ağır Ceza Mahkemesinin 22/11/2011 tarih ve 2011/980 D. İş sayılı Kararı ile değerlendirilerek reddedildiği; sanıklar ..., ..., ..., ..., ..., ..., ..., ... ve ... müdafiilerinin temyizinin itiraz mahiyetinde olduğu ve mahallinde değerlendirilmesi gerektiği gözetilerek temyiz incelemesinin sanıklar ..., ..., ..., ..., ..., ... ve ... haklarında zimmet suçundan verilen beraet hükümleriyle ... hakkında 1163 sayılı Yasaya muhalefet suçundan kurulan mahkumiyet hükmüyle sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilerek, sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılarak sanık ... hakkında verilen mahkumiyet hükmü ile delilleri takdir ve gerekçesi gösterilmek suretiyle sanıklar ..., ..., ..., ..., ..., ... ve ... hakkında verilen beraet hükümleri usul ve kanuna uygun olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 08/10/2013 tarihinde oybirliğiyle karar verildi.
