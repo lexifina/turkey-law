@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2012/9688 E. , 2013/25131 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ile suç tarihine göre, sanığın ... olan soyadının gerekçeli karar içeriğinde Kalın olarak yazılmasının mahallinde düzeltilebilir maddi hata olduğu kabul edilerek dosya görüşüldü:
+A) Sanığın katılan ...'e karşı hakaret ve kasten yaralama suçlarına ilişkin kararlarda öngörülen cezaların nitelik ve niceliğine göre, verildiği tarih itibariyle hükümlerin temyiz edilemez olduğu ve Üst Cumhuriyet Savcısının temyiz dilekçesinin süresi içinde verilmediği anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca Üst Cumhuriyet Savcısı ve sanık ... müdafiinin tebliğnameye uygun olarak, TEMYİZ İSTEKLERİNİN REDDİNE,
+B) Sanık hakkında tehdit, hakaret ve görevi yaptırmamak için direnme suçlarından kurulan hükümlere yönelik temyize gelince;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir. Ancak;
+1- Sanığın birden fazla kolluk görevlisine karşı ... eylemle gerçekleştirdiği görevi yaptırmamak için direnme suçu nedeniyle TCK'nın 43/2. maddesinin uygulanması gerektiğinin gözetilmemesi,
+2- 5271 sayılı Kanunun 5728 sayılı Kanun ile değişik 231. maddesinin 6/c fıkrasında belirtilen zarar kavramının, ölçülebilir, belirlenebilir (somut) maddi zarara ilişkin olduğu, manevi zararı kapsamadığı, yargılamaya konu tehdit, hakaret ve görevi yaptırmamak için direnme suçlarında, dosyaya yansıyan ve talep edilen bir zararın bulunmadığı gözetilerek, sabıkasız oluşu ve yargılama sürecindeki olumlu tutumu ve pişmanlığı nedeniyle, lehe olan hükümler uygulanıp bir daha suç işlemeyeceği kanaati ile hakaret suçundan hükmolunan cezası da ertelenen sanık hakkında “mağdurların zararını gidermediği" şeklindeki kanuni olmayan gerekçeyle, anılan Kanunun 231/5. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Kanuna aykırı ve sanık ... müdafiinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA, yeniden hüküm kurulurken 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 08/10/2013 tarihinde oybirliğiyle karar verildi.
