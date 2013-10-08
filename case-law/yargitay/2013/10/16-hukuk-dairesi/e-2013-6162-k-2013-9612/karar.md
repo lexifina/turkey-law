@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2013/6162 E. , 2013/9612 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden davacı ... ile aleyhine temyiz istenilen Hazine vekili Avukat...geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Çekişmeli Aşağıdudullu Adalı Mahallesi 288 ada 15 parsel sayılı taşınmazın bulunduğu bölgede, 5831 sayılı Yasa ile değişik 3402 sayılı Kadastro Kanunu'nun Ek 4. maddesi uyarınca güncelleme çalışması yapılıp yapılmadığının, güncelleme çalışması yapılmışsa çekişmeli taşınmaz hakkında güncelleme tutunağı düzenlenip düzenlenmediği, güncelleme tutanağı düzenlenmemişse çekişmeli taşınmazın güncelleme listesine alınıp alınmadığı, düzenlenmişse güncelleme tutanağının ve güncelleme listesinin askı ilanının yapılıp yapılmadığı Kadastro Müdürlüğünden sorulup saptanarak, bu hususlarda yapılmış işlemlerle ilgili belgelerin onaylı örneklerinin getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.10.2013 gününde oybirliğiyle karar verildi.
