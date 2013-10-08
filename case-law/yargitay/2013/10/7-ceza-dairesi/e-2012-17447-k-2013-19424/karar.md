@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2012/17447 E. , 2013/19424 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Teşekkül kaçakçılığı
+HÜKÜM : Kamu davasının zamanaşımı nedeniyle ortadan kaldırılmasına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Katılan vekilinin sanık ... hakkında kurulan hükme yönelik temyizine göre yapılan incelemede;
+UYAP aracılığıyla elektronik ortamda MERNİS'ten alınan ve dosya içinde mevcut nüfus kayıt örneğine göre, sanığın hükümden önce 21.5.2007 tarihinde öldüğü anlaşılmakla, sanık hakkındaki davanın bu nedenle düşürülmesi yerine yazılı şekilde karar verilmesi ,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA,
+II- Katılan vekilinin diğer sanıklara yönelik temyizine gelince;
+Sanıkların 31.7.1998 tarihinde, teşekkül oluşturmak suretiyle, sahte belge düzenleyip, fıktif ihracat yoluyla 20 ayrı gümrük çıkış beyannamesine dayanarak, kaçakçılık yaptıklarından bahisle iddianame düzenlendiği gözetilerek, 31.03.2007 tarihinde yürürlüğe giren, 5607 sayılı Yasanın 3/14 ve 4/1.maddelerinde ifadesini bulan suça temas ettiği ve bu suçun yaptırımının da üç yıldan on beş yıla kadar hürriyeti bağlayıcı ceza olarak öngörüldüğüne nazaran, belirtilen eylem için suç tarihinde yürürlükte bulunan 1918 sayılı Yasanın 27/1-3 maddesinde, 10 yıldan 15 yıla kadar hürriyeti bağlayıcı ceza ve 19.07.2003 tarihinde yürürlüğe giren 4926 sayılı yasanın 5/1.maddesinde de 2 yıldan 6 yıla kadar hürriyeti bağlayıcı ceza öngörüldüğü, 4926 sayılı Yasada belirtilen ceza miktarının sanıklar lehine olduğu cihetle, olayda dava zaman aşımının da 765 sayılı TCK.nun 102/3 ve 104/2.maddelerinde öngörülen 15 yıllık süreye tabi bulunduğu ve karar tarihi itibariyle suç tarihinden itibaren anılan maddelerde öngörülen zamanaşımı süresinin henüz tahakkuk etmediği gözetilmeden, olayda teşekkülün oluşup oluşmadığı tartışılmaksızın, yazılı şekilde davanın zamanaşımı nedeniyle ortadan kaldırılmasına karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde ise de; suç tarihi olan 31.7.1998 günü olduğu ve temyiz inceleme gününde bu tarih itibariyle sanıklar yararına olan, 765 sayılı TCK'nun 102/3 ve 104/2.maddelerinde öngörülen zamanaşamını tahakkuk etmiş bulunduğundan hükmün BOZULMASINA, anılan maddeler uyarınca sanıklar hakkındaki kamu davasının ORTADAN KALDIRILMASINA, 08/10/2013 günü oybirliğiyle karar verildi.
