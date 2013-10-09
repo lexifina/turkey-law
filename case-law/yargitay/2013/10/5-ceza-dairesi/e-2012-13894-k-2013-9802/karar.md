@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2012/13894 E. , 2013/9802 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanık ... müdafiin yasal süresinden sonra yaptığı ve hükmolunan sonuç ceza miktarı itibariyle de koşulları bulunmayan duruşmalı inceleme isteminin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 318. maddesi uyarınca reddiyle, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanıklar ..., ... (...) ... ve ... hakkında kurulan mahkumiyet hükümlerine yönelik temyiz incelemesinde;
+Sanıklar ... ve ... (...) ... hakkında 5237 sayılı TCK'nın 61. maddesi uyarınca temel ceza belirlenirken söz konusu maddenin 1. fıkrasında yedi bent halinde sayılan hususlarla aynı Kanunun 3. maddesinin 1. fıkrasındaki "suç işleyen kişi hakkında fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur" şeklindeki yasal düzenlemeler ile dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, olayın oluş şekli ve süresi, meydana gelen zararın ağırlığı, sanıkların suçu sürdürmedeki ısrarlı tutumları göz önüne alınarak temel cezaların hak ve nesafete uygun bir şekilde belirlenmesi gerekirken, 5237 sayılı TCK'nın 3/1. maddesindeki orantılılık ilkesine aykırı olacak şekilde takdirde hataya düşülüp alt sınırdan çok az uzaklaşılarak belirlenmesi ve 5237 sayılı Yasanın 53/1-a maddesindeki hak ve yetkileri kötüye kullanarak zimmet suçunu işleyen tüm sanıklar hakkında aynı Kanunun 53/5. maddesinin uygulanmaması karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık ... ve diğer sanıklar müdafiilerin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA,
+Sanık ... hakkında kurulan hükme ilişkin yapılan temyiz incelemesinde;
+Hükümden sonra temyiz incelemesi sırasında, 06/03/2011 tarihinde sanığın öldüğü UYAP ortamından temin edilen nüfus kaydından anlaşıldığından, 5237 sayılı TCK'nın 64 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca bir karar verilmesi lüzumu, bozmayı gerektirmiş ve sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322, 5237 sayılı TCK'nın 64/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca açılan kamu davasının sanığın ölümü sebebiyle DÜŞMESİNE, 09/10/2013 tarihinde oybirliğiyle karar verildi.
