@@ -1,0 +1,11 @@
+23. Hukuk Dairesi 2013/4308 E. , 2013/6225 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalılar ve dahili davalı ... mirasçıları vekilince duruşmasız olarak temyiz edilmesi ve katılma yolu ile temyize cevap veren davacı kooperatif vekilince duruşma istenmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili Av. A... gelmiş, diğer taraftan kimse gelmemiş olduğundan onların yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+...-... .... Asliye Hukuk Mahkemesi'nin 2008/1054 Esas, 2009/672 Esas, 2005/... D. ... ve 2008/... D. ... sayılı dosyalarının aslının ya da okunaklı, düzenli, dizi listesine bağlanmış ve onaylanmış fotokopilerinin eklenmesi,
+...-Arsa payı karşılığı inşaat sözleşmesine konu ... İli, ... İlçesi, Merkez Mahallesinde bulunan tapunun ... pafta, 259, 260, 263 parsel numaralı taşınmazların ilk tesis tarihinden itibaren tüm dayanakları da gösterilmek üzere tedavüllerini ihtiva edecek şekilde tapu kayıtlarının ilgili Tapu Müdürlüğü'nden müzekkere ile istenerek dosya içerisine konulması,
+...-Davalılardan ...'ün Av. ...'ı vekil tayin ettiğine dair dosyada vekaletname bulunmadığı görüldüğünden, düzenlenmiş vekaletname var ise dosyaya eklenmesi, vekaletnamesi yok ise gerekçeli karar ile Av. ... tarafından sunulan temyiz dilekçesinin ve işbu geri çevirme kararının davalı ...'e tebliği ile temyiz süresinin beklenmesi, hükmü temyiz etmesi halinde temyiz dilekçesinin eklenmesi, temyiz etmemesi halinde temyize muvafakat edip etmediği hususunda imzalı yazılı dilekçesi alınıp, usulüne uygun kimlik tespiti de yapılarak, bu hususun bir tutanak ile belirlenmesi, temyiz dilekçesinin ya da temyiz dilekçesini benimsediğini yazılı olarak beyan etmesi halinde bu dilekçesinin davacı vekiline tebliği ile temyiz süresinin beklenmesi, katılma yolu ile temyiz halinde temyiz dilekçesinin eklenmesi,
+İçin dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 09.....2013 tarihinde oybirliğiyle karar verildi.
