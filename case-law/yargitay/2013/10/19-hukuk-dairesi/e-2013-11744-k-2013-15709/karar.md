@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2013/11744 E. , 2013/15709 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkili şirket tarafından davalı aleyhine faturadan kaynaklı bakiye alacağın tahsili için girişilen icra takibinin davalının itirazı sonucu durduğunu, müvekkili şirket ... Otosan Yetkili bayiisi olup, takibe konu faturada marka ve özelikleri yazılan aracı davalıya satıp teslim ettiğini, davalının aracı ... plaka numarası ile kendi adına tescil ettirdiğini, araç bedelinin bir kısmının elden nakit ve bankadan kredi kullanmak suretiyle müvekkili şirkete ödendiğini, bakiye alacağın ödenmediğini, davalının icra takibine itirazının haksız olduğunu ileri sürerek itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili şirket tarafından davacıdan servis aracı olarak kullanılmak üzere iki adet araç satın alındığını, araçların bedellerinin elden ve banka kredisi ile ödendiğini, müvekkili şirketin davacı şirkete borcunun olmadığını, takip konusu borcun kabul edilmediğini belirterek davanın reddine ve icra inkar tazminatına karar verilmesini istemiştir.
+Mahkemece toplanan deliller doğrultusunda, davacı yanca tek taraflı olarak düzenlenen faturaya dayalı olarak icra takibinde bulunulmuş ise de faturanın tek başına alacağın varlığını kesin olarak ispatlar nitelikte olmadığı, alacağın tanıkla ispatının mümkün olmadığı, davacının alacağını yazılı delillerle kanıtlayamadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dava, faturadan kaynaklı bakiye alacağın tahsili için girişilen takibe vaki itirazın iptali istemine ilişkindir. Davalı vekili mahkemeye sunduğu cevap dilekçesinde, dava konusu faturadaki aracın müvekkiline teslim edildiğini, tescilinin müvekkili adına yapılarak servis aracı olarak kullanıldığını ancak faturadaki bedelin elden nakit ve banka kredisiyle ödendiğini savunmuştur. Talep bu ödemelerin dışında kalan bakiye alacağa ilişkindir. Hal böyle olunca davalı borçlunun borcun tamamının ödendiği savunmasını kanıtlamakla yükümlü olduğu gözetilmeden mahkemece ispat külfetinin tayininde hataya düşülerek yanılgılı gerekçelerle yazılı biçimde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 09.10.2013 gününde oybirliğiyle karar verildi.
