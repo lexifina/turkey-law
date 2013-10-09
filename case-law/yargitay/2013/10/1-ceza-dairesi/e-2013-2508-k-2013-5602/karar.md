@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2013/2508 E. , 2013/5602 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : Sanıklar için ayrı ayrı; 765 sayılı TCK.nun 448, 62, 463, 51/2, 59/2, 36.maddeleri uyarınca 2'şer yıl 2'şer ay 20'şer gün hapis cezası ile cezalandırılmalarına.
+TÜRK MİLLETİ ADINA
+1- Sanıklar ile mağdur ... ve kardeşi arasında çıkan kavgada, sanık ...'in sağ gluteal bölgeden iki isabetle, sanık ...'in ise sağ diz altından ve kafasından bıçakla yaşamsal tehlike geçirmeyecek şekilde yaralanmaları nedeniyle, sanıkların da mağdur ...'yi yaraladıkları olayda, tahrik nedeniyle, cezanın yarısından üçte ikisine kadar indirim yapılmasını öngören 765 sayılı TCK.nun 51/2. maddesinin uygulanması sırasında, alt sınıra yakın bir indirim yapılması yerine, yazılı şekilde, üçte iki oranında indirim yapılması suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'in asli faili belli olmayacak şekilde adam öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, takdir ve eleştiri nedeni saklı kalmak kaydıyla tahrike ilişkin cezalarını azaltıcı nedenlerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre, bozmaya uyularak verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin suç vasfına, meşru savunmaya, tahrikte indirim oranına vesaireye; sanık ... müdafiinin sübuta vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 09/10/2013 gününde oybirliği ile karar verildi.
