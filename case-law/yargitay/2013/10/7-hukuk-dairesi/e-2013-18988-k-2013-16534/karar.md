@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/18988 E. , 2013/16534 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacılar ... ve arkadaşları ile davalı Hazine tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kapsamı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına göre mahkemece oluşturulan kararda bir isabetsizlik bulunmadığından davacılar ... ve arkadaşları ile davalı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, davacılar ... ve arkadaşlarından harç peşin alındığından yeniden alınmasına yer olmadığına, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 09.10.2013 gününde oybirliğiyle karar verildi.
