@@ -1,0 +1,12 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/12542 E. , 2013/13782 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, işyeri ihtiyacı nedeniyle kiralananın tahliyesi istemine ilişkindir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+6098 sayılı TBK.’nun 350/1. maddesi hükmüne göre ihtiyaç iddiasına dayalı olarak açılacak tahliye davalarının belirli süreli sözleşmelerde sürenin sonunda, belirsiz süreli sözleşmelerde bu kanunun 328. maddesinde fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten başlayarak bir ay içinde açılması gerekir. TBK.’nun 353. maddesi uyarınca kiraya veren, daha önce veya en geç davanın açılması için öngörülen sürede dava açacağını kiracıya yazılı olarak bildirmişse dava, bildirimi takip eden uzayan bir kira yılı sonuna kadar açılabilir. Dava açma süresi kamu düzenine ilişkin olup, davalı ileri sürmese bile mahkemece kendiliğinden göz önünde bulundurulması gerekir.
+Davanın süresinde açılıp açılmadığının belirlenebilmesi için öncelikle kira sözleşmesinin başlangıç tarihinin ve süresinin bilinmesi zorunludur. Davacının bildirdiği bu tarihlere davalı karşı çıkarsa uyuşmazlığın tarafların gösterecekleri tanık dahil bütün deliller toplanarak bir hadise olarak çözüme kavuşturulması gerekir.
+Olayımıza gelince; Taraflar arasında yazılı kira sözleşmesi bulunmamaktadır. Davacı kiralananı satın aldığını, 26.12.2012 keşide 28.12.2012 tebliğ tarihli ihtarname ile kiralanana ihtiyacı bulunduğunu, kontrat bitiminde boş olarak teslim edilmesini istemiştir. Davacı sözleşmenin başlangıç tarihinin 1.2.2010 olduğunu, davalı ise 1.8.2010 tarihli olduğunu bildirmişlerdir. Her iki tarafta kira sözleşmesinin süresi konusunda bir açıklamada bulunmamışlardır. mahkemece tarafların kira süresinin başlangıcı ve kira süresine ilişkin delilleri sorulup toplandıktan sonra davanın süresinde açılıp açılmadığı üzerinde durulmadan yazılı gerekçe ile red kararı verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 09.10.2013 tarihinde oybirliğiyle karar verildi.
