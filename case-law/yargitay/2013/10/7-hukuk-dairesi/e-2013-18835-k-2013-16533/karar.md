@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/18835 E. , 2013/16533 K.
+
+"İçtihat Metni"
+1-Dava ve temyize konu 115 ada 5 parsel sayılı taşınmaza komşu aynı ada 4, 7, 8, 9 parsel sayılı taşınmazlara ait kadastro tutanak örnekleri ile varsa dayanak kayıtlarının Tapu Sicil Müdürlüğü’nden, vergi kayıtlarının İlçe Özel İdare Müdürlüğü'nden,
+2-Dava ve temyize konu 115 ada 5 parsel sayılı taşınmaza uyduğu belirtilen 283 toprak tevzi komisyon parseli ve bu parselin komşuları olan 281, 282 ve 284 nolu Toprak Tevzi Komisyon parsellerinin belirtmelik tutanakları ve varsa 281, 282 ve 284 tevzi parsellerinin tespitleri sırasında uygulanan eski tapu kayıtlarının ilk oluştuğu günden itibaren tüm tedavüllerinin Tapu Sicil Müdürlüğü'nden, vergi kayıtlarının İlçe Özel İdare Müdürlüğü'nden,
+3-Davacı ... adına aynı çalışma alanı içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz mal tespit ya da tescil edilip edilmediğinin Kadastro Müdürlüğü, Tapu Sicil Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorulup saptanması, tespit edilen taşınmazlar varsa sözü edilen taşınmazların tespit tutanakları ve dayanak kayıtları, davalı iseler dava dosyalarının getirtilerek, dosyaya konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 09.10.2013 gününde oybirliğiyle karar verildi.
