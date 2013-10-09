@@ -1,0 +1,11 @@
+(Kapatılan)14. Ceza Dairesi 2011/17972 E. , 2013/10373 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından sanık ...'nın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen ... gün ve ... Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın adli sicil kaydına göre tekerrüre esas sabıkası bulunduğu gözetilmeden tekerrür hükümlerinin uygulanmaması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanığın, 5237 sayılı TCK.nın 53/1-c maddesindeki hak yoksunluğunun yalnız “kendi alt soyu üzerindeki velâyet, vesayet ve kayyımlık yetkileri ile ilgili haklarından koşullu salıverilmesine kadar”, “diğer kişiler yönünden ise hapis cezasının infazı tamamlanıncaya kadar” sürmesine karar verilmesi gerektiği gözetilmeksizin yazılı şekilde karar verilerek 53/3. maddesine aykırılık yapılması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanunun 8/1. maddesi gözetilerek hükümlerin CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden yargılama yapılmaksızın düzeltilmesi mümkün bulunduğundan, aynı Kanunun 322. maddesinin verdiği yetkiye dayanarak hükümlerde yer alan 5237 sayılı TCK.nın 53. maddesi gereğince hükmedilen hak yoksunluğu ile ilgili bölümler hükümlerden çıkarılarak, bunların yerlerine "Sanığın 5237 sayılı TCK.nın 53/3. maddesine göre 53/1-c maddesinde yer alan kendi alt soyu üzerindeki velâyet, vesayet ve kayyımlık yetkileri ile ilgili haklarından koşullu salıverilme tarihine, 53/1. maddesinde yazılı diğer haklardan 53/2. maddesi gereğince hapis cezasının
+infazı tamamlanıncaya kadar yoksun bırakılmasına" ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, ... tarihinde oybirliğiyle karar verildi.
