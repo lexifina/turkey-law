@@ -1,0 +1,6 @@
+9. Hukuk Dairesi 2013/6570 E. , 2013/25558 K.
+
+"İçtihat Metni"MAHKEMESİ:İŞ MAHKEMESİ ( 2. İŞ)
+
+Y A R G I T A Y K A R A R I
+Dairemizce daha önce 27.03.2013 tarihli kararla, davalı vekilinin temyiz dilekçesinin 2. sayfasında belirttiği tahkikat evrakının şikâyet dilekçesi dâhil tüm ekleri ile birlikte temini ile gönderilmesi için dosyanın yerel mahkemeye geri çevrilmesine karar verilmiş,Yerel mahkemece bu çerçevede yapılan araştırma sonucunda ÇSGB İş Teftiş Kurulu Başkanlığının T.C. Sağlık Bakanlığı ... Yüksek İhtisas Eğitim ve Araştırma Hastanesi unvanlı işyeri ile ilgili inceleme raporunun temin edildiği, ayrıca ... Çalışma ve İş Kurumu İl Müdürlüğünün gönderdiği cevabi yazı içeriğinden davacı ... ile davalı ... şirketi arasında görülmekte olan tazminat davası ile ilgili olarak İl müdürlüğünde şikâyet başvurusunun olmadığının anlaşıldığının bildirildiği görülmüştür.Bu çerçevede davalı vekili ile bağlantıya da geçilerek temyiz dilekçesinde belirtilen ve daha önce geri çevirme gerekçesi yapılan başvuru ile ilgili belge, kayıt vs. varsa sunması sağlanarak alınacak bilgi ve belgelerle tekrar araştırma yapılıp sonucunun gönderilmesi için dosyanın yerel mahkemeye GERİ ÇEVRİLMESİNE 09.10.2013 tarihinde oybirliği ile karar verildi.
