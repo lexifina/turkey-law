@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/13624 E. , 2013/9808 K.
+
+"İçtihat Metni"Suç örgütü kurmak, üye olmak ve dolandırıcılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Elazığ 2. Asliye Ceza Mahkemesiyle Akçakale Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Akçakale Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elazığ 2. Asliye Ceza Mahkemesinin 20/05/2013 gün ve 2013/322 E. 2013/287 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/10/2013 tarihinde oybirliğiyle karar verildi.
