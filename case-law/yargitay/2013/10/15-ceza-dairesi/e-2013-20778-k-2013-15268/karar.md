@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2013/20778 E. , 2013/15268 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik, özel belgede sahtecilik, resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Yargıtay Ceza Daireleri Başkanlar Kurulunun 29.12.2011 gün ve 2011/Bşk-42-42 Esas-Karar sayılı kararında belirlendiği gibi 2797 Sayılı Yargıtay Yasasının görevlerini düzenleyen 14. Maddesinin 3. fıkrasının (a) bendinde; “Daireler arasında işbölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir,” (b) bendinde de; “Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” hükmüne yer verilmiştir.
+Çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır kabul edilmeli, üst sınırların eşit olması halinde bu kez alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde dikkate alınmalıdır, hükmünü amirdir.
+İddianamede olayın anlatımı ve yapılan nitelendirmeye göre; sanık ...'ın, ... adına düzenlenmiş sahte nüfus cüzdanı ile Garanti Bankasına ait kredi kartı sözleşmesi imzalayıp kredi kartı aldığı, aynı nüfus cüzdanıyla Denizbank'tan da kredi kartı aldığı, sahte olarak oluşturduğu ve kullandığı kredi kartı borçlarını ödeyemediği için ...'i borçlu duruma düşürdüğü, sanığın eylemlerinin 5237 sayılı TCK'nın 245/3 maddesinde düzenlenen banka ve kredi kartlarının kötüye kullanılması suçunu oluşturduğu anlaşılmakla;
+Temyiz incelemesine konu suçlardan nitelikli dolandırıcılık suçunun cezası 5237 sayılı TCK'nın 158/1.f-j-son maddesinde üç yıldan yedi yıla kadar hapis; banka ve kredi kartlarının kötüye kullanılması suçunun cezası ise aynı kanunun 245/3. maddesi uyarınca dört yıldan sekiz yıla kadar hapis cezasından ibaret olduğu gözetildiğinde;
+İddianamedeki nitelendirmeye göre, Yargıtay Kanununun Değişik 14. maddesi gereğince temyiz incelemesi Yüksek (8.) Ceza Dairesinin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 09.10.2013 gününde oybirliğiyle karar verildi.
