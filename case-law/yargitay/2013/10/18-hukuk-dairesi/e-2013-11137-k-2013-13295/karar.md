@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/11137 E. , 2013/13295 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, ...'ün kısıtlanması istenilmiştir. Mahkemece kayyım atanmasına karar verilmiş, hüküm itiraz eden vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı, kısıtlanması istenilen babası ...'ün 1923 doğumlu olduğunu, alzheimer rahatsızlığının olduğunu, kızı .... tarafından mallarının satılmak istendiğini belirterek Türk Medeni Kanunu'nun 405 ve devamı maddeleri uyarınca kısıtlanmasını istemiş,mahkemece yönetim kayyımı atanmıştır.
+Dosyada bulunan raporlardan kısıtlanması istenilende hafif kognitif bozukluk olduğu, yasal danışman atanması gerektiği anlaşılmaktadır. Türk Medeni Kanunu'nun 426. maddesinde temsil kayyımlığı, 427. maddesinde yönetim kayyımlığı, 429. maddesinde ise yasal danışmanlık hüküm altına alınmıştır. Bu düzenlemelerin hukuki sonuçları birbirinden farklıdır. Aynı Yasanın 403. maddesine göre kayyım belirli işleri görmek (temsil kayyımı,TMK 426) ya da malvarlığını yönetmek için (yönetim kayyımı, TMK 427) atanır. Kayyım atanmasında Türk Medeni Kanunu'nun 458. maddesi uyarınca fiil ehliyeti sınırlanmadığı halde, yasal danışmanlıkta fiil ehliyetine sahip olan kişinin korunması amacıyla fiil ehliyeti, yasada sınırlı olarak sayılan belirli konularda kısıtlanmaktadır. Somut olayda ise 1923 doğumlu ...'ün kısıtlanması (fiil ehliyetinin sınırlanması) istendiğine, alınan raporlarda yasal danışman atanması gerektiği belirtildiğine göre yasal danışman atanması gerekirken, yazılı şekilde yönetim kayyımı atanması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, karar düzeltme yolu kapalı olmak üzere, 10.10.2013 gününde oybirliğiyle karar verildi.
