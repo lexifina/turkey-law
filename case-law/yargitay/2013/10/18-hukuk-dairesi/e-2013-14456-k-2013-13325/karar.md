@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/14456 E. , 2013/13325 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, arsa paylarının yeniden tespiti ve el atmanın önlenmesi istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalılardan ... vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı, davaya konu ve kat mülkiyetine tabi taşınmazda arsa paylarının hatalı tespit edildiğini belirterek arsa paylarının yeniden belirlenmesini, davalı tarafından ortak yerlere yapılan el atmanın önlenmesi ve eski hale getirilmesini istemiş, mahkemece davanın kabulüne karar verilmiştir.
+1-El atmanın önlenmesi ve eski hale getirme davası yönünden;
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve yasaya uygun olan hükmün ONANMASINA,
+2-Bağımsız bölümlerin arsa paylarının düzeltilmesi davası yönünden;
+Davada bağımsız bölümlere özgülenen arsa paylarının düzeltilmesi de istenilmiştir. Kat Mülkiyeti Yasasının 3. maddesi hükmüne göre, bağımsız bölümlere özgülenmiş olan arsa paylarının, kat irtifakının ya da kat mülkiyetinin kurulduğu tarihteki değerleri ile oranlı olup olmadığının açıkça saptanması gerekir. Bu inceleme yapılırken bağımsız bölümlerden herbirine özgülenen arsa payının o bölümlerin değerinde sonradan oluşan çoğalma veya azalmanın dikkate alınmaması, herbir bağımsız bölümün değerlerinin ve dolayısıyla özgülenmesi gereken arsa paylarının belirlenmesinde bağımsız bölümlerin nev'i, konumu (cephesi, katı v.s) ile büyüklüklerinin gözönünde tutulması, buna göre dava konusu edilen bağımsız bölümlerin tapuda yazılı arsa payları ile saptanacak olan arsa payları arasında bir oransızlık bulunması halinde davanın kabulü gerekir. Dosya kapsamından kat mülkiyetine geçiş tarihi olan 04.06.1974 tarihinde bağımsız bölümlerin değerinde ve dolayısıyla arsa paylarının tespitinde dikkate alınmayan bu nedenle arsa payları arasında orantısızlığa yol açan somut ve haklı nedenler ortaya konulmadığı gibi davacıya ait bağımsız bölümün önceki maliki olan babası kat mülkiyetinin kurulması işlemine katılmış arsa paylarının düzenlenmesi işlemine de karşı çıkmamıştır. Açıklanan nedenlerle arsa payı düzeltimi davasının reddi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 10.10.2013 gününde oybirliğiyle karar verildi.
