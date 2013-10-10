@@ -1,0 +1,26 @@
+(Kapatılan)21. Hukuk Dairesi 2013/14608 E. , 2013/18371 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVALILAR : 1-...
+2-...
+Davacı, iş kazası sonucu maluliyetinden doğan manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, HMK 320/4. Maddesi gereğince davanın açılmamış sayılmasına karar vermiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, maddi ve manevi tazminat istemine ilişkindir.
+Mahkemece, davacı vekilinin 15.04.2013 tarihli mazeret dilekçesinin kabul edilmeyerek davanın (2.) kez takipsiz bırakıldığı gerekçesiyle HMK'nın 320/4.maddesine göre davanın açılmamış sayılmasına karar verilmiştir.
+Uyuşmazlık, davacı vekilinin mazeretinin reddine dair ara kararın ve sonucunda davanın açılmamış sayılmasına karar verilmesinin yerinde olup olmadığı noktasında toplanmaktadır.
+5521 sayılı İş Mahkemeleri Kanun'un 7.maddesine göre İş Mahkemelerinde uygulanan şifahi yargılama usulünü düzenleyen HUMK'un 473 vd. maddeleri 6100 sayılı HMK'nın 450.maddesi ile yürürlükten kaldırılmıştır. Yasa'nın 316/d bendine göre "hizmet ilişkisinden doğan davalara", 316/g maddesine göre de "Diğer kanunlarda yer alan ve yazılı yargılama usulü dışındaki yargılama usullerinin uygulanacağı belirtilen dava ve işlere" basit yargılama usulünün uygulanması gerektiğinden eldeki uyuşmazlığa basit yargılama usulünün uygulanması gerektiği açıktır.
+Basit yargılama usulüne ilişkin kurallar HMK'nın 316-322.maddelerinde düzenlenmiş olup Yasa'nın 320/4 maddesine göre basit yargılama usulüne tabi davalarda, işlemden kaldırılmasına karar verilmiş olan dosya, yenilenmesinden sonra takipsiz bırakılırsa, davanın açılmamış sayılmasına karar verilir ve Yasa'nın 322/1 maddesine göre bu Kanun ve diğer kanunlarda basit yargılama usulü hakkında hüküm bulunmayan hâllerde, yazılı yargılama usulüne ilişkin hükümler uygulanır.
+HMK'nın 150.maddesine göre usulüne uygun şekilde davet edilmiş olan taraflar, duruşmaya gelmedikleri veya gelip de davayı takip etmeyeceklerini bildirdikleri takdirde dosyanın işlemden kaldırılmasına karar verilir. İşlemden kaldırıldığı tarihten başlayarak üç ay içinde yenilenmeyen davalar, sürenin dolduğu gün itibarıyla açılmamış sayılır ve mahkemece kendiliğinden karar verilerek kayıt kapatılır.
+6100 HMK'nın 30.maddesine "Hâkim, yargılamanın makul süre içinde ve düzenli bir biçimde yürütülmesini ve gereksiz gider yapılmamasını sağlamakla yükümlüdür" ve HMK'nın 150/2 maddesinde ifade edildiği üzere "geçerli bir özrü olmaksızın duruşmaya gelmeyen taraf yokluğunda yapılan işlemlere itiraz edemez".
+Yukarıda yer alan hükümler birlikte değerlendirildiğinde; Anayasa'nın 141/son ve HMK'nın 30.maddelerine göre "Davaların en az giderle ve mümkün olan süratle sonuçlandırılması" biçiminde açıklanan temel ilke çerçevesinde, davacının duruşmaya katılmama gerekçesi "geçerli bir özür" olarak kabul edilebilir ise yargılamaya devam edilmeli ve dosya işlemden kaldırılmamalıdır.
+Somut olayda, davanın 16.04.2013 tarihinde takıpsız bırakılması nedeniyle birinci defa işlemden kaldırılmasına karar verildiği, davacı vekilinin 15.04.2013 tarihinde sunduğu mazeret dilekçesi ile Adana 4.Ağır Ceza Mahkemesinin 2012/218 Esas sayılı dava dosyasının karar duruşması yapılacağından eldeki davada yapılacak 16.04.2013 tarihli duruşmaya katılamayacağını belirterek Kurum işlemlerinin sonucunun beklenmesini ve mazeretinin kabulü ile duruşmanın ileri bir tarihe ertelenmesini talep ettiği, dilekçe ekinde yeni duruşma gününün tebliği için posta pulu ile Adana 4.Ağır Ceza Mahkemesinin 2012/218 Esas sayılı dava dosyasında 16.4.2013 günü saat 09:00 da duruşma yapılacağına dair tebligat fotokopisini sunduğu anlaşılmaktadır.
+Öncelikle davacı vekilinin mazeret dilekçesinde duruşmaya katılmama gerekçesi yer aldığı gibi mazeret dilekçesi ekinde yeni duruşma gününün tebliği için gerekli masrafın da sunulduğu anlaşılmaktadır. Dava maddi ve manevi tazminat istemine ilişkin olup davacı tarafın davanın sürüncemede kalmasında kural olarak menfaati bulunmamaktadır.
+Mahkemece davacı vekiline 20.11.2012 tarihli duruşmada mazeretinin son kez kabul edildiğine dair bildirimde bulunulmuş ise de daha sonra dile getirilecek mazeretlerin haklı olup olmadığı bu aşamada bilinemeyeceğinden, sunulacak mazeretlerin reddedileceğine dair ara karar kurulması doğru değildir.
+Yukarıda yer alan açıklamalar ışığında davacı vekilinin 15.04.2013 tarihli mazeret dilekçesinin "Davaların en az giderle ve mümkün olan süratle sonuçlandırılması" biçiminde açıklanan temel ilkeye aykırı ve kötüniyetli bir davranış olarak kabul edilmesinin mümkün olmadığı anlaşılmakla davacı vekilinin geçerli bir özrü bulunmasına karşın yetersiz gerekçe ile mazeret dilekçesinin reddi ile davanın açılmamış sayılmasına karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edene iadesine
+10.10.2013 gününde oybirliğiyle karar verildi.
