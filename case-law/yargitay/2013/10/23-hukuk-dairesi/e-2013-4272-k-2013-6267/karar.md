@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/4272 E. , 2013/6267 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili Av. ... ile davalı vekili Av. ...'in gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+Davacı vekili, taraflar arasındaki güvenlik hizmeti işi ile ilgili sözleşme gereğince davacıya yapılan ödemeler sırasında davalı banka tarafından 01.01.2009 – 01.03.2011 tarihleri arasındaki döneme ilişkin olarak toplam ....102.801,40 TL kesinti yapılmış olduğunu, 5510 Sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 81. maddesine eklenen (ı) bendi hükmüne göre, sigorta primlerini düzenli ödeyen ve sigortasız işçi çalıştırmayan işverenleri teşvik etmek amacıyla belirtilen vasıfları haiz işverenlerin sigorta prim oranının % ...'lik kısmının Hazinece karşılandığını ileri sürerek, davalı tarafından haksız olarak kesilen ....102.801,40 TL'nin temerrüt faiziyle tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre; tarafların 5510 sayılı Kanunda yapılan düzenlemeyi de dikkate alarak, %...'lik kesintiye göre işçi ücretlerini yeniden belirleyip sözleşme hükmü haline getirdikleri, davacı şirketin kendi isteği ile sözleşmeye konulan hükmün daha sonra istediği sonucu doğurmadığını ileri sürmesinin basiretli bir tacirden beklenecek bir davranış olmadığı gibi, iyiniyet kurallarına da uygun düşmediği gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, 990,00 TL duruşma vekalet ücretinin davacıdan alınarak davalıya ödenmesine, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere, ........2013 tarihinde oybirliğiyle karar verildi.
