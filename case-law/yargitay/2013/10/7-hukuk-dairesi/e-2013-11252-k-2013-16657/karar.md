@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/11252 E. , 2013/16657 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi katılan davacılar ... ve ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kapsamı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına göre mahkemece oluşturulan kararda bir isabetsizlik bulunmadığından katılan davacılar ... ve ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Yargıtay duruşmasında kendisini vekille temsil ettiren davacı Hazine yararına takdir ve tespit olunan 900,00 TL vekalet ücretinin katılan davacılardan alınarak davacı Hazine'ye verilmesine, peşin alınan harcın mahsubu ile geriye kalan 5,90 TL harcın davacılar ... ve ...'tan alınmasına, 10.10.2013 gününde oybirliğiyle karar verildi.
