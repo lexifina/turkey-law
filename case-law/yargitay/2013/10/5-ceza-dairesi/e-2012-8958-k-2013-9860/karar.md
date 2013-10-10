@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2012/8958 E. , 2013/9860 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, resmi belgede sahtecilik
+HÜKÜM : Beraet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Tebligat Kanununun 11. maddesi gereğince hükmün katılan vekiline tebliğ edilmesi gerektiği halde başka bir adresteki kurum memuruna tebliğinin usulsüz olduğu, öğrenme üzerine gerçekleşen temyizin süresinde yapıldığının kabulü gerektiği anlaşılmakla, 26/07/2010 tarihli temyiz isteminin reddine ilişkin ek karar kaldırılarak esasın incelenmesine karar verildikten sonra gereği düşünüldü:
+Suç tarihlerinde ... PTT Merkezine bağlı ... Şubesinde para ve para niteliğindeki değerlerden sorumlu kişi olarak görev yapan sanık ...'ın Mayıs 2008'de ... adlı kişiye gönderdiğini söylediği, parayı geri alamaması üzerine oluşan 18.000 TL'lik kasa açığını kapatma amacıyla ... ve ... adlı kişilerin hesaplarından para ödeme ve kabul işlemleri yaptığı, son olarak 25/06/2008 tarihinde temin ettiği 27.000 TL'yi yatırmak suretiyle oluşan açığı kapattığı, durumun aynı gün öğrenilmesi üzerine başlatılan soruşturma sonucu olayın bu şekilde geliştiğinin saptandığı anlaşılmakla, bir başka kişiye kasadan ödeme gösterdiği halde gerçekte böyle bir ödeme bulunmaması nedeniyle oluşan kasa açığını gizlemeye yönelik eyleminin kullandığı paranın katılan kuruma ait olması karşısında nitelikli kullanma zimmeti fiilini oluşturduğu, ayrıca ... adına gönderdiği parayla ilgili yaptığı çıkış işlemine ilişkin belgenin de sahte olduğu ve buna bağlı olarak 01/05/2008-25/06/2008 tarihleri arasında 27.000 TL'nin neması hesaplanarak ve bu nemanın ayrıca yatırılıp yatırılmadığı araştırılarak her iki suçtan cezalandırılması gerektiği gözetilmeden, dosya kapsamı ve oluşa uygun düşmeyen gerekçelerle yazılı şekilde beraet hükümleri kurulması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 10/10/2013 tarihinde oybirliğiyle karar verildi.
