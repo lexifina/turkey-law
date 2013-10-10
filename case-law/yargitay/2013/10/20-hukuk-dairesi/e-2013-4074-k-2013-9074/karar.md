@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2013/4074 E. , 2013/9074 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne, duruşma isteminin değerden reddine karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... tarafından ... Asliye Hukuk Mahkemesinin 2005/ 841 Esas sayılı dosyasında açılan davada, orman niteliği ile ... adına tapuda kayıtlı bulunan ... Köyü 1714 parsel sayılı 163250 m2 yüzölçümündeki taşınmazın 45 yıldır imar ve ihya etmek sureti ile zilyetliğinde bulunduğu ve orman sayılan yerlerden olmadığı iddia edilerek, tapusunun iptali ve adına tescili istenmiştir.
+Mahkemece dava reddedilmiş, davacının temyizi üzerine Yargıtay 20. Hukuk Dairesinin 23/02/2009 tarih, 2009/639 - 2957 sayılı ilâmıyla onanmıştır. Onama kararında özetle; “Mahkemece davanın 3402 sayılı Kanunun 12/3. maddesinde anılan 10 yıllık hak düşürücü süre içinde açılmadığı gerekçesiyle davanın reddine karar verilmesi doğru değildir. Ancak, daha önce davacı tarafından açılıp H.U.M.K.'nun 409/5. maddesi gereğince açılmamış sayılmasına karar verilen asliye hukuk mahkemesinin 01.03.2005 gün ve 1996/ 771- 496 sayılı dosyasındaki orman bilirkişi kurulunun 21.05.2001 havale tarihli raporunda taşınmazın sadece (B) işaretli 2930 m2’lik kısmının orman sayılmayan, diğer bölümlerin ise orman sayılan yer olduğunun bildirildiği, orman olmadığı bildirilen 2930 m2’lik bölümün dahi 6831 sayılı Kanunun 17/2. maddesi gereğince orman içi açıklığı niteliği taşıdığı, esasen davacının bu yeri taş ocağı olarak işlettiği ve taş ocağı işi bittikten sonra tarım arazisi olarak kullanmaya çalıştığı, 3402 sayılı Kanunun 16/C. maddesi uyarınca bu gibi yerlerin zilyetlikle kazanılamayacağı anlaşıldığından, mahkemece davanın reddine karar verilmesinin doğru olduğu" belirtilmiştir. Davacı ...'in karar düzeltme istemi de reddedilmiştir.
+Davacı ... tarafından ... Asliye Hukuk Mahkemesinin 2009/ 440 Esas sayılı dosyasında yargılamanın yenilenmesi istemiyle açmış olduğu dava da yargılamanın yenilenmesi sebeplerinin bulunmaması nedeniyle reddedilerek temyiz incelemesi ve karar düzeltme yollarından geçerek kesinleşmiştir.
+Bu kez ... mirasçısı ... tarafından bu yerin kendilerince yaptırılan tespit ve alınan bilirkişi raporları gereğince orman sayılan yerlerden olmadığı ileri sürülerek, temyize konu dava açılmış; yargılamanın yenilenmesi yoluyla ...Asliye Hukuk Mahkemesinin 2005/ 841 Esas - 2008/ 743 Karar sayılı kararının kaldırılması istenmiştir.
+Mahkemece yargılamanın yenilenmesi sebepleri bulunmadığından davanın reddine karar verilmiştir. Karar davacı tarafından temyiz edilmiştir.
+Dava, yargılamanın yenilenmesi istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 31.03.1994 tarihinde ilânı yapılıp kesinleşen orman kadastrosu ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 10/10/2013 gününde oy birliği ile karar verildi.
