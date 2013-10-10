@@ -1,0 +1,7 @@
+(Kapatılan)13. Ceza Dairesi 2012/16147 E. , 2013/28360 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+İddianamedeki nitelendirmeye, sevk maddelerine, Yargıtay Kanunun 14. maddesi ile Mahkemece verilen 03.10.2007 tarihli hükmün temyizi üzerine temyiz incelemesi Yargıtay 6. Ceza Dairesince yapılarak, 06.10.2009 gün ve 4171-12861 sayılı kararla muktezaya bağlandığı anlaşıldığından, bozmadan sonraki hükmün de temyiz incelemesinin önceki hükmü inceleyerek görüş açıklayan Yargıtay 6. Ceza Dairesince yapılması gerekmesine göre işin incelenmesi Yüksek 6. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, görev konusundaki uyuşmazlığın çözümü için dosyanın Yargıtay Başkanlar Kurulu'na sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 10.10.2013 gününde oybirliğiyle karar verildi.
