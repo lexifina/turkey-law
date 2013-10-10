@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/14567 E. , 2013/23264 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+
+Karşılıksız çek keşide etmek suçundan sanık ...'nın, 6273 sayılı Çek Kanununda Değişiklik Yapılmasına Dair Kanun ile değişik 5941 sayılı Çek Kanunu'nun 5. maddesi uyarınca 4 kez çek düzenleme ve çek hesabı açmaktan yasaklanmasına dair İstanbul 31. Sulh Ceza Mahkemesinin 20/04/2012 tarihli ve 2011/1449 esas, 2012/529 sayılı kararını kapsayan dosya incelendi.
+Dosya kapsamına göre; 5271 sayılı Ceza Muhakemesi Kanunu'nun 225/1. maddesi gereğince, hükmün ancak iddianamede unsurları gösterilen suça ilişkin fiil ve fail hakkında verilebileceği cihetle, sanık ... hakkında, İstanbul Cumhuriyet Başsavcılığı tarafından düzenlenen 12/12/2011 tarihli iddianamade, 31/11/2010, 31/12/2010 ve 31/01/2011 tarihli üç ayrı çek için cezalandırılmasının talep edilmesi karşısında, yargılamayı yapan mahkemesince sanığın 28/02/2011, 30/03/2011, 30/03/2011 ve 30/04/2011 tarihli dört ayrı çek için dört kez çek düzenleme ve çek hesabı açmaktan yasaklama kararı verilmesinde isabet görülmediğinden bahisle,
+5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 19/04/2013 gün ve 94660652-105-34-3610-2013/6429/25999 sayılı yazılı istemlerine müsteniden ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine atfen düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, İstanbul 31. Sulh Ceza Mahkemesi'nin 20/04/2012 tarihli ve 2011/1449 esas, 2012/529 sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.10.2013 tarihinde oybirliğiyle karar verildi.
