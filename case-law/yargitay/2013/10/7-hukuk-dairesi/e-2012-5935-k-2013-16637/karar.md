@@ -1,0 +1,11 @@
+7. Hukuk Dairesi 2012/5935 E. , 2013/16637 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dava, kaçak elektrik kullanımı üzerine girişilen icra takibine itirazın iptali istemine ilişkindir. Mahkemece istem kısmen kabul edilmiş, kararı davacı temyiz etmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgere, dosya kapsamında toplanıp değerlendirilen delillere göre aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2-Davacının diğer temyiz itirazına gelince; davacı, davalının abone olmadan elektrik kullandığının tespiti üzerine hakkında 13.12.2005 günlü kaçak kullanım tutanağı düzenleyip bedelinin tahsili için girişilen icra takibine itirazın haksız olduğunu iddia ederek itirazın iptalini istemiştir.
+Davalı cevabında, sözkonusu işyerini satın alıp 1.9.2005'de taşındıklarını ve tutanak tarihi 13/12/2005 tarihine kadar elektriği bilmeden abonesiz kullandıklarını, kullandıkları dönemin belli olup önceki kullanımlardan sorumlu olmadıklarını bildirerek davanın reddini istemiştir.
+Mahkemece 27.8.2005-13.12.2005 tarihleri arasındaki dönem için normal elektrik kullanım bedelini hesaplayan bilirkişi raporu esas alınarak istem kısmen kabul edilmiştir.
+Dosya kapsamına göre, davalı sözkonusu taşınmazı 3.3.2005 de satın almıştır. Her ne kadar 27.8.2005'de taşındığını bildirse de taşınma öncesi yapılan hazırlık tadilat vs. çalışmalarında elektrik tüketimi alacağı kabul edilmeli ve 3.3.2005-13.12.2005 arası için E.P.M.H.Y'nın 15.maddesi yollamasıyla tutanak tarihinde geçerli olan E.P.D.K.'nın 122 sayılı kararı 1/C hükmü uyarınca kaçak elektrik kullanım bedeli hesaplanmalıdır. Anılan yön gözetilmeksizin kaçak kullanım süresinin başlangıcının 3.3.2005 yerine 27.8.2005 tarihinin esas alınması ve yönetmelik ile E.P.D.K.'nın 122 sayılı kararındaki kaçak elektrik tüketim bedeli hesaplama yöntemine aykırı olarak hesap yapılması usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) nolu bentte gösterilen nedenle davacının sair temyiz itirazlarının reddine; (2) nolu bentte gösterilen nedenle kararın BOZULMASINA, peşin alınan harcın istek halinde davacıya iadesine, 10.10.2013 gününde oybirliğiyle karar verildi.
