@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2013/12915 E. , 2013/14868 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun resmi belgede sahteciliği
+HÜKÜM : Sanıklar ... ve ...' in asli iştirak halinde memurun resmi evrakta sahtekarlığı suçundan haklarında ayrı ayrı 765 sayılı TCK.nun 339/1, 80, 59. maddeleri uyarınca 2 sene 11 ay hapis cezası
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan vekili ve sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddine; ancak:
+20.05.2006 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 5520 sayılı Sosyal Güvenlik Kurumu Kanunu'nun Geçici 1 maddesinin 3. fıkrasındaki; devredilen kurumlarının leh ve aleyhine açılmış davalar kurum tarafından yürütülüp, bütün hak, yetkili, yükümlülük, alacak ve borçlarıyla birlikte Sosyal Güvenlik Kurumuna geçeceğine dair düzenleme karşısında; ... ve Maliye Hazinesi'nin açılan davaya, yukarıda belirtilen Kanun'un yürürlüğe girdiği tarihten itibaren, katılma hakkı bulunmadığı ve karar tarihi itibariyle temsile yetkili Sosyal Güvenlik Kurumu yerine anılan kurumlar lehine vekalet ücretine hükmedilmesi,
+Yasaya aykırı ise de, katılan ... vekili ile sanıklar müdafilerinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, hüküm fıkrasının 5. bendinden "..." ibaresi çıkartılmak "Sosyal Güvenlik Kurumu" kelimesi yazılmak, 6. bendi ise tamamen çıkartılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 10.10.2013 gününde oybirliğiyle karar verildi.
