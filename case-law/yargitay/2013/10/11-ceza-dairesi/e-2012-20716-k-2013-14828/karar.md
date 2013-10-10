@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2012/20716 E. , 2013/14828 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Dolandırıcılık suçundan: beraat
+Resmi belgede sahtecilik suçundan 765 sayılıTCK'nun 342/1, 59, 647 sayılı Yasanın 6 . maddesigereğince erteli 1 yıl 8 ay hapis cezasına ilişkin.
+
+I-Katılan vekilinin sanık hakkında “resmi belgede sahtecilik” suçundan verilen mahkumiyet hükmüne yönelen temyizi yönünden yapılan incelemede;
+Sanığın üzerine atılı "resmi belgede sahtecilik” suçundan doğrudan doğruya zarar görmeyen şikayetçi Fortisbank. A.Ş.’nin kamu davasına katılma hakkı bulunmadığı, usulsüz verildiğinden dolayı hukuken geçersiz olan katılma kararının hükmü temyiz etme hakkı vermeyeceği anlaşıldığından vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi uyarınca REDDİNE,
+II-Katılan vekilinin sanık hakkında “dolandırıcılık” suçundan verilen beraat hükmüne yönelen temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4, 104/2. maddelerinde öngörülen 7 yıl 6 aylık olağanüstü dava zamanaşımının, suçun işlendiği 12.01.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE,
+III-Müdafiinin sanık hakkında “resmi belgede sahtecilik” suçundan verilen mahkûmiyet hükmüne yönelen temyiz itirazlarının incelenmesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hükümden sonra 08.02.2008 günlü Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik CMK.nun 231 ve TCK.nun 7/2. maddeleri uyarınca "hükmün açıklanmasının geri bırakılmasının" takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 10/10/2013 gününde oybirliğiyle karar verildi.
