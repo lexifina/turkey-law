@@ -1,0 +1,20 @@
+9. Hukuk Dairesi 2011/31137 E. , 2013/25816 K.
+
+"İçtihat Metni"MAHKEMESİ:İŞ MAHKEMESİ
+
+DAVA :Davacı, eğitim gideri ve cezai şart alacağının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkeme, isteği hüküm altına almıştır.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+A) Davacı İsteminin Özeti:
+Davacı, T.C Ziraat Bankası A.Ş. Bankacılık Okulunda davalı ...' ün eğitim gördüğünü ve mecburi hizmet süresi bitmeden istifa ederek ayrıldığını, diğer davalıların ise kefil olduğunu ileri sürerek, eğitim gideri ve cezai şart alacaklarını istemiştir.
+B) Davalı Cevabının Özeti:
+Davalılar davanın reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı taraflar temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacının tüm, davalıların aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddine,
+2-Taraflar arasındaki uyuşmazlık, eğitim giderlerinin nasıl hesaplanacağı noktasında toplanmaktadır.
+Somut olayda, davalı ...'ün, davacı bankaya ait bankacılık okulunda 05.11.2007-23.08.2008 tarihleri arasında eğitim gördüğü, 02.11.2007 günlü sözleşme ve taahhütname uyarınca bankada 3 yıl mecburi hizmet görmeyi ve 8 aylık eğitim gideri karşılığını ödemeyi taahhüt ettiği anlaşılmaktadır.Davacı eğitim programını başarı ile tamamlamış ancak 3 yıllık süre dolmadan haklı bir neden olmaksızın işyerinden ayrılmıştır. Bu sebeple çalıştığı süre ile orantılı olarak eğitim giderlerinden davalı sorumludur. İşçiye işverence verilen eğitim,işçinin işyerinde mal ve hizmet üretimine katkı sağlanması sebebiyle işveren yararına olmakla birlikte, verilen eğitim sayesinde işçi daha nitelikli hale gelmekte ve ileride daha kolay iş bulabilmektedir. Bu nedenle işçiye masrafları işverence karşılanmak üzere verilen eğitim karşılığında, işçinin belli bir süre çalışmasının kararlaştırılması mümkündür. İşçinin de verilen eğitim karşılığında işverene belli bir süre iş görmesi işverene olan sadakat borcu kapsamında değerlendirilmelidir. Bununla birlikte verilen eğitimin karşılığında yükümlenilen çalışma süresinin de eğitimin türü ve masrafları ile uyumlu olması gerekir. Buna karşın, işçiye 4857 Sayılı İş Kanunun 78.ve devamı maddeleri hükümlerine göre iş sağlığı ve güvenliği önlemleri kapsamında verilmesi gereken eğitimlere ait giderlerin işçiden talebi mümkün görülmemelidir.İşçiye verilen eğitimin karşılığında işverence yapılan masraflar salt işçi bazında yazılı delille ispatlanmalıdır. İşverenin toplu olarak verdiği eğitimler sebebiyle yaptığı giderlerin işçi başına düşen tutarı, aynı dönemde eğitim alan işçi sayısına bölünmek suretiyle belirlenir. İşçiye verilen eğitim ile ilgili olduğu belirlenmeyen giderlerden işçinin sorumlu olduğu düşünülemez. Yine işçi tarafından karşılanan eğitim giderleride bu kapsamın dışında kalır.Yukarıdaki açıklamalar ışığında; davacının gece kendi evinde kaldığı ve bankacılık okulunda konaklamadığı dikkate alınarak, gece ekibi, hizmetli, su elektrik -doğalgaz ve mazot giderinin özellikle konaklayanlar için olduğu, beklenmeyen giderler ve eğitim süresince ödenen öğrenci maaşlarının talep edilemeyeceği kabul edilerek, davalının eğitim süresince aynı zamanda çalıştığı dikkate alınarak mecburi hizmet süresi çalıştığı süreye oranlanmak sureti ile hesap yapılmalıdır. Ayrıca işverenin toplu olarak verdiği eğitimler sebebiyle yaptığı giderlerin işçi başına düşen tutarı, aynı dönemde eğitim alan işçi sayısına bölünmek suretiyle belirlenip hüküm altına alınması gerekirken, yazılı şekilde eksik inceleme ile sonuca gidilmesi hatalı olup, bozmayı gerektirmiştir.F) Sonuç:Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 10.10.2013 tarihinde oybirliğiyle karar verildi.
