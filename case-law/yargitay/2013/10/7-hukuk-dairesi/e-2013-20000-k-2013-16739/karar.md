@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/20000 E. , 2013/16739 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 26.03.2013 gün ve 2012/8719-2013/4647 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı tarafından istenilmekle,dosyadaki belgeler okundu. Gereği görüşüldü:
+EPDK’nın 01.09.2006 tarihinde yürürlüğe giren 24.08.2006 tarihli 875 sayılı kurul kararının 20 dağıtım şirketi için Tarife Uygulamalarına İlişkin Usul ve Esasların “Abone Grupları ve Tanımı” başlıklı (1) maddesinin (A) Sanayi alt başlığının birinci fıkrası uyarınca Sanayi Sicil Belgesinin vizesinin yenilenerek ibraz edilmesi yükümlülüğünün aboneye verilmiş olduğu, davacının süresi içerisinde bu yükümlülüğünü yerine getirmediği ve davalının da davacıyı uyarma yükümlülüğünün bulunmadığı gözetildiğinde Dairemiz onama kararında bir isabetsizlik bulunmamaktadır.
+Hal böyle olunca; düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle,yerinde olmayan karar düzeltme isteminin 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440.maddesi gereğince REDDİNE, aynı Kanunun 442.maddesi hükmünce 219,00 TL para cezasının karar düzeltme isteğinde bulunan davacıdan alınmasına,harç peşin alındığından yeniden alınmasına yer olmadığına, 10.10.2013 gününde oybirliğiyle karar verildi.
