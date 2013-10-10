@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/7435 E. , 2013/16757 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 02.11.2012 gün ve 2012/2264-2012/7517 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi taraflarca istenilmekle, dosya incelendi, gereği görüşüldü:
+Dava konusu alacağın sözleşmeden kaynaklandığı, bu nedenle gecikme zammı ve KDV istenebileceği, alacak-borç mahsubundan sonra kalan bedelin istirdatına karar verildiği ve tenzili gereken faturalar için son ödeme tarihinin belli olmadığı gözetildiğinde tarafların bu yönlere ilişen karar düzeltme istemleri yerinde olmayıp daire kararında bir isabetsizlik bulunmamaktadır.
+Hal böyle olunca, düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, tarafların yerinde olmayan karar düzeltme isteklerinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 219,00 TL para cezasının karar düzeltme isteğinde bulunan taraflardan alınmasına, davacı-davalı İçişleri Bakanlığı harçtan muaf olduğundan harç alınmasına yer olmadığına, davalı-davacı ASKİ Genel Müdürlüğü'nden red harcı peşin alındığından yeniden alınmasına yer olmadığına, 10.10.2013 gününde oybirliğiyle karar verildi.
