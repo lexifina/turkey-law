@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/15926 E. , 2013/23275 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Karşılıksız çek düzenleme eyleminden kabahatli ...'ın 5941 sayılı Çek Kanunu'nun 6273 sayılı Kanun ile değişik 5. maddesi uyarınca çek düzenleme ve çek hesabı açmaktan yasaklanmasına dair ... 2. Sulh Ceza Mahkemesinin 01/03/2012 tarihli ve 2012/93 esas, 2012/719 sayılı kararına yönelik itirazın reddine ilişkin ... 20. Asliye Ceza Mahkemesinin 30/03/2012 tarihli ve 2012/165 değişik iş sayılı kararını kapsayan dosya incelendi.
+Dosya kapsamına göre; idarî yaptırım uygulamasına konu Türkiye Finans Bankası ...Şubesine ait ... nolu hesaptan keşide edilen 4438150 ve 4438149 nolu çeklerdeki keşideci imzasının ...'ın eli ürünü olmadığı bilirkişi Doç. Dr. ...tarafından hazırlanan 26/12/2011 tarihli rapordan anlaşılmış bulunması karşısında itirazın kabulü yerine reddine karar verilmesinde isabet görülmediğinden bahisle,
+5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 30/05/2013 gün ve 94660652-105-06-3208-2013/8782/34524 sayılı yazılı istemlerine müsteniden ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Yoklukta verilen ... 2. Sulh Ceza Mahkemesi'nin 01/03/2012 tarihli ve 2012/93 esas, 2012/719 sayılı kararının müşteki... Mamülleri Elektrostatik Toz Boya ve Isıcam PVC Doğrama Sanayi Limited Şirketi vekiline tebliğe çıkarılmadığı anlaşıldığından, itiraz yolunun açık olması nedeniyle hükmün kesinleşmediği, 5271 sayılı CMK’nın 309. maddesinin (1). fıkrası uyarınca, temyiz incelemesinden geçmeksizin kesinleşen karar ya da hükümler hakkında kanun yararına bozma yoluna başvurulabileceğinden, yerinde görülmeyen kanun yararına bozma isteminin REDDİNE, dosyanın ... 2. Sulh Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na TEVDİİNE, 10.10.2013 tarihinde oybirliğiyle karar verildi.
