@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2012/1239 E. , 2013/15369 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, evlenme akti yaptırmaksızın dinsel tören yaptırma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanık ...'ın evlenme vaadiyle şikayetçi ile tanıştığı, dört adet bilezik, bir adet altın zincir, bir adet ... altın ve bir adet küpe aldırdığı, sanığın kızı olan ...'in annesi ile evlenmesi karşılığında şikayetçiden 400,00 TL nakit para aldığı, şikayetçinin gece temyiz dışı sanık camii imamı ...'yi evine getirerek resmi nikah yapmaksızın evlenmenin dini merasimini yaptırdığı, ertesi gün sanık ...'nin kendisinin yaşlı olduğunu, daha genç birisi ile şikayetçiyi tanıştırmayı teklif ederek kızı olan sanık ...'ü ... olarak tanıtıp telefonda görüştürdüğü, sanık ...'nın evlenmek istiyorsa kendisine altın alması gerektiğini söylediği, ertesi gün sanık ... oğlu sanık ...'ın kullandığı araç ile gelip şikayetçiye aynı kuyumcudan iki adet bilezik, bir adet
+yüzük, bir çift ... küpe aldırdığı, şikayetçinin yakınlarının kuyumcuya gelip şikayetçiye engel olmak istemeleri üzerine çıkan tartışma sırasında sanıkların diğer sanık ...'ın kullandığı araç ile olay yerinden uzaklaştıkları, kolluk kuvvetleri tarafından durdurulan araçta yapılan aramada bir adet bileziğin paspas altına gizlendiği somut olayda; dolandırıcılık ve aralarında evlenme olmaksızın evlenmenin dinsel törenini yaptırmak suçlarını oluştuğuna yönelik kabulde bir isabetsizlik görülmemiş dolandırıcılık suçunu haksız menfaatin alındığı anda oluştuğu kabul edildiğinden tebliğnamedeki düşünceye katılınmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 10.10.2013 tarihinde oybirliğiyle karar verildi.
