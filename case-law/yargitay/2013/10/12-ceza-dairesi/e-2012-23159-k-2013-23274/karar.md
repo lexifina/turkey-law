@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/23159 E. , 2013/23274 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç :Trafik güvenliğini tehlikeye sokma
+Hüküm :5237 sayılı TCK'nın 179/2, 50/1-a, 52/4. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Güvenlik görevlilerinin uyuşturucu madde ticareti yapmak suçundan yaptıkları teknik takip sırasında, olay gecesi sanığın sevk ve idaresindeki minibüsüyle Silvan yolundaki Polis Okulu karşısında oluşturulmuş uygulama noktasına geldiğinde, dur ihtarına uymayarak yol üzerine kurulmuş kapana girip aracının tekerleri patladığı halde, olay yerinden yaklaşık iki kilometre uzaklaşması üzerine polis ekibinin takibi sonucunda yakalandığı dikkate alındığında; mahkûmiyet kararı verilmesinde bir isabetsizlik görülmediğinden, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanığın, daha önce bu tür bir suç işlemediğine, adil bir karar verilmesini istediğine ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen 2 ay 15 gün hapis cezası, 5237 sayılı TCK'nın 49/2. maddesi gereğince kısa süreli hapis cezası olduğundan, TCK'nın 50/1-a, 52/2. maddeleri gereğince adli para cezasına çevrilmesi yerine, sadece 50/1-a. maddesine göre çevrilmesi ile hapis cezasından çevrilen gün para cezasının adli para cezasına çevrilmesine karar verilmesi sırasında hapis cezasının kaç gün üzerinden çevrildiğinin belirtilmemesi suretiyle 5271 sayılı CMK'nın 232/6, 5237 sayılı TCK'nın 52/3 maddelerine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm
+fıkrasının (3) numaralı bendinde yer alan "TCK'nın 50/1-a maddesi" ibaresinin "5237 sayılı TCK'nın 50/1-a, 52/2. maddeleri" olarak değiştirilmesine, "uyarınca" kelimesinden sonra gelmek üzere "75 gün karşılığı adli para cezasına çevrilmesine ve" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün kısmen isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 10.10.2013 tarihinde oybirliğiyle karar verildi.
