@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2013/8396 E. , 2013/13718 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün, süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili, dava dışı Hilmi'nin kayıt maliki, davalı ...'ın sürücüsü olduğu araç nedeniyle meydana gelen kaza neticesinde sigorta tarafından ödenen hasar bedelinin aracı haricen satış sözleşmesiyle satın alan müvekkilinden tahsil edildiğini, ödenen miktarın davalı borçludan tahsili için başlatılan icra takibine borçlunun itiraz etiğini ve takibin durduğunu belirterek takibe yapılan itirazı iptali ile takibin devamına, davalının %40'tan aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
+Davalı, aracı kendisinin kullanmadığını, kaza tarihi itibariyle davanın zamanaşımına uğradığını belirterek davanın reddini savunmuştur.
+Mahkemece; toplanan delillere göre, davanın kabulüne, itirazının iptali ile takibin devamına, 1.467,08 TL icra inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazası nedeniyle ödenen tazminatın rücuen tahsili amacıyla başlatılan takibe vaki itirazın iptali istemine ilişkindir. Uyuşmazlık haksız fiilden kaynaklanmış olup, tarafların kusur oranının ve gerçek zarar miktarının belirlenmesi yargılamayı gerektirmektedir. Bu nedenle alacak likit olmadığından, icra inkar tazminatı talebinin reddine karar verilmesi gerekirken, yazılı şekilde icra inkar tazminatına karar verilmesi doğru değil, bozma nedeni ise de, bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı HMK.nin geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK.nin 438/7. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hüküm fıkrasının “% 40 olan 1.467,08 TL tazminatın davalıdan alınarak davacıya verilmesine” biçimindeki bendinin hükümden çıkartılmasına, yerine “Alacak likit olmadığından icra inkar tazminatı isteminin reddine“ ibaresinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 11.10.2013 gününde oybirliğiyle karar verildi.
