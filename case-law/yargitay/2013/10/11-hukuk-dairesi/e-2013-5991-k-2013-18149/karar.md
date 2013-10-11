@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2013/5991 E. , 2013/18149 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Konya 1. Asliye Ticaret Mahkemesi’nce verilen 06/10/2010 tarih ve 2009/147-2010/504 sayılı kararın duruşmalı olarak incelenmesi davacı vekili tarafından istenmiş olup, duruşma için belirlenen 11.10.2013 günü başkaca gelen olmadığı yoklama ile anlaşılıp hazır bulunan davalılardan 1- ... A.Ş., 2- Kombassan San. Tic. ve Yat. Holding A.Ş., 3- ... vekili Av....dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin yüksek faiz getireceği ve istendiği an geri ödeneceği garantisi ile davalılara 23.081 DM ödediğini, müvekkiline yatırdığı para karşılığı belge verildiğini, ancak daha sonra istenilmesine rağmen müvekkilinin parasının iade edilmediğini, davalıların Bankacılık Kanunu'na aykırı şekilde mevduat topladıklarını, SPK'na aykırı olarak aracılık faaliyetinde bulunup hisse senetlerini halka arz ettiklerini, davalı yöneticilerin cürüm işlemek amacıyla çete oluşturmak suçundan yargılandıklarını, şirket defterlerinin de usulüne uygun tutulmadığını ileri sürerek, geçerli bir ortaklık ilişkisi bulunmadığının tespitini, şimdilik 6.500 TL'nin ödendiği tarihten itibaren işleyecek ticari faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekilleri, ayrı ayrı davanın reddini istemişlerdir.
+Mahkemece, tüm dosya kapsamına göre, MK'nun 6. maddesi uyarınca herkesin iddiasını ispatla yükümlü olduğu, davacının iddiaları yönünden gerekli araştırma ve incelemenin uzman bilirkişi eliyle yapılabileceği, ancak davacı tarafa usulüne uygun kesin süre verilmesine rağmen davacının verilen süre içinde bilirkişi ücretini yatırmadığı, dolayısıyla bu delilden vazgeçmiş sayıldığı, davanın kanıtlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, takdir olunan 990,00 TL duruşma vekalet ücretinin davacıdan alınarak ... dışındaki davalılar'a verilmesine, 11.10.2013 tarihinde oybirliğiyle karar verildi.
