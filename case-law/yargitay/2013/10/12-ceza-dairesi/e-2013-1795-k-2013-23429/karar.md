@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/1795 E. , 2013/23429 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 89/2-b, 50/1-a, 52/1-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+TCK’nın 89/1, 89/2, 89/3 maddelerinde düzenlenen taksirle yaralama suçlarına bakmakla görevli mahkemenin 5235 sayılı kanunun 10. maddesi gereğince Sulh Ceza Mahkemeleri olduğu gözetilmemiş ise de, yargılamanın sanık açısından daha güvenceli olan Asliye Ceza Mahkemesi tarafından yapılmış olması karşısında görevsizlik kararı verilmeyerek yargılamaya devam edilmesinde bir isabetsizlik bulunmadığından tebliğnamedeki bozma isteyen görüşe iştirak edilmemiştir.
+Suç tarihi 03.11.2010 olmasına rağmen gerekçeli karar başlığında 04.11.2010 olarak yazılmış ise de bu husus mahallinde düzeltilebilir maddi hata olarak kabul edildiğinden; 5237 sayılı TCK'nın 50/2. maddesinin ''suç tanımında hapis cezası ile adlî para cezasının seçenek olarak öngörüldüğü hâllerde, hapis cezasına hükmedilmişse; bu ceza artık adlî para cezasına çevrilmez'' şeklindeki hükmüne ve 5237 sayılı TCK'nın 89/1. maddesindeki seçimlik cezalardan hapis cezası tercih edilmesine rağmen sanık hakkında tayin edilen hapis cezasının adli para cezasına çevrilmesi ve mağdurda meydana gelen yaralanmanın kemik kırığına neden olması yanında organ işlev yitirilmesi niteliğinde olması sebebiyle TCK'nın 89/3-b maddesi gereğince arttırım yapılması gerektiği gözetilmeden TCK'nın 89/2-b maddesi gereğince arttırım yapılarak sanık hakkında eksik cezaya hükmolunması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusur durumuna, yasal indirimlerin uygulanması gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA; 11.10.2013 tarihinde oybirliğiyle karar verildi.
