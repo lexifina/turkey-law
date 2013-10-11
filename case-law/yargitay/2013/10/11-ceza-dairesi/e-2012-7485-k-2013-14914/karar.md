@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/7485 E. , 2013/14914 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 29.05.2007 gün 7/114-113 sayılı kararında açıklandığı üzere gerek yüze karşı, gerekse gıyapta verilen hüküm ve kararlarda, başvurulacak yasa yolunun, süresinin, başvuru yapılacak mercii ile başvuru şeklinin belirtilmesi gerekmekte olup, sanıklardan ...'un yokluğunda verilen 05.04.2011 gün 2010/405 esas, 2011/171 karar sayılı hükümde temyiz süresinin ne zaman başlayacağının açıklıkla gösterilmediği anlaşıldığından, sanık müdafiinin 24.06.2011 tarihli dilekçe ile eski hale getirme talebiyle birlikte yaptığı temyiz isteminin süresinde olduğunun kabulü gerektiği, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken CMUK.nun 311. maddesi hükmüne göre, eski hale getirme talebiyle birlikte temyiz talebinde de bulunulması halinde, inceleme mercii Yargıtay'ın ilgili dairesi olduğundan, hukuki dayanaktan yoksun olarak verilen 24.06.2011 günlü ek karar kaldırılarak yapılan incelemede gereği görüşüldü;
+Mahkemenin 16.09.2010 tarihli oturumda suça konu çeki inceleyerek iğfal kabiliyetine haiz olduğunu kabul etmesi ve sanıklardan ...'in çeki diğer sanık ... yerine imzaladığını beyan etmesi karşısında, tebliğnamedeki (1) ve (2) numaralı bozma düşüncelerine iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, CMK.nun 231. maddesinin uygulanmama gerekçesi gösterilmiş ve incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık ... ile sanık ... müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 11.10.2013 gününde oybirliğiyle karar verildi
