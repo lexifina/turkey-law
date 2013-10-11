@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2013/7978 E. , 2013/14764 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İpoteğin kaldırılması (fekki)
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+KARAR
+Borçluların İcra Mahkmesine başvuruları, taşınmazlarda borçtan fazla uygulanan taşkın ipoteklerin fekki istemine ilişkin olup, hüküm veren İcra Mahkemesi'nce de kabul edildiği üzere, anılan dava dar yetkili icra mahkemelerinde görülüp sonuçlandırılamaz. Ne var ki, İcra Mahkemesi'nden görevsizlik kararı ile Asliye Hukuk Mahkemesi'ne gönderme kararı verilemeyeceğinden, dava şartı noksanlığından (Mahkemenin görevli olmaması) davanın reddine karar verilip, bu kararla yetinilmesi gerekirken, ayrıca görevsizlik kararı ile dosyanın İcra Mahkemesi'nden Asliye Hukuk Mahkemesi'ne gönderilmesine karar verilmesi isabetsizdir. Hükmün, sadece bu yönden bozulmasına karar vermek gerekmiştir.Borçlular vekilinin temyiz itirazlarının kabulü ile; Mahkeme kararının yazılı gerekçeyle İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine 11.10.2013 tarihinde oybirliğiyle karar verildi.
