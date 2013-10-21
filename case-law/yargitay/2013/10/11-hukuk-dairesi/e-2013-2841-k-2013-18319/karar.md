@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/2841 E. , 2013/18319 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET...MAHKEMESİ
+
+Hasımsız...olarak...görülen...davada...İstanbul....... Asliye...Ticaret...Mahkemesi...nce...verilen...14...11...2012...tarih...ve...2012...257...2012...250...sayılı...kararın...Yargıtayca...incelenmesi...davacı...vekili...tarafından...istenmiş...ve...temyiz...dilekçesinin...süresi...içinde...verildiği...anlaşılmış...olmakla, dava...dosyası...için...Tetkik...Hakimi...Melih...Serdar...Çakır...tarafından...düzenlenen...rapor...dinlendikten...ve...yine...dosya...içerisindeki...dilekçe, layihalar, duruşma...tutanakları...ve...tüm...belgeler...okunup, incelendikten...sonra...işin...gereği...görüşülüp, düşünüldü:
+Davacı...vekili, müvekkili...bankaya...tahsil...için...tevdii...olunan...... adet...çekin...şubede...kaybolduğunu...bildirerek...öncelikle...ödeme...yasağı...kararı...verilmesini...yapılacak...yargılama...sonunda...iptaline...karar...verilmesini...talep...ve...dava...etmiştir.
+Mahkemece...iddia ve...tüm...dosya...kapsamına...göre; davaya...konu...olan...çekin...bankaya.......kişi...tarafından...sunulması...nedeniyle...zayi...olma...durumunun...ortadan...kalktığı...gerekçesiyle davanın...reddine karar...verilmiştir.
+Kararı...davacı...vekili...temyiz...etmiştir.
+Dava...zayii...nedeniyle...çek...iptali...istemine...ilişkindir. Mahkemece...iptali...istenen...çekin...bankaya...üçüncü...kişi...tarafından...ibraz...olunması...nedeniyle...zayii...olma...durumu...ortadan...kalktığı...gerekçesiyle...davanın...reddine...karar...verilmiştir. Ancak...dava...açıldıktan...sonra...davaya...konu...çekin...bankaya...ibrazı...söz...konusu...olmayıp, davacı...bankaya...ibraz...edilen...çekin...Takasbank...aracılığıyla...karşılıksız...olduğu...saptanıp...karşılıksız...işlemi...yapıldıktan...sonra...çekin...davacı...banka...tarafından...kaybedildiği...iddiasıyla...dava...açılmış...olmasına...göre...yazılı...gerekçeyle...talebin...reddi...doğru...görülmemiş, kararın...bu...nedenle...bozulması...gerekmiştir.
+SONUÇ: Yukarıda açıklanan...nedenlerle...davacı...vekilinin...temyiz...itirazlarının...kabulü...ile...kararın...davacı...yararına...BOZULMASINA, ödediği...temyiz...peşin...harcın...isteği...halinde...temyiz...edene...iadesine, 21...10...2013...tarihinde...oybirliğiyle...karar...verildi.
