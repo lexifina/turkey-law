@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/12333 E. , 2013/13981 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, işyeri ihtiyacı nedeniyle tahliye istemine ilişkindir. Mahkemece,davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili dava dilekçesinde; Müvekkilinin üretimini yaptığı değişik markalar altındaki ürünlerin teşhir ve satışının yapılması için mağazaya ihtiyacı olduğunu,davalıya gönderilen ihtarnameyle kira akdinin yenilenmeyeceği ve taşınmazın 30.08.2011 tarihi itibarıyla tahliye edilmesi gerektiğinin bildirildiğini, ancak davalının mecuru tahliye etmediğini belirterek akdin feshi ile davalının mecurdan tahliyesine karar verilmesini istemiştir. Davalı vekili,davanın reddini savunmuştur. Mahkemece,davanın reddine karar verilmiştir.
+Taraflar arasında 01.09.2008 başlangıç tarihli kira sözleşmesi konusunda uyuşmazlık bulunmamaktadır. Mahkemece, dava konusu kiralananda yapılan keşif sırasında, kiralananın yan cephesine bitişik dükkanın yeni boşaltılarak tadilat yapıldığı ve üçüncü bir şahsa kiraya verildiği tespit edilmiş,dava konusu kiralanan ile yeni kiraya verilen taşınmaz arasında mukayeseli keşif yapılmamıştır. Mahkemece uzman bilirkişi ya da bilirkişi kurulu ile mahallinde mukayeseli keşif yapılması, diğer delillerle birlikte değerlendirme yapılıp sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ;Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 21/10/2013 tarihinde oybirliğiyle karar verildi.
