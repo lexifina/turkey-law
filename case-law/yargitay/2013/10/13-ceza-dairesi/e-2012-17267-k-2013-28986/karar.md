@@ -1,0 +1,9 @@
+(Kapatılan)13. Ceza Dairesi 2012/17267 E. , 2013/28986 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+(Kapatılan Kadıköy 4. Asliye Ceza Mahkemesi)
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yokluğunda verilen karar 26.10.2009 tarihinde usulüne uygun olarak tebliğ edilen sanığın 04.11.2009 tarihinde temyiz talebinde bulunduğu gözetilerek, ayrıntıları Yargıtay Ceza Genel Kurulu'nun 26.03.2013 tarih ve 201211-1312 esas, 2013/99 sayılı kararında açıklandığı üzere, her ne kadar kararda başvurulacak kanun yoluna ilişkin bildirimde, sürenin başlangıcı ve yönteminin gösterilmemesi nedeniyle bildirimin eksik olduğu, bu durumun eski hale getirme nedeni olarak kabulü ile temyiz başvurusunun süresinde yapıldığı ileri sürülebilirse de, yoklukta verilen hükme ilişkin olarak temyiz süresinin, sanığın bu hükmü usulüne uygun olarak öğrenmesi yani tebliğle işlemeye başlayacağı, yine kabul edilebilir bir kanun yolu başvurusunda kanun yolunun veya mercide yanılgının, başvuranın haklarını ortadan kaldırmayacağı, bu hâlde başvurunun yapıldığı merci tarafından, başvurunun derhâl görevli ve yetkili merciye gönderilmesi gerektiği açık olduğundan, bildirimde ayrıca sürenin başlangıcına ve yöntemine yer verilmemesinin, sanık açısından kanun yolu süresinin tebliğ ile işlemeye başlayacağı gerçeğini değiştirmeyeceği, kaldı ki sanığın süresinden sonra verdiği temyiz dilekçesinde, bu ifadenin kendisini temyiz süresinin başlangıcı konusunda yanılgıya düşürdüğüne ilişkin bir iddiada da bulunmadığı gözetilerek, yasal süre içinde temyiz başvurusunda bulunmayan sanığın isteğinin 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 317. maddesi gereğince tebliğnameye aykırı olarak REDDİNE, 21.10.2013 tarihinde oybirliğiyle karar verildi.
