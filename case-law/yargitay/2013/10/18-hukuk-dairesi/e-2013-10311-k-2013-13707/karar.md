@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/10311 E. , 2013/13707 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Dairenin bir önceki geri çevirme kararında bilirkişi kurulunca münavebeye alınan buğday, saman ve ayçiçeğinin 2011 ve 2012 yılı itibarıyla kuru şartlarda dekar başına ortalama verimine, kilogram başına ortalama toptan satış fiyatına ve dekar başına üretim giderine (gider kalemlerini tek tek açıklar biçimde) ilişkin veri listesinin gıda, tarım ve hayvancılık ilçe müdürlüğünden getirtilip dosyaya konulması istenilmiş olduğu halde, ayçiçeğinin 2011 yılı, buğday ve samanın ise 2012 yılı tibarıyla kuru şartlarda dekar başına ortalama verimine, kilogram başına ortalama toptan satış fiyatına ve dekar başına üretim giderine (gider kalemlerini tek tek açıklar biçimde) ilişkin veri listesinin gıda, tarım ve hayvancılık ilçe müdürlüğünden getirtilip dosyaya konulmadığı anlaşılmakta olup, bilirkişi kurulunca münavebeye alınan ayçiçeğinin 2011 yılı, buğday ve samanın ise 2012 yılı tibarıyla kuru şartlarda dekar başına ortalama verimine, kilogram başına ortalama toptan satış fiyatına ve dekar başına üretim giderine (gider kalemlerini tek tek açıklar biçimde) ilişkin veri listesinin gıda, tarım ve hayvancılık ilçe müdürlüğünden getirtilip dosyaya konulmasından sonra istenilen hususların yerine getirildiğinin mahkeme hakimince bizzat denetlenmesi ile birlikte temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine yeniden GERİ ÇEVRİLMESİNE, 21.10.2013 gününde oybirliğiyle karar verildi.
