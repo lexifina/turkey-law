@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2012/10112 E. , 2013/25670 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+Ayrıntıları Dairemizin 22.12.2009 tarih ve 2008/7470-2009/21076 ve 26.1.2010 tarih, 2008/6720-2010/777 sayılı kararlarında açıklandığı üzere, yedieminin hacizli malı yalnızca kendisine teslim edilen yerde saklama ve iade etme yükümlülüğü bulunup mahcuzu satış yerine götürmekle yükümlü olmaması ve iddianamede sanığın kendisine yediemin olarak teslim olunan menkul malları satmak, başkasına vermek, kırmak, bozmak gibi teslim amacı dışında tasarrufta bulunduğundan söz edilmemesi karşısında, tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Eyleme ve yükletilen suça yönelik katılan ... vekilinin temyiz iddiaları yerinde görülmediğinden tebliğnameye aykırı olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA, 21/10/2013 tarihinde oybirliğiyle karar verildi.
