@@ -1,0 +1,16 @@
+(Kapatılan)17. Hukuk Dairesi 2012/11112 E. , 2013/13945 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı ... vekilince istenmiş olmakla duruşma için tayin edilen 8.10.2013 Salı günü davacı vekili Av. ... ile davalı ... vekili Av. ... geldiler. Diğer davalılar tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraf vekilleri dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü.
+
+-K A R A R-
+
+Davacı Banka vekili, davalı borçlu ... aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunamadığını ileri sürerek borçlunun, dava konusu taşınmazlarını davalılara satışına ilişkin tasarrufun iptalini talep etmiştir.
+Davalı ..., ... ve ... vekili ile davalı ... vekili ve davalı ... vekili davanın reddini savunmuştur.
+Diğer davalı borçlu usulüne uygun davetiye tebliğine rağmen duruşmalara gelmemiş ve davaya cevap vermemiştir.
+Mahkemece, ..., ... ve ...’a yapılan satışlar için davanın reddine diğer davalılar ... ve ..’e yapılan satışlar yönünden ise ..’in şirketi ile borçlunun şirketi arasındaki ticari ilişkiden dolayı davalı ...’in borçlu ..’in alacaklılarından mal kaçırmak ya da alacaklılarını ızrar kastı ile hareket ettiğini bilebilecek kişilerden olması nedeniyle, davalı ...’e yapılan satışta ise satış bedeli ile gerçek değer arasında fahiş fark bulunduğu gerekçesi ile davanın kabulüne karar verilmiş; hüküm, davalı ... vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+1- Hükmü temyiz eden Bülent vekili 10/08/2012 tarihli dilekçesi ile temyiz isteğinden feragat ettiğini bildirdiği ve vekaletnamesinde temyizden feragate yetkili olduğu anlaşıldığından bu davalının temyiz isteminin vazgeçme nedeniyle reddi gerekmiştir.
+2- Davalı ... vekilinin temyiz itirazlarına gelince,
+Davalı ... vekili tarafından cevap dilekçesinde taşınmazın satın alınması sırasında çekilen paralar ile davalı borçluya ödenen paraya ilişkin resmi kayıtlar sunulmuş ve makbuzlar eklenmiştir. Tasarrufun iptali davalarında bedel farkı hesaplaması yapılırken davalı 3. kişinin taşınmazı satın alırken yaptığı resmi ödemelerin de nazara alınması gerektiği Dairemizin yerleşik içtihatlarında belirtilmiştir. Hal böyle olunca 3. kişi İsmet’in, taşınmazları satın alırken davalı borçluya yaptığı ödemelerin ve gerek kendi hesabındaki gerekse oğluna ait tasarruf tarihindeki hesap hareketlerinin dava konusu tasarruflara yönelik olduğu kabul edilerek bedel farkı değerlendirilmesi yapılması ve hasıl olacak sonucuna göre bir karar verilmesi gerekirken yazılı şekilde eksik inceleme ile karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz isteminin feragat nedeni ile REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 990.00 TL vekalet ücretinin davacıdan alınarak duruşmada vekille temsil olunan davalı ... 'e verilmesine, peşin alınan harcın istek halinde temyiz eden davalılar ... ve ...'a geri verilmesine 21/10/2013 tarihinde karar düzeltme yolu açık olmak üzere oybirliği ile karar verildi.
