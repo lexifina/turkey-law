@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2013/23682 E. , 2013/32544 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Büyükçekmece 1. İcra Hukuk Mahkemesi
+TARİHİ : 11/04/2013
+NUMARASI : 2012/1535-2013/528
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de; Mahkemece şikayetçi borçlu vekiline yapılan satış ilanı tebligatının usule uygun olduğu kabul edildiğine göre, 02.11.2012 tarihinde yapılan ihaleye yönelik olarak 28.12.2012 tarihinde yapılan fesih istemi İİK'nun 134/2.maddesinde yazılı yasal 7 günlük süreden sonradır. Bu durumda mahkemece istemin süre aşımından reddine karar verilmesi gerekirken, işin esasının incelenerek şikayetin reddine karar verilmesi yasaya uygun değil ise de ret kararı sonucu itibariyle doğru olup bu husus bozma nedeni yapılmamıştır. Ancak İİK'nun 134. maddesinin 2. fıkrasının son cümlesi uyarınca işin esasına girilmemesi nedeniyle para cezasına hükmolunmaması gerekirken şikayetçi borçluların %10 para cezası ile sorumlu tutulması isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile Büyükçekmece1. İcra Hukuk Mahkemesi'nin 11.04.2013 tarihli, 2012/1535 E., 2013/528 K. sayılı kararının hüküm bölümünün %10 para cezasına ilişkin 2 bendinin tümünün silinerek karar metninden çıkartılmasına, hükmün düzeltilmiş bu şekliyle İİK 366 ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21.10.2013 gününde oybirliğiyle karar verildi.
