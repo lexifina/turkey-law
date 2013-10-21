@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/10917 E. , 2013/16957 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara,hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle Mahkemece dinlenilen davalı tanıklarının beyanlarına göre davacının davalı iş yerinde haftanın 6 günü 09.00-18.00 saatleri arasında 1 saat ara dinlenme süresinin düşürülmesiyle haftada 48 saat çalışmak suretiyle haftada 3 saat fazla çalışma yaptığı ve bu çalışmanın üzerindeki fazla çalışma ücretlerinin ödendiğinin anlaşılmasına ve temyiz edenin sıfatına göre davalı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun ve sonucu itibarıyla doğru olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalıya yükletilmesine, 21.10.2013 gününde oybirliğiyle karar verildi.
