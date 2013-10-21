@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2013/12148 E. , 2013/13151 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 23.11.2011 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 16.05.2013 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_K A R A R_
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece, dava konusu taşınmazın ortaklığının satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+Paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç v.s. gibi bütünleyici parçalar (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği yüzdelik (%...) oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesi de bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+Bütünleyici parçanın (muhdesat) arzın paydaşlarına (ortaklarına) değil de üçüncü şahsa ait olduğunun anlaşılması halinde bu kimseyi muhdesat sahibi olarak davaya dahil etmek ve ona satış bedelinden pay vermek mümkün değildir.
+Somut olaya gelince; dava konusu 1364 ada 2 parsel sayılı taşınmaz üzerinde bulunan muhdesatların aidiyeti taraflar arasında ihtilafsızdır. Yukarıda açıklanan ilkeler doğrultusunda belirlenecek oran uyarınca taşınmazın satış bedelinin taraflara ödenmesine karar verilmesi gerekirken ve hükme esas alınan bilirkişi raporunda satış parasında muhdesatların toplam oranı % 23,42 olmasına rağmen hükümde davalı ... için % 24,60 ... için % 6,04 olarak belirtilmesi,
+Ayrıca, ortaklığın giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama giderleri ve bu kapsamda olan vekalet ücretinin taraflara payları oranında yükletilmesi, satış bedeli üzerinden alınacak harcın kimlerden ne oranda alınacağının hüküm sonucunda gösterilmesi gerekeceği gözönünde tutulmaksızın yazılı şekilde hüküm tesisi de doğru görülmemiş, bu sebeplerle hükmün bozulması gerekmiştir.
+Kabule göre de; tapu kaydında paylar toplamı ile payda eşit değildir. mahkemece, bu husus üzerinde durularak, gerekirse ilgilisine tapuda düzeltme yaptırmak üzere süre verilerek sonucuna göre karar verilmesi gerekirken, bu husus üzerinde durulmaması da yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatıranlara iadesine, 21.10.2013 gününde oybirliği ile karar verildi.
