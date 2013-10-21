@@ -1,0 +1,16 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/12473 E. , 2013/13513 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin tahsili istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... vekilince temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Dava konusu taşınmazın bir kısmına yol olarak el atılma söz konusuysa da, fen bilirkişinin krokisinde (A) harfiyle gösterilen kısmına fiili bir el atma bulunmadığı gibi 1/1000 ölçekli imar planında yol olarak değil park olarak ayrıldığı halde bu kısmın da bedeline hükmedildiği anlaşıldığından, bu bölüm hakkında mülkiyet hakkına getirilen kısıtlamanın, dava konusu taşınmazın, genel ve düzenleyici bir işlem olan imar planıyla kamu hizmetine özgülenmesinden ve bu planda öngörülen kamulaştırma işlemlerinin zamanında yapılmamasından kaynaklandığının kabulü ile idari işlem ve eylemden doğan zarara ilişkin davanın, 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesi 10.fıkrasında da “Uygulama imar planlarında umumi hizmetlere ve resmî kurumlara ayrılmak suretiyle veya ilgili kanunların uygulamasıyla tasarrufu kısıtlanan taşınmazlar hakkında, 3/5/1985 tarihli ve 3194 sayılı İmar Kanununda öngörülen idari başvuru ve işlemler tamamlandıktan sonra idari yargıda dava açılabilir. Bu madde hükümleri karara bağlanmamış veya kararı kesinleşmemiş tüm davalara uygulanır.” hükmü ve Uyuşmazlık Mahkemesi kararları da dikkate alınarak 2577 sayılı İdari Yargılama Usulü Kanunu hükümleri uyarınca idari yargı yerinde çözümlenmesi gerektiğinden, dava konusu taşınmazın fiilen el atma bulunmayan A harfiyle gösterilen kısmı yönünden davanın usulden reddine karar verilmesi gerektiğinin düşünülmemesi,
+2-11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7. ve 13. fıkralarında getirilen “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir.” ve “…bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” düzenlemeleri karşısında kararı yalnızca davalı ... vekilinin temyiz ettiği de dikkate alınarak bu davalı aleyhine maktu vekalet ücreti takdir edilmesi ve karar ve ilam harcının maktu olarak alınması gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 21.10.2013 gününde oybirliğiyle karar verildi.
