@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/12904 E. , 2013/14022 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından, kira bedelinin tahsili amacıyla tahliye talepli olarak başlatılan icra takibine davalının vaki itirazı üzerine, icra mahkemesinden itirazın kaldırılması ve tahliye isteminde bulunulmuştur. Mahkemece itirazın kaldırılması talebi süresinde olmadığından itirazın kaldırılması talebi yönünden hüküm kurulmasına yer olmadığına, davalının tahliyesine karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+Tebligat Kanununun 20-21 ve Tüzüğün 28.maddesi gereğince muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmaz iseler tebliğ memurunun adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti, zabıta amir ve memurlarından tahkik ederek beyanlarını tebliğ tutanağına yazıp imzalatması, imzadan çekinmeleri halinde de bu durumu yazıp imzalaması gerekir.
+Olayımızda, davalıya duruşma gününü bildirir tebligatın Tebligat kanunu 21. madde gereği yapıldığı görülmüş, tebligat evrakında kapıcının tebligatı almaktan imtina ettiği ve kapıcıya haber verildiği görülmüştür. Tebligat kanunu madde 21'de kapıcının tebligatı almak gibi bir zorunluluğu bulunmamaktadır. Ancak tebligatın kapıcıya imzalatılmadığı, imzadan imtina etmiş ise, bu durumun da tutanağa yazılmadığı görülmüştür. Bu durumda duruşma gününe ilişkin davalıya yapılan tebligat usulsüzdür. Duruşma gününü bildirir usulüne uygun tebligat yapıldıktan sonra işin esası hakkında bir karar verilmesi icap ederken bundan zuhul olunması doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, bozma nedenine göre sair yönlerin şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 21.10.2013 tarihinde oybirliğiyle karar verildi.
