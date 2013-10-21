@@ -1,0 +1,15 @@
+(Kapatılan)17. Hukuk Dairesi 2013/14037 E. , 2013/13826 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Tazminat hukukuna ilişkin olarak görülen davada İstanbul 12. Asliye Hukuk ve İstanbul 6. Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dava, davalıya ait marketten alışveriş yapan davacının marketten çıkarken marketin otomatik kapısının çarpması sonucu yaralanması ve kalça kemiğinin kırılması nedeniyle maddi ve manevi tazminat istemine ilişkindir.
+İstanbul 12. Asliye Hukuk Mahkemesince, davanın 4077 sayılı Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığı belirtilerek görevsizlik kararı verilmiştir.
+İstanbul 6. Tüketici Mahkemesi ise, davanın davalı şirketin kusurlu davranışları nedeniyle meydana gelen, haksız fiil sorumluluğu kapsamında değerlendirilmesi gerektiğini bildirerek görevsizlik yönünde hüküm kurmuştur.
+4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut uyuşmazlıkta davacı ile davalı arasında satış sözleşmesi olduğu ve sözleşmenin ifası esnasında davacının yaralandığı iddiası ile bu dava açıldığından 4077 sayılı yasa kapsamında sözleşme ilişkisi bulunduğu anlaşılmaktadır.
+4077 sayılı Yasanın 23.maddesinde bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağı öngörülmüştür. Taraflar arasındaki uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya Tüketici Mahkemesi görevlidir. Bu durumda taraflar arasındaki uyuşmazlığın İstanbul 6. Tüketici Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK.’nin 21. ve 22. maddeleri gereğince İstanbul 6. Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 21.10.2013 gününde oybirliğiyle karar verildi.
