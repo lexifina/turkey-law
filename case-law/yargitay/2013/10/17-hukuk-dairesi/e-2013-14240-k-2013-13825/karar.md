@@ -1,0 +1,15 @@
+(Kapatılan)17. Hukuk Dairesi 2013/14240 E. , 2013/13825 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 6. Tüketici ve İstanbul 2. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dava, davalı şirketin yaptığı kampanya sonucu üretip satışa sunduğu meşrubat şisesi kapağındaki hediyenin kazanıldığı ancak kapağın saklanmaması nedeniyle teslim edilmeyen otomobilin verilmesi, mümkün olmadığında bedelinin tazmini istemine ilişkindir.
+İstanbul 6. Tüketici Mahkemesince, davanın 4077 sayılı Tüketicinin Korunması Hakkındaki Kanun kapsamında olmadığı belirtilerek görevsizlik kararı verilmiştir.
+İstanbul 2. Asliye Hukuk Mahkemesi ise, davacının tüketici, davalının mal sunan ve kampanyalı satış düzenleyen imalatçı firma olduğu uyuşmazlıkta taraflar arasındaki ilişkinin 4077 sayılı Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığını bildirerek görevsizlik yönünde hüküm kurmuştur.
+4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut uyuşmazlıkta davacının tüketici davalının kampanyalı satış düzenleyen imalatçı firma olduğu ve aralarında 4077 sayılı yasa kapsamında kampanyalı satış sözleşmesi ilişkisi bulunduğu anlaşılmaktadır.
+4077 sayılı Yasanın 23.maddesinde bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağı öngörülmüştür. Taraflar arasındaki uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya Tüketici Mahkemesi görevlidir. Bu durumda taraflar arasındaki uyuşmazlığın İstanbul 6. Tüketici Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK.’nin 21. ve 22. maddeleri gereğince İstanbul 6. Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 21.10.2013 gününde oybirliğiyle karar verildi.
