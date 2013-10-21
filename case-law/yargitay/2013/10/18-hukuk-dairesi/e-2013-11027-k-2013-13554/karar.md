@@ -1,0 +1,16 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/11027 E. , 2013/13554 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedeli ile ecrimisilin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+1-Dava konusu taşınmaza el atıldığı 1959 tarihindeki niteliğinin (arsa-arazi) tespiti için el atma tarihi itibariyle imar planı içinde olup olmadığı, imar planı içinde ise ilk olarak imara alınış tarihi, ölçeği ve türü (nazım uygulama) belediye ve diğer altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskûn bulunup bulunmadığı, nazım imar planı içinde ise bu plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezine uzaklığı, belediye sınırları içinde bulunup bulunmadığı, beldenin gelişme yönünde olup olmadığı hususlarının ilgili belediye başkanlığından sorulması ve 2942 sayılı Kamulaştırma Kanununun Geçici 6. maddesi uyarınca bedelin tespit edilmesi gerektiğinin düşünülmemesi,
+2-Ecrimisil bedelinin hesaplanmasında öncelikle dava konusu taşınmazın niteliği belirlenerek; arsa ise, taşınmazın bulunduğu mevkideki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyor ise nasıl ve ne şekilde kiralandıklarının taraflardan delilleri sorulmak suretiyle tespit edilmesi, varsa emsal kira sözleşmeleri ibraz ettirilerek buna göre belirlenmesi; arazi ise, dava tarihinden geriye doğru taşınmaza ekilebilecek net ürün gelirinin esas alınması gerektiği düşünülmeden dava konusu taşınmazın çevresinde kiraya verilmiş herhangi bir taşınmaz bulunmadığı, mevsimlik olarak çiçekçi, manav gibi maksatlar için kullanılabileceği kabul edilerek soyut ifadelere dayanılarak ecrimisil hesapları yapan rapora göre karar verilmesi,
+3-Dava dilekçesinde kamulaştırmasız el atmadan dolayı 6.000,00 TL tazminat ve 5.000,00 TL ecrimisil talep edildiği ve davada ıslah da yapılmadığı halde talep aşılarak 11.000,00 TL tazminata hükmedilmesi,
+4-Davalı ... harçtan muaf olduğu halde davalıdan karar ve ilam harcı alınmasına karar verilmesi,
+5-Mahkemece karar verildikten sonra 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7. ve 13. fıkralarına getirilen "Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir" ve "....bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda uygulanır." düzenlemeleri karşısında harç ve vekalet ücretinin bedel tespiti davalarında öngörüldüğü şekilde maktu olarak belirlenmesi gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 21.10.2013 gününde oybirliğiyle karar verildi.
