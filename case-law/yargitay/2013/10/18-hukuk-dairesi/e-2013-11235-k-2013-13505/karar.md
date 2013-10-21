@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/11235 E. , 2013/13505 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırma bedelinin arttırılması ile faiz ve masraflarla birlikte davalı taraftan tahsili, karşı davada ise 17. maddeye göre tescil istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Dava konusu 1336 parsel sayılı taşınmazın 21.04.2008 olan değerlendirme ve somut emsal olarak incelenen Çiftlik Köyü 5382 ada 2 parsel sayılı taşınmazın değerlendirmeye esas alınan 15.01.1999 olan satış tarihleri itibariyle imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıklarının, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden,
+2-Dava konusu 1336 parsel sayılı taşınmazın bulunduğu cadde veya sokak itibariyle belediyece belirlenen 2008 yılı emlak vergisine esas asgari m² değerlerinin belediye başkanlığından,
+3-Değerlendirme tarihi olan 21.04.2008 gününden önce; dava konusu taşınmazın kesinleşmiş 1/1000 ölçekli uygulama imar planı içinde bulunup bulunmadığı, bu tarih itibariyle kesinleşmiş imar planı içinde olmadığının anlaşılması halinde, belediye veya mücavir alan sınırları içinde olmakla beraber, belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, altyapı hizmetlerinden yararlanma ve ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıkları vs. hususlarının belediye başkanlığından
+Sorulup alınacak cevap yazılarının dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 21.10.2013 gününde oybirliğiyle karar verildi.
