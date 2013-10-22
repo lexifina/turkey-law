@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/13956 E. , 2013/9921 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Bolvadin Asliye Ceza Mahkemesiyle Bolvadin Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bolvadin Ağır Ceza Mahkemesinin itiraz üzerine verdiği 22/12/2011 gün ve 2011/759 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bolvadin Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolvadin Ağır Ceza Mahkemesinin 22/12/2011 gün ve 2011/759 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/10/2013 tarihinde oybirliğiyle karar verildi.
