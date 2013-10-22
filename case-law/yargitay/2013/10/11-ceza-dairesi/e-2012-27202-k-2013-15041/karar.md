@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2012/27202 E. , 2013/15041 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+I- Sanıklar hakkında kurulan hükme yönelen katılan Bayındırbank A.Ş. (devredilen Toprakbank) vekilinin temyiz itirazlarının yapılan incelemesinde;
+Toprakbank A.Ş. ye ait sahte teminat mektuplarının Iğdır Emniyet Müdürlüğü ve Iğdır 5. Alay Komutanlığınca açılan ihalelere sunmaktan ibaret eylemden dolayı açılan davada, bu suçtan doğrudan doğruya zarar görmeyen şikayetçi bankanın kamu davasına katılma hakkı bulunmadığından, usulsüz verilmesinden dolayı hukuken geçersiz olan müdahillik kararının hükmü temyiz etme yetkisi vermeyeceği cihetle; şikayetçi banka adına vekilinin vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 317. maddesi uyarınca REDDİNE,
+II- Sanıklar ..., ... ve ... hakkında kurulan hükümlere yönelik müdafiinin temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçların işlendiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanıklar ..., ... ve ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE,
+III- Sanık ... hakkında kurulan hükme yönelik müdafiinin temyiz itirazlarının yapılan incelemesinde;
+Sanığın, UYAP kanalıyla Mernis üzerinden temin edilen nüfus kayıt örneğine göre, hükümden sonra 28.11.2009 tarihinde vefat ettiği anlaşıldığından, hakkındaki kamu davasının 5237 sayılı TCK.nun 64. maddesi uyarınca düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 22.10.2013 gününde oybirliği ile karar verildi.
