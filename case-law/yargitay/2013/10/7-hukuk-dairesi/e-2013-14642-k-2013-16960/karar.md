@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/14642 E. , 2013/16960 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, süresi içinde Yargıtayca duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle, duruşma için tebliğ edilen 22.10.2013 günü belirlenen saatte temyiz eden davalı Kat Maliklerini Temsilen ... Ap.Yöneticiliği vekili Av.... ... geldi, karşı taraftan gelen olmadı. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+Davalının çalıştığı apartmanın hangi tarihte doğalgazlı kombi sitemine geçtiği,bu tarihten önce apartmanın soba ya da merkezi kaloriferli sistemden hangisiyle ısıtıldığının araştırılarak ilgili belgelerin yine taraflar arasında görüldüğü anlaşılan hizmet tespitine dair dava dosyasının (Üsküdar 2. İş Mahkemesi 2008/682 Esas sayılı dosyası) eklendikten sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 22/10/2013 gününde oybirliğiyle karar verildi.
