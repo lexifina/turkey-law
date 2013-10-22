@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14428 E. , 2013/9953 K.
+
+"İçtihat Metni"Bilişim sistemleri, banka veya kredi kartlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; ... 7. Ağır Ceza Mahkemesiyle ... 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Ağır Ceza Mahkemesinin 07/12/2012 gün ve 2012/408 E. 2012/421 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/10/2013 tarihinde oybirliğiyle karar verildi.
