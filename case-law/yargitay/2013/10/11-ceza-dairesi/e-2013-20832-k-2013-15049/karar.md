@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/20832 E. , 2013/15049 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Sanığın yetkilisi olduğu şirkete ait inşaatın imar planındaki değişiklik nedeniyle, idare mahkemesince yürütmenin durdurulması kararı verilmesi üzerine, yapı tatil tutanağı ile durdurulmasından sonra 21.05.2008 tarihinde yapılan denetimde inşaata devam edildiği belirtilerek mühür bozma suçunu işlediği iddiasıyla açılan davada; sanık müdafii tarafından davaya konu mühürleme işleminin Adana 2. İdare Mahkemesince verilen karar ile iptal edildiğinin belirtilmesi, anılan dava dosyasında verilen kesinleşmemiş karar suretinin dosya arasında bulunması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenebilmesi ve suçun unsurlarının tespiti amacıyla mahkemece konulan mührün hukuka aykırı olduğunun tespit edildiği bildirilen Adana 2. İdare Mahkemesinin 12.11.2008 gün ve 2008/852 Esas, 2008/1475 karar sayılı dosyasının incelenerek yürütmeyi durdurma kararı verilip verilmediği, verilmişse hangi tarihte verildiği ve taraflara tebliğ edilip edilmediğinin araştırılması, mühür bozma suçunda korunan hukuki yarar gözetildiğinde mühürleme işleminin hukuka aykırı olduğunun sonradan mahkeme kararı ile iptal edilmiş olmasının suçu ortadan kaldırmayacağı dikkate alınarak hukuki durumunun takdir ve tayini gerekirken eksik soruşturma sonucu yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 22.10.2013 gününde oybirliğiyle karar verildi.
