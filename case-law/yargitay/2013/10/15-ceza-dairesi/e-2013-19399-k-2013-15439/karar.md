@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/19399 E. , 2013/15439 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Temyiz talebinin reddi
+
+Dosya incelenerek gereği düşünüldü;
+5320 sayılı kanunun 8/1. maddesi gereğince uygulanması gereken CMUK'nın 311. maddesi hükmüne göre eski hale getirme talebi ile birlikte temyiz isteminde bulunulmuş olması halinde bu talebi inceleme merciinin Yargıtay'ın ilgili dairesi olması karşısında, mahkemenin sanık hakkında eski hale getirme ve temyiz talebinin reddine ilişkin verdiği 14/07/2011 tarihli talebinin reddine ilişkin ek kararın hukuki değerden yoksun bulunduğu kabul edilip bu karar kaldırılmak suretiyle yapılan incelemede,
+Sanığın, istinabe suretiyle yapılan sorgusunda, ikamet adresini Romanya olarak beyan etmesine rağmen, yurt içindeki başka bir adrese, Tebligat Kanunu'nun 35. maddesine göre tebligat yapıldıktan sonra ilanen tebligat yapılarak hükmün kesinleştirildiği, yapılan araştırma sonucunda adresin tespit edilemediği hallerde son çare olarak ilanen tebliğin yapılabileceği dikkate alınarak bu araştırma yapılmadan, sanığın adresinin meçhul olduğu kabul edilerek ilanen tebligat yapılmasının usul ve yasaya aykırı olduğu anlaşılmakla, sanığın sorguda bildirdiği yurtdışı adresine 7201 sayılı Kanun'un 25 ve devamı maddelerine göre tebligat yapılması gerektiği gözetilmeden yapılan tebligatların geçersiz olduğunun anlaşılması karşısında, sanık müdafiinin 13/07/2011 tarihli temyiz isteminin öğrenme üzerine ve süresinde olduğu belirlenerek yapılan incelemede;
+28/06/2003 olan suç tarihinden temyiz inceleme gününe kadar 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık dava zamanaşımının dolduğu anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükmün BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’nın 223/8. maddesi gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 22/10/2013 tarihinde oybirliğiyle karar verildi.
