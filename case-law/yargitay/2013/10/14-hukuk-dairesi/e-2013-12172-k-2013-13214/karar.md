@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2013/12172 E. , 2013/13214 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 30.09.2011 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 22.02.2012 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesine ilişkindir.
+Mahkemece, ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+1- Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre davalı ... vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2- Yargılama ve hüküm, ancak davanın tarafları hakkında verilebilir. Yargılama giderleri de hükmün sonuçlarına göre tarafların sorumlulukları ile ilgili bulunduğundan, hüküm ile birlikte karara bağlanması gerekir. (29.05.1957 tarih ve 4/16 sayılı İBK.)
+Yargılama giderleri 6100 sayılı HMK'nın 323 ila 333. maddelerinde düzenlenmiştir. Vekille takip edilen davalarda, kanun gereğince takdir olunacak vekalet ücretinin de yargılama giderlerinden olduğu açıklanmıştır. Ayrıca aynı Yasanın 330. Maddesine vekil ile takip edilen davalarda mahkemece, kanuna göre takdir olunacak vekalet ücretinin, taraf lehine hükmedileceği de açıkça belirtilmiştir.
+Diğer yandan, 4667 sayılı Yasanın 77. maddesi ile değiştirilen 1136 sayılı Avukatlık Yasası'nın 164/son maddesindeki düzenlemede; dava sonunda, karar ile tarifeye dayalı olarak karşı tarafa yüklenecek vekalet ücretinin avukata ait olacağı belirtildiği gibi; Avukatlık Asgari Ücret Tarifesinde "yargı yerlerince avukata ait olmak üzere karşı tarafa yükletilecek vekalet ücreti" biçiminde bu hükme paralel bir düzenleme de yer almıştır.
+Yukarıda açıklandığı üzere gerek Avukatlık Yasası ve gerekse de Yasaya dayalı olarak hazırlanan Avukatlık Asgari Ücret Tarifesinde yer alan düzenlemeler; 6100 sayılı HMK'nın davanın taraflarına ve hükmün kimlere yönelik olarak kurulacağına ilişkin hükümlerini kaldırıcı veya değiştirici nitelikte olmadığı gibi Avukatlık Yasası'ndaki, "vekalet ücreti avukata aittir" biçimindeki düzenleme hükmü kuran mahkemeye değil, vekil ile vekil edene yönelik bir kuraldır.
+Ayrıca, paydaşlığın (ortaklığın) giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama giderleri ve vekalet ücretinin taraflara payları oranında yükletilmesi gerekir.
+Somut olayda, vekalet ücretinin karşılıklı olarak taraflardan payları oranında alınmasına ve taraflara ödenmesine karar verilmesi gerekirken, vekile ödenmesine karar verilmesi doğru görülmemiş ise de bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nın 438/7 maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte yazılı nedenlerle davalı ... vekilinin diğer temyiz itirazlarının REDDİNE, (2) numaralı bent uyarınca; hüküm sonucunun beşinci bendindeki “davacı” ve altıncı bendindeki “davalı” kelimelerinden sonra gelen “vekiline” kelimelerinin çıkartılmak suretiyle düzeltilmesine, hükmün DÜZELTİLMİŞ ve değiştirilmiş bu şekli ile ONANMASINA, peşin harcın istek halinde iadesine 22.10.2013 tarihinde oybirliği ile karar verildi.
