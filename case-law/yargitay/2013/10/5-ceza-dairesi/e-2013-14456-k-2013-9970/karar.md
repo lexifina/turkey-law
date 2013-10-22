@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14456 E. , 2013/9970 K.
+
+"İçtihat Metni"Kamu kurum ve kuruluşlarının zararına dolandırıcılık ve özel belgede sahtecilik suçlarından sanık ...'ın yapılan yargılanması sırasında; Ankara 5. Ağır Ceza Mahkemesiyle Ankara 22. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 22. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 5. Ağır Ceza Mahkemesinin 20/02/2013 gün ve 2013/89 E. 2013/46 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/10/2013 tarihinde oybirliğiyle karar verildi.
