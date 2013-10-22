@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2012/25246 E. , 2013/19795 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4708 sayılı yasaya aykırılık
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Katılan vekilinin sanık ...'na yönelik temyiz talebinin incelenmesi sonucunda;
+Uyap'tan alınan nüfus kayıt örneğine göre sanık ...'nın hükümden sonra 25/09/2010 tarihinde öldüğü anlaşıldığından, hakkındaki kamu davasının ölüm nedeniyle ortadan kaldırılmasında zorunluluk bulunması,
+2-Katılan vekilinin sanıklar Erdem ve Nalan'a yönelik vaki temyiz talebinin incelenmesi neticesinde;
+Bayındırlık Bakanlığının soruşturma raporu, yapı tatil tutanağı, fesih ihbarnamesi, savunmalar ve tüm dosya içeriğine göre; 4708 sayılı Yapı Denetimi Hakkında Kanunun 2/g maddesi uyarınca "ruhsat ve eklerine aykırı uygulama yapılması halinde durumu üç iş günü içinde ilgili idareye bildirmek" yükümlülüğünün Yapı Denetim Kuruluşlarına yüklenmesi karşısında,...Yapı Denetim Ltd. Şti.nin yapı sahibi ile arasındaki sözleşmenin feshedildiğine ilişkin Fesih İhbarnamesi ile ... Belediyesi Yapı Denetim Müdürlüğü tarafından düzenlenen 63/A sayılı Yapı Tatil Tutanağının aynı gün ( 06.09.2006 tarihinde ) düzenlenmiş olması ve Bayındırlık ve İskan Bakanlığı Müfettişliğince düzenlenen 30.01.2008 tarihli Soruşturma Raporunda...Yapı Denetim Ltd. Şti.nin yapı sahibi ile arasındaki sözleşmenin feshine ilişkin Fesih İhbarnemesinin 18.09.2006 tarihinde 10126 sayı ile Belediye kayıtlarına girdiğinin belirtilmesi karşısında, tespit edilen aykırılıkların anılan Yasada belirlenen 3 iş günü içerisinde ilgili idareye bildirilip bildirilmediği ile yapı tatil tutanağının fesih bildirimi sonrasında mı yoksa öncesinde resen mi düzenlendiği hususlarının ... Belediyesi Başkanlığından sorularak, anılan Yapı Tatil Tutanağını düzenleyen görevliler tanık olarak dinlenerek sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerektiği hususu düşünülmeden yetersiz bilirkişi raporuna dayanılarak, yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bm sebeplerden dolayı 5320 sayılı yasanın 8/1.maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 22/10/2013 günü oybirliğiyle karar verildi.
