@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/16080 E. , 2013/15043 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği, dolandırıcılık
+HÜKÜM : Mahkumiyet, temyiz talebinin reddi
+
+Sanık ...’ün yokluğunda verilen 24.02.2011 günlü mahkumiyet hükmünün, vekaletname ile atadığı müdafii ...'e 30.03.2011 tarihinde usulüne uygun tebliğ edildiği, bu müdafiinin 26.04.2011 tarihinde yaptığı temyiz isteminin mahkemenin 12.05.2011 günlü ek kararıyla, süresinden sonra olduğu gerekçesiyle reddedildiği ve red kararının müdafiye 09.06.2011 tarihinde tebliğine rağmen, red kararına yönelik müdafii ... tarafından temyiz talebinde bulunulmadığı; ancak mahkemece sonradan dosyanın resen ele alınarak yokluğunda verilen 24.02.2011 günlü mahkumiyet hükmünün sanık ...'e tebliğine dair ek karar verildiği ve bu kapsamda 09.06.2011 tarihinde gerekçeli kararın sanığa tebliği sonrası, sanığın sonradan atadığı müdafii ...'un 15.06.2011 tarihli dilekçe ile 24.02.2011 günlü asıl hükmü temyiz ettiğinin anlaşılması karşısında;
+7201 sayılı Tebligat Kanunun 11. maddesi uyarınca vekille takip edilen işlerde tebligatın vekile yapılacağına ilişkin hükme göre, müdafii ...’e tebliğ olunan hükmün, gereği yokken sanığa tebliğ edilmesinin, sanığa yeni bir temyiz süresi kazandırmayacağı cihetle, 30.03.2011 tarihinde usulüne uygun olarak ilk müdafii ...'e tebliğ olunan hükmü, sanığın sonradan atadığı müdafii ...’un, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 310. maddesinde öngörülen bir haftalık süreden sonra 15.06.2011 tarihinde temyiz ettiği anlaşılmakla, sanık müdafii ...'un vaki temyiz isteminin aynı Kanunun 317. maddesi uyarınca istem gibi REDDİNE, 22.10.2013 gününde oybirliği ile karar verildi.
