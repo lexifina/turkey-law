@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14477 E. , 2013/9949 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik, dolandırıcılık ve başkasına ait kimlik veya kimlik bilgilerini kullanmak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Tatvan 1. Asliye Ceza Mahkemesiyle Bitlis Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Tatvan 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bitlis Ağır Ceza Mahkemesinin 24/05/2013 gün ve 2013/107 E. 2013/192 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/10/2013 tarihinde oybirliğiyle karar verildi.
