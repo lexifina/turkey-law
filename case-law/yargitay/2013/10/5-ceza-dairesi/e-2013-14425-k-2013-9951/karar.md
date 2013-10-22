@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14425 E. , 2013/9951 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan yapılan soruşturma sırasında; İstanbul Anadolu 1. Ağır Ceza Mahkemesiyle İstanbul 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, atılı suçun niteliğine ve İstanbul Anadolu 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 7. Ağır Ceza Mahkemesinin 24/06/2013 gün ve 2013/726 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/10/2013 tarihinde oybirliğiyle karar verildi.
