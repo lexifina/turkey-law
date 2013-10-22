@@ -1,0 +1,14 @@
+(Kapatılan)17. Hukuk Dairesi 2013/15817 E. , 2013/14017 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki kira sözleşmesinin feshi ve menfi tespit istemine ilişkin davada İstanbul 5.Asliye Hukuk ve İstanbul 15.Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Dava, kira sözleşmesinin feshi ve menfi tespit istemine ilişkindir.
+İstanbul 5.Asliye Hukuk Mahkemesince, davacının kira sözleşmesinin feshi ve davalı tarafından kira alacağı için yapılan icra takibi nedeniyle borçlu olmadığının tespitine karar verilmesini istediği, davanın HUMK.’nun 8. maddesi uyarınca Sulh Hukuk Mahkemesinin görev alanında olduğu gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+İstanbul 15.Sulh Hukuk Mahkemesince, takibin geçersiz sözleşmeye dayandığı iddiasıyla “sözleşmenin iptali” iddiasıyla menfi tespit talebiyle dava açıldığı, takip tarihi olan 17.6.2010 tarihine göre geçerli bir sözleşmenin bulunmadığı davacı tarafça ileri sürülmekle davanın aktin feshi talebi olarak değerlendirilemiyeceği uyuşmazlığın Asliye Hukuk Mahkemesinin görev alanına girdiği gerekçesiyle görevsizlik kararı verilmiştir.
+HUMK'nun 8/ll-1 madde ve fıkrasında İcra ve İflas Kanununun onuncu babında yer alan 269 ve 272 nci ve sonraki maddeleri hükümleri hariç olmak üzere, kira sözleşmesine dayalı her türlü tahliye, akdin feshi yahut tesbit davaları, bu davalarla birlikte açılmış kira alacağı ve tazminat davaları ve bunlara karşılık olarak açılan davalara Sulh Hukuk Mahkemesinde bakılacağı hükmüne yer verilmiştir.
+Somut olayda, davalı kiralayan 20.5.2008 başlangıç-23.4.2009 bitiş tarihli kira sözleşmesine dayalı olarak 18.6.2010 tarihinde davacı kiracı hakkında 7000,00 TL'si 2009 yılı bakiye kira alacağı, 8.000,00 TL'si de 2010 yılı kira alacağı olmak üzere 15.000,00 TL kira alacağı,256.65 TL vergi ve 652.00 TL faiz olmak üzere takip yaptığı, davacı kiracı hakkındaki takibin kesinleştiği, davacının 7.000,00 TL'lik borcu kabul ettiği, 22.8.2010 tarihinde de 19.350.31 TL'lik kira borcunu 1.10.2010-1.4.2012 tarihleri arasında ödemeyi taahhüt ettiği, daha sonra 10.12.2010 tarihinde eldeki dava ile 20.5.2008 tarihli kira sözleşmesinin feshi ile borçlu olmadığının tespitini talep ettiği anlaşılamaktadır. Kira sözleşmesine dayalı her türlü tahliye, akdin feshi yahut tesbit davaları, bu davalarla birlikte açılmış kira alacağı ve tazminat davaları ve bunlara karşılık olarak açılan davalara Sulh Hukuk Mahkemesinde bakılacağından, uyuşmazlığın İstanbul 15. Sulh Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; HUMK.’nun 25. ve 26. maddeleri gereğince İstanbul 15. Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 22.10.2013 gününde oybirliğiyle karar verildi.
