@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2012/13963 E. , 2013/9895 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanık hakkında TCK'nın 58. maddesi uyarınca tekerrür hükümlerinin uygulanması sırasında sanığa ait olmayan ilamın hükme esas alınması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak ayrıntıları Ceza Genel Kurulunun 07/06/2011 gün ve 2011/9-88 Esas, 2011/116 Karar sayılı ilamında belirtildiği üzere; tekerrüre esas mahkumiyeti bulunan sanık hakkında başka bir hükümlülüğün tekerrüre esas alınması durumunda, yanılgı nedeniyle hükümde gösterilen ilam çıkartılıp, yerine tekerrüre esas nitelikte diğer ilam yazılmak suretiyle hükmün düzeltilebileceği ve 5275 sayılı Yasanın 108/2. maddesindeki infaza eklenecek süre yönünden aleyhe değiştirmeme ilkesinin gözetilmesi gerektiği anlaşılmakla, bu husus yeniden yargılamayı gerektirmediğinden CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak hükümde yer alan TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün "Sanığa Pendik 1. Asliye Ceza Mahkemesinin 2004/21 Esas, 2004/174 Karar sayılı ilamı ile verilen hapis cezasına mahkumiyetin tekerrüre esas olduğu anlaşıldığından TCK'nın 58. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına, ancak; 5320 sayılı Yasanın 8. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK'nın 326/son maddesi uyarınca aleyhe değiştirmeme ilkesi gözetilerek 5275 sayılı Yasanın 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın yanılgılı uygulamada yer alan 1.980 TL adli para cezası esas alınarak belirlenmesine” şeklinde değiştirilmesi suretiyle, sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 22/10/2013 tarihinde oybirliğiyle karar verildi.
