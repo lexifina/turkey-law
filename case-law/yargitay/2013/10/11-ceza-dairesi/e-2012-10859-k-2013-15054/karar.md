@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/10859 E. , 2013/15054 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : TCK nun 203/1, 51/1. maddeleri gereğince 6 ay hapis cezasının ertelenmesine
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Sanığın mühür bozma suçunu iki kez işlediği kabul edilmesine rağmen, koşulları da bulunduğu halde zincirleme suç hükümlerinin uygulanmayarak tek suçtan ceza tayin edilmesi,
+2- 5271 sayılı CMK'nun 231/5. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması kararının verilebilmesi için, aynı maddenin 6. fıkrasında zararın ödenmesi koşulu öngörülmüş ise de, bu koşulun aranabilmesi için suçun niteliği veya işleniş biçimine ve doğurduğu sonuçlarına göre ortada maddi bir zararın bulunmasının zorunlu olduğu, buna karşın mühür bozma suçunun kamu güvenine karşı işlenen suçlar arasında yer alıp kamu idaresinin mühür koymaya yönelik iradesine karşı işlenmesi nedeniyle, mühür bozma eyleminin meydana getirdiği bir zarardan sözedilemeyeceği gözetilerek, sabıkası bulunmayan sanığın kişilik özellikleri ve duruşmadaki tutum ve davranışları irdelenerek yeniden suç işleyip işlemeyeceği hususunda ulaşılacak kanaate göre, hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken, 231/6. maddedeki objektif ve sübjektif koşullar değerlendirilmeksizin, "sanığın kurum zararını gidermemesi" şeklindeki gerekçe ile sanık hakkında 5271 sayılı CMK'nun 231/5. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, aleyhe temyiz bulunmadığından kazanılmış hakkın saklı tutulmasına, 22.10.2013 gününde oybirliğiyle karar verildi.
