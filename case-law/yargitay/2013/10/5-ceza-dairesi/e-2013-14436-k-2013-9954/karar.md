@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14436 E. , 2013/9954 K.
+
+"İçtihat Metni"Dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ... Plastik Ltd. Şirketi ve ...'nin yapılan yargılanmaları sırasında; İstanbul 55. Asliye Ceza Mahkemesiyle İstanbul 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 55. Asliye Ceza Mahkemesinin 12/02/2013 gün ve 2011/450 E. 2013/113 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/10/2013 tarihinde oybirliğiyle karar verildi.
