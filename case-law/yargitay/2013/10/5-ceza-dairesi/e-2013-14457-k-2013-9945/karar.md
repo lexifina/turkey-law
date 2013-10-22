@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14457 E. , 2013/9945 K.
+
+"İçtihat Metni"Bilişim sistemleri ve banka veya kredi kartlarının kullanılması suretiyle dolandırıcılık suçundan sanıklar ... ve ...'nin yapılan yargılanmaları sırasında; Trabzon 1. Ağır Ceza Mahkemesiyle Bolu Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bolu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon 1. Ağır Ceza Mahkemesinin 23/11/2011 gün ve 2011/197 E. 2011/214 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/10/2013 tarihinde oybirliğiyle karar verildi.
