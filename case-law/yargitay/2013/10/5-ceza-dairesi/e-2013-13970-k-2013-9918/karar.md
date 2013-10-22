@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/13970 E. , 2013/9918 K.
+
+"İçtihat Metni"Dolandırıcılık, silahla tehdit ve hakaret suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Adana 4. Ağır Ceza Mahkemesiyle Adana 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 4. Ağır Ceza Mahkemesinin 20/05/2013 gün ve 2013/232 E. 2013/282 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/10/2013 tarihinde oybirliğiyle karar verildi.
