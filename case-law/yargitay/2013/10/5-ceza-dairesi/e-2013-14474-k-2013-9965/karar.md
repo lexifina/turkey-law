@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14474 E. , 2013/9965 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, başkasına ait kredi kartının kötüye kullanılması suçlarından sanık ...'ın yapılan yargılanması sırasında; İstanbul 4. Ağır Ceza Mahkemesiyle İstanbul 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 6. maddesi hükmüne aykırı olarak duruşmada görevsizlik kararı veren İstanbul 4. Ağır Ceza Mahkemesinin 02/07/2010 gün ve 2009/70 E. 2010/310 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/10/2013 tarihinde oybirliğiyle karar verildi.
