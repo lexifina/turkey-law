@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14439 E. , 2013/9944 K.
+
+"İçtihat Metni" Dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'in yapılan yargılanması sırasında; Kırklareli Ağır Ceza Mahkemesiyle Bitlis Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Bitlis Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırklareli Ağır Ceza Mahkemesinin 19/02/2013 gün ve 2012/354 E. 2013/39 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/10/2013 tarihinde oybirliğiyle karar verildi.
