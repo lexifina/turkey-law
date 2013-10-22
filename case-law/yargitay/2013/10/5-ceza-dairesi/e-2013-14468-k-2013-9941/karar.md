@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14468 E. , 2013/9941 K.
+
+"İçtihat Metni"Banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Çorum 2. Ağır Ceza Mahkemesiyle İstanbul 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorum 2. Ağır Ceza Mahkemesinin 22/01/2013 gün ve 2013/12 E. 2013/11 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/10/2013 tarihinde oybirliğiyle karar verildi.
