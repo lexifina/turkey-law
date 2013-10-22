@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14437 E. , 2013/9947 K.
+
+"İçtihat Metni"Bilişim sistemlerini kullanmak suretiyle dolandırıcılık suçundan sanık ...'ün yapılan yargılanması sırasında; Kocaeli 1. Ağır Ceza Mahkemesiyle Kocaeli 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 1. Ağır Ceza Mahkemesinin 09/04/2013 gün ve 2013/116 E. 2013/106 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/10/2013 tarihinde oybirliğiyle karar verildi.
