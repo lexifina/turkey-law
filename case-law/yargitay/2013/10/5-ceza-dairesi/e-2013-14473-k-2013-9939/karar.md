@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14473 E. , 2013/9939 K.
+
+"İçtihat Metni"Bankanın araç olarak kullanılması suretiyle dolandırıcılık suçundan sanık ...'in yapılan yargılanması sırasında; İstanbul Anadolu 9. Ağır Ceza Mahkemesiyle İstanbul Anadolu 37. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 6. maddesi hükmüne aykırı olarak duruşmada görevsizlik kararı veren İstanbul Anadolu 9. Ağır Ceza Mahkemesinin 12/03/2013 gün ve 2012/398 E. 2013/71 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/10/2013 tarihinde oybirliğiyle karar verildi.
