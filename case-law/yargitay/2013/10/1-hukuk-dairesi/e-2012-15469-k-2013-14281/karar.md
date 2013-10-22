@@ -1,0 +1,15 @@
+1. Hukuk Dairesi 2012/15469 E. , 2013/14281 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı Hazine...l köyü 1455 (3006) sayılı kök parselin devletin hüküm ve tasarrufu altındaki yerlerden olduğu halde ... Büyükşehir Belediyesi adına tescil edildiğini ve yeniden imar uygulamasına tabi tutulduğunu, imar planlarının idari yargıca iptal edildiğini ileri sürüp tapu kaydının iptali ile Hazine adına tescilini istemiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, taşınmazın tabi olduğu imar uygulamasının ayakta olduğu gerekçcesiyle davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 22.10.2013 Salı günü için yapılan tebligat üzerine temyiz eden vekili Avukat... geldi, davetiye tebliğine rağmen temyiz edilenler vekili Avukatlar ve asiller gelmediler, yokluklarında duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekilin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Dava, imar işleminin iptali sebebiyle kadastral mülkiyet durumunun ihyası isteğine ilişkin olup, mahkemece, yapılan inceleme, araştırma ve özellikle uygulama neticesinde, çekişmeli taşınmazın ...Belediyesince yapılan 38 no'lu imar düzenleme bölgesinde kaldığı ve buna dair idari işlemin hukuki varlığını koruduğu saptandığına göre; davanın işin esası bakımından reddedilmiş olması doğru olup, davacının bu yöne değinen temyiz itirazları yerinde değildir.
+Ancak, taraflar arasında mülkiyet ihtilafı bulunmayıp, davadaki istek kamusal tasarruftan kaynaklanan sicil kaydının düzeltilmesine ilişkin bulunduğundan hüküm altına alınması gerekli avukatlık ücreti maktu olması gerekirken nispi olarak tayin edilmesi doğru değil ise de; anılan bu yanılgı yargılamanın yeniden yapılmasını gerekli kılmadığından, hüküm fıkrasının (4) nolu bendinde yer alan '' .... karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca davalılar vekillerinin sarf ettikleri emek ve mesaileri dikkate alınarak keşif sonucu belirlenen 28.132,00 TL üzerinden hesaplanan 3.314,52 TL nisbi vekalet ücreti takdiri ile davacıdan alınarak davalılar ..., ... ve ...'a verilmesine," ibaresinin hüküm fıkrasından çıkartılmasına, yerine, '' .... karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1.100,00 TL maktu vekalet ücreti takdiri ile davacıdan alınarak davalılar ..., ... ve ...'a verilmesine,'' ibaresinin yazılmasına, davacının bu yöne ilişkin temyiz itirazlarının kabulü ile 6100 sayılı HMK'nin geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 436/2. (6100 sayılı HMK'nin 370/2. md.) maddesi uyarınca hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, alınan peşin harcın temyiz edene geri verilmesine, 22.10.2013 tarihinde oybirliğiyle karar verildi.
