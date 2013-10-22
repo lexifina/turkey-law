@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/13917 E. , 2013/9934 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'un yapılan yargılanması sırasında; İskenderun 3. Asliye Ceza Mahkemesiyle Bor Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bor Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İskenderun 3. Asliye Ceza Mahkemesinin 13/03/2013 gün ve 2013/106 E. 2013/144 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/10/2013 tarihinde oybirliğiyle karar verildi.
