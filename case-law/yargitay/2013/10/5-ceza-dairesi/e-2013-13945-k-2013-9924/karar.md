@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/13945 E. , 2013/9924 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'nin yapılan yargılanması sırasında; Adana 4. Ağır Ceza Mahkemesiyle Adana 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesi hükmüne ve Adana 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 4. Ağır Ceza Mahkemesinin 11/06/2013 gün ve 2013/256 E. 2013/314 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/10/2013 tarihinde oybirliğiyle karar verildi.
