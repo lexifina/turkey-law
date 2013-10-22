@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/24210 E. , 2013/33057 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Gazipaşa İcra Hukuk Mahkemesi
+TARİHİ : 26/03/2013
+NUMARASI : 2013/31-2013/33
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK.nun 134/2.maddesi uyarınca "ihalenin feshini, Borçlar Kanununun 226. maddesinde yazılı sebepler de dahil olmak üzere yalnız satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler yurt içinde bir adres göstermek koşuluyla icra mahkemesinden şikayet yolu ile ihale tarihinden itibaren yedi gün içinde isteyebilirler." Aynı maddenin 6.fıkrasına göre ise; "satış ilanı tebliğ edilmemiş veya satılan malın esaslı vasıflarındaki hataya veya ihalede fesada bilahare vakıf olunmuşsa şikayet müddeti ıttıla tarihinden başlar. Şu kadar ki, bu müddet ihaleden itibaren bir seneyi geçemez."
+Somut olayda, ihalenin 21.02.2013 tarihinde yapıldığı, borçlu vekilinin ise İİK. nun 134/2. maddesinde öngörülen yasal 7 günlük süreden sonra 04.03.2013 tarihinde icra mahkemesine başvurarak, ihalenin feshini istediği anlaşılmıştır. Mahkemece istemin süre aşımı nedeniyle reddi yerine esasının incelenmesi doğru değil ise de sonuçta istem reddedildiğinden mahkeme kararı sonucu itibariyle doğrudur.
+Bu durumda işin esasına girilmediğinden %10 para cezasına hükmedilmesi isabetsiz olup kararının açıklanan nedenle bozulması gerekirse de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının reddi ile Gazipaşa İcra Mahkemesi'nin 26.03.2013 tarih ve 2013/31 E., 2013/33 K.sayılı kararının hüküm bölümünün 2.paragrafında yer alan "İhale bedeli olan 27.500 TL 'nin % 10 u olan 2.751 TL para cezasının davacıdan alınarak hazineye gelir kaydına." dair ibarelerin karar metninden çıkarılmasına, kararın düzeltilmiş bu haliyle İİK. 366 ve HUMK.’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22.10.2013 gününde oybirliğiyle karar verildi.
