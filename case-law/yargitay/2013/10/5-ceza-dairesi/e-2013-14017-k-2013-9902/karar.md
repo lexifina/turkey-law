@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14017 E. , 2013/9902 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'nun yapılan yargılanması sırasında; Erzurum 3. Ağır Ceza Mahkemesiyle İstanbul 19. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 19. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzurum 3. Ağır Ceza Mahkemesinin 20/05/2013 gün ve 2013/114 E. 2013/115 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/10/2013 tarihinde oybirliğiyle karar verildi.
