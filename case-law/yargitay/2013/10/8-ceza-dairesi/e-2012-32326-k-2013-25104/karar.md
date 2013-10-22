@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2012/32326 E. , 2013/25104 K.
+
+"İçtihat Metni" Genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçundan sanık ... hakkında 20.03.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı Yasanın 170/1-c madde ve fıkrası uyarınca hükümlülüğüne dair; (BUCAK) Asliye Ceza Mahke- mesinin 23.11.2011 gün, 2011/274 esas, 2011/534 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi C.Savcısı ve sanık tarafından istenilmiş olduğundan dava evrakı C.Baş- savcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen kanıtlara, mah- kemenin yargılama sonuçlarına uygun olarak oluşan kanaat ve takdirine göre sanığın, suçun sabit olmadığına ve haksız tahrik hükümlerinin uygulanması gerektiğine yönelik; Cumhuriyet Savcısının sair yerinde görülmeyen temyiz itirazlarının reddine ancak;
+
+1- Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açık- lanan hükümde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak, hapis cezasının adli para cezasına çevrilmesine karar verilmesi,
+2- Hükümden önce 01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle, 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4 ve 9. fıkralarının yeniden düzenlenip, 10. fıkrasının da yürürlükten kaldırılması karşısında, infazda yetkiyi kısıtlayacak şekilde kısa süreli hapis cezasından çevrilen adli para cezasının ödenmemesi halinde hapis cezasının kısmen veya tamamen infaz edileceğinin sanığa ihtar edilmesine karar verilmesi,
+3- CMK.nun 231/11. madde ve fıkrası uyarınca açıklanması geri bırakılan hükmün açıklanmasına karar verilirken; infaza olanak verecek biçimde suça konu av tüfeği ve ekleri hakkında karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, Cumhuriyet Savcısının ve sanığın temyiz itirazları bu iti-
+barla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 22.10.2013 gününde oybirliğiyle karar verildi.
