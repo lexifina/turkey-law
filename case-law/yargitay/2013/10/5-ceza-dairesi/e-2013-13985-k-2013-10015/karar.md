@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/13985 E. , 2013/10015 K.
+
+"İçtihat Metni"Tehdit, 6136 sayılı Kanuna muhalefet ve kamu malına zarar vermek suçlarından sanık ...'in yapılan yargılanması sırasında; İzmir 7. Ağır Ceza Mahkemesiyle İzmir 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 10. Asliye Ceza Mahkemesinin 08/04/2013 gün ve 2012/1457 E. 2013/287 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
