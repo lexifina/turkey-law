@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2012/28237 E. , 2013/20653 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı kununa muhalefet
+HÜKÜM : Sanık ...'in hükümlülüğüne, diğer sanıkların beraatlerine, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Katılan vekilinin sanık ... hakkında kurulan hükme yönelik temyizi üzerine yapılan incelemede;
+Hüküm tarihinde yürürlükte bulunan 5560 sayılı yasa ile değişik 5271 sayılı CMK'nun 231/12.madde fıkrası uyarınca, hükmün açıklanmasının geri bırakılması kararlarına karşı itiraz yasa yoluna başvurulması mümkün olup, kararın temyizi olanaklı bulunmadığından katılan vekilinin temyiz dilekçesi itiraz mahiyetinde kabul edilerek, itiraz incelemesi yapılmak üzere dosyanın incelenmeksizin mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+II- Katılan vekilinin sanıklar ..., ... ve ... hakkında kurulan beraat hükmüne yönelik temyizi üzerine yapılan incelemede ise;
+11.04.2013 tarih ve 28615 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6455 sayılı Yasa'nın 35. maddesi ile değişik 5015 sayılı Yasanın 2/21-c maddesi yollamasıyla 5607 sayılı Yasanın 3/12. maddesi gereğince Enerji Piyasası Düzenleme Kurumundan izin alınmadan; akaryakıt haricinde kalan solvent, madeni yağ, baz yağ, asfalt ve benzeri petrol ürünlerinden akaryakıt üretilmesi veya bunları doğrudan akaryakıt yerine ikmal edilerek üretilmesi, satışa arz edilmesi, satılması, bulundurulması, bu özelliğini bilerek ticari amaçla satın alınması, taşınması veya saklanması fiillerinin de kaçakçılık suçunu oluşturacağı;
+Somut olayda; ticari nitelikte olan yolcu otobüsü şoförü ve muavini olan sanıklar ... ve ...'in, ticari aracın deposuna, ... BoyaLtd.Şti çalışanı sanık ... ile birlikte işyerinde kurulan düzenekle, Tübitak MAM 24.12.2009 tarihli raporuna göre mineral yağ, bitkisel yağ ve organik çözücü (motorin, white spirit) karışımından oluşan, menşei belli olmayan yakıt ikmali yaptıkları esnada yakalanmaları karşısında, eylemin 5015 sayılı yasada düzenlenen petrol kaçakçılığı suçunu oluşturduğu gözetilerek, her bir sanığın olaydaki fonksiyonu değerlendirilerek hukuki durumlarının ayrı ayrı tesbiti ile sonucuna göre karar verilmesi gerekirken, oluş ve dosya içeriğine uygun düşmeyen gerekçeyle yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca istem gibi BOZULMASINA, 23.10.2013 günü oybirliğiyle karar verildi.
