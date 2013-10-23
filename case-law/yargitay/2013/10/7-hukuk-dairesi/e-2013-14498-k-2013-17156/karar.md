@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/14498 E. , 2013/17156 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 111 ada 6 parsel sayılı 1.669,12 m2 yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ..., satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava temyiz konusu 111 ada 6 parsel sayılı taşınmaz üzerinde, tespit gününde, 3402 Sayılı Kadastro Kanunu'nun 14. maddesinde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının yararına gerçekleştiğinin davacı ... tarafından ispatlanamadığı mahkemece yapılan keşif uygulama ve toplanıp değerlendirilen deliller ile belirlenmiştir. Bu nedenler ve karar yerinde gösterilen diğer gerekçelere göre, davacı ...'in yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 23.10.2013 tarihinde oybirliğiyle karar verildi.
