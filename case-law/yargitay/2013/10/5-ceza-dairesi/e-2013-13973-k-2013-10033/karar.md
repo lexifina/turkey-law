@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/13973 E. , 2013/10033 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'ın yapılan yargılanması sırasında; Bitlis Ağır Ceza Mahkemesiyle Ahlat Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bitlis Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ahlat Sulh Ceza Mahkemesinin 07/03/2013 gün ve 2012/99 E. 2013/53 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
