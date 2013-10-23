@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14038 E. , 2013/10029 K.
+
+"İçtihat Metni"Görevi yaptırmamak için direnme suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Salihli 2. Asliye Ceza Mahkemesiyle İzmir 12. Ağır (TMK'nın 10. maddesiyle görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 12. Ağır (TMK'nın 10. maddesiyle görevli) Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Salihli 2. Asliye Ceza Mahkemesinin 06/02/2013 gün ve 2013/130 E. 2013/72 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
