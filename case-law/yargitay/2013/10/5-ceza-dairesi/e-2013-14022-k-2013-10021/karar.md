@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14022 E. , 2013/10021 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'ün yapılan yargılanması sırasında; Sarayköy Sulh Ceza Mahkemesiyle Denizli 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sarayköy Sulh Ceza Mahkemesinin 09/12/2010 gün ve 2009/344 E. 2010/352 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
