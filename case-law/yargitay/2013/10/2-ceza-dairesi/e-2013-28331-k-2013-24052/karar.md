@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2013/28331 E. , 2013/24052 K.
+
+"İçtihat Metni"
+
+Hırsızlık malını bilerek satın almak suçundan sanık ...'nın, 765 sayılı Türk Ceza Kanunu'nun 512/1 ve 522. maddeleri uyarınca 7 ay 15 gün hapis ve 660,00 Türk lirası adlî para cezaları ile cezalandırılmasına, 5237 sayılı Türk Ceza Kanunu'nun 53. maddesi gereğince belli haklardan yoksun bırakılmasına dair ALTINTAŞ Asliye Ceza Mahkemesinin 18/01/2011 tarihli ve 2009/181 esas, 2011/30 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 19/08/2013 gün ve 13095/51737 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 05/09/2013 gün ve 289046 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, suç tarihi 27/08/2004 olan somut olayda, 765 sayılı Kanun'un lehe olduğu kabul edildiği hâlde 5237 sayılı Kanun'un 53. maddesi gereğince hak yoksunluğuna karar verilerek karma uygulama yapılmasında isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Sanık hakkında 27.08.2004 tarihinde işlediği cürüm eşyasını satın almak suçundan, 765 sayılı TCK.'nun lehe olduğu kabul edilerek kurulan hükümde, karma uygulama ile 5237 sayılı TCK.'nın 53/1.maddesinde sayılan hak yoksunluklarına hükmolunması nedeniyle kanun yararına bozma istemi yerinde görüldüğünden, (ALTINTAŞ) Asliye Ceza Mahkemesinden verilip kesinleşen, 18.01.2011 gün ve 2009/181, 2011/30 sayılı kararın, 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesinin 3.fıkrası uyarınca BOZULMASINA, aynı maddenin 4.fıkra (d) bendinin verdiği yetkiyle, hükümde yer alan, 5237 sayılı TCK.'nun 53.maddesinde sayılan haklardan yoksun bırakılmasına ilişkin kısmın hüküm fıkrasından ÇIKARTILMASINA, hükmün diğer bölümlerinin aynen korunmasına, 23.10.2013 tarihinde oybirliğiyle karar verildi.
