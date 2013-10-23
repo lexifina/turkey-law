@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14003 E. , 2013/10097 K.
+
+"İçtihat Metni"Kamu görevlisinin resmi belgede sahteciliği ve 5490 sayılı Yasaya aykırılık suçlarından sanıklar ..., ... ve ...'nun yapılan yargılanmaları sırasında; Yomra (kapatılan) Asliye Ceza Mahkemesiyle Trabzon 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Trabzon 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yomra (kapatılan) Asliye Ceza Mahkemesinin 14/09/2010 gün ve 2010/74 E. 2010/88 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
