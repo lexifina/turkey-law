@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/13128 E. , 2013/14159 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali ve tahliye
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali ve tahliye davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibine vaki itirazın iptali ve tahliye istemine ilişkindir. Mahkemece davanın reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+1- Dosya kapsamına, toplanan delillere hükmün dayandığı gerekçelere ödeme emrinin 23.01.2013 tarihinde tebliğ edilip, temerrüt nedeniyle tahliye davasının 30 günlük yasal süre dolmadan 20.02.2013 tarihinde açılmış bulunmasına göre davacı vekilinin tahliyeye ilişkin temyiz itirazları yerinde değildir.
+2-Davacı vekilinin alacağa ilişkin temyiz itirazlarına gelince; Davacı tarafından 20.10.2012 başlangıç tarihli kira akdine dayanılarak 17.01.2013 tarihinde başlatılan icra takibinde 18.500-TL kira alacağı ile işlemiş faizin tahsili istenilmiştir. Ödeme emrinin tebliği üzerine davalı borçlu, yasal süresinde takibe ve borca itiraz etmiştir. İİK.67. maddesi uyarınca takip talebine itiraz edilen alacaklı itirazın tebliğ tarihinden itibaren 1 sene içerisinde mahkemeye başvurarak genel hükümler dahilinde alacağının varlığını ispat etmek suretiyle itirazın iptalini talep edebilir. İtirazın iptali istemi için ödeme süresinin geçmesinin beklenmesine gerek yoktur. Mahkemece itirazın iptali isteği konusunda inceleme yapılarak sonucuna göre karar verilmesi gerekirken yazılı gerekçe ile itirazın iptali isteğini de kapsar biçimde davanın reddine karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda 1 nolu bentte yazılı nedenlerle tahliye davasının reddine ilişkin hükmün ONANMASINA, 2. bentte yazılı nedenlerle itirazın iptali istemine yönelik davanın reddine ilişkin hükmün BOZULMASINA ve onanan kısım için temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 23.10.2013 tarihinde oybirliğiyle karar verildi.
