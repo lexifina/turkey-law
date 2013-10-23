@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14481 E. , 2013/10086 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar ... ve ...'nun yapılan yargılanmaları sırasında; Kayseri 1. Ağır Ceza Mahkemesiyle Ankara 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 10. Ağır Ceza Mahkemesinin 21/02/2012 gün ve 2012/30 E. 2012/29 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
