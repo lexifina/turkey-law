@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/13912 E. , 2013/10043 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı olarak girme suçundan sanık ...'nin yapılan yargılanması sırasında; Bartın Ağır Ceza Mahkemesiyle Bartın Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bartın Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bartın Ağır Ceza Mahkemesinin 09/05/2013 gün ve 2013/80 E. 2013/75 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
