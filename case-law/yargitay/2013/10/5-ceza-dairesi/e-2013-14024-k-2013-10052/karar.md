@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14024 E. , 2013/10052 K.
+
+"İçtihat Metni"Yaralama suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Konya 1. Ağır Ceza Mahkemesiyle Konya 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 1. Ağır Ceza Mahkemesinin 05/06/2013 gün ve 2013/228 E. 2013/260 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
