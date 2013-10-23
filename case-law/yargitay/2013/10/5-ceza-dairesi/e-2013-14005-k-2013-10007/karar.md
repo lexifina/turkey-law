@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14005 E. , 2013/10007 K.
+
+"İçtihat Metni"Bilişim sistemlerine hukuka aykırı olarak girme ve orada kalma suçundan sanık ...'nin yapılan yargılanması sırasında; Trabzon 3. Sulh Ceza Mahkemesiyle Pendik 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Pendik 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon 3. Sulh Ceza Mahkemesinin 25/12/2012 gün ve 2012/611 E. 2012/864 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
