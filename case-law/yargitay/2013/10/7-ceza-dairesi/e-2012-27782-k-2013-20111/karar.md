@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2012/27782 E. , 2013/20111 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı kanuna muhalefet
+HÜKÜM : Sanığın beraatine, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Duruşmadan haberdar olduğu halde 5271 sayılı CMK.nun 237 ve 238.maddeleri uyarınca usulüne uygun olarak kamu davasına katılmayan şikayetçi vekilinin hükmü temyiz etmeye hakkı bulunmadığından, temyiz inceleme isteğinin 1412 sayılı CMUK'nun 317.maddesi uyarınca REDDİNE, 23.10.2013 günü oybirliğiyle karar verildi.
