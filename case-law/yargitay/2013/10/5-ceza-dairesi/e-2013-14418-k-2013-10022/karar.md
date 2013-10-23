@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14418 E. , 2013/10022 K.
+
+"İçtihat Metni"Hakaret, mala zarar verme ve konut dokunulmazlığını ihlal suçlarından sanık ...'nun yapılan yargılanması sırasında; Ilgın Asliye Ceza Mahkemesiyle Akşehir Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Akşehir Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ilgın Asliye Ceza Mahkemesinin 02/04/2013 gün ve 2012/14 E. 2013/128 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
