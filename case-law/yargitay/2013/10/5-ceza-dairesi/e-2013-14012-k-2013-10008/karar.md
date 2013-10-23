@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14012 E. , 2013/10008 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'ün yapılan yargılanması sırasında; Bursa 10. Asliye Ceza Mahkemesiyle İstanbul 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesine ve Bursa 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 3. Asliye Ceza Mahkemesinin 15/10/2012 gün ve 2011/189 E. 2012/694 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
