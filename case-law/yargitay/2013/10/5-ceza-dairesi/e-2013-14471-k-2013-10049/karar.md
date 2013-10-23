@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14471 E. , 2013/10049 K.
+
+"İçtihat Metni"Yaralama ve mala zarar verme suçlarından sanıklar ..., ... ve ...'nin yapılan yargılanmaları sırasında; Boyabat Asliye Ceza Mahkemesiyle Boyabat Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Boyabat Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Boyabat Ağır Ceza Mahkemesinin 21/05/2013 gün ve 2013/38 E. 2013/48 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
