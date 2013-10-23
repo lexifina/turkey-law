@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/13940 E. , 2013/10059 K.
+
+"İçtihat Metni"İnsan ticareti yapma suçundan sanıklar ... ve ...'nin yapılan yargılanmaları sırasında; İzmir 7. Ağır Ceza Mahkemesiyle İzmir 12. Ağır (TMK'nın 10. maddesiyle görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesine ve İzmir 12. Ağır (TMK'nın 10. maddesiyle görevli) Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 7. Ağır Ceza Mahkemesinin 01/03/2013 gün ve 2013/44 E. 2013/65 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
