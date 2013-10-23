@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/13954 E. , 2013/10025 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma ve sağlama suçundan sanık ...'nın yapılan yargılanması sırasında; Uşak 2. Ağır Ceza Mahkemesiyle Uşak 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Uşak 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uşak 1. Asliye Ceza Mahkemesinin 01/07/2013 gün ve 2013/395 E. 2013/266 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
