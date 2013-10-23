@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2013/26690 E. , 2013/25638 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+K A R A R
+
+Dava ticari şirketteki hisse devir sözleşmesinden kaynaklanan uyuşmazlığa ilişkindir.
+Tarafların sıfatına ve uyuşmazlığın niteliğine göre kararın temyizen incelenmesi görevi 2797 sayılı Yargıtay Kanununun 14.maddesi uyarınca 11.Hukuk Dairesinindir.
+SONUÇ: Dosyanın görevli Yargıtay Yüksek 11.Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 23.10.2013 gününde oybirliğiyle karar verildi.
