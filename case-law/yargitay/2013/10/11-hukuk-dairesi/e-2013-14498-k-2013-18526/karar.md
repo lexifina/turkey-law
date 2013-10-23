@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/14498 E. , 2013/18526 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 31. Asliye Ticaret Mahkemesi’nce verilen 15/05/2013 tarih ve 2012/302-2013/155 sayılı kararın Yargıtayca incelenmesi davalı ... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin ticaret sicilinden terkin edilen İl Metal Sanayi ve Ticaret Ltd. Şti.'den olan alacağını tahsil etmek amacıyla adı geçen şirket hakkında icra takibi başlattığını, takibe itiraz üzerine itirazın iptali davası açtıklarını ve bu davanın halen derdest olduğunu, buna karşın yargılama sırasında borçlu şirketin tasfiye ve terkin edildiğini öğrendiklerini ileri sürerek, adı geçen şirketin ihyasına karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, ayrı ayrı davanın reddini savunmuşlardır.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, ihyası istenen şirket hakkında açılmış ve derdest olan bir davanın bulunduğu ve tasfiye işlemlerinin eksiksiz olarak tamamlanmadığı gerekçesiyle, davanın kabulü ile İl Metal Sanayi ve Ticaret Ltd. Şti.'nin ihyasına karar verilmiştir.
+Kararı, davalı ... vekili temyiz etmiştir.
+Dava, limited şirketin ihyası istemine ilişkin olup, davalı ... Sicili Müdürlüğü'nün, yasal hasım konumunda bulunduğu ve bu suretle yargılama giderleri ve vekalet ücretinden sorumlu olmadığı göz önüne alınmaksızın, hakkında yargılama gideri ve vekalet ücretine hükmedilmesi doğru görülmediğinden kararın bu nedenle bozulması gerekir ise de, yapılan yanlışlığın giderilmesi yeniden yargılama yapmayı gerektirmediğinden kararın HUMK'nın 438/7 maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... Sicili Müdürlüğü vekilinin temyiz itirazının kabulüyle, kararın hüküm fıkrasının 2. bendinde yer alan “davalılardan müştereken ve müteselsilen tahsili” ibaresinin çıkarılarak yerine “davalı ...'den tahsili” ibaresinin eklenmesine, 3. ve 4. bentlerinde yer alan "davalılardan müştereken ve müteselsilen" ibaresinin hüküm fıkrasından ayrı ayrı çıkarılarak, yerlerine "davalı ...'den" ibaresinin eklenmesine hükmün düzeltilmiş bu şekliyle ONANMASINA, ödediği temyiz peşin harcın isteği halinde temyiz eden davalı ...'ne iadesine, 23.10.2013 tarihinde oybirliğiyle karar verildi.
