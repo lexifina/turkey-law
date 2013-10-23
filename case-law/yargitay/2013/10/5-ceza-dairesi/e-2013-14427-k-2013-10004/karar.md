@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14427 E. , 2013/10004 K.
+
+"İçtihat Metni"İftira suçundan sanık ...'ın yapılan yargılanması sırasında; Konya 4. Asliye Ceza Mahkemesiyle Burdur Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Konya 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burdur Asliye Ceza Mahkemesinin 15/03/2013 gün ve 2012/457 E. 2013/255 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
