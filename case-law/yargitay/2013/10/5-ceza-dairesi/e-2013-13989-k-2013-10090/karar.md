@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/13989 E. , 2013/10090 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve görevi kötüye kullanma suçlarından sanıklar ..., ... ve ...'ın yapılan yargılanmaları sırasında; Akdağmadeni Asliye Ceza Mahkemesiyle Yozgat Ağır Ceza Mahkemesi arasında oluşan olumsuz zımni görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Yozgat Ağır Ceza Mahkemesinin itiraz üzerine verdiği 06/05/2013 gün ve 2013/213 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Akdağmadeni Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yozgat Ağır Ceza Mahkemesinin 06/05/2013 gün ve 2013/213 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
