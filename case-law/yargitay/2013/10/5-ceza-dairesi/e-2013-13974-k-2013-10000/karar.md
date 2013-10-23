@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/13974 E. , 2013/10000 K.
+
+"İçtihat Metni"Zimmet suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bursa 7. Asliye Ceza Mahkemesiyle Bursa 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre Bursa 7. Asliye Ceza Mahkemesinin görevsizlik kararına karşı sanıklar müdafiileri tarafından 19/04/2013 ve 22/04/2013 tarihli dilekçelerle itiraz edilmiş olduğu, bu itirazların usulünce ağır ceza mahkemesince incelenerek kararın kesinleşmesi sağlanmadan dosyanın dairemize gönderildiği, bu haliyle henüz görev ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
