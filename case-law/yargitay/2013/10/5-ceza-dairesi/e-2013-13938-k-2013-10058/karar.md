@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/13938 E. , 2013/10058 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; İstanbul 15. Asliye Ceza Mahkemesiyle ... 33. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 15. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 33. Asliye Ceza Mahkemesinin 09/04/2010 gün ve 2009/370 E. 2010/207 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/10/2013 tarihinde oybirliğiyle karar verildi.
