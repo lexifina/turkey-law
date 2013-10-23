@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14409 E. , 2013/10006 K.
+
+"İçtihat Metni"5188 sayılı Kanuna muhalefet suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul Anadolu 24. Sulh Ceza Mahkemesiyle ... 8. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 24. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 8. Sulh Ceza Mahkemesinin 05/12/2012 gün ve 2012/1134 E. 2012/1244 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
