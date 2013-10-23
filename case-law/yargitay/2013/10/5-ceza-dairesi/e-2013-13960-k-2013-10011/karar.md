@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/13960 E. , 2013/10011 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; ... 12. Ağır Ceza Mahkemesiyle ... 30. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 30. Asliye Ceza Mahkemesinin 25/03/2013 gün ve 2013/4 E. 2013/121 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
