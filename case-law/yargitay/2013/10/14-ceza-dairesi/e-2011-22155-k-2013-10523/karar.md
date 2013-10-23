@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/22155 E. , 2013/10523 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ...'ın yapılan yargılaması sonunda; atılı suçtan görülen davaların düşmesine dair ... Ağır Ceza mahkemesinden verilen 14.01.2010 gün ve 2009/192 Esas, 2010/4 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükmün incelenmesinde;
+Mağdurun düzeltilmiş yaşının 15-18 arası olması ve sanıkla rızası ile birlikte bulunması nedeniyle TCK.nın 109. maddesindeki hukuka aykırı davranıştan söz edilemeyeceği, bu nedenle suçun unsurlarının oluşmadığı gözetilerek, sanıkların mağdureye yönelik kişiyi hürriyetinden yoksun kılma eyleminden beraati yerine kamu davasının düşmesine karar verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihet yeniden yargılamayı gerektirmediğinden, CMUK.nın 322. maddesinin verdiği yetkiye dayanılarak hükümlerde yer alan “sanıklar hakkındaki kamu davasının 5271 sayılı CMK.nın 223/8. maddesi uyarınca DÜŞÜRÜLMESİNE” ibaresinin çıkartılıp, yerine “sanıkların atılı suçtan 5271 sayılı CMK.nın 223/2. maddesi uyarınca beraatine” ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 23.10.2013 tarihinde oybirliğiyle karar verildi.
