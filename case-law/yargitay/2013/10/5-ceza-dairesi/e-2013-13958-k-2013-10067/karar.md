@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/13958 E. , 2013/10067 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanıklar ..., ... ve ...'nın yapılan yargılanmaları sırasında; Erzurum 3. Ağır Ceza Mahkemesiyle Çat Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çat Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzurum 3. Ağır Ceza Mahkemesinin 10/06/2013 gün ve 2013/127 E. 2013/132 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2013 tarihinde oybirliğiyle karar verildi.
