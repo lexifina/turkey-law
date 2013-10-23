@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/14964 E. , 2013/15204 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : 5237 sayılı TCK.nun 203/1, 53/a-b-c-d-e maddeleri uyarınca 1 yıl hapis cezası
+
+Katılan vekilinin sanıklardan ... hakkında verilmiş olan beraat kararını temyiz ettiği ancak 11.02.2011 tarihli dilekçe ile temyizden vazgeçtiği, mahkemenin de 01.03.2011 tarihli ek kararı ile temyizi reddettiği görülmekle; sanık ...'a hasren yapılan temyiz incelemesinde;
+Sanığın işyeri hakkında birden çok kez mühürleme ve mühür bozma tutanağı düzenlendiği, yapılan UYAP sorgulamasında hakkında bazıları devam eden davaların açıldığı, sanığın ayrıca işyerini kiraya verdiği ... hakkında da açılmış davalar olduğu, Yargıtay 5. Ceza Dairesinin 27.11.2012 tarih, 2012/3636-12146 ve Dairemizin 19.06.2013 tarih, 2012/11963-2013/10400 sayılı kararlarında sanık ... hakkında suç duyurularının akıbetinin araştırılmasına ve mümkünse dosyaların birleştirilmesine karar verildiği görülmekle; her iddianameye kadar olan eylemlerin zincirleme biçimde işlenmiş bir suçu iddianameden sonraki eylemlerin ise ayrı suçu oluşturacağı gözetilerek, sanık ve ... hakkında açılmış dava dosyaları getirtilip incelenerek, irtibatlı dosyaların mümkünse birleştirilmesi, değilse gerekli belgelerin onaylı örneklerinin dosya içerisine alınması ve sanığın ... ile eylem ve fikir birliği içinde hareket edip etmediği de araştırılarak sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 23.10.2013 gününde oybirliği ile karar verildi.
