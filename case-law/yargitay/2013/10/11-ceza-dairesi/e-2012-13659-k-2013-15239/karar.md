@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/13659 E. , 2013/15239 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1- Asıl karar; beraat
+2- Ek karar; katılan vekilinin temyiz talebinin reddi
+
+1- Yokluğunda verilen hükmü, yasal süresinden sonra temyiz ettiği anlaşılan katılan vekilinin temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 315. maddesi uyarınca reddine dair yerel mahkemenin 30.06.2008 gün ve 2007/170 Esas, 2008/118 karar sayılı ek kararında ve sanık hakkında resmi belgede sahtecilik suçundan ise elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı mahkemece dosya içeriğine uygun şekilde gerekçeleri gösterilerek kabul ve takdir kılınmış ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,
+2- Cumhuriyet savcısının dolandırıcılık suçundan kurulan beraat hükmüne ilişkin temyiz itirazlarının incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 24.10.2013 gününde oybirliğiyle karar verildi.
