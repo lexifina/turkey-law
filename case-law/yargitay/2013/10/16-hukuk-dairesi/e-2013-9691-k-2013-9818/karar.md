@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/9691 E. , 2013/9818 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Çamyazı Köyü çalışma alanında bulunan temyize konu 262 ada 3 parsel sayılı 18758.40 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altındaki yerlerden olduğu belirtilerek ham toprak vasfıyla davalı ... tespit edilmiştir. Davacı ..., hibe ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın bir bölümünün adına tescili istemi ile dava açmıştır. Mahkemece Dairemizin usule ilişin bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, 262 ada 3 parsel sayılı taşınmazın fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen 5272.74 metrekare yüzölçümündeki bölümünün tarla vasfıyla davacı ... adına tesciline, kalan bölümün tespit gibi davalı ... tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 24.10.2013 gününde oybirliği ile karar verildi.
