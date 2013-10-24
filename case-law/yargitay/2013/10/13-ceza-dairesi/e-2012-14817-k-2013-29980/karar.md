@@ -1,0 +1,13 @@
+(Kapatılan)13. Ceza Dairesi 2012/14817 E. , 2013/29980 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın hapis cezasıyla mahkumiyetinin yasal sonucu olarak TCK'nın 53/1. maddesindeki hak yoksunluklarına hükmedilmemiş ise de, bu hususun infaz aşamasında gözetilmesi mümkün görülmüş; gerekçeli karar başlığında katılan PTT Genel Müdürlüğü'nün yazılmaması ise mahallinde giderilebilir bir eksiklik olarak kabul edilmiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1)Kırşehir 2. Asliye Ceza Mahkemesi'nin 23/02/2006 tarih ve 2005/100 Esas, 2006/46 Karar sayılı kararı ile sanık hakkında yalan beyan suçundan verilen hapis cezasına ilişkin ilamın tekerrüre esas olduğu halde, sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nın 58/6-7. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesi gerektiğinin gözetilmemesi;
+2)Suçtan zarar gören PTT Genel Müdürlüğü vekilinin katılma talebinde bulunmasına karşın, PTT Genel Müdürlüğü yerine Alanya PTT Müdürlüğü'nün katılan olarak kabulüne karar verilmesi; kendisini vekille temsil ettiren katılan idare yararına karar tarihindeki Avukatlık Asgari Ücret Tarifesi gereğince vekâlet ücretine hükmedilmesi gerektiğinin gözetilmemesi;
+Bozmayı gerektirmiş, sanık ... müdafii ile katılan PTT Genel Müdürlüğü vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye kısmen uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, PTT Genel Müdürlüğü'nün suçtan zarar gördüğü ve davaya katılma hakkı olduğu, dolayısıyla hükmü temyiz edebileceği; diğer yandan sanık aleyhine temyiz talebinde bulunulduğu anlaşılmakla, hüküm fıkrasına “575,00 TL vekalet ücretinin sanıklardan alınarak, kendisini vekille temsil ettiren katılan PTT Genel Müdürlüğü'ne verilmesine” ve “ sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nın 58/6-7. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” tümcelerinin eklenmesi suretiyle eleştiriler dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24/10/2013 tarihinde oy birliğiyle karar verildi.
