@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/9714 E. , 2013/9855 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Uran Köyü çalışma alanında bulunan temyize konu 104 ada 8 parsel sayılı 13414,90 metrekare yüzölçümündeki taşınmaz Toprak Tevzi Komisyonunca oluşturulan tapu kaydı nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Yargılama sırasında ..., ... davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 104 ada 8 parsel sayılı taşınmazın 2396,20 metrekare yüzölçümündeki bölümünün sınırlandırılarak mera vasfı ile özel siciline kayıt ve tesciline, 104 ada 8 parsel sayılı taşınmazın kalan kısmının kadastro tespiti gibi tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 24.10.2013 gününde oybirliği ile karar verildi.
