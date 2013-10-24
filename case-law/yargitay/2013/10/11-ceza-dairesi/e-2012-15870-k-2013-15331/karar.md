@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/15870 E. , 2013/15331 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : 5237 sayılı TCK'nun 203/1, 62, 53, 51. maddeleri gereğince 5 ay hapis cezası ile cezalandırılması ve cezanın ertelenmesi
+
+Tekerrüre esas ve ertelemeye engel geçmiş hükümlülüğü bulunan sanık hakkında, cezanın ertelenmesine karar verilmesi ve tekerrür hükümlerinin uygulanmaması isabetsizlikleri karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+I- Ruhsatsız olması nedeniyle 29.01.2009 tarihinde işyeri mühürlenen sanığın, 05.02.2009 tarihinde yapılan kontrolde mührü bozarak işyerinde faaliyete devam ettiğinin tespit edildiği iddiasıyla açılan kamu davasında, UYAP üzerinden yapılan sorgulamada sanığın ayrıca 18.03.2009, 15.04.2009 ve 24.04.2009 tarihlerinde de mühür bozma suçunu işlediği iddiasıyla farklı mahkemelere kamu davalarının açıldığının anlaşılması karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde belirlenebilmesi ve mükerrer yargılama yapılmaması açısından; iddianame içerik ve tarihlerine göre eylemlerin aynı eylemler olup olmadığının ve hukuki kesintinin gerçekleşip gerçekleşmediğinin saptanması amacıyla Bursa 4. Asliye Ceza Mahkemesinin 2009/830, 2009/1197 ve Bursa 3. Asliye Ceza Mahkemesinin 2009/694 esas sayılı dava dosyalarının celp edilerek derdest olması ve muvafakat verilmesi halinde davaların birleştirilmesi, aksi takdirde ilgili dosyanın bu davayı ilgilendiren kısımlarının onaylı örnekleri dosya içerisine konulup sonucuna göre, suç ve iddianame tarihleri de nazara alınarak zincirleme suç hükümlerinin uygulanıp uygulanmayacağının karar yerinde tartışılması ve sonucuna göre sanığın hukuki durumun takdir ve tayini gerekirken, eksik incelemeyle yazılı şekilde mahkumiyet hükmü kurulması,
+II- Kabule göre de;
+Kısa süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK’nun 53/1. maddesinin uygulanamayacağı gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 24.10.2013 gününde oybirliğiyle karar verildi.
