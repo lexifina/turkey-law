@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2012/6267 E. , 2013/5729 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Tekstil İç ve Dış Tic. Konf. Mağ. San. Tic. Ltd.Şti. arasındaki davadan dolayı ... 2. Asliye Ticaret Mahkemesince verilen 22.02.2012 gün ve 2009/598-2012/136 sayılı hükmün Yargıtayca incelenmesi taraf vekillerince istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahkemece 162.705,60 TL alacağın davalıdan tahsiline karar verilmiş, karar taraf vekillerince temyiz edilmiştir.
+Davalı vekilince temyiz dilekçesi verilirken temyiz karar ilâm harcı nispi olarak değil, maktu 21,15 TL olarak yatırılmıştır.
+492 Sayılı Harçlar Kanunu’nun 15. maddesinde yargı harçlarının (1) sayılı tarifede yazılı işlemlerden değer ölçüsüne göre nispi esas üzerinden alınacağı, 16. maddesinde değer ölçüsüne göre harca tabi işlemlerde (1) sayılı tarifede yazılı değerlerin esas olduğu, 28/a maddesinde karar ve ilâm harçlarının 1/4’ünün peşin alınacağı, 32. maddesinde yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemlerin yapılamayacağı, (1) sayılı tarifenin A.III.1.a maddesinde konusu belli bir değerle ilgili bulunan davalarda esas hakkında karar verilmesi halinde hüküm altına alınan anlaşmazlık konusu değer üzerinden binde 59.4 oranında karar ve ilâm harcının alınacağı, A.III.1.e maddesinde de Yargıtay’ın tasdik veya işin esasını hüküm altına aldığı kararlar içinde aynı oranda karar ve ilâm harcının alınacağı düzenlenmiştir.
+Yukarıdaki hükümlere göre mahkemece hüküm altına alınan 162.705,60 TL üzerinden binde 59.4 oranında 9.664,71 TL nispi harç hesaplanıp bu miktarın 1/4’ü oranında 2.416,17 TL nispi temyiz karar ilâm harcının temyiz başvurusu sırasında peşin olarak alınması gerekirken mahkemece temyiz karar ilâm harcı 2.416,17-21,15=2.395,02 TL eksik alınmıştır.
+6100 Sayılı HMK’nın geçici 3. maddesinin yollamasıyla uygulanması gereken 1086 Sayılı HUMK’nın 434/III. maddesinde temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamının ödeneceği, bunların eksik ödenmiş olduğu sonradan anlaşılırsa kararı veren hakim veya mahkeme başkanı tarafından verilecek 7 günlük kesin süre içinde tamamlanması gerektiği, aksi halde temyizden vazgeçmiş sayılacağı hususunun temyiz edene yazılı olarak bildirileceği, verilen süre içinde harç ve giderler tamamlanmadığı takdirde kararın temyiz edilmemiş sayılacağına karar verileceği düzenlenmiştir.
+Mahkemece eksik alınan harcın tamamlatılması için HUMK’nın 434/III. maddesinde belirtilen şekilde işlem yapılması gerektiğinden dosyanın mahalline iadesi gerekmiştir.
+SONUÇ: Eksik alınan harcın tamamlatılması için HUMK’nın 434/III. maddesinde belirtilen şekilde işlem yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 24.10.2013 gününde oybirliğiyle karar verildi.
