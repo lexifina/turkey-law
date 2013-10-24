@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2012/21633 E. , 2013/25435 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık ve genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+Sanığın kavga sonrasında tabancayla havaya ateş etmesi şeklinde gerçekleşen eyleminin silahla tehdit suçunu oluşturup oluşturmayacağının tartışılmaması karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan temyiz itirazları yerinde görülmediğinden reddine, ancak;
+1- Suç tarihi itibariyle 5252 sayılı Yasanın 4, 5/2. maddeleri uyarınca temel adli para cezasının 450 TL'den fazla olamayacağı gözetilmeden, suç tarihinde yürürlükte olmayıp 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasayla değişik 6136 sayılı Yasanın 13/1. madde ve fıkrasına göre adli para cezasının fazla tayini,
+2- Sanık hakkında, hükümde mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının gösterilmesi ile yetinilmesi gerekirken, ayrıca infazı sınırlar biçimde denetim süresinin de belirlenmesi,
+
+3- Sanıkların sebep oldukları yargılama giderinden sorumlu tutulmaları gerektiği gözetilmeden, CMK.nun 326. maddesine aykırı olarak müştereken tahsiline karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca tayin edilen ''1 yıl hapis ve 30 gün adli para cezası ile cezalandırılmasına, TCK.nun 62. maddesinin uygulanması ile 10 ay hapis ve 25 gün adli para cezası ile cezalandırılmasına, sanığa verilen 25 gün adli para cezasının TCK.nun 52. maddesi uyarınca, sanığın sosyal ve ekonomik durumu dikkate alınarak günlüğü 20 TL’den 500 TL adli para cezasına çevrilmesine'' ilişkin kısmın çıkarılarak sanığın ''6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca 1 yıl hapis ve 450 TL adli para cezası ile cezalandırılmasına, TCK.nun 62. maddesinin uygulanması ile 10 ay hapis ve 375 TL adli para cezası ile cezalandırılmasına'' ibaresinin yazılması ve tekerrür hükümlerinin uygulandığı bölümden "takdiren 1 yıl süre ile" ibaresinin çıkarılması ile hükmün yargılama gideri ile ilgili bölümü çıkarılarak "her iki sanık için ortak yapılan yargılama giderinin sanıklardan eşit olarak tahsiline'' yazılmak suretiyle sair yönleri usul ve yasaya uygun olan hükmün (DÜZELTİLEREK ONANMASINA), 24.10.2013 gününde oybirliğiyle karar verildi.
