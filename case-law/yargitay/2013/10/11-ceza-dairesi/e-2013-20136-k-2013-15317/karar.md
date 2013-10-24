@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/20136 E. , 2013/15317 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- 5252 sayılı Türk Ceza Kanunun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca suç tarihinde yürürlükte bulunan 765 sayılı Yasa ile sonradan yürürlüğe giren 5237 sayılı Yasanın ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe Yasanın belirlenmesi gerektiği ve temel cezanın alt sınırdan tayini durumunda 765 sayılı TCK'nun 342/1 ve 5237 sayılı TCK'nun 204/1. maddeleri uyarınca hükmolunacak cezalar eşit ise de 5237 sayılı TCK'nun 53. maddesinde düzenlenen ve kararda gösterilmemiş olsa bile hapis cezasına mahkumiyetinin kanuni sonucu olarak uygulanan hak yoksunluğuna ilişkin güvenlik tedbirlerinin 765 sayılı Kanunda bulunmaması nedeniyle 5237 sayılı TCK'nun aleyhe olduğu gözetilmeden 5237 sayılı TCK'daki cezanın üst sınırının daha az olduğundan bahisle yazılı şekilde hüküm kurulması,
+2- Resmi belgede sahtecilik suçundan mahkumiyet kararı tesis edilirken, anılan suçun yanında elektrik hırsızlığı suçundan da bahsedilmesi
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, lehe yasa belirlenmesinin yapıldığı fıkranın tümden çıkarılmak, "elektrik hırsızlığı", “5237 SY.TCK 61”, "5237 sayılı TCK'nun 204/1" ve “5237 sayılı TCK'nun 62. maddesinin” ibareleri yerine sırası ile "resmi belgede sahtecilik" "765 sayılı TCK'nun 29.", “765 sayılı TCK'nun 342/1.” ve "765 sayılı TCK'nun 59. maddesinin” ibareleri eklenilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 24.10.2013 gününde oybirliği ile karar verildi.
