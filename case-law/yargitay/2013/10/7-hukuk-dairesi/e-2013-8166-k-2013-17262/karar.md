@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/8166 E. , 2013/17262 K.
+
+"İçtihat Metni"
+1-Davalı ... ve ... vekili olarak hükmü temyiz eden Avukat ...'ın vekaletnamesi dosyada bulunmamaktadır. Vekaletname varsa baro pulu yapıştırılmış aslının ya da harçlandırılmış onaylı örneğinin getirtilerek dosyaya konulması, aksi halde aleyhindeki mahkeme hükmünün davalı ... ve ...'e 7201 sayılı Tebligat Kanunu ve Tüzüğüne uygun olarak tebliği, temyiz süresinin beklenilmesi,
+2-Davalılar ..., ... ve ... adına aynı çalışma alanı içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliği yoluyla başkaca taşınmaz mal tespit ya da tescil edilip edilmediği Kadastro Müdürlüğü, Tapu Sicil Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorulup saptanmalı, tespit edilen taşınmazlar varsa sözü edilen taşınmazların kesinleşme tarihlerini gösterecek şekilde tespit tutanak suretleri ile varsa dayanağı belgelerin, davalı iseler dava dosyalarının mahkemesinden getirtilerek dosyaya konulması, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE,24.10.2013 gününde oybirliğiyle karar verildi.
