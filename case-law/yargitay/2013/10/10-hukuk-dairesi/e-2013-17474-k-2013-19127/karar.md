@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/17474 E. , 2013/19127 K.
+
+"İçtihat Metni".. adına Av. ....ile 1-...adına Av. ... 2-...... adına Av. ... aralarındaki hizmet tespiti davası nedeniyle verilen.....18.04.2013 gün 2012/213 E. 2013/327 K. sayılı hükmünün davalı Kurum vekili tarafından temyizi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılardan .... dosyada mevcut ticaret sicil adresi “.....” olduğu halde; hatalı olarak bu adres dışında başka bir adrese Tebligat Kanunu m.35'e göre tebligat yapıldığı görülmüştür.
+Mahkemece, davalı....'nin ticaret sicilindeki kayıtlı adresine (....) gerekçeli kararın tebliğinin yapılması; bu mümkün olmadığı takdirde Tebligat Kanunu m.35 uyarınca yöntemine uygun tebligat yapılması ile temyiz süresi geçtikten sonra ve gerektiğinde 6100 sayılı Hukuk Usulü Muhakemeleri Kanununun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulu Muhakemeleri Kanunu m.432 prosedürü iştetildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 24.10.2013 gününde oybirliği ile karar verildi.
