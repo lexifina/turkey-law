@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/5485 E. , 2013/17273 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından duruşmalı, davalı tarafından duruşmasız olarak istenilmekle, temyiz istemlerinin süresinde olduğu anlaşıldı, davacının duruşma istemi masraf yokluğundan reddedilerek incelemesinin duruşmasız yapılmasına karar verildi. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, 13.Hukuk Dairesi'nin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma kapsamı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına göre mahkemece oluşturulan kararda bir isabetsizlik bulunmadığından davacı ve davalının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davacı ve davalıdan ayrı ayrı alınmasına, 24.10.2013 gününde oybirliğiyle karar verildi.
