@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2013/19490 E. , 2013/25985 K.
+
+"İçtihat Metni"
+
+... vekili Avukat ... ile 1-... 2-... 3-... vekili Avukat ... aralarındaki dava hakkında ... 1. Asliye Ticaret Mahkemesinden verilen 30.12.2011 gün ve 221-515 sayılı hükmün Dairemizin 15.2.2013 tarih ve 16073-3606 sayılı ilamıyla düzeltilerek onanmasına karar verilmişti. Süresi içinde taraflar avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+K A R A R
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.nun 440/III-1 maddesindeki karar düzeltme ile ilgili parasal sınır 6.000.000.000 TL’ye 5236 sayılı yasanın 19.maddesi uyarınca 1.1.2013 tarihinden itibaren 11.100,00 TL.ye çıkarılmıştır. Anılan yasalarda derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyiz incelemesi sonucunda Yargıtay daireleri tarafından verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Bu durumda 1.1.2013 tarihinden sonra verilen ve 11.100,00-TL.den az olan hükümlerin onanması veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. Karar düzeltme isteği dairemizin 15.02.2013 günlü kararına ilişkin olduğuna göre davalının asıl ve birleşen dosyada 1.105,37- TL’şer alacağa yönelik, davacının asıl ve birleşen dosyalarda 2.318’er-USD alacağa yönelik karar düzeltme dilekçelerinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle tarafların karar düzeltme dilekçelerinin REDDİNE, peşin alınan harcın istek halinde davalılara iadesine, 24.10.2013 gününde oybirliğiyle karar verildi.
