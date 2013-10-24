@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/23413 E. , 2013/15283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Ruhsatsız işletmesinden dolayı 24.12.2004 tarihinde mühürlenen kendisine ait su kuyusundaki mührü bozarak su satışı yaptığı iddia olunan, sanığın suçlamayı kabul etmemesi, 28.12.2004 tarihli mühürleme tutanağında adres olarak "Umurca Mahallesi Artemis Caddesi ..... yazmasına karşın faaliyete devam edildiğinin tespitine dair 11.10.2010 günlü tutanakta adres olarak “Umurca Mahallesi Artemis.... Bodrum" yazılması, su satışı yapıldığının tespit edildiğine dair Sağlık Müdürlüğü ekipleri tarafından tutulan 11.10.2010 tarihli tutanak düzenleyicileri yerine soruşturma aşamasında savcılık talimatı ile kolluk kuvveti tarafından tutulmuş olunan 03.01.2011 tarihli tutanak düzenleyicisi .....’in dinlenmiş olması karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi ve maddi gerçeğin ortaya çıkarılması için öncelikle mühürlenen yer ile mührün bozularak su satışına devam edilen yerin aynı yer olup olmadığı araştırılıp, 11.10.2010 tarihli asıl tutanak düzenleyicilerinin celp edilerek "sanığın mührün konuluş amacına aykırı olarak su satışı yapıp yapmadığı" sorulduktan sonra hukuki durumunun takdir ve tayini gerekirken yazılı şekilde eksik inceleme sonucu beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 24.10.2013 gününde oybirliği ile karar verildi.
