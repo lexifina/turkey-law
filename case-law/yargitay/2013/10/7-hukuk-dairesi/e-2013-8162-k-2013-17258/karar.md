@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/8162 E. , 2013/17258 K.
+
+"İçtihat Metni"
+
+1-Davalı ... ...'in tutunduğu 14.09.1998 tarih ve 2 sayılı tapu kaydının ilk oluştuğu günden itibaren tüm tedavülleri ile birlikte açıkta pay kalmayacak şekilde, varsa haritası ile birlikte Tapu Sicil Müdürlüğünden getirtilmesi, revizyon görüp görmediğinin Tapu Sicil Müdürlüğünden sorularak, revizyon görmüş ise revizyon gördüğü dava dışı taşınmazların kadastro tutanak örneklerinin Tapu Sicil Müdürlüğü'nden, revizyon gördüğü dava dışı taşınmaz ile komşu taşınmazları bir arada gösterecek şekilde geniş kapsamlı birleşik haritasının Kadastro Müdürlüğünden getirtilmesi,
+2-Davalılar ..., ..., ... ve ... ile ... ... adına aynı çalışma alanı içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliği yoluyla başkaca taşınmaz mal tespit ya da tescil edilip edilmediği Kadastro Müdürlüğü, Tapu Sicil Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorulup saptanmalı, tespit edilen taşınmazlar varsa sözü edilen taşınmazların kesinleşme tarihlerini gösterecek şekilde tespit tutanak suretleri ile varsa dayanağı belgelerin, davalı iseler dava dosyalarının mahkemesinden getirtilerek dosyaya konulması, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 24.10.2013 gününde oybirliğiyle karar verildi.
