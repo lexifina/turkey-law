@@ -1,0 +1,26 @@
+14. Hukuk Dairesi 2013/9875 E. , 2013/13316 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 11.10.2011 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 25.12.2012 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne duruşma isteminin değer yönünden reddine karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+Dava, inanç sözleşmesine dayalı tapu iptali ve tescil istemine ilişkindir.
+Davacı, 176 ada 15 parsel sayılı taşınmazın parasını kendisinin ödediğini ve taşınmaz alımı için davalıya 17.08.2010 tarihli vekaletname verdiğini, davalının taşınmazı satın aldıktan sonra kendisine devretmesi gerektiği halde devretmediğini ileri sürerek tapu iptali ve tescil istemiştir.
+Davalı, dava konusu taşınmazı kendi adına ve kendi parası ile satın aldığını savunarak davanın reddini istemiştir.
+Mahkemece, taraflar arasında inanç sözleşmesinin bulunmadığı gerekçesi ile davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından temyiz edilmiştir.
+İnançlı işlemler, inananın teminat oluşturmak veya yönetilmek üzere mal varlığı kapsamındaki bir şey veya hakkını, inanılana devretmesi ve inanılanın da inanç anlaşmasındaki koşullara uygun olarak inanç konusu şeyi kullanmasını, amaç gerçekleştiğinde ise belirlenen şekilde inanana iade etmesini içeren işlemlerdir.
+İnançlı bir işlem ile inanan, sahibi olduğu bir mülkiyet veya alacak hakkını inanılana kazandırıcı bir işlemle devretmekte ancak borçlandırıcı bir sözleşme ile de onu bazı yükümlülükler altına sokmaktadır.
+İnançlı işlemin taraflarını, inanan ve inanılan oluşturur. Bir hakkı ya da nesneyi, güvendiği bir kişiye inançlı olarak devreden kimseye “inanan” adı verilir. Devredilen hak veya nesneyi, kendisine ait bir hak olarak kendi yararına, doğrudan doğruya ve dolaylı olarak kullanan kişiye de “inanılan” denir. İnananın, inanılana inançlı olarak kazandırdığı hak ya da nesne ise “inanç konusu şey” olarak nitelenir. İnançlı bir işlemde, kazandırıcı işlemin tarafları ile borç doğuran anlaşmanın tarafları aynıdır.
+İnançlı işlemde inanılan, hakkını kullanırken kararlaştırılan koşullara uymayı, amaç gerçekleşince veya süre dolunca hak veya nesneyi tekrar inanana (veya onun gösterdiği üçüncü kişiye) devretmeyi yüklenmektedir. İnançlı işlem, kazandırmayı yapan kişiye yani inanana belirli şartlar gerçekleşince, kazandırmanın iadesini isteme hakkı sağlayan bir sözleşmedir. Bu yükümlülüğün yerine getirilmemesi halinde bunun dava yoluyla hükmen yerine getirilmesi istenebilir.
+İnanç sözleşmesi, 5.2.1947 tarihli ve 20/6 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca ancak, yazılı delille kanıtlanabilir. Bu yazılı delil, tarafların getirecekleri ve onların imzalarını taşıyan bir belge olmalıdır.
+Açıklanan nitelikte bir yazılı delil bulunmasa da, taraflar arasındaki uyuşmazlığın tümünü kanıtlamaya yeterli sayılmamakla beraber bunun vukuuna delalet edecek karşı tarafın elinden çıkmış (inanılan tarafından el ile yazılmış fakat imzalanmamış olan bir senet veya mektup, daktilo veya bilgisayarla yazılmış olmakla birlikte inanılanın parafını taşıyan belge, usulüne uygun onanmamış parmak izli veya mühürlü senetler gibi) “delil başlangıcı” niteliğinde bir belge varsa 6100 sayılı HMK’nın 202.maddesi uyarınca inanç sözleşmesi “tanık” dahil her türlü delille ... edilebilir.
+Yazılı delil veya “delil başlangıcı” yoksa inanç sözleşmesinin ikrar (HMK m.188) yemin (HMK m.225 vd) gibi kesin delillerle de ... edilmesi olanaklıdır. Davacının yemin deliline dayanması halinde mahkemenin davacıya bu hakkını hatırlatması gerekir.
+İnanç sözleşmesinden doğan davalar için özel bir zamanaşımı süresi öngörülmediğinden Borçlar Kanununun 125. maddesi hükmü gereğince inanç sözleşmesinden kaynaklanan davalarda zamanaşımı süresi on yıl olarak kabul edilmektedir.
+Bu ilkeler ışığında somut olaya gelince;
+Dosya içinde bulunan ve davalı ... tarafından imzalanan "Görev tanımları, Satın alma ve Hukuk İşleri Müdürü ..., Doğan Ltd. Şti.- ... A.Ş." başlıklı 01.07.2010 tarihli belgenin 14. maddesi “176 ada 15 parselle ilgili izinler tamamlandığında arazi ... ...’a iade
+edilecektir” şeklinde düzenlenmiştir. Dava konusu taşınmaz da 22.07.2010 tarihinde davalı tarafından satın alınmıştır. 01.07.2010 tarihli belge Dairemizin yukarıda açıklanan ilkelerine uygun düzenlenmiş bir inanç sözleşmesidir. Ancak, bu belgedeki imzanın ve el yazısının davalıya ait olup olmadığı araştırılmamıştır.
+Bu durumda mahkemece, 01.07.2010 tarihli belgenin ve altındaki imzanın davalıya ait olup olmadığı davalıdan da sorulmak suretiyle yöntemince araştırılmalı, davalının eli ürünü olduğunun saptanması halinde davanın kabulüne, aksi takdirde şimdi olduğu gibi davanın reddine karar verilmelidir.
+Mahkemece, açıklanan bu yön gözardı edilerek taraflar arasında inanç sözleşmesi bulunmadığından bahisle davanın reddine karar verilmesi doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Temyiz itirazlarının yukarıda açıklanan nedenlerle kabulü ile kararın BOZULMASINA, peşin yatırılan temyiz harcının yatırana iadesine, 24.10.2013 tarihinde oybirliği ile karar verildi.
