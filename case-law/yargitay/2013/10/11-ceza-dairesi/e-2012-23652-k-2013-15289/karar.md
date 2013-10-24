@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/23652 E. , 2013/15289 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : 5237 sayılı TCK'nun 203/1. maddesi gereğince 6 ay hapis ve 53. maddesi gereği belli hakları kullanmaktan yoksun bırakma,
+
+05.11.2009 günlü celsede incelenen ve tek suçtan mahkumiyet kararı verilip hükmün açıklanmasının geri bırakılması kararı ile sonuçlanan ve bu dosya içinde bulunan Küçükçekmece 2. Asliye Ceza Mahkemesi' nin 2008/482-755 Esas ve karar sayılı davasının konusunun 08.05.2008 günlü iddianame ile 01.02.2008 tarihli tutanakla tespit edilen mühür bozma fiili olduğu, temyiz incelemesine konu bu davanın konusunun ise 20.05.2008 tarihli iddianame ile 13.12.2007 tarihinde tespit edilen mühür bozma fiili olup, ilk davanın her iki tutanağın düzenlenmesinden sonra açılmış olması nedeniyle hukuki kesintinin oluşmadığı, farklı tarihlerde işlenen suçlar olması nedeniyle davaların mükerrer olmadıkları, bu davadaki tutanağa konu eylem ile diğer davaya konu tutanakla tespit edilen fiilin zincirleme bir suçu oluşturduğu anlaşılmakla, Küçükçekmece 2. Asliye Ceza Mahkemesi' nin 2008/482-755 Esas ve karar sayılı hükmü dava dosyası ile bu dosyasının mahallinde birleştirilip zincirleme şekilde mühür bozma suçundan tek mahkumiyet kararı verilmesi gerekirken yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 24.10.2013 gününde oybirliği ile karar verildi.
