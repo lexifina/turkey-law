@@ -1,0 +1,12 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/10967 E. , 2013/14248 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, konut ihtiyacı nedeniyle tahliye istemine ilişkin olup, mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+6570 Sayılı Yasanın 7/b ve c maddeleri uyarınca ihtiyaç iddiasına dayalı olarak açılacak davalarda dava hakkı kural olarak kiraya verene aittir. Ancak kiralayan durumunda olmayan malikin de bu davaları açabileceği içtihaden kabul edilmiştir. Kiralanan paylı mülkiyete konu ise pay ve paydaş çoğunluğunun sağlanması, elbirliği halinde mülkiyete konu teşkil ediyorsa tüm ortakların davaya katılmaları gerekir. Bu koşullar birlikte dava açma şeklinde gerçekleşebileceği gibi bir paydaş tarafından açılan davaya sonradan diğer paydaşların onaylarının alınması şeklinde de sağlanabilir. Elbirliği mülkiyetinde, ortakların davaya katılmaları sağlanamaz ise miras bırakanın terekesine temsilci atanması sağlanarak temsilci huzuruyla dava yürütülür. Dava hakkına ilişkin olan bu hususların mahkemece kendiliğinden gözönünde bulundurulması gerekir.
+Kimlerin ihtiyacı için tahliye davası açılabileceği 6570 Sayılı Yasanın 7/b ve c maddelerinde sınırlı olarak sayılmıştır. Sözü edilen madde hükmüne göre kiralayan veya kiralayan durumunda olmayan malik ancak kendisinin, eşinin ve çocuklarının konut (veya işyeri) ihtiyacı için dava açabilir.
+Olayımıza gelince; taraflar arasında akdedilen kira sözleşmesi 10.09.2007 başlangıç tarihli olup bir yıl sürelidir. Kiraya veren ... davacının babası olup, davacının ise dava konusu taşınmaza tapu ile tam malik olduğu görülmektedir. Yukarıda belirtilen yasa hükümleri karşısında kiralayan durumunda olmayan davacının da malik sıfatıyla bu davayı açma hakkı vardır. Bu sebeple davanın esasına girilip ihtiyaç iddiasının gerçekleşip gerçekleşmediği incelenerek sonucu dairesinde karar verilmesi gerekirken, yazılı gerekçe ile davanın reddine karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ: SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 24/10/2013 tarihinde oybirliğiyle karar verildi.Başkan
