@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14407 E. , 2013/10184 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma ve sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 23. Ağır (TMK'nın 10. maddesi ile görevli) Ceza Mahkemesiyle İstanbul 19. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 23. Ağır (TMK'nın 10. maddesi ile görevli) Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 19. Ağır Ceza Mahkemesinin 29/05/2013 gün ve 2013/247 E. 2013/172 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/10/2013 tarihinde oybirliğiyle karar verildi.
