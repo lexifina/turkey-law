@@ -1,0 +1,14 @@
+(Kapatılan)17. Hukuk Dairesi 2013/13752 E. , 2013/14415 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Gaipliğe karar verilmesi istemine ilişkin olarak açılan davada İstanbul 6. Asliye Hukuk Mahkemesi ve İstanbul 10. Sulh Hukuk Mahkemesi ve Ahkam-ı Şahsiye Mahkemesi sıfatıyla İstanbul 11. Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Dava, mirasçı bırakmaksızın vefat eden taşınmaz maliklerinin gaipliğine karar verilmesi isteminden ibarettir.
+Somut olayda, davacı ... Bölge Müdürlüğü dava konusu taşınmazın maliklerin gaipliğine karar verilmesi, taşınmazın vakfa döndüğünün tespiti, taşınmazın davalı ... adına terkini ve kamulaştırma bedelinin davacıya ödenmesi istemiyle dava açmış, yargılamanın devamı sırasında gaiplik yönünden dava tefrik edilerek yeni bir esasa kaydedilmiştir.
+Kanunda çekişmesiz yargı işlerinin neler olduğu, 6100 sayılı Hukuk Muhakemeleri Kanununun 382/I maddesine göre; "Çekişmesiz yargı, hukukun, mahkemelerce aşağıdaki üç ölçütten birine veya birkaçına göre bu yargıya giren işlere uygulanmasıdır..." hükmü ile "ilgililer arasında uyuşmazlık olmayan haller, ilgililerin ileri sürebileceği herhangi bir hakkın bulunmadığı haller ve hakimin re’sen harekete geçtiği haller ... " olmak üzere bu üç ölçütle çekişmesiz yargının genel çerçevesi belirlenerek mümkün olduğunca çekişmesiz yargı işleri sayılarak belirtilmiştir. Ancak bu sayma sınırlı olmadığından yasa maddesinde sayılmayan fakat çekişmesiz yargı ölçütlerini taşıyan diğer işlerin de çekişmesiz yargı işi olarak kabulü gerekir. Yani, 382. maddede sayılmamakla beraber çekişmesiz yargının ölçütlerinden birini veya birkaçını taşıyan bir iş de çekişmesiz yargı işi olarak değerlendirilmelidir.
+Gaiplik kararı verilmesi istemine ilişkin davada, davacı taraf 4721 sayılı TMK'nın 32. maddesi gereğince hakları bu ölüme bağlı olanlardır. Bu kişilerin başvurusu üzerine sözkonusu maddede belirtilen haller nedeni ile gaipliğe karar verilmesi talep edilmekte olup bu tür davalarda davacılar ile her hangi bir kişi ya da kurum arasında bir uyuşmazlık olmaması nedeni ile hasım yer almamaktadır.
+Bu değerlendirmelere göre, 6100 sayılı HMK'nın 382/II-a-4. maddesinde gaiplik kararı verilmesine ilişkin davanın çekişmesiz yargıya ilişkin olduğu düzenlenmiş aynı Kanun’un 383. maddesinde de çekişmesiz yargıda aksine bir düzenleme bulunmadığı sürece sulh hukuk mahkemesinin görevli olduğu belirlenmiştir. Bu durumda uyuşmazlığın Sulh Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 Sayılı HMK.'nın 21. ve 22. maddeleri gereğince İstanbul 10. Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 25.10.2013 gününde oybirliğiyle karar verildi.
