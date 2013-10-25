@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14458 E. , 2013/10178 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma ve sağlama suçundan sanık ...'nin yapılan yargılanması sırasında; Şanlıurfa 3. Ağır Ceza Mahkemesiyle Salihli Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Salihli Ağır Ceza Mahkemesinin 25/02/2013 gün ve 2013/79 E. 2013/69 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/10/2013 tarihinde oybirliğiyle karar verildi.
