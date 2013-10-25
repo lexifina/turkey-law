@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14423 E. , 2013/10183 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma ve sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Gaziantep 7. Asliye Ceza Mahkemesiyle Gaziantep 8. Sulh Ceza Mahkemesi ve Gaziantep 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 2. Ağır Ceza Mahkemesinin 26/12/2011 gün ve 2011/484 E. 2011/570 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/10/2013 tarihinde oybirliğiyle karar verildi.
