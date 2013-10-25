@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2013/11697 E. , 2013/18822 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Alanya 1. Asliye Hukuk Mahkemesi’nce verilen 22.03.2012 gün ve 2011/532-2012/357 sayılı kararı bozan Daire’nin 12.02.2013 gün ve 2012/14883-2013/2512 sayılı kararı aleyhinde taraf vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin Stella Beach isimli otelin maliki ve işletmecisi, davalının da seyahat acentesi olarak faaliyet gösterdiğini, taraflar arasında 20.09.2005 tarihinde imzalanan sözleşme ile birbirlerine karşılıklı taahhütlerde bulunduklarını, müvekkilinin sözleşmede belirtildiği şekilde odaları acentenin kullanımına sunduğunu, davalının garanti kapsamındaki 63 odanın 163 günlük konaklama bedelinden gerçekleşmeyen konaklama bedeli olan KDV dahil 193.635,29 USD ile alınıp da ödenmeyen otel hizmeti karşılığı 90.868,84 USD borçlu olduğunu ileri sürerek, 284.504,13 USD’nin temerrüt tarihindeki YTL karşılığı olan 398.106,63 YTL’nin, 11.02.2007 tarihinden tahsil tarihine kadar işleyecek aylık %10 faiz, ana borcun %5’i oranında tahsil masrafı ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili 50.000 USD'lik kısım dışında kalan davanın reddini istemiştir.
+Mahkemece davanın kabulüne dair verilen kararın davalı vekilince temyizi üzerine karar Dairemizin 2012/14883 E., 2013/2512 K. sayılı ilamıyla ilamda yer alan gerekçelerle bozulmuştur.
+Taraf vekilleri karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, taraf vekillerinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınmadığı anlaşılan 50,45 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine’ye gelir kaydedilmesine, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine’ye gelir kaydedilmesine, 25.10.2013 tarihinde oybirliğiyle karar verildi.
