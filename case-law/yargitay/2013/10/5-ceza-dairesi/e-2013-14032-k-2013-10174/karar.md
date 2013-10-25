@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14032 E. , 2013/10174 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma ve sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 23. (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesiyle ... 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 23. (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesinin 26/07/2013 gün ve 2013/131 E. 2013/50 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/10/2013 tarihinde oybirliğiyle karar verildi.
