@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/9821 E. , 2013/9923 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "dava konusu taşınmazın bulunduğu yere ait hava fotoğrafları sağlanarak yerinde yeniden harita mühendisi bilirkişi marifetiyle keşif yapılması, en eski tarihli hava fotoğraflarında krokide (B) harfi ile gösterilen yerin ne şekilde nitelendirildiğinin tespit edilmesi ve yerel bilirkişi, tanık sözleri denetlenerek, bunun sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 119 ada 8 parsel sayılı taşınmazın yol olduğu saptanan ve bilirkişi raporu ve krokisinde (B) harfi ile gösterilen 185 m2 yüzölçümündeki bölümünün yol olarak terkini ile haritasında gösterilmesine, taşınmazın krokide (A) ve (C) harfleri ile gösterilen bölümlerinin ise Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 25.10.2013 gününde oybirliği ile karar verildi.
