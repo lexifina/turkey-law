@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14483 E. , 2013/10180 K.
+
+"İçtihat Metni"Uyuşturucu ve uyarıcı madde ticareti yapma ve sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 3. Ağır Ceza Mahkemesiyle Gaziantep 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 3. Ağır Ceza Mahkemesinin 11/03/2013 gün ve 2013/169 E. 2013/173 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/10/2013 tarihinde oybirliğiyle karar verildi.
