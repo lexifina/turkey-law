@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/10282 E. , 2013/15389 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Sanıklar hakkında; 5237 sayılı TCK'nun 204/1, 62/1, 53. maddeleri gereğince 1 yıl 8 ay hapis cezası ile cezalandırılmasına, hükmün açıklanmasının geri bırakılmasına yer olmadığına
+
+Temel cezanın alt sınırdan tayini durumunda 765 sayılı TCK'nun 342/1 ve 5237 sayılı TCK'nun 204/1. maddeleri uyarınca hükmolunacak cezalar eşit ise de; 5237 sayılı TCK'nun 53. maddesinde düzenlenen ve hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanan hak yoksunluğuna ilişkin güvenlik tedbirlerinin 765 sayılı Kanunda bulunmaması nedeniyle 5237 sayılı TCK'nu ile yapılacak uygulamanın aleyhe olduğu ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca suç tarihinde yürürlükte bulunan 765 sayılı Yasa ile sonradan yürürlüğe giren 5237 sayılı Yasanın ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe yasanın tespiti gerektiği gözetilmeden, bu ilkelere uyulmadan ve uygulamalı karşılaştırma yapılmadan denetime olanak vermeyecek şekilde üst sınırın 8 yıl olması bakımından 765 aleyhe olur gerekçesi ile yetinilerek 5237 sayılı Yasa hükümlerine göre hüküm kurulması,
+Yasaya aykırı, sanık ... ve sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 25.10.2013 gününde oybirliğiyle karar verildi.
