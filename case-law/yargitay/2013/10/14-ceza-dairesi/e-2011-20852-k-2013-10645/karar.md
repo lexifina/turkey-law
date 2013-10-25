@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/20852 E. , 2013/10645 K.
+
+"İçtihat Metni"Kara ulaşım aracının engellenmesi suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Nurdağı Asliye Ceza Mahkemesinden verilen 10.10.2006 gün ve 2005/278 Esas, 2006/132 Karar sayılı hükümlerin Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıkların yerinde görülmeyen temyiz itirazının reddiyle hükümlerin ONANMASINA, 25.10.2013 tarihinde oybirliğiyle karar verildi.
