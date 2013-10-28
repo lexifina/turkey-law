@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/19604 E. , 2013/17559 K.
+
+"İçtihat Metni"
+1-Dava konusu 139 ada 6 parsel sayılı taşınmazın bir bölümünü kapsadığı belirtilen 115 ve 127 nolu Toprak Tevzi Komisyon parselleri ile dava konusu 105 ada 5 parsel sayılı taşınmazın bir kısmının kapsadığı belirtilen 425 nolu Toprak Tevzi Komisyon parselinin dayanağını oluşturan tapu kayıtlarının ilk oluştuğu günden itibaren tüm tedavüllerinin Tapu Sicil Müdürlüğü'nden getirtilerek dosyaya konulması,
+2-Dava konusu 138 ada 20 parsel sayılı taşınmaza komşu olan 138 ada 19 ve 17 parsel sayılı taşınmazlara ait kadastro tutanak örnekleri ile varsa dayanak kayıtlarının Tapu Sicil Müdürlüğü’nden getirtilerek dosyaya konulması,
+3-Davacı-davalı ... adına vekaletname sunan Av....in vekalet örneğinde baro pulu yapıştırılmış olduğu gibi 29.06.2011 tarihli makbuz ile de vekalet harcı yatırılmıştır. Böylece davacı ...'ın davada vekil eli ile temsil edilmesine rağmen mahkeme hükmünün vekil yerine davacı asile tebliğ edilmesi usulsüzdür. Bu halde davacı ... vekili Av.... adına mahkeme hükmü ile temyiz dilekçesinin 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliği, temyiz süresinin beklenilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 28.10.2013 gününde oybirliğiyle karar verildi.
