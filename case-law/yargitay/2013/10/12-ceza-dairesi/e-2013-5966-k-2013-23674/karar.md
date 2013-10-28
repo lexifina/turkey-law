@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2013/5966 E. , 2013/23674 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : 2863 sayılı Kanunun 67/1, TCK'nın 50/a, 52 maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna Muhalefet suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Eyüp Cumhuriyet Başsavcılığınca başka bir suçtan yürütülen soruşturma nedeniyle alınan arama kararı gereğince sanığın ikametinde yapılan aramada Mimar Sinan Güzel Sanatlar Üniversitesi Fen-Edebiyat Fakültesi Arkeoloji Bölümü Öğretim Üyesi bilirkişi tarafından düzenlenen rapora göre, arkeoloji müzelerince tasnif ve tescile tabi ve etüdlük nitelikte, 2863 sayılı Kanun kapsamında ve müzelik değer taşıyan, yurt içinde ve yurt dışında alınıp, satılmaları yasak 8 adet eserin ele geçirildiği, sanığın savunmasında, tarihe meraklı olması nedeniyle bu eşyaları topladığını, satmak gibi niyetinin olmadığını, yasak eşya niteliğinde olduğunuda bilmediğini beyan ettiği, sanığın 2863 sayılı Kanunun 67/1 maddesinde belirtilen bildirim yükümlülüğüne mazereti olmaksızın aykırı davrandığı anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sübuta, savunma hakkının kısıtlandığına ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Bilirkişi listesinde kaydı bulunmayan ve raporu hükme dayanak alınan bilirkişinin kimliğinin tespit edilmeyip, yemin verdirilmemek suretiyle CMK'nın 64. maddesine aykırı davranılması,
+Kabul ve uygulamaya göre de;
+1- 2863 sayılı Yasanın 5728 sayılı Yasa ile değişik 67/1. maddesinde yalnızca hapis cezası öngörüldüğü gözetilmeksizin hapis cezası ile birlikte adli para cezasına hükmedilmesi,
+2- Sanık hakkında hükmedilen kısa süreli 6 ay hapis cezasının adli para cezasına çevrilmesi sırasında adli para cezasının belirlenmesine esas tam gün sayısının ve bir gün karşılığı adli para cezası miktarının belirlenmesine yasal dayanak oluşturan TCK'nın 52/2 maddesinin gösterilmemesi, keza kısa süreli hapis cezasının adli para cezasına çevrilmesine yasal dayanak oluşturan TCK'nın 50/1-a maddesinin eksik gösterilmesi suretiyle TCK'nın 50/1-a, 52/2-3 ve 5271 sayılı CMK'nın 232/6. maddelerine aykırı davranılması,
+3- Müze Müdürlüğünün 379 sırasında kayıtlı bulunan 8 adet eserin 2863 sayılı Yasanın 75. maddesi uyarınca müzeye teslimine ve adli emanetin 2007/671 esasında kayıtlı 2863 sayılı Yasa kapsamında bulunmayan bir adet eşyanın ise sanığa iadesine karar verilmesi yerine, adli emanetin 2007/671 ve müze müdürlüğünün 379 sırasında kayıtlı eşyaların müsaderesine ve müzeye teslimine karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 28.10.2013 tarihinde oybirliğiyle karar verildi.
