@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/12812 E. , 2013/15435 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : TCK nun 207/1, 43, 62, 51. maddeleri uyarınca 1 yıl 15 gün hapis, erteleme, 1 yıl denetim süresi.
+
+Sanığın, katılanların sahip olduğu şirkete ait muhasebe işleri ile ilgilendiği bu hususa ilişkin olarak katılan ...'ün 04.06.2009 tarihinde sanığa vekaletname verdiği, sanığın kendisine verilen bu vekaletnameye dayanarak katılanların bilgisi ve rızası dışında şirket adına tanık İskender Moskovalı'nın matbaasında fatura bastırdığı ve bu faturaları kullandığı iddia ve kabul olunmasına göre 213 sayılı Vergi Usul Kanununun 01.01.1999 tarihinde yürürlüğe giren 4369 sayılı Yasa ile değişik 359/b-l maddesine göre vergi kanunları uyarınca düzenlenmesi gereken belgelerin sahte olarak düzenlenmesinin suçun oluşumu için yeterli bulunduğu, bu belgelerin kullanılması ve vergi ziyaı doğmasının suçun unsuru olmaktan çıkartıldığı ve suç tarihi de nazara alınarak sanığın eyleminin 213 sayılı Vergi Usul Kanunu’nun 359/b-l madde ve fıkrası kapsamında kaldığı ve anılan Yasanın 367. maddesi uyarınca dava şartı olan mütalaa alınarak karar verilmesi gerektiği gözetilmeden, suç vasfının tayininde de yanılgıya düşülerek yazılı şekilde "özel belgede sahtecilik" suçundan mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına, 28.10.2013 gününde oybirliğiyle karar verildi.
