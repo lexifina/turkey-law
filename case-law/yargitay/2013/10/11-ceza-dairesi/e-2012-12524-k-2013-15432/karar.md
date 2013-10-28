@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/12524 E. , 2013/15432 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 213 sayılı yasanın 359/b-1, 5237 sayılı TCK'nun 62. maddeleri gereğince 15 ay hapis (iki kez) 53. maddesi gereği belli hakları kullanmaktan yoksun bırakma aynı Yasanın 58. maddesi gereğince mükerrirlere özgü infaz rejiminin uygulanmasına
+
+Kararda, suç tarihinin 2006 yerine 2005 yazılmasındaki isabetsizlik yazım hatası kabul edilmiştir. Ancak;
+Sanığın savunmasında, 2002-2005 takvim yıllarında uyuşturucu bulundurmak suçundan Artvin Cezaevinde kaldığını, cezaevinden çıktıktan yaklaşık 10 gün sonra Gürcistan'a gittiğini 2011 yılında Türkiye'ye geri döndüğünü beyan etmesi, Adalet Bakanlığı Uluslararası Hukuk ve Dış İlişkiler Müdürlüğü'nün 25.08.2008 tarihli yazısında sanığın 22.06.2005 tarihinde Artvin Sarp Kara sınır kapısından çıkış yaptığının tespit edildiğinin bildirilmesi, Karlıova İlçe Jandarma Komutanlığı tarafından tutulan 06.11.2008, 26.02.2009, 20.03.2010 tarihli araştırmalarda sanığın Gürcistan'da olduğuna dair tutanak bulunması karşısında; gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından, sanığın suç tarihlerinde cezaevinde veya yurtdışında olup olmadığının araştırılması, suça konu faturaları kullananlar tanık sıfatıyla dinlenerek faturaları kimden ve hangi hukuki ilişkiye dayalı olarak aldıkları sorulup, gerektiğinde suça konu faturalardaki yazı ve imzaların sanığın eli ürünü olup olmadığı konusunda bilirkişi incelemesi yaptırılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini yerine eksik inceleme sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28.10.2013 gününde oybirliğiyle karar verildi.
