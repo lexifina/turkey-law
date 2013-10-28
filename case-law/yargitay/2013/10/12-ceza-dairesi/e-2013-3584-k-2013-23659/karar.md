@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/3584 E. , 2013/23659 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç :Taksirle Yaralama
+Hüküm :Beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü gündüz saat 10:30 sularında açık havada, meskun mahalde, bölünmemiş, 2 yönlü, 13 metre genişliğindeki yüzeyi kuru, asfalt kaplama, eğimsiz, düz yolda idaresindeki otomobille seyir halinde bulunan sanığın, seyir istikametine göre sol taraftan kaplamaya girerek karşıdan karşıya geçmek isteyen 1998 doğumlu yaya katılana sağ şerit üzerinde, aracının sol ön kısmıyla çarpması şeklinde gelişen ve katılanın basit tıbbi müdahale ile giderilebilecek şekilde yaralanmasıyla sonuçlanan olayda; katılan her ne kadar araçlara yeşil ışık yandığı esnada karşıdan karşıya geçmek suretiyle güvenli geçiş kurallarına aykırı hareket etmiş ve can güvenliğini tehlikeye atmış ise de; ışık kontrollü yaya geçidinin bulunduğu kavşağa yaklaşırken hızını görüş, yol, hava ve trafik durumunun gerektirdiği şartlara uydurmayarak azaltmayan sanığın, seyir yönüne göre sol taraftan kaplamaya giren ve yolun büyük bir bölümünü kateden katılana sağ şerit üzerinde çarptığı yer de dikkate alındığında kazanın meydana gelmesinde kusurlu olduğu, kusurunun tali derecede bulunduğu gözetilmeksizin, oluşa uygun düşmeyen ve sanığın kazanın oluşmasında herhangi bir kusurunun bulunmadığını belirten 10.11.2011 tarihli bilirkişi raporuna itibar edilerek mahkûmiyeti yerine beraatine karar verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 28.10.2013 tarihinde oybirliğiyle karar verildi.
