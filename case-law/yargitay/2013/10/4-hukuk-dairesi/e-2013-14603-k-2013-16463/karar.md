@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2013/14603 E. , 2013/16463 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 14/08/2012 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 21/05/2013 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazları yönünden;
+Dava rücuen tazminat istemine ilişkindir. Davacı idare, davalının neden olduğu olayda yaralanan davadışı polis memuruna 2330 sayılı Yasa gereğince ödediği tazminatın rücuen tahsilini talep etmektedir. Dava konusu tazminat miktarının belirlendiği ... ... Nakdi Tazminat Komisyonu’nun 06/06/2012 tarihli kararında, karar tarihindeki en yüksek devlet memuru brüt aylığının (ek gösterge dahil) yüz maaş tutarının iş gücüne engel bulunan her gün için %1 oranında hesaplanarak ödeme yapıldığı görülmektedir. Oysa zarar haksız eylemin meydana geldiği tarihte gerçekleşmiştir. Davalının sorumluluğu da bu tarihte başladığından tazminatın, haksız eylem tarihindeki miktar esas alınarak belirlenmesi gerekir. Olay tarihinden sonra alınmış karar tarihindeki kıstaslara göre belirlenen tazminatın rücuen tahsiline karar verilmiş olması, usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle BOZULMASINA bozma nedenine göre diğer temyiz itirazlarının (1) no'lu bentte gösterilen nedenle reddine ve peşin alınan harcın istek halinde geri verilmesine 28/10/2013 gününde oybirliğiyle karar verildi.
