@@ -1,0 +1,14 @@
+(Kapatılan)22. Hukuk Dairesi 2013/29702 E. , 2013/22590 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, kıdem tazminatı, fazla mesai, yıllık izin ücreti, yemek ve çay molaları, yol paraları, ücret alacağı, manevi tazminat ile ulusal bayram ve genel tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, davanın açılmamış sayılmasına karar vermiştir.
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Mahkemece davanın 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 320/4. maddesi gereğince açılmamış sayılmasına ve hüküm fıkrasının 1-nolu fıkrasında "...1- Alacak ve manevi tazminat davasında karar tarihinde yürürlükte bulunan harçlar tarifesine göre alınması gereken toplam 48,60 TL. (24,30+24,30= TL. harcın peşin yatırılan 183,45 TL. harcın mahsubu ile eksik kalan 159,15 TL. harcın davacıdan alınarak hazineye irad kaydına,..." karar verilmiştir. 492 sayılı Harçlar Kanuna bağlı (1) sayılı tarifenin mahkeme harçları başlığı altındaki III. Karar ve İlam harcı bölümünün 1/a fıkrasında konusu belli bir değerle ilgili bulunan davalarda esas hakkında karar verilmesi halinde hüküm altına alınan anlaşmazlık konusu değer üzerinden nisbi harç alınacağı, 2/a fıkrasında ise 1. fıkra dışında kalan kararlarda maktu harç alınacağı belirtilmiştir. Mahkemece hüküm fıkrasında davacının maktu harç dışında harçtan sorumlu tutulması hatalı ise de bu husus yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Hüküm kısmının 1. fıkrasında yazılı olan "1-Alacak ve manevi tazminat davasında karar tarihinde yürürlükte bulunan harçlar tarifesine göre alınması gereken toplam 48,60 TL. (24,30+24,30= TL. harcın peşin yatırılan 183,45 TL. harcın mahsubu ile eksik kalan 159,15 TL. harcın davacıdan alınarak hazineye irad kaydına," cümlesinin çıkarılarak hüküm kısmının 1. fıkrası yerine "1-Alacak ve manevi tazminat davasında karar tarihinde yürürlükte bulunan harçlar tarifesine göre alınması gereken 24,30 TL başvuru harcı ve 24,30TL peşin harç olmak üzere toplam 48,60 TL harcın peşin yatırılan 171,60 TL harçtan mahsubu ile davacı tarafından fazladan yatırılan 123,00 TL peşin harcın isteği halinde davacıya iadesine" rakam ve sözcüklerinin yazılmasına, hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, 28.10.2013 tarihinde oybirliği ile karar verildi.
