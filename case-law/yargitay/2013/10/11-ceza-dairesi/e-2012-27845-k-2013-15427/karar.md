@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/27845 E. , 2013/15427 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sınava giriş belgesinde sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığa yüklenen, öğrenci seçme sınavına giriş belgesini sahte olarak düzenlemek eyleminin suç tarihinde yürürlükte bulunan 765 sayılı TCK'nun 345. maddesinde düzenlenen suça uyduğu gözetilmeden, suç vasfının tayininde hataya düşülerek yazılı şekilde 5237 sayılı TCK'nun 204/1. maddesine göre uygulama yapılması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA; ancak, 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa değişen suç vasfına göre yüklenen 'sınava giriş belgesinde sahtecilik suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, yüklenen suç tarihi olan 15.06.2003'ten karar tarihine kadar gerçekleştiği anlaşılmakla, yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 28.10.2013 gününde oybirliğiyle karar verildi.
