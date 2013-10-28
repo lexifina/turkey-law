@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/1379 E. , 2013/15475 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Beraat
+
+Faturaların, sahte olduğu bilinerek alınıp yasal defterlere kaydedilmesi 'sahte fatura kullanmak' suçunun oluşması için yeterli olup, 213 sayılı Vergi Usul Kanununun 359. maddesinde 4369 sayılı Yasa ile yapılan değişiklik sonucu 01.01.1999 tarihinden itibaren vergi ziyaının suçun unsuru olmaktan çıkarıldığı cihetle, dosya içinde bulunan Vergi İnceleme Raporlarında, sanığın yetkilisi olduğu şirket adına suça konu faturaları düzenleyen ve haklarında sahte belge düzenleyicisi raporları olduğu belirtilen Yağmur Ajans Reklam Bilgisayar Turizm Promosyon San. ve Tic., Sima Reklamcılık Pro. Matb. Kırt. ve Amb. San. Tic. Ltd. Şti., Deniz Reklam Org. Kırt. Matbaa Üm. Paz. San. ve Tic. Ltd. Şti. ve Atabay Kırtasiye Kağıtçılık Matb. Rek. Bilg. Üm. P.S. Ltd. Şti. yetkilileri hakkında bahsi geçen raporlar nedeniyle kamu davaları açılıp açılmadığı araştırılarak, açılmış ve derdest olması halinde mümkünse davaların birleştirilmesi, değilse bu davayı ilgilendiren belgelerin onaylı birer suretlerinin dosyaya konulması ve tüm deliller toplanıp, birlikte değerlendirildikten sonra, sonucuna göre sanığın hukuki durumunun takdir ve tayin edilmesi gerekirken, eksik araştırma sonucu, yetersiz bilirkişi raporuna dayanarak, vergi ziyaının doğmadığı gerekçesi ile sanık hakkında yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 28.10.2013 gününde oybirliğiyle karar verildi.
