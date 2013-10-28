@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/10128 E. , 2013/9927 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu Demirciler Mahallesi çalışma alanında bulunan 2900 ada 7 parsel sayılı 5285.20 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar ... ve ... adına tespit ve tescil edilmiştir. Tespit tarihinden sonra 31.12.2010 tarihinde tapudan yapılan satış ile Nursel Özler adına tescil edilmiştir. Davacı ..., ... ve ...'a husumet yönelterek satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak adına tescil istemiyle dava açmıştır. Yargılama sırasında verdiği ıslah dilekçesi ile talebini tazminat olarak değiştirerek toplam 50000.00 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan tahsilini talep etmiştir. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 28.10.2013 gününde oybirliği ile karar verildi.
