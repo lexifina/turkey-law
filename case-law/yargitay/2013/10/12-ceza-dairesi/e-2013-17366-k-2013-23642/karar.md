@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/17366 E. , 2013/23642 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanuna göre tazminat
+Hüküm : Davanın kısmen kabulü ile 56,25 TL maddi, 1.600 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Borçlar Kanununun 60. maddesinde tazminat davasının, zarar verici fiil veya olayın vukuundan itibaren her halde 10 yıl sonra zamanaşımına uğrayacağı kabul edilmiştir. Kanun dışı yakalanan veya tutuklanan kimseler bakımından, devletin yaptığı yakalama veya tutuklama haksız fiili ceza davasının kesinleşmesi ile netleştiğinden bu tarih olayın vuku tarihi olup, bu tarihten itibaren 10 yıl dolduktan sonra 466 sayılı Kanuna göre tazminat istenemeyeceği ancak davacı hakkında verilen beraat hükmünün kesinleşme tarihi üzerinden 10 yıllık sürenin geçmediğinin anlaşılması karşısında, tebliğnamedeki bozma düşüncesine iştirak edilmemiş ve Dairemizce benimsenen görüşe göre; tutuklandığı tarihte öğrenci olan davacının maddi kaybı ile ilgili itibar edilecek belge ibraz edilmesi halinde bu husus nazara alınarak maddi zararının belirlenmesi, belge ibraz edememesi halinde de tazminat istemine konu işlem tarihindeki yaş durumu dikkate alınarak bu yaş grubu için belirlenen net asgari ücret üzerinden hesaplanacak miktarın hüküm altına alınması gerektiğinin gözetilmemesi, temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 28.10.2013 tarihinde oybirliğiyle karar verildi.
