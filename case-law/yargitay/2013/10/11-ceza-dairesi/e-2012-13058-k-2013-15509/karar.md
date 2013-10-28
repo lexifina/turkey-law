@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/13058 E. , 2013/15509 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, sahte kredi kartı kullanma
+HÜKÜM : Her iki suçtan ayrı ayrı mahkumiyet
+
+5237 sayılı TCK'nun 245. maddesinin 2 ve 3. fıkralarında düzenlenen banka ve kredi kartlarının kötüye kullanılması suçunun mağduru kartı çıkaran ilgili banka olduğundan, banka sayısınca suç oluşacağı cihetle, sanıktan ele geçirilen Akbank ve Capital City Bank ibareli üç adet sahte kredi kartının Bankalararası Kart Merkezi aracılığı ile hangi bankalara ait olduğu ve ne şekilde kullanıldıkları araştırılarak sonucuna göre; kullanılmayan kredi kartlarının 245/2. maddesindeki "başkalarına ait banka hesaplarıyla ilişkilendirilerek sahte banka veya kredi kartı üretmek, satmak, devretmek, satın almak veya kabul etmek" suçunu; kullanılan kartlar bakımından ise, 5237 sayılı TCK'nun 245/3. (teşebbüs halinde 245/3, 35) maddesinde düzenlenen "sahte oluşturulan veya üzerinde sahtecilik yapılan banka veya kredi kartını kullanarak kendisine veya başkasına yarar sağlama" suçunu oluşturacağının gözetilmemesi ve mükerrir olan sanık hakkında TCK'nun 58. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 28.10.2013 tarihinde oybirliği ile karar verildi.
