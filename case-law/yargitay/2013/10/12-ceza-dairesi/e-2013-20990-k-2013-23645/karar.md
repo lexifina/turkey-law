@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2013/20990 E. , 2013/23645 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle Yaralama
+Hüküm :TCK'nın 89/4, 62, 50/1-a, 52/4, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında CMK’nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiş; sanığa ait adli sicil belgesinin imzasız olması sebebiyle UYAP sisteminden temin edilen kayıt imzalanarak dosya içerisine konmuştur.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusura, eksik incelemeye, sair nedenlere ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1.) Sanık hakkında tayin olunan 5 ay hapis cezasının adli para cezasına çevrilmesine karar verilirken, adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi, keza bir gün karşılığı olarak takdir edilen miktarın belirlenmesi sırasında uygulanan Kanun ve maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesi ile TCK'nın 52/2-3. maddesine aykırı davranılması,
+2.) Sanığa hükmolunan adli para cezası taksitlendirildikten sonra, TCK'nın 52/4. maddesi uyarınca, ödenmeyen adli para cezasının hapse çevrileceğinin kararda belirtilmemesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 2. paragrafının çıkarılarak yerine “Sanığa verilen 5 ay hapis cezasının sanığın kişiliği, sosyal ve ekonomik durumu ve suçun işlenmesindeki özellikler nazara alınarak CK'nın 50/1-a maddesi gereğince adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının
+150 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla 3.000 TL adli para cezası ile cezalandırılmasına” ibarelerinin eklenmesine; hükmün 3. paragrafının sonuna “Ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına” ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.10.2013 tarihinde oybirliğiyle karar verildi.
