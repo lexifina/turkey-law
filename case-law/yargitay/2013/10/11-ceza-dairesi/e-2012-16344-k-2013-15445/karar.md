@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/16344 E. , 2013/15445 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+TCK’nun 203. maddesi, esasta bir şeyin saklanmasını veya varlığının olduğu gibi muhafazasını sağlamak üzere, kanunun veya yetkili makamların emrine uyularak konulmuş mührün kaldırılmasını cezalandırmaktadır. Burada kamu idaresinin yasa ile yetkili makamlarının emri uyarınca bir şeyin saklanmasını veya varlığının aynen korunmasını sağlamak için eşyayı koruma altına alan ve başkalarının eşya üzerinde işlemde bulunmalarını önleyen iradesi, yasaya uygun olarak konulan bir mühürle açıklanmakta olup bu mührün açığa vurduğu iradeyi etkisiz hale getirerek onu ihlal eden herhangi bir eylem ile suç işlenmiş olmaktadır. Mühür bir işaret ve semboldür, o nedenle mührün maddi varlığına el sürülüp sürülmemesi suçun oluşmasına etkili değildir. Zira, önemli olan mühürle sağlanmak istenen amacın engellenmesidir. Dolayısıyla bu amacı ihlal etmeyen bir eylem nedeniyle mühür bozma suçunun işlendiğinden de söz edilemeyecektir.
+Somut olayda; sanığın işlettiği seranın ruhsatı bulunmadığından katılan belediyece mühürlendikten sonra yapılan kontrolde faaliyetine devam ettiğinin tespit edilmesi üzerine kamu davası açıldığı, mühürlemeden sonra ticari bir çalışmasının olmadığını, fidanlık olduğu için sadece sulama ve ilaçlama yaptığını savunması karşısında, sanığın mührün konuluş amacına aykırı hareket ettiği anlaşılmakla, üzerine atılı mühür bozma suçunun sübut bulduğu gözetilerek mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 28.10.2013 gününde oybirliği ile karar verildi.
