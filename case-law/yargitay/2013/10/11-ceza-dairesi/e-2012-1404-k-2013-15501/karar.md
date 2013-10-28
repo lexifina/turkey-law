@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/1404 E. , 2013/15501 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : TCK'nun 204/1, 62, 53/1. maddeleri gereğince 1 yıl 8 ay hapis cezasıyla cezalandırılmasına, belli hakları kullanmaktan yoksun bırakılmasına ilişkin.
+
+65 HA 077 plakalı 1989 model Doğan tipi Fiat-Tofaş marka otomobil üzerinde Ankara Kriminal Polis Laboratuvarı Müdürlüğü'nün yapmış olduğu motor ve şasi numarası incelemesinde aracın şasi numarasının orijinal olmayıp, bulunduğu bölgeye sonradan kaynak suretiyle monte edildiğinin anlaşıldığı, sanığın Şekerli Otomotivde ufak tefek tamirat işlerini yapmakta olup, soruşturmaya konu motor ve şasi numaralarını değiştirmek suretiyle resmi belgede sahtecilik suçunu işlediği iddiasıyla açılan kamu davasında, sanığın savunmasında; suça konu aracı bir polis memurundan satın aldığını beyan etmesi, müdafiinin ise; temyiz dilekçesi ekinde suça konu aracın noterden satışına ilişkin satış sözleşmesi sunması karşısında, satış sözleşmesinde satıcı olarak görünen... ile sanığın savunmasında bahsi geçen ... isimli şahıslar dinlendikten sonra, alınacak ifadelere göre, yeni tanıkların dinlenmesi lüzumu doğarsa bunların da olaya ilişkin bilgi ve görgüleri tespit edilip, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken sanığın yüklenen suçu işlediğine ilişkin kanıtların neler olduğu kararda açıklanıp gösterilmeden eksik inceleme ile yetinilerek yazılı şekilde mahkumiyet hükmü tesisi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28.10.2013 gününde oybirliği ile karar verildi.
