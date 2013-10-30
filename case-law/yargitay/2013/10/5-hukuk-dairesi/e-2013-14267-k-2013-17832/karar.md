@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2013/14267 E. , 2013/17832 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 19.03.2013 gün ve 2013/1577 Esas - 2013/4762 Karar sayılı ilama karşı davalı idare vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davada mahkemece davanın reddine dair verilen karar Dairemizce bozulmuş, davalı idare vekilince karar düzeltme isteminde bulunulmuştur.
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununa eklenen geçici 7. madde uyarınca; Mülga 31/8/1956 tarihli ve 6830 sayılı İstimlak Kanununun 16 ve 17. maddeleri ile 2942 sayılı Kanunun mülga 16 ve 17. maddeleri uyarınca mahkemelerce idare adına tescil kararı verilen kamulaştırmalarda tebligatlar ve diğer kamulaştırma işlemleri tamamlanmış sayılır. Bu kamulaştırma işlemleri sebebiyle hiçbir hak ve alacak talebinde bulunulamaz; kamulaştırmaya veya bedeline karşı itiraz davaları açılamaz; açılmış ve devam eden davalar bu madde hükmü uygulanarak sonuçlandırılır. Dava konusu taşınmazın da ... 7. Asliye Hukuk Mahkemesinin 1988/1038-1169 sayılı kararı ile 2942 sayılı Kamulaştırma Kanununun 17. maddesine göre ... adına tescil edildiği ve söz konusu mahkeme kararının usulüne uygun tebligatlar sonucu kesinleştiği de anlaşıldığından, davalı idare vekilinin karar düzeltme isteminin kabulüne, Dairemizin 19.03.2013 tarih ve 2013/1577-4762 sayılı bozma ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacılar vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davacılardan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, davalı idare harçtan bağışık olduğundan harç alınmamasına, 30.10.2013 gününde oybirliğiyle karar verildi.
