@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14676 E. , 2013/10331 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanık ...'nın yapılan yargılanması sırasında; İzmir 4. Asliye Ceza Mahkemesiyle İstanbul 44. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 44. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 4. Asliye Ceza Mahkemesinin 21/06/2012 gün ve 2012/1074 E. 2012/1101 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/10/2013 tarihinde oybirliğiyle karar verildi.
