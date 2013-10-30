@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/6274 E. , 2013/17717 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacılar tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 147 ada 4 parsel sayılı 1.154,38 m2 yüzölçümündeki taşınmaz cami ve arsası niteliği ile ... adına tespit edilmiştir. İtirazları Kadastro Komisyonunca reddedilen davacılar ... ve ..., satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak ve adlarına tespit edilen aynı ada 2 parsel sayılı taşınmazın eksik tespit edildiğini, mevcut eksikliğin dava konusu taşınmazda kaldığını öne sürerek dava açmışlardır. Mahkemece davanın reddine, dava konusu 147 ada 4 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacıların yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden harç alınmasına yer olmadığına, 30.10.2013 gününde oybirliğiyle karar verildi.
