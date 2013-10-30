@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2012/3510 E. , 2013/10716 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından sanıklar ... ve ...'ın yapılan yargılamaları sonunda; sanıkların kişiyi hürriyetinden yoksun kılma ve sanık ...'ın kasten yaralama suçlarından beraatleri ile sanık ...'ın kasten yarlama suçundan mahkûmiyetine dair ... Çocuk Mahkemesinden verilen 22.10.2009 gün ve 2008/74 Esas, 2009/298 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii ve sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanıklar müdafiin soruşturma aşamasında zorunlu müdafii olarak görevlendirildiği, zorunlu müdafılik görevinin iddianamenin mahkemece kabulü ile sona ereceği; ayrıca sanıkların yargılama sırasında 18 yaşını ikmal ettikleri ve bu aşamadaki savunmalarında bir avukat yardımından faydalanmak istemediklerini beyan etmeleri karşısında, kararı temyiz hakkı bulunmayan müdafiin temyiz talebinin CMUK.nın 317. maddesi uyarınca REDDİYLE, incelemenin sanık ... hakkında kurulan mahkûmiyet hükmüne yönelik sanığın temyiziyle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 30.10.2013 tarihinde oybirliğiyle karar verildi.
