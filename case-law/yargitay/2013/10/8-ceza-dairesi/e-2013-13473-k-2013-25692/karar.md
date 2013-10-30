@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2013/13473 E. , 2013/25692 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 23.10.2012 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldı- rılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/5. madde ve fıkrası uyarınca hükümlülüğüne dair; (CİDE) Sulh Ceza Mahkemesinin 20.02.2013 gün, 2012/195 esas, 2013/37 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönde- rilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+5271 sayılı CMK.nun 231/12. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına ilişkin kararlar itiraza tabi olup temyiz yasa yoluna başvurulması olanaklı bulunmadığından; C.Savcısının isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi gereğince (REDDİNE), mercide yanılma nedeniyle CMK.nun 264. maddesi gözetilerek C.Savcı- sının isteminin itiraz olarak kabulüyle gereğinin mahallinde yerine getirilmesine, 30.10.2013 gününde oybirliğiyle karar verildi.
