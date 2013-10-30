@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/11746 E. , 2013/15646 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Her iki sanık ayrı ayrı: 5237 sayılı TCK'nun 204/1-3, 43/1, 62, 53/1. maddeleri gereğince 3 yıl 1 ay 15 gün hapis cezası
+
+Sanıkların suça konu vekaletnamelerde ve satış sözleşmelerinde taraf olmadıkları anlaşıldığından gerçeğin kuşkuya yer vermeyecek şekilde tespiti için; aracı ...'dan aldığını söyleyen ...'nin sanıkla aralarında düzenlenmiş harici bir satış sözleşmesi veya satışa ilişkin bir belge bulunup bulunmadığı hususunda yeniden dinlenmesi, aracın devrini ...’e ait olduğu tespit edilen SBS Otomotiv isimli işyerinde çalışan ...’dan aldığını söyleyen ...’ın devir işlemleri için bahsettiği işyerinde sanık ... ile görüşüp görüşmediği hususunda ayrıntılı beyanlarının alınması ve hükmün gerekçesinde bahsedilen sanıklar hakkında benzer suçlardan açılmış bulunan dava dosyalarının akıbetlerinin araştırılıp, mümkünse davaların birleştirilmesi aksi halde anılan dava dosyaları getirtilip incelenerek özetlerinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren tüm delillerin onaylı birer suretlerinin dosya arasına konulması ve toplanan tüm deliller birlikte değerlendirilip sonucuna göre hukuki durumlarının tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde hükümler kurulması,
+Yasaya aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 30.10.2013 gününde oybirliği ile karar verildi.
