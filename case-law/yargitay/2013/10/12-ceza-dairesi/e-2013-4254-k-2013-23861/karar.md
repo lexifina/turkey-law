@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2013/4254 E. , 2013/23861 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Özel hayatın gizliliğini ihlal
+Hüküm : TCK'nın 32/1, 57 ile CMK'nın 223/3-a maddeleri gereğince ceza verilmesine yer olmadığına, güvenlik tedbiri uygulanmasına.
+
+Özel hayatın gizliliğini ihlal suçundan, sanık hakkında kurulan ceza verilmesine yer olmadığına ve güvenlik tedbiri uygulanmasına ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, olay günü gece saat 21:00 sıralarında, apartmanın ikinci katında bulunan evinin balkonundan, aralarında husumet bulunan ve karşı apartmanda oturan katılana ait evin balkonunu ve evin içerisini elinde bulunan kamera cihazı ile çekerek görüntülerini kaydettiği, katılanın şikayeti üzerine başlatılan soruşturmada, sanığın, katılan ile aralarındaki husumet dolayısıyla, delil elde etmek için katılana ait evin görüntülerini çektiğini ve bu görüntüleri daha sonra sildiğini beyan ettiği, bu şekilde gerçekleşen olayda, sanık hakkında atılı suçun yasal unsurlarının oluştuğunun kabulünde bir isabetsizlik görülmediğinden, sanık müdafinin, sanığın atılı suçu işlemediğine ve suç kastının bulunmadığına, amacının katılanların yaptığı gürültüyü kanıtlamak olduğuna, delillerin mahkumiyete yeterli olmadığına ve beraat kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 30.10.2013 tarihinde oybirliğiyle karar verildi.
