@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14748 E. , 2013/10308 K.
+
+"İçtihat Metni"Parada sahtecilik suçundan sanık ...'nin yapılan yargılanması sırasında; İstanbul 7. Asliye Ceza Mahkemesiyle İstanbul 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 5. Ağır Ceza Mahkemesinin 12/07/2013 gün ve 2013/364 E. 2013/285 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/10/2013 tarihinde oybirliğiyle karar verildi.
