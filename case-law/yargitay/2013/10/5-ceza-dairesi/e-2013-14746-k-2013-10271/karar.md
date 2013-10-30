@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14746 E. , 2013/10271 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Çorlu Ağır Ceza Mahkemesiyle Boyabat Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Boyabat Ağır Ceza Mahkemesinin 13/06/2011 gün ve 2010/33 E. 2011/39 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/10/2013 tarihinde oybirliğiyle karar verildi.
