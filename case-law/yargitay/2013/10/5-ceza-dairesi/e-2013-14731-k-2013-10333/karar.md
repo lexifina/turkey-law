@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14731 E. , 2013/10333 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; Mersin 9. Asliye Ceza Mahkemesiyle Adana 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Adana 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 9. Asliye Ceza Mahkemesinin 22/04/2013 gün ve 2013/115 E. 2013/551 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/10/2013 tarihinde oybirliğiyle karar verildi.
