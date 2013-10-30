@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14703 E. , 2013/10253 K.
+
+"İçtihat Metni"Yakalama veya tutuklama sonrası kovuşturmaya yer olmadığına veya beraet kararı verilmesi halinde tazminat davasında Kırşehir Ağır Ceza Mahkemesi, Sungurlu Ağır Ceza Mahkemesi ve Boğazlıyan Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve Sungurlu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırşehir Ağır Ceza Mahkemesinin 04/03/2013 gün ve 2013/44 E. 2013/49 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/10/2013 tarihinde oybirliğiyle karar verildi.
