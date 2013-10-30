@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/19373 E. , 2013/23890 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 22/3, 62/1, 63. maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık müdafii tarafından duruşmalı inceleme istemiyle temyiz edilmiş ise de, yapılan tebliğe rağmen sanık müdafinin duruşmaya katılmadığı ve herhangi bir mazeret bildirilmediği görülmekle, incelemenin duruşmasız olarak yapılmasına karar verilerek yapılan incelemede;
+Olay tarihi itibariyle sürücü belgesi bulunmayan ve kazadan yaklaşık bir saat sonra düzenlenen raporda 144 promil alkollü olduğu belirtilen sanığın, olay günü saat 09:30 sıralarında, gündüz vakti, yerleşim yeri sınırlarında, iki yönlü yol üzerinde, sevk ve idaresindeki aracı ile seyri sırasında, olay mahalline geldiğinde, şerit ihlali yaparak karşı yönden gelmekte olan ölenlerin içerisinde bulunduğu aracın önünde seyreden tanık ...'in aracının dikiz aynasına çarpıp zikzak çizerek ilerleyip ölen sürücü Hüseyin Oflaz'ın idaresindeki araca çarpması şeklinde meydana gelen olayda, mahkeme tarafından sanığın bilinçli taksirle hareket ettiğinin kabulü ile tayin edilen ceza üzerinden TCK'nın 22/3 maddesi gereğince artırım yapılmasında herhangi bir isabetsizlik görülmemekle;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılanlar ..., ... ve ... vekilinin, sanığın meydana gelen olayda kasten öldürmeden sorumlu tutulması gerektiğine, katılanlar Zeynep Oflaz ve Osman Oflaz vekilinin, sanık hakkında daha fazla ceza tayin edilmesi gerektiğine, sanık müdafinin ise olayda sanığın bilinçli taksirli olmadığına, teşdide ve eksik inceleme ile karar verildiğine ilişkin, yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 30/10/2013 tarihinde oybirliğiyle karar verildi.
