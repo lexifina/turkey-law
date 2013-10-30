@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/15662 E. , 2013/10724 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ... ile kişiyi hürriyetinden yoksun kılma, 6136 sayılı Kanuna muhalefet suçlarından sanık ...'ın yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Kırıkkale 1. Asliye Ceza Mahkemesinden verilen 28.07.2010 gün ve 2010/218 Esas, 2010/440 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar ... ile ... haklarında kişiyi hürriyetinden yoksun kılma suçundan kurulan mahkûmiyet hükümlerinin incelenmesinde,
+Delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan mahkûmiyet hükümlerinin ONANMASINA,
+Sanık ... hakkında 6136 sayılı Kanuna muhalefet suçundan kurulan mahkûmiyet hükmünün incelenmesine gelince,
+Sanığın suç tarihinde ruhsatsız şekilde taşıdığı iddia edilen tabancanın ele geçirilememiş olması ve bu nedenle atışa salih olup olmadığı, mevcut haliyle anılan kanun kapsamına girip girmediği hususlarında kesin bir tespit yapılamaması karşısında müsnet suçtan beraatine karar verilmesi gerekirken yazılı şekilde mahkûmiyetine hükmedilmesi,
+Kanuna aykırı, sanık ... müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 30.10.2013 tarihinde oybirliğiyle karar verildi.
