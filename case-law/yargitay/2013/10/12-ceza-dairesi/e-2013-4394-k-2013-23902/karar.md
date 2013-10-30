@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/4394 E. , 2013/23902 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 2-b-e; 62/1, 52/2, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve mahalli Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü :
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın olayda kusuru bulunmadığına ilişkin yerinde görülmeyen tüm temyiz itirazlarının reddine, ancak;
+1-28.12.2010 günü gece saat 17:00 sıralarında yönetimindeki kamyonet ile 8,5 metre genişliğinde, tek yönlü, refüjle bölünmüş, düz, aydınlatması bulunan, meskun mahal içi yolda seyri sırasında, olay yeri olan ışık kontrolsüz 4 yönlü dönel kavşağa geldiğinde, yola gereken dikkatini vermeyerek, kavşak başındaki yaya geçiş aralığından karşıdan karşıya geçmek isteyen ve ilk geçiş hakkına haiz olan katılan yayaya ilk geçiş hakkını bırakmayarak 10 metre fren yapmasına rağmen duramayarak orta refüje 2 metre uzaklıkta çarpmasıyla, katılanın, hayati tehlike geçirecek ve vücudunda sol temporal bölgede kemik kırığı meydana gelecek şekilde yaralanmasına sebep olması şeklinde gerçekleşen olayda, dosyadaki tüm bilirkişi raporlarında asli kusurlu olduğu belirtilen sanık hakkında temel cezanın tayininde suçun işleniş biçimi, sanığın asli kusurlu olması, mağdurun yaralanmasının niteliği ve maddede öngörülen cezanın üst sınırı da nazara alınmak suretiyle adalet, hakkaniyet ve nasafet kurallarına uygun bir cezaya hükmedilmesi gerektiği gözetilmeyerek yazılı şekilde alt sınırdan temel ceza tayini,
+2-TCK'nın 89/1. maddesinde adli para cezası ile hapis cezasının seçimlik olarak düzenlendiği ve TCK'nın 50/2. maddesi uyarınca hapis cezası tercih edildikten sonra bu cezanın paraya çevrilemeyeceğinin gözetilmemesi suretiyle TCK'nın 50/2. maddesine muhalefet edilmesi,
+Kanuna aykırı olup, mahalli Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 30/10/2013 tarihinde oybirliğiyle karar verildi.
