@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2012/10963 E. , 2013/26684 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun ve kararın niteliği ile suç tarihine göre, diğer suçlar yönünden verilip CMK'nın 231. maddesi gereğince açıklanması geri bırakılan hükümlerle ilgili itiraz üzerine mahallinde karar verildiğinden, ...'a yükletilen hakaret suçundan kurulan hükme hasren dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Anayasanın 141/3, CMK'nın 34 ve 230. maddelerine göre Yargıtay'ın gerekçelerle tutarlılık denetimini yapabilmesi için; kararın dayandığı tüm verilerin, bu veriler konusunda mahkemenin ulaştığı sonuçların, iddianamenin, savunma ile mağdur ve tanık anlatımlarına ilişkin değerlendirmelerin, hangi anlatımın ne gerekçeyle diğerine ... tutulduğunun açık olarak kurulacak hükmün gerekçesine yansıtılması ve mahkemece ulaşılan vicdani kanı sonucunda sanığın hangi eylemlerinin suç sayıldığı açıklandıktan sonra kabul edilen bu eylemlerin hukuki nitelendirilmesinin yapılması, cezada artırım ve indirim gerektiren nedenlerin kanuni bağlamında tartışılması gerekirir.
+Somut olayda; sanığa yüklenen ve ... olduğu kabul edilen hakaret suçunun ne şekilde oluştuğu, unsurlarının ne şekilde gerçekleştiği, zincirleme suç hükmünün uygulanma imkanı olup olmadığı açıklanmadan, gerekçeli kararda sadece savunma ve tanık anlatımlarına yer verilerek, tüm dosya kapsamından atılı suçların işlendiği kabul edilerek, olayın oluşumu, ulaşılan kanaat, suç oluşturduğu ... görülen eylem ve artırım/indirim nedenlerinden bahsedilmeksizin CMK'nın 34, 230. maddesine aykırı şekilde hükmün gerekçesiz bırakılması,
+2-Kabule göre de; diğer hükümlerin, CMK'nın 231. maddesi gereğince açıklanması geri bırakıldığı halde, hakaret suçundan verilen cezada hükmün açıklanmasının geri bırakılması kararının verilmemesi,
+Kanuna aykırı ve sanık ...'un temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN başkaca yönleri incelenmeksizin BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 30/10/2013 tarihinde oybirliğiyle karar verildi.
