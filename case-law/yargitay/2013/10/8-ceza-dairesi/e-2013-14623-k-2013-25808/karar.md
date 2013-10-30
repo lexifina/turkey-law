@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2013/14623 E. , 2013/25808 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 25.09.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldı- rılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; (KUŞADASI), 2. Asliye Ceza Mahkemesinin 31.01.2012 gün, 2011/456 esas, 2012/109 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+20.12.2009 tarihinde yürürlüğe giren 5941 sayılı yeni Çek Kanununun 9. maddesi ile 3167 sayılı Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanunun yürürlükten kaldırılması ve 5941 sayılı Çek Kanununun, 03.02.2012 tarihinde yürürlüğe giren 6273 sayılı Kanunun 3. maddesi ile değişik, 5. maddesi ile karşılıksız çek yazma eyleminin suç olmaktan çıkarılması sebebiyle sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca (BOZULMASINA), 30.10.2013 gününde oybirliğiyle karar verildi.
