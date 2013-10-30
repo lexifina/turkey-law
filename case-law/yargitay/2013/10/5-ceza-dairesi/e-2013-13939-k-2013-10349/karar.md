@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/13939 E. , 2013/10349 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Elazığ 2. Asliye Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elazığ 2. Asliye Ceza Mahkemesinin 02/05/2013 gün ve 2013/266 E. 2013/270 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/10/2013 tarihinde oybirliğiyle karar verildi.
