@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/15631 E. , 2013/10709 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nun yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Kadirli 2. Asliye Ceza Mahkemesinden verilen 31.07.2009 gün ve 2008/215 Esas, 2009/258 Karar sayılı hükmün Yargıtayca incelenmesi sanık ve katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Hapis cezasına mahkûmiyetin kanuni sonucu olarak TCK.nın 53. maddesinin infaz aşamasında nazara alınması mümkün görüldüğünden tebliğnamede bu yönde bozma isteyen düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazlarının reddine,
+Ancak;
+Sanık hakkında hüküm kurulurken verilen cezada TCK.nın 62. maddesi gereğince 1/6 oranında takdiri indirim yapılırken hesap hatası sonucu hapis cezasının 2 yıl 1 ay yerine, 1 yıl 13 ay olarak eksik ceza tayini,
+Katılan vekilinin vekâletnamesi bulunmayıp, mahkemenin talebi üzerine baroca tayin edildiği gözetilmeden katılan lehine vekâlet ücretine hükmolunması,
+Kanuna aykırı, sanık ve katılan vekilinin temyiz itirazları bu bakımdan yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Kanunun 322. maddesi uyarınca hükümde yer alan “1 yıl 13 ay hapis” ibaresinin çıkartılarak, yerine “2 yıl 1 ay hapis” ibaresinin eklenmek ve hüküm fıkrasında katılan lehine 575 TL vekâlet ücreti hükmedilmesine ilişkin fıkranın hükümden çıkartılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 30.10.2013 tarihinde oybirliğiyle karar verildi.
