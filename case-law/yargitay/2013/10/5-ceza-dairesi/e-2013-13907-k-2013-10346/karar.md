@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/13907 E. , 2013/10346 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Gerede Asliye Ceza Mahkemesiyle Bursa 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gerede Asliye Ceza Mahkemesinin 29/03/2013 gün ve 2013/74 E. 2013/88 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/10/2013 tarihinde oybirliğiyle karar verildi.
