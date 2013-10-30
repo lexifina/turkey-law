@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14719 E. , 2013/10318 K.
+
+"İçtihat Metni"Başkasını intihara yönlendirme, yardım etme ve başkasını intihara yönlendirme halinde intiharın gerçekleşmesi suçlarından sanık ...'in yapılan yargılanması sırasında; Başkale 1. Asliye Ceza Mahkemesiyle Van 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Başkale 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 2. Ağır Ceza Mahkemesinin 20/06/2013 gün ve 2013/213 E. 2013/266 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/10/2013 tarihinde oybirliğiyle karar verildi.
