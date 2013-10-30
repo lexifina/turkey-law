@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14697 E. , 2013/10325 K.
+
+"İçtihat Metni"Silahla yağma ve birden fazla kişi tarafından birlikte yağma suçlarından sanık ...'in yapılan yargılanması sırasında; ... 11. Ağır Ceza Mahkemesiyle ... 2. Çocuk Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, görev uyuşmazlığının Dairemizce çözümlenmiş olması ve bu kararın bağlayıcılığına ve ... 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Çocuk Ağır Ceza Mahkemesinin 30/05/2013 gün ve 2012/231 E. 2013/113 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/10/2013 tarihinde oybirliğiyle karar verildi.
