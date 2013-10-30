@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/20643 E. , 2013/17811 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle mahkemece, gerekçeli kararda bilirkişi tarafından iki alternatifli olarak yapılan hesaplamadan muvazaalı olduğu anlaşılan ihale sözleşmesinin sona erdiği 31.12.2010 tarihi dikkate alınarak yapılan hesaplamanın hükme esas alınması gerektiği yönündeki gerekçesi hatalı ise de hükmün bilirkişi raporundaki dava tarihine kadarki süre için yapılan hesaplamaya göre kurulmuş olması nedeniyle kararın sonucu bakımından doğru olduğunun anlaşılmasına göre, davalı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davalı harçtan muaf olduğundan harç alınmasına yer olmadığına, 30.10.2013 gününde oybirliğiyle karar verildi.
