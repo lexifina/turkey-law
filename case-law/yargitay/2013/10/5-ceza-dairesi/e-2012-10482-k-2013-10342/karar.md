@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2012/10482 E. , 2013/10342 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+... Belediye Başkanlığı tahsildarı olan sanığın 2005-2009 yılları arasında toplam 103.714,69 TL tutarında parayı zimmetine geçirmesi biçiminde gerçekleştiği kabul edilen olayda, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 02/02/1999 tarih ve 5/342-7 sayılı Kararında da belirtildiği üzere; suçun dairesini aldatacak ve fiilin olağan denetimde açığa çıkmamasını sağlayacak hileli faaliyette bulunmak suretiyle işlendiği, kurum dışı araştırma ve ilgili kişilerin dinlenmesi sonucu mahiyet ve miktarı kesin olarak saptanabilen eylemlerin zincirleme nitelikli zimmet suçunu oluşturacağı gözetilmeden, sadece basit zimmet suçundan hüküm kurulması, TCK'nın 3 ve 61. maddeleri birlikte değerlendirilerek meydana gelen zararın ağırlığı, suç kastının yoğunluğu da gözetilerek asgari hadden uzaklaşılarak ceza tayini gerekirken eylem ile orantılı olmayacak şekilde alt sınırdan cezaya hükmedilmesi ile aynı Kanunun 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle atılı suçu işleyen sanık hakkında 53/5. madde ve fıkrası gereğince cezanın infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkilerin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 30/10/2013 tarihinde oybirliğiyle karar verildi.
