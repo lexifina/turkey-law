@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2012/12626 E. , 2013/10665 K.
+
+"İçtihat Metni"
+
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'nın yapılan yargılaması sonunda; usulüne uygun şikâyet bulunmaması nedeniyle kamu davasının düşmesine dair .... Sulh Ceza Mahkemesinden verilen 01.10.2010 gün ve 2010/1676 Esas, 2010/1436 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa atılı 5237 sayılı TCK.nın 234/3. maddesinde düzenlenen suçta korunan hukuki yarar kanuni temsilcinin (velinin) aile hukukundan kaynaklanan velâyet hakkı olduğundan, şikâyet hakkının mağdurenin velisi ve kanuni temsilcisi olan babasına ait olduğu ve mağdurenin babası müşteki Mehmet'in kollukta açıkça sanıktan şikâyetçi olduğunu beyan etmiş olması karşısında, müştekinin duruşmaya çağrılarak beyanı ve sanık hakkındaki şikâyetinin devam edip etmediği tespit edildikten sonra sanığın hukuki durumunun tayin ve takdiri gerekirken, duruşma yapılmaksızın, mağdurenin sanıktan şikâyetçi olmadığından bahisle usulüne uygun şikâyet bulunmaması nedeniyle kamu davasının düşmesine karar verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 30.10.2013 tarihinde oybirliğiyle karar verildi.
