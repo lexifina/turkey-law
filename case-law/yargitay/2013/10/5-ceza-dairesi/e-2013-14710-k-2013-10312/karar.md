@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14710 E. , 2013/10312 K.
+
+"İçtihat Metni"Silahla tehdit ve mala zarar verme suçlarından sanık ...'ün yapılan yargılanması sırasında; Kütahya 1. Ağır Ceza Mahkemesiyle Kütahya 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kütahya 1. Ağır Ceza Mahkemesinin 02/07/2013 gün ve 2013/168 E. 2013/139 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/10/2013 tarihinde oybirliğiyle karar verildi.
