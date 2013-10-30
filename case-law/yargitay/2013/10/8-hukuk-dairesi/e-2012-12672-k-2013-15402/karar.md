@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2012/12672 E. , 2013/15402 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+DAVA TÜRÜ: Tapu iptali ve tescil
+
+K A R A R
+1- Temyiz incelemesine konu 06.11.2007 tarih ve 2002/97 Esas-2007/307 Karar sayılı gerekçeli karar aslı veya hakim tasdikli sureti dosya içinde bulunmadığından ve uyaptan yapılan incelemede anılan dosya ile ilgili oluşturulan gerekçeli kararın da boş olarak gözüktüğü anlaşıldığından anılan eksikliğin giderilmesi,
+2- Ayrıca davalılardan ..., ... ve ... vekili, yerel mahkeme hükmünü temyiz etmiştir. Anılan davalılardan temyiz yoluna başvuru harcı ile nispi temyiz karar harcı alınmamıştır. Bu durumda, HMK.nun 366.maddesi yollamasıyla aynı Kanunun 344. (HUMK.nun m.434/3.fıkrası) maddesi gereğince alınması gerekli temyiz yoluna başvuru harcı ile nispi temyiz karar harcının tamamlanması için kararı temyiz eden davalılar vekili adına muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz yoluna başvuru harcı ile nispi temyiz karar harcının tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde söz konusu harçlar tamamlanmadığı taktirde mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenilmesi, bu konuda 10.05.1965 tarih 1965/1 Esas, 1965/1 Karar ve 25.01.1985 tarih 5/1 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararlarının kapsamlarının gözönünde bulundurulması, ondan sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın Yerel Mahkemesi'ne İADESİNE, 30.10.2013 tarihinde oybirliğiyle karar verildi.
