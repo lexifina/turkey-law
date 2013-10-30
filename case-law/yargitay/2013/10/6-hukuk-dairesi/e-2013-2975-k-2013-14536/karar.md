@@ -1,0 +1,12 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/2975 E. , 2013/14536 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Alacak
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kiralayan tarafından açılan kira alacağının tahsili istemine ilişkindir. Mahkemece davanın kesin hüküm nedeniyle reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Davacı vekili dava dilekçesinde, fazlaya ilişkin hakları saklı kalmak kaydıyla ... 1. İcra Müdürlüğünün 2006/5089 Esas sayılı dosya ile takip edilen kira alacağının tespiti ile 25.000 TL'lik kısmının icra takip tarihi olan 19.06.2006 tarihinden itibaren işleyecek yasal faizi ile tahsiline, hüküm altına alınacak bu miktarın aynı dönem kira alacağına ilişkin olarak çeke dayalı ... 4. İcra Müdürlüğünün 2006/4945 Sayılı dosyası ile mükerrerlik arzetmemesine karar verilmesini istemiştir.
+Taraflar arasındaki dava kira alacağına yönelik olup, eda davasıdır. Mahkemece kesin hüküm oluşturduğu kabul edilen ... 1. Asliye Hukuk Mahkemesinin 2006/394 Esas sayılı (Bozmadan sonra esası 2010/425) dosyası ise dosyamız davalısının borçlu olmadığının tespitine ilişkin tespit davasıdır. Menfi tespit davasının kabulü halinde borcun bulunmadığı karar altına alınmış olacağından, aynı alacak için alacaklı tarafından açılan alacak davasında kesin hüküm oluştursa da, menfi tespit davasının kısmen kabulü halinde, menfi tespit davasında reddedilen kısım yönünden eda hüküm içermeyeceğinden, menfi tespit davası, alacak davasına kesin hüküm oluşturmaz.
+Somut olayda taraflar arasında görülen menfi tespit davasında mahkemece davanın kısmen kabulüne karar verildiğinden, reddedilen kısım yönünden menfi tespit davasında verilen karar, temyize konu edilen alacak davası yönünden kesin hüküm oluşturmayacağından, mahkemece davanın esası hakkında bir karar verilmesi gerekirken, yazılı şekilde davanın kesin hüküm nedeniyle reddine karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 30.10.2013 tarihinde oybirliğiyle karar verildi.
