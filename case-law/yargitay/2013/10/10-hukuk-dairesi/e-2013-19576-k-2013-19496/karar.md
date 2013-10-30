@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2013/19576 E. , 2013/19496 K.
+
+"İçtihat Metni"
+... ile 1 - Sosyal Güvenlik Kurumu Başkanlığ adına Av. ..., 2 - ... Gıda Sanayi ve Ticaret Ltd. Şti, aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi tarafından verilen 15.12.2011 günlü ve 2010/50 – 2011/535 sayılı hükmün, temyizen incelenmesi, davalılardan Kurum vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-24.01.1989 tarihinde tasfiyeye giren davalı şirketin tasfiye halinin sonuçlanıp sicilden terkin edilip edilmediğinin, edilmişse terkin tarihinin Ticaret Sicil Memurluğundan sorulup cevabi yazının eklenmesinden sonra;
+2- Davalı şirketin, ticaret sicilinden terkin edilmediği anlaşılması halinde; tasfiye memurları belirlenerek adreslerine gıyabi hükmün, bazı maddeleri dışında 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanun ile değişik 7201 sayılı Tebligat Kanunu hükümleri göre tebliği ile temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra; gönderilmek üzere dosya mahalline GERİ ÇEVRİLMESİNE, davalı Kurum vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 30.10.2013 gününde oybirliğiyle karar verildi.
