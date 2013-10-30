@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2013/3066 E. , 2013/24336 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanıklar hakkında mala zarar verme suçundan doğrudan hükmolunan adli para cezalarının miktar ve türüne göre hükümlerin; 14.04.2011 tarihinde yürürlüğe giren 6217 Sayılı Yasanın 26.maddesi ile 5320 Sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanuna eklenen geçici 2.madde uyarınca hüküm tarihi itibariyle temyizi mümkün olmadığından, sanıkların temyiz isteminin 5320 sayılı Kanunun 8.maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.'nun 317.maddesi uyarınca REDDİNE,
+2-Sanıklar hakkında hırsızlık suçundan kurulan hükümlere ilişkin temyiz itirazlarına gelince,
+Yapılan duruşmaya toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA, 30/10/2013 tarihinde oybirliğiyle karar verildi.
