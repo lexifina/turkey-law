@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/10295 E. , 2013/10029 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı sınırlarını belirttiği tescil harici bırakılan taşınmazın kazandırıcı zamanaşımı zilyetliğine dayalı olarak adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, fen bilirkişisi ... tarafından hazırlanan 14.12.2012 tarihli raporunda (A) harfi ile gösterilen 22.63 metrekare yüzölçümündeki taşınmazın davacı adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava, TMK'nın 713. maddesi uyarınca açılan tescil davası niteliğindedir. Davanın, davalı Hazineyle birlikte taşınmazın bulunduğu ... Belediyesi Tüzel Kişiliğine de yöneltilmesi gerektiği kuşkusuzdur. Hal böyle olunca; mahkemece; davacıya süre verilerek ... Belediyesi Tüzel Kişiliğinin davaya dahil edilmesinin sağlanması, bundan sonra iddia ve savunmalar doğrultusunda inceleme ve araştırma yapılarak sonucuna göre bir karar verilmesi gerekirken, taraf teşkili sağlanmaksızın esasa girilerek hüküm kurulması isabetsiz olup, davalı Hazinenin temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 30.10.2013 gününde oybirliğiyle karar verildi.
