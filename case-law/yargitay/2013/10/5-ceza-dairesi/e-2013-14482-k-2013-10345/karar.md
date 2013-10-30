@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/14482 E. , 2013/10345 K.
+
+"İçtihat Metni"Özel belgede sahtecilik ve banka veya kredi kurumu tarafından tahsis edilmemesi gereken krediyi sağlamak amacıyla dolandırıcılık suçlarından sanık ...'ın yapılan yargılanması sırasında; Konya 9. Asliye Ceza Mahkemesiyle Ankara 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 9. Asliye Ceza Mahkemesinin 18/06/2013 gün ve 2013/519 E. 2013/455 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/10/2013 tarihinde oybirliğiyle karar verildi.
