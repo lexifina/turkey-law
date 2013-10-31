@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/8304 E. , 2013/10825 K.
+
+"İçtihat Metni"Başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Menderes Asliye Ceza Mahkemesinden verilen 23.01.2012 gün ve 2010/1042 Esas, 2012/41 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevke, hükme, temyizin kapsamına, Yargıtay Kanununun 14. maddesine ve Yargıtay Büyük Genel Kurulunun 21.01.2013 tarih ve 2013/1 sayılı Kararına göre temyiz incelemesini yapma görevi Yargıtay Yüksek 9. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye TEVDİİNE, 31.10.2013 tarihinde oybirliği ile karar verildi.
