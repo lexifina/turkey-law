@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/12347 E. , 2013/19336 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Asıl dava, şirket müdürünün azli, davalıların ortaklıktan çıkarılması ve davadışı şirkete kayyım atanmasına, birleşen dava ise davalıların şirket ortaklığından çıkarılması ve tasfiye paylarının tespit ve ödenmesine ilişkindir. Mahkemece yukarda tarih ve numarası verilen karar ile asıl davanın kısmen kabulü ile davalılardan ...’un şirket müdürlüğünden azline, davadışı İpekcan Özel Eğitim Yurt Sağlık ve Bakım Hizm. Ltd. Şti.’ne kayyım atanmasına, fazlaya dair istem ile birleşen davanın reddine hükmedilmiş olup kararın asıl davada davalılar – birleşen davada davacılar vekili tarafından temyiz edilmesi üzerine dava dosyası Dairemize gönderilmiş olup bu aşamada temyiz eden taraf vekili Av. ...’in 23.09.2013 tarihli dilekçesiyle temyizden vazgeçtiklerini bildirdikleri gözlenmiş olmakla, dosya re’sen ele alındı, gereği görüşülüp düşünüldü.
+Feragat, HMK’nın 307. maddesi uyarınca istemde bulunanın talep sonucundan vazgeçmesidir....davalı-davacılar vekilinin 23.09.2013 tarihli dilekçesi temyiz talebinden vazgeçme mahiyetinde ve sonuç doğurucu niteliktedir. Bu itibarla, asıl davada davalılar, birleşen davada davacılar vekilinin temyiz isteminin feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davalılar, birleşen davada davacılar vekilinin temyiz isteminin HUMK’nın 432/4. maddesi uyarınca REDDİNE, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 31.10.2013 tarihinde oybirliğiyle karar verildi.
