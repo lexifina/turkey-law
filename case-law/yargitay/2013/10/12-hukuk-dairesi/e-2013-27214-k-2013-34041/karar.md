@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2013/27214 E. , 2013/34041 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Anadolu 2. İcra Hukuk Mahkemesi
+TARİHİ : 18/06/2013
+NUMARASI : 2013/217-2013/431
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine İstanbul 10. İcra Müdürlüğü'nün 2005/3478 Esas sayılı dosyasında ipoteğin paraya çevrilmesi yolu ile takip yapıldığı, borçlunun icra mahkemesine başvurarak ihalenin feshini talep ettiği, mahkemece istemin reddine karar verildiği anlaşılmaktadır.
+Mahkemece hükmüne uyulan Dairemizin 11.04.2013 tarih ve 2013/6425 E. 2013/13950 K. sayılı bozma ilamında; “Takip tarihi itibarı ile uygulanması gereken İİK.nun 150/e maddesi gereğince, 'Alacaklı, taşınır rehnin satışını, ödeme veya icra emrinin tebliğinden itibaren nihayet bir sene içinde, taşınmaz rehnin satışını da aynı tarihten itibaren nihayet iki sene içinde isteyebilir. Satış yukarıdaki fıkrada gösterilen müddetler içinde istenmez veya talep geri alınıp da bu müddetler içinde yenilenmezse takip düşer.' Yasanın bu hükmü emredici nitelikte olup mahkemece resen gözetilmesi gerekir. Öte yandan takibin düştüğü tarihten sonra yapılan işlemler yok hükmünde olacağından bu tarihten sonra yapılan ihalenin de sırf bu nedenle feshi gerekir. O halde mahkemece, yukarıda yapılan açıklamalar doğrultusunda İİK.nun 150/e. maddesi kapsamında inceleme ve değerlendirme yapılarak oluşacak sonuca göre bir karar verilmesi gerekirken yazılı gerekçeyle istemin reddi yönünde hüküm tesisinin isabetsiz olduğu” belirtilmiştir.
+Yargıtay'ın bozma ilamına uyulmasına karar verildiği takdirde (HUMK 429 ve devamı maddeleri) mahkeme, artık bu uyma kararı ile bağlıdır; Bozma kararına uygun yeni bir karar vermek zorundadır. Çünkü bozmaya uyma (ara) kararı ile, bozma yararına olan taraf için usule ilişkin kazanılmış hak doğmuş olur.
+İcra mahkemesince bozma ilamına uyulduğuna göre yapılacak iş, İİK.nun 150/e. maddesi kapsamında inceleme ve değerlendirme yapılarak ihalenin feshi talebi hakkında olumlu veya olumsuz karar vermekten ibarettir.
+Mahkemece takip dosyasında işlemler tarihleri ile belirtilmeden ve gerekçe gösterilmeden soyut şekilde süresinde satış istenmediğinden bahisle ihalenin feshine karar verilmesi isabetsizdir.
+SONUÇ : Davalı ... A.Ş.'nin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 31.10.2013 gününde oybirliğiyle karar verildi.
