@@ -1,0 +1,9 @@
+(Kapatılan)17. Hukuk Dairesi 2013/16169 E. , 2013/14718 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın görevsizlik nedeniyle usulden reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalıların işleteni, sürücüsü ve zorunlu mali sorumluluk sigortacısı olduğu aracın davacıların oğlu ...’a çarparak ölümüne neden olduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere anne ... için 1.500 TL, baba ... için 1.000 TL. olmak üzere 2.500 TL. maddi tazminatın davalılardan her bir davacı için ayrı ayrı 50.000 TL. manevi tazminatın davalılar ... ve ...’den tahsiline kara verilmesini talep etmiştir.
+Mahkemece davanın sigorta poliçesine dayalı olarak açıldığı 6102 sayılı TTK’nın 4/1-a maddesi gereğince görevli mahkemenin Asliye Ticaret Mahkemesi olduğu gerekçesi ile davanın görevsizlik nedeniyle usulden reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve Türk Ticaret Kanunun 1483 ve devamı maddelerinde “zorunlu sorumluluk sigortalar” düzenlendiği, Türk Ticaret Kanunun 4. maddesinde, bu kanundan doğan hukuk "davalarının" ticari dava sayıldığı, aynı kanunun 5. maddesinin 2. fıkrasında, bir yerde ticaret mahkemesi varsa asliye hukuk mahkemesinin vazifesi içinde bulunan ve bu kanunun 4. maddesi hükmünce ticari sayılan "davalara", ticaret mahkemesinde bakılacağı hususları düzenlenmiş olmasına göre davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 24,30 TL peşin harcın onama harcına mahsubuna 31.10.2013 gününde oybirliğiyle karar verildi.
