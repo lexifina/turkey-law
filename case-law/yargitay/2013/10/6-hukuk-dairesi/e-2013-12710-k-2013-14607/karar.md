@@ -1,0 +1,6 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/12710 E. , 2013/14607 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tazminat
+
+Dava, kira sözleşmesinden kaynaklanan uyuşmazlığa ilişkin olmayıp, davalılardan ...'un öğrenci yurdu işletmecisi, davalı ...'ın ise bu yurda şofben tesisatını yapan kişi olarak, yurtta kalan davacıların kızları ve kardeşi olan ...'un karbon monoksit gazından zehirlenerek ölmesi nedeniyle manevi tazminat istemine ilişkindir. Taraflar arasındaki ilişki kira olmayıp, hizmet ilişkisidir. Esasen uyuşmazlık haksız fiile ilişkin olup, mahkemede uyuşmazlığı bu şekilde nitelendirmiştir. Dairenin ihtisas alanı ve ilgili bulunmayan bir konuda duruşma günü verilmesinin görevsizlik kararı verilmesine engel teşkil etmeyeceği Yargıtay Büyük Genel Kurulu'nun 21.01.2013 tarih ve 1 sayılı kararında belirtilmiş olup, uyuşmazlığın bu niteliğine göre temyiz incelemesi Yargıtay 4.Hukuk Dairesi'ne aittir. Ne var ki, dosya anılan daire tarafından verilen görevsizlik kararı ile Dairemize gelmiş olduğundan görev uyuşmazlığının halli ve görevli temyiz dairesinin belirlenmesi için dosyanın Yargıtay Başkanlar Kurulu'na gönderilmek üzere 1.Başkanlığa gönderilmesine, 31.10.2013 tarihinde oybirliğiyle karar verildi.
