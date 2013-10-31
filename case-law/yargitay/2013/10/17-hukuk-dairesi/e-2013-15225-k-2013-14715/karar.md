@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2013/15225 E. , 2013/14715 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalı şirkete zorunlu mali sorumluluk sigortası ile sigortalı aracın davacıya ait araca çarpması nedeniyle aracın hasar gördüğünü belirterek 4.520 TL. tazminatın davalıdan tahsilini talep etmiştir.
+Davalı vekili gerçek zarar miktarının belirlenmesi gerektiğini ,davanın reddini savunmuştur.
+Mahkemece,toplanan deliller ve benimsenen bilirkişi raporuna göre; 2.450 TL. tazminatın davalıdan tahsiline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.Mahkemece dava kısmen kabul kısmen reddedilerek, reddedilen kısım için davalı lehine 1.200,00.-TL vekalet ücreti takdir edilmiştir. Karar tarihinde yürürlükte bulunan AAÜT'nin 12. maddesi “(1)Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirlenir. (2) Şu kadar ki asıl alacak miktarı 3.333,33 TL’ye kadar olan davalarda avukatlık ücreti, tarifenin ikinci kısmının, ikinci bölümünde, icra mahkemelerinde takip edilen davalar için öngörülen maktu ücrettir. Ancak bu ücret asıl alacağı geçemez” hükmünü içermektedir. Buna göre, dava, kısmen kabul kısmen reddedildiğine göre, mahkemece, kendisini vekille temsil ettiren davalı lehine AAÜT uyarınca, reddedilen miktar dikkate alınarak 400 TL. vekalet ücreti takdir edilmesi gerekirken davalı lehine fazla vekalet ücreti belirlenmiş olması doğru değil, bozma nedeni ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden, hükmün, 6100 sayılı HMK'nın geçici 3/II. maddesi delaletiyle 1086 sayılı HMUK’nın 438/7 maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile, hüküm fıkrasının 4. bendinde yazılı “1.200 TL. vekalet ücretinin” ibaresinin hükümden çıkarılarak yerine “400 TL. vekalet ücretinin” ibaresinin yazılarak düzeltilmesine ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA ve peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 31.10.2013 gününde oybirliğiyle karar verildi.
