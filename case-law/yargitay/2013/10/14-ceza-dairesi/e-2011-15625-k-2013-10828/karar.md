@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/15625 E. , 2013/10828 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma, mala zarar verme, konut dokunulmazlığının ihlali ve tehdit suçlarından sanık ...'in yapılan yargılaması sonunda; mala zarar verme suçundan şikâyet yokluğu sebebiyle kamu davasının düşürülmesine, diğer suçlardan beraatine dair Tekirdağ 1. Asliye Ceza Mahkemesinden verilen 05.11.2008 gün ve 2008/278 Esas, 2008/588 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri ile kamu davasının düşmesine dair hüküm usul ve kanuna uygun olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 31.10.2013 tarihinde oybirliğiyle karar verildi.
