@@ -1,0 +1,9 @@
+(Kapatılan)13. Ceza Dairesi 2012/20775 E. , 2013/30973 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ... ile tanık ...'un suç tarihinden sonra, 02/03/2008 tarihinde birlikte gerçekleştirdikleri yağma suçundan mahkum oldukları ve bu kararın kesinleştiği; ayrıca, yine suç tarihinden sonra 22/12/2007 tarihinde dolandırıcılık suçunu işledikleri iddiasıyla yargılamalarının devam ettiği; tanık ...'in aşamalardaki beyanlarında, olay ile ilgili olarak kısmen çelişkili anlatımlarda bulunduğu; zira, emniyette ve savcılıktaki anlatımlarında, hırsızlık eyleminin ardından sanığın olay yerinden kaçarken pantolonu bahçeye atıp uzaklaşarak yarım saat sonra kahvehaneye geldiğini, anahtarları caminin tuvaletine attığını kendisine söylediğini belirtmesine karşın; mahkemedeki ifadesinde suçu işlemesinin ardından sanığın yanına gittiğini ve sanığın elinde pantolon ve anahtar gördüğünü belirttiği; sanık ...'in ise aşamalardaki istikrarlı ifadelerinde suçlamayı inkar ederek, olay tarihinden önce tanığın kendisinden para isteyip vermemesi üzerine, başını belaya sokacağını söylediğini, bu nedenle tanık ile aralarında husumet bulunduğunu belirttiği anlaşılmakla; sanığın atılı suçları işlediğine ilişkin, husumetli olduğunu belirttiği ve bir dönem aralarında suç ortaklığı da bulunan tanık ...'in inandırıcı olmayan beyanları dışında, mahkumiyetine yeterli, kesin ve inandırıcı delil bulunmadığı halde, sanığın atılı suçlardan beraati yerine hatalı değerlendirme ile mahkumiyetine karar verilmesi;
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 31/10/2013 tarihinde oy birliğiyle karar verildi.
