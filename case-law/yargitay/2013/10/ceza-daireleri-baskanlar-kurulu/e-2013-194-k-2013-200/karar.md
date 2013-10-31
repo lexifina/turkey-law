@@ -1,0 +1,29 @@
+Ceza Daireleri Başkanlar Kurulu 2013/194 E. , 2013/200 K.
+
+"İçtihat Metni"Görevsizlik Kararı veren
+Yargıtay Daireleri : 6 ve 13. Ceza Daireleri
+Mahkemesi :Asliye Ceza
+Günü : 24.04.2009
+Sayısı : 435-392
+
+Sanık hakkında Cizre Cumhuriyet Başsavcılığı'nın 05.03.2004 gün ve 77-59 sayılı iddianamesi ile hırsızlık suçuna teşebbüsten 765 sayılı TCK'nun 493/1-son, 61, 522, 55/3. maddeleri uyarınca cezalandırılması istemiyle açılan kamu davasının yargılaması sonucunda, Cizre Asliye Ceza Mahkemesince 25.10.2005 gün ve 79-612 sayı sayı ile, lehe kabul edilen 5237 sayılı TCK'nun 142/2-d, 143, 35/2, 145 ve 31/3. maddeleri uyarınca 2 ay 10 gün hapis cezası ile cezalandırılmasına karar verilmiştir.
+Hükmün sanık müdafii tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 6. Ceza Dairesince 25.09.2007 gün ve 3835-9456 sayı ile;
+“Nusaybin Asliye Ceza Mahkemesinin 21.7.2004 günlü oturum tutanağı ile Mahkemece esaslı işlemlerin yapıldığı 10.6.2004 ve 25.3.2005 tarihli oturumlara ait tutanakların yazman tarafından imzalanmaması suretiyle 5271 sayılı CMK’nun 219/1. maddesine aykırı davranılması" nedeniyle bozulmasına karar verilmiştir.
+Bozmaya uyan yerel mahkemece 24.04.2009 gün ve 435-392 sayı ile; sanığın 765 sayılı TCK'nun 493/1, 61, 522 ve 5271 sayılı CMK'nun 307/4. maddeleri uyarınca 2 ay 10 gün hapis cezası ile cezalandırılmasına karar verilmiştir.
+Bu hükmünde sanık müdafi tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 6. Ceza Dairesince 02.05.2012 gün ve 10169-8918 sayı ile;
+“6110 sayılı Kanunun 8. maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14. maddesi gereğince Başkanlar Kurulu tarafından hazırlanıp Yargıtay Büyük Genel Kurulu'nun onayından geçen ve 09.02.2012 tarihli Resmi Gazete'de yayımlanarak 01.03.2012 tarihinde yürürlüğe giren işbölümü kararına göre işin incelenmesi Yüksek 13. Ceza Dairesi'ne ait olduğu”,
+Dosyanın gönderildiği Yargıtay 13. Ceza Dairesince de 10.09.2013 gün ve 12440-23527 sayı ile;
+“İddianamedeki nitelendirmeye, sevk maddesine, uygulamaya ve temyizin kapsamı ile Yargıtay Kanununun 14. maddesine ve 01.03.2012 tarihinde yürürlüğe giren Başkanlar Kurulunun kararının Ortak Hükümler 2. maddesi uyarınca daha önce kendisine gelmiş olmakla birlikte, bozma veya herhangi bir nedenle Daire dışına gönderdiği işlerden geri gelenlere bakma görevi Yüksek 6. Ceza Dairesine ait olduğu” gerekçesiyle karşılıklı görevsizlik kararları verilmiştir.
+Oluşan olumsuz görev uyuşmazlığının çözümü için Yargıtay Birinci Başkanlığına gönderilen dosya, Ceza Daireleri Başkanlar Kurulunca değerlendirilmiş ve açıklanan gerekçelerle karara bağlanmıştır.
+TÜRK MİLLETİ ADINA
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Yargıtay 6. ve 13. Ceza Daireleri arasında oluşan ve çözümlenmesi gereken uyuşmazlık, temyiz incelemesinin hangi Özel Dairece yapılması gerektiğinin belirlenmesine ilişkindir.
+2797 sayılı Yargıtay Kanununun 6110 sayılı Kanun ile değişik 14. maddesi uyarınca hazırlanarak 01.03.2012 tarihinde yürürlüğe giren ve tebliğname tarihine göre uygulanması gereken 09.02.2012 gün ve 2012/1 sayılı yeni iş bölümünün “Yargıtay Ceza Daireleri İşbölümü-Ortak Hükümler”in 1. maddesinde;
+“Bu iş bölümü; işbölümünün yürürlüğe girdiği tarih dahil olmak üzere, tebliğnamesi bu tarihten sonra düzenlenen işler için geçerli olacaktır” denildikten sonra 2. maddesinde;
+“İstisnalar dışında; bu iş bölümüne dayalı olarak dairelerce dosya devri yapılamayacağı gibi her daire önceki işbölümü gereğince kendisine gelmiş olan işler ile daha önce kendisine gelmiş olmakla birlikte bozma veya herhangi bir nedenle daire dışına gönderdiği işlerden geri gelenlere bakmaya devam edecektir” hükmü getirilmiştir.
+İncelemeye konu dosyanın daha önce Yargıtay 6. Ceza Dairesince incelenerek 25.09.2007 gün ve 3835-9456 sayı ile bozulmasına karar verildiği ve tebliğname tarihinin de 14.03.2012 olduğu anlaşıldığından, hükmü temyizen inceleme görevi Yargıtay 6. Ceza Dairesine aittir.
+Bu itibarla, yargılama konusu suçla ilgili incelemenin Yargıtay 6. Ceza Dairesince yapılması gerektiğinden, 6. Ceza Dairesi görevsizlik kararının kaldırılmasına karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle,
+1- Yargıtay 6. Ceza Dairesinin 02.05.2012 gün ve 10169-8918 sayılı görevsizlik kararının KALDIRILMASINA,
+2- Dosyanın temyiz incelemesi yapılması için Yargıtay 6. Ceza Dairesine GÖNDERİLMESİNE, 31.10.2013 günü oybirliğiyle karar verildi.
