@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2012/5448 E. , 2013/17989 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, elektrik aboneliği sözleşmesinden kaynaklanan ve haksız ödendiği öne sürülen bedelin istirdadı istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine ve özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere, EPDK kararı uyarınca sayaçtan geçirilmeden ayrı bir hatla kaçak elektrik enerjisi kullanıldığının ve son işlem tarihinden önce de kaçak elektrik kullanıldığının doğru bulgu ve belgelerle tespit edilmiş olmasına göre davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin ödenen harcın mahsubu ile geriye kalan 3,15 TL harcın davacıdan alınmasına, 31.10.2013 gününde oybirliğiyle karar verildi.
