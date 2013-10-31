@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/4049 E. , 2013/24117 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusura, Cumhuriyet savcısının suç vasfı dışında yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Olay nedeniyle mağdurun 2. derece kemik kırığı oluşacak şekilde yaralanması karşısında temel cezanın TCK'nın 89/2-b maddesi uyarınca artırılması gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının ilgili bölümleri çıkarılarak yerine "mağdurun olay nedeniyle basit tıbbi müdahale ile giderilemeyecek ve hayat fonksiyonlarına etkisi 2. derece kemik kırığı oluşacak şekilde yaralanması sebebiyle TCK'nın 89/1. maddesi uyarınca sanığın, 90 gün adli para cezasıyla cezalandırılmasına, 89/2-b maddesi gereğince 1/2 oranında artırılarak 135 tam gün adli para cezasıyla cezalandırılmasına, aynı Kanunun 52/2. maddesi gereğince sanığın ekonomik ve diğer şahsi halleri gözönünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla sanığın 2700 TL. adli para cezasıyla cezalandırılmasına" ibareleri eklenmek suretiyle hükümdeki diğer hususların aynen bırakılmasına karar verilerek hükmün DÜZELTİLEREK ONANMASINA, 31.10.2013 tarihinde oybirliğiyle karar verildi.
