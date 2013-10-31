@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/10117 E. , 2013/14382 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Dava, tarafların kurucusu olmadıkları Türkiye Kredi Bankası A.Ş. Memur ve Müstahdemleri Sosyal Sigorta ve Yardım Sandığı’nın tasfiye edilmesi nedeniyle aralarında davacı tarafın da bulunduğu oniki banka tarafından bu sandığın üyelerinin sosyal güvenliklerinin sağlanması amacıyla yapılan protokol sözleşmesinden dolayı borçlu olunmadığının tespiti istemidir.
+Yargıtay Yasası’nın 14. maddesi gereğince toplanan Yargıtay Büyük Genel Kurulunun 21.01.2013 tarih ve 1 sayılı kararı doğrultusunda Dairemizin işbölümü; "4721 sayılı Türk Medeni Kanunu'nun 101 vd maddeleri kapsamında kalan vakıfların kuruluş ve tescil işlemleri, vakıf senedinin düzenlenmesi ve değiştirilmesi, vakfın teşkilatı (örgütü), denetimi, yöneticilerin azli, vakıf yönetiminin amacının ve mallarının değiştirilmesi, vakfın sona ermesi ve tasfiyesi; ayrıca, Osmanlı döneminde kurulan ve 5737 sayılı Vakıflar Yasasına tabi olan vakıflarda, vakfiye şartı gereği vakıf evladı veya ilgilisi olduğunun ya da tevliyete hak kazandığının tespiti ile vakfın gelir fazlasından yararlanma (intifa) haklarıyla ilgili olarak açılan davalara ilişkin hüküm ve kararlar" olarak belirlenmiş olup somut olayda tarafların vakıf yönetimiyle bir ilgileri olmadığı gibi uyuşmazlığın niteliği gereği vakıf senedinin uygulanmasına yönelik herhangi bir istemin olmadığı dikkate alındığında davanın bu niteliğine göre, inceleme görevi Yargıtay 11.Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 11.Hukuk Dairesine gönderilmesine, 31.10.2013 gününde oybirliğiyle karar verildi.
