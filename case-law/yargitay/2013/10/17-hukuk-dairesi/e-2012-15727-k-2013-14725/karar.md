@@ -1,0 +1,17 @@
+(Kapatılan)17. Hukuk Dairesi 2012/15727 E. , 2013/14725 K.
+
+"İçtihat Metni"MAHKEMESİ : Düzce Asliye 1. Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ...Ş. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davacıların desteğinin davalıya sigortalı araç içerisinde yolcu olarak bulunduğu sırada meydana gelen trafik kazasında vefat ettiğini belirterek, fazlaya dair haklarını saklı tutarak toplam 5.000,00.-TL destek tazminatın olay tarihinden itibaren işleyecek yasal faiziyle tahsilini talep etmiş, talebini ıslah dilekçesiyle arttırmıştır.
+Davalı .... vekili, poliçe limiti ile sınırlı olarak gerçek zarardan sorumlu olduklarını belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan kanıtlara ve benimsenen bilirkişi raporuna göre; davalıya sigortalı araç sürücüsünün % 100 kusurlu olduğu kabul edilerek davanın kabulüyle toplam 128.519,00.-TL destek tazminatının dava tarihinden itibaren işleyecek yasal faiziyle tahsiline karar verilmiş; hüküm, davalı .... vekili tarafından temyiz edilmiştir.
+1-Dava trafik kazası nedeniyle destekten yoksun kalma zararının tazmini istemine ilişkindir.
+Davalı ... şirketi destek ...in yolcusu olduğu aracın trafik sigortacısı olup, 2918 Sayılı Karayolları Trafik Kanunu'nun 93. ve Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortasında Tarife Uygulama Esasları Hakkında Yönetmelik'in 24. maddesi uyarınca rizikonun gerçekleştiği tarihte sigortaya konu motorlu aracın cinsine göre Hazine Müsteşarlığınca asgari tutarı belirlenen tarifedeki limitler uyarınca sınırlı sorumludur. Kaza tarihinde davalıya sigortalı aracın kişi başına azami sorumluluğu 57.500,00.-TL'dir. Somut olayda mahkemece hükme esas alınan bilirkişi raporunda davacılar için belirlenen toplam 128.519,00.-TL maddi tazminata hükmedilmiş olup davalı ... şirketinin poliçe limiti ile sınırlı olarak sorumlu olduğunun dikkate alınmadığı anlaşılmaktadır.
+Buna göre mahkemece açıklanan yasal hükümler çerçevesinde sigorta şirketinin poliçe limiti ile sınırlı olarak sorumlu tutulabileceği tazminat tutarına hükmedilmesi gerekirken yazılı olduğu şekilde poliçe limiti üzerindeki tazminat ile sorumlu tutulması doğru görülmemiştir.
+2-Sosyal Güvenlik Kurumu tarafından vefat edenin yakınlarına bağlanan aylığın niteliği ve bağlanan aylığın rücuya tabi ödemelerden olup olmadığının belirlenmesi zararın tazmininden sorumlu olanların mükerrer ödeme yapmasının önüne geçilmesi ve zarar görenlerin gerçek zararlarının üzerinde sebepsiz zenginleşmemesi için önemlidir.
+Mahkemece davalının trafik sigortacısı olduğu aracın neden olduğu trafik kazasında vefat edenin eşine ve çocuklarına SGK tarafından maaş bağlanıp bağlanmadığının, vefat eden ...in hak sahiplerine bağlanan maaşın rücuya tabi olan ve peşin sermaye değerli bir gelir olup olmadığının araştırılması, rücuya tabi olduğunun anlaşılması halinde, Sosyal Güvenlik Kurumu'ndan rücuya tabi ilk peşin sermaye değerinin sorularak hesaplanan tazminattan mahsubu için ek rapor alınması ve sonucuna göre karar verilmesi gerekirken eksik araştırma ve inceleme ile hüküm kurulması isabetli olmamıştır.
+SONUÇ: Yukarıda (1 ve 2) numaralı bentlerde açıklanan nedenlerle davalı ..... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı ... şirketine geri verilmesine 31.10.2013 gününde oybirliğiyle karar verildi.
