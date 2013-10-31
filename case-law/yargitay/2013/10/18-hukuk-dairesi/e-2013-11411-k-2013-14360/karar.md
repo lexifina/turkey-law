@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/11411 E. , 2013/14360 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, eğitim ve öğretim giderlerinden kaynaklanan 72.544.870.000 TL'nin (72.544,87 YTL) sarf tarihinden itibaren işleyecek yasal faiziyle ve ödenen 22.175.130.000TL'nin (22.175,13 YTL) işlemiş faizinin masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın davalı ... yönünden reddine, diğer davalılar yönünden kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, davalılardan ...'in 1416 sayılı Yasa uyarınca lisansüstü eğitim için yurt dışına gönderildiğini, yasal süresi içerisinde bakanlıktan görev talebinde bulunmayan davalının 01.09.1999 tarihinde öğrencilikle ilişiğinin kesildiğini, tahakkuk ettirilen 94.720.000.000TL (94.720,00 YTL) borcun 22.175.130.000TL'sini (22.175,13 YTL) ödediğini, kalan kısmını ödemediğini belirterek, 72.544.870.000TL (72.544,87 YTL) alacağın sarf tarihinden itibaren işleyecek yasal faiziyle ve ödenen 22.175.130.000 TL'nin (22.175,13 YTL) ödeme tarihine kadar işlemiş faiziyle birlikte davalılardan tahsilini istemiş, mahkemece davalı ... yönünden davanın reddine, diğer davalılar yönünden davanın kısmen kabulüne karar verilmiştir.
+Dava, zorunlu hizmet karşılığı olan kurum alacağının tahsili istemine ilişkin olup, taraflar arasındaki uyuşmazlığın 08.07.2006 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 5535 Sayılı Bazı Kamu Alacaklarının Tahsil ve Terkinine İlişkin Yasanın 2. ve 2547 Sayılı Yüksek Öğretim Yasasına eklenen Geçici 53. ile 25.02.2011 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 6111 sayılı Bazı Alacakların Yeniden Yapılandırılması ile Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve Diğer Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında Kanunun Geçici 4. maddeleri hükümlerinin somut olayda değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmek üzere mahkeme kararının bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 31.10.2013 gününde oybirliğiyle karar verildi.
