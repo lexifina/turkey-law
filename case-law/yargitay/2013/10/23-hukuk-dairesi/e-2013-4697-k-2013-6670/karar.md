@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2013/4697 E. , 2013/6670 K.
+
+"İçtihat Metni"MAHKEMESİ :... Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin reddine yönelik olarak verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Şikayetçi vekili, dava dışı borçluya ait taşınmazın satışından sonra düzenlenen sıra cetvelinde haczi daha sonra olan şikayet olunana birinci ve ikinci sıranın verildiğini, ilk haczin müvekkiline ait olması nedeniyle garameye girmesi gerektiğini ileri sürerek, sıra cetvelinin iptaline karar verilmesini talep etmiştir.
+Şikayet olunan vekili, alacağının OSB Kanunu'ndan kaynaklandığını ve öncelikli olduğunu savunarak, şikayetin reddini istemiştir.
+Mahkemece, şikayet olunanın alacağının OSB Kanunu'nun .... maddesinin değişik .... fıkrası gereğince öncelikli olduğu gerekçesiyle şikayetin reddine dair verilen karar, şikayetçi vekilinin temyiz istemi üzerine, Dairemizin ....05.2012 günlü, 2012/1775 esas, 2012/3535 karar sayılı ilamı ile “4562 sayılı Organize Sanayi Bölgesi Kanunu'nun .... maddesinin .... fıkrasında, OSB'ce teminat olarak gösterilen ve bu nedenle satışına karar verilen veya katılımcıların borcundan dolayı satışına karar verilen taşınmazların ... yoluyla satışı halinde; Bakanlık ve OSB alacaklarının öncelikle ödenmesi koşulu düzenlenmiş olup, ... mahkemesince şikayet olunan OSB alacağının bu yasa maddesi kapsamında olup olmadığı araştırılarak ve yerinde tartışılarak” bir karar verilmesi gerektiği gerekçesiyle, karar bozulmuştur.
+Mahkemece, bozmaya uyularak yapılan yargılama ve benimsenen bilirkişi raporuna göre; şikayet olunan Organize Sanayi Bölgesi alacağının 4562 sayılı OSB Kanunu'nun .... maddesinin .... fıkrası kapsamında olup, sıra cetvelinde usul ve yasaya aykırılık olmadığı gerekçesiyle, şikayetin reddine karar verilmiştir.
+Karar, şikayetçi vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, şikayetçi vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere, 31.....2013 tarihinde oybirliğiyle karar verildi.
