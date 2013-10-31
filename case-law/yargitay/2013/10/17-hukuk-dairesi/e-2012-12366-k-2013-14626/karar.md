@@ -1,0 +1,12 @@
+(Kapatılan)17. Hukuk Dairesi 2012/12366 E. , 2013/14626 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davacı vekili ile davalı ... vekili ve davalılar ... ile .... tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili davalı ...'nin müvekkiline olan borcu nedeniyle hakkında yaptıkları icra takibi sırasında borcuna yetecek haczi kabil malının bulunmadığını ancak alacaklılardan mal kaçırmak amacı ile kendisine ait 215 ada 86 sayılı parsel üzerindeki 20 nolu dükkanın ¾ payı ile 215 ada 82 sayılı parsel üzerindeki 24 nolu dükkanın ½ payını davalı ...'a, 866 ada 19 sayılı parsel üzerindeki 7 nolu bağımsız bölümü ise davalı ... 'e sattığını, davalı ...'ın satın aldığı dükkanları ise yine diğer davalı ... 'e sattığını öne sürerek Elmas tarafından satılan taşınmazların belirlenecek değerinin kendisinden tahsilini ayrıca yapılan tasarrufların iptali ile kendilerine cebri icra yetkisi verilmesini alep etmiştir.
+Davalılar davanın reddini savunmuşlardır.
+Mahkemece İİK.nın 278/III-1-2 maddeleri uyarınca davanın kabulüne ve davacı tarafa taşınmazlar üzerinde cebri icra yetkisi verilmesine karar verilmiş; hüküm, davacı vekili ile davalı ... vekili ve davalılar ... ile ... tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, tasarrufun iptaline karar verilmesi ve dava konusu taşınmazlar üzerinde davacı tarafa cebri icra yetkisi verilmesi halinde davacı tarafa ayrıca tazminat ödenemeyeceğine, davalı ...'nin tasarruf tarihinde borçlu davalının eşi, diğer davalı ...'ın ise baldızı olması nedeniyle İİK.nın 278/III-1-2 maddesi uyarınca yapılan tasarrufun iptaline karar verilmesinde yasaya aykırı bir yön bulunmamasına ve kararda yazılı diğer gerekçelere göre davacı vekili ile davalı ... vekili ve davalılar ... ile ...'in temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA ve aşağıda dökümü yazılı 423,17 TL kalan onama harcının temyiz eden davalılar ..., ... ile ...'den alınmasına, 19.12.2005 gün ve 5411 sayılı Bankacılık Kanunun 140.maddesi gereğince davacıdan harç alınmamasına 31.10.2013 gününde oybirliğiyle karar verildi.
