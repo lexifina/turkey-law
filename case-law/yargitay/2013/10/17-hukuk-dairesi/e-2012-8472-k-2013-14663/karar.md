@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2012/8472 E. , 2013/14663 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki istihkak davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı 3.kişiler vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı 3.kişi vekili, Uşak 1.İcra Müdürlüğünün 2009/59 sayılı takip dosyasından, 19.03.2009 tarihinde haczedilen ev eşyalarının bir kısmının davacı ... tarafından Uşak 1.İcra Müdürlüğünün 2009/190 sayılı takip dosyasından yapılan ihalede satın alındığını ve diğer davacı annesi ile borçlu babasının kullanımına bıraktığını, bir kısım eşyaların ise davacı ... tarafından satın alındığını belirterek İİK'nun 96 ve devamı maddelerine dayalı olarak istihkak davalarının kabulü ile haczin kaldırmasını talep etmiştir.
+Davalı alacaklı vekili, haczin borçluya ait ev adresinde ve borçlu huzurunda yapıldığını, davacıların borcu ödeme imkanı yerine ihaleden mal almaları danışklılığın göstergesi olduğunu, faturanın her zaman temini mümkün olduğundan haksız açılan davaların reddi gerektiğini savunmuştur.
+Davalı borçlu, duruşmalara katılmamış ve cevap dilekçesi sunmamıştır.
+Mahkemece, mülkiyet karinesinin borçlu dolayısı ile davalı alacaklı yararına olduğunu, karine aksinin kesin ve güçlü delillerle ispatlanması gerektiği, davacı ...'un ihaleden aldığı malların kullanımını borçluya bıraktığını belirttiği, dava konusu bir kısım eşyaların haciz sırasında borçlunun kullanımında olduğunu, ihaleye karşın hacizli ev eşyalarının haciz tarihine kadar değiştirmemesi hayatın olağan akışına aykırı sonraki alacaklılardan mal kaçırma amacına yönelik olduğu, faturuların ise borcun doğumundan sonra herkes adına düzenlenmesi mümkün olduğundan bahisle davaların reddine karar vermiş; hüküm, davacı 3.kişiler vekilleri tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde ve delillerin değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, haciz 19.03.2009 tarihinde davacı ... haciz sırasında hazır bulnmasına rağmen haciz sırasında istihkak iddiasında bulunmamış bilahare 31.03.2009 tarihinde verdiği dilekçe ile istihkak iddiasında bulunmuş ise de 7 günlük hak düşürücü süreyi geçirmiş olduğunun anlaşılmış bulunmasına göre davacı 3.kişiler vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanunun uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 3,15 TL kalan onama harcının temyiz eden davacı 3.kişilerden alınmasına 31.10.2013 gününde oybirliğiyle karar verildi.
