@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/20403 E. , 2013/17992 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün BOZULMASINA ilişkin olarak daireden verilen 9.5.2013 gün ve 2012/5246-2013/8487 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Her ne kadar bozma ilamında "davacı tarafça da temyiz dilekçesinde davalının 6111 sayılı Yasa kapsamında yapılandırılması başvurusunda bulunduğu" sehven belirtilmişse de 19.Hukuk Dairesinin bozma kararı sonrası yürürlüğe giren 6111 sayılı Yasa uyarınca başvurunun araştırılması hususunun temyiz dilekçesinde ileri sürülmesine gerek olmadığından ve yasal düzenlemenin resen gözetilmesi gerektiği gözetildiğinde bu yöne ilişen karar karar düzeltme istemi yerinde değildir.
+Karar düzeltme nedeni olarak ileri sürülen sair yönler ise daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Hal böyle olunca düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 219,00 TL para cezasının karar düzeltme isteğinde bulunan davacıdan alınmasına, ret harcı peşin alındığından yeniden alınmasına yer olmadığına, 31.10.2013 gününde oybirliğiyle karar verildi.
