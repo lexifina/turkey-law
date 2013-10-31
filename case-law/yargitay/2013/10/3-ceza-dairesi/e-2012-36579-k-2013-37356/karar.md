@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2012/36579 E. , 2013/37356 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+...'nin hükmü, sanık sıfatıyla temyiz ettiği anlaşılmakla yapılan incelemede;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün talebe uygun olarak ONANMASINA, 31.10.2013 gününde oybirliğiyle karar verildi.
