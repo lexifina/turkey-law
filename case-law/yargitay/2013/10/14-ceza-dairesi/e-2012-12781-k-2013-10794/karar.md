@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/12781 E. , 2013/10794 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkan sağlama suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Sincan 2. Sulh Ceza Mahkemesinden verilen 26.10.2010 gün ve 2010/500 Esas, 2010/1062 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında hükmedilen ceza ile ilgili olarak CMK.nın 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunda aynı maddenin altıncı bendindeki koşulların gerçekleşip gerçekleşmediği değerlendirilerek bir karar verilmesi gerekirken, yetersiz gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanık müdafii ve katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 31.10.2013 tarihinde oybirliğiyle karar verildi.
