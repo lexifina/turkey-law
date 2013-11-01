@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2013/15990 E. , 2013/19778 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, 14.09.2008 tarihli kazanın iş kazası olduğunun tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçe ile davanın reddine karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı, davalılardan işverene ait bahçedeki çalışmalarının hizmet sözleşmesine dayalı olduğunu belirterek, bahçede ceviz toplarken ağaçtan düşmesi sonucu maluliyetiyle sonuçlanan 14.09.2008 tarihli kazanın iş kazası olduğunun tespitini istemiş; Mahkemece, Kurum kontrol memuru tarafından düzenlenen raporda, davacının çalışmalarının hizmet sözleşmesine dayalı olmadığı, olayın da iş kazası sayılamayacağının belirtildiği; davacı tarafından sigortalılık süresinin tespitine ilişkin dava açılıp, tespit kararı verilmesi durumunda, davaya konu olayın da iş kazası olacağının anlaşalacağı, hizmet süresinin tespitine ilişkin dava açmayan davacının, bu aşamada olayın iş kazası olduğunun tespiti isteminde hukuki yararının bulunmadığı gerekçesi ile, davanın reddine karar verilmiştir.
+Davacının, sigortalılık süresinin tespitini istemeksizin, kısa vadeli sigorta kollarından sağlanacak sigorta yardımlarına ilişkin olarak, olayın iş kazası olduğunun tespitini istemesinde hukuki yararı bulunmakta olup; anılan sigorta yardımlarına ulaşmak için sigortalılık süresinin tespiti davası açmaya zorlanması isabetsizdir. Mahkemece, davalılardan Kurum tarafından, olayın iş kazası olarak kabul edilmeyip, cevap dilekçesi ile davanın reddine karar verilmesinin istenildiği hususu da gözetilerek; işin esasına girilip, davacının çalışmalarının hizmet sözleşmesinin unsurlarını taşıyıp-taşımadığı, davacının, anılan çalışmalar nedeniyle sigortalı
+sayılıp-sayılmayacağı, olayın, sigortalı olarak çalışılırken meydana gelip-gelmediği, sonucunda da, davaya konu olayın iş kazası olarak nitelendirilip -nitelendirilemeyeceği araştırılıp, tartışılarak sonucuna göre karar verilmelidir.
+Mahkemenin yukarıda açıklanan maddi ve hukuki esaslar doğrultusunda yargılama yaparak elde edilecek sonuca göre karar vermesi gerekirken, hatalı gerekçe ile yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem halinde davacıya iadesine, 01/11/2013 gününde oybirliğiyle karar verildi.
