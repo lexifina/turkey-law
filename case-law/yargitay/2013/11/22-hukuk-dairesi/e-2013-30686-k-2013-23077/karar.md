@@ -1,0 +1,26 @@
+(Kapatılan)22. Hukuk Dairesi 2013/30686 E. , 2013/23077 K.
+
+"İçtihat Metni"MAHKEMESİ :... Mahkemesi
+
+DAVA :Davacı ile davalı arasındaki dava hakkında Kırıkkale 1. ... Mahkemesince verilen 26.02.2013 tarih ve 2012/851 esas, 2013/42 karar sayılı kararın davalı vekilince temyizi üzerine Dairemizce 16.05.2013 tarih ve 2013/5407 esas, 2013/11078 karar sayılı kararı ile hükmün bozulmasına karar verilmiş, davacı vekili bozma kararının maddi hataya dayandığını ileri sürerek maddi hatanın düzeltilmesi ve hükmün onanmasına karar verilmesi isteğinde bulunmuştur.
+Maddi hatanın giderilmesi isteğini içeren dilekçe ve ekleri incelendi.
+Yargıtay Hukuk Genel Kurulunun 10.02.1988 tarihli ve 1987/2-520 esas, 1988/89 sayılı kararında belirtildiği üzere Yargıtay'ca temyiz incelemesinin yapıldığı sırada dosyada bulunan bir belgenin gözden kaçırılması, maddi hata nedeni olarak açıklanmıştır. Ayrıca belirtmek gerekir ki, Yargıtay İçtihatların Birleştirilmesi Büyük Genel Kurulunun 04.02.1959 tarihli ve 1957/13 esas, 1959/5 karar, ve 09.05.1960 tarihli ve 1960/21 esas, 1960/9 sayılı kararlarında açıklandığı üzere Yargıtay’ca maddi hata sonucu verilen bir karara mahkemece uyulmasına karar verilmesi halinde dahi usulü kazanılmış hak oluşmaz ve Yargıtay’ın hatalı bozma kararından dönülmesi mümkündür.
+Dairemizce, temyiz incelemesi sırasında, 4857 sayılı ... Kanunu'nun 21. maddesinin birinci fıkrasında düzenlenen işe başlatmama tazminatının, davacının emekliliği hakettiği nedeniyle dört ay olarak belirlenmesine karar verilmiş ise de, Sosyal Güvenlik Kurumu kayıtlarına göre fesih tarihi itibariyle emekliliği haketmediği, 27.07.2012 tarihi itibariyle emekliliğe hak kazanacağı anlaşılmış olup, bu hususun gözden kaçtığı anlaşıldığından Dairemizin yukarıda tarih ve sayısı belirtilen kararın maddi hataya dayanması nedeniyle ortadan kaldırılmasına karar verildi. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı işçi, ... sözleşmesinin geçerli neden olmadan işverence feshedildiğini ileri sürerek feshin geçersizliğine ve işe iadesine karar verilmesini, işe başlatılmama halinde ödenmesi gereken tazminat ile boşta geçen süre ücret ve diğer haklarının belirlenmesini istemiştir.
+Davalı işveren ... sözleşmesinin geçerli nedenle feshedildiğini belirterek davanın reddine karar verilmesini talep etmiştir.
+Mahkemece feshin geçerli nedene dayanmadığı gerekçesi ile feshin geçersizliğine ve davacı işçinin işe iadesine, işe başlatma tazminatının sekiz aylık ücret tutarı olarak ve çalıştırılmadığı süre için en çok dört aylık ücret ve diğer haklarının belirlenmesine karar verilmiştir.
+Hüküm, süresi içinde davalı tarafından temyiz edilmiştir.
+Davalı işverence feshin geçerli nedene dayandığı kanıtlanmadığından, mahkemece feshin geçersizliğine ve davacının işe iadesine karar verilmiş olması dosya içeriğine uygun olup, davalının bu yöne ilişkin temyiz itirazları yerinde görülmemiştir. Ancak 4857 sayılı ... Kanunu'nun 21. maddesinin birinci fıkrasında işe başlatmama tazminatının alt ve üst sınırları gösterilmiş olup; söz konusu tazminatın belirtilen sınırlar arasında işçinin kıdemi, fesih sebebi gibi olgular dikkate alınarak belirlenmesi gerekir. Üst sınırın aşılmasının tek istisnası 2821 sayılı Sendikalar Kanunu’nun 31. maddesindeki sendikal nedenle yapılan fesihlerdir. Anılan maddeye göre feshin sendikal nedene dayanması halinde işe başlatmama tazminatının işçinin en az bir yıllık ücreti tutarında belirlenmesi gerekir.
+Dosya içeriğine göre söz konusu tazminatın davacının sekiz aylık ücreti tutarı olarak belirlenmesine karar verilmesi hatalıdır. Fesih nedenine ve davacının çalışma süresine göre davacının altı aylık ücreti tutarı olarak belirlenmesi dosya içeriğine uygun düşecektir.
+Belirtilen nedenlerle, 4857 sayılı Kanun'un 20. maddesinin 3. Fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda belirtilen nedenlerle;
+1-Mahkemenin yukarıda tarih ve sayısı belirtilen kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-İşverence yapılan FESHİN GEÇERSİZLİĞİNE,
+3-Davacımn kanuni sürede işe başvurmasına rağmen, işverenin süresi içinde işe başlatmaması halinde ödenmesi gereken tazminat miktarının işçinin altı aylık ücreti olarak belirlenmesine,
+4-Davacının işe iade için işverene süresi içinde başvurması halinde hak kazanılacak olan ve kararın kesinleşmesine kadar doğmuş bulunan en çok dört aylık ücret ve diğer haklarının davacıya ödenmesi gerektiğinin belirlenmesine,
+5-Peşin alınan harcın mahsubuyla, bakiye 3.15 TL harcın davalıdan alınarak hazineye irad kaydına,
+6-Davacı vekille temsil edildiğinden, karar tarihinde yürürlükte olan tarifeye göre 1.320,00 TL vekâlet ücretinin davalıdan alınıp davacıya verilmesine,
+7-Davacı tarafından yapılan 889,85 TL yargılama giderinin davalıdan alınıp davacıya verilmesine, davalının yaptığı yargılama giderinin üzerinde bırakılmasına,
+8-Davacı tarafından peşin yatırılan 730,00 TL gider avansından harcanan giderin mahsubu ile bakiye giderin talep halinde davacıya iadesine,
+9-Peşin alınan temyiz harcının istek halinde ilgiliye iadesine, kesin olarak 01.11.2013 tarihinde oybirliği ile karar verildi.
