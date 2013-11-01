@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2013/15323 E. , 2013/18142 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazların, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekili yönünden verilen dilekçe ile İstenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazların, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili istemine ilişkindir.
+Arsa niteliğindeki taşınmazlara emsal karşılaştırması yapılarak değer biçilmesinde ve pilon yeri bedeli ile irtifak hakkı karşılığının tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+2942 sayılı Kamulaştırma Kanununun geçici 6. maddesinde değişiklik yapan ve 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın 21.maddesi ile "kamulaştırmasız el atmadan kaynaklanan tazminat davalarında mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespit davalarında öngörülen şekilde maktu olarak belirlenir. ... açılan ve kesinleşmeyen davalarda da uygulanır." hükmünün getirilmiş olduğu gözetildiğinde, vekalet ücretinin maktu olarak hüküm altına alınması gerektiğinden;
+a-Gerekçeli kararın hüküm fıkrasının harca ilişkinn 2 nolu bendinin 1 ve 2. fıkrasının hükümden çıkarılmasına yerine; (Davanın niteliği gereği alınması gerekli 21,15-TL maktu ilam harcının davacılar tarafından peşin yatırılan harctan mahsubu ile bakiye harcın talep halinde davacılara iadesine,davacılar tarafından karşılanan 21,15-TL harcın davalı idareden alınarak davacıya verilmesine)cümlesinin yazılmasına,
+b-Gerekçeli kararın hüküm fıkrasının vekalet ücretine ilişkin 2 nolu fıkrasının 3 ve 4. fıkralarından (32.616,34) ve (39.923,66) rakamlarını çıkarılmasına yelerine ayrı ayrı (1.200,00) rakamlarının yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 01.11.2013 gününde oybirliğiyle karar verildi.
