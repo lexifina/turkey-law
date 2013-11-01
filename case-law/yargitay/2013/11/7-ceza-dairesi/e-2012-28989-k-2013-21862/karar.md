@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2012/28989 E. , 2013/21862 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Sanıkların hükümlülüklerine, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Gümrük İdaresi temsilcinin temyiz talebi yönünden yapılan incelenmede,
+Açılan davanın niteliğine göre Gümrük İdaresinin suçtan doğrudan doğruya zarar görmediği cihetle davaya katılma hakkı bulunmayan Gümrük İdaresinin müdahilliğine karar verilmesi hükmü temyiz hakkı vermediğinden katılan vekilinin temyiz isteğinin 5320 sayılı yasanın 8/l.maddesi yollamasıyla 1412 sayılı CMUK.nun 317.maddesi uyarınca REDDİNE,
+Sanık ...'ın temyiz talebi yönünden yapılan incelemede,
+Suç tarihi ve ele geçen eşyanın niteliğine göre, sanığın 5752 sayılı Yasa ile değişik 4733 sayılı Yasa'nın 8/4.maddesi uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Kaçakçılık suçunda kamu zararının, eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarının olduğu, buna göre dava konusu eşyanın miktarının 2000 karton olması nedeniyle, benzer dosyalardan bilindiği üzere kamu zararının gümrük idaresinin bildirdiği 530 TL'den çok fazla olmasının gerekmesi, dolayısıyla, gerçek kamu zararının ödendiğinin kabul edilemeyeceği gözetildiğinde, sanığın mahkemece kamu zararı olarak bildirilen miktarı hüküm tarihinden sonra ödemiş ise de, TCK. 50 (1)-b.maddesinden daha lehe olan CMK. 231(9) maddesi uyarınca zararın giderilmesi koşuluyla hükmün açıklanmasının geri bırakılmasının sanık hakkında uygulanmasının bir atıfet olacağı gözetilerek, bu hususa ilişen tebliğnamedeki görüşe iştirak edilmemiştir.
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 01.11.2013 tarihinde oyçokluğuyla karar verildi.
+KARŞI OY
+4733 sayılı yasanın 8/4 fıkrasında "ambalajlarında bandrol, etiket, hologram, pul, damga veya benzeri işaret bulunmayan ürünleri yada taklit işaretleri taşıyan ürünleri ticari amaçla bulunduran, nakleden, satışa arz eden veya satanlar ile ambalajlar üzerinde bulunan ürün bilgileri ile bandrol, etiket, hologram, pul, damga veya benzeri işaretleri içerdiği bilgilerin farklı olması halinde bu ürünleri üreten veya ithal edenlere" müeyyide getirilmiş olup bu fıkranın uygulana bilmesi için ürünün yurt içinde üretilmesi veya yurt dışından yasal olarak ithal edilmesi gerekir. Yurt dışından kaçak getirilen eşyaya bandrol, etiket, pul, hologram vs konması mümkün değildir. Dolayısıyla 4733 sayılı yasa yönünden işlenemez suç söz konusu olduğundan kaçak sigara bulunduranlar için ancak 5607 sayılı kaçakçılık yasası uygulanabilir. İzah edilen nedenlerle verilen karar doğru olup çoğunluğun red ve tenkit kararına katılmıyorum.
