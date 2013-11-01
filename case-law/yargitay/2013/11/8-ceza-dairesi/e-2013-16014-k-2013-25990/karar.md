@@ -1,0 +1,17 @@
+8. Ceza Dairesi 2013/16014 E. , 2013/25990 K.
+
+"İçtihat Metni" Ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma suçundan sanık ...'in, 5728 sayılı Temel Ceza Kanunlarına Uyum Amacıyla Çeşitli Kanunlarda Ve Diğer Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 156. maddesi ile değişik 6136 sayılı Ateşli Silahlar Ve Bıçaklar İle Diğer Aletler Hakkında Kanun'un 13/son maddesi delaleti ile 13/1. maddesi gereğince 1 yıl hapis ve 600,00 yeni Türk lirası adli para cezası ile cezalandırılmasına, 5237 sayılı Türk Ceza Kanunu'nun 51. maddesi gereğince cezasının ertelenmesine dair, (BAKIRKÖY) 18. Asliye Ceza Mahkemesinin 06.11.2008 tarihli ve 2008/445 esas, 2008/405 sayılı kararını kapsayan dosyası ile ilgili olarak;
+
+5271 sayılı Ceza Muhakemesi Kanunu'nun "aynı fiil nedeniyle, aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa davanın reddine karar verilir" şeklindeki 223/7. maddesi karşısında;
+
+Dosya kapsamına göre, sanığın aynı eylemi nedeniyle, Bakırköy Cumhuriyet Başsavcılığının 14/03/2008 tarihli ve 2008/16211 soruşturma, 2008/12373 esas, 2008/2427 sayılı iddianamesi ile hakkında kamu davası açıldığı ve Bakırköy 6. Asliye Ceza Mahkemesinin 27/01/2009 tarihli ve 2008/779 esas, 2009/20 sayılı kararı ile cezalandırılmasına karar verildiğinin anlaşılması karşısında, yeniden açılan davanın derdestlik nedeniyle reddine karar verilmesi gerekirken yazılı şekilde sanığın mahkumiyetine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 05.08.2013 gün ve 50009 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığının 10.09.2013 gün ve KYB/2013-273321 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+
+Olay tarihinde sanığın kızı ile aralarında karne yüzünden tartışma çıktığı sanığın kızına bir tokat atarak evden ayrılmasından sonra kızın suça konu silahla intihar ettiği sanık hakkında, Bakırköy Cumhuriyet Başsavcılığının 14.03.2008 tarih, 2008/12373 esas sayılı iddianamesi ile hakkında kamu davası açıldığı, Bakırköy 6. Asliye Ceza Mahkemesinin 27.01.2009 tarihli ve 2008/779 esas, 2009/20 sayılı kararı ile ceza- landırılmasına karar verildiği, kararın kesinleştiği, aynı suç nedeniyle sanık hakkında 2008/26004 esas sayılı hazırlık soruşturması üzerinden 07.06.2008 tarihinde açılan dava- da Bakırköy 18. Asliye Ceza Mahkemesince yargılamaya devam olunarak 06.11.2008 tarihinde yazılı şekilde karar verilmiş ise de;
+
+Aynı olay nedeniyle açılan ikinci davanın 5271 sayılı CMK.nun 223/7 maddesinde yer alan "Aynı fiil nedeniyle, aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa, davanın reddine karar verilir." hükmü uyarınca mükerrer açılması nedeniyle reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+
+Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görül- düğünden Bakırköy 18. Asliye Ceza Mahkemesinin 06.11.2008 gün, 2008/445-405 sayılı kararının CMK.nun 309. maddesi uyarınca (BOZULMASINA), sanık hakkında aynı suçtan açılan ikinci kez 07.06.2008 tarihinde mükerrer açılan davanın CMK.nun 223/7. maddesi uyarınca (REDDİNE), dosyanın mahkemesine gönderilmesi için Yargıtay C.Başsavcılığına tevdiine, 01.11.2013 tarihinde oybirliğiyle karar verildi.
