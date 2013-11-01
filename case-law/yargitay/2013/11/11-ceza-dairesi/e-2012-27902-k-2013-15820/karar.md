@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/27902 E. , 2013/15820 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet
+
+1- Sanığın aşamalarda, suça konu senetleri arkasında cirosu da bulunan ...’ın tanzim ettiğini kendisinin de vekaletnameye istinaden yetkili olması sebebiyle keşideci olarak gözüken Havana Küpcan yerine imza attığını savunması, Havana Küpcan’ın yargılama sırasında, sanığın kendisini temsil ettiğini ve adına imza atmaya yetkisi olduğunu beyan etmesi karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde belirlenebilmesi bakımından, suç tarihinde Foto İdeal isimli işyerinin yetkilisinin kim olduğu, sanığın savunmasında belirttiği şekilde vekaletnamesinin bulunup bulunmadığı tespit edildikten ve 5327 sayılı TCK.nun 43. maddesinde, 765 sayılı TCK.nun 80. maddesinden farklı olarak “değişik zamanlarda” denilmesi karşısında; aynı anda işlenen eylemlerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığı gözetilerek, savunmada geçen ... araştırılıp tanık olarak dinlenilmesi ve suça konu bonoların sanık tarafından aynı anda verilip verilmediği tespit edilerek, 5237 sayılı TCK.nun 43. maddesi kapsamında zincirleme suçun koşullarının oluşup oluşmadığı belirlendikten sonra toplanan tüm deliller birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun takdir ve tayini yerine eksik araştırma sonucu yazılı şekilde karar verilmesi,
+2- Sahteliği kabul edilen ve emanete kayıtlı suça konu senetlerin akıbeti hakkında bir karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 01.11.2013 gününde oybirliğiyle karar verildi.
