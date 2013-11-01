@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2013/7083 E. , 2013/26137 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 23.09.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldı- rılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; (SİVAS) 2. Asliye Ceza Mahkemesinin 21.12.2012 gün, 2012/629 esas, 2012/1080 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Sanığın denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması nedeniyle açıklanan hükümde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak, hapis cezasının adli para cezasına çevrilmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre sair temyiz itirazlarının reddine, ancak:
+Sanık hakkında hükmedilen adli para cezaları taksitlendirilirken 5237 sayılı TCK.nun 52/4, 5275 sayılı Yasanın 109 ve bu maddeye dayanılarak çıkarılan Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Tüzüğün 51. maddelerine aykırı olarak sanığın aleyhine ve infaz yetkisini kısıtlar şekilde para cezasının hükmün kesinleş- mesinden itibaren takside bağlanmasına karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün TCK.nun 52/4 maddesinin uygulandığı bölümünden “hükmün kesinleşmesiyle” ibaresinin çıkarılması suretiyle hükmün (DÜZELTİLEREK ONANMASINA), 01.11.2013 günün- de oybirliğiyle karar verildi.
