@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/3037 E. , 2013/24253 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62/1, 50, 52/2-4, 53/6, 63. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin ve katılanlar vekilinin sübuta ve takdire ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+1-Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanığa hükmolunan uzun süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken, sanık hakkında belirlenen tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3, sürücü belgesinin geri alınmasına karar verilirken uygulama maddesinin gösterilmemesi suretiyle 5271 sayılı Ceza Muhakemesi Kanununun 232/6. maddelerine aykırı davranılması,
+2-Kendilerini vekille temsil ettiren birden çok katılan olduğu halde katılanlar lehine takdir edilen vekalet ücretinin isim belirtilmeden "katılana verilmesine" şeklinde hüküm kurulması,
+Kanuna aykırı olup, sanık müdafinin ve katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususların aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 4. paragrafında yer alan “18.200 TL” ibaresinden önce “910 gün karşılığı” ibaresinin yazılması, hükmün 8. paragrafına “TCK'nın 53/6. maddesi uyarınca” ibaresinin eklenmesi ve hükmün vekalet ücreti takdirine ilişkin (8) paragrafında yer alan "katılan" ibaresinin "Katılanlar" ve "katılana verilmesine" ibaresinin, "katılanlar ..., ..., ve ...'a verilmesine" şeklinde değiştirilmesine, hükümdeki diğer hususların aynen bırakılmasına karar verilmek suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01.11.2013 tarihinde oybirliğiyle karar verildi.
