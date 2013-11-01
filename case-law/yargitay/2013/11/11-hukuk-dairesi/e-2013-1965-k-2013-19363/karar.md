@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/1965 E. , 2013/19363 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Balıkesir 1. Asliye Hukuk Mahkemesi’nce verilen 09.10.2012 tarih ve 2012/27-2012/325 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili ile davalı arasında hizmet alım sözleşmesi imzalandığını, 5510 sayılı Kanun'un 81. maddesinin 1. fıkrasına (ı) bendinin eklendiğini, bu bent ile aynı kanunun 4/a bendi kapsamında sigortalı çalıştıran özel sektör işverenlerinin malullük, yaşlılık ve ölüm sigortaları primlerinden, işveren hissesinin 5 puanlık kısmına isabet eden tutarın Hazinece karşılanacağının hüküm altına alındığını, buna rağmen davalının kanuna aykırı olarak Hazinece karşılanan %5'lik destek ve teşvik payını istihkaklardan kestiğini ileri sürerek, 3.050 TL'nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir
+Davalı vekili, müvekkili şirketin uygulamasının mevzuata uygun olduğunu, davada zamanaşımı süresinin dolduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, 5510 sayılı Kanun'un 81. maddesindeki düzenlemenin özel sektörü desteklemeye yönelik olduğu, davalının hak edişten kesinti yapamayacağı gerekçesiyle, davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve davanın 818 sayılı BK'nın 125. maddesi uyarınca 10 yıllık zamanaşımı süresine tabi olmasına göre, davalı vekilinin tüm temyiz itirazlarının reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 162,85 TL temyiz ilam harcının temyiz edenden alınmasına, 01.11.2013 tarihinde oybirliğiyle karar verildi.
