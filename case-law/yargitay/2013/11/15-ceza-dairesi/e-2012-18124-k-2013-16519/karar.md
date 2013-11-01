@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/18124 E. , 2013/16519 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Yapılan uyarlama yargılamasına, toplanıp karar yerinde gösterilen delilere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre hükümlüler müdafiilerinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek fazla ceza tayini,
+Bozmayı gerektirmiş, hükümlüler müdafiilerinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA, fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkralarından, sanık ...'ın katılan ...'e karşı dolandırıcılık eylemiyle ilgili adli para cezasının uygulanmaına ilişkin olarak sırasıyla "120 gün", "150 gün" "3000 TL" adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 gün", "6 gün" , "120 TL", adli para cezası ibaresinin eklenmesi, sanık ...'ın katılan ...'e karşı dolandırıcılık eylemiyle ilgili olarak adli para cezasının uygulanmasına ilişkin olarak sırasıyla "60 gün" "75 gün" "1500 TL" adli para cezası terimlerinin tamamen çıkartılarak yerine sırasıyla "5 gün", "6 gün", "120 TL" adli para cezası ibaresinin eklenmesi, sanıklar ... ve ...'nin katılan ...'e karşı dolandırıcılık eylemiyle ilgili adli para cezasının uygulanmasına ilişkin olarak sırasıyla "120 gün", "60 gün", "75 gün", "1500 TL" adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 gün", "2 gün" "2 gün", "40 TL" adli para cezası ibaresinin eklenmesi, suretiyle hükmün DÜZELTİLEREK ONANMASINA, 01/11/2013 tarihinde oy birliğiyle karar verildi.
