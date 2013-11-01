@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2013/17855 E. , 2013/18227 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+Mahkemece, uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davacı idare vekilince temyiz edilmiştir.
+Davacı idare vekilinin sair temyiz nedenleri bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak;
+2942 sayılı kamulaştırma Kanununun 10. maddesine 6459 sayılı yasanın 6. maddesi ile eklenen hüküm uyarınca dava 4 aylık süre içinde sonuçlandırılmadığından 09.06.2010 tarihinden, karar tarihine kadar geçen süre için yasal faiz yürütülmesi gerektiğinden;
+Kamulaştırma bedelinin ödenmesine ilişkin hüküm fıkrasının sonuna gelmek üzere (Belirlenen kamulaştırma bedelinden ilk karar ile ödenmesine hükmedilen 19.409,93-TL.'lik bölümüne 09.06.2010 tarihinden, ilk karar tarihi olan 25.05.2011 tarihine, geri kalan 32.774,78-TL.'lik kısmına ise 09.06.2010 tarihinden, ikinci karar tarihi olan 19.04.2013 tarihine kadar geçen süre için yasal faiz uygulanmasına) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacı idare harçtan bağışık olduğundan harç alınmamasına, 01.11.2013 gününde oybirliğiyle karar verildi.
