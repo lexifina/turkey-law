@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/19316 E. , 2013/10841 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'in yapılan yargılamaları sonunda; atılı suçlardan beraatlerine dair Uzunköprü Asliye Ceza Mahkemesinden verilen 02.12.2008 gün ve 2008/158 Esas, 2008/184 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Katılanın olayın hemen akabinde kolluğa müracaat ettiği ve aldırılan 04.10.2005 tarihli adli raporunda aşamalardaki istikrarlı beyanlarını doğrular mahiyette yaralanmalarının bulunduğunun tespiti karşısında sanıklarla katılan arasındaki alacak verecek ilişkisinin haksız tahrik oluşturup oluşturmayacağı da karar yerinde tartışılmak suretiyle sanıkların atılı suçtan mahkûmiyetleri yerine beraatlerine karar verilmesi,
+Kanuna aykırı, katılanın temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 01.11.2013 tarihinde oybirliğiyle karar verildi.
