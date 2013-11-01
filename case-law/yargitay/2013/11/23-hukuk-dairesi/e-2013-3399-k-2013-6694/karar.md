@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/3399 E. , 2013/6694 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen akdin feshi, alacak, tapu iptali ve tescil davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin 05.02.2013 gün ve 2012/5823 Esas, 2013/532 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi asıl davada davalı-birleşen davada davacı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Davacı vekili, müvekkili ve davalı yüklenici arasında ....02.1998 tarihinde düzenlenen arsa payı karşılığı inşaat sözleşmesi ve ekleri uyarınca müvekkiline teslimi gereken bir adet depolu dükkan ile ... adet büronun sözleşmede belirtilen tarihte bitirilerek teslim edilmediğini ileri sürerek, sözleşmenin feshi ile ....09.2000 tarihinden dava tarihine kadar 38 aylık süre için 60.800,00 TL kira alacağının davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, uyulmasına karar verilen bozma ilamı ve dosya kapsamına göre; davacı arsa maliki ile davalı yüklenici arasında düzenlenen arsa payı karşılığı inşaat sözleşmesi uyarınca davacıya isabet eden bağımsız bölümlerin ....01.2001 tarihinde teslimi gerekirken teslim edilmediğinden davacının 34 aylık gecikme nedeniyle kira tazminatı isteminde bulunabileceği, sözleşmenin ifa edilerek yapı kullanım izin belgesinin yargılama sırasında alınması nedeniyle sözleşmenin feshi isteminin yerinde olmadığı gerekçesiyle sözleşmenin feshi isteminin reddine, kira isteminin kısmen kabulü ile 35.520,00 TL'sinin dava tarihinden itibaren yasal faiziyle birlikte davalı yükleniciden alınarak davacıya verilmesine fazlaya ilişkin istemin reddine dair verilen karar, asıl davada davalı-birleşen davada davacı vekilinin temyizi üzerine Dairemizin 05.02.2013 tarih ve 2012/5823 esas, 2013/532 karar sayılı ilamı ile onanmıştır.
+Bu kez, asıl davada davalı-birleşen davada davacı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip ... ilamında benimsenen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davalı-birleşen davada davacı vekilinin karar düzeltme isteminin REDDİNE, 50,45 TL harç ve takdiren 218,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 01.....2013 tarihinde oybirliğiyle karar verildi.
