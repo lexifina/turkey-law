@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2012/12741 E. , 2013/10848 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkan sağlama suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Adana 2. Sulh Ceza Mahkemesinden verilen 10.03.2011 gün ve 2010/730 Esas, 2011/481 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Daha önce hapis cezasına mahkûm edilmemiş olan sanık hakkında tayin olunan 1 ay hapis cezasının 5237 sayılı TCK.nın 50. maddesinin 3. fıkrası uyarınca bu maddenin 1. fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesinin zorunlu olduğunun gözetilmemesi,
+Sanık hakkında hapis cezası ile birlikte 5237 sayılı TCK.nın 58. maddesinin de uygulanmasına karar verilmişse de, sanığın tekerrüre esas alınan Adana 2. Sulh Ceza Mahkemesinin 12.06.2009 tarih ve 2009/262 Esas, 2009/624 Karar sayılı ilamının 500 TL ve 80 TL adli para cezası mahkûmiyeti olup, karar tarihi itibarıyla kesin nitelikte olduğundan tekerrür hükümlerinin uygulanmasına esas alınamayacağı anlaşılmakla, sanık hakkında mükerrirlere özgü infaz rejiminin uygulanmasına ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 01.11.2013 tarihinde oybirliğiyle karar verildi.
