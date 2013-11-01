@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2013/13762 E. , 2013/18129 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki Kamulaştırma bedelinin tespiti ve tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 26.02.2013 gün ve 2012/21503 Esas - 2013/3104 Karar sayılı ilama karşı taraf vekilleri yönünden verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+
+- K A R A R -
+4650 sayılı kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştıralan taşınmazın yol olarak terkini istemine ilişkin davada, mahkemece davanın kabulüne dair verilen karar, Dairemizce onanmış, taraf vekillerince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere,Yargıtay ilamında yazılı gerekçelere göre ; davacı idare vekilinin tüm davalı vekilinin aşağıdaki bent kapsamı dışında kalan sair karar düzeltme istemleri H.U.M.K.nun 440. maddesinde yazılı nedenlerden hiçbirine uymadığından yerinde değildir. Ancak;
+6459 sayılı Yasanın 6.maddesi ile 2942 sayılı Kamulaştırma Kanununun 10.maddesinin 8.fıkrasının sonuna "Kamulaştırma bedelinin tespiti için açılan davanın dört ay içinde sonuçlandırılamaması halinde tespit edilen bedele bu sürenin bitimi tarihinden itibaren kanuni faiz işletilir." hükmü eklendiği gözetilerek, davalı vekilinin karar düzeltme isteminin kabulüne, dairemizin 26.02.2013 gün ve 2012/21503-2013/3104 sayılı onama kararının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar,taraf vekillerince temyiz edilmiştir.
+Davacı idare vekilinin tüm davalı vekilinin aşağıdaki bent kapsamı dışında kalan temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak,
+2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içinde sonuçlandırılamadığından, belirlenen kamulaştırma bedeline, bu sürenin bitim tarihinden ilk karar tarihine kadar geçen süre için faiz yürütülmesi gerektiğinden,
+Gerekçeli kararın hüküm fıkrasının 2 nolu bendinin sonuna (bu bedele 09.02.2003 tarihinden ilk karar tarihi olan 06.06.2003 gününe kadar geçen süre için yasal faiz işletilmesine,) cümlesinin eklenmesine,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacı idare harçtan bağışık olduğundan harç alınmamasına, H.U.M.K’nun 442.maddesi göz önünde bulundurularak takdiren 218,00-TL. para cezasının karar düzeltme isteyenden alınarak Maliye Hazinesine gelir kaydedilmesine, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 01.11.2013 gününde oybirliğiyle karar verildi.
