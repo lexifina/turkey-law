@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2012/18827 E. , 2013/16500 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Yargıtay Ceza Genel Kurulu’nun 03.02.2009 gün ve 250/13 sayılı kararında açıklandığı üzere; 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanunun geçici 1. maddesinin 2. fıkrasında “Bu Kanun yürürlüğe girdiği tarihten önce kesinleşmiş ve infaz edilmekte olan mahkumiyet kararları hakkında, lehe kanun hükümleri, hükmü veren mahkemece 13.12.2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 98 ila 101. maddeleri dikkate alınmak ve dosya üzerinden incelenmek suretiyle belirlenir. Ancak, hükmün konusunun herhangi bir inceleme, araştırma, delil tartışması ve takdir hakkının kullanılmasını gerektirmesi halinde inceleme, duruşma açılmak suretiyle yapılabilir” hükmüyle 5275 sayılı Kanunun 98 ila 101. maddelerine atıfta bulunulduğu, anılan Kanunun 101/3. maddesinde ise, Bölge Adliye Mahkemesi veya Yargıtay’dan başka mahkemeler tarafından verilmiş olan bu kararlara karşı itiraz yoluna gidilebileceğinin hükme bağlandığının anlaşılması karşısında, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanunun 98 ve 101. maddesine göre değerlendirme yapılması istemi üzerine mahkemece bu hususta duruşma açılarak verilen kararın temyizi mümkün olmadığı, itirazı kabil kararlardan olduğu, 5271 sayılı CMK'nın 264. maddesine göre de, kanun yolunun ve merciinin belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından, hükümlünün dilekçesi itiraz niteliğinde kabul edilerek itirazın merciince incelenmesi için dosyanın incelenmeksizin mahalline İADESİNE, 29.10.2013 tarihinde oy birliğiyle karar verildi.
