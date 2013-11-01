@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/20977 E. , 2013/24182 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/1-2-b-e, 62, 52/1-2-3, 52/4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik inceleme yapıldığına, hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine, şöför olması nedeniyle ehliyetinin uzun süreli geri alınmasının mağduriyetine neden olacağına ilişkin temyiz itirazlarının reddine, ancak;
+1- Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (b) bendinde yer alan ''suçun işlenmesinde kullanılan araçlar'' ve (g) bendinde yer alan "failin güttüğü amaç ve saik" gerekçelerine dayanılamayacağının gözetilmemesi,
+2- Sanık hakkında üzerine atılı taksirle yaralama suçundan 5237 sayılı TCK'nın 89/1. maddesi gereğince temel ceza olarak adli para cezası belirlendiği halde hükmün 3 numaralı bendinde hapis cezası olarak belirtilmesi suretiyle duraksamaya neden olunması,
+3- Sanık hakkında hükmolunan adli para cezasının taksitlendirilmesi sırasında infazda tereddüte yol açacak şekilde taksit aralığının gösterilmemesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 1 numaralı bendindeki ''suçun işlenmesinde kullanılan araçlar'' ve ''sanığın suçu işlemekte güttüğü amaç ve saiki'' ibarelerinin çıkarılması, 3 numaralı bendindeki ''HAPİS CEZASI'' ibaresinin çıkarılarak yerine ''ADLİ PARA CEZASI'' ibaresinin ve hükmün 4 numaralı bendinin adli para cezasının taksitlendirilmesine ilişkin kısmındaki ''24 taksit halinde'' ibaresinin başına ''birer ay ara ile eşit'' ibaresinin yazılması suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01.11.2013 tarihinde oybirliğiyle karar verildi.
