@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/2887 E. , 2013/19359 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Malatya 3. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 09/10/2012 tarih ve 2011/301-2012/477 sayılı kararın Yargıtayca incelenmesi asıl davada davalı ... İnş. San. Tic. A.Ş. vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili asıl ve birleşen davada, müvekkilinin davalı şirketin en büyük ortağı Vahit Kovuk'tan 26.12.1997 tarihli noter sözleşmesiyle hisse devraldığını, devredenle yakın arkadaş olması nedeniyle ortaklığın kaydının yapıldığı zannıyla uzun süre birlikte çalıştıklarını, ölümü sonrasında devrin kayıtlara yazılmadığının ortaya çıktığını, diğer ortaklar ile mirasçıların durumu kabul etmediğini, davalıya başvurunun sonuçsuz kaldığını ileri sürerek, müvekkilinin davalının hissesini devir aldığının ve davalının ortağı olduğunun tespiti ile bu durumun tesciline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, bozma ilamına uyularak yapılan yargılama, bilirkişi raporu ve dosya kapsamına göre, davalıların mirasçısı Vahit Kovuk'un 400 hissesini davacıya devrettiği, devrin pay defterine işlenmediği, davalılar adına kaydedilen 400 hissenin davacı adına tescili gerektiği gerekçesiyle, davanın kabulüne karar verilmiştir.
+Kararı, davalı ... İnş AŞ vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, asıl davada davalı ... İnş. San. Tic. A.Ş. vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, asıl davada davalı ... İnş. San. Tic. A.Ş. vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 891,00 TL temyiz ilam harcının temyiz eden Zaviye İnş. San. Tic. A.Ş'den alınmasına, 01/11/2013 tarihinde oybirliğiyle karar verildi.
