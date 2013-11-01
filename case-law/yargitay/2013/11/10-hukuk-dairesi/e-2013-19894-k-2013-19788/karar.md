@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/19894 E. , 2013/19788 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... Çelik End. San. Tic. A.Ş. 2-... 3-... 4-... adlarına Av. ... ve İhbar Olunan: Yapı Kredi Sig. A.Ş. arasındaki dava hakkında ... 3. İş Mahkemesinden verilen 22.08.2011 günlü ve 2008/163-2011/534 sayılı hükmün, davacı ve davalılardan ... Çelik End. San. Tic. A.Ş., ... ve ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dairemizin geri çevirmeye ilişkin önceki kararının (1) numaralı bendi gereğinin yerine getirilmediği görülmüş olup; Mahkemece, yeniden geri çevirmeye neden olunmaksızın; davaya konu iş kazası sonucu ölen sigortalının hak sahiplerinden gelirden çıkan varsa, yapılan fiili ödeme miktarları Kurum’dan sorulup, cevabi yazı dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 01.11.2013 gününde oybirliğiyle karar verildi.
