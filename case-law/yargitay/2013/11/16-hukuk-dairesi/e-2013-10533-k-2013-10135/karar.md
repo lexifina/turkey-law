@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2013/10533 E. , 2013/10135 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dava konusu 8706 ada 2, 3 ve 7 parsel sayılı taşınmazlar ile eski 2624, 2625 ve 2626 sayılı parsellerin ilk tesislerinden itibaren beyanlar hanelerinin tamamını da gösterir şekilde tedavüllü tapu kayıtlarının (geldi ve gitti kayıtları denetime elverişli biçimde kütük sayfalarının) ilgili merciinden temin edilmesi; ayrıca dosyada mevcut Tapu Sicil Müdürlüğü'nün Milli Emlak Daire Başkanlığı'na yönelik 15.11.2002 tarihli yazısında "8706 ada 2 ve 3 parsellerdeki Şükrü Yıldız'a ait tapu tahsis şerhlerinin 15.11.2002 tarih ve 4589 yevmiye ile terkin edilmiş olup, 8706 ada 3 parsel üzerinde ... adına ilişik bulunduğundan terkin edilemediği" belirtilmiş olmasına göre, ... lehine 8706 ada 3 sayılı parselde muhdesat-tahsis şerhi olmayıp, 2 sayılı parselde muhdesat şerhinin bulunmasının neden kaynaklandığı da araştırılarak, 8706 ada 2 ve 3 sayılı parsellerdeki mevcut ve terkin edilmiş şerh ve beyanların dayanakları olan tüm belgelerin getirtilmesi; ayrıca ... ve ...'nın tapu tahsis belgelerinin iptal edilip edilmediklerinin farklı bir ifadeyle halen geçerliliklerini koruyup korumadıklarının ilgili idareden sorularak cevabi yazının dosyaya konulması; bu noksanlıklar tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 01.11.2013 tarihinde oybirliğiyle karar verildi.
