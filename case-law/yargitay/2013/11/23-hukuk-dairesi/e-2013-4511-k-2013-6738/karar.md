@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/4511 E. , 2013/6738 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen kooperatif ortaklığından ihraç kararının iptali davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin 14.02.2013 gün ve 2012/6042 Esas, 2013/803 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Davacı vekili, müvekkilinin davalı kooperatifin üyesi iken yönetim kurulunun 07.06.2010 gün 2010/3 sayılı kararı ile üyelikten çıkarıldığını, bu karara karşı noter ihtarı ile cevap verdiğini, ancak itirazın 28.05.2011 tarihli genel kurulda reddedildiğini, alınan kararın hukuka aykırı olduğunu ileri sürerek, iptaline karar verilmesini talep ve dava etmiştir.
+Davalı kooperatif vekili, davacının müvekkili kooperatifin üyesi iken ödemelerini sürekli aksattığını, ödemelerin yapılması hususunda kendisine Kooperatifler Kanunu ve anasözleşme uyarınca birinci ve ikinci ihtarnameler keşide edildiğini, ancak davalının verilen süre zarfında ödemelerini yapmadığı için hakkında yönetim kurulu tarafından ihraç kararı alındığını, bu karara davacının yaptığı itirazında genel kurul tarafından reddedildiğini, kararın hukuka uygun olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece; iddia, savunma, bilirkişi raporu ve tüm dosya içeriğine göre; davacının davalı kooperatifin üyesi iken ihraç prosedürü bakımından geçersiz ihtarlarla kooperatif yönetim kurulu tarafından üyelikten ihraç edildiği, davacının yaptığı itirazında davalı kooperatifin 28.05.2011 tarihli genel kurulunun 8/f gündem maddesi uyarınca reddedildiği, bu ret kararının kanun ve anasözleşmeye aykırı olduğu gerekçesiyle, davanın kabulüne dair verilen karar, Dairemizin 14.02.2013 tarih ve 2012/6042 Esas, 2013/803 Karar sayılı ilamı ile onanmıştır.
+Bu kez, davalı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme isteminin REDDİNE, takdiren 218,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, alınması gereken harç peşin yatırıldığından yeniden alınmasına yer olmadığına, 04.11.2013 tarihinde oybirliğiyle karar verildi.
