@@ -1,0 +1,23 @@
+7. Hukuk Dairesi 2013/10597 E. , 2013/18167 K.
+
+"İçtihat Metni"Mahkemesi : Ereğli(Konya) Asliye 1. Hukuk Mahkemesi (İş Mahkemesi Sıfatıyla)
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşılmakla, dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı vekili, 2004-2009 tarihleri arasında çalıştığını, sözleşmesinin ekonomik kriz nedeniyle haksız feshedildiğini iddia ederek kıdem ve ihbar tazminatı ile kötüniyet tazminatı, fazla çalışma, hafta tatili, genel tatil, yıllık izin ve sosyal yardım alacaklarının tahsilini talep etmiştir.
+Davalı davanın reddine karar verilmesini istemiştir.
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+Davacı işçinin fazla çalışma yapıp yapmadığı konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç
+yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille yapılabilir. Bordroların imzalı ve ihtirazi kayıtsız olması durumunda, işçinin bordroda belirtilenden daha fazla çalışmayı yazılı belge ile kanıtlaması gerekir. İşçiye bordro imzalatılmadığı halde, fazla çalışma ücreti tahakkuklarını da içeren her ay değişik miktarlarda ücret ödemelerinin banka kanalıyla yapılması durumunda, ihtirazi kayıt ileri sürülmemiş olması, ödenenin üzerinde fazla çalışma yapıldığının yazılı delille ispatlanması gerektiği sonucunu doğurmaktadır.
+Somut olayda, dosyada alınan her iki bilirkişi raporunda da davacıya fazla çalışmalarının ödendiği, ihtirazi kayıt ileri sürmediği gerekçeleriyle hesaplama yapılmamış, Mahkemece de fazla çalışmanın ödendiği ve diğer dönemlerin ispatlanamadığı gerekçesi ile fazla çalışma alacağı reddedilmiştir.
+Dosya da bulunan bordroların incelenmesinde bordrolar imzalı olsa da fazla çalışmaların sadece bazı aylarda tahakkuk ettirildiği, diğer aylarda fazla çalışma tahakkuku bulunmadığı görülmüştür.
+Dairemizin yerleşmiş içtihatlarına göre imzalı bordrolarda fazla çalışma sütununda rakam yazması halinde bordroya itibar edilerek o ay için fazla çalışma ücretinin ödendiği kabul edilmektedir. Ancak bu sütunda herhangi bir şey yazmaması veya "0 " yazması durumunda davacı tanık ifadeleri ile fazla çalışma yaptığını kanıtlayabilir.
+Davacı tanıkları davacının sezon döneminde 8-20 saatleri arasında çalıştığını beyan etmişlerdir. Davalı tanıklarından da sezon dönemlerinde yoğun çalışıldığı anlaşılmaktadır. Alınan beyanlar karşısında davacının sezon dönemlerinde ikili vardiyada çalışan davacının fazla çalışma yaptığı anlaşıldığından fazla çalışma alacağı isteminin yerinde olmayan gerekçe ile reddi hatalıdır.
+3-Tanık beyanlarından sezon dönemlerinde bazı ulusal bayram ve genel tatillerde çalıştığı, Mahkemece davacının genel tatil ücretlerinin ödendiği kabul edilmiş ise de, bordrolardan davacının çalışma karşılığı olmaksızın genel tatil ücretlerinin ödendiği, çalışma karşılığı olan genel tatil çalışmalarının ise bazı aylarda tahakkuk ettirilmediği görülmüştür. Tahakkuk bulunan aylar dışlanarak sezon döneminde çalışılan genel tatil ücretlerinin hüküm altına alınması gerekirken reddi isabetsiz olmuştur.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenlerle BOZULMASINA, peşin alınan temyiz harcının istek halinde davacıya iadesine, 05.11.2013 gününde oybirliğiyle karar verildi.
