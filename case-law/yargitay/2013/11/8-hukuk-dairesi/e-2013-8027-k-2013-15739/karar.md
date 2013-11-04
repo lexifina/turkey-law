@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2013/8027 E. , 2013/15739 K.
+
+"İçtihat Metni"....
+Mahalli Mahkemece verilen karar, Yargıtay Yüksek 17. Hukuk Dairesi'nin 22.12.2011 tarih ve 2011/10461 Esas 2011/12819 Karar sayılı bozma ilamından önceki hükümde direnmeye ilişkin bulunduğuna göre, Yargıtay Başkanlar Kurulu'nun 26.01.2012 tarih ve 1 sayılı Kararı ile hazırlanıp Yargıtay Büyük Genel Kurulu'nun 09.02.2012 tarih 1 sayılı Kararı ile aynen kabul edilen ve 18.02.2012 tarih 28208 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Hukuk Dairelerine ilişkin iş bölümü uyarınca hükme yöneltilen temyiz itirazlarının incelenmesi Yüksek Yargıtay Hukuk Genel Kurulu'na ait olmakla, gereği için dosyanın Hukuk Genel Kurulu Başkanlığı'na gönderilmek üzere, Yüksek Birinci Başkanlığa GÖNDERİLMESİNE, 04.11.2013 tarihinde oybirliğiyle karar verildi.
+
+....
