@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/15850 E. , 2013/10930 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Boğazlıyan Ağır Ceza Mahkemesinden verilen 08.07.2009 gün ve 2009/37 Esas, 2009/97 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurun sanıklar tarafından kendiliğinden bırakılmadığının anlaşılması karşısında, sanıklar hakkında koşulları bulunmayan TCK.nın 110. maddesi uygulanmak suretiyle eksik ceza tayini, aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 04.11.2013 tarihinde oybirliğiyle karar verildi.
