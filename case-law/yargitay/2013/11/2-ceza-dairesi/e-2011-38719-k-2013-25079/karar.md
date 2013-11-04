@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2011/38719 E. , 2013/25079 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2009/284928
+MAHKEMESİ : Isparta 1. Sulh Ceza Mahkemesi
+TARİHİ : 14/10/2009
+NUMARASI : 2009/39 (E) ve 2009/1060 (K)
+SUÇLAR : Hakaret, kasten yaralama
+
+Dosya incelenerek gereği düşünüldü:
+Dosya kapsamına göre diğer temyiz sebepleri yerinde görülmemiştir. Ancak;
+1- Ceza yasasında, hapis cezası ile adli para cezasının seçenekli yaptırım olarak öngörüldüğü durumlarda mahkemece, öncelikle hapis ya da adli para cezasının neden seçildiğine ilişkin yasal ve yeterli gerekçe gösterilmeli, daha sonra ise alt ve üst sınırları arasında yasal ve yeterli gerekçe gösterilerek temel ceza belirlenmelidir.
+Somut olayda sanığa yüklenen suç kamu görevlisine karşı görevinden dolayı hakaret suçu olup, hakaret suçunun düzenlendiği 5237 sayılı TCK .nun 125/1 maddesinde hapis ve adli para cezası olarak öngörülen seçenekli yaptırım, aynı maddenin 3-a fıkrasında yer alan görevliye hakaret suçunu da kapsadığından, kamu görevlisine karşı hakaret suçundan, seçenekli yaptırımlardan neden hapis ya da adli para cezasına hükmedildiğinin yasal ve yeterli gerekçesi gösterilip, daha sonra hükmedilen hapis ya da adli para cezasının alt ve üst sınırı arasında temel cezanın belirlenmesinde yasal ve yeterli gerekçe gösterilmesi gerekirken, yalnızca hapis cezasının alt ve üst sınırları arasında temel cezanın belirlenmesine ilişkin gerekçe gösterilmesi,
+2- Yargıtay Ceza Genel Kurulu’nun 03.02.2009 tarih ve 2008/11-250 Esas-2009/13 Karar sayılı kararında da kabul edildiği gibi, hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararda, mahkemece kanaat verici basit bir araştırma ile belirlenecek maddi zararların esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği, dosya içerisindeki bilgi ve belgelerin incelenmesinde sanığa atılı hakaret ve kasten yaralama suçlarından doğan herhangi bir maddi zararın bulunmadığı ve adli sicil kaydındaki mahkumiyetinin silinme koşullarının gerçekleştiği, sanığın kovuşturma evresinde sorgusunun aynı Mahkeme tarafından ancak başka bir hakim tarafından yapıldığı, sanığın mahkumiyet kararını veren hakim tarafından hiç görülmediği, Mahkemece ifade alma sırasında sanığın olumsuz tutum ve davranış sergilediğine dair bir tespitinin duruşma tutanağına geçirilmemiş olduğu anlaşılmakla, “sanığın geçmişteki sabıkalı hali, suça eğilimli yapısı ve kasıtlı suçtan mahkumiyeti bulunduğu” biçimindeki yasal, yeterli ve dosya içeriğine uygun olmayan gerekçe ile hükmün açıklanmasının geri bırakılması ile 5237 sayılı TCK'nın 51. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 04/11/2013 tarihinde oybirliğiyle karar verildi.
