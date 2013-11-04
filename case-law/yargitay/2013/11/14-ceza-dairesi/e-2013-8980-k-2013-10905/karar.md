@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/8980 E. , 2013/10905 K.
+
+"İçtihat Metni"
+Aralarında resmi evlenme olmaksızın evlenmenin dinsel törenini yaptırma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine ve hakkındaki hükmün açıklanmasının geri bırakılmasına dair Sivrice Asliye Ceza Mahkemesinden verilen 26.01.2012 gün ve 2011/44 Esas, 2012/6 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında kurulan hükmün açıklanmasının geri bırakılmasına dair kararın, 5271 sayılı CMK.nın 231/12. maddesi karşısında itiraza tâbi olup temyizi mümkün bulunmadığından, CMK.nın 264. maddesi de gözetilerek temyiz isteğinin itiraz mahiyetinde kabulü ile merciince değerlendirilip, gerekli karar verilmek üzere incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.11.2013 tarihinde oybirliğiyle karar verildi.
