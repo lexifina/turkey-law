@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/15653 E. , 2013/10871 K.
+
+"İçtihat Metni"
+Hürriyeti tahdit ve müessir fiil suçlarından sanık ...'un yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma suçu ve atılı diğer suçtan mahkûmiyetine dair Denizli 1. Ağır Ceza Mahkemesinden verilen 25.12.2008 gün ve 2008/316 Esas, 2008/372 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında hürriyeti tahdit suçundan verilen hükmün incelenmesinde;
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Sanık hakkında müessir fiil suçundan verilen hükme ilişkin sanık müdafiin temyizine gelince;
+Sanığa isnat edilen müessir fiil suçuna ilişkin 765 sayılı TCK.nın 456/1. maddesinde öngörülen cezasının üst sınırı itibarıyla, aynı Kanunun 102/4 ve 104/2. maddelerine göre 7 yıl 6 aylık asli ve ilave zamanaşımına tâbi olduğu, suç tarihi olan 21.03.2004 tarihi ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükmün 5237 sayılı TCK.nın 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 04.11.2013 tarihinde oybirliğiyle karar verildi.
