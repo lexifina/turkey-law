@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2013/21016 E. , 2013/16555 K.
+
+"İçtihat Metni"
+Güveni kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sonucunda, mahkemenin görevsizliğine, 5237 sayılı Türk Ceza Kanunu'nun 155/2. maddesi uyarınca yargılama yapılmak üzere dosyanın görevli Antalya Asliye Ceza Mahkemesi'ne gönderilmesine dair Antalya 6. Sulh Ceza Mahkemesi'nin 12/04/2013 tarihli ve 2013/222 esas, 2013/326 sayılı kararma karsı yapılan itirazın kabulüne ve görevsizlik kararının kaldırılmasına ilişkin Antalya 7. Asliye Ceza Mahkemesi'nin 06/05/2013 tarihli ve 2013/191 değişik ... sayılı karar aleyhine Yüksek Adalet Bakanlığı'nca verilen 27/06/2013 gün ve 2013/10728/41647 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 17/07/2013 gün ve 2013/78818 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, sanığın üzerine atılı 5237 sayılı Kanun'un 155/2. maddesinde düzenlenen ticaret ilişkisine dayalı güveni kötüye kullanma suçunu oluşturabileceği, bu eylemi yargılama görevinin de 5235 sayılı Kanun'un 11. maddesi gereğince Asliye Ceza Mahkemesine ait olacağı ve delillerin takdiri ile değerlendirilmesinin üst dereceli mahkemeye ait olduğu hususları dikkate alınmaksızın, itirazın reddi yerine yazılı şekilde kabulüne karar verilmiş olmasında isabet görülmediğinden, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden; Antalya 7. Asliye Ceza Mahkemesi'nin 06/05/2012 tarih ve 2013/191 D. ... sayılı kararının 5271 sayılı CMK'nın 309. maddesi gereğince, BOZULMASINA, bozma nedenine göre müteakip işlemlerin mahkemesince yerine getirilmesine, 04/11/2013 tarihinde oy birliğiyle karar verildi.
