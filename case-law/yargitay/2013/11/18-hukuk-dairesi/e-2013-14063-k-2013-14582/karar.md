@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/14063 E. , 2013/14582 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar ... vd. aralarındaki kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili davasına dair Reyhanlı Asliye Hukuk Mahkemesinden verilen 13.09.2012 günlü ve 2011/610-2012/487 sayılı hükmün düzeltilerek onanması hakkında Dairece verilen 29.04.2013 günlü ve 2013/4973-2013/7025 sayılı ilama karşı davalılar vekili tarafından karar düzeltme isteminde bulunulmuştur.
+
+Y A R G I T A Y K A R A R I
+
+Dava konusu taşınmazın kamulaştırma kararı alınmadan önceki durumunun, hangi amaçla ve hangi tarihte uygulama imar planı kapsamına alındığının, kamulaştırmayı sağlamak amacıyla plan kapsamına alınıp alınmadığının, dava tarihinden önce imar planı içinde ise; içinde bulunduğu imar planının tarihi, ölçeği, türü (nazım-uygulama), belediye ve diğer alt yapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskûn olup olmadığı, nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine mesafesi altyapı hizmetlerinden yararlanma ve ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıkları beldenin gelişme yönünde bulunup bulunmadığı vd. hususlarının belediye başkanlığından sorularak alınacak cevap yazılarının dosya içerisine konulmasından ve istenilen hususların yerine getirildiğinin mahkeme hakimince bizzat denetlenmesinden sonra inceleme yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 04.11.2013 gününde oybirliğiyle karar verildi.
