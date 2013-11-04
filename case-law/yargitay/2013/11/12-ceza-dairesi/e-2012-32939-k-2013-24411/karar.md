@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/32939 E. , 2013/24411 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : Her iki sanık hakkında TCK'nın 85/1, 62/1, 51/1-3-6-7 maddeleri gereğince ayrı ayrı mahkumiyet, erteleme
+
+Taksirle öldürme suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar müdafi tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafinin bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK’nın 51/7. maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine, denetim süresi içerisinde işlenecek ikinci suçtan dolayı hüküm veren mahkeme tarafından karar verileceği gözetilmeden, infazı kısıtlar şekilde, denetim süresi içinde kasıtlı bir suç işlenmesi halinde cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi,
+Kanuna aykırı olup, hükümlerin bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının (B1-6. ve C1-6.) bendlerinin hükümden çıkarılarak, yerine “5237 sayılı TCK'nın 51. maddesinin 7. fıkrası gereğince, sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen hapis cezasının kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin sanığa bildirilmesine, (bildirilemedi)” ifadesinin yazılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin isteme uygun olarak DÜZELTİLEREK ONANMASINA, 04.11.2013 tarihinde oybirliğiyle karar verildi.
