@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/4397 E. , 2013/6737 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen itirazın iptali davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 15.03.2013 gün ve 2013/762 Esas, 2013/1619 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Davacı vekili, davalı kooperatifin eski yönetim kurulu üyesi olan müvekkilinin, işlemiş faizi ile birlikte 14.427,00 TL tutarındaki huzur hakkı alacağının tahsili amacıyla başlatılan icra takibine, davalının haksız yere itiraz ettiğini ileri sürerek, itirazın iptali ile %40 icra inkar tazminatının davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, daha önce icra mahkemesinde itirazın kaldırılması yoluna başvurmuş olan davacının artık itirazın iptalini isteyemeyeceğini, ancak genel mahkemede alacak davası açılabileceğini, davanın hak düşürücü süre geçtikten sonra açılmış olduğunu ve talebin zamanaşımına uğradığını, ayrıca müvekkili kooperatifin davacıya borcu bulunmadığını savunarak, davanın reddini ve %40 kötüniyet tazminatının tahsilini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre; huzur hakkı ödemelerine ilişkin olarak davalı tarafından sunulan makbuzları imzalamış olan davacının bunun sonuçlarına katlanmak durumunda olduğu, yönetim kurulu başkan ve üyelerine huzur hakkı dışında başkaca bir ödeme yapılamayacağından, kooperatif tarafından sunulan ödeme makbuzlarının tamamının huzur hakkına ilişkin olduğunun kabulü gerektiği, ayrıca davacının yapmış olduğu hizmetler ve katılmış olduğu toplantılar göz önünde bulundurulduğunda huzur hakkı ödemesi yapılması gerektiren bir durum olmadığı gerekçesiyle, davanın reddine dair verilen karar, Dairemizin 15.03.2013 tarih ve 2013/762 Esas, 2013/1619 Karar sayılı ilamı ile bozulmuştur.
+Bu kez, davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme isteminin REDDİNE, takdiren 218,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, alınması gereken harç peşin yatırıldığından yeniden alınmasına yer olmadığına, 04.11.2013 tarihinde oybirliğiyle karar verildi.
