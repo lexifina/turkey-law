@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/20853 E. , 2013/10877 K.
+
+"İçtihat Metni"
+Dilencilik suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; sanık ...'un atılı suçtan mahkûmiyetine, sanık ...'in ise atılı suçtan beraatine dair İzmir 1. Asliye Ceza Mahkemesinden verilen 10.04.2008 gün ve 2007/440 Esas, 2008/183 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan Sosyal Hizmetler ve Çocuk Esirgeme Kurumu Genel Müdürlüğü (SHÇEK) vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mahkemece, (SHÇEK) vekilinin müdahale talebinin kabulüne karar verilmiş ise de; mağdure hakkında, 2828 sayılı Kanun uyarınca alınmış koruma kararı bulunup bulunmadığı ve şayet bulunuyorsa koruma kararının hüküm tarihi itibarıyla devam edip etmediği hususu araştırılıp, varsa koruma kararının aslı veya onaylı örneği denetime olanak sağlayacak şekilde dosyaya eklendikten sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.11.2013 tarihinde oybirliğiyle karar verildi.
