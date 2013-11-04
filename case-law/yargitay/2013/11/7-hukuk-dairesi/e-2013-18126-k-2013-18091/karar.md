@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/18126 E. , 2013/18091 K.
+
+"İçtihat Metni"
+1-19.03.2012 tarih 2012/877 sayılı geri çevirme kararımızda belirtilen ve davalı adına liste halinde gösterilen derdest dava dosyalarının tutanak örnekleri ile uzman bilirkişi raporunda kırmızı kalemle işaretlenmiş dava konusu taşınmazın güney kısmında bulunan 116 ada 21 ve 15 nolu parsel arasındaki taşınmaz bölümünün kadastroda ne olarak tespit edildiği varsa tespit tutanağının Kadastro Müdürlüğünden istenerek dosyasına eklenmesi,
+2-Davalı adına derdest dava dosyalarının tutanaklarının birer sureti ile davaya konu 116 ada 13 parselin güney kısmında bulunan bilirkişi krokisinde de işaretlenmiş 116 ada 24 parselin tutanak örneğinin ilgili merciiden istenerek dosyasına eklenmesi, davalılar adına belgesizden tespit ya da tescil edilen taşınmazların karar ve tutanak suretlerinin dosyasına eklenmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 04.11.2013 gününde oybirliğiyle karar verildi.
