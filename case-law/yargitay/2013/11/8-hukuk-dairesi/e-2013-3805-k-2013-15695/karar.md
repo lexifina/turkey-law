@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2013/3805 E. , 2013/15695 K.
+
+"İçtihat Metni".....
+Dava mirasçılık belgesinin iptali isteğine ilişkin olup, dosya içerisinde, iptale konu.....ahkemesi'nin 2006/285-352 Esas ve Karar sayılı dava dosyası ile yine aynı Mahkemeye ait 2006/2069-1930 Esas ve Karar sayılı dava dosyası bulunmamaktadır. Yukarıda esas ve karar numarası yazılı her iki dava dosyasının getirtilerek dosya içerisine konulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın Yerel Mahkemeye GÖNDERİLMESİNE, 04.11.2013 tarihinde oybirliğiyle karar verildi.
+
+.....
