@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/23473 E. , 2013/15936 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : 5237 sayılı TCK.nun 203/1, 62, 52/1-2 ve 52/4. maddelerine göre, 3000.TL adli para cezası
+
+Sanığın işyerinin ruhsatsız olmasından dolayı mühürlenmesine rağmen olay tarihinde mührün bozularak faaliyetine devam ettiğinin iddia olunması, sanığın savcılıktaki beyanında işyerini ... isimli kişiden 28.06.2009 tarihinde kiraladığını ve mührün bulunmadığını, mahkemede ise olay günü işyerinde müşteri olarak bulunduğunu suçlamayı kabul etmediğini savunması, mülk sahibi olan ...'un işyerini ... Yalova'ya kiraladığını ve onun da başka kişilere sonradan kiraya verdiğini beyan etmesi, Zabıta Müdürlüğü'nün 02.04.2010 gün ve 14173 sayılı yazısı ekinde işyeriyle ilgili tüm mühürleme ve fek tutanaklarının gönderilmesine rağmen dosya içinde bulunan ve kolluk kuvveti tarafından tutulan 01.07.2009 tarihli mühür bozma tutanağına konu mühürlemenin hangisi olduğunun tespit edilmemesi karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi için öncelikle ... Yalova'nın dinlenerek sanığın işyerinin ne zaman kiraladığının tespit edilip kiralama tarihinde hangi mühürleme tutanağının bulunduğu da araştırılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 04.11.2013 gününde oybirliği ile karar verildi.
