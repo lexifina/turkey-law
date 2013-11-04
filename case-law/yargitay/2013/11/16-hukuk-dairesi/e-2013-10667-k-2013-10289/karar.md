@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2013/10667 E. , 2013/10289 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- ... Beldesi, Kuz mahallesi, 252 ada 48 ve 54, 332 ada 1, 324 ada 2, 293 ada 12, 324 ada 1, 291 ada 3, 252 ada 55, 255 ada 11, 256 ada 2, 257 ada 17, 255 ada 13, 329 ada 1, 324 ada 3, 325 ada 1, 240 ada 2 ve 5, 252 ada 31, 238 ada 1, 236 ada 2 parsel sayılı taşınmazların kadastro tutanaklarının tastikli suretleri ile varsa dayanağını oluşturan kayıtlar ile kadastro tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler bu hususta düzenlenecek dosya inceleme tutanağının, hükmen kesinleşmeler varsa mahkeme ilamları ile Yargıtay ilamlarının tastikli suretlerinin,
+2- Dava konusu yukarıdaki taşınmazlara tespit edilecek komşu taşınmazların kadastro tutanaklarının tastikli suretleri ile varsa dayanağını oluşturan kayıtlar ile kadastro tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler bu hususta düzenlenecek dosya inceleme tutanağının, hükmen kesinleşmeler varsa mahkeme ilamları ile Yargıtay ilamlarının tastikli suretlerinin,
+3- Tarafların ortak miras bırakanı ...'in verasete esas nüfus kaydı ile ...'in halen hayatta olan çocuklarının da kapalı kayıt kalmayacak şekilde ayrıntılı nüfus aile kayıt örneklerinin getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 04.11.2013 gününde oybirliğiyle karar verildi.
