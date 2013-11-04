@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/9533 E. , 2013/15938 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Değişen suç vasfına göre memurun resmi belgede sahteciliği ve bu suça iştirak
+HÜKÜM : Sanıkların beraatine
+
+Suç tarihinde doktor olarak görev yapan sanık ...’in sahte reçete düzenlemek suretiyle resmi belgede sahtecilik suçunu işlediği iddiasıyla açılan kamu davasında; sanık hakkında Cumhuriyet savcılığı tarafından 20.05.2002 tarihinde eylemle ilgili 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun hükümleri uyarınca istenen soruşturma izninin akıbeti araştırılmadan genel hükümlere göre açılan davaya devamla yazılı şekilde hüküm kurulması, yasaya aykırı ise de;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; değişen suç vasfına göre sanıklara yüklenen “memurun resmi belgede sahteciliği ve bu suça iştirak” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/3. maddesinde öngörülen 10 yıllık asli dava zamanaşımının, kesici son işlemler olan sanıkların savunmalarının alındığı 26.09.2002 ve 07.11.2002 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla yeniden yargılama yapılmasını gerektirmeyen bu hususta 1412 sayılı CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkındaki kamu davasının gerçekleşen asli zamanaşımı nedeniyle 765 sayılı TCK'nun 102/3 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 04.11.2013 gününde oybirliği ile karar verildi.
