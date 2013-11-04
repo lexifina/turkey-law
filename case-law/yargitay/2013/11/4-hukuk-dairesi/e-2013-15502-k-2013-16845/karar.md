@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2013/15502 E. , 2013/16845 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... vdl aleyhine 15/11/2011 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalı ... yönünden maddi tazminat talebinin feragat nedeniyle reddine, manevi tazminat yönünden davanın kısmen kabulüne dair verilen 09/5/2013 günlü kararın Yargıtay’ca incelenmesi davacı ve davalılar tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kamu görevlilerinin yetkilerini kullanırken, kusurları sonucu kişilere zarar vermelerinden kaynaklanan ve zarar görenlerin kamu görevlileri aleyhine açtıkları manevi tazminat davasıdır. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm davacı ve davalılar vekilleri tarafından temyiz olunmuştur.
+Kamu görevlilerinin yetkilerini kullanırken veya görevlerini yaparken kişilere zarar vermesi, ilgili kamu kurumunun hizmet kusurunu oluşturur. Bu durumda sorumlu, kamu görevlisinin emrinde çalışmakta olduğu kamu kurumu olup dava o kurum aleyhine açılmalıdır.( TC Anayasası 40/III, 129/V, 657 Sy. K.13, HGK 2011/4-592 E., 2012/25 K.) Bu konuda yasal düzenlemeler, emredici hükümler içermektedir. Diğer yandan Sorumluluk Hukuku'nun temel ilkeleri açısından bakıldığında da bu şekilde düzenlemenin mevzuatta yer almış olması zarar görenin zararının karşılanması yönünde önemli bir teminattır.
+Davaya konu edilen olayda; davacı, davalı müfettişlerin raporlarından dolayı görev yerinin ve görevinin değişmesi ile rapor içeriğindeki kişilik haklarını ihlal edici mahiyette beyanlar nedeniyle maddi ve manevi tazminat isteminde bulunulmuştur.
+Şu durumda, yerel mahkemece kamu görevlisi olan davalılar hakkında, kusuruna dayanılarak açılan davanın husumet yönünden reddine karar verilmesi gerekirken, yerinde olmayan gerekçe ile yazılı şekilde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle davalılar yararına BOZULMASINA; bozma nedenine göre tarafların diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve temyiz eden davalılardan peşin alınan harcın istekleri halinde geri verilmesine 04/11/2013 gününde oybirliğiyle karar verildi.
