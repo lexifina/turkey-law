@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/3849 E. , 2013/24417 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : Beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Oluş ve dosya kapsamına göre, olay gecesi saat 01 sıralarında iki yönlü köy yolunda evine doğru yürümekte olan mağdura, evin yakınında karşısından gelen bir motorsikletin sol tarafından çarparak olay yerinden kaçtığı şeklinde gelişen olayda, sanığın, köyün dışındaki mermer ocağında arkadaşları ile saat:23.30 sıralarına kadar oturarak 3-4 bira içtiği, motosikletle köye dönerken, köyün girişindeki mağdura ait evin önünden geçtiği, 3-4 gün önce sol gözüne sinek kaçtığı için sol gözünün kapandığı, sol gözü görmediğinden dolayı mağdurun evinin önünden geçerken herhangi bir şey görmediği ve herhangi bir şeye çarptığını hissetmediği ancak sabah kalktığımda sol elinin acıdığını hissettiği ve eline baktığında geceden bir yere sürtmüş olduğunu anladığı, alkollü olduğundan olayı hatırlamadığı yönündeki savunmaları, sanığın babası tanık ...'ın, olay akşamı oğlunun motor ile dışarı gittiği, oğlunu aradığında arkadaşları ile mermer ocağında bira içtiğini söylediği, oğlunun saat 00.30-01.00 sıralarında eve alkollü bir şekilde geldiği, eve geldiğinde elinin yüzülmüş olduğunu gördüğü ve oğluna kaza mı yaptın diye sorduğunda oğlunun elinin nerede bu hale geldiğini hatırlamadığını ifade ettiği, sanığın olayın olduğu saatten sonra vücudundaki yaralanma bulgularını belirten doktor raporu ile kolluk tarafından düzenlenen olay saatlerinde sanık dışında olay yerinden motorsikletle geçen başka kimse bulunmadığı ve sanığa ait motorsikletin sol dikiz aynasının kırık olduğuna ilişkin tutanaklar karşısında atılı suçun sabit olduğu gözetilmeden yazılı düşüncelerle beraat kararı verilmesi,
+
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 04.11.2013 tarihinde oybirliğiyle karar verildi.
