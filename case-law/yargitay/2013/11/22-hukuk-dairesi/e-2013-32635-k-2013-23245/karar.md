@@ -1,0 +1,25 @@
+(Kapatılan)22. Hukuk Dairesi 2013/32635 E. , 2013/23245 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+DAVA :Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatncı duruşmalı olarak temyiz edilmiş ise de; işin mahiyeti itibarıyla duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verilmiş olmakla dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı, ... sözleşmesinin haksız şekilde işverence feshedildiğini ileri sürerek feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Davalı Cevabının Özeti:
+Davalı, ... sözleşmesinin yeniden yapılandırma sonucunda oluşan organizasyon değişikliği sebebi ile feshedildiğini savunarak, davanın reddini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, feshin geçerli bir sebebe dayandığını ispat yükümlülüğünün işverene ait olup, davalı işveren organizasyon değişikliği ve işçinin yaptığı işin merkezden yürütüleceğini belirtmiş ise de, işverenenin fesihin haklı sebeple yapıldığının tanık beyanları ve hükme esas alınan bilirkişi raporu ve tüm dosya kapsamı itibari ile işveren tarafından ispatlanamadığı kanaati ile davalı işverence yapılan feshin geçersizliğine ve davacının işe iadesine gerekçesiyle davanın kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı temyiz etmiştir.
+Gerekçe:
+Taraflar arasında ... sözleşmesinin feshinin geçerli sebebe dayanıp dayanmadığı uyuşmazlık konusu olup, normatif dayanak 4857 sayılı ... Kanunu’nun 18. ve devamı maddeleridir.
+4857 sayılı Kanun’un 18. maddesine göre otuz veya daha fazla işçi çalıştıran işyerlerinde en az altı aylık kıdemi olan işçinin belirsiz süreli ... sözleşmesini fesheden işveren, işçinin yeterliliğinden veya davranışlarından ya da işletmenin, işyerinin veya işin gereklerinden kaynaklanan geçerli bir sebebe dayanmak zorundadır.
+İşletmenin, işyerinin veya işin gereklerinden kaynaklanan sebepler, sürüm ve satış imkanlarının azalması, talep ve sipariş azalması, enerji sıkıntısı, ülkede yaşanan ekonomik kriz, piyasada genel durgunluk, dış pazar kaybı, hammadde sıkıntısı gibi işin sürdürülmesini imkansız hale getiren işyeri dışından kaynaklanan sebeplerle yeni çalışma yöntemlerinin uygulanması, işyerinin daraltılması, yeni teknolojinin uygulanması, işyerinin bazı bölümlerinin kapatılması ve bazı ... türlerinin kaldırılması gibi işyeri içi sebeplerdir.
+İşletmenin, işyerinin ve işin gereklerinden kaynaklanan sebeplerle sözleşmeyi feshetmek isteyen işverenin fesihten önce fazla çalışmaları kaldırmak, işçinin rızası ile çalışma süresini kısaltmak ve bunun için mümkün olduğu ölçüde esnek çalışma şekillerini geliştirmek, işi zamana yaymak, işçileri başka işlerde çalıştırmak, işçiyi yeniden eğiterek sorunu aşmak gibi varsa fesihten kaçınma imkanlarını kullanması, kısaca feshe son çare olarak bakması gerekir.
+4857 sayılı Kanun’un 20. maddesinin 2. fıkrasına göre feshin geçerli sebebe dayandığını ispat yükümlülüğü işverene aittir. İşçi, feshin başka bir sebebe dayandığını iddia ettiği takdirde, bu iddiasını ispatla yükümlüdür.
+Somut olayda davalı işverene ait ...Santralinde çalıştırmak üzere kıdemli görevli, satınalma ve muhasebe ihtiyacı kalmamış bulunduğundan ve kalıdırılan bu pozisyon yerine şirkette davacıya verilebilecek başka bir görev de mevcut olmadığından işyerinin veya işin gereklerinden kaynaklanan sebeplerle 4857 sayılı ... Kununun 18. maddesi uyarınca davacının ... sözleşmesi feshedilmiştir. Mahkemece işletmesel kararın tutarlı olarak uygulanıp uygulanmadığı, feshin son çare olması ilkesine uyulup uyulmadığı konusunda yeterli araştırmanın yapılmadığı dosya kapsamından anlaşılmaktadır. Tutarlılık ve ölçülülük denetimi kapsamında, işverenin bu kararı tutarlı şekilde uygulayıp uygulamadığı, feshin kaçınılmaz olup olmadığı, davacının aynı veya başka bir birimde değerlendirilip değerlendirilemeyeceği, davalı işvereni işten çıkarılacak işçilerin belirlenmesinde kendisini bağlayan kurala uyup uymadığı yönünden somut olarak araştırma yapılmalıdır. Bunun için de işletmesel karara ilişkin belgelerin yanında, işletmede veya işyerinde çalışan tüm işçilerin görev tanımları, işletme, işyeri organizasyon şeması, işten çıkarılacak işçilerin, işyeri şahsi sicil dosyası, görev tanımları ve çalıştıkları bölümleri gösteren kayıtlar ile fesihten önce ve sonrasını kapsayacak şekilde işçi alımı ve çıkarılmasını gösteren işyeri Sosyal Güvenlik Kurumu bildirgeleri getirilmeli, özellikle işletmenin faaliyet alanını ve ... organizasyonunu bilen uzman bilirkişiler aracılığı ile yeniden inceleme yapılmalı ve feshin yukarda belirtilen ilkelere göre geçerli sebebe dayanıp dayanmadığı net olarak belirlenmelidir. Mahkemece eksik inceleme ile yazılı şekilde karar verilmesi hatalıdır.
+Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 04.11.2013 tarihinde oybirliğiyle karar verildi.
