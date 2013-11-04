@@ -1,0 +1,10 @@
+23. Hukuk Dairesi 2013/3716 E. , 2013/6780 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen sözleşmenin feshi ve el atmanın önlenmesi davasının yapılan yargılaması sonunda davanın kısmen kabulüne yönelik olarak verilen hükmün bozulmasına ilişkin Dairemizin 20.02.2013 gün ve 2012/6761 Esas, 2013/964 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davacı ... vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR –
+1) 2012/6761 E. 2013/964 K. ve 20.02.2013 tarihli onama ilamının mahkemenin gerekçeli kararını temyiz eden davacı ... mirasçısı ...’na tebliğ edildiğine ilişkin belgeye dosya içerisinde rastlanılamamıştır. Bu durumda, mahkemece şayet Dairemiz ilamının tebliği yapılmış ise, tebliğ tarihinin saptanması için mahkeme kayıtları ve posta idaresi kayıtları üzerinde gerekli incelemenin yapılarak tebliğ tarihinin bildirilmesi, şayet henüz tebliğ yapılmamış ise, ilamın adı geçene tebliğ edilip yasal karar düzeltme süresi de beklenildikten,
+2) Heyetçe incelenmesine gerek görülen, arsa payı karşılığı inşaat sözleşmesine ve davaya konu ... ili, Merkez ilçesi, ... Mahallesi, 127 ada, 5 parselde bulunan tüm bağımsız bölümlerin ilk tesis tarihinden itibaren tüm tedavülleriyle birlikte tapu kayıtlarının, bağımsız bölümlerin davalılara veya dava dışı kişilere intikallerini gösterir akit tablolarının ayrı ayrı çıkartılarak ... Tapu Sicil Müdürlüğü’nden temin edilmesinden,
+3) Davalı yüklenici ...’ın 24.09.2008 havale tarihli beyan dilekçesinde belirttiği üzere, davaya konu ... ili, Merkez ilçesi, ... Mahallesi, 127 ada, 5 parsel üzerindeki yapıda bulunan 8 numaralı bağımsız bölümün diğer davalı ...’a noterde işlemiyle sattığına veya devrettiğine ilişkin sözleşmenin veya belgenin onaylı bir suretinin taraflardan veya ilgili noterlikten celp edilmesinden sonra, karar düzeltme incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda ( 1, 2 ve 3 ) numaralı bentlerde açıklanan nedenlerle dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 04.11.2013 tarihinde oybirliğiyle karar verildi.
