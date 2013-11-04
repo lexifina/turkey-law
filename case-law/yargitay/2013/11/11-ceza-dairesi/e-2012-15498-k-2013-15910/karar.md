@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/15498 E. , 2013/15910 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, başkalarına ait kimlik veya kimlik bilgilerini kullanmak
+HÜKÜM : 1- TCK nun 204/1 ve 53. maddelerinin uygulanması ile 2 yıl hapis cezası ile cezalandırılmasına ve belli hakları kullanmaktan yoksun bırakılmasına dair.
+
+Dosyanın incelenmesinde; Ümraniye T Tipi Kapalı Ceza İnfaz Kurumu Müdürlüğünün 17.05.2010 tarih ve 6715 sayılı yazısında, sanığın 'gerekçeli kararın tarafına gönderilmesi' talepli dilekçesinin yazı ekinde gönderildiğinin belirtildiği, nitekim sanık tarafından yazılan, gerekçeli kararın tarafına gönderilmesi istemini içerir dilekçenin dosyada olduğu, yine aynı Cezaevi Müdürlüğünün 17.05.2010 tarih ve 6717 sayılı yazısında, sanığın temyiz talepli dilekçesinin yazı ekinde gönderildiğinin belirtildiği, ancak dosyada sanığa ait herhangi bir temyiz dilekçesi bulunmadığı gibi bahsi geçen, gerekçeli kararın tarafına gönderilmesi istemini içerir dilekçesinin de temyiz mahiyetinde olmadığı görülmekle, Ümraniye T Tipi Kapalı Ceza İnfaz Kurumu Müdürlüğünün 17.05.2010 tarih ve 6717 sayılı yazı eki araştırılıp, gerekirse anılan Cezaevinden de sorularak, verilmişse sanığa ait temyiz dilekçesinin eklendikten sonra gönderilmesi için dosyanın mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.11.2013 gününde oybirliğiyle karar verildi.
