@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2012/13854 E. , 2013/15885 K.
+
+"İçtihat Metni".............
+Dava, tarafların miras bırakanlarının hükmen pay sahibi olduğu 3307 parsel sayılı taşınmazdaki kendi kullanımında bulunan bölüme vaki elatmanın önlenmesi isteğine ilişkindir. Bu durumda dava kayıt malikine teban paydaşın paydaş aleyhine açmış olduğu elatmanın önlenmesi isteğidir. Bu durumda Yargıtay Başkanlar Kurulu'nun 10.01.2013 tarih 1 sayılı Kararı ile hazırlanıp, Yargıtay Büyük Genel Kurulu'nun 21.01.2013 tarih 1 sayılı Kararı ile kabul edilen ve 26.01.2013 tarih 28540 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Hukuk Daireleri'ne ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (1.) Hukuk Dairesi'nin görevi kapsamında bulunmakla, gereği için dosyanın anılan Daire Başkanlığı'na GÖNDERİLMESİNE, 05.11.2013 tarihinde oybirliğiyle karar verildi.
+
+.....
