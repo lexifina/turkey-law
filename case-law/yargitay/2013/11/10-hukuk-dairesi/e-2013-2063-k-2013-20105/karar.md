@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/2063 E. , 2013/20105 K.
+
+"İçtihat Metni"... adına Av. ... ile SGK Başkanlığı adına Av. ... aralarındaki dava hakkında ... 6. İş Mahkemesi sıfatıyla verilen 15.11.2012 günlü ve 2011/1247-2012/789 sayılı hükmün, davalı Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, Hukuk Usulü Muhakemeleri Kanununun 489. maddesinin yollamada bulunduğu, aynı Kanunun 388. maddesindeki unsurları içerir biçimde yapılmadığı gibi tebliğ de edilmediği anlaşıldığından, gerekçeli kararın davacı vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosya mahallîne geri çevrilmelidir.
+SONUÇ : Yukarıda açıklanan nedenlerle dava dosyasının mahallîne GERİ ÇEVRİLMESİNE, davalı Kurum vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 05.11.2013 gününde oybirliğiyle karar verildi.
