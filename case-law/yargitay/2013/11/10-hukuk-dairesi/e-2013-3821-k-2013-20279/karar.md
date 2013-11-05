@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/3821 E. , 2013/20279 K.
+
+"İçtihat Metni"... ile 1-Tasfiye halinde ... İnşaat İthalat İhracat ve Ticaret Anonim Şirketi Tasfiye Memuru ... ve İflas İdare Memuru Av. ... 2-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... 7. İş Mahkemesince verilen 27.06.2012 günlü ve 2008/575 Esas ve 2012/337 Karar sayılı hükmün, temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin usulüne uygun olarak yapılmadığı anlaşıldığından gerekçeli kararın davacı asile tebliği ile buna ilişkin belge dosya içine konularak ve temyiz süresinin geçmesi beklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 05.11.2013 gününde oybirliğiyle karar verildi.
