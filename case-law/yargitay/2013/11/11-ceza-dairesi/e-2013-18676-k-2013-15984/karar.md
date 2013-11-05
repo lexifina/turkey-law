@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/18676 E. , 2013/15984 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Ortadan kaldırma
+
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2004 takvim yılında sahte fatura kullanmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, 2004 takvim yılı hesaplarının katma değer vergisi yönünden incelenmesi ve kullanılan son fatura tarihine göre suç tarihinin, 3065 sayılı KDV Kanunun 5035 sayılı Kanunun 48. maddesi ile değişik 41. ve 45. maddeleri uyarınca 21.09.2004 olacağından, suç tarihinden hüküm tarihine kadar zamanaşımının gerçekleşmediği gözetilmeden yazılı şekilde düşme kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak, atılı suç için öngörülen zamanaşımının suç tarihi olan 21.09.2004 tarihinden temyiz inceleme tarihine kadar gerçekleşmiş olması nedeniyle yeniden yargılama yapılmasını gerektirmeyen bu hususta 1412 sayılı CMUK.nun 321. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 05.11.2013 gününde oybirliğiyle karar verildi.
