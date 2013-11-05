@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2013/7975 E. , 2013/20261 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün davalı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre yerinde görülmeyen sair temyiz itirazlarının reddi gerekir.
+2-6100 sayılı HMK nun “yargılama giderlerinin kapsamı” başlığını taşıyan 323. maddesinde yargılama giderlerinin hangi kalemleri kapsadığı tek tek sayılmış, “yargılama giderlerinden sorumluluk” başlığını taşıyan 326. maddede “kanunda yazılı hâller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verileceği,” “yargılama giderlerine hükmedilmesi” başlığını taşıyan 332. maddesinde ise “yargılama giderlerine, mahkemece resen hükmedileceği, yargılama gideri, tutarı, hangi tarafa ve hangi oranda yükletildiği ve dökümün hüküm altında gösterileceği,” hüküm altına alınmıştır. Mahkemece, kabul edilen miktar üzerinden hesaplanan %o 59,4 oranında harca hükmedilmesi gerekirken, harç hususunda karar verilmesine yer olmadığına yönelik hüküm kurulması,
+Davanın yasal dayanağının 1479 sayılı Kanunun 63. maddesi olup; faiz başlangıcının, gelirler yönünden onay tarihi olmasına karşın, infazda tereddüt oluşturacak şekilde ödeme ve onay tarihinden itibaren faize hükmedilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. Maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. Maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 1. bendinde yazılı bulunan “ödeme ve” sözcüklerinin çıkarılmasına, 4. bendinde yazılı bulunan “harç hususunda karar verilmesine yer olmadığına” cümlesinin silinerek yerine “Alınması gereken 297,00TL karar ve ilam harcının davalıdan alınarak hazineye gelir kaydına” cümlesinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 05.11.2013 gününde oybirliği ile karar verildi.
