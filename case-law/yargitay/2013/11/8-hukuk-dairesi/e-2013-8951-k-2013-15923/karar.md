@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2013/8951 E. , 2013/15923 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+İİK'nun 40/2. maddesinde "Bir ilam hükmü icra edildikten sonra nakzedilipte aleyhine icra yapılmış olan kimsenin hiç veya o kadar borcu olmadığı kati bir ilamla tahakkuk ederse ayrıca hükme hacet kalmaksızın icra tamamen eski hale iade olunur" hükmüne yer verilmiştir.
+Somut olayda şikayetçi ilamın infazından sonra Yargıtay'da aleyhine bozulması ve bozmaya uyularak ... 1. İş Mahkemesi'nce yeniden verilen karara göre fazla ödeme yaptığını iddia eden Acıbadem Sağlık Hizmetleri Ticaret A.Ş.'nin bu ödemeleri ilamlı takibe konu ettiğini anılan ilamın alacaklısı da kendileri olduğundan ilamlı takip yapamayacaklarını belirtip takibin iptalini talep etmiştir.
+İcra Mahkemesi'nce yapılan şikayet kabul edilmiş kabul kararı olayda yukarda yazılı İİK'nun 40/2. maddesi gereğince işlem yapılması gerekirken ilamlı takip yapılamayacağından yerindedir. Ancak, bu durumda takibin iptali kararı verilmesi yerine başvurunun İİK'nun 33/1. maddesine uyarlığı bulunmadığı halde icranın geri bırakılmasına karar verilmesi doğru olmayıp kararın bozulması gerekir ise de anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını icap ettirmediğinden mahkeme kararının düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile ... 9. İcra Hukuk Mahkemesi'nin 31.12.2012 tarih ve 2012/1073 Esas, 2012/1435 karar sayılı kararının hüküm bölümünün 1. Bendinde ki, "Açılan davanın kabulü ile icranın geri bırakılması" ifadesinin kaldırılmasına yerine, "Borçlu hakkındaki takibin iptaline" cümlesinin yazılmasına, 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. ve İİK'nun 366. maddeleri uyarınca kararın düzeltilmiş bu haliyle ONANMASINA, taraflarca
+HUMK'nun 388/4. (HMK m. 297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 24,30 TL peşin harcın istek halinde temyiz eden davacıya iadesine, 05.11.2013 tarihinde oybirliğiyle karar verildi.
