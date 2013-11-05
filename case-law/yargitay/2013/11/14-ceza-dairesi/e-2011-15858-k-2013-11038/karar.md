@@ -1,0 +1,12 @@
+(Kapatılan)14. Ceza Dairesi 2011/15858 E. , 2013/11038 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma, tehdit ve hakaret suçlarından sanık ...'nin yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine, tehdit ve hakaret suçlardan ise beraatine dair ... 6. Asliye Ceza Mahkemesinden verilen 12.03.2009 gün ve 2008/352 Esas, 2009/151 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii ve katılan ... Taşçı vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında tehdit ve hakaret suçlarından verilen beraat hükümlerinin incelemesinde;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+Sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan verilen mahkûmiyet hükmüne yönelik temyize gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Hükümden önce 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nın 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nın 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikâyete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılmaması,
+Bir yıldan fazla süreli hapis cezası ertelenen sanık hakkında, kasıtlı suçtan dolayı hapis cezasına mahkûmiyetinin kanuni sonucu olarak TCK.nın 53. maddesinin uygulanacağının gözetilmemesi,
+Kanuna aykırı, sanık müdafii ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, Hakimler ve Savcılar Yüksek Kurulunun 30.11.2012 gün ve 2891 sayılı Kararı ile ... adli teşkilatı kapatıldığından, dosyanın İstanbul Anadolu 28. Asliye Ceza Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.11.2013 tarihinde oybirliğiyle karar verildi.
