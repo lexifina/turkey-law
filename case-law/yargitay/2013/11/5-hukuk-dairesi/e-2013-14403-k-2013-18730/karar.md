@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2013/14403 E. , 2013/18730 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi, davalı idareler vekillerince verilen dilekçelerle istenilmiş, davalı ... vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla duruşma için belirlenen 02.04.2013 günü temyiz eden davalı ... vekili ... ile aleyhine temyiz olunan davacı vekilinin yüzlerine karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalı ... vekilinin yokluğunda vekillerinin sözlü açıklamaları dinlendikten ve Dairemizin geri çevirme kararı üzerine gelen dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı idareler vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Dosyada bulunan kanıt ve belgelerden; dava konusu taşınmazın bulunduğu alanda imar plan tadilatı yapıldığı ve 27.12.2012 onama tarihli imar planında taşınmazın konut, yol yeşil alan ve meslek lisesi alanında kaldığı anlaşılmıştır.
+Bu nedenle; fen bilirkişisi eşliğinde mahalllinde yeniden keşif yapılarak imar planın zemine uygulanması, fiilen el atılan kısımların imar paftasına işaretlettirilerek , konut alanından geçen yollar ile kamuya özgülenen kısımlar tespit edilip, sonucuna göre karar verilmesi gerektiği düşünülmeden eksik inceleme ile hüküm kurulması doğru olmadığı gibi,
+2942 sayılı Kamulaştırma Kanununun geçici 6. maddesinde değişiklik yapan ve 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın 21.maddesi ile "kamulaştırmasız el atmadan kaynaklanan tazminat davalarında mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespit davalarında öngörülen şekilde maktu olarak belirlenir. ... açılan ve kesinleşmeyen davalarda da uygulanır." hükmünün getirilmiş olduğu gözetildiğinde, harç ve vekalet ücretinin maktu olarak hüküm altına alınması gerektiğinden,
+Mahkeme kararının açıklana nedenlerle davalı idareler vekillerinin temyiz itirazları doğrultusunda BOZULMASINA peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davalı ... yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 990,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 05.11.2013 gününde oybirliğiyle karar verildi.
