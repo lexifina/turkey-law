@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2013/10813 E. , 2013/10343 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davalının dayanağı 08.05.1970 tarih 6 numaralı tapu kaydının ilk tesisinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı kayıtları ile bu tedavüller sırasında sınır ve yüzölçümlerde meydana gelen değişikliklerin ve iktisaplarının nedenlerini gösterir kayıt ve belgelerin Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından,
+2- Çekişmeli taşınmaza komşu 215 ada 4 parsel sayılı taşınmazın batısında yer alan aynı ada 5 parsel sayılı taşınmaz ile bu taşınmazın da kuzeyinde yer alan ve dosyadaki kayıt ve belgeler itibariyle ada ve parsel numaraları tespit edilemeyen taşınmazın kesinleşme durumlarını gösterir şekilde kadastro tespit tutanaklarının onaylı örneklerinin, varsa tespit dayanağı belgelerinin (tüm tesis ve tedavülleri ile birlikte), tutanaklar kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının onaylı örneklerinin,
+3- Davacı Hazinenin dayanağı Eylül 1289 tarih 320 numaralı tapu kaydının tedavülü olan 10.02.1975 tarih 10 numaralı tapu kaydının kadastro sırasında revizyon görüp görmediğinin mercilerinden sorulması, revizyon gördüyse revizyon gördüğü taşınmazlara ait kesinleşme durumunu gösterir şekilde onaylı kadastro tutanak örneklerinin ve tutanakları kesinleşmiş ise tapu kayıtlarının getirtilerek dosyaya konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 05.11.2013 gününde oybirliği ile karar verildi.
