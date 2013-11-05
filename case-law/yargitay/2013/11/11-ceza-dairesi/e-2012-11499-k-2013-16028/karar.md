@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/11499 E. , 2013/16028 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+16.08.2007 tarihli kaçak elektrik tespit tutanağı uyarınca elektirk hırsızlığından açılan dava sonucunda Nizip 2. Asliye Ceza Mahkemesinin 13.11.2008 tarih 2008/533 esas 2008/783 sayılı kararında sanığın mühürlü sayaca müdahale ederek sayaçtan geçirmek suretiyle elektrik kullandığından bahisle hırsızlık suçundan beraatine karar verilerek mühür bozma eylemi yönünden suç duyurusunda bulunulması üzerine mühür bozma suçundan açılan temyize konu dava dosyasında, hükme esas alınan 10.05.2007 tarihli mühürleme tutanağının ...isimli abone adına Korucak Köyü/Nizip adresinde düzenlendiği, elektrik hırsızlığı dosyasından onaylı örnekleri alınan kaçak elektrik tespit tutanaklarında ise abone adının ..., adresin ise Akçaköy Köyü/Nizip olarak gösterildiği anlaşılmakla; ilgili kurumdan sanık adına kaçak elektrik kullanıldığı tespit edilen adreste suç tarihi itibariyle mühürleme işlemi yapıldığını gösterir tutanak bulunup bulunmadığının sorulması varsa aslı veya onaylı örneğinin dosya içine celbedilmesi, sonucuna göre suç unsurlarının değerlendirilerek sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 05.11.2013 gününde oybirliğiyle karar verildi.
