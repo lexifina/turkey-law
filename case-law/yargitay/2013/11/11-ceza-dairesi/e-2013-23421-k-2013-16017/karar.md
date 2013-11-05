@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/23421 E. , 2013/16017 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Sanıkların beraatlerine
+
+Sanık ...'nın eylemine yönelik mütalaa bulunmadığı gözetilmeden 20.03.2006 tarihli iddianame ile 'vergi usul kanununa muhalefet' suçundan açılan kamu davasında, yargılamaya devam olunarak yazılı şekilde karar verilmesi yasaya aykırı ise de zamanaşımının olumsuz bir muhakeme şartı olarak kovuşturmaya engel olduğu ve 2005 takvim yılına ilişkin incelemenin Nisan ayı ile sınırlı bulunması nedeniyle en son suç tarihinin 2005/Nisan ayı olduğu kabul edilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen "vergi usul kanununa muhalefet" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, yüklenen suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 05.11.2013 gününde oybirliğiyle karar verildi.
