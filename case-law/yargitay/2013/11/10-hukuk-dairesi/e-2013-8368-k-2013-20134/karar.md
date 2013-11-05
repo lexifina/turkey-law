@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/8368 E. , 2013/20134 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... 3. İş Mahkemesinden verilen 28.03.2013 günlü ve 2011/543-2013/150 sayılı hükmün, temyizen inclenmesi davalı avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine hüküm kurulan davacı vekiline yöntemince tebliğ edilerek, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 05.11.2013 gününde oybirliğiyle karar verildi.
