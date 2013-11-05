@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2013/12689 E. , 2013/18815 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davacı idare vekilince temyiz edilmiştir.
+Mahkemece bozma ilamına uyulmuşsa da bozma ilamının gerekleri tam olarak yerine getirilmemiştir. Şöyleki,
+1) Bozma ilamında dava konusu taşınmaza gelir metoduna göre değer biçilmesinin yöntem itibarıyla doğru olduğu ancak, taşınmazın köy merkezine yakınlığı ve özellikleri dikkate alınarak % 25 oranında objektif değer artışı uygulanması gerektiği belirtilmiştir.
+Mahkemece bozmadan önce alınan bilirkişi raporunda taşınmaza kuru arazi vasfı ile buğday,mercimek münavebesi suretiyle, % 6 kapitalizasyon faizi uygulanarak değer biçildiği halde, bozmadan sonra alınan raporda taşınmaza sulu arazi vasfı ile buğday, karpuz münavebesi ile % 5 kapitalizasyon faizi uygulanarak değer biçilmiştir.Bozma ilamına uyulmakla taraflar yararına usulü kazanılmış hak doğar.
+Bu nedenle, bozmadan önce belirlenen bedele % 25 oranında objektif değer artışı uygulanarak bedel tespit edilmesi gerekirken, bozma kapsamı dışına çıkılarak yazılı olduğu üzere fazla bedele karar verilmiş olması doğru olmadığı gibi,
+2) 2942 sayılı Kamulaştırma Kanunun 10.maddesine 6459 sayılı yasanın 6.maddesi ile eklenen hüküm uyarınca, dava 4 ay içinde sonuçlandırılmadığından, belirlenen kamulaştırma bedeline 14.02.2011 tarihinden itibaren, ilk karar tarihine kadar, bozmadan sonra belirlenecek fark bedele ise 14.02.2011 tarihinden itibaren ikinci karar tarihine kadar faiz yürütülmesi gerektiğinden,
+Mahkeme kararının açıklanan nedenle davacı idare vekilinin temyiz itirazları doğrultusunda BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 05.11.2013 gününde oybirliğiyle karar verildi.
