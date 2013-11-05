@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2013/8179 E. , 2013/20169 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, 11.06.2003 tarihli iş kazasında sürekli iş göremezlik durumuna giren sigortalıya bağlanan gelirler ile yapılan ödemelerin rücuan tazmini istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı vekilinin sair temyiz itirazlarının reddine,
+2-5510 sayılı Yasanın 21. maddesiyle yeniden getirilen “sigortalı veya hak sahiplerinin işverenden isteyebilecekleri tutarlarla sınırlı” tazmin hükmünün, 5510 sayılı Yasanın yürürlüğü öncesinde gerçekleşen iş kazalarından kaynaklanan rücuan tazminat davalarında uygulanmasına olanak veren bir düzenleme bulunmadığı gözetildiğinde davanın yasal dayanağı 506 sayılı Yasanın 26. maddesidir.
+Anılan maddedeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı kararı ile 26.maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptaline karar verilmiş olması karşısında, ilk peşin değerli gelirlerin, tazmin sorumlularının kusuruna isabet eden miktarıyla sınırlı şekilde belirlenmesi yönündeki mahkeme yaklaşımı yerinde bulunmakla birlikte, ilk peşin değer (=48.049,46 TL) hesabında yanılgıya düşülerek, gelirdeki artışları da içerecek şekilde bildirilen peşin sermaye tablosundaki toplam miktarın (=69.581,90 TL’nin) esas alınmış olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanunun 30’uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen geçici 3’üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438’inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının silinerek yerine
+“1- Davacının davasının KISMEN KABULÜ ile,
+19.367.92 TL kurum zararının, ödemeler için ödeme, masraflar için sarf, gelirler için onay tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsili ile davacı kuruma ödenmesine, fazlaya ilişkin talebin reddine,
+2-Kabul edilen miktar üzerinden hesaplanan 1.323,02 TL karar ve ilam harcının davalıdan alınarak hazineye irad kaydına,
+3-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre; kabul edilen miktar üzerinden hesaplanan 2.324,15 TL ücreti vekaletin davalıdan alınarak davacıya ödenmesine, reddedilen miktar üzerinden hesaplanan 775,17 TL ücreti vekaletin davacıdan alınarak davalıya ödenmesine,
+4-Davacı tarafça yapılan ve aşağıda açık dökümü gösterilen 723,00 TL yargılama giderinden kabul-red oranı dikkate alınarak takdiren 542,25 TL’sinin davalıdan alınarak davacıya verilmesine, bakiye yargılama giderinin davacı üzerinde bırakılmasına” ibaresinin yazılmasına ve kararın bu şekli ile DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 05.11.2013 gününde oybirliğiyle karar verildi.
