@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/15593 E. , 2013/10995 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...’in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Sultanbeyli 2. Asliye Ceza Mahkemesinden verilen 21.11.2008 gün ve 2008/539 Esas, 2008/556 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, hükmü veren Sultanbeyli 2. Asliye Ceza Mahkemesi, Hakimler ve Savcılar Yüksek Kurulunun 30.11.2012 gün ve 2891 sayılı kararı ile kapatıldığından dosyanın İstanbul Anadolu 6. Asliye Ceza Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 05.11.2013 tarihinde oybirliğiyle karar verildi.
