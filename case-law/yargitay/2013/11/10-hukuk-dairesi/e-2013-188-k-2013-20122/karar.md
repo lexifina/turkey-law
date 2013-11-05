@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/188 E. , 2013/20122 K.
+
+"İçtihat Metni"... ile 1-SGK Başkanlığı adına Av. ... 2-... İlgili Birlik (... Pancar Tariş ... Pankobirlik) arasındaki dava hakkında ... 1. İş Mahkemesinden verilen 02.10.2012 günlü ve 2011/400-2012/541 sayılı hükmün, davalı Kurum Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı adına ... Şeker Fabrikası tarafından yapılan prim kesintilerinin tarihlerinin (ay, gün ve yıl olarak tereddüte yer vermeyecek şekilde) ve iadelerin kim tarafından yapıldığının, davalı Kurum ve anılan Şeker Fabrikasından celbi ile eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalılardan SGK Başkanlığı vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 05.11.2013 gününde oybirliğiyle karar verildi.
