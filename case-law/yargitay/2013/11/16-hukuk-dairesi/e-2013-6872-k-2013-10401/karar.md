@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/6872 E. , 2013/10401 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... ... ile aleyhine temyiz istenilen ... vs. vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+... sırasında Taşlıköy Köyü 103 ada 106 parsel sayılı 14853,22 metrekare yüzölçümündeki taşınmaz, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle Yunus çocukları ... ve ... adına tespit ve 01.04.2008 tarihinde tescil edilmiştir. Davacı... kızı ... vekili 07.10.2009 tarihli dava dilekçesi ile irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak, tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli parselin 346330/1485322 payının davacı ..., 569496/1485322'şer paylarının davalılar ... ve ... adına tesciline karar verilmiş; hüküm, davacı ... vekili ile davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 990.00 TL vekalet ücretinin davacıdan alınarak duruşmada kendisini vekil ile temsil ettiren davalı tarafa verilmesine, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz eden davalılardan alınmasına, davacı temyiz karar harcını peşin yatırdığından harç alınmasına yer olmadığına, 05.11.2013 gününde oybirliği ile karar verildi.
