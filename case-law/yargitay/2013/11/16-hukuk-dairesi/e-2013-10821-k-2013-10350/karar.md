@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2013/10821 E. , 2013/10350 K.
+
+"İçtihat Metni"
+MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sırasında Şahinler Köyü çalışma alanında bulunan 409 ada 29 parsel sayılı 1.144,28 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava dilekçesinde ..., ...davacı olarak gösterilmiş ve dilekçenin altında adı geçen şahısların her birinin ayrı ayrı imzaları yer almıştır. Ancak davacılar ... 'a yöntemince duruşma günü tebliğ edilmeden yargılamaya devam olunmuş, iddia ve delilleri sorulmamış ve yargılama sonunda da karar başlığında gösterilmemişlerdir. Taraf teşkili dava şartlarından olup mahkemece re'sen gözetilmelidir. Hal böyle olunca, sözü edilen şahısların davaya katılımı sağlanmalı, tarafların iddia ve savunmalarıyla ilgili olarak bildirdikleri ve bildirecekleri tüm deliller toplanmalı, yöntemince araştırma yapılmalı ve tüm deliller birlikte değerlendirilerek sonucuna göre hüküm kurulmalıdır. Temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine, 05.11.2013 gününde oybirliğiyle karar verildi.
