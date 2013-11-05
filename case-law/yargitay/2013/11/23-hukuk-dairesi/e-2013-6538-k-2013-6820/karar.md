@@ -1,0 +1,10 @@
+23. Hukuk Dairesi 2013/6538 E. , 2013/6820 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+-KARAR-
+30.04.2013 tarihli geri çevirme kararının 2. bendi kısmen yerine getirilmeden dosya iade edilmiştir.
+Temyiz dilekçesinin verilme usulü HUMK'nın 434. maddesinde açıklanmış olup, buna göre harca tabi ise temyiz dilekçesinin temyiz defterine kayıt ettirilip, temyiz harcının yatırılmış olması gerekmektedir. Temyiz defterine kayıt ettirilip, temyiz harcının yatırılmış olması gerekmektedir. Temyiz defterine kayıt ettirilip, harcı alınmayan temyiz dilekçeleri bakımından çözüm getiren 21.05.1985 gün ve 1984/5 Esas, 1985/1 karar sayılı Yargıtay İçtihadı Birleştirme Kararında, harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da HUMK'nın 434/3. maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin, temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Hükmü temyiz eden davalı tarafından verilen temyiz dilekçesinin 03.04.2012 tarihinde yürürlüğe giren Hukuk Muhakemeleri Kanunu Yönetmeliği'nin 48. maddesi uyarınca temyiz kaydı yapılmış ise de temyiz başvuru ve temyiz karar harcının yatırıldığına dair bilgi ve belgeye rastlanmamıştır. Davalı tarafından temyiz başvuru ve temyiz karar harcı yatırılmışsa buna ilişkin belgenin dosya içerisine konulması, yatırılmamışsa yatırılması için HUMK'nın 434/3. maddesi uyarınca muhtıra çıkarılması, sonucuna göre gerektiğinde dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi ya da aynı madde uyarınca mahkemece bir karar verilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+Geri çevirme kararının gereklerinin yerine getirilmemesi, dosyanın sürümcemede kalmasına ve adaletin gecikmesine neden olduğundan bu kez geri çevirme gereklerinin yerine getirilmesi hususunda daha dikkatli ve itinalı davranılması, aksi halin sorumluluk doğuracağının bilinmesi gerekmektedir.
+SONUÇ:Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine İKİNCİ KEZ GERİ ÇEVRİLMESİNE, 05.11.2013 tarihinde oybirliğiyle karar verildi.
