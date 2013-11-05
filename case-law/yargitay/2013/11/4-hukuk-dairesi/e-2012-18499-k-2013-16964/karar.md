@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2012/18499 E. , 2013/16964 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 13/12/2011 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 02/10/2012 günlü kararın Yargıtay’ca incelenmesi davacı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, bilirkişi olan davalının hukuki sorumluluğundan kaynaklanan maddi ve manevi tazminat istemlerine ilişkindir. Yerel mahkemece davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, dava dışı ....'e karşı suya vaki müdahalenin men'i istemiyle açtığı davada bilirkişi olarak görev yapan davalının gerçeğe aykırı rapor düzenlemesi nedeniyle açtığı davayı kaybettiğini belirterek uğradığı maddi ve manevi zararlarının tazminini istemiştir. Davalı, davanın reddini savunmuştur.
+Yerel mahkemece, davalı bilirkişi tarafından düzenlenen raporun davacının açtığı davayı kaybetmesine bir etkisinin bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+01/10/2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nun “Bilirkişinin Hukuki Sorumluluğu” başlıklı 285. maddesinde, “Bilirkişinin kasten veya ağır ihmal suretiyle düzenlemiş olduğu gerçeğe aykırı raporun, mahkemece hükme esas alınması sebebiyle zarar görmüş olanlar, bu zararın tazmini için Devlete karşı tazminat davası açabilirler. Devlet, ödediği tazminat için sorumlu bilirkişiye rücu eder.” şeklinde düzenleme yapılmıştır.
+Davaya konu edilen olayda, .... Sulh Hukuk Mahkemesi'nin 2006/72 Esas sayılı dava dosyasında fen memuru sıfatı ile bilirkişi olarak görev yaptığı anlaşılan davalının, gerçeğe aykırı rapor düzenlemesi nedeniyle davacıyı zarara uğrattığı ileri sürülmektedir. Mahkemece açıklanan yasal düzenleme gözetilerek, davanın husumet nedeniyle reddine karar verilmesi gerekirken, yanılgılı gerekçe ile işin esasına girilerek davanın reddine karar verilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre davacının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 05/11/2013 gününde oybirliğiyle karar verildi.
