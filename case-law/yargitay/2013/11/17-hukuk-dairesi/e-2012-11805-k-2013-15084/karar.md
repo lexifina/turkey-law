@@ -1,0 +1,14 @@
+(Kapatılan)17. Hukuk Dairesi 2012/11805 E. , 2013/15084 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda verilen hükmün temyizen tetkiki davalılar ..., ... vekilince istenmiş, davalı ... vekilince duruşma talep edilmiş olmakla duruşma için tayin edilen 5.11.2013 Salı günü davalı ... vekili Av. ... Özlem geldi. Diğer taraflardan gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalı ... vekili dinlendikten sonra dosya incelendi, gereği düşünüldü.
+
+-K A R A R-
+
+Davacı vekili, davalı borçlu ... aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunamadığını ileri sürerek borçlu davalının kendisine ait taşınmazları diğer davalılara satışına ilişkin tasarrufların iptalini talep etmiştir.
+Davalılar davanın reddini savunmuşlardır.
+Mahkemece davalı ... tarafından davalı ...'a yapılan satışa ilişkin davanın ivazlar arasındaki fahiş fark nedeniyle kabulüne ve bu davalılar arasındaki tasarrufun iptaline, diğer davalı ... hakkındaki davanın Reddine karar verilmiş; hüküm, davalılar ... vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, tasarrufa konu taşınmazın tapudaki satış bedeli ile tasarruf tarihindeki gerçek değeri arasında bir mislini aşan fark bulunmasına, İİK'nun 278/2. fıkrasında aktin yapıldığı sırada, kendi verdiği şeyin değerine göre borçlunun ivaz olarak pek aşağı bir fiyat kabul ettiği, akitlerin bağışlama hükmünde sayılacağının ve iptale tabi olduğunun öngörülmesine devamlılık arz eden yargısal uygulamalara göre taşınmazın tapudaki satış değeri ile gerçek değeri arasında bir misli ve daha fazla farkın fahiş olarak kabulü gerekmesine söz konusu maddenin uygulandığı hallerde 3.kişinin iyi niyetli yada borçlunun alacaklısından mal kaçırmak kastıyla hareket ettiği konusunu bilip bilmemesinin önem arzetmemesine, kaldıki davalılar arasında akrabalık olduğunun ve davalı ...'ın borçlu Hayrettin'in mali durumu ile alacaklıları ızrar kastını bilen veya bilebilecek kişilerden olduğunun tüm dosya içeriğinden anlaşılmasına, öte yandan 3.kişi olan ...'ın taşınmazı gerçek değeri ile satın aldığını ve de tapuda gösterilen satış bedelinden ayrı ödemelerde bulunduğunu yasal delillerle kanıtlayamamış olmasına ve kararda yazılı diğer gerekçelere göre davalılar ... vekili ile davalı ... vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA ve duruşmada vekille temsil olunmayan davacı yararına vekalet ücreti takdirine yer olmadığına, aşağıda dökümü yazılı 1.582,65 TL kalan onama harcının temyiz eden davalılardan alınmasına 5.11.2013 tarihinde oybirliğiyle karar verildi.
