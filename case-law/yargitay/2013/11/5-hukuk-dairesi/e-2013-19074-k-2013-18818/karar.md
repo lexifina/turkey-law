@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2013/19074 E. , 2013/18818 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmazlar bedelinin tahsili ile ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmazlar bedelinin tahsili ile ecrimisil istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Yapılan inceleme ve alınan bilirkişi raporu hüküm kurmaya yeterli değildir. Şöyle ki;
+Dosya içeriğinden, dava konusu, 106 ada 1 parsel sayılı taşınmazın 136.50 metrekarelik kısmına helikopter pisti yapıldığı,1614.82 metrekarelik kısmından hafriyat alındığı, 103 parselin ise bilirkişi rapor ve krokisinde B ile gösterilen 3714.90 metrekarelik kısmına nöbetçi kulübeleri yapılarak, mevziler kazılarak duvar çekildiği, A ile gösterilen 3292,15 metrekarelik kısmına ise dikenli tel çekildiği anlaşılmaktadır. Geri çevirme kararı üzerine getirtilen yazı cevabında da Kavalcık karakol binasının Temmuz 2011 tarihinde boşaltılarak arazinin malikine teslim edildiği bildirilmiştir.
+Bilindiği üzere, el atılan taşınmazların bedelleri ile eski hale getirme bedelleri ayrı ayrı hesaplanarak eski hale getirme bedelinin, yer bedelinden az olması halinde eski hale getirme bedeline, aksi halde taşınmazların bedellerine hükmedilmesi ve tapularının iptali ile idare adına tesciline karar verilmesi gerekir.
+Bu durumda taşınmazların el atıldığı haliyle teslim edildiği gözetilerek arazi niteliğindeki taşınmazlara net gelirleri esas alınmak suretiyle değer tespit edilip el atılan bölümlerin yer bedeli ile el atmadan dolayı oluşan müdahalenin giderilmesi ve taşınmazın eski hale getirilmesi hususlarında bilirkişi kurulundan ek rapor alınarak eski hale getirme bedelinin, yer bedelinden fazla olması halinde el atılan yerlerin bedeline hükmedilip, davacı üzerindeki tapuların iptaline, yer bedelinin fazla olması halinde ise eski hale getirme bedeline hükmedilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+2) Davanın açıldığı tarih itibarıyla 2010 yılı için ürün geliri elde edilmeyeceği dikkate alınmaksızın 2010 yılı için ecrimisil bedeli hesaplanmış olması,
+3)Davalı idare harçtan muaf olduğundan davacı tarafından yatırılan harçların davacıya iadesine karar verilmesi gerekirken, harçların yargılama giderlerine dahil edilerek davalı idareden tahsiline karar verilmiş olması,
+Doğru olmadığı gibi,
+4) 2942 sayılı Kamulaştırma Kanununun geçici 6. maddesinde değişiklik yapan ve 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın 21.maddesi ile "kamulaştırmasız el atmadan kaynaklanan tazminat davalarında mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespit davalarında öngörülen şekilde maktu olarak belirlenir. ... açılan ve kesinleşmeyen davalarda da uygulanır." hükmünün getirilmiş olduğu gözetildiğinde, harç ve vekalet ücretinin maktu olarak hüküm altına alınması gerektiğinden;
+Mahkeme kararının davalı vekilinin temyiz itirazları doğrultusunda HUMK’nun 428. maddesi gereğince BOZULMASINA, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 05.11.2013 gününde oybirliğiyle karar verildi.
