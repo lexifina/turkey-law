@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2013/14685 E. , 2013/15121 K.
+
+"İçtihat Metni"
+- K A R A R -
+Davacı alacaklı ... vekillerinin 5.8.2013 tarihli dilekçe ile takip konusu alacağın dosya borçlusu tarafından haricen ödendiğini bu nedenle davadan feragat ettiklerini bildirdiklerinden ve adı geçen vekillerin vekaletnamede feragata yetkili oldukları anlaşıldığından davalı 3.kişi ... vekilinin karar düzeltme talebinin kabülü ile Dairemizin 16.4.2013 gün, 2012/5578 Esas ve 2013/5569 sayılı Kararının (hükmün davalı 3.kişi ... yönünden onanmasına,davalı 3.kişi HP Müşavirlik Danışmanlık Hizmetleri ve Tur. Otelcilik AŞ yönünden bozulmasına) kaldırılmasına, davalı alacaklı vekillerinin 5.8.2013 tarihli dilekçesi ile davadan feragat ettiğini bildirdiğinden, vekaletnamesinde feragata yetkisi de bulunduğundan vaki feragat nedeniyle bir karar verilmek üzere hükmün bozulması gerekmektedir.
+SONUÇ: Yukarıda yazılı nedenle davalı 3.kişi ... vekilinin karar düzeltme talebinin kabulü ile Dairemizin 16.4.2013 gün, 2012/5578 Esas ve 2013/5569 sayılı Kararının kaldırılmasına Denizli 2. İcra Hukuk Mahkemesinin 6.3.2012 gün ve 2011/386 Esas ve 2012/148 Karar sayılı hükümün BOZULMASINA, temyiz peşin harcının ve tashihi karar peşin harcının davalı 3.kişi ...'a geri verilmesine 5.11.2013 tarihinde oybirliğiyle karar verildi.
