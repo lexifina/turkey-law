@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2012/18681 E. , 2013/16954 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Büyükşehir Belediye Başkanlığı vd aleyhine 05/05/2009 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 25/09/2012 günlü kararın Yargıtay’ca incelenmesi davalı ... Büyükşehir Belediye Başkanlığı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 05/11/2013 gününde oyçokluğuyla karar verildi.
+KARŞI OY YAZISI
+
+Davanın ilk davadaki bilirkişi raporu nazara alınarak bakiye maddi tazminattan kaynaklanan 186,000 TL isteği içeren ek dava olması, davacının fazlaya ilişkin haklarını saklı tutmakla birlikte dilekçesinde ve daha sonraki safhalarda (ıslah bilirkişi incelemesinden sonra) geçen süre nazara alınarak yeni belirlenen net ücrete göre hesap yapılarak karar verilmesi yönünde bir istek ve talebinin olmaması dikkate alındığında, davalı tarafın tazminattan indirilecek sigorta ödemesinin miktarının tespiti bakımından bilirkişi incelemesi yapılmasını istemesi nedeniyle bilirkişinin yeni net ücrete göre hesaplama yaparak verdiği rapor üzerine belirlenen tazminata göre ıslah nazara alınarak fazlaya karar verilmesi, talepten fazlaya hüküm kurulmuş gibi doğru değildir. Zira, davalı bilirkişi incelemesi yapılmasını istemeyip davayı kabul etse idi, mahkeme taleple bağlı kalarak bakiye 186,000 TL'ye karar vermeyecekmiydi? Davalının kendi lehine Yargıtay kararını da esas alarak bilirkişi incelemesi yapılmasını istemesi aleyhine sonuç doğuracak şekilde kabul edilmesi doğru mudur?
+Yapılacak iş, davacının talep ettiği miktardan güncellenecek sigorta ödeme miktarının düşülmesi sonucu ortaya çıkacak miktar karar vermekten ibarettir. Sayın çoğunluğa katılmıyorum. 05/11/2013
