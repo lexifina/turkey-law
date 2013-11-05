@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15646 E. , 2013/10956 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve şantaj suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Ankara 12. Asliye Ceza Mahkemesinden verilen 09.09.2008 gün ve 2008/50 Esas, 2008/708 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Parka götüreceğim şeklindeki hileli sözlerle annesinden izin aldığı 3 yaşındaki mağduru Mersin iline götürerek 5 gün boyunca yanında tutan sanığın eyleminin TCK.nın 109/2. maddesinde düzenlenen suçu oluşturduğu gözetilmeden, aynı Kanunun 109/1. maddesiyle hüküm kurulması karşı temyiz olmadığından bozma nedeni yapılmamış, sanığın eylemini çocuğa karşı işlemesi nedeniyle cezasında artırım yapılırken uygulama maddesinin 109/3f yerine, 109/2 olarak gösterilmesi ise mahallinde düzeltilebilir yazım hatası olarak görülmüştür.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 05.11.2013 tarihinde oybirliğiyle karar verildi.
