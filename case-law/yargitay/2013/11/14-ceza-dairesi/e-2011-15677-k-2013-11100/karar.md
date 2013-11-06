@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/15677 E. , 2013/11100 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve iş ve çalışma hürriyetini ihlal suçlarından sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçlardan mankûmiyetlerine dair Ankara 5. Asliye Ceza Mahkemesinden verilen 26.11.2008 gün ve 2008/113 Esas, 2008/1249 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Hüküm tarihinde yürürlükte bulunan 08.02.2008 tarihinde yayımlanarak yürürlüğe giren 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nın 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikâyete bağlı suç olma koşulunun kaldırılması karşısında, CMK.nın 231. maddesinin 6. fıkrasına 25.07.2010 tarihinde yürürlüğe giren 6008 sayılı Kanunun 7. maddesi ile eklenen cümle hükmü de gözetilerek mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılmaması,
+Kanuna aykırı, sanıklar müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 06.11.2013 tarihinde oybirliğiyle karar verildi.
