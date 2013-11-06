@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/12792 E. , 2013/11088 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkan sağlama suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair Kastamonu 1. Sulh Ceza Mahkemesinden verilen 30.09.2010 gün ve 2009/988 Esas, 2010/1018 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Olay tutanağı, tanık beyanları ve tüm dosya kapsamından, olay tarihinde kolluk görevlilerinin sanığa ait kıraathanede yaptıkları kontrol sırasında, tanıklardan ... ve ...'ın oyun oynadıkları masa üzerinde 1 adet 50 TL ve 5 adet 10 TL paranın bulunduğu ve bu kişilerin kumar oynadığının sabit olması karşısında, sanık hakkında mahkûmiyet kararı verilmesi gerekirken beraatine hükmedilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 06.11.2013 tarihinde oybirliğiyle karar verildi.
