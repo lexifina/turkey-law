@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/17534 E. , 2013/18404 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava ve temyiz konusu 117 ada 7 ve 123 ada 20 parsel sayılı sırasıyla 782,33 m2 ve 2.988,50 m2 yüzölçümündeki taşınmazlar davalı ... adına, 119 ada 53 parsel sayılı 7.787,53 m2 yüzölçümündeki taşınmaz ise davalı ... adına kazandırıcı zamanaşımı zilyetliğine dayanılarak tespit edilmiştir. Davacı ... yoklama kaydına, satın almaya, miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece dava ve temyiz konusu 117 ada 7, 119 ada 53 ve 123 ada 20 parsel sayılı taşınmazlara yönelik açılan davanın reddine, taşınmazların tespit gibi tapuya tesciline karar verilmiş; hüküm davacı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan kararda bir isabetsizlik bulunmadığından davacı ...'ün yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile fazla alınan harcın istek halinde davacı ...'e iadesine, 06.11.2013 gününde oybirliğiyle karar verildi.
