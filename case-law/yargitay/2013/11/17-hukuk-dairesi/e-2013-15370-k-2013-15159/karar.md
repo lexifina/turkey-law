@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2013/15370 E. , 2013/15159 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki taşınmaz hukukuna ilişkin davada Antalya Asliye 6. Hukuk ve Antalya 3. Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+-K A R A R-
+Dava, Antalya İli, Kepez İlçesi, ...mah. 2126 parselde kain taşınmazın 4000 metrekarelik kısmına zilyet olduğunun tespiti istemine ilişkin olup, dava dosyasında davacı ve birleşen dosya davacısı dava konusu taşınmazın 4000 metrekarelik kısmına kendilerinin zilyet olduğu yönünde beyanda bulunmuştur.
+Asliye Hukuk Mahkemesince;dava konusu 3402 sayılı ek 4 maddesi uyarınca hazine adına orman sınırlarının dışına çıkarılan dava konusu taşınmazın diğer davalının zilyetliğinde olduğuna ilişkin şerhin iptali ile taşınmazın bir kısmının davacıların kullanımında olduğuna ilişkin şerh verilmesi davası olup, dava konusu taşınmazın mülkiyeti ihtilaflı olmayıp, zilyetlik konusu ihtilaflı olduğundan HMK4.1.Cuyarınca üstün zilyetliğin tesbiti ve zilyetliğin korunmasına ilişkin davaların sulh hukuk mahkemesinin görev alanına girdiği görevin de kamu düzenini ilgilendirdiği gerekçesiyle davanın görev yönünden reddine karar verilmiştir.
+Sulh Hukuk Mahkemesi ise; davacının talebi 6831 S.Y.'nın 2/b maddesi uyarınca orman sınırı dışına çıkartılan taşınmazdaki zilyetliğin tespiti ve tapunun beyanlar hanesine şerhine karar verilmesine ilişkin olup, yukarıda tarih ve numaraları belirtilen Yargıtay ilamlarında da açıklandığı üzere, davacının davası TMK.981 ve devamı maddelerinde düzenlenen zilyetlikten başka bir hakkı bulunmayan ve 6100 S.Y.'nın 4/c maddesinde gösterilen davalardan olmayıp TMK 683 maddesinde düzenlenen hakka dayalı davalar olduğundan ve Kadastro Kanunun 12/3 maddesi uyarınca kadastro tespitine itiraz niteliğinde olduğu gerekçe gösterilmek suretiyle dava dilekçesinin görev yönünden reddine karar vermiştir.
+Somut olayda,dosya kapsamından, her iki dosyada 6831 Sayılı Yasa'nın 2/B maddesi uyarınca zilyetlik tespitinde hata yapıldığı belirtilerek, taşınmazın belirtilen kısmının davacı adına tespitine karar verilmesinin istendiği anlaşılmaktadır. Davanın 11.10.2012, birleşen davanın 18.10.2012 tarihinde açılmasına vekadastro çalışmalarının yapılıp kesinleşmiş olduğunun anlaşılmasına göre, salt zilyetliğin korunması ile ilgisi bulunmayan uyuşmazlığın Asliye Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 Sayılı HMK.’nın 21. ve 22. maddeleri gereğince Antalya 6. Asliye Hukuk Mahkemesi'nin YARGI YERİ OLARAK BELİRLENMESİNE, 06.11.2013 gününde oybirliğiyle karar verildi.
