@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/3881 E. , 2013/24829 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 15:30 sıralarında, gündüz vakti, yerleşim yeri sınırlarında, iki yönlü yol üzerinde, mağdurun, idaresindeki motosiklet ile seyri sırasında, olay mahalline geldiğinde, karşı yönden gelen bir aracın şerit ihlali yaparak, motosikletine çarpması şeklinde meydana gelen olayda, sanığın, olay günü kazaya karışan... plakalı kamyon ile saat:14:39 sıralarında Olmuksa isimli şirkete giriş yaptığı, saat:16:52 de ise bu şirketten çıkış yaptığı, kaza saati olan 15:20 itibariyle sanığın olay yerinde bulunamayacağı kanaati ile beraatine, sanığın kardeşi olan Eren Kara hakkında taksirle yaralamadan, sanık hakkında ise suç üstlenmekten Cumhuriyet Başsavcılığına suç ihbarında bulunulmasına karar verilmiş ise de; dosyada kazaya karışan aracın ... plakalı kamyon haricinde başka bir ... olduğuna ilişkin bir delil bulunmaması karşısında, sanığın 14:39-16:52 saatleri arasında belirtilen şirkette bulunmayıp, söz konusu kayıtlarda bir yanlışlık olabileceği, bu kapsamda belirtilen hususun açıklığa kavuşturulup, Cumhuriyet Başsavcılığına suç ihbarına konu olan olan dosyaların akıbeti araştırılıp, bu dosya ile birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik soruşturma ve delillerin takdirinde yanılgıya düşülerek, yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı kanunun 8.maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 06/11/2013 tarihinde oybirliğiyle karar verildi.
