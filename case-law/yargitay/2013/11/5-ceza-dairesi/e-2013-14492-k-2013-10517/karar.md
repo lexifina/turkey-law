@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2013/14492 E. , 2013/10517 K.
+
+"İçtihat Metni"KARAR
+
+Uyuşturucu veya uyarıcı madde imal etme suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 5. Ağır Ceza Mahkemesiyle İzmir 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Dairemizce 14/05/2013 gün ve 2013/5947 Esas, 2013/5079 Karar sayılı ilam ile dosyaların İzmir 6. Ağır Ceza Mahkemesinde birleştirilmesine karar verildiği,
+Bu defa İzmir 6. Ağır Ceza Mahkemesinin 14/06/2013 tarihli yazıları ile bu karara karşı itiraz yoluna başvurulmasının talep edilmesi üzerine dosyanın yeniden dairemize gönderildiği anlaşılmışsa da halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23/05/2000 gün ve 111/117; 27/12/2011 gün ve 2010/1-158 E. 2011/296 K, sayılı kararlarında vurgulandığı gibi birleştirme ile ilgili kararlarımızın kesin olduğu bu konuda tekrar değerlendirme yapılmasının mümkün olmadığı, İzmir 6. Ağır Ceza Mahkemesi dosyasının karara çıkması karşısında kalan dava ile ilgili yargılamanın İzmir 5. Ağır Ceza Mahkemesinde sürdürülmesi yönünden gerekli işlemlerin mahallinde yerine getirilmesi gerektiği gözetilerek istemin reddine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/11/2012 tarihinde oybirliğiyle karar verildi.
