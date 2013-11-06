@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2012/20784 E. , 2013/16846 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+1)Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hırsızlık suçunda ise; menkul bir malın, sahibinin rızası dışında alınması, mal üzerinde mağdurun zilyetliğine son verilmesi, mağdurun suç konusu eşya üzerindeki zilyetlikten doğan tasarruf haklarını kullanmasının olanaksız hale gelmesi söz konusudur.
+Katılan ...'nın cep telefonunu geçici olarak alan teyzesinin oğlu ...'ın bahsi geçen telefonu evinde bulundurduğu esnada, arkadaşı olan sanık ...'un eve gelip telefonu görerek kısa süre kullanıp iade etmek üzere teslim alarak bir daha geri getirmemesi şeklinde gelişen olayda, Yargıtay Ceza Genel Kurulu'nun 12/06/2012 tarihli, 2011/15-440 E, 2012/229 K sayılı ilamında belirtildiği gibi, başlangıçtan itibaren hırsızlık kastıyla hareket ettiği anlaşılan sanık ile arkadaşı ... arasında yasa koyucu tarafından güveni kötüye kullanma suçunun oluşması amacıyla aranan nitelikte, zilyetliğin devrine ilişkin, tarafların aldatılmamış özgür iradeleriyle kurulan ve hukuken geçerli olan bir sözleşme, dolayısıyla hukuksal anlamda geçerli bir zilyetlik devrinin bulunduğundan ve sözleşme sonucu meydana gelmiş olan güvenden söz edilemeyeceğinden, sanığın eyleminin hırsızlık suçunu oluşturduğu gözetilmeksizin suç vasfında yanılgıya düşülerek güveni kötüye kullanma suçundan hüküm kurulması,
+2)Kabule göre de; hapis cezası alt sınırdan tayin olunduğu halde ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye düşülmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, sanığa verilen ceza yönünden kazanılmış hakkı saklı kalmak kaydıyla BOZULMASINA, 06.11.2013 tarihinde oybirliğiyle karar verildi.
