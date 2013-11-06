@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/9442 E. , 2013/11058 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma, hakaret, silahla tehdit ve kasten yaralama suçlarından sanık ...'nin yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma ve hakaret suçlarından mahkûmiyetine, silahla tehdit ve kasten yaralama suçlarından beraatine dair Karşıyaka 4. Asliye Ceza Mahkemesinden verilen 10.12.2010 gün ve 2009/798 Esas, 2010/690 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii ve katılan ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın, Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla alınıp dosyaya eklenen nüfus kayıt örneğinden, hükümden sonra 15.11.2011 tarihinde öldüğü anlaşılmakla, 5237 sayılı TCK.nın 64/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca mahkemesince bir karar verilmesi lüzumu;
+Bozmayı gerektirmiş, sanık müdafii ve katılan ...'in temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 06.11.2013 tarihinde oybirliğiyle karar verildi.
