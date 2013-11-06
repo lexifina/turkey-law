@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2012/11129 E. , 2013/27220 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜM : Beraat, ceza verilmesine yer olmadığı
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+CMK'nın 193/1. maddesinde hazır bulunmayan sanıklar hakkında duruşma yapılamayacağı kuralı getirilirken, kanunun ayrık tuttuğu haller saklı tutulmuş ve aynı maddenin 25.05.2005 tarih ve 5353 sayılı Yasayla değişik ikinci fıkrasında ayrık tutulan hallerden birine yer verilerek, sorgusu yapılmamış olsa dahi toplanan delillere göre mahkumiyet dışında bir karar verilmesine olanak sağlanmış olup, anılan fıkranın gerekçesinde de "böylece sanığın lehine bir düzenleme getirilmiş ve gereksiz yere davanın uzaması önlenmek istenmiştir" denilerek değişikliğin amacı açıklanmış ve bu doğrultuda konuyu değerlendiren Yargıtay Ceza Genel Kurulu 20.10.2009 gün ve 89/243 sayılı kararında Kanunun 223/9. maddesindeki "derhal beraat kararı verilebilecek haller" ile bağlantısı olmaksızın Yasanın 193/2. maddesi uyarınca sorgusu yapılmamış olsa bile delillerin takdiri sonucunda ulaşılacak kanıya göre beraat kararı verilebileceğini kabul etmiştir.
+Somut olayda; müşteki-sanık ...'in kullandığı telefondan müşteki-sanık ...'ü aradığı ve "... icraya veriyormuşsun hadi icraya ver de gününü göstereyim, o.. çocuğu" diyerek hakaret ve tehdit ettiği, müşteki sanık ...'ün de müşteki sanık ...'e telefonda "o.. çocuğu" diyerek hakaret ettiğinin iddia edilmesi karşısında; sanıkların savunmalarının alınması, olay sırasında müşteki sanık ... ... yanında bulunan tanık ...'ün usulünce dinlenip, tüm kanıtlar birlikte değerlendirilerek sonucuna göre sanıkların hukuki durumlarının belirlenmesi gerekirken, sorgusu yapılmayan sanıklar hakkında ceza verilmesine yer olmadığı ve beraat kararları verilmesi,
+Kanuna aykırı ve O Yer Cumhuriyet Savcısının temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 06/11/2013 tarihinde oybirliğiyle karar verildi.
