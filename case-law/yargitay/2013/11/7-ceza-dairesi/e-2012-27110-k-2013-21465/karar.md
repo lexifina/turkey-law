@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2012/27110 E. , 2013/21465 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 sayılı yasaya aykırılık
+HÜKÜM : Hükümlülük, erteleme ve müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- 5846 sayılı yasanın 81/10.maddesinde bir eserle ilgili olarak usulüne uygun biçimde temin edilmiş bandrolleri başka bir eser üzerinde tatbik eden kişinin bir yıldan beş yıla kadar hapis ve binbeşyüz güne kadar adli para cezasıyla cezalandırılacağı hükme bağlanmış olup, sanığın orijinal bandrolleri korsan kitaplara yapıştırdığına dair delil bulunmadığı bu suretle eyleminin 81/4.maddesi kapsamında kaldığı gözetilmeden yazılı şekilde hüküm tesisi,
+2-5271 sayılı CMK'nun 231. maddesinde düzenlenen "suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi" ve diğer objektif ve sübjektif koşulların varlığı halinde, CMK' nun 231/5 madde ve fıkrası gereğince, sanık hakkında aynı yasanın 231/6-c maddesi de değerlendirilerek tespit edilen söz konusu zararın giderilmesi durumunda hükmün açıklanmasının geri bırakmasına karar verilebileceği anlaşılmaktadır.
+Yargıtay Ceza Genel Kurulu'nun 03.02.2009 tarih ve 2008/11-250 Esas, 2009/13 Karar sayılı kararında; "hükmün açıklanmasının geri bırakılmasının objektif koşullarından biri olan zarardan kastedilen maddi zarar olup, bu zararın belirlenmesinde teknik bilgiye ihtiyaç duyulmayan hallerde hakim, kanaat verici basit bir araştırma yaparak zararı belirlemelidir." denilmektedir.
+Bu ilkeler çerçevesinde, her olaya özgü ayrı değerlendirme yapılarak, maddi zararın kanaat verici basit bir araştırma ile tespit edilebilmesi halinde zararın giderilebilmesi koşulundan bahsedilebileceği, somut olayda suçun işlenmesi ile ortaya çıkan ölçülebilir zarar bulunmadığından ve CMK.nun 231/7. maddesi gereğince hükmün açıklanmasının geri bırakılmasına yer olup olmadığının
+değerlendirilmesi, anılan hükmün uygulanmaması halinde TCK.nun 50 ve 51. maddelerinin tartışılması gerektiği halde CMK' nun 231.maddesindeki diğer objektif ve subjektif koşullar tartışma konusu yapılmadan yetersiz gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3-Dava konusu eserler hakkında müşteki vekili katılma dilekçesi vermiş olup hak sahibi olduğunu kanıtlayan belgeleri ibraz etmediği gözetilmeden, davaya katılma hakkı bulunmadığı halde müdahilliğine karar verilerek lehine dilekçe yazma ücretine hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 06.11.2013 tarihinde oybirliğiyle karar verildi.
