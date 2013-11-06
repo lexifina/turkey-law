@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/14497 E. , 2013/14945 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibi nedeniyle düzenlenen ödeme emrine davalı borçlunun itiraz etmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması ve kiralananın tahliyesini istemiştir. Mahkemece kiralananın tahliyesi ile itirazın kaldırılması talebinin kısmen kabulüne karar verilmiş, karar davalı tarafından temyiz edilmiştir
+1-Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere ve kararda yazılı gerekçelere göre davalının kiralananın tahliyesine yönelik temyiz itirazları yerinde değildir.
+2-Davalının itirazın kaldırılmasına yönelik temyiz itirazlarına gelince; davacı takip talebinde 20.000,00 TL kira alacağının tahsilini istemiş, davalı aylık kiranın 750,00 TL olduğunu bildirerek 6.000,00 TL borcu kabul etmiştir. Davacı alacaklı kabul edilen 6.000,00 TL'nin ödeme süresi içerisinde ödenmediğini ileri sürerek kiralananın tahliyesini ve itiraza uğrayan 14.000,00 TL alacak yönünden itirazın kaldırılmasını istemiş, davacı vekili 22.05.2013 günlü oturumda fazlaya ilişkin hakları saklı tutmak suretiyle toplam kira borcunun 6.000,00 TL olduğunu kabul ederek itirazın kaldırılmasını ve tahliyeyi istemiştir. Mahkemece itirazın 6.000,00 TL asıl alacak yönünden kaldırılmasına karar verilmiş ise de bu miktara kiracı tarafından itiraz edilmediğinden icra takibi 6.000,00 TL alacak yönünden kesinleşmiştir. Bu nedenle davacının itirazın kaldırılması talebinin reddine karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda 1. bentte yazılı nedenlerle kararın tahliyeye ilişkin kısmın ONANMASINA, 2. bentte yazılı nedenlerle itirazın kaldırılması ve alacağın tahsiline ilişkin kararın BOZULMASINA ve onanan kısım için temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 06.11.2013 tarihinde oybirliğiyle karar verildi.
