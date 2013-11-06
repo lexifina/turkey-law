@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/12554 E. , 2013/16852 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Gözaltına alınanın kaçmasına imkan sağlama, kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; kolluk güçleri tarafından yapılan operasyonda temyize gelmeyen sanık ...’ın uyuşturucu madde ile yakalandığı, hakkında yasal işlem yapılmak üzere ekip aracına alındığı, polis merkezine götürüldüğü sırada kendisini kurtarmaları yönünde çevrede bulunan kişilere bağırdığı, bunun üzerine mahalle içerisinde cadde üzerinde bulunan kişilerin ekip aracını çevirdikleri ve hareket etmesini engelledikleri, kalabalık içerisinde bulunan sanık ...’un ekip aracına zarar verdiği ve ...’ın kaçmasını kolaylaştırmak için polis memurlarına saldırdığı, kalabalıktan yararlanan ...’ın olay yerinden kaçtığı, sanık ...’un bu şekilde kamu malına zarar verme ve gözaltına alınanın kaçmasına imkan sağlama suçlarını işlediğine yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 06.11.2013 tarihinde oybirliğiyle karar verildi.
