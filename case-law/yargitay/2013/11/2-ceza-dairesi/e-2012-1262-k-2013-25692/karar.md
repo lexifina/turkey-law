@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2012/1262 E. , 2013/25692 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret, kasten yaralama, tehdit
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanıklara ait adli sicil kayıtlarından sabıkalı olduklarının anlaşılması karşısında , hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK.nun 231/6-a. maddesinde gösterilen, “kasıtlı suçtan mahkum olmama” nesnel (objektif) koşulunun bulunmaması nedeniyle, sanıklar hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede;
+I-Sanık ... hakkında hakaret ve tehdit suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Adli sicil kaydına göre tekerrüre esas mahkumiyeti bulunan sanık hakkında hükmolunan cezaların,5237 sayılı TCY.nun 58. maddesinin 6. ve 7. fıkraları uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve mükerrirler hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre sanığın temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+II-Sanık ... Hakkında kasten yaralama ve tehdit suçlarından verilen mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya,toplanan delillere, mahkemenin soruşturma sonuçlarına uygun oluşan kanaat ve takdirine göre diğer temyiz itirazları yerinde görülmemiştir,ancak;
+Mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirinin ne şekilde uygulanacağı, süresi ve bu hususta karar verecek merci 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanunun 108. maddesinde düzenlenmiş olup, aynı maddenin 5. fıkrası ile tekerrür dolayısıyla belirlenen denetim süresinde koşullu salıvermeye ilişkin hükümlerin uygulanacağı belirtilmiştir. Bu nedenlerle denetimli serbestlik tedbirinin süresinin infaz aşamasında 5275 sayılı Kanun hükümleri uyarınca belirlenmesinin gerektiği gözetilerek 5237 sayılı TCK.nun 58. maddesinin 7. fıkrası gereğince hükümlü hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının belirtilmesiyle yetinilmesi gerekirken infazı kısıtlar biçimde bir yıl süreyle denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 Sayılı CYUY.nun 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Yasanın 322. maddesine göre düzeltilmesi mümkün olduğundan, hükmü fıkrasından “5237 Sayılı TCK.nun 58/6 maddesi ile 5275 Sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 108/4.maddesi gereğince mükerrir sanık hakkında cezanın infazından sonra başlamak üzere takdiren 1 yıl süreyle denetimli serbestlik tedbirinin uygulanmasına” ilişkin bölümün çıkartılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07.11.2013 tarihinde oybirliğiyle karar verildi.
