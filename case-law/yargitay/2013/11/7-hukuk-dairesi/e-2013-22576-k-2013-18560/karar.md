@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/22576 E. , 2013/18560 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün BOZULMASINA ilişkin olarak daireden verilen 08.05.2013 gün ve 2013/3278-2013/8401 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi mirasçı ... ve ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Bir dava sonucu verilen hükmü ancak davanın tarafları ve asli müdahil, yanında davaya katılan kişi ile birlikte fer’i müdahil veya davanın tarafı olmamasına rağmen kararda aleyhine hüküm oluşturulan üçüncü kişiler temyiz edebilir ve karar düzeltme isyebilir. Karar düzeltme isteyen ... ve ... davanın tarafı olmadıkları gibi, hasımsız olarak açılmış davaya kendilerinin de mirasçı olduğunu öne sürerek asli müdahale talebinde de bulunmamışlardır. Adı geçenler her zaman hasımsız açılan mirasçılık belgesinin iptalini isteyebileceği veya ayrı dava açarak kendilerinin de mirasçı olarak gösterecek mirasçılık belgesi alabilecekleri kuşkusuzdur.
+Açıklanan nedenlerle davanın gerçek tarafı olmayan ve karar düzeltme isteminde hukuksal yararı bulunmayan ... ve ... karar düzeltme isteğinin REDDİNE, peşin alınan harcın istek halinde adı geçenlere iadesine, 07.11.2013 gününde oybirliğiyle karar verildi.
