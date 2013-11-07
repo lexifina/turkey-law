@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15599 E. , 2013/11146 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma, kasten yaralama ve tehdit suçlarından sanık ...'nin yapılan yargılaması sonunda; kasten yaralama ve tehdit eylemlerinin kişiyi hürriyetinden yoksun kılma suçunun unsurunu oluşturduğunun kabulü ile bu suçtan mahkûmiyetine dair Karacabey Asliye Ceza Mahkemesinden verilen 20.11.2008 gün ve 2008/385 Esas, 2008/558 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın onaylı nüfus kaydı getirtilmeden hüküm kurulmuş ise de, sanığın nüfus kaydı Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla temin edildiğinden ve dosya içeriğindeki kimlik bilgileri ile uyumlu olduğundan bu husus bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 07.11.2013 tarihinde oybirliğiyle karar verildi.
