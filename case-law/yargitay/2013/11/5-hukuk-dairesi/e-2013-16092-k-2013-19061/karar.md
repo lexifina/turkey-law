@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2013/16092 E. , 2013/19061 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazların yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekilleri yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazların yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Arsa niteliğindeki taşınmazlara emsal karşılaştırması yapılarak değer biçilmesi yöntem itibariyle doğru olduğu gibi, üzerinde bulunan ve taşınmaza bahçe niteliği vermeyen ağaçlara maktuen değer biçilmesinde bir isabetsizlik görülmemiştir.
+Belirtilen nedenle davacı idare ve davalılar vekillerinin aşağıda belirtilen hususlar dışındaki sair temyiz itirazları yerinde değildir. Şöyle ki;
+1)... Belediye Başkanlığının 17/05/2013 tarihli yazı cevabına göre dava konusu taşınmazların bulunduğu bölgede imar uygulaması yapılması halinde kesilmesi gereken düzenleme ortaklık payı oranının % 28,5 olduğu belirtildiği halde, taşınmazların tespit edilen m2 birim fiyatından % 40 oranında DOP düşülerek hesap yapılmak suretiyle az bedele hükmedilmesi,
+2)Dava konusu taşınmazlardan 988 parsel üzerindeki binanın değeri tespit edilirken ... Bakanlığının değerlendirme yılına ait Yapı Yaklaşık Birim Maliyet Fiyatlarına göre bulunan m2 bedellerinin bir sonraki yıl m2 birim fiyatlarını geçmeyecek şekilde değerlendirme tarihine eskale edilmesi gerekir ise de; dava konusu binanın özelliklerine uygun olan yapı sınıfının 2012 yılı için belirlenen 475,00-TL birim fiyatının, 2011 yılından daha düşük olması nedeniyle bina değeri eskale edilmeden hüküm kurulması gerekirken, yazılı şekilde fazla bedele hükmedilmesi,
+Doğru olmadığı gibi,
+3)2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içinde sonuçlandırılamadığından, acele el koyma kararından sonra davalılar adına bankaya bloke edilen miktarın tespit edilen kamulaştırma bedelinden mahsubundan sonra kalan fark bedele 15.10.2011 tarihinden itibaren faiz yürütülmesi gerektiğinden;
+Mahkeme kararının açıklanan nedenlerle taraf vekillerininin temyiz itirazları doğrultusunda BOZULMASINA, davalılardan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 07.11.2013 gününde oybirliğiyle karar verildi.
