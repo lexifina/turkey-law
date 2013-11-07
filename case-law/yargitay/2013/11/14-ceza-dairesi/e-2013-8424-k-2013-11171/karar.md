@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/8424 E. , 2013/11171 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanıklar ..., ... ve ...'nun yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Kurşunlu Sulh Ceza Mahkemesinden verilen 28.02.2012 gün ve 2011/47 Esas, 2012/19 Karar sayılı hükmün Yargıtayca incelenmesi mağdure ...'un kızı ...'un zorunlu vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Korunan hukuki yararın, velinin aile hukukundan kaynaklanan velâyet hakkı olan ve TCK.nın 234/3. maddesinde düzenlenen suçun mağduru kaçırılan yada alıkonulan çocuğun kanuni temsilcisi olup, 16.11.2011 tarihinde talimat Mahkemesince alınan ifadesinde şikâyetten vazgeçtiğini beyan eden anne ...'in beyanı karşısında, kızı ...'a baro tarafından tayin edilen zorunlu vekilin temyiz hakkı bulunmadığından, temyiz isteğinin 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK.nın 317. maddesi uyarınca REDDİNE, 07.11.2013 tarihinde oybirliğiyle karar verildi.
