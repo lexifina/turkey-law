@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/7313 E. , 2013/20607 K.
+
+"İçtihat Metni" ... adına Av. ... ile ... Elektrik Dağ. Mües. Müd. adına Av. ... arasındaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesiden verilen 26.12.2012 günlü ve 2012/226 E. 2012/262 K. sayılı hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, gelir bağlandığı tarih itibariyle 506 sayılı Yasanın 92. maddesi uygulaması sonucu oluşan ilk peşin sermaye değeri tablosunun, tedavi giderlerine ilişkin ödeme belgelerinin, kurumdan sorulup celbi ile, tazminat davası olarak açılan ... 1. İş Mahkemesinin 2006/1717 E. 2010/345 K Sayılı dosyasının celb edilerek eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 07.11.2013 gününde oybirliğiyle karar verildi.
