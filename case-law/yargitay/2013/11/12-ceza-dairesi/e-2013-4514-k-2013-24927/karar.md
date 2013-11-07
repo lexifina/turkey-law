@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/4514 E. , 2013/24927 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK’nın 89/1, 89/2-e, 62/1, 52/2-4. maddeleri uyarınca mahkumiyet
+Temyiz Edenler : Sanık ... müdafii, sanık ...
+
+Taksirle yaralama suçundan sanıklardın mahkumiyetine ilişkin hüküm, sanık ... müdafii ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların yerinde görülmeyen sair temyiz itirazlarının reddine; ancak;
+Sanıklar hakkında 5237 sayılı TCK'nın 89/1. maddesi gereğince verilen temel cezanın TCK'nın 89/2-e maddesi uyarınca yarı oranında artırılacağı belirtilmiş olmasına rağmen sanık ... hakkında verilen yüz seksen gün adli para cezasının, İki yüz yetmiş gün adli para cezası yerine bir kat artırılarak üç yüz altmış gün adli para cezası olarak tayin edilmesi; sanık ... hakkında verilen yüz yirmi gün adli para cezasının yüz seksen gün adli para cezası yerine bir kat artırılarak iki yüz kırk gün adli para cezası verilmek sureti ile fazla ceza tayini,
+Kanuna aykırı olup, hükümlerin bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK’un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, sanık ... hakkındaki hükmün ikinci paragrafında yer alan " üç yüz altmış gün " ibaresinin çıkarılarak yerine " İki yüz yetmiş gün " , üçünce paragrafındaki “üç yüz gün” ibaresinin çıkarılarak “ iki yüz yirmi beş gün”, beşinci paragrafındaki “6.000-TL” ibaresinin çıkarılarak yerine “4500-TL” olarak yazılması; sanık ... hakkındaki hükmün ikinci paragrafında yer alan " iki yüz kırk gün " ibaresinin çıkarılarak " yüz seksen gün ", üçüncü paragrafındaki “iki yüz kırk gün” ibaresinin çıkarılarak “ yüz elli gün”, beşinci paragrafındaki “4000-TL” ibaresinin çıkarılarak yerine “ 3000-TL” olarak eklenmesi suretiyle diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 07.11.2013 tarihinde oybirliğiyle karar verildi.
