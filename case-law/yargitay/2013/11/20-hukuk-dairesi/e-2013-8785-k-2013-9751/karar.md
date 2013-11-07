@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2013/8785 E. , 2013/9751 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, ...Köyü, 1304 parsel sayılı taşınmazın tapuda davalı adına kayıtlı olduğunu, yörede 123 numaralı Orman Kadastro Komisyonu tarafından 2006 yılında 6831 sayılı Kanun gereği Orman Kadastrosu ve 2/B uygulama çalışması yapıldığını, çekişmeli taşınmazın 2006 yılında yapılan ve 2007 yılında kesinleşen orman kadastrosu sınırları içinde kaldığını ileri sürerek, davalı adına olan tapu kaydının iptali ile orman niteliğiyle Hazine adına tescilini ve elatmanın önlenmesini istemiştir.
+Mahkemece, davanın kabulüne ve... İli, Merkez ...Köyü, 1304 parsel sayılı taşınmazın tapu kaydının iptali ile orman vasfı ile Hazine adına tesciline ve 1304 parsele elatmanın önlenmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman kadastrosu sınırları içinde kalan taşınmazın tapu kaydının iptali, tescili ve elatmanın önlenmesi istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 16/10/2006 tarihinde ilânı yapılıp kesinleşen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır.
+1) İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın orman tahdidi içinde kalan yerlerden olduğu anlaşıldığına ve taşınmaz davalıya Hazine tarafından bedeli karşılığında satılmış ise de davalı gerçek kişinin sebepsiz zenginleşme hükümleri çerçevesinde tazminat talebinde bulunabileceği gözönünde alındığında yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiştir.
+2) Türk Medenî Kanununun 683. maddesi uyarınca mülkiyet hakkı bulunan malik hukuk düzeninin sınırları içerisinde o şey üzerinde yararlanma, kullanma ve tasarrufta bulunma yetkisine sahiptir. Yine, aynı hüküm uyarınca, haksız bir elatma varsa anılan hüküm malike her türlü haksız elatmanın önlenmesini isteme yetkisi de tanımıştır. Somut olayda, davanın açıldığı tarihte dava konusu taşınmaz davalı gerçek kişi adına tapuda kayıtlıdır. Davalı dava tarihinden önce taşınmaz üzerinde tapu kaydına dayanarak tasarrufta bulunduğundan, davalının dava konusu taşınmaza haksız bir elatmasından söz edilemez. Bu itibarla, Orman Yönetiminin elatmanın önlenmesine ilişkin talebinin reddine karar verilmesi gerekirken, kabulü yolunda hüküm kurulması usûl ve kanuna aykırı olup, elatmanın önlenmesine ilişkin hükmün bu nedenle bozulmasına karar vermek gerekmiştir.
+SONUÇ: 1) Yukarıda birinci bentde açıklanan nedenlerle; davalı vekilinin sair temyiz itirazlarının REDDİNE,
+2) İkinci bentde açıklanan nedenlerle; davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, temyiz harcının istek halinde iadesine 07.11.2013 günü oy birliği ile karar verildi.
