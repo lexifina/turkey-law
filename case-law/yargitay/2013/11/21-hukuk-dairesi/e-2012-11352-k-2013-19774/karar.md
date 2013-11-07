@@ -1,0 +1,6 @@
+21. Hukuk Dairesi 2012/11352 E. , 2013/19774 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+Davacının, davalı Kurum tarafından ... sigorta sicil numarası ile 2926 sayılı Yasa kapsamında hangi dönem itibariyle sigortalı kabul edildiği ve 6111 sayılı Yasa uyarınca bu sigortalılık yönünden yapılan yapılandırma kapsamında bildirilen borç ve davacı ödemeleri ile ,... sigorta sicil numarası ile 1479 sayılı Yasa kapsamında kabul edilen sigortalılık süreleri ve 6111 sayılı Yasa uyarınca 1479 sayılı Yasa yönünden yapılan yapılandırma kapsamında bildirilen borç miktarı ile davacının ödemeleri ve dosyada yer alan davalı Kurumun 29.11.2011 tarih ve ... sayılı yazısında bildirilen T.C.Ziraat Bankası ... Şubesinden 29.480.00 TL kredi kullanarak borcunu ödediği bildirilmekle bu ödeminin 1479 sayılı sigortalılığa mı yoksa 2926 sayılı Yasa kapsamındaki sigortalılığa mı ilişkin olarak tahsil edildiği bilahare davacının 25 yıllık sigortalılık süresini doldurmadığı gerekçesiyle Kurum hesabına aktarılan bu paranın iade edilip edilmediği ilgili yerlerden sorularak alınacak yazı cevabı dosyaya eklendikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE , 07/11/2013 gününde oybirliğiyle karar verildi.
