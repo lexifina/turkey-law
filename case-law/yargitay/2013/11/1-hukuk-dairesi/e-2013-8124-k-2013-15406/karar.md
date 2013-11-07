@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2013/8124 E. , 2013/15406 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı ... Asliye Hukuk Hakimliğinden verilen 7.10.2010 gün ve 405-636 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+-KARAR-
+Dairemizin 27.12.2011 tarihli geri çevirme kararında sair hususların yanısıra, 21.08.1948 tarih, ... olan tapu kayıtlarının ilk tesisinden itibaren tüm geldi kayıtlarının ve dayanak belgelerinin ilgili tapu sicil müdürlüğünden ya da Tapu Kadastro Genel Müdürlüğünden temin edilmesi istendiği halde, anılan tapu kayıtlarına tapu müdürlüğünde rastlanılmadığı, Tapu ve Kadastro Genel Müdürlüğünde bulunan kayıtlarla arasında da ilgi kurulamadığı gerekçesi ile sözkonusu tapu kayıtlarının temin edilmeden dosyanın gönderildiği görülmekle;
+21.08.1948 tarih, ... olan tapu kayıtlarının bir sureti ile Tapu Kadastro Genel Müdürlüğü 'nün 13.06.2012 tarihli yazısının bir suretinin eklenerek Tapu ve Kadastro Genel Müdürlüğü'ne yeniden müzekkere yazılarak; anılan tapu kayıtlarının geldileri olan Mart 303 tarih, 40 nolu tapu kaydı ile aynı tarih 41 nolu tapu kaydının ve varsa bu kayıtların da geldilerinin titiz bir şekilde araştırılarak onaylı bir suretlerinin mutlaka temin edilerek gönderilmesinin istenmesi, kayıtların Genel Müdürlüklerinde bulunamaması halinde nerelerden temin edileceği hususunda bilgi verilmesinin de talep edilmesi, öte yandan; 13.06.2012 tarihli yazılarında aralarında ilgi kurulamadığı sebebi ile örneklerinin çıkartılmadığı belirtilen Mart 303 tarihli, 40 ve 41 sıra numaralı kayıtların (ilgisi olmasa dahi) ilk tesisinden itibaren tüm gitti kayıtları ile birlikte çıkartılarak gönderilmesinin de talep edilmesi,
+Diğer taraftan, ... 'nün komşu köyler olup olmadığının ilgili kadastro müdürlüğünden sorularak, komşu köy olmaları halinde çekişmeye konu ... , 296, 297, 298,299, 300, 301, 302, 303, 304,305, ve 306 parsel sayılı taşınmazlar ile ... 'nün kadastral sınırını aynı haritada gösterir şekilde krokinin düzenlenerek gönderilmesinin istenmesi,
+Öte yandan, ...'nün eski veya yeni isimlerinin (zaman içinde köylerin isimlerinin değişmesi ihtimaline binaen) olup olmadığının ilgili idareden sorularak yazı cevabının evrak arasına eklenmesi,
+istenilen hususların eksiksiz yerine getirilip getirilmediği denetlendikten sonra gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 07.11.2013 tarihinde oybirliği ile karar verildi.
