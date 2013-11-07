@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/27932 E. , 2013/16198 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine ;ancak:
+1) 19.12.2006 tarihinde yürürlüğe giren 5560 sayılı Kanun ile TCK’nun 61. maddesine 9. fıkra olarak eklenen düzenlemeye göre, adli para cezasının seçimlik ceza olarak öngörüldüğü suçlarda, bu cezaya ilişkin gün biriminin alt sınırı, o suç tanımındaki hapis cezasının alt sınırından az, üst sınırı da hapis cezasının üst sınırından fazla olamayacağına ilişkin bu düzenlemenin 19.12.2006 tarihinden itibaren işlenen suçlar için uygulanması olanaklı olup suç tarihine göre cezaya ilişkin gün biriminin alt sınırının 5 gün olduğu gözetilmeden sanık hakkında yazılı şekilde fazla ceza tayini,
+2) Sabıkası bulunmayan ve olumsuz kişiliğine ilişkin kanaat uyandıran nedenler açıklanmayan sanık hakkında, ayrıntıları Yargıtay Ceza Genel Kurulu’nun 03.02.2009 gün ve 2008/250-13 sayılı kararında açıklandığı üzere, hükmün açıklanmasının geri bırakılmasına ilişkin 5271 sayılı CMK'nun 231/6-c madde ve bendinde işaret olunan, zarar kavramının kanaat verici basit bir araştırma ile belirlenebilir, ölçülebilir maddi zararlara ilişkin olduğu, manevi zararların bu kapsama dahil edilmemesi gerektiği, zarar koşulunun ancak zarar suçlarında dikkate alınması gereken bir unsur olması karşısında, sanığın mühür bozma eylemi ile ne gibi bir zararın oluştuğu açıklanıp gösterilmeden yasal ve yeterli olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya yakırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 07.11.2013 gününde oybirliğiyle karar verildi.
