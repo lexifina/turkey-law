@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/29275 E. , 2013/24958 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3, 53/1, 58. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Sanığın tekerrüre esas alınan Gökçebey Sulh Ceza Mahkemesi'nin 29.12.2009 tarih, 2009/144 esas 2009/182 sayılı kararı 5320 sayılı Kanunun 8/1. maddesi yollamasıyla halen yürürlükte bulunan 1412 sayılı CMUK'un 305/1-2 maddeleri uyarınca kesin nitelikte olduğundan tekerrüre esas alınamayacak ise de, sanığın tekerrüre esas başkaca mahkûmiyetleri bulunduğundan, hükmün 5320 yılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümdeki mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik uygulanmasına ilişkin bendin, "sanığın Gökçebey Sulh Ceza Mahkemesinin 09.11.2010 gün ve 2010/148 E, 2010/271 K. sayılı ilamı nedeniyle mükerrir olduğu saptandığından cezasının 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirler özgü infaz rejimine göre çektirilmesine, 5275 sayılı Kanunun 108/2. maddesinin uygulanmasında kazanılmış hakkı nedeniyle tekerrüre esas oluşturmayan ilamdaki 500 TL'den ibaret mahkûmiyetinin esas alınmasına" şeklinde değiştirilmesi ve hükümdeki sair hususların aynen bırakılması suretiyle hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 07.11.2013 tarihinde oybirliğiyle karar verildi.
