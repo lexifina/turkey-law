@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2013/22002 E. , 2013/18551 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün BOZULMASINA ilişkin olarak daireden verilen 11.04.2013 gün ve 2012/4721-2013/6239 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davalı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Dava, adi ortaklıktan kaynaklanan alacak istemine ilişkindir. Mahkemece istem reddedilmiş, karar davacıların temyizi üzerine dairece bozulmuştur. Bu defa davalının karar düzeltme istemi üzerine dosya yeniden incelenmiştir.
+Yerel mahkemece oluşturulan karar tarihine göre HUMK'nun 3156 Sayılı Kanunla değişik 432/1 maddesi hükmünce temyiz yoluna başvurma süresi 15 gündür. Temyiz eden davacılar vekiline hükmün tebliğ edildiği 28.02.2012 ile temyiz dilekçesinin mahkemeye verildiği 26.03.2012 günü arasında yasada öngörülen 15 günlük süre geçmiştir. Bu itibarla davacıların temyiz isteklerinin süre yönünden reddine karar verilmesi gerekirken karar bozulmuş bulunduğundan davalının karar düzeltme isteminin HUMK'nun 440-442. maddeleri uyarınca kabulü ile bozma ilamının kaldırılarak davacıların temyiz isteklerinin reddine karar vermek gerekmiştir.
+SONUÇ: Davalının karar düzeltme isteminin yukarıda açıklanan nedenle kabulü ile bozma ilamının kaldırılmasına ve davacıların temyiz istemlerinin süre yönünden REDDİNE, harç peşin alındığından yeniden alınmasına yer olmadığına, 07.11.2013 gününde oybirliğiyle karar verildi.
