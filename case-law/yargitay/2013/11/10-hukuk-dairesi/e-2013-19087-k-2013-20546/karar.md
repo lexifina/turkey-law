@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2013/19087 E. , 2013/20546 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, tarafların sair temyiz itirazlarının reddi gerekir.
+Dava, davalı işverene ait işyerinde 16.10.1995 tarihinde meydana gelen iş kazası sonucu 01.10.2008 gelire girme tarihi itibarıyla %51 oranında, kontrol kaydı sonucu 21.10.2010 tarihi itibarıyla azalmayla %36 oranında sürekli iş göremezlik durumuna giren sigortalıya bağlanan gelirler ile, yapılan ödemelerin rücuan tahsili istemine ilişkindir.
+Mahkemece, başlangıçta %51 olan sürekli iş göremezlik derecesinin bilahare azalma kaydıyla %36 orana düşmüş olmasının, ilk peşin değerli gelirde bir değişiklik meydana getirmeyeceğinden bahisle %51 orana göre bildirilen ilk peşin değerli gelir dikkate alınmak suretiyle davanın kabulüne karar verilmiş ise de,hüküm eksik inceleme ve araştırmaya dayalıdır.
+Peşin değer, gelecekte ödenecek gelirlerin, yaş, kesilme ihtimali ve Kurumca belirlenecek iskonto oranı dikkate alınarak hesaplanan tutarını ifade etmekte olup, Kurum iş kazası ya da meslek hastalığı ile malullük sonucu sigortalılara ve bunların ölümü halinde hak sahiplerine yaptığı her türlü ödemelerle bağlamış bulunduğu gelirin başladığı tarihteki ilk peşin sermaye değerini, zarara sebep olan işveren ya da üçüncü kişilere rucu etmektedir.
+Sürekli iş göremezlik derecesindeki düşmeye bağlı olarak değişime uğrayan gelir, yüksek iş göremezlik oranı nedeniyle bağlanmış olan başlangıçtaki gelir olup; gelir hesabındaki unsurlardan biri olan iş göremezlik oranındaki düşme karşısında, başlangıçtaki gelirin, değişen iş göremezlik oranına uyarlanması zorunluluğu bulunmaktadır.
+Bu durumda, peşin sermaye değerli gelirin başladığı tarih itibariyle düşen iş göremezlik oranına göre belirlenmesi zorunlu olup; başlangıçtaki yüksek iş göremezlik oranı nedeniyle fazladan (yüksek iş göremezlik oranı ile düşen iş göremezlik oranı arasındaki fark iş göremezlik nedeniyle) ödenen fark gelirlerin, yeni oran üzerinden belirlenmiş olan peşin sermaye değerli gelire ilavesi gereği bulunmaktadır.
+Şu halde yapılması gereken iş; sigortalının sürekli iş göremezlik durumuna girdiği 01.10.2008 tarihi itibarıyla %36 sürekli iş göremezlik oranı üzerinden saptanacak ilk peşin sermaye değerli gelir miktarına, 01.10.2008-21.10.2010 tarihleri arası fark iş göremezlik(%51 - %36= %15) oranı nedeniyle fazladan yapılan ödeme miktarı ilave edilmek suretiyle gelirin ilk peşin sermaye değeri belirlenerek, varılacak sonuca göre karar verilmelidir. Öte yandan başlangıçtaki gelir onay tarihinin esas alınması gereği de dikkate alınmalıdır.
+Mahkemece, sıralanan maddi ve hukuki olgular ışığında inceleme yapılıp sonucuna göre bir karar verilmesi gerekirken, eksik inceleme ve araştırma ile yazılı biçimde hüküm tesis edilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ :Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem halinde davalılara iadesine, 07.11.2013 gününde oybirliğiyle karar verildi.
