@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2013/11536 E. , 2013/27573 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabul kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalılar ile imzalanan ücret sözleşmesi gereğince davalarını takip ettiğini ancak vekalet ücretinin ödenmediğini yapılan takibe de haksız itiraz edildiğini ileri sürerek, itirazın iptali ile % 40 inkar tazminatına karar verilmesini istemiştir.
+Davalılar, davanın reddini dilemişlerdir.
+Mahkemece, davalı ... aleyhindeki davanın reddine, diğer davalının 4.500 TL.na yaptığı itirazının iptaline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Yargıtay Hukuk Genel Kurulu' nun 2009/19-109 Esas ve 2009/123 Karar sayılı ilamında değinildiği üzere, 10.04.1992 tarih, 1991-7 Esas 1992-4 Karar Sayılı İçtihadı Birleştirme Kararı, hâkimin tefhim etmiş olduğu kısa kararla gerekçeli kararın uyum içinde olması gerektiğini öngörmektedir. Yargı erkinin görev ve yetkisi, Anayasa ile yasaları amaçlarına uygun olarak yorumlayıp uygulamak, keza İçtihadı Birleştirme Kararlarının bağlayıcılığını gözetmekten ibarettir. Kısa kararla gerekçeli karar arasındaki çelişkiye cevaz verilmemesinin amacı, kamunun mahkemelere olan güveninin sarsılmamasına yöneliktir. Tefhim edilen hüküm başka, gerekçeli karardaki hüküm başka ise bu durumun mahkemelere olan güveni sarsacağı tartışmasızdır.
+Öyle ki, İçtihadı Birleştirme Kararında bu konuya çok büyük bir önem verilmiş, çelişkinin varlığı tespit edildiği 2013/11536-27573
+takdirde, başka hiçbir incelemeye gerek görülmeksizin ve tarafların bu konuyu temyiz sebebi yapıp yapmadıklarına bakılmaksızın kararın salt bu nedenle bozulması gerektiğine işaret edilmiştir. Ayrıca 6100 sayılı HMK'nın 297 maddelerinde hüküm fıkrasında nelerin yer alacağı açıklanmış; 297. maddesinin son fıkrası ile "Hüküm sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir" hükmü getirilmiştir.
+Somut uyuşmazlıkta, gerekçede davalının 9.000 TL.na yaptığı itirazın iptaline karar verilmesi gerektiği açıklanmış, hüküm fıkrasında ise, davalının 4.500 TL.na yönelik itirazının iptaline karar verilmesi ile, açıklanan yasal düzenleme gözetilmeyerek gerekçe ile gerekçeli kararın hüküm fıkrası arasında çelişki oluşturulması, HMK' nun 297/son madde ve fıkrası gereğince hükmün bozulmasını gerektirmiştir.
+2-Bozma nedenine göre davacının diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda açıklanan 1. Bent gereğince, temyiz edilen kararın davacı yararına bozulmasına, 2. Bent gereğince diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, 07.11.2013 gününde oybirliğiyle karar verildi.
