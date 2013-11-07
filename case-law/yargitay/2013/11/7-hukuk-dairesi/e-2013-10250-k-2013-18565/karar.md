@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/10250 E. , 2013/18565 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 222 ada 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 ve 15 ve 274 ada 1 parsel sayılı yüzölçümleri tutanaklarında yazılı taşınmazlar arsa niteliğiyle, 242 ada 1 parsel sayılı 9362,25 m2 yüzölçümündeki taşınmaz ağaçlandırma alanı niteliğiyle davalı ... Belediyesi Tüzel Kişiliği adına tespit edilmiştir. Davacı Hazine dava konusu taşınmazların devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazların tespit gibi davalı Tepekent Belediyesi Tüzel Kişiliği adına tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 07.11.2013 gününde oybirliğiyle karar verildi.
