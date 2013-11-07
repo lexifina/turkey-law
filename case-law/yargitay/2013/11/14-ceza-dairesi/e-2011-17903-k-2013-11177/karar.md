@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/17903 E. , 2013/11177 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve hakaret suçlarından sanık ...'ın yapılan yargılaması sonunda; hakaret suçundan açılan kamu davasının şikâyet yokluğu nedeniyle düşürülmesine, atılı diğer suçtan mahkûmiyetine dair Boyabat Asliye Ceza Mahkemesinden verilen 28.01.2010 gün ve 2009/241 Esas, 2010/37 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ve O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükmün temyiz incelemesinde;
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık ve O Yer Cumhuriyet Savcısının yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Hakaret suçundan kurulan hükmün temyiz incelemesine gelince;
+5237 sayılı TCK 6/1-c maddesinde kamu görevlisi kavramı tanımlandığı ve ‘memur’ terimine nazaran “kamusal faaliyetin yürütülmesine katılma” ölçütü kabul edilerek kapsamının genişletildiği, Öğretmen Evlerinin 3797 sayılı Kanunun 37. maddesinde öngörüldüğü, öğretmen evi müdürü olan mağdurun kamu görevlisi olup, sanığa atılı kamu görevlisine karşı görevinden dolayı hakaret suçunun da aynı Kanunun 131/1. maddesi uyarınca soruşturulması ve kovuşturulmasının şikâyete bağlı olmadığı gözetilerek, kovuşturmaya devamla hüküm kurulması gerekirken şikâyet yokluğu nedeniyle açılan kamu davasının düşürülmesine karar verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 07.11.2013 tarihinde oybirliğiyle karar verildi.
