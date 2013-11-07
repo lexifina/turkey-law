@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/33205 E. , 2013/24975 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62, 63, 53/6. maddeleri gereğince mahkumiyet, sürücü
+belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle , dosya incelenerek gereği düşünüldü :
+Suç tarihinde idaresindeki kamyon ile, meskun mahalde,8 m. genişliğindeki, refüjle bölünmüş, tek yönlü yolda seyir halindeyken, olay mahalli olan kontrolsüz 4 yönlü kavşaktan sola dönerek ilk geçiş hakkını bölünmüş yolun diğer bölümünden yönetimindeki motosikletle kavşağa yaklaştığı halde hızını azaltmadan seyreden ölene vermeyerek kontrolsüzce kavşağa giren sanığın, aracının sol ön panjur ve tampon kısmı ile motosiklete çarpması sonucu motosiklet sürücüsünün olay mahallinde ölmesine ve motosiklette yolcu olarak bulunan katılanın, hayati tehlike geçirecek ve 5. (ağır) derecede femur şaft kırığı, scapula kemik kırığı, kot kırığı ve vertebra kemik kırıklarına maruz kalacak şekilde yaralanmasına asli kusurlu şekilde neden olan ve kamyon kullanma yetkisi vermeyen B sınıfı yetersiz sürücü belgeli olup gözlükle ... kullanması zorunlu olduğu halde gözlük kullanmadığı belirlenen sanık sürücü hakkında, iki sınır arasında temel ceza belirlenirken suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt sınırı, sanığın asli kusurlu oluşu nazara alınmak suretiyle, adalet, hakkaniyet kurallarına uygun bir cezaya hükmedilerek asgari hadden daha fazla uzaklaşılması gerektiği gözetilmeden yazılı şekilde ceza tayini, aleyhe temyiz istemi olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere, mahkemenin eleştirilen husus dışında kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, kusur durumuna, teşdiden ceza tayinine ve eksik incelemeye ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin isteme uygun olarak ONANMASINA, 07/11/2013 tarihinde oy birliğiyle karar verildi.
