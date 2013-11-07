@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/12707 E. , 2013/11199 K.
+
+"İçtihat Metni"
+Kumar oynanması için yer ve imkân sağlama suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Şenkaya Sulh Ceza Mahkemesinden verilen 03.11.2010 gün ve 2010/45 Esas, 2010/211 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ...'nin dosyadaki adli sicil kaydında yer alan, müessir fiil suçundan 1 yıl 8 ay hapis cezasının ertelenmesine ilişkin Oltu Asliye Ceza Mahkemesinin 12.10.2006 gün ve 13/76 sayılı Kararının tekerrüre esas alınmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, sanık ...'ın adli sicil kaydında yer alan Ardahan Sulh Ceza Mahkemesince verilen hükmün açıklanmasının geri bırakılması kararı yönünden mahkemesine bildirimde bulunulması gerektiği düşüncesiyle yapılan incelemede;
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 07.11.2013 tarihinde oybirliğiyle karar verildi.
