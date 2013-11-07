@@ -1,0 +1,19 @@
+2. Ceza Dairesi 2011/37723 E. , 2013/25717 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+A) Sanık ... hakkında hakaret suçundan kurulan mahkumiyet hükmünün temyiz incelemesinde;
+Sanık hakkında hüküm kurulurken 5237 sayılı TCK.nun 125/1-3a-4 madde-fıkraları uyarınca hükmedilen 1 yıl 2 ay hapis cezasının aynı yasanın 43. maddesi uyarınca ¼ oranında arttırılması sırasında 1 yıl 5 ay 15 gün yerine, 1 yıl 5 ay 16 gün hapis cezasına hükmedilmiş ise de, aynı yasanın 62. maddesi ile ceza indirilirken bulunan sonuç ceza doğru belirlenmekle yapılan bu hesap hatası sonuca etkili görülmemiştir.
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Denetimli serbestlik tedbirinin süresinin infaz aşamasında 5275 Sayılı Kanun hükümleri uyarınca belirlenmesinin gerektiği gözetilerek 5237 sayılı TCK.nun 58. maddesinin 7. fıkrası gereğince hükümlü hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının belirtilmesiyle yetinilmesi gerekirken infazı kısıtlar biçimde bir yıl süreyle denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 1412 sayılı CMUK.nun 321.maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanunun 322.maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasındaki sanık hakkında “cezanın infazından sonra bir yıl süreyle denetimli serbestlik tedbirinin uygulanmasına” ilişkin bölümdeki “bir yıl” ibaresinin hüküm fıkrasından çıkarılmasına karar verilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+B) Sanık ... hakkında hakaret suçundan kurulan mahkumiyet hükmünün temyiz incelemesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Ceza yasasında, hapis cezası ile adli para cezasının seçenekli yaptırım olarak öngörüldüğü durumlarda mahkemece, öncelikle hapis ya da adli para cezasının neden seçildiğine ilişkin yasal ve yeterli gerekçe gösterilmeli, daha sonra ise alt ve üst sınırları arasında yasal ve yeterli gerekçe gösterilerek temel ceza belirlenmelidir.
+Somut olayda sanık ...’a yüklenen suç kamu görevlisine karşı görevinden dolayı hakaret suçu olup, hakaret suçunun düzenlendiği 5237 sayılı TCK.nun 125/1 maddesinde hapis ve adli para cezası olarak öngörülen seçenekli yaptırım, aynı maddenin 3-a fıkrasında yer alan görevliye hakaret suçunu da kapsadığından, kamu görevlisine karşı hakaret suçundan, seçenekli yaptırımlardan neden hapis ya da adli para cezasına hükmedildiğinin yasal ve yeterli gerekçesi gösterilip, daha sonra hükmedilen hapis ya da adli para cezasının alt ve üst sınırı arasında temel cezanın belirlenmesinde yasal ve yeterli gerekçe gösterilmesi gerekirken, yalnızca hapis cezasının alt ve üst sınırları arasında temel cezanın belirlenmesine ilişkin gerekçe gösterilmesi,
+2- Sanık hakkında hüküm kurulurken 5237 sayılı TCK.nun 125/1-3a-4 madde-fıkraları uyarınca hükmedilen 1 yıl 2 ay hapis cezasının aynı yasanın 62. maddesi uyarınca 1/6 oranında indirilmesi sırasında 11 ay 20 gün yerine, 11 ay 24 gün hapis cezasına hükmedilmek suretiyle sanığa fazla ceza verilmesi,
+3- Hükümden sonra 08.02.2008 tarihli Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasa’nın 562. maddesi ile değişik 5271 sayılı CMK.nun 231.maddesi uyarınca ve bu maddenin 6. fıkrasına 25.07.2010 tarihinde yürürlüğe giren 6008 Sayılı Yasanın 7. maddesi ile eklenen cümle de gözetilerek; hükmolunan cezaların tür ve süresine göre hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 07/11/2013 tarihinde oybirliğiyle karar verildi.
