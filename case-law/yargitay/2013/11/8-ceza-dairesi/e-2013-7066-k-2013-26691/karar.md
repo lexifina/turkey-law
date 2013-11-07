@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2013/7066 E. , 2013/26691 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+
+Ekspertiz raporuna göre; davaya konu gaz tabancasının ses-gaz fişeklerini istimal etmekle birlikte, gaz ayırıcı parçasının bulunmadığı, gaz kanalına ise sahip olduğunun gözlendiği, bilinen standart ateşli silah fişeklerini istimal edecek halde olmadığı ancak özel yapım ateşli silah fişeklerini istimal edebilecek durumda olduğunun belirtildiği, dosyada mevcut Adli Tıp Kurumu raporuna göre ise; davaya konu gaz tabancasının namlusunun iç kısmında ortasında boşluk bulunan gaz ayırım parçasının bulunduğu, ses ve gaz fişeklerinin uç kısmına, bu silahın ortası boşluk gaz ayırım parçasının içerisinden geçebilecek çapta saçma tanesi veya özel şekil ve nitelikteki benzeri maddelerin konulması suretiyle elde edilen özel nitelikli fişekleri de atabilecek özellikte bulunduğunun belirtilmesi karşısında; Bilim, Sanayi ve Teknoloji Bakanlığından marka, model ve üretim yılı itibariyle bu silahın mevcut haliyle üretilmesine izin verilip verilmediği sorulup, bu silahın üretim şeması getirtilip, üretim şemasının temin edilememesi halinde suça konu silahın gaz ayırıcı parçasının fotoğrafları, varsa faturası ve dosyadaki adli tıp ve polis kriminal raporları eklenip üretici firmadan gaz ayırıcı parçanın mevcut şekli ile imal edilip edilmediği, izne uygun imalattan sonra gaz ayırıcı parça üzerinde mermi çekirdeği geçişine imkan verecek şekilde tadilat yapılıp yapılmadığı sorulup dosya kül halinde tekrar Adli Tıp Kurumu'na gönderilerek, silahın üretim izni verilen orjinal haline uygun şekilde saçma ve kurşun küre geçişine imkan verecek nitelikte gaz ayırıcı parçasının tadil edilip edilmediğine dair alınacak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptandıktan sonra sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ile yazılı biçimde hüküm kurulması,
+
+Yasaya aykırı, Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 07.11.2013 gününde oybirliğiyle karar verildi.
