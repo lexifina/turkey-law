@@ -1,0 +1,23 @@
+3. Hukuk Dairesi 2013/12502 E. , 2013/15508 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+VEK.AV. ...
+
+Taraflar arasında görülen itirazın iptali davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Asıl davada, davacı vekili dava dilekçesinde; davalıya karş.... sayılı dosyası ile takibe geçildiğini, takibe konu alacağın Üniversitenin döner sermayesinden haksız ödenen paralar olduğunu, davalının haksız yere borca itiraz ettiğini, bu nedenle takibin durduğunu belirterek, icra takibine vaki itirazın iptali ile %40 icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Birleşen davada, davacı vekili dava dilekçesinde; davalının üniversitenin yönetim kurulu üyesi olduğu dönemde..... aldığı 12.07.2000 tarih, 2000/17-12 sayılı karar ile üniversite yönetim kurulu üyelerine döner sermaye katkı payı verilmesinin kararlaştırıldığını, ancak .... yılı hesaplarının .... yapılan yargılama neticesinde 418 sayılı ilamla, davalının döner sermayeye katkısının ve sözkonusu birimde görevde olmaması sebebiyle olmadığı için döner sermayeye katkı payı almasının hukuka aykırı bulunması sebebiyle 14.827,40 TL'nin davalıdan alınmasına karar verildiği, .... sayılı takip dosyası ile takip başlatıldığı, davalının süresi içinde itiraz etmesi üzerine takibin durdurulduğunu belirterek, icra takibine vaki itirazın iptali ile %40 icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili asıl ve birleşen davada cevap dilekçesinde; dava konusu alacağın zamanaşımına uğradığını, dava konusu alacağın geri alım talebi olduğunu, 1 yıllık zamanaşımı süresine tabi olduğunu, davalıya yasal sınırlar içerisinde döner sermaye katkı payı ödendiğini, iş bu davanın açılabilmesi için dava şartı olarak öncelikle hakkında zimmet çıkartılan kişilerin gerekli ödemeyi yapması akabinde davalıdan ilgili kişiler tarafından talep edilmesi gerektiğini belirterek, davanın reddini talep etmiştir.
+....
+
+Mahkemece, davanın konusunun alacak olup, ..... ve 3241 sayılı ilamının, davacı kuruma 13/01/2009 tarih ve 163 sayılı yazısı ile bildirdiği, 1 yıllık zamanaşımı süresinin bu tarihten itibaren başlayacağı, davanın zamanaşımına uğramadan açıldığı, ..... Kurulu tarafından alınan karar gereğince .... katılımlarının olmaması ve söz konusu birimde görevli olmadıkları halde öğretim üyelerine ve diğer personele ödenen sermaye katkı payı ödenmesinin yasal olmadığı, bu nedenle davacının takibinde haklı olduğu, davalının yaptığı itirazında haksız olduğu gerekçesi ile asıl ve birleşen davanın kabulü ile davalının ....sayılı dosyasına ve.... sayılı dosyasına yaptığı itirazın iptaline ve her iki takip dosyasındaki alacağın %40 oranında inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre sair temyiz itirazlarının reddi gerekmiştir.
+818 sayılı BK.nun 101/2.maddesi (6098 sayılı TBK.'nun 117.maddesi) gereğince, muaccel bir borcun borçlusu, alacaklının ihtarı ile mütemerrit olur. Zenginleşen kimseden (iyiniyetli ya da kötüniyetli olsun) iade talep edilmeden önce temerrüde düşmüş sayılmasının yasal dayanağı bulunmamaktadır.
+Sebepsiz zenginleşmede gecikme faizinin işlemesi için borçlunun bir ihtar ya da dava açılmak suretiyle temerrüde düşürülmesi gerekir.
+Davacı vekili takip talebinde, asıl alacak ile birlikte işlemiş faiz de talep etmiş, davalı vekili de alacağa, faize ve tüm ferilerine itiraz etmiştir. Bu durumda davada itirazın iptali talep edilmekle, takip tarihine kadar işlemiş faizin de talep edildiğinin kabulü gerekir.
+Mahkemece yukarıdaki ilke ve esaslar gözetilerek, takip tarihi öncesinde davalının davacı tarafından temerrüde düşürülüp düşürülmediği, düşürülmüş ise ne zaman düşürüldüğü tespit edilmeden işlemiş faiz yönünden de davanın tümden kabul edilmiş olması doğru görülmemiştir.
+O halde mahkemece, belirlenen alacak miktarı için, temerrüt hususu açıklığa kavuşturulduktan sonra işlemiş faizin de hesaplattırıldığı bir ek rapor alınarak, işlemiş faiz hakkında da bir değerlendirme yapılması ve sonucu dairesinde bir hüküm tesisi gerekmektedir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 07.11.2013 tarihinde oybirliğiyle karar verildi.
