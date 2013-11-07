@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/13687 E. , 2013/19819 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 37. Asliye Ticaret Mahkemesi’nce verilen 22.12.2011 gün ve 2011/20-2011/96 sayılı kararı bozan Daire’nin 13.05.2013 gün ve 2012/11300-2013/9803 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı aracı kurumun müvekkili ile aralarında imzalanan 23.03.2000 tarihli sözleşmelere ve mevzuata aykırı davranarak, müvekkiline ait hesabın öz kaynak oranının altına düştüğünü gerekçe göstererek ve herhangi bir bildirimde bulunmaksızın hesapta var olan hisse senetlerini sattığını, hisse senetlerinin müvekkiline iadesi için İstanbul 10. Asliye Ticaret Mahkemesi'nin 2003/457 Esas sayılı dosyasında açılan davanın mahkemece kabul edildiğini, bu kararın Yargıtay denetiminden de geçerek kesinleştiğini ileri sürerek, dava tarihi olan 2003 yılından bugüne kadar olan bedelli-bedelsiz artışları ve temettü gelirleri ile beraber hisse senetlerinin müvekkiline iadesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulüne dair verilen karar, davalı vekilinin temyiz istemi üzerine Dairemizce bozulmuştur.
+Bu kez davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 07.11.2013 tarihinde oybirliğiyle karar verildi.
