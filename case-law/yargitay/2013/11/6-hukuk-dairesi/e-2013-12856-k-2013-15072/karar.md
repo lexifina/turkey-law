@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/12856 E. , 2013/15072 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, temerrüt nedeniyle kiralananın tahliyesi istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Türk Borçlar Kanununun 315.maddesi hükmü uyarınca temerrüt nedeniyle açılacak tahliye davasının kural olarak kiralayan tarafından açılması gerekir. Kiralayanlar birden fazla ise aralarında zorunlu dava arkadaşlığı bulunduğundan ihtarnameyi birlikte göndermeleri ve yine davayı da birlikte açmaları zorunludur. Şayet kiralayanlardan birisi tarafından dava tek başına açılmış ise dava hemen reddedilmeyip diğer kiralayanların muvafakatlerinin alınması için imkan tanınmalıdır. Buna rağmen muvafakat sağlanamazsa dava reddedilir. Ancak birden fazla kiralayan var ise ve davadan önce ihtar gönderilmesi gerekir ise ihtarın tüm kiralayanlarca birlikte gönderilmesi gerekmektedir. Bu eksikliğin sonradan giderilmesi mümkün değildir.
+Olayımıza gelince: dava dayanağı yapılan ve hükme esas alınan 01.06.2012 başlangıç tarihli ve 1 yıl süreli kira sözleşmesi kiralayanlar ..., ... ve ... ile kiracı ... arasında imzalanmıştır. Davalıya gönderilen temerrüt ihtarının kiralayanlardan ... ve ... tarafından keşide edildiği görülmüştür. İhtarnameyi gönderenler arasında kiralayanlardan ... yer almamaktadır. Bu eksikliğin sonradan giderilmesi de mümkün değildir. Bu durumda yasal koşulları bulunmayan temerrüt ihtarina dayalı olarak tahliye istenemez. Mahkemece davanın bu nedenle reddine karar verilmesi gerekirken, yazılı gerekçe ile tahliye kararı verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 07.11.2013 tarihinde oybirliğiyle karar verildi.
