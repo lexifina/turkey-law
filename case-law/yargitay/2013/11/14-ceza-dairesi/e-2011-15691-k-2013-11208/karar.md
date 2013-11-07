@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15691 E. , 2013/11208 K.
+
+"İçtihat Metni"
+İftira ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'nın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Antalya 11. Asliye Ceza Mahkemesinden verilen 09.01.2009 gün ve 2008/87 Esas, 2009/7 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya içeriğine göre, sanığın belirli bir kişiyi belirtmeden karakola müracaat ederek satmış olduğu motosikletin parasını alamaması nedeniyle çalındığını söylemesi eyleminin TCK.nın 271. maddesinde öngörülen suçu oluşturduğu ve motosikletin bulunması üzerine zilyedi olan müşteki ...'ın yaşının küçük olması nedeniyle tutanak tutulup salıverilmesinde hürriyetten yoksun bırakma suçunun unsurlarının bulunmadığı gözetilmeden, TCK.nın 267/1, 269 ve 109/1. maddeleri uyarınca mahkûmiyet kararları verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 07.11.2013 tarihinde oybirliğiyle karar verildi.
