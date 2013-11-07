@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/25518 E. , 2013/35051 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 14. İcra Hukuk Mahkemesi
+TARİHİ : 08/05/2013
+NUMARASI : 2012/1035-2013/369
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+İİK.nun 170/4.maddesinde imzaya itirazın kabulüne karar verilmesi halinde senedi takibe koymada kötüniyetli veya ağır kusurlu bulunduğu takdirde alacaklı aleyhine senede dayanan takip konusu alacağın %20'sinden aşağı olmamak üzere tazminata ve alacağın %10'u oranında para cezasına hükmedileceği hususu getirilmiştir.
+Somut olayda, alacaklı tarafından 21.06.2012 tarihinde 420.000,00 TL miktarlı senede dayalı olarak kambiyo senetlerine mahsus haciz yoluyla yapılan takipte, 420.000,00 TL asıl alacak üzerinden takibe geçilmiştir. Bu durumda, mahkemece hükmedilen icra inkar tazminatının ve para cezasının takip konusu asıl alacak üzerinden verilmesi gerekirken, takip konusu alacağın tamamı üzerinden hesaplanması isabetsiz olup, açıklanan nedenlerle kararın bozulması gerekir ise de yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Kadıköy 2. İcra (İstanbul Anadolu 7. İcra) Hukuk Mahkemesi'nin 27.12.2012 tarih ve 2012/1066 E.- 2012/1345 K. sayılı kararının hüküm fıkrasının icra inkar tazminatı ve para cezası ile ilgili “2” nolu bendinde yer alan “425.950 TL üzerinden %20 tazminatın davalıdan alınarak davacıya verilmesine, Davalının ayrıca aynı bedel üzerinden %10 oranında para cezasıyla mahkumiyetine,” sözcüklerinin silinerek karar metninden çıkartılmasına, yerine “asıl alacak miktarı olan 420.000,00 TL'nin %20'si oranında tazminatın davalıdan alınarak davacıya verilmesine ve asıl alacak miktarı olan 420.000,00 TL'nin %10'u oranında para cezasının davalıdan alınarak hazineye irat kaydına" ibaresinin yazılarak kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 07/11/2013 gününde oybirliğiyle karar verildi.
