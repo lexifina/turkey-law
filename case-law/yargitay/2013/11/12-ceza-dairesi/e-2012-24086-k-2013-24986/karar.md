@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/24086 E. , 2013/24986 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 62, 50/1-a, 52/2-4. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, 5271 sayılı CMK’nın 232/2-c maddesinde öngörüldüğü şekilde, suçun işlendiği yer ve zaman diliminin gösterilmemesi, mahallinde giderilmesi mümkün yazım eksikliği olarak kabul edilmiş, olay günü saat 16.00 sıralarında, sanık sevk ve idaresindeki taksi ile bölünmemiş iki yönlü yolda seyrederken olay mahalline geldiğinde, yolcu almak için sağa manevra yapması üzerine, kendisiyle aynı yönde arkadan seyir halinde bulunan katılan ...'nın yönetimindeki motorlubisikletin yol kenarında park halinde duran araçlar nedeniyle sıkışarak dengesini kaybedip sanığın aracının sol alt kısımlarına çarpması sonucunda, ...'nın hayati fonksiyonlarını ağır (4.) dereceden etkileyen kırık oluşacak, motorlubisikletin arkasında yolcu olarak bulunan katılan ...'un basit tıbbi müdahale ile giderilebilir şekilde yaralandığı olayda; sanığın asli derecede kusurlu olduğunun kabulünde ve sürücü belgesinin geri alınmaması yönünde kullanılan mahkemenin takdirinde bir isabetsizlik bulunmadığından, tebliğnamedeki bozma görüşüne iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, cezanın ertelenmesi veya hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 07.11.2013 tarihinde oybirliğiyle karar verildi.
