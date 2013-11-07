@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2011/14204 E. , 2013/21943 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Sanık hakkında mala zarar verme eyleminden dolayı 5237 sayılı Türk Ceza Kanunu'nun 151/1. maddesinde öngörülen seçimlik cezalardan para cezası seçilmek suretiyle 4 ay karşılığı 120 gün adli para cezası üzerinden hesaplama yapılarak sonuçta 2.400.000 Türk lirası adli para cezasına hükmedilmiş ise de; kararın gerekçe bölümünde asgari hadden uzaklaşıldığına ilişkin bir ibare bulunmadığı gibi, hüküm kısmında da cezasının alt sınırdan tayin edildiğinin belirtilmiş bulunulması ve suç tarihinin anılan Kanun'un 61/9. maddesini değiştiren 5560 sayılı Çeşitli Kanunlarda Değişiklik Yapılmasına İlişkin Kanun'un yürürlük tarihi öncesi olması gözetilerek, 5 tam gün sayısı ile sanığın bir gün karşılığı ödeyebileceği miktarın çarpılması suretiyle hesaplanacak adli para cezasına hükmedilmesi gerektiği gözetilmeden yazılı şekilde fazla cezaya hükmedilmesi,
+Bozmayı gerektirmiş sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, hükümden 151.maddenin uygulanmasına ilişkin bölümün çıkartılmasına, yerine “5237 sayılı TCK’nın 151/1.maddesi uyarınca 5 gün adli para cezası ile cezalandırılmasına, aynı yasanın 52/2.maddesi uyarınca bir gün karşılığı 20.00.- TL olarak belirlenen miktar ile çarpılması suretiyle 100 TL adli para cezası ile cezalandırılmasına” yazılması suretiyle diğer yönleri usul ve yasaya uygun hükmün DÜZELTİLEREK ONANMASINA, 07.11.2013 tarihinde oybirliğiyle karar verildi.
