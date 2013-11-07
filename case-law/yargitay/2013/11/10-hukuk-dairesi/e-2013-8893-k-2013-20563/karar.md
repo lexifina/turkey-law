@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/8893 E. , 2013/20563 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... 2-... aralarındaki dava hakkında ... 2 .İş Mahkemesi’nce verilen 28.12.2012 günlü ve 2011/226 esas ve 2012/726 karar sayılı hükmün temyizen incelenmesi davacı avukatı ve davalı ... tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+... 2. Ağır Ceza Mahkemesi'nin 7.12.2010 tarih ve 2009/152 esas ve 2010/189 karar sayılı kararı ile davalılar hakkında verilen mahkumiyet kararının 1. Ceza Dairesi'nin 8.10.2012 tarih ve 2011/6151 esas ve 2012/7277 karar sayılı ilamı ile kesinleştiği anlaşılmakla, davalı ...'e vasi tayini gerektiğinden gerekçeli kararın vasiye tebliği ile temyiz süresinin geçmesi beklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 07.11.2013 gününde oybirliğiyle karar verildi.
