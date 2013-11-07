@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/415 E. , 2013/18563 K.
+
+"İçtihat Metni"
+1-Davalı ... mirasçıları vekili olarak hükmü temyiz eden Avukat ... , mirasçılardan ... ve ... tarafından verilmiş vekaletnamesi dosyada bulunmamaktadır. Vekaletname varsa baro pulu yapıştırılmış aslının ya da harçlandırılmış onaylı örneğinin getirtilerek dosyaya konulması, aksi halde aleyhindeki mahkeme hükmünün davalı ... 7201 sayılı Tebligat Kanunu ve Tüzüğüne uygun olarak tebliği, temyiz süresinin beklenilmesi,
+2-Dava konusu 46 parsel sayılı taşınmaza ilişkin Sarıyer Kadastro Mahkemesinin 1994/3 Esas sayılı dava dosyasının (20.Hukuk Dairesinin 2005/1292-1574 E.-K. Sayılı ilamı ile bozulduğu, bozma üzerine dava dosyasının 2005/5 Esas sayısı aldığı, Sarıyer Kadastro Mahkemesinin kapatılması üzerine dava dosyasının İstanbul Kadastro Mahkemesine devredildiği ve 2011/9 Esas sayısı ile kaydedildiği belirlenen) mahkemesinden getirtilerek dosyaya konulması, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 07.11.2013 gününde oybirliğiyle karar verildi.
