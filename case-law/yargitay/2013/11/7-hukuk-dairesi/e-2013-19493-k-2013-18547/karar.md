@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/19493 E. , 2013/18547 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 16.04.2013 günü belirlenen saatte temyiz eden ... İnş.Taah.Nak.San ve Tic.Ltd.Şti vekili Av.... geldi, karşı taraftan gelen olmadı. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+Dava, adi ortaklıktan kaynaklanan alacak istemine ilişkindir. Mahkemece istem kabul edilmiş, kararı davalı temyiz etmiştir.
+Yerel mahkemece oluşturulan karar tarihine göre HUMK'nun 3156 Sayılı Kanunla değişik 432/I maddesi hükmünce temyiz yoluna başvurma süresi 15 gündür. temyiz eden davalı tarafa mevzuata uygun olarak Tebligat Kanunun 35.maddesi uyarınca kararın tebliğ edildiği 16.2.2012 günü ile temyiz dilekçesinin mahkemeye verildiği 16/7/2012 günü arasında yasada öngörülen 15 günlük temyiz süresi geçmiştir. Bu itibarla davalının süre yönünden temyiz isteminin REDDİNE, peşin alınan 371,25 TL harcın istek halinde davalı tarafa iadesine, duruşma vekalet ücreti takdirine yer olmadığına, 07.11.2013 gününde oybirliğiyle karar verildi.
