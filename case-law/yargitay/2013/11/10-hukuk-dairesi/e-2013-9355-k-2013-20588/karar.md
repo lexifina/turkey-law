@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/9355 E. , 2013/20588 K.
+
+"İçtihat Metni".. adına Av. ... ile ... Emlak Tur. İnş. Ltd. Şti. aralarındaki dava hakkında ... 10. İş Mahkemesi’nce verilen 17.01.2013 günlü ve 2011/764 Esas ve 2013/16 Karar sayılı hükmün temyizen incelenmesi taraflar avukatları tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Davalı şirkete dava dilekçesinin 7.7.2011 tarihinde Tebligat Kanunu 21/1. maddeye göre tebliğ edildiği anlaşılmaktadır. Davalı şirketin dava dilekçesinin tebliğ edildiği tarih itibariyle geçerli olan ticaret sicil memurluğundaki adresi araştırılarak, cevabi yazı ile birlikte sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 7.11.2013 gününde oybirliğiyle karar verildi.
