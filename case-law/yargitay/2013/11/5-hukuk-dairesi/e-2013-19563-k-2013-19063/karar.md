@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2013/19563 E. , 2013/19063 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.
+Bilirkişi incelemeleri yaptırılmıştır. Taşınmazın tarım arazisi niteliğinde kabulü ile olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tespit edilmesinde; üzerinde bulunan ve taşınmaza bahçe niteliği vermeyen ağaçlara maktuen, yapılara ise resmi birim fiyatları esas alınıp, yıpranma payı da düşülerek değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1)Dosya arasında bulunan tapu maliki ...'e ait ... Sulh Hukuk Mahkemesinin 2011/59 esas, 2011/54 karar sayılı veraset ilamında dava dilekçesinde davalı olarak gösterilen ... mirasçı olarak görünmediği halde, Dairemizin 04.12.2012 tarihli geri çevirme kararı üzerine gönderilen 2012/112 esas, 2012/135 karar sayılı veraset ilamında mirasçıları arasında yer aldığı, davalı olarak gösterilmeyen ....'in ise 2011/59 Esas sayılı veraset ilamında mirasçı olarak görünmediği halde 2012/112 esas sayılı veraset ilamına göre muris mirasçısı olduğu anlaşıldığından veraset ilamları arasındaki çelişki giderilmeden eksik inceleme ile hüküm kurulması,
+2)Resmi kuruluşların yargı harcından bağışık tutulabilmesi için özel kanunlarında yargı harcından muaf olduğunun açıkça belirtilmesi gerekir. Diğer harçlardan bağışık tutulmanın yargı harcını kapsamadığı, davacı idarenin yargı harçlarından sorumlu olduğu dikkate alınmaksızın yazılı şekilde hüküm kurulması,
+Doğru olmadığı gibi;
+3)30.04.2013 tarihinde yürürlüğe giren 6459 sayılı Yasanın 6. maddesi ile 2942 sayılı Kamulaştırma Kanununun 10. maddesinin 8. fıkrasının sonuna “Kamulaştırma bedelinin tespiti için açılan davanın dört ay içinde sonuçlandırılamaması halinde, tespit edilen bedele bu sürenin bitimi tarihinden itibaren kanuni faiz işletilir.” hükmü eklenmiş olduğundan, tespit edilen bedele yasal faiz yürütülmesi gerektiğinden,
+Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K'nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 07.11.2013 gününde oybirliğiyle karar verildi.
