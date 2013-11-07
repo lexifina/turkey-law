@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2013/15004 E. , 2013/20532 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, yurt dışında Türk Vatandaşı olarak geçen sürelerin 3201 sayılı Yasa kapsamında borçlanılabileceğinin ve bu borçlanmanın 5510 sayılı Yasanın 4/1-a madde kapsamında sayılması gerektiğinin tespiti istemine ilişkindir.
+Mahkemece, uyulan bozma ilamı uyarınca davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum’un aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddi gerekir.
+Mahkeme kararlarının, infaza elverişli olması, 6100 sayılı Hukuk Muhakemeleri Kanunun 297’inci .maddesindeki (Mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 388 ve 389’uncu maddelerinde) tanımlanan unsurları taşıması ve “iki tarafa tahmil ve bahşedilen haklar şüphe ve tereddüdü mucip olmayacak surette gayet sarih ve açık yazılması” yönündeki usül hükümlerine uygun yazılması gereği gözetilerek; 10.08.1947 doğumlu olup 18 yaşını 10.08.1965 itibarıyla ikmal eden davacının, yurt dışı çalışmaların başladığı 08.06.1971 tarihinden, Türk Vatandaşlığının kaybedildiği 06.11.2003 tarihine kadarki yurt dışı süreleri yönünden tespit hükmü kurulması gerekirken ve esasen kabulün de bu yönde olmasına rağmen, yurt dışı çalışma başlangıcının, 18 yaşın ikmal tarihi olarak alınıp, infazda tereddüt uyandıracak şekilde karar tesisi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ : Hükmün 1 no’lu fıkrasının a alt bendinin ilk satırında yer alan “18 yaşının doldurulduğu” ibaresinin silinerek hüküm fıkrasından çıkarılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, 07.11.2013 gününde oybirliğiyle karar verildi.
