@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/13297 E. , 2013/15054 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması-Tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalılar ve davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan icra takibine itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece, tahliye davasının konusu kalmadığından karar verilmesine yer olmadığına, itirazın kaldırılması davası yönünden davanın 30 günlük süre dolmadan açılması nedeni ile reddine karar verilmiş, karar davacı vekili ile davalılar vekili tarafından itirazın kaldırılması davası ile ilgili verilen karara yönelik olarak temyiz edilmiştir.
+Alacaklı tarafından borçlular hakkında 01/10/2009 başlangıç tarihli kira akdine dayanılarak 20/02/2013 tarihinde başlatılan icra takibinde 246.000,00 TL kira alacağı ile işlemiş faizin tahsili istenilmiştir. Ödeme emrinin borçlulara 26/02/2013 tarihinde tebliğ edilmesi üzerine borçlular 01/03/2013 ve 04/03/2013 tarihli dilekçeleri ile yasal süresinde takibe ve borca itiraz etmişlerdir. İ.İ.K.'nun 269/3 maddesine göre alacaklı kiralayan, itirazın kendisine tebliğinden itibaren altı aylık süre içinde itirazın kaldırılmasını isteyebilir. İtirazın kaldırılmasının istenebilmesi için 30 günlük ödeme süresinin beklenmesine gerek yoktur. Mahkemece, itirazın kaldırılması isteği konusunda inceleme yapılarak sonucuna göre karar verilmesi gerekirken, yazılı gerekçe ile istemin reddine karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, bozma nedenine göre davalıların temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine 07/11/2013 tarihinde oybirliğiyle karar verildi.
