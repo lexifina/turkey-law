@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/7461 E. , 2013/20595 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... Loj. Kargo Hiz. ve Tic. A.Ş. arasındaki dava hakkında ... 2. İş Mahkemesinden verilen 07.02.2013 günlü ve 2012/23-2013/67 sayılı hükmün, davacı ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Sigortalının, 01.06.2012 tarihinde sürekli iş göremezlik kontrol muayene kaydı bulunduğu anlaşılmakla, sigortalının sürekli iş göremezlik oranının kesinleşip kesinleşmediği, kurumdan araştırılıp, kesinleşmiş sürekli iş göremezlik belgesinin Kurumdan celbiyle eklendikten ve ayrıca, davalı ... Loj. Kargo Hiz. ve Tic. A.Ş.'nin Ticaret Sicil Memurluğundan ticari sicil adresinin belirlenerek, Ticaret Sicilinde kayıtlı en son adresine usulüne uygun tebliğinin sağlanmasına takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 07.11.2013 gününde oybirliğiyle karar verildi.
