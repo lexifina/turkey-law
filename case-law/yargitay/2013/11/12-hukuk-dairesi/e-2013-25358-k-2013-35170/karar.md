@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2013/25358 E. , 2013/35170 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Batman İcra Hukuk Mahkemesi
+TARİHİ : 10/05/2013
+NUMARASI : 2012/108-2013/112
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+İİK.nun 170/3. maddesi gereğince; icra mahkemesi, aynı Kanun'un 68/a maddesinin 4. fıkrasına göre yapacağı inceleme sonunda inkar edilen imzanın borçluya ait olmadığına kanaat getirirse itirazın kabulüne karar verir. Aynı maddenin dördüncü fıkrasında ise; "İcra mahkemesi, itirazın kabulüne karar vermesi halinde, senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde alacaklıyı senede dayanan takip konusu alacağın yüzde yirmisinden aşağı olmamak üzere tazminata mahkum eder" hükmüne yer verilmiştir.
+Somut olayda, alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı borçlu şirketin, dayanak senetteki imzanın şirket yetkilisi ....... ait olmadığını ileri sürerek icra mahkemesine başvurduğu, alacaklının cevap dilekçesinde, takibe konu senetlerdeki imzaların borçlu şirketin vekaletname ile yetkilisi olan M A.K tarafından atıldığını kabul ettiği, mahkemece bilirkişi incelemesi yapılmaksızın imzaya itirazın kabulüne karar verildiği görülmektedir.
+Yukarıda açıklanan madde hükmünde, İİK.nun 68/a maddesinin 4. fıkrasına göre icra mahkemesince yapılacak bir imza incelemesi neticesinde tarafların tazminatla sorumlu tutulacakları düzenlendiğinden ve mahkemece bir imza incelemesi yapılmaksızın alacaklının beyanı da dikkate alınarak sonuca gidildiği anlaşıldığından, alacaklının tazminat ile sorumlu tutulması isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile Batman İcra Hukuk Mahkemesi'nin 10.05.2013 tarih ve 2012/108 E., 2013/112 K. sayılı kararının hüküm bölümünün tazminata ve para cezasına ilişkin (2) ve (3) no'lu bentlerinin karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 07/11/2013 gününde oybirliğiyle karar verildi.
