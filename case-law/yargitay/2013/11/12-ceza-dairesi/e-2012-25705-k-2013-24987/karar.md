@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/25705 E. , 2013/24987 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/1, 62/1, 53/6. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+15.02.2010 günü saat 19.35 sıralarında sanık sevk ve idaresindeki otomobil ile bulvar üzerinde istasyon yönünden Anıt Meydanı istikametine doğru seyretmekteyken olay mahalline geldiğinde, seyir yönüne göre sol taraftan yola girerek karşı tarafa geçmek isteyen yaya ...’e çarpması sonucunda ölümüne neden olduğu olayda; mahkemece, tali derecede kusurlu olduğu tespit ve kabul olunan sanık hakkında, gece vakti yayaların yoğun şekilde bulundukları meskûn mahalde fren izine göre aracını hız sınırından çok yüksek süratle kullanmasının kusur durumunu ağırlaştırdığı gerekçesiyle asgari hadden uzaklaşılarak ceza tayin edilmesinde ve sanığın kişiliği, yargılama sırasındaki durumu, suçun işlenmesindeki özellikler, yargılama sırasında pişmanlık duyduğuna yönelik kanaat oluşmaması nedenleriyle hapis cezasının adli para cezasına çevrilmemesinde bir isabetsizlik görülmediğinden, tebliğnamedeki bozma düşüncelerine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin, bilinçli taksir koşullarının bulunduğuna, asli kusurlu olması gereken sanık hakkındaki cezanın yetersiz olduğuna, sanık müdafinin, cezanın teşdiden tayin edilmesi için neden bulunmadığına, hapsin para cezasına çevrilmesi ve sürücü belgesinin geri alınmaması gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 07.11.2013 tarihinde oybirliğiyle karar verildi.
