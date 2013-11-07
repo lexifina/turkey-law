@@ -1,0 +1,13 @@
+9. Ceza Dairesi 2013/4219 E. , 2013/13458 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Başkasına ait kimlik veya kimlik bilgilerini kullanma
+Hüküm : TCK'nın 268. maddesi delaletiyle aynı Kanunun 267/1, 62, 53, 58. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+
+Gerekçeli karar başlığında suç tarihinin 13.12.2009 yerine 14.12.2009 olarak yazılması mahallinde düzeltilebilir maddi hata kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanığın yerinde görülmeyen diğer itirazlarının reddine, ancak;
+1- Sanığın yakalandığı gün kollukta alınan ifadesinde gerçek kimliğini açıkladığının anlaşılması karşısında; TCK'nın 269/2. maddesi gereğince cezada indirim yapılması gerektiği gözetilmeyerek fazla ceza tayini,
+2- Sanığın tekerrüre esas başkaca mahkumiyeti bulunmasına karşın verildiği tarihte kesin ve bu nedenle tekerrüre esas alınamayacak olan Mersin 2. Sulh Ceza Mahkemesi'nin 15.11.2007 tarih ve 2007/496 Esas - 2007/915 Karar sayılı ilamı ile verilen “1.200TL” adli para cezasına ilişkin mahkumiyetinden dolayı hakkında hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Kanuna aykırı olup hükmün bu nedenlerle BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, TCK'nın 267/2 maddesi gereğince tayin olunan 1 yıl hapis cezasından aynı Kanunun 269/2. maddesi uyarınca 3/4 oranında indirim yapılarak 3 ay hapis cezasına, anılan Kanunun 62. maddesi gereğince 1/6 oranında indirim yapılarak sonuç cezanın 2 ay 15 gün hapis cezasına indirilmesi ve TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün hükümden çıkartılarak "Sanığın Mersin 5. Asliye Ceza Mahkemesinin 20.04.2007 tarih ve 2005/382 – 2007/561 sayılı hükmü ile mükerrir olduğu anlaşıldığından TCK'nın 58. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına, 5320 sayılı Kanunun 8. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK'nın 326/son maddesi uyarınca aleyhe değiştirmeme ilkesi gözetilerek 5275 sayılı Kanunun 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın Mersin 2. Sulh Ceza Mahkemesi'nin 15.11.2007 tarih ve 2007/496 Esas - 2007/915 Karar sayılı ilamına konu olan 1.200 TL adli para cezası esas alınarak belirlenmesine" cümlesinin hükme eklenmesi suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07.11.2013 tarihinde oybirliğiyle karar verildi.
