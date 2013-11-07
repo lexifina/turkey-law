@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/22235 E. , 2013/16226 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik ve dolandırıcılık
+HÜKÜM : Davaların mükerrer olduğundan bahisle reddine
+
+Eldeki davaya dayanak oluşturan Aksaray Cumhuriyet Başsavcılığının 26.04.2004 gün ve 2003/1929 hazırlık sayılı iddianamesi ile sanıklar ...ile ... (...) ...hakkında sanık...'ın diğer sanık...'ı azmettirmesi sonucu sanıkların birlikte ...adına düzenledikleri sahte belgelerle müracaatta bulunarak sanık Mustafa adına doğrudan gelir desteği aldıkları iddiasıyla kamu davası açıldığı, yine temyiz incelemesine konu edilen (2004/134 esas sayılı dosya ile birleşen ve daha sonra sanık ... bakımından tefrik edilerek eldeki davaya konu edilen) Aksaray Ağır Ceza Mahkemesinin 2004/229 esas sayılı dosyasında ise sanıklar... ile ... hakkında iştirak halinde resmi belgede sahtecilik ve dolandırıcılık suçlarından kamu davası açıldığı, mahkemenin 2005/414 (2009/108) esas sayılı dosyasında ise sanık... hakkında kendi adına ve ... ile ... adlarına düzenlediği belgelerle tarım il müdürlüğüne müracaat etmek suretiyle doğrudan gelir desteği aldığı iddiasıyla dava açıldığı, her iki dosya incelendiğinde suça konu belgelerin ve dava konusu edilen eylemlerin farklı olduğu ve davaların mükerrer olmadığı gözetilmeden açılan davanın mükerrer olduğundan bahisle reddine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 07.11.2013 gününde oybirliğiyle karar verildi.
