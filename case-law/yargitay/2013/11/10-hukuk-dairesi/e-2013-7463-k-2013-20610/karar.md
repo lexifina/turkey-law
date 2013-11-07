@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/7463 E. , 2013/20610 K.
+
+"İçtihat Metni"... adına Av. ... ile ... arasındaki dava hakkında ... 16. İş Mahkemesi’nden verilen 26.12.2012 günlü ve 2011/652 E. 2012/1388 K. sayılı hükmün, temyizen incelenmesi davacı Kurum vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhimi yetersiz olup; gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, gerekçeli kararın, davalıya yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme de gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 07.11.2013 gününde oybirliğiyle karar verildi.
