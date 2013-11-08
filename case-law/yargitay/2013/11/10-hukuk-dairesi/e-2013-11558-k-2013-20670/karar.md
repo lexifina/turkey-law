@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/11558 E. , 2013/20670 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... 1. İş Mahkemesi’nden verilen 04.06.2012 gün ve 2010/495-2012/472 sayılı hükmün, Dairemizin 09.11.2012 gün ve 14775/21115 numaralı ilamı ile bozulmasına karar verilmiştir. Davacı vekili tarafından bu kez Dairemizin anılan kararının düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinde, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup, özellikle bozma ilâmında herhangi bir maddi hata da bulunmadığından davacı vekilinin karar düzeltme istemi niteliğini taşıyan başvurusunun reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenle, maddi hataya dayalı olduğu ileri sürülen Dairemizin 09.11.2012 gün ve 14775/21115 sayılı bozma ilâmının düzeltilmesi isteminin REDDİNE, 08.11.2013 gününde oybirliğiyle karar verildi.
