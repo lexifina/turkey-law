@@ -1,0 +1,13 @@
+16. Hukuk Dairesi 2013/8977 E. , 2013/10485 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1) Dairemizin önceki geri çevirme kararında da belirtildiği gibi, davalı ... vekilinin temyiz dilekçesinin davacı Hazine vekiline tebliği ile karşı temyiz süresinin beklenilmesi;
+2) 5792 ada 5 parsel sayılı taşınmazın dayanağı 08.04.2003 tarihinde tescil edilen imar uygulamasına ilişkin Belediye Encümen Kararı ile 5792 ada 5 parseli oluşturan 5661 ada 1, 5694 ada 1, 5657 ada 1, 5645 ada 1, 5792 ada 1 sayılı imar parsellerinin dayanağı 01.12.1997 tescil tarihli imar uygulamasına ilişkin Belediye Encümen Kararının temini ile bu kararların iptali yönünde İdare Mahkemesi’nce verilmiş iptal kararları bulunup, bulunmadığının araştırılarak, varsa kesinleşme şerhli suretlerinin,
+3) 7353 ada 3 parselin 19.02.2008 tescil tarihli imar uygulamasına ilişkin Belediye Encümen Kararı ile 7353 ada 3 parseli oluşturan 70125 ada 2 ve 7039 ada 1 sayılı imar parsellerinin dayanağı 11.07.2005 tescil tarihli imar uygulamasına ilişkin Belediye Encümen Kararının temini ve bu kararların iptali yönünde İdare Mahkemesi’nce verilmiş iptal kararları bulunup, bulunmadığının araştırılarak, varsa kesinleşme şerhli örneklerinin temin edilmesi;
+4) 20.06.2002 tarih ve 124 sayılı Encümen kararında geçen ... İdare Mahkemesi’nin 1998/218 esas ve 693 karar sayılı ilamı ile 10.01.2008 tarih ve 6 sayılı Encümen kararında belirtilen ... İdare Mahkemesi’nin 2005/1299 Esas, 2006/2089 Karar sayılı ilamının kesinleşme şerhli suretlerinin,
+5) ...’nın 07.09.2012 tarih ve 2012/387 sayılı Encümen kararının tapu sicillerine yansıtılıp yansıtılmadığının araştırılarak, tapu kayıtlarının oluşturulmuş olması halinde tedavüllü tapu kayıtlarının (kütük sayfalarının) temini, bu Encümen kararı infaz edilememişse nedeni saptanarak ilgili belgelerin,
+6) 5792 ada 5 parsel sayılı taşınmazın beyanlar hanesinin tamamını içerir okunaklı kütük sayfalarının teminiyle beyanlarda belirtilen ... 2. Asliye Hukuk Mahkemesi’nin kesinleşmiş ilamının onaylı suretinin,
+7) ... 1. Asliye Hukuk Mahkemesi’nin 2003/452 Esas, 2004/231 Karar sayılı ilamının kesinleşme şerhli suretinin,
+8) 5661 ada 1 ve 5694 ada 1 parsel sayılı taşınmazların tapu kayıtlarında belirtilen İdare Mahkemesi iptal kararlarına ilişkin şerhlerin dayanağı ilamların kesinleşme şerhli örneklerinin getirtilerek dosya içine konulması, bu noksanlıklar tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.11.2013 gününde oybirliğiyle karar verildi.
