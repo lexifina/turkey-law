@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/19801 E. , 2013/20655 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... A.Ş. Adına Av. ... 2-... 3-... arasındaki dava hakkında ... İş Mahkemesinden verilen 15.05.2012 günlü ve 2007/1222-2012/496 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava konusu olayda, davalılardan ...'na gıyabi hükmün, usulüne uygun tebliğ edilmediği anlaşılmakla; , gıyabi hükmün, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, 7201 sayılı Tebligat Kanunu'nda düzenlenen tebliğ yollarına başvurularak, dosya içeriğinde bulunan dava dilekçesinin davalıya usulüne uygun tebliğ edildiği adrese
+(... Mah. ... Cad. No:... ... Apt. ...) tebliğinin sağlanmasını takiben, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi yollamasıyla Hukuk Usulü Muhakemeleri Kanunu'nun 426/E ve F maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.11.2013 gününde oybirliğiyle karar verildi.
