@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/9491 E. , 2013/20702 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ... 2. İş Mahkemesi’nce verilen 22.02.2013 günlü ve 2011/402 Esas ve 2013/103 Karar sayılı hükmün temyizen incelenmesi davacı avukatı tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Davacının 5510 sayılı Kanun’un geçici 8. Maddelerinde öngörülen sürelerde Kuruma bir tescil veya borçlanma talebi bulunup bulunmadığı ve Kurum tarafından ne gibi bir işlem yapıldığının ve davacıya ait vergi kayıtları ilgili yerlerden sorularak, gelen belgeler Kurumdan celbedildikten gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 08.11.2013 gününde oybirliğiyle karar verildi.
