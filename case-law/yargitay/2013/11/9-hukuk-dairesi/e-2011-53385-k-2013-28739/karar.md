@@ -1,0 +1,29 @@
+9. Hukuk Dairesi 2011/53385 E. , 2013/28739 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA :Davacı, kıdem tazminatı ile fazla mesai ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalılardan .... avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+A) Davacı İsteminin Özeti:
+Davacı vekili dava dilekçesinde özetle; davacının 13.10.2001 tarihinde davalı şirket işyerinde mutfak elemanı olarak çalışmaya başladığını, fazla çalışma ücretlerinin ödenmemesi nedeniyle 23.05.2006 tarihinde iş akdini haklı nedenle feshettiğini, fazla çalışma ücretlerinin ödenmesi istenmesine karşın ödenmediğini, işyerinde yaz-kış sabah saat 07.00' de işbaşı yapılıp akşam saat 19.00'a kadar çalışıldığını, günde 4 saat fazla çalıştığını iddia ederek kıdem tazminatı ve fazla çalışma ücreti alacaklarının davalıdan tahsilini talep etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili cevap dilekçesinde özetle; davacının hak ve alacaklarının zamanaşımına uğradığını, davacının 21.05.2006 tarihinde izne ayrıldığını, 06.06.2006 tarihinde işbaşı yapması gerekirken 06, 07, 08, 09.06.2006 günlerinde mazeretsiz olarak işe gelemediği için devamsızlığı nedeniyle iş akdinin 09.06.2006 tarihinde feshedildiğini, haricen yapılan araştırmada davacı yıllık izinde iken başka bir firma ile görüşme yaptığının tespit edildiğini, çekilen ihtarname ile bu eyleminin sadakat ve özen yükümlülüğüne aykırı olduğunun davacıya bildirildiğini, davacının fazla çalışmaya ilişkin beyanlarının asılsız ve hayatın olağan akışına aykırı olduğunu, ücret bordrolarını ihtirazı kayıt koymaksızın imzaladığını, ileri sürerek davanın reddine karar verilmesini talep etmiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı yasal süresi içinde davalılardan .... avukatı temyiz etmiştir.
+E) Gerekçe:
+1- Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalılardan ... A.Ş. vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- İşçiye, işyerinde çalıştığı sırada verilen ara dinlenme süresi ve fazla çalışma ücretlerinin hesabı konularında taraflar arasında uyuşmazlık bulunmaktadır.
+İşçinin günlük iş süresi içinde kesintisiz olarak hiç ara vermeden çalışması beklenemez. Gün içinde işçinin yemek, çay, sigara gibi ihtiyaçlar sebebiyle ya da dinlenmek için belli bir zamana ihtiyacı vardır.
+Ara dinlenme 4857 sayılı İş Kanununun 68 inci maddesinde düzenlenmiştir. Anılan hükümde ara dinlenme süresi, günlük çalışma süresine göre kademeli bir şekilde belirlenmiştir. Buna göre dört saat veya daha kısa süreli günlük çalışmalarda ara dinlenmesi en az ... beş dakika, dört saatten fazla ve yedi buçuk saatten az çalışmalar için en az yarım saat ve günlük yedi buçuk saati aşan çalışmalar bakımından ise en az bir saat ara dinlenmesi verilmelidir. Uygulamada yedi buçuk saatlik çalışma süresinin çok fazla aşıldığı günlük çalışma sürelerine de rastlanılmaktadır. İş Kanununun 63 üncü maddesi hükmüne göre, günlük çalışma süresi ... bir saati aşamayacağından, 68 inci maddenin belirlediği yedi buçuk saati aşan çalışmalar yönünden en az bir saatlik ara dinlenmesi süresinin, günlük en çok ... bir saate kadar olan çalışmalarla ilgili olduğu kabul edilmelidir. Başka bir anlatımla günde ... bir saate kadar olan (... bir saat dâhil) çalışmalar için ara dinlenmesi en az bir saat, ... bir saatten fazla çalışmalarda ise en az bir buçuk saat olarak verilmelidir.
+İşçi, ara dinlenme saatinde tamamen serbesttir. Bu süreyi işyeri içinde ya da dışında geçirebilir. İşyerinde geçirmesi ve bu süre içinde çalışmaya devam etmesi durumunda ara dinlenmesi verilmemiş sayılır. Ancak işçi işyerinde kalsa bile, ara dinlenmesi süresini serbestçe kullanabilir, bu süre içinde çalışmaya zorlanamaz.
+Ara dinlenmesi için ücret ödenmesi gerekmez. Ancak, bu süre işçiye dinlenme zamanı olarak tanınmamışsa, işçinin normal ücretinin ödenmesi gerekir. Bu sürenin haftalık 45 saati aşan kısmını oluşturması halinde ise, zamlı ücret ödenmelidir.
+Ara dinlenme süreleri kural olarak aralıksız olarak kullandırılır. Ara dinlenmesinin kullandırılması zorunlu ise de, bunun kullanılacağı zamanı belirlemek işverenin yönetim hakkıyla ilgilidir. İşçilerin tamamı aynı anda ara dinlenme zamanını kullanılabileceği gibi, belli bir plan dâhilinde sırayla kullanmaları da mümkündür. Ancak ara dinlenme süresinin, işe, ara dinlenme süresi kadar geç başlama veya aynı süreyle erken bırakma şeklinde kullandırılması doğru olmaz. Ara dinlenme süresinin günlük çalışma içinde belli bir zamanda amaca uygun şekilde kullandırılması gerekir (Yargıtay 9.HD. 17.11.2008 gün 2007/35281 E, 2008/30985 K.).
+İş Kanununa İlişkin Çalışma Süreleri Yönetmeliği’nin 3 üncü maddesinin ikinci fıkrasında, ara dinlenmelerinin iklim, mevsim, yöredeki gelenekler ve işin niteliğine göre yirmi dört saat içinde kesintisiz ... iki saat dinlenme süresi dikkate alınarak verileceği hükme bağlanmıştır. Değinilen maddenin birinci fıkrasında ise, ara dinlenme süresinin çalışma süresinden sayılmayacağı açıklanmıştır.
+Somut olayda hükme dayanak kılınan bilirkişi raporunda davacının günlük 12 saat çalıştığı kabul edilmiş ve günlük 1 saat ara dinlenmesi düşülerek fazla mesai hesaplanmıştır. 11 saati aşan çalışmalarda bir buçuk saat ara dinlemesi düşülerek fazla mesai alacağının hüküm altına alınması gerekirken hatalı tespitler içeren bilirkişi raporuna itibarla hüküm kurulması bozmayı gerektirmiştir.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 08.11.2013 tarihinde oybirliğiyle karar verildi.
