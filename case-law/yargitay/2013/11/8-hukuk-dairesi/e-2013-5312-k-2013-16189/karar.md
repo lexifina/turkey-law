@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2013/5312 E. , 2013/16189 K.
+
+"İçtihat Metni"......
+.......tarih ve 1305 sayılı yazıları ile dava konusu 107 ada 8 sayılı parselin ....... 1986/895 Esas sayılı dosyasıyla davalı olduğu açıklandığı, bu dosyanın görevsizlikle aynı yer ......Mahkemesinin 1994/27 Esas sayılı dosya numarasını almış ise bu dosyanın sonuçlanıp sonuçlanmadığı, sonuçlanmış ve kesinleşmiş ise kadastro sonucu oluşan 107 ada 8 sayılı parsele ait tapu kaydının........... getirtilerek dosyaya eklenmesi, hüküm kesinleşmiş henüz infazı yapılmamış ise tapuda infazı sağlanarak yine tapu kaydının istenilerek dosyaya eklenmesi, yukarıda esas numarasıyla verilen dosyalardan hangisi 107 ada 8 sayılı parselle ilgili ise ve Asliye Hukuktan Kadastro Mahkemesine geçen 1994/27 Esas sayılı dosya olup henüz sonuçlanmamış ise akıbeti konusunda mahkemesinden bilgi istenilmesi, dosyayla birleştirilmesi, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın yerel mahkemeye İADESİNE, 08.11.2013 tarihinde oybirliğiyle karar verildi.
+
+.........
