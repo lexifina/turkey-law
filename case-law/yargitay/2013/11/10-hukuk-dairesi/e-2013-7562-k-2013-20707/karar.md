@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/7562 E. , 2013/20707 K.
+
+"İçtihat Metni"... adına Av. ... ile 1)... 2)... Turizm Tic. Ltd. Şti. 3) Işık Sigorta A.Ş arasındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi'nden verilen 01.02..2012 günlü ve 2011/27-2012/29 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Eldeki davada evvelinden yapılan tebligatın usulüne uygun olmaması nedeniyle davalılardan ... Turizm Tic. Ltd. Şti.'ne gıyabi hükmün Tebligat Kanununun 35. maddesi hükmüne göre tebliği yasal değildir.
+Bu nedenle, gıyabi hükmün anılan limited şirketin Ticaret sicilinde kayıtlı olduğu adresi, araştırılarak; bu adreste , bu mümkün olmazsa gazete ilanı yoluyla yöntemince tebliğ edilerek, yasal temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3.maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra iade edilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.11.2013 gününde oybirliğiyle karar verildi.
