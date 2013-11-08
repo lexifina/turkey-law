@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2013/19155 E. , 2013/20714 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak, ilâmında belirtildiği üzere davanın kabülüne karar vermiştir.
+Hükmün, davalılar vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi Dr. ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+506 sayılı Kanunun 60/G maddesi; malüllük, yaşlılık ve ölüm sigortaları uygulanmasında 18 yaşından önce malüllük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık sürelerinin 18 yaşını doldurdukları tarihte başlamış kabul edileceği, ancak, bu tarihten önceki sürelerin prim ödeme gün sayısına dahil edileceği hükmünü içermekte olup, aynı Kanunun Geçici 54. maddesi kapsamında 01.04.1981 tarihinden önce malullük, yaşlılık ve ölüm sigortalarına tescili bulunmayan ve 03.02.1984 doğum tarihli davacının, 18 yaşını 03.02.2002 tarihinde ikmal ettiği anlaşılmakla; sigortalılık başlangıcı olarak 18 yaşını ikmal ettiği tarihin esas alınması gerektiğinin belirtilmemesi usul ve yasaya aykırı olup bozma sebebidir.
+Ne var ki, bu hususun düzeltilmesi, yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hükmün çalışma sürelerinin tespitine ilişkin ikinci paragrafının son cümlesinden sonra gelmek üzere, “Davacının, 506 sayılı Kanununun 60/G maddesi hükmü uyarınca; sigortalılık başlangıç tarihinin, on sekiz yaşını doldurduğu 03.02.2002 olduğunun tespitine, karar verilen 27.10.1996-22.09.2000 ve 16.05.2002-23.10.2003 tarihleri arasındaki sürelerin sigorta primlerinin, prim ödeme gün sayısının hesabına dahil edilmesi gerektiğinin tespitine” sözcüklerinin eklenmesine ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, 08.11.2013 gününde oybirliğiyle karar verildi.
