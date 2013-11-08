@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2013/11586 E. , 2013/10489 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... Kadastro Mahkemesi’nin 1999/24 Esas, 1999/61 Karar sayılı dosyayla ilgili olarak esas defterinde 18.04.2001 tarihli “kesinleşmekle Tapu Sicil Müdürlüğü’ne gönderildiği” yönündeki şerh gereği tutanağın ve kararın kesinleştiği anlaşılmaktadır. Tapu Sicil Müdürlüğü tarafından anılan ilamın hangi nedenle infaz edilemediğinin araştırılması; yine Dairenin geri çevirme kararı üzerine 26 parsel sayılı taşınmazla ilgili olarak görülen davalardan 1995 yılı öncesine ait dosyası gelmiş olup, 1995 yılındaki kadastro tespiti sonrasına ilişkin dosyası gelmediğinden ... Kadastro Mahkemesi’nin 08.06.1999 tarih ve 1999/24 Esas, 1999/61 Karar sayılı dosyasının tamamının komşu parsellerden de araştırılmak ve özellikle 28 sayılı parselle ilgili dosyaya da bakılmak suretiyle temin edilmesi; bu noksanlıklar tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.11.2013 günü oybirliğiyle karar verildi.
