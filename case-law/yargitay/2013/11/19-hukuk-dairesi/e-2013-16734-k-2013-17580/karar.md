@@ -1,0 +1,9 @@
+19. Hukuk Dairesi 2013/16734 E. , 2013/17580 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+- K A R A R -
+
+Uyuşmazlığın temelde vekalet ilişkisinden kaynaklanmasına ve tarafların sıfatına göre dosyanın temyiz incelemesi Dairemizin görevi dışındadır.
+
+SONUÇ : Yukarıda açıklanan nedenlerle dosyanın temyiz incelemesini yapmakla görevli Yüksek 13.Hukuk Dairesi Başkanlığına gönderilmesine, 08.11.2013 gününde oybirliğiyle karar verildi.
