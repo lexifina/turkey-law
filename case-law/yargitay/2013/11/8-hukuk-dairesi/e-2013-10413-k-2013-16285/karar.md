@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2013/10413 E. , 2013/16285 K.
+
+"İçtihat Metni".........
+.......2007/273 Esas, 2009/273 Karar sayılı ve 06.07.2009 tarihli ilamına konu vasiyetnamenin onaylı örneğinin eklenerek gönderilmesi için dosyanın Yerel Mahkemeye İADESİNE, 11.11.2013 tarihinde oybirliğiyle karar verildi.
+
+.....
