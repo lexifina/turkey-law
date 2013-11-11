@@ -1,0 +1,16 @@
+15. Hukuk Dairesi 2012/7390 E. , 2013/5831 K.
+
+"İçtihat Metni"
+
+Davacı .... arasındaki davadan dolayı .... sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahkemenin gerekçeli kararının davacı vekiline tebliğine dair belge dosya içinde bulunmamaktadır. Davalı vekilince verilen temyiz dilekçesi ise “....” adresine tebliğe çıkarılmış, bu adreste işyerinde daimi çalışan işçisi ....imzasına tebliğ edilmiştir.
+7201 Sayılı Tebligat Kanunu’nun 17. maddesinde: Belli bir yerde devamlı olarak meslek veya sanatını icra edenlerin o yerde bulunmadıkları takdirde tebliğin aynı yerdeki daimi memur veya müstahdemlerinden birine yapılacağı, 20. maddesinde de: 13, 14, 16, 17 ve 18'inci maddelerde yazılı şahısların kendisine tebliğ yapılacak kimsenin muvakkaten başka yere gittiğini belirtmeleri halinde keyfiyetin ve beyanda bulunanın ad ve soyadının tebliğ mazbatasına yazılarak altının beyan yapan tarafından imzalanacağı ve tebliğ memurunun tebliğ evrakını bu kişilere vereceği, bu kişilerin tebliğ evrakını kabule mecbur oldukları, kendisine tebliğ yapılacak kimsenin muvakkaten başka bir yere gittiğini belirten kimse beyanını imzadan imtina ederse tebliğ edenin bu beyanı şerh ve imza edeceği, bu durumda ve tebliğ evrakını kabulden çekinme halinde tebligatın 21. maddeye göre yapılacağı düzenlenmiştir.
+Bu hükümlere göre daimi memur veya çalışanların muhatap adına tebliğ evrakını alma ve tebellüğ etme yetkileri ancak muhatabın tebliğ sırasında adreste bulunmaması, bu durumun ve beyanda bulunanın ad soyadının tebliğ mazbatasına yazılıp altının beyan sahibince imzalanması halinde mümkündür. Tebliğ sırasında muhatap adreste bulunmaktaysa, yani adresten geçici olarak başka bir yere gittiği daimi memur veya müstahdemlerin tebliğ mazbatasındaki imzalı beyanları ile tespit edilmemişse, bu durumda daimi memur veya müstahdemlerin muhatap adına tebliğ evrakını alma ve tebellüğ etme yetkileri yoktur.
+Davalı vekilinin temyiz dilekçesinin tebliğine dair mazbatada, tebligat sırasında muhatabın adreste bulunmadığına dair bir açıklama ve tespit yer almadığı gibi, muhatabın adresten geçici olarak başka bir yere gittiğine dair tebellüğ edenin imzalı beyanı da bulunmadığından yapılan tebligat Kanuna aykırı olup geçersizdir.
+...
+
+Bu nedenle mahkeme kararının davacı vekiline tebliğ edilmişse buna ilişkin belgenin dosya içerisine konulması, tebliğ edilmemişse gerekli tebligat yapılarak cevap süresinin dolmasının beklenmesi ve davalı vekilinin temyiz dilekçesinin davacı vekiline Kanuna uygun şekilde tebliğ edilmesi, tebliğden itibaren yasal sürelerin beklenmesi, temyiz talebinde bulunursa gerekli işlemlerin tamamlanmasından sonra dosyanın Dairemize gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda açıklandığı üzere, mahkemenin gerekçeli kararının davacı vekiline tebliğ edilmişse buna ilişkin belgenin dosya içerisine konulması; tebliğ edilmemişse, mahkemenin gerekçeli kararının ve davalı vekilinin temyiz dilekçesinin davacı vekiline Tebligat Kanunu hükümlerine uygun şekilde tebliğ edilmesi, yasal süresi beklendikten ve temyiz talebinde bulunulursa gerekli işlemler tamamlandıktan sonra incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 11.11.2013 gününde oybirliğiyle karar verildi.
