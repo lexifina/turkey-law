@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15642 E. , 2013/11292 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan (2şer kez) sanıklar ..., ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Aydın 1. Ağır Ceza Mahkemesinden verilen 27.11.2008 gün ve 2007/205 Esas, 2008/283 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan ... vekili ve müşteki ... vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi:
+Kamu davasına usulen katılmayan ve katılma yerine geçecek herhangi bir beyanda bulunmayan mağdur ... ile vekilinin hükmü temyiz etme ... bulunmadığından, 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca temyiz isteminin reddi ile temyiz incelemesinin katılan ...'a yönelik kişiyi hürriyetinden yoksun kılma suçundan verilen hükme yönelik katılan ... vekilinin temyizi ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan, katılan ... vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 11.11.2013 tarihinde oybirliğiyle karar verildi.
