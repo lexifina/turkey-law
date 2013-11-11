@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2013/8299 E. , 2013/9850 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyünde bulunan yaklaşık 15 dönüm yüzölçümündeki taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medenî Kanunun 713. maddesi hükmüne göre adına tescilini istemiştir.
+Mahkemece, davanın kısmen kabulü ile;
+... Köyü, Köy İçi Meşelik Üstü Mevkii, Doğusunda; ... Fındıklığı, Kuzeyinde; ...varisleri, Batı ve Güneyi; Hurmalık Devlet Ormanı ile çevrili 17/05/2012 tarihli krokide (A) ile gösterilen 6321,13 m² miktarlı yerin kısmen bahçe ve fındıklık niteliği ile davacı ... adına TMK'nun 713/1. maddesi gereği tesciline,
+Aynı krokide davacı tarafından talep edilen kesik çizgiler ile belirtilen kısmın Hurmalık Devlet Ormanı sahası içinde kaldığından, bu kısma ilişkin davacının ve davalı Hazinenin tescil talebinin reddine (zaten devlet ormanı içerisinde bulunduğundan bu kısma ilişkin Hazinenin tescil isteği konusunda karar verilmemiştir),
+karar verilmiş, hüküm davalı Hazine vekili tarafından davacı adına tescile karar verilen (A) bölümüne yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tescili istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 28.08.1992 tarihinde ilânı yapılıp kesinleşen orman kadastrosu ve 2/B uygulaması bulunmaktadır. Genel arazi kadastrosu işlemi 1956 yılında yapılmış ve kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+Mahkemece yapılan keşifte dinlenen orman, ziraat ve yerel bilirkişiler, çekişmeli yerin % 50-60 eğimli olup, davacı tarafından otlak olarak kullanıldığını, üzerinde orman bitki örtüsü bulunmadığını, 1959 tarihli memleket haritası ve hava fotoğraflarında orman sayılmayan yer olduğunu açıklamışlardır. Dava konusu taşınmazın davacı tarafından otlak olarak kullanıldığı söylenmiş, ancak ne şekilde kullanıldığı tam olarak açıklanmamıştır. Sadece hayvan otlatılarak kullanılan yerlerdeki zilyetlik, ekonomik amaca uygun zilyetlik olmadığından hukuken korunamaz. Bu nedenle, ziraat bilirkişi, mahallli bilirkişi ve tanıklarla tekrar keşif yapılarak, taşınmazın davacı tarafından ne şekilde kullanıldığı araştırılmalı, mahalli bilirkişi ve tanıklara zilyetlik durumu ayrıntılı olarak açıklattırılmalı, davacının ekip-biçmek gibi bir zilyetliği olup olmadığı araştırılmalı, ziraat bilirkişiden taşınmazın toprak yapısı, eğimi, kaç yıl önce imar ve ihya edildiği ve tarımda kullanılıp kullanılmadığı konusunda ayrıntılı rapor alınmalı ve ulaşılacak sonuca göre bir hüküm kurulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazine vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 11.11.2013 günü oy birliğiyle karar verildi.
