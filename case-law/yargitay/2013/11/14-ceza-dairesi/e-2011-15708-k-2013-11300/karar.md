@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15708 E. , 2013/11300 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Mersin 4. Asliye Ceza Mahkemesinden verilen 28.01.2009 gün ve 2008/1087 Esas, 2009/5 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar hakkında 5237 sayılı TCK.nın 109/2. maddesinden verilen hapis cezasının 109/3-b madde gereğince bir kat artırılması gerekirken yarı oranında artırım yapılarak ve bu miktar üzerinden de 62. madde gereğince takdiri indirimin uygulanmak suretiyle eksik ceza tayini karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 11.11.2013 tarihinde oybirliğiyle karar verildi.
