@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2013/26365 E. , 2013/35237 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 5. İcra Hukuk Mahkemesi
+TARİHİ : 24/06/2013
+NUMARASI : 2013/836-2013/836
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine genel haciz yoluyla ilamsız takip başlatıldığı, borçlunun şikayet yoluyla İcra Mahkemesi'ne yaptığı başvuruda, örnek 7 ödeme emrinin tebliğ edildiği adres ve tebligatı alan A. Ç.ile ilgisinin bulunmadığını belirterek ödeme emri tebliğ tarihinin düzeltilmesini istediği, Mahkemece şikayetin kabul edilerek tebliğ tarihinin düzeltilmesine karar verildiği anlaşılmaktadır.
+7201 Sayılı Tebligat Kanunu'nun bilinen adrese tebligatı düzenleyen 10. maddesinin 1. fıkrasına göre; tebligat muhatabın bilinen en son adresinde yapılır. 6099 Sayılı Yasa'nın 3. maddesi ile eklenen aynı maddenin 2. fıkrasına göre ise, bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat bu adrese yapılır.
+Somut olayda; takip konusu alacağın dayanağı olan ve alacaklı ile ....... İnş.Mad.Med.San.DışTi. A.Ş. Arasında imzalanan kira sözleşmesinde, usulsüz tebligat şikayetinde bulunan borçlu M. K.'nın mütesilsil borçlu olarak imzasının bulunduğu, adı geçen borçlunun sözleşmedeki adresinin de “....... Blok No:....” olarak beyan edildiği, sözleşmenin 16. maddesinde beyan edilen adresin tebligat adresi olduğunun kabul ve taahhüt edildiğinin hüküm altına alındığı, örnek 7 ödeme emrinin, borçlunun adres kayıt sistemi adresi dışında ve bilinen en son adresi olan bu adrese 02.05.2012 tarihinde “Tebligat adreste muhatabn işe gittiğini beyan eden ve aynı çatı altında birlikte çalışan ehil ve reşit işçisi A. Ç. imzasına tebliğ edildiği” açıklaması ile yapılan tebligatta usulsüz bir yön bulunmamaktadır.
+O halde mahkemce şikayetin reddine karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11.11.2013 gününde oybirliğiyle karar verildi.
