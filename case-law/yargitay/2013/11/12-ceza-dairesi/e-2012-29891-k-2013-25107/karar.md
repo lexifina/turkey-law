@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/29891 E. , 2013/25107 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğinin tehlikeye sokma
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; mahalli Cumhuriyet savcısının sair temyiz itirazlarının reddine, ancak;
+11/02/2010 günü saat 19:30'dan sonra arkadaşları ile alkol alan sanığın, idaresindeki otomobil ile şehir merkezinde dolaştığı sırada, saat 23: 25 sıralarında istasyon caddesi girişindeki trafik ışıklarından yolun karşısına geçmekte olan yayaların yanından hızlı geçtiği sırada, yayalardan ...'in bağırması üzerine aracını durdurarak yayaların yanına gelmesi sonrasında kavga çıktığı, daha sonra olay yerinden ayrılan sanık hakkında şikayette bulunulması üzerine polisin sanığın aracını takibi sırasında "DUR" ihtarına uymayarak DSİ kavşağında kırmızı ışık ihlali yaptıktan sonra,... çevre yoluna girerek yolun trafiğe kapalı kısmındaki kum yığınına çarpıp aracın durması sonucu yakalandığı, 12/02/2010 günü 01: 42'de yapılan ölçümde sanığın 59 promil alkollü olduğunun tespit edildiği, sanığın alkol almaya başladığı zaman ile ölçümün yapıldığı zaman aralığının uzunluğu, olay yakalama tutanağında sanığın “DUR” ihtarına uymayarak kırmızı ışık ihlali yaptığının belirtilmiş olması ve sanığın kalabalık bir yaya grubunun trafik ışıklarından geçtiğini gördüğünü beyan etmiş olması karşısında, alkollü olan sanığın, yayaların yanından hızla geçmek sureti ile yayaların can güvenliğini tehlike düşürecek şekilde ... kullanması nedeni ile yüklenen suçun unsurlarının oluştuğu gözetilmeksizin delillerin taktirinde yanılgıya düşülmek suretiyle ve sanığın beraatine hükmolunması,
+İsabetsiz olup, mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 11/11/2013 tarihinde oybirliğiyle karar verildi.
