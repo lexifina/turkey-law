@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2013/13521 E. , 2013/14172 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 14.05.2012 gününde verilen dilekçe ile tapu kaydında kimlik bilgilerinin düzeltilmesi istenmesi üzerine yapılan yargılama sonunda; davanın kabulüne dair verilen 20.06.2012 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Dava, tapu kaydındaki kimlik bilgilerinin nüfus kaydına uygun olarak düzeltilmesi istemine ilişkindir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı vekili temyiz etmiştir.
+1- Dava konusu 898 ada 5 parsel sayılı taşınmazın 1/2 paylı maliki ... oğlu ...'in kimlik bilgilerinin "..." soyadı eklenmek suretiyle "...: oğlu" olarak düzeltilmesinde her hangi bir usulsüzlük bulunmadığı anlaşıldığından davalı vekilinin buna yönelik temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2- Davalı vekilinin hükümle ilgili diğer temyiz itirazlarına gelince; mahkemece dava konusu 898 ada 5 parsel sayılı taşınmazın diğer 1/2 paylı maliki ... karısı ...'nin kimlik bilgilerinde düzeltme yapılmış ise de dosya içerisindeki İçişleri Bakanlığı Nüfus ve Vatandaşlık İşleri Genel Müdürlüğünden gelen cevabi yazıya göre Safade'nin nüfus kaydının olmadığı anlaşılmaktadır.
+Tapuda kimlik bilgileri düzeltilmesine ilişkin davalarda amaç tapu kayıtlarını nüfus kaydına uygun hale getirmektir. Dosya içindeki belgelerden ...'nın nüfusa kayıtlı olmadığı anlaşılmaktadır. Nüfus Hizmetlerinin Uygulanmasına İlişkin Yönetmeliğin 72. maddesinde belirtildiği üzere; nüfusta kaydı bulunmayanların ölüme ilişkin resmi veya özel sağlık kurumları veya kamu kurum ve kuruluşlarının kayıtlarına dayanılarak düzenlenmiş herhangi bir ölüm kaydı bulunmadığı takdirde nüfus kütüklerine tescilin yapılması kanunen mümkün değildir. Nüfusa kaydedilmeden ölmüş veya herhangi bir nedenle nüfusta kaydı bulunmayan kişilerin tapu kaydındaki kimlik bilgilerinin düzeltilmesi mümkün değil ise de bu gibi durumlarda tapu malikinin davacıların murisi ile aynı kişi olduğunun ispatlanması halinde "çoğun içerisinde az da vardır" kuralı gereğince bu yönde bir "tespit kararı" verilmelidir.
+Somut olayda; davacının murisi "... karısı...'nin" nüfus kaydına ulaşılamadığına göre kimlik bilgilerinin de düzeltilmesi mümkün değildir. Ancak davacı ... kaydında intikal yaptırmak amacıyla bu davayı açtığına göre dava konusu 898 ada 5 parsel sayılı taşınmazın 1/2 paylı maliki "... karısı Safade" ile davacının büyükbabası ...'ın eşi Sefade'nin aynı kişi olduğunun tespitine" şeklinde bir tespit hükmü kurulması gerekirken " : ... annesi" olarak düzeltilmesine karar verilmesi doğru görülmemiş, bu nedenle hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda (1). bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2). bentte açıklanan nedenlerle hükmün BOZULMASINA, 11.11.2013 tarihinde oybirliği ile karar verildi.
