@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2013/17242 E. , 2013/20880 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalıların vekilleri tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalıların vekillerinin sair temyiz itirazlarının reddi gerekir.
+2-Davanın yasal dayanağı 506 sayılı Yasanın 79/10. maddesi olup bu tür sigortalı hizmetlerin tespitine ilişkin davaların, kamu düzeniyle ilgili olduğu ve bu nedenle de özel bir duyarlılıkla ve özenle yürütülmesinin zorunlu ve gerekli bulunduğu açıktır. Bu çerçevede, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde resen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+Mahkemece, bozma ilamına uyularak karar verilmiş ise de, bozma ilamının gereği tam olarak yerine getirilmemiştir.
+Eldeki dava dosyasına konu olayda, talebe konu 11.03.2007-21.12.2007 tarihleri arasındaki döneme yönelik mahkemece yapılan araştırma ve inceleme, hüküm kurmaya yeterli ve elverişli değildir. Mahkemece, dinlenen tanık beyanlarına
+göre hüküm kurulmuş ise de, tanıkların bu döneme yönelik çalışma olgusu konusundaki beyanları, soyut nitelikte olup herhangi bir somut veriye dayanmadığı görülmektedir. Mahkemece, davacının çalıştığı işyerinin 11.03.2007-21.12.2007 tarihleri arasındaki Kurum nezdindeki dönem bordroları celp edilerek, dava konusu dönemde davacı ile birlikte çalışan ve işverenin bordrolarında kayıtlı kişiler ile aynı yörede komşu veya benzeri işleri yapan başka işverenler ve bu işverenlerin çalıştırdığı bordrolara geçmiş kişiler resen saptanarak, çalışmaların varlığı ve süresi yönünden bilgi ve görgülerine başvurulmalı, yargılama sürecinde dinlenen tanık anlatımlarının değerlendirilmesinde iş yerinin kapsamı, kapasitesi ile işin ve işyerinin niteliği nazara alınmalı, uyuşmazlık konusu husus, hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde çözümlenip, deliller hep birlikte değerlendirilip takdir edilerek, varılacak sonuca göre bir karar verilmelidir.
+Mahkemece bu maddi ve hukuki olgular göz önünde tutulmaksızın, eksik inceleme sonucu, yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalıların vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ...'e iadesine, 11.11.2013 gününde oybirliğiyle karar verildi.
