@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/11707 E. , 2013/10606 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında ... tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+... sonucu ... Köyü çalışma alanında bulunan 381 ada 147, 341 ada 6, 382 ada 1 ve 453 ada 5 parsel sayılı sırasıyla 213,48, 109,50, 948,74, 125,82 metrekare yüzölçümündeki taşınmazlar, ... sırasında doğal sit alanı içinde kalmaları nedeniyle ... adına tespit ve tescil edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların tapu kayıtlarının iptali ile davacı ... adına tapuya tesciline, taşınmazların 3. derece doğal sit alanında kaldıklarının tapunun beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Çekişmeli parsellerin tarım arazisi olduğu, taşınmazlar üzerindeki zilyetliğin tespit tarihine kadar çekişmesiz, aralıksız ve malik sıfatıyla 20 yılı aşan bir süre devam ettiği, 3402 sayılı ... Kanunu'nun 14. maddesinde öngörülen kazandırıcı zamanaşımı zilyetliği ile mülk edinme şartlarının gerçekleştiği mahkemece mahallinde yapılan keşif, uygulama, dinlenen yerel bilirkişi ve tanık beyanları, düzenlenen teknik bilirkişi raporu ile belirlenmiştir. Delillerin takdiri mahkemeye ait olup takdirde de bir isabetsizlik bulunmamaktadır. Bu nedenlerle ve kararda yazılı diğer gerekçelere göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 11.11.2013 gününde oybirliği ile karar verildi.
