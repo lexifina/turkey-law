@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2012/2758 E. , 2013/26051 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2010/138054
+MAHKEMESİ : Ankara 5. Asliye Ceza Mahkemesi
+TARİHİ : 22/12/2009
+NUMARASI : 2008/1217 (E) ve 2009/1476 (K)
+SUÇ : Konut dokunulmazlığını ihlal etme, hakaret
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Konut dokunulmazlığını ihlal etme suçundan 5237 sayılı TCK.nun 116/1. maddesi uyarınca temel cezanın altı aydan az olamayacağı gözetilmeden, üç ay hapis şeklinde eksik ceza belirlenmesi,
+2- Ceza yasasında, hapis cezası ile adli para cezasının seçenekli yaptırım olarak öngörüldüğü durumlarda mahkemece, öncelikle hapis ya da adli para cezasının neden seçildiğine ilişkin yasal ve yeterli gerekçe gösterilmeli,daha sonra ise alt ve üst sınırları arasında yasal ve yeterli gerekçe gösterilerek temel ceza belirlenmelidir.
+Somut olayda sanığa yüklenen suç hakaret suçu olup, hakaret suçunun düzenlendiği 5237 sayılı TCK.nun 125/1. maddesinde, hapis ve adli para cezası olarak öngörülen seçenekli yaptırımlardan neden hapis ya da adli para cezasına hükmedildiğinin yasal ve yeterli gerekçesi gösterilip, daha sonra hükmedilen hapis ya da adli para cezasının alt ve üst sınırı arasında temel cezanın belirlenmesinde yasal ve yeterli gerekçe gösterilmesi gerekirken, yalnızca hapis cezasının alt ve üst sınırı arasında temel cezanın belirlenmesine ilişkin gerekçe gösterilmesi,
+3- Yargıtay Ceza Genel Kurulu’nun 03.02.2009 tarih ve 2008/11-250 Esas- 2009/13 Karar sayılı kararında da kabul edildiği gibi, hükmün açıklanmasının geri bırakılmasına karar verilmesinde, mahkemece kanaat verici basit bir araştırma ile belirlenecek maddi zararların esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği, dosya içerisindeki bilgi ve belgelerin incelenmesinde katılanın yüklenen hakaret ve konut dokunulmazlığını ihlal etme suçları sebebiyle uğradığı bir zarar bulunmadığı gibi herhangi bir tazminat isteminin de bulunmadığı ve adli sicil kaydına göre sabıkasız olduğu anlaşılan sanık hakkında, 5271 sayılı CYY.nın 231.maddesinin 6.fıkrasının (b) bendinde belirtilen “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” koşulunun oluşup oluşmadığı
+değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi ve Yargıtay denetimine elverişli olacak şekilde takdirin gerekçelerinin kararda gösterilmesi gerekirken, “zararın giderilmemesi koşuluna işaret eden CMK.nun 231/6-c koşulunun yerine getirilmemesi” biçimindeki yasal ve yeterli olmayan gerekçe ile sanık hakkında hakaret ve konut dokunulmazlığını ihlal etme suçlarından kurulan mahkumiyet hükümlerinin açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık M.. K..'in temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı isteme aykırı olarak (BOZULMASINA), 5320 sayılı Yasanın 8/1 maddesi yollamasıyla 1412 sayılı CMUK.nun 326/son maddesi uyarınca, konut dokunulmazlığını ihlal suçundan yeni hüküm kurulurken bozma öncesi hükmolunan yaptırımın (cezanın) ve sonuçlarının ağırlaştırılamayacağı kuralının gözetilmesine, 11/11/2013 tarihinde oybirliğiyle karar verildi.
