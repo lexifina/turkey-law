@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/5270 E. , 2013/6957 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen genel kurul kararının iptali davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 11.03.2013 gün ve 2013/397 Esas, 2013/1434 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davacı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Davacı vekili, müvekkilinin üyesi olduğu davalı kooperatifin 05.03.2011 tarihli genel kuruluna ilişkin çağrı kararının üç kişilik yönetim kurulunun iki üyesi tarafından alındığını, aynı yönetim kurulunun seçimine ilişkin önceki genel kurulun tescil edilmediğini, söz konusu genel kurulda usulsüz bir şekilde ek ödeme yükümlülüğünün kabul edildiğini ileri sürerek, 05.02.2011 tarihli genel kurul toplantısının iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı tarafın iddialarının genel kurulda alınan kararların iptaline sebep olmayacağını savunarak, davanın reddine karar verilmesini istemiştir.
+Mahkemece, iddia, savunma, toplanan deliller, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; üç kişiden oluşan yönetim kurulunun bir üyesinin istifa etmesi ve yedek üyelerin de görevi kabul etmemesi nedeniyle yönetim kurulunun usulüne göre teşekkül etmeden genel kurulu toplantıya çağırmasının usulsüz olduğu, davalı kooperatifin merkezinin ... olmasına rağmen toplantının ... ili, ... ilçesinde yapılmasının doğru olmadığı ve üyelere ek ödeme yükümlülüğü getiren kararın 3/4 çoğunlukla alınmadığı, geçersiz çağrıya istinaden kooperatif merkezi dışında yapılan genel kurul toplantısının yok hükmünde olduğu, bu hususun mahkemece re’sen gözetilmesi gerektiği gerekçesiyle, davanın kabulü ile 05.03.2011 tarihli genel kurul toplantısında alınan kararların yok hükmünde olduğunun tespitine dair verilen karar, Dairemizin 11.03.2013 tarih ve 2013/397 Esas, 2013/1434Karar sayılı ilamı ile bozulmuştur.
+Bu kez, davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme isteminin REDDİNE, takdiren 218,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, alınması gereken harç peşin yatırldığından yeniden harç alınmasına yer olmadığına, 11.11.2013 tarihinde oybirliğiyle karar verildi.
