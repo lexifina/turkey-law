@@ -1,0 +1,10 @@
+(Kapatılan)14. Ceza Dairesi 2011/20749 E. , 2013/11313 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ..., kişiyi hürriyetinden yoksun kılma ve hakaret suçlarından sanık ...'in yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Şişli 9. Asliye Ceza Mahkemesinden verilen 07.05.2009 gün ve 2006/1322 Esas, 2009/479 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar ... ve ... müdafii ile sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükümlerin incelenmesinde;
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık... ve sanıklar ... ile ... müdafiin yerinde görülmeyen temyiz itirazının reddiyle hükümlerin ONANMASINA,
+Sanık ... hakkında hakaret suçundan kurulan hükmün incelenmesine gelince;
+Dosyada bulunan mesaj gönderim belgelerine göre, sanık tarafından yollandığı iddia edilen hakaret içeren mesajların 14.11.2005 tarihinde gönderildiği, müştekinin TCK.nın 73/1 maddesinde belirtilen altı aylık süre geçtikten sonra 17.07.2006 tarihinde şikayetçi olduğu gözetilmeden düşme kararı yerine mahkûmiyet hükmü kurulması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususta yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, sanık hakkındaki kamu davasının 5237 sayılı TCK.nın 73 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca DÜŞMESİNE,
+Hakimler ve Savcılar Yüksek Kurulunun 12.07.2011 gün ve 233 sayılı Kararı ile Şişli adli teşkilatı kapatıldığından dosyanın İstanbul 32. Asliye Ceza Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.11.2013 tarihinde oybirliğiyle karar verildi.
