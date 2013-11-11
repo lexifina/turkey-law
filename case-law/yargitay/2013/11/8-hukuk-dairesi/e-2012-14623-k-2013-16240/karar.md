@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2012/14623 E. , 2013/16240 K.
+
+"İçtihat Metni"......
+Dosyadaki bilgi ve belgelerden; dava konusu parselin çevresinde bulunan 200 ada 6 parsel sayılı taşınmazın halen davalı olduğu, aynı ada 10 sayılı parselin ise, hükmen dava dışı..........ve müşterekleri adına tescil edildiği, çevre parsellerden 200 ada 5 ve 8 sayılı parsellerin tapu kayıtları ile varsa dayanak belgelerinin istenilmediği anlaşılmaktadır. Yukarıda ada ve parsel numarası yazılı taşınmazların tapu kayıtları, kadastro tutanakları varsa dayanak belgeleri ile 6 ve 10 parsel sayılı taşınmazlara ilişkin dava dosyalarının istenilerek dosya içerisine konulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın yerel mahkemeye İADESİNE, 11.11.2013 tarihinde oybirliğiyle karar verildi.
+
+......
