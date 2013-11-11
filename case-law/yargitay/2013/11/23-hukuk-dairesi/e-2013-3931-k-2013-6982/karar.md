@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/3931 E. , 2013/6982 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili Av. ... gelmiş davacı tarafından gelen olmadığından onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+Davacı vekili, yüklenici müvekkili ile davalı arsa sahibi arasında akdedilen arsa payı karşılığı inşaat sözleşmesi gereğince müvekkilinin edimlerini yerine getirerek inşaatı tamamladığını, kaba inşaat bittiğinde müvekkiline verilmesi gereken % 65 oranına tekabül eden tapudaki hissenin halen devredilmediğini ileri sürerek, davalı adına kayıtlı taşınmazın % 65 oranındaki hissesinin tapusunun iptali ile davacı adına tesciline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının edimlerini yerine getirmediğini, inşaatın iki kez durdurulduğunu, eksiklikleri müvekkilinin tamamlayarak binayı oturulur hale getirdiğini savunarak, davanın reddine karar verilmesini istemiştir.
+Mahkemece, iddia, savunma, toplanan deliller, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacının edimini yerine getirdiği, sözleşmenin yürürlükte olduğu, sözleşmeye göre davalının, kaba inşaat tamamlandığında tapunun % 65 oranındaki hisse miktarının davacı adına tescilini sağlamakla yükümlü olduğu, davalının itirazlarını ayrı bir dava ile ileri sürebileceği gerekçesiyle, davanın kabulü ile dava konusu taşınmazdaki davalı hissesinin % 65’ine tekabül eden 325/1254 hisse tapusunun iptali ile davacı adına tapuya tesciline, diğer hisselerin buna göre terakimine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 11.11.2013 tarihinde oybirliğiyle karar verildi.
