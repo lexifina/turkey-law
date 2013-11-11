@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/16560 E. , 2013/16433 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet,
+Temyiz isteminin reddi
+
+5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 311. maddesi hükmüne göre, eski hale getirme istemiyle birlikte temyiz talebinde de bulunulması halinde inceleme merciinin Yargıtay'ın ilgili dairesi olduğundan, hukuki dayanaktan yoksun olan mahkemenin 13.06.2011 gün ve 2011/40 sayılı sanığın temyiz talebinin reddine ilişkin değişik iş kararı kaldırılarak yapılan incelemede; sanığın, mahkemesinde sorgusunun yapıldığı 01.03.2007 günlü oturumda bildirdiği en son adresine, adli mercilerce daha önce tebligat yapılmamış olması, bu adresin 7201 sayılı Tebligat Kanununun 35/son maddesi kapsamında sayılan adreslerden olmadığı, ayrıca bu adresin anılan Yasa maddesinde belirtilen adreslerden olduğuna ilişkin bir tespitin de bulunmaması nedeniyle her ne kadar Tebligat Kanununun 35. maddesi uyarınca yapılan tebligat geçersiz ise de, sanığın mahkemenin açıklanan nedenle usulsüz kesinleşen mahkumiyet kararı sebebiyle Bakırköy Metris 1 nolu Kapalı Ceza İnfaz Kurumuna 16.02.2009 tarihinde alındığı Tebligat Kanununun 32. maddesinde “tebliğ usulüne aykırı yapılmış olsa bile, muhatabı tebliğe muttali olmuş ise muteber sayılır." hükmü uyarınca sanığın ilgili kararı 16.02.2009 tarihinde öğrendiğinin kabulü ile yasal süresinden sonra 31.05.2011 tarihinde temyiz ettiği anlaşıldığından, vaki temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 317. maddesi uyarınca istem gibi REDDİNE, 11.11.2013 gününde oybirliğiyle karar verildi.
