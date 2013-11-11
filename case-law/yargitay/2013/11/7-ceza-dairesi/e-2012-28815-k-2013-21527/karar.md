@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2012/28815 E. , 2013/21527 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı yasaya aykırılık
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Her ne kadar mahkemece, soruşturma aşamasında Tübitak Mam Laboratuvarından alınan raporda suça konu akaryakıtın marker seviyesinin geçersiz çıkmasına rağmen kovuşturma aşamasında Tübitak Ume'ye gönderilen numune üzerine yaptırılan inceleme sonucunda ulusal marker seviyesinin geçerli çıktığı belirlenen bilirkişi raporuna itibar edilerek sanığın beraatine karar verilmiş ise de, mahkemece hükme esas alınan Tübitak Ume'nin 13.04.2011 tarihli raporuna konu A-... numaralı numune alma tutanağının, suça konu akaryakıt hakkındaki A-... seri numaralı numune alma tutanağı ile bağdaşmadığı, söz konusu A-.... numaralı tutanağın mahkemece dosyaya getirtilen ve suç tarihi 29.12.2009 olan, sanık hakkında aynı suçtan yürütülüp KYOK kararı verilen Niğde Cumhuriyet Başsavcılığı'nın 2009/7368 sayılı soruşturma evrakı içerisinde yer aldığı cihetle, 13.04.2011 tarihli Tübitak Ume raporunun suça konu akaryakıtla ilgisinin bulunmadığı, Tübitak Mam Laboratuvarından alınan dava konusu motorinle ilgili A014694 seri numaralı numuneye ilişkin 02.02.2010 tarihli raporda ürünün marker seviyesinin geçersiz ve teknik düzenlemelere aykırı olduğunun bildirilmesi karşısında sanığın üzerine atılı suçun sübut bulduğu gözetilmeden, mahkumiyeti yerine yazılı gerekçelerle beraat kararı verilmesi,
+Yasaya aykırı, o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca hükmün BOZULMASINA, 11.11.2013 tarihinde oybirliğiyle karar verildi.
