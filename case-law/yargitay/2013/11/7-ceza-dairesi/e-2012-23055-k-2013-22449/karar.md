@@ -1,0 +1,18 @@
+7. Ceza Dairesi 2012/23055 E. , 2013/22449 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 1918 sayılı kanuna muhalefet
+
+HÜKÜM : Sanık ... hakkında açılan kamu davasının TCK.nun 96/1.maddesi uyarınca ölüm nedeniyle ortadan kaldırılmasına, diğer sanıklar hakkında açılan kamu davalarının TCK.nun 102/4 ve 104/2. maddeleri uyarınca zamanaşımı nedeniyle ortadan kaldırılmasına
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan vekilinin sanık ... hakkında kurulan hükme yönelik temyiz incelemesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA;
+Katılan vekillinin sanık ... hakkında kurulan hükme yönelik temyiz talebinin incelemesinde;
+UYAP'tan alınan güncellenmiş nüfus kayıt örneğine göre sanığın, hükümden sonra 06.02.2008 tarihinde vefat ettiği anlaşıldığından 5237 sayılı TCK.nun 64.maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı yasanın 8.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA,
+Katılan vekilinin sanıklar ........................... ... hakkında kurulan hükme yönelik temyiz incelemesinde;
+Suç tarihi olan 05.04.1999 itibariyle hüküm tarihinde 765 sayılı TCK.nun 102/3 ve 104/2 maddesinde öngörülen zamanaşımı süresinin dolmadığı gözetilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan idare vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca hükmün BOZULMASINA, ancak zamanaşımını kesen en son işlem olan sanıklar savunmalarının alındığı 2002 tarihi itibariyle temyiz inceleme gününde suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/3.maddesinde öngörülen zamanaşımı tamamlanmış bulunduğundan ve bu husus yeniden yargılamayı gerektirmediğinden sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle ORTADAN KALDIRILMASINA,
+Katılan vekilinin sanıklar ..., ......................................a yönelik temyiz incelemesine gelince;
+Sanıklar hakkında teşekkül oluşturmak suretiyle kaçakçılık yaptıklarından bahisle iddianame düzenlendiği gözetilerek, 31.03.2007 tarihinde yürürlüğe giren, 5607 sayılı yasanın 3/7 ve 4/1.maddelerinde ifadesini bulan suça temas ettiği ve bu suçun yaptırımının da altı yıldan onsekiz yıla kadar hürriyeti bağlayıcı ceza olarak öngörüldüğüne nazaran, belirtilen eylemi için suç tarihinde yürürlükte bulunan 1918 sayılı yasanın 27/1.maddesinde, 10 yıldan 15 yıla kadar hürriyeti bağlayıcı ceza ve 19.07.2003 tarihinde yürürlüğe giren 4926 sayılı yasanın 5/1.maddesinde de 2 yıldan 6 yıla kadar hürriyeti bağlayıcı ceza öngörüldüğü, 4926 sayılı yasada belirtilen ceza miktarının sanıklar lehine olduğu cihetle, olayda dava zamanaşımının da 765 sayılı TCK.nun 102/3 ve 104/2.maddelerinde öngörülen 15 yıllık süreye tabi bulunduğu ve suç tarihinden itibaren anılan maddelerde öngörülen zamanaşımı süresinin henüz tahakkuk etmediği gözetilmeden, olayda teşekkülün oluşup oluşmadığı tartışılmaksızın, yazılı şekilde davanın zamanaşımı nedeniyle ortadan kaldırılmasına karar verilmesi,
+Yasaya aykırı, katılan idare vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca istem gibi BOZULMASINA, 11.11.2013 gününde oybirliğiyle karar verildi.
