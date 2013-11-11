@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2013/8290 E. , 2013/16336 K.
+
+"İçtihat Metni"......
+Takip hukuku açısından incelenmesine gerek duyulan ve dosya içerisinde tam olarak bulunmayan....... 2009/6574 Esas sayılı takipte yapılan 02.05.2012 tarihli haciz tutanağının bir örneğinin ilgili dosyasından temin edilerek evraka eklenmesi ve ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Yerel Mahkemeye İADESİNE, 11.11.2013 tarihinde oybirliğiyle karar verildi.
+
+......
