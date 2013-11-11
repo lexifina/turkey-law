@@ -1,0 +1,7 @@
+(Kapatılan)22. Hukuk Dairesi 2012/27162 E. , 2013/23961 K.
+
+"İçtihat Metni"MAHKEMESİ :... Mahkemesi
+
+Y A R G I T A Y K A R A R I
+Temyiz süresi içinde temyiz defterine kaydedilen, ancak temyiz harç ve gideri yatırılmayan veya eksik yatırılan temyiz isteminde, harç ve temyiz giderlerinin yatırılması için 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesi yollaması ile aynı Kanun'un 426/D maddesi gereğince işlem yapılması ve ilgili tarafa 7 günlük kesin süre verilerek muhtıra tebliğ edilmesi, kesin süre içinde eksik harç veya gider yatırılmadığı takdirde ilgili tarafın temyiz başvurusu yapmamış sayılmasına karar verilmesi gerekir. Kesin süre içinde temyiz harç ve gideri yatırılmayan kararlar kesinleşmiş olur.
+Somut uyuşmazlıkta, mahkeme kararı her ne kadar süresinde temyiz edilmiş ise de, davalı tarafından temyiz harcının eksik yatırıldığı ve bu nedenle mahkemece usulüne uygun olarak davalıya temyiz harç ve giderini yatırması için 7 günlük kesin süre verildiği, aksi halde temyiz isteminden vazgeçmiş sayılacağının ihtar edildiği ve bu hususları içeren muhtıranın davalı vekiline 19.06.2012 tarihinde tebliğ edildiği, ancak eksik harcın yatırılmadığı ve kararın kesinleştiği anlaşıldığından, 6100 sayılı Kanun'un geçici 3/1. maddesi yollaması ile 1086 sayılı Kanun'un 432 ve 426. maddeleri uyarınca davalının temyiz başvurusu yapmamış sayılmasına, bu nedenle temyiz isteminin REDDİNE, nispi temyiz harcının istek halinde ilgiliye iadesine, 11.11.2013 gününde oybirliğiyle karar verildi.
