@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2013/14174 E. , 2013/17676 K.
+
+"İçtihat Metni"Davacı ... Suları San. ve Tic. A.Ş. vek. Av. ... ile davalı ... - ... Dağt. Pazl. vek. Av. ... arasında görülen dava hakkında ... 6. Asliye Ticaret Mahkemesinden verilen 12.12.2012 gün ve 2011/348 E. - 2012/637 K. sayılı hükmün bozulmasına ilişkin Dairemizin 12.06.2013 gün ve 2013/7429 E. - 2013/10994 K. sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, takdiren 219.00 TL. para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 11.11.2013 gününde oybirliğiyle karar verildi.
