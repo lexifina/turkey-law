@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2013/4262 E. , 2013/5837 K.
+
+"İçtihat Metni"
+Davacılar 1-... 2-... 3-... 4-... ile davalılar 1-.... davada davacı ... ile davalılar 1-....2-... 3-... arasındaki davadan dolayı .... Hukuk Hakimliğince verilen 14.04.2011 gün ve...hükmü onayan Dairemizin 12.09.2012 gün ve ... ilamı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş, eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Asıl ve birleşen davalar kat karşılığı inşaat sözleşmesinden kaynaklanan sözleşmenin feshi, el atmanın önlenmesi, tapudaki şerhin terkini, tazminat taleplerine ilişkin olup, mahkemece sözleşmenin feshine, tapudaki şerhin terkinine, el atmanın önlenmesine dair verilen karar davalıların temyizi üzerine Dairemizce 12.09.2012 tarih .... sayılı ilâmıyla onanmış bu ilâma karşı davalılar tarafından karar düzeltme talebinde bulunulmuştur.
+Dosyanın incelenmesinde davalılar vekili olan .... 24.05.2011 tarihli dilekçesi ile vekillikten çekildiği, Dairemizce duruşma gününün davalı asillere tebliğ edilmesi gerekirken istifa eden vekile tebligat çıkarıldığı, bu vekile tebligatın yapılamaması üzerine dosyanın duruşmadan çıkarılarak incelemenin evrak üzerinde yapıldığı, bu suretle temyiz talebinde bulunan davalıların savunma hakkının maddi hata sonucu kısıtlandığı anlaşılmıştır.
+Bu durumda davalıların karar düzeltme talebine ilişkin dilekçeleri maddi hatanın düzeltilmesi niteliğinde görülerek kabulü ile Dairemizin onama ilâmının kaldırılmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan sebeplerle Dairemizin 12.09.2012 tarih ....sayılı onama ilâmının kaldırılmasına, Dairemizin bu esas numarasının kapatılıp dosyanın yeni esas numarasına kaydı ile taraflara duruşma günü tebligatı çıkarılıp duruşma ile ilgili diğer usuli işlemlerin tamamlanması için dosyanın kaleme iadesine, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalılara geri verilmesine, 11.11.2013 gününde oybirliğiyle karar verildi.
