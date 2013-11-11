@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/15524 E. , 2013/16447 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanığın sahte kimlik kullanarak şirketi kurduğu, bu şirket adına çek defteri aldığı, 4563457 seri nolu çeki keşide ederek piyasaya sürdüğü ve ... ile ...tarafından ...'a yapılan alışveriş neticesinde verildiğinin iddia olunması, sanığın sahte nüfus cüzdanı ile hesap açtırdığını, aldığı çekleri ise Aksaray metrosunda çaldırdığını savunması, bankanın 28.12.2005 tarihli cevabi yazısında çek hakkında ödeme yasağı ve ihtiyati tedbir kararının bulunmadığının belirtilmesi karşısında, gerçeğin kuşkuya yer bırakmayacak biçimde belirlenebilmesi bakımından, sanığın bahse konu hırsızlık olayı ile ilgili bir müracaatının bulunup bulunmadığı tespit edilerek, ... ve ...hakkında dolandırıcılık suçundan açılan davanın akıbeti araştırılıp mümkünse mevcut dava ile birleştirilmesi, aksi halde özetinin duruşma tutanağına geçirilip, bu davayı ilgilendiren onaylı örneklerinin intikal ettirilmesi, adı geçen kişiler tanık olarak dinlenilerek sanığı tanıyıp tanımadıkları, çeki kimden ne şekilde ele geçirdikleri hususları da ayrıntılı olarak sorularak toplanan tüm deliller birlikte değerlendirilip sonucuna göre hukuki durumun takdir ve tayini gerekirken eksik inceleme sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, Cumuhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 11.11.2013 gününde oybirliğiyle karar verildi.
