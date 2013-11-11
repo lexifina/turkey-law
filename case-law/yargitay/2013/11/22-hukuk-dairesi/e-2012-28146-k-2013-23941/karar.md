@@ -1,0 +1,31 @@
+(Kapatılan)22. Hukuk Dairesi 2012/28146 E. , 2013/23941 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+DAVA : Davacı, kıdem ve ihbar tazminatı, yıllık izin ücreti, genel tatil ve işsizlik ödeneği alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı, ... sözleşmesinin haksız şekilde işverence feshedildiğini ileri sürerek, kıdem ve ihbar tazminatları ile izin, genel tatil ve işsizlik ödeneği alacaklarını istemiştir.
+Davalı Cevabının Özeti:
+Davalı, davacının işten ayrılırken ibraname imzalayarak işvereni ibra ettiğini ve ödenmeyen işçilik alacağı bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davalının ... sözleşmesini fesihte haksız olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı temyiz etmiştir.
+Gerekçe:
+Taraflar arasında düzenlenen ibranamenin geçerliliği olup olmadığı uyuşmazlık konusudur.
+İbra sözleşmesi, İsviçre Borçlar Kanunu’nun 115. maddesinde düzenlendiği halde, halen yürürlükte olan 818 sayılı Borçlar Kanunu’nda bu yönde bir düzenlemeye yer verilmemiştir. Türk Hukukunda ibra sözleşmesi 01.07.2012 tarihinde yürürlüğe girecek olan 6098 sayılı Borçlar Kanunu’nda düzenlenmiş olup, kabul edilen Kanun'un 132. maddesine göre “Borcu doğuran işlem kanunen veya taraflarca belli bir şekle bağlı tutulmuş olsa bile borç, tarafların şekle bağlı olmaksızın yapacakları ibra sözleşmesiyle tamamen veya kısmen ortadan kaldırılabilir”.
+İbranameyle ilgili olarak daha önemli bir düzenleme 6098 sayılı Kanun’un 420. maddesinde yer almıştır. 01.07.2012 tarihinde yürürlüğe girecek olan sözü edilen hükme göre “İşçinin işverenden alacağına ilişkin ibra sözleşmesinin yazılı olması, ibra tarihi itibarıyla
+sözleşmenin sona ermesinden başlayarak en az bir aylık sürenin geçmiş bulunması, ibra konusu alacağın türünün ve miktarının açıkça belirtilmesi, ödemenin hak tutarına nazaran noksansız ve banka aracılığıyla yapılması şarttır. Bu unsurları taşımayan ibra sözleşmeleri veya ibraname kesin olarak hükümsüzdür.
+Hakkın gerçek tutarda ödendiğini ihtiva etmeyen ibra sözleşmeleri veya ibra beyanını muhtevi diğer ödeme belgeleri, içerdikleri miktarla sınırlı olarak makbuz hükmündedir. Bu hâlde dahi, ödemelerin banka aracılığıyla yapılmış olması zorunludur.
+İkinci ve üçüncü fıkra hükümleri, destekten yoksun kalanlar ile işçinin diğer yakınlarının isteyebilecekleri dâhil, hizmet sözleşmesinden doğan bütün tazminat alacaklarına da uygulanır”.
+6098 sayılı Kanun’un 420. maddesinde ... sözleşmesinin sona ermesinden bir ay içinde yapılan sözleşmelere geçerlilik tanınmayacağı bildirilmiştir. Aynı maddede alacağın bir kısmının ödenmesi şartına bağlı ibra sözleşmeleri (ivazlı ibra) ancak ödemenin banka kanalıyla yapılmış olması halinde geçerli sayılmıştır. 4857 sayılı ... Kanunu’nun 19. maddesinde feshe itiraz bakımından bir aylık hak düşürücü süre öngörülmüş olmakla feshi izleyen bir ay içinde işçinin işe iade davası açma hakkı bulunmaktadır. Bu noktada feshi izleyen bir aylık süre, işçinin eski işine dönüp dönmeyeceğinin tespiti bakımından önemlidir. O halde feshi izleyen bir aylık sürede işverenin olası baskılarını azaltmak ... güvencesinin sağlanması için de gereklidir. Geçerli ve haklı neden iddialarına dayanan fesihlerde dahi ibraname düzenlenmesi için feshi izleyen bir aylık sürenin beklenmesi gerekir. Bir aylık bekleme süresi kısmi ibra açısından işçinin bir kısım işçilik alacaklarının ödenmesinin bir ay süreyle gecikmesi anlamına gelse de temelde işçi yararına bir durumdur. Hemen belirtelim ki bir aylık bekleme süresi ibra sözleşmelerinin düzenlenme zamanı ile ilgili olup ifayı ilgilendiren bir durum değildir. Başka bir anlatımla işçinin fesih ile muaccel hale gelen kıdem tazminatı, ihbar tazminatı ve izin ücreti gibi haklarının ödeme tarihi bir ay süreyle ertelenmiş değildir.
+6098 sayılı Kanun’un ilgili maddesinde işverence yapılacak olan ödemelerin banka yoluyla yapılması zorunluluğunun getirilmesi de ödemeye dair ispat sorunlarını ortadan kaldırabilecektir. Sözü edilen kanuni düzenleme sadece işçinin alacaklı olduğu durumlar için işçi yararına kısıtlamalar öngörmektedir. İşverenin cezai şart ve eğitim gideri talep ettiği yine işçinin vermiş olduğu zararın tazminine dair uygulamalarda ve hatta sebepsiz zenginleşme hükümleri çerçevesinde işçinin işverene borçlu olduğu durumlarda, taraflar, herhangi bir sınırlamaya tabi olmaksızın işçinin borçlarını ibra yoluyla sona erdirebilirler.
+Sözü edilen hüküm 01.07.2012 tarihinde yürürlülüğe girmiş olup belirtilen tarihten sonra düzenlenen ibra sözleşmeleri için yasal koşulların varlığı aranmalıdır. Başka bir anlatımla 6098 sayılı Kanun’un yürürlüğe girmediği dönem için ibranamenin geçerliliği sorunu, Dairemizin konuyla ilgili ilkeleri çerçevesinde değerlendirilmelidir. Feshi izleyen bir aylık süre içinde ibraname düzenlenememesi ve ödemelerin banka kanalıyla yapılması zorunluluğu 01.07.2012 tarihinden sonra düzenlenecek ibra sözleşmeleri için geçerlidir.
+Miktar içeren ibra sözleşmelerinde ise alacağın tamamen ödenmiş olması durumunda borç ifa yoluyla sona ermiş olur. Buna karşın kısmi ödeme hallerinde ibraya değer verilmemekte ve yapılan ödemenin makbuz hükmünde olduğu kabul edilmektedir. Miktar içeren ibranamenin çalışırken alınmış olması makbuz etkisini ortadan kaldırmaz.
+Somut olayda, davacı tarafından imzalanarak işverene verilen ibraname 6098 sayılı Kanun yürürlüğe girmeden önce düzenlenmiş olup, 6098 sayılı Kanun'daki kanuni şartları
+taşıması aranmayacağından, miktar içeren ibranamede yazan miktarın makbuz hükmünde olduğu değerlendirilerek, hüküm altına alınan alacaklardan mahsup edilmesi gerekir. İbranamenin makbuz hükmünde olduğu düşünülmeden ve ibranamede yazan miktarlar mahsup edilmeden sonuca gidilmesi hatalı olup bozmayı gerektirmiştir.
+Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 11.11.2013 tarihinde oybirliğiyle karar verildi.
