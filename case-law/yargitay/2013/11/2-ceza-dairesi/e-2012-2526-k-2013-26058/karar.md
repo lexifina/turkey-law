@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2012/2526 E. , 2013/26058 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇLAR : Hakaret ve kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+I- Sanık ... hakkında hakaret suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteğinin incelenmesinde:
+Sanığın daha önce kasıtlı bir suçtan mahkum olduğu anlaşıldığından hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan 5271 sayılı CYY.nın 231/6.maddesinin (a) bendinde yazılı “kasıtlı bir suçtan mahkum olmama” koşulunun bulunmaması nedeniyle sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Sanığın adli sicil kaydındaki Ürgüp Sulh Ceza Mahkemesinin 01.02.2006 günlü 2005/222 Esas-2006/40 Karar sayılı ilamı ile hükmolunan adli para cezasının miktarı itibariyle 1412 sayılı CMUK.nun 305. maddesi gereğince kesin nitelikte olduğu ve aynı Yasanın 305/ son maddesi gereğince tekerrüre esas olmayacağının gözetilmemesi,
+2- 5275 sayılı Yasanın 108/4. maddesi uyarınca denetim süresini belirleme yetkisinin koşullu salıverme kararını verecek mahkemeye ait olduğu gözetilmeden ,cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilen sanık hakkında cezanın infazından sonra bir yıl süre ile denetimli serbestlik tedbiri uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, ancak bu aykırılığın aynı kanunun 322.maddesine göre düzeltilmesi mümkün olduğundan, tekerrüre esas başka sabıkası bulunduğu anlaşıldığından " sanığın adli sicil kaydındaki Ürgüp Asliye Ceza Mahkemesinin 28.07.2005 gün ve 2005/66-184 esas - karar sayılı ilamının tekerrüre esas olması nedeniyle 5237 sayılı TCK.nun 58/6-7 maddesi uyarınca sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra sanık hakkında denetimli serbestlik tedbiri uygulanmasına" karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 5320 sayılı Yasanın 8/1 maddesi yollamasıyla 1412 sayılı CMUK.nun 326/son maddesi uyarınca, 5275 sayılı Yasanın 108/2. maddesi ne göre tekerrür sebebiyle koşullu salıverme süresine eklenecek sürenin belirlenmesinde, daha önce tekerrüre esas alınan Ürgüp Sulh Ceza Mahkemesi ilamındaki ceza miktarının aşılamayacağının gözetilmesine,
+II- Sanık ... hakkında kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteğinin incelenmesinde:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Hükümden sonra, 08/02/2008 tarihli Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5728 sayılı yasanın 562 maddesi ile değişik 5271 sayılı CMK.nun 231.maddesi uyarınca bu maddenin 6. fıkrasına 25/07/2010 tarihinde yürürlüğe giren 6008 sayılı yasanın 7. maddesi ile eklenen cümle de gözetilerek; hükmolunan cezanın tür ve süresine göre hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı istem gibi (BOZULMASINA), 11/11/2013 tarihinde oybirliğiyle karar verildi.
