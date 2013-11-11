@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2013/14319 E. , 2013/19215 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 18.02.2013 gün ve 2012/26443 Esas - 2013/2257 Karar sayılı ilama karşı davalı vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R -
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre davalı vekilinin aşağıdaki bent kapsamı dışında kalan sair karar düzeltme istekleri HUMK'nun 440. maddesinde yazılı nedenlerin hiçbirisine uymadığından yerinde değildir. Ancak;
+2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca davanın dört ay içinde sonuçlandırılmadığı gözetilerek tespit edilen bedele faiz işletilmesi gerektiği anlaşılmakla davalı vekilinin karar düzeltme isteminin bu nedenle kabulüne, Dairemizin 18.02.2013 gün ve 2012/26443-2013/2257 onama kararının kaldırılmasına karar verildikten sonra işin esasının incelenmesinde,
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine, dava konusu taşınmazın davalılar adına olan tapu kaydının iptali ile yol olarak terkinine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içinde sonuçlandırılmadığından, tespit edilen bedele yasal faiz uygulaması gerektiğinden,
+Gerekçeli kararın hüküm fıkrasının kamulaştırma bedelinin tespitine ilişkin paragrafının sonuna (tespit edilen kamulaştırma bedeline 03.04.2011 tarihinden karar tarihine kadar yasal faiz uygulanmasına) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacı idareden peşin alınan temyiz, davalıdan peşin alınan temyiz ve karar düzeltme harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 11.11.2013 gününde oybirliğiyle karar verildi.
