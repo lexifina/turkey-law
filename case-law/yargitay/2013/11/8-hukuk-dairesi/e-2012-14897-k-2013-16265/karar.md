@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2012/14897 E. , 2013/16265 K.
+
+"İçtihat Metni".....
+..... 2009/140-209 Esas ve Karar sayılı kararı ile dava konusu 492 ada 28, 33 ve 42 parsel sayılı taşınmazların kayıt malik adlarının tapuda .......... olarak düzeltilerek tapuya bu şekilde kayıt ve tesciline karar verilmiştir. Bu hüküm uyarınca yeni duruma göre oluşan tapu kayıtları dosya arasında bulunmamaktadır. Anılan parsellere ait yeni tapu kayıtlarının ilk tesisinden itibaren tüm revizyonlarının bulunduğu yerden getirtilerek dosya arasına konulması ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın Yerel Mahkemeye GÖNDERİLMESİNE, 11.11.2013 tarihinde oybirliğiyle karar verildi.
+
+........
