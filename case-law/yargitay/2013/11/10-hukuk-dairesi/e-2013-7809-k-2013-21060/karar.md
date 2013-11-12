@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2013/7809 E. , 2013/21060 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, taraflar avukatlarınca temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanunî gerektirici sebeplere ve özellikle; 12.03.2006 tarihinde meydana gelen trafik-iş kazası sonucu yaşamını yitiren sigortalının hak sahiplerine bağlanan gelirlerin tahsili yönündeki talebe ilişkin davanın yasal dayanağı, 506 sayılı Yasanın 26. maddesi olup, Anayasa Mahkemesinin 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve E: 2003/10, K: 2006/106 sayılı Kararı ile 26. maddedeki “sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptaline karar verilmesi, 26. maddedeki anılan cümlenin iptali ile Kurumun rücu hakkının yasadan doğan kendine özgü ve sigortalı yada hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında, Mahkemece; davanın yasal dayanağının 5510 sayılı Yasanın 21. maddesi olarak gösterilmesi ve hükümde tartışılması isabetsiz bulunmakla birlikte; bu isabetsizliğin sonuca etkisinin bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalıdan alınmasına, 12.11.2013 gününde oybirliği ile karar verildi.
