@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/11017 E. , 2013/10630 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ..... Köyü çalışma alanında bulunan 206 ada 73 parsel sayılı 5465,76 metrekare yüzölçümündeki taşınmaz, sit alanı içerisinde kaldığı belirtilerek tarla vasfı ile Hazine adına tespit ve tescil edilmiştir. Davacı ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak, taşınmazın adına tescili talebi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın davacı ... adına tesciline, beyanlar hanesinde taşınmazın 3. derece doğal sit alanı içerisinde kaldığının gösterilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Çekişmeli parselin tarım arazisi olduğu, taşınmaz üzerindeki zilyetliğin tespit tarihine kadar çekişmesiz, aralıksız ve malik sıfatıyla 20 yılı aşan bir süre devam ettiği, 3402 sayılı Kadastro Kanunu'nun 14. maddesinde öngörülen kazandırıcı zamanaşımı zilyetliği ile mülk edinme şartlarının gerçekleştiği mahkemece mahallinde yapılan keşif, uygulama, dinlenen yerel bilirkişi ve tanık beyanları, düzenlenen teknik bilirkişi raporu ile belirlenmiştir. Delillerin takdiri mahkemeye ait olup takdirde de bir isabetsizlik bulunmamaktadır. Bu nedenlerle ve kararda yazılı diğer gerekçelere göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 12.11.2013 gününde oybirliği ile karar verildi.
