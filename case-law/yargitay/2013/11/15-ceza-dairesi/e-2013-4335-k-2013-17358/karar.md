@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2013/4335 E. , 2013/17358 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+... Yedek Parça Yapı Malzeme Tekstil Temizlik Maddeleri Orman Ürünleri İç ve Dış Ticaret Limited Şirketi müdürü ve yetkili temsilcisi olan sanığın, şikayetçi ile kereste alım satımı konusunda sözleşme düzenlediği, sözleşme gereği kereste bedelinin %10'u olan 325 TL'nin şirket hesabına yatırılması gerektiğinden şikayetçinin, kardeşi olan tanık ...'i parayı yatırması için sanık ile birlikte bankaya gönderdiği, sanığın parayı kendisinin yatırabileceğini söyleyerek, tanıktan aldığı 325 TL'yi kendi adına şirket hesabına yatırdığı ve dekontun açıklama kısmına şikayetçinin adını yazdırmadığı, durumu daha sonra fark eden şikayetçinin, sanığı arayıp hata olduğunu bildirdiği halde, sanığın halledeceğini söyleyerek bir süre şikayetçiyi oyaladıktan sonra, parayı iade etmediği gibi keresteleri de teslim etmediğinin iddia olunması karşısında, sanığın eyleminin 5237 sayılı TCK'nın 158/1-h maddesinde öngörülen “tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında işlediği dolandırıcılık” suçunu oluşturup oluşturmadığına ilişkin delilleri takdir ve tartışmanın üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, duruşmaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu nedenle, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, sonuç ceza miktarı yönünden aynı kanunun 326/son maddesi uyarınca kazanılmış hakların gözetilmesine, 12/11/2013 tarihinde oy birliğiyle karar verildi.
