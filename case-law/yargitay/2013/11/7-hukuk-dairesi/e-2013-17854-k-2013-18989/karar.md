@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/17854 E. , 2013/18989 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, süresi içinde Yargıtayca duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle, duruşma için tebliğ edilen 12.11.2013 günü belirlenen saatte temyiz eden davalı ... İnş.Taah.San.Tic.A.Ş. vekili Av.... geldi, karşı taraftan gelen olmadı. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle bilirkişi raporunda hesap edilen brüt tutarların hüküm altına alınmış ve kararda yasal kesintilerin infazda nazara alınmasına yer verilmiş olmasına göre davalı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalıya yükletilmesine, 12.11.2013 tarihinde oybirliğiyle karar verildi.
