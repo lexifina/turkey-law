@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/8964 E. , 2013/11333 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından sanıklar ..., ..., ... ve ...’ün yapılan yargılamaları sonunda; atılı suçlardan beraatlerine dair Kemalpaşa 1. Asliye Ceza Mahkemesinden verilen 16.02.2012 gün ve 2010/341 Esas, 2012/66 Karar sayılı hükümlerin Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurun adresinden ayrıldığı gerekçesiyle iade edilen gerekçeli kararın mağdure tebliğ edildiğine dair dosya içeriğinde herhangi bir bilgi ve belgeye rastlanmadığından varsa, söz konusu belgelerin eklenmesi, aksi taktirde anılan tebligat noksanlığının giderilmesi ile tebellüğ belgelerinin ve verildiği taktirde temyiz dilekçesinin eklenmesinden sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.11.2013 tarihinde oybirliği ile karar verildi.
