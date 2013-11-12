@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2013/22800 E. , 2013/16522 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1, 62, 51/1, 3, 7. maddeleri uyarınca erteli 1 yıl 8 ay hapis cezası ile cezalandırılmasına ilişkin.
+
+1- 31.07.2008 tarihinde kolluk görevlilerinin yaptığı yol kontrolünde ele geçen trafik belgesinde yer alan araç muayenesindeki tarihler üzerindeki yapılan değişikliğin çıplak gözle göründüğüne dair tutanak tutulduğu, dosyaya getirtilen suça konu belgenin heyetçe yapılan gözleminde, tarihler üzerinde değişiklik yapıldığının açıkça görülebildiği ve belgenin ibrazında bu hususun dikkat çekeceği anlaşılmakla; belgede yer alan tarihlerdeki tahrifata göre aldatma kabiliyetinin bulunmadığı gözetilmeden; yetersiz olan belge aslı üzerindeki gözleme ve kriminal polis laboratuvarı raporuna dayanılarak aldatma yeteneği bulunduğunun kabulü ile yazılı şekilde mahkumiyet hükmü kurulması;
+Kabule göre de;
+2- Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 03.02.2009 gün ve 2008/250-13 sayılı kararında açıklandığı üzere, hükmün açıklanmasının geri bırakılmasına ilişkin 5271 sayılı CMK.nun 231/6-c madde ve bendinde işaret olunan zarar kavramının, kanaat verici basit bir araştırma ile belirlenebilir, ölçülebilir maddi zararlara ilişkin olup, zarar koşulunun ancak zarar suçlarında dikkate alınması gereken bir unsur olduğu, suça konu motorlu araç trafik belgesinde yer alan aracın muayenesine ilişkin bölümün sahte olarak düzenlenmesi şeklinde gerçekleşen eylemde; zarar suçundan söz edilemeyeceğinin anlaşılması karşısında yasal ve yeterli olmayan gerekçe ile sanık hakkında CMK'nun 231. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+3- Adli emanette kayıtlı suça konu belgenin dosyada delil olarak saklanması yerine müsaderesine karar verilmesi,
+4- Ertelenen hapis cezası kısa süreli olmadığı halde, kasten işlenen bir suçtan dolayı hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanması gereken 5237 sayılı TCK'nun 53. maddesinde yazılı hak yoksunluklarına karar verilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, CMUK.nun 325. maddesi uyarınca bozmanın gerekçesine göre hükmü temyiz etmeyen sanık Sami Güngör'e de sirayetine, 12.11.2013 gününde oybirliğiyle karar verildi.
