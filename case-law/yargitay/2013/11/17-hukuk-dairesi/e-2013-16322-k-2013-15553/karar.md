@@ -1,0 +1,14 @@
+(Kapatılan)17. Hukuk Dairesi 2013/16322 E. , 2013/15553 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacılar vekili ile davalı ... ve Kade İnş Ltd Şti vekili tarafından temyiz edilmesi Üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada desteklerinin öldüğünü belirterek, davacılar için 1.000 TL destek ve 100.000'er TL manevi tazminatın limit dahilinde davalılardan tahsiline karar verilmesini talep etmiştir.
+Davalılar vekilleri davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; destek tazminatı isteminin reddine, manevi tazminat isteminin kısmen kabulü ile, davacılar için 10.000'er TL manevi tazminatın kaza tarihinden işleyecek yasal faizi ile davalı ... ve Kade İnş Ltd'den müştereken tahsiline karar verilmiş; hüküm, davacılar vekili ile davalı ... ve Kade İnş Ltd Şti vekili tarafından temyiz edilmiştir.
+1-Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre davalı ... ve Kade İnş Ltd şti vekilinin tüm, davacılar vekilinin ise aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan destekten yoksun kalma ve manevi tazminat istemine ilişkindir.
+Mahkemece manevi tazminat isteminin kısmen kabulüne karar verilmiştir. Borçlar Kanunu’nun 47. maddesi hükmüne göre hakimin özel halleri göz önüne alarak manevi tazminat adı ile hak sahibine verilmesine karar vereceği para tutarının
+adalete uygun olması gerekir. Tazminatın amacı zarara uğrayanda bir huzur duygusu doğurmaktır. Somut olayda, tarafların kusur oranı, davacıların yaşı, tarafların ekonomik ve sosyal durumu, duyulan acı gibi nedenler dikkate alındığında, davacılar için hükmedilen manevi tazminat miktarı, duyulan acıyı, çekilen sıkıntıyı hafifletebilecek düzeyde değildir. Hükmedilen manevi tazminat miktarı az olup daha üst düzeyde manevi tazminat takdiri gerekir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı ... ve Kade İnş Ltd Şti vekilinin tüm, davacılar vekilinin sair temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, aşağıda dökümü yazılı 1.069,20 TL kalan onama harcının temyiz eden davalılar ... ve Kade İnş. Ltd. Şti'nden alınmasına ve peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 12.11.2013 gününde oybirliğiyle karar verildi.
