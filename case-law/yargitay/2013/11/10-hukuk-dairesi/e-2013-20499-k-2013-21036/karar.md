@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/20499 E. , 2013/21036 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... İnş. San. ve Tic. A.Ş. adına Av. ... 2-... 3-... arasındaki dava hakkında ... 11. İş Mahkemesinden verilen 14.11.2012 günlü ve 2007/237-2012/601 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılardan ... ve ...'a gıyabi hüküm, Tebligat Kanunu'nun 29. maddesi gereği ilanen tebliğ edilmiş olması karşısında, bazı maddeleri dışında 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanun ile değişik, 7201 sayılı Tebligat Kanunu’nun 10. ve 21. maddeleri gözetilerek adı geçen davalılara gıyabi hükmün tebliğ edilmesi gereği için oluşturulan, Dairemizin, 10.9.2013 gün ve 2013/ 1123-15839 sayılı geri çevirme kararının yerine getirilmediğ anlaşılmakla;
+Davalılardan ... ve ...'a gıyabi hüküm, Tebligat Kanunu'nun 10 ve özellikle 21. maddeleri dikkate alınarak, tebliğ için dosyanın mahalline GERİ ÇEVRİLMESİNE, 12.11.2013 gününde oy birliği ile karar verildi.
