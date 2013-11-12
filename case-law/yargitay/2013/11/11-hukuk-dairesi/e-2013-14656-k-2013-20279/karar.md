@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2013/14656 E. , 2013/20279 K.
+
+"İçtihat Metni"
+MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 16/02/2013 gün ve 2011/119-2012/21 sayılı kararı bozan Daire’nin 15/04/2013 gün ve 2012/7046-2013/7231 sayılı kararı aleyhinde davalı şirket vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkillerinin “FRUTTİ+ŞEKİL” ibare ve biçimli 32.sınıftaki ürünleri içeren tanınmış markaların sahibi olduğunu, davalının müvekkillerinin tanınmışlık vasfı taşıyan markalarına iltibas, tecavüz ve haksız rekabet oluşturacak nitelikte 32. sınıftaki mallar için "TAMEK FRUITY" ibareli marka tescil başvurusunda bulunduğunu, başvuruya her iki müvekkilinin itiraz ettiğini, itirazlarının reddine dair YİDK 'in 2011/M-1259 sayılı kararının iptalini ve davalı adına tescilli markanın hükümsüzlüğü ile sicilden terkinini talep ve dava etmiştir.
+Davalılar vekilleri, ayrı ayrı davanın reddini istemişlerdir.
+Mahkemece, toplanan kanıtlara göre, davacıların FRUTTİ+ŞEKİL ibare ve biçimli markalarıyla, davalının "TAMEK FRUITY" ibare ve biçimli başvurusu arasında biçim, düzenleme ve tertip tarzı itibariyle görsel, sescil ve anlamsal olarak ortalama tüketicileri iltibasa düşürecek derecede bir benzerlik bulunmadığı, davalı markanın asıl ve ayırt edici unsurunun TAMEK sözcüğü olduğu, başvuru konusu "TAMEK FRUITY" ibare ve biçiminden müteşekkil işaretin bir tasarım içermediği, bu nedenle davacı markalarındaki şekillere yanaştığından da söz edilemeyeceği, kurum kararının hukuka uygun olduğu gerekçesiyle davanın reddine dair tesis edilen karar, davacılar vekillerinin temyizi üzerine, Dairemizce ilamda belirtilen nedenlerle bozulmuştur.
+Davalı şirket vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı şirket vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı şirket vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyen davalı şirketten alınarak Hazine’ye gelir kaydedilmesine, 12/11/2013 tarihinde oybirliğiyle karar verildi.
