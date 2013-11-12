@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2012/18364 E. , 2013/17560 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... vdl aleyhine 26/07/2005 gününde verilen dilekçe ile haksız fiil nedeniyle tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 06/04/2012 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılardan ... vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 12/11/2013 duruşma günü için yapılan tebligat üzerine temyiz eden davalı vekili Avukat ... geldi, karşı taraftan davacı adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dava, haksız fiil nedeniyle uğranılan zararın tazmini istemine ilişkindir. Mahkemece dava kısmen kabul edilmiş, kararı davalılardan ... temyiz etmiştir.
+Davacı, davalılardan küçük ...'ün av tüfeği ile kendisini yaralaması nedeniyle maddi ve manevi tazminat istemiştir.
+Yerel mahkeme, olayda ev başkanının sorumluluğuna göre davalı ...'ün ev başkanı olduğunu kabulle aleyhine hüküm kurmuştur.
+Ev başkanının sorumluluğu TMK'nun 369. maddesinde düzenlenmiş olup kanunun ikinci kitabında yer almaktadır. Aile Mahkemelerinin Kuruluş ve Yargılama Usullerine Dair 4787 Sayılı Kanun'un 4/1. maddesi gereğince TMK'nun ikinci kitabından üçüncü kısım hariç olmak üzere (TMK md 118-395,5133 sayılı kanun md 2-3) kaynaklanan bütün davaların Aile Mahkemesinde bakılacağı hüküm altına alınmıştır. Şu durumda dava konusu uyuşmazlığın Aile Mahkemesinde çözümleneceği gözetilerek görevsizlik kararı verilmesi gerekirken işin esasına girilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle davalı ... yararına BOZULMASINA, bozma nedenine göre diğer yönlerin şimdilik incelenmesine yer olmadığına ve davalı ... yararına takdir olunan 990,00 TL duruşma avukatlık ücretinin davacıya yükletilmesine, temyiz eden davalıdan peşin alınan harcın istek halinde geri verilmesine 12/11/2013 gününde oybirliğiyle karar verildi.
