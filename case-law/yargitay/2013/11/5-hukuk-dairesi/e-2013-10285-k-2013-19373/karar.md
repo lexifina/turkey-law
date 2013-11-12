@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2013/10285 E. , 2013/19373 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi 3-...
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtay’ca incelenmesi davacı idare ile davalılardan ... v.... vekillerince verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 12.11.2013 günü usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden taraf vekillerinin yokluklarında incelemenin evrak üzerinden yapılmasına karar verilerek dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş, hüküm; davacı idare vekili ile davalılardan ... vd. vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor hüküm kurmaya elverişli değildir. Şöyle ki;
+1)Dava konusu taşınmaz arsa niteliğindedir. Kamulaştırma Kanununun 11/1-g maddesi uyarınca, arsalara kamulaştırma gününden önceki özel amacı olmayan satışlara göre değer biçilmesi gerekir.
+Hükme esas alınan bilirkişi raporunda, getirtilen emsallerin satışlarının vergi ve harçtan kaçınmak için düşük gösterildiği açıklandıktan sonra, sonuçta piyasa rayicinden söz edilerek soyut ifadelerle değer biçildiğinden, bu rapora göre hüküm kurulması mümkün değildir. Bu durumda taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi ve bu emsallere göre değer biçilmesi için yeniden oluşturulacak bilirkişi kuruluyla keşif yapılarak sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi, doğru olmadığı gibi,
+2)Karar tarihinden sonra öldüğü anlaşılan ...’ın mirasçılarının davaya dahil edilmesi gerektiği ve
+3)2942 sayılı Kamulaştırma Kanununun 10. maddesine, 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içinde sonuçlandırılamadığından, belirlenen kamulaştırma bedeline dört aylık sürenin bitim tarihinden itibaren geçin süre için faiz yürütülmesi gerektiğinden,
+Mahkeme kararının açıklanan nedenlerle davacı idare vekili ile davalılardan ... vd. vekilinin temyiz itirazları doğrultusunda BOZULMASINA, temyiz eden davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 12.11.2013 gününde oybirliğiyle karar verildi.
