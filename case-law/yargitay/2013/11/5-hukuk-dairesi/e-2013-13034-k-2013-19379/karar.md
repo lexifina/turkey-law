@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2013/13034 E. , 2013/19379 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazların, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazların, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Arsa niteliğindeki taşınmazlara emsal kıyaslaması yapılarak zeminine; resmi birim fiyatları esas alınıp, yıpranma payı da düşülerek yapıya değer biçilmesinde ve taşınmazların niteliği, tamamının yüzölçümleri, geometrik durumları ve enerji nakil hattı güzergahları dikkate alınarak, pilon yeri bedeli irtifak hakkı karşılığının tespiti yöntem itibariyle doğrudur. Ancak;
+1)Dava konusu parsellerin geometrik durumu, yözölçümü ve enerji nakil hattının güzergahı dikkate alınarak irtifak hakkı nedeniyle değer düşüklüğünün taşınmazın tüm değerinin 148 ada 3 parsel sayılı taşınmazda % 1'i 148 ada 16 parsel sayılı taşınmazda ise % 10'u oranında olacağı gözetilmeden, daha yüksek oranda değer düşüklüğü tespit eden rapora göre fazlaya hükmedilmesi doğru olmadığı gibi,
+2)11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen geçici 6. maddesinin 7. fıkrası uyarınca; harç ve vekalet ücretinin bedel tespiti davalarında öngörüldüğü şekilde maktu olarak belirlenmesi gerektiğinden,
+Mahkeme kararının açıklanan nedenlerle davalı idare vekilinin temyiz itirazları doğrultusunda BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 12.11.2013 gününde oybirliğiyle karar verildi.
