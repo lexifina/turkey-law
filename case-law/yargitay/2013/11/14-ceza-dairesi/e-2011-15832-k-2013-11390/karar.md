@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/15832 E. , 2013/11390 K.
+
+"İçtihat Metni"
+
+Hürriyeti tahdit suçundan sanıklar ..., ..., ... ve ...'in bozma üzerine yapılan yargılamaları sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair Akhisar Ağır Ceza Mahkemesinden verilen 16.10.2006 gün ve 2005/268 Esas, 2006/26 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanıklar hakkında kurulan hükümlerde 5237 sayılı TCK.nın 53/1. maddesi gereğince uygulama yapılırken, 53/1-(a), (b), (c), (d) ve (e) bentlerinde belirtilen hakları kullanmaktan yoksunluğun süresinin belirtilmemesi,
+Kanuna aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihetlerin yeniden duruşma yapılmaksızın CMUK.nın 322. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, hükümlerdeki 5237 sayılı TCK.nın 53/1. maddesinin uygulanmasına ilişkin bölüm hükümlerden çıkartılarak, yerine “Sanıkların TCK.nın 53/3. maddesine göre 53/1-c maddesinde yer alan kendi alt soyu üzerindeki velâyet, vesayet ve kayyımlık yetkileri ile haklarından koşullu salıverilme tarihine, 53/1. maddesinde yazılı diğer haklardan 53/2. maddesi gereğince hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmalarına” ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 12.11.2013 tarihinde oybirliğiyle karar verildi.
