@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2013/6130 E. , 2013/21664 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 sayılı yasaya aykırılık
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5237 sayılı TCK'nın 50/2. maddesinde "suç tanımında hapis cezası ile adli para cezasının seçenek olarak öngörüldüğü hallerde, hapis cezasına hükmedilmişse; bu ceza artık adli para cezasına çevrilmez" hükmünün yer aldığı cihetle, 5846 sayılı yasanın 5728 sayılı yasa ile değişik 71/1. maddesinde hapis ve adli para cezasının seçimlik olarak öngörülmüş bulunması karşısında, sanık hakkında bu suçtan dolayı tayin edilen hapis cezasının anılan hükme göre adli para cezasına çevrilemeyeceği ve sanığın daha önceden kasıtlı suçtan mahkum olduğu buna göre de hakkında 5237 sayılı TCK'nın 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanması gerektiği ayrıca bu durumda da seçimlik olarak öngörülen düzenlemede kanunen hükmü zorunlu olan hapis cezasının adli para cezasına dönüştürülemeyeceği gözetilmeden yazılı şekilde karar verilmesi aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Sanığa hükmolunan adli para cezasının taksitle tahsiline karar verilirken 5237 sayılı TCK.nun 52/4, 5275 sayılı yasanın 109 ve bu maddeye dayanılarak çıkarılan Ceza Güvenlik Tedbirlerinin İnfazı Hakkındaki Tüzüğün 51. maddelerine aykırı olarak sanığın aleyhine ve infaz yetkisini de kısıtlar şekilde adli para cezasının hükmün kesinleşmesi tarihinden itibaren taksitlendirilmesine karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322.maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün taksitlendirmeye ilişkin kısmından "hükmün kesinleşmesi tarihinden itibaren" ifadesinin çıkartılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 12/11/2013 gününde oybirliğiyle karar verildi.
