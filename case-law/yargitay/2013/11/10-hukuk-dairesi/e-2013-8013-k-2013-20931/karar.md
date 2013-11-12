@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2013/8013 E. , 2013/20931 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, iş kazası sonucu sürekli iş göremezlik durumuna giren sigortalıya bağlanan gelirlerin 506 sayılı Yasanın 10 ve 26. maddeleri uyarınca tazmini istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı ile davalı avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanunî gerektirici sebeplere ve özellikle, davanın 506 sayılı Yasanın 10. ve 26. maddelerine dayanılarak açılmasına, bu durumda mahkemece her iki maddede öngörülen koşulların oluşup oluşmadığının araştırılıp saptanmasının gerekmesine, her iki madde koşullarının oluştuğunun tespiti halinde Dairemizin yerleşmiş görüşüne göre 10.maddenin, uygulama önceliğinin bulunmasına, somut olayda 26.madde koşullarının gerçekleşmiş olduğu sübuta ermiş ise de, 9 ve 10. madde koşullarının oluşup oluşmadığının araştırılmamasındaki isabetsizliğin davadaki talep ve hükmolunan miktar itibariyle sonuca etkisinin bulunmamasına göre, bu husus bozma sebebi yapılmamıştır.
+2-Davacı Kurum tarafından talep edilen 10.438,65 TL asıl alacak ile dava tarihine kadar işlemiş faiz alacağı 1.044,40 TL olmak üzere toplam 11.483,05 TL’nin tahsiline karar verilmiş olup, kabul edilen toplam alacak miktarı üzerinden harç ve vekalet ücretine hükmedilmesi gerekirken, yazılı şekilde asıl alacak miktarı üzerinden hesap edilmek suretiyle eksik harç ve vekalet ücretine hükmedilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 günü yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesinin yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Hüküm fıkrasının harç ile ilgili 2 numaralı bendinde yer alan “620,05” rakamlarının silinerek yerine “682,09” rakamlarının yazılmasına,
+Davacı yararına vekalet ücreti ile ilgili 3 numaralı bendinde yer alan “1.252,63” rakamlarının silinerek yerine “1.372,57” rakamlarının yazılmasına, ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 12.11.2013 gününde oybirliğiyle karar verildi.
