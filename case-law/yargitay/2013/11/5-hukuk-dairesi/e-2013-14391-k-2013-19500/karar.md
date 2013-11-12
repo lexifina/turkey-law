@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2013/14391 E. , 2013/19500 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasının kısmen kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtay’ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş, davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla duruşma için belirlenen 02.04.2013 günü temyiz eden davalı idare vekili Av. ...'ın yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davacı idare vekilinin yokluğunda duruşmaya başlanarak davalı vekilinin sözlü açıklamaları dinlendikten ve Dairemizin geri çevirme kararı üzerine gelen dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor ve yapılan inceleme hüküm kurmaya elverişli değildir. Şöyleki;
+1-Dava konusu taşınmaz ile raporu hükme esas alınan bilirkişi kurulunca emsal olarak kabul edilen taşınmazın, Dairemizin geri çevirme kararı üzerine getiritilen Arsa Metrekare Rayiç Bedeli Taktir Komisyonunca belirlenen emlak verigisine esas m2 değerleri karşılaştırıldığında, dava konusu taşınmaz ve emsalin aynı değerde olduğu anlaşılmasına rağmen, bilirkişi kurulunca emsalin dava konusu taşınmazdan daha değerli olduğu kabul edildiğinden rapor inandırıcı ve hüküm kurmaya elverişli değildir.
+Bu nedenle, taraflara dava konusu taşınmaza yakın bölgeden, benzer yüzölçümlü ve yakın tarihli satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi ve yeniden oluşturulacak bilirkişi kurulu ile keşif yapılarak sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2-Değerlendirme tarihi olan 2011 yılında dava konusu taşınmaz ile bilirkişi kurulunca emsal kabul edilecek taşınmazların, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından belirlenen emlak vergisine esas olan m2 değerlerinin, ilgili Belediye Başkanlığı Emlak Vergi Dairesinden istenip, dava konusu taşınmazın, emsal taşınmazlara göre üstünlük oranı yönünden bilirkişi kurulu raporu da denetlenmeden eksik inceleme ile hüküm kurulması,
+Doğru olmadığı gibi,
+3-6459 sayılı Yasanın 6. maddesi ile 2942 sayılı Kamulaştırma Kanunun 10. maddesinin 8. fıkrasının sonuna ''Kamulaştırma bedelinin tespiti için açılan davanın dört ay içinde sonuçlandırılamaması halinde, tespit edilen bedele bu sürenin bitimi tarihinden itibaren kanuni faiz işletilir.''hükmü eklendiğinden,
+Mahkemece verilen kararın taraf vekillerinin temyiz itirazları doğrultusunda yukarıda açıklanan nedenlerle BOZULMASINA, temyiz eden davalı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 990,00-TL. vekalet ücretinin karşı tarafa yükletilmesine taraflardan peşin alınan temyiz harçlarının iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 12.11.2013 gününde oybirliğiyle karar verildi.
