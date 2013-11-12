@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2013/7910 E. , 2013/21062 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün taraf avukatlarınca temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davalılar avukatlarının tüm, davacı kurumun yerinde görülmeyen sair temyiz itirazlarının reddi gerekir.
+2-Dosya kapsamına göre, Mahkemece, 04.04.2011 havale tarihli ıslah dilekçesi değerlendirilmeden, açıkça talep edilen sosyal yardım zammı alacağının %80 kusur karşılığının hesaplanmaması; geçici iş göremezlik ve tedavi masraflarının ise %80 kusur karşılığının talep edilen kurum zararı olduğu gözetilmeksizin, davanın kabulü yerine kısmen kabulüne karar verilmesi, reddedilen miktar üzerinden davalılar lehine ayrı ayrı vekalet ücretine hükmedilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. Maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. Maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 1. bendinde yazılı bulunan “35.248,91” rakamlarının silinerek, yerine “35.515,57” rakamlarının yazılmasına, 2. ve 3. bendlerinde yazılı bulunan sırasıyla “KISMEN” ve “fazlaya ilişkin talebin REDDİNE” sözcük ve cümlesinin ayrı ayrı silinmesine, 4. bendinde yazılı bulunan “3.817,67” rakamlarının silinerek yerine, “3.835,89” rakamlarının yazılmasına, davacı kurum yararına vekalet ücreti takdir edilen 6. bendinde yazılı bulunan “ 6.397,63 “ rakamlarının silinerek yerine “ 6.426,96” rakamlarının yazılmasına, mükerrer olarak
+yazılan 7. bendlerinin ayrı ayrı silinerek yerine, “7- Davalılar kendilerini vekille temsil ettirdiklerinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre reddedilen miktar üzerinden hesaplanan 4.127,38-TL vekalet ücretinin davacıdan alınarak davalılara verilmesine “ cümlesinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan alınmasına, 12.11.2013 gününde oybirliği ile karar verildi.
