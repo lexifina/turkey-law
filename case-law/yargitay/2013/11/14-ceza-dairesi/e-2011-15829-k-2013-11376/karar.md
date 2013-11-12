@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/15829 E. , 2013/11376 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından sanık ...'ün yapılan yargılaması sonunda; kasten yaralama suçundan mahkûmiyetine, kişiyi hürriyetinden yoksun kılma suçundan ise beraatine dair Çanakkale 2. Asliye Ceza Mahkemesinden verilen 05.03.2009 gün ve 2008/665 Esas, 2009/109 Karar sayılı hükümlerden kasten yaralama suçundan mahkûmiyetine dair hükmün Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın sadece kendisi hakkında kasten yaralama suçundan kurulan mahkûmiyet hükmünü temyiz ettiği anlaşılmakla yapılan incelemede;
+İddianame içeriğine, sevke, temyizin kapsamına, Yargıtay Kanununun 14. maddesine ve Yargıtay Büyük Genel Kurulunun 21.01.2013 tarih ve 2013/1 sayılı Kararına göre temyiz incelemesini yapma görevi Yargıtay Yüksek 3. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye TEVDİİNE, 12.11.2013 tarihinde oybirliğiyle karar verildi.
