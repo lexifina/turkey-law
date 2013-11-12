@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2013/5865 E. , 2013/16443 K.
+
+"İçtihat Metni".......
+Mirasın reddi isteğinde bulunan davacılardan .....vukat ...'e verdiği vekaletnamede mirasın reddi yetkisini içeren bir ibare yer almadığından TMK'nun veleyat, vesayet ve miras hükümlerinin uygulanmasına ilişkin tüzüğünün 39/2. fıkrası gereğince mirasın reddi yetkisini içeren vekaletnamenin davayı takip eden avukat ...'den istenmesi, dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın Yerel Mahkeme'ye İADESİNE, 12.11.2013 tarihinde oybirliğiyle karar verildi.
+
+.....
