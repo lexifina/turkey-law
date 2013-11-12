@@ -1,0 +1,11 @@
+(Kapatılan)17. Hukuk Dairesi 2012/12676 E. , 2013/15509 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacı vekilince istenmiş olmakla duruşma için tayin edilen 12.11.2013 Salı günü davacı vekili Av. ... ile davalı ... vekili Av....geldiler. Diğer davalı tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraf vekilleri dinlendikten sonra dosya incelendi, gereği düşünüldü.
+-K A R A R-
+
+Davacı ... vekili, davalı borçlu Ergun aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunamadığını ileri sürerek borçlunun, dava konusu taşınmazını davalı ...’e satışına ilişkin tasarrufun iptalini talep etmiştir.
+Davalı ... vekili ile davalı ... vekili davanın reddini savunmuştur.
+Mahkemece, taşınmazın satış bedeli ile gerçek değeri arasında fahiş fark bulunduğu ancak hacizden geriye doğru 2 yıllık sürenin geçtiği ve satışın gerçek olduğu gerekçesi ile davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, yapılan satışta 3. kişi tarafından taşınmaz satışına yönelik olarak yapılan resmi ödemelerin de satış bedeline eklenmesinin Dairemiz yerleşmiş uygulaması olmasına, yapılan ödemenin başka bir ticari ilişkiden kaynaklandığı hususunun ispat edilememesine ayrıca davalılar arasında akrabalık, arkadaşlık, ticari ilişki gibi borçlunun mal kaçırma kastını, 3. kişinin bildiği ya da bilebilecek durumda olduğunu gösterir bir yakınlığın da ispat edilememesine ve kararda yazılı diğer gerekçelere göre davacı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, 990.00 TL vekalet ücretinin davacıdan alınarak duruşmada vekille temsil olunan davalı ...'ya verilmesine, duruşmada vekille temsil olunmayan davalı ... yararına vekalet ücreti takdirine yer olmadığına, aşağıda dökümü yazılı 3,15 TL kalan onama harcının temyiz eden davacıdan alınmasına 12/11/2013 tarihinde karar düzeltme yolu açık olmak üzere oybirliği ile karar verildi.
