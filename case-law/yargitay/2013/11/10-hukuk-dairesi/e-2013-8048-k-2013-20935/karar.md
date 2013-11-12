@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/8048 E. , 2013/20935 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-... 3-... adlarına Av. ... aralarındaki dava hakkında ... 1. İş Mahkemesinden verilen 04.03.2013 günlü ve 2009/459-2013/173 sayılı hükmün, temyizen incelenmesi davacı Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, Hukuk Muhakemeleri Kanununun 297. maddesindeki unsurları içerir biçimde yapılmadığı gibi, tebliğ de edilmediği anlaşıldığından, gerekçeli kararın davalılar vekillerine yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Usulü Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosya mahalline geri çevrilmelidir.
+SONUÇ : Yukarıda açıklanan nedenlerle dava dosyasının mahalline GERİ ÇEVRİLMESİNE, davacı vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 12.11.2013 gününde oybirliğiyle karar verildi.
