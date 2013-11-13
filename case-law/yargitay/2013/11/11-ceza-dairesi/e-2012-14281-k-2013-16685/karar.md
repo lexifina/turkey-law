@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/14281 E. , 2013/16685 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek, defter ve belge gizlemek
+HÜKÜM : Mahkumiyet
+
+I) Müdafiinin, sanık hakkında "2002-2003 takvim yıllarında sahte fatura düzenlemek" suçlarından kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2002-2003 takvim yıllarında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, 31.12.2002 ve 31.12.2003 suç tarihlerinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+II) Müdafiinin, sanık hakkında "defter ve belge gizlemek" suçundan kurulan hükme yönelik temyiz itirazlarına gelince;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Hükmün açıklanmasının geri bırakılmasına engel sabıkası bulunmayan ve hakkında takdiri indirim uygulanıp, yargılama sürecinde gösterdiği pişmanlık nedeniyle mahkemece tekrar suç işlemeyeceği hususunda kanaat getirilerek cezası ertelenen sanık hakkında, hüküm tarihinde yürürlükte bulunan 5728 sayılı Yasa ile değişik 5271 sayılı CMUK'nun 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılmaması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması greken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 13.11.2013 gününde oybirliğiyle karar verildi.
