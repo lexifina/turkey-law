@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/5199 E. , 2013/25484 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 62/1, 51/1-3-7-8, 53/6, 63. maddelerigereğince mahkumiyet, erteleme, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki römorklu traktörle, meskun mahalde, alacakaranlık yağmurlu havada, çift yönlü yolda seyir halinde iken aracın yakıtının bitmesi üzerine traktörün 25 cm lik kısmı bankette, 1.75 metrelik kısmı sağ şerit üzerinde kalacak şekilde park ettiği, yakıt almak için olay yerini terkederek benzinliğe gittiği, daha sonra arkadan aynı yönde seyreden ölen idaresindeki motosikletin römorkun sol arka kısmına çarpması sonucu motosiklet sürücüsünün ölmesi şeklinde gerçekleşen olayda; havanın durumu, yolun sağ kenarında 1 metrelik banket bulunduğu, sanığın kolluktaki savunmasında belirttiği gibi ve kollukça düzenlenen olay yeri inceleme tutanağında römorkun arkasında herhangi bir ışıklandırma, uyarı, fosfor sisteminin bulunmadığı gibi sanığın park halindeki aracın görünürlüğünü sağlamak için herhangi bir uyarıcı cihaz koymadan aracın başından ayrıldığı dikkate alındığında; sanığın tali kusurlu olduğu anlaşılmış olup tebliğnamede bozma öneren 1 numaralı görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Taksirli suçlarda 5237 sayılı TCK'nın 53/1. maddesinde yazılı hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından, TCK'nın 5371. maddesindeki haklardan yoksun bırakılmasına ilişkin 10. bendinin çıkartılarak, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 13.11.2013 tarihinde oybirliği ile karar verildi.
