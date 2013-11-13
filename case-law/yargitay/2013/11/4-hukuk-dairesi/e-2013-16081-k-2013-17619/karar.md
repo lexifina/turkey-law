@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2013/16081 E. , 2013/17619 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... vdl. vekili Avukat ... tarafından, davalı ... aleyhine 11/01/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; mahkemenin görevsizliğine dair verilen 18/07/2013 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, ... tarafından gönderilen kandan bulaşan hastalık nedeniyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece, yargı yolu yönünden davanın reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
+Mahkemece, Anayasa Mahkemesinin 16/02/2012 tarih, 2011/35 Esas, 2012/23 sayılı kararıyla 6100 sayılı HMK'nun 3. maddesinin iptal edilmesi nedeniyle İdare Mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+Şu durumda, eldeki bu davanın, 01/10/2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 3. maddesine göre 11/01/2012 günü, adli yargı yerinde açıldığı ve bu madde hükmünün daha sonra Anayasa Mahkemesince iptal edilmesi sebebiyle mahkemenin görevsiz hale geldiği ve yargı yolunun caiz olmamasına davacı tarafça sebebiyet verilmediği gözetilmeksizin, davalı yararına avukatlık ücreti takdir edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de, bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden HUMK'nun 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenlerle hüküm fıkrasının davalı ....Bakanlığı yararına vekalet ücreti takdirine ilişkin 4. paragrafının silinerek yerine "Anayasa Mahkemesince verilen iptal kararı, dava açıldıktan sonra yayınlandığından davalı yararına vekalet ücreti takdirine yer olmadığına” cümlesinin yazılmasına ve kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 13/11/2013 gününde oybirliğiyle karar verildi.
