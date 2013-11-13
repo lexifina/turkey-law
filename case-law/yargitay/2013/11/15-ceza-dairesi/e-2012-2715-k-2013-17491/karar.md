@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2012/2715 E. , 2013/17491 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanıklar hakkında hükmolunan ceza miktarına nazaran, sanıklar müdafinin duruşmalı inceleme talebinin 5320 sayılı Kanunun 8/1.maddesi de gözetilerek CMUK'nın 318. maddesi uyarınca reddine karar verilerek yapılan incelemede;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi,failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması,rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; sanıkların ... A.Ş.'nin yönetim kurulu üyesi oldukları, şirketin 11/04/2003-22/04/2004- 15/04/2005 tarihli genel kurul toplantılarına ait hazırun cetvellerine göre halka açık kısmının %26,65, 28/04/2006 tarihli genel kurul toplantısına ait hazırun cetveline göre ise %27,92 oranındaki kısmının halka açık olduğu, yapılan denetim sırasında 2005-2006 yıllarında %6, diğer yıllarında ise %9 faiz uygulandığı, şirketin uzun vadeli döviz kredi borçları için 2005 yılı için ağırlıklı ortalama faiz oranının %8,73 (Euro). 2006 yılı için ise %8,39 (Euro) olduğu, şirketin 2005-2006 yıllarında %8'in üzerinde borçlanma maliyetine katlanırken ortaklarına %6'dan borç vermek sureti ile 2005-2006 yıllarında eksik tahakkuk ettirilen faizden kaynaklanan 197.168.00 TL şirketin malvarlığının azaldığı, böylece sanıkların 2005 yılı için %2,73, 2006 yılı için %2,39 oranında düşük faizle borç verilmesine karar verip, 197.168,00 TL eksik faiz tahakkuk ettirerek, şirketin ve ortaklarının zararına yol açtıkları, anlaşılmakla güveni kötüye kullanma suçunun sübut bulduğuna dair mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafiilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 13/11/2013 tarihinde oybirliğiyle karar verildi.
