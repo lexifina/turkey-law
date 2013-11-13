@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/14760 E. , 2013/16735 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+25.11.2010 tarih ve 33519 sayılı mütalaa, vergi suçu ve inceleme raporlarına göre; Silivri Vergi Dairesi Müdürlüğü 7700023902 vergi kimlik numaralı mükellefi Silivri Spor Kulübü Derneğinin 2005-2009 hesap dönemlerine ait defter ve belgelerinin 15.09.2010 tarihinde yapılan tebliğe rağmen incelemeye ibraz edilmediğinin iddia edildiği olayda; sanığın Silivri Spor Kulübü Dernek Başkanlığına 22.06.2010 tarihinde seçildiği, sorgusunda 2005-2009 hesap dönemlerine ait defter ve belgelerin kendisine teslim edilmediğini, bu defter ve belgelerin önceki dönemde kaybolduğunu, dernek başkanlığına seçildikten sonraki dönemde kendisine teslim edilen defter ve belgelerin 05.06.2009 tarihli tutanak ile tespit edildiğini, bu tutanakta 2005-2009 yıllarına ait defter ve belgelerin bulunmadığını savunduğu anlaşılmakla; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, sanığın savunmasında geçen önceki dönem başkan/üyelerin ve 05.06.2009 tarihli tutanakta isimleri geçen şahısların tanık olarak dinlenmesi, dernek başkanlığının yönetim değişikliğine ilişkin seçim tutanak ve belgelerinin onaylı örneklerinin usulünce temin edilmesinden sonra, sanığın hukuki durumunun takdir ve tayini gerekirken eksik soruşturma sonucu yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 13.11.2013 gününde oybirliği ile karar verildi.
