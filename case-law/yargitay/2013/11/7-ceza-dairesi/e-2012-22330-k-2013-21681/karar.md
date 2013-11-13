@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2012/22330 E. , 2013/21681 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 sayılı kanuna muhalefet
+HÜKÜM : Beraatine ve müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın işyerinde yapılan arama sonucu ele geçen dava konusu oyun CD'leri ile ilgili olarak müşteki ... Müzik Yapımcıları Komşu Hak Sahibi Meslek Birliği'nin hak sahibi olmadığı gibi müşteki .... şirketi vekilinin 04.01.2006 tarihli şikayet dilekçesi ekinde hak sahipliği belgelerinin bulunmadığı ve yargılama aşamasında da herhangi bir hak sahipliği belgesinin sunulmadığı cihetle; suç tarihinde yürürlükte bulunan 5846 sayılı Yasanın 75.maddesinin 03.03.2004 tarih ve 5101 sayılı yasanın 21.maddesi ile değişik 1.fıkrası ile 5846 sayılı yasanın 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı yasa ile değişik soruşturma ve kovuşturma usulünü düzenleyen 75.maddesindeki düzenlemelere göre katılma hakkı bulunan .... şirketinin 6 aylık yasal süre içerisinde hak sahibi olduğunu kanıtlayan belgeleri ibraz ederek katılma talebinde bulunmadığı ve müşteki ... Müzik Yapımcıları Komşu Hak Sahibi Meslek Birliği'nin de dava konusu CD'ler yönüyle hak sahibi bulunmaması nedeniyle davaya katılma ve hükmü temyize hakkının bulunmayıp davaya katılmasına karar verilmesinin de hükmü temyize hak vermeyeceğinden, müşteki ... Müzik Yapımcıları Komşu Hak Sahibi Meslek Birliği vekilinin temyiz isteğinin 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 317.maddesi uyarınca REDDİNE, 13.11.2013 günü oybirliğiyle karar verildi.
