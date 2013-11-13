@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2013/17731 E. , 2013/16765 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+1 -Adli Sicil Kaydında ve UYAP ortamında yapılan sorgulama neticesinde; Balıkesir 3. Asliye Ceza Mahkemesi'nin 25.01.2011 gün ve 2010/315 Esas 2011/19 Karar sayılı, suç tarihi 2009, 213 sayılı Yasanın 359/a-2, TCK.nun 62 ve 53. maddeleri uyarınca cezalandırılıp temyiz edilmeden 17.03.2011 tarihinde kesinleşen dava dosyasının mükerrer cezalandırılmaya neden olunmaması açısından getirtilip incelenerek özetinin ayrıntılı şekilde tutanağa geçirilmesi, bu davayı ilgilendiren bilgi ve belgelerin onaylı örneklerinin dosyaya intikalinin sağlanmasından sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik incelemeye dayanarak yazılı şekilde hüküm kurulması,
+2-Kabule göre; 213 sayılı VUK'nun 5728 sayılı Yasa ile değişik 359. maddesinin (a) fıkrasındaki cezanın alt sınırının "bir yıldan”, "on sekiz ay'a yükseltilmesine ilişkin, 03/07/2009 tarih ve 27277 sayılı Resmi Gazete’de yayımlanan 16/06/2009 tarih ve 5904 sayılı Kanunun 23. maddesiyle yapılan değişiklik nazara alınarak suç tarihi itibariyle temel cezanın 18 ay olarak belirlenmesi gerekirken yazılı şekilde eksik ceza tayini,
+Yasaya aykırı,
+3-Sanığın adlı sicil kaydındaki hükmün 3167 sayılı Yasa uyarınca verilmiş cezadan ibaret olup, hükümden önce 20.12.2009 tarihli Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı “Çek Kanunu” ile 3167 sayılı “Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun”un yürürlükten kaldırılıp, suç olmaktan çıkarılmış olması nedeniyle, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK.nun 231. maddesi gereğince, “hükmün açıklanmasının geri bırakılmasına karar verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekili ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 13.11.2013 gününde oybirliğiyle karar verildi.
