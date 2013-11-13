@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2011/13072 E. , 2013/22367 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanığın daha önce kasıtlı bir suçtan mahkûm olmamış bulunması, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi, koşullarının varlığı halinde uygulanabilecek olan 5271 sayılı Yasanın 231.maddesinin 5-14. fıkralarında düzenlenmiş bulunan hükmün açıklanmasının geri bırakılma koşullarının bulunup bulunmadığı resen değerlendirilecektir.
+Hal böyle olunca;
+Anılan yasa maddesi belli bir sıra içinde değerlendirilirken denetime olanak verecek bir biçimde yasal ve yeterli gerekçelerinin ayrı ayrı karar yerinde gösterilmesi gerektiği, kalkışma aşamasında kalan hırsızlık suçundan maddi bir zararında oluşmadığı, aracın çalınması amacıyla kilit sisteminde oluşturulan zararın mala zarar verme suçu kapsamında kaldığı ve bu suçtan mahkeme tarafından suç ihbarında bulunulduğu gözetilerek; yasa normunun objektif ve subjektif kriterleri ile uygulama yapılması gerekirken; yukarıda açıklanan koşulların oluşup oluşmadığı değerlendirmesini de içermeyen “Sanıkların müştekinin aracında verilen zararı karşılamamış olmaları nedeni ile 5728 sayılı yasanın 562. maddesi ile değişik 5271 sayılı CMKnın 231/5 maddesinin uygulama koşulları gerçeklememiş olması nedeni ile” biçiminde yasal ve yeterli olmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmiş ise de; Adli sicil kaydına göre, kasıtlı suçtan hükümlülüğü bulunan sanık hakkında, 5271 sayılı CMK'nun 231. maddesinin uygulama olanağı bulunmadığı anlaşıldığından bu husus bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Sanık hakkında kısa süreli hapis cezasının 5237 sayılı TCK’nun 51. maddesi uyarınca ertelenmesine karar verilmiş bulunmasına göre, aynı yasanın 53/4. maddesi uyarınca sanık hakkında 53/1. maddesinin uygulanamayacağının gözetilmemesi,
+
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından ‘‘53. maddenin uygulanmasına’’ ilişkin bölüm çıkarılarak, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.11.2013 tarihinde oybirliğiyle karar verildi.
