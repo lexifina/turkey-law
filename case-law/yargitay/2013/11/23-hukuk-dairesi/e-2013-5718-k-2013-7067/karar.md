@@ -1,0 +1,9 @@
+23. Hukuk Dairesi 2013/5718 E. , 2013/7067 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+KARAR
+
+Dosya içerisindeki imza sirkülerine ve davacının dava ve temyiz dilekçesinde yazılı kooperatif unvanına göre, dahili davalı kooperatifin tasfiyeye girdiği anlaşıldığı halde, gerekçeli karar ve davacının temyiz dilekçesi kooperatif tüzel kişiliği adına tebliğe çıkarılarak aralarında menfaat çatışması bulunan davacı yöneticiye tebliğ edilmiştir.
+1163 sayılı Kooperatifler Kanunu'nun 98. maddesi yollamasıyla TTK'nın 450 ve 219/1. maddeleri uyarınca, tasfiye halindeki kooperatif tüzel kişiliğini davalarda tasfiye memurlarının temsil etmesi gerektiğinden, tasfiye devam ediyorsa veya dahili davalı kooperatifin sicilden terkin edildiğinin bildirilmesi halinde, davacıya adı geçen kooperatif hakkında ihya davası açması için yetki verilmesi, açılmış bir dava varsa sonuçlanması beklenerek kooperatifin ihyasının sağlanması, ihya sağlandıktan sonra tasfiye haline geri dönen kooperatifin Ticaret Sicil Memurluğu'ndan en son görevde olan tasfiye memurlarının isim ve adreslerini içeren son sicil kaydının getirtilmesi, gerekçeli karar ve davacının temyiz dilekçesinin "tasfiye halinde davalı kooperatif" tüzel kişiliğine tebliğe çıkarılması, Tebligat Kanunu'nun 12 ve 13. maddeleri ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik'in 20 ve 21. madde hükümleri uyarınca anılan diğer tasfiye memurlarından ya da koşulları oluştuğunda memur veya müstahdemlerinden birine kooperatif adına tebliği ile işlemeye başlayan temyiz süresinin beklenmesi, kararı temyiz etmeleri halinde temyiz dilekçesinin davacıya tebliği ile temyize cevap süresinin beklenilmesi ve dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 13.11.2013 tarihinde oybirliğiyle karar verildi.
