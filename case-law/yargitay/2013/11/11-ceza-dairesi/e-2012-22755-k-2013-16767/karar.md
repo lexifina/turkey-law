@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/22755 E. , 2013/16767 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 1-Birleştirilen 2004/178 Es. sayılı dosyada sanıklar ..., ... ve ... haklarında, birleştirilen 2003/93 esas ve 2004/178 esas sayılı dosyalarda sanıklar ... ve ... hakkında kamu davasının mükerrer olması nedeniyle CMK.nun 223/7 maddesince reddine,
+
+1- Sanıklar hakkında açılan ve dosyamızda birleştirilen davaların mükerreren açıldığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2- Katılan vekilinin "resmi belgede sahtecilik" suçundan kurulan mahkumiyet ve beraat, sanık ... müdafiinin mahkumiyet hükmüne yönelik temyizine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “resmi belgede sahtecilik” suçunun 01.06.2005 tarihinde yürürlüğe giren ve sanıklar lehine olan 5237 sayılı TCK.nun 204/1. maddesinde öngörülen cezasının üst sınırı itibariyle tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 29.12.1998 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e, 67/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, suça konu belgelerin dosyada delil olarak saklanmasına 13.11.2013 gününde oybirliği ile karar verildi.
