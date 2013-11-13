@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2011/20744 E. , 2013/11471 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ün yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Ereğli (Konya) 2. Asliye Ceza Mahkemesinden verilen 08.06.2009 gün ve 2008/41 Esas, 2009/186 Karar sayılı hükümlerin Yargıtayca incelenmesi katılan vekili ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Katılan vekilinin yüzüne karşı 08.06.2009 tarihinde verilen hükmü CMUK.nın 310/1. maddesinde belirtilen 1 haftalık kanuni süre geçtikten sonra 05.07.2009 havale tarihli dilekçesiyle temyiz etmesi karşısında, süresinden sonra yapılan temyiz isteminin CMUK.nın 317. maddesi gereğince reddiyle, incelemenin sanık ... müdafiin sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükme yönelik temyiziyle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 13.11.2013 tarihinde oybirliğiyle karar verildi.
