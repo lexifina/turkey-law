@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/4337 E. , 2013/25497 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/3-b, 62, 51/1-3 maddeleri gereğince mahkumiyet, erteleme
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+...Bant Sanayi ve Ticaret Anonim Şirketine ait fabrikanın çapak bölümünde çalışan müştekinin, olaydan bir gün önce iş güvenliğinden sorumlu müdür tarafından, kalender bölümünde görevlendirildiği, müştekinin kalender makinasında çalışırken, kalender makinesinden düşen hamurları tekrar makinenin silindirlerine vermek istediği sırada, elini makinaya kaptırıp yaralandığı olayda; sanığın adı geçen şirketin yönetim kurulu başkanı olduğu, savunmasında, şirket merkezinin İstanbul'da olduğunu, genellikle merkezde bulunduğunu, şirkette yaklaşık 200 kişinin çalıştığını ve şirkette hiyerarşik görev yapılanması olduğunu, her birimin sorumlusu olduğunu beyan ettiği, dosya içeriğine göre, şirkette iş güvenliğinden sorumlu işletme müdürü ve ustabaşının bulunduğu dikkate alındığında; iş güvenliğinden sorumlu müdür Tayfun Berk isimli şahsın mesleğinin ve işinde ehil mühendis olup olmadığının araştırılması, adı geçenin işinde ehil olduğunun tespiti halinde, sanığa yüklenebilecek kusur bulunmayacağı da göz önünde bulundurularak, sonucuna göre sanığın hukuki durumunun tayin ve takdir edilmesi gerektiği gözetilmesizin, eksik araştırma ile yazılı şekilde mahkumiyet kararı verilmesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 13.11.2013 tarihinde oybirliğiyle karar verildi.
