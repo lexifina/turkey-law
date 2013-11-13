@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/26931 E. , 2013/17517 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılanın, kurban bayramı'nda satmak için getirdiği 8 adet koçunu bakması için sanığın ahırına bıraktığı, sanığın ise koçları katılanın haberi olmadan arife günü sattığı ve parasını da vermediği, bu şekilde sanığın güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda; TCK'nın 155/1. maddesinde düzenlenen "güveni kötüye kullanma" suçunun soruşturma ve kovuşturmasının şikayete bağlı olduğu, 2010 yılı kurban bayramı'nın kasım ayında olduğu, katılanın ise 27.07.2011 tarihinde şikayette bulunduğu, altı aylık şikayet süresi geçtiğinden dava şartının gerçekleşmediği dikkate alınarak kamu davasının düşürülmesine karar verilmesi gerekirken, yargılamaya devamla yazılı biçimde hüküm tesisi,
+Bozmayı gerektirmiş katılanın temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak sanık hakkında soruşturulması ve kovuşturulması şikayete bağlı güveni kötüye kullanma suçundan açılan kamu davasının, şikayetin TCK'nın 73. maddesinde belirlenen altı aylık yasal süresi içinde yapılmaması ve dava şartının gerçekleşmemesi nedeniyle CMK'nın 223/8. maddesi uyarınca DÜŞMESİNE, 13/11/2013 gününde oybirliğiyle karar verildi.
