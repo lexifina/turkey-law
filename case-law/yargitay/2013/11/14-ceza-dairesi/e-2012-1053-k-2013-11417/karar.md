@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/1053 E. , 2013/11417 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Anamur Sulh Ceza Mahkemesinden verilen 02.12.2009 gün ve 2007/364 Esas, 2009/676 Karar sayılı hükmün süresi içerisinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Müşteki ve sanık beyanları, tanık anlatımı ve tüm dosya kapsamından, olay günü sanığın 5 yaşındaki oğlu mağdur ...'ı sabah saatlerinde sokakta tek başına dolaşırken görmesi üzerine, annesini sorduğu, mağdurun "annem beni bırakarak İstanbul'a gitti" demesi üzerine, korumak maksadıyla yanına aldığı ve müştekinin Anamur'a dönmesi üzerine de mağduru tekrar velâyet sahibi anneye teslim ettiğinin anlaşılması karşısında, suç kastı olmayan sanığın beraatine karar verilmesi gerekirken mahkûmiyeti yönünde hüküm kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 13.11.2013 tarihinde oybirliğiyle karar verildi.
