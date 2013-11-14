@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/21243 E. , 2013/21232 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ...'ın aralarındaki dava hakkında ... Asliye (İş) Mahkemesi’nce verilen 8.3.2012 günlü ve 2011/8 esas ve 2012/20 karar sayılı hükmün temyizen incelenmesi davacı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Davalının bir başka suçtan ... Açık Cezaevinde hükümlü olarak bulunduğu anlaşılmakla, davalı hakkında verilen mahkumiyet kararı araştırılarak, bu suçun vasi tayinini gerektirip gerektirmediği ve kendisine bu nedenle vasi tayin edilip edilmediği araştırılarak sonucuna göre gerekçeli karar vasiye tebliği edilerek temyiz süresinin geçmesi beklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 14.11.2013 gününde oybirliğiyle karar verildi.
