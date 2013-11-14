@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/4950 E. , 2013/20447 K.
+
+"İçtihat Metni"
+MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Bakırköy 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 22.01.2013 tarih ve 2011/304-2013/31 sayılı kararın Yargıtayca incelenmesi davacı-karşı davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı-karşı davacı vekili, müvekkiline ait endüstriyel tasarım ve faydalı model belgelerine konu ürünün ayırt edilemeyecek kadar benzerlerinin davalı tarafından üretilip piyasaya sürüldüğünü ileri sürerek, endüstriyel tasarım ve faydalı model belgesinden kaynaklanan haklarına tecavüzün ve haksız rekabetin tespitine, men'ine, 2.000 TL maddi, 195.000 TL manevi ve 3.000 TL itibar tazminatının faiziyle davalıdan tahsiline ve hükmün ilanına karar verilmesini talep ve dava etmiş, karşı davanın reddini istemiştir.
+Davalı-karşı davacı vekili, asıl davanın reddini savunmuş, karşı dava ile, yenilik ve ayırt edicilik unsuru taşımamaları nedeniyle davacıya ait endüstriyel tasarım ve faydalı model belgelerinin hükümsüzlüklerine karar verilmesini talep ve dava etmiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacı-karşı davalıya ait endüstriyel tasarım ve faydalı model belgelerinin yenilik unsuru taşımadıkları, hükümsüzlük koşulları oluştuğundan asıl davadaki tecavüz iddiasının dinlenemez hale geldiği, faydalı modeli ve tasarımı dünyada ve Türkiye'de ilk uygulayan davacı olmadığından haksız rekabet hükümleri kapsamında ileri sürebileceği bir hakkının da bulunmadığı greekçesiyle, asıl davanın reddine, karşı davanın kabulüne karar verilmiştir.
+Kararı, davacı-karşı davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı-karşı davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı-karşı davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 14.11.2013 tarihinde oybirliğiyle karar verildi.
