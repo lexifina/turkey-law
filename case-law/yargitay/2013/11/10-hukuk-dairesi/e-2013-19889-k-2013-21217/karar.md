@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/19889 E. , 2013/21217 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... Asliye Hukuk(İş) Mahkemesinden verilen 09.05.2011 günlü ve 2010/275-2011/144 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+... 1. İş Mahkemesi'nin 2012/517 esas sayılı dava dosyası içinde Yargıtay 21. Hukuk Dairesine gönderildiği bildirilen ... Asliye Hukuk (İş) Mahkemesi'nin 2004/230 Esas ve 2008/64 Karar sayılı dava dosyası (16.9.2013 tarihinde 21. HD tarafından geri çevirme kararı ile mahkemesine geri gönderildiği anlaşılmaktadır.) ... 1. İş Mahkemesinden celbedildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 14.11.2013 gününde oybirliğiyle karar verildi.
