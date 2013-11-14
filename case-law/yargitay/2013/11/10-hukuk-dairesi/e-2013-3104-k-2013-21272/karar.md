@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/3104 E. , 2013/21272 K.
+
+"İçtihat Metni"... adına Av. ... ile S.S. ... ... Yapı Koop. adına Av. ... arasındaki dava hakkında ... (...) 1. Asliye Hukuk (İş) Mahkemesiden verilen 09.10.2012 günlü ve 2011/594 E. 2012/826 K. sayılı hükmün, davacı ve davalı vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Dosyada gelir bağlama kararının bulunmadığı, mevucut ilk peşin değer tablosunun okunaklı olmadığı anlaşılmakla; gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, gelir bağlandığı tarihi itibariyle okunaklı ilk peşin sermaye değeri tablosu ile gelir bağlama kararı Kurumdan istenerek şayet gelir bağlama kararında kontrol muayene kaydı gözüküyor ise, Kurumdan kesinleşmiş sürekli iş göremezlik belgesi getirtilerek, ... Asliye Hukuk Mahkemesinin 2012/176 E. Sayılı dosyasının aslı veya onaylı bir süreti de celb edilerek eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 14.11.2013 gününde oybirliğiyle karar verildi.
