@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/10065 E. , 2013/10761 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “Davanın TMK'nın 713/1. maddesine göre olağanüstü (kazandırıcı) zamanaşımı zilyetliğine dayanılarak açılan tescil davası olduğu, bu tür davalarda aynı kanun maddesinin 3. fıkrası hükmü uyarınca Hazine ve ilgili kamu tüzel kişiliğinin yasal hasım durumunda bulunduğu belirtilerek, davacının davası kabulle sonuçlansa dahi yasal hasım durumundaki Hazine ve köy tüzel kişiliğinin yargılama giderleriyle sorumlu tutulması mümkün olmamasına rağmen mahkemece hükümde yargılama giderlerinin kamu üzerinde bırakılmasına karar verilmiş olmasının isabetsizliğine" değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, fen bilirkişilerinin 12.12.2011 tarihli raporlarına ekli krokide (A) harfi ile gösterilen 14.095,28 metrekare yüzölçümündeki tarla vasfındaki taşınmazın davacının mirasçısı .... adına tapuya kayıt ve tesciline, karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 14.11.2013 gününde oybirliği ile karar verildi.
