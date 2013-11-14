@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/15900 E. , 2013/11562 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma, şantaj, kasten yaralama suçundan sanıklar ... ve ...’nin yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Söke Ağır Ceza Mahkemesinden verilen 22.10.2009 gün ve 2008/168 Esas, 2009/271 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar ... ve ... hakkında mağdur ...'a yönelik işledikleri iddia olunan kişiyi hürriyetinden yoksun kılma suçundan açılan kamu davalar ile ilgili hüküm kurulmamış ise de; bu hususta mahkemece bir karar verilmesi mümkün görülmüştür.
+TCK.nın 62/2. maddesinde gösterilen takdiri indirim nedenleri sınırlı olmayıp, hakimin belirleyeceği başka nedenleri de göz önüne alarak takdir hakkını kullanabileceği, mahkemece takdiri indirim yapılmasına yer olmadığına karar verilmiş bulunması yeterli olduğundan tebliğnamedeki bu hususta bozma isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanık müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 14.11.2013 tarihinde oybirliğiyle karar verildi.
