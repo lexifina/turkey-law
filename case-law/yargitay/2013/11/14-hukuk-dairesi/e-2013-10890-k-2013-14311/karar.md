@@ -1,0 +1,19 @@
+14. Hukuk Dairesi 2013/10890 E. , 2013/14311 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 01.11.2011 gününde verilen dilekçe ile eski hale getirme ve tazminat istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 03.05.2013 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_K A R A R_
+Dava, komşuluk hukukuna aykırı davranışın giderilmesi isteğine ilişkindir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+TMK m. 683 deki "Bir şeye malik olan kimse, hukuk düzeninin sınırları içinde, o şey üzerinde dilediği gibi kullanma, yararlanma ve tasarrufta bulunma yetkisine sahiptir. Malik, malını haksız olarak elinde bulunduran kimseye karşı istihkak davası açabileceği gibi, her türlü haksız elatmanın önlenmesini de dava edebilir” hükmü ile mülkiyet hakkının kanunla toplum yararına kısıtlanabileceği temel ilke olarak kabul edilmiştir. Aynı maddenin ikinci fıkrasında, mülkiyet hakkının nasıl korunacağı hükme bağlanmış, 730 ve 737. maddeleriyle de taşınmaz malikinin başkalarına zarar vermesinin önlenmesi hedeflenmiştir.
+Yapma, kaçınma, katlanma olarak özetlenebilecek bu sınırlamaların önemli bir bölümü TMK’nın "komşu hakkı" başlığı altında, 737 ile 750. maddelerinde düzenlenmiş, 751 ile 761. maddelerinde de yine malikin yapması ve katlanması gereken hususlar belirtilmiştir.
+Taşınmaz malikinin katlanma yükümlülüğü tamamen mülkiyetin içeriğinden doğmaktadır. Mülkiyet geniş haklar, buna bağlı yetkilerin yanında, söz konusu ödevlerle birlikte bir bütündür. Anayasanın 35. maddesinde de mülkiyet hakkının kamu yararına sınırlandırılabileceği ve mülkiyet hakkının toplum yararına aykırı kullanılamayacağı öngörülmüştür.
+Mahkemece yapılacak araştırmalarda somut olayın özelliği, komşu taşınmazların yerleri, nitelikleri, konumları, kullanma amaçları göz önünde tutularak, normal bir insanın hoşgörü ve tahammül sınırlarını aşan bir elatmanın bulunup bulunmadığı tespit edilmelidir. Davacının sübjektif ve aşırı duyarlılığı ile değil, objektif her normal insanın duyarlılığına göre elatmaya katlanıp katlanamayacağı araştırılmalı; sonuçta katlanılabilir, hoşgörü sınırlarını aşan bir zarar veya elatmanın varlığı tespit edildiği takdirde mülkiyet hakkının taşkın olarak kullanıldığı sonucuna varılmalıdır.
+Tarafların zorunlu çıkar dengeleri göz önünde tutularak, gerektiğinde uzman bilirkişilerin görüşleri alınarak, en uygun önlemin alınmasına karar verilmeli, muhtemel zarar söz konusu olduğunda “men ve yasaklama” yönünde hüküm kurulmalıdır.
+Somut olaya gelince, mahkemece dava tarihinden önce mahallinde yapılan tespit sonucunda davalının davacının taşınmazına bitişik olarak küçük bir depo yaptığı ve bu sebeple davacının duvarında oluşan kabarmalar nedeniyle maddi zararın meydana geldiği belirlenmiştir. Buna ilişkin 16.06.2010 tarihli bilirkişi raporu davalıya tebliğ edilmiştir. Mahallinde yapılan keşif sonucunda alınan bilirkişi raporunda davaya konu deponun mevcut olmadığı ifade edilmiştir.
+Bu durumda mahkemece komşuluk hukukuna dayalı olarak açılan elatmanın önlenmesi ve kal talebinin konusuz kalmış olması nedeniyle bu hususta karar verilmesine yer olmadığına tazminat talebinin ise tespit raporu ile belirlenen zarar miktarı üzerinden kabulüne karar verilmesi gerekirken yazılı şekilde davanın tümden reddine karar verilmesi doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüyle hükmün BOZULMASINA, peşin harcın istek halinde yatırana iadesine 14.11.2013 tarihinde oybirliği ile karar verildi.
