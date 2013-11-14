@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/6989 E. , 2013/21212 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Teks Day Tük Mal San Tic Ltd Şti adına Av. ... aralarındaki dava hakkında ... 4. İş Mahkemesi’nce verilen 28.12.2011 günlü ve 2011/517 Esas ve 2011/999 Karar sayılı hükmün temyizen incelenmesi davacı Kurum ve davalı avukatları tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Sigortalının sürekli iş göremezlik oranına itiraz vaki olup olmadığı varsa buna ilişkin tüm belgeler Kurumdan ve sigortalının işverene karşı açtığı ... 6. İş Mahkemesi'nin 2010/60 sayılı dava dosyası mahkemesinden celbedilerek gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 14.11.2013 gününde oybirliğiyle karar verildi.
