@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2012/2395 E. , 2013/26555 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanıklar hakkında hakaret suçundan verilen cezalarda, 5237 sayılı TCK.nun 62. maddesinin uygulanması sırasında, 3 ay 15 gün hapis cezasında , 1/6 oranında indirim yapılarak ,2 ay 27 gün hapis cezası yerine, hesap hatası sonucu, 1 ay 7 gün hapis cezası ile cezalandırılmasına karar verilmesi suretiyle eksik ceza tayini karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+I- Sanık ... hakkında hakaret suçundan verilen mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre sanığın temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+II- Sanık ... hakkında hakaret suçundan verilen mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK’ nun 231. Maddesinde sayılan nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın adli sicil kaydına göre sabıkasız olduğu dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK’ nun 231/6-a maddesinde gösterilen, “kasıtlı suçtan mahkum olmama” nesnel (objektif) koşulunun bulunduğu, aynı yasanın 231/6-c maddesinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesinde esas alınacak zararın, kanaat verici basit bir araştırmayla belirlenecek maddi zarar olduğu, dosya içerisindeki bilgi ve belgelerin incelenmesinde sanığa yüklenen hakaret suçundan kaynaklanan maddi zararın bulunmaması nedeniyle, hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK’nun 231. Maddesinin 6. fıkrasının a ve c bentlerinde gösterilen nesnel (objektif) koşulların gerçekleştiği gözetilerek; sanık hakkında 5271 sayılı CMK’nun 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” öznel (sübjektif) koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken “CMK 231/6 maddesindeki koşullar oluşmadığından ” biçimindeki yasal ve yeterli olmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 14.11.2013 tarihinde oybirliğiyle karar verildi.
