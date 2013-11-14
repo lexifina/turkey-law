@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/3208 E. , 2013/21269 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Yapı ve Enerji San. Tic. A.Ş. adına Av. ... arasındaki dava hakkında İstanbul 11. İş Mahkemesinden verilen 19.12. 2012 günlü ve 2010/241 Esas 2012/717 Karar sayılı hükmün, taraflar vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Sigortalının, 01.02.2011 tarihinde sürekli iş göremezlik kontrol muayene kaydı bulunduğu anlaşılmakla, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, siğortalının sürekli iş göremezlik oranının kesinleşmediği, Kurumdan araştırılıp, kesinleşmiş sürekli iş göremezlik belgesinin Kurumdan celbiyle eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 14.11.2013 gününde oybirliğiyle karar verildi.
