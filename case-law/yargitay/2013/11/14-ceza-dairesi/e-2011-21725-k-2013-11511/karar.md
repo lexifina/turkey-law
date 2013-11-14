@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/21725 E. , 2013/11511 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Sapanca Asliye Ceza Mahkemesinden verilen 21.04.2009 gün ve 2008/198 Esas, 2009/171 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 108. maddesinde düzenlenen mükerrirlere özgü infaz rejiminin, yalnızca hapis cezalarına ilişkin olduğu ve aynı Kanunun adli para cezalarının infaz yöntemini gösteren 106. maddesinde de mükerrirlikle ilgili bir düzenlemeye yer verilmediği gözetilmeden, hakkında para cezasına hükmolunan sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden duruşma yapılmaksızın CMUK.nın 322. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bölüm çıkarılarak hükmün DÜZELTİLEREK ONANMASINA, 14.11.2013 tarihinde oybirliğiyle karar verildi.
