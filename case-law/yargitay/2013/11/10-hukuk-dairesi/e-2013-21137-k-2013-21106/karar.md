@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2013/21137 E. , 2013/21106 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+
+Dava, tedavi giderlerinin tahsili istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına karar verilmiştir.
+Hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) Hukuk Usulü Muhakemeleri Kanunu'nun 388. ve 389. maddeleri (6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297. maddesi) uyarınca, kararın anılan maddelerde tanımlanan unsurları taşıması ve “iki tarafa tahmil ve bahşedilen hakların şüphe ve tereddüdü mucip olmayacak surette gayet sarih ve açık yazılması gereklidir (taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir)” yönündeki hükümlerinin, kararın yazımında dikkate alınmayarak, hükmün infazında tereddüt yaratacak şekilde, yargılama giderlerinin davalılardan müştereken ve müteselsilen tahsiline karar verilmesi gerekirken, "davalıdan" tahsiline şeklinde karar verilmiş olması; istemin teselsüle dayalı olmasına rağmen, yargılama harçları ve vekalet ücretinin davalılardan müştereken ve müteselsilen tahsili yerine, “davalılardan” tahsiline biçiminde hüküm tesis edilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu aykırılıkların giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince temyiz edenin sıfatına göre düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının vekalet ücretini düzenleyen (2) numaralı ve harcı düzenleyen (3) numaralı bentlerinde yer alan "...davalılardan..." sözcüğünden hemen sonra gelmek üzere "müştereken ve müteselsilen" sözcüklerinin eklenmesine,
+yargılama giderlerini düzenleyen (4) numaralı bendinde yer alan “...davalıdan...” sözcüğünün silinerek, yerine “davalılardan müştereken ve müteselsilen” sözcüklerinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, 14.11.2013 gününde oybirliğiyle karar verildi.
