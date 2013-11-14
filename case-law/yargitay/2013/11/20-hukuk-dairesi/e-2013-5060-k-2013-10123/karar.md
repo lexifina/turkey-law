@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2013/5060 E. , 2013/10123 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, 3402 sayılı Kanunun 4. maddesini değiştiren 5304 sayılı Kanunun 3. maddesi hükmü gereğince ... Köyünde yapılan ve kısmi olarak askıya çıkartılan orman kadastrosu sırasında dava dilekçesine ekli krokide (1) ve (2) rakamları ile gösterilen taşınmazların orman sınırları dışında bırakıldığı, oysa, bu yerlerin orman sayılan yerlerden olduğu iddiasıyla, Hazineyi hasım göstererek tesbitin iptali ve çekişmeli yerin orman niteliği ile Hazine adına tescili istemiyle dava açmıştır.
+Mahkemece, dava konusu taşınmazın 179 ada 23 parsel altında, tarla niteliği ile temyize konu dava nedeniyle yüzölçümü hanesi boş bırakılmak suretiyle davalı gerçek kişi adına tesbit tutanağının düzenlendiği belirlenmiştir.
+Yapılan yargılama sonucunda Orman Yönetiminin davasının reddine, çekişmeli taşınmazın 3212.12 m² miktarla davalı kişi adına tapuya tesciline karar verilmiş, Hazine ve Orman Yönetimi tarafından temyizi üzerine, Yargıtay 20. Hukuk Dairesinin 09/02/2012 tarih ve 2012/706 E. - 1604 K. sayılı kararı ile bozulmuştur.
+Hükmüne uyulan bozma kararında; “Çekişmeli taşınmazın aynı mahkemenin 2007/402 Esas sayılı dosyasında da davalı olduğu anlaşıldığından, dava dosyalarının birleştirilerek sonucuna göre bir hüküm kurulması” gereğine değinilmiştir. Mahkemece bozma kararına uyularak dava dosyaları birleştirilmiş; davanın reddine, 3212.12 m² yüzölçümündeki çekişmeli taşınmazın davalı kişi adına tapuya tesciline karar verilmiş, hüküm Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tesbitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. maddesi hükmüne göre orman kadastrosu yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 14/11/2013 gününde oy birliği ile karar verildi.
