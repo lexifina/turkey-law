@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2013/5481 E. , 2013/27326 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 22.09.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/4. madde ve fıkrası uyarınca hükümlülüğüne dair; (TOKAT) Ağır Ceza Mahkemesinin 31.05.2012 gün, 2012/126 esas, 2012/210 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, bir sebebe dayanmayan temyiz itirazı yerinde görülmediğinden reddine, ancak:
+Hükümden önce yürürlükte bulunan 5728 sayılı Kanunun 156. maddesiyle 6136 sayılı Yasanın 13/4. madde ve fıkrasında yer alan adli para cezasında sanık lehine yapılan değişikliğin gözetilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden 6136 sayılı Yasanın 13/4 madde ve fıkrası ile "450 TL", yerine "5 gün" ibaresinin yazılması ve hükme 5237 sayılı Kanunun 52. maddesi gereğince" bir gün karşılığı takdir edilen 20 TL'nin çarpılması suretiyle sanığın 100 TL adli para cezasıyla cezalandırılmasına" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün (DÜZELTİLEREK ONANMASINA), 14.11.2013 gününde oybirliğiyle karar verildi.
