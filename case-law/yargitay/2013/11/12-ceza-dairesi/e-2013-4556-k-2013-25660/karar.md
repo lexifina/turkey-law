@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/4556 E. , 2013/25660 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62, 53/6 maddeleri gereğince mahkûmiyet,sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü, gündüz vakti, saat 15:00 sıralarında, yağmurlu havada, meskun mahalde, orta refüjle bölünmüş tek yönlü, çift şeritli eğimsiz düz yolda kamyoneti ile seyir halinde olan sanık, orta refüjün bittiği ve yolun artık çift yönlü hale dönüştüğü yere geldiğinde, yolun sağına geçip, arkasından gelip aynı yönde seyreden minibüsü kontrol etmeden ve minibüsün gelişini beklemeden trafiği tehlikeye düşürecek tarzda sola dönüş başladığı ve hatalı bir biçimde doğrultu değiştirme eylemi ile ilgili olarak, dosyada mevcut 11.04.2011 tarihli bilirkişi raporu ve Adli Tıp Kurumu Trafik İhtisas Dairesi raporunda minibüs sürücüsüne tali kusur izafe edilmesi nedeniyle, sürücü ... hakkında zamanaşımı süresi içerisinde Osmaniye Cumhuriyet Başsavcılığınca gereğinin takdir ve ifası mümkün görülmüş; katılan ...'in gerekçeli karar başlığında "...", hüküm fıkrasının 8. bendinde ... ve son paragrafında ... şeklinde yazılması, mahallinde düzeltilebilir yazım hatası olarak değerlendirilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin verilen cezanın fazla olduğuna ve sanığın kusurunun bulunmadığına, katılan vekilinin ise bilinçli taksir hükümlerinin uygulanması gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 14.11.2013 tarihinde oybirliğiyle karar verildi.
