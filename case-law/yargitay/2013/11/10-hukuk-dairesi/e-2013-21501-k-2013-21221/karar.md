@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/21501 E. , 2013/21221 K.
+
+"İçtihat Metni"... Mirasçıları a-... 2-... 3-... 4-... adlarına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-... Tur. İnş. Gümr. Tic. Nak. Tahm. Tah. Gıda Paz. San. Ltd. Şti.'nin aralarındaki dava hakkında ... İş Mahkemesi'nce verilen 07.06.2012 günlü ve 2010/114 esas ve 2012/184 karar sayılı hükmün temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+... Tur. İnş. Gümr. Tic. Nak. Tahm. Tah. Gıda Paz. San. Ltd. Şti.'ne ait ... sicil nolu; ... sicil nolu; ... sicil nolu; ... sicil nolu işyerlerine ait 1998-2005 dönemi bordroları Kurumdan celbedilerek gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 14.11.2013 gününde oybirliğiyle karar verildi.
