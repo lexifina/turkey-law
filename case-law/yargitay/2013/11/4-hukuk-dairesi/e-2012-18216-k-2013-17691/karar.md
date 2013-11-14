@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2012/18216 E. , 2013/17691 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... vd. aleyhine 18/05/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 18/10/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalıların tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazlarına gelince;
+Dava, haksız fiil nedeni ile uğranılan manevi zararın ödetilmesi istemine ilişkindir. Mahkemece, İstemin bir bölümü kabul edilmiş; karar, davacı ve davalılar tarafından temyiz olunmuştur.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 323/1-a maddesi uyarınca "celse, karar ve ilam harçları" yargılama giderlerindendir. Aynı kanunun 326/1. maddesi uyarınca "Kanunda yazılı hâller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verilir."
+Mahkemece, istemin bir bölümünün kabulüne; kabul edilen miktar üzerinden hesaplanan karar ve ilam harcının peşin yatırılan harçtan mahsubu ile bakiyesinin davacıya ödenmesine karar verilmiştir. Hesaplanan karar ve ilam harcının sorumlusu davalı yan olmasına karşın, davacı tarafından peşin olarak yatırılan harcın davalıdan alınarak davacıya verilmesine ilişkin hüküm kurulmamış olması doğru değil ise de anılan bu yanılgı yeniden yargılama yapılmasını gerektirmediğinden HUMK nun 438/son maddesi uyarınca kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle, hüküm fıkrasının 4 no'lu bendine son cümle olarak "peşin yatırılan harçtan mahsup edilen 297.00 TL karar ve ilam harcının davalılardan alınarak davacıya ödenmesine" cümlesinin yazılmasına, davalıların tüm, davacının diğer temyiz itirazlarının ilk bentteki nedenlerle reddi ile kararın düzeltilen bu biçimi ile ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalılara yükletilmesine, peşin alınan harcın bundan mahsubuna, temyiz eden davacıdan peşin alınan harcın istek halinde geri verilmesine 14/11/2013 gününde oybirliğiyle karar verildi.
