@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/4848 E. , 2013/7091 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen sözleşmenin feshi, tazminat davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin 05.03.2013 gün ve 2012/6195 esas, 2013/1281 karar sayılı ilamının karar düzeltme yoluyla incelenmesi davacılar vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Davacılar vekili, müvekkili arsa sahipleriyle davalı yüklenici arasında düzenlenen 08.12.1998 tarihli arsa payı karşılığı inşaat sözleşmesi hükümlerine göre, sözleşme tarihinden itibaren 6 ay içinde yapı ruhsatı alınarak müvekkiline ait dairelerin 36 ayda tesliminin kararlaştırıldığını, sözleşme uyarınca inşa edilecek dairelerin %41'inin müvekkiline ait olduğunu, yüklenicinin sözleşmeyi ifa etmeyerek inşaatı eksik bıraktığını, müvekkillerince yapılacak yeni sözleşmede alacakları daire oranlarının %30 olabileceğinden dava konusu sözleşmeye oranla 11 daire eksik alacağını ve bunun da menfi zararı oluşturduğunu, müvekkilinin menfi zararının sözleşmenin zamanında ifa edilmemesinden kaynaklandığını ileri sürerek, sözleşmenin geriye etkili şekilde feshine, şimdilik 500,00 TL menfi zarar, 500,00 TL cezai şart alacağı ile her bir davacı için 5.000,00 er TL manevi tazminatın faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, inşaatın sözleşmede belirtilen sürede bitirilmemesine davacıların davranışlarının neden olduğunu, davalının sözleşme koşullarını iyiniyetle yerine getirmeye çalıştığını savunarak, davanın reddini istemiştir.
+Mahkemece, daha önce kesinleşen fesih ve manevi tazminat istemleri hakkında yeniden karar verilmesine yer olmadığına, menfi tazminat ve cezai şart isteminin reddine dair verilen karar davacılar vekili tarafından temyiz istemi üzerine Dairemizin 05.03.2013 tarih ve 2012/6195-2013/1281 E-K sayılı ilamıyla onanmıştır.
+Bu kez, davacılar vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin karar düzeltme isteminin REDDİNE, 50,45 TL harç ve takdiren 218,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 14.11.2013 tarihinde oybirliğiyle karar verildi.
