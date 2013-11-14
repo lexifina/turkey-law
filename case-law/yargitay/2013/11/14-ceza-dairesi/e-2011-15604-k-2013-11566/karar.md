@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/15604 E. , 2013/11566 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından sanıklar ... ve ...'in, kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in ve intihara yönlendirme suçundan müşteki sanık ...'nın yapılan yargılamaları sonunda; atılı suçlardan beraatlerine dair Kırıkkale 3. Asliye Ceza Mahkemesinden verilen 12.03.2010 gün ve 2008/453 Esas, 2010/126 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi müşteki sanık ... ve O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar hakkında verilen beraat hükümlerinin müşteki sanık ... tarafından da temyiz edildiği, ancak tebliğnamede bu temyiz hakkında görüş bulunmadığı anlaşıldığından, bu hususta ek tebliğname düzenlendikten sonra Dairemize gönderilmesi için incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.11.2013 tarihinde oybirliğiyle karar verildi.
