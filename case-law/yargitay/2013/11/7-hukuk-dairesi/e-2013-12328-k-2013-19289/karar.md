@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/12328 E. , 2013/19289 K.
+
+"İçtihat Metni"
+
+Dava dilekçesinde davalı olarak gösterilmiş olan ... Labmed Sağlık Hizmetleri A.Ş. Vekili yargılamaya katılmış ve dosya kapsamında ibraz ettiği tüm dilekçelerinde anılan davalı şirket adına savunma yapmıştır. Davacı taraf cevaba cevap dilekçesi ile maddi hata olarak yazdıkları davalı adını ... Sağlık Hizmetleri Tic.A.Ş. olarak düzelttiklerini belirtmiş olup, mahkemece karar başlığında davacının düzelttiğini belirttiği davalı şirket adı yazılmıştır. Davalı vekilince ibraz edilmiş olan vekaletnamede her iki şirket adına vekil olduğu anlaşılmakta ise de, davalı vekili yargılamayı ... Labmed Sağlık Hizmetleri A.Ş. adına takip etmiş hatta temyiz dilekçesini de anılan şirket adına tanzim etmiştir. Karar başlığında davalı olarak gösterilen şirket adına ayrıca dava dilekçesi tebliğ edilmemiştir.
+Mahkemece, karar başlığında davalı olarak gösterilen ... Sağlık Hizmetleri Tic.A.Ş.'ne gerekçeli karar tebliğ edilerek temyiz süresinin geçmesinin beklenmesi ve gerekirse HUMK'nun 434. maddesindeki prosedürün işletilmesi sonrasında, karar başlığında davalı olarak gösterilen şirketin kararı temyiz etmesi halinde gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 14.11.2013 gününde oybirliğiyle karar verildi.
