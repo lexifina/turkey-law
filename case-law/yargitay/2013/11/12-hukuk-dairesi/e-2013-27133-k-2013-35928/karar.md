@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2013/27133 E. , 2013/35928 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Akşehir İcra Hukuk Mahkemesi
+TARİHİ : 18/07/2013
+NUMARASI : 2013/81-2013/82
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+5510 Sayılı Kanunun 28.2.2009 tarihinde yürürlüğe giren 5838 Sayılı Kanunun 22/2-b maddesi ile değişik 93. maddesine göre "Bu fıkraya göre haczi yasaklanan gelir, aylık ve ödeneklerin haczedilmesine ilişkin talepler, borçlunun muvafakati bulunmaması halinde icra müdürü tarafından reddedilir."
+Bu düzenleme İİK.'nun 83/a maddesine göre özel nitelikte olduğundan, ... Tarafından ödenen gelir, aylık ve ödeneklerin hacizinde, takibin kesinleşmiş olması şartı ile 28.02.2009 tarihi sonrasında borçlunun haciz tarihinden önce hacze muvafakati geçerlidir. Anılan düzenleme İİK'nun 83/a maddesi karşısında özel hüküm sayılır ve öncelikle tatbik edilir. Hacze muvafakati icra kefili vermiş ise sadece takip borçlusu yönünden takibin kesinleşmesi yetmez aynı zamanda icra kefili yönünden de takibin kesinleşmiş olması gereklidir.
+Somut olayda şikayetçi borçlu, Akşehir 1. İcra Müdürlüğü'nün 2007/1841 Esas sayılı icra dosyasında ... aldığı emekli maaşına konulan haczin kaldırılmasını talep ettiği, mahkemece, borçlunun hacze muvafakat etmesi nedeniyle şikayetin reddine karar verildiği görülmektedir. İcra dosyasının incelenmesinde şikayetçinin 07.07.2009 tarihinde söz konusu icra dosyasında icra kefili olup aynı zamanda kesinleşme süreleri beklenmeden emekli maaşından aylık 500 TL kesilmesine muvafakat ettikten sonra, aynı icra tutanağında ve aynı tarihte, muvafakatin ardından icra emrini tebellüğ edip sürelerden vazgeçtiğini beyan ettiği ve beyanın altını imzaladığı tespit edilmiştir.
+İcra kefilinin kendisi yönünden henüz takip kesinleşmeden maaş haczine muvafakat etmesi geçersizdir. Mahkemece yukarıda belirtilen ilkeler çerçevesinde geçersiz olan maaş haczi işleminin iptaline karar verilmesi gerekirken yazılı gerekçe ile şikayetin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14.11.2013 gününde oybirliğiyle karar verildi.
