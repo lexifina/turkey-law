@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2013/8062 E. , 2013/11593 K.
+
+"İçtihat Metni"
+Hürriyeti tahdit suçundan sanık ...'ın yapılan yargılaması sonunda: atılı suçtan mahkûmiyetine dair Elbistan Ağır Ceza Mahkemesinden verilen 12.03.2013 gün ve 2011/44 Esas 2013/43 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+765 sayılı TCK.da gün para cezası rejimi bulunmadığı, sanığın aynı Kanunun 179/2. maddesi gereğince takdiren 3 yıl hapis ve 440-TL adli para cezası, 179/3. maddesi gereğince 1/3 oranında artırım yapılarak 4 yıl hapis ve 586-TL adli para cezası yerine 4 yıl hapis ve 240 gün adli para cezasına hükmedilmesi,
+Kanuna aykırı O Yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan belirtilen nedenle 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın CMUK.nın 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün bulunduğundan, hükümdeki 180 gün adli para cezası ibaresinin “440-TL adli para cezası”, 240 gün adli para cezası ibaresinin “586-TL adli para cezası olarak değiştirilmesi suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 14.11.2013 tarihinde oybirliğiyle karar verildi.
