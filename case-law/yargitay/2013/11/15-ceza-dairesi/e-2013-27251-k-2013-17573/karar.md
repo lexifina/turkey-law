@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2013/27251 E. , 2013/17573 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, görevi yaptırmamak için direnme
+HÜKÜM : Hükmün açıklanmasının geri bırakılması, mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında kamu malına zarar verme suçundan mahkumiyet hükmü kurulduğunun ve hükmün açıklanmasının geri bırakılmasına yer olmadığına dair karar verildiğinin anlaşılması karşısında, bu suç yönünden ret isteyen tebliğnamedeki düşünceye iştirak edilmemiştir.
+1- Görevi yaptırmamak için direnme suçundan kurulan hükme yönelik temyiz itirazlarının incelemesinde;
+5271 sayılı CMK'nın 231. maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "hükmün açıklanmasının geri bırakılmasına" ilişkin karara karşı aynı kanunun 231/12. maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığından 5271 sayılı CMUK'nın 264. Maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda mercin belirlenmesinde yanılma, başvuran sanığın haklarını ortadan kaldırmayacağından temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile görevli ve yetkili ilk derece mahkemesince itiraz konusunda inceleme yapılması için, dosyanın incelenmeksizin iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE,
+2- Kamu malına zarar verme suçundan kurulan hükme yönelik temyiz itirazlarının incelemesinde;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Müşteki polis memurlarının görev yaptıkları Yenişehir Polis Merkezine, İstasyon Mahallesinde kavga olayı olduğunun anons edilmesi üzerine adı geçen karakolda nöbetçi olan müşteki ve diğer polis memurlarının suç mahalline giderek kavga olayına müdahalede bulundukları, bu esnada sanığın açık kimlikleri tespit edilemeyen başka kişiler ile birlikte emniyete ait ekip otosuna saldırıp tekme ve yumruk atmak suretiyle zarar verdiği olayda, mahkemenin kamu malına zarar verme suçunun oluştuğuna ilişkin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 14.11.2013 tarihinde oy birliğiyle karar verildi.
