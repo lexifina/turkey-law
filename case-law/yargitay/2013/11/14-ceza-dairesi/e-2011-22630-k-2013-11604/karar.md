@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/22630 E. , 2013/11604 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Ankara 1. Çocuk Mahkemesinden verilen 29.12.2009 gün ve 2009/310 Esas, 2009/922 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın aşamalardaki savunmalarında daha önceden tanıdığı mağdur ...'ı olay günü kaldığı çocuk yuvasında ziyaret ettiğini ve mağdurun kendisini ablasına götürmesini istemesi üzerine onunla birlikte yuvadan ayrılıp ablasının evine götürerek teslim ettiğini bildirmesi ve mağdur ile ablası ...'nın aşamalarda beyanlarının alınmamış olması karşısında mağdur ile ablasının dinlenerek varılacak sonuç çerçevesinde sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 14.11.2013 tarihinde oybirliğiyle karar verildi.
