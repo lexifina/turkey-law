@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2013/15651 E. , 2013/17753 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 20/02/2011 gününde verilen dilekçe ile menfi tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 15/03/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince; dava, menfi tespit istemine ilişkindir. Mahkemece istem kabul edilmiş; karar, davacı tarafından temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 6. maddesinde "Anlaşmazlık, davanın konusuz kalması, feragat, kabul ve sulh nedeniyle; delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce giderilirse, tarife hükümleriyle belirlenen ücretlerin yarısına, karar gereğinin yerine getirilmesinden sonra giderilirse tamamına hükmolunur." hükmü bulunmaktadır.
+Dosya arasındaki bilgi ve belgelerden, davanın, davalının kabulü nedeni ile kabulüne karar verildiği konusunda uyuşmazlık yoktur. Mahkemece, kabul nedeni ile davacı yararına vekalet ücretine hükmedilmesi gerekirken, davacı yararına vekalet ücretine hükmedilmemesi doğru olmamıştır. Ne var ki anılan bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen "Geçici madde 3" atfıyla uygulanmakta olan 1086 sayılı HUMK'nun 438/son maddesi uyarınca kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle, hüküm fıkrasının 7 nolu bendinin tümden silinmesine, yerine "Davacı kendisini vekil ile temsil ettirdiğinden, karar tarihi itibari ile yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1.320 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine" biçimindeki tümcenin eklenmesine, davacının öteki temyiz itirazlarının ilk bentteki nedenlerle reddine, kararın düzeltilen bu biçimi ile ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 14/11/2013 gününde oybirliğiyle karar verildi.
