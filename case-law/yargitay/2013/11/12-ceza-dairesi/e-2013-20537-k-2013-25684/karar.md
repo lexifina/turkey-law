@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/20537 E. , 2013/25684 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : CMK'nın 223/2-a maddesi gereğince beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Cumhuriyet savcılarının nezdinde görev yaptıkları Asliye Ceza Mahkemesi kararlarına karşı, 5271 sayılı CMK'nın 260/2 ve 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 310. maddesi uyarınca tefhimden itibaren bir hafta içinde kanun yollarına başvuru hakkı mevcut iken, 14.04.2011 tarihinde yürülüğe giren 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Kanun'a eklenen Geçici 3. maddesi ile 01.01.2014 tarihine kadar Asliye Ceza Mahkemesinde yapılan duruşmalara Cumhuriyet savcısının bulunmayacağı, ancak verilen hükümlere karşı kanun yollarına başvurabilmesi amacıyla dosyanın Cumhuriyet Başsavcılığına gönderileceği hüküm altına alınmıştır. Bu açık yasal düzenlemeler uyarınca, Cumhuriyet savcılarının nezdinde görev yaptıkları asliye ceza mahkemesi kararlarına karşı hükümlerin Cumhuriyet Başsavcılığına gönderildiği tarihten itibaren bir hafta içinde kanun yollarına başvuru haklarının bulunduğunun kabulünde zorunluluk bulunmaktadır. Bu itibarla, Aksaray 3. Asliye Ceza Mahkemesince verilen 05.03.2013 tarihli hükmün 05.04.2013 tarihinde görüldüsünü yapan Cumhuriyet savcılarının 08.04.2013 tarihli temyiz istemlerinin süresinde olduğu kabul edilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçların uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının eksik araştırma ve incelemeye ilişkin, yerinde görülmeyen tüm temyiz itirazlarının reddiyle, hükmün istemem aykırı olarak ONANMASINA, 14.11.2013 tarihinde oybirliğiyle karar verildi.
