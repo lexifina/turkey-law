@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2012/14989 E. , 2013/17757 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 20/09/2009 gününde verilen dilekçe ile itirazın iptalı istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 31/10/2011 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+2- Davalının diğer temyiz itirazlarına gelince; dava, itirazın iptali istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz olunmuştur.
+Takibe konu alacak, usulsüz işlemlerle sağlanan haksız kazançtan kaynaklanmakta olduğundan haksız eylem niteliği tartışmasızdır. Haksız eyleme konu zararın miktarı başlangıçta belirli olmayıp, çözümü yargılamayı gerektirmektedir. Bu nedenle, likit bir alacaktan söz edilemez. Şu durumda, olayda uygulama yeri bulunmayan İ.İ.K'nun 67/2. maddesi gereğince davalının icra inkar tazminatı ile sorumlu tutulmasına yasal olanak bulunmamaktadır. Yerel mahkemece açıklanan yön gözetilmeyerek davalının icra inkar tazminatı ile sorumlu tutulmuş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de, belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden 6100 sayılı HMK'nın geçici 3. maddesi uyarınca uygulanmasına devam olunan 1086 sayılı HUMK 438. maddesi uyarınca kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının icra inkar tazminatına ilişkin 3 numaralı bendinin tümden silinerek yerine “Alacak likit olmadığından davacının icra inkar tazminatı isteminin reddine” biçimindeki sözcük dizisinin yazılmasına, davalının diğer temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 14/11/2013 gününde oybirliğiyle karar verildi.
