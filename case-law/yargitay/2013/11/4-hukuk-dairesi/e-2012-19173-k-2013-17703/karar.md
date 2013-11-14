@@ -1,0 +1,17 @@
+4. Hukuk Dairesi 2012/19173 E. , 2013/17703 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... vd. vekili Avukat ... tarafından, davalılar ... vd. aleyhine 08/06/2010 gününde verilen dilekçe ile trafik kazası nedeni ile ölümden dolayı maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 09/10/2012 günlü kararın Yargıtay’ca incelenmesi davacılar vekili ve davalılar vekilleri tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacıların ve davalı ...O. Genel Müdürlüğü'nün temyiz itirazları reddedilmelidir.
+2-Davalı ...'ın temyizine gelince;
+Dava, trafik kazası nedeni ile ölümden dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Mahkemece istemin bir bölümü kabul edilmiş; karar, davacılar ve davalılar tarafından temyiz olunmuştur.
+Davacılar, davalı sürücünün asli kusuru ile neden olduğu trafik kazasında desteklerinin ölümünden dolayı uğradıkları maddi ve manevi zararın ödetilmesi isteminde bulunmuşlardır.
+Davalı ..., diğer davalının şoförü olduğunu, kusur ve sorumluluğu bulunmadığını iddia ederek davanın reddi gerektiğini savunmuştur.
+Mahkemece, benimsenen bilirkişi raporları uyarınca davacılar yararına destek tazminatı ile birlikte manevi tazminat ödetilmesine karar verilmiştir.
+Kamu görevlilerinin yetkilerini kullanırken veya görevlerini yaparken kişilere zarar vermesi ilgili kamu kurumunun hizmet kusurunu oluşturur. Bu durumda sorumlu, kamu görevlisinin emrinde çalışmakta olduğu kamu kurumu olup dava o kurum aleyhine açılmalıdır. (T.C. Anayasası 40/III, 129/V, 657 Sy.K.13, HGK 2011/4-592 E., 2012/25 K.) Bu konuda yasal düzenlemeler emredici hükümler içermektedir. Diğer yandan Sorumluluk Hukukunun temel ilkeleri açısından bakıldığında da bu şekilde düzenlemenin mevzuatta yer almış olması zarar görenin zararının karşılanması yönünde önemli bir teminattır.
+Somut olaya gelince, davalı ..., E.G.O. Genel Müdürlüğü'nün şoförü olup 657 sayılı Yasa hükümlerine tabi kamu görevlisidir. Davacıların desteğinin davalının kullandığı belediye otobüsünün çarpması sonucu yaşamını yitirdiği iddia edildiğine göre,
+Anayasa'nın 129/5. maddesi ile 657 sayılı Devlet Memurları Yasası'nın 13/1. maddesi gereğince memurlar ve diğer kamu görevlilerinin yetkilerini kullanırken kusurlu eylemleri nedeniyle oluşan zararlardan doğan tazminat davalarının, kendilerine rücu edilmek kaydıyla ve yasada gösterilen biçim ve koşullara uygun olarak idare aleyhine açılabileceğine ilişkin yasal düzenleme uyarınca husumet nedeni ile davanın reddine karar verilmesi gerekir.
+Mahkemece açıklanan yasal düzenleme gözetilerek, davalı ... hakkındaki davanın husumet nedeniyle reddedilmesi gerekirken, işin esasının incelenmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle davalı ... yararına BOZULMASINA, bozma nedenine göre davalı ...'ın diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, davacıların ve davalı ...O. Genel Müdürlüğü'nün temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddine ve temyiz eden davalı ...'dan peşin alınan harcın istek halinde geri verilmesine 14/11/2013 gününde oybirliğiyle karar verildi.
