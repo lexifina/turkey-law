@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2013/7177 E. , 2013/13887 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Muhafaza görevini kötüye kullanma
+Hüküm : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Kendisine muhafaza için bırakılan eşyaların halen yeni adresinde mevcut olduğunu iddia eden sanığın savunmasının doğruluğu araştırılıp mahcuzların suç tarihi itibariyle mevcut olup olmadığı, mallar üzerinde teslim amacı dışında tasarrufta bulunup bulunmadığı saptanmadan eksik soruşturma sonucu yazılı gerekçe ile beraat kararı verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı BOZULMASINA, 14.11.2013 tarihinde oybirliğiyle karar verildi.
