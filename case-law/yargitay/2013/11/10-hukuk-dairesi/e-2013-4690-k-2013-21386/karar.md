@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2013/4690 E. , 2013/21386 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kısmen kabulune karar verilmiştir.
+Hükmün, davalılar SGK Başkanlığı vekili ve ... ... tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı 506 sayılı Yasanın 79/10. maddesi olup bu tür sigortalı hizmetlerin tespitine ilişkin davaların, kamu düzeniyle ilgili olduğu ve bu nedenle de özel bir duyarlılıkla ve özenle yürütülmesinin zorunlu ve gerekli bulunduğu açıktır. Bu çerçevede, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde resen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+Somut olayda; Mahkemece yapılan araştırma ve inceleme, hüküm kurmaya yeterli ve elverişli değildir. İncelenen dava dosyasında, dinlenen davacı tanık beyanları ile ilgili kolluk birimince tespit edilen komşu işyeri tanık beyanlarının birbiriyle çelişkili olduğu, Dönem bordrolarında adı geçen ..., ... Vergi Dairesince davalı işyerinde yapılan yoklamada davalı şirketin adresinde depocu olarak faaliyette bulunan ...’ın ve ilgili kolluk birimince komşu işyeri çalışanı olarak tespit edilenlerden ...’ın mahkemece dinlenilmediği anlaşılmıştır.
+Açıklamalar ışığında, yukarıda adı geçenlerin tanık sıfatıyla bilgi ve görgülerine başvurulmalı, yeniden bir araştırma yapılarak varsa davacının çalışmasının geçtiğini iddia ettiği işyerine komşu işyerlerinde çalışan bordrolu tanıklar da dinlenilmek suretiyle, uyuşmazlık konusu husus, hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde çözümlenip; deliller hep birlikte değerlendirilip takdir edilerek varılacak sonuç uyarınca bir karar verilmelidir.
+Mahkemenin, yukarıda açıklanan esaslar doğrultusunda araştırma yaparak elde edilecek sonuca göre karar vermesi gerekirken, eksik inceleme sonucu yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalılar SGK Başkanlığı vekili ve Penyelüx M. Nejat Dabakoğu'nun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem halinde davalılardan ... ...'na iadesine, 15.11.2013 gününde oybirliğiyle karar verildi.
