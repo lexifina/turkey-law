@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2013/6388 E. , 2013/16780 K.
+
+"İçtihat Metni"......
+Hükmün ve alacaklı vekilinin temyiz dilekçesinin; alacaklılar vekiline 7201 sayılı Tebligat Kanunu'nun ilgili hükümleri uyarınca usulüne uygun olarak tebliğ edilerek temyiz süresinin beklenilmesi, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın ..... Mahkemesine GÖNDERİLMESİNE 15.11.2013 tarihinde oybirliğiyle karar verildi.
+
+...
