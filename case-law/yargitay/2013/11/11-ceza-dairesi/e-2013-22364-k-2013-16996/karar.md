@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/22364 E. , 2013/16996 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kimlikte sahtecilik
+HÜKÜM : Mahkumiyet
+
+Temyiz incelemesi aşamasında 765 sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca dava zamanaşımı süresi dolduğundan bahisle mahkemece kamu davasının düşürülmesine dair verilen 28.03.2012 gün ve 2011/47 Esas, 2012/5 Karar sayılı ek karar, hüküm kurulmakla dosyadan el çekildiği, bozma konusu olan anılan hususta karar merciinin Dairemiz olduğu cihetle verilen ek kararın yok hükmünde olduğunun kabulü ile yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "kimlikte sahtecilik" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında dolandırıcılık suçundan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, emanette kayıtlı belgenin delil olarak saklanmasına 15.11.2013 gününde oybirliğiyle karar verildi.
