@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/5130 E. , 2013/7149 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkili ile davalı idare arasında aktedilmiş hizmet sözleşmesi kapsamında davalı idare tarafından 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'ndan doğan indirim adı altında 2009, 2010 ve 2011 yıllarına ilişkin hak edişlerden %5 oranında kesinti yapıldığını, bu kesintinin yasal olmadığını, zira o tarihler itibariyle yürürlükte bulunan 5510 sayılı Kanun'un 81/1-ı maddesine göre malullük, yaşlılık ve ölüm sigortaları primlerinden, işveren hissesinin beş puanlık kısmına isabet eden tutarın Hazine'ce karşılanacağının belirtildiğini ileri sürerek, şimdilik 45.248,52 TL’nin her aya ait hak ediş için kesintinin yapıldığı tarihlerden itibaren uygulanacak avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, yapılan kesintinin yasal mevzuata uygun olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre; davalı tarafından 01.01.2009-28.02.2011 tarihleri arasında davacının hak ediş ödemelerine ilişkin toplam 43.811,63 TL tutarında prim iadelerine ilişkin kesinti yapıldığı, davacının 5510 sayılı Kanun'un 81/1-ı maddesinde belirtilen şartları haiz olup % 5 prim indirimi hakkından yararlandığı, yapılan kesintinin yerinde olmadığı, temerrüdün dava tarihi itibariyle gerçekleştiği gerekçesiyle, davanın kısmen kabulü anılan miktarın dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 15.11.2013 tarihinde oybirliğiyle karar verildi.
