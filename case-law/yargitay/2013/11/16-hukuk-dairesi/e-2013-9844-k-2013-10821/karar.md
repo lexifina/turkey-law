@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/9844 E. , 2013/10821 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında .... Köyü çalışma alanında bulunan 106 ada 146, 116 ada 35 ve 118 ada 47 parsel sayılı ve sırasıyla 21.352,27, 9.628,67 ve 68.114,60 metrekare yüzölçümündeki taşınmazlar, Toprak Tevzi Komisyonunca oluşturalan tapu kayıtları nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Davacı ... de; dava konusu 118 ada 47 parsel sayılı taşınmazın eski tapu kayıtları ile kadastro tutanağındaki yüzölçümünün farklılık arzettiği gerekçesiyle, Kadastro Müdürlüğünü hasım göstererek yüzölçümünün düzeltilmesi istemi ile dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davacı ...'in davasının reddine, çekişmeli taşınmazların tespit gibi tescillerine, davacı ... tarafından açılan dava dosyasının ise, husumet yokluğu nedeniyle reddine karar verilmiş; hüküm davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 15.11.2013 gününde oybirliği ile karar verildi.
