@@ -1,0 +1,15 @@
+1. Hukuk Dairesi 2012/16838 E. , 2013/15963 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Yanlar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın, süreden reddine ilişkin olarak verilen karar davacı tarafından yasal süre içerisinde temyiz edilmiş olmakla, duruşma günü olarak saptanan 15.11.2013 Cuma günü için yapılan tebligat üzerine temyiz eden vekili Avukat ... ile temyiz edilenler vekili Avukat geldiler duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Dava; muris muvazaası hukuksal nedenine dayalı tapu iptal ve tescil olmadığı taktirde tenkis isteğine ilişkindir.
+Mahkemece, 3402 sayılı Kadastro Yasası'nın 12/3. maddesi uyarınca davanın hak düşürücü süreden reddine karar verilmiştir.
+Hemen belirtilmelidir ki, tereke miras bırakanın ölümü ile mirasçılara intikal edeceğinden ve terekenin açılmasıyla mirasçılar tereke üzerinde hak sahibi olacaklarından, bu tür isteklerde dava hakkı murisin ölümüyle ortaya çıkar. Kadastro Yasası'nın 12/3. maddesi hükmünde öngörülen hak düşürücü sürenin uygulanmasında da murisin ölüm tarihi büyük önem taşır. Anılan yasal düzenlemede, kadastro tespit tutanağında belirtilen haklara, sınırlandırma ve tespitlere ait tutanakların kesinleştiği tarihten itibaren 10 yıl geçtikten sonra kadastrodan önceki hukuki sebeplere dayanılarak itiraz edilemeyeceği ve dava açılamayacağı hükme bağlanmıştır. Başka bir ifadeyle, dayanılan hakkın, kadastro tespit tutanağının tanzim tarihinden önce doğması halinde anılan sürenin uygulama imkanına kavuşacağı açıktır. Tutanağın tanziminden sonra doğan haklara ilişkin açılan davalarda hak düşürücü sürenin uygulama yeri yoktur.
+Somut olayda, kadastro tespit çalışmalarının 20/10/1971 tarihinde başladığı, tespitin 25/12/1972 tarihinde kesinleştiği, miras bırakanın ise tespitten sonra 22/05/1985 tarihinde öldüğü sabittir. Bu durumda, 3402 sayılı Yasanın 12/3. maddesinde öngörülen hak düşürücü sürenin eldeki dava bakımından uygulanamayacağı tartışmasızdır.
+Hal böyle olunca, işin esasına girilerek gerekli inceleme ve araştırmanın yapılması, tarafların iddia ve savunmalarının değerlendirilmesi, ondan sonra bir karar verilmesi gerekirken yazılı biçimde hüküm kurulması doğru değildir.
+Davacının temyiz itirazı açıklanan nedenden ötürü yerindedir. Kabulüyle, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK.'nın 428.maddesi gereğince BOZULMASINA, bozma nedenine göre diğer hususların incelenmesine şimdilik yer olmadığına, alınan peşin harcın temyiz edene geri verilmesine, 29.12.2012 tarihinde yürürlüğe giren Avukatlık Ücret Tarifesinin 14. maddesi gereğince gelen temyiz eden vekili için 990.00.-TL. duruşma avukatlık parasının temyiz edilenden alınmasına, 15.11.2013 tarihinde oybirliğiyle karar verildi.
