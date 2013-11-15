@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/9831 E. , 2013/10817 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 124 ada 7 parsel sayılı 31951 metrekare yüzölçümündeki taşınmaz, Toprak Tevzi Komisyonunca oluşturulan tapu kaydı nedeniyle davalı ... adına tespit edilmiştir. Davacı ... Taha Yakut, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak, davacı ... ise dava konusu taşınmazın eski tapu kayıtları ile kadastro tutanağındaki yüzölçümünün farklı olduğunu belirterek Kadastro Müdürlüğü aleyhine yüzölçümünün düzeltilmesi istemi ile dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davacı ... ....'un davasının kısmen kabulüne, çekişmeli taşınmazın 03.07.2013 tarihli fen bilirkişi raporunda (A) harfi ile gösterilen 22238,28 metrekare yüzölçümündeki bölümünün tespit gibi tesciline, taşınmazın geriye kalan bölümünün ise davacı ... .... adına tesciline, Hazine tarafından Kadastro Müdürlüğü aleyhine açılan davanın husumet yokluğu nedeniyle reddine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,15.11.2013 gününde oybirliği ile karar verildi.
