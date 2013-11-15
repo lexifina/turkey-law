@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2013/4094 E. , 2013/20619 K.
+
+"İçtihat Metni"
+MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 10.12.2012 tarih ve 2011/413-2012/250 sayılı kararın Yargıtayca incelenmesi davalı TPE vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin PINAR BEYAZ, BEYAZIM, BEYAZ ibareli tanınmış markaları olduğunu, davalının ise MANDIRAM BEYAZ ibaresini tescil için başvurduğunu, yaptıkları itirazın kısmen kabul edildiğini, markalar arasında iltibas tehlikesi bulunduğunu, tanınmışlıklarından haksız yarar sağlanacağını ileri sürerek, YİDK kararının iptalini, markanın hükümsüzlüğünü talep ve dava etmiştir.
+Davalı TPE vekili, YİDK kararının yerinde olduğunu, mal ve hizmet sınıfları arasında benzerlik bulunmadığını savunarak, davanın reddini istemiştir.
+Diğer davalı davaya cevap vermemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davacının BEYAZIM ibareli markasında perakende mağazacılık hizmeti bulunması, BEYAZIM ibareli perakende satış mağazası içinde MANDIRAM BEYAZ ibareli ürünlerin olmasının iltibasa neden olacağı, bu nedenle davalı başvurusundaki et, balık, kümes ve av hayvanlarının etleri ile her nevi işlenmiş et ürünleri, kuru bakliyat, hazır çorbalar, bulyonlar yönünden 556 Sayılı KHK'nin 8/1-b maddesi anlamında karıştırılma ihtimali bulunduğu, yine davacının BEYAZ ibaresinin tanınmış marka olduğu, fuarlarda gıda emtialarının tanıtım ve satışının yapıldığı, başvuru kapsamındaki reklamcılık, pazarlama, halkla ilişkiler ile ilgili hizmetler (Ticari ve reklam amaçlı sergi ve fuarların organizasyonu hizmetleri dahil) yönünden 8/4. maddesi anlamında davacının ayırt ediciliğine zarar verileceği, haksız yarar sağlanacağı gerekçesiyle, davanın kısmen kabulüne karar verilmiştir.
+Kararı, davalı TPE vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı TPE vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı TPE vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 15.11.2013 tarihinde oybirliğiyle karar verildi.
