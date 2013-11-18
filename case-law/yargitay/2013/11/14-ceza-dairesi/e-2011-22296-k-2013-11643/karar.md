@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/22296 E. , 2013/11643 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve tehdit suçlarından sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Tortum Asliye Ceza Mahkemesinden verilen 29.04.2009 gün ve 2008/43 Esas, 2009/34 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Oluşa, kabule ve tüm dosya kapsamına göre, sanıkların silahla tehdit etmek suretiyle mağdurları alıkoydukları olayda, tehdit eyleminin kişiyi hürriyetinden yoksun kılma suçunun unsuru olduğu eylemlerin bütün halinde TCK.nın 109/2, 3-a.b, 43/2. maddeleri kapsamında kaldığı gözetilmeksizin bağımsız suç olarak kabulüyle yazılı şekilde ayrıca tehdit suçundan da mahkûmiyetlerine karar verilmesi,
+Kanuna aykırı, sanık ... ve sanık ... müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 18.11.2013 tarihinde oybirliğiyle karar verildi.
