@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2013/20328 E. , 2013/21561 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Davacı, davalının yanında 01.10.2005-09.05.2006 tarihleri arasında profesyonel voleybolcu olarak hizmet akdine dayalı olarak çalışmalarının sigortalı çalışma olarak tespitini istemiştir.
+Mahkemece, hükümde belirtilen gerekçelerle; davanın kısmen kabulü ile davacının davalı nezdinde 01.10.2005-30.04.2006 tarihleri arasında aylık 1.000,00 YTL ücret karşılığında sürekli çalıştığının tespitine, karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Mahkemece verilen hükümde davacının talebine göre 30.04.2006 sonrası bakımından davanın reddedildiği, bu durumda davacının istemine ve temyiz eden Kurum sıfatına göre hükmün kısmi kabul niteliğinde olduğu anlaşılmakla, avukatla temsil edilen davalı SGK lehine, karar tarihi itibariyle yürürlükte olan tarife uyarınca vekâlet ücretine karar verilmesi gerekirken, hatalı değerlendirme sonucu, yazılı şekilde hüküm kurulması isabetli görülmemiştir.
+2-Ayrıntıları Yargıtay Hukuk Genel Kurulunun 15.03.2006 gün ve 2006/1-163 Esas, 2006/76 sayılı kararında da belirtildiği üzere davada, kısmen kabule karar verildiğine göre 6100 Sayılı HMK.'nun 312 ve 323. maddelerine uygun şekilde, tarafların haklı çıktıkları oranda yargılama giderlerinin paylaştırılarak karar verilmesi gerekirken mahkemece yanılgılı değerlendirme sonucu yargılama giderlerinin tamamının davalılara yükletilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılıkların giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ:
+1-)Hüküm fıkrasının 5.bendinde yargılama giderleri ile ilgili kısımda yer alan “154,80 YTL yargılama giderinin davalı ...’nden” ibaresinin silinerek yerine “154,80 YTL yargılama giderinin davanın kabul ve reddedilen tutarlara göre 147,50TL’sinin davalılardan müştereken ve müteselsilen” ibarelerinin yazılmasına,
+2-)Hüküm fıkrasının 6.bendinden sonra gelmek üzere, “7-Tespit talebi yönünden kısmen kabule göre kendisini vekille temsil ettiren davalı Kurum lehine hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 500TL maktu vekalet ücretinin davacıdan tahsili ile davalı Kurma verilmesine” ibarelerinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, 18.11.2013 gününde oybirliğiyle karar verildi.
