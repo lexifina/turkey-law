@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/17726 E. , 2013/21582 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ..., 2-..., 3-..., 4-... 5-... aralarındaki dava hakkında ... İş Mahkemesinden verilen 18.12.2012 günlü ve 2010/483 E. 2012/644 K. sayılı hükmün, davalılardan Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalıların muris ...'ün yasal mirasçıları olup olmadığı tespit edilememiş olup,yeni bir geri çevirmeye mahal verilmeksizin, muris ...'ün nüfus kaydının celb edilerek, usulünce belirlenecek yasal mirasçılarına gıyabi hükmün tebliği yapılarak takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 18.11.2013 gününde oybirliğiyle karar verildi.
