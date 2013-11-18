@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/13418 E. , 2013/15474 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Alacak
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak davasına dair karar, davacılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dairemizin 10/06/2013 tarihli geri çevirme kararında, davalı ...'e yapılan hüküm tebligatının usule uygun olmadığı açıklanmak suretiyle hükmün adı geçen davalıya yöntemine uygun şekilde tebliğ edilmesi gerektiği bildirilmiş ise de mahkemece geri çevirme kararı gereklerine uyulmadığı görülmüştür. Hükmün tebliğine ilişkin tebligatın davalının işyeri adresi olan ... Devlet Hastanesine gönderildiği ancak, 7201 Sayılı Tebligat Kanunu'nun 21.maddesine göre muhatabın çarşıya gittiği açıklaması ile ilgili mahalle muhtarına teslim edilerek 2 nolu haber kağıdının adresin kapısına yapıştırıldığı tebligat evrakında belirtilmiştir. Geri çevirme kararında belirtildiği üzerine davalıya Tebligat Kanunu'nun 18.maddesi ve Tüzüğün 24.maddesi hükümlerine göre hükmün tebliği gerekirken işyeri olan Hastane adresinde Tebligat Kanunu'nun 21.maddeye göre tebliğat yapılması usule uygun değildir. Bu nedenle davalının adres kayıt sistemindeki adresi de araştırılarak hükmün davalıya mernis adresinde ya da işyeri adresi olan hastanede yöntemine uygun olarak tebliğ edilerek temyiz süresinin beklenmesinden sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 18.11.2013 tarihinde oybirliğiyle karar verildi.
