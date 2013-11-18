@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2013/10180 E. , 2013/16895 K.
+
+"İçtihat Metni"....
+....2007/1575 Esas sayılı takip dosyasının celbiyle birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 18.11.2013 tarihinde oybirliğiyle karar verildi.
+
+....
