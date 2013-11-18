@@ -1,0 +1,17 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/16384 E. , 2013/15703 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Kamulaştırma Yasasının 4650 sayılı Yasayla değişik 11.maddesinin birinci fıkrasının arazilere ilişkin (f) bendinde taşınmaz malın dava tarihindeki mevkii ve şartlarına göre olduğu gibi kullanılması halinde getireceği net gelir üzerinden değerinin belirleneceği öngörülmektedir. Bu yöntemle taşınmazın değerinin saptanmasında münavebeye alınacak ürünler yönünden sulu ya da kuru tarım arazisi niteliğinde olup olmaması önem taşır. Dosya arasında bulunan kıymet takdir raporunda dava konusu taşınmazın kuru tarla olduğu belirtilmiş, ancak mahallinde yapılan keşif sırasında bu yönde herhangi bir tespit yapılmamış, bilirkişi kurulu raporunda sulanabilir tarım arazisi olduğunun belirtilmesiyle yetinilmiş, sulu tarım arazilerindeki ürünler münavebeye alınarak buna göre değer biçilmiştir. Sulama kaynağının ne olduğu açıkça gösterilmeden (taşınmazın üzerindeki bir su kaynağından veya yakınındaki bir dereden sulanıp sulanmadığı), sulamanın taşınmazın tamamında ve her mevsim için fiilen yeterli olup olmadığı, dereden sulanıyorsa bu suyun kendi doğal akışı ile mi yoksa özel bir pompalama ya da başka bir sistemle mi taşınmaza ulaştığı, yeraltı suyundan yararlanılıp yararlanılmadığı, yararlanılıyor ise hangi sistemle yararlanıldığı hususlarında ayrıntılı bir biçimde araştırma yapılarak belirlenmeden, pompajla sulama varsa bunun için yapılacak giderlerin de üretim masraflarına ilave edilmesi gerektiği düşünülmeden düzenlenen bilirkişi kurulu raporuna dayalı hüküm kurulması,
+2-Aynı kamulaştırma kapsamı içinde kalan ve dava konusu taşınmazla aynı bölgeden gelen ve aynı değerlendirme tarihi itibariyle Dairemizce incelenen ve onanan (örneğin Çan Asliye Hukuk Mahkemesinin 2011/45-216, Dairenin 2012/11244 sayılı dosyası) kamulaştırma bedelinin tespit ve tesciline ilişkin dava dosyalarında, değerlendirmede yaygın olarak uygulanan üretim planı içinde buğday, s.mısır ürünleri bulunduğu halde, hükme esas alınan bilirkişi raporunda münavebeye buğday, s.mısır ve domates ürünü alınmak suretiyle farklı değer belirlenmiş olması,
+3-Kamulaştırma Yasası'nın 4650 sayılı Yasayla değişik 10. maddesinin onbirinci fıkrasına göre kamulaştırması yapılan taşınmaz mal tahsis edildiği kamu hizmeti itibariyle sicile kaydı gerekmeyen bir niteliğe dönüşmüş ise, istek halinde mahkemece sicil kaydının terkinine karar verilir. Mahkemece yasanın bu hükmü ve davacının terkin yönünde bir talebi de olmadığı dikkate alınmadan kamulaştırılan kısmın Karayolları adına tescili yerine yol olarak terkinine karar verilmesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 18.11.2013 gününde oybirliğiyle karar verildi.
