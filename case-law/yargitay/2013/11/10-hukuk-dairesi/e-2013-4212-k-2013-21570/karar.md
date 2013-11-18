@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/4212 E. , 2013/21570 K.
+
+"İçtihat Metni"... Giyim San. ve Tic. Ltd. Şti.adına Av. ... ile 1-... adına Av. ... arasındaki dava hakkında ... 2.İş Mahkemesinden verilen 05.12.2012 günlü ve 2010/354E. 2012/525K. sayılı hükmün, davalı SGK Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamından davalı şirkete gönderilen 2010/18737-2010/18738-2010/824-2010/470 sayılı ödeme emirlerine konu prim borçlarının dayanak belgelerine ihtiyaç duyulmakla, kurumca belirlenen işçiliğin dayanağı (müfettiş raporu, kurum araştırması,kontrol raporu..vs) belgelerin davalı kurumdan sorularak dosya arasına celpedilerek, iş bu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 18.11.2013 gününde oybirliğiyle karar verildi.
