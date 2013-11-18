@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2013/5481 E. , 2013/7165 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen itirazın iptali davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 29.03.2013 gün ve 2013/965 Esas, 2013/2004 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+
+- KARAR -
+
+Davacı vekili, müvekkilinin 31.03.2010 tarihinde davalı kooperatif üyeliğinden istifa ettiğini ve istifasının 02.04.2010 tarihli yönetim kurulu kararıyla kabul edildiğini, 2010 yılı bilonçosunun kabul edildiği 25.06.2011 tarihli genel kuruldan itibaren yasada öngörülen süreyi beklediğini, çıkma yapı alacağının muaccel olduğunu, ödemiş olduğu aidatların iadesi gerektiğini, tahsili için başlatılan icra takibine davalının haksız yere itiraz ettiğini ileri sürerek, itirazın iptali ile %40 icra inkar tazminatının tahsilini talep ve dava etmiştir.
+Davalı vekili, müvekkili kooperatifin 25.04.2009 tarihli genel kurulunda, kooperatif üyeliği sona eren ortakların alacaklarının iki yıl içinde ödenmesinin kararlaştırıldığını, buna göre alacağın henüz muaccel hale gelmediğini savunarak, davanın reddini ve %40 kötüniyet tazminatının tahsilini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre; davalı kooperatifin 25.04.2009 tarihli genel kurulunda alınan erteleme kararının 2008 yılında ortaklıktan ayrılanlarla ilgili olduğu, sonraki yıllarda ayrılanlara uygulanmasının mümkün olmadığı, ayrıca ortaklığı sona erenlere yapılacak ödemelerin ertelenebilmesi için, ödeme halinde kooperatifin mevcudiyetinin tehlikeye düşme ihtimalinin bulunması gerektiği, oysaki davalı kooperatifin bu yönde bir savunması bulunmadığı, her ne kadar çıkma payından ortaklık payına isabet eden genel giderlerin mahsup edilmesi gerekir ise de, kooperatifteki uygulama gereğince bugüne kadar ortaklığı sona erenlerin hiçbirisinden bu yönde bir kesinti yapılmadığı ve davalı tarafça gider payının hesaplanması için gerekli belgelerin ibraz edilmediği, davacının 26.750,00 TL tutarındaki çıkma payı alacağının takip tarihi itibariyle muaccel hale gelmiş olduğu gerekçesiyle, davanın kabulü ile itirazın iptaline ve %40 icra inkar tazminatının tahsiline dair verilen karar, Dairemizin 29.03.2013 tarih ve 2013/965 Esas, 2013/2004 Karar sayılı ilamı ile bozulmuştur.
+Bu kez, davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme isteminin REDDİNE, takdiren 218,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, 18.11.2013 tarihinde oybirliğiyle karar verildi.
