@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2013/6576 E. , 2013/25785 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Kişisel verileri, hukuka aykırı olarak ele geçirmek veya yaymak
+Hüküm : Beraat
+
+Kişiler arasındaki aleni olmayan konuşmaları kayıt etme suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre; sanığın Denizli PTT müdürlüğü kargo bölümünde dağıtıcı olarak çalıştığı, olay tarihinde, katılanın bir başkası ile olan cinsel birlikteliğine ilişkin müstehcen görüntüleri içeren bir adet CD'nin şantaj amaçlı olarak katılana gönderildiği, katılanın beyanlarına göre, gönderiyi getiren sanığın, kendisine teslim etmeden önce zarfı açtığı ve içindeki CD'yi seyrettiğinin iddia edilerek, sanık hakkında atılı suçtan dava açılmış ise de, sanığın aşamalarda atılı suçlamayı kabul etmediği, mahkemece, tanık olarak dinlenilen ve sanığın mesai arkadaşı olan ... sürücüsünün beyanına göre, zarfın açılmamış şekliyle teslim edildiğinin ifade edildiği, gönderinin katılana usulüne uygun olarak teslim edildiğinin, dosya içinde bulunan gönderi listesinden de belli olduğu, kargo zarfının açıldığı ve zarf içindeki CD'nin seyredildiği iddiasının soyut iddiadan öteye gidemediği, anlaşılmakla, mahkemece, yapılan yargılama sonunda, savunmanın aksine, sanığın mahkumiyetine yeter, her türlü derecede şüpheden uzak, kesin ve inandırıcı delil bulunmaması nedeniyle, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 18.11.2013 tarihinde oybirliğiyle karar verildi.
