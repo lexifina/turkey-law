@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/33362 E. , 2013/25776 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Kişisel verileri, hukuka aykırı olarak ele geçirmek veya yaymak
+Hüküm : Beraat
+
+Verileri, hukuka aykırı olarak ele geçirmek veya yaymak suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Dosya kapsamına göre; katılanın, 12.04.2007 tarihinde, bilgisi ve rızası dışında, adına bir arkadaşlık sitesinde üyelik işlemleri yapılarak profil oluşturulan sitede, kişisel bilgilerine yer verilip, oluşturulan profile cep telefonu numarasının yazıldığı ve bu profil üzerinden tanımadığı kişilerin kendisini telefonundan arayarak arkadaşlık isteğinde bulundukları iddiasını içeren şikayet dilekçesi üzerine başlatılan adli soruşturma kapsamında, arkadaşlık sitesinin sahibi olan şirketten gelen yazı içeriğine göre, katılanın kişisel bilgilerinin yer aldığı profilin 12.04.2007 tarihinde oluşturulup siteye üye yapıldığı, bu işlemin ise "88.226.178.19" IP numaralı bilgisayar üzerinden gerçekleştirildiğinin bildirildiği, konuyla ilgili olarak, Türk Telekomünikasyon A.Ş.'den gelen yazıda ise, bildirilen IP numaralı bilgisayarın, sanığa ait "0.242.3492541" telefon numaralı ADSL hattı üzerinden internet erişiminin gerçekleştirildiğinin bildirildiği, yargılama aşamasında aldırılan bilirkişi raporunun da bu yönde olduğu ve dosya kapsamına göre, taraflar arasında önceye dayalı husumet de bulunduğu halde, delillerin takdirinde hataya düşülerek, sanığın atılı suçtan mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 18.11.2013 tarihinde oybirliğiyle karar verildi.
