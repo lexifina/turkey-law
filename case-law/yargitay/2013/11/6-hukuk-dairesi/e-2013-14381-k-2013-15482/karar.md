@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/14381 E. , 2013/15482 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir. Mahkemece kira ilişkisinin hasılat kirası niteliğinde olduğu kabul edilerek, ödeme emri ile verilen ödeme sürenin 60 gün olmaması sebebiyle davanın reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Takibe dayanak yapılan ve hükme esas alınan 04/08/2013 tarihli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır.Borçlar Kanununda düzenlenen hasılat kirasından söz edilebilmesi için, hasılat getiren bir taşınır ya da taşınmaz mal, ticari işletme ya da hakkın kira ilişkisinin konusunu oluşturması, ve kiralananın işletme hakkıyla birlikte kiraya verilmesi gerekir. Dayanak kira sözleşmesine göre boş işyerleri mağaza olarak kullanılmak üzere kiraya verilmiş, demirbaş devri olmadığı gibi işletme ruhsatıyla da kiralanmadığı anlaşılmaktadır. Sözleşmede aylık kira parasının ciro esasına göre ödeneceğinin kararlaştırılması taraflar arasındaki kira ilişkisinin hasılat kirası olduğunu göstermez. O halde taraflar arasındaki uyuşmazlığın Borçlar Kanununun adi kira hükümlerine göre çözümlenmesi gerekir. İcra takibinde Borçlar Kanunun 260. maddesine göre 30 gün ödeme süreli ödeme emri çıkartılmasında bir usulsüzlük bulunmamaktadır. Bu nedenle işin esasının incelenerek neticesine göre bir karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru değildir.
+Kararın bu nedenle bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 18.11.2013 tarihinde oybirliğiyle karar verildi.
