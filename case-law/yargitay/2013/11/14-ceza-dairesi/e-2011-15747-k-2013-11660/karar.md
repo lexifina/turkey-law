@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/15747 E. , 2013/11660 K.
+
+"İçtihat Metni"
+İftira ve kişiyi hürriyetinden yoksun kılma suçlarından sanıklar ..., ..., ... ve ...'in yapılan yargılamaları sonunda; sanık ...'nin atılı suçlardan mahkûmiyetine, diğer sanıkların beraatlerine dair Merzifon Asliye Ceza Mahkemesinden verilen 20.11.2008 gün ve 2007/157 Esas, 2008/382 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan katılan vekili ve Sanık ... müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan sanık ... hakkında verilen mahkûmiyet hükümleri ile delilleri takdir ve gerekçesi gösterilmek suretiyle sanıklar Veli, ... ve ... hakkında verilen beraat hükümlerinin ONANMASINA, 18.11.2013 tarihinde oybirliğiyle karar verildi.
