@@ -1,0 +1,14 @@
+(Kapatılan)15. Ceza Dairesi 2013/5840 E. , 2013/17769 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Düşme
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehin etmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın, ... ilinden ... ilçesinde bulunan evine gitmek için otobüs beklemekte olan mağdurun yanına giderek tanıştığı, kendisinin de aynı ilçeden olduğunu taksisi ile bırakabileceğini söylediği, birlikte çay içmeyi teklif ettiği, mağdurun kabul ederek sanıkla birlikte kahvehaneye gittiği, bir süre sohbet ettikten sonra sanığın hastası olduğunu ve hastanede yattığını, parası yetmediğinden hastaneye vermek üzere 500 TL borç
+para istediği, yol üstünde bulunan ... üzüm işletmesinde malı olduğunu, aynı gün parayı ödeyeceğini, kahvede beklemesini söylediği, mağdurun buna inanarak sanığa 500 TL’yi verdiği ve dönmesini beklediği, ancak uzun bir müddet beklemesine rağmen sanığın geri gelmemesi üzerine şikayetçi olduğu olayda; eylemin temas ettiği, 5237 sayılı TCK’nın 157/1. maddesinde düzenlenen dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir ve tartışmanın üst dereceli Asliye Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde, hüküm kurulması,
+Bozmayı gerektirmiş, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 18/11/2013 gününde oybirliği ile karar verildi.
