@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/17458 E. , 2013/25810 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanuna göre tazminat
+Hüküm : Davanın Reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+11/08/2011 olan dava tarihinin gerekçeli karar başlığında 13/04/2012 olarak yazılmış olması mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre;
+Dava 466 sayılı Kanun hükümlerine dayalı tazminat istemine ilişkin olup; Ceza Genel Kurulunun 23/03/2010 tarih ve 2009/256 Esas ve 2010/57 sayılı kararında 466 sayılı Kanunun 2. maddesindeki üç aylık sürenin başlangıcı için 21/04/1975 tarih ve 3-5 sayılı Yargıtay İçtihadı Birleştirme Kararına atıf yapılarak kesinleşen beraat kararından davacının haberdar olmasının aranması gerektiği şeklindedir. Ancak adı geçen kararda tazminat davasının ne zamana kadar açılması gerektiğine dair bir açıklama yoktur. Borçlar Kanununun 60. maddesinde tazminat davasının, zarar verici fiil veya olayın vukuundan itibaren her halde 10 yıl sonra zamanaşımına uğrayacağı kabul edilmiştir. Kanun dışı yakalanan veya tutuklanan kimseler bakımından, devletin yaptığı yakalama veya tutuklama haksız fiili ceza davasının kesinleşmesi ile netleştiğinden bu tarih olayın vuku tarihi olup, bu tarihten itibaren 10 yıl dolduktan sonra 466 sayılı Kanuna göre tazminat istenemeyeceği gibi; yerel mahkeme tarafından da kesinleşen beraat kararı üzerinden 10 yıldan fazla süre geçtiği gerekçesi ile tazminat istemine ilişkin davanın 466 sayılı Kanunun 2/1. maddesi gereğince süre yönünden reddine karar verilmesinde usul ve kanuna aykırı yön bulunmadığından davacı vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 18.11.2013 tarihinde oybirliğiyle karar verildi.
