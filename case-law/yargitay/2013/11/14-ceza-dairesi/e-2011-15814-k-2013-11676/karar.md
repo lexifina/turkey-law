@@ -1,0 +1,11 @@
+(Kapatılan)14. Ceza Dairesi 2011/15814 E. , 2013/11676 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ..., ..., ..., ..., ...'ın yapılan yargılamaları sonunda; sanıklar ..., ... ve ...'nin atılı suçtan beraatlerine, diğer sanıkların atılı suçtan mahkûmiyetlerine dair Fatsa 1. Asliye Ceza Mahkemesinden verilen 03.03.2009 gün ve 2007/54 Esas, 2009/162 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi Üst Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar ..., ..., ... hakkında kişiyi hürriyetinden yoksun kılma suçundan verilen beraat hükümlerinin incelenmesinde;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan, Üst Cumhuriyet Savcısının yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+Sanıklar ..., ..., ..., ... hakkında kişiyi hürriyetinden yoksun kılma suçundan verilen mahkûmiyet hükümlerinin incelenmesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 03.02.2009 gün ve 2008/11-250 Esas, 2009/13 sayılı Kararında da belirtildiği üzere, hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararın maddi zarar olduğu, manevi zararı kapsamadığı ve olayda katılanın dosyaya yansıyan maddi bir zararının bulunmaması ile 5728 sayılı Kanunun 562 ve 25.07.2010'da yürürlüğe giren 6008 sayılı Kanunun 7. maddeleri ve değişik 5271 sayılı CMK.nın 231. maddesi karşısında; mahkemece sanıkların sabıkasız olması ve erteleme gerekçesi de gözetildiğinde, yasal olmayan gerekçeyle hükümlerin açıklamasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, Üst Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 18.11.2013 tarihinde oybirliğiyle karar verildi.
