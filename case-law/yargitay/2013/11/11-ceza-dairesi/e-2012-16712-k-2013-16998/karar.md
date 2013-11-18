@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/16712 E. , 2013/16998 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet
+
+Suç tarihinde Buca İlçesi, Atatürk Mahallesi muhtarı olarak görev yapan sanığın ...'e ait fotoğraf yapıştırılıp ... isimli şahsa ait nüfus bilgilerinin yazıldığı nüfus cüzdanı talep belgesini sahte düzenleyip ...'e verdiğinin iddia ve kabul edilmesi, sanığın aşamalardaki savunmalarında ...'ın kendi mahallesinde ikamet ettiğini, ...'in nüfus cüzdanını kaybettiğini söyleyip Nüfus ve Vatandaşlık İşleri Genel Müdürlüğüne ait internet sayfasından alınmış ...'ın açık kimlik bilgilerini içeren belgeyi sunduğunu, bu nedenle suça konu belgeyi düzenlediğini savunması, sanığın 16.11.2007 tarihli savcılık ifadesi sırasında Nüfus ve Vatandaşlık İşleri Genel Müdürlüğüne ait üzerinde ...'ın imzası bulunan internet sayfası çıktısını ibraz etmesi, sahte belge ile ... adına nüfus cüzdanı düzenleten ...'in beyanı alınmadan kararın verilmiş olması karşısında; maddi gerçeğin kuşkuya yer bırakmayacak şekilde tespiti ve suç kastının tayini bakımından; öncelikle ...'in tanık sıfatıyla beyanı alınıp, ...'ın suç tarihinde sanığın muhtarlığını yaptığı mahallede ikamet edip etmediği araştırıldıktan sonra hukuki durumunun taktir ve tayini yerine eksik inceleme sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 18.11.2013 gününde oybirliğiyle karar verildi.
