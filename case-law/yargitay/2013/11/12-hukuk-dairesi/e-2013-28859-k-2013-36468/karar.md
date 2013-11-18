@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2013/28859 E. , 2013/36468 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Gaziantep 2. İcra Hukuk Mahkemesi
+TARİHİ : 30/05/2013
+NUMARASI : 2013/162-2013/351
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+6100 sayılı HMK'nun 294/3. maddesi gereğince hükmün tefhimi, her halde hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur. Anılan Kanun'un 297/2. maddesine göre hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.
+Diğer taraftan, 6100 sayılı HMK'nun 298/2. maddesinde de; gerekçeli kararın tefhim edilen hüküm sonucuna aykırı olamayacağı düzenlenmiştir. Esasen kısa kararı yazıp, tefhim etmekle davadan elini çekmiş olan hakimin artık bu kararını değiştirmesine yasal olanak da yoktur. Kısa kararla gerekçeli kararın birbirinden farklı olması, yargılamanın aleniyeti ve kararların alenen tefhim olunmasına ilişkin Anayasa'nın 141. maddesi ile HMK'nun yukarıda değinilen emredici nitelikteki maddelerine de aykırı bir durum yaratır. Ayrıca bu husus kamu düzeni ile ilgili olup, re'sen gözetilmesi yasa ile hakime yüklenmiş bir görevdir.
+Somut olayda; alacaklı tarafından borçlunun icra takibine vaki itirazının kesin kaldırılması isteğinde bulunulmuş, mahkemece, tefhim edilen kısa kararda, alacaklı aleyhine asıl alacağın %20'si oranında tazminata hükmedilmiş, gerekçeli kararda ise tazminata ilişkin olumlu ya da olumsuz bir karar verilmemiş, bu suretle kısa karar ile gerekçeli karar arasında çelişki meydana getirilmiştir. 10.04.1992 tarih ve 1991/7E.-1992/4K. sayılı Yargıtay İçtihadı Birleştirme Kararına göre, kısa kararla gerekçeli kararın çelişkili olması bozma nedenidir.
+Bu durumda mahkemece yapılacak iş, önceki kararlar ile bağlı olmaksızın çelişkinin giderilmesi için vicdani kanaatine göre yeni bir karar vermekten ibarettir. Bu nedenle hükmün bozulması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18.11.2013 gününde oybirliğiyle karar verildi.
