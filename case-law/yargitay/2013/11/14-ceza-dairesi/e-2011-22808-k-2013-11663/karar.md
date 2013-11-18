@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/22808 E. , 2013/11663 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Silifke 1. Asliye Ceza Mahkemesinden verilen 15.02.2010 gün ve 2009/538 Esas, 2010/48 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii ve katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurenin cebir, tehdit veya hile kullanılmaksızın sanıkla gönüllü olarak birlikte kaçması, sanığın mağdureye yönelik hukuka aykırı herhangi bir eyleminin bulunmaması ve soruşturmanın mağdurenin babası müşteki ...'ın ihbarı üzerine başladığının anlaşılması karşısında kişiyi hürriyetinden yoksun kılma suçunun unsurlarının oluşmadığı, iddianamedeki anlatıma göre eylemin TCK.nın 234/3. maddesine belirtilen çocuğun kaçırılması ve alıkonulması suçunu oluşturduğu gözetilmeksizin yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanık müdafii ve katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 18.11.2013 tarihinde oybirliğiyle karar verildi.
