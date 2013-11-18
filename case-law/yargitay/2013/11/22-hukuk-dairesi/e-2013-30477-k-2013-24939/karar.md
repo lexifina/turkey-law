@@ -1,0 +1,9 @@
+(Kapatılan)22. Hukuk Dairesi 2013/30477 E. , 2013/24939 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Hükmün tefhiminin, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297. maddesindeki unsurları içerir biçimde yapılmadığı gibi, gerekçeli kararın da davalılar Erdağ Sosyal Hizm. İnş. Temz. Taah. Turz. Gıda Otom. Mak. Peyzaj San. ve Tic. Ltd. Şti. ve MCA Bilgi İşlem Sos. Hizm. İnş. Turz. Gıda Tem. Eğt. Tic. Ltd. Şti.'ne usulüne uygun olarak tebliğ edilmediği (sadece Dairemizce incelemesi yapılan 2013-30468 esas sayılı ana dosyada tebligat bulunup, tebligat parçalarında diğer dosya esasları yazmadığından) anlaşıldığından, gerekçeli kararın yöntemince adı geçen davalılara tebliğ edilerek temyiz süresi beklendikten sonra gönderilmek üzere dosyanın mahalline geri çevrilmesi gerekir.
+SONUÇ: Yukarıda açıklanan sebeplerle dava dosyasının mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 18.11.2013 gününde oybirliğiyle karar verildi.
