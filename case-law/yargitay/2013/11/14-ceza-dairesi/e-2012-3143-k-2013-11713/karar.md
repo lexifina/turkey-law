@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2012/3143 E. , 2013/11713 K.
+
+"İçtihat Metni"
+Zorla kaçırmaya eksik teşebbüs suçundan sanıklar ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Bakırköy 6. Ağır Ceza Mahkemesinden verilen 20.04.2009 gün ve 2009/65 Esas 2009/104 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazlarının reddine,
+Ancak,
+Sanıklar hakkında hükmolunan hapis cezası 647 sayılı Kanunun 4. maddesi uyarınca para cezasına çevrilirken 900,00 YTL yerine 1.500,00 YTL adli para cezasına hükmolunması suretiyle fazla ceza tayini,
+Kanuna aykırı, sanıklar müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin CMUK.nın 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılama gerektirmeyip aynı Kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; sanıklar hakkında atılı suçtan 765 sayılı TCK.nın 429/1, 61, 433 ve 59. maddeleri uyarınca hükmolunan hapis cezasının 647 sayılı Kanunun 4. maddesi uyarınca bir günü 6,00YTL hesabıyla para cezasına çevrilmesi sonucu bulunan sonuç cezanın 900,00 YTL adli para cezası olarak değiştirilmesi suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 18.11.2013 tarihinde oybirliğiyle karar verildi.
