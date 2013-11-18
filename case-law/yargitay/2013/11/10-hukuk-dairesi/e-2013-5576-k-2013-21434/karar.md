@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/5576 E. , 2013/21434 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Başkanlığı adına Av. ... aralarındaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesinden verilen 24.01.2013 günlü ve 2012/594-2013/35 sayılı hükmün, davalı Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı vekili olarak davayı takip edip hüküm tefhim edilen Av. ...'in, davacının vekili olduğunu gösterir vekaletname veya yetki belgesinin aslı ya da onaylı örneğinin dosyada olmadığı anlaşılmakla;
+Hukuk Muhakemeleri Kanunu’nun 77. maddesi gereğince, anılan vekile vekaletname ibrazı için; bu yerine getirilmezse davacı asile yapılan işlemleri kabul ettiğini dilekçe ile bildirmesi için kesin süre içerir muhtıra tebliğ edilip, ibrazı halinde dosyanın aynen, aksi halinde hükmün, anılan davacıya yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı HMK'nın geçici 3. maddesi gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesinde ki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 18.11.2013 gününde oybirliğiyle karar verildi.
