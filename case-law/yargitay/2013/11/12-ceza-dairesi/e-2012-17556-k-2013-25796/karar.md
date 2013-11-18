@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2012/17556 E. , 2013/25796 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/1, 89/2-b, 62/1, 50/1-a, 52/2, 52/4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar ve hüküm fıkrasında, hükmün açıklanmasının geri bırakılması hususunda olumlu veya olumsuz bir karar verilmemiş ise de, dosya kapsamından şikayetçinin zararlarının giderilmemiş olduğunun anlaşılması karşısında, hükmün açıklanmasının geri bırakılıp bırakılamayacağı hususunun değerlendirilmemiş olması ve TCK'nın 89/1 maddesinde hapis cezası ile adli para cezasının seçimlik olarak düzenlendiği, temel cezanın hürriyeti bağlayıcı ceza olarak seçilmesi halinde, verilen cezanın TCK'nın 50/1-a ve 50/2 maddeleri gereğince artık adli para cezasına çevrilemeyeceğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanığın lehe hükümlerin uygulanmadığına, delillerin takdirinde hataya düşüldüğüne, mahalli Cumhuriyet savcısının hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmemiş olmasına ilişkin temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmedilen adli para cezasının taksitlendirilmesi sırasında uygulama maddesinin TCK'nın 52/4. maddesi yerine TCK'nın 52/2. maddesi olarak yanlış gösterilmesi,
+2- 01.04.2010 tarihli duruşmada davaya katılmak istemediğini açıkça beyan eden müştekinin, 13.05.2010 tarihli duruşmada katılma talebinin kabulüne karar verilerek kendisini vekille temsil ettirdiğinden bahisle sanık aleyhine vekalet ücretine hükmedilmesi,
+Kanuna aykırı olup, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususların aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, taksitlendirmeye ilişkin bentlerdeki "5237 sayılı Kanunun 52/2 maddesi" ibaresi çıkartılarak yerine "TCK'nın 52/4. maddesi gereğince" ibaresinin eklenmesi ve katılana vekalet ücreti ödemesine ilişkin bendin hükümden çıkartılması sureti ile eleştirilen hususlar dışında sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.11/2013 tarihinde oybirliğiyle karar verildi.
