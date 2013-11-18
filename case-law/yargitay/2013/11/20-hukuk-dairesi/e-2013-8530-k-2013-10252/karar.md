@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2013/8530 E. , 2013/10252 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, Köyü 71 parsel sayılı taşınmazın tapuda davalılar adına kayıtlı olduğunu, yörede 1979 yılında yapılan ve kesinleşen orman kadastrosu sınırları içinde kaldığını iddia ederek, davalılar adına olan tapu kaydının iptali ile orman niteliğiyle Hazine adına tescili istemiyle dava açmıştır. Mahkemece, davanın reddine karar verilmiş, davacı ... Yönetimi tarafından hükmün temyiz edilmesi üzerine, Yargıtay 20. Hukuk Dairesinin 2004/1258 E. -4750 K. sayılı kararıyla bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; “Mahkemece, önceki bilirkişiler dışında halen Çevre ve Orman Bakanlığı (Orman ve Su İşleri Bakanlığı) ve bağlı birimlerinde görev yapmayan bu konuda uzman orman yüksek mühendisleri arasından seçilecek bir orman mühendisi ve bir harita mühendisinden veya olmadığı takdirde bir tapu ve fen memurundan oluşturulacak bilirkişi kurulu aracılığıyla yeniden yapılacak inceleme ve keşifte, kesinleşmiş tahdit haritası ve tapulama paftası ölçekleri denkleştirilerek sağlıklı bir biçimde zemine uygulanıp, değişik açı ve uzaklıklarda olan en az 4 ya da 5 orman tahdit sınır (OTS) noktasını gösterecek biçimde çekişmeli taşınmazın tahdit hattına göre konumu duraksamaya yer vermeyecek biçimde saptanmalı; bilirkişilere tahdit hattı ile irtibatlı müşterek kroki düzenlettirilmeli ve oluşacak sonuca göre bir karar verilmesi” gereğine değinilmiştir. Mahkemece, bozmaya uyulduktan sonra davanın reddine karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, kesinleşen orman kadastrosu sınırları içinde kalan taşınmazın tapu kaydının iptal ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1979 yılında orman kadastrosu, 1986 yılında aplikasyon, herhangi bir nedenle tahdit dışında kalmış ormanların kadastrosu ve 2/B uygulaması yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırma sonucunda çekişmeli taşınmazın orman kadastrosu dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 18/11/2013 gününde oy birliği ile karar verildi.
