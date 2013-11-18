@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/7723 E. , 2013/11609 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve şantaj suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Bursa 10. Asliye Ceza Mahkemesinden verilen 23.06.2011 gün ve 2009/868 Esas, 2011/837 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında şantaj suçundan kurulan hükümde TCK.nın 53. maddesinin (c) ve (e) maddesinde düzenlenen hak yoksunluklarına hükmedilmemesi hapis cezasının kanuni sonucu olup infaz aşamasında gözetilebileceğinden bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 18.11.2013 tarihinde oybirliğiyle karar verildi.
