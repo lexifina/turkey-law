@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2013/5375 E. , 2013/10395 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, ...Köyü 254 ve 341 parsel sayılı taşınmazların yörede 20/10/2007 tarihinde kesinleşen orman kadastro sınırları içinde kaldığını ileri sürerek, davalılar adına olan tapu kayıtlarının iptali ve orman niteliği ile Hazine adına tescilini istemiştir.
+Mahkemece, davanın kısmen kabulüne, 341 parsel sayılı taşınmazın tamamının orman sayılan yerlerden olduğu anlaşılmakla, tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline, 254 parselin (A1), (A2) ve (B2) harfleri ile gösterilen toplam 519,82 m²'sinin orman sayılan yerlerden olduğu anlaşılmakla, orman vasfıyla Hazine adına tapuya kayıt ve tesciline, dava konusu parsele vaki müdahalenin men'ine ve kal'ine, (B1) harfi ile gösterilen kısmın orman sayılmayan yerlerden olduğu anlaşıldığından bu kısım yönünden davanın reddine karar verilmiş, hüküm davacı ... Yönetimi tarafından 254 parsel sayılı taşınmazın (B1) kısmına yönelik temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman kadastrosu sınırları içinde kalan tapu kaydının iptali ve tescili istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 20/04/2007 tarihinde ilânı yapılıp kesinleşen orman kadastrosu ve 2. madde uygulaması bulunmaktadır. Arazi Kadastrosu 2008 tarihinde yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırma sonucunda çekişmeli taşınmazın temyize konu (B1) ile gösterilen bölümünün orman tahdidi dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine 19/11/2013 gününde oy birliği ile karar verildi.
