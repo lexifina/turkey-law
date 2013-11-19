@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2013/16078 E. , 2013/26999 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/80847
+MAHKEMESİ : Gülnar Asliye Ceza Mahkemesi
+TARİHİ : 10/01/2013
+NUMARASI : 2012/135 (E) ve 2013/5 (K)
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü:
+02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, katılan kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın kurumun zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, “dosyada bilirkişi tarafından hesap olunan katılan kurumun zararını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre hukuki durumunun belirlenmesi gerektiği gözetilmeden, katılan kurumun bildirdiği zarar miktarını içerir ihtarlı davetiye gönderilerek eksik inceleme ve araştırma ile yazılı şekilde beraatına karar verilmesi,
+Kabule göre de;
+Kendisini vekille temsil ettiren katılan lehine maktu vekalet ücretine hükmedilmemesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, 19.11.2013 gününde oybirliğiyle karar verildi.
