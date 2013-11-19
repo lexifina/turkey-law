@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15889 E. , 2013/11763 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Van 2. Ağır Ceza Mahkemesinden verilen 26.10.2010 gün ve 2009/423 Esas, 2010/425 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Kişiyi hürriyetinden yoksun kılma suçundan sanığın mağdur sayısınca cezalandırılmaları yerine 5237 sayılı TCK.nın 43. maddesinin uygulanması suretiyle sanık hakkında eksik ceza tayini karşı temyiz bulunmadığından, ayrıca sanığın eylemleri sırasında silahtan sayılan kurusıkı tabancayı da kullanması nedeniyle hakkında aynı Kanunun 109/3-a maddesi uyarınca cezasından arttırım yapılmaması sonuca etkili olmadığından bu hususlar bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle eleştiri dışında usul ve kanuna uygun olan hükmün ONANMASINA, 19.11.2013 tarihinde oybirliğiyle karar verildi.
