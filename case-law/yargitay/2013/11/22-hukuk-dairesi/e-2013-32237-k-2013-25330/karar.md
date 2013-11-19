@@ -1,0 +1,5 @@
+(Kapatılan)22. Hukuk Dairesi 2013/32237 E. , 2013/25330 K.
+
+"İçtihat Metni"Davacı ... adına Avukat ... ile davalı .... A.Ş. adına Avukat ... aralarındaki dava hakkında ... 9. ... Mahkemesinden verilen 10.04.2013 tarihli ve 2012/628 esas, 2013/210 karar sayılı kararı Dairenin 15.07.2013 tarihli ve 2013/14430 esas, 2013/17549 karar sayılı ilamıyla ONANMASINA karar verilmiştir. Davalı avukatınca kararın maddi hataya dayandığı gerekçesiyle ortadan kaldırılması istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosya içeriğine göre, Dairemizce temyiz incelemesi sonucunda verilen kararda maddi hata saptanamadığı gibi, maddi hataya dayandığı ileri sürülen hususun hukuki takdire ilişkin olduğu ve 5521 sayılı ... Mahkemeleri Kanunu’nun 8. maddesi gereğince ... Mahkemelerinin kararları ile ilgili Yargıtay kararlarına karşı karar düzeltme istenemeyeceği de dikkate alınarak davalı vekilinin dilekçesinin REDDİNE, 19.11.2013 gününde oybirliği ile karar verildi.
