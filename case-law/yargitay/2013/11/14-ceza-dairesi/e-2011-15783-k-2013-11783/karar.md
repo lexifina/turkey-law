@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/15783 E. , 2013/11783 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nın yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma eyleminin, kasten yaralama suçunu oluşturduğunun kabulüyle bu suçtan mahkûmiyetine dair Kayseri 3. Asliye Ceza Mahkemesinden verilen 27.01.2009 gün ve 2008/700 Esas 2009/29 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın savunmaları ile mağdurun olayın oluşuna ilişkin çelişkili anlatımları gözetildiğinde eyleminin kişiyi hürriyetinden yoksun kılma suçunu oluşturmayacağı düşüncesi ile tebliğnamedeki bozma isteyen görüşe iştirak edilmemiştir.
+Sanığın, yargılandığı bir davada TCK.nın 6. maddesinin 1. fıkrasının c bendinde öngörülen mahkemece atanması nedeniyle bir kamu görevlisi olan mağdura yönelik eylemleri nedeniyle TCK.nın 108/1 maddesi göndermesi ile 86/2, 86/3-c maddesi uyarınca verilecek cezanın 108. madde uyarınca artırılması gerektiğinin gözetilmemesi suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 19.11.2013 tarihinde oybirliğiyle karar verildi.
