@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2013/9879 E. , 2013/27636 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 31.07.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; (KEŞAN) Asliye Ceza Mahkemesinin 06.12.2012 gün, 2007/675 esas, 2008/565 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Denetim süresi içinde yeni bir suç işleyen sanık hakkında tayin edilen hapis cezasının CMK.nun 231/11. maddesi hükmüne aykırı olarak ertelenmesine karar verilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan kanıtlara, hükmün dayandığı gerekçe ve takdire göre sanığın bir nedene dayanmayan temyiz itirazının reddine, ancak:
+Hüküm tarihinde yürürlükte bulunan 5739 sayılı Yasanın 5. maddesiyle yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresi "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4 ve 9. fıkraları yeniden düzenlenip, 10. fıkrasının da yürürlükten kaldırılması karşısında; seçenek yaptırım olan adli para cezasının ödenmemesi halinde 5275 sayılı Yasanın 106/10 ve 5237 sayılı Kanunun 50/6. maddesi uyarınca hapis cezasına çevrileceğinin sanığa ihtar edilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden seçenek yaptırım olan adli para cezasının ödenmemesi durumunda hapis cezasına çevrileceğine ilişkin 5. bendin çıkarılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün (DÜZELTİLEREK ONANMASINA), 19.11.2013 gününde oybirliğiyle karar verildi.
