@@ -1,0 +1,17 @@
+(Kapatılan)15. Ceza Dairesi 2012/12825 E. , 2013/17828 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan, dolandırıcılık, iftira,görevi kötüye kullanmak.
+HÜKÜM : Beraat, mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Katılan sanık ... müdafiinin sanıklar hakkında dolandırıcılık ve memura yalan beyanda bulunmak suçlarından kurulan hükümlere ilişkin temyiz talebinin incelenmesinde;
+Sanıklara atılı suçlardan doğrudan doğruya zarar görmeyen katılan sanık ...'ın kamu davasına katılma hakkı bulunmadığı ve usulsüz verilmesinden dolayı hukuken geçersiz olan katılma kararının hükmü temyiz etme yetkisi vermeyeceğinden mevcut temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 317. maddesi uyarınca REDDİNE,
+2-Sanık ... hakkında İftira suçundan verilen beraat kararının incelenmesinde;
+İftira suçunun oluşabilmesi için; yetkili makamlara ihbar veya şikayette bulunarak işlemediğini bildiği halde, hakkında soruşturma ve kovuşturma başlatılmasını ya da idari bir yaptırım uygulanmasını sağlamak için bir kimseye hukuka aykırı bir fiil isnat edilmesinin gerektiği,
+Somut olayda, sanık ...'nın haksız şekilde köy muhtarı katılan sanık ... hakkında Cumhuriyet Savcılığına şikayettte bulunmak suretiyle iftira suçunu işlediği iddia edilmiş ise de; sanık ...'nın Doğrudan Gelir Desteği almak için köy muhtarı olan katılan sanık ...'a başvurduğu, katılan sanık ...'in başvurunun usulsüz olduğu gerekçesiyle belgeleri doldurmadığı, bunun üzerine sanık ...'nın, katılan sanık ... hakkında görevi kötüye kullanmak suçundan şikayetçi olduğu, ileri sürdüğü iddiaların suç işlemediğini bildiği kimseye suç atmak biçiminde olmayıp Anayasal şikayet hakkını kullanma niteliğinde bulunduğu, bu nedenle iftira suçunun yasal unsurlarının oluşmadığı anlaşılmakla, atılı suçtan verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün bu gerekçeyle ONANMASINA,
+3-Katılan sanık ... hakkında görevi kötüye kullanmak suçundan verilen beraat kararına yönelik temyiz incelemesinde;
+Sanık müdafiinin temyizinin kapsamına göre vekalet ücreti ile sınırlı olarak yapılan incelemede;
+1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13.maddesinin 5.fıkrası uyarınca, beraat eden ve kendisini vekille temsil ettiren katılan sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına " Katılan sanık ...'ın kendisini vekil ile temsil ettirdiği anlaşıldığından, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre belirlenen 1.100 TL vekalet ücretinin hazineden alınarak sanığa verilmesine " ibaresinin eklenmesi suretiyle 5320 sayılı Kanunun 8/1. Maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca hükmün DÜZELTİLEREK ONANMASINA, 19/11/2013 gününde oybirliğiyle karar verildi.
