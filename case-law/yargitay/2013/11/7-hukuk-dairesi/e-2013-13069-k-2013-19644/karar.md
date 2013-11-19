@@ -1,0 +1,11 @@
+7. Hukuk Dairesi 2013/13069 E. , 2013/19644 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı vekili, iş sözleşmesinin davacı tarafından haklı nedenle feshedildiğini ileri sürerek, bazı işçilik alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davacının iş sözleşmesini haklı nedenle feshettiği gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Davada haklı çıkan taraf kendisini vekil ile temsil ettirmiş ise, avukatlık ücreti diğer yargılama giderleri gibi haksız çıkan taraftan alınarak haklı çıkan tarafa verilir. Her iki tarafın kısmen haklı kısmen haksız çıkması durumunda, her iki taraf ayrı ayrı avukatlık ücretinden sorumlu tutulacak, avukatlık ücreti kabul edilen miktara göre davacı yararına, reddedilen miktara göre ise davalı yararına hüküm altına alınacaktır. Davacının davalı işverene 800,00 TL borcu olduğunu beyan etmesi üzerine yapılan mahsup sonrası işçilik ücreti hakkında karar verilmesine yer olmadığına şeklinde hüküm kurulmuş olmakla davalı taraf yararına avukatlık ücretine hükmedilmesi gerekirken aksine uygulama ile karar
+verilmesi hatalı olup bozma sebebi ise de, bu eksikliğin giderilmesi yeniden yargılamayı gerektirmediğinden karar bozulmamalı HMK’nun 370/2. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Temyiz olunan kararın hüküm fıkrasının 7. bendinin “Kabul edilen miktar üzerinden tarife hükümlerine göre hesaplanan 440,00 TL avukatlık ücretinin davalıdan alınarak davacıya verilmesine,” rakam ve sözcüklerinden sonra gelmek üzere “ret edilen miktar üzerinden tarife hükümlerine göre hesaplanan 440,00 TL avukatlık ücretinin davacıdan alınarak davalıya verilmesine,” rakam ve sözcüklerinin eklenmesine, hükmün bu düzeltilmiş şekliyle ONANMASINA, temyiz harcının istek halinde davalıya iadesine, 19.11.2013 gününde oybirliğiyle karar verildi.
