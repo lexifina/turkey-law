@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15800 E. , 2013/11740 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Ünye Asliye Ceza Mahkemesinden verilen 09.07.2009 gün ve 2007/512 Esas, 2009/572 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık ... ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ...'in kız arkadaşı olan 16 yaşındaki mağdure ... ile türkü barda eğlenip, onu zorla araca bindirdikten hemen sonra mağdurede oluşan rızanın hürriyetten yoksun kılma suçunun oluşması için bir koşul olan hukuka aykırılığı ortadan kaldırdığı ve devamında mağdure ile cinsel ilişkinin yaşandığı, şikâyetin bulunmadığı, kaçırılma ve alıkonulmanın dışarıdan bir kişi olan tanık ...'ın zora ilişkin ihbarı ile intikal ettiği gözetildiğinde sanık ... ve ... yönünden iddia olunan suçun unsurlarının oluşmadığı ve beraatlerinin gerektiği gözetilmeden mahkûmiyet hükmü kurulması,
+Kanuna aykırı, sanık ... ve sanık ... müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 19.11.2013 tarihinde oybirliğiyle karar verildi.
