@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2013/786 E. , 2013/18071 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 07/02/2012 gününde verilen dilekçe ile kurum zararının rücuen tahsili istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kabulüne dair verilen 13/09/2012 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 19/11/2013 duruşma günü için yapılan tebligat üzerine temyiz eden davalı adına gelen olmadı, karşı taraftan davacı ... vekili Avukat .....geldi. Davalı asil ...'nun sağlık problemi nedeniyle duruşmaya gelemeyeceğini bildirdiği, dilekçe gönderdiği görüldü. Okundu, dosyasına kondu. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davacı yararına takdir olunan 990,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının temyiz eden davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna 19/11/2013 gününde oybirliğiyle karar verildi.
