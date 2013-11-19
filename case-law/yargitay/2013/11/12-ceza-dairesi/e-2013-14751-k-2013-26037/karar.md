@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/14751 E. , 2013/26037 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 223/7 maddesi uyarınca davanın reddi
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında açılan kamu davasının reddine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+13/06/2005 tarihli yapı tatil tutanağı ile sanık tarafından İzmir I Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun 07/05/1992 tarih ve 3683 sayılı kararı ile belirlenen 1. derece doğal sit alanı içerisinde yer alan Karaburun İlçesi, Parlak Köyü, Badembükü Mevkii, 118 ada, 17 parsel sayılı taşınmazda 5.60x10.70 metre ebatlarında su basman betonu üzerine prefabrike tek katlı konut inşa edildiğinin tespiti ile İzmir I Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulunun 31/08/2010 tarihli suç duyurusu üzerine sanık hakkında 23/03/2011 tarihli 2011/78 esas sayılı iddianame ile incelemeye konu dava açılmış ise de, sanığın, aynı konuya ilişkin olarak 31/03/2004 tarihli, 2004/751 esas sayılı iddianame ile açılan dava kapsamında Karaburun Asliye Ceza Mahkemesinin 2009/47-52 esas karar sayılı dosyası ile yargılanmış olması, inşaat mühendisi bilirkişi tarafından düzenlenen 20/02/2012 tarihli ek rapor ile her iki dosyanın konusunu teşkil eden yapıların aynı olduğunun belirlenmesi karşısında, sanık hakkındaki mükerrer davanın reddine karar verilmesinde isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda sanık hakkında açılan kamu davasının, aynı eylem nedeniyle önceden açılmış bir dava ve verilmiş bir karar bulunduğu gerekçe gösterilerek mahkemece reddine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin, eksik inceleme ile karar verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, kamu davasının reddine ilişkin hükmün isteme uygun olarak ONANMASINA, 19/11/2013 tarihinde oybirliğiyle karar verildi.
