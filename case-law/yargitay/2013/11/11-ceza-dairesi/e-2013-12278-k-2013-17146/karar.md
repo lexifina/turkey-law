@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2013/12278 E. , 2013/17146 K.
+
+"İçtihat Metni"
+
+Resmi belgenin düzenlenmesinde yalan beyan suçundan sanık ... hakkında yapılan yargılama sonucunda; beraatine ilişkin İncesu Sulh Ceza Mahkemesi tarafından verilen 26.12.2008 gün 2008/20 Esas, 2008/82 Karar sayılı hükmün Cumhuriyet savcısı tarafından temyizi üzerine Dairemizin 25.03.2013 gün 2011/4128 Esas 2013/4804 Karar sayılı bozma kararına karşı Yargıtay Cumhuriyet Başsavcılığının 16.05.2013 tarihli vaki itirazı üzerine dosya Dairemize gönderilmekle incelenerek gereği görüşüldü:
+18.03.2008 tarihli iddianame kapsamına göre; sanığın mernis ölüm tutanağının düzenlenmesi sırasında yalan beyanda bulunması nedeniyle memura yalan beyan suçundan kamu davasının açılması, resmi belgede sahtecilik suçu yönünden herhangi bir davanın bulunmaması, dosya içeriği ve Dairemizin kararındaki gerekçeye göre Yargıtay Cumhuriyet Başsavcılığının itirazları yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Yasa ile değişik 5271 sayılı CMK.nun 308/3. maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın YARGITAY CEZA GENEL KURULUNA gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.11.2013 gününde oybirliğiyle karar verildi.
