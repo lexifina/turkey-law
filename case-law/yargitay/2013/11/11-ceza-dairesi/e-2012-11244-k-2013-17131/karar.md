@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/11244 E. , 2013/17131 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : 5237 sayılı TCK'nun 203, 52/2-4. maddeleri uyarınca 3.600,00 TL adli para cezasıyla cezalandırılmasına
+
+Önceki abone ...'nun kiracı olarak oturduğu evden çıkarken aboneliğini kapatması nedeniyle elektriğin kesilip, 26.10.2006 tarihli tutanakla mühürlenen sayaçta 26.04.2007 tarihinde yapılan kontrolde, sanığın mührü bozup elektrik kullanmaya devam ettiğinin belirlendiği iddiasından ibaret olayda; sanığın, tutanağa konu evde 05.03.2007 tarihinden itibaren kiracı olarak oturmaya başladığını, elektriklerin zaten açık olduğunu, mührü kendisinin bozmadığını, tutanaktan sonra ev sahibi ile birlikte gidip, önceki faturaları ödeyip abone olduğuna ilişkin savunması da dikkate alınarak, gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi amacıyla, katılan idareden sanığın ne zaman abone olduğu, abone olurken kira kontratı sunulup sunulmadığı, buna göre bahse konu evde oturmaya başladığı tarihin ne olduğu, sayacın mühürlendiği 26.10.2006 tarihi ile sanığın kiraladığı tarihe kadar geçen sürede bu evi başkası ya da başkalarının kullanıp kullanmadığı hususlarının ev sahibi ...'tan sorulup ve gerekirse zabıta araştırması yapılmak suretiyle tespitinden sonra hukuki durumunun takdir ve tayini gerektiği gözetilmeden, yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 19.11.2013 gününde oybirliği ile karar verildi.
