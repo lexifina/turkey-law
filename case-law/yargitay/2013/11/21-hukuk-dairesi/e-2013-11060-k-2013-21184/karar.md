@@ -1,0 +1,21 @@
+(Kapatılan)21. Hukuk Dairesi 2013/11060 E. , 2013/21184 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Davacı murisi, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda ... nedenlerle 241.469,15 TL maddi ve manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalı ... AŞ. vekilince istenilmesi ve duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 19/11/2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı ... AŞ. vekili Avukat ... ... geldi. Karşı taraf adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü, ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalı vekilinin aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2- Dava 30.05.2011 tarihinde meydana gelen trafik iş kazası sonucu ölen sigortalının hak sahiplerinin maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece davacıların maddi tazminat istemlerinin kısmen kabulüne, manevi tazminat isteminin ise kabulüne karar verilmiş ve bu karar süresinde davalı vekilince temyiz edilmiştir.
+Mahkemenin maddi tazminatın belirlenmesine ve davacı eş ve çocuklar bakımından manevi tazminatın takdirine ilişkin kararı isabetlidir. Davacı ... bakımından ise manevi tazminatın takdirinde hata yapıldığı ve manevi tazminatların fazla takdir olunduğu görülmektedir.
+Davacıların eşi, babası ve kardeşi olan sigortalı ... ...’in öldüğü trafik iş kazasında sigortalının % 20, davalı işverenin ise % 80 oranında kusurlu olduğu dosya içeriğinden anlaşılmaktadır..
+Gerek mülga B.K'nun 47 ve gerekse yürürlükteki 6098 sayılı T.B.K’nun 56. maddesi hükmüne göre Hakim: ölenin yakınlarına da manevi tazminat olarak uygun bir miktar paranın ödenmesine karar verebilir. Hakimin özel halleri göz önünde tutarak manevi zarar adı ile ölenin yakınlarına verilmesine karar vereceği para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. O halde, bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 26.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı’nın gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Hakimin bu takdir hakkını kullanırken, ülkenin ekonomik koşulları tarafların sosyal ve ekonomik durumları paranın satın alma gücü, tarafların kusur durumu olayın ağırlığı, olay tarihi gibi özellikleri göz önünde tutması, hükmedilecek tutarın manevi tatmin duygusu yanında caydırıcılık uyandıran oranda olması gerektiği de söz götürmez.
+Bu ilkeler gözetildiğinde davacı kardeşlerden her biri yararına hüküm altına alınan 10.000,00’er TL manevi tazminatın fazla olduğu açıkça belli olmaktadır.
+Mahkemece yukarıda açıklanan maddi ve hukuksal olgular dikkate alınmadan, manevi tazminatların takdirinde yanılgıya düşülerek ve özellikle davacı ... yararına manevi tazminatların fazla takdiri suretiyle ... şekilde hüküm kurması usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul olunmalı ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenle BOZULMASINA, davalı yararına takdir edilen 990.00 TL duruşma Avukatlık parasının karşı tarafa yükletilmesine, temyiz harcının istek halinde davalıya iadesine,
+19.11.2013 gününde oybirliğiyle karar verildi.
