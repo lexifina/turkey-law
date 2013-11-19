@@ -1,0 +1,9 @@
+23. Hukuk Dairesi 2013/5144 E. , 2013/7221 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ticaret Mahkemesi
+
+-KARAR-
+
+Dava tarihi itibariyle denetim kurulu üyeleri olan....,.... ve .... adına gerekçeli kararı tebliğ alan Av.....'a ve kararı temyiz eden Av....'e denetçiler tarafından denetim kurulu üyesi sıfatıyla verilmiş vekaletnameye rastlanmamıştır.
+Bu nedenle, ilgili Ticaret Sicil Memurluğu'ndan davacı kooperatifin gerekçeli kararın Av. ....'a tebliğ edildiği tarih ve en son görevde olan denetçilerinin isim ve adresleri sorularak, varsa Av..... ve Av.....'e denetim kurulu üyesi sıfatıyla verdikleri usulüne uygun vekaletname örneğinin dosyaya eklenmesi, yok ise bildirilen en son görevde olan denetim kurulu üyelerine gerekçeli karar, Av.. ....'in temyiz dilekçesi ve işbu geri çevirme kararının 7201 sayılı Tebligat Kanunu ve 25.01.2012 tarih ve 28184 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun olarak tebliği ile yerel mahkeme kararını temyiz süresi içerisinde temyiz etmeleri halinde temyiz dilekçesinin eklenmesi, temyiz etmemeleri ve temyize muvafakat edip etmedikleri hususunda temyiz süresi içinde imzalı yazılı dilekçe vermeleri halinde usulüne uyan kimlik tespiti de yapılarak, bu hususun bir tutanak ile belirlenmesi, temyiz dilekçesinin ya da temyiz dilekçesini benimsediklerini yazılı olarak beyan etmeleri halinde bu dilekçenin davalılar vekillerine tebliği ile temyize cevap sürelerinin beklenmesi ve hükmün temyiz edilmesi halinde temyiz dilekçesinin eklenmesi, hükmün temyiz edilmesi halinde temyiz dilekçesinin eklenmesi ve dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 19.11.2013 tarihinde oybirliğiyle karar verildi.
