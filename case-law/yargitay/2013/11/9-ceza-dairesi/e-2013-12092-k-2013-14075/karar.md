@@ -1,0 +1,12 @@
+9. Ceza Dairesi 2013/12092 E. , 2013/14075 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : İnfaz kurumuna veya tutukevine yasak eşya sokmak, görevi yaptırmamak için direnme, hakaret
+Hüküm : 1- TCK' nın 297/1, 35, 53/1-2-3, 58/6-7-8, 54/4. maddeleri uyarınca mahkumiyet, müsadere 2- TCK'nın 265/1, 53/1-2-3, 58/6-7-8. maddeleri uyarınca mahkumiyet 3- TCK'nın 125/3-a, 43/2, 53/1-2-3, 58/6-7-8. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+
+Sanığın cezaevine uyuşturucu madde sokmaya teşebbüs eyleminin aynı zamanda kullanmak için uyuşturucu madde bulundurma suçunu da oluşturması nedeniyle, hakkında tayin olunan temel cezanın TCK’nın 297. maddesinin 1. fıkrasının 2. cümlesi gereğince yarı oranında arttırılması gerektiği gözetilmeden, görevi yaptırmamak için direnme suçunun ise birden fazla infaz koruma memuruna karşı cebir ve şiddet göstererek hukuksal anlamda tek bir fiil ile gerçekleştirilmesi nedeniyle aynı nev'iden fikri içtimaın koşulları gerçekleşmiş bulunduğundan, sanık hakkında TCK'nın 43/2. maddesi ile uygulama yapılmaması suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığın en ağır cezayı içeren mahkumiyetinin tekerrüre esas alınması gerektiği gözetilmeden, birden fazla mahkumiyetin tekerrüre esas alınması ve tekerrüre esas kabul edilen mahkumiyetlerden Gaziantep 2. Sulh Ceza Mahkemesinin 2006/134 Esas, 2007/298 Karar sayılı ilamı ile verilen mahkumiyet hükmünün 04.07.2008 tarihinde infaz edildiği ve bu tarihten üç yıl geçtikten sonra suç işlenmesi nedeniyle tekerrüre esas olamayacağının gözetilmemesi,
+Kanuna aykırı olup hükmün bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkralarından TCK'nın 58/6. maddesinin uygulanmasına ilişkin kısmından sanığın geçmiş mahkumiyetlerinden en ağırı olan 25.03.2011 tarihinde kesinleşmiş bulunan Gaziantep 12. Ağır Ceza Mahkemesi’nin 18.01.2011 tarih 2009/938 - 2011/8 sayılı kararıyla hırsızlık suçundan 1 yıl 6 ay hapis cezası dışındaki mahkumiyetlerinin çıkartılması suretiyle diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 19.11.2013 tarihinde oybirliğiyle karar verildi.
