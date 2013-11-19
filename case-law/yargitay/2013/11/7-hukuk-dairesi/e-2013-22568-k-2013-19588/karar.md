@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2013/22568 E. , 2013/19588 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... mirasçıları ... , ... , ... , ... , ... ..., ... ve ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 391 ada 3 ve 16 parsel sayılı sırasıyla 8.000,00 m2, 17.550,35 m2 yüzölçümündeki taşınmazlar davalı olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Tespit gününden önce davacı ... tarafından davalı ... aleyhine Asliye Hukuk Mahkemesinde açılan el atmanın önlenmesi davası görevsizlik kararı ile Kadastro Mahkemesine aktarılmıştır. Mahkemece davanın reddine, dava konusu taşınmazların Hazine adına tapuya tesciline karar verilmiş; hüküm, davacı ... mirasçıları ... , ..., ..., ..., ... , ... ve ... ... tarafından temyiz edilmiştir.
+Dava ve temyize konu 391 ada 3 ve 16 parsel sayılı taşınmazlar üzerinde yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiğini davacı tarafın kanıtlayamadığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve kararda gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ... mirasçıları ..., , ... , ... ,
+... , ... ve ... yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile fazla alınan 124,65 TL harcın ilgililerine iadesine, 19.11.2013 gününde oybirliğiyle karar verildi.
