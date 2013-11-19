@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/15874 E. , 2013/11741 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Bilecik Asliye Ceza Mahkemesinden verilen 28.12.2010 gün ve 2008/163 Esas, 2010/361 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Tüm dosya içeriğinden, sanık ...'ın eşi ile mağdur ... arasında yakınlaşma olduğuna dair söylentiler duyması ve mağdur ...'un eşinin kendisini arayarak eşlerinin cinsel ilişki yaşadıklarını söylemesinden kaynaklanan hiddetin etkisiyle atılı suçu işlediğinin ve akrabası olan diğer sanıklarında aynı nedenle adı geçen sanığın eylemine iştirak ettiklerinin anlaşılması karşısında, sanıklar hakkında haksız tahrik hükümlerinin uygulanması gerektiği gözetilmeyerek fazla ceza tayini,
+Sanıklar hakkında hapis cezasına mahkûmiyetlerinin kanuni sonucu olarak 5237 sayılı TCK.nın 53/3. maddesine göre 53/1-c madde ve bendinde yer alan kendi alt soyları üzerindeki velâyet, vesayet ve kayyımlık yetkileri ile ilgili hak yoksunluğun koşullu salıvermeye kadar uygulanacağı, alt soyu haricindekiler yönünden ise bu hak yoksunluğunun hapis cezasının infazı tamamlanıncaya kadar devam edeceği gözetilmeden yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanıklar müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 19.11.2013 tarihinde oybirliğiyle karar verildi.
