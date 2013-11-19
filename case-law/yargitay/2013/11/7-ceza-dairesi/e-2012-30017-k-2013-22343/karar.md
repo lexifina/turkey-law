@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2012/30017 E. , 2013/22343 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Kaçakçılık suçlarında, yasal olmayan yollardan yurda getirilen veya yurt içinde alım satıma konu edilen eşyanın, ithalinde öngörülen gümrük vergileri ile diğer eş etkili vergiler ve mali yüklerin ödenmemesi nedeniyle, yoksun kalınan bu gelirin kamu zararı olduğu gözetilmeden sanığa gümrüklenmiş değerin kamu zararı olduğu bildirilerek bu zararı ödemediğinden bahisle 5728 sayılı yasa ile değişik CMK'nun 231.maddesi gereğince hükmün açıklanmasının geriye bırakılmasına yer olmadığına karar verilmesi,
+Kabule göre de;
+2- Adli para cezasının beher gün karşılığının 20 TL olarak belirlenmesi sırasında uygulama maddesi olan 5237 sayılı TCK'nun 52.maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nun 232/6. maddesine aykırı davranılması.
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 19.11.2013 günü oybirliğiyle karar verildi.
