@@ -1,0 +1,11 @@
+23. Hukuk Dairesi 2013/4642 E. , 2013/7228 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen iflasın ertelenmesi davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 18.01.2013 gün ve 2012/6038 Esas, 2013/191 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davacı vekilince tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Davacı vekili, müvekkilinin baş gösteren ekonomik kriz nedeniyle olumsuz etkilendiğini ve borca batık hale geldiğini, daha evvel iflasın ertelendiğini ve proje kapsamında şirkete imkân sağlanması halinde borçlarını ödeyebileceğini ileri sürerek, iflasın ertelenmesi süresinin uzatılmasına karar verilmesini talep ve dava etmiştir.
+Mahkemece, iddia, müdahil beyanları, kayyım ve bilirkişi raporları ile tüm dosya kapsamına göre; davacının sunduğu iyileştirme projeleri, yaptığı tasarruf uygulamaları, müdahillere yaptığı ödemeler, bilanço kayıtları çerçevesinde son alınan rapor ve ek raporun birbiri ile uyumlu olduğu, davacının darboğazdan çıkma ve durumun düzelme ihtimalinin yüksek bulunduğu, bu şekilde çalışmaya devam etmesi halinde borca batıklıktan kurtulabileceği, iflasın erteleme koşullarının oluştuğu gerekçesiyle iflas ertelemesinin üçüncü kez önceki kararın bitim tarihi olan 19/12/2009 tarihinden itibaren itibaren (02/11/2006 tarihli ve buna ek olarak verilen 17/11/2006 tarihli ve yine 27/12/2007 tarihli ek ihtiyati tedbir kararındaki şartlar ile ) bir yıl süre ile uzatılmasına dair verilen karar bir kısım müdahiller vekillerinin temyiz istemi üzerine Dairemizin 18.01.2013 tarih ve 2012/6038 Esas 2013/191 Karar sayılı ilamıyla bozulmuştur.
+Bu kez, davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme isteminin REDDİNE, alınması gereken karar düzeltme harcı peşin yatırıldığından yeniden harç alınmasına yer olmadığına ve takdiren 218,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 19.11.2013 tarihinde oybirliğiyle karar verildi.
