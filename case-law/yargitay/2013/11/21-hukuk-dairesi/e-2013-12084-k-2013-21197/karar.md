@@ -1,0 +1,9 @@
+(Kapatılan)21. Hukuk Dairesi 2013/12084 E. , 2013/21197 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Davacı murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda ... nedenlerle, 194.652,00.- TL maddi ve manevi tazminatın yasal faiziyle birlikte davalılardan ... Müm. ve Tic. Ltd. Şti ve ... İnş. Taah. Tic. Ltd. Şirketinden müşterek ve müteselsilen alınarak davacılara verilmesine, diğer davalılar hakkındaki davanın reddine ilişkin hükmün süresi içinde temyizen incelenmesi davacılar ile davalılardan ... İnş. Taah. Tic. Ltd. Şti. vekillerince istenilmesi ve davalılardan ... İnş. Taah. Tic. Ltd. Sti. vekilince de duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 19/11/ 2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı ... İnş. Taah. ve ... Müh. Ve Tic. Ltd. Şti vekili avukatı gelmedi. Davalı Enerjisa A.Ş. adına vekili Av. ..., davalılar ... Adi Ort. ve Özaltın İnş, Tic. San. A.Ş. adına vekili Avukat ... ile dahili davalı ... İnş. adına Avukatı ... geldiler. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıda karar tesbit edildi.
+
+KARAR
+
+Davalılardan Enerji-Sa Enerji Üretin AŞ’ne ait ana sözleşmesinin incelenmesine ihtiyaç duyulduğundan, anılan davalı şirketin ana sözleşmesinin ilanına dair ticaret sicil gazetesinin veya ana sözleşmesinin bir örneğinin ilgili Ticaret Sicil Memurluğundan getirtilerek eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 19/11/2013 gününde oybirliğiyle karar verildi.
