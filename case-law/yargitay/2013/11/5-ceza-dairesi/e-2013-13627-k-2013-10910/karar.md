@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2013/13627 E. , 2013/10910 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırmak
+HÜKÜM : Beraet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanıklar hakkında ihaleye fesat karıştırmak suçundan kamu davası açıldığı, 3628 sayılı Yasanın 17 ve 18. maddelerine göre Hazinenin bu suçun zarar göreni olması sebebiyle davaya katılma ve Ceza Muhakemesi Kanununun mağdur ve katılanlar için öngördüğü haklardan yararlanma olanağına sahip bulunduğu gözetilerek CMK'nın 237/2. maddesi uyarınca Maliye Bakanlığının davaya katılan olarak kabulüne karar verildikten sonra gereği düşünüldü:
+Hüküm tarihinden sonra sanık ...'nın 07/07/2010, sanık ...'un ise 20/12/2012 tarihinde öldükleri UYAP sisteminden temin edilen nüfus kayıtlarından anlaşıldığından, 5237 sayılı TCK'nın 64 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca bir karar verilmesi lüzumu ile diğer sanıkların üzerine atılı suçun sübutu halinde ancak 765 sayılı TCK'nın 366. maddesinde yer alan suçu oluşturabileceği anlaşılmakla bu suç için öngörülen cezaların üst sınırı itibariyle aynı Kanunun 102/4 ve 104/2. maddelerinde belirtilen yedi yıl altı aylık eklemeli zamanaşımı süresine tabi olduğu, 25/05/2005 olan suç tarihi ile inceleme günü arasında bu sürelerin gerçekleştiği anlaşıldığından, hükümlerin 5237 sayılı TCK'nın 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden sanıklar ... ve ... hakkındaki kamu davalarının 5237 sayılı TCK'nın 64/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca ölümleri sebebiyle, diğer sanıklar hakkındaki kamu davalarının ise aynı Kanunun 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca zamanaşımı nedeniyle ayrı ayrı DÜŞÜRÜLMESİNE, 19/11/2013 tarihinde oybirliğiyle karar verildi.
