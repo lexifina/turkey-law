@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/25975 E. , 2013/17168 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : 5237 sayıl TCK'nun 204/2, 62 ve 53. maddeleri gereğince 2 yıl 6 ay hapis ve hak yoksunluğu cezası.
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre sanık müdafiinin sair temyiz itirazlarının reddine; ancak:
+Belediye başkanı sanık ...'ün, kardeşi ...’ü itfaiye eri olarak alabilmek amacıyla, belediyede yapılan ilanda, İçişleri Bakanlığı’na gönderilen resmi ilan belgesinin "başvuru şartları" bölümünün 8 no’lu bendindeki “KPSS'ye (Kamu Personeli Seçme Sınavına) 2008 yılında girmiş, en az 70 puan ve üzeri almış olmak” şartını, "KPSS 2004-2006 sınavına girmiş, en az 70 puan ve üzeri almak" şeklinde değiştirdiği ve kardeşi ...’ün sınava başvurusunu sağladığı iddiasıyla açılan kamu davasında; sahtecilik yapılan ilan metninin sadece kaymakamlığın ilan tahtasına asıldığı, İçişleri Bakanlığına gönderilen ilanda tahrifat bulunmadığı, "www.mahalli-idareler.gov.tr" isimli internet sitesinde de orijinal ilan metninin yayınlandığı ve suça konu belgenin başvuru şartları kısmında 2004-2006 sınavına girmiş olma şartı bulunmakta ise de başvuru ve istenecek belgeler bölümünde 2008 yılına ait KPSS sonuç belgesi istenerek çelişki yaratıldığı gözetilerek belgenin iğfal kabiliyeti bulunup bulunmadığı karar yerinde tartışılmadan yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 19.11.2013 gününde oybirliğiyle karar verildi.
