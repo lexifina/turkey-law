@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2013/12753 E. , 2013/20028 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtayca incelenmesi davacı idare ve bir kısım davalılar vekillerince verilen dilekçelerle istenilmiş, duruşma için belirlenen 19.11.2013 günü temyiz eden davacı idare vekilleri Av. ... ve Av....ile bir kısım davalılar vekili Av. ...'nın yüzlerine karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden diğer davalıların yokluklarında duruşmaya başlanarak, davacı idare ve bir kısım davalılar vekillerinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davacı idare vekili ile davalılardan Asiye ve ... vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Kapama kiraz bahçesi niteliğindeki taşınmaza gelir metoduna göre değer biçilmesi yöntem olarak doğrudur. Ancak;
+1) Kamulaştırma Kanununun 15/ son maddesi uyarınca değerlendirmenin, idarece belgelerin mahkemeye verildiği gün olan dava tarihi esas alınmak suretiyle yapılması gerekir.
+Değer biçmede esas alınan ürünün dekar başına ortalama verim miktarları ile hasat dönemindeki ortalama kg. satış fiyatları ve üretim masrafları karar tarihi itibariyle belli olacağından dava konusu taşınmaza dava tarihi olan 2012 yılı Gıda, Tarım ve Hayvancılık il Müdürlüğü resmi verilerine göre değer biçilmesi için bilirkişi kurulundan ek rapor alınıp soucuna göre karar verilmesi gerekirken, eksik inceleme ile 2011 yılı resmi verilerini esas alınıp eskale edilmek suretiyle bedel tespit eden rapora göre hüküm kurulması,
+2) Dava konusu taşınmazın konumu, anayola cepheli oluşu ve bilirkişi raporundaki özellikleri dikkate alınarak gelir metoduna göre tespit edilen m² birim fiyatına, % 30 oranında objektif değer arttırıcı unsur uygulanmak suretiyle bedel tespiti gerektiğinin düşünülmemesi,
+Doğru olmadığı gibi,
+3) 2942 sayılı Kamulaştırma Kanununun 10. maddesine, 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içinde sonuçlandırılamadığından, acele kamulaştırma dosyasında bloke edilen miktar düşüldükten sonra fark bedele, dört aylık sürenin bitimi tarihinden itibaren faiz yürütülmesi gerektiğinden,
+Mahkeme kararının açıklanan nedenlerle davacı idare vekili ile davalılardan Asiye ve ... vekilinin temyiz itirazları doğrultusunda BOZULMASINA, temyiz edenlerden peşin alınan temyiz harçlarının istenildiğinde iadesine, temyize başvurma harçlarının Hazineye irad kaydedilmesine, taraflara karşılıklı olarak Avukatlık Asgari Ücret Tarifesi gereğince 990,00-TL vekalet ücretinin temyiz eden davalılardan alınarak davacı idareye, 990,00-TL vekalet ücretinin de davacı idareden alınarak temyiz eden davalılara verilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 19.11.2013 gününde oybirliğiyle karar verildi.
