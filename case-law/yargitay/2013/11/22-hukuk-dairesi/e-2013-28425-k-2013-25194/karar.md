@@ -1,0 +1,18 @@
+(Kapatılan)22. Hukuk Dairesi 2013/28425 E. , 2013/25194 K.
+
+"İçtihat Metni"MAHKEMESİ :... Mahkemesi
+
+DAVA : Davacı, kıdem, ihbar tazminatı ve yıllık izin ücret alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı ... avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı, asıl işveren olan Sağlık Bakanlığına ait ... yerinde değişen alt işverenlere bağlı olarak çalıştığını, ... sözleşmesinin işverence haksız feshedildiğini, hak kazandığı yıllık izin ücret alacaklarının ödenmediğini ileri sürerek, kıdem ve ihbar tazminatları ile bir kısım işçilik alacaklarının tahsilini istemiştir.
+Davalı vekili, müvekkili kurum ile hizmet alım sözleşmesi imzalayan yüklenici firmalar arasında asıl işveren-alt işveren ilişkisi bulunmadığını, ihale makamı konumunda bulunan müvekkili aleyhine açılan davanın husumet yokluğundan reddi gerektiğini savunmuştur.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, asıl işveren konumunda bulunan davalı ... Bakanlığının işçilik alacaklarından sorumlu olduğu, taraflar arasındaki ... sözleşmesinin işveren tarafından haksız feshedildiği, davacının hak kazandığı yıllık izinlerinin kullandırıldığı hususunun işverence ispatlanamadığı gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Kararı davalı taraf temyiz etmiştir.
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir .
+2-Kıdem ve ihbar tazminatı hesabında dikkate alınması gereken ücret noktasında taraflar arasında uyuşmazlık söz konusudur.
+Kıdem ve ihbar tazminatına esas alınacak olan ücretin tespitinde 4857 sayılı ... Kanunu'nun 32. maddesinde sözü edilen asıl ücrete ek olarak işçiye sağlanan para veya para ile ölçülebilen menfaatler göz önünde tutulur. Buna göre ikramiye, devamlılık arz eden prim,
+yakacak yardımı, giyecek yardımı, kira, aydınlatma, servis yardımı, yemek yardımı ve benzeri ödemeler kıdem tazminatı hesabında dikkate alınır.
+Somut uyuşmazlıkta, dosya içerisine ibraz edilen ücret bordrolarını incelenmesinde davacı işçiye son olarak aylık 66,88 TL yemek yardımı ödendiği görülmektedir. Hükme esas alınan bilirkişi raporunda, kıdem ve ihbar tazminatları yönünden hesaplamaya esas giydirilmiş brüt ücretin aylık 99,00 TL yemek ücreti eklenmek sureti ile belirlenmiş olması hatalıdır .
+SONUÇ : Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, 19.11.2013 tarihinde oybirliğiyle karar verildi.
