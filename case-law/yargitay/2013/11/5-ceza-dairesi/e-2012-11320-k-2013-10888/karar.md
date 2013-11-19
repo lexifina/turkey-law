@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2012/11320 E. , 2013/10888 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+7201 sayılı Tebligat Kanununun 21. maddesinin "Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.
+(Ek fıkra: 11/01/2011-6099 S.K./5.mad.) Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.
+(Ek fıkra: 19/03/2003 - 4829 S.K./5. md.) Muhtar, ihtiyar heyeti azaları, zabıta amir ve memurları yukarıdaki (Değişik ibare: 11/01/2011-6099 S.K./5.mad.) fıkralar uyarınca kendilerine teslim edilen evrakı kabule mecburdurlar." düzenlemesi karşısında, ... 2. İcra Müdürlüğünün 2010/13591 Esas sayılı takip dosyasında borçlu ... adına çıkartılan tebligatın; muhatabın tevziat sırasında çarşıda olduğunun, komşusu tarafından bildirilmesi üzerine Tebligat Kanununun 21. maddesine göre haber kağıdı bırakılarak mahalle muhtarı olan sanığa bırakılması şeklindeki eylemde yüklenen suçun unsurlarının oluşmadığı gözetilmeksizin, yazılı şekilde mahkumiyetine karar verilmesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 19/11/2013 tarihinde oybirliğiyle karar verildi.
