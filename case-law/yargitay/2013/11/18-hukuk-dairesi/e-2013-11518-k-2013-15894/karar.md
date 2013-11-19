@@ -1,0 +1,16 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/11518 E. , 2013/15894 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+1-2942 Sayılı Yasanın 4650 Sayılı Yasa ile değişik 11. maddesinin 1.fıkrasının (f) bendi uyarınca bilirkişi kurulu, arazi niteliğindeki taşınmazın kamulaştırma tarihindeki mevki ve şartlarına göre ve olduğu gibi kullanılması halinde getireceği net gelirini esas tutarak bedelin tespitinde etkili olacak bütün nitelik ve unsurları ve her unsurun ayrı ayrı değerini belirtmek suretiyle ve ilgililerin de beyanını dikkate alarak gerekçeli bir değerlendirme raporuna dayalı olarak kamulaştırma bedelini tespit etmelidir.
+Yargıtayın yerleşmiş uygulamalarında ise özel ve dikkate alınması gereken haklı bir neden bulunmadıkça tarım arazilerinin olduğu gibi kullanılması halinde getireceği net gelir üzerinden bilimsel yöntemle yapılacak değerlendirmede münavebeye alınacak ürünler için dekar başına elde edilecek ortalama verimine, üretim giderine ve toptan satış fiyatına ilişkin olarak ciddi istatistiki bilgilere dayalı olduğu bilinen o yerdeki gıda, tarım ve hayvancılık müdürlüğü verilerinin esas alınması aranmaktadır.
+Bilirkişi kurulunca değerlendirilmeye alınan kapama zeytin bahçesinin sulu şartlarda 2011 yılına ait ayrıntılı üretim giderleri çizelgesi (tüm harcama kalemlerini açıklayan) ve kilogram başına toptan satış fiyatlarını gösterir veri cetvelinin gıda, tarım ve hayvancılık ilçe müdürlüğünden getirtilerek raporun denetlenmemiş olması,
+2-Yargıtayın yerleşmiş uygulamalarına göre, iklim koşulları, arazinin toprak ve topoğrafik yapısı ile bölgesindeki konumu (büyük yerleşim yerlerine uzaklığı vb) gözetildiğinde, dava konusu taşınmazın bulunduğu yerle benzer nitelikte olan ülkemizin değişik yörelerindeki sulu tarım arazilerinin değerlendirilmesinde, (değeri önemli biçimde etkileyen, kanıtlanmış farklı ve özel bir etkenin bulunması durumu dışında) kapitalizasyon faiz oranı %5 olarak alındığı halde değerlendirmeye esas bilirkişi kurulu raporunda sulu kabul edilen taşınmazın değerinin belirlenmesinde kapitalizasyon faizi oranının %5 yerine %4 olarak kabul edilmesi,
+
+3-Kamulaştırma nedeniyle dava konusu taşınmazın kamulaştırmadan arta kalan 6.855,17m²'lik (A) harfi ile gösterilen kısmının niteliği, yüzölçümü, konumu, kullanım amacı ve geometrik durumu dikkate alındığında kamulaştırma nedeniyle herhangi bir değer kaybı olmayacağının kabulü gerekirken, artan kesimde %10 oranında değer kaybına hükmedilerek kamulaştırma bedelinin tespit edilmesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 19.11.2013 gününde oybirliğiyle karar verildi.
