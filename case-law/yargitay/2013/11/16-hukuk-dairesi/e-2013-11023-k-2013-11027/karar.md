@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/11023 E. , 2013/11027 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu .... Köyü çalışma alanında bulunan 363 ada 6 parsel sayılı 591,65 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacılar ... ve ..., çekişmeli taşınmazın bir bölümünün, 363 ada 2 ve 5 parsel sayılı taşınmazların da maliki olan miras bırakan annelerine ait olduğunu ileri sürerek, davalı adına olan kaydın iptali ile adlarına tapuya tescil ve çekişmeli taşınmaz bölümü üzerindeki yapıların kal'i istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, hükme esas alınan fen bilirkişinin rapor ve krokisinde (A) ve (C) harfleriyle gösterilen toplam 27,548 metrekarelik bölümün ifrazen son parsel numarası verilerek davacılar adına 1/4'er ve davalı adına 2/4 pay ile tapuya tesciline, krokide (A), (C) ve (D) harfleriyle gösterilen bölümler üzerindeki yapıların kal'ine karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 19.11.2013 gününde oybirliği ile karar verildi.
