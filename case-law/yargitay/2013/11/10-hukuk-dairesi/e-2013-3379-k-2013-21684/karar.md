@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/3379 E. , 2013/21684 K.
+
+"İçtihat Metni"... ile SGK Başkanlığı adına Av. ... aralarındaki dava hakkında ... 7. İş Mahkemesinden verilen 26.12.2012 günlü ve 2011/809-2012/902 sayılı hükmün, davalı Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı vekilinin 24.01.2003 tarihli vekillikten çekilme dilekçesi ile gıyabi hükmün, davacı asile yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 Sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 19.11.2013 gününde oybirliğiyle karar verildi.
