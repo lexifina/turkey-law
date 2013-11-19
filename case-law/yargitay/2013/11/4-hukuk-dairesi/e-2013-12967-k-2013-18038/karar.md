@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2013/12967 E. , 2013/18038 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ..... Başkanlığı vekili Avukat ... tarafından, davalılar ..... vdl. aleyhine 23/01/2003 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 07/02/2007 günlü kararın Yargıtay’ca incelenmesi davalılar .... vekili ve ... vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; ilk olarak Dairemiz 24/04/2013 gün ve 2012/8931-2013/7643 sayılı ilamı ile davalılar ... ve ... yönünden gerekçeli karar tebliğinin usulüne uygun olarak yapılması ve temyiz süresi beklendikten sonra incelenmek üzere dava dosyasının dairemize gönderilmesi için yerel mahkemesine geri çevrilmesine karar verildiği anlaşılmaktadır. Ancak davalı ... yönünden, adres kayıt sisteminde adresi olmadığına dair nüfus kayıt örneğinin dosya içerisine alınması ile yetinilerek dosya dairemize temyiz incelemesi için gönderilmiştir. Sonuç olarak davalıya usulüne uygun gerekçeli karar tebliği halen yapılmamıştır.
+Davalının adres kayıt sisteminde adresi olmaması, başlangıçta yapılan usulsüz tebligatı geçerli hale getirmeyecektir. Şu durumda, dosyanın bu haliyle belirtilen eksiklikler giderilmeden temyiz incelemesi için dairemize gönderilmesi adı geçen davalının savunma hakkının da sınırlanması anlamına gelmektedir. Mahkemece, 7201 sayılı Tebligat Kanunu hükümlerine göre davalıya gerekçeli karar tebliğinin usulüne uygun olarak yapılması ve temyiz süresi beklendikten sonra dava dosyasının incelenmek üzere dairemize gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda açıklandığı şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 19/11/2013 gününde oybirliğiyle karar verildi.
