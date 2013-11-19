@@ -1,0 +1,17 @@
+(Kapatılan)15. Ceza Dairesi 2012/17355 E. , 2013/17893 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+TCK'nın 158/1-d bendinde belirtilen, kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasî parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle dolandırıcılık suçunun işlenmesi, nitelikli hâl kabul edilmiştir. Söz konusu kurum yada kuruluşların konumunun suçun işlenmesinde kolaylık sağlayacağı düşüncesi, bu kurum ve kuruluşların bu suçta araç olarak kullanılmasının, ağırlaştırıcı neden olmasını gerektirmiştir.
+Bu nitelikli halin uygulanabilmesi için, bunların isminin kullanılması yeterli olmayıp maddi varlığının kullanılması gerekmektedir. Araç olarak kullanılma, bu kurum veya kuruluşlara ait yazı veya belgeleri amaç dışı olarak kullanmak şeklinde olabilir. Bu kurumlara ait kimlik belgesinin gösterilmesi, basılı evraklarının, kıyafetlerinin, taşıtlarının kullanılması mağdurda güven oluşumunu sağlayacaktır.
+Somut olayda katılanın 9.280 TL değerindeki mısırı müşterisine göndermek üzere nakliye şirketinden kamyon istediği, nakliye
+şirketi vasıtasıyla sanık ...'in yanında diğer sanık ... olduğu halde sahte plakalı kamyonla gelerek adının ... olduğunu söyleyip yüklediği mısırları muhatabına teslim etmeyerek mal edindiği anlaşılan olayda;
+1-Sanık ... hakkında kurulan hükme yönelik incelemede;
+Sanığın yokluğunda verilip 28.12.2009 tarihinde tebliğ olunan 03.11.2009 tarihli mahkumiyet hükmüne yönelik, sanığın hükümden sonra atadığı müdafiinin yasal süresi geçtikten sonra yaptığı, 08.01.2010 havale tarihli dilekçesi ile vaki temyiz talebinin, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİNE,
+2-Sanık Hayrettin Serin hakkında kurulan hükme yönelik incelemede;
+Sanığın, kamu kurumu olan Trafik Tescil Şube Müdürlüğü’nün maddi varlığı olan plakayı kullanmış olması karşısında, eyleminin 5237 sayılı TCK'nın 158/1-d maddesinde öngörülen “Kamu kurumunun vasıta olarak kullanılması suretiyle dolandırıcılık” suçunu oluşturduğu halde yazılı şekilde hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı kanun 326/son maddesi gereğince ceza miktarı açısından kazanılmış hakların saklı tutulmasına, 19.11.2013 tarihinde oybirliğiyle karar verildi.
