@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/7264 E. , 2013/17825 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma (değişen suç vasfına göre )
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; sanığın katılan vekili olarak Bameks firmasına açtığı tazminat davası sonucu 1.774.00.TL. kıdem tazminatı ve 421.00. TL ihbar tazminatına mahkemenin hükmettiği, sanığın İskenderun 2. İcra Müdürlüğünün 2005/2258 Esas sayılı dosyasında 3.132.00.TL üzerinden icra takibi başlattığı, 359.00.TL'lik ücreti vekalet alacağı için ise 2005/2257 Esas sayılı dosyada takip başlatmış olduğu, 29.08.2005 tarihinde 2.500.00.TL ve 18.08.2005 tarihinde de 2.000.00.TL sanığa borçlu şirket tarafından ödeme yapıldığı, sanığın sunduğu avukatlık sözleşmesine göre katılanla arasında hükmolunacak bedelin karar tarihindeki toplam tutarının % 25 olarak avukata ödeneceği belirlendiği, sanık tarafından katılana verilmek istenen paranın katılan tarafından az gürülmüş olup ret edilmesi nedeniyle bu durumda taraflar arasında tahsil edilen paranın ücret sözleşmesi ile birlikte değerlendirilerek hukuki uyuşmazlık niteliğinde bulunduğu, sanığın güveni kötüye kullanma kastı söz konusu olmayıp beraatine yönelik mahkemenin kabulün de bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilin ve Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 19.11.2013 tarihinde oybirliğiyle karar verildi.
