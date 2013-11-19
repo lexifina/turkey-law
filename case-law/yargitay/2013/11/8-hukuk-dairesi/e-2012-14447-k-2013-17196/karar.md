@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2012/14447 E. , 2013/17196 K.
+
+"İçtihat Metni".....
+3573 sayılı ........ Islahı Kanunu gereğince 25.2.1965 tarih, cilt 129, sayfa 63, 26 sıra nolu tapu kaydı ile ..... oğlu ...'a anılan kanun gereğince yer verilip verilmediğinin anlaşılması için kadastro tutanağının onaylı örneği ile sözü edilen tapu kaydı da eklenmek suretiyle........ durumun sorulması, .......... gereğince yerler ile ilgili dağıtım cetveli ile karar, harita ve diğer tüm belgelerin getirtilerek dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın Yerel Mahkemeye GÖNDERİLMESİNE, 19.11.2013 tarihinde oybirliğiyle karar verildi.
+
+.........
