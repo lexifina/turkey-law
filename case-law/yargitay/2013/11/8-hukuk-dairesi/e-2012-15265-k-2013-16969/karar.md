@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2012/15265 E. , 2013/16969 K.
+
+"İçtihat Metni"......
+Hükmün, davacı......tebliğine ilişkin tebliğ parçaları dosya arasında bulunmamaktadır. Hüküm, adı geçenlere tebliğ edilmiş ise, tebligat parçalarının bulunduğu yerden alınarak dosya arasına konulması veya kayıtlara dayanılarak tebliğ tarihlerinin açıklanması, hüküm hiç tebliğe çıkarılmamış ise, bu noksanlığın yerine getirilmesi, temyiz süresinin beklenmesi, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için, dosyanın yerel mahkemeye GÖNDERİLMESİNE, 19.11.2013 tarihinde oybirliğiyle karar verildi.
+
+...
