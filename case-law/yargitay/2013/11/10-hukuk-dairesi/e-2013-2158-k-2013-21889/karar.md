@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2013/2158 E. , 2013/21889 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ile davalılardan ... İnş. San. A.Ş vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanunî gerektirici sebeplere ve özellikle; iş kazası nedeniyle sürekli iş göremezlik durumuna giren sigortalıya bağlanan ilk peşin değerli gelir (2.588,88 TL) ile masraflar(1.641,99 TL) toplamı olan 4.230,87 TL’nin %80 davalılar kusur karşılığını oluşturan 3.384,69 TL’nin davacı Kurum alacağı olarak belirlenip, aynı tutara ilişkin davacı istemi yönünden kabul hükmü kurulması gerekirken; isteme konu 3.773,82 TL’lik artışlı tutar, ilk peşin değerli gelir şeklinde alınıp, davacı Kurum alacağı fazla belirlenmek suretiyle kabul hükmü kurulması hatalı ise de, anılan eksikliğin hükmedilen tutar itibarıyla sonuca etkili bulunmamasına, ancak hükmü temyiz etmeyen diğer davalı Tasfiye halinde ... Mekanik Isı End. Taah. San. ve Tic. A.Ş yönünden davacı Kurum lehine oluşan usulü kazanılmış hak durumunun da, bu davalı yönünden ileride açılabilecek rücu davasında gözetilmesi mümkün olmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalılardan ... İnş. San. A.Ş.'den alınmasına, 20.11.2013 gününde oybirliğiyle karar verildi.
