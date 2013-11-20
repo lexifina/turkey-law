@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2013/19543 E. , 2013/19683 K.
+
+"İçtihat Metni"
+Dairemiz'in 22.11.2012 tarihli geri çevirme kararının gereğinin tam olarak yerine getirilmediği anlaşılmaktadır. Bu nedenle, davacı tarafın tutunduğu T.sani 1327 tarih ve 569 sayılı tapu kaydının ilk oluştuğu tarihten itibaren tüm tedavülleri ve varsa haritası ile birlikte Osmanlıca olan kayıtlarının Türkçe çevirisi yaptırılmak suretiyle Tapu Müdürlüğünden ve Tapu Kadastro Genel Müdürlüğünden, ayrıca başka taşınmazlara revizyon görüp görmediği belirlenerek, revizyon görmüşse revizyon gördüğü taşınmazların kesinleşme durumunu gösterir kadastro tespit tutanaklarının onaylı örneklerinin Tapu Müdürlüğünden; getirtilerek dosyaya konulması; ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 20.11.2013 gününde oybirliğiyle karar verildi.
