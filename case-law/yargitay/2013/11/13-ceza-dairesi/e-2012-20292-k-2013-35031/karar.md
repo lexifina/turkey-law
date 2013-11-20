@@ -1,0 +1,11 @@
+(Kapatılan)13. Ceza Dairesi 2012/20292 E. , 2013/35031 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhkem eşyayı kırarak hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak,
+Sanığın suç tarihinde gece vakti, müştekiye ait iş yerine giriş kapısının sağlam ve muhkem olan kilit kısmının kırılarak girildiğinin anlaşılması karşısında; 5252 sayılı Yasanın 9/3 maddesi uyarınca, önceki ve sonraki yasaların ilgili bütün hükümlerinin somut olaya uygulanarak ortaya çıkan sonuçların denetime olanak verecek şekilde birbirleriyle karşılaştırılması suretiyle bulunması ve sonucuna göre lehe yasanın belirlenmesi gerektiğinin ve 5237 sayılı TCK’nın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCK'nın 493/1 maddesinde yer alan suçun öğelerinin farklı olduğu, somut olayda sanığın eyleminin, 142/1-b, 143 ve 62. maddelerinde düzenlenen gece vakti hırsızlık suçunun yanında aynı Yasanın 116/2-4 ve 151/1 maddesine uyan geceleyin konut dokunulmazlığını bozma ve yakınma bulunduğu için 151/1.maddesine uyan mala zarar verme suçlarını da oluşturacağı gözetilerek, sanık ve yakınandan mala zarar verme ve gece vakti konut dokunulmazlığının ihlali suçlarından uzlaşmayı kabul edip etmedikleri sorulup uzlaşma imkanı sağlandıktan sonra, uzlaşmanın gerçekleşmesi halinde 5237 sayılı TCK 142/1-b, 143, 62 ve 53/1-2-3 maddelerinin, uzlaşmanın gerçekleşmemesi halinde ise CMUK'nun 326/son maddesi gözetilerek 765 sayılı TCK'nın 493/1,522 (pek hafif) ve 59. maddelerinin lehe olduğunun ve uygulanması gerektiği düşünülmeden denetime olanak vermeyecek şekilde karşılaştırma yapılarak yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, 20.11.2013 gününde oybirliğiyle karar verildi.
