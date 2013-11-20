@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/4521 E. , 2013/15588 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağı nedeniyle yapılan icra takibine itirazın iptali istemine ilişkindir. Mahkemece dava dilekçesinin görev yönünden reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili dava dilekçesinde 11.04.2000 tarihli sözleşme ile kiracı olan davalı hakkında kira bedeli, KDV ve gecikme cezasının tahsili amacıyla başlatılan icra takibine davalının itirazı üzerine takibin durduğunu belirterek itirazın iptali ve % 40 tazminat talep etmiş, davalı ise davanın reddini savunmuştur.
+01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 1. maddesinin 1. fıkrası hükmüne göre; bu kanunun yargı yolu ve göreve ilişkin hükümleri, Kanunun yürürlüğe girmesinden önceki tarihte açılmış olan davalarda uygulanmaz. Eldeki dava, kira alacağı istemine ilişkin olup 24.06.2010 tarihinde açılmıştır. Buna göre olaya 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun göreve ilişkin 8. maddesi hükmü uygulanacaktır. Akdin feshi ve tahliye istemi olmaksızın kira alacağı ve tazminat davalarında görevli mahkeme dava değerine bakılarak tayin edilecektir. Olayda; akdin feshi ya da tahliye istemi yoktur. Dava değeri 68136,80 TL olup, dava tarihi itibariyle görevli mahkeme Asliye Hukuk Mahkemesidir. Bu nedenle mahkemece işin esasına girilerek sonucuna göre bir karar verilmesi gerekirken yazılı şekilde görevsizlik kararı verilmesi usul ve yasaya aykırı olup hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 20.11.2013 tarihinde oybirliğiyle karar verildi.
