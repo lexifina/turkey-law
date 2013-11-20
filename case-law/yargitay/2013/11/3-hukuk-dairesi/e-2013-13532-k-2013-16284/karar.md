@@ -1,0 +1,18 @@
+3. Hukuk Dairesi 2013/13532 E. , 2013/16284 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen alacak davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davalı tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesi ile, davacının satın aldığı elektrik hizmetinin bedeli ve yasa gereği tahakkuk ettirilen faturada gösterilen vergi ve fonların müvekkili tarafından ödendiğini, bu ödemenin dışında kayıp kaçak bedeli adı altında para tahsil edildiğini, elektrik hizmet sağlayıcı firma tarafından 2011 Ocak tarihinden bu yana fatura ile tahsil olunan 13.647,63 TL nin dava tarihinden itibaren işleyecek faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
+Davalı vekili cevap dilekçesi ile, dava konusu kayıp-kaçak bedelinin ... kararları ve yönetmelik gereğince tahakkuk edildiğini belirterek davanın reddini savunmuştur.
+Mahkemece davanın kabulü ile, toplam 15.771,48 TL.nin dava tarihinden itibaren işleyecek faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Taraflar arasındaki uyuşmazlık, elektrik faturalarına yansıtılan kayıp kaçak bedelinin tüketiciden alınıp alınamayacağı hususundadır. Kayıp-kaçak miktarı, dağıtım sistemine giren enerji ile dağıtım sisteminde tüketicilere tahakkuk ettirilen enerji miktarı arasındaki farkı göstermektedir. Başka bir deyişle, kayıp-kaçak bedeli elektrik sisteminde ortaya çıkan teknik ve teknik olmayan kaybın maliyetinin kayıp-kaçak oranları ölçüsünde karşılanabilmesi amacıyla belirlenen bir bedeldir. 4628 sayılı Elektrik Piyasası Kanunu'nun 4'üncü maddesinin 2'nci fıkrasında Kurum'un "...bu Kanunda yer alan fiyatlandırma esaslarını tespit etmekten" sorumlu olduğu belirtilmektedir.
+Buna göre, Enerji Piyasası Düzenleme Kurulu elektrik faturalarında bulunacak ve ücretlendirilecek tarife unsurlarını belirleme yetkisine sahiptir. Kayıp-kaçak bedeli, Kurumun Kanunun kendisine verdiği yetki çerçevesinde ve Kanunun temel amaçlarına uygun şekilde belirlediği bir bedeldir. Söz konusu bedeli belirlemek üzere alınan Kurul Kararı Kurumun bir düzenleyici işlemi olarak tüm tüzel ve gerçek kişileri bağlayıcı niteliğe haizdir.
+
+Tarifelerin uygulanması, lisans sahibi şirketler bakımından yasal bir zorunluluktur. Lisans sahibi şirketler, tarifeyi değiştiremeyeceği gibi, tarifede yer almayan bir bedeli de tahsil edemez veya düzenlenen tarifeler kapsamında belirlenmiş bir bedeli de tahsil etmeme gibi bir davranışta bulunamazlar.
+Bu nedenle, perakende satış lisansı sahibi dağıtım şirketlerinin tarifeleri uygulayıp uygulamama ve kayıp-kaçak bedelini tahsil edip etmeme gibi bir insiyatifi bulunmamaktadır. Tarifelere uyma yükümlülüğünün bir gereği olarak kayıp-kaçak bedeli, perakende satış tarifesinin bir unsuru olarak faturalarda yer almaktadır.
+Bu durumda, dağıtım şirketlerinin söz konusu karara aykırılık teşkil edecek bir işlemde bulunmaları mümkün olmadığından, mahkemece davanın reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 20.11.2013 tarihinde oybirliğiyle karar verildi.
