@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/12223 E. , 2013/17285 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : TCK.nun 203/1, 62/1, 52/2-4. maddeleri uyarınca 3000 TL APC ile cezalandırılmasına, taksitlendirilmesine
+
+Sanığın, 10.08.2009 tarihinde taşındığı işyerine ilişkin vergi levhası için maliyeye müracaat ettiğini, elektrik aboneliğini alabilmek için vergi levhası gerektiğinden maliyenin yoklama yapmasını beklediği sırada 12.08.2009 tarihinde gelen TEDAŞ görevlilerinin elektriği abonesiz kullandığını belirttiklerini, durumu izah ettiğinde kendisine 21.08.2009 tarihine kadar izin vermelerine rağmen 18.08.2009 günü gelerek elektriği kesmeden tutanak düzenlediklerini, 20.08.2009 günü de kaçak elektrik tespit tutanağını düzenlediklerini oysa elektriği hiç kesmediklerini, 20.08.2009 günü abonelik işlemini de yaptırdığını savunması, 18.08.2009 tarihli tutanakta mühürleme ibaresi yeralmasına rağmen elektriğin kesildiğinden sözedilmemesi karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi için tutanak düzenleyenler tanık sıfatıyla dinlenerek savunmada geçen hususlar araştırılıp fiilen elektriğin kesilip kesilmediği kesin olarak saptandıktan sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 20.11.2013 gününde oybirliğiyle karar verildi.
