@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/7319 E. , 2013/17299 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yokluğunda verilen hükmün, daha önce geçerli bir tebligatın yapılmadığı adresine sanığın cezaevinde bulunduğu 26.05.2009 tarihinde yapılan tebliğ işleminin usulsüz olduğu cihetle, 24.07.2009 günü dosyaya vekaletnamesini sunup 28.07.2009 günü temyiz dilekçesini dosyaya ibraz eden sanık müdafiinin öğrenmekle yaptığı temyiz isteminin süresinde olduğunun kabulü ile yapılan incelemede gereği görüşüldü;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “resmi belgede sahtecilik” suçunun, suç tarihinden sonra yürürlüğe giren ve lehe olan 5237 sayılı TCK.nun 204/1. maddesindeki cezasının üst sınırına göre tabi olduğu, aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, 08.02.2001 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının, gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK’nun 66/1-e, 67/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 20.11.2013 gününde oybirliğiyle karar verildi.
