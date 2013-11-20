@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/5218 E. , 2013/26109 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1,2-b; 62, 51/1-3-7-8. maddeleri gereğince mahkumiyet, erteleme
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü :
+TCDD yük treniyle Ceyhan Garı'na getirilen ve Tarım Kredi Kooperatiflerine dağıtımı yapılacak suni gübre çuvallarının diğer sanık ... tarafından işe çağrılan katılan ve diğer çalışanlarca, olay tarihinde gece saatlerinde (hakkında düşme kararı verilen sanık) ...'in nakliye ve dağıtım sorumluluğunu yaptığı Ceynak Lojistik Sanayi ve Ticaret AŞ.ye ait kamyona tren vagonundan sanık ...'ın ortağı olduğu Şanlar Tohum ve Gübre Ltd. Şirketine ait seyyar yük nakil bandı yardımıyla nakledilmesi işlemi sırasında, kamyonun biraz öne hareket ettirildiği sırada seyyar nakil bandının üst kısmının kamyonun kasasına takılmasıyla, vagon içinde kalan diğer kısmı dönerek elini vagon kasasına dayamış olan katılanın sol eline çarparak 4. parmakta 1.(hafif) derece kemik kırığıyla yaralanmasına neden olması şeklinde gerçekleşen olayda, sanığın asli kusurlu olduğu oluş ve dosya kapsamına uygun görülen bilirkişi raporları ile tespit edilip mahkemece de bu şekilde kabul edilmesine rağmen temel ceza tayini sırasında, sanığın kusuru ve neden olduğu zararın ağırlığı dikkate alınarak alt sınırdan uzaklaşılması gerektiği gözetilmeden yazılı şekilde temel ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin bir nedene dayanmayan temyiz itirazlarının reddiyle, eleştirilen husus dıışında sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak ONANMASINA, 20/11/2013 tarihinde oybirliğiyle karar verildi.
