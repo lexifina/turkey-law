@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/29694 E. , 2013/26284 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62, 50/1-a, 52. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık hakkında 07/02/2011 tarihinde işlediği suçtan ötürü Antalya 6. Sulh Ceza Mahkemesi'nin 2011/104 esas, 2011/712 karar sayılı 20/06/2011 tarihli kararı ile trafik güvenliğini tehlikeye sokma suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği ve 5 yıllık denetim süresi öngörüldüğü, bu kararın 28/06/2011 tarihinde kesinleştiği, bu karardan sonra sanık hakkında 15/12/2011 tarihinde işlediği suçtan ötürü Antalya 11. Sulh Ceza Mahkemesi'nin 2012/59 esas, 2012/388 karar sayılı 21/03/2012 tarihli kararı ile kasten yaralama suçundan mahkumiyetine karar verildiği, 5 yıllık denetim süresi içerisinde suç işlediği gerekçesiyle hükmün açıklanmasının geri bırakılmasına karar verilen dosyaya ihbarda bulunulduğu, bunun üzerine Antalya 6. Sulh Ceza Mahkemesince duruşma açılmaksızın 10/05/2012 tarihli ek karar ile sanık hakkındaki hükmün açıklanmasına karar verilmiş ise de, mahkemenin takdir ve değerlendirmesine muhtaç herhangi bir durumun bulunmadığı ve bu kapsamda sanık hakkındaki hüküm açıklanırken duruşma yapılmamasının hakkın özünü etkilemediği anlaşılmakla, tebliğnamede bu konuda bozma öneren düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet Savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 20/11/2013 tarihinde oybirliği ile karar verildi.
