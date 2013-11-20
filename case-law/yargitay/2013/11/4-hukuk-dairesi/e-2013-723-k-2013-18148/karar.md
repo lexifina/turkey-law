@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/723 E. , 2013/18148 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+.
+
+Davacılar ... vd vekili Avukat ... tarafından, davalılar ... vd aleyhine 24/07/2009 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 28/06/2012 günlü kararın Yargıtay’ca incelenmesi davalı ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, maddi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm; davalı ... tarafından temyiz edilmiştir.
+Kamu görevlilerinin yetkilerini kullanırken veya görevlerini yaparken kişilere zarar vermesi ilgili kamu kurumunun hizmet kusurunu oluşturur. Bu durumda sorumlu, kamu görevlisinin emrinde çalışmakta olduğu kamu kurumu olup dava o kurum aleyhine açılmalıdır. (T.C. Anayasası 40/III, 129/V, 657 Sy. K.13, HGK 2011/4-592 E., 2012/25 K.) Bu konuda yasal düzenlemeler emredici hükümler içermektedir. Diğer yandan Sorumluluk Hukukunun temel ilkeleri açısından bakıldığında da bu şekilde düzenlemenin mevzuatta yer almış olması zarar görenin zararının karşılanması yönünde önemli bir teminattır.
+Davaya konu edilen olayda; davacılar, iş yerlerinden hırsızlık yapıldığını, durumu İlçe Jandarma Komutanlığı'nda görev yapan davalılara bildirdiklerini, davalıların kendilerini oyalayarak faillerin yakalanması amacıyla gerekli işlemleri yapmadıklarını ve bu nedenle maddi zarara uğradıklarını ileri sürmektedirler. Şu durumda, yerel mahkemece yukarıda açıklanan yasal düzenlemeler ve açıklamalar gözetilerek, davalılar hakkındaki davanın husumet yönünden reddine karar vermesi gerekirken, yerinde olmayan gerekçeyle, işin esası yönünden inceleme yapılarak, yazılı şekilde karar verilmiş olması usul ve yasaya uygun düşmediğinden, kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle temyiz talebinde bulunan davalı ... yönünden BOZULMASINA; bozma nedenlerine göre temyiz talebinde bulunan davalının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 20/11/2013 gününde oybirliğiyle karar verildi.
