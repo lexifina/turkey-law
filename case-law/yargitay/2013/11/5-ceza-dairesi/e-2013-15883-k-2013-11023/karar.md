@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2013/15883 E. , 2013/11023 K.
+
+"İçtihat Metni"
+
+Görevi kötüye kullanmak ile müzayede ve münakasaya fesat karıştırmak suçlarından sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... hakkında yapılan yargılama sonunda; atılı suçlardan davanın zamanaşımı nedeniyle düşmesine dair ... 17. Asliye Ceza Mahkemesinden verilen 13/03/2012 gün ve 2011/440 Esas, 2012/119 Karar sayılı hükmün katılan vekili tarafından temyiz edilmesi üzerine, Dairemizin 11/09/2013 gün ve 2012/9264 Esas, 2013/8523 Karar sayılı ilamı ile bozulması yönündeki kararına karşı Yargıtay Cumhuriyet Başsavcılığının 04/11/2013 gün ve 2012/182684 sayılı yazısı ile itiraz isteminde bulunması üzerine dosya Daireye verilmekle incelenerek gereği düşünüldü:
+İtirazın kapsamı ve tüm dosya içeriğine göre Dairemizce verilen bozma kararı usul ve yasaya uygun olup, Yargıtay C.Başsavcılığı tarafından ileri sürülen itiraz nedenleri yerinde görülmediğinden 6352 sayılı Kanunun 99. maddesi ile değişik CMK'nın 308/3. maddesi uyarınca İTİRAZIN REDDİNE, dosyanın itiraz konusunda karar verilmek üzere Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/11/2013 tarihinde oybirliğiyle karar verildi.
