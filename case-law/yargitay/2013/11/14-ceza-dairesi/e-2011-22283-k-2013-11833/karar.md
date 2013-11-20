@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/22283 E. , 2013/11833 K.
+
+"İçtihat Metni"
+Nitelikli yağma ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'in yapılan yargılaması sonunda; sanığa atılı nitelikli yağma suçunun tehdit suçunu oluşturduğunun kabulüyle bu suçtan ve atılı diğer suçtan mahkûmiyetine dair Karşıyaka 1. Ağır Ceza Mahkemesinden verilen 29.07.2009 gün ve 2008/357 Esas, 2009/317 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki anlatıma, sevklere, hükümlerin içeriğine, temyizlerin kapsamı ile Yargıtay Kanununun 14/son maddesi ve 26.01.2013 tarihli Resmî Gazete'de yayımlanarak 01.02.2013 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulunun 21.01.2013 tarih ve 2013/1 sayılı Kararı uyarınca temyiz incelemesini yapma görevi Yargıtay 6. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye TEVDİİNE, 20.11.2013 tarihinde oybirliğiyle karar verildi.
