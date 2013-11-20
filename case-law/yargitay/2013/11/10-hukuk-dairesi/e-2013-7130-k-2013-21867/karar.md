@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/7130 E. , 2013/21867 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-)Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-) ... Madencilik Ltd. Şti. arasındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi’nden verilen 05.12.2012 gün ve 2012/115-2012/202 sayılı hükmün temyiz yolu ile incelenmesi davalılardan Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği düşünüldü :
+Yokluğunda verilen kararın, davalı ... Ltd. Şti.’ne yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 20.11.2013 gününde oybirliğiyle karar verildi.
