@@ -1,0 +1,16 @@
+(Kapatılan)22. Hukuk Dairesi 2012/28461 E. , 2013/25675 K.
+
+"İçtihat Metni"MAHKEMESİ :... Mahkemesi
+
+DAVA : Davacı, kıdem ve ihbar tazminatı alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı vekili, müvekkilinin ... sözleşmesinin haksız olarak feshedildiğini ileri sürerek kıdem tazminatı ve ihbar tazminatı alacaklarının ödetilmesine karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 12. maddesinin birinci fıkrasına göre “Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirlenir.” Aynı maddenin ikinci fıkrasına göre de “Şu kadar ki asıl alacak miktarı 3.333,33 TL'ye kadar olan davalarda avukatlık ücreti, tarifenin ikinci kısmının, ikinci bölümünde, icra mahkemelerinde takip edilen davalar için öngörülen maktu ücrettir. Ancak bu ücret asıl alacağı geçemez.”
+Somut olayda, ıslah edilen dava konusu toplam alacak miktarı 5.244,27 TL olup, mahkemece davanın kabulü ile bu miktar hüküm altına alınmıştır. Dava değerinin 5.244,27 TL olmasına göre, davacı lehine 629,31 TL vekalet ücretine hükmedilmesi gerekirken, bu miktarı aşacak şekilde vekalet ücretine hükmedilmesi hatalı ise de, bu husus yeniden yargılamayı gerektirmediğinden, hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+Sonuç: Temyiz olunan kararda, hüküm fıkrasında yer alan "21.12.2011 tarihli AAÜT'nin 12. maddesi uyarınca davacıya takdir olunan 1,200,00 TL maktu vekalet ücretinin davalıdan alınarak davacıya verilmesine" rakam ve sözcüklerinin çıkarılarak yerine, “Yargılamada kendisini vekil ile temsil ettirdiğinden karar tarihindeki Avukatlık Asgari Ücret Tarifesine göre belirlenen 629,31 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine” rakam ve sözcüklerinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 20.11.2013 gününde oybirliğiyle karar verildi.
