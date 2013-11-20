@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/15255 E. , 2013/15659 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, temerrüt nedeniyle tahliye istemine ilişkindir. Mahkemece istemin kabulü ile kiraya verilen yerin tahliyesine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Türk Borçlar Kanununun 315.maddesi hükmü uyarınca temerrüt nedeniyle tahliyeye karar verilebilmesi için istenen kira parasının veya yan giderin muaccel(istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Kira parası götürülüp ödenmesi gereken borçlardan olduğundan kiralayana götürülüp elden ödenmesi veya gideri kiracıya ait olmak koşuluyla konutta ödemeli olarak PTT kanalıyla gönderilmesi gerekir. Bundan ayrı, sözleşmede özel bir koşul kabul edilmişse bu hususta gözönünde tutulmalıdır.Açıklanan şekilde yapılmayan ödemeler yasal ödeme olarak kabul edilemez. Ancak teamül haline gelmiş bir ödeme şekli varsa bu şekilde yapılan ödemede geçerlidir.
+Davacı alacaklı tarafından davaya dayanak yapılan ve temerrüt ihtarnamesi yerine geçen icra takibine ait 27.12.2012 tarihli takip talepnamesinde "tahliye" isteği bulunmadığı halde icra memurluğunca alacaklının talebi dışına çıkılarak talepnameye aykırı olarak 30 gün süreli tahliye ihtarlı ödeme emri çıkarılması hukuki sonuç doğurmayacağından, davalının temerrüde düşmesini sağlamaz ve davacıya tahliye isteme hakkı vermez. Bu nedenle istemin reddine karar verilmesi gerekirken, yazılı şekilde tahliye kararı verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenle davalının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 20.11.2013 tarihinde oybirliğiyle karar verildi.
