@@ -1,0 +1,11 @@
+(Kapatılan)13. Ceza Dairesi 2013/28136 E. , 2013/35626 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+...
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+CMK'nın 260/1. maddesine göre katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolunun açık olduğu, müşteki kurum vekilinin şikayet dilekçesi ile sanığın cezalandırılmasını istediği, mahkemece verilen hükmü temyiz etmekle açıkça katılma iradesini ortaya koyduğu ve kendisine duruşma tebligatının yapılmadığı anlaşılmakla; CMK'nın 237/2. maddesi uyarınca suçtan zarar gören müşteki ... Elektrik Dağıtım A.Ş.'nin davaya katılmasına ve vekilinin katılan vekili olarak kabul edilmesine karar verilerek yapılan incelemede;
+1-Ceza Yargılama Yasasında mahkemeye gelmemiş sanık hakkında duruşma yapılamayacağına ilişkin temel kuralın istisnalarından biri olarak öngörülen 5271 sayılı CMK'nın 193/2. maddesinin "ilk bakışta eylemin suç oluşturmayacağı ve derhal beraat kararı verilebilecek" hâllerle sınırlı olarak uygulanabileceği, bu hâller dışında, mutlaka sanığın sorgusunun yapılmasının gerektiği gözetilmeyip, sanıkların savunmaları yöntemince saptanmadan hüküm kurulması,
+2-02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanıklar hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanıkların kurumun zararını giderip gidermedikleri sorularak, giderilmediğinin tespiti halinde "kurumun zararını giderdiği takdirde hakkında ceza verilmesine yer olmadığına karar verileceğine" dair bildirimde bulunularak sonucuna göre hukuki durumunun belirlenmesi gerektiği gözetilmeden ve yasanın öngördüğü 6 aylık süre beklenmeden eksik inceleme ile yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 20.11.2013 gününde oy birliğiyle karar verildi.
