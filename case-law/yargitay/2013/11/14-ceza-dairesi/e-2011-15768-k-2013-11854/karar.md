@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2011/15768 E. , 2013/11854 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ile ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Çanakkale 1. Asliye Ceza Mahkemesinden verilen 11.02.2009 gün ve 2008/466 Esas, 2009/96 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... müdafii ve sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazlarının reddine,
+Ancak;
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 03.02.2009 gün ve 2008/11-250 Esas, 2009/13 Karar sayılı ilamında da belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararın maddi zarar olup manevi zararı kapsamadığının belirtilmesi ve olayda da mağdurun dosyaya yansıyan maddi bir zararının bulunmaması karşısında adli sicil kayıtları bulunmayıp dosyaya yansıyan olumsuz kişilik özelliklerine de rastlanılmayan sanıklar haklarında dosya içeriğine uygun düşmeyen yetersiz gerekçelerle 5271 sayılı CMK.nın 231. maddesi uyarınca hükümlerin açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanık ... müdafii ile sanık ...'ın temyiz itirazları bu bakımdan yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 20.11.2013 tarihinde oybirliğiyle karar verildi.
