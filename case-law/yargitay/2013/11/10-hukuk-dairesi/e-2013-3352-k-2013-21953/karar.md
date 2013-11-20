@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/3352 E. , 2013/21953 K.
+
+"İçtihat Metni" ... adına Av. ... ile 1- ... 2- ... 3- ... arasındaki dava hakkında ... 6. İş Mahkemesinden verilen27.11.2012 günlü ve 2008/698 E. 2012/553 K. sayılı hükmün, davacı kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalıların temyizden feragat dilekçelerine istinaden, Mahkemece, davalıların temyiz taleplerinin reddine dair ek karar verildiği ancak ek kararın davalılara tebliğ edilmediği anlaşılmakla; gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, usulüne uygun tebliğlerin sağlanmasına mütakiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.11.2013 gününde oybirliğiyle karar verildi.
