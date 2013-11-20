@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2013/27708 E. , 2013/41434 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...'nın, 5237 sayılı Türk Ceza Kanunu'nun 86/1, 87/3 ve 62. maddeleri gereğince 1 yıl 3 ay hapis cezası ile cezalandırılmasına, cezasının aynı Kanun'un 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine dair Edremit 3. Asliye Ceza Mahkemesinin 29/11/2012 tarihli ve 2012/316 esas, 2012/502 sayılı kararına karşı Adalet Bakanlığı'nın 26.08.2013 tarih ve 2013/13461-52818 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 13.09.2013 tarih ve 2013/297895 sayılı tebliğnamesiyle Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Sanığın tekerrüre esas alman Edremit 1. Sulh Ceza Mahkemesinin 14/12/2007 tarihli ve 2007/184 esas, 2007/645 sayılı kararma konu 500,00 Türk lirası adlî para cezasının, 1412 sayılı Ceza Muhakemeleri Usulü Kanunu 305/1-son.maddesi uyarınca kesin olması karşısında, sanık hakkında tekerrür hükümlerinin uygulanamayacağı gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Edremit 3.Asliye Ceza Mahkemesinin 29.11.2012 tarih ve 2012/316 esas,2012/502 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesinin (d) bendi gereğince kanun yararına BOZULMASINA, hükmün 9. nolu bendinin çıkarılmasına, diğer hususların aynen bırakılmasına, infazın bu şekilde yapılmasına, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.11.2013 gününde oybirliğiyle karar verildi.
