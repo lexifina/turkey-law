@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2012/8987 E. , 2013/18081 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; sanığın katılanın yetkilisi olduğu ... Yangın Söndürme Cihazları İnşaat Taah. Tic. ve Ltd. Şti'nde satış elemanı olarak çalıştığı ve şirket adına muhtelif zamanlarda müşterilerden tahsil ettiği 3103.18 TL'yi şirkete teslim etmeyerek mal edindiği anlaşılmakla güveni kötüye kullanma suçunun işlendiğine dair mahkemenin kabulünde bir isabetsizlik görülmemiştir,
+5237 sayılı TCK'nın 155/2 maddesi gereğince verilen 1 yıl hapis cezasının aynı yasanın TCK 43/1. maddesi gereğince 1/4 oranında arttırılarak verilen 1 yıl 3 ay hapis cezasının aynı yasanın 62. maddesi gereğince 1/6 oranında indirilmesi sırasında 1 yıl 15 gün hapis cezası verilmesi gerektiği gözetilmeden 12 ay 15 gün cezası verilerek eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin olunduğu halde ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye düşülmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların aynı kanunun 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki adli para cezasının belirlenmesine ilişkin bölümlerdeki "120 gün", "150 gün", "125 gün" "2500.00 TL" ibarelerinin yerine sırasıyla "5 gün", "6 gün", "5 gün", "100,00 TL" ibarelerinin eklenmesi; suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20.11.2013 tarihinde oybirliğiyle karar verildi.
