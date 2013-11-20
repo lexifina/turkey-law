@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/2794 E. , 2013/21975 K.
+
+"İçtihat Metni"SGK Başkanlığı adına Av. ... ile ... Elek. İnş. Taah. Tic. Ltd. Şti. arasındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 12.06.2012 günlü ve 2010/19 Esas, 2012/196 Karar sayılı hükmün, davacı Kurum vekili ve davalı şirket tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Sigortalının, 01.03.2010 tarihinde sürekli iş göremezlik kontrol muayene kaydı bulunduğu anlaşılmakla, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, sigortalının sürekli iş göremezlik oranının kesinleşip kesinleşmediği, Kurumdan araştırılıp kesinleşmiş sürekli iş göremezlik belgesinin Kurumdan celbiyle eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık iderilip dosya geldikten sonra incelenmesine, 20.11.2013 gününde oybirliğiyle karar verildi.
