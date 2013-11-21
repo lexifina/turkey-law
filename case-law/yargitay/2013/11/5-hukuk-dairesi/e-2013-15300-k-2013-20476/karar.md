@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2013/15300 E. , 2013/20476 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 20.02.2013 gün ve 2012/23497 Esas - 2013/2663 Karar sayılı ilama karşı davacı vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R –
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemli davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizce onanmış, bu karara karşı davacı vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelerden dava konusu taşınmazın 1/1000 ölçekli koruma amaçlı imar planı içinde arkeolojik sit alanı olarak ayrılmış olduğu, ancak taşınmaza davalı idarece el atılmadığı anlaşılmıştır.
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın 21. maddesi ile Kamulaştırma Kanununun geçici 6. maddesinde yapılan değişiklik ile; “Uygulama imar planlarında umumi hizmetlere ve resmî kurumlara ayrılmak suretiyle veya ilgili kanunların uygulamasıyla tasarrufu kısıtlanan taşınmazlar hakkında, 3/5/1985 tarihli ve 3194 sayılı İmar Kanununda öngörülen idari başvuru ve işlemler tamamlandıktan sonra idari yargıda dava açılabilir. Bu madde hükümleri karara bağlanmamış veya kararı kesinleşmemiş tüm davalara uygulanır.” hükmü getirilmiştir.
+Öte yandan Anayasa Mahkemesi’nin 25.09.2013 gün 2013/93 Esas, 2013/101 Karar sayılı ilamında da; “Kamulaştırmasız el atmadan söz edilebilmesi için taşınmaz zilyetliğinin idareye geçmesi ve taşınmazın fiilen kamu hizmetine tahsis edilmiş olması gerektiği; imar kısıtlamalarında taşınmazın zilyetliğinin malikte kalmaya devam etmekte olup, yalnızca malikin tasarruf yetkisinin, ilgili mevzuattan kaynaklanan bazı kısıtlamalara maruz kaldığı, bu nedenle imar kısıtlamalarından kaynaklanan tazminat davalarının idari yargıda açılabileceği” kabul edilmiştir.
+Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme isteminin reddi ile dava dilekçesinin görev yönünden reddi yerine, yazılı nedenlerle reddine dair sonucu itibariyle doğru olan hükmün ONANMASINA, davacıdan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, karar düzeltme harcının istenildiğinde iadesine, 21.11.2013 gününde oybirliğiyle karar verildi.
