@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/5380 E. , 2013/26498 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/2-b, 62, 52/2-4, 53/6. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+TCK'nın 89/1. maddesinde hapis ve adli para cezasının seçenek olarak gösterildiği aynı Kanunun 50/2. maddesinin ''suç tanımında hapis cezası ile adlî para cezasının seçenek olarak öngörüldüğü hâllerde, hapis cezasına hükmedilmişse; bu ceza artık adlî para cezasına çevrilmez'' şeklindeki hükmüne ve TCK'nın 89/1. maddesindeki seçimlik cezalardan hapis cezası tercih edilmesine rağmen, sanık hakkında tayin edilen hapis cezasının adli para cezasına çevrilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafilerinin ceza tayininde alt sınırdan uzaklaşılmasına ve kusur durumuna ilişkin, yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1.)Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saik" gerekçesine dayanılamayacağının gözetilmemesi,
+2.) Sanığa verilen kısa süreli hapis cezasının adli para cezasına çevrilmesi sırasında adlî para cezasının belirlenmesinde esas alınan tam gün sayısının hükümde gösterilmemesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1. bendinin ilk paragrafında yer alan “ failin güttüğü amaç ve saik" ibaresinin hükümden çıkarılmasına, hükmün 2. bendinin 2. paragrafına "5237 sayılı yasanın 50. maddesi gereğince" ibaresinden sonra gelmek üzere “ adli para cezasına çevrilerek, TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 225 tam gün olarak belirlenmesine” ibaresi eklenip, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 21.11.2013 tarihinde oybirliğiyle karar verildi.
