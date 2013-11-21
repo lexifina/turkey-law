@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/7575 E. , 2013/18115 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunda, başkasına ait olup da, muhafaza etmek veya belirli bir şekilde kullanmak üzere zilyetliği kendisine devredilmiş olan mal üzerinde, kendisinin veya başkasının yararına olarak, zilyetliğin devri amacı dışında tasarrufta bulunan veya bu devir olgusunu inkar eden kişi, şikayet üzerine, cezalandırılmaktadır. Zilyetlik rızayla faile devredilmelidir.
+Sanıkların finansal kiralama sözleşmesinden ... kira edimlerini yerine getirmemeleri üzerine, kendilerine yapılan ihtarata rağmen katılan bankadan teslim aldıkları malları iade etmeyerek güveni kötüye kullanma suçunu işlediklerinin iddia edildiği somut olayda; 3226 sayılı Finansal Kiralama Kanunu'nun 15, 17, 24 ve 25. maddeleri ile 22/09/2005 günlü Finansal Kiralama Sözleşmesi'nin 34. maddesinde öngörülen iade yükümlülüğünün sözleşmenin sona ermesine ya da erdirilmesine bağlı kılındığı, ... 4. Noterliği'nin 22/03/2006 tarih ve 14070 yevmiye numaralı ilâ 26/05/2006 tarih ve 27033 yevmiye numaralı ihtarnameleri ile borçluya temerrüde düştüğünün ve borcun ödenmemesi halinde sözleşmenin feshedilerek malları teslimi gerekeceğinin bildirildiği, öte yandan ihtarnamelerden itibaren geçen 4 yıllık sürede borçlu tarafından katılan firmaya yapılan bir kısım ödemenin dosyaya yansıdığı, buna mukabil dosya kapsamında katılan şirketin sözleşmeyi feshettiğine dair bir evraka ya da iddiaya rastlanmadığı, taraflar arasındaki ihtilafın hukuki mahiyette olduğu anlaşılmakla sanıkların beraatlerine karar verilmesinde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 21.11.2013 tarihinde oybirliğiyle karar verildi.
