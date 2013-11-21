@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2013/6215 E. , 2013/26503 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 63, 53/6. maddeleri gereğince mahkûmiyet, sürücü
+belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 62. maddesinin uygulanıp uygulanmaması yönünden 5237 sayılı TCK'da hakime geniş bir takdir yetkisi tanınmış, takdiri indirim nedenleri ise örnekseme yoluyla sayılmış, ancak bu hallerin sınırlı olmadığı tamamının sayılmasının da mümkün olmayacağı nazara alınarak benzer durumların da bu kapsamda değerlendirilebileceğini ifade açısından bu husus "gibi" şeklinde ifade edilmiş, 765 sayılı TCK'nın 59. maddesinden farklı olarak, takdiri indirim nedeni olarak kabul edilen hususların kararda gösterilmesi gerektiği belirtilmiştir. Anılan hüküm uyarınca takdiri indirim nedeni uygulandığında, hangi nedenlerle bu müessesenin uygulandığı kararda gösterilecek, uygulanmadığı takdirde ise fiili takdirin bu yönde olduğu kabul edilecek ve bu husus ancak gösterilen gerekçenin yasal ve yeterli olmaması veya fiili takdirin uygulanan diğer müesseler karşısında hukuka aykırılık oluşturduğu ya da dosya kapsamı itibariyle açıkça kanuna aykırı olduğunun saptanması halinde bozma nedeni oluşturacağından, tebliğnamedeki bu yöne ilişkin bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yeride gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin bir nedene dayanmayan; sanık müdafinin eksik incelemeye ve kusura ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+1-Sanık müdafii, hükmün verildiği 04.03.2011 tarihli son oturumda, lehe olan yasa hükümlerinin uygulanmasını talep ettiği halde TCK'nın 50/4. maddesinin uygulanıp uygulanmayacağı konusunda olumlu ya da olumsuz bir karar verilmemesi,
+2-Sanığın asli kusurlu olduğu olayda bir kişinin ölümüne, bir kişinin basit nitelikte ve bir kişinin de ağır şekilde yaralanmış olması karşısında; kusurun ağırlığı, yaralanmaların niteliği ve yaralı sayısına göre temel ceza tayininde asgari hadden daha fazla uzaklaşılması gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, sanık müdafii ve katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8.maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321.maddesi gereğince isteme uygun olarak BOZULMASINA, 21.11.2013 tarihinde oybirliğiyle karar verildi.
