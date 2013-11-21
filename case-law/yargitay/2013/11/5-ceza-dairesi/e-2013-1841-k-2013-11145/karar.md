@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2013/1841 E. , 2013/11145 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme, hakaret, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre, temyiz incelemesi yapma görevi yüksek Yargıtay 15. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye gönderilmesine, 21/11/2013 tarihinde oybirliğiyle karar verildi.
