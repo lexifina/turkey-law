@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/5625 E. , 2013/21062 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Bakırköy 2. Asliye Ticaret Mahkemesi’nce verilen 08.01.2013 tarih ve 2011/621-2013/10 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili nezdinde sigortalı emtianın davalı Elçeoğlu Tekstil İnşaat Nak. Gıd. ve Tic. Ltd. Şti.'ne ait antrepoda iken hasarlandığını, sigortalıya ödenen tazminatın davalılardan tahsili için başlatılan takibe haksız olarak itiraz edildiğini ileri sürerek, itirazın iptalini talep ve dava etmiştir.
+Davalılar vekilleri, gider avansının süresinde yatırılmadığını savunarak, davanın reddini istemişlerdir.
+Mahkemece, tüm dosya kapsamına göre, verilen kesin süre içeresinde gider avansının yatırılmadığı gerekçesiyle, dava şartı yokluğundan davanın usulden reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, ticari risk abonman sigorta poliçesinden kaynaklanan rücuan tazminatın tahsili için başlatılan takibe yapılan itirazın iptali istemine ilişkin olup 6100 sayılı HMK'nın yürürlük tarihi olan 01.10.2011 tarihinden önce açılmıştır. Her ne kadar 6100 sayılı HMK'nın 114-g maddesinde gider avansı dava şartı olarak düzenlenmiş ve mahkemece 06.09.2012 tarihli celsede davacı vekiline HMK'nın 120 maddesi gereğince bilirkişi ücretinden oluşan 1.500 TL gider avansınının yatırılması hususunda kesin süre verildiği belirtilmiş ve dava söz konusu gider avansının verilen kesin süre içerisinde yatırılmadığı gerekçesiyle usulden reddedilmiş ise de, 1086 sayılı HUMK döneminde açılan ve tahkikat aşamasında bulunan işbu davada, dava şartı yokluğundan söz edilemez. Somut uyuşmazlıkta gider avansı değil HMK'nın 324. maddesi uyarınca delil avansı istenebileceğinin kabulü ile usulüne uygun kesin süre verilmeden ve delil avansının yatırılmamasının sadece o delilden vazgeçme sonucunu doğuracağı, tek başına davanın reddine gerekçe olamayacağı dikkate alınmadan yazılı şekilde karar verilmesi doğru görülmemiş bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 21.11.2013 tarihinde oybirliğiyle karar verildi.
