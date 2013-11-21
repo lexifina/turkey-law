@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/8082 E. , 2013/22125 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... Cam Alüminyum Plastik Doğ. San. Tic. Ltd. Şti. arasındaki dava hakkında ... 2. İş Mahkemesi'nden verilen 05.12.2012 günlü ve 2010/1265-2012/1095 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Eldeki davada evvelinden yapılan tebligatın usulüne uygun olmaması nedeniyle davalı ... Cam Alüminyum Plastik Doğ. San. Tic. Ltd. Şti.'ne gıyabi hükmün Tebligat Kanununun 35. maddesi hükmüne göre tebliği yasal değildir.
+Bu nedenle, gıyabi hükmün anılan limited şirketin Ticaret sicilinde kayıtlı olduğu adresi, araştırılarak; bu adreste , bu mümkün olmazsa gazete ilanı yoluyla yöntemince tebliğ edilerek, yasal temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3.maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra iade edilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.11.2013 gününde oybirliğiyle karar verildi.
