@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2013/18416 E. , 2013/26367 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm :1- Sanık ... hakkında beraat;
+2- Sanık ... hakkında TCK'nın 89/1-2-b, 62/1,52/2-4. maddeleri uyarıncamahkumiyet
+
+Taksirle yaralama suçundan sanık ...'in mahkumiyetine, sanık ...'un beraatine ilişkin hükümler, şikayetçi-mağdur vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+27.09.2010 tarihli duruşmada katılma isteminde bulunmasına rağmen, bu konuda herhangi bir karar verilmeyen şikayetçi-mağdurun, 5271 sayılı CMK'nın 260. maddesi uyarınca katılma istemi hakkında karar verilmeyen sıfatıyla hükmü temyiz hakkının bulunduğu, olayda yaralanması nedeniyle suçtan doğrudan zarar gördüğü anlaşılan ve hükmü temyiz etmek suretiyle katılma iradelerini ortaya koyan şikayetçi-mağdurun 5271 sayılı CMK'nın 237/2. maddesi uyarınca davaya katılmasına karar verilerek yapılan incelemede;
+1-Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyizin incelenmesinde;
+Anayasa Mahkemesinin 07.10.2009 gün ve 27369 sayılı Resmi Gazete'de yayınlanıp, yayımından itibaren bir yıl sonra 07.10.2010 tarihinde yürürlüğe giren, 23.07.2009 gün ve 2006/65 esas, 2009/114 karar sayılı iptal hükmünün yürürlüğe girdiği tarihe kadar 5237 sayılı TCK'nın 50 ve 52. maddeleri ve 765 sayılı TCK hükümleri uyarınca doğrudan hükmedilip, başkaca hak mahrumiyeti içermeyen 2000 TL'ye kadar (2000 TL. Dahil) adli para cezalarına ilişkin mahkumiyet hükümleri 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı Kanunun 305. maddesi gereğince kesin nitelikte olup, 07.10.2010 ila 6217 sayılı Kanunun yürürlüğe girdiği 14.04.2011 tarihine kadar ise mahkumiyet hükümlerinin hiçbir istisna öngörülmeksizin temyizinin mümkün olduğu, 14.04.2011 ve sonrasında ise, doğrudan hükmedilen 3000 TL’ye kadar (3000 TL. Dahil) para cezalarının 5320 sayılı Kanunun Geçici 2. maddesi uyarınca kesin nitelikte olduğu, 09.11.2012 tarihinde verilen 3000 TL 'den ibaret mahkumiyet hükmüne karşı suç niteliğine ilişkin de herhangi bir temyiz istemi bulunmadığından katılan vekilinin temyiz isteminin 1412 sayılı CMUK'un 317. maddesi uyarınca isteme aykırı olarak REDDİNE;
+2- Sanık ... hakkında kurulan beraat hükmüne yönelik temyizin incelenmesine gelince;
+Yapılan yargılama sonunda yüklenen suç açısından failin taksirinin bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin bir nedene dayanmayan temyiz itirazlarının reddiyle beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 21.11.2013 tarihinde oybirliğiyle karar verildi.
