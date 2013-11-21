@@ -1,0 +1,10 @@
+14. Ceza Dairesi 2011/15693 E. , 2013/11895 K.
+
+"İçtihat Metni"
+
+Nitelikli tehdit ve kişiyi hürriyetinden yoksun kılma suçuna teşebbüsten sanık ...'ın yapılan yargılaması sonunda; tehdit ve diğer atılı suçtan mahkûmiyetine dair Bursa 8. Asliye Ceza Mahkemesinden verilen 23.12.2008 gün ve 2007/240 Esas, 2008/1274 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 21.11.2013 tarihinde oyçokluğuyla karar verildi.
+
+KARŞI OY:
+
+Müşteki beyanı, sanığın savunması ve dosya içeriğinden, müştekinin oğlu ile sanığın birlikte yemek işi yaptıkları, işi yürütemedikleri ve ayrıldıkları, müştekinin oğlunun askere gittiği, sanığın alacağını müştekiden istediği, bu konuda aralarında ihtilaf bulunduğu, zaman zaman bu konuyu telefonda ve bir araya gelerek konuştukları, hatta bir tartışma sonrası müştekinin sanığa yönelik tehdidinden dolayı ceza aldığı da anlaşılmaktadır. Öncesi bu şekilde olan ilişkilerden sonra müşteki, 08.08.2006 tarihinde cadde üzerinde giderken sanığın yanındaki şahıslarla, silah çekerek, arabaya bindirip kaçırmaya çalıştıklarını, direndiğini, oradan geçen kadınların bağırmasıyla bırakıp gittiklerini beyan ederek 14.08.2006 tarihinde müracaata bulunmuştur. Olayın tanığı olarak gösterilen kişi müştekinin daha önceki yıl kantin işlettiği okulun öğrencisidir. Olayın cadde üzerinde, gündüz vakti gerçekleşmesine rağmen olayın tek tanığının müşteki ile olan ilişkisi, şikayetin olaydan bir hafta sonra gerçekleştirilmesi, müştekinin de sanığa karşı tehditten ceza alması nedeniyle aralarında husumet bulunması hususları dikkate alındığında sanığın atılı suçu işlediğine dair subuta yeter kesin ve inandırıcı deliller bulunmadığı kanaatindeyim.
