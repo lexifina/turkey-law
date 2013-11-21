@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/1000 E. , 2013/11921 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ... ve ...'ın yapılan yargılamaları sonunda; haklarındaki hükümlerin açıklanmasının geri bırakılmasına dair Gündoğmuş Asliye Ceza Mahkemesinden verilen 31.03.2010 gün ve 2009/30 Esas, 2010/15 Karar sayılı hükümlerin Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar hakkında CMK.nın 231/5. maddesine göre verilen hükmün açıklanmasının geri bırakılmasına dair kararlar aynı Kanunun 231/12. maddesi uyarınca itirazı kabil kararlardan olup temyiz yeteneği bulunmadığı ve O Yer Cumhuriyet Savcısı itirazının merciince değerlendirilip bir karar verildiği anlaşıldığından, incelenmeyen dosyanın mahalline iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.11.2013 tarihinde oybirliğiyle karar verildi.
