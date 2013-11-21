@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2012/29568 E. , 2013/26505 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 50/1-a, 52/2. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanık ... ve müdafii ile sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Sanık ... hakkındaki hükme yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... ile müdafinin; sanığın beraati gerektiğine, takdiri indirim ve lehe hükümlerin uygulanmamasına ilişkin temyiz itirazlarının reddiyle, hükmün istem gibi ONANMASINA,
+2- Sanık ... hakkındaki hükme yönelik temyiz itirazlarının incelemesine gelince,
+Adli Tıp Kurumu 5. İhtisas Kurulu raporlarında istikrarlı bir şekilde vurgulandığı üzere, alkollü bir şekilde trafikte seyreden bir sürücünün alkol konsantrasyonu hangi seviyede olursa olsun, bireysel farklılıklar göstermekle birlikte trafik güvenliği açısından değişen derecelerde risk oluşturabileceği, ancak bu durumun tehlike arz edecek düzeyde olup olmadığı, dolayısıyla sürücünün tesiri altında bulunduğu alkol seviyesinde ... kullanması halinde, güvenli sürüş yeteneğini kaybedip etmediği, bireyin o andaki sürüş ehliyetini belirleyebilecek dikkat, algı, denge, refleks, psikomotor ve nöromotor koordinasyon gibi nörolojik, nistagmus, akomadasyon, görme gibi oftalmolojik ve genel durumunun tespitine yönelik detaylı dahili muayenesine yönelik tıbbi verilerin değerlendirilmesi ile mümkün olabileceği,
+Olay gecesi bir başka soruşturma konusu olaya ilişkin ihbar nedeniyle görevlilerce durdurulan sanığın, durdurulduktan 95 dakika sonra aldıkları raporundan 67 promil alkollü olduğunun tespit edildiği, durdurulduğu an itibariyle alkol miktarının 90 promile tekabül edebileceği, sanığın güvenli sürüş yeteneğini kaybettiğinin kabul edilebilmesi için, sanığın dışa yansıyan davranışlarının tespit edilmesi gerektiği, dosya içeriğine göre böyle bir tespitin bulunmadığı, ancak yeterli tespitleri içermeyen Ordu Adli Tıp Kurumunun raporuna dayanılarak, emniyetli bir şekilde ... sevk ve idare edemeyeceğinin kabulü ile sanığın mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 21/11/2013 tarihinde oybirliğiyle karar verildi.
