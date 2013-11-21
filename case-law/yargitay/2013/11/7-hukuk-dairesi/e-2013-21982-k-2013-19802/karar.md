@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/21982 E. , 2013/19802 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 245 ada 7 parsel sayılı 32,53 m2 yüzölçümündeki taşınmaz 3402 sayılı Kadastro Kanununun 16/A maddesine istinaden çeşme ve bahçesi niteliğiyle davalı ... adına tespit edilmiştir. Davacı Hazine dava konusu taşınmazın devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi davalı ... adına tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava konusu 245 ada 7 parsel sayılı taşınmazın çeşme ve bahçesi niteliğinde 3402 Sayılı Kadastro Kanununun 16/A maddesinde sözü edilen köy hizmet malı olduğu mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve kararda gösterilen diğer gerekçelere göre davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 21.11.2013 gününde oybirliğiyle karar verildi.
