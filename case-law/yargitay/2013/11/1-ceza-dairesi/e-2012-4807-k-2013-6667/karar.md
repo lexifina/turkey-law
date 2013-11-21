@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2012/4807 E. , 2013/6667 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : TCK.nun 86/1-3-e, 87/1-d-son, 87/3, 29, 62, 53 maddeleri uyarınca 2 yıl 6 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın mağdur ...'i kasten yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç niteliğine, silah nedeniyle artırım yapılmaması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanığın, silahtan sayılan ve ele geçirilemeyen kesici alet ile mağdura vurmak suretiyle sol frontal bölgede lineer kemik kırığına sebebiyet verdiği ve yaralanması nedeniyle mağdurun hayati tehlike geçirdiği olayda, 5237 sayılı TCK.nun 44. maddesi gereğince aynı eylem nedeniyle oluşan birden fazla neticesi sebebiyle ağırlaşan yaralamada sanığın, en ağır netice doğuran artırım nedeninden sorumlu tutulması gerektiği, bu nedenle, hakkında 87/1. maddenin (d) bendinin uygulanması halinde ayrıca 87/3. madde nedeniyle artırım yapılamayacağının gözetilmemesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, TCK.nun 87/3. maddesinin uygulanmasına ilişkin bölümün tamamen hükümden çıkartılmasına, buna göre TCK.nun 29. ve 62. maddeleriyle yapılan uygulama sonucu bulunan ceza miktarlarının da hükümden çıkartılmalarına ve TCK.nun 29. maddesinin uygulanmasına ilişkin bölümdeki "3 yıl" ibaresinin yerine "2 yıl 6 ay" ibaresinin,
+TCK.nun 62. maddesinin uygulanmasına ilişkin bölümdeki "2 yıl 6 ay" ibaresinin yerine de "2 yıl 1 ay" ibaresinin eklenmesine,karar verilmek suretiyle DÜZELTİLEN, sair yönleri usul ve yasaya uygun bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 21/11/2013 gününde oybirliği ile karar verildi.
