@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2012/9262 E. , 2013/11141 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Cebri irtikap ve suç işlemek için örgüt kurmak
+HÜKÜM : Müsadere
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+24/05/2006 günlü mahkumiyet kararının Yargıtayca onanarak kesinleşmesinden sonra hükümlü ...'nun 23/04/2008 günlü dilekçeyle adli emanette bulunan parasının iadesini talep etmesi üzerine dosya üzerinde inceleme yapılıp 24/06/2008 tarihli ek kararla ... Adli Emanet Memurluğunun 2006/130 sırasında kayıtlı paraların tümünün suçun işlenmesiyle elde edildiği gerekçesiyle TCK'nın 55. maddesi uyarınca müsaderesine karar verilerek hükümlülerin bir kısmına tebliğ edildiği ve ..., ... ve ... tarafından süresinde itiraz edilmesini müteakip ... 2. Ağır Ceza Mahkemesinin 24/12/2008 günlü kararıyla duruşma açılmadan karar verilmesinden dolayı itirazın kabulüne karar verilmiş, daha sonra da yeniden duruşma açılarak 16/02/2010 tarihli hüküm kurulmuş ise de; CMK'nın 256 ve 257. maddelerine göre verilen müsadere kararlarının duruşma dışında verilmiş olsalar bile temyiz edilebileceği ve bu nedenle adı geçen hükümlülerin isteminin aynı Yasanın 264. maddesi uyarınca temyiz niteliğinde kabul edilmesi gerektiği nazara alınmadan ... 2. Ağır Ceza Mahkemesince verilen 24/12/2008 günlü karar ile duruşma açılıp yapılan yargılama sonunda verilen 16/02/2010 günlü müsadere kararının hukuki değerden yoksun oldukları ve tebliğnamede adları yazılı hükümlüler ..., ..., ..., ..., ...'nun 24/06/2008 günlü ek karara yönelik bir temyizlerinin de bulunmadığı gözetilerek gereği düşünüldü:
+Emanette kayıtlı paraların iadesinin talep edilmesi üzerine, 5271 sayılı CMK'nın 256 ve 257. maddeleri hükümleri karşısında 5237 sayılı TCK'nın 55. maddesine göre müsadere kararı verilebilmesi için duruşma açılması gerektiği gözetilmeden dosya üzerinden karar verilmesi,
+Kanuna aykırı, hükümlüler ve hükümlü ... müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 21/11/2013 tarihinde oybirliğiyle karar verildi.
