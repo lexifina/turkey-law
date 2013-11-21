@@ -1,0 +1,15 @@
+8. Ceza Dairesi 2013/16021 E. , 2013/27803 K.
+
+"İçtihat Metni"
+
+İhbarname No : KYB - 2013/251008
+
+Banka kartının kötüye kullanılması suçundan şüpheli ... hakkında yapılan soruşturma evresi sonucunda, İstanbul Cumhuriyet Başsavcılığınca verilen 21.12.2012 tarihli ve 2011/176129 soruşturma, 2012/68037 sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın reddine ilişkin (BAKIRKÖY) 2. Ağır Ceza Mahkemesinin 21.01.2013 tarihli ve 2013/59 değişik iş sayılı kararını kapsayan dosyasıyla ilgili olarak;
+
+Dosya kapsamına göre, şüpheli hakkında, yeterli delil olmadığından bahisle kovuşturmaya yer olmadığına dair karar verilmiş ise de 5271 sayılı Ceza Muhakemesi Kanunu'nun 160. maddesinde yer alan "Cumhuriyet savcısı, ihbar veya başka bir suretle bir suçun işlendiği izlenimini veren bir hâli öğrenir öğrenmez kamu davasını açmaya yer olup olmadığına karar vermek üzere hemen işin gerçeğini araştır- maya başlar. Cumhuriyet savcısı, maddî gerçeğin araştırılması ve adil bir yargılamanın yapılabilmesi için, emrindeki adlî kolluk görevlileri marifetiyle, şüphelinin lehine ve aleyhine olan delilleri toplayarak muhafaza altına almakla ve şüphelinin haklarını korumakla yükümlüdür." şeklindeki düzenleme karşısında, Cumhuriyet savcısının soruşturma yapmak zorunda olduğu, şikâyet dilekçesi üzerine dosya arasındaki kamera kaydına ait CD'nin çözümünün yapılması, tanık dinlenmesi ve müştekinin yargılandığı Şişli 10. Asliye Ceza Mahkemesinin 2009/1358 esasına kayıtlı dosyası tetkik edilmeden sadece müşteki ve şüpheli beyanı alınarak etkin soruşturma yapılmadığı gözetilmeden itirazın kabulü yerine, yazılı şekilde reddine karar verilmesinde İsabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 27.06.2013 gün ve 41525 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığının 10.09.2013 gün ve KYB/2013-251008 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+5271 sayılı Ceza Muhakemesi Kanunu'nun 160. maddesinde yer alan "Cumhuriyet savcısı, ihbar veya başka bir suretle bir suçun işlendiği izlenimini veren bir hâli öğrenir öğrenmez kamu davasını açmaya yer olup olmadığına karar vermek üzere hemen işin gerçeğini araştırmaya başlar." hükmü uyarınca, Cumhuriyet Savcısı soruşturma yapmak zorunda olup, dosyada bulunan kamera kaydına ait CD'nin çözümü yapılması, tanık dinlenmesi ve şikayetçinin yargılandığı Şişli 10 Asliye Ceza Mahke- mesinin 2009/1358 esasına kayıtlı dosya tetkik edilmeden etkin soruşturma yapılmadığı gözetilmeden itirazın kabulü yerine yazılı şekilde reddine karar verilmesi,
+
+Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görüldüğünden Bakırköy 2. Ağır Ceza Mahkemesinin 21.01.2013 gün, 2013/59 değişik iş sayılı kararının CMK.nun 309. maddesi uyarınca (BOZULMASINA), müteakip işlemlerin mahkemesince yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına tevdiine, 21.11.2013 gününde oybirliğiyle karar verildi.
