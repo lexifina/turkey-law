@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/15715 E. , 2013/11916 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Gerze Asliye Ceza Mahkemesinden verilen 03.12.2008 gün ve 2008/44 Esas, 2008/210 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa tayin olunan cezanın 1 yıl 8 ay hapis cezası olup kısa süreli olmadığından, ertelenmiş olsa dahi TCK.nın 53/1. maddesini uygulanması gerekirken hükümde açıkça TCK.nın 53/1. maddesinin uygulanmasına yer olmadığına karar verilmesi, karşı temyiz olmadığından bozma nedeni yapılmamıştır
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 03.02.2009 gün ve 2008/11-250 Esas, 2009/13 sayılı Kararında da belirtildiği üzere; sanığın adli sicil kaydında gösterilen ve silinme koşulları oluşan önceki mahkûmiyetleri, adli sicilden silinmiş olup olmadığına bakılmaksızın hükmün açıklanmasının geri bırakılmasının objektif koşullarının değerlendirilmesinde engel bir neden olarak kabul edilemeyeceği, ancak, kanuni engel oluşturmayan bu mahkûmiyetin mahkemece sübjektif koşulun ele alınmasında sanığın kişilik özellikleri ve suç işleme eğiliminin değerlendirilmesi açısından değerlendirmeye esas alınabileceği halde, herhangi bir değerlendirme yapılmadan hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanığın temyizleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 21.11.2013 tarihinde oybirliğiyle karar verildi.
