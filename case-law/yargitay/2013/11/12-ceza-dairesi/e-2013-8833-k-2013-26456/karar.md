@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/8833 E. , 2013/26456 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 1- İzinsiz define araştırma suçundan tüm sanıklar hakkında; 5271 sayılı CMK'nın 223/2-a maddesi uyarınca Beraat,
+2- Taşınır kültür varlığı bulundurma suçundan sanıklar ... ve ... hakkında; 5271 sayılı CMK'nın 223/2-b maddesi uyarınca Beraat
+
+İzinsiz define araştırma suçundan tüm sanıkların; taşınır kültür varlığı bulundurma suçundan sanıklar ... ve ...'ün beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'nın aşamalarda verdiği benzer ifadelerde, korunması gerekli taşınır kültür varlığı niteliğini haiz sikkenin kendisine ait olduğunu beyan etmesi, diğer sanıklar ... ve ...'ün, anılan kültür varlığı ile bir ilgilerinin bulunmadığına dair savunmalarının aksine delil mevcut olmaması karşısında, adı geçen sanıkların “taşınır kültür varlığı bulundurma” suçundan beraatlerine karar verilmesinde isabetsizlik görülmemiş olup;
+Sanıklar tarafından, sanık ...'a ait dedektör kullanılmak suretiyle yapılan define araştırmasının, 2863 sayılı Kanunun 6. maddesi kapsamı dışında kalan bölgede gerçekleştirilmesi nedeniyle, “izinsiz define araştırma” suçunun unsurlarının oluşmadığı, mahkemece dayanılan, “sanıkların ileride ne şekilde hareket edeceklerinin belli olmadığı, dedektörle kontrol yapma eyleminin izinsiz define araştırma suçunu oluşturmayacağı” şeklindeki gerekçe yerinde olmamakla birlikte, sanıklar hakkında verilen beraat kararının isabetli olduğu anlaşılmakla, tebliğnamedeki bozma görüşüne iştirak edilmemiştir.
+Sanıklar ... ve ... hakkında “taşınır kültür varlığı bulundurma” suçundan yapılan yargılama sonunda, yüklenen suçun adı geçen sanıklar tarafından işlenmediğinin sabit olduğu, suça konu kültür varlığının sanık ...'nın üzerinden çıktığı gerekçeleri gösterilerek ve;
+Tüm sanıklar hakkında “izinsiz define araştırma” suçundan yapılan yargılama sonunda yüklenen fiilin kanunda suç olarak tanımlanmadığı, atılı suçun yasal unsurlarının oluşmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, yeterli inceleme ve araştırma yapılmadan karar verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükümlerin isteme kısmen uygun olarak ayrı ayrı ONANMASINA, 21/11/2013 tarihinde oybirliğiyle karar verildi.
