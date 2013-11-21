@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2013/5144 E. , 2013/10487 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi; ... Köyünde 5304 sayılı Kanun ile değişik 3402 sayılı Kanun hükümlerine göre yapılan orman kadastrosunun kısmi ilâna çıkartıldığını, ancak, dava dilekçesine ekli paftada gösterilen alanın orman sayılan yerlerden olduğu halde, orman sınırları dışında bırakıldığını ileri sürerek, bu alanın orman sınırları içine alınması ve orman niteliğiyle Hazine adına tescili isteğiyle Hazine ve Köy Tüzel Kişiliğine husumet yönelterek dava açmıştır. Daha sonra yapılan kültür arazilerinin kadastrosu sırasında dava konusu taşınmazların tesbit tutanağı düzenlenip malik hanesi açık bırakılarak mahkemeye gönderilmiş, mahkemece; tutanak iktisabında zilyet olarak ismi yazılı kişiler davaya dahil edilip taraf oluşturulduktan sonra; davanın kısmen kabulüne ve dava konusu 159 ada 1 ve 2 sayılı parsellerin orman niteliğiyle Hazine adına tapuya kayıt ve tescillerine, 157 ada 1 nolu parselin davalı ... adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... Yönetimi ve davalı Hazine tarafından 157 ada 1 sayılı parsele yönelik temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna ve kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. maddesi hükümlerine göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada temyize konu 157 ada 1 sayılı parselin orman sayılmayan yerlerden olduğu, davalı ...’nin dayandığı tapu kaydı kapsamında kaldığı ve bitişik 157 ada 2 nolu taşınmazın Köy Tüzel Kişiliği adına değirmen ve bahçe niteliğiyle tesbit edildiği anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 21.11.2013 gününde oy birliği ile karar verildi.
