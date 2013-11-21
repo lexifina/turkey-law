@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2013/28968 E. , 2013/36909 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bodrum İcra Hukuk Mahkemesi
+TARİHİ : 20/06/2013
+NUMARASI : 2013/193-2013/544
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu şirket hakkında genel haciz yolu ile başlatılan takipte borçlu tarafından 7 örnek ödeme emri tebligatının usulüne uygun yapılmadığının ileri sürüldüğü mahkemece şikayetin kabulü ile tebliğ tarihinin 01.03.2013 olarak düzeltilmesine karar verildiği görülmüştür.
+Hükmi şahıslara ne şekilde tebligat yapılacağı 7201 Sayılı Tebligat Kanunu'nun 12 ve 13. maddelerinde belirlenmiştir. Tebligat adresinin borçlu şirketin ticaret sicilinde kayıtlı adresi olması ve tevziat saatlerinde kapalı olması veya tebligatın alınmasından imtina edilmesi halinde bu adrese 7201 Sayılı Tebligat Kanunu'nun 21/1. ya da 35/4. maddelerine göre tebligatın yapılması gerekir.
+Adrese dayalı kayıt sistemi ise gerçek kişiler yönünden olup, tüzel kişiler hakkında 7201 Sayılı Tebligat Kanunu'nun 21/2.maddesinin uygulanması mümkün değildir. Zira tüzel kişiler adına ve adı geçenin ticaret sicilindeki adresine gönderilen tebligatın 7201 Sayılı Tebligat Kanunu'nun 21/1. maddesine göre yapılmış olması halinde tebliğ memurunun Yönetmeliğin 30 ve 31.maddelerindeki koşulları araştırmasına gerek yoktur. Zira, muhatabın adreste bulunmaması halinde, bunun nedeninin araştırılması ve tevziat saatinden sonra adrese dönüp dönmeyeceğinin tespit edilmesi gerçek kişiler yönünden zorunlu olup, hükmi şahısların sıfatı ve niteliği itibari ile böyle bir araştırmanın yapılmamış olması tebligatın usulsüzlüğü sonucunu doğurmaz.
+Somut olayda, borçlu şirketin ticaret sicilinde kayıtlı adresine gönderilen 7 örnek ödeme emri adrese gidildiğinde, muhatabın adreste ikamet etmesine rağmen adresin kapalı olması sebebiyle komşudan sorulduğu, komşunun muhatabın nerede olduğunu bilmediğini sözlü olarak ifade edip isim ve imzadan imtina ettiği, mahalle muhtarına teslim edilerek, kapısına haber kağıdının yapıştırıldığı, komşusuna haber verildiği şeklinde yapılmış olup, anılan tebligat bu haliyle yukarıda yapılan açıklamalar ışığında usulüne uygundur.
+Bu durumda mahkemece, şikayetin reddine karar verilmesi gerekirken yazılı gerekçeyle kabulü isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21.11.2013 gününde oybirliğiyle karar verildi.
