@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/24230 E. , 2013/17422 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : İİK'nun 345/a. maddesine muhalefet etmek
+HÜKÜM : Ön ödeme nedeniyle sanık hakkındaki davanın düşürülmesi
+
+Eskişehir 6. İcra Müdürlüğünün 2009/14641 Esas sayılı takip dosyası içinde bulunan, Eskişehir Battalgazi Vergi Dairesi Müdürlüğünün 04/08/2010 tarih ve 29084 sayılı yazısı ekindeki mükellef görüntüleme belgesinin üst kısmında, borçlu şirketin 07.05.2009 tarihi itibariyle işi bıraktığının belirtilmesi, beyannamelere ilişkin alt kısmında ise nakil terk ibareresinin yazılması, sanığın 14.11.2011 tarihli sorgusunda ise, işlerin açıldığı borçları yavaş yavaş ödemeye başladığını savunması karşısında, borçlu şirketin başka bir adrese naklen gidip gitmediği hususu Vergi Dairesi Müdürlüğünden sorulup, 07.05.2009 tarihi itibariyle işi bıraktığının tespiti halinde ticareti terk tarihi itibariyle şirketin iflasının istenmesinin gerekmesi, başka bir adreste ticari faaliyetinin devamı halinde ise, borçlu şirkete ait ticari defterler ve bilançolar üzerinde bilirkişi incelemesi yaptırılarak, şikayet tarihi itibariyle şirketin iflasının istenmesinin gerekip gerekmediği saptanıp, sonucuna göre hukuki durumunun takdiri gerekirken, İİK'nda düzenlenen suçlarda ön ödemenin uygulanamayacağı gözetilmeden sanık hakkında ön ödeme nedeniyle davanın düşürülmesine karar verilmesi,
+Yasaya aykırı, şikayetçi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 21.11.2013 gününde oybirliği ile karar verildi.
