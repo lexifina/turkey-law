@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/15514 E. , 2013/22037 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... 5. İş Mahkemesinden verilen 17.06.2013 günlü ve 2012/993-2013/762 sayılı hükmün, davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının, 3201 sayılı Kanuna göre yurtdışında geçen sürelerini borçlanmaya ilişkin 05.07.2006 tarihli dilekçesi, bunun sonucunda yapılan Kurum işlemlerinin tamamı ile tebligat evrakı; borçlanma bedelinin ödenmesine ilişkin 07.05.2012 tarihli ödemenin belgesinin dayanağı tüm kayıtlar ile varsa başkaca borçlanma talebini içerir dilekçe vs. tüm evrak Kurum’dan celbedilip, dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 21.11.2013 gününde oybirliğiyle karar verildi.
