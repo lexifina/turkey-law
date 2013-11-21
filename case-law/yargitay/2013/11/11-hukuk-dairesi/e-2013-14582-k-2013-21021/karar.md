@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/14582 E. , 2013/21021 K.
+
+"İçtihat Metni"
+MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 23/06/2011 gün ve 2010/198-2011/142 sayılı kararı onayan Daire’nin 03/06/2013 gün ve 2011/14711-2013/11496 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalının BEAUTY markasının 35 ve 41. sınıflarda tescilli olduğunu, davalının markasını markasal olarak kullanmadığını, ayrıca davalının markası olan “BEAUTY” ibaresinin güzellik anlamına gelip, fuarcılık ve kozmetik sektöründe bir çok firma tarafından bütün dünyada kullanılan genel bir ifade olduğunu, 556 sayılı KHK’nın 7/d fıkrası uyarınca marka olarak tescil edilmesinin mümkün olmadığını, müvekkilinin markasının davalının markasından farklı olup ayırt edicilik kazandığını, yerli ve yabancı tüm sektörde tanınıp bilinir halde olduğunu ileri sürerek, davalı adına tescilli BEAUTY markasının hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucu davalı adına tescilli 09.06.2000 gün ve 2000/17022 sayılı markanın hükümsüzlüğü ile sicilden terkinine, fer'i nitelikteki ilân isteminin reddine dair verilen kararın davalı vekili tarafından temyiz edilmesi üzerine karar, Dairemizin 03.06.2013 günlü ilamıyla onanmıştır.
+Davalı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 21/11/2013 tarihinde oybirliğiyle karar verildi.
