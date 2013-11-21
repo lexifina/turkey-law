@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2013/14208 E. , 2013/22106 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-... arasındaki dava hakkında ... İş Mahkemesinden verilen 23.07.2012 günlü ve 2010/1612-2012/713 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, davalı ... adına sekreterine tebliğ edildiği anlaşılmıştır.
+Davalıya yapılan tebligat çalışan işçisi adına olup davalının iş yerinde bulunup bulunmadığına dair bir şerh verilmemiştir. Tebligat Kanunu'nun 17. maddesi uyarınca belli bir yerde devamlı olarak meslek ve sanatını icra edenlere yapılacak tebliğlerde, önce tebliğe muhatap şahsın aranıp varsa ona tebliğ yapılması, aksi takdirde muhatabına neden yapılamadığı belirtilerek o yerde bulunan daimi memur veya müstahdemlerinden birisine yapılması gerekir..(HGK 16.09.1981 gün ve 1980/7-2371 Esas 1981/604 Karar, 28.02.2007 gün ve 2007/12-95-94 sayılı kararları).
+Bu nedenle gıyabi hükmün anılan davalıya yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3'üncü maddesi uyarınca uygulanan Hukuk Usulü Muhakemeleri Kanununun 432'nci maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.11.2013 gününde oybirliğiyle karar verildi.
