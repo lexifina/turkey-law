@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2013/21517 E. , 2013/17480 K.
+
+"İçtihat Metni"........
+Hüküm, şikayet eden alacaklı vekili tarafından 09.10.2013 tarihinde süresi içinde temyiz edildiğine; sonrasında,alacaklı vekili.........arafından 13.11.2013 tarihli "temyizden feragat" dilekçesi verildiğine ve temyizden feragat yetkisi bulunduğuna göre, vaki feragat nedeni ile temyiz isteminin REDDİNE, 22.11.2013 tarihinde oybirliğiyle karar verildi.
+
+.......
