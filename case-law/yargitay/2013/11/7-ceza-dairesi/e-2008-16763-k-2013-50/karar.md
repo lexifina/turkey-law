@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2008/16763 E. , 2013/50 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Görevi Kötüye Kullanmak
+HÜKÜM : 765 sayılı TCK.nun 102/4 ve 104/2.maddeleri gereğince kamu davasının ortadan kaldırılmasına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 22.11.2012 günü oyçokluğuyla karar verildi.
+KARŞI OY
+Eylemin sübutu halinde zimmet suçunun oluştuğu kabul edilmekle;
+4389 sayılı Bankalar Kanununun 24/2.maddesine göre "Bu maddeye göre açılacak davalar, ilgili bankanın merkezinin bulunduğu yerdeki mahkemelerinde görülür." düzenlemesi bulunmakta ise de; 26.12.2003 tarihinde yürürlüğe giren 5020 sayılı kanun ile maddede yapılan değişiklikle "22.maddenin (3) ve (4) numaralı fıkrası kapsamında veya bu suçlarla bağlantılı olup da ağır ceza mahkemesinin görev alanına giren suçlara ait davalar ilgili bankanın bulunduğu İlin adıyla anılan (1) numaralı Ağır Ceza Mahkemelerinde görülür. Gerekli görülen yerlerde Adalet Bakanlığının teklifi üzerine Hakimler ve Savcılar Yüksek Kurulunca bu tür suçlara bakmak üzere o yerlerdeki diğer ağır ceza mahkemeleri de görevlendirilebilir veya yeni ağır ceza mahkemesi de kurulabilir" hükmü getirilmiştir.
+Bu değişiklik uyarınca Hakimler ve Savcılar Yüksek Kurulu, 29.12.2003 tarih ve 610 sayılı kararı ile davaya bakma görevinin İstanbul dışında birden fazla ağır ceza mahkemesi olan yerler için 2.Ağır Ceza Mahkemesine ait olduğu belirtilmiştir. HSYK'nun 15.01.2004 gün ve 2 sayılı kararı ile 610 sayılı karar kaldırılarak İstanbul için 8.Ağır Ceza, diğer iller için 2 nolu ağır ceza mahkemeleri ihtisas mahkemeleri olarak görevlendirilmiştir.
+01.11.2005 gün ve 25983 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5411 sayılı Bankacılık Kanununun 164.maddesinde de 5020 sayılı yasa ile değişik 4389 sayılı kanunun 24/2.maddesindeki düzenlemenin korunduğu, HSYK'nun 08.12.2005 gün ve 861 sayılı kararında da önceki kararlar ile 4389 sayılı kanun yürürlükte iken belirlenen mahkemelerin, 5411 sayılı Bankacılık Kanununun geçici 1.maddesi gereğince bu kanundan doğan davalara bakmaya devam etmelerine karar verildiği gözetilerek suçun Ankara'da işlenmesi nedeniyle Ankara 2.Ağır Ceza Mahkemesine görevsizlik kararı ile dosyanın gönderilmesine karar verilmesinin gerektiği düşüncesiyle çoğunluk görüşüne katılmıyorum.
