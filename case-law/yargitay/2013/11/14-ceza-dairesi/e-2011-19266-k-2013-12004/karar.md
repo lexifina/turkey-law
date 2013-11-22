@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/19266 E. , 2013/12004 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma, tehdit ve eziyet suçlarından sanık ... ile tehdit suçundan sanıklar ... ve ...'in yapılan yargılamaları sonunda; atılı suçlardan beraatlerine dair Şile Asliye Ceza Mahkemesinden verilen 24.02.2009 gün ve 2007/134 Esas, 2009/64 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında 01.07.2006 tarihinde kişiyi hürriyetinden yoksun kılma ve eziyet suçlarından açılan kamu davası ile bağlantılı olup 01.07.2006 tarihinde mağdura karşı kişiyi hürriyetinden yoksun kılma, eziyet ve mala zarar verme suçlarından haklarında kamu davası açılan ..., ... ve bu dosyanın da sanıkları olan ... ve ... ile ilgili yargılamanın yürütüldüğü aynı mahkemenin 2007/51 Esas sayılı dosyasının onaylı örneğinin eklenmesinden sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.11.2013 tarihinde oybirliğiyle karar verildi.
