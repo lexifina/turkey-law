@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/10368 E. , 2013/17465 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun resmi evrakta sahteciliği
+HÜKÜM : Beraat
+
+Tanık ... tarafından kaçak ağaç kesimi yapıldığı ihbarı üzerine olay yerine gelen orman muhafaza memuru sanık ...'ın, ... hakkında ormandan ağaç kesmek suçundan 14.11.2002 tarihli suç tutanağını düzenlediği ve bu tutanağı orman işletme şefi olan diğer sanığa verdiği, ancak daha sonra ihbar eden ... ve babası ...’ın sanıklardan ...’ın yanına gelerek ihbarın doğru olmadığını ...’in esasında kendi arazilerinde ağaç kestiğini belirtmeleri üzerine, suça konu tutanak üzerine "işbu suç tutanağı tarafımızdan iptal edilmiştir" yazmak suretiyle iptal ettikleri, ... hakkında Orman Kanununa muhalefet suçundan Orhaneli Asliye Ceza Mahkemesine ait 2007/28 esas, 2007/68 karar sayılı dosyasında yapılan bilirkişi incelemesinde de, ... tarafından kesilen ağaçların orman sınırları içerisinde kalmadığı ...’a ait arazide olduğunun tespit edilmesi üzerine sanığın beraetine dair verilen kararın Yargıtay 3. Ceza Dairesi tarafından onanarak kesinleştiğinin anlaşılması karşısında, sanıkların üzerlerine atılı resmi belgede sahtecilik suçunun unsurları itibariyle oluşmadığı ve CMK'nun 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendirip suçun sübutu yönünden vicdani kanıya ulaşmayan mahkemenin takdir ve kabulünde bir isabetsizlik görülmediği anlaşıldığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yüklenen suçun yasal unsurları itibariyle oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 22.11.2013 gününde oybirliği ile karar verildi.
