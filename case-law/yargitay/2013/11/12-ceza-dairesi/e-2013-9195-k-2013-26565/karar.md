@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/9195 E. , 2013/26565 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Haklarında aynı suçtan hükmün açıklanmasının geri bırakılması kararı verilen diğer sanıklar ..., ... ve ...'nın fikir ve eylem birliği içerisinde hareket ederek kültür varlıkları bulmak amacıyla 2863 sayılı Kanunun 6. maddesi kapsamında kalan yerde kazı yaptıkları sırada kolluk kuvvetleri tarafından yakalandıkları, sanık ...'ün 04/07/2010 tarihli yüzleştirme tutanağında, olay mahallinde olduğu değerlendirilen diğer şahsın ... olup olmadığını tam olarak bilemediğini, fakat üzerinde beyaz bir elbisenin olduğunu ve esmerliğinin şahsa benzediğini, soruşturma aşamasında verdiği ifadesinde de, bir şahsın olay yerinden uzaklaştığını gördüğünü, ancak bu şahsı tanımadığını, karakolda kendisine gösterilen şahıs olup olmadığını da bilmediğini beyan ettiği, tanıklar ... ve ...'ın benzer mahiyetteki beyanlarında, olay günü kazı mahalline 1 km uzaklıkta bulunan tarla kenarına pınar yapımı inşaatında sanıklar ... ve ... ile birlikte sabahın erken saatlerinden akşam 16:00-17:00'ye kadar birlikte çalıştıklarını, tanık Ahmet ile sanık ...'ın bir ara kum almak üzere köye gittiklerini, jandarmanın gelerek sanık ...'i götürdüklerini beyan ettikleri anlaşılmakla,
+Yapılan yargılama sonunda, sanıkların atılı suçu işlediklerine dair kesin, şüpheden uzak, inandırıcı, mahkumiyetlerine yeterli delil elde edilemediği, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin delillerin hatalı değerlendirilerek beraat kararı verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 22/11/2013 tarihinde oybirliğiyle karar verildi.
