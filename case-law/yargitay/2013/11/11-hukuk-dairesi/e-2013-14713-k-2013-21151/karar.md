@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/14713 E. , 2013/21151 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Alanya 3. Asliye Hukuk Mahkemesi’nce verilen 20/12/2011 gün ve 2009/353-2011/814 sayılı kararı onayan Daire’nin 04/06/2013 gün ve 2013/7538-2013/11605 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, Alanya İlçesi'nde bulunan Jaunus adlı kafenin işletme hakkının davalı Denizim Turizm A.Ş.'ye ait olup müvekkili ile diğer davalının bu şirket ortağı olduğunu, 2004 yılında kafenin işletme hakkının Mutabakat ve Senet Teslim Tutanağı ile 3 yıllığına davalı ...'e verildiğini, yıllık 80.000 Euro'nun müvekkiline taksitler halinde ödeneceğinin kararlaştırıldığını, sözleşmede bitmesinden sonra işletmenin müşterek olarak işletilmeye devam edileceğinin kararlaştırılmasına rağmen davalı ...'in müşterek işletmeyi kabul etmediğini, dolayısıyla sözleşmenin bitimi olan 21.10.2007 tarihinden 21.10.2008 dönemine ait toplam 80.000 Euro karşılığı olan 165.000 TL'nin 21.10.2008 tarihinden itibaren faizi ile davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekili, müvekkili Tevfik Mehmet'in davacıdan alacağının olup davanın da derdest olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece davanın reddine karar verilmiş, davacı vekili tarafından temyiz edilen karar, Dairemizin 04.06.2013 günlü kararında yazılı gerekçelerle onanmıştır.
+Davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 22/11/2013 tarihinde oybirliğiyle karar verildi.
