@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2013/632 E. , 2013/21224 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Dava, anonim şirket hisse devrinden kaynaklanan menfi tespit istemine ilişkindir. Mahkemece yukarıda tarih ve numarası verilen karar ile davanın reddine karar verilmiş, kararın davacılar vekili tarafından temyiz edilmesi üzerine dosya Dairemize gönderilmiş olup, bu aşamada davacılar vekili Av. ...’nin yerel mahkemenin 31.10.2013 tarihli yazısı ekinde gönderilen dilekçeyle davadan feragat ettiğini bildirdiği gözlenmiş olmakla, dosya re’sen ele alındı, gereği görüşülüp düşünüldü.
+Uyuşmazlık, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olup, davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacılar vekilinin davadan feragate ilişkin beyanının, vekaletnamesinde HMK’nın 74. maddesine uygun şekilde yetkisi bulunduğu anlaşılmak, HMK’nın 307 vd. maddeleri uyarınca sonuç doğurucu nitelikte olduğu kanısına varılmış, Yargıtay İBK’nın 11.04.1940 gün ve 70 sayılı ve HGK’nın 21.11.1981 gün ve 1981/2-551 sayılı kararları uyarınca, davacı vekilinin davadan feragatine ilişkin bir hüküm verilmesini teminen yerel mahkeme kararının bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı Mehmet Kuyumcu vekilinin feragatine yönelik bir karar verilmek üzere yerel mahkeme kararının BOZULMASINA, bozma sebep ve şekline göre davacı vekilinin temyiz isteminin bu aşamada incelenmesine yer olmadığına, ödediği temyiz peşin harcın isteği halinde temyiz eden davacı Mehmet Kuyumcu'ya iadesine, 22.11.2013 tarihinde oybirliğiyle karar verildi.
