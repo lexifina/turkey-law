@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2013/984 E. , 2013/6721 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2012/168169
+MAHKEMESİ : Bursa 5. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 04/05/2012, 2012/108 (E) ve 2012/201 (K)
+SUÇ : Ksaten öldürmeye teşebbüs
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık A.. A..’ın suçunun sübutu kabul, cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümde bozma nedenleri dışında isabetsizlik görülmediğinden, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddine;
+Ancak;
+1- Dosya içeriğine ve mevcut delillere göre; Mağdurun, sanığın eşi ile duygusal ilişki içerisinde olduğu, eşi ile mağdur arasındaki bu ilişkiyi öğrenen sanığın eşinden boşandığı ancak aynı evde birlikte kalmaya devam ettikleri, olay günü mağdurun çekmiş olduğu bir mesajı gören sanığın, mağdura telefon açarak görüşmek istediğine söylediği ve buluştukları mağdur ile birlikte araç içerisinde bira içtikleri sırada, eşinin telefonunu nereden aldığını mağdura sorduğu, mağdurun eşin beni aradı diye cevap vermesi üzerine yalan söyleme doğruları konuş diye kafasına bira şişesi ile vurduğu, mağdurun kaçmaya başladığı, sanığın kendisini takip ettiği, mağduru yakaladığında “hangi elinle karıma mesaj çektin” diyerek elinde bulunan bijon anahtarı ile mağdura vurduğu, ellerini yere koyup ayağı ile üzerine bastığı, mağdurun yalvarması üzerine eylemine son verip, seni çocuğuna bağışlıyorum diyerek mağduru alıp aracının yanına götürüp bıraktığı, mağdurun sanığın eylemi sonucu sağ temporalde minimal çökme kırığı, sağ ve sol zigomatik bölgelerde yaygın ekimoz ve ödem, sol el orta parmak ucunda fraktür, sol kaş üzerinde kesi olacak şekilde yaralandığı olayda; mağdurdaki yaşamsal tehlikeye neden olan yaralanmanın tek olması, sanığın elinde bulunan ve öldürmeye elverişli olan bijon anahtarı ile eylemine devam edip, sonuç alması mümkün iken eylemine kendiliğinden son vermesi karşısında, sanığın kastının yaralamaya yönelik olduğu kabul edilerek kasten silahla yaralama suçundan makul bir temel ceza tayin edilerek hüküm kurulması gerekirken yazılı şekilde öldürmeye teşebbüs suçundan hüküm kurulması,
+2- Mağdurun, sanığın evli bulunduğu dönemde sanığın eşi ile rızaya dayalı olarak duygusal ilişkiye girip, zaman zaman görüşmesi ve mesaj çekmesi şekilindeki haksız eylemleri nedeniyle 1/4 den 3/4 oranına kadar indirim öngören TCK.nun 29. maddesi ile uygulama yapılırken cezadan makul bir oranda indirim yapılması gerekirken, yazılı şekilde 3/4 oranında indirim yapılması,
+Yasaya aykırı ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmekle, sanık hakkında kurulan hükmün tebliğnamedeki düşünce gibi BOZULMASINA, 22/11/2013 gününde oybirliğiyle karar verildi.
