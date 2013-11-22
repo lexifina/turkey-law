@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/12914 E. , 2013/17477 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+UYAP sistemi üzerinden yapılan sorgulamada, sanık hakkında aynı iş yerinde muhtelif tarihlerde mühür bozma suçunu işlediği iddiasıyla Antalya 5. Asliye Ceza Mahkemesinin 2010/494 ve Antalya 13. Asliye Ceza Mahkemesinin 2011/11 esas sayılı dosyalarında yargılama yapılıp hüküm kurulduğu anlaşılmakla, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi, mükerrer yargılama yapılmaması ve zincirleme suç hükümlerinin değerlendirilmesi açısından; sanık hakkında yukarıda anılan dava dosyaları ve aynı işyeri ile ilgili olarak mühür bozma suçundan açılmış başka davalar bulunup bulunmadığı araştırılıp varsa bu dosyalar da duruşmaya getirtilip incelenerek davaların aynı işyerlerine ilişkin olduklarının tespiti halinde mümkünse birleştirilmesi, aksi halde bu davayı ilgilendiren kısımlarının onaylı örnekleri dosya içerisine konulup, hukuki kesintiyi oluşturan iddianamelerin düzenlendiği ve suçun işlendiği tarihler saptanarak, sanığın eylemlerinin ayrı suçları oluşturup oluşturmadığı ya da zincirleme suç niteliğinde olup olmadığının belirlenmesi ve sonucuna göre hukuki durumunun takdir ve tayini gerektiği gözetilmeden, yargılamaya devamla yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 22.11.2013 gününde oybirliğiyle karar verildi.
