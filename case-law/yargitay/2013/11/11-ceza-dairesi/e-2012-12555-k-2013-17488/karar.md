@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/12555 E. , 2013/17488 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+1) Katılan vekilinin, sanık hakkında 2004 takvim yılında işlenen defterlere kaydı gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde kısmen başka deftere kaydetme suçuyla ilgili kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+2) Katılan vekilinin, sanık hakkında "2005 ve 2006 takvim yıllarında işlenen defterlere kaydı gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde kısmen başka deftere kaydetme suçuyla ilgili kurulan hükme yönelik temyiz itirazlarının incelenmesine gelince;
+19.12.2007 tarihli vergi tekniği ve suçu raporları kapsamından, sanığın yasal defterlere kaydetmesi gereken bir kısım maliyet ve ödeme işlemlerini vergi matrahının azalmasına sebebiyet verecek biçimde el defterinde tutmak ve bunları yasal defterlere kaydetmemek şeklinde oluşan eylemin yüklenen suçun tüm unsurlarıyla oluşup sübuta erdiği ve mahkumiyetine karar verilmesi gerektiği gözetilmeden yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 22.11.2013 gününde oybirliğiyle karar verildi.
