@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15755 E. , 2013/12026 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan beraatlerine dair Büyükçekmece 2. Asliye Ceza Mahkemesinden verilen 12.09.2006 gün ve 2006/1066 Esas, 2006/618 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+16.07.2006 tarihli olay yeri görgü ve tespit tutanağı, mağdurun olayın akabinde alınan beyanı ile 16.07.2006 tarihli adli raporuna göre, sanıkların cebir ve tehdit kullanmak suretiyle araca bindirdikleri mağduru kelepçe ve deri kemerle bağladıkları, bu şekilde bir süre hareket ettikten sonra boş bir arazide kolluk görevlilerince yakalandıkları anlaşılan olayda, sanıkların sübuta eren atılı suçtan mahkûmiyetleri yerine yazılı şekilde beraatlerine karar verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükümlerin CMUK.nın 321. maddesi gereğince BOZULMASINA, 25.11.2013 tarihinde oybirliğiyle karar verildi.
