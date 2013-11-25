@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/14328 E. , 2013/16153 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Mahkemece tespit edilen ve kamulaştırılan taşınmazın malikine ödenmesine karar verilen bedel 326,80 TL, kendisini vekille temsil ettiren İdare yararına hükmedilen avukatlık ücreti ise 1.100 TL'dir. Anayasamızın kamulaştırmayı düzenleyen 46. maddesine göre; Devlet ve kamu tüzel kişileri kamu yararının gerektirdiği hallerde, gerçek karşılıklarını peşin ödemek şartıyla, özel mülkiyette bulunan taşınmazların tamamını veya bir kısmını ... kamulaştırmaya yetkili olup bu düzenlemeden de anlaşılacağı gibi kamulaştırma yapma yetkisine sahip kuruluşların kamulaştırma yapmaları halinde kural olarak kamulaştırılan taşınmazın değerinin tam karşılığını, malikine ödemek zorundadırlar. Öte yandan 2942 sayılı Kamulaştırma Yasası'nın 10. maddesinin 8. fıkrasına göre; hakim, adil ve hakkaniyete uygun bir kamulaştırma bedeline hükmetmelidir. Hakim, karar verirken taşınmaz malikinin eline geçecek bedelin kamulaştırılanın değerine uygun olup olmadığını gözetmesi gerekir.
+Bu açıklamalardan da anlaşılacağı gibi somut olayda, mahkemece hükmolunan kamulaştırma bedeli, işin önemi ve niteliği, hükmolunan şeyin tahammülü dikkate alınarak İdare yararına vekalet ücretine hükmedilmemesi gerekirken, İdareye avukatlık ücreti verilmesi doğru değil ise de bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden; gerekçeli kararın hüküm fıkrasının 7 numaralı bendinin metinden tamamen çıkartılmak suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 25.11.2013 gününde oybirliğiyle karar verildi.
