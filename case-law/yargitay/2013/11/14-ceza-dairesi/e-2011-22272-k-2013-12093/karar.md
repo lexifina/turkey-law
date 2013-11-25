@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/22272 E. , 2013/12093 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve tehdit suçlarından sanıklar ..., ... ve ...'un yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Bakırköy 28. Asliye Ceza Mahkemesinden verilen 13.05.2009 gün ve 2009/166 Esas 2009/481 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddaname içeriğinde sanıkların mağdura zorla borç doğurucu senet imzalatma eyleminin TCK.nın 150. maddesi uyarınca tehdit suçunu oluşturduğunun belirtilmesi, sevke, hükme, temyizin kapsamına, Yargıtay Büyük Genel Kurulunun 21.01.2013 gün ve 2013/1 sayılı Kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 6. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye TEVDİİNE, 25.11.2013 tarihinde oybirliğiyle karar verildi.
