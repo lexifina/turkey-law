@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/15734 E. , 2013/12125 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'nun yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Antalya 2. Ağır Ceza Mahkemesinden verilen 18.12.2007 gün ve 2007/341 Esas, 2007/481 Karar sayılı hükümlerin Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurenin aşamalardaki istikrarlı beyanları ve bu beyanları doğrulayan 26.09.2007 tarihli genel adli muayene raporu ile tüm dosya kapsamına göre sanıkların eylem sırasında mağdureyi basit tıbbi müdahale ile giderilebilecek şekilde yaralamaları nedeniyle koşulları oluşmadığı halde TCK.nın 110/1. maddesine göre indirim yapılması suretiyle sonuç cezaların eksik tayini karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delilllere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sanıklar müdafilerinin yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Hükümden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nın 7/2. maddesi uyarınca sanıklar yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nın 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikâyete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 25.11.2013 tarihinde oybirliğiyle karar verildi.
