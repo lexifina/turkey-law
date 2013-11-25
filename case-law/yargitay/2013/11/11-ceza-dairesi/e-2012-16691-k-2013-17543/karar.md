@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/16691 E. , 2013/17543 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet etmek
+HÜKÜM : Beraat
+
+Defter ve belgeleri gizlemek suçunun oluşabilmesi için, "varlığı noter tasdik kayıtları veya sair suretlerle sabit..." olan defter ve belgelerin, saklama zorunluluğu bulunan 5 yıllık süre içerisinde usulüne uygun olarak yapılan tebligata rağmen vergi incelemesi için yetkili memura ibraz edilmemesinin yeterli olduğu, sanıktan 2002 takvim yılına ait yasal defter ve belgelerin 23.11.2006 tarihli usulüne uygun tebligatla ibrazının istenmesi üzerine, sanığın, 213 sayılı Yasanın 172. maddesi uyarınca tutulması, 253. maddesi uyarınca ilgili bulundukları yılı takip eden takvim yılından başlayarak 5 yıl süre ile muhafaza edilmesi, 256. maddesi uyarınca da yetkililerin talebi üzerine ibraz ve inceleme için arz edilmesi zorunlu bulunan envanter defterini bulamadığından ibraz edemeyeceğini 18.12.2006 tarihli vergi denetmeni tarafından düzenlenen tutanakta belirtmesi karşısında, 213 sayılı VUK’nun 13. maddesinde belirtilen mücbir sebeplere veya kastı kaldıran diğer nedenlerden birine dayanmadığından, defter ve belgelerin saklama ve ibraz etme zorunluluğunu ortadan kaldırmayacağı cihetle; atılı suçun unsurları itibariyle oluştuğu gözetilmeden mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 25.11.2013 gününde oybirliği ile karar verildi.
