@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/9439 E. , 2013/12018 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan beraatine dair Antalya 7. Sulh Ceza Mahkemesinden verilen 15.03.2012 gün ve 2011/911 Esas, 2012/238 Karar sayılı hükmün Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer Cumhuriyet Savcısının 15.03.2012 tarihinde verilen hükmü, 1412 sayılı CMUK.nın 310. maddesinde öngörülen bir aylık kanuni süreden sonra hakim havalesi bulunmayan, 18.04.2012 tarihinde temyiz defterine kaydı yapılan ve Ulusal Yargı Ağı Bilişim Sistemi (UYAP) ekranında yapılan sorgulamada da bu tarihte oluşturulduğu anlaşılan dilekçe ile temyiz etmiş olduğundan, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 25.11.2013 tarihinde oybirliğiyle karar verildi.
