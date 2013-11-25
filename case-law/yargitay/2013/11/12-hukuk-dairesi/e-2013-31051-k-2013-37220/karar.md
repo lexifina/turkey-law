@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/31051 E. , 2013/37220 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 2. İcra Hukuk Mahkemesi
+TARİHİ : 26/02/2013
+NUMARASI : 2012/1158-2013/111
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sahte imza bir başkasının imzasının taklit edilmesi hali olup; takip tarihi itibariyle yürürlükte olan 6762 Sayılı Türk Ticaret Kanunun 589. maddesi hükmüne göre; “Bir poliçe, poliçe ile borçlanmaya ehil olmayan kimselerin imzasını, sahte imzaları, mevhum şahısların imzalarını yahut imzalayan veya namlarına imzalanmış olan şahısları herhangi bir sebep dolayısıyla ilzam etmeyen imzaları taşırsa, diğer imzaların sıhhatine bu yüzden halel gelmez”. Ticari senetteki geçersiz imza sadece kendisi yönünden hükümsüzlük sonucu doğurur. Senetteki her imza diğerlerinden bağımsız olarak sadece imza sahibini bağlar. İmzaların bağımsızlığı ilkesi, poliçeye atılı her geçerli imzanın (keşidecinin, cirantanın, avalistin, kabul eden muhatabın imzası gibi) sahibini bağladığını, geçersiz imzaların sahiplerinin sorumlu tutulmamasına rağmen poliçenin geçerliliğini ortadan kaldırmadığını ifade eder. Geçerli imzaların sahipleri, başkasının imzasının geçersiz olduğunu ileri sürerek kambiyo sorumluluğundan kurtulamazlar. Geçersiz bir imza sahibini bağlamaz ise de, ciro zincirini de koparmaz.
+Somut olayda, takibe konu çekin unsurlarının tam olduğu ve süresinde bankaya ibraz edildiğine göre bu çeke dayalı olarak kambiyo senetlerine mahsus genel haciz yoluyla takip yapılması mümkündür. Öte yandan, takibe konu çekte ciranta olan borçlu, keşideci borçlu şirketin imzasının geçersiz olduğunu ileri sürerek kambiyo sorumluluğundan kurtulamaz, keşideci imzasının geçersiz olması sadece sahibi yönünden bir sonuç doğurur.
+O halde, mahkemece, borçlunun bu yöndeki şikayetinin reddine karar verilip diğer itiraz ve şikayetlerinin incelenip oluşacak sonuca göre bir karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25.11.2013 gününde oybirliğiyle karar verildi.
