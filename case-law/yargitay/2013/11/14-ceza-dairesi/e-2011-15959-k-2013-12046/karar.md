@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/15959 E. , 2013/12046 K.
+
+"İçtihat Metni"
+Hürriyeti tahdit suçundan sanıklar ..., ... ve ...; hürriyeti tahdit ve kasten yaralama suçlarından sanık ... Arıbaş'ın yapılan yargılamaları sonunda; sanıklar ... ... ve ...'in kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine, sanık ...'ın ise kasten yaralama suçundan mahkûmiyetine ve hükmün açıklanmasının geri bırakılmasına, diğer atılı suçtan mahkûmiyetine dair Bursa 5. Ağır Ceza Mahkemesinden verilen 07.04.2009 gün ve 2009/24 Esas, 2009/126 Karar sayılı hükümlerin Yargıtayca incelenmesi sanıklar ..., ... ve ... müdafileri ile sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ...'ın 03.06.2009 günlü temyiz dilekçesi içeriğinden kasten yaralama suçundan kurulan hükmü de temyiz ettiği, ancak tebliğnamede bu suça yönelik temyizle ilgili görüş bildirilmediği anlaşıldığından, bu hususta ek tebliğname düzenlendikten sonra iade edilmek üzere incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.11.2013 tarihinde oybirliğiyle karar verildi.
