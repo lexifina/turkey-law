@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/8040 E. , 2013/18337 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehin etmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkâr etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın, katılana ait petrol istasyonunda çalışmakta olduğu, aralarında önemli derecede güven ilişkisinin bulunduğu, sanığın işletmenin tüm gelir-gider tablosunu düzenlediği, katılan adına mal alım ve satımı yaparak yine onun adına alacakları tahsil ve borçları ifa ettiği, 2006 yılı 10. ayından sonra işyerinden ayrılan sanığın bir daha işyerine dönmediği, katılan tarafından şirket defteri üzerinde yapılan incelemelerde sanığın mal alımı yapıp ödemelerde bulunmadığı, ancak bu paraları kendisinin kullandığı, şirketin alacaklarını piyasadan topladığı ancak şirket hesaplarına aktarmadığının iddia edildiği olayda; katılanın 24 saatte bir hesap yaparak imza karşılığında hesabı devraldığı, bunu da işletme defterine kaydını yaptığı, katılanın bilgisi dâhilinde zaman zaman veresiye akaryakıt verdiği, veresiye ve hesapların tutulduğu defterlerin katılan tarafından imha edildiğinin anlaşıldığından, katılanın soyut beyanları dışında şüpheden uzak yeterli ve kesin herhangi bir delil bulunmadığından sanığın beraatine yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 25/11/2013 tarihinde oybirliğiyle karar verildi.
