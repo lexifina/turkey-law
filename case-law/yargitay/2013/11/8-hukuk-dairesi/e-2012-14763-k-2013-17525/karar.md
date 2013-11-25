@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2012/14763 E. , 2013/17525 K.
+
+"İçtihat Metni".......
+
+Taraflar arasındaki uyuşmazlık, davacı adına kayıtlı taşınmazın tapu kaydının beyanlar hanesinde yazılı şerhin kaldırılması isteğine ilişkin olup, gerek taşınmazın aynına, gerekse üzerindeki muhtesatın aidiyetinin tespitine yönelik bir talep de bulunmadığına göre, Yargıtay Başkanlar Kurulu'nun 10.01.2013 tarih 1 sayılı Kararı ile hazırlanıp, Yargıtay Büyük Genel Kurulu'nun 21.01.2013 tarih 1 nolu Kararı ile kabul edilen ve 26.01.2013 tarih 28540 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Hukuk Dairelerine ilişkin iş bölümü uyarınca, "iş bölümü kitabının 14. Hukuk Dairesine ait görevleri düzenleyen bölümde 11.maddede düzenlenmiş olmakla" hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (14.) Hukuk Dairesi'ne ait olması icap eder. Kaldı ki, aynı mahiyette açılıp hükme bağlanan Yerel Mahkeme kararlarının temyiz incelemesi de bu güne dek (2005/1140-2058 Esas ve Karar, 2006/2396-3630 Esas ve Karar, 2008/14438-2009/502 Esas ve Karar sayılı ilamlar) aynı Daire tarafından yapılmış, en son görev dağılımında da bir değişiklik yapılmamıştır. Ne var ki; anılan Dairece uyuşmazlık hakkında görevsizlik kararı verilmek suretiyle dava dosyası Dairemize gönderilmiş bulunduğundan, hükme yöneltilen temyiz itirazlarını inceleyecek Dairenin Başkanlar Kurulu'nca belirlenmek üzere dosyanın Yargıtay Birinci Başkanlığına GÖNDERİLMESİNE, 25.11.2013 tarihinde oybirliğiyle karar verildi.
+
+......
