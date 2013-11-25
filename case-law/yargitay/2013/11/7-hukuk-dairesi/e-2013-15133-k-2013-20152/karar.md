@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/15133 E. , 2013/20152 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 19.11.2013 günü belirlenen saatte temyiz eden davacı ... Gayrimenkul Proje Geliştirme İnş.Yat ve Tic. A.Ş vekili Av. ... ve karşı taraftan davalı ... Emlak Geliştirma İnş.Yat ve Tic. A.Ş. vekili Av. ... geldiler. Gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü:
+Dava sözleşmeden kaynaklanan taşınmazların iadesi olmadığı takdirde tazminat isemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA Yargıtay duruşmasında kendisini vekille temsil ettiren davalı taraf yararına takdir ve tespit olunan 990,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın davacıdan alınmasına, 25.11.2013 gününde oybirliğiyle karar verildi.
