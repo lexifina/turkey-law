@@ -1,0 +1,19 @@
+(Kapatılan)15. Ceza Dairesi 2012/14727 E. , 2013/18357 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık ... Alnıaçık müdafiinin temyiz talebine yönelik incelemede;
+Sanık müdafiinin yokluğunda verilip 03/03/2010 tarihinde tebliğ olunan 04/02/2010 tarihli mahkumiyet hükmüne yönelik, sanık müdafiinin yasal süresi geçtikten sonra yaptığı, 11/03/2010 günlü temyiz inceleme başvurusunun, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 317. maddesi uyarınca REDDİNE,
+2- Sanıklar ..., ... ve ... hakkında verilen mahkumiyet hükmüne yönelik yapılan temyiz incelemesinde;
+Dolandırıcılık suçunun oluşabilmesi için;
+Failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+TCK'nın 158/1-d bendinde belirtilen, Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasî parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle dolandırıcılık suçunun işlenmesi, nitelikli hâl kabul edilmiştir. Söz konusu kurum ya da kuruluşların konumunun suçun işlenmesinde kolaylık
+sağlayacağı düşüncesi, bu kurum ve kuruluşların bu suçta araç olarak kullanılmasının, ağırlaştırıcı neden olmasını gerektirmiştir.
+Bu nitelikli halin uygulanabilmesi için, bunların isminin kullanılması yeterli olmayıp maddi varlığının kullanılması gerekmektedir. Araç olarak kullanılma, bu kurum veya kuruluşlara ait yazı veya belgeleri amaç dışı olarak kullanmak şeklinde olabilir. Bu kurumlara ait kimlik belgesinin gösterilmesi, basılı evraklarının, kıyafetlerinin, taşıtlarının kullanılması mağdurda güven oluşumunu sağlayacaktır.
+Sanıklardan ... adına ruhsatlı Mercedes marka ... plaka sayılı aracın katılan ... tarafından satın alındığı, bedeli olan 6.400 TL'nin kardeşi katılan ... tarafından ödendiği, sanıkların katılanları oyalayıp aracın devrini geciktirdikleri ve birbirlerine borçluymuş gibi senetler düzenleyip icra takibine koyarak aracı haczettirmek sureti ile geri aldıkları, bu şekilde haksız menfaat sağladıklarının iddia edildiği olayda;
+1-Eylemin 5237 sayılı TCK'nın 158/1-d maddesinde öngörülen “kamu kurumunun vasıta olarak kullanılması suretiyle dolandırıcılık” suçunu oluşturup oluşturmadığına ilişkin delilleri takdir ve tartışmanın üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+2-Sanık ...’in hüküm tarihinden sonra 14/05/2010 tarihinde vefat ettiğinin UYAP'tan temin edilen 19/11/2013 tarihli nüfus kaydından anlaşılması karşısında; hakkında açılan kamu davasının 5237 sayılı TCK'nın 64/1. maddesi uyarınca düşürülmesine karar verilip verilmeyeceğinin mahkemesince değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar Taner ve ... müdafiileri ile sanık Öner'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ceza miktarı yönünden CMK’nın 326/son madde hükmü uyarınca sanıkların kazanılmış haklarının gözetilmesine, 25/11/2013 gününde oybirliği ile karar verildi.
