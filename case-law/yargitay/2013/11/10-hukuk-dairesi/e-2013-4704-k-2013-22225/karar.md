@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/4704 E. , 2013/22225 K.
+
+"İçtihat Metni"Davacı ... ile ... Temizlik İnş. Nak. Sanayi ve Tic. Lmd. Şirketi ve ... İnşaat Taahhüt Nakliyat Temizlik Petrol Asfalt San. Tic. Lmd Şirketi adına Av. ..., Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... 5. İş Mahkemesi'nden verilen 2011/702 E.,2012/904 K.sayılı hükmün, davalı SGK Başkanlığı avukatı ve davalı şirketler avukatı ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı ...'ın aynı davalılara karşı işçi alacaklarına ilişkin açtığı Bursa 2. İş Mahkemesi'nin 2011/691 esas sayılı dosyasının eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE,davalılar vekillerinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 25.11.2013 gününde oybirliğiyle karar verildi.
