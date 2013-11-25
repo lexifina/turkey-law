@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/9564 E. , 2013/12017 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan kurulan hükmün açıklanmasının geri bırakılmasına dair Kocaeli Çocuk Mahkemesinden verilen 19.07.2011 gün ve 2010/292 Esas, 2011/165 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında, kişiyi hürriyetinden yoksun kılma suçundan dolayı CMK.nın 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına dair kararın 5271 sayılı CMK.nın 231/12. maddesine göre itirazı kabil nitelikte olması nedeniyle, CMK.nın 264. maddesi hükmü de gözetilerek sanık müdafiin temyiz dilekçesinin itiraz olarak değerlendirilip mahallinde merciince gerekli karar verilmek üzere dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.11.2013 tarihinde oybirliğiyle karar verildi.
