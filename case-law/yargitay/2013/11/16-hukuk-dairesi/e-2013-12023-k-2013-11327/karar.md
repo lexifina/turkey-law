@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/12023 E. , 2013/11327 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu .... Köyü çalışma alanında bulunan 103 ada 25 parsel sayılı 923.89 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı Hazine, çekişmeli taşınmazın taşlık, kayalık ve devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişme konusu 103 ada 25 sayılı parselin davalılar adına olan tapu kaydının iptaline, davacı Hazinenin tescil talebinin reddine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre Hazine vekilinin sair temyiz itirazları yerinde değildir. Ancak, mahkemece taşınmazın Hazine adına tescil edilmesinin mümkün olmadığı kabul edildiği halde davalı adına oluşan tapu kaydının iptali ile yetinilerek taşınmazın tescil harici bırakılmamasına karar verilmesi isabetsiz ise de; bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden kararın hüküm fıkrasının (a) bendinin sonunda geçen tescil talebinin reddine sözcüklerinden sonra gelmek üzere “taşınmazın kadastro dışı bırakılmasına” sözcüklerinin yazılmak suretiyle ve hükmün DÜZELTİLMİŞ bu şekliyle ONANMASINA, 25.11.2013 gününde oybirliği ile karar verildi.
