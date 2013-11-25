@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2013/17075 E. , 2013/20585 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davalı idare vekilince temyiz edilmiştir.
+Davalı idare vekilinin sair temyiz nedenleri bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak;
+2942 sayılı Kamulaştırma Kanununun geçici 6. maddesinde değişiklik yapan ve 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın 21. maddesi ile "kamulaştırmasız el atmadan kaynaklanan tazminat davalarında mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespit davalarında öngörülen şekilde maktu olarak belirlenir. ... açılan ve kesinleşmeyen davalarda da uygulanır." hükmünün getirilmiş olduğu gözetildiğinde, harç ve vekalet ücretinin maktu olarak hüküm altına alınması gerektiğinden;
+a) Gerekçeli kararın hüküm fıkrasından, harca ilişkin 3. bendin çıkartılmasına, yerine (Alınması gereken 24,30-TL karar harcının, peşin harçtan mahsubu ile bakiye harcın talep halinde yatırana iadesine, davacı tarafından karşılanan 24,30-TL’nin davalı ...’ndan alınarak, davacı tarafa verilmesine) cümlesinin yazılmasına,
+b) Gerekçeli kararın hüküm fıkrasından vekalet ücretine ilişkin 4. ve 5. bentlerin çıkartılmasına, yerlerine (Tarafların kendilerini vekil ile temsil ettirdikleri ve davanın kısmen kabulüne karar verildiği gözetilerek, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 1.320,00-TL maktu vekalet ücretinin davalı idareden alınarak davacıya; 1.320,00-TL maktu vekalet ücretinin de davacıdan alınarak davalı idareye verilmesine) cümlesinin yazılmasına
+c) Gerekçeli kararın hüküm fıkrasından, yargılama giderlerine ilişkin 6. ve 7. bentlerin çıkartılmasına, yerlerine (Bu dava için davacı tarafça yapılan toplam 1.805,83-TL yargılama giderinden davanın kabul ve ret oranına göre hesaplanan 1.751,74-TL’nin davalı idareden alınarak davacı tarafa verilmesine, kalanın davacı üzerinde bırakılmasına) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 25.11.2013 gününde oybirliğiyle karar verildi.
