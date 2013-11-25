@@ -1,0 +1,20 @@
+(Kapatılan)21. Hukuk Dairesi 2013/11944 E. , 2013/21705 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi manevi ile ihbar ve kötü niyet tazminatı ile tedavi giderinin ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, 13.10.2004 tarihindeki iş kazasında yaralanan sigortalının maddi ve manevi zararının giderilmesi istemlerine ilişkindir.
+Mahkemece, 207,34TL ihbar tazminatının dava tarihinden yasal faiziyle, 479,5TL kazanç kaybı zararı ile 3.000,00TL manevi tazminatın kaza tarihinden yasal faiziyle davalıdan tahsiline karar verilmiştir.
+5510 sayılı Yasa’nın 13. maddesinde İş kazasının 4 ncü maddesinin birinci fıkrasının (a) bendi ile 5 nci madde kapsamında bulunan sigortalılar bakımından bunları çalıştıran işveren tarafından, o yer yetkili kolluk kuvvetlerine derhal ve Kuruma en geç kazadan sonraki üç iş günü içinde iş kazası ve meslek hastalığı bildirgesi ile doğrudan ya da taahhütlü posta ile bildirilmesinin zorunlu olduğu, iş kazasının işverenin kontrolü dışındaki yerlerde meydana gelmesi halinde iş kazasının öğrenildiği tarihten başlayacağı, Kuruma bildirilen olayın iş kazası sayılıp sayılmayacağı hakkında bir karara varılabilmesi için gerektiğinde, Kurumun denetim ve kontrol ile yetkilendirilen memurları tarafından veya Bakanlık İş Müfettişleri vasıtasıyla soruşturma yapılabileceği bildirilmiştir.
+Kurumun iş kazası tahkikatının ve giderek zararlandırıcı olayın iş kazası olarak tespitinin açılan tazminat davalarına doğrudan etkisi bulunmaktadır. Şöyle ki İş kazasından kaynaklanan tazminat davaları nitelikçe Kurumca karşılanmayan zararların tahsiline ilişkin davalar olduğundan mükerrer tahsile neden olunmasının önüne geçebilmek için iş kazası sigorta kolundan Kurumun hak sahiplerine bağladığı gelirlerin tespiti ile bunun hesaplanan tazminattan tenzili gerektiği gibi,tek başına manevi tazminat davası açılması durumunda dahi mahkemenin görevine ilişkin neticeleri bulunmasından dolayı(olay iş kazası değilse yargılama iş mahkemelerinde yapılamayacağından) Kurumun iş kazası tahkikatı ve giderek olayın iş kazası olarak tespit olunması önem arz etmektedir.
+Somut olayda ise SGK Başkanlığınca davaya konu zararlandırıcı olay nedeniyle inceleme başlatıldığı fakat Kurumun 13.10.2004 tarihindeki zararlandırıcı olayı iş kazası olarak kabul etmediği anlaşılmaktadır.
+Kurumca sigortalıya veya onun hak sahiplerine gelir bağlanabilmesi ve bu yönüyle maddi tazminata dair neticelerinin bulunması yanında Mahkemelerin görevine dair neticesinin de bulunması hasebiyle öncelikle zararlandırıcı sigorta olayının iş kazası niteliğinde olup olmadığının tespiti ön sorundur. İş kazasının tespiti ile ilgili ihtilaf Sosyal Güvenlik Kurumunun hak alanının doğrudan ilgilendirmekte olup işbu tazminat davasında ise Kurum taraf değildir.
+Yapılacak iş; 13.10.2004 tarihindeki olayın Kurum tarafından iş kasası olarak kabul edilmediğinin anlaşılmasına göre Sosyal Güvenlik Kurumuna ve hak alanını etkileyeceğinden işveren aleyhine “iş kazasının tespiti” davası açması için davacıya önel vermek, tespit davasını işbu dava için bekletici sorun yaparak çıkacak sonuca göre değerlendirme yapmaktan ibarettir.
+Mahkemece bu maddi ve hukuki olgular nazara alınmaksızın yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde temyiz eden davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre davacı vekilinin sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, temyiz harcının istek halinde davacıya iadesine, 25/11/2013 gününde oy birliğiyle karar verildi.
