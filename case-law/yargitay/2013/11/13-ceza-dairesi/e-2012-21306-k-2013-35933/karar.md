@@ -1,0 +1,13 @@
+(Kapatılan)13. Ceza Dairesi 2012/21306 E. , 2013/35933 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+(Kapanan Eyüp 3. Asliye Ceza Mahkemesi)
+SUÇ : Hırsızlık
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında mala zarar verme suçundan zamanaşımı süresi içerisinde işlem yapılması olanaklı kabul edilmiş, sanığın sorgudaki savunmasında hırsızlık suçunu 03:30-04:00 sıralarında işlediğini ikrar ettiği, güneşin doğuş saatinin ... İlçesinde 07:01 olduğu dikkate alındığında suçun gece işlendiği halde TCK'nın 143. maddesinin uygulanmaması, aleyhe temyiz olmadığından bozma sebebi yapılmamış;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yasanın 108/4, 5, 6. fıkralarında “Hakim, mükerrir hakkında cezanın infazının tamamlanmasından sonra başlamak ve bir yıldan az olmamak üzere denetim süresi belirler. Tekerrür dolayısıyla belirlenen denetim süresinde, koşullu salıverilmeye ilişkin hükümler uygulanır. Hakim, mükerrir hakkında denetim süresinin uzatılmasına karar verebilir. Denetim süresi en fazla beş yıla kadar uzatılabilir.”hükmünü düzenlemiştir. Buna göre denetim süresini belirleme ve gerektiğinde uzatma görevi, hükmü veren mahkemeye değil, hükümlünün infaz aşamasındaki davranışlarını da değerlendirerek koşullu salıverme ile ilgili kararı verecek mahkemeye aittir. Buna göre; hüküm kurulurken mükerrir olan sanık hakkında TCK’nın 58/7. maddesi uyarınca “mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra da denetimli serbestlik tedbirinin uygulanmasına” karar verilmesiyle yetinilmesi gerekirken, denetimli serbestlik tedbirinin süresinin de belirlenmesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği
+yetkiye dayanılarak hüküm fıkrasından “Cezaların infazı hakkındaki kanunun 108/4, maddesi gereğince sanık hakkındaki cezanın infazının tamamlanmasından sonra başlamak üzere takdiren 2 yıl denetim süresine tabi tutulmasına” cümlesinin çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25.11.2013 tarihinde oybirliği ile karar verildi.
