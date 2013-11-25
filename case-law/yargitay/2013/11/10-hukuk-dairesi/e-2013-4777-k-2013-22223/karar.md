@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/4777 E. , 2013/22223 K.
+
+"İçtihat Metni"... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ..., 2-... arasındaki dava hakkında ... 8. İş Mahkemesi'nden verilen 11.01.2013 gün ve 2010/140 E.,2013/14 K.sayılı hükmün, davalılardan SGK Başkanlığı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin,aleyhine hüküm kurulan davalı ... Restoran isimli işyerine gıyabi hükmün usulüne uygun olarak tebliği ve talep edilen tarih itibariyle 20 yaşında olan davacı ...'in askere gittiği ve terhis olduğu tarihlerin ilgili askerlik şubesinden sorularak yazı cevabına eklendikten sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 25.11.2013 gününde oybirliğiyle karar verildi.
