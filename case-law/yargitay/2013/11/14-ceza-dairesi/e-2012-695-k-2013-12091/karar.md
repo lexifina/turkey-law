@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/695 E. , 2013/12091 K.
+
+"İçtihat Metni"
+Zorla kaçırıp alıkoyma ve geceleyin konut dokunulmazlığının ihlali suçlarından sanıklar ... ve ...'ün bozma üzerine yapılan yargılamaları sonunda; sanık ...'un üzerine atılı suçlardan sanık ...'ün ise zorla kaçırıp alıkoyma suçundan mahkûmiyetine dair Kahramanmaraş 1. Ağır Ceza Mahkemesinden verilen 20.01.2010 gün ve 2009/273 Esas, 2010/23 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mahkemece verilen hükmün sanık ... müdafii tarafından temyiz edilmesine karşın 28.12.2011 tarih, 5/2010/182416 nolu tebliğnamede hükmü temyiz etmeyen sanık ...'ün adının belirtilerek görüş bildirildiği, hükmü temyiz eden sanık ... hakkında tebliğnamede görüş bulunmadığı anlaşıldığından, açıklanan noksanlığın giderilip tebliğname düzenlenmek üzere dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.11.2013 tarihinde oybirliğiyle karar verildi.
