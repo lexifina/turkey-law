@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2013/29697 E. , 2013/37134 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 14. İcra Hukuk Mahkemesi
+TARİHİ : 31/12/2012
+NUMARASI : 2012/1371-2012/1308
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçi 3. kişi şirketin borçluya ait olduğu iddia edilen hisseler üzerine pay defterine işlenmek üzere İİK.nun 94. maddesi uyarınca haciz konulduğu anlaşılmıştır.
+Anonim şirketlerde hisse senedi çıkarılması zorunluluğu yoktur. Hisse senedi çıkarılmış ise, bunlar İcra İflas Kanunu'nun menkul mallarla ilgili haciz ve muhafaza hükümlerini düzenleyen 88. maddesi uyarınca icra müdürlüğünce haczedilebilir ve muhafaza altına alınır. Hisse senedi çıkarılmamış ise, borçlunun üçüncü kişi nezdinde bulunan ve henüz kıymetli evraka bağlanmamış hisse hakları İİK.nun 94. maddesi gereğince şirkete haciz yazısı tebliğ olunarak haczedilir. Borçlunun hissesinin haczedildiğinin tebliği üzerine, anonim şirketçe, haczin şirket pay defterine işlenmesi zorunlu olmakla birlikte, haciz, şirket pay defterine işlenmemiş olsa bile şirkete tebliğ tarihinde yapılmış sayılır. Öte yandan icra müdürü mahalline (şirket merkezine) bizzat giderek, haczi şirkete tebliğ etmek suretiyle ve bu hususu tutanakla tespit ederek çıplak pay haczini yapabilir. Bu durumda da, haczin şirkete tebliğ edildiği tarih haciz tarihi sayılır. Anonim ve hisseli komandit şirketlerin henüz kıymetli evrak niteliğinde senede bağlanmamış hisselerinin haczinde İİK. nun 94. maddesi doğrultusunda yapılan tebliğden sonra şirket idaresi itirazda bulunmamış veya itiraz reddedilmiş ise hisselerin borçlu adına ve hesabına şirket nezdinde ve mamelekinde bulunduğu kesinleşir.
+Şikayetçi icra mahkemesine başvurusunda geçici pay ilmuhaberleri çıkarıldığını ve İİK.nun 94. maddesi uyarınca haciz yapılmasının mümkün olmayıp haczin İİK.nun 88. maddesine göre yapılması gerektiğini ileri sürerek yapılan işlemin iptalini istediği görülmektedir.
+Bu durumda 3. kişi şirketin defter ve kayıtları üzerinde bilirkişi incelemesi yapılarak oluşacak sonuca göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25.11.2013 gününde oybirliğiyle karar verildi.
