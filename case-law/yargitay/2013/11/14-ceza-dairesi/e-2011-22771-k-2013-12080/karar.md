@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/22771 E. , 2013/12080 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Büyükçekmece 3. Asliye Ceza Mahkemesinden verilen 01.07.2009 gün ve 2006/776 Esas, 2009/1415 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yokluklarında verilen hükmün katılan ... ve sanık ...'a aynı konutta birlikte daimi oturduklarından bahisle ... isimli aynı kişiye tebliğ edildiği, bu haliyle tebligatların usulsüz olduğu anlaşıldığından, gerekçeli kararın katılana ve sanığa usulünce tebliği ile tebellüğ belgelerinin ve verildiği taktirde temyiz dilekçelerinin eklenmesinden ve temyiz gerçekleştiği takdirde ek tebliğname düzenlendikten sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.11.2013 tarihinde oybirliğiyle karar verildi.
