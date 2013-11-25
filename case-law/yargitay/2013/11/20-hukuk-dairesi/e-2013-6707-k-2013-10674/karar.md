@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2013/6707 E. , 2013/10674 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü, 101 ada 1 parsel sayılı 8127708,24 m2 yüzölçümündeki taşınmaz, orman niteliği ile Hazine adına tesbit ve tescil edilmiştir. Davacı, zilyetlik iddiasıyla dava açmıştır.
+Mahkemece, davanın kabulü ile dava konusu taşınmazın (A) harfi ile işaretli 1084,18 m2’lik bölümünün davacı adına tapuya tesciline, kalan kısmın orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 5304 sayılı Kanun ile değişik 3402 sayılı Kanunun 4. maddesi hükmüne göre orman kadastrosu yapılmıştır.
+Kadastro Mahkemesinin görevi, kadastro tutanağının tanzimi tarihinden tutanağın kesinleşmesine kadar geçecek zaman içindeki itiraz ve davalar için söz konusudur. Başka bir anlatımla; 3402 sayılı Kadastro Kanununun 26. maddesinin 4. fıkrasına göre, kadastro mahkemesinin yetkisi, kadastro tutanağının düzenlendiği günde başlar. Hakkında tutanak düzenlenmeyen veya düzenlenmiş olup kesinleşen taşınmazlarla ilgili iddiaların (davaların) genel mahkemede görülmesi gerekir. Tutanak kesinleştikten sonra kadastro mahkemesinin görevi sona erer. Somut olayda; çekişmeli taşınmazın bulunduğu yerde, 5304 sayılı Kanun ile değişik 3402 sayılı Kanunun 4. maddesi hükmüne göre orman kadastrosu yapılmış, 16.02.2009 tarihinde kısmî ilâna çıkarılmıştır. Dava ise, 3402 sayılı Kanunun 12. maddesinde belirtilen bir aylık itiraz süresi geçtikten ve tutanaklar kesinleştikten sonra 10.07.2009 günü açılmıştır. Buna göre, bu davaya bakma görevi, kadastro mahkemesine ait olmayıp, genel hukuk mahkemelerine aittir. Görev konusu kamu düzeni ile ilgili olup, yargılamanın her aşamasında gözönünde bulundurulması gerekir. Bu sebeple görevsizlik kararı verilmesi gerekirken, işin esasına girilerek karar verilmesi usûl ve kanuna aykırıdır.
+SONUÇ: Yukarda açıklanan nedenlerle; Hazine ve Orman Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, temyiz harcının istek halinde iadesine 25.11.2013 günü oy birliği ile karar verildi.
