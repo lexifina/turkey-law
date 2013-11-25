@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2012/25017 E. , 2013/22146 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ödeme emirlerinin iptali istemine ilişkindir.
+Mahkemece, feragat nedeniyle davanın reddine karar verilmiştir.
+Hükmü, davalı Kurum vekilinin temyiz etmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1136 sayılı Avukatlık Kanunu’nun 168. maddesinde, “Türkiye Barolar Birliği Yönetim Kurulunca, baro yönetim kurullarının teklifleri de göz önüne alınmak suretiyle uygulanacak tarife o yılın Ekim ayı sonuna kadar hazırlanarak Adalet Bakanlığına gönderilir. (Ek cümle:16.06.2009 - 5904 S.K./35.mad) Şu kadar ki hazırlanan tarifede; genel bütçeye, il özel idareleri, belediye ve köylere ait vergi, resim, harç ve benzeri mali yükümlülükler ve bunların zam ve cezaları ile tarifelere ilişkin davalar ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun uygulanmasından doğan her türlü davalar için avukatlık ücreti tutarı maktu olarak belirlenir.
+Avukatlık ücretinin takdirinde, hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarife esas alınır.” düzenlemesi yer almakta olup; Karar tarihi itibariyle yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 6. maddesindeki “Anlaşmazlık, davanın konusuz kalması, feragat, kabul ve sulh nedenleriyle; delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce giderilirse, Tarife hükümleriyle belirlenen ücretlerin yarısına, karar gereğinin yerine getirilmesinden sonra giderilirse tamamına hükmolunur.” düzenlemesi gereği, delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce “feragat nedeniyle davanın reddine” karar verildiği gözetilerek, kendisini vekil ile temsil ettiren davalı lehine maktu vekalet ücretinin yarısına karar
+verilmesi gerekirken yazılı şekilde karar verilmesi, usûl ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ:Hükümdeki "dilekçe yazma ücreti olan 220,00.TL." ibaresi silinerek, yerine "600,00 TL. nin" ibaresi yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 25.11.2013 gününde oybirliğiyle karar verildi
