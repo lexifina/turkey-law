@@ -1,0 +1,24 @@
+(Kapatılan)15. Ceza Dairesi 2012/18005 E. , 2013/18407 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat, mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1)Sanık hakkında ...'a karşı eylemleri hakkında kurulan hükmün temyiz incelemesinde;
+2005 yılı Mart ayı olan suç tarihlerinden temyiz inceleme gününe kadar 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık dava zamanaşımının dolduğu anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükmün BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’ un 223/8. maddesi gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE,
+2)Sanık hakkında ...'e karşı eylemleri hakkında kurulan hükmün temyiz incelemesinde;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Ticarî faaliyeti meslek olarak icra eden kişilerin,güvenilirliğini sağlamak amacıyla,bu suçun,tacir (kişisel olarak ticaretle uğraşan kimseler) veya şirket yöneticisi olan yada şirket adına hareket eden kişilerin ticarî faaliyetleri sırasında işlenmesi,TCK'nın 158/1-h bendinde nitelikli hâl kabul edilmiştir.Bu kavramlar Türk Ticaret Kanunun ilgili hükümlerine göre belirlenecektir.
+Türk Ticaret Kanunun Madde 14 de,Tacir;
+"(1) Kişisel durumları ya da yaptığı işlerin niteliği nedeniyle yahut meslek ve görevleri dolayısıyla, kanundan veya bir yargı kararından ... bir yasağa aykırı bir şekilde ya da başka bir kişinin veya resmî bir makamın iznine gerek olmasına rağmen izin veya onay almadan bir ticari işletmeyi işleten kişi de tacir sayılır. “denilmektedir.
+Ticaret şirketleri,aynı yasanın Madde 124 de
+”(1)Ticaret şirketleri; kollektif, komandit, anonim, limited ve kooperatif şirketlerden ibarettir.
+(2)Bu Kanunda, kollektif ile komandit şirket şahıs; anonim, limited ve sermayesi paylara bölünmüş komandit şirket sermaye şirketi sayılır” şeklinde tanımlanmıştır.
+Kooperatif yöneticilerinin,kooperatifin faaliyeti kapsamında, dolandırıcılık suçunu işlemeleri de nitelikli hâl, kabul edilmiştir.Üye sayısı dolmasına rağmen, üyeliğe kabulün devamından bahsederek üye kayıt edilmiş gibi kişinin parasının alınması bu suç tipine örnek gösterilebilir. Kooperatif yöneticilerinin kimler olduğu 1163 sayılı Kooperatifler kanunun 55 ve devamı maddelerinde tanımlanmıştır. Madde 55-Yönetim Kurulu, kanun ve anasözleşme hükümleri içinde kooperatifin faaliyetini yöneten ve onu temsil eden icra organıdır.Yönetim Kurulu en az üç üyeden kurulur. Bunların ve yedeklerinin kooperatif ortağı olmaları şarttır.Yönetim Kurulu üyeliğine seçilen tüzel kişiler, temsilcilerinin isimlerini kooperatife bildirir.
+Bu suçun oluşabilmesi için,Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin dolandırıcılık suçunu ticari faaliyetleri sırasında işlemiş olmaları gerekir.Keza, kooperatif yöneticilerinin bu nitelikli halden cezalandırılabilmeleri için suçun kooperatifin faaliyeti kapsamında, işlenmesi gereklidir.Bu suçun faili tacir veya şirket yöneticisi yada şirket adına hareket eden kişi yada kooperatif yöneticisi olabilir.
+Sanığın, ...'nin inşaatında taşeron müteahhit olarak çalışıp karşılığında 3 daire alacağı ancak işe bitirmediği için daireleri almadığı halde katılandan inşaatta kullanılmak üzere radyatör ve kombi alarak karşılığında inşaattaki giriş kattaki daireyi vereceğine
+dair satış sözleşmesi yapıp vermediği şeklinde gerçekleştiği iddia edilen olayda sanık ile katılan arasındaki uyuşmazlığın alacak verecek ilişkisi olduğu gözetilerek taraflar arasındaki ihtilafın hukuki mahiyette olduğu anlaşıldığından sanığın beraatine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafii ve katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 26.11.2013 gününde oybirliğiyle karar verildi.
