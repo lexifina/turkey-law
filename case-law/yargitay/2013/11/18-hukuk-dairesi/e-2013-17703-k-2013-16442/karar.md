@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/17703 E. , 2013/16442 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece yapılan araştırma ve inceleme ile alınan bilirkişi kurulu raporu hüküm kurmaya yeterli değildir.
+Şöyle ki;
+2942 sayılı Kamulaştırma Yasası'nın 4650 sayılı Yasayla değişik 11. maddesinin birinci fıkrasının (g) bendi gereğince arsalarda kamulaştırma gününden önceki özel amacı olmayan emsal satışlara göre değer tespiti gerekir. Dosyadaki belgelerden, bilirkişi kurulunca başkaca emsal incelemesi yapılmadan güçlü delil olarak dosyaya sunulduğu belirtilen Kemerçeşme Mahallesi 417 ada 8 parsel sayılı taşınmaz ile ilgili olarak Bursa 1. Asliye Hukuk Mahkemesinin 2007/479E 2008/434K sayılı ilamı taşınmazın bir kısmına yol yapmak suretiyle el atıldığının tespit edildiği, bu taşınmazın arsa birim değerinin 20.09.2007 tarihi itibariyle 1.800,00TL/m² olarak takdir edildiği belirtilerek bu bedel emsal olarak incelenmiş ise de; bu bedelin serbest satış olmadığı kamulaştırmasız el atma tazminatı dosyasında taşınmaza takdir edilen bedel olduğu anlaşıldığından yasanın öngördüğü “emsal satış” fiyatı anlamında kabul edilemez.
+Buna göre; mahkemece, dava konusu taşınmazın arsa niteliğinde olduğu kabul edildiğine göre Kamulaştırma Kanununun kıymet takdiri esaslarını gösteren 11. maddesinin arsalara ilişkin (g) bendi uyarınca kamulaştırma gününden önce özel amacı olmayan emsal satışlara göre satış değerinin tespiti ve bedelin tespitinde etkisi olan diğer unsurlarda dikkate alınarak (ı) bendi gereğince her unsurun gerekçeleri ve değere katkı oranları ayrı ayrı belirlenip dayanakları gösterilmek suretiyle değerlendirilerek kamulaştırma bedelinin saptanması gerektiğinin düşünülmemesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 26.11.2013 gününde oybirliğiyle karar verildi.
