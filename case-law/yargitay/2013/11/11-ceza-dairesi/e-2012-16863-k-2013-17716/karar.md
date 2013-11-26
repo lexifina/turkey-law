@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/16863 E. , 2013/17716 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanık ...'nin, kardeşi ...'ne ait .... plakalı araç ile seyir halinde iken tek taraflı yaralamalı ve maddi hasarlı trafik kazası yaptığı, araç sahibi ...'nin katılan ... şirketinden kasko hasar bedelini alabilmesi sağlamak amacıyla her iki sanığın da yeğeni olan diğer sanık ...'nin kaza sırasında araç sürücüsünün kendisi olduğunu beyan ettiği ve bu beyana göre düzenlenen 12.10.2009 tarihli "Olay ve Görgü Tespit Tutanağı" ile belgeler esas alınarak kasko hasar bedelinin ödendiği, tüm sanıkların Karabük Ağır Ceza Mahkemesinin 2010/144 esas sayılı dosyasında dolandırıcılık suçundan yargılanıp, 07.12.2010 tarihinde mahkumiyetlerine karar verildiği ve bu kararın temyiz aşamasında olduğu anlaşılmakla, inceleme konusu olan davanın, dolandırıcılık suçunun hile unsuru olarak kabul edilen belgeler olması nedeniyle, Karabük Ağır Ceza Mahkemesine ait dosyanın sonucu beklenerek, aralarındaki fiili ve hukuki bağlantı nedeniyle her iki davanın mümkünse birleştirilmesi, değilse onaylı örneklerinin dosyaya intikalinin sağlanmasından sonra tüm deliller birlikte değerlendirilerek sonucuna göre sanıkların hukuki durumlarının takdir ve tayini yerine, yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, Cumhuriyet savcısı ile katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, sair yönleri incelenmeyen hükmün, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 26.11.2013 gününde oybirliğiyle karar verildi.
