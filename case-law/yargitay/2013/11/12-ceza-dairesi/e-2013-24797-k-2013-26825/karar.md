@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/24797 E. , 2013/26825 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 74/1, 5237 sayılı TCK'nın 62/1,
+51/1-3, 53/1, 54/1 maddeleri gereğince mahkumiyet, erteleme
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, temyize gelmeyen sanıklarla fikir ve eylem birliği içerisinde hareket ederek, kültür varlıkları bulmak amacıyla, ... İli, ...İlçesi, ... Köyü, ...Mevkii, ...Tepe'de, yaklaşık 5x3 m boyutlarında 2 m derinliğinde, kaçak kazı çukuru açmak suretiyle üzerine atılı suçu işlediği, 05.11.2011 havale tarihli bilirkişi raporuna göre, ... İli, ...İlçesi, ... Köyü, ...Mevkii, ...Tepe olarak adlandırılan suça konu yerin, 2863 sayılı Kanunun 6. maddesi kapsamında taşınmaz kültür varlığı olan tümülüs olduğunun bildirildiği anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 53/1-c maddesinde belirtilen güvenlik tedbirinin, aynı maddenin 3. fıkrası uyarınca cezası ertelenen hükümlü hakkında kendi alt soyu üzerindeki yetkileri bakımından uygulanamayacağı gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının sanık ... hakkındaki hak yoksunluğu uygulamasına ilişkin, 3-a) bendinin 7-8-9-10. paragraflarının hüküm fıkrasından çıkarılarak yerine, “Sanığın kasten işlemiş olduğu suçtan dolayı hapis cezasına mahkumiyetin kanuni sonucu olarak 5237 sayılı TCK'nın 53/1-a-b-c-d maddesindeki hakları kullanmaktan hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına, sanığın cezası ertelendiğinden, 5237 sayılı TCK'nın 53/3 maddesi uyarınca, aynı Kanunun 53/1-c maddesinde belirtilen kişisel hak yoksunluğunun, kendi alt soyu üzerindeki yetkileri bakımından uygulanmasına yer olmadığına” cümlesinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26.11.2013 tarihinde oybirliğiyle karar verildi.
