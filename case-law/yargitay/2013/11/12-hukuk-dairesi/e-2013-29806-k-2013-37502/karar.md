@@ -1,0 +1,17 @@
+12. Hukuk Dairesi 2013/29806 E. , 2013/37502 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ortaca İcra Hukuk Mahkemesi
+TARİHİ : 19/04/2013
+NUMARASI : 2012/182-2013/66
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+4822 Sayılı Kanun'un 15.maddesi ile değişik 4077 Sayılı Tüketici'nin Korunması Hakkındaki Kanun'un 10.maddesine göre; "Tüketici kredisi, tüketicilerin bir mal veya hizmet edinmek amacı ile kredi verenden nakit olarak aldıkları kredidir". Aynı maddenin ikinci fıkrasının son cümlesinde; "Tüketici kredisinin teminatı olarak şahsi teminat verildiği hallerde, kredi veren asıl borçluya başvurmadan, kefilden borcun ifasını isteyemez" hükmü düzenlenmiştir.
+Bu hükümde belirtilen kefilden kasıt adi kefil olup BK.nun 486/1.fıkrasına göre adi kefilin borç ile sorumlu olması ancak kefalet sözleşmesinden sonra borçlunun iflas etmesi veya hakkındaki icra takibinin alacaklının hatası olmaksızın semeresiz kalması yahut borçlu aleyhinde Türkiye'de icra takibinin imkansız hale gelmesine bağlıdır.
+4077 Sayılı Kanun'un 10.maddesinin ikinci fıkrasında yazılı olan "kredi veren asıl borçluya başvurmadan kefilden borcun ifasını isteyemez" hükmü önce asıl borçlu aleyhinde icra takibi yapılması bu takibin BK.nun 486/1.fıkrası kapsamında semeresiz kalmasından sonra sözleşme kefili aleyhinde icra takibi yapılabilmesi olarak yorumlanmalıdır. Bu hüküm 4077 Sayılı Kanunu değiştiren 4822 Sayılı Kanun'un yürürlük tarihi olan 14.3.2003 tarihinden sonra yapılan tüketici kredisi sözleşmeleri için geçerlidir.
+4077 Sayılı Kanun'un 10.maddesi kapsamında olan tüketici kredisi sözleşmelerinin kefilleri yönünden İİK.nun 68/b maddesinin uygulanma kabiliyeti yoktur.
+4077 Sayılı Kanun'un konuluş amacı dikkate alındığında kefilin bu husustaki şikayeti süreye tabi değildir.
+Somut olayda, üçüncü kişi banka ile asıl borçlu arasındaki 15.12.2011 tarihli Kooperatif Kredileri Sözleşmesini, şikayetçi borçlu müşterek borçlu ve müteselsil kefil olarak imzalamıştır. Alacaklının her iki borçlu aleyhinde takip başlatıp örnek 7 ödeme emri gönderdiği, şikayetçi borçluya 26.7.2012 tarihinde tebliğ edildiği, şikayetçinin 03.10.2012 tarihinde alacaklının kredinin asıl borçlusu hakkında başlattığı takip sonuçlanmadan ya da başlatılan takip semeresiz kalmadan kredi sözleşmesi kefili hakkında takip yapmasının mümkün olmadığını ileri sürerek icra mahkemesine başvurduğu görülmektedir.
+Yukarıda belirtilen ilkeler uyarınca, alacaklının asıl borçlu hakkında takip yapıp, bu takip semeresiz kalmadan kredi sözleşmesinin kefili hakkında takip yapması mümkün değildir. Anılan ilkelere uyulmaması kamu düzenine ilişkin bulunması nedeniyle süresiz şikayete tabi olup mahkemece de re'sen dikkate alınması gerekir. Açıklanan nedenlerle şikayetçi borçlu hakkındaki takibin iptaline karar verilmesi gerekirken yazılı gerekçe ile şikayetin reddi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26.11.2013 gününde oybirliğiyle karar verildi.
