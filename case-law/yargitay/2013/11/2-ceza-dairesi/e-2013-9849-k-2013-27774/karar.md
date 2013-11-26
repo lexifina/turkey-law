@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2013/9849 E. , 2013/27774 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Tebligat işlemlerinin yapıldığı tarihte yürürlükte bulunan Tebligat Kanunu’nun 10.maddesine göre tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. Tebligat Kanununun 35.maddesinde kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılan kimseye, adresini değiştirdiği takdirde yeni adresini hemen tebliğ yaptıran kaza merciine bildirme yükümlülüğü getirilmiş, bundan sonraki tebliğlerin bildirilen yeni adrese yapılacağı öngörülmüştür. Tebligat Kanunu’nun 35/2. maddesine göre de tebliğin usulüne uygun olarak yapılabilmesi için daha önce aynı adrese kanunun gösterdiği usullere uygun bir tebligat yapılmış olması gerekmektedir. Aksi halde 35.maddeye göre tebligat yapılması mümkün değildir.
+Somut olayda, sanık ...'ın yargılama aşamasında adresi olarak "... mah ... sokak ... apt d-4 k-4 Marmaris" adresini verdiği ancak yokluğunda verilen kararın duruşmada yeni adresini bildirmesine rağmen soruşturma aşamasında bildirdiği "... Mah. ... Apartmanı K. 1 .../MUĞLA" adresine gönderildiği, muhatabın adresinden ayrıldığı belirtilerek tebligat evrakının iade edilmesi üzerine aynı adrese Tebligat Kanunu'nun 35. maddesine göre tebligat yapıldığı, dosya kapsamından bu adreste sanığa daha önce usulüne uygun yapılmış herhangi bir tebligat bulunmadığı, bu nedenle Tebligat Kanunu'nun 35. maddesine göre yapılan tebligat işleminin geçersiz olduğu anlaşılmakla, gerekçeli kararın sanık ...'a kovuşturma aşamasında bildirdiği adresine usulüne uygun olarak tebliği ile tebligat evrakı ile birlikte verilmesi halinde temyiz dilekçesi de eklenerek incelenmek üzere dairemize gönderilmesi için dosyanın incelenmeksizin mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 26/11/2013 gününde oy birliğiyle karar verildi.
