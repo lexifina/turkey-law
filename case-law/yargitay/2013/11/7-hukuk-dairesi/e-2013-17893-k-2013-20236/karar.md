@@ -1,0 +1,17 @@
+7. Hukuk Dairesi 2013/17893 E. , 2013/20236 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hüküm süresi içinde duruşmalı olarak davalılardan ... Hastanesi Özel Sağlık Hizmetleri Tic. ve San.Ltd.Şti. (Özel ... Sağlık Hizmetleri San. ve Tic.Ltd.Şti.) vekili tarafından temyiz edilmiş ise de, HUMK'nun 438.maddesi gereğince duruşma isteğinin miktardan reddine ve incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre ... Hastanesi Özel Sağlık Hizmetleri Tic.San.Ltd.Şti. (Özel ... Sağlık Hizmetleri San. ve Tic.Ltd.Şti.)'nin aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı vekili müvekkilinin davalı ... Özel Sağlık Hizmetleri Tic. ve San.Ltd.Şti.'nde çalıştığını, 04/08/2009 tarihinden itibaren maaşını alamadığını, ayrıca fazla mesai yaptığını, hafta tatilleri ile milli bayram ve genel tatil günlerinde çalıştığını, yıllık izinlerini kullanmadığını, davacının çalıştığı hastanenin 03/03/2010 tarihinde davalı ... Hastanesi Özel Sağlık Hiz. Tic. ve San.Ltd.Şti'ne devredildiğini, davacının 02/04/2010 tarihine kadar bu şirkette çalışmaya devam ettiğini, bu nedenle alacaklardan her iki şirketin müştereken ve müteselsilen sorumlu olduğunu iddia ederek kıdem tazminatı ile bazı işçilik alacaklarının davalılardan tahsiline karar verilmesini talep etmiştir.
+Davalı ... Hastanesi Özel Sağlık Hizmetleri Tic.San.Ltd.Şti. (Özel ... Sağlık Hizmetleri
+San. ve Tic.Ltd.Şti.) vekili, diğer davalı ... Özel Sağlık Hizmetleri Ltd.Şti.'nin borçlarını ödeyememesi sebebiyle iflasın eşiğine gelmesi sonrasında hastane ruhsatı ve ek bina ön izin belgesinin müvekkiline devredildiğini, bu devrin satış mahiyetinde olduğunu, davacının müvekkil şirkette hiç çalışmadığını, bu nedenle davalının davacı işçinin alacaklarından sorumlu tutulmasının mümkün olmadığını, kaldı ki, diğer davalı şirketin çalışanlara bir miktar ödeme yaptığını, bu ödemelerin dikkate alınması gerektiğini, davacının diğer iddialarının da asılsız olduğunu beyan ederek davanın reddini istemiş, davalı ... Özel Sağlık Hizm.Tic.San.Ltd.Şti. vekili ise davayı kabul etmediklerini bildirmiştir.
+Mahkemece yapılan yargılama sonucu toplanan delillere göre davacının iş sözleşmesinin feshinin haksız olduğu, davacının kıdem ve ihbar tazminatına hak kazandığı, işyeri devrine ilişkin yapılan iş ve işlemlerin muvazaalı olması nedeni ile her iki şirketin müteselsil sorumlu oldukları, bilirkişi raporunda hesap edilen alacaklarının bulunduğu gerekçesi ile davanın kısmen kabulüne karar verilmiştir.
+Davacı vekili kısmi dava açmış, bilirkişi raporundan sonra ıslah dilekçesi vererek kimi alacakların miktarını arttırmıştır.
+Davacı vekili ıslah dilekçesinde faiz talep etmediği halde hüküm altına alınan alacakların ıslah ile arttırılan kısımlarına faiz yürütülmesi hatalıdır.
+O halde davalı ... Hastanesi Özel Sağlık Hizmetleri Tic.San.Ltd.Şti. (Özel ... Sağlık Hizmetleri San. ve Tic.Ltd.Şti.) vekilinin bu yöne ilişkin temyiz itirazları kabul edilmeli ve karar bozulmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenlerle BOZULMASINA, temyiz harcının istek halinde davalı ... Hastanesi Özel Sağlık Hizmetleri Tic.San.Ltd. Şti. (Özel ... Sağlık Hizmetleri San. ve Tic.Ltd.Şti)'ne iadesine, 26.11.2013 gününde oybirliğiyle karar verildi.
