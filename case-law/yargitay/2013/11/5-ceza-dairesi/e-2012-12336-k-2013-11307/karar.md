@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2012/12336 E. , 2013/11307 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama, tehdit, hakaret, görevi yaptırmamak için direnme
+HÜKÜM : Direnme suçu hakaret kabul edilerek tüm suçlardan mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Anayasa Mahkemesinin 07/10/2009 tarih ve 27369 sayılı Resmi Gazete'de yayımlanan 23/07/2009 gün ve 2006/65 Esas, 2009/114 sayılı; iki milyar liraya kadar (iki milyar dahil) para cezalarına dair hükümlerin temyiz olunamayacağına ilişkin 1412 sayılı CMUK'nın 305. maddesinin 2842 ve 5219 sayılı Yasalar ile değişik (1) numaralı bendinin Anayasaya aykırı olması nedeniyle iptaline ilişkin kararı 07/10/2010 tarihi itibariyle yürürlüğe girmiş olmakla birlikte, Ceza Genel Kurulunun Dairemizce de benimsenen 21/06/2005 gün ve 61/82 sayılı Kararında vurgulandığı üzere, hükmün temyiz edilebilir olup olmadığını belirleme bakımından hüküm tarihindeki yasal düzenlemenin dikkate alınması gerektiğinden, hüküm tarihinde yürürlükte bulunan CMUK'nın 305/1. maddesi gereğince sanık hakkında müşteki ...'e yönelik hakaret ve kasten yaralama suçlarından verilen cezaların miktarına göre kesin olan hükümlerin temyizi kabil olmadığından sanığın bunlara ilişkin temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 317. maddesi uyarınca REDDİNE, incelemenin tehdit ve kamu görevlisine görevi nedeniyle hakaret suçlarından kurulan mahkumiyet hükümleriyle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanık hakkında hakaret suçundan kurulan hükümde seçimlik cezalardan hapis cezası tercih edildiği halde daha sonra TCK'nın 50/2. maddesine aykırı olarak bu cezanın adli para cezasına çevrilmesi karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanığın temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 26/11/2013 tarihinde oybirliğiyle karar verildi.
