@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/718 E. , 2013/12143 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve şantaj suçlarından sanık ...’ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine ve şantaj suçundan verilen hükmün açıklanmasının geri bırakılmasına dair Boğazlıyan Asliye Ceza Mahkemesinden verilen 05.03.2010 gün ve 2010/37 Esas, 2010/70 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanık hakkında şantaj suçundan kurulan hükmün açıklanmasının geri bırakılmasına dair kararın, 5271 sayılı CMK.nın 231/12. maddesine göre itiraza tabi olup temyizi mümkün bulunmadığından, CMK.nın 264. maddesi de gözetilerek temyiz isteklerinin itiraz mahiyetinde kabulü ile mahallinde merciince değerlendirilip gerekli karar verilebileceğinden, incelemenin sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hüküm ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 26.11.2013 tarihinde oybirliğiyle karar verildi.
