@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2013/2561 E. , 2013/22443 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, zamanaşımı nedeniyle ödeme emrinin iptali istemine ilişkindir.
+Mahkeme, yazılı gerekçelerle davanın reddine karar vermiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum avukatının sair temyiz itirazlarının reddi gerekir.
+2-Dava, hukuki nitelikçe; davacı işverenin süresinde ödenmeyen 2002 yılına ait prim ve gecikme zammının tahsili için 6183 Sayılı Kanunun 58. maddesi kapsamında tebliğ edilen ödeme emirlerinin iptali istemine ilişkindir. Mahkeme, ilamında belirtilen nedenlerle esastan davanın reddine karar vermiştir.
+Mahkemece, yöntemince ileri sürülen davalı Kurum istemine rağmen, reddedilen tutar üzerinden 6183 Sayılı Yasanın 58. maddesi uyarınca davacı aleyhine %10 haksız çıkma tazminatına hükmedilmemesi, diğer taraftan 1136 Sayılı Avukatlık Yasasının 168. maddesine 16.06.2009 tarih 5904 Sayılı Kanunun 35. maddesi ile eklenen cümlenin “...Şu kadar ki hazırlanan tarifede; genel bütçeye, il özel idareleri, belediye ve köylere ait vergi, resim, harç ve benzeri mali yükümlülükler ve bunların zam ve cezaları ile tarifelere ilişkin davalar ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun uygulanmasından doğan her türlü davalar için avukatlık ücreti tutarı maktu olarak belirlenir...” hükmünü içermesi karşısında, davalı Kurum lehine maktu vekâlet ücretinin 1200 TL yerine 798,44 TL olarak belirlenip noksan vekalet ücretine hükmedilmesi, usul ve yasaya aykırı görülmüştür.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının (3) No’lu bendinde yer alan “798,44” rakamlarının silinerek yerine “1200” rakamlarının yazılmasına, hüküm fıkrasının (6) No’lu bendinden sonra gelmek üzere “Redde konu miktar üzerinden 6183 Sayılı Yasanın 58. maddesine göre belirlenecek haksız çıkma tazminatının davacıdan alınıp davalı Kuruma verilmesine” hükmünün yazılmasına ve kararın düzeltilmiş bu biçimiyle DÜZELTİLEREK ONANMASINA, 26.11.2013 gününde oybirliğiyle karar verildi.
