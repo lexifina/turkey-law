@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/15271 E. , 2013/21396 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı İstanbul 6. Asliye Ticaret Mahkemesi’nce verilen 28.12.2007 gün ve 2004/126-2007/898 sayılı hükmün Yargıtayca incelenmesi davalı ...Ş. vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın Dairemizin 03.04.2012 tarihli kararı ile eksikliklerin giderilmesi için mahal mahkemesine geri çevrilmesine karar verilmiş ise de, geri çevirme kararının gereğinin tam olarak yerine getirilmediği, davalılar ... ve ... vekili olarak hareket eden Av. ...'ya gerekçeli kararın tebliğine ilişkin olarak tebligat çıkarıldığı, tebligat üzerine adı geçen davalılara ilişkin vekaletnamelerin dosyaya sunulması yönünde şerh düşüldüğü, ancak davalı ... ve ...'a ilişkin vekaletnamelerin sunulmamış olduğu anlaşılmıştır. Buna göre, adı geçen davalılar adına hareket eden Av. ...'nın davalılar ... ve ... adına usulüne uygun olarak düzenlenmiş vekaletnamelerinin varsa dosya içine sunulmasının sağlanması, yoksa adı geçen davalılara gerekçeli kararın usulüne uygun olarak tebliğinin sağlanması ve temyiz süresinin beklenilmesinden sonra her halükarda davalı ...Ş.'nin temyiz itirazlarının incelenmesi bakımından iade edilmek üzere, dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 26/11/2013 tarihinde oybirliğiyle karar verildi.
