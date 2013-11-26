@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/12799 E. , 2013/12171 K.
+
+"İçtihat Metni"
+Kumar oynanması için yer ve imkân sağlama suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Mersin 4. Sulh Ceza Mahkemesinden verilen 06.05.2010 gün ve 2009/1342 Esas, 2010/560 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın internet üzerinden futbol müsabakalarının sonuçlarına ilişkin bahis oynattığının iddia edilmesi karşısında, eyleminin 7258 sayılı Futbol ve Diğer Spor Müsabakalarında Bahis ve Şans Oyunları Düzenlenmesi Hakkındaki Kanunun 5. maddesinde düzenlenen suç niteliğinde olup olmadığına ilişkin davaya bakma, kanıtları değerlendirilme ve suç niteliğini tayin görevinin üst dereceli Asliye Ceza Mahkemesine ait olduğu nazara alınarak, görevsizlik kararı verilmesi gerekirken yargılamaya devam edilerek yazılı şekilde hüküm kurulması,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 26.11.2013 tarihinde oybirliğiyle karar verildi.
