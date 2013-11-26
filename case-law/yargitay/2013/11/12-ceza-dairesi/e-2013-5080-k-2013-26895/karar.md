@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/5080 E. , 2013/26895 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5237 sayılı TCK'nın 85/2, 62/1, 63, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması.
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanlar vekilinin temyiz isteminin incelenmesinde;
+Sanığın tutuklu olması sebebiyle adli tatil içinde görülen dava sonucu verilen hüküm katılanlar vekiline 23/08/2011 tarihinde tefhim edilmiş olup, 1412 sayılı CMUK'un 310. maddesinde öngörülen bir haftalık sürenin son gününün resmi tatil olan Ramazan Bayramı tatilinin ertesi günü olan 02/09/2011 tarihine tekabül ettiği, 02.09.2011 tarihi idari izin kapsamında ise de, bu günün tatil olarak kabul edilmesinin mümkün olmadığı, hükme karşı en geç 02/09/2011 tarihi mesai saati bitimine kadar temyiz kanun yoluna başvurulması gerektiği, 05/09/2011 tarihli temyiz isteminin süresinde olmadığı anlaşılmakla, katılanlar vekilinin temyiz isteminin 1412 sayılı CMUK'un 317. maddesi uyarınca isteme aykırı olarak REDDİNE,
+Sanık müdafinin temyiz isteminin incelenmesine gelince;
+Sanığın saat 18:53 sıralarında kapalı kasa kamyonet ile meskun mahalde seyir halinde iken, olay mahalline geldiğinde, direksiyon hakimiyetini kaybederek sağında, kaldırım üzerinde sohbet etmekte olan yayalara çarparak, 16.5 m sürüklendiği ve 14 m fren izi bırakarak, toplam 35 m. ileride durması sonucu ... ve ...'nin ölümlerine, ...’nın ise yaşamsal tehlike geçirip, vücudunda hayat fonksiyonlarını 6. derecede etkileyen kemik kırıkları oluşacak ve duyu veya organlardan birinin işlevinin yitirilmesi niteliğinde yaralanmasına neden olduğu olayda, sanığın tam kusurlu olduğunun tespit ve kabul edilmesi karşısında; iki sınır arasında temel ceza belirlenirken adalet, hakkaniyet ve nasafet kurallarına uygun makul bir cezaya hükmedilmesi gerektiği gözetilmeden, asgari hadden çok az uzaklaşılarak ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin bir nedene dayanmayan temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 26/11/2013 tarihinde oybirliğiyle karar verildi.
