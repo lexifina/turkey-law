@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2012/29837 E. , 2013/26842 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+1) 5235 sayılı Adli Yargı İlk Derece Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 10. maddesi uyarınca görevli mahkemenin Sulh Ceza Mahkemesi olduğu gözetilmeden görevsizlik kararı yerine yargılamaya devamla hüküm kurulması,
+2) Kabul ve uygulamaya göre de;
+5237 sayılı TCK’nın 179/3. maddesinde düzenlenen; alkol ve uyuşturucu madde etkisiyle veya başka bir nedenle “emniyetli bir şekilde” ... kullanamayacak kişinin, bu halde ... kullanması suçu kasıtla işlenebilecek bir suçtur. Alkol ve uyuşturucu maddenin sırf kullanılmış olması bu suçun oluşması için yeterli olmamakla birlikte Adli Tıp Kurumu 5. İhtisas Kurulu raporlarında istikrarlı bir şekilde vurgulandığı üzere; alkollü bir şekilde trafikte seyreden bir sürücünün alkol konsantrasyonu hangi seviyede olursa olsun bireysel farklılıklar göstermekle birlikte trafik güvenliği açısından değişen derecelerde risk oluşturabileceği, ancak bu durumun tehlike arz edecek düzeyde olup olmadığı, dolayısıyla sürücünün tesiri altında bulunduğu alkol seviyesinde ... kullanması halinde, güvenli sürüş yeteneğini kaybedip etmediği, bireyin o andaki sürüş ehliyetini belirleyebilecek dikkat, algı, denge, refleks, psikomotor ve nöromotor koordinasyon gibi nörolojik, nistagmus, akomadasyon, görme gibi oftalmolojik ve genel durumunun tespitine yönelik detaylı dahili muayenesine yönelik tıbbi verilerin değerlendirilmesi ile mümkün olabileceği, ancak böyle bir tespit yapılmamış olsa bile bireysel farklılıkları da elimine edebilecek şekilde 100 promilden yüksek olarak saptanan alkol düzeyinin, güvenli sürüş yeteneğini kaybettireceğinin, bilimsel olarak kabulü gerektiği anlaşılmakla;
+İncelenen dosyada; 161 promil alkollü olarak ... kullandığı tespit edilen sanığın, güvenli sürüş yeteneğini kaybettiği ve dolayısıyla atılı suçtan mahkumiyetine karar verilmesi gerektiği halde, beraatine karar verilmesi isabetsiz olup, Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün isteme uygun olarak BOZULMASINA, 26.11.2013 tarihinde oybirliğiyle karar verildi.
