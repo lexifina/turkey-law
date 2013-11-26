@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/17253 E. , 2013/16395 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, eğitim ve öğretim giderlerinden kaynaklanan 16.646,00 TL alacağın sarf tarihinden itibaren işleyecek yasal faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde; davalının Hava Kuvvetleri Komutanlığı emrinde Hv. Uçk. Bkm. Kd. Üçvş. olarak görevli iken mecburi hizmet yükümlülüğünü tamamlamadan Yüksek Askeri Şûra'nın 30.11.2006 tarihli kararı ile re'sen emekliye sevk edildiğini belirterek kalan mecburi hizmet süresinin karşılığı olan 16.646,00 TL eğitim ve öğrenim gideri borcunun sarf tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini istemiş, mahkemece; davanın kısmen kabulüne karar verilmiştir.
+Dava, 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu'ndan kaynaklanan eğitim ve öğretim alacağının tahsili istemine ilişkin olup, taraflar arasındaki uyuşmazlığın 03.06.2012 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan 6318 sayılı Askerlik Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 47. maddesiyle 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu’nun 112. maddesinin birinci fıkrasında yapılan değişiklik ve 09.11.2013 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan Türk Silahlı Kuvvetleri Personelinin Öğrenim, Eğitim Ve Yetiştirme Masraflarının Tespitine Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik'in 1. maddesi ile yapılan düzenleme çerçevesinde değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmek üzere mahkeme hükmünün bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 26.11.2013 gününde oybirliğiyle karar verildi.
