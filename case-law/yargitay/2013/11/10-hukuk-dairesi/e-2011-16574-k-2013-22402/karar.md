@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/16574 E. , 2013/22402 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... Anonim Türk Sigorta Şti. adına Av. ... 2-... aralarındaki dava hakkında ... 9. İş Mahkemesinden verilen 21.09.2011 günlü ve 2011/368-2011/595 sayılı hükmün temyizen incelenmesi davacı avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, Hukuk Usulü Muhakemeleri Kanunun 489. maddesinin yollamada bulunduğu, aynı Kanunun 388. maddesindeki unsurları içerir biçimde yapılmadığı gibi, tebliğ de edilmediği anlaşıldığından, gerekçeli kararın davalılardan ...'e yöntemince tebliğ edilerek, temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanunun geçici 3. maddesi gereğince, gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosya mahalline geri çevrilmelidir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 26.11.2013 gününde oybirliğiyle karar verildi.
