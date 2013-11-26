@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/4776 E. , 2013/26894 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 89/2-b, 62/1, 52/2-4. maddeleri gereğince mahkumiyet.
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sürücü belgesi bulunmayan sanığın, olay günü saat 11:00 sıralarında, tek yönlü, düz ve eğimsiz, 9.80 metre genişliğindeki yolun sol şeridinde, idaresindeki ... ile seyir halinde iken, üç yönlü kavşağa geldiğinde, direksiyon hakimiyetini kaybederek, yolun sağ tarafına yöneldiği 35 m fren sonrası, sağ kaldırıma çıkarak kaldırım üzerindeki 1997 doğumlu ...’e, PTT kutusu ve çöp konteynırına çarpması sonrası, yönü değişen aracı ile 17.90 metre ilerleyerek, durduğu olayda; oluş ve dosya kapsamına, katılanların sanığın çok hızlı olduğuna dair ifadelerine ve katılan ...’in yaralanma derecesine göre, kabul edilebilir hız sınırını aştığı ve tam kusurlu olarak olaya sebebiyet verdiği tespit ve kabul edilen sanık hakkında, bilinçli taksir hükümlerinin uygulanmaması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin yerinde görülmeyen sair itirazlarının reddine, ancak;
+Vücudunda hayat fonksiyonlarını 3. derecede etkileyecek kemik kırığı oluşacak derecede yaralanmış bulunan katılanın aynı zamanda yaşamsal tehlike geçirmiş olmasına karşın, sanık hakkında belirlenen temel cezanın arttırılması sırasında TCK’nın 89/2-e. maddesinin gösterilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının (2.) bendindeki “TCK'nın 89/2-b maddesi” ibarelerinin “ve müşteki yaşamsal tehlike geçirdiğinden TCK’nın 89/2-b-e. maddeleri” ibareleri ile değiştirilmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 26/11/2013 tarihinde oybirliğiyle karar verildi.
