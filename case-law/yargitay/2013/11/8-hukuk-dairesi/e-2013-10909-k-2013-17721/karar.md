@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2013/10909 E. , 2013/17721 K.
+
+"İçtihat Metni"......
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+Borçlu aleyhine..........Hukuk Mahkemesi'nin 2011/170 Esas-2011/528 Karar sayılı ilamına dayanılarak başlatılan takibe karşı, borçlu vekili asıl dava dosyası olan ...... 2013/171 E. sayılı dosyasında .......nolu hesabının vergi hesabı olması nedeniyle ...... sayılı Kanun'un 15/son fıkrası gereğince haczedilemeyeceğini, birleşen 2013/209 E.sayılı dosyada ise aynı hesabın 2942 sayılı Kanun'un Geçici 6.maddesi gereğince haczedilemeyeceğini ileri sürerek anılan hesaptaki haczin kaldırılmasını talep etmiş, Mahkemece iki dosyanın birleştirmesine karar verilmiştir. Mahkemece dayanak ilamın karar tarihinin 27.07.2011, 5999 sayılı Kanun'un yürürlük tarihinin ise 30.06.2010 olması nedeniyle borçlu idarenin mal ve haklarının haczedilemeyeceği gerekçesiyle haczin kaldırılmasına karar verilmiştir. Hüküm alacaklı vekili tarafından temyiz edilmiştir.
+Haczedilmezlik şikayeti İİK'nun 16/1. maddesine göre haczin öğrenildiği günden itibaren 7 günlük süreye tabidir. Asıl dava dosyası olan.........2013/171 E. sayılı dosyasında şikayet tarihi 12.02.2013, birleşen dosyada ise şikayet tarihi 21.02.2013 olup, asıl dosyadaki şikayet ile hacizden haberdar olunduğuna göre birleşen dosyada 21.02.2013 tarihinde yapılan şikayet yönünden 7 günlük süre geçirilmiştir. Öte yandan asıl dosyada vergi hesabı olması nedeniyle hesaptaki paranın 5393 sayılı Kanun'un 15/son fıkrası gereğince haczedilemeyeceğine yönelik şikayet Mahkemece incelenmemiştir.
+O halde birleşen dosyadaki şikayetin süre yönünden reddine karar verilerek, asıl dosyada haczedilmezliği şikayeti incelenerek sonucuna göre bir karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 2
+6.11.2013 tarihinde oybirliğiyle karar verildi.
+...................
