@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/6350 E. , 2013/22400 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Alimünyum San. Tic. Ltd. Şti. aralarındaki dava hakkında ... 2. İş Mahkemesinden verilen 27.10.2011 günlü ve 2010/783-2011/482 sayılı hükmün, temyizen incelenmesi davacı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine hüküm kurulan davalı ... San. Tic. Ltd. Şti.'ye yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesince, Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 26.11.2013 gününde oybirliğiyle karar verildi.
