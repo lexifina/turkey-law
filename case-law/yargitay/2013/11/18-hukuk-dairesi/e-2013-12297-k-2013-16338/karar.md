@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/12297 E. , 2013/16338 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atmaya dayalı olarak 2.291.056,40TL'nın faiziyle birlikte davalıdan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davalı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalı vekili Av.... ile aleyhine temyiz olunan davacı vekili Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanunu'nun değiştirilen Geçici 6. maddesinin 7 ve 10. fıkralarında “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir” ve “Bu fıkra hükmü, bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” hükmü getirildiğinden davacı lehine maktu vekalet ücreti takdir edilmesi ve maktu harca hükmedilmesi gerektiğinin düşünülmemesi doğru değil ise de, bu yanılgıların düzeltilmesi yeniden yargılamayı gerektirmediğinden gerekçeli kararın (2) nolu hüküm fıkrasındaki "156.502,06 TL harçtan peşin alınan 39.125,55 TL harcın mahsubu ile bakiye 117.376,51 TL'nin davalıdan alınmasına" sözleri yerine "21,15 TL maktu karar ve ilam harcının peşin ödenen 39.125,55 TL harçtan mahsubu ile bakiye 39.104,40 TL harcın talep halinde yatırana iadesine" sözleri yazılmak; (3) nolu hüküm fıkrasındaki "takdir olunan 75.915,85 TL vekalet ücreti ile davacı tarafından bu dava sebebiyle sarfedilen 39.125,55 TL peşin harcın tamamı" sözcükleri yerine "1.320,00 TL vekalet ücreti" yazılmak suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, Yargıtay duruşmasında vekille temsil edilen davalı yararına takdir edilen 990,00 TL vekalet ücretinin davacıdan alınarak davalı tarafa verilmesine, aşağıda yazılı fazla alınan temyiz peşin harcının istek halinde temyiz edene iadesine 26.11.2013 gününde oybirliğiyle karar verildi.
