@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/30344 E. , 2013/37473 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Eğirdir İcra Hukuk Mahkemesi
+TARİHİ : 05/06/2013
+NUMARASI : 2013/31-2013/28
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İİK.nun 170/a maddesi gereğince, icra mahkemesi, müddetinde yapılan şikayet ve itiraz dolayısıyla, usulü dairesinde kendisine intikal eden işlerde takibin müstenidi olan kambiyo senedinin bu vasfı haiz olmadığı veya alacaklının kambiyo hukuku mucibince takip hakkına sahip bulunmadığı hususlarını re'sen nazara alarak bu fasla göre yapılan takibi iptal eder. Borçlunun İİK.nun 168.maddesinde yazılı yasal 5 günlük sürede borca yada imzaya itiraz etmesi veya zamanaşımı itirazında bulunması durumunda, takip konusu belgenin kambiyo senedi vasfını haiz olmadığının veya alacaklının kambiyo senetlerine özgü yol ile takip hakkının bulunmadığının tespit edilmesi halinde, diğer itiraz nedenleri incelenmeksizin İİK.nun 170/a maddesi uyarınca re'sen takibin iptaline karar verilmesi gerekir.
+Borçlu, icra mahkemesine başvuru dilekçesinde, alacaklı tarafından hakkında Eğirdir İcra Dairesi'nin 2010/552 sayılı dosyasından kambiyo senetlerine mahsus takip yapıldığını, ödeme emrinin yurt dışı adresine gönderilerek kesinleştirildiğini, takibe konu senet üzerinde idari birimin belirtilmediğini bu nedenle kambiyo senedi olarak nitelendirilemeyeceğini ileri sürmüş, mahkemece şikayet konusu edilmeyen aynı icra dairesinin 2010/553 sayılı dosyası üzerinden inceleme yapılarak dosya üzerinden karar verildiği anlaşılmıştır.
+İcra mahkemesince, borçlunun şikayet konusu ettiği Eğirdir İcra Dairesi'nin 2010/552 sayılı dosyası incelenip ve senedin kambiyo vasfında olmadığına yönelik şikayetin İİK.nun 168. maddesinde yazılı 5 günlük sürede olup olmadığı değerlendirilerek oluşacak sonuca göre karar verilmesi gerekirken, eksik inceleme ile şikayet konusu edilmeyen yanlış dosya üzerinden hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26/11/2013 gününde oybirliğiyle karar verildi.
