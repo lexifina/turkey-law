@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2012/6666 E. , 2013/20287 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmiş ve isteğin kanuni süresinde olduğu anlaşılmış ise de hüküm altına alınan ve temyize konu davanın değerinin kanunda mürafaa için öngörülen 15.620,00 TL'yi geçmediği anlaşıldığından duruşma isteminin reddine, dosyanın evrak üzerinde incelenmesine karar verildi. Gereği görüşüldü;
+
+Dava, haksız fiilden kaynaklanan maddi tazminat alacağının tahsili istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine, özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere davalılardan ... İlet.Hiz. A.Ş ile diğer davalı ... A.Ş. arasında imzalanan sözleşmede iş sahibinin yükleniciye emir ve talimat verme yapılan işi kontrol ve denetleme yetkisinin tanınmış bulunmasına göre davalı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 101,26 TL harcın temyiz eden davalılardan ... İlet.Hiz.A.Ş.(Tellcom İlet.Hiz.A.Ş.)'den alınmasına, 26.11.2013 gününde oybirliğiyle karar verildi.
