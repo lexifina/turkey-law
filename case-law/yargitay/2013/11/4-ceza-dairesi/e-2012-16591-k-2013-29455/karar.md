@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2012/16591 E. , 2013/29455 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Düşme
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede;
+İddianamede, sanıkların olay günü mağduru, “bir daha kapıya gelme, geldiğin zaman en büyük düşmanım sen olursun” şeklindeki sözlerle tehdit ettiklerinin belirtilmesi karşısında, sanıklara yüklenen eylemin TCK'nın 106/2-c maddesinde düzenlenen “birden fazla kişi tarafından birlikte tehdit” suçunu oluşturup oluşturmayacağına ilişkin kanıtları değerlendirilme ve suçu niteleme görevinin üst dereceli asliye ceza mahkemesine ait olduğu gözetilerek, 5235 sayılı Kanunun 11. ve CMK'nın 4. maddeleri gereğince görevsizlik kararı verilmesi gerekirken, yargılamaya devamla hükümler kurulması,
+Kanuna aykırı ve O Yer Cumhuriyet Savcısının temyiz nedenleri yerinde görüldüğünden tebliğnamedeki onama düşüncesinin reddiyle HÜKÜMLERİN başkaca yönleri incelenmeksizin BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 26/11/2013 tarihinde oybirliğiyle karar verildi.
