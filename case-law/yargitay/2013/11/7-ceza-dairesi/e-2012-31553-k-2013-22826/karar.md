@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2012/31553 E. , 2013/22826 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı yasaya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Katılan vekilinin sanık ... hakkında kurulan hükme yönelik temyizi üzerine yapılan incelemede;
+Hüküm tarihinde yürürlükte bulunan 5560 sayılı Yasa ile değişik 5271 sayılı CMK'nın 231/12 madde fıkrası uyarınca, hükmün açıklanmasının geri bırakılması kararlarına karşı itiraz yasa yoluna başvurulması mümkün olup, kararın temyizi olanaklı bulunmadığından ve hükmün açıklanmasının geri bırakılması kararları dava konusu eşyanın müsaderesi ya da iadesi kararlarını da kapsayacağından katılan vekilinin temyiz dilekçesi itiraz mahiyetinde kabul edilmesi gerekmekte ise de; itiraz mercii olan Hatay 1. Ağır Ceza Mahkemesi tarafından itiraz konusunda da karar verildiği görülmekle dosyanın incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+II- Katılan vekilinin nakil aracının iadesi kararına yönelik temyizi ile sanık ...'in temyizine gelince;
+Sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına dair gerekçe yasal ve yerinde değil ise de, 5271 sayılı CMK.nun 231/6 maddesinin c bendinde yazılı; "suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi" koşulunun bulunmaması halinde sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği gözetildiğinde, sanığın zararı gidermediği anlaşıldığından mahkemece 5271 sayılı CMK 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmaması sonuç itibariyle doğru olmakla bu husus bozma sebebi yapılmamıştır.
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan, delillere, gösterilen gerekçeye ve takdire göre sanık ... ve katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.11.2013 günü oyçokluğuyla karar verildi.
+KARŞI OY
+Gümrükler Genel Müdürlüğü'nün 18157 sayı ve 22.07.2008 tarihli yazısı ile eşyanın müsaderesinin mümkün olmaması halinde gümrüklenmiş değer ya da kaim değeri eşit tutarda zararın sanıktan tahsili ile kamu zararının karşılanacağı benzer dosyalarda bildirilmiş olması nedeniyle mevcut davada da suç eşyasına el konulmuş ve zoralımına karar verilmiş olmasına göre zoralım nedeniyle idarenin zararı olmamasına rağmen "zararın giderilmediği" gerekçesiyle ayrıca CMK 231/9.fıkraya göre tazminatın denetim süresince de giderilmesi mümkün olduğundan CMK 231.maddenin uygulanmaması usul ve yasaya aykırı olup hükmün bozulması yerine izah edilen nedenlerle çoğunluğun onama kararına katılmıyorum.
