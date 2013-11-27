@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/21433 E. , 2013/17794 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Zamanaşımı nedeniyle ortadan kaldırılmasına ilişkin
+
+16.06.2009 günlü iddianame ile, sanıkların yetkilisi ve sahibi oldukları firma adına 21.01.2002, 23.01.2002, 31.01.2002, 11.09.2002, 19,09,2002, 19.09.2002 ve 11.10.2002 tarihli serbest dolaşıma giriş beyannamelerinin sahte olarak düzenlendiği iddiasıyla sanıkların "resmi belgede sahtecilik" suçundan cezalandırılmaları talebiyle kamu davasının açıldığı, sanıklara yüklenen suçun sübutu halinde suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 342/1. maddesindeki ceza miktarına göre aynı Kanunun 102/3 ve 104/2. maddelerindeki, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK.nun 204//1. maddesindeki ceza miktarına göre ise aynı Kanunun 66/1-e ve 67/4. maddelerindeki zamanaşımı sürelerine tabi olduğu ve kesici işlemler nedeniyle her iki Kanun’daki zamanaşımı sürelerinin gerçekleşmediği gözetilmeden, yargılamaya devamla delillerin toplanması ve sonucuna göre karar verilmesi yerine, ceza miktarı yönünden 5237 sayılı TCK.nun, zamanaşımının hesaplanması yönünden ise 765 sayılı TCK.nun esas alınması suretiyle karma uygulama yapılarak yazılı şekilde kamu davalarının düşürülmesine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 27.11.2013 gününde oybirliğiyle karar verildi.
