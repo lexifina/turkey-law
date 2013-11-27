@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/14079 E. , 2013/12279 K.
+
+"İçtihat Metni"
+Kumar oynanması için yer ve imkân sağlama suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Denizli 1. Sulh Ceza Mahkemesinden verilen 17.06.2010 gün ve 2007/1077 Esas, 2010/484 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Kasıtlı bir suçtan sanık hakkında hapis cezası verildiği halde TCK.nın 53/1. maddesinin uygulanmaması, Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 03.06.2008 gün ve 2008/5-56 Esas, 2008/156 Karar sayılı ilamında açıklandığı üzere 53. madde de belirtilen hak yoksunluklarının, mahkûmiyetin kanuni sonucu olması nedeniyle infaz aşamasında nazara alınması gerekeceğinden bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 27.11.2013 tarihinde oybirliğiyle karar verildi.
