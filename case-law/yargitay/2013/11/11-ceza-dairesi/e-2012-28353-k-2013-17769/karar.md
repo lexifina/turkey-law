@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/28353 E. , 2013/17769 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : TCK'nun 203/1, 43/1, 62, 52/1. maddeleri gereğince 6.760 TL adli para cezası ve taksitlendirme,
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin, bir sebebe dayanmayan temyiz itirazlarının reddine, ancak;
+1-Dosya kapsamından sanık hakkında aynı işyeriyle ilgili olarak mühür bozmak suçundan açılmış olan bir kısım davaların birleştirilmesine karar verilerek yargılamanın yapıldığı anlaşılmış ise de; UYAP üzerinde yapılan kontrolde sanığın 22.07.2008 tarihinde mühür bozma suçunu işlediği iddiasıyla ilgili olarak sanık hakkında mahkemenin 2009/6 Esas sayısında kayıtlı bir davanın da açıldığı belirlenmekle; bu dosya getirtilip incelenerek özetinin duruşma tutanağına geçirilmesi, mümkün olması durumunda dosyaların birleştirilmesi, aksi halde bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikali sağlanarak, suçun teselsül edip etmediği, suç çokluğu bulunup bulunmadığı araştırılarak, sonucuna göre sanığın hukuki durumunun takdiri gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde karar verilmesi,
+2-Hükmün I numaralı bendinde, suçun dört ayrı tarihte zincirleme işlendiğinden bahisle yasal ve yeterli gerekçe gösterilmeden cezanın azami oranda artırılmasına hükmolunması ve kabule göre de; TCK.nun 52/1. maddesinin uygulanması esnasında hesap hatası sonucu adli para cezasının 10.500 lira yerine, 10.050 lira olarak eksik tayini,
+3-Sanık hakkında Marmaris 2. Asliye Ceza Mahkemesinin 2008/373 Esas, 2009/101 Karar sayılı mühür bozmak suçundan hükmün açıklanmasının geri bırakılmasına dair kararın hüküm niteliğinde olmadığı gözetilmeden söz konusu karardaki adli para cezasının hükmolunan sonuç adli para cezasından indirilmesine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ceza miktarı itibariyle sanığın kazanılmış hakkının saklı tutulmasına, 27.11.2013 gününde oybirliğiyle karar verildi.
