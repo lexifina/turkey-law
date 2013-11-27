@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2012/31547 E. , 2013/22818 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne, müsadereye ve iadeye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizce de benimsenen Y.C.G.K`nun 18.09.2012 tarih ve 2012/168-1776 sayılı kararına göre hükmün açıklanmasının geri bırakılması hususunun kısa süreli hapis cezasının seçenek tedbire çevrilmesinden önce resen değerlendirilmesi gerektiği gözetilmeden sanık hakkında hapis cezasının seçenek yaptırımlardan para cezasına çevrildiği ve "seçenek para cezasına hükmolunduğundan sanık hakkında takdiren hükmün açıklanmasının geri bırakılmasına yer olmadığına " denilmek suretiyle yasal ve yeterli gerekçe gösterilmeden karar verilmiş olduğu anlaşılmış ise de, sanığın adli sicil kaydının bulunması nedeniyle hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği gözetilerek bu husus bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre sanığın ve katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.11.2013 günü oybirliğiyle karar verildi.
+
+.
