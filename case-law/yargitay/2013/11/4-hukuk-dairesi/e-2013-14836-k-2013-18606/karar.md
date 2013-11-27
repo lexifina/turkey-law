@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/14836 E. , 2013/18606 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki haksız fiil nedeniyle maddi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 24/04/2013 gün ve 2013/5341-2013/7649 sayılı ilamıyla dilekçenin reddine karar verilmiştir. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiil nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Mahkemece, görevsizlik kararı verilmiş, hükmün davalı tarafından temyizi üzerine Dairemizce; işbölümüne dair kararın tek başına temyizi kabil nitelikte bulunmadığı gerekçesi ile temyiz dilekçesinin reddine karar verilmiştir. Davalı kararın düzeltilmesini talep etmiştir.
+01/07/2012 tarihinde yürürlüğe giren 6102 sayılı Türk Ticaret Kanunu'nun 4/1 maddesine göre; her iki tarafın ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ticari dava sayılır. Aynı Kanunun 5. maddesinde ise; aksine hüküm bulunmadıkça dava olunan şeyin değerine bakılmaksızın Asliye Ticaret Mahkemelerinin tüm ticari davalara bakmakla görevli olduğu, Asliye Ticaret Mahkemesi ile Asliye Hukuk Mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişki görev ilişkisi olup bu durumda göreve ilişkin usul hükümlerinin uygulanacağı düzenlendiğinden, davalının karar düzeltme isteminin kabulü ile Dairemizin 24/04/2013 tarih, 2013/5341-2013/7649 sayılı, dilekçenin reddine ilişkin kararı kaldırılarak temyiz incelemesine geçildi.
+Dosya kapsamından Mahkemece görevsizlik kararı verilmesi doğru ise de, aynı zamanda yetkisizlik kararı da verildiği anlaşılmaktadır. Görevsizlik kararı verilerek, yetki hususunun görevli mahkemeye bırakılması gerekirken, yetkisizlik kararı da verilmiş olması usul ve yasaya uygun bulunmamış, kararın bozulması gerekmiştir.
+SONUÇ: Davalının karar düzeltme talebinin kabulü ile, Dairemizin 24/04/2013 tarih, 2013/5341-2013/7649 sayılı kararının kaldırılarak, hükmün yukarıda gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 27/11/2013 gününde oybirliğiyle karar verildi.
