@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/29576 E. , 2013/27129 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Finike Devlet Hastahanesi'ne tedavisini yaptırmak amacıyla hafif yaralı olarak gelen ve 239 promil alkollü olduğu tespit edilen sanığın görevli doktorlara kaza yaptığını söylemesi üzerine doktorların durumu polise haber verdiği, 20.10.2011 tarihli tutanak içeriğinde sanığın bir araca otostop yaparak bindiğini, bu aracın bariyerlere çarparak kaza yaptığını, kendisinin bu kazadan dolayı hafif şekilde yaralandığını beyan etmesi üzerine olay yerine trafik ekibi gönderildiği, belirttiği yerde herhangi bir kaza iz ve emaresi bulunamaması üzerine tutulan tutunakta sanığın ceza kesilmesinden dolayı korktuğu için böyle söylediğini aslında evinin önünde çalışmayan arabasını iterken aracın hızlanması sonucu açık kapının kendisine çarpmasıyla yaralandığını beyan ettiğinin yazılı olduğu, sanığın soruşturma aşamasında verdiği ifadesinin tutanak içeriyle örtüştüğü, sanığın mahkemede ise adını hatırlamadığı bir arkadaşının aracı sürdüğünü ve kaza yaptığını belirttiği, sanığın alkollü halde ... kullandığının sabit olmadığı yönündeki mahkemenin kabülünde isabetsizlik bulunmadığından bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılama sonunda sanığın suçu işlediğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, mahalli Cumhuriyet savcısının sanığın alkollü ... kullandığına ve sair yönlere ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme aykırı olarak ONANMASINA, 27.11.2013 tarihinde oybirliğiyle karar verildi.
