@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2013/13975 E. , 2013/18950 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki ipoteğin fekki - menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili; müvekkillerince davadışı ...'na verilen vekaletnameler kapsamında müvekkilleri adına tapuda kayıtlı taşınmazlar üzerinde müvekkillerinin kendi borçlarının teminatını oluşturmak amacıyla ipotek verme yetkisi tanındığı halde davadışı vekil ...'nun vekalet yetkisi dışına çıkararak kendi adına asaleten müvekkillerini de kefil göstermek suretiyle davalı bankayla kredi sözleşmeleri akdettiğini ve ayrıca kendi borcunun teminatına yönelik müvekkillerine ait taşınmazlar üzerinde davalı banka lehine ipotek tesis ettirdiğini, sonrasında ise borcunun ödenmemesi üzerine davalı yanca müvekkilleri aleyhine ipoteğin paraya çevrilmesi yoluyla takibe girişildiğini belirterek, ipotek işleminin geçersiz olduğunun tespitiyle, fekkine, bu ipotekten kredi sözleşmelerinden ve icra takibinden dolayı müvekkillerinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili; davacılarca davadışı ...'na verilen vekaletname içeriğinin sadece davacılar yararına ipotek tesis etme yetkisi içermeyip genel bir yetki barındırdığını ve davacıların müvekkilince gönderilen ihtarname ve girişilen takibe itiraz etmeyerek yapılan işlemlere icazet verdiklerini bildirmek suretiyle davanın reddini savunmuştur.
+Mahkemece; davacılar tarafından dosyaya delil olarak sunulan vekaletnamelerin içeriğine göre davacıların kendi lehlerine ipotek verilmesi yönünde dava dışı ...'na yetki verdikleri saptanmış olup, anılan vekaletnamelerin davadışı vekile kullandığı kredilere karşılık kendi adına ipotek tesis etme yetkisi içermediğinin belirlendiği gerekçesiyle davanın kabulüne, ilgili tapu kayıtları üzerindeki ipoteklerin davacıların hissesi yönünden fekkine, ipotekten ve takip dosyasından dolayı davacıların davalıya borçlu bulunmadığının tespitine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 27.11.2013 gününde oybirliğiyle karar verildi.
