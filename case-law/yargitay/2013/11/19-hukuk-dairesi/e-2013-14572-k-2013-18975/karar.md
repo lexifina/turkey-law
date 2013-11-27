@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2013/14572 E. , 2013/18975 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, taraflar arasında ticari ilişki bulunduğunu, müvekkili şirket tarafından yanlar arasındaki sipariş sözleşmeleri uyarınca malın davalıya teslim edildiğini, kutu bedelleri ile ilgili faturalar tanzim edilerek davalı şirkete gönderildiğini, davalının bu faturalara itiraz etmediği gibi fatura karşılığı kısmi ödemede bulunduğunu, cari hesaptan kaynaklı bakiye 52.703,74 TL alacağın tahsili için başlatılan icra takibinin yetkiye ve borca itiraz sonucu durduğunu ileri sürerek itirazının iptali ile takibin devamına ve %40 oranında icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, icra takibinin yetkiye ve borca itiraz nedeniyle durduğunu, dava konusu icra takip dosyasında ödeme emrinin icra mahkemesince iptal edildiğini, iptal edilen ödeme emrinin bu kez usulsüz olarak tebliğ edildiğini, tebligatın usule aykırı olup, geçersiz olduğuna yönelik itirazın süresi içinde borca ve yetkiye itiraz ile birlikte yapıldığını, bu haliyle davanın itirazın iptali davası olmayıp ancak alacak davası olabileceğini, müvekkili aleyhine icra inkar tazminatına hükmedilemeyeceğini belirterek davanın reddine karar verilmesini istemiştir.
+Mahkemece toplanan deliller ve alınan bilirkişi raporları doğrultusunda, yanlar arasındaki sipariş sözleşmelerinde ... Mahkemeleri ve İcra Dairelerinin yetkili kılındığı, öte yandan takip para alacağına ilişkin olup, 1086 Sayılı HUMK.nun 10 ve 818 sayılı BK.nun 73 maddesi gereğince davalının icra dairesinin yetkisine yönelik itirazının yerinde görülmediği, davacının davalıdan cari hesaptan kaynaklı bakiye 52.703,74 TL tutarında alacağının bulunduğu, davalının ödemeyi ispat edemediği gerekçesiyle davanın kabulüne itirazın iptali ile takibin devamına ve % 40'ı oranında icra inkar tazminatına karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 27.11.2013 gününde oybirliğiyle karar verildi.
