@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2013/22147 E. , 2013/17774 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Resmi belgede sahtecilik suçunun cezası, 765 sayılı TCK'nun 342/1. maddesinde 2 yıldan 8 yıla kadar hapis, 5237 sayılı TCK’nun 204/1. maddesinde ise 2 yıldan 5 yıla kadar hapis olmasına rağmen, temel cezanın alt sınırdan tayini halinde, 5237 sayılı TCK’nun 53. maddesinde düzenlenen ve hapis cezasına mahkumiyetinin kanuni sonucu olarak uygulanan güvenlik tedbirlerinin 765 sayılı Kanunda bulunmaması nedeniyle lehe olduğu gözetilmeden, üst sınırına göre 5237 sayılı TCK’nun lehe olduğu kabulüyle yazılı şekilde hüküm kurulması,
+Yasaya aykırı görülmekle, hükmün bu sebepten 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesinde verilen yetkiye dayanılarak karar verilmesi mümkün olduğundan, hüküm fıkrasından “5237 sayılı TCK'nun 204/1. maddesi", ibaresi çıkartılıp yerine “765 sayılı TCK’nun 342/1. maddesi” ibaresi, “5237 sayılı TCK'nun 62. maddesi" ibaresi çıkartılıp yerine “765 sayılı TCK'nun 59. maddesi" “5237 sayılı TCK 51. maddesi” ibaresi çıkarılıp yerine “647 sayılı Yasanın 6. maddesi” ibaresi eklenmek, 5237 sayılı TCK’nun 53. maddesinin uygulanmasına ilişkin bölüm tümden çıkarılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.11.2013 gününde oybirliğiyle karar verildi.
