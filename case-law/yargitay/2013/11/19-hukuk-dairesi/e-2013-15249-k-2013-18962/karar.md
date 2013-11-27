@@ -1,0 +1,14 @@
+19. Hukuk Dairesi 2013/15249 E. , 2013/18962 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalılardan ... vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacılar vekili, davalılardan ...'in müvekkillerinin kardeşi olup miras bırakanları ...'e bu davalı tarafından ağır hasta olduğu bir süreçte iradesi fesada uğratılarak boş bir bononun keşide ettirildiğini, keşidecinin vefatı sonrasında lehdar kısmına öteki davalı ...'un adı yazılmak suretiyle anılan davalı tarafından bonoya dayalı olarak müvekkilleri aleyhine takibe girişildiğini oysa murislerinin lehdar davalıyla ilişkisi de olmadığını belirterek takibe konu 97.000,00 TL tutarlı bonodan dolayı müvekkillerinin davalılara borçlu bulunmadığının tespitiyle %40 oranındaki tazminatın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı ... davaya konu senetle bir ilgisi bulunmadığı gibi diğer davalıyı da tanımadığından bahisle davanın reddini savunmuştur.
+Diğer davalı vekili de davacı iddialarının doğru olmadığını bildirerek davanın reddini istemiştir.
+Mahkemece; yargılama sırasında davacılarca bonodaki keşideci imzasının murisleri ...'e ait olup olmadığının bilinmediğinin söylenmesi üzerine yaptırılan bilirkişi incelemesi neticesinde imzanın murise ait olmadığının saptandığı gibi öte yandan bono üzerinde davalılardan ...'in bir katılımının bulunmadığı gerekçesiyle davalı ... yönünden davanın husumet yokluğundan reddine, diğer davalı lehdar ... bakımından davanın kabulüne, davacıların takibe konu bonodan dolayı bu davalıya borçlu olmadıklarının tespitine, senet bedelinin %40'ı oranındaki tazminatın anılan davalıdan tahsiline karar verilmiş, hüküm davalı ... vekilince temyiz edilmiştir.
+Davaya konu edilen 97.00,00 TL tutarlı bonoyu keşide eden muris ...'in mirasçıları arasında davacıların ve davalılardan ...'in yanı sıra dava dışı ...'ın da bulunduğu dosya arasındaki veraset ilamından anlaşılmaktadır. Keşideci muris ...'in vefatı üzerine terekesi iştirak halinde olduğundan mirasçıları arasında zorunlu dava arkadaşlığı bulunmaktadır. Bu durumda mahkemece davada taraf teşkilinin sağlanması için tüm mirasçıların davaya katılımının sağlanması ya da terekeye temsilci tayin ettirilerek temsilci vasıtasıyla yargılamaya devam edilmesi gerektiği gözetilmeksizin yargılamaya devam olunarak yazılı şekilde hüküm tesisinde isabet görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı ... yararına BOZULMASINA, bozma biçimine göre öteki temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin harcın istek halinde iadesine, 27.11.2013 gününde oybirliğiyle karar verildi.
