@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/5834 E. , 2013/27031 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1-2-b, 22/3, 52/2-4, 53/6. maddeleri uyarıncamahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle,dosya incelenerek gereği düşünüldü:
+Dosya kapsamı ve dosya arasına getirilen Çavdır Sulh Ceza Mahkemesi'nin 2011/150-2012/32 E.-K. sayılı dosyası incelendiğinde, sanığın idaresindeki araçla iki yönlü kullanıma açık eğim ve viraj olmayan asfalt yolda ilerlerken direksiyon hakimiyetini kaybederek yol üzerinde 30 metre lastik izi bırakacak şekilde yolun solundan çıkarak devrilmesiyle mağdurların yaralanması şeklinde gerçekleşen eylem sonrasında, ...'un uzaktan akrabası olan sanığın abisi ...'in kendisini arayarak kardeşi olan sanığın kaza yaptığını, sarhoş olduğu için uzaklaştırdığını, kaskodan para alabilmek için suçu üstlenmesini rica ettiği yönündeki 17.09.2011 tarihli beyanı, yine olay yerine giderken yol ayrımında yaralı olan sanığın çocuklarını hastaneye götüren 112 acil servis ekipi ile karşılaşan jandarma görevlilerinin çocukların yanında üzülen sanığın hareketlerinden ve üzerinden alkol kokusunun gelmesi üzerine alkollü olduğunu düşünerek kendisine kazayı yapıp yapmadığı sorulduğunda sanıktan bir cevap alınamadığı yönündeki 17.09.2011 tarihli TUTANAKTIR başlıklı belge, kazanın oluş şekli ve tüm dosya kapsamı bir arada değerlendirildiğinde sanığın eyleminde bilinçli taksirin unsurlarının oluştuğu kabul edilmekle tebliğnamdeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusura ve eksik incelemeye ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 27.11.2013 tarihinde oybirliği ile karar verildi.
