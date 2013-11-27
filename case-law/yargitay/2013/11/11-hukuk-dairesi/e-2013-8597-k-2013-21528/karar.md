@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/8597 E. , 2013/21528 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 2. Asliye Ticaret Mahkemesi’nce verilen 28.06.2012 tarih ve 2011/659-2012/332 sayılı kararın Yargıtayca incelenmesi davalı ... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkilinin %51, davalılardan ...'nın %49 hissesine sahip olduğu davalı GT İnş. Müh. Mim. Taah. Turz. Paz. San. Tic. Ltd. Şti.'nin yönetiminde ortaklar arasında uzun süredir anlaşmazlık bulunduğunu, bu durumun şirketin sağlıklı olarak faaliyetini sürdürmesine engel olduğunu iddia ederek şirketin fesih ve tasfiyesini istemiştir.
+Davalılardan ... vekili; iki ortaklı olan şirkette ortaklar arasındaki anlaşmazlık nedeniyle şirketin kuruluş amacına uygun olarak faaliyette bulunamadığını, şirketin fesih ve tasfiyesini kendilerinin de talep ettiğini belirtmiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, iki ortaklı olan davalı limited şirkette ortaklar arasında çıkan uyuşmazlığın şirketin ana sözleşmeye uygun faaliyetlerini yerine getirmesine engel olacak boyutta olduğu, şirketin uzun süredir bu nedenle herhangi bir faaliyette bulunamadığı, ücret almadan tasfiye memuru olacağını belirten ...'ın tasfiye memuru olarak atandığı gerekçesiyle davanın kabulüne GT İnşaat Mühendislik Mimarlık Taah. Turz. Paz. San. Tic. Ltd. Şti.'nin fesih ve tasfiyesine, tasfiye memuru olarak ...'ın atanmasına karar verilmiştir.
+Kararı davalılardan ... vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ... vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,15 TL temyiz ilam harcının temyiz eden davalı ...'dan alınmasına, 27.11.2013 tarihinde oybirliğiyle karar verildi.
