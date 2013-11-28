@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2013/1222 E. , 2013/22920 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Mahkemece "hükmün açıklanmasının geri bırakılması kararı verilebilmesi için sanığın daha önceden kasıtlı bir suçtan mahkum olmaması gerekip bu şart oluşmadığından hükmün açıklanmasının geri bırakılmasına yer olmadığına" şeklinde gerekçe gösterilmiş ise de,sanığın adli sicil kaydında mahkumiyete esas teşkil eden hükümlülüğünün olmadığı ancak önceki eylemi nedeniyle hükmün açıklanmasının geri bırakılmasına dair kararın bulunduğu, bu kararın kasıtlı bir suçtan mahkumiyet anlamında olmadığından hükmün açıklanmasının geri bırakılmasının yeniden değerlendirilmesine engel teşkil etmediği ve sanığın 06/12/2010 tarihli savunmasında hükmün açıklanmasının geriye bırakılması müessesinden yararlanmak istediğini de beyan ettiği nazara alınarak, eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplamı olan 977 TL’nin kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. madde fıkrası da gözetilerek bir karar verilmesi gerekirken,adli sicil kaydındaki hükmün açıklanmasının geri bırakılması kararının varlığından bahisle ve başka bir gerekçe de gösterilmeden hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 28.11.2013 günü oybirliğiyle karar verildi.
