@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/7332 E. , 2013/22668 K.
+
+"İçtihat Metni" ... adına ... ile 1-... adına Av. ... 2- ... Sig. A.Ş adına Av. Bülent Keskin aralarındaki dava hakkında ... 1. İş Mahkemesinden verilen 17.12.2012 günlü ve 2011/214 E. 2012/769 K. sayılı hükmün, davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Sigortalının, 01.10.20102 tarihinde sürekli iş göremezlik kontrol muayene kaydı bulunduğu anlaşılmakla, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, siğortalının sürekli iş göremezlik oranının kesinleşip kesinleşmediği, kurumdan araştırılıp, kesinleşmiş sürekli iş göremezlik belgesinin Kurumdan celbiyle eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 28.11.2013 gününde oybirliğiyle karar verildi.
