@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/671 E. , 2013/12400 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...’in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Bergama Asliye Ceza Mahkemesinden verilen 20.01.2010 gün ve 2007/476 Esas, 2010/30 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurenin cebir, tehdit veya hile kullanılmaksızın sanığın evine gitmesi, sanığın mağdureye yönelik hukuka aykırı herhangi bir eyleminin bulunmaması ve soruşturmanın mağdurenin annesi olan müşteki ...'in ihbarı üzerine başladığının anlaşılması karşısında kişiyi hürriyetinden yoksun kılma suçunun unsurlarının oluşmadığı, iddianamedeki anlatım ve mağdurenin beyanlarına göre eylemin TCK.nın 234/3. maddesine belirtilen çocuğun kaçırılması ve alıkonulması suçunu oluşturduğu gözetilmeksizin yazılı şekilde sanığın TCK.nın 109/1-3f maddeleri uyarınca mahkûmiyetine karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 28.11.2013 tarihinde oybirliğiyle karar verildi.
