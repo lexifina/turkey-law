@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2012/11487 E. , 2013/11458 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, belgede sahtecilik
+HÜKÜM : Beraet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+20/03/2009 tarihli celsede sanıktan şikayetçi olduklarını, 28/09/2011 tarihli celsede de cezalandırılmasını istediklerini beyan eden müşteki dernek vekiline CMK'nın 238/2. maddesi gereğince davaya katılmak isteyip istemedikleri sorulmamışsa da, müşteki vekilinin aşamalardaki söz konusu beyanları ile yazılı taleplerini içeren dilekçeleri katılma talebi niteliğinde olduğundan CMK'nın 237/2 ve 260/1. maddeleri uyarınca müşteki vekilinin katılma talebinin kabulü ile yapılan inceleme sonunda gereği düşünüldü:
+Dosyada mevcut Emniyet Genel Müdürlüğü Kriminal Polis Laboratuvarları Dairesi Başkanlığınca düzenlenen 15/09/2006 tarih BLG-2006/5538 sayılı rapor ile grafoloji uzmanı tarafından düzenlenen 23/09/2011 tarihli rapor içerikleri karşısında tebliğnamede yer alan yeniden imza incelemesi yaptırılması gerektiğine dair bozma isteyen düşünceye iştirak edilmemiştir.
+Kamu yararına dernek sıfatı taşımayan Ümraniye Verem Savaş Derneğine ait 15/02/2006 tarih 020550 ve 08/03/2006 tarih 022198 sayılı makbuzların asılları üzerindeki miktar ile dipkoçanlarındaki miktarların farklı olduğu, dosyada mevcut her iki rapora göre makbuzlardaki imzaların karakteristik özellikleri nedeniyle sanığın eli ürünü olup olmadığı tam olarak saptanamamış ise de yazıların sanığın eli ürünü olduğunun anlaşılması, olayın oluş şekli ve hayatın olağan akışına göre derneğe ait dispanserde sigortalı işçi olarak çalışan, bağış alma, makbuz kesme yetkisi ve imzaları üçüncü kişilere attırma imkanı bulunan sanığın hukuken sorumlu tutulması gerektiği anlaşılmakla, 5253 sayılı Dernekler Kanununun 32/f maddesi hükmü uyarınca zincirleme güveni kötüye kullanma ve özel belgede sahtecilik suçlarının tüm unsurlarıyla oluştuğu gözetilmeden, oluşa ve dosya kapsamına uygun düşmeyen gerekçelerle yazılı şekilde beraet kararları verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 28/11/2013 tarihinde oybirliğiyle karar verildi.
