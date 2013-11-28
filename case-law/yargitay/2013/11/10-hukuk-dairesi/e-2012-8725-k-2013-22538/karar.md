@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/8725 E. , 2013/22538 K.
+
+"İçtihat Metni"... adına Av.... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... İş Mahkemesi’nden verilen 03.01.2012 gün ve 2011/244-2012/1 sayılı hükmün temyiz yolu ile incelenmesi davacı avukatı tarafından istenilmesi üzerine dosya incelendi, gereği düşünüldü :
+Yargılama aşamasında yaşamını yitiren davacının yasal mirasçıları belirlenerek yokluklarında verilen kararın, anılan mirasçılara yöntemince tebliğ edilip temyiz süresi geçtikten ve gerektiğinde 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 28.11.2013 gününde oybirliğiyle karar verildi.
