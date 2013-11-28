@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/21488 E. , 2013/22706 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ...'a vesayeten ...'ın aralarındaki dava hakkında ... 2 .İş Mahkemesi’nce verilen 18.9.2012 günlü ve 2012/5 Esas ve 2012/97 Karar sayılı hükmün, Mahkemesince Dairemize gönderilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Kasten öldürülen sigortalının hak sahiplerine bağlanan aylık ve cenaze gideri nedeniyle uğranılan Kurum zararının tahsili istemine ilişkin olan davada, Mahkemesince davanın kabulüne karar verilmiş olup, bu kararın davalı tarafından temyizi üzerine Dairemizin 12.6.2013 tarih ve 2012/21438 Esas ve 2013/13256 Karar sayılı geri çevirme kararı ile eksik yatırılan temyiz karar ilam harcının tamamlatılması istenilmişti.Geri çevirme sonrası, davalının eksik harcı muhtıra tebliğine rağmen tamamlamadığı görülerek temyiz talebinin reddine dair ek karar verildiği, ek kararın davalıya yöntemince tebliğ edilmesine rağmen, temyiz edilmediği anlaşılmaktadır.
+Ek Karar aleyhine temyiz bulunmadığından dosyanın temyiz incelemesi yapılmaksızın mahalline İADESİNE, 28.11.2013 gününde oybirliği ile karar verildi.
