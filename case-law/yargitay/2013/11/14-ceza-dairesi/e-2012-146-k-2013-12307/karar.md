@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2012/146 E. , 2013/12307 K.
+
+"İçtihat Metni"
+Hürriyeti tahdit suçundan sanık ... ile bu suç ve 6136 sayılı Kanuna muhalefet suçundan sanık ...'un bozma üzerine yapılan yargılamaları sonunda; sanık ...'in 6136 sayılı Kanuna muhalefet ve kişiyi hürriyetinden yoksun kılma suçlarından, sanık ...'in kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair Diyarbakır 3. Ağır Ceza Mahkemesinden verilen 27.10.2009 gün ve 2009/385 Esas, 2009/357 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükmün temyiz incelemesinde;
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Sanık ... hakkında kişiyi hürriyetinden yoksun kılma ve 6136 sayılı Kanuna muhalefet suçlarından kurulan hükümlerinin temyiz incelemesine gelince;
+Sanığın, Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla alınıp dosyaya eklenen nüfus kayıt örneğinden, hükümden sonra 26.07.2010 tarihinde öldüğü anlaşılmakla, mahallinde sanığın gerçekten ölüp ölmediği araştırıldıktan sonra 5237 sayılı TCK.nın 64/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca mahkemesince bir karar verilmesi lüzumu;
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 28.11.2013 tarihinde oybirliğiyle karar verildi.
