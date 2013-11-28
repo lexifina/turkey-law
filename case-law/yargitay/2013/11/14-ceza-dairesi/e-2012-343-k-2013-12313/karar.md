@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/343 E. , 2013/12313 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve konut dokunulmazlığını ihlali suçlarından sanıklar ... ve ...'in yapılan yargılamaları sonunda; konut dokunulmazlığını ihlal suçundan açılan kamu davalarının düşürülmesine atılı diğer suçtan mahkûmiyetlerine dair Hatay 2. Asliye Ceza Mahkemesinden verilen 10.03.2009 gün ve 2006/264 Esas, 2009/164 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanıklar hakkında verilen düşme hükümlerini temyizde sanıkların hukuki yararı ve gerekçeye yönelik temyiz de bulunmadığından, sanıklar müdafilerinin bu hükümlere ilişkin temyiz talebinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca reddiyle, temyiz incelemesinin kişiyi hürriyetinden yoksun kılma suçundan kurulan mahkûmiyet hükümleriyle sınırlı olarak yapılmasına karar verilerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 28.11.2013 tarihinde oybirliğiyle karar verildi.
