@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/10966 E. , 2013/11525 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : UYGULAMA KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama Kadastrosu sırasında ..../.....l Mahallesi çalışma alanında bulunan ve tapuda Hazine adına kayıtlı bulunan eski 132 ada 20 parsel sayılı 1405,00 metrekare yüzölçümündeki taşınmaz, 132 ada 20 parsel numarasıyla ve 1256,65 metrekare yüzölçümlü olarak, yine tapuda Hazine adına kayıtlı bulunan eski 132 ada 21 parsel sayılı 1105,00 metrekare yüzölçümündeki taşınmaz, 132 ada 21 parsel numarasıyla ve 920,68 metrekare yüzölçümlü olarak ... adına tapuda kayıtlı bulunan eski 132 ada 18 parsel sayılı 11441,00 metrekare yüzölçümündeki taşınmaz, 132 ada 18 parsel numarasıyla ve 11704,09 metrekare yüzölçümlü olarak tespit edilmiştir. Davacı Hazine temsilcisi, uygulama kadastrosu sırasında Hazineye ait taşınmazların yüzölçümünün eksildiği ve eksikliğin davalıya ait 132 ada 18 parsel sayılı taşınmazdan kaynaklandığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli taşınmazın uygulama tespiti gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 28.11.2013 gününde oybirliği ile karar verildi.
