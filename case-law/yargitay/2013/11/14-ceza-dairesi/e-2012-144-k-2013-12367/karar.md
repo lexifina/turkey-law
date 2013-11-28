@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/144 E. , 2013/12367 K.
+
+"İçtihat Metni"
+Nitelikli yağma suçundan sanıklar ..., ..., ... ve ...'ın yapılan yargılamaları sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair İzmir 3. Ağır Ceza Mahkemesinden verilen 09.11.2009 gün ve 2009/169 Esas, 2009/422 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri ve sanıklar Yusuf, Rahmi ve Tekkeş tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevklere, görevsizlik kararına ve hükümlerin içeriğine göre, Resmî Gazete'nin 26.01.2013 gün ve 28540 sayılı nüshasında yayınlanan Yargıtay Büyük Genel Kurulunun kararına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 6. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli Daireye TEVDİİNE, 28.11.2013 tarihinde oybirliğiyle karar verildi.
