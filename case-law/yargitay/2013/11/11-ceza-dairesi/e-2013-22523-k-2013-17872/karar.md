@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2013/22523 E. , 2013/17872 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : TCK'nun 204/2, 62, 53/1-2-3,63. maddeleri gereğince 3 yıl 4 ay hapis cezası, hak yoksunluğu
+
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+Tapu dairelerinde düzenlenen resmi senetlerin HUMK'nun 295. maddesinde sözü edilen sahteliği ispat edilinceye kadar muteber evraktan sayılamayacağı ve bu halde 5237 sayılı TCK'nun 204. maddesinin 3. fıkrasının uygulanamayacağı gözetilmeden sanık hakkında fazla ceza tayin olunduğuna ilişkin Dairemizin 11.05.2011 günlü bozma kararına uyulmasına rağmen; sanık hakkında asgari hadden uzaklaşıp, ceza tayin edilmesi nedeniyle kararın gerekçe bölümünde; 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca suç tarihinde yürürlükte bulunan 765 sayılı Yasanın 339/1. maddesi ile sonradan yürürlüğe giren 5237 sayılı Yasanın 204/2. maddeleri olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe Yasanın tespiti gerektiği gözetilmeden, tapu senetlerinin kanunen sahteliği ispat edilinceye kadar geçerli belge olduğundan bahisle 765 sayılı TCK'nun 339/1. fıkrasının 2. cümlesi ile 5237 sayılı TCK'nun 204/2-3 fıkraları karşılaştırılması suretiyle yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28.11.2013 gününde oybirliğiyle karar verildi.
