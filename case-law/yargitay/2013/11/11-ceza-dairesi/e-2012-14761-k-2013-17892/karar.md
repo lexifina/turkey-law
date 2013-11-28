@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/14761 E. , 2013/17892 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK'nun 204/1, 43/1, 62/1, 53. maddeleri uyarınca 1 yıl 13 ay hapis cezası ile cezalandırılmasına, hak yoksunluğuna, suça konu belgelerin delil olarak dosyada saklanmasına
+
+1- Suç tarihinde Akkışla İlçe Sağlık Grup Başkanlığında hemşire olarak görev yapan sanığın 02/06/2009 tarih ve 3612 ve 16/06/2009 tarih ve 3605 protokol numaralı reçetelerini sahte olarak düzenlediğinin iddia olunması, sanığın savunmasında anal fissur isimli rahatsızlığından dolayı diğer ağrı kesicilerin yeterli olmaması nedeniyle ilacı almak zorunda kaldığını, doktor yazmadığı için kaşesini kullanıp, imzasını taklit ettiğini, ilacı kendisinin kullandığını, kendi parası ile aldığını, herhangi bir kurum zararı olmadığını, bu ilacı bir yıldır da kullanmadığını beyan etmesi karşısında gerçeğin kuşkuya yer vermeyecek şekilde belirlenebilmesi ve 5237 sayılı TCK'nun 211. maddesinin uygulama imkanının olup olmadığının tesbiti bakımından sanığın savunmasında belirttiği rahatsızlığının gerçekte var olup olmadığı araştırılarak, tespiti halinde anılan rahatsızlık için suça konu sahte reçetelere yazılan ilacın kullanılmasının gerekip gerekmediği, başka ilaç ya da tedavi yöntemleri ile rahatsızlığının giderilip giderilemeyeceği, belirlenerek ayrıca sanığın suç kastına ilişkin delillerin nelerden ibaret olduğu da gösterilerek toplanan tüm deliller birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ve yetersiz gerekçe ile yazılı şekilde hüküm kurulması,
+2- Kabul ve uygulamaya göre de;
+5237 sayılı TCK’nun 204/1 ve 43/1. maddeleri gereğince tayin olunun 2 yıl 6 ay hapis cezasının 62/1. maddesi ile yapılan indiriminde, sonuç cezanın 2 yıl 1 ay yerine, 1 yıl 13 ay olarak belirlenmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, kazanılmış hakkın saklı tutulmasına, 28.11.2013 gününde oybirliğiyle karar verildi.
