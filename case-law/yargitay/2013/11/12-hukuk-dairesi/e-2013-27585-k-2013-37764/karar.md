@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2013/27585 E. , 2013/37764 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Sarayköy İcra Hukuk Mahkemesi
+TARİHİ : 17/12/2012
+NUMARASI : 2012/51-2012/61
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+6100 Sayılı HMK'nun 294. maddesi gereğince hükmün tefhimi, her halde hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur. Aynı Kanunun 297/2. maddesine göre hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.
+Yine aynı Kanunun 298/2. maddesinde; gerekçeli kararın tefhim edilen hüküm sonucuna aykırı olamayacağı düzenlenmiştir. Esasen kısa kararı yazıp, tefhim etmekle davadan elini çekmiş olan hakimin artık bu kararını değiştirmesine yasal olanak da yoktur. Kısa kararla gerekçeli kararın birbirinden farklı olması, yargılamanın aleniyeti ve kararların alenen tefhim olunmasına ilişkin Anayasanın 141.maddesi ile HMK'nun yukarıda değinilen emredici nitelikteki maddelerine de aykırı bir durum yaratır. Ayrıca bu husus kamu düzeni ile ilgili olup, re'sen gözetilmesi yasa ile hakime yüklenmiş bir görevdir.
+Somut olayda; mahkemece yüze karşı verilen kısa kararda, davanın reddine karar verildiği halde, gerekçeli kararda davanın kabulü yönünde hüküm kurulduğu bu şekilde kısa karar ile gerekçeli karar arasında çelişki meydana getirilmiştir. 10.4.1992 tarih ve 1991/7 E.-1992/4 K. sayılı Yargıtay İçtihadı Birleştirme Kararına göre kısa kararla gerekçeli kararın çelişkili olması bozma nedeni olup, bu durumda mahkemece yapılacak iş, önceki kararlar ile bağlı olmaksızın çelişkinin giderilmesi için vicdani kanaatine göre yeni bir karar vermekten ibarettir. Bu nedenle hükmün bozulması gerekmiştir.
+Öte yandan HMK'nun 297. maddesinin (1). fıkrası gereği hükümde "gerekçeli kararın yazıldığı tarihin" yer alması zorunlu olup, kanunun bu emredici hükmüne aykırı davranılması da doğru bulunmamıştır.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 28/11/2013 gününde oybirliğiyle karar verildi.
