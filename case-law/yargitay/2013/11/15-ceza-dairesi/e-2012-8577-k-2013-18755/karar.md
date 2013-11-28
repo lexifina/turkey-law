@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/8577 E. , 2013/18755 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı,veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılanın sanığın yetkilisi olduğu ... Bilgisayar Elektronik Taahhüt İth. İhr. Ltd Şti'nin ... Şubesi'nden bilgisayar satın aldığı, daha önce iki defa arızalanan bilgisayarı ilgili şubede tamir ettirmesine rağmen üçüncü kez aynı arızayı yapması üzerine tekrar bilgisayarı tamire bıraktığı, 30 gün içerisinde tamir edilmeyen bilgisayarın bedelini tahsil etmek amacıyla ihtarname çekerek ... 3. Sulh Hukuk Mahkemesinde dava açtığı, bu davanın reddedilip, temyiz incelemesi sonucunda kesinleşmesinden sonra bilgisayarı tamir için verdiği şubenin kapandığı ve bilgisayarın katılana iade edilmediği somut olayda; katılan ayıplı bilgisayarın bedelini geri almak için açtığı alacak davasını kaybetmiş olsa bile parasını ödeyerek satın aldığı bilgisayarın ... Ticaret Sicil Müdürlüğü'nün 27.12.2010 tarihli cevabi yazısında belirtildiği üzere sanığın yetkilisi olduğu şube tarafından iade edilmediğinin sabit olması karşısında sanığın hizmet nedeni ile güveni kötüye kullanma suçundan mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA,28.11.2013 tarihinde oybirliği ile karar verildi.
