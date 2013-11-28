@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/5364 E. , 2013/16040 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için yapılan icra takibine itirazın iptali ve icra inkar tazminatı istemine ilişkindir. Mahkemece davanın reddine kararı verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili, dava dilekçesinde, davalı borçlunun 01/02/2010 Başlangıç tarihli 2 yıl süreli sözleşme ile kiracı olduğunu, 2010 yılı Eylül, Ekim ve Kasım aylarına ilişkin üç aylık kira bedelinin ödenmemesi üzerine davalı aleyhine icra takibi yapıldığını, borçlunun takibe itiraz ettiğini belirterek itirazın iptali ile %40 oranında icra inkar tazminatına hükmedilmesini talep etmiştir. Mahkemece İcra İflas Kanununun 269. maddesinde itirazın iptali kurumunu düzenleyen İİK nun 67. maddesine atıf yapılmadığı izlenen takip yöntemine göre itirazın iptali kurumu düzenlenmediği gerekçesi ile davanın reddine karar verilmesi üzerine hüküm davacı vekili tarafından temyiz edilmiştir.
+Davacı tarafından kira alacağının tahsili için başlatılan takibe itiraz edilmesi üzerine alacaklı, icra mahkemesine başvurarak itirazın kaldırılmasını isteyebileceği gibi genel mahkemede İİK.nun 67. maddesine dayalı olarak itirazın iptali davası açma hakkına da sahiptir. Bu konuda alacaklının seçimlik hakkı mevcut olduğundan alacaklı icra mahkemesine başvurmaya zorlanamaz. Öte yandan İİK nun 269. Maddesinde alacaklının itirazın iptali davası açmasını engelleyen bir düzenleme bulunmamaktadır. Dava tarihine göre davanın asliye hukuk mahkemesinde açılmasında herhangi bir usulsüzlük bulunmadığından mahkemece işin esası hakkında inceleme yapılarak sonucuna göre karar verilmesi gerekirken yazılı gerekçe ile davanın reddine karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 28.11.2013 tarihinde oybirliğiyle karar verildi.
