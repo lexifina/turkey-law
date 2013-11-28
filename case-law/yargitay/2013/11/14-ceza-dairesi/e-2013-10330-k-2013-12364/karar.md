@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2013/10330 E. , 2013/12364 K.
+
+"İçtihat Metni"
+Evi terk eden çocuğu, ailesini veya yetkili makamları durumdan haberdar etmeksizin yanında tutmak suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Antalya 10. Asliye Ceza Mahkemesinden verilen 04.04.2012 gün ve 2011/838 Esas, 2012/422 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dava konusu suçtan korunan hukuki yarar, velinin aile hukukundan kaynaklanan velâyet ... ile ilgili bulunup, mağdur ...'ın velisi ... 20.01.2012 tarihli duruşmada şikâyetçi olmadığını beyan ettiğinin anlaşılması karşısında sanık hakkındaki davanın düşmesine karar verilmesi yerine yargılamaya devamla sanığın mahkûmiyetine hükmedilmesi,
+Sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden duruşma yapılmasını gerektirmediğinden 1412 sayılı CMUK.nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkındaki kamu davasının TCK.nın 234/3, CMK.nın 223/8. maddeleri gereğince şikâyet yokluğundan DÜŞMESİNE, 28.11.2013 tarihinde oybirliğiyle karar verildi.
