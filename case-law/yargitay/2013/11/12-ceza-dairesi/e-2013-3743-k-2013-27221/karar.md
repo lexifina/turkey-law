@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/3743 E. , 2013/27221 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna Aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Olay tarihinde saat 23:45'te köy bekçisinin, Sarıca köyü, Devetepe mevkine şüpheli bir aracın çıktığını görmesi üzerine jandarmaya ihbarda bulunduğu, birlikte olay yerine gittiklerinde 2,5 m derinliğinde kazılmış bir çukur, çukurun etrafında emanetin 2010/159 sırasına kayıtlı eşyalar ve sanığa ait 1 adet siyah mont bulunduğunu tespit ettikleri montun cebinde sanığa ait nüfus cüzdanı ile çeşitli kartvizitler bulunduğu, jandarma komutanı tarafından 19.12.2009 tarihinde saat 00:01:53 te sanığın arandığı, sanığa nerede olduğu sorulduğunda cevap vermediği gibi montunu kaybettiğine dair beyanda da bulunmadığı, sanığın 14.01.2010 tarihli kolluktaki ve mahkemedeki savunmasında, olay tarihinde Kayseri ilinde olduğunu beyan etmesine rağmen sanığın adına kayıtlı, kullanmakta olduğu ve jandarma tarafından aranan telefon numarasının iletişim tespiti bilgilerine göre, 19.12.2009 tarihinde saat 00:01:53 te yaptığı görüşmede, Niğde Yolu, Araplı Köyü yakınındaki baz istasyonundan sinyal verdiği nazara alındığında, sanığın Kayseri il merkezinde olmayıp olay yeri Develi ilçesi Sarıca Köyüne daha yakın bir yerde olduğu, sanığın savunmasına itibar edilemeyeceği gözetilmeden yazılı şekilde hüküm kurulması,
+2-Olay yerinde keşif yapılarak kazı mahallinin Kayseri Kültür ve Tabiat Varlıklarını Koruma Kurulunun 04/03/1988 tarih ve 142 sayılı kararı ile tescil edilen tümülüs sınırları içerisinde kalıp kalmadığının kesin ve tereddütsüz biçimde belirlenmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme uygun olarak BOZULMASINA, 28/11/2013 tarihinde oybirliğiyle karar verildi.
