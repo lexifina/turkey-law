@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2012/6990 E. , 2013/22685 K.
+
+"İçtihat Metni"SGK Başkanlığı adına Av. ... ile ... İnş. Nak. Gıda Tic. Ltd. Şti., ..., ..., ... adlarına Av. ..., ... Yapı Tur. Tic. San. Ltd. Şti. adına Av. ..., ... İnş Tic San Ltd Şti, ..., ...'ın aralarındaki dava hakkında ... 4. İş Mahkemesi’nce verilen 23.11.2011 günlü ve 2010/376 Esas ve 2011/776 Karar sayılı hükmün temyizen incelenmesi davacı avukatı ve davalılar ... İnş Nak Gıda Ltd Şti, ..., ..., ... ve ...'ın avukatları tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+...da bulunmadığındanbu davalıya ait vekaletname Avukat ...'ten celbedilerek dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu ekiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 28.11.2013 gününde oybirliğiyle karar verildi.
