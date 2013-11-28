@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/3810 E. , 2013/22662 K.
+
+"İçtihat Metni" Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... Bilgisayar A.Ş adına Av. ... arasındaki dava hakkında ... 1. İş Mahkemesiden verilen 18.02.2008 günlü ve 2008/93 E. 2012/1169 K. sayılı hükmün, taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, davalı Kurumdan, 506 sayılı Yasanın 92. maddesinin uygulanıp uygulanmadığı sorularak, gelir bağlandığı tarih itibariyle 506 sayılı Yasanın 92. maddesi uygulaması sonucu oluşan ilk peşin sermaye değeri tablosu ve sigortalı ... tarafından açılmış tazminat dava dosyası ile sigortalı hakkında açılmış ceza dava dosyası celb edilip eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 28.11.2013 gününde oybirliğiyle karar verildi.
