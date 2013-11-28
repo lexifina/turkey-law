@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/10178 E. , 2013/12361 K.
+
+"İçtihat Metni"
+Kötü muamele suçundan sanık ...'un yapılan yargılaması sonunda; eylemin eşe karşı kasten basit yaralama suçunu oluşturduğu kabul edilerek mahkûmiyetine dair Van 2. Sulh Ceza Mahkemesinden verilen 22.06.2011 gün ve 2011/392 Esas, 2011/1060 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında eşe karşı kasten basit yaralama suçundan hükmolunan sonuç adli para cezasının miktarına göre; 14.04.2011 tarih ve 27905 sayılı Resmî Gazete'de yayınlanıp aynı tarihte yürürlüğe giren 6217 sayılı Kanunun 26. maddesi ile 23.03.2005 tarihli ve 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna eklenen geçici 2. madde uyarınca 3.000 TL'ye (dahil) kadar doğrudan hükmedilen adli para cezaları kesin olup temyizi kâbil olmadığından, sanığın temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE, 28.11.2013 tarihinde oybirliğiyle karar verildi.
