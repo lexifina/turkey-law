@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/17014 E. , 2013/17910 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1 ve 62. maddelerince 1 yıl 8 ay hapis cezası ve TCK.nun 51. maddesince ertelenmesine. Ayrıca TCK.nun 51/3. maddesi
+
+1-Suça konu belgenin fotokopi olması karşısında, onaysız fotokopiden ibaret olan belgenin hukuki sonuç doğurmadığının anlaşılması karşısında; sanığın yasal unsurları itibariyle oluşmayan suçtan beraatine karar verilmesi gerekirken yazılı şekilde mahkumiyetine hükmedilmesi,
+II- Kabule göre de;
+1-5237 sayılı TCK’nun 51/7. maddesinde "hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin" belirtilmesi karşısında, mahkemece "denetim süresi içinde kasıtlı bir suç işlemesi halinde sanığın ertelenen cezasının tamamen infazına" şeklinde infaz aşamasını da kısıtlayacak şekilde hüküm tesis edilmesi,
+2-Ayrıntıları Ceza Genel Kurulu'nun 02.03.2010 gün ve 2010/9-47 esas, 2010/45 karar sayılı ilamı ve aynı yöndeki kararlarında belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için objektif ve sübjektif koşulların bir arada bulunmasının gerektiği, takdiri indirim nedeni ve ertelemeye ilişkin hükümler uygulanırken hal ve davranışlarıyla bir daha suç işlemekten çekineceğine dair olumlu kanaate varıldığının belirtilmesi karşısında, sanığın CMK’nun 231/5. maddesinin uygulanmasına engel mahiyette kasıtlı suçtan önceki mahkumiyeti bulunmadığı gibi, dava konusu resmi belgede sahtecilik suçu nedeniyle oluşmuş somut zararın bulunup bulunmadığı, varsa zararın ne olduğu kararda açıklanıp, tartışılıp gösterilmeden ve anılan maddede gösterilen objektif ve sübjektif şartlar irdelenmeden, “şartları oluşmadığından” şeklindeki yasal ve yeterli olmayan soyut gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 28.11.2013 gününde oybirliğiyle karar verildi.
