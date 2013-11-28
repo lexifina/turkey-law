@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2012/3830 E. , 2013/22909 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne ve müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-5846 sayılı yasanın 81/4. maddesi uyarınca alt sınırdan cezanın yeterli görüldüğünün belirtilmesine ve hapis cezası alt sınırdan tayin edilmesine karşın başkaca bir gerekçe gösterilmeksizin adli para cezasının alt sınırdan uzaklaşılarak 100 gün olarak belirlenmesi,
+2-Sanık hakkında yargılama sürecinde duyduğu pişmanlık ve suçun işlenmesindeki özellikler gerekçe gösterilerek kısa süreli hapis cezası adli para cezasına çevrildiği halde; bu kez suçtan meydana gelen ölçülebilir somut bir zarar olmadığı gibi kayden sabıkasız olan sanık hakkında hükmolunan cezanın adli para cezası olması ve yargılama sürecinde gözlemlenen tutum ve davranışları nedeniyle pişmanlık duyduğu ve tekrar suç işlemeyeceği konusunda mahkemede kanaat oluşmadığı şeklindeki birbiriyle çelişkili ve dosya kapsamına uymayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3-01.03.2008 tarih ve 26803 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 26.02.2008 tarih ve 5739 sayılı yasanın 5. maddesiyle, 5275 sayılı yasanın 106/10. maddesinde yer alan "Türk Ceza Kanununun 50 nci maddesinin birinci fıkrasının (a) bendine göre kısa süreli hapis cezasından çevrilen adli para cezalarının infazında, aynı maddenin altıncı ve yedinci fıkraları hükümleri saklıdır." şeklindeki hüküm yürürlükten kaldırılmış ve yine aynı yasanın 4. maddesi ile 5237 sayılı TCK.nun 50/6. maddesinde yer alan "yaptırımın" ibaresinin "tedbirin" şeklinde değiştirilmiş olması karşısında, hapisten çevrilen adli para cezası ile doğrudan hükmolunan adli para cezasının infaz rejimleri arasında bir fark kalmadığı gözetilerek
+hüküm tesisi yerine, hapisten çevrilen adli para cezasına ilişkin olarak 5237 sayılı TCK.nun 50/6. maddesi uyarınca, kısa süreli hapis cezasının tamamen veya kısmen infazına karar verileceği ve bu kararın derhal infaz edileceği hususunda ihtarat yapılmasına karar verilmesi,
+Yasaya aykırı, sanık ...'un temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 28.11.2013 günü oybirliğiyle karar verildi.
