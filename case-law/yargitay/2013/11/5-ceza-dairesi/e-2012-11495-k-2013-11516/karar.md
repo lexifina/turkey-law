@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2012/11495 E. , 2013/11516 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+3628 sayılı Kanunun 17. maddesinin 1. fıkrasında yapılan değişiklik ve 18. maddesinin birinci fıkrasından sonra gelmek üzere eklenen fıkralardaki ".... zimmet.... suçlarından veya bu suçlara iştirak etmekten sanık olanlar hakkında, yapılan ihbar veya takipsizlik kararı ve iddianame Cumhuriyet Başsavcılığınca, Maliye Bakanlığı Baş Hukuk Müşavirliği ve Muhakemat Genel Müdürlüğü ile varsa diğer ilgili kamu kurum veya kuruluşlarına bildirilir. Hazine avukatının yazılı başvuruda bulunması halinde Maliye Bakanlığı, başvuru tarihinde müdahil sıfatını kazanır" şeklindeki hükümler karşısında; CMK'nın 260/1. maddesi uyarınca kamu davasından haberdar edilmemiş olup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada Hazinenin duruşmadan haberdar edildiğine ve temyiz hakkını kullanabilmesi için, hükmün tebliğ edildiğine ilişkin bilgi ve belgeye rastlanmadığı anlaşıldığından, davanın haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosyasına eklenmesi, aksi halde anılan tebligat noksanlığı giderilerek alınacak tebligat parçası ile buna dair belgelerin eklenmesinden ve temyiz vaki olursa bu hususta ek tebliğname düzenlendikten sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2013 tarihinde oybirliğiyle karar verildi.
