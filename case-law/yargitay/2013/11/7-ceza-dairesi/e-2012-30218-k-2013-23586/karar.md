@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2012/30218 E. , 2013/23586 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı yasaya aykırılık
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Birden fazla tekerrüre esas sabıkası bulanan sanığın, en ağır cezayı içeren Van 1. Asliye Ceza Mahkemesinin 2005/432-1055 esas karar sayılı ilamına konu 1.288 TL adli para cezasından ibaret sabıkasının tekerrüre esas alınması gerektiği halde, daha hafif ceza içeren Van 1. Asliye Ceza Mahkemesinin 2005/344 -2006/322 esas karar sayılı ilamındaki 117 TL adli para cezasının tekerrüre esas alınması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322.maddesi uyarınca, hükümden sanık hakkında 5237 sayılı TCK.nun 58. maddesinin uygulanmasına ilişkin bölüm çıkartılmasına ve sanığın, Van 1. Asliye Ceza Mahkemesinin 2005/432-1055 esas karar sayılı kararı ile 1.288 TL adli para cezasına ilişkin mahkumiyeti bulunduğundan, hakkında hapis cezasının infazı yönünden 5237 sayılı TCK.nun 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına, ancak 5275 sayılı Yasanın 108. maddesinin uygulanması yönünden kazanılmış hakkı gözetilerek, tekerrür nedeniyle koşullu salıverilme süresine eklenecek miktar açısından, Van 1. Asliye Ceza Mahkemesinin 2005/344-2006/322 esas ve karar sayılı ilamındaki 117 TL adli para cezasının esas alınmasına karar verilmek ve diğer kısımlarının aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 28.11.2013 günü oybirliğiyle karar verildi.
