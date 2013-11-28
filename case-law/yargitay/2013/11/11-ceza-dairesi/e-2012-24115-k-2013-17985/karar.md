@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/24115 E. , 2013/17985 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : İİK.nun 333/a maddesine muhalefet etmek
+HÜKÜM : Sanıkların beraatine
+
+1- Sanıklardan ... hakkında alacaklıyı zarara uğratmak kastıyla ticari işletmenin borçlarını ödememek suçundan İzmir 1. İcra Ceza Mahkemesinin 2008/2816 ve İzmir 5. İcra Ceza Mahkemesinin 2008/2837 esas sayılı dosyalarından da yargılama yapıldığının anlaşılması karşısında; mükerrer cezalandırılmaya neden olunmaması açısından dosyaların mümkünse birleştirilmesi, olmazsa anılan dosyalardan bu davayı ilgilendiren belgelerin onaylı suretlerinin alınarak denetime imkan verecek şekilde incelenip tutanağa geçirilmesi gerektiğinin düşünülmemesi,
+2- Sanıklara yüklenen İİK’nun 333/a maddesindeki suçun oluşması için, takibin kesinleştiği tarih itibariyle şirketin borcu ödeme gücüne sahip olmasına rağmen şirketi hukuken veya fiilen yönetim yetkisine sahip olan şirket yetkilisinin alacaklıyı zarara uğratmak kastiyle şirket borcunu ödememesi, ayrıca bu eylemin başka bir suçu oluşturmaması gerekmekte olup, takibin kesinleştiği tarih itibariyle şirketin borcu ödeme gücüne sahip olup olmadığının tespiti için ticari defterlerinin çalındığı beyan edilen borçlu Özde Konf. Teks. Mak. San. Tic. Ltd. Şti.nin Vergi Dairesine verdiği bilanço ile banka hesapları ve borçlu Pegasus Tekstil San. Tic. Ltd. Şti.nin defter ve belgeler ile banka hesapları üzerinde bilirkişi incelemesi yaptırılarak sonucuna göre hukuki durumun takdir edilmesi gerekirken, eksik inceleme ile yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, şikayetçi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 28.11.2013 gününde oybirliği ile karar verildi.
