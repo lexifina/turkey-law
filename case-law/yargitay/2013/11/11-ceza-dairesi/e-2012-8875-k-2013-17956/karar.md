@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/8875 E. , 2013/17956 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür Bozma
+HÜKÜM : Beraat
+
+Mühür, ancak kanun emri gereği veya verilen yetkiye dayanılarak yetkili makamın emri gereğince konulabilir. Mühür bozma suçunun fiil öğesi bağlamında hukuka aykırılık unsurunun oluşması için, yetkinin, kanuni dayanağının bulunması zorunludur. Yetkili makam, idare organı yani kamu idaresidir. Mühür koyma yetkisi bulunan makamın, ayrıca somut olayda bu yönde bir iradesi oluşmalıdır. Mührün doğrudan kanun emri gereği konulduğu hallerde ise ayrıca bu yönde bir karar alınmasına gerek yoktur. Sayaçlar üzerine abonelik öncesi aşamada konulmuş iki ayrı mühürden ilki olan bakanlık mührü, sayacın üretimi sonrasında kullanıma elverişli olduğuna ilişkin kontrolünün yapıldığını ve piyasaya sürülmesinden sonra bu durumuna müdahale edilmesinin istenmediğini göstermek, müdahale edilmesini de önlemek amacıyla yapılan bir önlem uygulamasıdır. Bu kapsamda olmak üzere; bakanlık mührü herhangi bir şekilde kaldırılmış veya kaldırılmasa da konuluş amacına aykırı hareket mahiyetinde sayacın ölçmemesi veya eksik ölçmesi için bir şekilde müdahale edilmiş ise suç oluşacaktır. Bu açıklamalar ışığında somut olayda; 16.04.2009 tarihli tutanakla sayaç üzerindeki bakanlık mührünün olmadığının tespit edilmesi karşısında sanığın eyleminin sabit olduğu gözetilmeden yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 28.11.2013 gününde oybirliği ile karar verildi.
