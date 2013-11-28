@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2013/6972 E. , 2013/10838 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ve ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı dava dilekçesinde; sınırlarını bildirdiği ... Beldesi, ... Mevkiinde bulunan yaklaşık 5962,65 m²'lik taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğunu iddia ederek, Medenî Kanunun 713. maddesi hükmüne göre adına tescili istemiyle dava açmıştır.
+Mahkemece; davanın kısmen kabulüne ve 15.01.2013 tarihli fen bilirkişi krokisinde (A) harfi ile gösterilen 4649,76 m² yüzölçümündeki taşınmazın davacı adına tapuya tesciline, (B) harfi ile gösterilen 495,23 m²'lik kısma yönelik açılan davanın reddine karar verilmiş, hüküm davalılar Hazine ve ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmüne göre taşınmazın tesciline ilişkindir.
+Bölgede, arazi kadastrosu çalışmaları 1966 yılında kesinleşmiştir. 1744 sayılı Kanunla değişik 6831 sayılı Kanuna göre yapılan orman kadastrosu 28.04.1982’de kesinleşmiştir. Daha sonra 24.11.1991’de kesinleşen aplikasyon ve 2/B madde uygulamaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosuna, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davacı yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının ... Belediye Başkanlığına yükletilmesine, Hazineden harç alınmasına yer olmadığına 28/11/2013 gününde oy birliği ile karar verildi.
