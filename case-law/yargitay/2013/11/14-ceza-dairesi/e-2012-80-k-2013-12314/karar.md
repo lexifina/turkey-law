@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/80 E. , 2013/12314 K.
+
+"İçtihat Metni"
+Çocuğun kaçırılması ve alıkonulması suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan beraatine dair Karaman 1. Sulh Ceza Mahkemesinden verilen 12.04.2011 gün ve 2010/220 Esas, 2011/360 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi mağdure vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Korunan hukuki yararın, velinin aile hukukundan kaynaklanan velâyet ... olduğu, atılı suçla ilgili olarak çocuğun babası olup katılan sıfatına haiz olan ...'ya gerekçeli karar tebliğ edildiği halde temyiz etmediği, çocuğun suçtan zarar görmemesi nedeniyle mağdur kabul edilen çocuğa barodan tayin olunan vekilinin 5271 sayılı CMK.nın 237 ve devamı maddelerine göre davaya katılma ve temyiz ... bulunmayıp verilen katılma kararı yok hükmünde olduğundan, mağdur vekilinin temyiz isteminin 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK.nın 317. maddeleri uyarınca REDDİNE, 28.11.2013 tarihinde oybirliğiyle karar verildi.
