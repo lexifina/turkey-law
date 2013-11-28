@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/11770 E. , 2013/11501 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ..... Köyü çalışma alanında bulunan 107 ada 14 parsel sayılı 10.696,36 metrekare yüzölçümündeki taşınmaz, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle 1/4'er hisse ile davalılar ...... oğlu ..., ..., ... ve ... adına tespit edilmiştir. Davacı Hazine Toprak Tevzi Komisyonunca oluşturulan tapu kaydına dayanarak taşınmazın tamamına yönelik, davacı ...... oğlu ... ise satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak ..... oğlu ... adına tespit edilen 1/4 oranındaki hisseye yönelik ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davacı Hazinenin davasının reddine, davacı .... oğlu ...'in davasının ise kabulüne, çekişmeli 107 ada 14 parsel sayılı taşınmazın 1/4 hissesinin davacı ...... oğlu ... adına, 1/4 hissesinin davalı ... adına, 1/4 hissesinin davalı ... adına ve 1/4 hissesinin davalı ... adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 28.11.2013 gününde oybirliği ile karar verildi.
