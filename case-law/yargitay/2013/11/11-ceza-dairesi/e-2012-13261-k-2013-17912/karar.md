@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/13261 E. , 2013/17912 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : TCK'nun 203/1, 62, 51. maddeleri gereği sanık hakkında hükmedilen 5 ay hapis cezasının ertelenmesine
+
+Yargıtay Ceza Genel Kurulu’nun 20.02.2007 gün, 46/39 ve 29.05.2007 gün, 114/113 sayılı kararlarında da açıklandığı üzere, 5271 sayılı CMK’nun 232. maddesinin 6. fıkrası uyarınca, hüküm fıkrasında kanun yollarına başvurma olanağı bulunup bulunmadığı, başvuru olanağı varsa süresi ve merciinin tereddüte yer vermeyecek şekilde açıkça gösterilmesinin gerektiği, aynı Kanunun 34. maddesinin 2. fıkrasında da, kararlarda başvurulabilecek kanun yolu, süresi, mercii ve şekillerinin gösterilmesinin zorunlu olduğunun belirtildiği, yerel mahkeme kararında ise, sanığın hazır olmadığı oturumda verilen hükümde, tereddüte ve yanılgıya sebebiyet verecek şekilde başvurulacak merci ile başvurulacak yasa yolunun ve başvuru süresinin başlangıç tarihinin yanlış gösterildiği anlaşılmakla, sanığın 12.01.2011 tarihli temyiz dilekçesinin süresinde olduğunun kabulüyle yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hükümden önce, 08.02.2008 günlü 26781 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK'nun 231 ve TCK'nun 7/2. maddeleri gereğince, UYAP sistemi üzerinden alınan adli sicil kaydına göre engel hükümlülüğü bulunmayan sanık hakkında “hükmün açıklanmasının geri bırakılması'’ kararı verilip verilmeyeceği hususunun tartışılmaması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 28.11.2013 gününde oybirliği ile karar verildi.
