@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2013/5437 E. , 2013/7581 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki sözleşmenin iptali, tapu iptali ve tescil davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı ... vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+
+Davacılar vekili, müvekkilleri ile davalı ... arasında ....06.2002 tarihinde arsa payı karşılığı inşaat sözleşmesi imzalandığını, sözleşmeden hemen sonra davalıya arsanın %60 hissesinin devredildiğini, ancak davalı yüklenicinin imara aykırı olarak inşaat yapması nedeniyle bina üzerinde kat mülkiyeti kurulamadığını ve belediye tarafından müvekkillerine idari para cezası kesildiğini, davalı yüklenicinin sözleşme gereği kendisine düşen daireleri üçüncü kişilere sattığını, satılacak dairesi kalmamasına rağmen elinde fazladan tuttuğu arsa payını ise diğer davalı ...'a muvazaalı olarak sattığını ileri sürerek, müvekkilleri ile davalı ... arasında imzalanan arsa payı karşılığı inşaat sözleşmesinin iptalini ve davalı ... adına olan tapu kaydının iptali ile müvekkilleri adına tescilini talep ve dava etmiştir.
+Davalı ... vekili, müvekkilinin tapu kütüğündeki tescile dayanarak iyiniyetle taşınmaz mülkiyeti iktisap ettiğini, yükleniciyi tanımadığını, daireyi ... isimli bir kişiden ....03.2007 tarihinde satın aldığını, aynı dairenin bir başka kişiye de satılmış olduğunu öğrenince ortaklığın giderilmesi davası açtığını, davacıların ortaklığın giderilmesi davasını kaybetmeleri üzerine söz konusu davayı açtıklarını savunarak, davanın reddini istemiştir.
+Davalı ..., davaya cevap vermemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre; davacılar arsa payı karşılığı inşaat sözleşmesinden kaynaklanan edimlerini yerine getirdikleri halde, davalı yüklenici edimini yerine getirmediğinden sözleşmenin iptali gerektiği, buna bağlı olarak yükleniciden pay satın alan diğer davalı ...'a devredilen hissenin de iptali gerektiği belirtilerek, davanın kabulü ile taraflar arasındaki arsa payı karşılığı inşaat sözleşmesinin iptaline, davalı ... adına olan tapu kaydının iptali ile davacılar adına eşit miktarda tesciline karar verilmiştir.
+Kararı, davalı ... vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı ... vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı ... vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere, ........2013 tarihinde oybirliğiyle karar verildi.
