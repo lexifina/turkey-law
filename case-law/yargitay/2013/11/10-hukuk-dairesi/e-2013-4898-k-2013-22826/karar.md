@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/4898 E. , 2013/22826 K.
+
+"İçtihat Metni" ... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-... İnş. ve Tic. Ltd. Şti. adına Av. ... arasındaki dava hakkında ... 5. İş Mahkemesinden verilen 24.01.2013 günlü ve 2012/176 E. 2013/31 K. sayılı hükmün davalılar vekilleri tarafından temyiz edilmesi üzerine doysa incelendi, gereği konuşulup düşünüldü.
+Davacı murisi ...’ün geçirmiş olduğu trafik kazasına ilişkin olarak ... 2. Ağır Ceza Mahkemesinin 27.11.2008 tarih ve 2008/191 Esas ve 2008/271 Karar sayılı dosyasının celb edilerek gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı ... Başkanlığı ve davalı işveren vekillerinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 29.11.2013 gününde oybirliğiyle karar verildi.
