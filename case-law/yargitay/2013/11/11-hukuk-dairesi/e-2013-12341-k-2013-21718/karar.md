@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/12341 E. , 2013/21718 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İSTANBUL 1.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 02.12.2010 gün ve 2008/144-2010/214 sayılı kararı onayan Daire’nin 02.05.2013 gün ve 2011/5826-2013/8824 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin kurulduğu andan itibaren “misspoem" ibaresini tekstil endüstrisi ve piyasası nezdinde 18, 24, 25, 35 ve 43. sınıflarda bilfiil kullandığını ve 1999 yılından itibaren de tescil ettirdiğini, davalının müvekkili adına tescilli “miss poem” markaları ile birebir aynı olan “misspoem” markasını müvekkili şirket markalarının tescil edildiği sınıflar ile direk bağlantılı 3. sınıfta marka olarak tescil ettirdiğini, davalının marka tescilinin müvekkiline ait marka tescilleri ile birebir aynı olup, aynı türdeki emtialar için kullanılacak olmasının iltibas yaratacağını, müvekkilinin “miss poem” markasını uzun yıllardır kullandığını, sektörde bu ibareyi maruf hale getirdiğini, davalı tescilinin kötü niyetli olduğunu ileri sürerek, davalı adına tescilli 2006/48229 nolu “misspoem” markasının hükümsüzlüğüne, markalar sicilinden terkinine ve hükmün ilanına karar verilmesini talep ve dava etmiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece davanın kabulüne dair verilen kararın davalı vekilince temyizi üzerine karar Dairemizin 2011/5826 E, 2013/8824 K sayılı ilamıyla onanmıştır.
+Davalı vekili bu defa karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 29.11.2013 tarihinde oybirliğiyle karar verildi.
