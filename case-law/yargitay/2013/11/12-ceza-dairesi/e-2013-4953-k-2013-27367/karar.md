@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/4953 E. , 2013/27367 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi (Kadıköy 2. Ağır Ceza Mahkemesi)
+Suç : Taksirle Yaralama
+Hüküm : CMK 223/2-c maddesi gereğince beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan vekilinin duruşmalı inceleme isteminin, hükmün beraat kararından ibaret olması nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 318 ve 5271 sayılı CMK'nın 299. maddeleri gereğince reddine karar verilerek yapılan incelemede;
+Sanığın idaresindeki otomobille bölünmemiş, hafif eğimli,ıslak zeminli ve sert virajlı yolda, yağışlı havada seyri sırasında, sağa doğru olan viraja girdiğinde ani fren yapması ve zeminin de ıslak olması nedeniyle kontrolünü kaybederek aracının sağ önü ile karşı yönden kendi şeridinde gelen ve katılanın içinde bulunduğu otomobilin sol ön kısmına çarpması şeklinde meydana gelen olayda; kaza tespit tutanağında yolun orta kısmını kaplayacak şekilde zeminin yağlı olduğu ve zeminin ıslak ve yağlı olması nedeniyle sanığın aracın kontrolünü kaybettiği belirtilmiş ise de; olay yerindeki yağın olay öncesinde de orada bulunduğu kabul edilse bile dosyadaki CD'ler, fotoğraflar ve tutanaklar incelendiğinde, eğimli ve virajlı yolda havanın yağışlı ve zeminin kaygan olmasına rağmen sanığın hızını virajlı yol bölümüne girerken azaltmaması ve olay mahallinin olumsuz şartlarını göz önüne almadan seyretmesi nedeniyle olayın meydana gelmesine sebebiyet verdiği ve sanığın kusurlu olduğunun kabulü ile mahkumiyetine karar verilmesi gerekirken isabetsiz gerekçe ile yazılı şekilde hüküm kurulması;
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün belirtilen sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA; 29.11.2013 tarihinde oybirliğiyle karar verildi.
