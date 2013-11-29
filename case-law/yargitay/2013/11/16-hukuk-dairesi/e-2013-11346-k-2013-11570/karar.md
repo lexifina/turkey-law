@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/11346 E. , 2013/11570 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "murisin terekesine dahil tüm taşınmazlar belirlenerek yerel bilirkişiler, tespit bilirkişileri ve taraf tanıklarının katılımı ile yeniden keşif yapılması, .... terekesinin tüm mirasçıları ya da yasal temsilcilerinin katılımı ile paylaşmaya tabi tutulup tutulmadığı, her bir mirasçıya miras payına karşılık taşınır yada taşınmaz mal verilip verilmediği, çekişmeli taşınmazların kimin miras payına düştüğü, kim tarafından ne şekilde kullanıldığının sorulup saptanması, bundan sonra toplanan delillere göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, temyize konu olan çekişmeli 116 ada 22 parsel, 131 ada 16 parsel ve 137 ada 8 parsel sayılı taşınmazların 9/48 hissesinin davacı ... adına, 39/48 hissesinin davalı ... adına tespit gibi tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 29.11.2013 gününde oybirliği ile karar verildi.
