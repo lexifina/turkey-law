@@ -1,0 +1,9 @@
+(Kapatılan)22. Hukuk Dairesi 2013/33611 E. , 2013/27415 K.
+
+"İçtihat Metni"MAHKEMESİ :... Mahkemesi
+
+DAVA :Davacı, toplu ... sözleşmesinin 25. maddesine göre ilave tediye ödemesinin 6772 sayılı Kanun'un emrettiği şekilde ve tam olarak yapılması gerektiğinin tespitine karar verilmesini istemiştir.
+Mahkeme, isteğin reddine karar vermiştir.
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki bilgi ve belgelere, delillerin takdirinde bir isabetsizlik görülmemesine ve özellikle somut olayda davanın temelini toplu ... sözleşmesinin ilave tediyeye ilişkin 25. maddesinin davacı tarafından anlaşıldığı gibi davalı tarafından anlaşılmaması ve uygulanmamasına dayanmasına, bu şekilde taraflar arasında bir yorum uyuşmalığı bulunmasına ve tarafların somut olaya ilişkin hukuki nitelendirmelerinin hakimi bağlamamasına, yorumu istenen hükmün ise açık olmasına, ayrıca toplu ... sözleşmesinin ekinde üyelerin taban ücretlerinin kurum başkanının aylık net ücretinin yukarıdaki pozisyon unvanlarına göre belirlenen taban katsayısıyla çarpılarak belirlenir” denildikten sonra “ancak kurum mevzuatı, ... sözleşmesi veya yönetim kurulu kararıyla istisna edilen ödemeler hariç olmak üzere bu toplu ... sözleşmesi, ... sözleşmesi veya kurum mevzuatı gereğince üyeye yapılacak olan tüm ödemeleri yukarıda belirlenmiş olan tavan katsayısına göre belirlenecek olan aylık ücreti geçemeyeceği” hükmüne yer verilmesine ve ekli cetvelde de işçilerin pozisyonuna göre taban ve tavan katsayılarının belirlenmesine, dolayısıyla somut olayda yorum davasının şartlarının bulunmamasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddi ile sonucu itibariyle doğru olan hükmün bu gerekçe ile ONANMASINA, 29.11.2013 tarihinde oybirliğiyle karar verildi.
