@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2013/7409 E. , 2013/22836 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı 506 sayılı Yasanın 79/10. maddesi olup bu tür sigortalı hizmetlerin tespitine ilişkin davaların, kamu düzeniyle ilgili olduğu ve bu nedenle de özel bir duyarlılıkla ve özenle yürütülmesinin zorunlu ve gerekli bulunduğu açıktır. Bu çerçevede, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde, re'sen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+Somut olayda; Mahkemece, yapılan araştırma ve inceleme, hüküm kurmaya yeterli ve elverişli değildir. Davacı, 2008 yılı Temmuz sonundan 2009 yılı Mart sonuna kadar çalıştığının tespitini istemiştir. Dinlenen bordrolu tanıkların beyanlarında; işe başladıklarında davacının çalıştığını, beraber 3-4 ay kadar çalıştıklarını belirtmeleri karşısında, davalıya ait işyerinin nitelik ve mahiyeti kapsamında faaliyete başladığı 04.07.2008 tarihinden itibaren işçi çalıştırıp çalıştırmadığı hususunun araştırılmadığı, ihtilaflı döneme ilişkin bilgi sahibi olabilecek komşu işyeri tanıklarının beyanlarına başvurulmadığı anlaşılmaktadır.
+Açıklamalar ışığında, davalı işyerinin faaliyete başladığı tarihten itibaren işçi çalıştırıp çalıştırmadığı araştırılmalı, davacının çalışmaları hakkında bilgi sahibi olabilecek, kuruma bildirim yapılmayan dava konusu dönemde, aynı yörede komşu veya benzeri işleri yapan başka işverenler ve bu işverenlerin çalıştırdığı bordrolara geçmiş kişiler saptanarak bilgi ve görgülerine başvurulmalı, sonradan dinlenen tanık beyanları ile daha önce dinlenen tanık beyanları arasında çelişki oluşması halinde, bu çelişki giderilmeye çalışılmalı, böylece bu konuda gerekli tüm soruşturma yapılarak
+uyuşmazlık konusu husus, hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde çözümlenip; deliller hep birlikte değerlendirilip takdir edilerek varılacak sonuç uyarınca bir karar verilmelidir.
+Mahkemenin, yukarıda açıklanan esaslar doğrultusunda araştırma yaparak elde edilecek sonuca göre karar vermesi gerekirken, eksik inceleme sonucu yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem halinde davacıya iadesine, 29.11.2013 gününde oybirliğiyle karar verildi.
