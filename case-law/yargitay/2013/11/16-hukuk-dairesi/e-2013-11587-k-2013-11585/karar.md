@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/11587 E. , 2013/11585 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ..... Köyü çalışma alanında bulunan 146 ada 43 parsel sayılı 2.500,81 metrekare yüzölçümünde, tarla vasıflı taşınmaz beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır. ..... oğlu ... kullanımındadır." şerhi verilerek Hazine adına tespit edilmiştir. Davacı Hazine vekili, davalı adına verilen zilyetlik şerhinin iptali istemi ile davacı ... ise taşınmaz üzerinde adına zilyetlik şerhi verilmesi istemi ile ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davanın kabulüne, çekişmeli 146 ada 43 parsel sayılı taşınmazın kadastro tutanağının beyanlar hanesinde ... lehine verilen şerhin iptali ile taşınmazın davacı ... kızı ... tarafından kullanıldığının tespitine karar verilmiş; hüküm, Hazine vekili ile davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan, davalı taraf da temyiz karar harcını peşin yatırdığından harç alınmasına yer olmadığına, 29.11.2013 gününde oybirliği ile karar verildi.
