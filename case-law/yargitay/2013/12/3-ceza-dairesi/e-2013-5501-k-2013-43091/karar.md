@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2013/5501 E. , 2013/43091 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Hüküm nüshalarının mühürlenmemesi ve karar başlığında sanığın üzerine atılı suçun eşe karşı kasten yaralama yerine aile hukukundan kaynaklanan yükümlülüğün ihlali olarak gösterilmesi, mahallinde giderilebilmesi mümkün eksiklik olarak değerlendirildiğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün talebe uygun ONANMASINA, 02/12/2013 gününde oybirliğiyle karar verildi.
+
+...
+...
+...
+...
+...
+2.Heyet Başkanı
