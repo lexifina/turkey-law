@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2012/18522 E. , 2013/30276 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Tehdit, yaralama
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- Sanığın, başhekimlikten gerekli onay yazısını almasına karşın personel şefi olan katılanın "sana ihtiyacımız yok" diyerek geçici görevlendirmeye dair üst yazıyı keyfi olarak yazmadığını, daha sonra dilekçesini yere atıp kendisine defol git diyerek hakaret edip saldırarak yumruk attığını savunması karşısında, olayın çıkış nedeni ve gelişimi üzerinde durulup, TCK'nın 29. maddesi uyarınca haksız tahrik hükümünün uygulanıp uygulanmayacağının tartışılmaması,
+2- 5271 sayılı CMK'nın 5728 sayılı Kanun ile değişik 231/5. maddesi uyarınca, mahkemece hükmolunan iki yıl veya daha az süreli hapis veya adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için; sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. Anılan maddenin 6/c fıkrasında belirtilen zarar kavramından, YCGK'nın 03.02.2009 gün ve 2008/250-2009/13 sayılı kararında belirtildiği üzere, yalnızca basit bir araştırma ile belirlenecek maddi zararların anlaşılması gerektiği, anılan zararın, ölçülebilir, belirlenebilir (somut) maddi zarara ilişkin olup manevi nitelikte zararı kapsamadığı ve somut olayda katılanın, sanığa yükletilen tehdit ve yaralama suçları nedeniyle mahkemece saptanmış ve ödenmesi gereken maddi bir zararının bulunmadığı gözetilmeden, sabıkasız sanık hakkında "5728 ve 5560 sayılı Kanun ile değişik 5271 sayılı Kanunun 231. maddesi gereğince takdiren" biçimindeki kanuni ve yeterli olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3- Daha önce hapis cezasına mahkum edilmemiş olan sanık hakkında tehdit suçundan hükmolunan 1 ay hapis cezasının, TCK'nın 50/3. maddesi uyarınca seçenek yaptırımlardan birine çevrilmesi zorunluluğunun gözetilmemesi,
+Kanuna aykırı ve sanık ... müdafiinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 02/12/2013 tarihinde oybirliğiyle karar verildi.
