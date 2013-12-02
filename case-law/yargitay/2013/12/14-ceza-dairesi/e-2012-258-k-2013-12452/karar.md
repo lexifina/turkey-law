@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/258 E. , 2013/12452 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'un bozma üzerine yapılan yargılamaları sonunda; atılı suçtan (3 kez) mahkûmiyetlerine dair ... 2. Ağır Ceza Mahkemesinden verilen 13.04.2011 gün ve 2011/87 Esas, 2011/105 Karar sayılı hükümlerin Yargıtayca incelenmesi sanık ... müdafii ve sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda verilen hükümlerle ilgili olarak Yüksek 6. Ceza Dairesince yapılan inceleme sonucu işin esasına girilerek 15.12.2010 günlü ilamla bozma kararı verildiği, bozma sonucu yapılan yargılamada mahkemece hükümler kurulması üzerine yapılan temyizin kapsamına, iddianamedeki sevklere ve hükümlerin içeriğine, Yüksek 6. Ceza Dairesinin bozma ilamı ile işin esasını incelemiş olmasına ve Yargıtay Kanunun 14. maddesine göre temyiz incelenmesi yapma görevi Yargıtay Yüksek 6. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.12.2013 tarihinde oybirliğiyle karar verildi.
