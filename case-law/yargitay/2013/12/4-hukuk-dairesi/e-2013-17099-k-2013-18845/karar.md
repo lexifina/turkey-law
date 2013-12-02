@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2013/17099 E. , 2013/18845 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine .../08/2011 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen .../07/2013 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiil nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafça temyiz edilmiştir.
+Davacı vekili, davalı ...'nın sulama kanalından sızan sular nedeniyle meyve ağaçlarının ve ürünün zarar gördüğünü belirterek zararının tazmini isteminde bulunmuştur. Davalı, davanın reddini savunmuşlardır.
+Mahkemece, davalıya ait kanaldan sızan sulardan, kanal yakınında bulunan davacının tarlasındaki ağaçların ve ürünün zarar gördüğü gerekçesi ile alınan bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+Bakanlar Kurulu kararı ile kurulan sulama birlikleri, 6200 sayılı '... Umum Müdürlüğü Teşkilat ve Vazifeleri Hakkında Kanun', 1580 sayılı Belediyeler Yasası, 442 sayılı Köy Yasası ve 5442 sayılı İl İdaresi Yasası'nda yer alan düzenlemelerle yönetilmektedir. Sulama birliklerine ait tesislerin yapımı, bakım ve onarımları .......Müdürlüğü tarafından yapılmakta ve giderleri de aynı Genel Müdürlük bütçesinden karşılanmaktadır. Bu nedenlerle davalı sulama birliği kamu kurumu niteliğindedir.
+Bir kamu kurumu tarafından kamu yasaları uyarınca yapılmış olan tesislere bakma ve o tesisleri kullanma yükümlülüğü yine kamu yasalarından doğan bir yükümlülüktür. O halde, anılan nitelikteki bir kamu tesisinin gerek yapılmasındaki, gerekse kullanılması veya korunmasındaki kusurdan doğan zararlar; idari karar ve eylemlerden doğan zararlar niteliğinde bulunduğundan ödetilmesi istekleri ........1959 günlü ve .../... sayılı Yargıtay İçtihadı Birleştirme Kararı’nın II. bendi hükmünce tam yargı davasının konusunu oluştururlar. Bu nitelikteki davaların ise idari yargı yerinde açılması gerekir.
+Mahkemece; dava dilekçesinin yargı yolu bakımından reddine karar verilmesi gerekirken işin esasının incelenmesi doğru değildir. Kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın gösterilen nedenle BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 02/.../2013 gününde oybirliğiyle karar verildi.
