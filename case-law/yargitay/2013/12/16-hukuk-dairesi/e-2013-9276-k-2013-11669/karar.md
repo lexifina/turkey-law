@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/9276 E. , 2013/11669 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosyada, kararın ve davalı Hazine vekilinin temyiz dilekçesinin, müdahil Haci Dede Yılmaz mirasçılarına tebliğine ilişkin bir belge veya bilgi bulunmamaktadır. Adı geçen müdahil mirasçılarına tebligat yapılmış ise buna ilişkin tebliğ belgelerinin eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması, tebligat yapılmamış ise kararın ve temyiz dilekçesinin 7201 sayılı Tebligat Kanunu ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi ve temyiz süresi geçtikten sonra, inceleme yapılmak üzere gönderilmesi,
+2- Dava konusu İkisu Mahallesi 16 parsel sayılı taşınmazın komşuları 17 ve 19 sayılı parseller hakkındaki mahkemenin 1988 Esas, 1994/325 Karar ve 1994/47321 Esas, Karar sayılı dosyaları için düzenlenecek dosya inceleme tutanaklarının, gerekçeli kararlarının, hükme esas fen bilirkişi raporları ve Yargıtay ilamları ile oluşan tapu kayıtlarının tasdikli örneklerinin getirtilerek dosyaya konulması, bu işlemler tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 02.12.2013 gününde oybirliğiyle karar verildi.
