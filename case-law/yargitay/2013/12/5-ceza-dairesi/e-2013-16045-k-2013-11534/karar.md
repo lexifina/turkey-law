@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2013/16045 E. , 2013/11534 K.
+
+"İçtihat Metni"KARAR
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 16/08/2013 tarihli ve 2013/3267/46472 sayılı yazısıyla;
+Yabancı uyruklu ...'nun Suriye Arap Cumhuriyeti'nde aldığı ateşli silah yarası nedeniyle getirildiği ...,... Hastanesi'nde vücudundan şarapnel parçası çıkarılması nedeniyle Tarsus Cumhuriyet Başsavcılığı tarafından başlatılan soruşturmada verilen 10/04/2013 tarih ve 2013/258 sayılı yetkisizlik kararı ile Hatay Cumhuriyet Başsavcılığı'na gönderilen soruşturma dosyasında Hatay Cumhuriyet Başsavcılığı'nca verilen 22/04/2013 tarih ve 2013/270 sayılı yetkisizlik kararı sonucu oluşan olumsuz yetki uyuşmazlığı sebebiyle Ceza Muhakemesi Kanununun 14/3. maddesi gereğince yetkili mahkemenin tayini talebinde bulunulması üzerine dosya Yargıtay C.Başsavcılığının 09/11/2013 tarih 2013/279608 sayılı yazısı ekinde Dairemize gönderilmekle incelenerek gereği düşünüldü;
+Yabancı ülkede işlenen ve kanun hükümleri uyarınca Türkiye'de soruşturulması ve kovuşturulması gereken bir suç söz konusu olduğundan ve suçun şüpheli veya sanığı da Türkiye'de yakalanmamış, yerleşmemiş veya adresi bulunmadığından 5271 sayılı CMK'nın 14/1 ve 13/3. maddeleri gözetildiğinde ilk usul işleminin yapıldığı yer olan Tarsus Cumhuriyet Başsavcılığı'nın ve Mahkemesinin yetkili kılınmasına CMK'nın 14/3. maddesi uyarınca 02/12/2013 günü oybirliğiyle karar verildi.
