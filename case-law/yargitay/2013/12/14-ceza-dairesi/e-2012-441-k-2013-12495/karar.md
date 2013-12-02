@@ -1,0 +1,8 @@
+14. Ceza Dairesi 2012/441 E. , 2013/12495 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine, sanık ... hakkındaki hükmün açıklanmasının geri bırakılmasına dair Manyas Asliye Ceza Mahkemesinden verilen 12.01.2010 gün ve 2008/13 Esas, 2010/7 Karar sayılı hükümlerin Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükmün açıklanmasının geri bırakılmasına dair kararın, 5271 sayılı CMK.nın 231/12. maddesine göre itiraza tabi olup temyizi mümkün bulunmadığından, CMK.nın 264. maddesi de gözetilerek sanık müdafiin temyiz isteğinin itiraz mahiyetinde kabulü ile mahallinde merciince değerlendirilip gerekli karar verilebileceğinden, incelemenin sanıklar Uğur ve Cenkhan hakkında kurulan hükümlerle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Oluş ve kabule göre, olay günü saat 08:30 sıralarında dershaneye gitmek için evden çıkan mağdureyi yol üzerinde yaya olarak ilerlediği sırada sanıkların zorla araca bindirdiklerinin anlaşılması karşısında sanıklar hakkında TCK.nın 109/2. maddesi yerine, 109/l. maddesi ile ceza tayini,
+Kanuna aykırı, sanıklar müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin ceza miktarı itibarıyla kazanılmış hakları saklı kalmak kaydı ile 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321 ve 326/son maddeleri uyarınca BOZULMASINA, 02.12.2013 tarihinde oybirliğiyle karar verildi.
