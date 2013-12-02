@@ -1,0 +1,9 @@
+14. Ceza Dairesi 2011/15737 E. , 2013/12488 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Bigadiç Asliye Ceza Mahkemesinden verilen 18.06.2008 gün ve 2007/180 Esas, 2008/308 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanıkların 5237 sayılı TCK.nın 53/1. maddesi gereğince belli hakları kullanmaktan yoksun bırakılmasına karar verilirken, aynı maddenin 2. fıkrası gereğince 1. fıkranın (a), (b), (d) ve (e) bentlerinde belirtilen hakların kullanılmasının hapis cezasının infazı tamamlanıncaya kadar ve (c) bendindeki haklardan kendi alt soyu üzerinde kullanılmasının koşullu salıverilmeye (c) bendindeki haklardan kendi alt soyu dışındakiler bakımından ise cezanın infazı tamamlanıncaya kadar devam edeceğinin belirtilmemesi suretiyle infazda tereddüde yol açılması,
+Kanuna aykırı olduğundan hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Kanunun 322. maddesi uyarınca TCK.nın 53. maddesinin uygulanması ile ilgili bölüm hükümlerden çıkartılması ile yerlerine “Sanıklar hakkında TCK.nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının 1. cümlesinin uygulanmasına” ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 02.12.2013 tarihinde oybirliğiyle karar verildi.
