@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2013/10681 E. , 2013/11672 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+DAVA TÜRÜ : ...
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Mahkemece yeniden keşif yapılarak; senette yazılı sınırların yerel bilirkişilere ve senet tanıklarına tek tek okunarak zeminde göstertilmesi, bu suretle senedin çekişmeli taşınmazları kapsayıp kapsamadığı ve senetteki her bir taşınmazın hangi parsele karşılık geldiğinin duraksamaya yer vermeyecek şekilde belirlenmesi, senedin dava konusu taşınmazlara ait olduğunun saptanması halinde, zilyetliğin de devredilmiş olup olmadığı, taşınmazların senet kapsamı dışında kaldıklarının anlaşılması halinde...'ın ölüm gününde terekesine dahil olan taşınmazların hangileri olduğu, akibetlerinin ne olduğu, kimlerin adına tespit edildikleri, mirasçıları arasında usulen taksim olup olmadığı saptandıktan sonra toplanan tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 02.12.2013 gününde oybirliği ile karar verildi.
