@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2013/12785 E. , 2013/11690 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 16.09.2013 tarihli geri çevirme kararı ile aşağıdaki hususların yerine getirilmesi istenildiği halde bu hususlar yerine getirilmeden dosyanın, 1. Hukuk Dairesinin 24.04.2013 tarihli aidiyet kararına hakim havalesi açılmak suretiyle gönderildiği anlaşılmakla;
+1- Davalı ...oğlu ... hissesine ilişkin olduğu bildirilen 14.01.1969 tarih ve 37, 38 ve 39 sıra numaralı tapu kayıtlarının iktisap sebebini de gösterir şekilde tesisinden itibaren tüm tedavüllerinin ve varsa oluşum belgeleri ile ... sırasında revizyon görüp görmediği de araştırılarak görmüş ise revizyon gördükleri taşınmazlara ait ... tespit tutanaklarının onaylı suretlerinin,
+2- Davacı tarafın dayanağı ... 1327 tarih ve 19/22 sıra numaralı tapu kaydının gitti kayıtları olan 18.03.1941 tarih ve 66 cilt, 103 sayfa, 67 sıra numaralı, Kasım 1961 tarih ve 124 cilt, 3 sayfa, 51 sıra numaralı, Ekim 1952 tarih ve 98 cilt, 41 sıra numaralı tapu kayıtlarının iktisap sebebini de gösterir şekilde tüm tedavüllerinin ve varsa oluşum belgeleri ile ... sırasında revizyon görüp görmediği de araştırılarak görmüş ise revizyon gördükleri taşınmazlara ait ... tespit tutanaklarının onaylı suretlerinin,
+3- Davacı tarafın dayanağı ... 1324 tarih ve 20/23 sıra numaralı tapu kaydının gitti kayıtları olan 18.02.1954 tarih ve 49 sıra numaralı, Kasım 1961 tarih ve 124 cilt, 4 sayfa, 51 sıra numaralı, Ekim 1952 tarih ve 98 cilt, 40 sıra numaralı tapu kayıtlarının iktisap sebebini de gösterir şekilde tüm tedavüllerinin ve varsa oluşum belgeleri ile ... sırasında revizyon görüp görmediği de araştırılarak görmüş ise revizyon gördükleri taşınmazlara ait ... tespit tutanaklarının onaylı suretlerinin, getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 02.12.2013 gününde oybirliğiyle karar verildi.
