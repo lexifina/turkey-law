@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/17128 E. , 2013/16974 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın bozmaya uygun olmasına ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Mahkemece tespit edilen ve kamulaştırılan taşınmazın malikine ödenmesine karar verilen bedel 2.657,06 TL, davada kendisini vekille temsil ettiren idare yararına hükmedilen avukatlık ücreti ise 1.200,00 TL'dir. Anayasamızın kamulaştırmayı düzenleyen 46. maddesine göre; devlet ve kamu tüzel kişileri kamu yararının gerektirdiği hallerde, gerçek karşılıklarını peşin ödemek şartıyla, özel mülkiyette bulunan taşınmazların tamamını veya bir kısmını kamulaştırmaya yetkilidir. Bu düzenlemeden de anlaşılacağı gibi; kamulaştırma yapma yetkisine sahip kuruluşların, kamulaştırma yapmaları halinde kamulaştırılan taşınmazın değerini tam olarak malikine kural olarak ödemek zorundadırlar. Öte yandan 2942 sayılı Kamulaştırma Yasası'nın 10. maddesinin sekizinci fıkrasına göre; hakim, adil ve hakkaniyete uygun bir kamulaştırma bedeline hükmederken taşınmaz malikinin eline geçecek bedelin kamulaştırılanın değerine uygun olup olmadığını gözetmesi gerekir. Bu açıklamalar da dikkate alındığında; somut olayda, mahkemece hükmolunan kamulaştırma bedeli, işin önemi ve niteliği, hükmolunan şeyin tahammülü gözetilerek idare yararına vekalet ücretine hükmedilmemesi gerekirken, idareye avukatlık ücreti verilmesi doğru değil ise de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden gerekçeli kararın hüküm fıkrasının 5 nolu bendinin hükümden çıkartılmak suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 02.12.2013 gününde oybirliğiyle karar verildi.
