@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/15969 E. , 2013/12415 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'un yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... 3. Asliye Ceza Mahkemesinden verilen 29.01.2009 gün ve 2008/198 Esas, 2009/40 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Müştekinin kollukta alınan beyanında sanık ...'ın “bana olan borcunu ödeyeceksin yoksa senin ayaklarına sıkarım” diyerek diğer sanıklarla birlikte olduğu araca kendisini aldığını ve Demirler Köyü yoluna götürüp darp ettiklerini söylemesi, 28.10.2008 tarihli celsede alınan beyanında ise sanık ...'ın çağırması üzerine otomobile bindiğini belirtmesi karşısında, müştekinin arabaya zorla bindirilip bindirilmediği, rızasıyla bindiyse araç içerisinde alıkonmaya dair herhangi bir tehdite maruz kalıp kalmadığı hususlarında ayrıntılı şekilde beyanı alınarak anılan çelişki giderildikten sonra sanıkların hukuki durumlarının tayin ve takdiri gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin, 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 02.12.2013 tarihinde oybirliğiyle karar verildi.
