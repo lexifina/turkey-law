@@ -1,0 +1,9 @@
+(Kapatılan)14. Ceza Dairesi 2011/22289 E. , 2013/12507 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'nın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Akyazı Asliye Ceza Mahkemesinden verilen 09.07.2009 gün ve 2008/474 Esas 2009/132 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar ve müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazlarının reddine,
+Ancak,
+Sanıklar hakkında uygulanan 5237 sayılı TCK.nın 53/1-c fıkrasında öngörülen haklardan kendi alt soyu yönünden koşullu salıverilmeye kadar, aynı haklardan alt soyu dışındakiler bakımından ise cezasının infazı tamamlanıncaya kadar yoksunluğa karar verilmesi gerekirken, (c) bendindeki bütün haklarından yoksun bırakılmasına hükmedilmesi,
+Kanuna aykırı, sanıklar ve müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükümlerin CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihetin yeniden duruşma yapılmaksızın düzeltilmesi mümkün bulunduğundan, aynı Kanunun 322. maddesinin verdiği yetkiye dayanarak, hükümlerde yer alan TCK.nın 53. maddesinin uygulanmasına ilişkin bölüm hükümden çıkartılarak, yerine “5237 sayılı TCK.nın 53/3. maddesi gereğince 53/1.c maddesindeki haklardan kendi alt soyu yönünden sanıkların koşullu salıverilmesi tarihine kadar; TCK.nın 53/1. maddesindeki diğer haklardan ise aynı Kanunun 53/2. maddesi uyarınca cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına” ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 02.12.2013 tarihinde oybirliğiyle karar verildi.
