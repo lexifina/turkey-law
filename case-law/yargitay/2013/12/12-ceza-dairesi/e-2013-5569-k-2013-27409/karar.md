@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/5569 E. , 2013/27409 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/1, 62, 51, 51/7-8. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında 5271 sayılı CMK'nın 231. maddesindeki “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin uygulanması konusunda olumlu ya da olumsuz bir karar verilmemiş ise de; dosya içeriğine göre katılanın zararlarının giderildiğine dair bilgi, belge ya da buna ilişkin bir iddia bulunmadığından, tebliğnamedeki 5728 sayılı Kanunun 562. maddesi ile değişik 5271 sayılı CMK'nın 231. maddesindeki “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin uygulanıp uygulanmayacağının değerlendirilmemesi nedeniyle bozma öneren görüşe iştirak edilmemiş; gerekçeli karar başlığında CMK’nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusura, bilirkişi raporuna, hükmolunan hapis cezasının adli para cezasına çevrilmesine, hükmün açıklanmasının geri bırakılmasına, sair nedenlere ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Hükmolunan hapis cezası ertelenen sanık hakkında denetim süresi belirlenirken uygulanan Kanun ve maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 4. paragrafının başına “TCK'nın 51/3. maddesi gereğince” ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 02.12.2013 tarihinde oybirliğiyle karar verildi.
