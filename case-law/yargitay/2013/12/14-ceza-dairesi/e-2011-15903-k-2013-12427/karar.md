@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2011/15903 E. , 2013/12427 K.
+
+"İçtihat Metni"
+
+Kasten yaralama, kişiyi hürriyetinden yoksun kılma ve görevli memura direnme suçlarından sanıklar ..., ... ve ..., kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından sanıklar ... ve ...'in yapılan yargılamaları sonunda sanıklar ..., ..., ... ve ... hakkında TCK.nın 32/1 maddesi uyarınca ceza verilmesine yer olmadığına, sanıklar ... ve ...'in atılı suçlardan mahkûmiyetlerine dair ... 4. Asliye Ceza Mahkemesinden verilen 08.07.2009 gün ve 2008/375 Esas, 2009/437 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar müdafii tarafından sanıklar ..., ... ve ... hakkında kurulan hükümlerin de temyiz edildiği ve yine sanık ... hakkında basit yaralama suçundan iki kez cezalandırılmasına dair hükümlerde temyiz edildiği halde bu cezalardan biri hakkında görüş bulunmadığı anlaşıldığından, bu hususlarda ek tebliğname düzenlendikten sonra dosyanın iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.12.2013 tarihinde oybirliğiyle karar verildi.
