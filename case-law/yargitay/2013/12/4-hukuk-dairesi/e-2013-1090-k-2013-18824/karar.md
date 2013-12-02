@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2013/1090 E. , 2013/18824 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine .../05/2007 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 27/09/2012 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle maddi ve manevi tazminat istemlerine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz olunmuştur.
+Kamu görevlilerinin yetkilerini kullanırken veya görevlerini yaparken kişilere zarar vermesi ilgili kamu kurumunun hizmet kusurunu oluşturur. Bu durumda sorumlu, kamu görevlisinin emrinde çalışmakta olduğu kamu kurumu olup dava o kurum aleyhine açılmalıdır. (T.C. Anayasası 40/III, 129/V, 657 Sy. K...., HGK 2011/...-592 E., 2012/25 K.) Bu konuda yasal düzenlemeler emredici hükümler içermektedir. Diğer yandan Sorumluluk Hukukunun temel ilkeleri açısından bakıldığında da bu şekilde düzenlemenin mevzuatta yer almış olması zarar görenin zararının karşılanması yönünde önemli bir teminattır.
+PTT Genel Müdürlüğü emrinde posta dağıtıcısı olarak çalışan ve kamu görevlisi sıfatını taşıyan davalının, görevinin ifası sırasındaki eylemleri nedeniyle istemde bulunulmuştur.Yukarıda açıklanan ilkeler ışığında, davanın idari yargı yerinde ve idareye karşı açılması gerekir. Davalıya husumet yöneltilemez. Davanın husumet yokluğu nedeniyle reddi gerekir. Mahkemece, uyuşmazlığın esasının çözümlenmesi yerinde görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre, öteki temyiz itirazlarının ise incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 02/.../2013 gününde oyçokluğuyla karar verildi.
+
+Anayasa’nın 129/.... maddesi ile 657 sayılı Devlet Memurları Yasası’nın .../.... maddesi gereğince memurlar ve diğer kamu görevlilerinin yetkilerini kullanırken kusurlu eylemleri nedeniyle oluşan zararlardan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla ve yasada gösterilen biçim ve koşullara uygun olarak idare aleyhine açılabilir. İdare aleyhine böyle bir davanın açılabilmesi, hizmet kusurundan kaynaklanmış, idari işlem ve eylem niteliğini yitirmemiş davranışlar ile sınırlıdır. Kamu görevlisinin, özellikle haksız eylemlerde, Anayasa ve özel yasalardaki bu güvenceden yararlanma olanağı bulunmamaktadır.
+Dava dilekçesinde belirtilen maddi olgulardan davalının salt kişisel kusuruna dayanıldığının anlaşılması karşısında öncelikle bu iddia doğrultusunda delillerin toplanıp değerlendirilerek sonuca varılması gerekir. Açıklanan nedenlerle çoğunluğun bozma kararına katılmıyorum. 02/.../2013
