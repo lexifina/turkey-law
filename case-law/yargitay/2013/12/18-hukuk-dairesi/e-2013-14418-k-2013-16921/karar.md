@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/14418 E. , 2013/16921 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Davalı ...'a gerekçeli kararın Tebligat Yasası'nın 21. maddesine aykırı olarak komşunun imzası alınmadan tebliğ olunduğu anlaşıldığından, adı geçen davalı vasisine 7201 Sayılı Tebligat Yasası ile Yönetmelikte öngörülen yöntemlere uygun olarak ve 7201 Sayılı Tebligat Yasası'nın 19.01.2011 günü yürürlüğe giren 6099 Sayılı Yasa ile değişik hükümleri de gözetilerek gerekçeli kararın tebliği ile temyiz ve cevap sürelerinin beklenmesinden,
+2-02.11.2011 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 662 Sayılı Kanun Hükmünde Kararnamenin 58. maddesi ile “10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun eki (I) sayılı cetvelin 48 inci ve 51 inci sıraları ile anılan Kanunun eki (II) sayılı cetvelin "B) Özel Bütçeli Diğer İdareler" bölümünün 19 uncu sırası yürürlükten kaldırılmış, anılan Kanunun eki (II) sayılı cetvelin "B) Özel Bütçeli Diğer İdareler" bölümüne "42) ..." sırası eklenmiştir” hükmü getirilmiştir. Yapılan bu düzenleme ile özel bütçeli idareler kapsamına alınan Devlet Su İşleri Genel Müdürlüğünün, 492 sayılı Harçlar Yasasının 13/J maddesi hükmünden kaynaklanan yargı harçlarından muafiyetinin ortadan kalktığı gözetilerek ve HUMK nun 2494 sayılı Kanun ile değiştirilen 434. maddesinin 3. fıkrası hükmü uyarınca gerekli tebligat yapılarak, davacı taraftan alınması gereken başvurma ve peşin harcın tahsili ile belgesinin dosyaya konulmasından,
+3-Dava konusu taşınmaza ait tapu kaydının tapu müdürlüğünden getirtilip dosyaya konulmasından,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 02.12.2013 gününde oybirliğiyle karar verildi.
