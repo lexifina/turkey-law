@@ -1,0 +1,19 @@
+23. Hukuk Dairesi 2013/6574 E. , 2013/7642 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+- K A R A R -
+
+1- ... 12. İcra Müdürü'nün 21.05.2012 tarihli yazısında müflis şirket hakkında iflas işlemleri ve İİK. prosedürü çevresinde alacaklıların alacaklarını kaydettirmeleri üzerine, 02.04.2012 tarihli sıra cetveli tanzim edildiği ve 2. alacaklılar toplantısı ilanı ile birlikte davacı kurum ve diğer alacaklılara tebliğ edildiği bildirilmiş olup, tasfiyenin ne şekilde yapıldığı, müflis şirketi temsil konusunda kimlerin yetkili olduğu hususunda herhangi bir bilgi verilmemiştir. Adi tasfiyede İİK'nın 226-229. madde hükümleri uyarınca iflas masasını temsil yetkisi iflas idare memurlarına; şayet İİK'nın 218. madde hükmü uyarınca basit tasfiye usulü benimsenmiş ise, bu yetki iflas Dairesine aittir.
+Gerekçeli karar ve davacı vekilinin temyiz dilekçesi ... 12. İcra Müdürlüğü'ne tebliğ edilmiş olup, İcra Müdürlüğü'nün müflis şirketi temsil yetkisinin bulunup bulunmadığı anlaşılamadığından mahkemece, 12. İcra Müdürlüğü'ne yeniden müzekkere yazılarak birinci alacaklılar toplantısının daha sonra yapılıp yapılmadığı, şayet yapılmış ve İİK'nın 223. maddesi uyarınca iflas idare memurları seçilmiş ve adi tasfiyeye geçilmiş ise, iflas idare memurlarının isim ve adresleri ile münferiden ya da müştereken temsile yetkili olup olmadıklarının sorulması, gerekçeli karar ve işbu geri çevirme kararı ile davacı vekilinin temyiz dilekçesinin davalı İflas İdaresi'ne tebliğe çıkarılması; münferiden ya da müştereken temsile yetkili olanlardan Tebligat Kanunu'nun 12. madde hükümleri uyarınca birine bu kararların ve temyiz dilekçesinin usule uygun olarak tebliğ edildiğinin tespiti halinde, temyiz ve temyize cevap süresi işlemeye başlayacağından, temyiz ve temyize cevap süresinin beklenilmesi; kararı münferiden temsile yetkili olan iflas idare memurlarından birinin ya da diğer olasılıkta hepsinin birlikte kaleme almaları gereken dilekçe ile temyiz etmeleri halinde temyiz dilekçesinin eklenmesi, gerektiğinde temyiz isteminin süre yönünden reddine karar verilmesi, şayet adi tasfiyeye geçilmemesi ve basit usule devam edilmesi halinde İflas Dairesi'ne (... 12. İcra Müdürlüğü'ne) karar ve temyiz dilekçesi tebliği yapıldığından başkaca bir işlem yapılmadan Dairemize gönderilmesi,
+2- Kayıt kabul davaları süreye tabi olup, bu süre kural olarak sıra cetvelinin İcra ve İflas Kanunu'nun 166. maddesinde gösterilen usulde ilanından itibaren işlemeye başlar. Eğer davacı aynı Kanun'un 223. madde hükmü uyarınca tebliğe elverişli adres gösterir ve gerekli masrafı avans olarak yatırırsa, süre kendisine yapılan tebliğden itibaren hesaplanır.
+Bu itibarla, sıra cetvelinin hangi tarihte hangi gazetede yayınlandığının tereddüte yer bırakmayacak şekilde açıklıkla belirtilmesi ve davacının tebliğe elverişli adres bildirip, gerekli avansı yatırıp yatırmadığının net olarak bilinmesi şarttır.
+Bu nedenle dosyada bulunmadığı anlaşılan;
+a-İflasa ilişkin kesinleşme şerhli ve onaylı mahkeme kararı örneği,
+b-Davacının masaya başvuru evrakının tasdikli suretleri,
+c-Sıra cetveli İİK'nın 166. maddesinde belirtilen gazetelerde ilan edilmiş ise ilana ilişkin gazete nüshalarının asılları ya da tarihleri anlaşılacak şekilde çektirilen onaylı fotokopileri,
+d-Davacı tarafın kayıt başvurusu sırasında sıra cetvelinin tebliği için tebliğe elverişli adres gösterip göstermediğine ve masraf avansı (İİK.m.223) verip vermediğine ilişkin bilgiler,
+e-Sıra cetvelinin onaylı bir sureti,
+f-Sıra cetveli tebliğ edilmiş ise davacı tarafa tebliğine ilişkin belgenin arkalı önlü tasdikli fotokopisi,
+İflas Müdürlüğü'nden sorularak varsa temin edilip, alınacak cevabi yazı ile birlikte dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 02.12.2013 tarihinde oybirliğiyle karar verildi.
