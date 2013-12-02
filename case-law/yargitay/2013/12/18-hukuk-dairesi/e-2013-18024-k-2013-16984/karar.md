@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/18024 E. , 2013/16984 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı idare vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7 ve 10. fıkralarında “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir” ve “Bu fıkra hükmü, bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” hükmü getirildiğinden davacı lehine maktu vekalet ücreti takdir edilmesi ve maktu harca hükmedilmesi gerektiğinin düşünülmemesi doğru değil ise de, bu yanılgıların düzeltilmesi yeniden yargılamayı gerektirmediğinden, gerekçeli kararın hüküm fıkrasının dördüncü bendinin hükümden çıkarılarak yerine "Alınması gerekli 21,15 TL maktu karar ve ilam harcının peşin ödenen 222,75 TL harçtan mahsubu ile bakiye 201,60 TL harcın talep halinde yatırana iadesine," ibaresinin yazılması, gerekçeli kararın hüküm fıkrasının beşinci bendindeki "1.720,00 TL" ibaresinin hükümden çıkartılmasına, yerine "1.200,00 TL maktu" ibaresinin yazılması, gerekçeli kararın hüküm fıkrasının altıncı bendindeki "1.226,00" rakamının hükümden çıkartılmasına, yerine "1.004,00" rakamının yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 02.12.2013 gününde oybirliğiyle karar verildi.
