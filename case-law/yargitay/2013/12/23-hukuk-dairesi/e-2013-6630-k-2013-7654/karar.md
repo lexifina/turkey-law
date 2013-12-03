@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/6630 E. , 2013/7654 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkilinin üyesi olduğu davalı kooperatiften olan çıkma payı alacağıyla ilgili ... 3. İcra Müdürlüğü'nün 2011/324 esas sayılı dosyasıyla icra takibi başlattıklarını, davalının itirazı üzerine takibin durduğunu ileri sürerek, itirazın iptali ile davalının %40 icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, dava ticari dava olduğundan Asliye Ticaret Mahkemesinde görülmesi gerektiğini, müvekkili kooperatif üyesi olan davacının üyeliğinin 31.07.2006 tarihli yönetim kurulu kararıyla sona erdiğini, davacının kooperatife ödediği üyelik aidat toplamının 12.950,00 TL olduğunu, 1.400,00 TL geri ödeme ve 605,87 TL tutarındaki yönetim giderlerinin düşülmesinden sonra 10.994,13 TL asıl alacağı olduğunu, fazlasına ilişkin asıl alacağı kabul etmediklerini, davacının ortaklıktan çıktığı 2006 yılına ilişkin bilançonun tasdik edilmediğini dolayısıyla muaccel olmadığını, çıkma payı alacağına ilişkin faiz talep edilemeyeceğini, savunarak, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, iddia, savunma benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; çıkma payı asıl alacağının 10.944,13 TL olduğu, davalının bu miktardaki asıl borcu kabul ettiği, dolayısıyla kabul edilen asıl alacakla ilgili duran bir takip olmadığından takibin devamına karar verilmediği, takip tarihi itibariyle 3.406,36 TL işlemiş faiz alacağı olduğundan, 3.406,36 TL işlemiş faiz alacağı yönünden itirazın iptaline ve takibin devamına, asıl alacağa takip tarihinden itibaren yıllık %9 oranında yasal faiz uygulanmasına, fazlaya ilişkin asıl alacak, işlemiş faiz ile icra inkar tazminatı talebinin ise reddine karar verilmiştir.
+Karar, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, karar düzeltme yolu kapalı olmak üzere, 03.12.2013 tarihinde oybirliğiyle karar verildi.
