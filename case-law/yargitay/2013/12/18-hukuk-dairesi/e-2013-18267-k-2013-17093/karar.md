@@ -1,0 +1,18 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/18267 E. , 2013/17093 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kısmen kabulü ile davalılar ..., ..., ..., ..., ..., ... ve ... yönünden davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Kamulaştırma Yasası'nın 15.maddesinin son fıkrasında, bilirkişilerce -aynı Yasanın 11. maddesinin (f) bendi hükmü gözetilerek- yapılacak değer tespitinde, idarece belgelerin mahkemeye verildiği günün (13.01.2011 dava tarihi) esas tutulacağı öngörülmüştür. Buna göre dava tarihi olan 2011 yılına ait verilerin esas alınarak kamulaştırma bedelinin tespit edilmesi gerekirken, bilirkişi kurulunca dava konusu taşınmazın değerlendirilmesinde 2010 yılı verilerinin esas alınması,
+2-11.10.2011 gün ve 662 sayılı Kanun Hükmünde Kararname ile 6200 sayılı ...'nün Teşkilat ve Görevleri Hakkında Kanun'a eklenen geçici 9. maddenin 3. paragrafında ise DSİ'nin mülkiyetinde iken 5018 sayılı Kanunun geçici 12. maddesi gereğince Hazineye devredilen ve DSİ faaliyetleri için Hazine adına kamulaştırılan taşınmazlardan bu maddenin yayımı tarihi itibarıyla satışı yapılmamış, başka kurum ve kuruluşlara tahsis edilmemiş ve devredilmemiş olanların mülkiyetinin, bu maddenin yayımı tarihinden itibaren altı ay içinde DSİ adına re'sen tescil edileceği tescil işlemi nedeniyle hiç bir bedel ve harç alınmayacağı hükmünü içerdiğinden, kamulaştırılan taşınmazın irtifak hakkının davacı ... adına tesciline karar verilmesi gerekirken Hazine adına tesciline karar verilmiş olması ve yine yukarıda sözü edilen kanun hükmünde kararnamenin 58.maddesi ile “10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun eki (I) sayılı cetvelin 48 inci ve 51 inci sıraları ile anılan Kanunun eki (II) sayılı cetvelin "B) Özel Bütçeli Diğer İdareler" bölümünün 19 uncu sırası yürürlükten kaldırılmış, anılan Kanunun eki (II) sayılı cetvelin "B) Özel Bütçeli Diğer İdareler" bölümüne "42) ..." sırası eklenmiştir” hükmü uyarınca yapılan düzenleme ile özel bütçeli idareler kapsamına alınan ...'nün 492 sayılı Harçlar Yasasının 13/J maddesi hükmünden kaynaklanan yargı harçlarından muafiyetinin ortadan kalktığı gözetilmeden harç alınmasına yer olmadığına karar verilmesi,
+3-Dava konusu taşınmazda kamulaştırma işleminin ... tarafından yapıldığı gözetilmeden gerekçeli karar başlığında davacı olarak ... yerine Enerji ve Tabii Kaynaklar Bakanlığı yazılması,
+4-Davalılardan ...'un vekili olmamasına rağmen gerekçeli karar başlığında Av....'nin vekil olarak gösterilmesi,
+Doğru görülmemiştir.
+Mahkemece dava konusu taşınmazın değerlendirilmesine esas alınan ürünlerin 2010 yılına ait verileri (dekar başına ortalama verim, üretim gideri ile toptan kg satış fiyatı) ... Gıda, Tarım ve Hayvancılık İl Müdürlüğünden getirtilip bilirkişi kurulundan ek rapor alınmalı, raporun verilere uygunluğu denetlendikten sonra oluşacak sonuç doğrultusunda karar verilmelidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 03.12.2013 gününde oybirliğiyle karar verildi.
