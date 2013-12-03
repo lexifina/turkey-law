@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2013/16283 E. , 2013/19220 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalı ... vek. Av. ... İhbar Olunan: ... arasında görülen itirazın iptali davası hakkında ... Asliye Hukuk Mahkemesinden verilen 15.03.2012 gün ve 2010/244 E. - 2012/111 K. Sayılı hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... ile davalı ... gelmiş, diğer ihbar olunan taraftan kimse gelmemiş olduğundan, onun yokluğunda duruşmaya başlanarak hazır bulunan asil ve avukatın sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+
+Dairemizin 04.06.2013 tarihli geri çevirme kararı ile ilgili icra dosyası yanında, ... Cumhuriyet Başsavcılığı'nın takipsizlik kararına karşı yapılan itiraz sonucunun da eklenerek gönderilmesi istenilmişse de, mahkemece, icra takip dosyası gönderilmiş, ancak takipsizlik kararına itiraz sonucu ile ilgili olarak işlem yapılmadığı anlaşılmıştır.
+... Cumhuriyet Başsavcılığı'nın 27.01.2012 günlü 2011/806 soruşturma no, 2012/85 karar numaralı kovuşturmaya yer olmadığına dair karara karşı müşteki ... tarafından 06.03.2012 tarihinde itiraz edildiği anlaşılmakla bu itiraz sonucunda verilen kararında eklenerek temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine tekrar GERİ ÇEVRİLMESİNE, geri çevirme kararlarındaki eksikliklerin giderilmesi için azami önemin gösterilmesine ve ilgililerin bu konuda uyarılmalarına, 03.12.2013 gününde oybirliğiyle karar verildi.
