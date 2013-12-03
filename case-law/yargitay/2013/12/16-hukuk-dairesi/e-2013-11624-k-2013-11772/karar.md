@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/11624 E. , 2013/11772 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Elmalıkent Mahallesi çalışma alanında bulunan 155 ada 14 parsel sayılı 220,88 metrekare yüzölçümündeki taşınmaz, beyanlar hanesinde 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı, bu taşınmaz bahçe ve üzerindeki 1 katlı kargir binanın 2000 yılından beri ... evladı... ...'ın fiili kullanımında olduğu belirtilmek suretiyle bahçe niteliği ile davalı Hazine adına tespit ve tescil edilmiştir. Davacı ... ve arkadaşları, çekişmeli taşınmazın beyanlar hanesinde murisleri...'in "..." olarak hatalı gösterilen soyisminin düzeltilmesi istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesindeki "... oğlu... ..." ibaresinin “... oğlu, [TCKN] T.C Kimlik Numaralı ...” olarak düzeltilmesine karar verilmiş; hüküm, Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 03.12.2013 gününde oybirliği ile karar verildi.
