@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2013/12969 E. , 2013/11820 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sonucunda ... Mahallesi çalışma alanında bulunan 127 ada 1 parsel sayılı 850,36 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı ... ve müşterekleri, tescil ilamı ile oluşan tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazın bir bölümünün kendilerine ait komşu 127 ada 103 parsel sayılı taşınmaza ait olduğu iddiasıyla tapu iptal ve tescil davası açmışlardır. Mahkemece 8. Hukuk Dairesinin usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın kısmen kabulü ile çekişmeli 127 ada 1 parsel sayılı taşınmazın fen bilirkişi raporunda (A) harfi ile gösterilen 272,61 metrekare yüzölçümündeki bölümünün davalı adına olan tapu kaydının iptali ile davacı ... ve müşterekleri adlarına payları oranında tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davanın, taşınmazın tamamına değil bir bölümüne ilişkin olduğuna göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 04.12.2013 gününde oybirliği ile karar verildi.
