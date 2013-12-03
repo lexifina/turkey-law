@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/11609 E. , 2013/11768 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında .../Burhan Mahallesi çalışma alanında bulunan 373 ada 752 parsel sayılı 567,10 metrekare yüzölçümündeki taşınmaz, beyanlar hanesinde 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı, bu taşınmazın davalılar murisi ...'ın kullanımında olduğu şerhi verilerek, tarla niteliği ile Hazine adına tespit edilmiştir. Davacı ..., çekişmeli taşınmazın kendi kullanımında olduğunu ileri sürerek, davalılar/murisleri lehine verilen zilyetlik şerhinin iptali istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Davacı tarafın çekişmeli taşınmaz üzerinde 3402 sayılı Yasa'ya 5831 sayılı Yasa ile eklenen Ek 4. maddesinde öngörüldüğü şekilde fiili kullanımının bulunduğu kanıtlanamadığına göre davanın reddine karar verilmiş olmasında bir isabetsizlik bulunmadığından yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 3.12.2013 gününde oybirliğiyle karar verildi.
