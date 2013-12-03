@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/11622 E. , 2013/11770 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Kazım Karabekir Mahallesi çalışma alanında bulunan 202 ada 16 parsel sayılı 221,96 metrekare yüzölçümündeki taşınmaz, beyanlar hanesinde 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve bu taşınmaz ve üzerindeki 2 adet 1 katlı bina 30 yıldan beri ...'ın fiili kullanımında olduğu belirtilmek suretiyle bahçe niteliği ile davalı Hazine adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmazın beyanlar hanesinde "Gökbaş" olarak hatalı gösterilen soyisminin düzeltilmesi ve baba adının “Osman” olarak yazılması istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, davacının, çekişmeli taşınmazın beyanlar hanesindeki soyisminin "..." ibaresinin “Osman kızı [TCKN] T.C Kimlik Numaralı ...” olarak düzeltilmesine karar verilmiş; hüküm, Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 03.12.2013 gününde oybirliği ile karar verildi.
