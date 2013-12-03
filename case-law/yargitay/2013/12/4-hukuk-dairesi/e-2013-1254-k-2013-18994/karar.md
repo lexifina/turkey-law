@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2013/1254 E. , 2013/18994 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ......... Ltd. Şti vekili Avukat ... tarafından, davalı ... aleyhine .../.../2011 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen .../07/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+...-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+...-Davacının diğer temyiz itirazlarına gelince;
+Dava, haksız haciz nedeniyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, dava dışı ......İnş....... Hiz. San. Taah. Paz. Ltd. Şti aleyhine başlatılan icra takibi sırasında dava dışı şirket ile oluşturduğu adi ortaklığın .........'ndeki hak edişlerine davalı tarafından haksız yere haciz konulduğunu, bahse konu haczin icra mahkemesince iptal edildiğini belirterek uğradığı maddi ve manevi zararın tazminini istemiştir.
+Davalı, davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece, davacı şirket ile dava dışı şirketin oluşturduğu adi ortaklığın hak edişlerine davalı tarafından konulan haciz nedeniyle maddi zarara uğrandığı ve davacı şirketin ticari itibarının zedelendiğinin ispat edilemediği gerekçesiyle davanın reddine karar verilmiştir.
+Davacı şirket, haksız haciz nedeniyle ticari itibarının zarara uğradığını ileri sürerek eldeki davayı açmıştır. Bu davada öncelikle davalı takip alacaklısının haciz yapmakta haklı olup olmadığının irdelenmesi gerekir. Davalı, dava dışı takip borçlusu olan ..... ........... Hiz. San. Taah. Paz. Ltd. Şti. 'den olan alacağına dayanarak davacı şirket ile oluşturulan adi ortaklığın .........'ndeki hakedişlerine haciz konulmuştur. Davacının adi ortaklığı oluşturan şirketin borcu nedeniyle ortaklığa ait istihkak üzerine haciz konulmasının hukuka aykırı olduğunu belirterek açtığı dava neticesinde talebin kabulüne ve haczin kaldırılmasına karar verilmiştir. Şu halde, dava dışı şirket ile oluşturulan adi ortaklığa ait hak edişler üzerine konulan haczin haksız olduğu anlaşıldığından, şirketin kişilik haklarına saldırı oluştuğunun kabul edilmesi gerekir. Mahkemece uygun bir miktarda manevi tazminata karar verilmesi gerekirken davanın tümden reddine karar verilmesi doğru bulunmamış, kararın bu nedenle bozulması gerekmiştir.
+
+SONUÇ: Temyiz olunan kararın, yukarıda (...) sayılı bentte gösterilen nedenle BOZULMASINA; öteki temyiz itirazlarının ise (...) sayılı bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 03/.../2013 gününde oybirliğiyle karar verildi.
