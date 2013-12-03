@@ -1,0 +1,9 @@
+14. Ceza Dairesi 2011/20755 E. , 2013/12541 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Bartın Asliye Ceza Mahkemesinden verilen 10.07.2009 gün ve 2009/15 Esas, 2009/690 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya kapsamına göre, sanık ..., kocası ve aile yakınları olan sanıkların üzerlerine atılı suçu, mağdur-katılanın köyden komşu kızı olarak tanıdığı sanık ...’ye ait telefon numarasını, onun bilgisi ve isteği dışında, asker arkadaşına vermesi ve bu şahıs tarafından da rahatsız edilmesi, bu konu ile ilgili görüşme esnasında da katılanın ayrıca tahrik niteliğinde sözler söylemesi nedeniyle işlediklerinin anlaşıldığı halde, lehlerine olan TCK.nın 29. maddesine göre haksız tahrik hükümlerinin uygulanmaması,
+Yine hürriyetten yoksun kılma süresinin uzun olmaması, akabinde geriye getirerek bırakmaları, suç işleme saik ve sebepleri, birden fazla kişi ile olayın gerçekleştirilmesinin ayrıca artırım nedeni olması, alt sınırdan uzaklaşma halinde bir kat artırım nedeniyle sonuçta ortaya çıkan ceza miktarı, olayın benzerlerine göre olan farklılığının olmaması dikkate alındığında cezanın alt sınırdan uzaklaşılmasını gerektiren bir neden bulunmadığının gözetilmemesi,
+Sanık ... yönünden ise, suç tarihi itibariyle 16 yaşı içinde olan sanık hakkında hükmolunan 2 yıl 9 ay 20 gün hapis cezasının TCK.nın 51 maddesi uyarınca ertelenip ertelenmeyeceği hususunun tartışılmaması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 03.12.2013 tarihinde oybirliğiyle karar verildi.
