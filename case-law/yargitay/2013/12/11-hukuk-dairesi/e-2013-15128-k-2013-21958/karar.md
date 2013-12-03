@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/15128 E. , 2013/21958 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Bakırköy 5. Asliye Ticaret Mahkemesi’nce verilen 15.03.2012 gün ve 2011/528-2012/97 sayılı kararı bozan Daire’nin 08.05.2013 gün ve 2012/9390-2013/9418 sayılı kararı aleyhinde davalı Kalyon İnş. San. ve Tic. A.Ş. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili şirkete sigortalı taşınmazda, yağan sağanak yağmur sonucu yakınındaki ... taşması nedeniyle su baskını hasarı meydana geldiğini, oluşan zarar karşılığı olarak sigortalıya toplam 27.676 TL tazminat ödendiğini, taşan derenin ıslah çalışmalarını yürüten davalı şirketin de meydana gelen hasardan sorumlu olduğunu, davalı ... şirketinin davalının inşaat all risk ve işveren mali mesuliyet sigortacısı olarak sorumlu olduğunu ileri sürerek, tahsilde tekerrür olmamak kaydıyla 26.024 TL'ye 27/12/2007 tarihinden, 1652 TL'ye 21/01/2008 tarihinden itibaren işleyecek faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı, Kalyon İnşaat A.Ş vekili, davanın reddini istemiştir.
+Diğer davalı vekili, davanın reddini istemiştitr
+Mahkemece, davanın kısmen kabulüne dair verilen karar davalılar vekillerinin temyizi üzerine Dairemizce davalı ...bozulmuştur.
+Davalılardan Kalyon İnşaat A.Ş vekili bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı Kalyon İnş. San. ve Tic. A.Ş. vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı Kalyon İnş. San. ve Tic. A.Ş. vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 50,45 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 219,00 TL para cezasının karar düzeltilmesini isteyen davalı Kalyon İnş. San. ve Tic. A.Ş'den alınarak Hazine’ye gelir kaydedilmesine, 03.12.2013 tarihinde oybirliğiyle karar verildi.
