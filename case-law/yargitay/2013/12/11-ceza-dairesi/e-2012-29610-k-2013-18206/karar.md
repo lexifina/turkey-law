@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/29610 E. , 2013/18206 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlamak
+HÜKÜM : Asıl Karar; mahkumiyet
+Ek Karar; temyiz talebinin reddi
+
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 29.05.2007 gün 7/114-113 sayılı kararında açıklandığı üzere gerek yüze karşı, gerekse gıyapta verilen hüküm ve kararlarda, başvurulacak yasa yolunun, süresinin, başvuru yapılacak merci ile başvuru şeklinin belirtilmesi gerekmekte olup, gerek 08.04.2010 günlü temyiz isteminin reddine dair ek kararda, gerek 29.11.2007 günlü kararda temyiz mercii ile yasa yolu başvuru mercii ve şeklinin gösterilmediği anlaşıldığından; öğrenme üzerine sanığın asıl hükme yönelik 08.04.2010 ve ek karara yönelik olduğu değerlendirilen 14.06.2011; müdafiinin 05.07.2010 havale tarihli temyiz isteminin reddine dair ek karara yönelik temyiz istemlerinin süresinde olduğunun kabulü ile, mahkemenin 08.04.2010 gün 2005/1310 Esas, 2007/854 Karar sayılı temyiz isteminin reddine dair ek kararı kaldırılarak yapılan incelemede gereği görüşüldü;
+Sahte bilgi ve belgelerle sahte banka kartı düzenlettirme şeklinde gerçekleşen eylemde bankanın zarar gören konumunda olacağı cihetle, suçtan zarar gören ve mahkemece usulüne uygun şekilde davetiye çıkartılıp davadan haberdar edilmeyen Garanti Bankası, Finansbank ve Anadolu Finans bankasına gerekçeli kararın tebliğ edildiğine dair dosyada belgeye rastlanılmadığından, tebligat yapılmış ise belgesinin, yapılmamış olması halinde ise gerekçeli kararın usulüne uygun şekilde tebliğ olunarak buna dair belgeler ile verilmesi halinde temyiz dilekçelerinin eklenip ek tebliğname düzenlendikten sonra iadesi için mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.12.2013 gününde oybirliği ile karar verildi.
