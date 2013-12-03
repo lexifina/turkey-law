@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/25349 E. , 2013/27729 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : 1.455 TL maddi ve 2.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 16.07.2009 tarihli dilekçesi ile müvekkili davacının 13.09.2002 ile 02.05.2003 tarihleri arasında 231 gün süreyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek 466 sayılı Kanun gereğince maddi ve manevi tazminat talebine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, gözaltına alınmasına neden olan olayın cereyan tarzı, haksız işlem tarihi, tutuklu kaldığı süre ve benzeri hususlar da gözetilmek suretiyle, hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, 231 gün süreyle tutuklanan davacı için hükmedilen manevi tazminat miktarının bu ölçütlere uymayıp eksik tayini ve asgari ücret üzerinden maddi tazminata hükmedilmiş olması karşısında hesaplamada hafta sonu, dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre davalı vekilinin, kendileri lehine vekalet ücreti verilmesi gerektiğine, hükmedilen tazminat miktarına ve eksik incelemeye ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak, ONANMASINA, 03.12.2013 tarihinde oy birliğiyle karar verildi.
