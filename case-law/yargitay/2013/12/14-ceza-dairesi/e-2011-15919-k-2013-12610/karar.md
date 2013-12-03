@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/15919 E. , 2013/12610 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçuna teşebbüs ve 6136 sayılı Kanuna muhalefet suçlarından sanık ..., kişiyi hürriyetinden yoksun kılma suçuna teşebbüsten sanık ...’ın yapılan yargılamaları sonunda; sanık ...’ın kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine, 6136 sayılı Kanuna Muhalefet suçundan kurulan hükmün açıklanmasının geri bırakılmasına, sanık ...’ın kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine dair Halfeti Asliye Ceza Mahkemesinden verilen 04.11.2008 gün ve 2008/33 Esas, 2008/87 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanık ... hakkında 6136 sayılı Kanuna muhalefet suçundan verilen hükmün açıklanmasının geri bırakılmasına dair kararın 5271 sayılı CMK.nın 231/12. maddesine göre itirazı kâbil nitelikte olması nedeniyle CMK.nın 264. maddesi hükmü de gözetilerek mahallinde incelenmesi gerektiğinden, temyiz incelemesinin kişiyi hürriyetinden yoksun kılma suçundan verilen mahkûmiyet hükümleri ile ilgili olarak yapılmasına karar verilerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 03.12.2013 tarihinde oybirliğiyle karar verildi.
