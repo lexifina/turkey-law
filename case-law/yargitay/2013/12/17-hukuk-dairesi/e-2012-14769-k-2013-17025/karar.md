@@ -1,0 +1,10 @@
+(Kapatılan)17. Hukuk Dairesi 2012/14769 E. , 2013/17025 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda verilen hüküm davacı ve davalılar ...ve ... vekillerince temyiz edilmiş, davalılar ..., ... ve ... vekilincede duruşma talep edilmiş olmakla duruşma için tayin edilen 3.12.2013 Salı günü davacı vekili Avukat ... geldi. Davalılar tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı vekili dinlendikten sonra dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı Girişim ... Yönetimi AŞ vekili, davalı borçlu ... aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunamadığını ileri sürerek borçlunun, dava konusu taşınmazını davalı ...’ya, onun davalı borçlunun oğlu ...’a onun da davalı ...’a satışına ilişkin tasarrufların iptalini talep etmiştir.
+Davalı ..., ... ve ... vekili ve davalı ... davanın reddini savunmuştur.
+Mahkemece, taşınmazın ...’ya devrinde satışı bedeli ile gerçek değeri arasında fahiş fark bulunduğu ve bu davalının da borçlunun oğlu ...’a sattığından dolayı iptale tabi olduğu ancak davalı ...’a yapılan satışın muvazaalı olduğunun kanıtlanamadığı gerekçesi ile davanın bedele dönüştüğü nazara alınarak davalılar ... ve ...’ın bedel ile sorumlu tutulmalarına karar verilmiş; hüküm, Davalı ..., ... ve ... vekili ve davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve kararda yazılı diğer gerekçelere göre Davalı ..., ... ve ... vekili ve davacı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, 990.00 TL vekalet ücretinin davalılar...ve...'dan alınarak duruşmada vekille temsil olunan davacıya verilmesine, aşağıda dökümü yazılı 4.468,91 TL kalan onama harcının temyiz eden davalılar ..., ... ve ...'dan alınmasına, aşağıda dökümü yazılı 1.246,85 TL fazla alınan temyiz peşin harcın temyiz eden davacıya geri verilmesine 03/12/2013 tarihinde karar düzeltme yolu açık olmak üzere oybirliği ile karar verildi.
