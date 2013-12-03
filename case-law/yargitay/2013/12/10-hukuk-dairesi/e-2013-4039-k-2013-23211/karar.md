@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2013/4039 E. , 2013/23211 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava,rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde zamanaşımı nedeniyle davanın reddine karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+5510 sayılı Yasanın 21. maddesiyle yeniden getirilen “sigortalı veya hak sahiplerinin işverenden isteyebilecekleri tutarlarla sınırlı” tazmin hükmünün, 5510 sayılı Yasanın yürürlüğü öncesinde gerçekleşen iş kazalarından kaynaklanan rücuan tazminat davalarında uygulanmasına olanak veren bir düzenleme bulunmadığı ve genel olarak Kanunların geriye yürümemesi kuralı karşısında davanın yasal dayanağı 506 sayılı Yasanın 26. maddesidir.
+Borçlar Kanununun 332/1. maddesinde belirtilen işçi-işveren arasındaki akde aykırılık eylemleri ve bu çevrede maddenin 2. fıkrası gereğince işverenin akde aykırı davranışları (işçi sağlığı ve iş güvenliğinin gerektirdiği önlemlerin alınmaması vs.) sonucu, 26/1. maddeyle vaki ilişkilendirme, bir bakıma akde aykırı hareketten doğan tazminat davaları hakkındaki hükümlere tabii olmakla; zamanaşımının, işverenler açısından Borçlar Kanununun 125. maddesine göre belirlenmesi gerektiği gözetildiğinde on yıldır.
+Zararlandırıcı sigorta olayına neden olan 3. şahıslar yönünden; üçüncü kişi ile sigortalı arasında akdi bir ilişki söz konusu olmayıp 506 sayılı Kanununu 26/2 maddesi ile Borçlar Kanununa yollamada bulunulduğundan, Borçlar Kanunun 60. maddesinde öngörülen bir ve on yıllık haksız fiil zamanaşımı süresinin uygulaması gerekir.
+Kurum, ceza davasına müdahil olarak katılamadığından rücu davalarında, Borçlar Kanununun 60. maddesindeki ceza zamanaşımı ise uygulanmamaktadır.
+Zamanaşımının başlangıcı konusuna gelince; 506 sayılı Kanunda zamanaşımının (özel olarak) düzenlenmediği düşünüldüğünde; genel hükümler çerçevesinde çözüm arama gereği vardır. Gerçekten de Borçlar Kanunun 128 maddesinde: “Zaman aşımı, alacağın muaccel olduğu zamanda başlar” denilmektedir. Kurum açısından alacak hakkı, bağladığı gelirin yetkili organ tarafından onaylandığı tarihte ödenebilir hale geleceğinden, muacceliyetin onay tarihi olacağı açıktır. O halde, masraflar için sarf ve ödeme, gelirler için ilk peşin sermaye değerinin başlangıçtaki gelir bağlama onay tarihinde zararın öğrenmiş olacağının ve zamanaşımının bu tarihte başlayacağının kabulü gerekir.
+Dava konusu somut olayda; 19.12.2008 gelir onay tarihi, 04.12.2006-18.05.2007 tarihleri arasında geçici iş göremezlik ödeme tarihleri, 11.10.2006-22.01.2008 tarihleri arasında tedavi masrafları sarf tarihlerine göre 27.06.2011 tarihinde işveren aleyhine açılan iş bu rücu davasında 10 yıllık zamanaşımı süresinin geçmemiş olduğu gözetilmeksizin, zamanaşımı süresinin geçtiğinden bahisle yazılı şekilde karar verilmiş olması , usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 03.12.2013 gününde oybirliğiyle karar verildi.
