@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/13225 E. , 2013/11732 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu Dokuztay Köyü çalışma alanında bulunan 125 ada 8 parsel sayılı 155,43 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı ... kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmaz içerisinde kalan 97,11 metrekarelik kısmın tapusunun iptali ile adına tapuya tesciline karar verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulü ile 04.05.2012 tarihli fen bilirkişi raporunda (A) harfiyle gösterilen 65,08 metrekarelik kısmın tapu kaydının iptali ile davacı ... adına tapuya tesciline, Hazine aleyhine açılan davanın husumet yokluğundan reddine karar verilmiş; hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 03.12.2013 gününde oybirliği ile karar verildi.
