@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/11629 E. , 2013/11777 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Dumlupınar Mahallesi çalışma alanında bulunan 207 ada 1 parsel sayılı 504,10 metrekare yüzölçümündeki taşınmaz, beyanlar hanesinde 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı, bu taşınmaz bahçe ve üzerindeki kargir 3 binanın 1995 yılından beri ... evlatları...ve arkadaşlarının müştereken fiili kullanımlarında olduğu belirtilmek suretiyle bahçe niteliği ile davalı Hazine adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmazın beyanlar hanesinde "..." olarak hatalı gösterilen ad ve soyadının düzeltilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesindeki "..." ibaresinin “... T.C Kimlik Numaralı ...” olarak düzeltilmesine karar verilmiş; hüküm, Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 03.12.2013 gününde oybirliği ile karar verildi.
