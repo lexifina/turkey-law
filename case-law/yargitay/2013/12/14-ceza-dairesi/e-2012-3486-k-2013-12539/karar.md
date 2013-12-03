@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2012/3486 E. , 2013/12539 K.
+
+"İçtihat Metni"
+
+Hürriyeti tahdit suçundan sanık ...'ın yapılan yargılaması sonunda; kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyetine dair Ankara 2. Çocuk Ağır Ceza Mahkemesinden verilen 27.07.2010 gün ve 2010/53 Esas, 2010/100 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Kamu davasına katılmalarına karar verilen ve hükmü temyize hakları bulunan katılan ... ile katılan ... vekiline gerekçeli kararın tebliğ edilmesi gerektiği, buna karşın dosya içerisinde tebligat yapıldığına dair bir bilgi veya belge bulunmadığı anlaşıldığından, adı geçenlere gerekçeli karar tebliğ edilmişse buna ilişkin tebligat parçasının eklenmesi, aksi halde yokluklarında verilen kararın tebliği ile tebellüğ belgelerinin ve verildiği taktirde temyiz ve cevap dilekçelerinin eklenmesinden sonra iade edilmek üzere incelenmeyen dosyanın Hakimler ve Savcılar Yüksek Kurulunun 11.07.2011 gün ve 1298 sayılı Kararı ile Ankara 2. Çocuk Ceza Mahkemesi kapatıldığından dosyanın Ankara 1. Çocuk Ceza Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.12.2013 tarihinde oybirliğiyle karar verildi.
