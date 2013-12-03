@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2013/31642 E. , 2013/38432 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Anadolu 1. İcra Hukuk Mahkemesi
+TARİHİ : 12/09/2013
+NUMARASI : 2013/267-2013/729
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlu hakkında yapılan genel haciz yoluyla takipte icra dosyasına süresinde yaptığı itirazında, takipteki asıl alacak miktarının 24.980,02 TL'lik kısmı ile bu miktara isabet eden işlemiş faiz hakkında itirazda bulunduğu ve takibin de bu miktar yönünden duracağı tabii olduğundan sair temyiz itirazları yerinde değil ise de;
+2547 Sayılı Yükseköğretim Kanunu'nun 3708 Sayılı Yasa ile değişik 56/b maddesi delaletiyle 492 Sayılı Harçlar Kanunu'nun 13/j maddesi uyarınca üniversiteler harçtan muaftır. Açıklanan kanun hükmü nedeniyle davalı borçlu üniversiteden harç alınması olanaksızdır. Buna göre, davalının harçtan muaf tutulması gerekirken 39,35 TL'lik harcın davalı borçludan tahsiline karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir. Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, 6100 Sayılı HMK'nun geçici 3. maddesi yollamasıyla 1086 Sayılı HUMK'nun 438/7. maddesi gereğince kararın düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile İstanbul Anadolu 1. İcra Hukuk Mahkemesi'nin 12.09.2013 tarih ve 2013/267 E. - 2013/729 K. sayılı kararının hüküm fıkrasının 5.bendinde yer alan "davacı tarafından yapılan 39,35 TL harcın davalıdan alınarak davacıya verilmesine ilişkin kısım" yerine "Davalı borçlu kurum harçtan muaf olduğundan harca hükmedilmesine yer olmadığına" cümlesi şeklinde düzeltilmesine, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03/12/2013 gününde oybirliğiyle karar verildi.
