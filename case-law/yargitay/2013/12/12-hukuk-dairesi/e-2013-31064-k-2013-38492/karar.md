@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/31064 E. , 2013/38492 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bursa 8. İcra Hukuk Mahkemesi
+TARİHİ : 09/04/2013
+NUMARASI : 2013/191-2013/196
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İİK.nun 89/3.maddesinde aynen “Üçüncü şahıs, haciz ihbarnamesinin kendisine tebliğinden itibaren yedi gün içinde itiraz etmezse, mal yedinde veya borç zimmetinde sayılır ve kendisine gönderilen haciz ihbarnamesine süresinde itiraz etmediği, bu nedenle de malın yedinde veya borcun zimmetinde sayıldığı ikinci bir ihbarname ile bildirilir. Bu ikinci ihbarnamede ayrıca, üçüncü şahsın ihbarnamenin kendisine tebliğinden itibaren yedi gün içinde ikinci fıkrada belirtilen sebeplerle itirazda bulunması, itirazda bulunmadığı takdirde zimmetinde sayılan borcu icra dairesine ödemesi veya yedinde sayılan malı icra dairesine teslim etmesi istenir. İkinci ihbarnameye süresi içinde itiraz etmeyen ve zimmetinde sayılan borcu icra dairesine teslim etmeyen üçüncü şahsa onbeş gün içinde parayı icra dairesine ödemesi veya yedinde sayılan malı teslim etmesi yahut bu süre içinde menfi tesbit davası açması , aksi takdirde zimmetinde sayılan borcu ödemeye veya yedinde sayılan malı teslime zorlanacağı bildirilir” düzenlemesine yer verilmiştir.
+Somut olayda, üçüncü kişi ...Ltd. Şti.'ne gönderilen 20.03.2012 tarihli 89/1 haciz ihbarnamesi, 03.12.2012 tarihinde tebliğ edilmesine karşın süresinde itiraz edilmediği, bunun üzerine icra müdürlüğünce 05.02.2013 tarihli 89/2 haciz ihbarnamesinin gönderilerek şikayetçi şirkete 21.02.2013 tarihinde tebliğ edildiği, şikayetçinin de aynı gün ilgili haciz ihbarnamesine itiraz ettiği anlaşılmaktadır. Bu durumda, üçüncü kişi nezdinde kesinleşmiş bir alacak bulunmadığından 89/3 haciz ihbarnamesi gönderilemez.
+O halde mahkemece şikayetin kabulüne karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03/12/2013 gününde oybirliğiyle karar verildi.
