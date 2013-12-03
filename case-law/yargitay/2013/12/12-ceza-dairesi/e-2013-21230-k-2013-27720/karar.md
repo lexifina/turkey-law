@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/21230 E. , 2013/27720 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Uygulama : Beraat
+
+Taksirle yaralama suçundan, sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre katılan vekilinin sair temyiz itirazlarının reddine; ancak,
+Sanığın, olay günü gece vakti, aydınlatmanın bulunduğu, orta yolla bölünmüş, tek yönlü yolda olay yeri kavşağa girip kavşak içinde orta adanın etrafında sola dönmek için karşı yön trafiğini beklediği sırada, hakkında dosyası tefrik edilen diğer sanık ...'nın yönetimindeki motorsikletle sanığın idaresindeki araca sol arkasından çarptığı olay sebebiyle, yürütülen soruşturma sırasında alınan 05/05/2009 tarihli bilirkişi raporunda ve 03/07/2009 tarihli Adli Tıp Kurumu raporunda, sanığın kusurlu olmadığı belirtilmiş ise de, keşif yapılan tarih itibariyle kazanın meydana geldiği kavşakta değişiklik yapıldığı, dosya içerisinde kaza tespit tutanağının bulunmadığı nazara alınarak sanığın aracıyla arkasından gelen motorsikletin yolunu kapatmak suretiyle kazaya sebep verip vermediğinin ve kusur durumunun belirlenmesi bakımından, öncelikle kaza tespit tutanağının aslı ile 2007/842 Esas- 2010/962 Karar sayılı 28.12.2010 tarihli tefrik kararı ile ayrılıp çocuk mahkemesine gönderilen ... hakkındaki dosya getirtilerek, kusur durumunun kuşkuya yer vermeyecek şekilde tespiti için teknik üniversitelerin konu ile ilgili kürsülerinden seçilecek öğretim üyeleri veya Karayoları Genel Müdürlüğü uzmanlarından oluşacak bilirkişi heyetinden rapor alınarak, sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince,isteme aykırı olarak, BOZULMASINA, 03.12.2013 tarihinde oybirliği ile karar verildi.
