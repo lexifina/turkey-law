@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/5281 E. , 2013/27611 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Aile hukukundan kaynaklanan yükümlülüğün ihlali, taksirle yaralama
+Hüküm :Beraat, ceza verilmesine yer olmadığına
+
+Aile hukukundan kaynaklanan yükümlülüğün ihlalinden sanığın beraatine, taksirle yaralama suçundan ise ceza verilmesine yer olmadığına ilişkin hükümler, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Oluşa ve dosya kapsamına göre, katılan ... Güngör ile sanığın evli olup uzun süredir ayrı yaşadıkları, mağdurlar olan öz çocuklarının ise sanığın yanında kalmakta olduğu, Müşterek çocuklardan ...'ün 19 yaşında olup epilepsi hastası ve yürüme özürü bulunduğu, sanığın olay günü engelli olan oğlu ...'ü tekerlekli sandalye ile katılanın evine getirirken tekerlekli sandalyenin takılması üzerine yüz üstü düşen ...'ün kati doktor raporunda gösterildiği üzere burun sırt ve fruntu bölgede künt travma ile meydana gelmiş cilt erozyonu ve sağ el bileğinde künt travma ile olumlu cilt erozyonu oluşacak tarzda taksirle yaralandığı olayda; katılan ... Güngör'ün “24.01.2012 günü saat:20.30 sıralarında tekerlekli sandalye ile oğlum ...'ü evimin önüne getirdi, eşim oğlumu eve çıkarmadı, ben de eşime çocuğu ben nasıl yukarı çıkarayım dedim, eşim de nasıl çıkarırsan çıkar dedi” şeklindeki ifadesinden sanığın çocuğu kapı önünde savunmasız bırakıp gitmesinin söz konusu olmadığı, çocuğu annesine teslim ettiği anlaşılmakla bu konuda bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin sanığın cezalandırılması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 03.12.2013 tarihinde oybirliğiyle karar verildi.
