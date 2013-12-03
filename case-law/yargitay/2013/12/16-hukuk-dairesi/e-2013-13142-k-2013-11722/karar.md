@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/13142 E. , 2013/11722 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğünce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca davalı ... talebi üzerine yapılan düzeltme işlemi sırasında Şehitler Köyü çalışma alanında bulunan 101 ada 26 ve 27 parsel sayılı taşınmazların yüzölçümlerinin karıştırıldığı tespit edilmekle, Hazine adına kayıtlı olan 101 ada 26 parsel sayılı 7210,84 metrekare yüzölçümündeki taşınmaz, 1902,86 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacı Hazine, düzeltme işlemi sırasında kendisine ait taşınmazın yüzölçümünün eksildiği ve eksikliğin davalıya ait 101 ada 27 parsel sayılı taşınmazdan kaynaklandığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı Hazine vekili ile davalı ... idaresi vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan, Orman İdaresi de temyiz karar harcını peşin yatırdığından harç alınmasına yer olmadığına, 03.12.2013 gününde oybirliği ile karar verildi.
