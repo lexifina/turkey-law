@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/20879 E. , 2013/27743 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 2.261 TL maddi, 7.000 TL manevi tazminatın ve
+beraat ettiği dosyada ödenen 1.000 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 22.11.2010 tarihli dilekçesi ile müvekkili davacının 04.12.2006 ile 22.05.2007 tarihleri arasında 169 gün süreyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. vd maddeleri gereğince maddi ve manevi tazminat talebine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Davacının beraat ettiği dosyada vekiline ödediği vekalet ücreti için yasal faizin tahliye tarihinden itibaren talep edilmesine rağmen yasal faize hükmedilmemesi temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre; davalı vekilinin kendileri lehine vekalet ücretine hükmedilmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Maddi zarar için yasal faizin açıkça tahliye tarihinden itibaren talep edilmesine ve manevi zarar için açıkça yasal faiz talep edilmemesine rağmen kabul edilen maddi ve manevi tazminat miktarları için faizin tutuklama tarihinden itibaren başlatılmasına karar verilmesi,
+Kanuna aykırı olup, davalı vekilinin eksik inceleme ile hüküm kurulduğuna ilişkin temyiz itirazı bu itibarla yerinde görüldüğünden hükmün bu sebepten 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince, isteme aykırı olarak, BOZULMASINA, bu cihetin yeniden yargılama yapılmaksızın aynı Kanun'un 322.maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının maddi tazminata ilişkin 1. bendinde yer alan “tutuklama tarihi olan 04/12/2006” ibaresinin hükümden çıkartılarak bunun yerine “tahliye tarihi olan 22/05/2007” ibaresinin yazılması ve hüküm fıkrasının manevi tazminata ilişkin 2. bendinde yer alan “tutuklama tarihi olan 04/12/2006 tarihinden itibaren hesaplanacak yasal faizi ile birlikte” ibaresinin hükümden çıkartılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün, DÜZELTİLEREK ONANMASINA, 03.12.2013 tarihinde oy birliğiyle karar verildi.
