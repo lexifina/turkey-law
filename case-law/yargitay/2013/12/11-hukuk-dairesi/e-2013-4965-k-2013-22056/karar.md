@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/4965 E. , 2013/22056 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 3. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 20.12.2012 tarih ve 2012/33-2012/312 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı bankanın Antalya şubesinde 09.12.1996 tarihinde 15.000 DM yatırarak üç aylık vadeli mevduat hesabı açtığını, yapılan şifahi görüşmelerde hesaba faiz işletildiğinin bildirildiğini, müvekkilinin hesabın yenilendiği düşüncesiyle işlem yapma gereği duymadığını ancak daha sonra yaptığı araştırmada hesabının işlem yapılmaması nedeniyle zamanaşımına uğrayarak TMSF'ye devredildiğini öğrendiğini, müvekkilinin hesabının zamanaşımına uğramadığını, bankanın yasa ve yönetmelik gereği yapması gereken işlemleri yerine getirmediğini ileri sürerek, 10.503.00 € alacağın temerrüt faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar, Dairemizin 24.01.2011 gün ve 2009/7233-546 Esas ve Karar sayılı ilamı ile onanmışsa da, davacı vekilinin karar düzeltme talebi üzerine Dairemizin 13.10.2011 gün ve 2011/7761-12977 Esas ve Karar sayılı ilamı ile bozulmuş, mahkemece Dairemiz bozma ilamına uyularak yapılan yargılama sonunda, Sabah Gazetesinin 14.02.2007 tarihli sayısının 23. sayfasında, TMSF’ye devredilecek mevduatlara ilişkin ilanın yapıldığı ve yasal prosedürün tamamlandığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 04.12.2013 tarihinde oybirliğiyle karar verildi.
