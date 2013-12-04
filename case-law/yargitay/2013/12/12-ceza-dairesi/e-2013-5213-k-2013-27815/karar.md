@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/5213 E. , 2013/27815 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 53/1, 53/6. maddeleri gereğince mahkumiyet, hak yoksunluğu, sürücü belgesinin geri alınması
+Temyiz Edenler : Sanık, sanık müdafii
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü :
+Sanığın temyiz süresi geçtikten sonra 7/7/2011 tarihli temyiz dilekçesiyle hükmü temyiz ettiği anlaşılmış ise de, dosya içeriğinden sanığa gönderilen gerekçeli kararın 11/03/2011 tarihinde tebliğ edildiği sanığın oğlu ...'ın tebliğ tarihinde 16 yaşında olması karşısında yapılan tebligatın Tebligat Kanunu'nun 22. maddesi gereğince geçersiz olduğu, eski hale getirme istemi ile birlikte temyiz isteminde de bulunulması halinde eski hale getirme istemi hakkında karar verecek merciin, Yargıtay Ceza Genel Kurulu'nun 13/12/2011 tarih 237-259 E-K sayılı kararında da belirtildiği üzere Yargıtay'ın ilgili dairesi olduğu, dolayısıyla Adana 8. Asliye Ceza Mahkemenin eski hale getirme talebinin kabulüne ilişkin 20/09/2011 tarihli kararının hukuki değerden yoksun olup, sanığın temyiz isteminin CMK'nın 40/2, 292/1 ve 274/1. maddeleri gereğince süresinde olduğu kabul edilerek yapılan incelemede ;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ve müdafiniin, kusur durumuna, üst sınırdan ceza tayinine, lehe hükümlerin uygulanmadığına ilişkin sair temyiz itirazlarının reddine, ancak;
+Taksirli suçlarda uygulama olanağı bulunmayan TCK' nın 53/1. maddesine göre sanık hakkında hak yoksunluğuna hükmedilmesi ,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasından sanık hakkında TCK'nın 53/1. maddesinin uygulanmasına ilişkin bölümün çıkartılmak suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 4/12/2013 tarihinde oybirliğiyle karar verildi.
