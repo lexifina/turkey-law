@@ -1,0 +1,18 @@
+7. Hukuk Dairesi 2013/13998 E. , 2013/20938 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+Av. ...
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşılmakla, dosya incelendi, gereği görüşüldü:
+1.Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine.
+2.Davacı vekili, davacının tır şoförü olarak 18.01.2010-30.11.2011 tarihleri arasında çalıştığını, sözleşmeyi aracının elinden alınması nedeniyle kendisinin haklı olarak feshettiğini iddia ederek kıdem ve ihbar tazminatı ile yıllık izin, fazla mesai, hafta tatili ve genel tatil alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davacının çalışma süresinde yaptığı fazla çalışmalarının bordroya yansıtıldığını, istifa ettiğini savunarak davanın reddine karar verilmesini istemiştir.
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+Davacı işçinin fazla çalışma yapıp yapmadığı konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille yapılabilir. Bordroların imzalı ve ihtirazi kayıtsız olması durumunda, işçinin bordroda belirtilenden daha fazla çalışmayı yazılı belge ile kanıtlaması gerekir. İşçiye bordro imzalatılmadığı halde, fazla çalışma ücreti tahakkuklarını da içeren her ay değişik miktarlarda ücret ödemelerinin banka kanalıyla yapılması durumunda, ihtirazi kayıt ileri sürülmemiş olması, ödenenin üzerinde fazla çalışma yapıldığının yazılı delille ispatlanması gerektiği sonucunu doğurmaktadır.
+Somut olayda davalı işveren fazla çalışma yapıldığında bordrolarda tahakkuk yapıldığını savunmuştur. Bilirkişi haftada 4,5 saat yapıldığını kabul ederek fazla çalışma alacağını tüm dönem açısından hesaplamıştır. Davalı tarafından sunulan bordrolardan 2011 Eylül ayında fazla çalışma tahakkuk ettirildiği anlaşılmaktadır. Tahakkuk bulunan aylarda işçi ihtirazi kayıt koymaz veya aksini yazılı delil ile ispatlayamazsa bu ayların hesaplama dışı bırakılacağı dikkate alınmaksızın Eylül 2011 ayı için fazla çalışma alacağına hükmedilmesi hatalı olup bozma sebebidir.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalıya iadesine 04.12.2013 gününde oybirliğiyle karar verildi.
