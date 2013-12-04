@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/16393 E. , 2013/18408 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahte muvafakatname tanzimi, özel belgede sahtecilik, dolandırıcılık
+HÜKÜM : 1.Sanık ... hakkında 2002, 2003 yıllarında işlediği gerçeğe aykırı muvafakatname tanzim etmek suçundan dolayı zamanaşımı nedeniyle ortadan kaldırma
+2.Sanık ... hakkında 2002, 2003 yıllarında işlediği özel belgede sahtecilik suçlarından dolayı zamanaşımı nedeniyle ortadan kaldırma.
+3.Sanık ... hakkında 2002, 2003 yıllarında işlediği nitelikli dolandırıcılık suçlarından dolayı zamanaşımı nedeniyle ortadan kaldırma.
+
+Müşteki idareden katılma hususu sorulmayarak davaya katılmasına karar verilmemiş ise de; yüklenen suçlardan doğrudan doğruya zarar gören şikayetçi idare adına vekilinin, kamu davasına 5271 sayılı Yasanın 234 ve 260/1. maddeleri uyarınca katılma ve temyiz hakkı olduğu kabul edilerek yapılan incelemede;
+Sanıklara yüklenen suçların gerektirdiği cezanın türü ve üst sınırına göre; lehe olan 765 sayılı TCK'nun 102/4. maddesinde yazılı 5 yıllık yıllık asli zamanaşımı süresine tabi bulunduğu, suç tarihi olan 2002 ve 2003 tarihlerinden iddianame tanzim tarihleri olan 26.09.2008 ve 28.07.2008 tarihlerine kadar asli zamanaşımı süresinin dolduğu anlaşılmasına rağmen, mahkemece suç tarihlerinden itibaren aynı sayılı Yasanın 102/4 ve 104/2 maddeleri uyarınca 7 yıl 6 aylık kesintili zamanaşımı süresinin dolduğundan bahisle ortadan kaldırma kararı verilmesi,
+Yasaya aykırı, hükmün bu sebeplerden dolayı CMUK’nun 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılanmayı gerektirmediğinden, aynı Yasanın 322. maddesi uyarınca, hüküm fıkralarında yer alan "suç tarihinden itibaren 765 sayılı TCK'nun 102/4 ve 104/2 maddeleri uyarınca 7 yıl 6 aylık kesintili zamanaşımı süresi dolduğundan, sanıklara atılı kamu davasının zamanaşımı nedeniyle ortadan kaldırılmasına" ibarelerinin çıkartılarak yerine, "suç tarihinden iddianame tanzim tarihine kadar 765 sayılı TCK'nun 102/4. maddesinde yazılı 5 yılllık asli zamanaşımı süresi dolduğundan, sanıklara atılı kamu davasının düşürülmesine" ibareleri eklenmek süretiyle hükümlerin istem gibi DÜZELTİLEREK ONANMASINA, 04.12.2013 gününde oybirliği ile karar verildi.
