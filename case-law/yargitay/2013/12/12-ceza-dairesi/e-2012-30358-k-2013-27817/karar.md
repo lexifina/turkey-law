@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2012/30358 E. , 2013/27817 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 51/1-3. maddeleri gereğincemahkumiyet, erteleme
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü :
+Olay günü saat 20:30 sıralarında polis haber merkezince, sanığın, yönetimindeki oto ile Antakya istikametinden Samandağ istikametine doğru direksiyon başında alkol alarak yoluna devam ettiğinin telsizle anons edilmesi üzerine,18/9/2011 tarihli tutanak mümzii tanık polis memurlarının görev yaptığı 3041 kod no'lu polis trafik ekibinin sanığın aracını 15 dakika sonra geldiği Emniyet kavşağında durdurmak için ışıklı ve sesli ikazda bulundukları, ancak ... sürücüsü sanığın dur ihtarına uymayıp kaçarak şehir merkezine doğru yola devam ettiği, bunun üzerine ekibin aracın peşine düştüğü ve 15 dakika kadar sonra Şehitler caddesi üzerinde seyir halindeyken aracı yeniden tesbit ederek mezarlık yanında durdurulduğu, ancak sanığın otonun yolcu koltuğuna geçtiği ve aracı yanındaki kız arkadaşının kullanmakta olduğunun görüldüğü, sanığın alkolmetreye üflemeyi reddetmesi üzerine götürüldüğü devlet hastanesinde saat 22:30 sularında, alkollü ... kullandığına dair ilk tesbitten yaklaşık 2 saat sonra alınan kan örneği üzerinde yapılan inceleme sonucu 0,36 promil alkollü olduğunun tesbit edildiği, olayın oluş şekli gözetildiğinde atılı suçun unsurlarının oluştuğu anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, eksik incelemeye, delillerin mahkumiyet hükmü kurulmasına elverişli olmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 4/12/2013 tarihinde oybirliğiyle karar verildi.
