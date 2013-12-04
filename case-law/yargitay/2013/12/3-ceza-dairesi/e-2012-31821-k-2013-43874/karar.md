@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2012/31821 E. , 2013/43874 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Anayasa’nın 40/2, 5271 sayılı CMK’nin 34/2, 231/2 ve 232/6. maddeleri uyarınca, hüküm fıkrasında, başvurulacak kanun yolunun, merciinin, başvuru şekli, süresi ve bu sürenin başlangıcının açıkça ve ilgiliyi yanıltmayacak biçimde gösterilmesi gerekmekte olup; dosya kapsamına göre, incelemeye konu hükümde, kanun yoluna başvuru şekli belirtilmediği gibi, aynı hükümde yanıltıcı bir biçimde kararın kesin ve temyize tabi olduğu şeklinde belirtilmiş olması, böylelikle, hükmün sanığa usulüne uygun olarak bildirilmiş olmaması nedeniyle, bir haftalık süreden sonra yapılan temyiz isteğinin öğrenme üzerine ve süresinde olduğu kabul edilerek yapılan incelemede;
+Yerinde görülmeyen sair itirazların reddine, ancak;
+5237 sayılı TCK'nin 86/2 maddesince doğrudan para cezası olarak verilen önceki mahkumiyeti, CMUK'un 305/1. maddesi gereğince miktar itibariyle kesin olmasına, 01.06.2005 tarihinde yürürlüğe giren 5320 sayılı yasanın 8/1 maddesi hükmü gözetilerek CMUK'un 305/son maddesine göre, miktar itibariyle kesin olan adli para cezalarının tekerrür uygulamasına esas alınamayacağının belirtilmiş olmasına göre sanık hakkında TCK'nin 58. maddesine aykırı olarak, hapis cezası ertelenen sanık hakkında tekerrüre ilişkin hükümlerin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’un 322. maddesi gereğince, TCK'nin 58.maddesi gereğince tekerrür hükümlerinin uygulanmasına ilişkin bölümlerinin hükümden çıkarılmasına, diğer kısımların aynen bırakılması suretiyle usul ve yasaya uygun hükmün DÜZELTİLEREK ONANMASINA, 04.12.2013 gününde oybirliğiyle karar verildi.
