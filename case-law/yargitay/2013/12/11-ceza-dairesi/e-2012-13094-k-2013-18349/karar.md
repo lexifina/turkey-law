@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/13094 E. , 2013/18349 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Dosyada mevcut mühürleme ve mühür bozma tutanakları, sanığın savunması ve tüm dosya kapsamına göre, 25.09.2008 günü ödenmemiş borcundan dolayı elektriği kesilerek sayacı mühürlenen sanığın, 12.01.2009 günü yapılan kontrolde mühürü bozarak elektrik kullanmaya devam ettiğinin tespit edildiği, şikayetçi kurumun 28.01.2009 tarihinde özelleştirildiği cihetle sanığa yüklenen suçun tüm unsurlarıyla oluştuğu ve sübuta erdiği, UYAP sisteminden yapılan kontrolde sanığın 19.08.2008, 01.09.2008 ve 25.09.2008 tarihlerinde mühür bozma suçunu işlediği iddiasıyla Kırıkkale 2 ve 3. Asliye Ceza Mahkemelerine 2009 yılında kamu davalarının açıldığı da gözönünde bulundurularak, mükerrer yargılama yapılmaması açısından; sanık hakkında açılan ilgili diğer dava dosyalarının araştırılıp celbi sağlanarak, derdest olması ve muvafakat verilmesi halinde davaların birleştirilmesi, aksi takdirde ilgili dosyaların bu davayı ilgilendiren kısımlarının onaylı örnekleri dosya içerisine konulup sonucuna göre, davanın mükerrer olup olmadığı ve suç tarihleri de nazara alınarak zincirleme suç hükümlerinin uygulanıp uygulanmayacağının karar yerinde tartışılması ve sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik soruşturmayla ve dosya kapsamına uymayan yetersiz gerekçeyle yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, Cumhuriyet savcısı ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 04.12.2013 gününde oybirliğiyle karar verildi.
