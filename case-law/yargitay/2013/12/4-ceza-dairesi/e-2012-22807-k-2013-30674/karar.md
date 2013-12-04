@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2012/22807 E. , 2013/30674 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, ruhsatsız silah taşıma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+5271 sayılı CMK'nın 5728 sayılı Kanun ile değişik 231/5. maddesi uyarınca mahkemece hükmolunan iki yıl veya daha az süreli hapis veya adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için; sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. Anılan maddenin 6/c fıkrasında belirtilen zarar kavramından, YCGK’nın 03.02.2009 gün ve 2008/250-2009/13 sayılı kararında belirtildiği üzere, yalnızca basit bir araştırma ile belirlenecek maddi zararların anlaşılması gerekmektedir. Anılan zarar, ölçülebilir, belirlenebilir (somut) maddi zarara ilişkin olup manevi nitelikte zararı kapsamamaktadır.
+Mahkemece, CMK'nın 231. maddesinin 6. fıkrasında üç bent halinde sıralanan uygulama koşullarının varlığı irdelenip tartışılmadan ve adli sicil kaydında yeralan mahkumiyetlerinin 765 sayılı TCK'nın 95/2.maddesi gereğince esasen vaki olmamış sayılma koşullarının oluştuğu anlaşılan sanığın işlediği tehdit ve ruhsatsız silah taşıma suçları nedeniyle katılanın, giderilmesi gereken herhangi bir somut (maddi) zararı bulunmadığı da gözetilerek, kanuni ölçütlere göre değerlendirme de yapılmadan, " suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda mahkemece olumlu kanaat oluştuğu “gerekçesiyle hükmedilen hapis cezası TCK'nın 51. maddesi gereğince ertelendiği halde, bu gerekçelerle çelişir şekilde sanığın “sanığın sabıkasının bulunduğu” gerekçesi ile, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı ve sanık ...'in temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 04/12/2013 tarihinde oybirliğiyle karar verildi.
