@@ -1,0 +1,6 @@
+(Kapatılan)14. Ceza Dairesi 2012/15644 E. , 2013/12670 K.
+
+"İçtihat Metni"
+
+Kumar oynanması için yer ve imkân sağlama suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Elmalı Sulh Ceza Mahkemesinden verilen 25.03.2011 gün ve 2011/65 Esas, 2011/211 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 04.12.2013 tarihinde oybirliğiyle karar verildi.
