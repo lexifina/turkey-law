@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/19797 E. , 2013/27869 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanuna göre tazminat talebi
+Hüküm : Davanın reddine.
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekili ile davalı vekilinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1- Dava, 466 sayılı Kanun hükümlerine dayalı tazminat istemine ilişkin olup; Ceza Genel Kurulunun 23/03/2010 tarih ve 2009/256 Esas ve 2010/57 sayılı kararında 466 sayılı Kanunun 2. maddesindeki üç aylık sürenin başlangıcı için 21/04/1975 tarih ve 3-5 sayılı Yargıtay İçtihadı Birleştirme Kararına atıf yapılarak kesinleşen beraat kararından davacının haberdar olmasının aranması gerektiği şeklindedir. Ancak adı geçen kararda tazminat davasının ne zamana kadar açılması gerektiğine dair bir açıklama yoktur. Borçlar Kanununun 60. maddesinde tazminat davasının, zarar verici fiil veya olayın vukuundan itibaren her halde 10 yıl sonra zaman aşımına uğrayacağı kabul edilmiştir. Kanun dışı yakalanan veya tutuklanan kimseler bakımından, devletin yaptığı yakalama veya tutuklama haksız fiili ceza davasının kesinleşmesi ile netleştiğinden bu tarih olayın vuku tarihi olup, bu tarihten itibaren 10 yıl dolduktan sonra 466 sayılı Kanuna göre tazminat istenemeyecektir. İncelemeye konu olan dosya kapsamına göre tazminat davasına dayanak teşkil eden mahkeme dosyasındaki kesinleşme şerhine göre davacı hakkındaki beraat kararının 22.02.2002 tarihinde kesinleştiği, beraat kararının davacıya 20.12.2010 tarihinde tebliğ edildiği ve davanın 22.12.2010 tarihinde, 10 yıl dolmadan açıldığının anlaşılması karşısında, süresinde açılan davanın kabulü yerine reddine karar verilmesi,
+2- Kabul ve uygulamaya göre de;
+Davanın tamamen reddine karar verilmiş olması karşısında, kendisini vekille temsil ettiren davalı hazine lehine karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesi gereğince maktu vekalet ücreti yerine dilekçe yazım ücretine hükmedilmesi,
+Kanuna aykırı olup, davacı vekili ile davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 04.12.2013 tarihinde oybirliğiyle karar verildi.
