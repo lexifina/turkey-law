@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/6379 E. , 2013/27795 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 1-Katılan sanık ... hakkında TCK'nın 85/2, 62. maddeleri gereğince mahkumiyet
+2- Katılan sanık ... hakkında CMK'nın 231/6. maddesi gereğince hükmün açıklanmasının geri bırakılmasına
+3- Sanık ... hakkında beraat
+
+Taksirle öldürme suçundan katılan sanık ...'in mahkumiyetine, katılan sanık ... hakkında hükmün açıklanmasının geri bırakılmasına, sanık ...'ın ise beraatine ilişkin hükümler, katılan sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+7201 sayılı Tebligat Kanunu'nun 20. maddesinde, 13, 14, 16, 17 ve 18 inci maddelerde yazılı şahısların, kendisine tebliğ yapılacak kimsenin muvakkaten başka yere gittiğini belirtmeleri halinde, keyfiyet ve beyanda bulunanın adı ve soyadının tebliğ mazbatasına yazılarak, altı beyan yapan tarafından imzalanacağı ve tebliğ memurunun tebliğ evrakını bu kişiye vereceği, bu kişilerin tebliğ evrakını kabule mecbur oldukları, kendisine tebliğ yapılacak kimsenin muvakkaten başka bir yere gittiğini belirten kimsenin, beyanını imzadan imtina etmesi halinde, tebliğ edenin bu beyanı şerh ve imza edip tebligatın, 21 inci maddeye göre yapılacağının belirtildiği, sanığın yokluğunda verilen hükmün mahkeme tarafından sanığın tespit edilen adresine tebliğe çıkartıldığı ve tebligat adresinde bulunan sanığın eşi tarafından tebliğ memuruna muhatabın işe gittiğinin belirtilmesi üzerine, Tebligat Kanunu'nun 21. maddesine göre 04/03/2011 tarihinde tebliğ yapıldığı, tebligat evrakı incelendiğinde, eşi tarafından sanığın muvakkaten başka bir yere gittiğine dair beyanda bulunulduğuna ilişkin herhangi bir ibarenin bulunmadığı ve bu sebeple sanığa 04/03/2011 tarihinde Tebligat Kanunu'nun 21. maddesine göre yapılan tebligatın geçerli olduğu anlaşılmakla;
+Sanığın yokluğunda verilip 04/03/2011 tarihinde tebliğ olunan kararı 1412 sayılı CMUK 310. maddesi gereğince 11/03/2011 tarihine kadar temyiz edilmesi gerekirken, 14/03/2011 tarihinde temyiz edildiği, temyiz isteminin süresinde olmaması nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’nın 317. maddesi uyarınca sanığın temyiz isteminin REDDİNE, 04/12/2013 tarihinde oybirliği ile karar verildi.
