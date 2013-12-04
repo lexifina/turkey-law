@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/18647 E. , 2013/18397 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+Defter ve belgeleri isteme yazısının 26.05.2005 tarihinde vergi dairesinde, daha sonra ise 18.10.2005 tarihinde işyerinde şirket müdürü sıfatıyla ... adına tebliğ edildiği, ticaret sicil kayıtlarına göre Ak İplik Örme Tekstil San ve Dış Tic. Ltd Şti 'nin 22.03.2004 tarihinde kurulduğu, ortaklarının sanık ... ile ... olup, sanığın 10 yıllığına şirket yetkilisi olarak atandığı, her ne kadar sanık şirkette işçi olarak çalıştığını savunmuşsa da; 30.09.2010 tarihli celsede şirkete ait tarh dosyasında bulunan işe başlama formları, yoklama fişleri, kira sözleşmesi, imza sirküleri ve ana sözleşme gibi tüm belgeler altındaki imzaların kendisine ait olduğunu kabul ettiği dolayısıyla sanık ...'ın şirketin kuruluş ve idare aşamasında rol aldığının ve şirket yetkilisi olarak defter ve belgeleri ibraz etmekle yükümlü bulunduğunun kabulü gerektiği ancak; 213 sayılı Yasanın 139/2. maddesinde öngörülen istisnalar da gözönünde bulundurulmak suretiyle tebligatın yapıldığı tarihte sanığın yetkilisi olduğu şirketin tebligat adresinde faal olup olmadığı araştırılıp ... adına yapılan tebligatların hukuken geçerli bulunup bulunmadığı da karar yerinde tartışılarak sonucuna göre hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 04.12.2013 gününde oybirliği ile karar verildi.
