@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2013/3379 E. , 2013/7454 K.
+
+"İçtihat Metni"Tebliğname No: 1 - 2012/273092
+MAHKEMESİ : Çorlu 1. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 09/12/2011, 2008/21 (E) ve 2011/304 (K)
+SUÇ : Tasarlayarak öldürme
+
+TÜRK MİLLETİ ADINA
+
+1-Sanık müdafiilerinin yasal süre geçtikten sonra yaptığı duruşmalı inceleme isteminin CMUK.nun 318.maddesi gereğince reddine karar verilmiştir.
+2-Toplanan deliller karar yerinde incelenip, sanık S.. Ş..'ın kasten öldürme suçunun sübutu kabul, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilerek reddedilmiş, incelenen dosyaya göre verilen hükümde bozma nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiilerinin eksik incelemeye, sübuta yönelen, katılan Kazım vekilinin usule, tahrik bulunmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddine,
+Ancak;
+Oluşa ve dosya içeriğine göre; sanık Soner'in hakkında verilen mahkumiyet hükmü kesinleşen babası olan sanık Recep ile birlikte fikir ve eylem birliği içerisinde hareket ederek maktul A.. B..'ü yirmi bıçak darbesiyle öldürdüğü olayda, olay gününden bir gün önce sanığın babasının evine geldiğinde eşi Şengül ile maktulü uygunsuz vaziyette bulduğu, maktulün bir şekilde evden kaçmayı başardığı ancak kıyafetlerinin evde kaldığı, bu nedenle aynı günün akşamı ve olay gününe bağlayan gece boyunca Şengül'e ait telefona mesajlar göndererek eşyalarını belirttiği yere getirmesini istediği, dosyada mevcut kayıtların incelenmesinde, maktule ait telefondan sanığın annesi Şengül'e ait telefona yönelik olarak 20.06.2005 gecesi saat 23.00 ve 23.05'te, 21.06.2005 tarihinde ise saat 02.09, 07.11 ve 09.14'te iletişim kaydı tesbit edildiği anşılmakla,
+Dairemizin yerleşik uygulamasına göre; tasarlama halinin kabulü için, sanığın önceden koşula bağlı olmaksızın öldürme kararı vermesi, kararla eylem arasında tasarlamayı kabule elverişli makul bir sürenin geçmesi, sanığın bu süre içinde verdiği kararda sebat ve ısrar ederek, maktulü öldürmesi gerekmekte olup, somut olayda bir önceki akşam yaşanan olay sonrası maktulün gece boyunca sanığın annesine ait telefona mesaj göndermeye devam ettiği, bu durum karşısında tehevvür halinden çıkamayan sanığın öldürme kararını verip daha sonra da yerine getirirken makul bir süre geçmediği için soğukkanlı şekilde hareket edemediği ve bu nedenle sanık Soner açısından tasarlamanın koşullarının oluştuğuna ilişkin yeterli ve inandırıcı deliller bulunmadığı gözetilmeden suç vasfında yanılgıya düşülerek tasarlayarak öldürme suçundan yazılı şekilde cezalandırılmasına karar verilmesi,
+Bozmayı gerektirmiş olup, sanık müdafiileri ve katılan Kazım vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, re'sen de temyize tabi bulunan hükmün CMUK.nun 321. maddesi uyarınca tebliğnamedeki düşünceye aykırı olarak (BOZULMASINA), bozma nedeni ve tutuklulukta geçen süre gözönüne alındığında sanık müdafiilerinin tahliye talebinin reddine, 04/12/2013 gününde oybirliği ile karar verildi.
