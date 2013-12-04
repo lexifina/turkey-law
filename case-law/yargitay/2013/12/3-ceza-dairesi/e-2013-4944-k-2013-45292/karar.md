@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2013/4944 E. , 2013/45292 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığın adli sicil kaydında bulunan ve tekerrüre esas alınan mahkumiyeti kesin olup halen yürürlükte bulunan 1412 sayılı CMUK'un 305. maddesine göre kesin olan mahkumiyetlerin tekerrüre esas alınamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesiyle yürürlükte bulunan CMUK'un 321. maddesi gereğince bu sebepten dolayı talebe aykırı olarak BOZULMASINA, 11.12.2013 gününde oy birliğiyle karar verildi.
