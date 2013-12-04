@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2013/25625 E. , 2013/18384 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 5809 sayılı Yasaya muhalefet
+HÜKÜM : Beraat
+
+2297 sayılı Yargıtay Yasası'nın 14. maddesinde "Ceza Dairelerinin görevlerinin tayininde davadaki tavsif esas alınır. Muhtelif suçlara ait davaların en ağırını incelemeye yetkili daire görevlidir.” hükmü yer almaktadır. Yasa, sevk maddelerine değil, iddianamedeki tavsife ağırlık tanımıştır. Bu nedenle Ceza Dairelerinin görevinde Ceza Daireleri Başkanlar Kurulunun yerleşik kararlarında da belirtildiği üzere tavsif esas alınmalıdır.
+5809 sayılı Elektronik Haberleşme Yasasının 56/3. maddesinde "Abonelik tesisi için gerekli kimlik belgeleri örneği alınmadan işletmeci veya adına iş yapan temsilcisi tarafından abonelik kaydı yapılamaz." şeklinde düzenleme mevcut olup; 29.03.2010 tarihli iddianamede, Uçar İletişim ünvanlı işletmenin yetkilisi olan sanığın, müştekinin kimlik bilgilerini bir şekilde ele geçirerek müştekinin bilgisi ve rızası dışında operatörünü değiştirdiği ve kendi operatörüne transfer ettiğinden bahisle 5809 sayılı Elektronik Haberleşme Yasasının 56/3. maddesi delaletiyle anılan Yasanın 63/10. maddesi uyarınca cezalandırılması talebiyle dava açılmış ve 5809 sayılı Yasaya muhalefet suçu tavsif edilmiştir. Yapılan yargılama sonucunda ise bu suçtan beraate hükmolunarak, özel belgede sahtecilik suçundan suç duyurusunda bulunulmasına karar verilmiştir.
+Bu itibarla, iddianamedeki sevk ve tavsife, temyizin kapsamına ve Yargıtay Kanunun 14. maddesine göre temyiz inceleme görevinin Yüksek 7. Ceza Dairesine ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın daireler arasında çıkan olumsuz görev uyuşmazlığının giderilmesi için Yargıtay Ceza Daireleri Başkanlar Kurulu’na gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 04.12.2013 gününde oybirliğiyle karar verildi.
