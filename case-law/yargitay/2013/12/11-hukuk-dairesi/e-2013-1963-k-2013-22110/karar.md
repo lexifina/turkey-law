@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/1963 E. , 2013/22110 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Diyarbakır 4. Asliye Hukuk Mahkemesi’nce verilen 26/09/2012 gün ve 2011/661-2012/563 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Karar tarihinde yürürlükte bulunan HUMK’nun 21/07/2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/2. maddesi hükmüne göre, miktar veya değeri 1.000 TL'yi geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar kesindir. Bu miktar, karar tarihi olan 26.09.2012 tarihi itibariyle 1.690.00 TL'dir. Dava dilekçesinde, 1.240,00 TL'nin tahsiline karar verilmesi istenilmiş, mahkemece, davanın kabulüne ve 1.240,00 TL'nin tahsiline karar verilmiştir. Mahkemece kabul edilen miktar, yukarıda anılan madde hükmüne göre temyiz sınırının altında kalmaktadır. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün, 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden, davalı vekilinin temyiz isteminin mahkeme hükmünün kesin olması nedeniyle miktardan reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle, davalı vekilinin temyiz isteminin miktardan REDDİNE, aşağıda yazılı bakiye 3,15 TL temyiz ilam harcının temyiz edenden alınmasına, 04/12/2013 tarihinde oybirliğiyle karar verildi.
