@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2012/7289 E. , 2013/28773 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+Sanığın, cep telefonundan müştekiye değişik tarihlerde birden fazla göndermiş olduğu hakaret içerikli mesajı nedeniyle sanık hakkında 5237 sayılı TCK'nın 43/1.maddesinin uygulanma olasılığının tartışılmamış olması, sanığa atılı hakaret suçunda, hapis ve adli para cezasının seçenek olarak öngörülmesi ve seçenek yaptırımlardan hapis cezasının tercih edilmesi halinde 5237 sayılı TCK'nın 50/3. maddesi uyarınca bu cezanın artık adli para cezasına çevrilmesinin mümkün olmadığının gözetilmemesi aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+Sanık hakkında hakaret suçundan hüküm kurulurken 5237 sayılı TCK.nın 125/1 maddesine göre temel ceza 3 ay hapis olarak belirlendikten sonra aynı yasanın 62.maddesi uyarınca cezasından 1/6 oranında indirim yapılırken hesap hatası sonucu 2 ay 15 gün hapis cezası yerine 2 ay 27 gün hapis cezasına hükmedilmesi ve bu cezanın aynı yasanın 50.maddesi gereğince günlüğü 20 TL'den paraya çevrilmesi sonucu 1500 TL adli para cezası yerine sonuç olarak 1740 TL adli para cezasına hükmedilmek suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, o yer ve Üst C.Savcılarının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, "5237 sayılı TCK.nun 125/1 maddesi uyarınca tayin olunan 3 ay hapis cezasının aynı Kanunun 62. maddesi uyarınca 1/6 oranında indirilerek sanığın 2 ay 15 gün hapis cezasıyla cezalandırılmasına, aynı Kanunun 50. maddesi uyarınca günlüğü 20 TL'den paraya çevrilmesi sonucu 1500 TL adli para cezasıyla cezalandırılmasına" karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04.12.2013 gününde oybirliğiyle karar verildi.
