@@ -1,0 +1,12 @@
+(Kapatılan)17. Hukuk Dairesi 2013/13183 E. , 2013/17176 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (Ticaret) Mahkemesi
+
+İflas istemine ilişkin davada ... Asliye Ticaret ve ... Asliye Hukuk (Ticaret) Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, İflasın ertelenmesi istemine ilişkindir.
+... Asliye Ticaret Mahkemesi'nce, İİK.’nun 154/son maddesine göre, iflas ve iflasının ertelenmesi davalarının mutlaka borçlunun muamele merkezinin bulunduğu yerdeki ticaret mahkemesinde açılması gerektiği ve davacı şirketin muameleme merkezinin ... olduğu gerekçesiyle, yetkisizlik kararı verilmiştir.
+... Asliye Hukuk (Ticaret) Mahkemesi ise, müstakil ticaret mahkemesi kurulmuş olan yerlerde büyükşehir belediyesi var ise Ticaret Mahkemesinin yetki sınırı Ağır Ceza Mahkemesinin yargı çevresi olarak belirlendiği ve büyükşehir belediyesi olan ... ilinde müstakil ticaret mahkemesi bulunduğu, ... ilçesi dahilinde müstakil Ticaret Mahkemesi veya Ağır Ceza Mahkemesi bulunmadığı gerekçesiyle yetkisizlik yönünde hüküm kurmuştur.
+İİK.’nun 154/son maddesine göre,İflas ve İflasın ertelenmesi davalarının mutlaka borçlunun muamele merkezinin bulunduğu yerdeki ticaret mahkemesinde açılması öngörülmüş isede, Asliye Ticaret Mahkemeleri Konusunda,... dışındaki yerler için, Hâkimler ve Savcılar Yüksek Kurulu’nun 24.03.2005 tarih ve 188 sayılı kararı'nın 11-1-B) a maddesi ile " Büyük Şehir Belediyesi sınırları içerisindeki merkez ilçe ile diğer ilçelerin adı ile kurulu ağır ceza merkezlerinde oluşturulan müstakil ticaret mahkemelerinin yargı çevresinin, yalnız büyük şehir belediyesi sınırları içersinde kalan ilçeleri kapsamına alacak biçimde,ağır ceza mahkemesinin yargı çevresi olarak tespitine"karar verilmiştir.
+Dosya kapsamından,... Ticaret Sicil Müdürlüğü'ndeki sicil kaydına göre, davacı şirket merkezinin "... mahallesi, Belediye caddesi, Belediye Binası, K:1 No:102, Çaykara/... olduğu anlaşılmış isede,büyükşehir belediyesi olan ... ilinde müstakil ticaret mahkemesi bulunduğu, ... ilçesi dahilinde müstakil Ticaret Mahkemesi veya Ağır Ceza Mahkemesi bulunmadığı anlaşıldığından, İİK.'nun 154/3 ve HSYK.'nun anılan kararı uyarınca, uyuşmazlığın ... Asliye Ticaret Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK.’nun 21. ve 22.maddeleri gereğince ... Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 04.12.2013 gününde oybirliğiyle karar verildi.
