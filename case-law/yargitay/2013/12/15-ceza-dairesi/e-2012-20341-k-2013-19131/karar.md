@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2012/20341 E. , 2013/19131 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, dolandırıcılık
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda; sanık ...'in, öncesinde katılanın evinde kiracı olarak kaldığı, sonra kiraladığı evi boşaltarak ayrıldığı, sanık ...'in katılanın evinde kiracı olarak kaldığı sırada kira kontratı işlemleri için katılanın kimlik fotokopisini aldığı ve katılana ait kimlik fotokopisi ve katılandan kiralamış olduğu eve ait elektirik faturası örneğini, .... ilçesinde faliyette bulunan ve cep telefonu aboneliği yapan beraat eden sanık ...'a vererek katılan adına .... numaralı üç adet telefon hattı çıkardığı, fatura adresi olarak katılanın adresini göstererek söz konusu sözleşmeleri kendisinin imzaladığı, bu telefon hatlarından .... numaralı hat ile 17.01.2009 ile 27.01.2009 tarihleri arası, .... numaralı hat ile 17.01.2009 ile 19.01.2009 tarihleri arası, .... numaralı hat ile 17.01.2009 tarihi saat 22:43 ile 23:00 arası değişik numaralarla görüşme yapmak ve mesajlaşmak suretiyle bu telefon hatlarını kullanarak katılanın adına suça konu sözleşme belgelerini düzenleyip imzalamak suretiyle üzerine atılı özel belgede sahtecilik ve dolandırıcılık suçlarını işlediğine yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 04/12/2013 tarihinde oybirliğiyle karar verildi.
