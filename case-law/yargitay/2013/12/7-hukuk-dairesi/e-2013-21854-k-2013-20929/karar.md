@@ -1,0 +1,6 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/21854 E. , 2013/20929 K.
+
+"İçtihat Metni"
+1- Davacı ... mirasçılarından ...'e mahkeme hükmünün Tebligat Kanunu'nun 35. maddesine göre tebliği bu adrese daha önce geçerli bir tebligat yapılmamış olduğundan usulsüzdür. Hal böyle olunca, davacı ...'e mahkeme kararının 7201 sayılı Tebligat Kanunu ve Tebligat Tüzüğü hükümlerine uygun şekilde tebliği ile temyiz süresinin beklenilmesi;
+2- Davacı Hazine'nin tutunduğu Ağustos 927 tarih ve 61 sayılı tapu kaydının tesisinden itibaren tüm tedavülleri ile birlikte Tapu Müdürlüğünden, bulunamadığı takdirde Tapu Kadastro Genel Müdürlüğü,... Başkanlığından getirtilerek,
+3- Davacı Hazine'nin tutunduğu Ağustos 927 tarih ve 61 sayılı tapu kaydının Kadastro sırasında revizyon görüp görmediği, revizyon görmüş ise revizyon gördüğü parsellere ait tespitlerin kesinleşip kesinleşmediği, revizyon gördüğü parsellere ait onaylı tutanak örneklerinin Tapu Müdürlüğü'nden, mahkeme kararı ile kesinleşmiş olanlar var ise bunlara ilişkin onaylı karar örnekleri ile Yargıtay denetiminden geçenlere ait Yargıtay Kararlarının onaylı örneklerinin mahkemesinden getirtilerek dosyaya konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 04.12.2013 gününde oybirliğiyle karar verildi.
