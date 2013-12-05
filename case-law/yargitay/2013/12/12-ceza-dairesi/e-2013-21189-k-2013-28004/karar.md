@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/21189 E. , 2013/28004 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm :TCK'nın 455/1-son, 647 sayılı Kanunun 6. maddeleri uyarıncamahkumiyet
+
+Taksirle öldürme suçundan hükümlünün mahkumiyetine ilişkin hüküm, hükümlü müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, hükümlü müdafinin zamanaşımının oluştuğuna ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Bozmaya uyulması karşısında; bozma konusu yapılan, 765 sayılı TCK'nın lehe kabul edildiği olayda, uyarlama isteminin reddi ile 5252 sayılı Kanunun 5/1. maddesi uyarınca ağır para cezasına dönüştürülmesi ile yetinilmesi gerektiğine ilişkin bozma gereği ve sanık hakkında 765 sayılı TCK'nın 455/1-son ve 647 sayılı Kanunun 6. maddeleri uyarınca mahkumiyet ve ertelemeye karar verilip, 17.05.2002 tarihinde kesinleşen erteli mahkumiyetin 765 sayılı TCK'nın 95/2. maddesi gereğinde hüküm tarihinden itibaren 5 yıl geçmesi nedeni ile 17.05.2007 tarihinden itibaren de esasen vaki olmamış sayıldığı, inceleme tarihi itibarıyla uyarlama yargılamasında hükümlünün hukuki yararı bulunmadığından talebin reddine karar verilmesi gerektiği yönündeki bozma gereği yerine getirilmeden yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının hükümden tümüyle çıkartılarak "Uyarlama yargılaması hususunda hukuki yararı bulunmadığından uyarlama talebinin reddine" denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 05.12.2013 tarihinde oybirliğiyle karar verildi.
