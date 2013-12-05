@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/1652 E. , 2013/28085 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç :Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62, 53/6, 63/1. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sanığın kusurunun bulunmadığına, eksik inceleme yapıldığına, katılanlar vekillerinin, cezanın üst sınır üzerinden tayin edilmesi gerektiğine ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+12.01.2008 tarihinde saat 09.00 sıralarında, sanık sevk ve idaresindeki kamyon ile sisli hava nedeniyle görüşün tam olmadığı, ıslak zeminli bölünmemiş çift yönlü 7 metre genişliğindeki devlet yolunda Lüleburgaz'dan Çorlu istikametine seyir halindeyken, Ulaş Beldesindeki Modker Karton Fabrikası yanına geldiğinde, önündeki aracı sollamak için karşı şeride geçtiği sırada, Çorlu'dan Lüleburgaz istikametine seyir halinde bulunan katılan ...'ın yönetimindeki otomobil ile çarpışmaları sonucunda, katılan ... ile aracındaki yolculardan ..., ... ve ...'ın basit tıbbi müdahale ile giderilebilecek şekilde yaralandıkları, diğer yolcu ...'in ise ağır yaralı olarak kaldırıldığı hastahanede öldüğü olayda; asli ve tam kusurlu olduğu tespit edilen sanığın, sollama yasağı levhası ve seyrine göre yolun kendi bölümüne yönelik zemindeki devamlı çizgi ile yasaklandığı halde sollama yapması nedeniyle olayda bilinçli taksirin koşullarının oluştuğu ve TCK'nın 22/3. maddesi gereğince cezada artırım yapılması gerektiği gözetilmeden, yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepden dolayı 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 05.12.2013 tarihinde oybirliğiyle karar verildi.
