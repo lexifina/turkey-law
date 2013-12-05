@@ -1,0 +1,19 @@
+10. Hukuk Dairesi 2013/23018 E. , 2013/23674 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+No : 2009/447-2010/895
+
+Dava, sigortalının, trafik kazasında yaralanan kzının tedavisi için yapılan ödemeler nedeniyle uğranılan Kurum zararının rücuan tazmini istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle, davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalılardan ...’ın vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici sebeplere göre, davacı Kurum vekilinin, tüm temyiz itirazlarının reddi gerekir.
+2-Davanın yasal dayanağını teşkil eden 1479 sayılı Kanunun 63. maddesinde “Üçüncü bir kimsenin suç sayılır hareketi ile bu Kanunda sayılan yardımların yapılmasını gerektiren bir halin doğmasında, Kurum, sigortalı veya hak sahiplerine gerekli bütün yardımları yapar.
+(Değişik: 20/6/1987 - 3396/11 md.) Ancak, Kurum, yapılan bu yardımların ilk peşin değeri için üçüncü kişilere, istihdam edenlere, (...)(3) ve diğer sorumlulara rücu eder. …” hükmü öngörülmüştür.
+Dava konusu somut olayda; 22.10.2006 tarihinde meydana gelen trafik kazası sonucu sigortalının hak sahibi kızının yaralandığı; Kurumca yapılan tedavi giderlerinin, davalılardan tahsili için eldeki davanın açıldığı anlaşılmaktadır.
+Kanun koyucu tarafından, 25.02.2011 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren, 13.02.2011 tarih 6111 sayılı Yasanın 59. maddesi ile 2918 sayılı Karayolları Trafik Kanununun 98. maddesi değiştirilmiş, anılan değişiklik ile trafik kazaları sebebiyle üniversitelere bağlı hastaneler ve diğer bütün resmî ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedelleri, kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın ... tarafından karşılanacağı esası getirilmiştir.
+6111 sayılı Kanunun, yayımı tarihinde yürürlüğe giren Geçici 1. maddesi ile de, bu Kanunun yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedelleri, yine ... tarafından karşılanacağı belirtilmiştir.
+2918 sayılı Karayolları Trafik Kanununun 85/1 maddesine göre “Bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün unvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen biletle işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olurlar.” 91. maddesine göre de, “İşletenlerin, bu Kanunun 85 inci maddesinin birinci fıkrasına göre olan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunludur.”
+Tedavi giderleri kapsamında, sigorta şirketinin, Güvence Hesabının, sürücünün ve işletenin, zorunlu olarak sigorta teminatına bağlanması nedeniyle yasadan ve sözleşmeden doğan bu yükümlülüğü, 6111 sayılı Yasa ile getirilen düzenlemenin yürürlüğe girmesi ile sona erdirilmiş bulunmaktadır. Poliçe limiti kapsamında kalan tedavi giderleri nedeniyle sorumluluk sona erecektir.
+Hal böyle olunca, anılan yasal değişikliğin, borca konu kaza ve dava tarihinden sonra yürürlüğe girdiği ve tedavi giderleri tutarının kaza tarihindeki poliçe limitini aşmadığı gözetildiğinde; Mahkemece, davanın konusu kalmadığından karar verilmesine yer olmadığına karar verilmesi gerekirken, hatalı değerlendirme sonucu, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalılardan ... vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ...’a iadesine, 05.12.2013 gününde oybirliğiyle karar verildi.
