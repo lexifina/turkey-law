@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2012/20663 E. , 2013/23714 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-Borova Yapı Endüstrisi A.Ş. 2-... adına Av. ... 3-Ersöz İnşaat Tic. San. Ltd. Şti. 4-... arasındaki dava hakkında Kocaeli 2. İş Mahkemesinden verilen 26.10.2010 günlü ve 2004/930-2010/610 sayılı hükmün, davalılardan ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davalı Borova Yapı Endütrisi A.Ş. adına davayı takibeden Av. Saliha Kübra Kabaali ve Av. Atilla Çetiner'e ait Beykoz 2. Noterliğince düzenlenen 02.07.2009 tarih ve 19913 yevmiye numaralı vekaletname 31.12.2010 tarihine kadar geçerli olup, karar tarihi itibariyle süresinin sona ermediği anlaşıldığından ve 7201 sayılı Kanunun 11’nci maddesi uyarınca vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılacağından gıyabi hükmün anılan vekillere tebliğ edilerek, anılan vekillerinin istifa etmeleri halinde ise gıyabi hüküm ve istifa dilekçelerinin AŞ'nin Ticaret sicilinde kayıtlı olan "Çavuşbaşı Cad. No:33 Kavacık" adresinde yöntemince tebliğ edilerek, temyiz süresinin geçirilmesi ile gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedürün işletilmesini teminen dosyanın mahalline GERİ ÇEVRİLMESİNE, 05.12.2013 tarihinde oybirliği ile karar verildi.
