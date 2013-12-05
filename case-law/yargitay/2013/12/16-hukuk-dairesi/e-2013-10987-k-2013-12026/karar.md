@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/10987 E. , 2013/12026 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Karşı Mahalle çalışma alanında bulunan 793 ada 9 parsel sayılı 19.749,82 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve üzerindeki fındık ağaçlarının Müslüm Uy mirasçılarının kullanımında olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacı ..., bağış nedenine dayanarak sadece kendi adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, taşınmazın tespit gibi Hazine adına tapuya kayıt ve tesciline, beyanlar hanesinin 2 numaralı bendine “parsel üzerindeki fındık ağaçlarının ...’a ait olup kendisinin kullanımında olduğunun yazılmasına karar verilmiş; hüküm, davalılardan ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davalılardan alınmasına,05.12.2013 gününde oybirliği ile karar verildi.
