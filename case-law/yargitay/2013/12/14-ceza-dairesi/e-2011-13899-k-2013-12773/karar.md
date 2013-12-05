@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2011/13899 E. , 2013/12773 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'nin yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Ardahan Asliye Ceza Mahkemesinden verilen 17.06.2009 gün ve 2009/272 Esas, 2009/299 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurenin cebir, tehdit veya hile kullanılmaksızın sanık ...'la gönüllü olarak kaçması, sanıkların mağdureye yönelik hukuka aykırı herhangi bir eyleminin bulunmaması ve soruşturmanın mağdurenin babasının ihbarı üzerine başladığının anlaşılması karşısında kişiyi hürriyetinden yoksun kılma suçunun unsurlarının oluşmadığı, iddianamedeki anlatıma göre eylemin TCK.nın 234/3 maddesinde belirtilen çocuğun kaçırılması ve alıkonulması suçunu oluşturduğu, müşteki babanın 02.06.2009 tarihli duruşma beyanında sanıktan şikâyetçi olmadığını belirtmesi nedeniyle sanıklar hakkında açılan davanın şikâyet yokluğu nedeniyle düşürülmesine karar verilmesi yerine yazılı şekilde sanıkların TCK.nın 109/1-3f maddeleri uyarınca mahkûmiyetine karar verilmesi,
+Kanuna aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenle 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 05.12.2013 tarihinde oybirliğiyle karar verildi.
