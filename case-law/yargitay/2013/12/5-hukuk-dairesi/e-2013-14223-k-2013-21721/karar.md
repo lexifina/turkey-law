@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2013/14223 E. , 2013/21721 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmazlar bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmazlar bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Arsa niteliğindeki taşınmazlara emsal karşılaştırması yapılarak değer biçilmesinde ve yol ve kaldırım olarak el atılan kısımlarının ... ....Asliye Hukuk Mahkemesinin 2009/446 Esas ve 2010/213 Karar dosyası ile bedelinin tahsili ile terkinine karar verildiğinden, imar planında yol ve kültürel tesis alanı olarak kamuya özgülen ve fiilen el atılmayan kısımlar yönünden de imar uygulamasına başlanmış kabul edilerek bedelinin davalı idareden tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+2942 sayılı Kamulaştırma Kanununun geçici .... maddesinde değişiklik yapan ve ....06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın ....maddesi ile "kamulaştırmasız el atmadan kaynaklanan tazminat davalarında mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespit davalarında öngörülen şekilde maktu olarak belirlenir. ... açılan ve kesinleşmeyen davalarda da uygulanır." hükmünün getirilmiş olduğu gözetildiğinde,harç ve vekalet ücretinin maktu olarak hüküm altına alınması gerektiğinden;
+a-Gerekçeli kararın hüküm fıkrasının vekalet ücretine ilişkin ... nolu bendinden (73.904,25) rakamlarının çıkarılmasına, yerine (....200,00) rakamlarının yazılmasına
+b-Gerekçeli kararın hüküm fıkrasının harca ilişkin ... ve ... nolu bentlerinin hükümden çıkarılmasına yerine ... nolu bent olarak (Davanın niteliği gereği alınması gerekli ...,...-TL maktu ilam harcının davacı tarafından peşin yatırılan harctan mahsubu ile bakiye harcın talep halinde davacıya iadesine, davacı tarafından karşılanan ...,...-TL harcın davalı idareden alınarak davacıya verilmesine) cümlesinin yazılmasına
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 05.....2013 gününde oybirliğiyle karar verildi.
