@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2013/24514 E. , 2013/27987 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yerel Mahkemece, Yargıtay 12. Ceza Dairesinin 04.10.2012 gün ve 2012/2181-20843 sayılı bozma ilamına karşı, 19.02.2013 tarihli oturumda direnme kararı verildiği, verilen hükmün yeni hüküm niteliğinde olup olmadığı veya bozma kararına karşı eylemli olarak uyulup, uyulmadığının değerlendirme yetkisi Yargıtay Ceza Genel Kuruluna ait bulunduğundan, dosyanın Yargıtay Birinci Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05/12/2013 tarihinde oybirliğiyle karar verildi.
