@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/6044 E. , 2013/28062 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/1-a, 52/2-4, 53/6, 63. maddelerigereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusur durumuna ve eksik incelemeye; katılanlar vekilinin de yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Oluşa ve dosya kapsamına göre, kamyonet sürücüsü sanığın, meskun mahalde, gündüz vakti, 10,5 metre genişliğindeki tek yönlü, bölünmüş, üç şeritli yolun orta şeridinde seyir halinde iken, yaya geçidi levhaları ve çizgileri bulunan kontrolsüz yaya geçidinden, seyir istikametine göre yolun solundan sağına doğru karşıdan karşıya bu geçidi kullarak geçmekte olan ve geçisinin yarıdan fazlasını tamamlamış olan yayayı öncesinde gördüğünde fren tedbirine başvurduğu halde, kendisine hitap eden yaya geçidi yaklaşım levhasını dikkate almadan, meskun mahal şartlarının üzerinde ve almış olduğu önlemleri etkisiz hale getirecek şekilde, tanık Serdar'ın anlatımına ve yaya geçidinden önce 26,40 metre, yaya geçidinden sonra da 36,40 metre olmak üzere toplam 62,80 metre fren izi ile de uyumlu olarak 110 km. süratle seyredip, yaya geçidi üzerinden yolun karşısına geçmekte olan yayaya çarpması şeklinde gelişen olayda; sanık hakkında TCK'nın 22/3. maddesinde öngörülen bilinçli taksir hükmünün uygulanma koşullarının oluştuğu dikkate alınmadan, yazılı şekilde eksik cezaya hükmolunması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 05.12.2013 tarihinde oybirliği ile karar verildi.
