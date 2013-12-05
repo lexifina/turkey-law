@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2013/16399 E. , 2013/19413 K.
+
+"İçtihat Metni"Davacı ... vek. Av.... ile davalı ... Sist. Alüm. Yapı Cam San. Tic. Ltd. Şti. Vek. Av. ... arasında görülen dava hakkında ... 1. Asliye Hukuk Mahkemesinden (Ticaret Mahkemesi Sıfatıyla) verilen 01.11.2011 gün ve 2009/354 E. - 2011/583 K. Sayılı hükmün bozulmasına ilişkin Dairemizin 15.07.2013 gün ve 2013/7951 E. - 2013/12822 K. sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, takdiren 219.00 TL. para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 05.12.2013 gününde oybirliğiyle karar verildi.
