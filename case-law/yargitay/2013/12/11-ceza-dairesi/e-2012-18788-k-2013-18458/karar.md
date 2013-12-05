@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/18788 E. , 2013/18458 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Sanığın TCK'nun 203/1, 50, 52/4. maddeleri uyarınca 3600 TL adli para cezasıyla cezalandırılmasına ve taksitlendirilmesine dair.
+
+Sanık hakkında iş yerine konulan mührü bozduğu iddiasıyla yapılan yargılamada; UYAP sisteminden yapılan kontrolde sanığın aynı iş yerinde muhtelif tarihlerde mühür bozma suçunu işlediği iddiasıyla Pendik 4. Asliye Ceza Mahkemesi’nin 2009/493; Pendik 3. Asliye Ceza Mahkemesi'nce 2010/952; İstanbul Anadolu 18. Asliye Ceza Mahkemesi'nce 2009/320 esas sayılı dosyaları üzerinden mahkumiyet ve hükmün açıklanmasının geri bırakılması kararları verilmişse de; ilk iddianame tarihine kadar tespit edilen eylemlerin zincirleme biçimde işlenmiş tek suç olacağı da gözetilerek, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi ve mükerrer yargılama yapılmaması açısından; sanık hakkında açılan ilgili diğer dava dosyalarının araştırılıp celbi sağlanarak, derdest olması halinde birleştirilmesi, aksi takdirde ilgili dosyalara bu davayı ilgilendiren kısımlarının onaylı örnekleri dosya içerisine konulup suç tarihleri de nazara alınarak zincirleme suç hükümlerinin uygulanıp uygulanmayacağının karar yerinde tartışılması ve sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden yargılamaya devamla yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 05.12.2013 gününde oybirliğiyle karar verildi.
