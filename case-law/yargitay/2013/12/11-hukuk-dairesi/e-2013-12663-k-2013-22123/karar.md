@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/12663 E. , 2013/22123 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Afyonkarahisar 2. Asliye Hukuk Mahkemesi’nce verilen 16.03.2012 gün ve 2012/71-2012/103 sayılı kararı bozan Daire’nin 12.12.2011 gün ve 2011/9082-2011/16798 sayılı kararı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Dava, işletme devir bedelinden kaynaklanan menfi tespit istemine ilişkin olup, mahkemece davanın reddine ilişkin verilen kararın davacılar vekilinin temyizi üzerine Dairemizce bozulmasından sonra davacılar vekilinin karar düzeltme istemi nedeniyle dosyanın Dairemize gönderilmesinin ardından davacılar vekili 26.02.2013 tarihli dilekçesiyle .... 6. Noterliği'nin 24.3.1999 gen ve 9971 yevmiye nolu vekaletnamesinde bulunun yetkiye dayanarak davadan feragat ettiği görülmekle, HUMK'nın 95/1. maddesi uyarınca kesin hükmün sonuçlarını doğuran bu bildirim hakkında mahkemece hüküm kurulabilmesi için kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin karar düzeltme itirazlarının kabulü ile Dairemizin 12.12.2011 gün ve 2011/9082-2011/16798 sayılı bozma ilamı kaldırılarak davacıların davadan feragat bildirimi hakkında hükmün kurulmak üzere mahkeme kararının BOZULMASINA, 05.11.2013 tarihinde oybirliğiyle karar verildi.
