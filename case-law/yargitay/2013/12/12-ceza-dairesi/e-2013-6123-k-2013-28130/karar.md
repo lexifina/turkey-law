@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/6123 E. , 2013/28130 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/1-a, 4, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+İki sınır arasında temel ceza belirlenirken maddede öngörülen cezanın alt ve üst sınırı, suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı nazara alınmak suretiyle, adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği gözetilmeden asli kusurlu sanıklar hakkında asgari hadden ceza tayin edilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafinin, sair temyiz itirazının reddine, ancak;
+5271 sayılı CMK’nın 5728 sayılı Kanunun 562. maddesiyle değişik 231. maddesindeki “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin sanık hakkında uygulanıp uygulanmamasına karar verilirken, dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılması gerektiği gözetilmeden, adli sicil kayıtları bulunmayan ve müştekinin 09.07.2009 günlü oturumda alınan beyanına göre kaza sebebiyle anlaştıkları ve şikayetin bulunmadığı sanıklar hakkında "Sanığa verilen hapis cezasının adli para cezasına çevrilmesi, yine yargılama aşamasında edinilen kanaat ile taksir düzeyi dikkate alındığında ileride suç işlemekten çekineceği yolunda mahkememize olumlu kanaat gelmemekle" şeklindeki dosya kapsamına uygun düşmeyen gerekçeler ile sanıklar hakkında 5271 sayılı CMK’nın 5728 sayılı Kanunun 562. maddesiyle değişik 231. maddesindeki “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin uygulanmamasına karar verilmesi,
+Kanuna aykırı olup, sanıklar müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 05/12/2013 tarihinde oybirliğiyle karar verildi.
