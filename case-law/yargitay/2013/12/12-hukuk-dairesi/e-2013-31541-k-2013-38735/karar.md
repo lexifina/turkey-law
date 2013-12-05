@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2013/31541 E. , 2013/38735 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 19. İcra Hukuk Mahkemesi
+TARİHİ : 21/05/2013
+NUMARASI : 2012/270-2013/366
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Mahkemece, yüze karşı verilen kısa kararda “Şikayetçi ...'ın şikayetinin kabulüne diğer şikayetçilerin şikayetlerinin reddine" karar verilmesine karşın, gerekçeli kararda şikayetçinin talebi ile ilgili olarak infazı kabil hüküm kurulmadığı kısa karar ile gerekçeli karar arasında çelişkiye sebep olunduğu görülmüştür. Bu çelişki tavzih kararıyla ortadan kaldırılamaz. Çünkü hükmün neticesini değiştirecek şekilde tavzih kararı verilemez .
+T.C. Anayasası, yargılamada aleniyet ilkesini benimsemiştir. Bu nedenle, yargılama açık olarak yapılacak ve yargılama sonunda verilen karar HUMK.nun 388/son maddesi hükmü gereği açık, şüphe ve tereddüt uyandırmayacak şekilde açıkça belirtilecektir. HUMK.nun 382. maddesi gereğince, sonradan yazılacak gerekçeli kararın da verilen kısa karara uygun olması gerekir. (HUMK.nun 381/2-1 madde hükümleri gereği) Bu nedenle mahkeme hükmü tek olduğundan ve kısa kararla aynı sonuçları taşıyacağından kısa karar ve gerekçeli karar arasında çelişki halinde ortada yasaya uygun bir hükmün varlığından söz edilemez. Nitekim Yargıtay İçtihatları Birleştirme Genel Kurulunun 10.04.1992 tarih ve 7/4. sayılı kararında, kısa kararla gerekçeli kararın çelişik bulunmasının bozma nedeni sayılacağı belirtilmiş olup, mahkemece yapılacak iş, önceki kararlar ile bağlı olmaksızın çelişkinin giderilmesi için vicdani kanaatine göre yeni bir karar vermekten ibarettir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, bozma nedenine göre sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 05/12/2013 gününde oybirliğiyle karar verildi.
