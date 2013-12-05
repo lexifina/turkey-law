@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2013/8426 E. , 2013/23555 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No : 2011/193-2013/114
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davalı şirket nezdinde okul servis aracı şöförü olarak 2008/Eylül-2010/Mayıs tarihleri arasında aralıksız çalıştığını iddia ile bu tarihler arasında geçen ve davalı Kuruma bildirilmeyen çalışma sürelerinin tespitine ilişkin davanın yasal dayanağı 5510 sayılı Kanunun 86. maddesi olup anayasal haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi gözetildiğinde, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin bu tür davalar kamu düzeni ile ilgili olduğundan özel bir duyarlılıkla ve özenle yürütülmeleri zorunludur. Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, tarafların gösterdiği kanıtlarla yetinilmeyip gerek görüldüğünde kendiliğinden araştırma yapılarak delil toplanabileceği açıktır.
+İnceleme konusu davada, mahkeme, ispatlanamadığı gerekçesiyle davanın reddine karar vermiş ise de, dosyada yer alan bilgi ve belgeler karar vermeye elverişli görünmemektedir. Bu bakımdan; davacının dava konusu dönemde Mehmet Adil Kasapseçkin İlköğretim Okulu, Abdullah Kepkep İlköğretim Okulu, Hoşgör İmam Hatip Lisesi ve Ali Süzer İşitme Engelliler İlköğretim Okulu öğrencilerinin taşıma işini yaptığı iddiası gözetilerek, bahse konu okullarla yapılan sözleşmeler ile taşıma yapılan günleri gösterir çizelgeler ve varsa diğer belgeler getirtilerek çalışma gün ve saatleri belirlenmeli, davacının kullandığı araçlarla ilgili olarak dava konusu dönemde düzenlenmiş trafik ceza kayıtları ilgili idari birimden celp edilmeli, davacı adına öğrenci servisi özel izin belgesi düzenlenip düzenlenmediği ilgili Belediyeden araştırılmalı, tarafların gösterdiği tanıklarla yetinilmeyip, re'sen araştırma yapılarak uyuşmazlık konusu tarihleri içerir aylık prim ve hizmet belgelerinde bildirimleri yapılan sigortalıların bilgi ve görgülerine başvurulmalı, toplanan tüm kanıtlar değerlendirildikten sonra elde edilecek sonuca göre hüküm kurulmalıdır.
+Mahkemece bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme sonucu yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 05.12.2013 gününde oybirliğiyle karar verildi.
