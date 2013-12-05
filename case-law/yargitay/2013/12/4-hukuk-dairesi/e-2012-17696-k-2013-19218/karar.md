@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2012/17696 E. , 2013/19218 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+.
+
+Davacı ... vekili Avukat ...... tarafından, davalılar .....A.Ş vd aleyhine .../.../2007 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 29/03/2012 günlü kararın Yargıtay’ca incelenmesi davalı ..... A.Ş vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, taşkın nedeniyle maddi ve manevi tazminat istemlerine ilişkindir. Mahkemece, davanın davalı....ve Ticaret A.Ş yönünden kısmen kabulüne, davalı .... yönünden yargı yolu itirazının kabulü ile mahkemenin görevsizliğine karar verilmiş; hüküm, davalı ............ ve Ticaret A.Ş tarafından temyiz olunmuştur.
+Türk Ticaret Yasası'nın .... maddesinde; kendi kuruluş yasaları gereğince özel hukuk hükümlerine göre idare edilmek veya ticari biçimde işletilmek üzere devlet, vilayet, belediye gibi kamu tüzel kişileri tarafından kurulan teşekkül ve müesseselerin tacir sayılacakları belirtilmiş; aynı Yasa'nın .../.... maddesinde de, su, gaz, elektrik dağıtma, telefon, radyo ile haberleşme ve yayın yapma gibi işlerle uğraşan müesseselerin ticarethane sayılacakları düzenleme altına alınmıştır.
+2560 sayılı ... .....Kuruluş ve Görevleri Hakkında Yasa gereğince .....Müdürlüğü'nün genel kurul, yönetim kurulu ve genel müdürlük ile yönetileceği; denetçileri aracılığı ile denetleneceği yıllık çalışma ve yatırımlarının bilançolarda belirlenerek genel kurulun onayına sunulacağı ve bütçesinin kamu iktisadi teşebbüslerinde uygulanan bütçe formülüne göre düzenleneceği belirtilmiştir.
+Yukarıda belirtilen yasal düzenlemeler gereğince davalının 2560 sayılı Yasa kapsamında bir kamu kurumu olduğu ve kamu hizmeti yaptığı ancak, çalışmalarının özel hukuk hükümlerine bağlı bulunduğu ve tacir sıfatını taşıdığı kabul edilmelidir. Davalının, haksız eylem niteliğindeki tutumundan kaynaklanan uyuşmazlığın da, adli yargı yerinde çözümlenmesi gerekir. Bu yöndeki yargısal uygulamalar yerleşiktir (Hukuk Genel Kurulu'nun .../09/1983 gün ve 1980/...-2721, 1983/823; 29/.../1995 gün ve 1995/...-647, 1995/1043 sayılı kararları).
+
+Yerel mahkemece açıklanan yönler gözetilerek, davalı.....Müdürlüğü yönünden işin esası incelenip varılacak sonuca göre bir karar verilmesi gerekirken, yerinde olmayan yazılı gerekçeyle davalı İ.S.K.İ. Genel Müdürlüğü yönünden yargı yolu bakımından mahkemenin görevsizliğine karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle davalı yararına BOZULMASINA; bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 05/.../2013 gününde oybirliğiyle karar verildi.
