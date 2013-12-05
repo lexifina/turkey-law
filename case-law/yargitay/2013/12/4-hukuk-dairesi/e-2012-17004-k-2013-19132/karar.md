@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2012/17004 E. , 2013/19132 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... .....vd vekili Avukat ... tarafından, davalı ... aleyhine .../.../2011 gününde verilen dilekçe ile haksız fiil nedeniyle tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair kararın davalı tarafından temyiz edilmesi üzerine temyiz harç ve giderlerinin yatırılmaması nedeniyle temyiz isteminin reddine dair verilen .../09/2012 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiil nedeniyle uğranılan zararın tazmini istemine ilişkin olup dava kısmen kabul edilmiştir. Karar davalı tarafından temyiz edilmiş ise de, yapılan tebligata rağmen temyiz harç ve giderlerindeki eksiklik giderilmediğinden temyiz istemi yerel mahkemece reddedilmiş, bu kararın temyizen incelenmesi davalı tarafça istenilmiştir.
+Her ne kadar yerel mahkemece, yapılan tebligata rağmen temyiz harç ve giderlerindeki eksiklik sürede giderilmediğinden temyiz isteminin reddine karar verilmiş ise de, dosyadaki belgeler ve davalı tarafından sunulan makbuzdan temyiz harç ve giderlerinin sürede yatırıldığı anlaşılmakla yerel mahkemenin temyiz isteminin reddine dair kararı kaldırılmakla işin esasının incelenmesine geçilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 05/.../2013 gününde oybirliğiyle karar verildi.
