@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2013/30750 E. , 2013/38652 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Hatay İcra Hukuk Mahkemesi
+TARİHİ : 16/05/2013
+NUMARASI : 2013/232-2013/294
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklının talebi üzerine icra müdürlüğünce gönderilen haciz müzekkerelerine karşı şikayetçi üçüncü kişi, toplam 62 adet dosyaya ait 62 adet haciz ihbarnamesinin sadece 3 zarfın içinde gönderilmesinin usul ve yasaya aykırı olması nedeniyle icra müdürünün işleminin iptalini talep etmiş; mahkemece bu işlemin iptaline karar verildiği görülmüştür.
+Borçlunun üçüncü kişi nezdindeki alacakları taşınır niteliğinde olduğundan, takibin kesinleşmesinden sonra alacaklı, İİK.nun 78. ve müteakip maddeleri gereğince üçüncü kişiye yazılacak bir haciz yazısı ile haciz konulmasını isteyebileceği gibi, üçüncü kişiye İİK.nun 89.maddesine göre haciz ihbarı gönderilmek suretiyle de haczini talep edebilir.
+Her iki hal İİK.nun da farklı maddelerinde düzenlenmiş olup, sebep ve sonuçları değişiklik arz eder. İİK.nun 78. maddesi gereği 3.kişiye doğrudan doğruya haciz müzekkeresi gönderilmek suretiyle, borçluya ait hak ve alacaklar üzerine haciz konulması halinde, 3.kişi tarafından yapılması gereken borçluya ait hak ve alacak var ise haciz gereği işlem yapmak yok ise haczedilecek mal ve hak bulunmadığını icra dairesine bildirmektir. İİK.nun 89.maddesinden farklı olarak 3.kişinin doğrudan doğruya İİK.nun 78.maddesine göre istenen haciz nedeniyle anılan işlemlerin dışında herhangi bir sorumluluğu bulunmamaktadır. Başka bir anlatımla, haciz yazısına cevap vermemesi halinde 3.kişi nezdinde kesinleşen haciz konusu bir alacak yoktur.
+Somut olayda şikayetçi 3. kişiye gönderilen müzekkereler 89/1 haciz ihbarnamesi mahiyetinde olmayıp, İİK.nun 78.maddesi kapsamında haciz müzekkeresi niteliğinde olduğundan, 3. kişinin, nezdinde borçlunun alacağı var ise haciz talebini yerine getirmesi, aksi halde hiçbir işlem yapmaması gerekir. Bu durumda şikayetçiye gönderilen haciz müzekkereleri 3. kişi aleyhine İİK.nun 89. maddesindeki sonuçları doğurmayacağından iptalinin istenmesinde hukuki yarar yoktur. Kaldı ki, aynı zarf içerisinde haciz müzekkerelerinin gönderilmesinde de hukuka aykırı bir yönde yoktur.
+O halde mahkemece şikayetin reddi yerine, yazılı gerekçelerle kabulüne karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 05.12.2013 gününde oybirliğiyle karar verildi.
