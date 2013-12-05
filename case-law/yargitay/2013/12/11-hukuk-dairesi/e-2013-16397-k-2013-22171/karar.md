@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/16397 E. , 2013/22171 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Mersin 3. Asliye Ticaret Mahkemesi’nce verilen 27/06/2013 tarih ve 2013/174-2013/174 D.İş sayılı kararın Yargıtayca incelenmesi ihtiyati haciz isteyen vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati haciz isteyen vekili, müvekkilinin keşidecisi Öz Sümerler Tekstil Tic. Ltd. Şti. ve cirantaları ... ve ... olan, 01/05/2013 keşide tarihli, 128.000,00 TL bedelli çekten dolayı alacaklı olduğunu ileri sürerek, müvekkilinin alacağı karşılığında borçluların taşınır ve taşınmaz malları ile 3. kişilerdeki hak ve alacakları üzerine ihtiyati haciz konulmasını talep etmiştir.
+Mahkemece, dosya üzerinden yapılan inceleme sonucunda, ihtiyati haciz talebinin kısmen kabulü ile borçlunun 126.955,00 TL'lik borcuna istinaden ihtiyati haciz konulmasına karar verilmiştir.
+İhtiyati hacze itiraz eden ... vekili, itiraz eden ... hakkında ihtiyati haciz kararı verildiğini ve haciz işlemi yapıldığını, yetkili mahkemenin aleyhine ihtiyati haciz istenen tarafın ikametgahının bulunduğu mahkeme olduğunu, aleyhine ihtiyati haciz istenen şirket ve diğer cirantaların ikametgah adreslerinin Bismil/Diyarbakır olduğunu, ayrıca dava konusu çekin Türkiye İş Bankası Bismil Diyarbakır Şubesine ait çek olduğunu ve çekin keşide yerinin de Bismil olduğunu, bu nedenle yetkili mahkemenin Bismil Mahkemeleri olduğunu savunarak, ihtiyati haciz kararının kaldırılmasına karar verilmesini talep etmiştir.
+Mahkemece, tüm dosya kapsamı ve toplanan delillere göre, mahkemenin yetkili olmadığı gerekçesiyle, itirazın kabulü ile; 22.05.2013 tarih ve 2013/174 Değişik İş sayılı ihtiyati haciz kararının, ihtiyati hacze itiraz eden (borçlu) ... yönünden kaldırılmasına karar verilmiştir.
+Kararı, ihtiyati haciz isteyen vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, ihtiyati haciz isteyen vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, ihtiyati haciz isteyen vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 07/12/2013 tarihinde oybirliğiyle karar verildi.
