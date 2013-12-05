@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2012/18261 E. , 2013/19136 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... vd aleyhine .../03/2012 gününde verilen dilekçe ile haksız fiil nedeniyle tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın açılmamış sayılmasına dair verilen .../09/2012 günlü kararın Yargıtay’ca incelenmesi davalılardan ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+...-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+...-Davalının diğer temyiz itirazlarına gelince; dava haksız fiil nedeniyle uğranılan zararın tazmini istemine ilişkindir. Mahkemece dava açılmamış, kararı davalılardan ... temyiz etmiştir.
+Dava, dellillerin toplanmasına ilişkin ara kararı gereği yerine getirilmeden açılmamış sayılmış ve fakat kendini vekille temsil ettiren davalı yararına vekalet ücretine hükmolunmamıştır. Davanın açılmamış sayılması halinde yürürlükte Avukatlık Asgari Ücret Tarifesi'nin .... maddesi gereğince davalı ... yararına vekalet ücretine hükmolunmak gerekirken bu yönün gözardı edilmesi doğru değilse de, bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden HUMK'nun 438. maddesi gereğince kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (...) nolu bentte gösterilen nedenlerle hüküm fıkrasına yeni bir bent eklenerek ".... Kendini vekille temsil ettiren davalı ... yararına 600,00 TL vekalet ücreti takdiri ile davacıdan alınarak bu davalıya verilmesine" sözcüklerinin yazılmasına, davalının diğer temyiz itirazlarının yukarıda (...) nolu bentte gösterilen nedenlerle reddi ile kararın davalı ... yararına düzeltilmiş bu biçimi ile ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 05/.../2013 gününde oybirliğiyle karar verildi.
