@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/18779 E. , 2013/18462 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Sanığın TCK'nun 203/1, 43/1, 62/1, 52/2-4. maddeleri uyarınca 4.000,00 TL adli para cezası ile cezalandırılmasına ve 24 eşit taksitle ödenmesine dair
+
+1- Sanık hakkında iş yerine konulan mührü bozduğu iddiasıyla yapılan yargılamada; UYAP sisteminden yapılan kontrolde sanığın aynı iş yerinde muhtelif tarihlerde mühür bozma suçunu işlediği iddiasıyla çok sayıda dava dosyasından ve özellikle Bursa 9. Asliye Ceza Mahkemesi'nin 2008/864-888 sayılı dosyasından mahkumiyet hükümleri verilmişse de; ilk iddianame tarihine kadar tespit edilen eylemlerin zincirleme biçimde işlenmiş tek suç olacağı da gözetilerek, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi ve mükerrer yargılama yapılmaması açısından; sanık hakkında açılan ilgili diğer dava dosyalarının araştırılıp celbi sağlanarak, derdest olması halinde birleştirilmesi, aksi takdirde ilgili dosyalara bu davayı ilgilendiren kısımlarının onaylı örnekleri dosya içerisine konulup suç tarihleri de nazara alınarak zincirleme suç hükümlerinin uygulanıp uygulanmayacağının karar yerinde tartışılması ve sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden yargılamaya devamla yazılı şekilde karar verilmesi,
+2- Kabule göre de; seçenekli cezadan tercih edilen hapis cezasının TCK'nun 50/2. maddesi hükmü gereğince adli para cezasına çevrilemeyeceğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, sanığın ceza miktarı itibariyle kazanılmış hakkının saklı tutulmasına, 05.12.2013 gününde oybirliğiyle karar verildi.
