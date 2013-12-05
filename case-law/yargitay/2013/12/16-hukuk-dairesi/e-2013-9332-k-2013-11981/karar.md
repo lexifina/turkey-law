@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/9332 E. , 2013/11981 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Ahmetbey Köyü çalışma alanında bulunan 261 ada 153, 154 ve 161 parsel sayılı 3.395,58; 16.510,54 ve 9.957,82 metrekare yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, 1971 yılından 2001 yılına kadar ... ve ..., 2001 yılından beri de sırasıyla ..., ... ve ...'ün fiili kullanımında olduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmişlerdir. Davacı ... taşınmazların kendi kullanımında olduğu iddiasına dayanarak ve ... lehine kurulan irtifak hakkının kaldırılması istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişme konusu taşınmazların tespit gibi Hazine adına tapuya tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 05.12.2013 gününde oybirliği ile karar verildi.
