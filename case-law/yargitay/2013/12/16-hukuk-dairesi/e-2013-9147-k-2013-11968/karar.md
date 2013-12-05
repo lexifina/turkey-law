@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/9147 E. , 2013/11968 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucu Resul Köyü çalışma alanında bulunan 1255 parsel sayılı 6.911,12 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ... oğlu ... ile ... ... oğlu ...'nin fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı ... oğlu ... taşınmazın beyanlar hanesinde ... olan baba adının ... ... olarak yanlış yazıldığını ileri sürerek dava açmıştır. Yargılama sırasında taşınmazın tapu kaydının beyanlar hanesinde davacının adı ... oğlu ... olarak re'sen düzeltilmiştir. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davalı Hazine vekili tarafından vekalet ücreti, davacı vekili tarafından ise esas yönünden temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan, davacı taraf da temyiz karar harcını peşin yatırdığından harç alınmasına yer olmadığına,05.12.2013 gününde oybirliği ile karar verildi.
