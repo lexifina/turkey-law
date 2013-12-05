@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2013/17860 E. , 2013/19221 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Bakanlığı'na izafeten Maliye Hazinesi vekili Avukat....... tarafından, davalılar ... vdl aleyhine .../02/2011 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 29/.../2011 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+...-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının tüm, davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+...- Davalıların diğer temyiz itirazına gelince; dava, haksız eyleme dayalı maddi tazminat istemine ilişkindir. Mahkemece davanın reddine karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Davacı taraf haksız fiil nedeni ile maddi tazminat talebinde bulunmuş ve mahkemece tazminat talebi reddedilmiştir.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin maddi tazminat davalarında vekalet ücretini düzenleyen .../.... maddesinde "Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirlenir." düzenlemesi uyarınca, kendisini vekille temsil ettirmiş olan davalılar yararına Avukatlık Asgari Ücret Tarifesi'nin .../.... maddesine göre belirlenen nisbi vekalet ücretinin davacı taraftan alınarak davalıya verilmesine dair karar vermektir.
+Yerel mahkemece, açıklanan bu düzenlemeye aykırı olarak, reddedilen maddi tazminat talebi bakımından davalılar yararına vekalet ücretine hükmedilmemesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de, bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden 6100 sayılı HMK'nın geçici .... maddesi uyarınca uygulanmasına devam olunan 1086 sayılı HUMK 438. maddesi uyarınca karar düzeltilerek onanmalıdır.
+
+SONUÇ: Temyiz edilen kararın yukarıda (...) numaralı bentte açıklanan nedenle, hüküm fıkrasına son bent olarak "Davada kendisini vekille temsil ettiren davalılar yararına ....675,92 TL vekalet ücretinin davacılardan tahsili ile davalılara verilmesine" ifadesinin yazılmasına, davacının tüm, davalıların diğer temyiz itirazlarının (...) sayılı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve temyiz eden davalılardan peşin alınan harcın istek halinde geri verilmesine 05/.../2013 gününde oybirliğiyle karar verildi.
