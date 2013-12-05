@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/10951 E. , 2013/12015 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle “toptak tevzi haritası ile kadastro paftasının çakıştırılarak mera kapsamında kalan taşınmaz bölümünün çakıştırılarak mera kapsamında kalan taşınmaz bölümünün belirlenmesi, tevzi 1770 ve 1771 sayılı tevzi parselleri kapsamında kalan yerlerin davacı adına tesciline, bu parsellerin haritaları dışında kalan bölümün ise mera olarak sınırlandırılmasına karar verilmesi" gereğine değinilmiştir. Mahkemece bozma kararına uyularak yapılan yargılama sonunda davanın kısmen kabulüne, 18.02.2013 tarihli bilirkişi rapor ve krokisinde (A) ve (B) harfleri ile gösterilen bölümlerin kadastro tespitinin iptali ile mera olarak sınırlandırılmasına, geri kalan bölümlerin tespit gibi davalı adına tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 05.12.2013 gününde oybirliği ile karar verildi.
