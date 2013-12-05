@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/290 E. , 2013/19269 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar ... vdl. vekili Avukat ... tarafından, davalı ... aleyhine 09/06/2010 gününde verilen dilekçe ile alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 26/09/2012 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Taraflar arasındaki yapılan yargılamanın son oturumunda hüküm olarak; “davacı tarafın faiz ile ilgili talebinin kısmen kabulü ile davanın açıldığı tarihten itibaren (mahkememizdeki davanın dava tarihinden itibaren) ....000 TL’nin üzerinde hesaplanacak faizin hesaplanarak davalıdan alınıp davacıya verilmesine” karar verilmişken, daha sonra yazılan gerekçeli kararda; “....000 TL üzerinden .../.../2009 tarihinden itibaren hesaplanacak yasal faizin davalıdan tahsiline” karar verilmiş, hükmün gerekçesinde ise; faizin başlangıç tarihinin dava tarihi değil, faiz yürütülecek olan tazminatın karara bağlandığı tarih olması gerektiği belirtilmiş, böylece kısa kararla gerekçeli karar arasında açık bir çelişki ortaya çıkmıştır.
+Böyle bir durumun bozma nedeni oluşturacağına ve bozmadan sonra mahkemenin önceki kısa kararla bağlı olmaksızın çelişkiyi giderme koşuluyla vicdani kanaatine göre karar verebileceğine, Yargıtay İçtihadı Birleştirme Kurulu’nca .../04/1992 gün ve .../... sayıyla karar verilmiştir. O halde, mahkemece yapılacak iş; önceki kısa kararla bağlı olmaksızın; kısa karara uygun olarak gerekçesini yeniden düzenlemek veya gerekçeye uygun nitelikte yeni bir kısa karar oluşturmak ve bu şekilde kısa kararla gerekçeli karar arasındaki çelişkiyi gidermektir.
+Mahkemece kısa kararla gerekçeli karar arasındaki çelişkinin giderilmesi için kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 05/.../2013 gününde oybirliğiyle karar verildi.
