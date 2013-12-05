@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2013/29850 E. , 2013/30420 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı ... A.Ş'den 1847,11 TL.nın tahsilini istemiş, akabinde ...'ı davaya dahil etmiş, mahkemece, 5.6.2013 tarihinde davanın ... yönünden reddine, 75.78 TL.nın davalı ... A.Ş'den tahsiline, fazlaya ilişkin istemin reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Davacının, dahili davalı ... hakkındaki temyiz itirazlarının incelenmesinde; kararın dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre dahili davalı ... yönünden hükmün onanması gerekir.
+2-Davacının, davalı ... A.Ş hakkındaki temyiz itirazlarının incelenmesinde; 14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2013 tarihinden itibaren 1.820,00 YTL.ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davacı tarafından temyiz edilen bölüm karar tarihi itibariyle 1.820,00 YTL.yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427.maddesinin 2.fıkrası gereğince davacının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda (1) numarahlı bentte açıklanan nedenlerle; dahili davalı ... hakkında verilen hükmün ONANMASINA, (2) numaralı bent uyarınca davacının davalı ... A.Ş hakkındaki hükme ilişkin temyiz dilekçesinin REDDİNE, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 5.12.2013 gününde oybirliğiyle karar verildi.
