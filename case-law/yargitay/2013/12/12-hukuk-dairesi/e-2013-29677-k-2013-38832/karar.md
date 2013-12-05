@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2013/29677 E. , 2013/38832 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Trabzon İcra Hukuk Mahkemesi
+TARİHİ : 14/05/2013
+NUMARASI : 2013/55-2013/278
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı vekili tarafından başlatılan kambiyo senetlerine mahsus haciz yolu ile icra takibinde borçlu lehtar cirantanın mahkemeye başvurusunda takip konusu çeklerle ilgili sorumluluklarının kalmadığını çekin keşideciye iade edildiğini, ancak daha sonra çekin keşide tarihinde tahrifat yapılarak takibe konulduğunu ileri sürerek takibin iptaline karar verilmesini talep ettiği anlaşılmıştır.
+HMK.nun 207. maddesi hükmü gereğince senetteki düzeltmelerin borçlu (keşideci) tarafından paraf edilmesi gereklidir. Yani, senette mevcut olan çıkıntı veya senet metni altındaki hak ve silinti ayrıca tasdik edilmemiş ise inkâr halinde yok hükmündedir. Bu nedenle senet üzerinde yapılan değişikliklerin geçerli olabilmesi için, düzenleyen tarafından imza veya paraf edilmek suretiyle onaylanması gerekir. İmzaya veya paraf imzasına itiraz halinde ise, mahkemece, yöntemince imza incelemesi yapılmalıdır. Düzeltmenin onaylı olmaması veya imzanın keşideciye ait olmadığının anlaşılması halinde, düzeltme yok hükmünde olup, senedin düzeltme öncesi durumuna göre değerlendirme yapılır. Borçlunun söz konusu itirazları sabit olduğu takdirde; çekin TTK.'nun 796. ve 808. maddelerinde (Eski TTK.nun 708. ve 720.maddeleri) öngörülen yasal süreden sonra ibraz edildiği sonucuna varılacak ve İİK.nun 170/a-2. maddesi uyarınca takibin iptaline karar verilebilecektir.
+Çek keşideci tarafından düzenlenmiş olduğundan, çek üzerindeki çıkıntı ve değişikliklerin keşideci tarafından paraf edilmesi gerekir.
+O halde mahkemece, yukarıda açıklanan ilkeler doğrultusunda dayanak çekin ön yüzünde bulunan keşideci imzası ile paraf imzasının keşideci imzasının aynı el ürünü olup olmadığının yöntemince bilirkişi incelemesi yapılmak suretiyle belirlendikten sonra oluşacak sonuca göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 05.12.2013 gününde oybirliğiyle karar verildi.
