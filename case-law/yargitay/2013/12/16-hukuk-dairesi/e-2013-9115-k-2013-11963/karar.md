@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/9115 E. , 2013/11963 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Baklacı Mahallesi çalışma alanında bulunan 1394 ada 8 parsel sayılı 192,50 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve tamamının eylemli orman vasfında olduğu şerhi yazılarak ağaçlık vasfıyla Hazine adına tespit edilmiştir. Davacı ... taşınmazın kendi kullanımında olduğu ve eylemli orman vasfında olmadığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın bahçe vasfıyla Hazine adına tapuya tesciline, beyanlar hanesindeki tamamı eylemli orman vasfındadır ibaresinin kaldırılarak bahçe vasfı ile Murat oğlu ...’in fiili kullanımında olduğunun beyanlar hanesine şerh verilmesine karar verilmiş; hüküm, davalı ... İdaresi vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 05.12.2013 gününde oybirliği ile karar verildi.
