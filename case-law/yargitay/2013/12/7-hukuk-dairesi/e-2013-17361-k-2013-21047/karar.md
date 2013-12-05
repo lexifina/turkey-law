@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/17361 E. , 2013/21047 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 154 ada 21 parsel sayılı 1067,31 m2 yüzölçümündeki taşınmaz tapu kaydına dayanılarak davalı ... adına tespit edilmiş, taşınmazın ...'ın zilyetliğinde olduğu tutanağın beyanlar hanesinde gösterilmiştir. Davacı ... miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi davalı ... adına tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava ve temyize konu 154 ada 21 parsel sayılı taşınmazın davalı ...'nin tutunduğu 1317 tarih ve 1 sayılı tapu kaydı ve haritası kapsamında kaldığı, dava konusu taşınmaz üzerinde tespit gününden önce davacı tarafından meydana getirilmiş herhangi bir muhdesatın da bulunmadığı, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, 24,30 TL harcın davacıdan alınmasına, 05.12.2013 gününde oybirliğiyle karar verildi.
