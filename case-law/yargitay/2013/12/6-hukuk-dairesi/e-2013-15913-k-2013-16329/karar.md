@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/15913 E. , 2013/16329 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tevdii mahalli tayini
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tevdii mahalli tayini kararına davalı vekilinin itiraz etmesi üzerine, mahalli mahkemece verilen 07.05.2013 günlü itirazın reddine dair karar davalı vekili tarafından süresi içinde temyiz edilmiş, mahalli mahkemece, temyize konu edilen kararın çekişmesiz yargı işlerinden olduğundan bahisle temyizi kabil kararlardan olmaması sebebiyle, 08.10.2013 günlü Ek karar ile davalı vekilinin temyiz talebinin reddine karar verilmiştir. Davalı vekilinin yine ek kararı süresinde 30.10.2013 günlü dilekçe ile temyiz etmesi üzerine dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, kira sözleşmesinden kaynaklanan kiralanana ait anahtarın teslimine ilişkin, borçlu kiracının tevdii mahalli tayini istemine ilişkindir. Mahkemece verilen tevdii mahalli tayini talebinin kabulüne ilişkin karar, 6100 Sayılı HMK.nun 362 ve 382. maddelerinde sayılan çekişmesiz yargı işlerinden olduğundan ve temyizi kabil kararlardan olmamasına göre, HMK.nun geçici 3. maddesi yollamasıyla davalı vekilinin 30.10.2013 günlü temyiz dilekçesinin HUMK.nun 428. maddesi gereğince REDDİNE, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 05.12.2013 tarihinde oybirliğiyle karar verildi.
