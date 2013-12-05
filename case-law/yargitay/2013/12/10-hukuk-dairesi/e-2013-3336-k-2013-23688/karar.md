@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2013/3336 E. , 2013/23688 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :2011/92-2012/849
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi Meral Yıldırım tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Davalı vekilinin tüm, davacı vekilinin ise aşağıda belirtilen temyiz itirazı dışında kalan sair temyiz itirazlarının reddine,
+Davacı Kurum, 13.1.2010 tarihinde meydana gelen iş kazası sonucu ölen sigortalının hak sahiplerine bağlanan gelirlerin davalı işverenden 5510 sayılı Kanunun 21/1’inci maddesi uyarınca rücuan tahsiline karar verilmesini istemiştir. Mahkemece, hak sahibi kız çocuğu yönünden bilirkişi hesap raporuyla tespit edilen gerçek zararın davalı Kurum tarafından bağlanan gelirin ilk peşin sermaye değerinden az olması nedeniyle anılan gerçek zararın kusur karşılığı hüküm altına alınmak suretiyle davanın kısmen kabulüne karar verilmiştir.
+Davanın yasal dayanağını oluşturan ve işverenin iş kazası veya meslek hastalığından sorumluluğunu düzenleyen 5510 sayılı Kanunun 21/1’inci maddesinde; sigortalıya veya hak sahiplerine yapılan ya da ileride yapılması gereken harcama ve ödemeler yönünden herhangi bir sınır öngörülmemişken; bağlanan gelirler yönünden, gelirin başladığı tarihteki ilk peşin sermaye değeri toplamına, sigortalı veya hak sahibinin işverenden isteyebilecekleri tutarlarla sınırlı olmak üzere hükmedilebileceği öngörülmüştür. Bunun gerçek zarar hesabını gerektireceği açıktır. Gerçek zarar hesabı ise tazminat hukukuna ilişkin genel ilkeler doğrultusunda yapılmalıdır.
+1- Sigortalının veya hak sahibinin bakiye ömürleri daha önceki yıllarda Fransa’dan alınan 1931 tarihli “PMF” cetvelleri ile saptanmakta ise de; Başkanlık Hazine Müsteşarlığı, Hacettepe Üniversitesi Fen Fakültesi Aktüerya Bilimleri Bölümü, BNB Danışmanlık, Marmara Üniversitesi ve Başkent Üniversitesi’nin çalışmalarıyla “TRH2010” adı verilen “Ulusal Mortalite Tablosu” hazırlanmıştır.
+Gerçek zarar hesabı özü itibariyle varsayımlara dayalı bir hesap olduğundan, gerçeğe en yakın verilerin kullanılması esastır. Bu durumda, ülkemize özgü ve güncel verileri içeren TRH 2010 tablosunun tazminat hesabına esas bakiye ömrün belirlenmesinde nazara alınmalıdır.
+2- Tazminatların peşin olarak hesaplanması, oysa gelirlerin taksit taksit elde edilmesi, bu nedenle peşin belirlenen tazminattan her taksitte ödenen kısmın bakiyesinden faiz geliri elde edileceğinden sermayeye ekleneceği nazara alınarak, tazminata esas gelire iskonto uygulanmaktadır. Peşin sermayeden elde edilecek yarar reel faiz kadardır. Buna göre; önceki uygulamalardaki gibi %10 iskonto/artırım oranı yerine, enflasyon dışlanarak, değişen ekonomik koşullar ve reel faiz oranları da nazara alınıp, Sosyal Güvenlik Kurumu ilk peşin sermaye değeri hesaplamalarına paralel olarak iskonto/artırım %5 oranı üzerinden yapılmalıdır.
+Somut olayda; hak sahibi kız çocuğu yönünden gerçek zararının yukarıda açıklanan maddi ve hukuki olgular çerçevesinde belirlenmesi gerekirken, eksik araştırma ve yanılgılı değerlendirme ile yetersiz hesap raporunda belirlenen gerçek zarar esas alınarak yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma gerekir.
+O hâlde, davacı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 5.12.2013 gününde oybirliğiyle karar verildi.
