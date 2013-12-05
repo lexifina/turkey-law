@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2013/20878 E. , 2013/18383 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+K A R A R
+
+Temyiz incelemesine konu dosya Daire'nin 11367 Esas, 9167 Karar sayılı 13.06.2013 tarihli ilamıyla belirtilen eksiklerin ikmali için mahalline geri çevrilmiş; geri çevirme kararı üzerine davalı ...'e eksik temyiz harcının ikmali için çıkarılan tebligat usule uygun tebliğ edilmemiştir.
+Davalı ... yerel mahkeme hükmünü temyiz isteğinde bulunmuş; dosya arasında bulunan makbuz içeriğine göre yatırılması gerekli nispi temyiz karar harcı yerine maktu temyiz karar harcı alındığı görülmüştür. Bu açıklamaya göre, temyiz harcı eksik alındığından HMK'nun 366. maddesi yollamasıyla aynı Kanun'un 344 (HUMK.nun 434/3) maddesi gereğince davalı ...'e eksik yatırılan nispi temyiz karar harcının yedi gün içinde yatırılması için muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz karar harcının tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde istenen temyiz karar harcı tamamlanmadığı takdirde Mahkemece başvurunun yapılmamış sayılmasına karar verileceği hususunda aynı biçimde uyarı yapılması, muhtıra tebliğinin usule uygun yapılıp yapılmadığı hususunun denetlenmesi, usule uygun tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenilmesi, bu konuda 25.01.1985 tarih 5/1 sayılı Yargıtay İçtihatları Birleştirme Kararı'nın kapsamının gözönünde bulundurulması,
+Ayrıca; daha önce hükmü temyiz isteğinde bulunan davalı ..., ..., ..., ... ve ...'in 12.08.2013 havale tarihli temyizden vazgeçtiklerine ilişkin dilekçelerde ilgililerinin kimlik tespitleri yapılmamıştır. Adı geçen davalıların usule uygun şekilde çağrılarak, isimleri altında imzalan bulunan dilekçelerin okunarak, kimlik tespitlerinin yapılması, ondan sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın geri çevrilmek suretiyle mahal mahkemesine İADESİNE, 05.12.2013 tarihinde oybirliğiyle karar verildi.
