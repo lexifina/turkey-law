@@ -1,0 +1,5 @@
+(Kapatılan)15. Ceza Dairesi 2013/31151 E. , 2013/19314 K.
+
+"İçtihat Metni"
+Dolandırılık suçundan sanık ... ve ... Erkek haklarında yapılan yargılama sonunda Bigadiç Asliye Ceza Mahkemesinin 2006/174 Esas, 2007/33 sayılı kararı ile gelen dosya Dairemizin 05.04.2012 gün ve 2011/13494 Esas, 2012/33998 Karar sayılı ilamındaki maddi hatanın düzeltilmesi talebi üzerine Yargıtay Cumhuriyet Başsavcılığının 2012/174624 sayılı tebliğnamesi ile daireye verilmekle incelenerek gereği düşünüldü:
+Dairemizin 05.04.2012 gün ve 2011/13494 Esas, 2012/33998 Karar sayılı ilamının son paragrafında "sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle düşmesine" olarak yazılmakla maddi hatanın yapıldığı anlaşılmakla, 5560 Sayılı Kanunun 29. maddesi ile değişik 5320 sayılı Kanunun 8. maddesinin 1. fıkrası gereğince bu hatanın düzeltilmesi mümkün görüldüğünden, ilamın son paragrafındaki "sanık hakkında açılan kamu davasının zamanaşımı nedeniyle düşmesine" olarak düzeltilmesine, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05/12/2013 tarihinde oybirliğiyle karar verildi.
