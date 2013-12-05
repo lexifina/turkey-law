@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/11786 E. , 2013/11860 K.
+
+"İçtihat Metni"Edimin ifasına fesat karıştırma suçundan sanık ... hakkında yapılan yargılama sonunda; atılı suçtan mahkumiyetine dair Sürmene Asliye Ceza Mahkemesinden verilen 23/10/2009 gün ve 2009/22 Esas, 2009/195 Karar sayılı hükmün sanık tarafından temyiz edilmesi üzerine, Dairemizin 16/05/2013 gün ve 2012/4728 Esas, 2013/5173 Karar sayılı ilamı ile bozulması yönündeki kararına karşı Yargıtay Cumhuriyet Başsavcılığının 22/07/2013 gün ve 2010/30112 sayılı yazısı ile itiraz isteminde bulunması üzerine dosya Daireye verilmekle incelendi;
+Yargıtay C.Başsavcılığının itirazı yerinde görülmekle İTİRAZIN KABULÜNE, Dairemizin 16/05/2013 gün ve 2012/4728 Esas, 2013/5173 Karar sayılı bozma kararının KALDIRILMASINA, karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün tebliğname gibi ONANMASINA, 05/12/2013 tarihinde oybirliğiyle karar verildi.
