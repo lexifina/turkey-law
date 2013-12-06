@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/17494 E. , 2013/22261 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki dava, belediye tarafından davalı ercümen üyesi aleyhine açılan, özel yasadan kaynaklanan itirazın iptali istemine ilişkindir.
+Uyuşmazlığın niteliğine ve tarafların sıfatına göre, dosyanın temyiz incelemesi, Yargıtay 4. Hukuk Dairesinin görevine girmektedir.
+SONUÇ: Yukarıdaki açıklanan nedenlerle, dosyanın görevli Yargıtay 4. Hukuk Dairesi Başkanlığı’na GÖNDERİLMESİNE, 06.12.2013 tarihinde oybirliğiyle karar verildi.
