@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2013/10085 E. , 2013/12066 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı; satış vaadi sözleşmesine dayalı olarak açtığı dava sonucu, imar uygulaması sırasında bedele dönüştürülen paylara ilişkin bedelin aidiyetinin tespitine dair verilen ve Yargıtay 14. Hukuk Dairesinin incelemesinden geçerek kesinleşen ilama dayalı olarak davalı ... aleyhinde başlattığı icra takibinin davalının itirazı üzerine durdurulduğunu ileri sürerek, itirazın iptali ile takibin devamı ve icra inkar tazminatı istemiyle eldeki davayı açmış olup; dava dilekçesinin içeriği ve iddianın ileri sürülüş biçiminden davadaki çekişmenin imar uygulaması sonucu bedele dönüştürülen taşınmaz bedellerinin tahsiline yönelik olduğu açıktır. Davanın açıklanan bu niteliğine göre Yargıtay Büyük Genel Kurulu'nun 21.01.2013 gün ve 1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca temyiz incelemesi Yargıtay 5. Hukuk Dairesine ait bulunmaktadır. Bu nedenlerle dosyanın görevli Yargıtay Yüksek 5. Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 06.12.2013 gününde oybirliğiyle karar verildi.
