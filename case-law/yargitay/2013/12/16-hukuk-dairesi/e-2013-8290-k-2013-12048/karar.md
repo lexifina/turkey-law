@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/8290 E. , 2013/12048 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1) Dairemizin geri çevirme kararında belirtilen çekişmeli 2203, 2205 ve 2207 parsel sayılı taşınmazlarda yapılan imar uygulamasına ilişkin Belediye Encümen kararının hukuki geçerliliğini koruyup korumadığının, başka bir ifadeyle iptali yönünde idari yargı kararı bulunup bulunmadığının araştırılması, bu hususun kuşkuya yer bırakmayacak biçimde açıklığa kavuşturulması, iptal söz konusuysa İdare Mahkemesi’nin iptal kararının kesinleşme şerhli suretinin temini,
+2) Dosyada mevcut ... Belediyesi’nin Valilik Makamına yönelik 27 Temmuz 1989 ve 6 Şubat 1990 tarihli tescil talepli yazıları ile 02.05.1989 tarih 2618 sayılı ve de 23.06.1989 tarih ve 3935 sayılı Belediye Encümen Kararları ve ayrıca, Tapu ve Kadastro Genel Müdürlüğü Tasarruf İşlemleri Dairesi Başkanlığı’nın ... Tapu ve Kadastro Bölge Müdürlüğü’ne yönelik 23 Mayıs 1990 tarihli yazı suretleri eklenerek, ... Valiliğinin, çekişme konusu taşınmazların ... Belediyesi adına tesciline ilişkin talebi veya muvafakatı olup olmadığının (2981 sayılı Yasa'nın 10/c maddesi uyarınca) araştırılarak bu hususun netleştirilmesi ve ilgili bilgi ve belgelerin getirtilmesi;
+3) ... Belediyesi’nin 02.05.1989 tarih ve 2618 sayılı ve de 23.06.1989 tarih ve 3935 sayılı Belediye Encümen Kararlarının iptali yönünde verilmiş bir karar bulunup bulunmadığının araştırılarak ilgili belgelerin temin edilmesi;
+4) Davalı ... Belediyesi’nin vekili olarak duruşmalara katılan Avukatlar Ramazan Saluk ve ...’in vekaletnamelerinin dosyaya konulması; bu noksanlıklar tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 06.12.2013 gününde oybirliğiyle karar verildi.
