@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2013/15427 E. , 2013/22297 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 3. Sulh Hukuk Mahkemesi’nce verilen 08.03.2012 gün ve 2011/554-2012/153 sayılı kararı onayan Daire’nin 22.04.2013 gün ve 2012/8128-2013/7963 sayılı kararı aleyhinde davalı vekili ve TMSF vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Taraflar arasında görülen davada İstanbul 3. Sulh Hukuk Mahkemesi’nce verilen 2011/554-2012/153 sayılı kararın düzeltilerek onanmasına dair Daire’nin 22.04.2013 gün ve 2012/8128 - 2013/7963 sayılı kararı aleyhinde davalı vekili ve TMSF vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 4146 sayılı Yasa ile değişik 440/III-2 maddesi uyarınca HUMK'nun 8. maddesinde gösterilen davalara ait hükümlerin onanması veya bozulmasına ilişkin kararlara karşı karar düzeltme isteminde bulunulamaz. Davalı vekili ve TMSF vekili İstanbul 3. Sulh Hukuk Mahkemesi'nin 2011/554-2012/153 sayılı kararının bozulmasına dair Dairemizin 22.04.2013 günlü kararına karşı karar düzeltme isteminde bulunmuş olup, davalı vekili ile TMSF vekilinin karar düzeltme dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekili ve TMSF vekilinin karar düzeltme isteğinin HUMK'nun 442. maddesi gereğince REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 06.12.2013 tarihinde oybirliğiyle karar verildi.
