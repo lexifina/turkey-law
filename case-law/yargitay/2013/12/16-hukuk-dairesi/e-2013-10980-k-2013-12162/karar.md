@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2013/10980 E. , 2013/12162 K.
+
+"İçtihat Metni"MAHKEMESİ : ISPARTA İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanık ...'ın beraatine karar verilmiş; hüküm, yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+... Vergi Dairesi Başkanlığı ... Vergi Dairesi Müdürlüğünün 17.01.2013 tarih ve 1125 sayılı yazılarında sanığın 28.01.2006 tarihinde başladığı lokantacılık faaliyetini 31.12.2008 tarihinde terk ettiğinin ( 02.12.2008 tarihli yoklama fişine göre de 12.09.2007 tarihinde ...'ye devrettiğinin) 18.01.2013 tarihli zabıta araştırmasına göre de şahsın 5-6 yıl önce yaklaşık 1 yıl kadar lokantacılık işiyle uğraştığı ve devrettiğinin bildirilmiş olması karşısında, sanığın "...şu an işsiz olduğu..." beyanını içeren 20.02.2007 tarihli mal bildiriminin gerçeğe aykırı olduğunun kabulünün gerekmesi nedeniyle sanığın mahkumiyetine karar verilmesi yerine beraatine karar verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görüldüğünden hükmün istem gibi BOZULMASINA, 09.12.2013 gününde oybirliği ile karar verildi.
