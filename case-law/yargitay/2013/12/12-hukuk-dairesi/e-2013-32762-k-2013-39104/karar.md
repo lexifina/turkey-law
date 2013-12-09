@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2013/32762 E. , 2013/39104 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının bozulmasını mutazammın 25.06.2013 tarih, 2013/15095-23901 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından 9 adet bonoya dayalı olarak başlatılan kambiyo senetlerine özgü haciz yolu ile icra takibinde; borçlu ödeme emrinin kendisine tebliğinden itibaren yasal 5 günlük süre içerisinde; icra mahkemesine başvurusunda ödeme itirazında bulunmuş, mahkemece, itirazın reddine karar verilmiştir.
+İİK'nun 169/a-1 maddesi gereğince borçlu, icra mahkemesinde, borcun olmadığını veya itfa yahut imhal edildiğini resmi veya imzası ikrar edilmiş bir belge ile ispat ettiği takdirde itirazın kabulüne karar verilir. Dairemizin yerleşik içtihatlarına göre, sunulan ödeme belgesinin takip konusu borca ilişkin olarak verildiğinin kabul edilebilmesi için, belgede, takip dayanağı senede açıkça atıf yapılması zorunludur.
+Somut olayda borçlu tarafça sunulan ödeme belgeleri İİK'nun 169/a-1 maddesinde belirtilen belgelerden olmadığından, itirazın reddine dair mahkeme kararı doğru olup, Dairemizce onanması gerekirken bozulduğu anlaşılmakla, alacaklının karar düzeltme isteminin kabulüne karar vermek gerekmiştir.
+SONUÇ : Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 25.06.2013 tarih ve 2013/15095 E., 2013/23901 K. sayılı bozma ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 438. maddeleri uyarınca (ONANMASINA), 09/12/2013 gününde oybirliğiyle karar verildi.
