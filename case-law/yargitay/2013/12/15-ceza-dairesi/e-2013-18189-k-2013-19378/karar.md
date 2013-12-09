@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/18189 E. , 2013/19378 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli mala zarar verme, hırsızlık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Katılana ait Menemen ilçesi, ...mahallesi Kazançukuru mevkinde bulunan ve 400 adet şeftali ağacının bulunduğu tarlanın, sanık tarafından kiralanmak suretiyle kullanıldığı; ancak sanığın, 2010 yılı eylül ayı içerisinde, söz konusu tarladaki şeftali ağaçlarını, katılandan habersiz olarak kestiği ve bu şekilde elde ettiği odunları aldığının iddia edildiği olayda; oluşa, sanığın savunmalarına, katılanın aşamalardaki beyanlarına, tanıkların anlatımlarına ve tüm dosya kapsamına göre; sanığın katılanın bilgisi dahilinde söz konusu ağaçları kestirdiği, kesilen ağaçlardan elde edilen odunların parasını da dosya kapsamında bulunan banka dekontu ile katılanın babasının hesabına gönderdiği sabit olmakla sanığın üzerine atılı olan suçların unsurlarının oluşmadığı gerekçeleri ile verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 09/12/2013 gününde oybirliğiyle karar verildi.
