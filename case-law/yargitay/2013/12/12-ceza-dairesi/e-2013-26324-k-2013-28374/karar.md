@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/26324 E. , 2013/28374 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : Davanın kısmen kabulü ile 20.432,89 TL maddi, 20.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığına, 23/12/2011 olan dava tarihinin 31/03/2008 olarak yazılmış olması, ''dava'' ibaresi yerine ''suç'' ve suç yeri ibarelerine yer verilmiş olması mahallinde düzeltilmesi mümkün yazım yanlışlıkları olarak kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Kendisini vekil ile temsil ettiren davacı lehine, hükmolunan maddi ve manevi tazminat miktarlarının toplamı üzerinden yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin üçüncü kısmında yer verilen oranlar üzerinden nispi vekalet ücretine hükmedilmesi gerektiği gözetilmeden, hükmedilen maddi tazminat yönünden nispi, manevi tazminat yönünden ise, maktu olmak üzere, ayrı ayrı vekalet ücretine hükmedilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında davacı lehine hükmolunan maddi ve manevi tazminat miktarları üzerinden ayrı ayrı vekalet ücretine hükmedilmesine ilişkin 3 ve 4. bentlerin hüküm fıkrasından çıkartılarak yerine ''davacı lehine hükmolunan maddi ve manevi tazminat toplamı üzerinden karar tarihinde geçerli olan Avukatlık Asgari Ücreti Tarifesine göre ''4.697,61'' TL nispi vekalet ücretinin davalıdan alınarak davacıya verilmesine" ibaresinin yazılması suretiyle, eleştirilen hususlar dışında sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 09.12.2013 tarihinde oybirliğiyle karar verildi.
