@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/18449 E. , 2013/17349 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak el atmanın önlenmesi talep edilmiştir. Mahkemece davanın ... yönünden husumetten reddine, DSİ yönünden kabulüne karar verilmiş, hüküm davalı DSİ Genel Müdürlüğü vekilince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7. ve 10. fıkralarında “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir” ve “Bu fıkra hükmü, bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” hükmü getirildiğinden davacı lehine maktu vekalet ücreti takdir edilmesi ve maktu harca hükmedilmesi gerektiğinin düşünülmemesi doğru değil ise de, bu yanılgıların düzeltilmesi yeniden yargılamayı gerektirmediğinden, gerekçeli kararın hüküm fıkrasının 4.bendinin hükümden çıkarılarak yerine "Alınması gerekli 21,15 TL maktu karar ve ilam harcının peşin ödenen 283,20 TL harçtan mahsubu ile bakiye 262,05 TL harcın talep halinde yatırana iadesine," ibaresinin yazılması, gerekçeli kararın hüküm fıkrasının 6.bendindeki "1720 TL peşin harç ve 105 TL tamamlama harcı" ve "811,80" ibarelerinin hükümden çıkartılarak ikinci rakam yerine "528,60"ın yazılması, gerekçeli kararın hüküm fıkrasının 7. bendindeki "1544 TL"nın hükümden çıkartılarak, yerine "1200 TL maktu" ibaresinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı fazla alınan temyiz peşin harcının istek halinde temyiz edene iadesine, 09.12.2013 gününde oybirliğiyle karar verildi.
