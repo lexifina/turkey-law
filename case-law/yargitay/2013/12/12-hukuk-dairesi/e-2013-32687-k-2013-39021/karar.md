@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/32687 E. , 2013/39021 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Sivas İcra Hukuk Mahkemesi
+TARİHİ : 26/09/2013
+NUMARASI : 2013/142-2013/356
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu ...hakkında 10/12/2011 keşide tarihli 120.000 TL bedelli çeke dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yolu ile takipte, borçlu tarafından icra mahkemesine başvurularak, kendi şahsi borcu için ... - ...Limited Şirketi adi ortaklığının hakedişlerinin haczedilemeyeceğinden bahisle haczin iptali ile dosyadan ödeme yapıldığı takdirde iadesinin talep edildiği, mahkemece, ...' nın adi ortaklıkta pilot ortak olduğundan takip dayanağı çekin ...' nın şahsi borcu olarak kabulünün mümkün olmadığı gerekçesiyle şikayetin reddine karar verildiği görülmektedir.
+Somut olayda takibe dayanak yapılan çek ...'nın şahsi çeki olup adi ortaklıkla bir ilgisi bulunmamaktadır. Dolayısıyla dayanak çekin adi ortaklık adına keşide edildiğinin kabul edilmesinin hukuki bir dayanağı da yoktur. Mahkemece, DSİ Genel Müdürlüğü 19. Bölge Müdürlüğü'nün 16/05/2012 tarihli yazıları uyarınca ...-... Limited Şirketi iş ortaklığının "Sivas Yıldızeli ...Mah. ... Beldesi Arazileri ...İnşaatı" işinin yüklenicisi olduğu ve adi ortaklığın istihkakının haczedilemeyeceği, ancak ...'nın tek başına yüklenicisi olduğu "Sivas Zara ... Beldesi ... İnşaatı" işinin tamamlandığı, geçici kabulünün yapıldığı ve 16/05/2012 tarihi itibariyle kesin teminattan başka herhangi bir hakediş ve alacağının bulunmadığı, bu işle ilgili alacak çıktığında gönderileceğinin bildirildiği anlaşılmıştır.
+O halde mahkemece; adi ortaklığın hakedişlerine haciz konulup konulmadığı, 27/12/2011 tarihinde gönderilen 120.000 TL'nin adi ortaklığın mı yoksa ...'nın mı hakedişi olduğu araştırılıp oluşacak sonuca göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09/12/2013 gününde oybirliğiyle karar verildi.
