@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/16106 E. , 2013/11935 K.
+
+"İçtihat Metni"Tehdit ve kasten yaralama suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Pazarcık Asliye Ceza Mahkemesiyle Kahramanmaraş 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kahramanmaraş 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Pazarcık Asliye Ceza Mahkemesinin 27/05/2011 gün ve 2011/194 E. 2011/254 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/12/2013 tarihinde oybirliğiyle karar verildi.
