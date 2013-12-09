@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2013/6547 E. , 2013/23789 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, tasarrufun iptali istemine ilişkindir.
+Mahkeme, ilamında belirtildiği şekilde isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Görev konusu, kamu düzeni ile ilgili olup, mahkemelerce yargılamanın her aşamasında re’sen ele alınması gereken bir husustur.
+İş Mahkemeleri, 5521 sayılı Kanun ile kurulmuş istisnai nitelikte özel mahkemeler olup, 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu’nun 106. maddesi ile mülga 1479 sayılı Kanunun 70. maddesinde ve 506 sayılı Kanunun 134. maddesinde, bu Kanunların uygulamasından doğan uyuşmazlıkların yetkili iş mahkemelerinde görüleceği, 5510 sayılı Kanun’un 101. maddesinde de, aksine hüküm bulunmayan hallerde, 5510 sayılı Kanun hükümlerinin uygulanmasıyla ilgili ortaya çıkan uyuşmazlıkların iş mahkemelerinde görüleceği düzenlenmiştir.
+Uyuşmazlığın çözümünde, ne 506 sayılı Kanun, ne 1479 sayılı Kanun ne de 5510 sayılı Kanun’un uygulama yeri bulunmamakta olup, yasal dayanağı 6183 sayılı Kanunun 24. maddesindeki, "Amme borçlusunun bu kanunun 27, 28, 29 ve 30 uncu maddelerinde yazılı tasarruf ve muamelelerinin iptali için umumi mahkemelerde dava açılır ve bu davalara diğer işlere takdimen umumi hükümlere göre bakılır." hükmü olan eldeki davaya konu uyuşmazlığın çözümünde genel mahkemelerin görevli olduğu gözetilmeksizin, yazılı şekilde hüküm tesisi, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 09.12.2013 gününde oybirliğiyle karar verildi.
