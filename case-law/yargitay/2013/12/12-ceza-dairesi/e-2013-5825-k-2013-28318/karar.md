@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/5825 E. , 2013/28318 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/1, 89/2-b,e, 62/1, 52/1-2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın olay günü saat 15.30 sıralarında sevk ve idaresindeki otomobil ile mağaza otoparkından meskun mahaldeki bölünmüş karayoluna çıkış yaptığı sırada aracının sol arka köşe kısımları ile sol tarafından gelen ve sağ şeritte seyreden katılan sürücü ... sevk ve idaresindeki motosikletin ön kısımları ile sağ şeritte çarpışmaları neticesi motosiklet sürücüsünün nitelikli şekilde yaralanmasıyla sonuçlanan olayda, sanığın aşamalardaki "alışveriş mağazasından çıkmak amacı ile yolu kontrol ettiği, gelen ... olmayınca sola sinyalini vererek yolun birinci şeridini geçtiğini, ikinci şeridine geçmek için devam ettiği, ikinci şeridin sonuna gelmek üzereyken arkadan şiddetli bir çarpma sesi geldiği" şeklinde savunmaları ile sürücü belgesinde işitme cihazı kullanmadan ... kullanamayacağına ilişkin bir kısıtlamanın bulunmaması karşısında, gerçekleşen netice öngörülebilir ise de, sanık tarafından öngörülmüş olduğuna ve buna rağmen şansına veya başka etkenlere güvenerek hareketini sürdürdüğüne ilişkin delil bulunmadığı anlaşılmakla tebliğnamede bilinçli taksir nedeniyle bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeye, kusura, katılan vekilinin bilinçli taksire, ceza miktarına ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 09.12.2013 tarihinde oybirliğiyle karar verildi.
