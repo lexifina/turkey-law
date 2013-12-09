@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/8907 E. , 2013/12214 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Fatih Mahallesi çalışma alanında bulunan 1290 ada 6 parsel sayılı 247,04 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın bahçe olarak 15 yıldan beri Haşim evlatları ..., ..., ...'ın kullanımında olduğu şerhi verilerek Hazine adına tespit edilmiştir. Davacılar ... ve ... beyanlar hanesinde baba isminin yanlış yazıldığı belirtip düzeltilmesi talebi ile dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, dava konusu taşınmazın Hazine adına tesciline, taşınmazın beyanlar hanesinin "İş bu taşınmaz bahçe olarak 15 yıldan beri Haşim oğlu ... ve İsmet evlatları ... ve ...'ın kullanımındadır" şeklinde düzeltilmesine karar verilmiş; hüküm, Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 09.12.2013 gününde oybirliği ile karar verildi.
