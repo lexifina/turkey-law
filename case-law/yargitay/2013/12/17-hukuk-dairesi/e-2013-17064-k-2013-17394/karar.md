@@ -1,0 +1,15 @@
+(Kapatılan)17. Hukuk Dairesi 2013/17064 E. , 2013/17394 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... A.Ş vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın trafik kazası sonucu müvekkili şirkete kasko sigortalı araçta hasara neden olduğunu ve hasar bedelinin sigortalılarına ödendiğini ileri sürerek, 10.294,00 TL. tazminatın ödeme tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalılar, kusur ve hasarı kabul etmediklerini, davanın reddi gerektiğini savunmuşlardır.
+Mahkemece toplanan delillere göre; davanın kısmen kabulü ile 5.841,00 TL. Tazminatın davalılardan ... ve ... yönünden 30.07.2003 ödeme tarihinden, davalı ... yönünden 01.03.2005 dava itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+1-Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, rücuen tazminat istemine ilişkindir.
+Davalı ..., zarara neden olan aracın zorunlu mali sorumluluk sigortacısı olup, kaza tarihindeki poliçe limiti 4.000,00 TL’dır. Mahkemece, 5.841,00 TL tazminattan, davalı ... şirketinin müteselsilen sorumluluğuna karar verilmiş ise de,davalı ... poliçe limiti kadar sorumludur. Bunun kararda belirtilmemesi doğru olmadığı gibi; Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.2.b maddesi uyarınca, bu davalıya yükletilecek yargılama gideri, harç ve vekalet ücretinin sorumlu olduğu miktara oranlanarak hüküm altına alınması gerekirken, tamamından sorumlu tutulması da doğru değil, bozma nedeni ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden, 6100 sayılı HMK.nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nun 438/7.maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda (1)nolu bentte açıklanan nedenlerle, davalı ... vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile, hüküm fıkrasının 1. bendindeki ''... yönünden ...'' ibaresinden sonra “poliçe limiti ile sınırlı olmak üzere” ibaresinin eklenmesine, ayrıca hüküm fıkrasının 2., 3. ve 4. bentlerinin sonuna, “davalı ... şirketinin poliçe limiti oranında sorumlu tutulmasına” ibaresinin eklenmesine ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalı ... şirketine geri verilmesine 9.12.2013 gününde oybirliğiyle karar verildi.
