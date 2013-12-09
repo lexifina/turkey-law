@@ -1,0 +1,12 @@
+(Kapatılan)14. Ceza Dairesi 2012/305 E. , 2013/12935 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ile ayrıca kasten yaralama suçundan sanık ...'ın yapılan yargılamaları sonunda; sanıkların kişiyi hürriyetinden yoksun kılma eylemlerinin çocuğun kaçırılması ve alıkonulması suçunu oluşturduğu kabul edilerek bu suçtan, ayrıca sanık ...'ın kasten yaralama suçundan mahkûmiyetlerine dair ... 2. Asliye Ceza Mahkemesinden verilen 04.05.2009 gün ve 2008/717 Esas, 2009/249 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında çocuğun kaçırılması ve alıkonulması ve kasten yaralama suçlarından verilen hükümlerin incelenmesinde;
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+Sanık ... hakkında kurulan hükmün incelenmesinde ise;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazların reddine,
+Ancak,
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 03.02.2009 gün ve 2008/11-250 Esas, 2009/13 sayılı Kararında da belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararın maddi zarar olması, manevi zararı kapsamaması, sanık ...'un daha önce kasıtlı bir suçtan mahkum olmamış bulunması ve suça konu eylem nedeniyle 5271 sayılı CMK.nın 231/6-c maddesinde öngörülen tazmini gereken bir maddi zararın da oluşmaması karşısında; anılan kanunun 231/6-b maddesinde açıklanan "sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları" irdelenip, sanık ... hakkında sonucuna göre hükmün açıklanmasının geri bırakılmasına karar verilip verilmeyeceğinin gerekçeli olarak belirtilmesi yerine, şartlar oluşmadığından bahisle kanuni olmayan yetersiz gerekçelerle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 09.12.2013 tarihinde oybirliğiyle karar verildi.
