@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2013/23919 E. , 2013/19329 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın yokluğunda verilen 21/12//2010 tarihli kararın usulune uygun olarak 15/02/2011 tarihinde tebliğ edildiği, sanığın süresinde temyiz talebinde bulunmadığı, süreden sonra 20/09/2011 tarihinde temyiz isteminde bulunmakla, mahkemece 21/09/2011 tarihli ek-karar ile süreden sonraki temyiz talebinin reddine karar verildiği, bu ek-kararın sanığa 26/09/2011 tarihinde tebliğ edilip süreden sonra 23/11/2011 tarihinde eski hale getirme ve temyiz isteminde bulunulduğu, mahkemece 01/12/2011 tarihinde, talebin reddine karar verilmiş olmakla, ek-karara karşı eski hale getirme ve temyiz isteminde bulunduğunun anlaşılması karşısında, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken CMUK'nın 311 maddesi hükmüne göre eski hale getirme talebi ile birlikte temyiz isteminde bulunulmuş olması halinde bu talebi inceleme görevinin Yargıtay'ın ilgili dairesi olması nedeniyle, eski hale getirme talebinin reddine ilişkin aynı mahkemenin 01/12/2011 tarihli ek-kararın ve bu karara karşı itirazın reddine dair İzmir 11 Ağır Ceza Mahkemesinin 2012/1154 sayı ve 20/12/2011 tarihli kararının hukuki değerden yoksun bulunduğu kabul edilip bu karar kaldırılarak yapılan incelemede,
+Temyiz isteminin reddine dair, 21/09/2011 gün ve 2008/666 esas, 2010/121 sayılı ek karar sanığa 26/09/2011 tarihinde usule uygun şekilde tebliğ olunan hükme yönelik, yasal süresi geçtikten sonra, 23/11/2011 havale tarihli dilekçesi ile yaptığı temyiz talebinin, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİNE, 09/12/2013 tarihinde oybirliğiyle karar verildi.
