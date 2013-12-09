@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2013/6314 E. , 2013/28305 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/1, 62, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay nedeniyle hayatını kaybeden ...'in katılma hakkına sahip bulunan mirasçılarının dava ve duruşmaların hiçbir aşamasına çağrılmamaları nedeniyle katılmadıkları ayrıca kendilerine gerekçeli kararın da tebliğ edildiğine dair bir belgeye rastlanılmadığından varsa dosyasına konulması, aksi halde gerekçeli kararın usulune uygun olarak tebliğ edilerek verildiği takdirde temyiz dilekçesinin eklenmesi ve temyiz istemine ilişkin düzenlenecek ek tebliğname ile birlikte iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.12.2013 tarihinde oybirliği ile karar verildi.
