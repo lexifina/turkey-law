@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/16108 E. , 2013/11927 K.
+
+"İçtihat Metni"Dolandırıcılığa teşebbüs suçundan sanık ...'ın yapılan yargılanması sırasında; Suruç Asliye Ceza Mahkemesiyle Şanlıurfa 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Suruç Asliye Ceza Mahkemesinin 13/11/2012 gün ve 2012/545 E. 2012/1074 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/12/2013 tarihinde oybirliğiyle karar verildi.
