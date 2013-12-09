@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/8801 E. , 2013/12208 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Beldesi çalışma alanında bulunan 539 ada 1 parsel sayılı 272,30 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve ...'ın kullanımında olduğu şerhi verilerek Hazine adına tespit edilmiştir. Davacı ... Turizm A.Ş vekili, taşınmazın kendi zilyetliklerinde bulunduğu iddiasıyla lehlerine zilyetlik şerhi verilmesi talebi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, dava konusu taşınmazın kullanım şerhinin iptali ile, "Taşınmaz ... Turizm, Yatırım, Sanayi ve Ticaret A.Ş. kullanımındadır." şerhi verilerek tespit tutanağındaki niteliği ve diğer şerhleri ile beraber Hazine adına tapuya tesciline, davacının hükme dayanak yapılan fen bilirkişisi raporunda (A) harfi ile gösterilen bölüme yönelik dava yönünden mahkemenin görevsizliğine karar verilmiş; hüküm, Hazine ve davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve (A) bölümü yönünden kullanım kadastrosu tutanağı düzenlenmemiş olmasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan, davacı taraf da temyiz karar harcını peşin yatırdığından harç alınmasına yer olmadığına, 09.12.2013 gününde oybirliği ile karar verildi.
