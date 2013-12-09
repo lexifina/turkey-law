@@ -1,0 +1,17 @@
+6. Ceza Dairesi 2010/29558 E. , 2013/24632 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Yağmaya kalkışma, kişiyi hürriyetinden yoksun kılma, 6136 sayılı Kanuna muhalefet
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm sanıklar ..., ... ve ... savunmanı tarafından duruşmalı olarak da temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Süresinden sonra olan ve ayrıca hükmolunan cezanın miktarına göre de, sanıklar ..., ... ve ... savunmanının duruşmalı inceleme isteminin 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’nun 318. maddesi uyarınca REDDİNE,
+I-Sanıklar ..., ..., ..., ... hakkında yağmaya kalkışma ve kişi hürriyetinden yoksun kılma suçlarından, sanıklar ..., ...,... hakkında kişi hürriyetinden yoksun kılma suçlarından kurulan hükmün incelemesinde;
+Yağmaya kalkışma eyleminin, silahla, birden fazla kişi tarafından birlikte, işyerinde ve geceleyin saat 01.00 sıralarında işlendiğinin anlaşılması karşısında; sanıklar ..., ..., ... ve ... hakkında 5237 sayılı TCK’nun 149/1. maddesinin (a) ve (c) bentleri ile birlikte ve (d) ve (h) bentlerinin de uygulanması gerektiğinin gözetilmemesi, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanıklar ..., ... ve ...'nin önceden almış oldukları karar uyarınca diğer sanıkların, mağdurları sanık ...'ye ait işyerinde alıkoymak eylemine doğrudan katıldıkları halde haklarında 5237 sayılı TCK.nun 39/1. maddesi cezadan indirim yapılması, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... ve sanıklar ..., ..., ..., ..., ..., ... savunmanlarının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında sanıklar hakkındaki usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA,
+II- Sanık ... hakkında 6136 sayılı Kanuna muhalefet suçundan kurulan hükmün incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak ,
+Sanık hakkında suç tarihi itibariyle hükmolunan temel adli para cezasının, 5252 sayılı Yasanın 5/2. madde ve fıkrası uyarınca 450 TL. olması gerektiği gözetilmeden, sanığın aleyhine olacak şekilde suç tarihinde yürürlükte olmayan 5728 sayılı Yasa ile değişik 13/1. maddesi uyarınca adli para cezası tayini,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK’nın 322.maddesinin verdiği yetkiye dayanılarak, hükümden doğrudan adli para cezası tayin edilmesine ilişkin bölüm çıkarılarak, 6136 sayılı Yasanın 13/1. maddesi uyarınca sanık hakkında temel cezaların tayin edildiği hüküm fıkrasına “450 TL adli para cezası ile cezalandırılmasına”, TCK.nun 62. maddesinin uygulanmasına ilişkin hüküm fıkrasına ise “375 TL. adli para cezası ile cezalandırılmasına” ibareleri eklenmek suretiyle sair yönleri usul ve yasaya uygun olan hükmün oybirliğiyle DÜZELTİLEREK ONANMASINA, 09.12.2013 tarihinde oybirliğiyle karar verildi.
