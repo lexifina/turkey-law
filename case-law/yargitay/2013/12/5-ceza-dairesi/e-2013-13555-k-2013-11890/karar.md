@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2013/13555 E. , 2013/11890 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi ihmal, görevi kötüye kullanma, mühür bozma
+...
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıklar ... ve ... hakkında mühür bozma suçundan iddianame ile kamu davası açıldığı, mühürlemeyi yapan kamu kurum ve kuruluşlarının bu suçun mağduru olduğu, bu sıfatlarının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmeleri için ilgili kamu kurum ve kuruluşlarının duruşmadan haberdar edilmeleri gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre de kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların müdahil olmasalar dahi kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği ve ancak dosyada suçun mağduru konumundaki Gaziosmanpaşa Belediye Başkanlığının duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın Belediye Başkanlığına haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlığı giderilerek alınacak tebligat parçaları ile belediye tarafından hükümlerin temyiz edilmesi durumunda dilekçelerinin ve belgelerin eklenmesinden ve "temyiz vaki olursa bu hususta ek tebliğname düzenlendikten" sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/12/2013 tarihinde oybirliğiyle karar verildi.
