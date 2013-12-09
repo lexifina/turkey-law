@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/16114 E. , 2013/11909 K.
+
+"İçtihat Metni"Hükümlü hakkında denetimli serbestlik kararının kaldırılması ve koşullu salıverme tarihine kadar olan cezanın infazı için ceza infaz kurumuna geri gönderme kararı verilmesi talebiyle ilgili olarak yapılan yargılama sırasında; ... İnfaz Hakimliğiyle ... İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine, 6291 sayılı Yasa ile 5275 sayılı Yasaya eklenen 105/A-6. maddesi hükmüne ve ... İnfaz Hakimliğinin kararındaki gerekçeye göre, yerinde görülmeyen ... İnfaz Hakimliğinin 26/05/2013 gün ve 2013/655 E. 2013/687 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/12/2013 tarihinde oybirliğiyle karar verildi.
