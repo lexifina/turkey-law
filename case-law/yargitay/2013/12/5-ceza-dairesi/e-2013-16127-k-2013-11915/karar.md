@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/16127 E. , 2013/11915 K.
+
+"İçtihat Metni"Hakaret ve tehdit suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Kadıköy 7. Sulh Ceza Mahkemesiyle Kadıköy 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kadıköy 7. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 2. Ağır Ceza Mahkemesinin 06/12/2011 gün ve 2011/187 E. 2011/404 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/12/2013 tarihinde oybirliğiyle karar verildi.
