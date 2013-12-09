@@ -1,0 +1,18 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/18781 E. , 2013/17352 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedeli ile ecrimisilin tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Taşınmazın tarım arazisi niteliğinde kabulü doğru olup, yasa gereği bu taşınmaza kamulaştırma tarihindeki mevki ve şartlarına göre olduğu gibi kullanılması halinde getireceği net geliri esas tutularak değerlendirilir. Kamulaştırma Yasası'nın 11. maddesinin (i) bendine göre de, bedelin tespitinde etkisi olacak diğer objektif ölçüler de dikkate alınır. Doğaldır ki bu objektif ölçülerin neler oldukları taşınmazın niteliği dikkate alınarak ve değerlendirme esasları gözönünde bulundurulmak suretiyle belirlenir. Yargıtay'ın yerleşmiş uygulamalarına göre tarım arazisinde değer, taşınmazın yıllık tarımsal gelirinin kapitalizasyon faizine oranlanması suretiyle bulunmaktadır. Kapitalizasyon faizi ise %3-%15 arasında değişmekte olup, bu aynı zamanda arazinin rantı ile satış değeri arasındaki oranı belirlediğinden, uygulanacak kapitalizasyon faiz oranı saptanırken arazinin verimine etkili olan (sulu, taban arazisi, toprağın terkibi, ekilebilecek ürünler) faktörler yanında, satış değerine etkili olabilecek faktörler de (önemli yerleşim birimlerine yakınlığı, tarımsal amaçlı alt yapı olanakları, pazarlama ve ulaşım probleminin olmaması, yerleşim merkezine yakınlığı vs.) dikkate alınır. Maddenin, sözü edilen (i) bendi bu hususlar dışında olup, arazinin değerine etkili olabilecek objektif ölçülere ilişkindir. Bunlar da, Yargıtay'ın yerleşmiş uygulamalarına göre, tarımsal faaliyet ve gerekleri ile ilgili niteliklerdir.
+Bu nedenle, dava konusu taşınmazın Aydıncık ilçe merkezine 18 km, denize 2 km mesafede olması, yakınlarda en güzel koyların bulunması, rutubet ve sıcaklığın az olması, bağlı olduğu ilçenin tarihi ve turistik özellikler taşıması, sahilden 60-80 km mesafede bulunan Kıbrıs adasının ışıklarının görünmesi, taşınmaza 30 km mesafede turistik tesisler bulunması vs. hususların objektif artış nedeni olamayacağı gözetilmeden %5 oranında objektif nedene dayalı olarak bedelde artış yapılması,
+2-Tapu maliklerinden ...'nun Av....'e verilmiş bir vekaletnamesinin bulunup bulunmadığı, bu suretle adı geçen malik hakkında usulüne uygun bir şekilde açılmış bir dava söz konusu olup olmadığı araştırılmaksızın, bu malikin de payını kapsar şekilde bedele hükmedilmesi,
+3-11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7 ve 10. fıkralarında “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir” ve “Bu fıkra hükmü, bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” hükmü getirildiğinden davacı lehine maktu vekalet ücreti takdir edilmesi gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 09.12.2013 gününde oybirliğiyle karar verildi.
