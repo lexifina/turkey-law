@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/12941 E. , 2013/12275 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Ilıcak Köyü çalışma alanında kalan 130 ada 53, 54 ve 55 parsel sayılı 6488.40, 13047.47 ve 5854.73 metrekare yüzölçümündeki taşınmazlar irsen ve taksimen intikal ile kazandırıcı zamanışımı zilyetliği nedeniyle, 130 ada 53 sayılı parsel davalı ... ve ..., 130 ada 54 sayılı parsel ... ve müşterekleri, 130 ada 55 sayılı parsel davalı ... adlarına tespit edilmiştir. Davacı Hazine, taşınmazların kaçak ve yitik kişilerden kaldığı, 1936 yılı umumi tahririnde Hazine adına kayıtlı bulunduğu ve Hazineye ait yerlerden olduğu iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişme konusu 130 ada 53, 54 ve 55 sayılı parsellerin mera vasfıyla sınırlandırılmasına ve özel siciline yazılmasına karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 09.12.2013 gününde oybirliği ile karar verildi.
