@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/16109 E. , 2013/11926 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul 43. Asliye Ceza Mahkemesiyle Kocaeli Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 43. Asliye Ceza Mahkemesinin 05/03/2012 gün ve 2012/222 E. 2012/149 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/12/2013 tarihinde oybirliğiyle karar verildi.
