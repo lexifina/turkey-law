@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/14212 E. , 2013/21360 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle dosya kapsamından davacının iş sözleşmesini yaş hariç diğer şartları yerine getirdiği için emeklilik sebebiyle feshetmiş olduğunun anlaşılmasına göre mahkemenin davacının iş akdinin, fazla mesai ücretlerinin ödenmemesi ve SGK primlerinin gerçek ücretin altında bir ücret üzerinden ödenmesi sebebi ile, davacı işçi tarafından 4857 sayılı Yasanın 24/II-e bendi gereğince haklı nedene dayanarak feshettiği yönündeki gerekçesi hatalı ise de karar sonucu itibariyle doğru olduğundan davalı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle kararın bu gerekçe ile ONANMASINA, aşağıda yazılı temyiz harcının temyiz edene yükletilmesine, 09.12.2013 gününde oybirliğiyle karar verildi.
