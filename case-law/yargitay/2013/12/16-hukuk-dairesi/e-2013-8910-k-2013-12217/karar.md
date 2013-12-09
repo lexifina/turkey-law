@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/8910 E. , 2013/12217 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Baklacı Mahallesi çalışma alanında bulunan 1312 ada 10 parsel sayılı 2.544,18 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca bahçe vasfıyla Hazine adına orman sınırları dışına çıkarıldığı ve bahçe olarak 25 yıldan beri ...'ın kullanımında olduğu şerhi verilerek Hazine adına tespit edilmiştir. Davacı ..., dava konusu taşınmazın üzerinde bulunan iki katlı ev ve çim sahanın beyanlar hanesinde gösterilmesi talebi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, dava konusu taşınmazın beyanlar hanesinin” iş bu taşınmaz üzerinde çim saha ve 2 katlı kargir ev olarak 25 yıldan beri Hulusi oğlu ...'ın kullanımındadır" şeklinde düzeltilmesine, dava konusu taşınmazın Hazine adına tesciline karar verilmiş; hüküm, Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 09.12.2013 gününde oybirliği ile karar verildi.
