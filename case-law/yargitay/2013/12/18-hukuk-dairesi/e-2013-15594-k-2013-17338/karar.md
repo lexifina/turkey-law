@@ -1,0 +1,16 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/15594 E. , 2013/17338 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu 157 parsel sayılı taşınmaz ile emsal alınan 716 ve 717 parsel sayılı taşınmazların imar planı içinde olup olmadığı, imar planı içinde ise tarihi, ölçeği ve türü (nazım-uygulama), belediye ve diğer altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskûn olup olmadığı, nazım imar planı içinde ise bu plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezine uzaklığı, beldenin gelişme yönünde olup olmadığı hususlarının belediye başkanlığından,
+2-Dava konusu taşınmazın dava tarihi olan 25.10.2010, emsal alınan taşınmazların incelenen satış tarihi olan 23.10.2007 ve 11.12.2007 itibarıyla İmar Yasası gereğince düzenleme görmüş imar parselleri olup olmadıkları imar parseli iseler düzenleme ortaklık payı olarak uygulanan indirim oranlarının belediye imar müdürlüğü ile tapu müdürlüğünden,
+3-Dava konusu taşınmaz ile emsal alınan taşınmazların 2010 yılı itibariyle sokak ve cadde bazında belediyece belirlenen emlak vergisine esas asgari m² değerlerinin belediye başkanlığından,
+4-Kamulaştırma (değerlendirme) tarihi olan 25.10.2010 gününden önce; dava konusu taşınmazın kesinleşmiş 1/1000 ölçekli uygulama imar planı içinde bulunup bulunmadığı, bu tarih itibariyle kesinleşmiş imar planı içinde olmadığının anlaşılması halinde, belediye veya mücavir alan sınırları içinde olmakla beraber, belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, altyapı hizmetlerinden yararlanma ve ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıkları vs. hususlarının belediye başkanlığından sorulup, alınacak cevap yazılarının dosyaya konulmasından,
+5-Tapu maliklerinden ... ile davalılarla irtibatını gösterir, tüm bilgi ve belgelerin (nüfus kayıtları, veraset ilamı, tapuda soyadı tashihi davası vs.) ilgilisinden ve nüfus müdürlüğünden temin edilip dosyaya konulmasından, tapu malikinin ölü olduğunun tespit edilmesi halinde gerekçeli kararın mirasçılara tebliği ile temyiz süresinin beklenmesinden,
+6-Davacı kurumun temyiz dilekçesinin temyiz defterine kayıt tarihinin mahkeme kayıtlarından araştırılarak anılan dilekçenin temyiz defterine kaydı varsa bu kaydı gösterir sayfanın onaylı bir örneğinin ve buna ilişkin tutulacak tutanağın dosya içerisine konulmasından,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 09.12.2013 gününde oybirliğiyle karar verildi.
