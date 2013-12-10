@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2013/32169 E. , 2013/39302 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İzmir 2. İcra Hukuk Mahkemesi
+TARİHİ : 17/07/2013
+NUMARASI : 2013/442-2013/550
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından İzmir 1. Asliye Ticaret Mahkemesi'nce verilen ihtiyati haciz kararına istinaden İzmir 4. İcra Dairesi'nde bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibi başlatılmıştır. Örnek 10 numaralı ödeme emrinin tebliği üzerine borçlu yasal sürede icra mahkemesine yaptığı başvuru ile, yetki itirazında bulunmuştur.
+İİK.nun 50. maddesinin göndermesi ile icra takiplerinde de uygulanan 1086 Sayılı HUMK.nun 12.maddesinde yazılı ihtiyati haciz kararı veren mahkemenin bulunduğu yer mahkemelerinin yetkili olduğuna ilişkin düzenlemeye, 01.10.2011 tarihinde yürürlüğe giren HMK'da yer verilmemiştir. Ancak ihtiyati haciz kararının icrasını düzenleyen İİK.nun 261.maddesi halen yürürlüktedir. Anılan maddenin birinci fıkrasına göre alacaklı ihtiyati haciz kararının verildiği tarihten itibaren 10 gün içinde kararı veren mahkemenin yargı çevresi içerisindeki icra dairesinden kararın infazını istemeye mecburdur. Aksi halde ihtiyati haciz kararı kendiliğinden kalkar. Bu hüküm kendi içinde yetki kuralını da bulundurmakta olup, ihtiyati haciz kararını veren yer icra müdürlüğünün yetkili olduğunun kabulü zorunludur.
+Somut olayda, İzmir 1. Asliye Ticaret Mahkemesi'nden alınan 24.06.2013 tarih ve 2013/304-304 D.İş sayılı ihtiyati haciz kararına istinaden, borçlu hakkında İzmir 4. İcra Müdürlüğü'nde 02.07.2013 tarihinde asıl takibe geçilmiştir. İİK.nun 261. maddesi gereğince ihtiyati haciz kararının alındığı yerde de takip yapılabilir. Diğer taraftan borçlu tarafça ihtiyati haciz kararına itiraz edildiği veya anılan kararın kaldırıldığı da ileri sürülmemiştir.
+O halde, mahkemece alacaklının takibe İzmir 1. Asliye Ticaret Mahkemesi'nden alınan ihtiyati haciz kararı ile başladığı ve dolayısıyla İzmir İcra Dairesi'nin itiraz eden borçlu yönünden yetkili olduğu nazara alınarak, borçlunun yetki itirazının reddine karar verilmesi gerekirken yazılı gerekçe ile hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10/12/2013 gününde oybirliğiyle karar verildi.
