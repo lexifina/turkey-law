@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2013/32612 E. , 2013/29281 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2012/208146
+MAHKEMESİ : Gaziosmanpaşa 2. Asliye Ceza Mahkemesi
+TARİHİ : 25/06/2012
+NUMARASI : 1994/707 (E) ve 1995/472 (K)
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü:
+5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 9/1. maddesine göre 01.06.2005 tarihinden önce kesinleşmiş hükümlerle ilgili olarak Türk Ceza Kanununun lehe olan hükümlerinin derhal uygulanabileceği hallerde, duruşma yapılmaksızın da karar verilebilir. Aynı Kanunun 9/3. maddesine göre de lehe olan hüküm, önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle belirlenir.
+Bu düzenlemelerden ve Yargıtay Ceza Genel Kurulunun 27.12.2005 gün ve 2005/3-162-173 sayılı kararından anlaşılacağı üzere, kesin yargı haline gelmiş bir hükümde değişiklik yargılaması yapılması, önceki hükümde sabit kabul edilen olaya her iki yasanın tüm hükümleri birbirine karıştırılmaksızın uygulanmak suretiyle ayrı ayrı sonuçlar belirlenmesini ve bunların karşılaştırılmasını gerektirir. Sonraki yasa suçun unsurlarını veya özel hallerini değiştiriyorsa veya cezanın teşdiden tayini nedeni sayılacak olguların tartışılması, alt ve üst sınırlar arasında bir oran belirlenmesi ya da artırım veya indirim nedenlerinin değerlendirilmesi gerekiyorsa, cezanın paraya veya tedbire çevrilmesi ya da ertelenmesi hususunda mahkemece takdir hakkının kullanılması ve böylece bireyselleştirme yapılması zorunlu ise, duruşma açılmak suretiyle tüm bunların neden ve gerekçeleri de gösterilerek hüküm kurulması gerekir.
+Açıklanan nedenlerle, öncelikle mahkemece duruşma açılarak; 5237 sayılı TCK'nın 142. maddesinde tanımlanan hırsızlık suçu ile 765 sayılı TCK'nın 493/1 maddesinde yer alan suçun öğelerinin farklı olması nedeniyle kesinleşen hükümde, sanığın şikayetçiye ait aracın camını kırıp çalmak şeklinde işlediği hırsızlık eyleminde 5237 sayılı TCK'nın 142/1-b maddesine uyan hırsızlık suçunun yanı sıra, aynı Yasanın 151/1 maddesine uyan mala zarar verme suçunun da oluştuğu ve mala zarar verme suçu yönünden 5271 sayılı CMK'nın 253 ve 254. maddelerinde öngörülen uzlaşma hükümlerinin uygulanma olanağı değerlendirilip sonucuna göre lehe Yasanın belirlenmesi gerekirken, evrak üzerinde yapılan inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş hükümlünün temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 10/12/2013 tarihinde oybirliğiyle karar verildi.
