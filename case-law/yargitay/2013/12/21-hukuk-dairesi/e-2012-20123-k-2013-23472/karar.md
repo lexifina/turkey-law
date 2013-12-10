@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2012/20123 E. , 2013/23472 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitine, işçilik alacaklarının tahsiline karar verilmesini istemiştir.
+Mahkeme, ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalılar vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalıların aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Davacı, davalılardan ... Belediye Başkanlığı işyerinde 1993 - 15.11.2005 tarihleri arasındaki hizmetlerinin tespiti talebinde bulunmuştur.
+Mahkemece, davanın kısmen kabulü ile hükümde yazılı şekilde karar verilmiş ise de bu sonuca eksik araştırma ve inceleme ile gidilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/8. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Davacının çalışmalarının geçtiğini ileri sürdüğü işyeri bir kamu kuruluşuna aittir. Kamu kuruluşlarında, çalışanların kayıtlara geçirilmesi ve ücret ödemelerinin belgelere dayandırılması asıldır. Nitekim, davacıya ait 15.10.1993 – 15.2.1996 tarihleri arasındaki kısmi çalışmaların resmi kayıtlara intikal ettirildiği de tartışmasızdır. Bunun dışında davacının, kayıtlarda gözükmeyen çalışmalarının hangi nedenle bildirim dışı kaldığı gereğince ve yeterince araştırma konusu yapılmamıştır.
+Dosyadaki kayıt ve belgelerden, davacının davalı ... Belediye Başkanlığı'na ait “23342” sicil sayılı işyerinde 15.10.1993 tarihinde çalışmaya başladığına dair sigortalı işe giriş bildirgesinin Kuruma verildiği, 15.10.1993 – 15.02.1996 tarihleri arasında 818 gün çalışmasının Kuruma bildirildiği, 03.03.1999 – 05.05.1999 arasındaki 62 günlük çalışması dönem bordroları ile Kuruma bildirilmesine rağmen davacıya ait hizmet cetvelinde görülmediği, ihtilaflı dönemde 02.09.2004 – 31.12.2004 ve 15.03.2005 – 15.11.2005 dönemleri arasında davadışı işyerlerinden çalışmasının bildirildiği anlaşılmaktadır.
+Somut olayda, davacının ücret bordrosu bulunduğu halde Kurum kayıtlarına yansıtılmayan 03.03.1999 – 05.05.1999 arasındaki 62 günlük çalışması yönünden davalı işyerinde çalıştığının tespitine karar verilmesi doğru ise de Kuruma bildirilmeyen ve ücret bordrosu bulunmayan diğer dönemlerdeki ücret belgeleri ve bu dönemde davacıya ücret ödenip ödenmediği, ödeme yapılmışsa kim tarafından ödendiği hususu araştırılmadan, işyerine ait dönem bordroları getirtilmeden, dinlenen tanıkların işveren kuruluşun kayıtlarına geçmiş kişiler olup olmadığı tespit edilmeden yazılı şekilde karar verilmesi isabetsiz olmuştur.
+Yapılacak iş; davacının 1999 yılında ücret ödemesi yapıldığı halde Kurum kayıtlarına yansıtılmayan dönemler dışındaki dönemlerdeki çalışmalarının, eylemli olup olmadığını davalı kamu kuruluşu kayıt ve ücret bordrolarından saptamak, bu tür belgelerde noksanlık varsa, bunun nedenini araştırmak, davacının ücretinin kim tarafından ödendiğini tesbit etmek, giderek işveren kuruluşun davacının çalıştığı dönemlerde görev yapan yetkili şef, amir, müdür gibi yetkili kişilerini dinlemek ve sonucuna göre bir karar vermektir.
+Mahkemece bu maddi ve hukuki olgular gözetilmeksizin eksik araştırma sonucu yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edenlerden ...'ne iadesine
+10/12/2013 gününde oybirliğiyle karar verildi.
