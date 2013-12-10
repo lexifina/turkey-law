@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/6192 E. , 2013/18764 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik ve dolandırıcılık
+HÜKÜM : Dolandırıcılık suçundan; ortadan kaldırma
+Resmi belgede sahtecilik suçundan; mahkumiyet
+
+Toplanan deliller karar yerinde incelenip, yüklenen "resmi belgede sahtecilik" suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebebin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş olduğundan ve sanığa yüklenen "dolandırıcılık" suçunun ise; yasada öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşamının, suçun işlendiği tarihten kararın verildiği tarihe kadar gerçekleştiği gerekçeleri gösterilerek kabul ve takdir kılınmış bulunduğundan, katılan vekilinin dolandırıcılık suçundan, sanığın ise resmi belgede sahtecilik suçundan kurulan hükümlere yönelen ve yerinde görülmeyen temyiz itirizlarının reddiyle sözkonusu hükümlerin istem gibi ONANMASINA, 10.12.2013 gününde oybirliği ile karar verildi.
