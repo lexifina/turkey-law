@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2013/263 E. , 2013/21424 K.
+
+"İçtihat Metni"
+
+1-Davacı...ya ait İstanbul 3.Sulh Hukuk Mahkemesi'nin 07.12.2000 tarih 2000/1169-1129 E-K. sayılı veraset ilamında mirasçı olarak gözüken ... (Kurman) adına hükmün tebliğ edildiğine dair belgeye dosyada rastlanmamıştır. Öncelikle adı geçen davacı mirasçısı adına mahkeme hükmü tebliğ edilmiş ise tebliğ edildiğine dair belgenin dosyaya konulması, tebliğ edilmemiş ise davacı mirasçısı ... (Kurman) adına 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi,
+2-Dava konusu 155 ada 10 ve 154 ada 76 parsel sayılı taşınmazlara ait kadastro tutanak aslı ve dayanağı belgelerin Kadastro Mahkemesinin 2010/12 Esas sayılı dosyasında davalı olduğuna dair şerh verdirildikten sonra Tapu Müdürlüğünden getirtilmesi,
+3-Davacı ve bayilerinin önceki bayii olan A... adına aynı çalışma alanı içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliğiyle taşınmaz mal tespit yada tescil edilip edilmediğinin Kadastro Müdürlüğü, Tapu Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorulup alınacak cevabi yazıların dosyaya konulması,
+4-Dava konusu taşınmazlara komşu olan 155 ada 3 parsel sayılı taşınmazın tespitine esas alınan 1937 tarih 1238 sayılı vergi kaydının İlçe Özel İdare Müdürlüğü'nden, 155 ada 27 parsel sayılı taşınmazın tespitine esas alınan 21.02.1994 tarih 17 sayılı tapu kaydının ise Tapu Müdürlüğü'nden getirtilerek dosyaya konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 10.12.2013 gününde oybirliğiyle karar verildi.
