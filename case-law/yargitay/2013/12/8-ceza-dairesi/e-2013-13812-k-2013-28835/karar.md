@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2013/13812 E. , 2013/28835 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 24.06.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; (AKYAZI) Asliye Ceza Mahkemesinin 11.03.2013 gün, 2010/313 esas, 2010/407 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+5271 sayılı CMK.nun 231/11. maddesi uyarınca, sanığın deneme süresi içerisinde kasıtlı bir suç işlemesi sebebiyle hükmün açıklanması halinde verilen hapis cezasının seçenek yaptırımlara çevrilemeyeceğinin gözetilmemesi karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+
+Yapılan yargılamaya, toplanan kanıtlara, hükmün dayandığı gerekçe ve takdire göre yerinde görülmeyen sair itirazların reddine, ancak:
+
+5237 sayılı TCK.nun 50. maddesinin 1. fıkrasının (d) bendindeki düzenlemenin, "...belirli yerlere gitmekten veya belirli etkinlikleri yapmaktan yasaklanma..."yı öngördüğü, yasada geçen "etkinlik" kavramının ise, "...insanın, çevresiyle arasındaki ilişkileri düzenleyen her türlü eylem-çalışma, iş yapma, işlerlik ve devinimi ” ifade ettiği, bu fıkraya göre belirli yerler ve etkinlikler; temel hak ve özgürlüklerin özüne dokunmayan sanığın suç işlemesinde, suça yönelmesinde ya da zararlı alışkanlıklar edinmesinde veya bağımlılık yapan maddeler kullanmasında çevresel, psikolojik, sosyal veya ekonomik etkisi bulunan ya da sanığın yeniden suç işlemesine yol açan etkenleri tetikleyecek yerler veya etkinliklerdir. Bu bağlamda sanık hakkında hükmedilecek seçenek yaptırımın infazı ile ulaşılmak istenilen temel amacın, sanığın yeniden suç işlemesini engelleyici etkenleri güçlendirmek, toplumu suça karşı korumak, sanığın sosyalleşmesini teşvik etmek, üretken ve kanunlara ve toplumsal kurallara saygılı, sorumluluk taşıyan bir yaşam biçimine uyumunu kolaylaştırmak niteliğinde olması gerektiği gözetilmeden, 6136 sayılı Yasaya muhalefet suçu ile ne şekilde irtibatlandırıldığı da açıklanmadan yazılı şekilde TCK.nun 50/1-d maddesi uyarınca, infazda duraksamaya neden olacak ve temel hak ve özgürlükleri kısıtlayacak şekilde “...10 ay süre ile alkollü içki satışı yapılan yerlere gitmesinin yasaklanması” tedbirine çevrilmesi,
+
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 10.12.2013 gününde oybirliğiyle karar verildi.
