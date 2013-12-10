@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/16006 E. , 2013/11995 K.
+
+"İçtihat Metni"Uyuşturucu ve uyarıcı madde ticareti yapma veya sağlama suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bursa 6. (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesiyle Yalova Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 6. (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yalova Ağır Ceza Mahkemesinin 13/05/2013 gün ve 2013/134 E. 2013/110 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/12/2013 tarihinde oybirliğiyle karar verildi.
