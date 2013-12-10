@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2013/817 E. , 2013/19527 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ..... A.Ş. vd. aleyhine 02/.../2009 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın davalı ......... A.Ş. yönünden reddine, davalı ......'na izafeten ..... ....... .....yönünden ise kısmen kabulüne dair verilen .../.../2012 günlü kararın Yargıtay’ca incelenmesi davacı ve davalı ............ vekilleri tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+...-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının tüm, davalılardan .......... Müdürlüğü'nün aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+...-Davalılardan .......... Müdürlüğü'nün diğer temyiz itirazlarına gelince;
+Dava, haksız el koymadan kaynaklanan maddi zararın tazmini istemine ilişkindir. Mahkemece davanın davalılardan ......... A.Ş yönünden reddine, davalılardan .......... Müdürlüğü yönünden ise kısmen kabulüne karar verilmiş; hüküm, davacı ve davalılardan .......... Müdürlüğü tarafından temyiz edilmiştir.
+492 sayılı Harçlar Yasası’nın .../j maddesi gereğince genel bütçeye dahil idareler yargı harçlarından müstesnadır. Söz konusu düzenlemeye aykırı olarak davalılardan .......... Müdürlüğü'nün karar ve ilam harcı ile sorumlu tutulması doğru görülmemiştir. Ancak yanılgının giderilmesi yeniden yargılama yapılmasını da gerektirmediğinden; kararın, HUMK’nun 438. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (...) no'lu bentte gösterilen nedenle hüküm bölümünün .... bendinin çıkartılarak yerine: “Davalılardan .......... Müdürlüğü harçtan muaf olduğundan harç alınmasına yer olmadığına ve peşin yatırılan harcın istek halinde davacıya iadesine” biçimindeki sözcük dizisinin yazılmasına; davacının tüm, davalılardan .......... Müdürlüğü'nün diğer temyiz itirazlarının (...) no'lu bentte açıklanan nedenlerle reddiyle kararın düzeltilmiş bu biçimiyle ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine, peşin alınan harcın bundan mahsubuna .../.../2013 gününde oybirliğiyle karar verildi.
+.
