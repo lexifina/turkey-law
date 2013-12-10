@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/5198 E. , 2013/21435 K.
+
+"İçtihat Metni"
+1-Mahkemece kısmen aleyhinde hüküm kurulan davalı ... ile lehine hüküm oluşturulan davalı ... ve arkadaşları adına mahkeme hükmü dava vekili ... adına tebliğ edilmiştir. Mahkemece verilen kararın niteliği gözetildiğinde davalı ... ile davalı ... ve arkadaşları adına mahkeme hükmünün aynı vekile tebliği aralarındaki menfaat çatışması nedeniyle usulsüzdür. O halde davalı ...'in bizzat kendi adına 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği temyiz süresinin beklenilmesi,
+2-Kadastro Müdürlüğü'nün 25.02.2008 tarihli yazısında Geyikli Beldesi Gültepe Mahallesi çalışma alanında kaldığı belirtilen 106 ada 1, 2, 110 ada 1, 457 ada 1, 2 ve 8 ile 441 ada 14 parsel sayılı taşınmazlara ait kadastro tutanak örnekleri ile varsa dayanağı kayıtların Tapu Müdürlüğü'nden, davalı iseler dava dosyalarının mahkemesinden getirtilerek dosyaya konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 10.12.2013 gününde oybirliğiyle karar verildi.
