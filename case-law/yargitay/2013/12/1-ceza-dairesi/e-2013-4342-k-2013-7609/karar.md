@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2013/4342 E. , 2013/7609 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Ağır Ceza Mahkemesi
+
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK.nun 81, 35/2, 31/3, 62.maddeleri uyarınca neticeten 5 yıl hapis cezası ile cezalandırılmasına.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’nın, kasten insan öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, takdire ilişkin cezayı azaltıcı nedenin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre, bozmaya uyularak verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta ve eksik kovuşturmaya yönelen ve yerinde görülmeyen temyiz itirazının reddiyle, Dairemizin 29.11.2010 gün ve 8702/7567 sayılı Bozma ilamına konu olan ... 12. Ağır Ceza Mahkemesinin 12.09.2008 gün ve 67/216 sayılı kararı ile sanığa 3 yıl 9 ay hapis cezası verilen hükmün yalnızca sanık müdafii tarafından temyiz edilmesi nedeniyle, CMUK.nun 326/son maddesi uyarınca ceza miktarı yönünden, sanığın kazanılmış hakkının korunması gereğine uygun davranılmaması yasaya aykırı ise de, bu husus yeniden yargılama yapmayı gerektirmediğinden, CMUK.nun 322. maddesinin tanıdığı yetkiye dayanılarak, sanığın cezalandırıldığı hüküm fıkrasının 7. bölümündeki TCK.nun 62. maddesinin uygulanması suretiyle sanığın "5 yıl hapis cezasıyla cezalandırılmasına" ibaresinden sonra gelmek üzere, "sanık hakkında, ... 12. Ağır Ceza Mahkemesinin 12.09.2008 gün ve 67/216 sayılı kararı ile sanığa 3 yıl 9 ay hapis cezası verilen hükmün yalnızca sanık müdafii tarafından temyiz edilmesi
+nedeniyle, CMUK.nun 326/son maddesi uyarınca ceza miktarı yönünden, sanık lehine kazanılmış hak oluştuğu gözetilerek, sanığın neticeten 3 yıl 9 ay hapis cezası ile cezalandırılmasına" ibaresinin eklenmesine,
+Karar verilmek suretiyle DÜZELTİLEN, sair yönleri usul ve yasaya uygun bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 10/12/2013 gününde oybirliği ile karar verildi.
