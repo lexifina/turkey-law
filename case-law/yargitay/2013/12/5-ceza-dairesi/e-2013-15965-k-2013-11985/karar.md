@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/15965 E. , 2013/11985 K.
+
+"İçtihat Metni"Zimmet suçundan sanık ...'in yapılan yargılanması sırasında; Samsun 2. Ağır Ceza Mahkemesiyle Samsun 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesi hükmüne ve Samsun 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 2. Ağır Ceza Mahkemesinin 18/07/2013 gün ve 2013/175 E. 2013/244 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/12/2013 tarihinde oybirliğiyle karar verildi.
