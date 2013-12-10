@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2013/3323 E. , 2013/19546 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Kurulu vekili Avukat ... tarafından, davalı ... Tic. A.Ş aleyhine 06/01/2011 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen .../07/2012 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı vekili, duruşmasız olarak incelenmesi de davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen .../.../2013 duruşma günü için yapılan tebligat üzerine temyiz eden davalı şirket vekili Avukat ... ile karşı taraftan davacı kurum vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davacı yararına takdir olunan 990,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının temyiz eden davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna .../.../2013 gününde oybirliğiyle karar verildi.
