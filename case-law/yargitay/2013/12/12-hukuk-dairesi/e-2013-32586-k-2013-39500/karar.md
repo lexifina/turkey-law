@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/32586 E. , 2013/39500 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Balıkesir 1. İcra Hukuk Mahkemesi
+TARİHİ : 24/09/2013
+NUMARASI : 2013/284-2013/248
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu hakkında başlatılan genel haciz yoluyla ilamsız icra takibinde, alacaklı vekilinin borçlu şirketin SGK gelirine haciz konulmasını talep ettiği, müdürlükçe Balıkesir 1. Asliye Hukuk Mahkemesi'nin 2011/345 E. sayılı dosyasından verilen 10.8.2011 tarihli ihtiyati tedbir kararı gerekçe gösterilerek talebin reddedildiği ve takibin durdurulduğu, durdurma kararı üzerine alacaklı vekilinin icra mahkemesine başvurarak söz konusu tedbir kararında İİK'nun 206/1. maddesindeki alacakların kapsam dışı bırakıldığı, takip konusu alacağın alacaklının borçlu şirkette çalışmasından doğan işçi alacaklarına dayandığını ileri sürerek, icra müdürlüğünün haciz talebinin reddine ilişkin kararın kaldırılmasını talep ettiği, mahkemece dosya üzerinden yapılan inceleme sonunda takipte işçi alacağının tarihlerinin bildirilmediği gerekçesi ile şikayetin reddine karar verildiği görülmüştür.
+İİK'nun 18/3. maddesi gereğince, aksine hüküm bulunmayan hallerde icra mahkemesi, şikayet konusu işlemi yapan icra dairesinin açıklama yapmasına ve duruşma yapılmasına gerek olup olmadığını takdir eder; duruşma yapılmasını uygun gördüğü takdirde ilgilileri en kısa zamanda duruşmaya çağırır ve gelmeseler bile gereken kararı verir.
+O halde mahkemece şikayetin mahiyeti dikkate alınarak duruşma açılarak, taraf teşkili sağlandıktan ve tarafların iddia ve delilleri toplandıktan sonra sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10.12.2013 gününde oybirliğiyle karar verildi.
