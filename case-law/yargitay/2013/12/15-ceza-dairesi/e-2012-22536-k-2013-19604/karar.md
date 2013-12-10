@@ -1,0 +1,12 @@
+(Kapatılan)15. Ceza Dairesi 2012/22536 E. , 2013/19604 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanıklar ..., ... ve...'ın katılan ...'ye karşı; sanıklar ... ve ...'ın katılan ...'a karşı dolandırıcılık suçlarından kurulan hükümlere yönelik incelemede;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda;
+Sanıklar ..., ... ve ...’un katılan ...; sanıklar ... ve ...’un katılan ... ile yakınlık kurarak güven ortamı oluşturup, önceden planladıkları gibi kazıdan önce yerleştirdikleri, sahte heykelleri katılanlarla kazı yaparak bulunmasını sağlayıp yurt dışından gelecek müşterilere satacaklarını söyleyerek, sahte eserleri katılanlara emanet edip ayrıldıkları ve bir süre sonra telefon ile temas kurarak çeşitli sebepler gösterip katılanların banka ve PTT havalesi yoluyla para göndermelerini temin edip daha önceden sahte kimliklerle oluşturulmuş hesaplardan bu paraları çekmekten ibaret eylemlerinde, bankanın ödeme vasıtası olması ve suçun işlenmesi sırasında bankanın maddi bir varlığının kullanılmaması karşısında sanıkların eylemlerinin 5237 sayılı TCK'nın 157/1. maddesinde öngörülen dolandırıcılık suçunu oluşturduğu yönündeki kabul ve uygulamada bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 10.12.2013 tarihinde oybirliğiyle karar verildi.
