@@ -1,0 +1,6 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/25320 E. , 2013/21432 K.
+
+"İçtihat Metni"
+1-Davalıların tutunduğu taşınmazın tespitine esas alınan 28.03.1970 tarih 34 sayılı tapu kaydının oluşumuna esas Asliye Hukuk Mahkemesi'nin 02.12.1969 tarih 6/310 sayılı dava dosyası veya bulunamaması halinde kesinleşmiş karar örneğinin öncelikle mahkemesinden,haritası veya krokisinin ise Tapu Müdürlüğü'nden,karar örneği mahkemesinden bulunamaz ise krokisinin Tapu Müdürlüğü'nden,
+2-Dava konusu taşınmaza yakın komşu olan 150 ada 4 parsel sayılı taşınmaza ait kadastro tutanak örneği ile varsa dayanağı tapu kaydının Tapu Sicil Müdürlüğünden,taşınmazın tespitine vergi kaydı esas alınmış ise vergi kaydının ilçe Özel idare Müdürlüğü'nden,
+3- Dava konusu taşınmazın bulunduğu köy ve mevki adı ilgili müzekkereye derç edilerek taşınmazın bulunduğu yerde davalılar ve davalıların murisi...adına gerek belgesizden gerekse taşınmazın tespitine esas alınan 28.03.1970 tarih 34 sayılı tapu kaydı yönünden ... yolu nedeni ile kamulaştırma yapılıp yapılmadığının... Genel Müdürlüğü'nden sorulması,alınacak cevabi yazı ile birlikte kamulaştırma yapılmış ise buna dair belgelerin dosyaya konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 10.12.2013 gününde oybirliğiyle karar verildi.
