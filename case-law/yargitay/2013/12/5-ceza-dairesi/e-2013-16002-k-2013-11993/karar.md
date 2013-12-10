@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/16002 E. , 2013/11993 K.
+
+"İçtihat Metni"Kişisel verileri hukuka aykırı biçimde ele geçirmek veya yaymak suçlarından sanık ...'nin yapılan yargılanması sırasında; Kırşehir 1. Asliye Ceza Mahkemesiyle Kırşehir Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Kırşehir Ağır Ceza Mahkemesinin itiraz üzerine verdiği 20/06/2013 gün ve 2013/508 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kırşehir Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırşehir 1. Asliye Ceza Mahkemesinin 14/05/2013 gün ve 2013/254 E. 2013/300 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/12/2013 tarihinde oybirliğiyle karar verildi.
