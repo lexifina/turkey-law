@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2013/15018 E. , 2013/18665 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (Aile) Mahkemesi
+DAVA TÜRÜ : Katkı payı alacağı
+
+... ile ... aralarındaki katkı payı alacağı davasının kabulüne dair ... 1. Asliye Hukuk Mahkemesi'nden verilen 10.04.2013 gün ve 600/240 sayılı hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davalı vekili, duruşmasız olarak incelenmesi ise davacı vekili taraflarından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 10.12.2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davalı ... bizzat ve vekili Avukat ... ve karşı taraftan davacı ... bizzat ve vekili Avukat ... geldiler. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+1-Dava konusu ... plakalı 2004 model ... ve ... plakalı 1998 model ... marka araçlara ait davalı ... adına edinme tarihi ve alım belgesinin ilgili Trafik Tescil Müdürlüğü'nden,
+2-Dava konusu Volkwagen passat marka aracın alımında kullanıldığı iddia edilen ... marka araç ile 1999 model Opel vectra marka araca ait plaka ve araç bilgilerinin davacı ... ve vekilinden temin edilerek davalı ... adına alım-satım ve tescile ilişkin belge ve bilgilerin ilgili Trafik Tescil Müdürlüğü'nden,
+3- ... (...) Köyü 478 parsel üzerinde bulunan bina ile ilgili ... Belediye Başkanlığı tarafından 11.11.2003 tarihli yapı tatil zabtı ile kaçak yapı tesbitinin yapıldığı, üç katlı betonarme kaçak inşaatın tesbit edildiği, 12.11.2003 tarihli Belediye Encümeninin 220 numaralı kararı ile de 478 parsel üzerindeki kaçak ve ruhsatsız üç katlı betonarme kaçak inşaatın yıktırılmasına, para cezası uygulanarak ruhsatsız inşaatın yasal işlemlerinin bir ay içinde tamamlanmasına karar verildiği anlaşılmaktadır.
+Dava konusu 478 parsel üzerinde bulunan binanın yıkım kararı ile ilgili herhangi bir işlem yapılıp yapılmadığı, bina ile ilgili yeni alınmış bir yıkım kararı olup olmadığı, binanın ruhsata bağlanması ile ilgili herhangi bir başvuru yapılıp yapılmadığı, binanın hali hazırda yasalar karşısındaki durumu ile binanın bulunduğu bölgede ruhsatlı bina inşaatına izin verilip verilmediği hususlarının ... Belediye Başkanlığı'ndan sorularak alınacak cevap ile bu işlemlere esas tüm belgelerin dosya arasına konulması, Yerel Mahkeme Hakimi tarafından eksikliğin tam olarak yerine getirilmesi hususunda gerekli denetim de yapıldıktan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın Yerel Mahkemeye İADESİNE, 10.12.2013 tarihinde oybirliğiyle karar verildi.
