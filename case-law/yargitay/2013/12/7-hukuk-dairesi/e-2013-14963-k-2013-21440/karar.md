@@ -1,0 +1,14 @@
+7. Hukuk Dairesi 2013/14963 E. , 2013/21440 K.
+
+"İçtihat Metni" Taraflar arasındaki dava sonucunda verilen hükmün, süresi içinde Yargıtayca duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle, duruşma için tebliğ edilen 10.12.2013 günü belirlenen saatte temyiz eden davalı ...Nak.Tur.Sey.ve Tic.Ltd.Şti. yetkilisi Yusuf Aslan geldi, karşı taraftan gelen olmadı. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi. Gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı vekili, davacının 15/06/1997-08/02/2011 tarihleri arasında hostes olarak çalıştığını, ücretlerin ödenmemesi nedeniyle sözleşmeyi kendisinin feshettiğini iddia ederek kıdem ve ihbar tazminatı ile fazla çalışma, 5 aylık ücret, yıllık izin ve genel tatil alacaklarının tahsilini talep etmiştir.
+Davalı, davacının kendi işçisi olmadığını otobüslerde çalıştığını ileri sürerek davanın reddine karar verilmesini istemiştir.
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+Davalı 22.11.2012 havale tarihli ıslah dilekçesinde açıkça faiz talebinde bulunmadığından ıslah dilekçesi ile artırılan alacaklara faizsiz olarak hükmedilmesi gerekirken ıslah tarihinden faize hükmedilmesi hatalı olup bozma sebebi ise de, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hüküm bozulmamalı HUMK’nun 438/7. maddesi uyarınca düzeltilerek onanmalıdır.
+
+SONUÇ: Temyiz olunan hükmün 3., 5. ve 6. bentlerinin tamamen silinerek yerine,
+
+“3- Brüt 7.252,85 TL fazla mesai ücreti alacağının 1.000,00 TL'sinin dava tarihinden itibaren bir yıllık mevduata uygulanacak en yüksek banka mevduat faizi ile birlikte ve 6.252,85 TL'sinin faizsiz olarak davalıdan alınarak davacıya ödenmesine, fazla istemin reddine,
+5- Brüt 5.841,00 TL yıllık izin ücreti alacağının 200,00 TL'sinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte ve 5.641,00 TL'sinin faizsiz olarak davalıdan alınarak davacıya ödenmesine,
+6- Brüt 1.106,75 TL bayram ve genel tatil ücreti alacağının 400,00 TL'sinin dava tarihinden itibaren bir yıllık mevduata uygulanacak en yüksek banka mevduat faizi ile birlikte ve 706,75 TL'sinin faizsiz olarak davalıdan alınarak davacıya ödenmesine," rakam ve sözcüklerinin yazılmasına, hükmün bu düzeltilmiş şekliyle ONANMASINA, Yargıtay duruşmasında kendisini vekille temsil ettiren davalı yararına takdir olunan 990,00 TL avukatlık ücretinin davacıdan alınarak davalıya verilmesine, temyiz harcının istek halinde davalıya iadesine, 10.12.2013 gününde oybirliğiyle karar verildi.
