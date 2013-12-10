@@ -1,0 +1,7 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/25214 E. , 2013/21422 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 86 ada 5 parsel sayılı 462,00 m2 yüzölçümündeki taşınmaz davalı olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Tespit gününden önce davacılar ... ve ... tarafından davalılar Hazine ve Belediye Başkanlığı aleyhine Asliye Hukuk Mahkemesinde açılan ve yargılama sırasında ...,...,... ve ...'nin miras yoluyla gelen hakka ve tapu kaydına dayanarak katıldıkları tescil davası görevsizlik kararı ile Kadastro Mahkemesine aktarılmıştır. Mahkemece davacıların davasının kabulüne,katılan davacıların davalarının reddine,dava konusu taşınmazın davacılar ... ve ... adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 10.12.2013 gününde oybirliğiyle karar verildi.
