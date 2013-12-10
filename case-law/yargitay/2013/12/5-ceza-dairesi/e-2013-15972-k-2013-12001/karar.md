@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/15972 E. , 2013/12001 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 2. Asliye Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre ... 2. Asliye Ceza Mahkemesinin yetkisizlik kararına karşı sanık tarafından 30/04/2013 havale tarihli dilekçeyle itiraz edilmiş olduğu bu itirazın usulünce ağır ceza mahkemesince incelenerek kararın kesinleşmesi sağlanmadan "İtiraz hakkında karar verilmesine yer olmadığına" kararı verilerek dosyanın dairemize gönderildiği, bu haliyle henüz yetki ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 10/12/2013 tarihinde oybirliğiyle karar verildi.
