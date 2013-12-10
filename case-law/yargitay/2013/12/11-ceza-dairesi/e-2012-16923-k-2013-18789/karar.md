@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/16923 E. , 2013/18789 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun resmi evrakta sahteciliği
+HÜKÜM : Mahkumiyet
+
+İzmir Emniyet Müdürlüğü Pasaport Şubesinde G.İ.H memuru olarak çalışan sanığın, kimliği tespit edilemeyen bir şahsa, ... kimlik bilgileri ile sahte pasaport almasına yardımcı olmasından ibaret eyleminin kül halinde, suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 352. maddesindeki suçu oluşturacağı gözetilmeden, yazılı şekilde karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısı ile sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; değişen suç vasfına göre sanığa yüklenen “pasaportta sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 11.05.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 10.12.2013 gününde oybirliğiyle karar verildi.
