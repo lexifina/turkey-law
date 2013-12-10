@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2013/15387 E. , 2013/19593 K.
+
+"İçtihat Metni"Davacı T. Halk Bankası A.Ş. vek. Av. ... ile davalılar 1-... Tarım Ürünleri San.ve Tic. A.Ş. 2-... Tekstil San.ve Tic. A.Ş. 3-... Otomotiv San. ve Tic. A.Ş. 4-... İplik San.ve Tic. A.Ş. 5-... 6-... 7-... vek. Av. ... aralarındaki itirazın iptali davası hakkında ... 3. Asliye Hukuk Mahkemesinden verilen 10.06.2008 gün ve 2008/217 E. - 2008/422 K. sayılı hükmün davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Dairemizin 19.03.2013 ve 18.06.2013 tarihli geri çevirme kararlarında temyiz incelemesi için iki adet icra dosyasının gönderilmesi istenilmiştir. ... 1. İcra Müdürlüğü'nün 2001/2152 sayılı icra takip dosyası gönderilmiş ancak birleşen davaya ait icra takip dosyası olan ... 1. İcra Müdürlüğü'nün 2001/2849 sayılı (Sehven 2001/2899 olarak yazılan) icra takip dosyasının gönderilmediği anlaşılmıştır. Oysa, 19.03.2013 tarihli ilk geri çevirmemizde birleşen davaya ait icra takip dosya numarası ... 1. İcra Müdürlüğü'nün 2001/2849 esas olarak özellikle belirtilmiştir.
+Yargılamanın yeteri kadar geciktiği de dikkate alınarak, geri çevirme kararları dikkatli okunarak ve ilgililerin bu konuda bir kez daha uyarılmaları sağlanarak, heyetçe incelenmesine gerek görülen
+a)Birleşen davaya ait ... 1. İcra Müdürlüğü'nün 2001/2849 esas sayılı icra dosyasının aslı ya da onaylı örneği ile,
+b)İkinci kez geri çevirmemizde gönderilen asıl davaya ait ... 1. İcra Müdürlüğü'nün 2001/2152 sayılı icra takip dosyasındaki, 01.06.2001 tarihli ilamsız Takiplerde Ödeme Emri örnek no: 49'daki sayfada talep edilen “12.430,196,151,762 TL dökümü arka sayfadadır” denilen yerin arka sayfasının dosya içinde bulunmadığı anlaşılmakla; bu konunun ilgili icra müdürlüğünden de sorularak araştırılması ve takip talebi ile ödeme emrinin “dökümü arka sayfadadır” diye belirtilen kısımlarının da eklenerek, temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın tekrar mahkemesine GERİ ÇEVRİLMESİNE, 10.12.2013 gününde oybirliğiyle karar verildi.
