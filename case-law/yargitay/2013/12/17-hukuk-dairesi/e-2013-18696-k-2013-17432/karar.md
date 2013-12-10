@@ -1,0 +1,12 @@
+(Kapatılan)17. Hukuk Dairesi 2013/18696 E. , 2013/17432 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı mahkemenin görevsizliğine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalıların sürücüsü, işleteni ve zorunlu mali sorumluluk sigortacısı olduğu aracın davacı şirkete kasko sigortalı araca çarptığını, araçta meydana gelen hasar bedelinin sigortalıya ödendiğini belirterek 3.241,07 TL. tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
+Mahkemece, davanın Türk Ticaret kanunundan kaynaklanan halefiyete dayalı rücu davası olduğu davacı ve davalıların tacir olması nedeniyle uyuşmazlığın ticari nitelik taşıdığından davanın Asliye Ticaret Mahkemesi görülmesi gerektiği gerekçesi ile görevsizlik kararı verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava, TTK. 1472. maddesinden kaynaklanan kasko rücu davasıdır. Davalılar kazaya neden olduğu iddia edilen aracın işleteni, sürücüsü ve zorunlu mali sorumluluk sigortacısıdır. Dava tarihi itibariyle yürürlükte bulunan 6102 Sayılı Türk Ticaret Kanunu'nun 1483/I. maddesinde sigortacıların diğer kanunlardaki hükümler saklı kalmak üzere faaliyet gösterdikleri dalların kapsamında bulunan zorunlu sigortaları yapmaktan kaçınamayacakları belirtilmiş, aynı yasanın 4/I-a maddesinde de, her iki tarafın da ticari işletmesiyle ilgili
+hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın, bu kanunda öngörülen hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı açıkça düzenlenmiştir. Zorunlu sigortanın 6102 Sayılı TTK.nda düzenlenmesine ve aynı yasanın 4. maddesi uyarınca bu kanunda düzenlenen işlerden kaynaklanan hukuk davalarının ticari dava niteliğinde olduğunun kabul edilmesine göre, ticari dava niteliğindeki uyuşmazlığın Ticaret Mahkemesinde görülüp sonuçlandırılması gerektiğinden, dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 24,30 TL peşin harcın onama harcına mahsubuna 10.12.2013 gününde oybirliğiyle karar verildi.
