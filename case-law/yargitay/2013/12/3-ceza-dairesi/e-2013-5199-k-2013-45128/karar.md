@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2013/5199 E. , 2013/45128 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanıklar ... ve ... hakkında kasten yaralama suçundan kurulan mahkumiyet (hükmün açıklanmasının geri bırakılması) hükümüne yönelen temyiz taleplerinin incelenmesinde;
+“Hükmün açıklanmasının geri bırakılması” kararlarına karşı başvurulacak yasa yolu 5271 sayılı CMK’nin 231/12. maddesinde hiçbir istisna öngörülmeksizin “itiraz” olduğu, sanıklar müdafinin dilekçesinin itiraz niteliğinde olduğu kabul edilerek, temyizen incelenmeyen dosyanın itiraz merciince incelenmesi için istem gibi mahalli mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2) Sanık ... hakkında kasten yaralama suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafinin ve O yer C. Savcısının temyiz itirazlarının reddiyle hükmün isteme uygun ONANMASINA, 10.12.2013 gününde oybirliğiyle karar verildi.
