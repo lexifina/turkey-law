@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2013/19294 E. , 2013/19636 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Suçun, meslek ve sanat, ticaret veya hizmet ilişkisinin ya da hangi nedenden doğmuş olursa olsun, başkasının mallarını idare etmek yetkisinin gereği olarak tevdi ve teslim edilmiş eşya hakkında işlenmesi hâlinde, nitelikli hali oluşmaktadır.
+Katılana ait kamyonunda şoförlük yapan sanığın, İskenderun ilinden benzin alarak Irak'a nakliyatı için kendisine teslim edilen aracı alıp ortadan kaybolduğu iddia olunan olayda, katılanın 07.08.2007 tarihli şikayet dilekçesinde sanık ve aracından 28.05.2005 tarihinden sonra haber alamadığını, kovuşturma aşamasında mahkemece alınan ifadesinde ise sanığın 2007 yılında aracı götürdüğünü bir daha geri getirmediğini beyan etmesi, sanığın ise savunmalarında 2003-2004 yıllarında katılanın aracında şoförlük yaptığını savunması karşısında, suç tarihinin kesin olarak tespit edilebilmesi açısından, katılanın ayrıntılı ifadesine başvurulması aracı en son sanığa hangi tarihte teslim ettiğinin sorulması, ayrıca aracın Irak ülkesine akaryakıt nakliyatında kullanıldığı anlaşıldığından sanığın en son ne zaman araçla Irak ülkesine yük taşıdığı Gümrük Müdürlüğünden de sorularak suç tarihinin 01.06.2005 tarihinden önce olup olmadığı da tespit edilerek sonucuna göre hüküm kurulması gerektiği gözetilmeden yazılı şekilde hüküm kurulması, hizmet nedeniyle güveni kötüye kullanma suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, 10.12.2013 tarihinde oybirliğiyle karar verildi.
