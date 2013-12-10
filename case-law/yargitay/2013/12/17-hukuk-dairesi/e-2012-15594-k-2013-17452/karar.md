@@ -1,0 +1,19 @@
+(Kapatılan)17. Hukuk Dairesi 2012/15594 E. , 2013/17452 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacı vekili, davalı ... vekili ve davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada davacının yaralandığını açıklayıp, fazlaya dair haklarını saklı tutarak 3.000 TL maddi (yeşil kartça karşılanmayan tedavi gideri ile iş gücü kaybı zararı), 5.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen (sigorta sadece maddiden sorumlu olarak) tahsiline karar verilmesini talep etmiştir.
+Davalılar vekilleri, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kısmen kabulü ile, 449,31 TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, fazlaya dair istemin reddine, 5.000 TL manevi tazminatın davalı ... ve ...'den müştereken ve müteselsilen tahsiline karar verilmiş; hüküm, davacı vekili, davalı ... vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ... vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir. Mahkemece manevi tazminat isteminin kabulüne karar verilmiştir.Borçlar Kanunu’nun 47. maddesi hükmüne göre hakimin özel halleri göz önüne alarak hükmedeceği manevi tazminatın adalete uygun olması, zenginleşme aracı olmaması, özendirici nitelikte bulunmaması gerekir. Tazminatın amacı zarara uğrayanda bir huzur duygusu doğurmaktır. Somut olayda, tarafların kusur oranı, davacının yaşı,yaralanma derecesi, ekonomik sosyal durumları, duyulan acı gibi nedenler dikkate alındığında, davacı için hükmedilen manevi tazminat miktarı yüksek düzeyde olup, hükmedilen manevi tazminattan bir miktar indirim yapılarak karar verilmesi gerekmektedir.
+3-Davalı ... vekilinin aleyhine hükmedilen 449 TL lik karara yönelik temyiz talebinin incelenmesinde,
+6100 Sayılı HMK geçici 3/2.maddesi delaletiyle 1086 Sayılı HUMK'nun 427.maddesinde öngörülen kesinlik sınırı 1.1.2012 tarihinden itibaren 1.690 TL’ye çıkarılmıştır.
+Temyize konu karar anılan yasanın yürürlüğünden sonra verildiğinden davalı ... yönünden kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir. Bu nedenle davalı ... şirketinin temyiz isteminin kesinlik sınırından reddi gerekmektedir.
+4-Davacı vekilinin katılma yolu ile yaptığı temyizine gelince; Davacı vekili, davalı ... şirketinin temyizine karşı katılma yolu ile temyiz isteminde bulunmuş olup, davalı ... şirketinin temyiz isteminin kesinlik sınırından reddine karar verilmesi gerektiğinden, bu temyize bağlı olarak davacı vekilinin temyiz isteminin de reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı ... vekilinin sair temyiz itirazlarının reddine,
+2 numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 3 numaralı bentte açıklanan nedenle davalı ... vekilinin, 4 numaralı bentte açıklanan nedenle davacı vekilinin temyiz isteminin REDDİNE, peşin alınan harcın istek halinde temyiz eden davalılar ..., Axa Sigorta A.Ş ve davacıya geri verilmesine 10.12.2013 gününde oybirliğiyle karar verildi.
