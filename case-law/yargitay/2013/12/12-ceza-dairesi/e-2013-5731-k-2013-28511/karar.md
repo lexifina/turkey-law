@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/5731 E. , 2013/28511 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, katılan ve sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin lehine hükümler uygulanması gerektiğine ilişkin katılanın bir sebebe dayanmayan temyiz itirazlarının reddine, ancak;
+Oluşa ve dosya kapsamına göre henüz 16 yaşında olan ölenin, diş ağrısı şikayeti ile sanığın diş teknisyeni olarak çalıştığı iş yerine kardeşi ile birlikte gittiği, sanığın doktor olmadığını söylemediği, "moralim bozuk diş çekemem" diyerek ölene müdahale etmediği, ölenin bu kez başka bir doktora gittiği, bu doktorun abseli olması sebebiyle dişi çekmediği geçici dolgu yaptığı ancak ağrısı geçmeyen ölenin yeniden sanığın çalıştığı iş yerine gittiği ve dişini çektirmek istediğini söylediği, ölenin kardeşinin, sanığa başka bir doktora gittiklerini ve bu doktorun dişi çekmediğini söylediği, sanığın dişe geçici dolgu yapıldığını ve dişin abseli olduğunu görmesine rağmen, ölenin dişini çektiği, çekme işleminden kısa süre sonra fenalaşan ölenin kaldırıldığı hastanede 9 gün sonra “diş apsesi ile ilişkili septik şok ve gelişen komplikasyonlardan” dolayı öldüğü olayda, diş teknisyeni olan ve tıbbi müdahale yetkisi bulunmayan sanığın, abseli olduğunu bildiği ve bu nedenle çekilmemesi gereken dişi çekmek suretiyle ölüme neden olmasında bilinçli taksir koşullarının oluştuğu gözetilmeksizin, TCK'nın 22/3. maddesi gereğince cezada artırım yapılmaması,
+Kanuna aykırı olup, katılanın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 10.12.2013 tarihinde oybirliğiyle karar verildi.
