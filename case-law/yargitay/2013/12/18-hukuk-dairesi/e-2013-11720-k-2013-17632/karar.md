@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/11720 E. , 2013/17632 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Dosyada mevcut gıda, tarım ve hayvancılık ilçe müdürlüğüne ait veri cetvelinde bilirkişi kurulu tarafından değerlendirilen taze fasulyenin üretim masrafının 495TL, sofralık domatesin üretim masrafı 791TL, sivri biberin üretim masrafının 629TL olduğu halde Dairemizce incelenen aynı mahkemenin 2012/486 Esas 2013/168 Karar sayılı (Dairenin 2013/13950Esas 2013/17644Karar sayılı) dosyasına gönderilen veri cetvelinde taze fasulyenin üretim masrafının 882TL, sofralık domatesin üretim masrafı 1106TL, sivri biberin üretim masrafının 950TL olarak bilirdirildiği, verilerin birbirinden farklı ve çelişkili olduğu anlaşılmakla, dava konusu taşınmazın bulunduğu Yenişehir ilçe genelinde bilirkişi tarafından münavebeye alınan buğday, buğday samanı, 2.ürün taze fasulye, domates ve sivri biber ürünlerinin kuru-sulu şartlarda dekar başına ortalama verim, üretim gideri (gider kalemlerini tek tek açıklar biçimde) kg başına ortalama satış fiyatını gösterir veri cetvelinin yukarıdaki çelişkiler giderilecek şekilde değerlendirme tarihi olan 2012 yılı itibariyle gıda, tarım ve hayvancılık ilçe müdürlüğünden getirtilip dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 10.12.2013 gününde oybirliğiyle karar verildi.
