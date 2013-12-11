@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/21797 E. , 2013/21767 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 319 ada 4 parsel sayılı 5.387,26 m2 yüzölçümündeki taşınmaz tapu kaydına, haricen bağışlamaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalıların miras bırakanı ... oğlu ... adına tespit edilmiştir. Davacı Hazine dava konusu taşınmazın kanunları uyarınca Hazine'ye intikal eden yerlerden olduğunu öne sürerek ve tapu kaydına dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın ... mirasçıları adına tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, davacı Hazine harçtan muaf olduğundan yeniden alınmasına yer olmadığına, 11.12.2013 gününde oybirliğiyle karar verildi.
