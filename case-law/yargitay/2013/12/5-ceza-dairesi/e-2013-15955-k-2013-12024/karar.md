@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/15955 E. , 2013/12024 K.
+
+"İçtihat Metni"
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 5. Ağır Ceza Mahkemesiyle Siverek Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Siverek Ağır Ceza Mahkemesinin 2012/9 Esas sayılı dava dosyası ile İzmir 5. Ağır Ceza Mahkemesinin 2013/242 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İzmir 5. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/12/2013 tarihinde oybirliğiyle karar verildi.
