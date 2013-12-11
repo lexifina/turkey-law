@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/15901 E. , 2013/12023 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'in yapılan yargılanması sırasında; İskenderun 1. Asliye Ceza Mahkemesiyle Büyükçekmece 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Büyükçekmece 4. Asliye Ceza Mahkemesi tarafından verilen yetkisizlik kararına karşı sanık tarafından itiraz dilekçesi verildiği, itiraz konusunda merciince bir karar verilmediği ve yetkisizlik kararının kesinleşmediği, çözümü gereken yetki uyuşmazlığının henüz doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/12/2013 tarihinde oybirliğiyle karar verildi.
