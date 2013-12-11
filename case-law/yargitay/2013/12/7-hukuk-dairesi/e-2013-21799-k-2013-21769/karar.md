@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2013/21799 E. , 2013/21769 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 322 ada 6 parsel sayılı 4.014,07 m2 yüzölçümündeki taşınmaz bağışlamaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı Hazine, dava konusu taşınmazın kanunları uyarınca Hazine'ye intikal eden yerlerden olduğunu öne sürerek ve tapu kaydına dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Davacı Hazine, 03.03.1971 tarih ve 72 sayılı tapu kaydına dayanmıştır. Mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen deliller ile davacı Hazinenin tutunduğu bu tapu kaydının dava konusu taşınmaza mevkii ve hudut itibariyle uyduğu belirlenmiştir.
+Hal böyle olunca; mahkemece davanın kabulüne, dava konusu taşınmazın davacı Hazine adına tapuya tesciline karar verilmesi gerekirken delillerin değerlendirilmesinde yanılgıya düşülerek davalı taraf yararına zilyetlik koşullarının oluştuğu gerekçesiyle davanın reddine karar verilmesi isabetsiz olup davacı Hazine'nin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 11.12.2013 gününde oybirliğiyle karar verildi.
