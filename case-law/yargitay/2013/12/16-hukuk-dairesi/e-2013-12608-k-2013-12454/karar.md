@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/12608 E. , 2013/12454 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Mahallinde yerel bilirkişi ve tanıklar davetiyeyle çağrılmak suretiyle keşif yapılması; keşifte dinlenecek yerel bilirkişi ve tanıklardan, taşınmazın öncesinin ne olduğu, kime ait bulunduğu, kim veya kimler tarafından ne zamandan beri ne şekilde zilyet ve tasarruf edildiği tasarrufun ekonomik amaca uygun nitelikte olup olmadığı hususlarında ayrıntılı bilgi alınması ve sonucuna göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda, davanın kabulüne, fen bilirkişisi raporunda (C) harfi ile gösterilen 13,87 metrekare yüzölçümündeki taşınmaz bölümünün davacıya ait 157 ada 144 sayılı parsele eklenerek davacı ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 11.12.2013 gününde oybirliği ile karar verildi.
