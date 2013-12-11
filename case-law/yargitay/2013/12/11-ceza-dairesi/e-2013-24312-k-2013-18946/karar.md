@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2013/24312 E. , 2013/18946 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Gerçekleşen zamanaşımı nedeniyle sanıklar hakkındaki kamu davasının 5237 sayılı TCK.nun 66/1-e, 67/4, CMK.nun 223/8. maddeleri gereğince düşürülmesine.
+
+I-Katılan vekilinin, sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... (Kılıç), ..., ..., ..., ... ve ... hakkında verilen zamanaşımı nedeniyle düşme kararına yönelen temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “resmi belgede sahtecilik” suçunun, suç tarihinden sonra yürürlüğe giren ve lehe olan 5237 sayılı TCK. nun 204/1. maddesindeki cezasının üst sınırına göre tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımı, suç tarihlerinden hüküm tarihine kadar gerçekleştiğinden kamu davasının düşürülmesi gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Katılan vekilinin, sanık ... hakkında verilen zamanaşımı nedeniyle düşme kararına yönelen temyiz itirazlarına gelince;
+Sanığın, UYAP kanalıyla mernis üzerinden temin edilen nüfus kayıt örneğine göre, hükümden önce 21.09.2010 tarihinde öldüğü anlaşılmakla, 5237 sayılı TCK'nun 64. maddesi uyarınca kamu davasının sanığın ölümü nedeniyle düşürülmesine karar verilmesi gerekirken, yazılı şekilde zamanaşımı nedeniyle düşme kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının ölüm nedeniyle 5237 sayılı TCK'nun 64 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 11.12.2013 gününde oybirliğiyle karar verildi.
