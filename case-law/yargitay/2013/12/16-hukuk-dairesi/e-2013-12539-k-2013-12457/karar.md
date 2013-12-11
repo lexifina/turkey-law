@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/12539 E. , 2013/12457 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Yoncalık Köyü çalışma alanında bulunan 120 ada 15 parsel, 120 ada 17 parsel, 120 ada 19, 125 ada 1, 125 ada 2 ve 125 ada 9 parsel sayılı. 264.93, 26.763,03, 7.919,76, 2.189,78, 2.356,98 ve 3.937,30 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle eşit hisseler şeklinde davalılar ....... ve ölü Dursun ... adına, dava konusu 121 ada 1 parsel sayılı 12.932,90 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına, dava konusu 124 ada 13 parsel sayılı 24.188,87 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmişlerdir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonucunda davanın reddine, dava konusu taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 11.12.2013 gününde oybirliği ile karar verildi.
