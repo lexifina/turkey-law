@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/6372 E. , 2013/7924 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin reddine yönelik olarak verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Şikayetçi vekili, şikayet olunanın iki yıl içinde satış istememiş olması sebebiyle borçlunun taşınmazı üzerine koydurmuş olduğu haczin düştüğünü, şikayet olunanın haczin yenilenmesi talebinde bulunduğunu, oysa hukukumuzda haczin yenilenmesi diye bir kavram bulunmadığından bu talebinin hukuken geçerli olmadığını, şikayet olunanın geçerli bir haczi olmadığını, tek geçerli haczin kendilerine ait olduğunu ve birinci sırada olmaları gerektiğini ileri sürerek, düzenlenen sıra cetvelinin iptalini istemiştir.
+Şikayet olunan vekili, şikayetin reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; şikayet olunanın takip dosyası üzerinden ilk olarak 30.04.2010 tarihinde ve daha sonra da 2 yıllık yasal sürenin geçmesi sebebi ile 11.05.2012 tarihinde anılan taşınmaza haciz şerhi verildiği, 11.05.2012 tarihli haczin yenileme haczi niteliğinde olduğu, şikayetçi tarafından konulan ilk haczin ise 27.03.2009 tarihli olduğu, daha sonra 28.03.2012 tarihinde verilen ikinci haciz şerhinin yenileme haczi niteliğinde olduğu, bu hale göre her iki icra dosyası üzerinden tatbik edilen hacizlerin yenilendiği, haczin yenilenmesi kavramının uygulamadan doğması ve hukuki anlamda böyle bir terim mevcut olmayıp, her haczin konulduğu tarih itibariyle yeni bir haciz niteliğinde olması hususu dikkate alındığında, yenilenen hacizlerden, şikayet olunanın haczinin şikayetçi haczine göre öncelikli olduğu, sıra cetvelinde usulsüzlük bulunmadığı gerekçesiyle, şikayetin reddine karar verilmiştir.
+Kararı, şikayetçi vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, şikayetçi vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan İcra Mahkemesi kararının İİK’nun 366.maddesi uyarınca ONANMASINA, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 11.12.2013 tarihinde oybirliğiyle karar verildi.
