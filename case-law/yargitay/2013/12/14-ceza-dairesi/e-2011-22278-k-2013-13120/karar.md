@@ -1,0 +1,7 @@
+14. Ceza Dairesi 2011/22278 E. , 2013/13120 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Balıkesir 2. Asliye Ceza Mahkemesinden verilen 03.04.2009 gün ve 2008/132 Esas, 2009/334 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurenin cebir, tehdit veya hile kullanılmaksızın sanıkla gönüllü olarak birlikte kaçması, sanığın mağdureye yönelik hukuka aykırı herhangi bir eyleminin bulunmaması ve soruşturmanın mağdurenin babası müşteki Mehmet Aşık'ın ihbarı üzerine başladığının anlaşılması karşısında, kişiyi hürriyetinden yoksun kılma suçunun unsurları oluşmayıp, eylemin TCK.nın 234/3. maddesine düzenlenen çocuğun kaçırılması ve alıkonulması suçunu oluşturduğu, ancak 5237 sayılı TCK.nın 234/3. maddesinde düzenlenen çocuğun kaçırılması ve alıkonulması suçunun takibinin şikâyete bağlı olduğu, mağdurenin babası müşteki Metin'in 14.08.2007 tarihinde sanığın da hazır bulunduğu sulh ceza mahkemesindeki beyanında şikâyetçi olmadığını beyan etmesi karşısında, düşme kararı yerine yargılamaya devamla yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 11.12.2013 tarihinde oybirliğiyle karar verildi.
