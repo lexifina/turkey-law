@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/9335 E. , 2013/12340 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Ahmetbey Köyü çalışma alanında bulunan 261 ada 140 parsel sayılı 17.813,99 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı, parselin 1971 yılından 2001 yılına kadar ...'nın kullanımında iken 2001 yılından beri ...'ın kullanımında olduğu şerhi verilmiş, yine tutanakların irtifak hakları ve gayri menkul mükellefiyetleri kısmına ise ... lehine irtifak hakkı kurulduğu şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacı ..., çekişmeli taşınmaza lehine zilyetlik şerhi verilmesi ve ... lehine verilen irtifak hakkının iptali istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 11.12.2013 gününde oybirliği ile karar verildi.
