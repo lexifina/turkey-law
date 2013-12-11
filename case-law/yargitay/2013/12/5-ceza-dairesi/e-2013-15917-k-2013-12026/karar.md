@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/15917 E. , 2013/12026 K.
+
+"İçtihat Metni"İftira suçundan sanık ...'un yapılan yargılanması sırasında; ... 3. Asliye Ceza Mahkemesiyle Kırklareli 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırklareli 1. Asliye Ceza Mahkemesinin 05/04/2013 gün ve 2013/18 E. 2013/227 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/12/2013 tarihinde oybirliğiyle karar verildi.
