@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/32864 E. , 2013/28691 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK' nın 179/3, 62, 58, 53. maddeleri gereğincemahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet Savcıları tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet Savcılarının, sanık hakkında tayin edilen hürriyeti bağlayıcı cezanın TCK'nın 50. maddesindeki seçenek yaptırımlara çevrilmemesine ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Mükerrirlere özgü infaz rejimini düzenleyen 5275 sayılı Kanununun 108. maddesinin 2. fıkrasında "Tekerrür nedeniyle koşullu salıverme süresine eklenecek miktar, tekerrüre esas alınan cezanın en ağırından fazla olamaz" hükmüne yer verilmiş olması nedeniyle sanığın adli sicil kaydında tekerrüre esas alınan ilamın hükümde açıkça gösterilmesi gerekliliğine uyulmaması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının 3. bendinin hükümden çıkartılarak yerine "Sanığın Eskişehir 3. Asliye Ceza Mahkemesinin 2007/673 E – 2009/412 K sayılı ilamı ile tehdit suçundan aldığı 20/5/2009 tarihinde kesinleşen erteli 5 ay hapis cezası nedeniyle cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezasının infazından sonra da denetimli serbestlik tedbiri uygulanmasına” ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 11/12/2013 tarihinde oybirliğiyle karar verildi.
