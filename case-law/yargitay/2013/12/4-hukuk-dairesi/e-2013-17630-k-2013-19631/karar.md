@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/17630 E. , 2013/19631 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 02/08/2013 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; icra dairesinin yetkili olmadığına dair verilen .../08/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, itirazın iptali istemine ilişkindir. Mahkemece, icra takibinin yetkili icra dairesinde yapılmadığından bahisle davanın reddine karar verilmiş; hüküm, davacı tarafça temyiz edilmiştir.
+Davacı, ... .... icra Müdürlüğü tarafından haczedilen menkul malların yediemin olarak belirlenen ücret mukabilinde kendisine teslim edildiği halde,bir yılı aşkın süredir yedieminlik ücretinin ödenmediğini, bu sebeple yapılan icra takibine davalının haksız olarak itiraz ettiğini belirterek; itirazın iptalini talep etmiştir.
+Davalı, süresinde ve usulüne uygun biçimde icra dosyasında yetki itirazında bulunarak kendi ikametgahının bulunduğu "Manavgat" icra dairelerinin yetkili olduğunu ileri sürmüştür. Mahkemece yetki itirazı kabul edilerek, icra dairesinin yetkisizliği nedeniyle, davanın reddine karar verilmiştir.
+Davalının yaptığı takip üzerine ücreti istenen ve haczedilen mallar ... .... İcra Müdürlüğü tarafından .../06/2011 tarihli tutanakla davacı yediemine teslim edilmiş, yedieminlik ücreti belirlenmiş, belirtilen hususların düzenlendiği tutanak hazır olan taraflarca da imzalanmıştır. Şu durumda yanlar arasındaki sözleşme ...'da meydana gelmiştir. HMK'nun .... maddesine göre bu nitelikteki davaların sözleşmenin meydana geldiği yer mahkemesinde bakılması öngörüldüğünden ve davacı da eldeki işbu davayı bu mahkemede açmış bulunduğundan, davaya bakılıp sonuçlandırılması gerekirken yetkisizlik kararı verilmiş olması doğru değildir. Karar bu nedenle bozulmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine .../.../2013 gününde oybirliğiyle karar verildi.
