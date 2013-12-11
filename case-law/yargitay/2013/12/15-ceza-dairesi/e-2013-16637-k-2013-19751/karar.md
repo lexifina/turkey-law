@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/16637 E. , 2013/19751 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar Verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç,seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın çalıştığı petrol istasyonuna geçişi kolaylaştırmak için ...-...-Denizli devlet karayolunun Kıralan kasabası şehir geçişindeki 10+400 ve 10+600 km'lerde bulunan orta refüj bordür taşlarını yerinden sökmek suretiyle zarar verdiğinin iddia edildiği somut olayda; Jandarma personeli tanık ...'un "çevrede yaptığımız araştırmada söz konusu taşları ... petrolün sahibi ...'ın talimatıyla sanığın söktüğünü tespit ettik, bu doğrultuda tutanak tanzim ettik, bu hususu kasabada oturan ve olayı bizzat gören vatandaşlardan tespit ettik" şeklinde beyanda bulunması karşısında,gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından;olayı bizzat gören vatandaşların kim oldukları tanıktan sorularak belirlenip tanık olarak dinlenilmelerinden sonra sanığın hukuki durumunun belirlenmesi gerekirken eksik araştırma sonucu yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş olup katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenle, 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, 11/12/2013 tarihinde oybirliğiyle karar verildi.
