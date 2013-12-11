@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/15900 E. , 2013/12022 K.
+
+"İçtihat Metni"4733 sayılı Yasaya muhalefet suçundan sanık ...'un yapılan yargılanması sırasında; Erdemli 1. Asliye Ceza Mahkemesince verilen birleştirme kararının katılan vekilince temyizi üzerine dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Erdemli 1. Asliye Ceza Mahkemesi tarafından verilen 08/09/2011 gün ve 2010/997 Esas, 2011/596 sayılı birleştirme kararı ile davanın İzmir 14. Asliye Ceza Mahkemesinin 2011/154 Esas dosyası ile birleştirilmesine karar verildiği, İzmir 14. Asliye Ceza Mahkemesinin de 30/05/2011 tarihli yazısıyla birleştirmeye muvafakat verdiği anlaşılmakla, ortada Dairemizce çözümü gereken herhangi bir birleştirme uyuşmazlığının oluşmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/12/2013 tarihinde oybirliğiyle karar verildi.
