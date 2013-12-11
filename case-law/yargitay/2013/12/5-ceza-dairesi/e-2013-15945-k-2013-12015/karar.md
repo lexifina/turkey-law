@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/15945 E. , 2013/12015 K.
+
+"İçtihat Metni"Kasten yaralama ve iftira suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Ödemiş 2. Asliye Ceza Mahkemesiyle Ödemiş Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ödemiş Ağır Ceza Mahkemesinin itiraz üzerine verdiği 27/10/2011 gün ve 2011/925 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ödemiş Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ödemiş 2. Asliye Ceza Mahkemesinin 21/09/2011 gün ve 2011/272 E. 2011/384 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/12/2013 tarihinde oybirliğiyle karar verildi.
