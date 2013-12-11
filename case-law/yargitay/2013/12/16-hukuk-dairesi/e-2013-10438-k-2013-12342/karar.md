@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/10438 E. , 2013/12342 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Necip Fazıl Mahallesi çalışma alanında bulunan 227 ada 1 parsel sayılı 194,55 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine. 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve kullanıcısı tespit edilemediği şerhi yazılarak bahçe vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı ..., taşınmazın kendi fiili kullanımında bulunduğu ve yüzölçümünün eksik ölçüldüğü iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli taşınmazın, kullanıcı şerhinin iptaline, beyanlar hanesine taşınmazın 27.7.1992 'den beri davacının kullanımında olduğu şerhinin yazılmasına karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve dava konusu yerin sınırları keşifte davacı tarafından gösterilmiş olduğuna göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından yeniden harç alınmasına yer olmadığına, 11.12.2013 gününde oybirliği ile karar verildi.
