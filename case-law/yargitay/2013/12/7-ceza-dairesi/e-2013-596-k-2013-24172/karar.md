@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2013/596 E. , 2013/24172 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaçakçılık
+HÜKÜM : Sanık ... ... ve ...'in beraatine diğer sanıkların hükümlülüklerine, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Katılan vekilinin sanıklar ... ... ve ... hakkındaki beraat hükmüne yönelik temyiz isteminin incelenmesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II- Sanıklar ... ve ...'ın haklarındaki hükme ve Katılan vekilinin de bu sanıklara yönelik temyiz istemlerinin incelenmesinde;
+Dosya kapsamında bulunan 04/05/2008 tarihli olay tutanağında, Bitlis ilinden Siirt ili Baykan ilçesine araçla kaçak sigara getirileceği ihbarı üzerine emniyet görevlilerince takibe alınan 13 ... plakalı aracın, Yenice Jandarma Karakolunu geçtikten sonra Şahin 1 korucu kulübesi mevkiinde yol kenarına park ederek araçta bulunan iki şahsın siyah renkli poşetleri yol kenarına attıklarının farkedildiği ve sonrasında aracın takibine devam edilip Baykan İlçe Merkezi girişine yakın bir yerde durdurulduğu ve yol kenarında bulunan poşetlerde kaçak sigara olduğunun tespit edildiği iddiasıyla açılan kamu davası sonucunda sanıkların mahkumiyetine karar verilmiş ise de; sanıkların bulunduğu araçta herhangi bir suç unsurunun bulunmadığı, sanıkların savunmalarında suçu kabul etmediklerini belirttikleri ve dinlenen bir kısım tutanak düzenleyicilerin de sigaraların yol kenarına atılmasına dair bilgi sahibi olmadıklarını beyan ettiklerinin anlaşılması karşısında, olay tutanağında ismi geçen mümzilerden sanıkların yol kenarına sigaraları attıklarını gören görevlilerin tespiti ile dinlenmelerinden sonra sanıkların hukuki durumlarının tayin ve takdiri gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması,
+Kabul ve uygulamaya göre de;
+1- 01.03.2008 tarihli Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5739 Sayılı Yasanın 4 ve 5 inci maddeleri ile 5237 Sayılı TCY'nın 50'nci ve 5275 Sayılı Yasanın 106'ncı maddelerinde yapılan değişiklikler gözetilmeden hüküm kesinleştikten sonra Cumhuriyet Savcılığınca yapılan tebligata rağmen otuz gün içinde seçenek yaptırımın gereklerinin yerine getirilmesine başlanmaması veya başlanıp da devam edilmemesi halinde, kısa süreli hapis cezasının tamamen veya kısmen infazına karar verileceği ve bu kararın derhal infaz edileceği hususunda TCK.nun 50/6. maddesi uyarınca sanıklara ihtarat yapılmasına karar verilmesi,
+2- Sanıklardan ...'e ait olan dava konusu 13 ... plakalı nakil aracının 5607 sayılı kanunun 13/1.maddesi delaletiyle TCK.nun 54/1.maddesi gereğince müsadere koşulları oluştuğu halde müsaderesi yerine yazılı şekilde iadesine karar verilmesi,
+Yasaya aykırı olup, sanıklar ile katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 11.12.2013 günü oybirliğiyle karar verildi.
