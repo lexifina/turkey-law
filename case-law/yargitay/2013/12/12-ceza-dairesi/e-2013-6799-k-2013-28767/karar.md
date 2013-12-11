@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/6799 E. , 2013/28767 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 22/3, 62. maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii, katılan ... vekili ve katılan ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+165.7 promil alkollü olduğu tespit edilen sanığın, olay günü saat 02:45 sıralarında, gece vakti, yerleşim yeri sınırlarında, tek yönlü yol üzerinde, sevk ve idaresindeki aracı ile seyri sırasında, olay mahalline geldiğinde, direksiyon hakimiyetini kaybederek, sağ tarafa doğru yoldan çıkıp, kaldırım üzerinde bulunan elektrik direğine çarptığı olayda, mahkeme tarafından sanığın bilinçli taksirle hareket ettiğinin kabulü ile tayin edilen ceza üzerinden TCK'nın 22/3. Maddesi gereğince artırım yapılmasında herhangi bir isabetsizlik görülmemekle;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan ... vekili ve katılan ...'ın, sanığa daha fazla ceza tayin edilmesi gerektiğine, sanık müdafinin ise teşdide ve sanık hakkında TCK'nın 22/6. maddesinin ikinci cümlesi gereğince tayin edilen ceza üzerinden indirim yapılması gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanık hakkında tayin edilen temel ceza üzerinden, olayda sanığın bilinçli taksirle hareket etmiş olması sebebiyle artırım yapılırken CMK'nın 232/6. maddesine aykırı olarak uygulanan kanun maddesinin yanlış gösterilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün ikinci paragrafındaki “20/3” ibaresinin çıkartılarak, yerine “22/3” ibaresinin eklenmesi, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 11/12/2013 tarihinde oybirliğiyle karar verildi.
