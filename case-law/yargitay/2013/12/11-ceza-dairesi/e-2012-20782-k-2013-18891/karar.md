@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/20782 E. , 2013/18891 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1- Sanık ... hakkında; her iki suçtan beraat,
+2- Sanık ... hakkında, her iki suçtan ayrı ayrı mahkumiyet
+
+5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımı ile, “resmi belgede sahtecilik” suçunun 01.06.2005'te yürürlüğe giren ve lehe olan 5237 sayılı TCK'nun 204/1. maddesindeki cezasının üst sınırına göre tabi olduğu, aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, 27.04.2001 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, Cumhuriyet savcısının ve sanık ... Topaloğlu müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının, gerçekleşen dava zamanaşımı nedeniyle, 765 sayılı TCK'nun 102/4, 104/2 ve 5237 sayılı TCK'nun 66/1-e, 67/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 11.12.2013 gününde oybirliği ile karar verildi.
