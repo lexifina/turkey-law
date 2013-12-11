@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/15920 E. , 2013/12036 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Salihli Ağır Ceza Mahkemesiyle İzmir 12. (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 12. (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Salihli Ağır Ceza Mahkemesinin 08/04/2013 gün ve 2013/130 E. 2013/136 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/12/2013 tarihinde oybirliğiyle karar verildi.
