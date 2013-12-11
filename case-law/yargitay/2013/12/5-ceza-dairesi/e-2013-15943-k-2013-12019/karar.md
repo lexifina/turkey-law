@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/15943 E. , 2013/12019 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Kartal 7. (İstanbul Anadolu 34.) Asliye Ceza Mahkemesiyle Kartal 3. (İstanbul Anadolu 7.) Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kartal 7. (İstanbul Anadolu 34.) Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kartal 3. (İstanbul Anadolu 7.) Ağır Ceza Mahkemesinin 31/01/2012 gün ve 2011/154 E. 2012/12 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/12/2013 tarihinde oybirliğiyle karar verildi.
