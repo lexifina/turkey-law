@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/15862 E. , 2013/19625 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vd vekili Avukat ... tarafından, davalı ... vdl aleyhine .../03/2012 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; yetkisizliğe dair verilen .../06/2013 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+...-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+...- Diğer temyiz itirazlarına gelince;
+Dava, haksız eylem nedeniyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece yetkisizlik kararı verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Yerel mahkeme kararı yetkisizliğe ilişkindir. 01.....2012 tarihinde yürürlüğe girmiş olan 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 331/... maddesi; “Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmesi halinde, yargılama giderlerine o mahkeme hükmeder. Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmemiş ise, talep üzerine davanın açıldığı mahkeme dosya üzerinden bu durumu tespit ile davacıyı yargılama giderlerini ödemeye mahkum eder.” hükmünü haizdir. Şu durumda, mahkemece verilen yetkisizlik kararı uyarınca davaya yetkili mahkemede devam edilecek olması nedeniyle, yapılan masrafların davacı üzerinde bırakılması ve vekalet ücretine hükmetmesi anılan yasa hükmüne uygun değildir. Ancak bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, 6100 sayılı HMK’nun geçici .... maddesi uyarınca temyiz hükümleri bakımından halen yürürlükte bulunan 1086 sayılı HUMK’nun 438. maddesi uyarınca kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (...) numaralı bentte gösterilen nedenle hüküm fıkrasının avukatlık ücretine ilişkin ... numaralı bendin çıkarılmasına, diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddine ve kararın düzeltilmiş bu şeklinin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine .../.../2013 gününde oybirliğiyle karar verildi.
