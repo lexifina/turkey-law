@@ -1,0 +1,12 @@
+(Kapatılan)14. Ceza Dairesi 2012/3343 E. , 2013/13100 K.
+
+"İçtihat Metni"
+
+Reşit mağdureyi zorla kaçırıp alıkoyma suçundan sanıklar ..., ..., ..., ... ve ...'un yapılan yargılamaları sonunda; sanıklar ..., ... ve ...'in atılı suçtan, sanıklar ... ve ...'in zorla kaçırıp alıkoydukları reşit mağdureyi şehevi harekette bulunmadan kendiliğinden serbest bırakma suçundan mahkûmiyetlerine dair Elmalı Ağır Ceza Mahkemesinden verilen 17.06.2008 gün ve 2008/64 Esas, 2008/147 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii ve katılan ... vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar ... ve ... hakkında kurulan hükümlerin incelenmesinde;
+Oluşa uygun olarak sanıkları işledikleri kabul olunan suçun 765 sayılı TCK.nın 432. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanunun TCK.nın 102/4 ve 104/2. maddelerinde belirtilen 7 yıl 6 aylık asli ve ilave zamanaşımına tâbi olduğu, suç tarihi olan 14.03.2003 tarihinden inceleme tarihine kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nın 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle hükümlerin CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca davaların zaman aşımı nedeniyle DÜŞMESİNE,
+Sanıklar ..., ... ve ... hakkında kurulan hükümlerin incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanıkların, üzerlerine atılı zorla kaçırıp alıkoyma suçunu asıl fail olan sanık ...'na yardım etmek suretiyle iştirak halinde işledikleri ve sanık ... hakkında mağdureyi hiçbir şehevi harekette bulunmaksızın kendiliğinden iade ettiğinden bahisle TCK.nın 432. maddesinin uygulandığının anlaşılması karşısında, eyleme iştirak eden sanıklar hakkında da TCK.nın 432. maddesinin uygulanması gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanıklar müdafii ve katılan ... vekilinin temyiz itirazları bu bakımdan yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321 maddesi uyarınca BOZULMASINA, 11.12.2013 tarihinde oybirliğiyle karar verildi.
