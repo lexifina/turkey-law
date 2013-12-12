@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/6785 E. , 2013/7748 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+SUÇ : Kasten yaralama
+HÜKÜM : TCY'nın 86/1, 86/3-e, 87/1-a-d, 29, 62, 53. maddeleri uyarınca 5 yıl 7 ay 15 gün hapis cezası.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın, mağduru kasten yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeblerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanığın, mağduru 12 yerinden bıçaklayarak, akciğerinde yaralanma ile hayati tehlike geçirip, sol ayakta oluşan kırığın yaşam fonksiyonlarını 3. derecede etkileyecek şekilde yaraladığı olayda; hedef alınan vücut bölgesi, kullanılan aletin etkinliği dikkate alındığında suçun öldürmeye teşebbüs olduğu, akabinde sanığın, mağduru araba ile ablasının evine götürerek sonucun gerçekleşmesini engellediği anlaşılmakla, TCK.nun 36. maddesinin uygulanması gerektiğinin gözetilmemesi yasaya aykırı ise de bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasının mahsus bölümüne "5237 sayılı TCK.nun 86/1.maddesi gereğince" ibaresinden önce gelmek üzere "5237 sayılı TCK.nun 36. maddesi yollaması ile" ibaresinin eklenmesine karar verilmek suretiyle CMUK.nun 322. maddesi uyarınca DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 12/12/2013 gününde oybirliği ite karar verildi.
