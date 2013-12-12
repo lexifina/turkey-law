@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/12642 E. , 2013/12469 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı, Oluktaş Köyü çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmazlar hakkında irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, Oluktaş Köyü kadastro çalışma alanı içerisinde bulunan 05.11.2012 tarihli teknik bilirkişi raporunda (A) harfi ile yeşil renkle gösterilen 15.467,40 m2'lik taşınmaz ile Oluktaş Köyü kadastro çalışma alanı içerisinde bulunan 05.11.2012 tarihli teknik bilirkişi raporunda (B) harfi ile yeşil renkle gösterilen 5.381 m2'lik taşınmazın tarla vasfı ile Şarkışla Sulh Hukuk Mahkemesinin 2012/134 Esas, 2012/191 Karar sayılı veraset ilamına göre ... mirasçıları adına tapuya kayıt ve tesciline, davalı ... Tüzel Kişiliği adına açılan davanın husumet yokluğu nedeniyle reddine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 12.12.2013 gününde oybirliği ile karar verildi.
