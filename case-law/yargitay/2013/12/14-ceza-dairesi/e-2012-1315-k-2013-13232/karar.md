@@ -1,0 +1,7 @@
+(Kapatılan)14. Ceza Dairesi 2012/1315 E. , 2013/13232 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ..., ... ve ...’nın yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... 14. Asliye Ceza Mahkemesinden verilen 13.11.2009 gün ve 2009/621 Esas, 2009/1264 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mahkemece oluşa uygun şekilde sanıkların eylemlerinin cebir kullanmak suretiyle kişiyi hürriyetinden yoksun kılma suçunu oluşturduğu kabul edilmesine rağmen, önce 5237 sayılı TCK.nın 109/1 daha sonra 109/2. maddeleri tatbik olunmak suretiyle kademeli uygulama yapılması, ceza miktarı itibarıyla sonuca etkili olmadığından; kişiyi hürriyetinden yoksun kılma eyleminin cinsel amaçla gerçekleştirildiği halde sanıklar hakkında TCK.nın 109/5. maddesinin uygulanmaması ise aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle eleştiri dışında usul ve kanuna uygun olan hükümlerin ONANMASINA, 12.12.2013 tarihinde oybirliğiyle karar verildi.
