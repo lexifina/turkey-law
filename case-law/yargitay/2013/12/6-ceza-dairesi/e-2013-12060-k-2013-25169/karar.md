@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2013/12060 E. , 2013/25169 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay Cumhuriyet Başsavcılığının 25/03/2013 tarihli kenar yazısı ile Dairemize gönderilerek, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Dairemizin 20.12.2011 tarih ve 2008/3150 Esas, 2011/49756 Karar sayılı ilamı ile; Hükümlü ... hakkında Gaziantep 4. Asliye Ceza Mahkemesinin 22.04.2004 gün ve 2002/56 Esas, 2004/796 Karar sayılı önceki hükmünün temyiz edilmeksizin kesinleştiği, ayrıntıları Yargıtay Ceza Genel Kurulunun 18/09/2007 tarih ve 2007/125-186 sayılı kararında açıklandığı üzere, adı geçen hükümlüye ilişkin temyiz edilmeden kesinleşen ilk hükmün, ancak suç tarihinden sonra yürürlüğe giren yasalar yönünden uyarlama yargısının konusu olabileceği, genel yargı ile uyarlama yargısı birlikte yürütülemeyeceği" belirtilerek, adı geçenle ilgili yeniden kurulan hükme yönelik temyiz talebinin reddine ve dosyanın iadesine karar verildiğinin anlaşıldığı, bunun üzerine mahkemenin, hükümlü ... hakkındaki 22.04.2004 tarih ve 2002/56 Esas, 2004/796 Karar sayılı ilamı 21.05.2004 tarihi itibariyle kesinleştirerek infaza verdiği, Gaziantep Cumhuriyet Başsavcılığının 03/04/2012 tarihli talebi ile hükümlü hakkında mahkemesinden uyarlama yargısı talep ettiği, mahkemenin duruşma açarak hükümlü hakkında uyarlama yargılaması yaparak yeniden hüküm kurduğu anlaşılmakla; hükümlü ... hakkında tebliğname düzenlenmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 12.12.2013 tarihinde oybirliğiyle karar verildi.
