@@ -1,0 +1,21 @@
+10. Hukuk Dairesi 2013/19229 E. , 2013/24248 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :2010/559-2012/243
+
+Dava, yersiz ödenen aylıkların tahsili istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalının sair temyiz itirazlarının reddine;
+2- Davalıya, kendi çalışmaları nedeniyle 506 sayılı Yasa kapsamında 13.01.1978 tarihinden itibaren yaşlılık aylığı bağlandığı, yine davalının 22.07.1992 tarihli talebine istinaden 01.08.1992 tarihinden itibaren Bağ-Kur sigortalısı müteveffa babasından ölüm aylığı bağlandığı anlaşılmıştır.
+5510 sayılı Yasanın 01.10.2008 tarihinde yürürlüğe giren 96. maddesindeki, “Kurumca işverenlere, sigortalılara, isteğe bağlı sigortalılara gelir veya aylık almakta olanlara ve bunların hak sahiplerine, genel sağlık sigortalılarına ve bunların bakmakla yükümlü olduğu kişilere, fazla veya yersiz olarak yapıldığı tespit edilen bu Kanun kapsamındaki her türlü ödemeler;
+a) Kasıtlı veya kusurlu davranışlarından doğmuşsa, hatalı işlemin tespit tarihinden geriye doğru en fazla on yıllık sürede yapılan ödemeler, bu ödemelerin yapıldığı tarihlerden,
+b) Kurumun hatalı işlemlerinden kaynaklanmışsa, hatalı işlemin tespit tarihinden geriye doğru en fazla beş yıllık sürede yapılan ödemeler toplamı, ilgiliye tebliğ edildiği tarihten itibaren üç ay içinde yapılacak ödemelerde faizsiz, üç aylık sürenin dolduğu tarihten sonra yapılacak ödemelerde ise bu süre sonundan itibaren hesaplanacak olan kanunî faizi ile birlikte, ilgililerin Kurumdan alacağı varsa bu alacaklarından mahsup edilir, alacakları yoksa genel hükümlere göre geri alınır…” düzenlemesi üzerinde durma gereği de bulunmaktadır.
+Konuya ilişkin 5510 sayılı Yasa öncesi mevzuata bakıldığında, 506 sayılı Yasanın 121. maddesinde yersiz ödeme halinde iade yükümünün kapsamını belirleyen bir düzenleme bulunmadığı gibi, anılan Yasa içeriğinde konuyu düzenleyen başka bir özel düzenlemenin de yer almadığı görülmektedir. 5510 sayılı Yasanın 96. maddesi ile 506 sayılı Yasada yer almayan yeni bir düzenleme getirilmiş, sebepsiz zenginleşmenin iyi niyetle veya kötü niyetle gerçekleşmesine bağlı olarak istirdadı mümkün ödeme miktarları belirlenmiştir. Kapsam belirlendikten sonra, ilgilinin Kurumdan alacağı yoksa geri alma işleminin genel hükümlere göre yapılacağı öngörülmüştür. 5510 sayılı Yasanın geçici maddelerinde ise, yersiz ödemelerin tahsili konusunda önceki hükümlerin uygulanması gereğini öngören herhangi bir kural yer almamaktadır.
+Kurumun istirdadını isteyeceği yersiz ödemenin kapsamını belirlemedeki irade serbestisi de, 5510 sayılı Yasanın 96. maddesi hükmünün, Kurumun yersiz ödemeden kaynaklanan alacakları konusunda süren uyuşmazlıklara uygulanması gereğini doğurmaktadır.
+İade borcunun kapsamı davalının aylığın bağlanmasında iyi niyetli olup olmadığına göre değişmektedir. Davalı, kötü niyetli ise iktisap ettiği aylıkları ister elinden çıkarsın isterse çıkarmasın faizi ile birlikte iade etmesi gerekir.
+Somut olayda; davalı ...'in Bağ-Kur sigortalısı müteveffa babasından ölüm aylığı bağlanması talebine ilişkin 22.07.1992 tarihli dilekçesinde "hiçbir yerden maaş almıyorum" şeklinde beyanda bulunduğu ancak davalının kendi çalışmaları nedeniyle 506 sayılı Yasa kapsamında 13.01.1978 tarihinden itibaren yaşlılık aylığı almakta olduğu anlaşıldığından; Mahkemece, 5510 sayılı Yasanın 96. maddesinin (a) bendi dikkate alınarak irdeleme yapılmalı, davalının iade ile yükümlü olduğu miktar belirlenmeli ve varılacak sonuca göre bir karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular göz ardı edilerek yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem halinde davalıya iadesine, 12.12.2013 gününde oybirliğiyle karar verildi.
