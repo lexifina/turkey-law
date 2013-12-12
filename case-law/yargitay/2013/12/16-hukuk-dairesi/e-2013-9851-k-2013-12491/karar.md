@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2013/9851 E. , 2013/12491 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Toprak tevzi çalışmaları sırasında 103 numaralı tevzi parseline uygulanan 233, 236 ve 237 numaralı vergi kayıtlarının tahrir yılı ile bu kayıtların kadastro çalışmaları sırasında revizyon görüp görmediklerinin Kadastro Müdürlüğü ile Tapu Müdürlüğünden ayrı ayrı sorularak alınacak cevabi yazının, varsa revizyon gördükleri parsellere ait kadastro tutanaklarının onaylı örneklerinin, kesinleşmişseler tapu kayıtlarının onaylı örneklerinin,
+2- Çekişmeli 112 ada 55 parsel sayılı taşınmaza komşu 112 ada 58, 59, 69, 36, 37, 38, 41, 42, 52 ve 73 parsel sayılı taşınmazların kesinleşme durumlarını gösterir şekilde onaylı tutanak örneklerinin, davalı iseler düzenlenecek dosya inceleme tutanaklarının, keşifleri yapılmış ise keşif tutanaklarının ve bilirkişi raporlarının onaylı örneklerinin, davaların sonuçlanması halinde onaylı karar örneklerinin ve varsa Yargıtay ilam örneklerinin,
+3- Çekişmeli 112 ada 55 parsel sayılı taşınmaza komşu ve davalı olduğu anlaşılan 112 ada 43, 44, 53, 54, 57, 8 ve 15 parsel sayılı taşınmazlara ait dosya inceleme tutanaklarının, dosyalarda keşif yapılmış ise keşif tutanaklarının ve bilirkişi raporlarının onaylı örneklerinin, davaların sonuçlanması halinde onaylı karar örneklerinin ve varsa Yargıtay ilam örneklerinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 12.12.2013 gününde oybirliğiyle karar verildi.
