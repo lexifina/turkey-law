@@ -1,0 +1,11 @@
+(Kapatılan)15. Ceza Dairesi 2013/18860 E. , 2013/19934 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+2008 yılı Nisan ayı olan suç tarihi gerekçeli karar başlığına 20.06.2008 olarak yanlış yazılmış ise de; bu husus mahallinde düzeltilmesi mümkün yazım hatası kabul edilmiştir.
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Resmi olarak evli iken boşanan sanıkların katılanın evinde kiracı olarak oturdukları, kira borçlarını ödememeleri üzerine katılan tarafından yapılan icra takibine itiraz ettikleri, itirazlarının iptali ile taşınmazın tahliyesine karar verilmesi üzerine, haber vermeksizin eşyalarını taşıdıkları, bu esnada dairenin giriş kapısının kilidini kırıp yerinden söktükleri, içerideki iki adet kapıyı da kırdıklarının iddia edildiği somut olayda; sanık ...'un iç kapıların camlarının rüzgarın etkisiyle kırıldığı yönündeki savunmanın apartmanda görevli ... tarafından doğrulandığı, giriş kapısında oluşan hasarın ise kilit bölgesinde oluştuğu, bu hasarın hırsızlık olayları sırasında gerçekleştirildiğinin belirtildiği, sanıkların kasten bu eşyalara zarar verdikleri yolunda yeterli ve inandırıcı kanıt olmadığı, kötü kullanımdan kaynaklanan hasarların ise, özel hukuka ilişkin bir anlaşmazlık olduğu gerekçesi ile verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 12.12.2013 tarihinde oybirliğiyle karar verildi.
