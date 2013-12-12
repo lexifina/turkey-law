@@ -1,0 +1,6 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/20094 E. , 2013/21876 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Kayyumu Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 110 ada 126 ve 127 parsel sayılı sırasıyla 1362,51 m2 ve 1064,15 m2 yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliğine dayanılarak... adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava konusu taşınmazların miras bırakanı ... adına tapuya tescili istemi ile dava açmıştır. Mahkemece usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda dava konusu taşınmazların davacının miras bırakan... mirasçıları adına payları oranında tapuya tesciline karar verilmiş; hüküm, davalı Kayyumu Hazine tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece yazılı şekilde hüküm oluşturulmasında bir isabetsizlik bulunmadığından davalı Kayyumu Hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 12.12.2013 gününde oybirliğiyle karar verildi.
