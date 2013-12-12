@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2013/19616 E. , 2013/17578 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın açılmamış sayılmasına dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalı borçlu ... 'ın alacaklılarından mal kaçırmak amacıyla adına kayıtlı taşınmazı 17.8.2012 tarihinde kardeşi davalı ... Kamburoğlu'na sattığını belirterek davalılar arasındaki tasarrufun iptaline karar verilmesini talep etmiştir.
+Mahkemece dosya üzerinden yapılan inceleme sonunda, davacı talebinin İİK'nun 277 ve 278.maddeleri gereğince açılmış tasarrufun iptali istemine ilişkin olduğu,bu davaların ticari davalardan olmadığı, görevli mahkemenin Asliye Hukuk Mahkemesi olduğu, 1.7.2012 tarihinde yürürlüğe giren 6335 Sayılı Yasanın 2.maddesi gereğince Asliye Ticaret mahkemesi ile diğer hukuk mahkemeleri arasındaki ilişkisinin görev ilişkisi olduğu gerekçesiyle dava dilekçesinin mahkemenin görevsizliği nedeniyle reddine,karar kesinleşmesinden itibaren 2 hafta içinde mahkemeye başvurularak dilekçe verilmesi halinde dosyanın davaya bakmakla görevli İstanbul Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine, aksi takdirde davanın açılmamış sayılmasına karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+1- Davalı ... vekilinin temyiz itirazları yönünden;
+Mahkeme hükmü davalı ... 'a 20.6.2013 tarihinde tebliğ edilmiş, temyiz dilekçesinin, H.U.M.K.nun 432.maddesinde öngörülen 15 günlük yasal süre geçirildikten sonra 25.10.2013 tarihinde temyiz defterine kaydedilmiştir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 3/4 Sayılı İçtihadı Birleştirme Kararı uyarınca, Yargıtayca da bu yolda karar verilebileceğinden, süresinden sonra yapılan temyiz isteminin reddi gerekmiştir.
+2-Davalı ... Kamburoğlu vekilinin temyiz itirazları yönünden;
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına, davanın İİK 277 ve devamı maddeleri gereğince açılmış tasarrufun iptali istemine ilişkin olup bu davalardaki amacın;borçlunun haciz ya da iflasından önce yaptığı bazı tasarrufların geçersiz yada iyiniyet kurallarına aykırılık nedeniyle alacaklıya karşı sonuçsuz kalması ve dolayısıyla o mal üzerinde cebri icraya devamla alacağın tahsilini sağlamaya yönelik olmasına,bu niteliği itibarıyla ticaret mahkemesinin görevi içinde sayılan ticari davalardan olmamasına göre, adı geçen davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün onanması gerekmiştir.
+SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ... vekilinin temyiz isteminin süre yönünden reddine, 2 nolu bentte açıklanan nedenlerle davalı ... Kamburoğlu vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA aşağıda dökümü yazılı 24,30 TL peşin harcın onama harcına mahsubuna 12.12.2013 gününde oybirliğiyle karar verildi.
