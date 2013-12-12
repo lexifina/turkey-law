@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/17117 E. , 2013/19079 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı VUK'na muhalefet
+HÜKÜM : 213 sayılı VUK.nun 359/a-2. maddesi ile 5237 sayılı TCK.nun 62, 50/1-a, 52. maddeleri gereğince 6.000,00 TL adli para cezası
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- 02.07.2009 günlü iddianameyle, vergi mükellefi olan sanıktan vergi incelemesine esas olmak üzere, 2007 takvim yılındaki defter ve belgelerini ibraz etmesi için 21.11.2008 tarihinde, 2006 takvim yılındaki defter ve belgelerini ise ibraz etmesi için ise 26.02.2009 tarihinde yapılan tebligatlara rağmen yasal süre içerisinde defter ve belgeleri ibraz etmeyerek 213 sayılı Kanunun 359/a-2. maddesine iki kez muhalefet suçunu işlediği iddiasıyla kamu davasının açıldığı, aynı vergi mükellefiyetiyle ilgili farklı takvim yıllarına ilişkin defter ve belgelerin farklı zamanlarda incelenmek üzere ibrazının istenmesi durumunda defter ve belgelerin ibraz edilmemesinin ayrı suçları oluşturacağı gözetilip her eylem için ayrı ayrı hüküm kurulması gerekirken tek ceza tayini,
+2- Kabule göre de; sanığın adli sicil kaydında yer alan tecilli ilamın adli sicilden silinme koşullarının oluşup oluşmadığı araştırılıp sonucuna göre hükümden önce, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK'nun 231. maddesi gereğince sanık hakkında “hükmün açıklanmasının geri bırakılması” kararı verilip verilmeyeceği hususunun tartışılmaması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına, 12.12.2013 gününde oybirliğiyle karar verildi.
