@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2013/32986 E. , 2013/39780 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Edremit İcra Hukuk Mahkemesi
+TARİHİ : 10/10/2013
+NUMARASI : 2013/149-2013/263
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 82. maddesinin 1.fıkrasının 12.bendi gereğince, borçlunun "haline münasip" evi haczedilemez. Bir meskenin borçlunun haline uygun olup olmadığı adı geçenin haciz anındaki sosyal durumuna ve borçlu ile ailesinin ihtiyaçlarına göre belirlenir. Buradaki "aile" terimi, geniş anlamda olup, borçlu ile birlikte aynı çatı altında yaşayan, bakmakla yükümlü olduğu kişileri kapsar. İcra mahkemesince, borçlunun sözü edilenlerle birlikte barınması için zorunlu olan haline münasip meskeni temin etmesi için gerekli bedel bilirkişilere tesbit ettirildikten sonra. haczedilen yerin kıymeti bundan fazla ise satılmasına karar verilmeli ve satış bedelinden yukarıda nitelikleri belirlenen mesken için gerekli olan miktar borçluya bırakılmalı, kalanı alacaklıya ödenmelidir. Bu kıstasları aşan nitelik ve evsaftaki yerlerle, makul ölçüleri geçen oda ve salonu kapsayan ve ikamet için zorunlu öğeleri içeren bir meskenin dışındaki yerler, maddede öngörülen amaca aykırıdır. Borçlunun görev ve sıfatı kendisinin yukarıda belirlenenden daha görkemli bir meskende ikamet etmesini gerektirmez.
+Somut olayda, meskeniyet iddiası nedeniyle haczedilmezlik şikayetinde bulunulan taşınmazın tamamı borçlu... adına kayıtlı olup, tapu kaydında Edremit ilçesi, ... Mahallesi, ... ada, ... nolu parselde kayıtlı mesken olduğu görülmektedir.
+Hükme esas alınan bilirkişi raporunda; taşınmazın değerinin 115.000 TL olduğu ve satılması halinde yeni alınabilecek davacının haline münasip evin 60.000 TL olacağı bildirilmiştir. Mahkemece İİK'nun 82/2. maddesi gereğince mahcuz taşınmazın borçlunun haline münasip evin değerinden aşağı olmamak üzere satışına karar verilip, bu meblağın borçluya verilmesine ve geriye kalan meblağın da alacaklıya ödenmesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12.12.2013 gününde oybirliğiyle karar verildi.
