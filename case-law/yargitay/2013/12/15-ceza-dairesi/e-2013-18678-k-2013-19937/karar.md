@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/18678 E. , 2013/19937 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, arkadaşları ile birlikte yemek yediği lokantada bulunan eski erkek arkadaşının attığı cep telefonu mesajlarına sinirlenerek, eski erkek arkadaşının aracı sanıp elindeki anahtar ile katılanın aracını çizmek suretiyle zarar verdiği somut olayda; sanığın TCK'nın 30/1 maddesinde düzenlenen hata hükümlerinden yararlanabilmesi için failin bilgisinin gerçeğe uyması halinde işlediği fiilin haksızlık teşkil etmemesi gerekmekte olup mala zarar verme suçunun maddi unsuru olan başkasının taşınır malına zarar verme eylemini gerçekleştirmeye elverişli icrai hareketi sergileyen sanığın katılan yerine eski erkek arkadaşının aracını çizmesi halinde de suçun oluşacağı ve bu suçun genel kast ile işlenebilmesi karşısında sanığın üzerine atılı suçu işlediğinin sabit olduğu gözetilip mahkûmiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş,katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 12.12.2013 tarihinde oybirliği ile karar verildi.
