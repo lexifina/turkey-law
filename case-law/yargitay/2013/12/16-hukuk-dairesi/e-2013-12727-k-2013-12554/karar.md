@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2013/12727 E. , 2013/12554 K.
+
+"İçtihat Metni"
+MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : 3402 SAYILI YASANIN 41. MADDESİ UYARINCA YAPILAN
+DÜZELTME İŞLEMİNİN İPTALİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... Müdürlüğü kararı ile tapu kaydının yüzölçümünde hesaplama hatası yapıldığı kabul edilerek 3402 sayılı ... Kanunu'nun 41. maddesi gereğince 144 parsel sayılı taşınmazın yüzölçümü düzeltilmiştir. Davacı ..., çekişmeli parselin yüzölçümünün hatalı şekilde düzeltildiği iddiasına dayanarak yapılan düzeltme işleminin iptali istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda süresinden sonra açılması nedeniyle davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Mahkemece, ... Müdürlüğünün düzeltme kararının davacı Hazineye 25.05.2012 tarihinde tebliğ edildiği, davanın ise 27.06.2012 tarihinde açıldığından bahisle 3402 sayılı ... Kanunu'nun 41. maddesinde öngörülen 30 günlük hak düşürücü sürenin geçtiği kabul edilmek suretiyle davanın reddine karar verilmiştir. 3402 sayılı Kanun'un 41. maddesinde düzeltme işlemine karşı tebliğden itibaren 30 günlük sürede Sulh Hukuk Mahkemesinde dava açılabileceği belirtilmiştir. Düzeltme kararının davacı Hazineye 25.05.2012 tarihinde tebliğ edildiğine göre sulh hukuk mahkemesinde davanın açılabileceği son gün 24.06.2012 tarihi olup, bu tarihin de pazar gününe denk gelmesi nedeniyle davanın açılabileceği son gün 25.06.2012 tarihidir. Davacı ... vekili tarafından ... Nöbetçi Sulh Hukuk Mahkemesi aracılığı ile 25.06.2012 tarihinde dava açılmıştır. Hal böyle olunca davanın süresinde açıldığının kabulü zorunludur. Davacı ... vekilince süresinde görevli mahkemede düzeltme işleminin iptali istemiyle dava açıldığına göre işin esasına girilerek karar verilmesi gerekirken hatalı değerlendirme sonucu yazılı şekilde hüküm kurulması isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinden görüldüğünden kabulü ile hükmün BOZULMASINA, 13.12.2013 gününde oybirliği ile karar verildi.
