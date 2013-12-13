@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2013/6017 E. , 2013/8048 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı kooperatif vekili avukat ...'in gelmiş diğer taraflardan gelen olmadığından onların yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+Davacılar vekili, davalı yüklenici kooperatif ile davacılar arasında imzalanan arsa payı karşılığı inşaat sözleşmesi gereğince, davalı yüklenici tarafın, diğer davalı ...'ya ait olan 3399 ada 1 numaralı parselde yaptığı binadan davacılara teslim etmesi gereken bağımsız bölümleri devretmediğini ileri sürerek, dava konusu bağımsız bölümlerin davalılar adına olan tapu kayıtlarının iptali ile davacılar adına tescilini talep ve dava etmiştir.
+Davalı kooperatif vekili, davacıların edimlerini yerine getirmediğini, arsayı zamanında boş olarak teslim etmediğini; davalı ... vekili ise, davacılarla hiçbir hukuki ilişkisinin olmadığını savunarak, davanın reddini istemişlerdir.
+Mahkemece, arsa sahipleri davacıların sözleşme konusu arsayı ayıptan ari olarak davalı yükleniciye teslim etmediği, davalıya gerekli işlemleri yapması için yetki vermediği ve böylece davacıların edimlerini yerine getirmediği gerekçesiyle, davanın reddine karar verilmiştir.
+Karar, davacılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere ve özellikle 03.04.2001 günlü arsa payı karşılığı inşaat sözleşmesinin, bilahare diğer paydaş arsa sahipleri ile imzalanan 15.02.2005 tarihli arsa payı karşılığı inşaat sözleşmesi ile geçerli hale gelmiş olması ve dava tarihi itibariyle, henüz, kararlaştırılan işin süresinin dolmamış olmasına göre, davacılar vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, 990,00 duruşma vekalet ücretinin davacılardan alınarak davalı kooperatife ödenmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 13.12.2013 tarihinde oybirliğiyle karar verildi.
