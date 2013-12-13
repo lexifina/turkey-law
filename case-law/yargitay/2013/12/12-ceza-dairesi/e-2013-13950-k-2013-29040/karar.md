@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/13950 E. , 2013/29040 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Sanıklar ..., ..., ... hakkında;2863 sayılı Kanunun 67/2, TCK'nın 62, 52, 53 maddelerigereğince mahkumiyet, Sanık ... hakkında; 2863 sayılı Kanunun 67/2,TCK'nın 62, 52, 53, 58/6 maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetine ilişkin hüküm, sanıklar müdafileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'ın daha önce sanık ...'dan teslim aldığı ve evinde sakladığı 9 adet kültür varlığını, sanık ...'e ait araçta sanıklar ...'e ve ...'a gösterdiği sırada kolluk kuvvetleri tarafından farkedildikleri, sanıkların şüpheli hareketler sergilemeleri üzerine kolluk kuvvetleri tarafından araçta arama yapıldığı ve dava konusu eserlerin ele geçirildiği, dosya kapsamında mevcut bağımsız bilirkişi raporunda, toplam 9 adet eserden 1 adedinin (madalyon) etnoğrafik nitelikte, 8 adedinin (3 adet sikke, 3 adet madalyon, 1 adet kılıç, 1 adet kolye ucu) ise tasnif ve tescile tabi, 2863 sayılı Kanun kapsamında korunması gerekli kültür varlıkları olduklarının belirlendiği, sanık ...'in aşamalarda değişmeyen savunmasında, eserleri kendisine sanık ...'in verdiğini, 1,5 aydır evinde sakladığını, sanık ...'in, dayısı olan sanık ...'a göstermek istediğini, araba içerisinde eserleri gösterdiği sırada kolluk kuvvetleri tarafından yakalandıklarını beyan ettiği anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafinin sanığın atılı suçu işlemediğine ilişkin, diğer sanıklar müdafinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 13/12/2013 tarihinde oybirliğiyle karar verildi.
