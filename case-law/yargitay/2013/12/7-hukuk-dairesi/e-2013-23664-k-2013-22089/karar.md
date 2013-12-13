@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2013/23664 E. , 2013/22089 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün DÜZELTİLEREK ONANMASINA ilişkin olarak daireden verilen 07.05.2013 gün ve 2012/3406-2013/8306 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı Hazine tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Mahkemenin 03.09.2013 tarih 2006/7, 2009/27 E-K. sayılı ek kararı ile süre yönünden davacı Hazine'nin karar düzeltme isteminin reddine karar verilmiş ise de; davacı Hazine'nin isteminin Dairemizce verilen düzelterek onama ilamına yönelik olduğu, bu hali ile mahkemece mahallinde yapılabilecek bir işlem olmadığı ve karar düzeltme isteminin süresi içinde yapılıp yapılmadığının takdirinin düzeltilmesi istenilen kararı veren Daireye ait olduğu gözetilerek karar düzeltme istemi üzerine mahkemece işlem yapılmaksızın dosyanın ilgili Daireye gönderilmesi gerekirken ek karar ile davacı Hazine'nin karar düzeltme isteminin süre yönünden reddine karar verilmesi isabetsiz olduğundan mahkemenin 03.09.2013 tarih 2006/7, 2009/27 E-K. sayılı ek kararı ORTADAN KALDIRILARAK yapılan karar düzeltme incelemesinde;
+Karar düzeltme yoluna başvurma süresi l5 gündür. Karar düzeltme isteyen davacı Hazine'ye ilamın tebliğ edildiği 06.08.2013 günü ile karar düzeltme dilekçesinin mahkemeye verildiği 03.09.2013 günü arasında yasada öngörülen l5 günlük süre geçmiştir. Ayrıca 3402 Sayılı Kadastro Kanununun 29/son maddesine göre Kadastro Mahkemeleri adli tatile tabi değildir. Bu nedenle davacı Hazine'nin karar düzeltme isteminin süre yönünden REDDİNE, 13.12.2013 gününde oybirliğiyle karar verildi.
+
+HK
