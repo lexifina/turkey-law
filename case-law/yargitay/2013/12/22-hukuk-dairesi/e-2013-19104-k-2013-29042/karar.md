@@ -1,0 +1,23 @@
+(Kapatılan)22. Hukuk Dairesi 2013/19104 E. , 2013/29042 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, davacının gemi adamı olduğunu, davalı işverenin müvekkilini ve diğer gemi adamlarını çalıştırdığı gemilerini 19.08.2008 tarihinde milli sicilden sildirip "Türk Uluslararası Gemi Sicili" ne kayıt ettirdiğini, Türk Uluslararası Gemi Sicili Kanunu’nun 12. maddesi ile Yönetmeliğin 26. maddesi gereğince müvekkiline ödenen ücretlerin (geniş anlamda) gelir vergisi ve fonlardan muaf olduğunu, davalı işverenin Eylül/2008 tarihinden itibaren müvekkilinin almış olduğu ücreti tek taraflı ve hukuksuz olarak düşürdüğünü ve eksik ücret ödemelerine bu şekilde dava tarihine kadar devam ettiğini, 854 sayılı Deniz İş Kanunu’nun 48. maddesine göre gemi adamının ücret ve sair haklarının daha ... hadlere düşürülemeyeceğini, hukuksuz uygulamalar sebebiyle müvekkilinin geniş anlamda ücret cinsinden kazançlarının davalı işveren tarafından 01.09.2008 tarihinden itibaren eksik ödendiğini, bu kazançların içinde normal ücret, ikramiye, fazla mesai ücreti, hafta tatili ücreti, gece çalışma mesai ücreti, resmi tatil ücreti ve diğer işçilik haklarının da mevcut olduğunu, bu eksik ödemelerin bordrolardan belli olduğunu, tüm bu hakların geniş anlamda ücret olduğunu ifade ederek fark ücret alacaklarının faiziyle birlikte hüküm altına alınmasını talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, öncelikle zamanaşımı itirazında bulunduklarını, sonra müvekkiline ait gemilerin Uluslararası Gemi Siciline kayıt olduğu tarihin 19.08.2008 tarihi olduğunu, bu tarihten önceki dönemlerde davacının Türk Uluslararası Gemi Sicili’ne kayıtlı gemilerde gemi adamı olarak çalıştığından bahsedilemeyeceğini, Eylül/2008'den sonraki dönemlerde ise davacının ücretinden gelir vergisi ve fon kesintisi yapılmadığını, davacıya bu güne kadarki tüm hak ve alacaklarının eksiksiz olarak ödendiğini, davacının çalışma süresi içerisinde kendisine ödenen ücret ve diğer haklar için ihtirazı kayıt ileri sürmediğini savunarak davanın reddine karar verilmesini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davacının ücretinin düşürüldüğü, bu sebeple fark ücret ve ücretin esas olduğu diğer hakları olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+Gerekçe:
+Taraflar arasındaki uyuşmazlık davacının ücretinin hukuka aykırı biçimde düşürülüp düşürülmediği ve buna bağlı olarak davacının ücret farkından kaynaklı ücret cinsinden fark alacakları olup olmadığı noktasında toplanmaktadır.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 266. maddesinde, “Mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir. Hâkimlik mesleğinin gerektirdiği genel ve hukuki bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamaz” denilmiştir. Bilirkişi uyuşmazlığın çözümü noktasında belirli bir konuda uzmanlığı olan kişidir. Bu uzmanlık ise hakimlik mesleğinin gerektirdiği genel ve hukuki bilgiyle çözülemeyecek konulara ilişkindir.
+Somut olayda hükme esas alınan raporu hazırlayan bilirkişinin mahkeme yazı işleri müdürü olduğu görülmektedir. Bilirkişinin uyuşmazlığın çözümü ile ilgili herhangi bir uzmanlığı bulunmamaktadır. Bu sebeple hesap işlerinde uzman bir ya da daha fazla bilirkişiden rapor alınarak sonuca gidilmesi gerekmektedir. Bu esaslara aykırı olarak hükme esas alınamayacak bilirkişi raporuna dayanılarak yazılı şekilde karar verilmesi hatalıdır.
+Sonuç:
+Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, bozma sebebine göre sair temyizlerin bu aşamada incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 13.12.2013 tarihinde oybirliğiyle karar verildi.
