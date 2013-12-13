@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/11165 E. , 2013/12528 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacılar, Malıköy Köyü çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmazın bir bölümü hakkında irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın fen bilirkişi raporunda (A) harfi ile gösterilen 11.359,89 metrekare yüzölçümlü taşınmazın davacılar adına eşit hisselerde tapuya tesciline karar verilmiş; hüküm, Hazine vekili tarafından temyiz edilmiştir.
+Dava, TMK'nın 713/1, 3402 sayılı Kadastro Kanunu'nın 14 ve 17. maddelerine dayalı tescil isteğine ilişkindir. TMK'nın 713. maddesinin 3. fıkrası hükmüne göre; tescil davasının Hazinenin yanında ilgili kamu tüzel kişilerine karşı açılması gerekir. Dava konusu taşınmazın batısında devlet demiryolunun bulunduğu yapılan keşif sonucu anlaşıldığı halde Devlet Demiryolları Genel Müdürlüğü davada yer almamıştır. Taraf teşkili kamu düzeni ile ilgili olup mahkemece kendiliğinden gözetilmelidir. Taraf teşkili sağlanmadan işin esasına girilerek karar verilmesi isabetsiz olup, temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenlerine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, 13.12.2013 gününde oybirliği ile karar verildi.
