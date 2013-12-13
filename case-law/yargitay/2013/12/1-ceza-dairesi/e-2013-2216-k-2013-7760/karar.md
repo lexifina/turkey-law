@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2013/2216 E. , 2013/7760 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+SUÇ : Kasten öldürmeye teşebbüs, tehdit, 6136 sayılı Yasaya muhalefet
+HÜKÜM : 5237 sayılı TCK (81, 35, 62, 53), (106/2-a, 43/1, 29, 62, 53), (6136 sayılı Yasanın 13/1, TCK.nun 62, 52/2, 53, 54), 63 maddeleri uyarınca; (9 yıl 2 ay hapis), (1 yıl 6 ay 22 gün hapis), (10 ay hapis ve 500.00 TL adli para cezası) cezalandırılmasına
+TÜRK MİLLETİ ADINA
+1-a) Sanık ...’ın kasten öldürme suçuna teşebbüs, silahla tehdit ve 6136 sayılı Yasaya muhalefet suçları yönünden verilen mahkumiyet hükmünün temyiz incelemesinde; dosya içeriğinden, mağdurlardan kaynaklanan ve haksız tahrik oluşturan eylem yada söz olmadığı anlaşılmasına rağmen sanık hakkında mağdurlara karşı silahla tehdit suçundan hüküm kurulurken haksız tahrik hükümlerinin uygulanmak suretiyle eksik ceza tayini,
+b) Sanığın olay tarihinde mağdur ...’a tabanca ile ateş ederek batın bölgesinden kalın bağırsağını yaralayarak ve ayağında kırık oluşturarak hayati tehlike geçirecek şekilde yaralayıp öldürmeye teşebbüs ettiği olayda; 9 ile 15 yıl arasında hapis cezası öngören TCK'nın 35. maddesinin uygulanması sırasında zararın ve tehlikenin ağırlığı dikkate alınarak makul bir ceza tayini yerine 11 yıl hapis cezası verilmek suretiyle eksik ceza tayini,
+Aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanığın mağdur ...'ı kasten öldürme suçuna teşebbüs, silahla tehdit ve 6136 sayılı Yasaya muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve silahla tehdit suçu yönünden eleştiri nedeni saklı kalmak kaydı ile tahrike ilişen cezayı azaltıcı sebeblerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin eksik incelemeye, suç vasfına, tehdit suçu açısından sübuta, TCK'nın 25. maddesinin ve lehe hükümlerin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 13.12.2013 gününde oybirliği ile karar verildi.
