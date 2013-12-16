@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/22037 E. , 2013/19142 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : CMK'nun 223/7. maddesine göre davanın reddi
+
+İzmir Cumhuriyet Başsavcılığının 07.09.2009 tarih ve 2009/40530 Esas sayılı iddianamesi ile sanık hakkında Stat Petrol Ürünleri Akaryakıt San. ve Tic. Ltd. Şti. isimli oto gaz satışı yapılan işletmenin işyeri açma ve çalıştırma ruhsatının olmaması nedeniyle şikayetçi İzmir Büyükşehir Belediyesi görevlileri tarafından 31.03.2009 tarihinde mühürlenmesine rağmen 16.04.2009 tarihinde mührü bozup faaliyetine devam ettiğinden bahisle kamu davası açıldığı, mahkemenin red kararına esas aldığı İzmir 14. Asliye Ceza Mahkemesinin 2009/644 Esas sayılı dosyasında ise sanık hakkında, aynı işyerinde LPG satış lisansı bulunmadan satış yaptığı gerekçesiyle Enerji Piyasası Düzenleme Kurumu görevlilerince mühürlenmesine rağmen 07/04/2009, 08/04/2009, 09/04/2009, 15/04/2009 ve 21/05/2009 tarihlerinde mühürleri bozarak lisanssız şekilde satışa devam ettiği gerekçesiyle dava açıldığı anlaşılmakla, aynı işyerine ilişkin açılan her iki davanın mühürlemeyi yapan kurum ve mühürleme gerekçelerinin farklı olması nedeniyle mükerrer olmadığı ve yargılamaya devamla sanık hakkında bir karar verilmesi gerektiği gözetilmeden yazılı şekilde davanın reddine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 16.12.2013 gününde oybirliğiyle karar verildi.
