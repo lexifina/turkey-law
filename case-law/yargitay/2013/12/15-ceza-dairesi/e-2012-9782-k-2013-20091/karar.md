@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/9782 E. , 2013/20091 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Bedelsiz kalan senedi kullanmak
+HÜKÜM : Beraat
+Dosya incelenerek gereği düşünüldü;
+Bedelsiz senedi kullanma suçunun oluşabilmesi için; sanığın elinde borçlusunca bedelinin tamamı yada kısmen ödenmiş bir senet olmalı ve bunu kısmen veya tamamen ödenmemiş gibi tahsile sokması veya bir başkasına devretmesi gerekmektedir. Borcun bir bölümü ödenmiş ve geri kalan miktar için elinde tuttuğu senedi, tümü veya kalandan fazla miktarı için kullanan sanığın fiili de bedelsiz senedi kullanma suçunu oluşturacaktır.
+Katılanın, aralarındaki alışverişten dolayı sanığa vermiş olduğu suça konu 31.11.2008 tarih ve 5.000 TL bedelli, Z3766622 no'lu çekin karşılığı olan 5.000 TL paranın 1.900 TL'sini katılanın elden ödediği ve bu duruma ilişkin birlikte tutanak tuttukları, sanığın buna rağmen söz konusu çeki kendi borcuna karşılık olarak ... Tekstil İşletmeleri isimli firmaya verdiği, bu firmanın da katılan hakkında aynı çek ile ilgili 5.000 TL üzerinden Bakırköy 6. İcra Dairesinin 2009/7728 Esas sayılı dosyası ile icra takibi başlattığı böylelikle sanığın üzerine atılı suçu işlediğinin iddia edildiği olayda; katılanın ibraz etmiş olduğu tutanakta ödemenin Z5766622 no'lu çeke ilişkin olduğuna dair açıklama bulunduğu anlaşıldığından, tutanaktaki numaranın sehven farklı yazılmış olabileceği nazara alınarak gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından Z5766622 seri numaralı çekin kime ait hesaptan kim tarafından keşide edildiğinin, katılan tarafından sanığa verilip verilmediğinin, çekin yasal hamilinin kim olduğunun belirlenmesinden sonra toplanan tüm delilere göre sanığın hukuki durumunun tayin ve takdirinin gerektiği gözetilmeden eksik incelemeyle yazılı şekilde hüküm kurulması,
+
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 16.12.2013 gününde oybirliğiyle karar verildi.
