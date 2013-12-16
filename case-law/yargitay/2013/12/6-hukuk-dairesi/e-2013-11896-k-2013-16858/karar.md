@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/11896 E. , 2013/16858 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali, tescil ve önalım
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tapu iptali, tescil ve önalım davasına dair karar Dairemizin 28.05.2013 gün ve 2012/17131-2013/9330 sayılı ilamı ile onanmasına karar verilmesi üzerine bu defa davacı tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı vekili, ... ada ... parsel sayılı taşınmazda hisse sahibi olduğunu ,paydaş ...'nın payını davalıya 140.000,00 TL bedelle sattığını satış bedelinin fahiş olduğunu belirterek davalı hissesine düşen tapu kaydının iptali ile davacı adına tesciline karar verilmesini istemiştir. Mahkemece, davanın kabulü ile depo edilen 144.620,00 TL'nın davalıya ödenmesine karar verilmiş, karar dairemizce onanmıştır.
+1- Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan karar düzeltme istemi yerinde değildir.
+2-Davacı vekilinin harca ilişkin karar düzeltme isteğine gelince; Mahkemece davanın kabulüne karar verildiğine göre alınması gereken harçtan, davacı tarafça yatırılan harcın mahsubu ile bakiye harcın davalıdan alınarak hazineye gelir kaydına karar verilmesi gerekirken, bakiye harcın davacıdan alınarak hazineye gelir kaydına karar verilmesinin doğru olmadığı bu defa ki incelemede anlaşıldığından, davacı vekilinin karar düzeltme isteğinin kabulü ile mahkemenin harca yönelik kararının bozulması gerekmiştir.
+SONUÇ : Davalının karar düzeltme talebinin, yukarıda 2 no'lu bentte açıklanan nedenlerle kabulü ile Dairemizin 28.05.2013 gün ve 2012/17131 Esas, 2013/9330 Karar sayılı onama kararının kaldırılmasına mahkemenin 04.05.2012 tarih 2010/17 E.-2012/318 sayılı kararının BOZULMASINA, istek halinde peşin alınan temyiz harcı ve karar düzeltme harcının temyiz ve karar düzeltme isteyene iadesine, 16.12.2013 tarihinde oybirliğiyle karar verildi.
