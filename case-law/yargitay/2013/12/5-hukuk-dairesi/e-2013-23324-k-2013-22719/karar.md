@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2013/23324 E. , 2013/22719 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemisi yaptırılmıştır. Alınan rapor geçersizdir. Şöyleki;
+...)Dava konusu taşınmaz ile somut emsal olarak incelenen taşınmazların Arsa m2 rayiç bedeli Takdir Komisyonu tarafından belirlenen emlak vergisine esas olan m2 değerlerinin karşılaştırılmasında dava konusu taşınmaz emsal taşınmazdan daha değerli olduğu halde vergi değerlerine ters düşecek şekilde emsal taşınmazın dava konusu taşınmazdan daha değerli olduğunu kabul eden, bu nedenle inandırıcı ve somut gerekçelere dayandırılmayan rapora göre hüküm kurulması doğru değildir.
+Bu durumda; taraflara dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yözüölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi, dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, yeniden oluşturulacak bilirkişi kurulu ile mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi, doğru olmadığı gibi,
+...)....06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın .... maddesi ile 2942 sayılı Kamulaştırma Kanununun geçici .... maddesinde yapılan değişiklik ile "kamulaştırmasız el atmadan kaynaklanan tazminat davalarında mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespit davalarında öngörülen şekilde maktu olarak belirlenir. ''hükmü getirilmiş olup, harç ve vekalet ücretinin maktu olarak hüküm altına alınması gerektiğinden,
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, ........2013 gününde oybirliğiyle karar verildi.
