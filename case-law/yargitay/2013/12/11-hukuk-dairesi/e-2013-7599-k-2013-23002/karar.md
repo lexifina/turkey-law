@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/7599 E. , 2013/23002 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 6. Asliye Ticaret Mahkemesi’nce verilen 22.11.2012 tarih ve 2010/502-2012/271 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı bankada bulunan hesabından rızası ve bilgisi dışında 28.09.2009 tarihinde 17.750,00 TL'nin Denizbank Esenler Şubesine ... isimli kişinin cari hesabına EFT yapıldığını ileri sürerek, 17.750,00 TL'nin davalı bankadan tahsilini talep ve dava etmiştir.
+Davalı vekili, müvekkili bankaya husumet yöneltilemeyeceğini, davacı tarafın kullanıcı bilgilerinin ele geçirilmesinde bankanın kusurunun bulunmadığı gibi davacının gerekli önlemleri almadığını, kusurun ilgili GSM operatöründe olduğunu, müvekkili bankanın herhangi bir kusuru yada kusursuz sorumluluğunun bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, 28.09.2009 günü davacının interaktif hesabına girilerek 17.750,00 TL'nin ... adına Denizbank Esenler Şubesine EFT edildiği, usulsüz işlemle çekilen paraların aslında doğrudan doğruya bankanın zararı niteliğinde olup, mevduat sahibinin bankaya karşı alacağı aynen devam ettiği, dava konusu olayda davacıya yükletilebilecek bir kusur tespit edilemediği gerekçesiyle, davanın kısmen kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 941,00 TL temyiz ilam harcının temyiz edenden alınmasına, 16.12.2013 tarihinde oybirliğiyle karar verildi.
