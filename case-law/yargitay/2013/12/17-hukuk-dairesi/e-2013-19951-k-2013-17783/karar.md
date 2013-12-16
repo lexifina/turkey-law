@@ -1,0 +1,9 @@
+(Kapatılan)17. Hukuk Dairesi 2013/19951 E. , 2013/17783 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+-K A R A R-
+
+Dosya içeriğine göre dava, iş kazasından kaynaklanan istemine ilişkindir.
+Başkanlar Kurulu Kararı ve Yargıtay Yasasının 14. maddesine göre temyiz inceleme görevi Yüksek Yargıtay 21.Hukuk Dairesine aittir.
+Bu nedenlerle dosyanın anılan Daire Başkanlığına GÖNDERİLMESİNE 16.12.2013 tarihinde oybirliğiyle karar verildi.
