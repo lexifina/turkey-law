@@ -1,0 +1,10 @@
+(Kapatılan)17. Hukuk Dairesi 2013/19035 E. , 2013/17679 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalıya ait aracın müvekkili şirkete kasko sigortalı araçta hasara neden olduğunu ve hasar bedelinin davacı tarafından ödendiğini, alacağın rücuen tahsili için davalı aleyhine ... 3.İcra Müdürlüğünün 2010/19158 sayılı dosyasından yapılan icra takibine itiraz nedeniyle takibin durduğunu ileri sürerek, 2.360,00 TL. alacak üzerinden yapılan takibe vaki itirazın iptaline, takibin devamına ve icra inkar tazminatına karar verilmesini talep etmiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, 2.040,00 TL. asıl alacak yönünden davanın kısmen kabulüne, fazla istemin reddine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalının yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 104,50 TL kalan onama harcının temyiz eden davalıdan alınmasına 16.12.2013 gününde oybirliğiyle karar verildi.
