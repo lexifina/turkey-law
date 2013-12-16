@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2011/15614 E. , 2013/25259 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi (Kapatılan Kadıköy 1. Ağır Ceza Mahkemesi)
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye ve Hakimler Kurulunun takdirine göre, sanıklar ..., ... ve ... savunmanlarının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün istem gibi ONANMASINA, 16.12.2013 tarihinde oybirliğiyle karar verildi.
