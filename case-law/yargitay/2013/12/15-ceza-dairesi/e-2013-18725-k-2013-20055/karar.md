@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/18725 E. , 2013/20055 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda, sanık ve katılanın ayrı evlerde oturan kardeş olup, babalarından miras kalan hissedar oldukları eski evin sanık tarafından katılanın bilgi ve rızası olamadan yıkılmak suretiyle zarar verildiği iddiasıyla açılan davada, suç unsurlarının oluşmaması nedeniyle sanığın atılı suçtan beraatine dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Diğer temyiz itirazları yerinde görülmemiştir, ancak.
+Sanık hakkında suç kastı bulunmadığından beraat kararı verildiği kabul edilmiş olduğu halde hüküm kısmında CMK’nın 223/2 maddesinin ‘c’ bendi ile karar vermek gerekirken ayrıca aynı maddenin ‘a’ ve ‘e’ bentlerinin de beraat karının gerekçesi olarak gösterilmesi suretiyle çelişki yaratılması, usul ve kanuna aykırı bulunduğundan hükmün, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu durum aynı kanunun 322. maddesi gereğince yeniden yargılamayı gerektirmediğinden hükümde yer alan CMK’nın 223/2 a, e ibarelerinin hüküm fıkrasından çıkartılması suretiyle diğer yönleri usul ve yasaya uygun hükmün DÜZELTİLEREK ONANMASINA, 16/12/2013 tarihinde oy birliğiyle karar verildi.
