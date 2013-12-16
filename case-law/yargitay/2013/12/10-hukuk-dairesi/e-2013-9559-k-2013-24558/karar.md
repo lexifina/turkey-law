@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2013/9559 E. , 2013/24558 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :2011/442-2013/110
+
+Dava, prime esas kazancın tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kabulü ile davacının çalıştığı döneme ilişkin prime esas kazancının brüt asgari ücretin 3,30 katı olduğunun tespitine karar verilmiştir.
+Hükmün, davalılardan Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın niteliği gereği, çalışma olgusunun her türlü delille ispatlanabilmesine karşılık ücretin ispatında bu denli bir serbestlik söz konusu değildir. Çalışma olgusunun her türlü delille kanıtlanması olanağı bulunmakla birlikte; Hukuk Genel Kurulu’nun 2005/21-409 E., 2005/413 K. sayılı kararında da belirtildiği üzere, Hukuk Muhakemeleri Kanunu’nun 288. maddesindeki yazılı sınırları aşan ücret alma iddialarının yazılı delille kanıtlanması zorunluluğu bulunmaktadır.
+Ücret miktarı HMK’nun Geçici 1. maddesinin ikinci fıkrası delaletiyle HUMK 288. maddesinde belirtilen sınırları aşıyorsa, tespiti gereken gerçek ücretin; hukuksal geçerliliğe haiz olarak düzenlenmiş bulunmaları kaydıyla, işçinin imzasının bulunduğu aylık ücreti gösteren para makbuzları, banka kayıtları, ticari defter kayıtları, ücret bordroları gibi belgelerle ispatı mümkündür.
+Yazılı delille ispat sınırın altında kalan miktar için, yine, HMK’nun Geçici 1. maddesinin ikinci fıkrası delaletiyle HUMK’nun 289. maddesi gereğince tanık dinletilebilir. Tespiti istenen miktar sınırı aşıyor olsa bile varlığı iddia edilen çalışmanın öncesine ve sonrasına ait yazılı delil başlangıcı sayılabilecek belgeler bulunuyorsa tanık dinletilmesi mümkündür.
+506 sayılı Kanunun 78. maddesinde prime esas günlük kazançların alt ve üst sınırlarının ne olacağı gösterilmiştir. Günlük kazancın alt sınırı HUMK’nun 288. maddesinde belirtilen sınırı aşıyorsa ücretin yazılı delille saptanması gereğinin pratikte bir önemi kalmayacaktır. Zira 506 sayılı Kanunun 78. maddesine göre, “....günlük kazançları alt sınırın altında olan sigortalılar ile ücretsiz çalışan sigortalıların günlük kazançları alt sınır üzerinden hesaplanır”. Ücretin alt sınırla tespit edilen miktardan fazla olması halinde ise günlük kazancın hesaplanmasında asgari ücret esas alınır.
+Somut olayda; davacı,15.12.2000 tarihinden 13.01.2009 tarihine kadar davalı işyerinde pideci olarak çalıştığını, 2008 yılında net 1,575 TL ücret aldığını beyanla, prime esas gerçek ücretinin tespitini istemiştir.Mahkemece, davacının, fesih tarihindeki aylık brüt ücretinin,fesih tarihindeki brüt asgari ücretin 3.30 katı olduğunun kabulü ile çalıştığı döneme ilişkin prime esas kazancının, brüt asgari ücretin 3,30 katı olduğunun tespitine karar verilmiş ise de; mahkeme kararı, eksik araştırma ve incelemeye dayalıdır.
+Mahkemece,prime esas kazanç tutarına yönelik, yukarıdaki esaslar dahilinde deliller celp edilip, değerlendirildikten sonra, sonucuna göre karar verilmesi gerekirken, eksik araştırma sonucu, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalılardan Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 16.12.2013 günü oybirliğiyle karar verildi.
