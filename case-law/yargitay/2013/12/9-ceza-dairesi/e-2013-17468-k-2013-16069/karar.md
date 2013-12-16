@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2013/17468 E. , 2013/16069 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Suç delillerini yok etme, gizleme veya değiştirme
+Hüküm : 1- TCK'nın 281/1, 62, 52/2. maddeleri uyarınca mahkumiyet
+2- Temyiz isteminin reddine
+
+Dosya incelenerek gereği düşünüldü:
+CMK'nın 42/1. maddesi hükmü karşısında eski hale getirme talebi üzerine karar verme yetkisi bu talep ile ilgili sonradan temyiz itirazı da yapılmış olduğundan Dairemize ait olup yerel mahkemece verilen 05.12.2011 tarihli kararın hukuken geçersiz ve yok hükümde olduğu belirlenerek yapılan incelemede;
+Sanığın eski hale getirme istemi yerinde görülmeyip usulüne uygun tebligata rağmen 1412 sayılı CMUK'nın 310. maddesinde öngörülen süreden sonra olan temyiz talebinin anılan Kanunun 317. maddesi gereğince REDDİNE, 16.12.2013 tarihinde oybirliğiyle karar verildi.
