@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2013/9685 E. , 2013/24561 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No : 2008/133-2013/167
+
+Davacı, davalıya ait restoranda 01.05.1989-03.03.2004 tarihleri arasında çalıştığının tespitine karar verilmesini istemiştir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili ve davalı ... tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava 5510 sayılı Kanun’un geçici 7/1’inci maddesi uyarınca uygulama alanı bulan, mülga 506 sayılı Kanun’un 79/10 hükmü uyarınca açılmış hizmet tespiti davasıdır. Bu tür sigortalı hizmetlerin tespitine ilişkin davalar, kamu düzenine ilişkindir. Bu nedenle özel bir duyarlılıkla ve özenle yürütülmesi zorunludur. Bu çerçevede hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyerek, gerekli araştırmaların re'sen yapılması ve kanıtların toplanması gerektiği göz önünde bulundurulmalıdır.
+Somut olayda, mahkemece, işçi alacakları dosyasının kabul edilmesi nedeni ile aleyhe açılan davada güçlü delil olduğu kabulü ile yazılı şekilde karar verilmiş ise de; yapılan araştırma ve inceleme hüküm kurmaya yeterli ve elverişli değildir. Zira dinlenen davacı bordro tanığı Selami Çiftçi'nin aynı davalı aleyhine açtığı derdest işçi alacakları dosyası bulunmakta olup,dinlenen diğer davacı tanıklarının işyerindeki kayden çalışmaları, talep edilen tüm dönemi kapsamadığından beyanları davayı aydınlatmaya yeterli ve elverişli de değildir. Şu halde, re'sen araştırma ilkesi doğrultusunda; Mahkemece, davalı Kuruma verilmiş, dosya içinde mevcut dönem bordrolarında kayden çalışması görünen ve uyuşmazlığa konu dönemin tamamını kapsar şekilde çalışması bulunan diğer bordro tanıkları re’sen belirlenerek beyanlarına başvurulmalı; talep edilen döneme ilişkin bodro tanıklarına ulaşılamadığı takdirde sigortalı ile birlikte çalışan kişiler ile aynı çevrede işyeri olan işveren, ya da, bu işverenlerin çalıştırdığı kişiler re’sen saptanarak bilgi ve görgülerine başvurulmalı,
+sigortalının kayıtlarda görünmeyen çalışmalarının hangi nedenlerle kayıtlara geçmediği ya da bildirim dışı kaldığı hususu yeterince araştırılmalı; çalışmanın varlığı, tam zamanlı olup olmadığı işyerinin niteliği ve kapsamı gözetilerek belirlenmeli, toplanan tüm kanıtlar birlikte değerlendirildikten sonra elde edilecek sonuca göre bir karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular göz ardı edilerek, eksik araştırma ve inceleme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum vekili ve davalı ...'un bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalı ...'a iadesine, 16.12.2013 gününde oybirliğiyle karar verildi.
