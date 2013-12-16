@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2013/21193 E. , 2013/22278 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 163 ada 6, 159 ada 5, 181 ada 2, 169 ada 1, 169 ada 6, 166 ada 1, 164 ada 4, 165 ada 8 parsel sayılı taşınmazlar miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı...mirasçıları ..., ..... ..., ...... ..., ..., ...ve ...adlarına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka dayanarak dava konusu taşınmazların babası ...mirasçıları adına tapuya tescili istemi ile dava açmıştır. Mahkemece davanın reddine, taşınmazların tespit gibi tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava konusu taşınmazların tarafların ortak miras bırakanları ...a ait olduğu, sağlığında oğlu...a bağışlayarak zilyetliğini devrettiği,...mirasçıları yararına 3402 Sayılı Kadastro Kanunu'nun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve kararda gösterilen diğer gerekçelere göre davacı ...'ın temyiz itirazları yerinde görülmediğinden reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 16.12.2013 gününde oybirliğiyle karar verildi.
