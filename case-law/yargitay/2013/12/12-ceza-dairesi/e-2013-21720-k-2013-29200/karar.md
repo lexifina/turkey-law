@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/21720 E. , 2013/29200 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK' nın 89/4, 50, 52. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın aracı olay mahalli ışık kontrollü kavşağa kırmızı ışık ihlali yaparak girmesi sonucu sağ tarafından kavşağa giren katılan ... idaresindeki ... ile çarpışarak katılan ... ile aracında yolcu olarak bulunan katılan ...'nün yaralanmalarına neden olduğu olayda bilinçli taksir koşullarının oluştuğunun gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen kısa süreli 6 ay hapis cezasının adli para cezasına çevrilmesi sırasında adli para cezasının belirlenmesine esas tam gün sayısının belirtilmemesi ve bir gün karşılığı adli para cezasının belirlenmesine yasal dayanak oluşturan TCK'nın 52/2. maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının adli para cezasına çevrimeye ilişkin 3. paragrafının hükümden çıkarılarak yerine “Sanığa verilen ceza miktarı ve sanığın kişiliği, ekonomik ve sosyal durumu gözönüne alınarak TCK'nın 50/1-a maddesi gereğince kısa süreli hürriyeti bağlayıcı cezanın adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 180 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince bir gün karşılığı adli para cezasının takdiren 30 TL olarak hesabıyla 5.400 TL adli para cezası ile cezalandırılmasına" ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 16/12/2013 tarihinde oybirliğiyle karar verildi.
