@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2013/10197 E. , 2013/12659 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Teknik bilirkişi raporunda belirtilen Çiriş Köyü 39 ve 40 parsel sayılı taşınmazlarla taşınmazların kadastro tutanaklarının tasdikli suretleri ile kadastro tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler bu hususta düzenlenecek dosya inceleme tutanağının, hükmen kesinleşenlere ait mahkeme kararları ile Yargıtay ilamlarının tasdikli örneklerinin yine taşınmazlarla ilgili olarak 3402 sayılı Yasa'ya 5831 sayılı Yasa'nın 8. maddesi ile eklenen Ek-4. madde kapsamında kullanım kadastrosu tutanağı veya güncelleme listesi düzenlenip düzenlenmediği ilgili merciden sorularak, kullanım kadastrosu yapılmış ise ilgili kadastro tutanak ve tapu kayıt örneklerinin veya güncelleme listesi düzenlenmişse güncelleme listeleri ile güncelleme askı ilan tutanak örneklerinin getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 16.12.2013 gününde oybirliğiyle karar verildi.
