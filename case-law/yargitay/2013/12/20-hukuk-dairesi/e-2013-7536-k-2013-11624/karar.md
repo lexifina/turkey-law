@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2013/7536 E. , 2013/11624 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında, ... Köyü, 111 ada 8 ile 22 ve 124 ada 4 parsel sayılı 1301.27 m2, 5725.51 m2 ve 1647.27 m2 yüzölçümündeki taşınmazlar, tarla niteliği ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir.
+Davacı ... Yönetimi, taşınmazların bir kısmının orman sayılan yerlerden olduğu iddiasıyla ayrı ayrı dava açmıştır.
+Mahkemece dava dosyaları birleştirilerek davanın reddine, taşınmazların tesbit gibi tesciline karar verilmiş, hükmün davacı ... Yönetimi tarafından temyiz edilmesi üzerine, Yargıtay 20. Hukuk Dairesinin 2012/47-3059 sayılı bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; “Mahkemece, en eski tarihli 1950'li yıllara ait ve yeni tarihli 1980-1990'lı yıllara ait memleket haritaları ile bu memleket haritalarının yapımına esas alınan hava fotoğrafları ve varsa amenajman planları ilgili yerlerden getirtilip, önceki bilirkişiler dışında halen Çevre ve Orman Bakanlığı (Orman ve Su İşleri Bakanlığı) ve bağlı birimlerinde görev yapmayan bu konuda uzman orman yüksek mühendisleri arasından seçilecek üç mühendis ve bir fen elemanı aracılığıyla yeniden yapılacak inceleme ve keşifte, çekişmeli taşınmazlar ile birlikte çevre araziye de uygulanmak suretiyle taşınmazın öncesinin bu belgelerde ne şekilde nitelendirildiği belirlenmesi; toprak yapısı, bitki örtüsü ve çevresi incelenmesi; orman kadastrosu kesinleşmediğine göre, fen ve uzman orman bilirkişiler eliyle yerine uygulanacak kesinleşmemiş tahdit haritası ile irtibatlı, taşınmazların konumunu gösteren orijinal-renkli (renkli fotokopi) memleket haritasının ölçeği kadastro paftası ölçeğine, yine kadastro paftası ölçeği de memleket haritası ölçeğine çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de içine alacak şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte haritalar üzerinde gösterecekleri yalnız büro incelemesine değil, uygulamaya ve araştırmaya dayalı, bilirkişilerin onayını taşıyan krokili bilimsel verileri bulunan yeterli rapor alınması, bundan sonra toplanan delillerin tümü birlikte değerlendirilerek sonucuna göre bir karar verilmesi” gereğine değinilmiştir.
+Mahkemece bozmaya uyulduktan sonra davanın reddi ile dava konusu taşınmazın tesbit gibi tesciline karar verilmiş, hüküm Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde 5304 sayılı Kanun ile ile değişik 3402 sayılı Kanunun 4. maddesi uyarınca orman kadastrosu yapılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine 16/12/2013 gününde oy birliği ile karar verildi.
