@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/651 E. , 2013/29166 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/2-3, 62, 50/1-a, 52/2-4. maddelerigereğincemahkumiyet.
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yönetimindeki aracı ile karıştığı, yaralamalı ve maddi hasarlı trafik kazasında kusurlu olduğu tespit edilen ve yapılan ölçümde 111 promil alkollü olduğu belirlenen sanığın, almış olduğu alkolün etkisi ile güvenli sürüş yeteneğini kaybettiği ve dolayısıyla atılı suçtan mahkumiyetine karar verilmesinde isabetsizlik bulunmadığı anlaşılarak yapılan incelemede;
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın 111 promil alkollü olarak kullandığı aracı ile trafik kazasına sebebiyet vermek suretiyle somut bir tehlikeye neden olduğu teknik verilere dayalı olarak mahkemece de kabul edildiği somut olayda, sanığın kastının yoğunluğu, almış olduğu alkolün derecesi ve meydana gelen tehlikenin ağırlığı gözetilerek, alt sınır aşılarak hak ve nasafete uygun bir ceza yerine alt sınırdan ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına ve oluşa göre, mahalli Cumhuriyet Savcısının, sanığın alkolün etkisi ile güvenli sürüş yapıp yapamayacağı araştırılmadan eksik inceleme ile karar verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 16.12.2013 tarihinde oybirliğiyle karar verildi.
