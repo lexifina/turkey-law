@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/5083 E. , 2013/22964 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Bursa 3. Asliye Hukuk Mahkemesi’nce verilen 04.09.2012 tarih ve 2010/408-2012/487 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava HUMK'nın 3494 sayılı kanunla değişik 438/1 maddesi hükmü gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddiyle tetkikatın evrak üzerinde yapılmasına karar verildikten dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirketin çay, kahve, kakao gibi keyif verici maddelerin ticareti ile uzun zamandır uğraştığını, ilk marka tescilinin 1998 yılında yapıldığını, müvekkiline ait ''İstikan'' ibareli markalarının 913491 uluslararası tescil nosu ile birçok ülkede tescilli tanınmış bir marka olduğunu, davalı adına kayıtlı ''LUXS ESTİKHAN'' markasının müvekkiline ait markalar ile iltibas yaratma tehlikesinin bulunduğunu, davalının kötüniyetli olduğunu ileri sürerek, davaya konu 2004/19476 nolu ''Luxs Estikhan'' markasının hükümsüzlüğü ile sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, dava konusu markanın tescil tarihinden itibaren dava tarihine kadar 5 yıllık hak düşürücü sürenin geçtiği ve davalının kötüniyetli olduğunun da kanıtlanamadığı gerekçesi ile dava reddedilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 16.12.2013 tarihinde oybirliğiyle karar verildi.
