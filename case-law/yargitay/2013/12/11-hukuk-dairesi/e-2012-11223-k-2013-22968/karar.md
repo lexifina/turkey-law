@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2012/11223 E. , 2013/22968 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı İstanbul 21. Asliye Hukuk Mahkemesi'nce verilen 28.12.2011 tarihli 2011/36-2011/121 Karar sayılı hükmün Yargıtayca incelenmesi davalılardan ..., ..., ... vekilleri tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Davalılardan ..., ..., ... vekillerinin mürafalı temyiz isteminde bulunduğu, ancak davalılardan ... ve ...'e ilişkin tebligatların şimdiye kadar ilanen tebligat yolu ile yapıldığı anlaşılmaktadır. Bu durum karşısında duruşma gününü bildirir tebligatın da ilanen yapılması gerektiğinden, dosyanın mahalli mahkemeye gönderilerek, yukarıda adı geçen mürafa istekli temyiz talebinde bulunan (...) vekillerinden gerekli ilan ücret miktarı olan 700,00 TL tahsili gerektiğinden, bizzat bu davalılar vekilleri tarafından elden ödenmesi veya Onbirinci Hukuk Dairesi Yazı İşleri Müdürlüğü iş adresine ödenmek üzere posta havalesi ile Yargıtay Postanesi'ne gönderilmesinin sağlanması, şayet yukarıda adı geçen davalılar duruşma isteminden vazgeçiyor ise bu konudaki beyanlarının da alınarak dosyanın Dairemize gönderilmesi gerektiğinden, bu eksikliklerin giderilmesi için dosyanın yerel mahkemeye geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 13.12.2013 tarihinde oybirliğiyle karar verildi.
