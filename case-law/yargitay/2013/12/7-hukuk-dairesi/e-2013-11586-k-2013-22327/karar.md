@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/11586 E. , 2013/22327 K.
+
+"İçtihat Metni"
+1-Davalı tarafın dayandığı 29.8.1949 tarih ve 3 nolu tapu kaydının geldi kayıtlarından olduğu dosya içeriği ile belirlenen Haziran 1315 tarih ve 7 nolu tapu kaydının ilk oluştuğu tarihten itibaren tüm geldileri ve tedavülleri ile varsa haritasıyla birlikte Tapu Müdürlüğü ve Tapu ve Kadastro Genel Müdürlüğü'nden getirtilerek,
+2-Dava konusu 252 parsel sayılı taşınmazın çevresinde bulunan 34,698, 419, 416,422 ve 415 parsel sayılı taşınmazlar ile davacı Hazine'ye ait 1333 tarih 84 sayılı tapu kaydının uygulandığı 37, 38, 39, 40, 41, 42, 32, 33 parsel sayılı taşınmazlara ait kesinleşme tarihlerini de gösterir tutanak örnekleri ile kadastroca oluşan tapu kayıtlarının, hükmen kesinleşenler var ise kesinleşme şerhini gösterir mahkeme ilamı ile varsa Yargıtay ilamlarının onaylı örneklerinin davaları derdest ise dosya inceleme tutanaklarının getirtilerek dosya içerisine konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 16.12.2013 gününde oybirliğiyle karar verildi.
