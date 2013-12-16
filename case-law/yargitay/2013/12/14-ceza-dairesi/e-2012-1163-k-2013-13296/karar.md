@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/1163 E. , 2013/13296 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve tehdit suçlarından sanık ...'nun yapılan yargılaması sonunda; kasten yaralama ve tehdit suçlarından mahkûmiyetine dair ... Asliye Ceza Mahkemesinden verilen 27.03.2008 gün ve 2007/189 Esas, 2008/143 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşmada göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 16.12.2013 tarihinde oybirliğiyle karar verildi.
