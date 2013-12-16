@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/24533 E. , 2013/29082 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : Davanın kısmen kabulü ile 4.866,77 TL maddi, 5.200 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Haksız işlem tarihine göre, gerekçeli karar başlığında, dava türü olarak Koruma Tedbirleri Nedeniyle Tazminat ibaresi yerine, 466 sayılı Yasaya göre tazminat ibaresinin yazılmış olması mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiş, dairemizce benimsenen görüşe göre; asgari ücret üzerinden maddi tazminata hükmedilmiş olması karşısında hesaplamada hafta sonu, dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması temyiz edenin sıfatına göre bozma nedeni yapılmamış ve nesnel bir ölçüt olmamakla birlikte, davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar gözetildiğinde, hükmedilen manevi tazminatın hak ve nesafet kurallarına uygun makul bir miktar olduğu anlaşıldığından tebliğnamedeki (1) nolu bozma düşüncesine iştirak edilmemiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Talep bulunmadığı gözetilmeden, davacı lehine beraat hükmünün verildiği tarihte geçerli Avukatlık Asgari Ücret Tarifesi üzerinden ''2.200'' TL maktu vekalet ücretinin maddi tazminata ilave edilmesi suretiyle maddi tazminatın fazla tayini,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı
+CMUK'un 321.maddesi gereğince BOZULMASINA, ancak bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1. bendinde, hükmolunan maddi tazminat kapsamından ceza dava dosyasına ilişkin olarak hükmedilen ''2.200'' TL vekalet ücretinin çıkartılması sonucu maddi tazminatın ''2.666,77'' TL'ye indirilmesi suretiyle, eleştirilen hususlar dışında sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 16.12.2013 tarihinde oybirliğiyle karar verildi.
