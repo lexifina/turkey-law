@@ -1,0 +1,8 @@
+(Kapatılan)13. Ceza Dairesi 2013/34141 E. , 2013/39772 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+İddianamedeki nitelendirmeye, sevk maddelerine, Yargıtay Kanunun 14. maddesi ile Mahkemece verilen 03.05.2007 günlü hükmün temyizi üzerine temyiz incelemesi Yargıtay 2. Ceza Dairesince yapılarak, 28.06.2010 gün ve 1763-21138 sayılı kararla muktezaya bağlandığı anlaşıldığından, bozmadan sonraki hükmün de temyiz incelemesinin önceki hükmü inceleyerek görüş açıklayan Yargıtay 2. Ceza Dairesince yapılması gerekmesine göre işin incelenmesi Yüksek 2. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, 16/12/2013 gününde oy birliğiyle karar verildi.
