@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2013/20699 E. , 2013/20090 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanık ile katılanların Darıca beldesi pafta 4, parsel, 368,349 ve 350 numaralarında kayıtlı taşınmaza müşterek malik oldukları, sanığın katılanların kullanım alanında olan bir fındık ağaçlarına zarar verdiğini, böylelikle sanığın üzerine atılı suçu işlediğinin iddia edildiği olayda, sanık hakkında bu eylemle ilgili daha önceden Akçaabat Asliye Ceza mahkemesi tarafından 2010/39 esas sayılı dosyada yargılama yapılıp 21.10.2010 tarihinde beraat kararı verildiği anlaşılmakla, söz konusu dosyanın kesinleşip kesinleşmediği araştırılarak, kesinleşmiş ise bu dosya içerisine getirtilmesi, kesinleşmemiş ise iddianame ve karar örneğinin getirtilerek, iddianamede unsurları gösterilen fiil ve faile ilişkin daha önce dava açılıp karar verildiğinin anlaşılması halinde CMK 223/7. maddesi gereğince davanın reddine karar verilmesi yerine yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 16.12.2013 tarihinde oy birliği ile karar verildi.
