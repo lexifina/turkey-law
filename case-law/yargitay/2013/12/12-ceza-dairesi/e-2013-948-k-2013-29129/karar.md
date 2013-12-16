@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/948 E. , 2013/29129 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Trafik güvenliğini tehlikeye sokma
+Hüküm :Ceza verilmesine yer olmadığına,
+
+Trafik güvenliğini tehlikeye sokma suçundan ceza verilmesine yer olmadığına ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin sanık hakkında hükmün açıklanmasının geri bırakılması gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Yönetimindeki kamyonetle dar kavisle yolun soluna dönüş yaptığı sırada, sol taraftan kendi şeridinden gelen motosiklete çarparak, motosiklet sürücüsü katılanın vücudunda kemik kırığı oluşacak şekilde, arkada yolcu olarak bulunan diğer katılanın ise basit tıbbi müdahale ile giderilebilir şekilde yaralanmasına sebebiyet vermek suretiyle kazaya karışan ve 206 promil alkollü olarak ... kullandığı tespit edilen sanığın, güvenli sürüş yeteneğini kaybettiği ve dolayısıyla atılı trafik güvenliğini tehlikeye sokma ve taksirle yaralama suçlarının oluştuğunun kabulünde bir isabetsizlik bulunmadığı, ancak bir fiil ile birden fazla farklı suçun oluşmasına neden olan sanığın, atılı suçun zarar suçu niteliğinde olduğu da değerlendirilerek trafik güvenliğini tehlikeye sokma suçundan KARAR VERMEYE YER OLMADIĞINA, karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, yeniden yargılama gerektirmeyen bu konuda aynı Kanunun 322. maddesi uyarınca karar verilmesi mümkün bulunduğundan hükümdeki "CEZA VERİLMESİNE YER OLMADIĞINA," ilişkin kısmın çıkarılarak yerine “Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında KARAR VERMEYE YER OLMADIĞINA" ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 16.12.2013 tarihinde oybirliğiyle karar verildi.
