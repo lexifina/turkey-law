@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/893 E. , 2013/29320 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3. maddesi yollamasıyla aynı Kanunun 179/2, 50/3, 50/1, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerek soruşturma gerek kovuşturma aşamasında, ekonomik durumu hakkında bir araştırma yapılmayan ve bu konuda beyanı da alınmayan sanık hakkında, TCK'nın 52/2. maddesi gereğince bir gün karşılığı olarak 20,00 TL ile 100,00 TL arasında miktar tayin ve takdir etmek durumunda olan yerel mahkemece, sanığın “ekonomik ve sosyal durumu”na atıfla adli para cezasının günlüğünün 50,00 TL olarak kabul edilmesi doğru görülmemiş ise de, sonuç olarak hükmedilen 1.500,00 TL adli para cezasının, suçun işleniş biçimi, meydana gelen tehlikenin ağırlığı ve sanığın kasta dayalı kusurunun ağırlığına göre, TCK'nın 3/1. maddesi uyarınca, işlenen fiilin ağırlığıyla orantılı, adalet ve hakkaniyete uygun olduğu anlaşıldığından, bu husus bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sübuta ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanığa hükmedilen hapis cezasının adli para cezasına çevrilmesine karar verilirken, sanık hakkında belirlenen tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 3. paragrafındaki, “1500 TL” ibaresinden önce gelmek üzere, hüküm fıkrasına, “30 gün karşılığı” ibaresinin ilave edilmesi ve hüküm fıkrasındaki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16.12.2013 tarihinde oybirliğiyle karar verildi.
