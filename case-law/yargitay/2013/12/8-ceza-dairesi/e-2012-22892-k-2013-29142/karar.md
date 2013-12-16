@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2012/22892 E. , 2013/29142 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve genel güvenliği tehlikeye sokacak şekilde silahla ateş etme suçlarından sanık ... hakkında 24.10.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. ve 5237 sayılı TCK.nun 170/1-c madde ve fıkraları uyarınca hükümlülüğüne ve ertelemeye dair; (KAYSERİ) 1. Asliye Ceza Mahkemesinin 29.06.2011 gün, 2008/935 esas, 2008/1059 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümlerde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak, hapis cezalarının ertelenmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Türkiye Cumhuriyeti Anayasa'sının 141, 5271 sayılı Ceza Muhakemesi Kanununun 34 ve 230. maddeleri uyarınca, mahkeme kararlarının temyiz denetimine olanak sağlayacak biçimde açık olması ve Yargıtay'ın temyiz işlevini yerine getirebilmesi için, kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eylemlerinin ve yüklenen suçların unsurlarının nelerden ibaret olduğunun açık olarak gerekçeye yansıtılması gerekirken, bu ilkelere uyulmadan gerekçeden yoksun hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 16.12.2013 gününde oybirliğiyle karar verildi.
