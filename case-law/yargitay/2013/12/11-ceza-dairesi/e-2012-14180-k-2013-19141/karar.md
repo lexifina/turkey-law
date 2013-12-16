@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/14180 E. , 2013/19141 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Sanığın, işyerinde kullandığı elektrik sayacının borcundan dolayı şikayetçi şirket görevlileri tarafından sökülmesinden sonra kuruma kaydı olmayan yeni bir sayaç takarak kullanması nedeniyle sayacın görevlilerce 01.11.2007 tarihinde mühürlendiğinin ve 04.12.2007 günü yapılan kontrollerde mührü bozarak elektrik kullanmaya devam ettiğinin iddia olunması, sanığın sayacı sökülünce yenisini taktırdığını kurumdan gelen görevlilerin sadece ceza yazdıklarını mühürleme yapıldığına dair bir bilgi vermediklerini savunmasına karşın dosyada mevcut 01.11.2007 tarihli tutanakta mühürlemeye ilişkin bilgilerin bulunduğu anlaşılmakla: maddi gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından, 01.11.2007 tarihli mühürlemeyi yapan tutanak mümzileri dinlenilmesi, sanık hakkında 23.02.2008 tarihli mühür bozma suçundan aynı mahkemenin 11.07.2011 tarih ve 2008/1343 Esas ve 2011/591 Karar sayılı ilamı ile mahkumiyetine dair kararın getirilmesi, iddianame ve suç tarihleri ile kapsadıkları eylemler tespit edilip suç çokluğu veya zincirleme suç hükümlerinin uygulanıp uygulanamayacağının belirlenmesi, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik inceleme sonucu yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 16.12.2013 gününde oybirliğiyle karar verildi.
