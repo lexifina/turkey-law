@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/1176 E. , 2013/13277 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'un yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 5. Asliye Ceza Mahkemesinden verilen 08.10.2009 gün ve 2008/469 Esas, 2009/373 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Mahkemece, oluşa uygun şekilde sanığın eyleminin cebir ve tehdit kullanmak suretiyle kişiyi hürriyetinden yoksun kılma suçunu oluşturduğu kabul edilmesine rağmen, önce 5237 sayılı TCK.nın 109/1 daha sonra 109/2. maddeleri tatbik olunmak suretiyle kademeli uygulama yapılması, ceza miktarı itibarıyla sonuca etkili olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 16.12.2013 tarihinde oybirliğiyle karar verildi.
