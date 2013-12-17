@@ -1,0 +1,27 @@
+9. Hukuk Dairesi 2011/50147 E. , 2013/33676 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA :Taraflar arasındaki, kıdem tazminatı, ihbar tazminatı, yıllık ücretli izin, fazla çalışma ücreti, hafta tatili ücreti ile genel tatil ücreti alacaklarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hüküm süresi içinde duruşmalı olarak temyizen incelenmesi davalı avukatınca istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 17.12.2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı adına Avukat ... ile karşı taraf adına Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı, iş sözleşmesinin işverence haksız olarak feshedildiğini ileri sürerek, kıdem ve ihbar tazminatı ile izin, fazla çalışma, hafta ve genel tatil alacaklarını istemiştir.
+B) Davalı Cevabının Özeti:
+Davalı, davacının 18 Şubat 2010 tarihinde işyerinde olay çıkartıp gittiğini, 19-13 Şubat 2010 tarihleri arasında da devamsızlık yaptığını, iş sözlşemesinin işçi tarafından haksız olarak sona erdirildiğini savunarak, davanın reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davalının iş sözleşmesini fesihte haksız olduğu, davacının fazla çalışma, hafta ve genel tatil çalışması yaptığı, yıllık izin alacağı bulunduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı davalı temyiz etmiştir.
+E) Gerekçe:
+1- Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davacının aylık asgari geçim indirimi ile birlikte net 1.235 TL ücretle çalıştığı sabittir.
+Asgari geçim indirimi işçiye işveren tarafından sağlanan bir gelir olmayıp işçinin devlete ödediği gelir vergisinden kesilerek işçiye devlet tarafından ödenen bir paradır.
+Mahkemece hükme esas alınan bilirkişi raporunda davacının aldığı 1.235 TL ücretten asgari geçim indirimi düşülmeden brüte çevrilerek işçilik alacakları hesaplanmıştır. Mahkemece bilirkişiden ek rapor alınmak suretiyle 1.235 TL net ücretten işçiye ödenen asgari geçim indirimi düşülerek davacının aylık brüt ücreti tespit edilerek işçilik alacakları hesaplatılmak suretiyle yeniden bir karar verilmelidir.
+3-Somut olayda; davacı işçinin hafta ve genel tatil ücreti isteklerinin kabulüne karar verilmiştir.
+Hafta ve genel tatil çalışmaların uzun bir süre için hesaplanması ve miktarın yüksek çıkması halinde Yargıtay’ca son yıllarda hakkaniyet indirimi yapılması gerektiği istikrarlı uygulama halini almıştır (Yargıtay 9.HD. 11.2.2010 gün 2008/17722 E, 2010/3192 K; Yargıtay, 9.HD. 18.7.2008 gün 2007/25857 E, 2008/20636 K.). Ancak fazla çalışmanın tanık anlatımları yerine yazılı belgelere ve işveren kayıtlarına dayanması durumunda böyle bir indirime gidilmemektedir.
+Dairemizin önceki kararlarında; hafta ve genel tatil çalışma ücretlerinden yapılan indirim, kabul edilen çalışma süresinden indirim olmakla, davalı tarafın kendisini avukatla temsil ettirmesi durumunda reddedilen kısım için davalı yararına avukatlık ücretine hükmedilmesi gerektiği kabul edilmekteydi (Yargıtay 9.HD. 11.02.2010 gün 2008/17722 E, 2010/3192 K.). Ancak, işçinin davasını açtığı veya ıslah yoluyla dava konusunu arttırdığı aşamada, mahkemece ne miktarda indirim yapılacağı işçi tarafından bilenemeyeceğinden, Dairemizce 2011 yılı itibarıyla maktu ve nispi vekâlet ücretlerinin yüksek oluşu da dikkate alınarak konunun yeniden ve etraflıca değerlendirilmesine gidilmiş, bu tür indirimden kaynaklanan ret sebebiyle davalı yararına avukatlık ücretine karar verilmesinin adaletsizliğe yol açtığı sonucuna varılmıştır. Özellikle seri davalarda indirim sebebiyle kısmen reddine karar verilen az bir miktar için dahi her bir dosyada zaman zaman işçinin alacak miktarını da aşan maktu avukatlık ücretleri ödetilmesi durumu ortaya çıkmaktadır. Yine daha önceki kararlarımızda, yukarıda değinildiği üzere fazla çalışma alacağından yapılan indirim sebebiyle ret vekâlet ücretine hükmedilmekle birlikte, Borçlar Kanununun 161/son, 325/son, 43 ve 44 üncü maddelerine göre, yine 5953 sayılı Yasada öngörülen yüzde beş fazla ödemelerden yapılan indirim sebebiyle reddine karar verilen miktar için avukatlık ücretine hükmedilmemekteydi. Bu durum uygulamada hakkaniyete aykırı sonuçlara neden olduğundan ve konuyla ilgili olarak Avukatlık Asgari Ücret Tarifesinde de herhangi bir kurala yer verilmediğinden, Dairemizce eski görüşümüzden dönülmüş ve fazla çalışma alacağından yapılan indirim nedeniyle reddine karar verilen miktar bakımından, kendisini vekille temsil ettiren davalı yararına avukatlık ücretine hükmedilemeyeceği kabul edilmiştir.
+Somut olayda davacı hafta ve genel tatil çalışmasını tanıkla ispat ettiği halde bu alacaklardan hakkaniyet indirimi yapılmaması hatalıdır.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, davalı yararına takdir edilen 990.00 TL. duruşma avukatlık parasının karşı tarafa yükletilmesine, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 17.12.2013 tarihinde oybirliğiyle karar verildi.
