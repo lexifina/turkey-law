@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/16910 E. , 2013/12262 K.
+
+"İçtihat Metni"Serbest meslek sahibi kişlerin dolandırıcılığı suçundan sanık ...'nın yapılan yargılanması sırasında; Kartal 3. (İstanbul Anadolu 7.) Ağır Ceza Mahkemesiyle Pendik 4. (İstanbul Anadolu 18.) Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kartal 3. (İstanbul Anadolu 7.) Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Pendik 4. (İstanbul Anadolu 18.) Asliye Ceza Mahkemesinin 11/04/2012 gün ve 2012/502 E. 2012/830 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/12/2013 tarihinde oybirliğiyle karar verildi.
