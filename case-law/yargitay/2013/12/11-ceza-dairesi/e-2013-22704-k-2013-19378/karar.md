@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/22704 E. , 2013/19378 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Düşme
+
+5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un “lehe hükümlerin uygulanmasında usul” başlıklı 9. maddesinin 4. fıkrasında yer alan; “kesin hükümle sonuçlanmış olan davalarda, sonradan yürürlüğe giren bir kanunla ilgili olarak lehe hükmün belirlenmesi ve uygulanması amacıyla yapılan yargılama bakımından dava zamanaşımına ilişkin hükümler uygulanmaz” biçimindeki düzenleme karşısında; hükümlü ... Karamanoğlu'nun "memura yalan beyanda bulunma" suçundan kesinleşmiş mahkûmiyetine esas kamu davasında; 5252 sayılı Yasanın 9. maddesinin 3. fıkrası uyarınca hükümlünün 765 sayılı TCK.nun 343/2, 522 maddeleri gereğince cezalandırılmasına ilişkin kesinleşmiş mahkumiyet hükmü ile sonradan 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Yasadaki ilgili tüm hükümler olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasanın belirlenip sonucuna göre hüküm kurulması ile yetinilmesi gerektiği gözetilmeden, zamanaşımının gerçekleştiğinden bahisle hatalı değerlendirme ile yazılı şekilde kamu davasının düşürülmesine karar verilmesi;
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 17.12.2013 gününde oybirliğiyle karar verildi.
