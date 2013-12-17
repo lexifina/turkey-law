@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2013/31178 E. , 2013/31519 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabul kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı; davalı bankadan konut kredisi kullandığını, kendisinden dosya masrafı ve yapılandırma sırasında toplam 7.000,00 TL kesinti yapıldığını, yapılan kesintinin iadesini istemiştir.
+Davalı; davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile 3.894,00TL alacağın davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm taraflarca temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalının tüm temyiz itirazlarının reddine,
+2-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacının aşağıdaki bendin dışında kalan, sair temyiz itirazlarının reddine,
+3-Davacı eldeki dava ile, davalı banka ile imzaladığı kredi sözleşmesi nedeni ile kendisinden farklı isimler altında tahsil edilen bedellerin iadesini istemekte olup, dairemizin yerleşik içtihatlarında da vurgulandığı üzere, davalı bankanın tacir olup, yaptığı masrafları tüketiciden isteme hakkı bulunduğu anlaşılmakta ise de, somut uyuşmazlığın tüketici hukukundan kaynaklandığı da gözetildiğinde, bankanın ancak davaya konu kredinin verilmesi için zorunlu, makul ve belgeli dosya masraflarını tüketiciden isteyebileceğinin kabulü gerekir. Aynı doğrultuda sabit taksitli ve sabit faiz oranlı konut finansman kredilerinde, faiz oranlarındaki düşüş nedeniyle aynı bankadan olmak kaydı ile yeni faiz oranları üzerinden ödeme miktarları ve tarihlerinin yeniden yapılandırılmasına dair işlemin ise yasal mevzuat kapsamında erken ödeme niteliğinde bulunmayıp bu tür durumlarda da, tüketicilerden yapılandırma ücreti veya komisyon adı altında yapılan tahsilatlarda da hukuka uygunluk bulunmamaktadır. Davacının yapılandırma işlemi için ödediğini iddia ettiği, temyiz dilekçesi ekinde de bulunan dekont fotokopisindeki 1.776,00 TL'lik ödemenin kredinin yapılandırılmasında kesilen komisyon olup olmadığının bankadan sorulmasına gerekirse konusunda uzman yeni bir bilirkişi ya da heyetinden, yukarıda belirtilen açıklamalar ışığında rapor alınarak hasıl olacak sonuca göre bir karar verilmesi gerekirken bu yönler gözetilmeksizin yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, BOZMA nedenidir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalının tüm temyiz itirazlarının reddine 2. bentte açıklanan nedenlerle davacının 3. bend dışında kalan sair temyiz itirazlarının reddine 3. bente açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 17.12.2013 gününde oybirliğiyle karar verildi.
