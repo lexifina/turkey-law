@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2013/1898 E. , 2013/20015 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ....ve Matbaacılık A.Ş. vd. aleyhine 06/05/2011 gününde verilen dilekçe ile basın yolu ile kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 09/10/2012 günlü kararın Yargıtay’ca incelenmesi taraf vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının temyiz itirazları reddedilmelidir.
+2- Davalıların temyiz itirazına gelince;
+Dava, basın yolu ile kişilik haklarına saldırı nedeniyle uğranılan manevi zararın ödetilmesi istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş, hüküm; taraflarca temyiz edilmiştir.
+Dosya kapsamından, davanın reddi nedeniyle davalılar lehine 840,00 TL vekalet ücretine hükmedildiği anlaşılmaktadır. Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi 10/3 maddesine göre; manevi tazminat davalarının tamamen reddi durumunda avukatlık ücreti, tarifenin ikinci kısmının ikinci bölümüne göre hükmolunur.
+Mahkemece, manevi tazminat talebi tamamen reddedildiğine göre yukarıdaki asıl düzenleme göz önüne alınarak vekalet ücretine hükmedilmesi gerekirken daha altı düzeyde vekalet ücretine hükmedilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438. maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenlerle, hüküm bölümünün 3 nolu bendinin hükümden çıkarılarak, "3-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince takdir edilen 1.200,00 TL vekalet ücretinin davacıdan alınarak davalılara verilmesine" bendinin eklenmesine, davacının temyiz itirazlarının (1) nolu bentte gösterilen nedenlerle reddi ile kararın bu şekilde düzeltilerek ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine, peşin alınan harcın bundan mahsubuna, temyiz eden davalılardan peşin alınan harcın istek halinde geri verilmesine 17/12/2013 gününde oybirliğiyle karar verildi.
