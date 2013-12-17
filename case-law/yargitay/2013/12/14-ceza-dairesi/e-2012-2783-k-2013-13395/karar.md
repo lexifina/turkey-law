@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/2783 E. , 2013/13395 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından sanıklar ... ve ..'ın yapılan yargılamaları sonunda; atılı suçlardan beraatlerine dair ... 1. Ağır Ceza Mahkemesinden verilen 24.04.2009 gün ve 2007/611 Esas, 2009/131 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Katılan vekilinin 28.04.2009 tarihli dilekçesi ile her iki suçtan verilen beraat hükümlerini temyiz ettiği, ancak 08.02.2012 tarihli 14-2012/31483 sayılı tebliğnamede, kasten yaralama suçuyla ilgili görüş bulunmadığı anlaşıldığından, bu suçla ilgili temyiz hakkında Ek Tebliğname düzenlenmek üzere, incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.12.2013 tarihinde oybirliğiyle karar verildi.
