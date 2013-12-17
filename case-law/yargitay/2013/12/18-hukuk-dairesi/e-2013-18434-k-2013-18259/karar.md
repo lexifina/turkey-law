@@ -1,0 +1,19 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/18434 E. , 2013/18259 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili ile bir kısım davalılar vekilleri tarafından temyiz edilmiş, bir kısım davalılar vekilleri tarafından duruşma istenilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan ve bir kısım davalılar vekillerinin duruşma istemi pul yokluğu nedeniyle reddedildikten sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+1-Kamulaştırma Yasası'nın kıymet takdiri esaslarını düzenleyen 11. maddesinin (f) bendi uyarınca arazilere kamulaştırma tarihindeki mevkii ve şartlarına göre olduğu gibi kullanılması halinde getireceği net geliri esas alınarak değeri biçilir.
+Somut olayda mahkemece, bilirkişi kurulunca dava konusu taşınmazın narenciye bahçesi olduğu kabul edilerek narenciyeye göre belirlenen m² değeri üzerinden yapılan hesaplama uyarınca belirlenen kamulaştırma bedeline hükmedilmiştir.
+Narenciye bazı ürünlerin (portakal, mandalina, limon vs.) ortak adı olup, müstakil olarak böyle bir ürünün verileri bulunmamaktadır. Kamulaştırma bedelinin tespitinde; Yasanın yukarıda belirtilen ilkesi ve Yargıtay uygulamaları doğrultusunda kamulaştırılan taşınmazda hangi ürünler yetişiyorsa bu ürünler esas alınarak taşınmazın değeri belirlenmelidir. Birden fazla ürünün yetişmesi halinde ise, bilirkişi kurulunca her bir ürünün taşınmazda kapladığı alan belirlenerek oranı bulunmalı, bu alanda yetişen ürünlerin değerlendirme tarihindeki dekara ortalama verimi, toptan satış fiyatı ve dekara masrafını gösterir gıda, tarım ve hayvancılık ilçe müdürlüğü verileri getirtilip hesaplama yapılarak taşınmazın değeri tespit edilmeli, bu şekilde tespit edilecek kamulaştırma bedeline hükmedilmelidir. Mahkemece açıklanan bu hususlara dikkat edilmeden verisi olmayan narenciyeye göre bedel tespit edilmiş olması,
+2-Kamulaştırılan taşınmazın üzerinde yapı bulunması halinde bu yapının değeri, değerlendirme tarihi itibarıyla Çevre ve Şehircilik Bakanlığı'nca yayımlanan Yapı Yaklaşık Birim Fiyat Listesine göre ve 02.12.1982 gün ve 17866 sayılı Resmi Gazete'de yayımlanan “Yıpranma Paylarına İlişkin Oranları Gösteren Cetvel” esas alınarak yaşına göre yıpranma payı da düşüldükten sonra belirlenir. Dava konusu taşınmazın üzerindeki duvarın bedelinin, belirtilen esaslara göre tespit edilmesi gerekirken; bu yönteme uygun hesaplama yapılmayan bilirkişi kurulu raporuna göre hüküm kurulmuş olması,
+3-Davalılardan ...'in dava konusu taşınmazın hissedarlarından olup, dava tarihinden önce ferağ vermiş olması nedeniyle payının davacı idare adına tescil edilmiş olduğu ve kamulaştırma bedelinin de bu davalının payı düşülmek suretiyle tespit edilmiş olduğu anlaşıldığına göre, bu davalı hakkında olumlu veya olumsuz bir karar verilmemiş olması,
+4-Kamulaştırılan taşınmazın davacı adına tesciline karar verilmesi gerekirken, hazine adına tesciline karar verilmesi,
+5-02.11.2011 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 662 sayılı Kanun Hükmünde Kararnamenin 58. maddesinde yapılan düzenleme ile özel bütçeli idareler kapsamına alınan ...'nün karar tarihi itibariyle 492 sayılı Harçlar Yasasının 13. maddesinin (j) fıkrasından kaynaklanan yargı harçlarından muafiyeti ortadan kalkmış olduğu halde davacı idarenin harçtan muaf olduğu belirtilerek harç alınmasına yer olmadığına karar verilmiş olması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 17.12.2013 gününde oybirliğiyle karar verildi.
