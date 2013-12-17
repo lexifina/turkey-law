@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2013/3998 E. , 2013/24267 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Kısa süreli olmayan hapis cezaları ertelenen sanık hakkında TCK'nun 53/3. fıkrası gereğince kendi altsoyu yönünden 53/1 -c bendindeki hak yoksunluklarının uygulanamayacağı gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden ancak bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca, hüküm fıkrasının 11.bendinde yer alan 5237 sayılı TCK.nun 53.maddesinin uygulanmasına ilişkin bölümün çıkarılarak yerine "Sanığın TCK.nun 53/1. maddesinin a-b-d bentlerinde belirtilen haklardan TCK.nun 53/2. maddesi gereğince hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına, 5237 sayılı TCK.nun 53/1 -c bendinde belirtilen hak yoksunluklarının aynı yasanın 53/3.maddesi gereğince kendi altsoyu yönünden uygulanmamasına, altsoy haricindeki kişiler yönünden ise 53/1 -c bendinde belirtilen hak yoksunluklarının hapis cezasının infazı tamamlanıncaya kadar uygulanmasına ve sanık hakkında 53/1-e bendinin uygulanmasına yer olmadığına" ibaresinin yazılması ve diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 17.12.2013 günü oyçokluğuyla karar verildi.
+
+KARŞI OY
+
+4733 sayılı yasanın 8/4 fıkrasında "ambalajlarında bandrol, etiket, hologram, pul, damga veya benzeri işaret bulunmayan ürünleri yada taklit işaretleri taşıyan ürünleri ticari amaçla bulunduran, nakleden, satışa arz eden veya satanlar ile ambalajlar üzerinde bulunan ürün bilgileri ile bandrol, etiket, hologram, pul, damga veya benzeri işaretleri içerdiği bilgilerin farklı olması halinde bu ürünleri üreten veya ithal edenlere" müeyyide getirilmiş olup bu fıkranın uygulana bilmesi için ürünün yurt içinde üretilmesi veya yurt dışından yasal olarak ithal edilmesi gerekir. Yurt dışından kaçak getirilen eşyaya bandrol, etiket, pul, hologram vs konması mümkün değildir. Dolayısıyla 4733 sayılı yasa yönünden işlenemez suç söz konusu olduğundan kaçak sigara bulunduranlar için ancak 5607 sayılı kaçakçılık yasası uygulanabilir.
+Gümrükler Genel Müdürlüğü'nün 18157 sayı ve 22.07.2008 tarihli yazısı ile eşyanın müsaderesinin mümkün olmaması halinde gümrüklenmiş değer ya da kaim değeri eşit tutarda zararın sanıktan tahsili ile kamu zararının karşılanacağı benzer dosyalarda bildirilmiş olaması nedeniyle mevcut davada da suç eşyasına el konulmuş ve zoralımına karar verilmiş olmasına göre zoralım nedeniyle idarenin zararı olmamasına rağmen “zararın giderilmediği” gerekçesiyle ayrıca CMK 231/9.fıkraya göre tazminatın denetim süresince de giderilmesi mümkün olduğundan CMK 231.maddenin uygulanmaması usul ve yasaya aykırı olup hükmün bozulması yerine çoğunluğun verdiği düzeltilererk onama kararına katılmıyorum.
