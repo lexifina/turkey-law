@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/6601 E. , 2013/29482 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/4, 52/1-2-4, 53/6.maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin bir nedene dayanmayan, sanık müdafinin kusura ve temel cezaya ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1- TCK'nın 50/6. maddesinde bulunan “yaptırımın” ibaresinin 01/03/2008 tarihli Resmi Gazete'de yayımlanan 26/02/2008 tarih 5739 sayılı Kanunun 4. maddesi ile “tedbirin” olarak değiştirilmesi ile sözü edilen maddenin birinci fıkrasının “a” bendi uyarınca hapis cezasının paraya çevrilmesi seçenek yaptırım, diğer bentlerde düzenlenen hususların ise seçenek tedbir niteliğinde olduğu, TCK'nın 50/6. maddesinde hüküm kesinleştikten sonra Cumhuriyet savcılığınca yapılan tebligata rağmen otuz gün içinde seçenek tedbirin gereklerinin yerine getirilmesine başlanmaması veya başlanıp da devam edilmemesinin sonuçlarının düzenlediği, somut durumda ise sanık hakkında bir tedbir niteliğini haiz olmayan, kısa süreli hapis cezasının adli para cezasına çevrilmesine karar verildiği, kaldı ki bu durumun hükmün tesisi aşamasında değil, hükmün kesinleşmesinden sonra infaz aşamasında nazara alınacağı hususu gözetilmeksizin infazı kısıtlar biçimde yazılı şekilde karar tesis edilmesi,
+2- Her iki katılana da vekalet ücreti tayini yerine tek katılana vekalet ücreti verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 6. bendinden TCK'nın 50/6. maddesinin uygulanmasına ilişkin kısmın çıkartılması; vekalet ücretine ilişkin cümlenin başına "katılanlar", sonuna ise "katılanlara" ibarelerinin yazılması suretiyle hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 17.12.2013 tarihinde oybirliğiyle karar verildi.
