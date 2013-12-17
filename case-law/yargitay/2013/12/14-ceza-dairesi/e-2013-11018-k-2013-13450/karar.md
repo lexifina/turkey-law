@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2013/11018 E. , 2013/13450 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'in yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair ... 1. Ağır Ceza Mahkemesinden verilen 21.02.2008 gün ve 2006/146 Esas, 2008/44 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Sanıklar ... ve ...'e tayin olunan ceza miktarları nazara alınarak müdafilerinin duruşmalı inceleme talebinin reddiyle, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 17.12.2013 tarihinde oybirliğiyle karar verildi.
