@@ -1,0 +1,19 @@
+(Kapatılan)22. Hukuk Dairesi 2013/35506 E. , 2013/29564 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, kıdem tazminatı, yıllık izin, fazla çalışma, ulusal ... genel tatil ile hafta tatili ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre tarafların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davacı aleyhine reddedilen alacak miktarı toplamı 300,00 TL olmasına göre, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 12/2. maddesinde düzenlenen "Şu kadar ki asıl alacak miktarı 3.666,66 TL’ye kadar olan davalarda avukatlık ücreti, tarifenin ikinci kısmının, ikinci bölümünde, icra mahkemelerinde takip edilen davalar için öngörülen maktu ücrettir. Ancak bu ücret asıl alacağı geçemez." hükmü uyarınca karşı, kendisini vekille temsil ettiren davalı lehine 300,00 TL vekalet ücretine hükmedilmesi gerekirken, yazılı şekilde 440,00 TL vekalet ücretine hükmedilmesi hatalı olmuştur.
+Diğer taraftan, 2547 sayılı Yüksek Öğretim Kanunu'nun 56. maddesi uyarınca davalı üniversite harçtan muaf olup, yazılı şekilde bakiye karar harcından ve yargılama giderleri arasında hesaplanarak davacıya ödenmesine hükmedilen harçlardan davalının sorumlu tutulması da hatalı olmuştur.
+Anılan hususlar bozma sebebi ise de yeniden yargılamayı gerektirmediğinden, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca halen yürürlükte olan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca hükmün aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Temyiz olunan kararın hüküm sonucunun (4), (5) ve (8) nolu bendlerinin tamamen çıkarılarak yerlerine sırasıyla;
+"4-Davalı harçtan muaf olduğundan harç alınmasına yer olmadığına, davacı tarafça yatırılan toplam 136,05 TL harcın davacıya iadesine,"
+"5-Davacı tarafça yapılan, harçlar hariç olmak üzere tebligat/posta gideri 102,00 TL, bilirkişi/talimat gideri 552,50 TL olmak üzere toplam 654,50 TL yargılama giderinden haklılık oranı (% 95) dikkate alınarak 621,77 TL'sinin davalıdan alınarak davacıya verilmesine, kalan tutarın davacı üzerinde bırakılmasına,"
+"8-Davalı kendisini vekille temsil ettirdiğinden, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 12/2. maddesi uyarınca 300,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine" ifadelerini içerir bendlerin eklenmesine ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, 17.12.2013 günü oybirliğiyle karar verildi.
