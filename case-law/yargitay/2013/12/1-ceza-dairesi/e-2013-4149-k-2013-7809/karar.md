@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2013/4149 E. , 2013/7809 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+TÜRK MİLLETİ ADINA
+
+1- Gerekçeli karar başlığında sanık ...'in yanlış yazılan tutuklama tarihinin mahallinde düzeltilmesi mümkün görülmüştür.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'in maktule yönelik “kasten öldürme”, mağdurlar ... ve Hikmet’e yönelik “kasten öldürmeye teşebbüs”, sanık ...’ın mağdur ...’a yönelik “kasten yaralama”, sanık ...’in mağdur ...’a yönelik “kasten yaralama”, sanık ...’in mağdur ...’a yönelik “kasten yaralama”, suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, haksız tahrik ve takdiri indirim nedeninin niteliği ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, sanık ... hakkında tehdit suçundan elde edilen delillerin her türlü kuşkudan uzak, mahkumiyetlerine yeter, kesin ve inandırıcı nitelikte bulunmadığı gerekçeleri ile açıklanarak Beraatine hükmolunmuş, sanık ... hakkında mağdur ...’a yönelik olarak 18.11.2009 günlü iddianame ile açılan kamu davasının reddine karar verilmesinde bir isabetsizlik görülmemiş, incelenen dosyaya göre bozmaya uyularak kurulan hükümlerde bir isabetsizlik görülmemiş olduğundan katılan sanıklar vekilinin sübuta, ceza miktarına, haksız tahrikin varlığına, sanık ... vekilinin haksız tahrikin derecesine, tehdit suçundan red kararının doğru olmadığına, katılan ... vekilinin bir nedene dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddiyle; usul ve yasaya uygun olan hükümlerin tebliğnamedeki düşünceye uygun olarak (ONANMASINA), 17/12/2013 tarihinde oybirliği ile karar verildi.
