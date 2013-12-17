@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/16967 E. , 2013/12275 K.
+
+"İçtihat Metni"Kasten yaralama, mala zarar verme ve 6136 sayılı Yasaya muhalefet suçlarından sanıklar ... ve ...'nin yapılan yargılanmaları sırasında; Akhisar 1. Asliye Ceza Mahkemesiyle Akhisar Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Akhisar 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akhisar Ağır Ceza Mahkemesinin 29/07/2013 gün ve 2013/277 E. 2013/240 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/12/2013 tarihinde oybirliğiyle karar verildi.
