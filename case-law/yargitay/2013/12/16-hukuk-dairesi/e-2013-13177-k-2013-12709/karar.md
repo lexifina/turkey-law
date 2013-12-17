@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/13177 E. , 2013/12709 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu Kırmacı Köyü çalışma alanında bulunan 235 ada 3 parsel sayılı 1008,91 metrekare yüzölçümündeki taşınmaz hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacılar ... ve ... irsen intikal, satınalma ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 235 ada 3 parselin tapu kaydının iptali ile; fen bilirkişi raporlarında (A) ile gösterilen 610,25 metrekare kısmın davacı ... adına, (B) ile gösterilen 398,66 metrekare kısmın 1/3 hisseninin davacı ... adına, kalan 2/3 hissesinin davalı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına,17.12.2013 gününde oybirliği ile karar verildi.
