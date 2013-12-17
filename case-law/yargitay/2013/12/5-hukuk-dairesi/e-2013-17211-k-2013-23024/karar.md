@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2013/17211 E. , 2013/23024 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 09.04.2013 gün ve 2012/27393 Esas - 2013/6778 Karar sayılı ilama karşı taraf vekillerince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+
+-K A R A R-
+Davacı vekili tarafından uzlaşma için idareye başvuruda bulunulduğu ve bu hususun değerlendirilmesi yönünde ek beyanda bulunmuş ise de; 2942 sayılı Kamulaştırma Kanununun geçici .... maddesinde değişiklik yapan ve ....06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın ....maddesi ile; “Vuku bulduğu tarih itibarı ile bu maddenin kapsamında olan kamulaştırmasız el koymadan dolayı bu maddenin yürürlüğe girmesinden önce tazmin talebiyle dava açmış olanlar; bu madde hükümlerine göre uzlaşma yoluna gitmeyi isteyip istemediklerini bu maddenin yürürlüğe girmesinden itibaren üç ay içinde idareye ve mahkemeye verecekleri dilekçeler ile bildirebilirler. Uzlaşma talebi üzerine, uzlaşma görüşmelerinin neticesine kadar dava bekletilir; uzlaşılamaması hâlinde, uzlaşmazlık tutanağının mahkemeye sunulmasından sonra davaya devam edilir.” hükmü gereğince bu hususun mahkemesinde değerlendirilmesi gerekir.
+Bu itibarla ve dosyada bulunan kanıt ve belgelere, Yargıtay kararında yazılı gerekçelere göre karar düzeltme isteği HUMK'nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından REDDİNE, Harçlar Kanunu gereğince alınması gereken 50,45-TL. harcın ve H.U.M.K’nun 442.maddesi göz önünde bulundurularak takdiren 218,00-TL. para cezasının karar düzeltme isteyenden alınarak ... Hazinesine gelir kaydedilmesine ........2013 gününde oybirliğiyle karar verildi.
