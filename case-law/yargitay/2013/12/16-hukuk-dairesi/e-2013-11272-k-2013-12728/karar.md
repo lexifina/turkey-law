@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/11272 E. , 2013/12728 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dava konusu 118 ada 2 ve 3 parsel sayılı sayılı taşınmazlar ile ilgili olarak 3402 sayılı Yasa'ya 5831 sayılı Yasa'nın 8. maddesi ile eklenen Ek-4. madde kapsamında kullanım kadastrosu tutanağı veya güncelleme listesi (veya tutanağı) düzenlenip düzenlenmediğinin ilgili merciden sorularak alınacak cevabi yazının, kullanım kadastrosu yapılmış ise ilgili kadastro tutanak örneği veya varsa güncelleme listelerinin (veya tutanağı), güncelleme askı ilan tutanağının ve kullanım kadastrosu (güncelleme) sonucu oluşan tapu kaydının getirtilerek dosya içine konulması,
+2- Dosyada, birleşen dosya davacısı ... vekilinin temyiz dilekçesinin davacı ... vekiline tebliğine ilişkin bir belge veya bilgi bulunmamaktadır. Temyiz dilekçesi, adı geçenin vekiline tebliğ edilmişse buna ilişkin tebliğ belgesinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemişse temyiz dilekçesinin, adı geçenin vekiline 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyize cevap süresinin beklenmesi ve temyiz cevap süresi geçtikten sonra, inceleme yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 17.12.2013 gününde oybirliğiyle karar verildi.
