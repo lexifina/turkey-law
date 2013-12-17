@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2012/31094 E. , 2013/29442 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/2, 62/1, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet.
+
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanunu'nun 179/2, 62, 52/2. maddeleri gereğince 500 TL adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Kartal 2. (İstanbul Anadolu 2.) Sulh Ceza Mahkemesinin 03/02/2010 tarihli ve 2009/601 esas, 2010/119 sayılı kararını müteakip sanığın deneme süresi içerisinde yeni bir suç işlemesi nedeniyle hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair aynı Mahkemenin 24/05/2012 tarihli ve 2012/2 esas, 2012/973 karar sayılı ek kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanık hakkında TCK'nın 179/3. maddesi yolu ile 179/2. maddesi gereğince ceza tayin edilmesi gerekirken uygulama maddesinin eksik gösterilmesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının (1.) bendindeki “TCK'nun 179/2” ibaresinin “TCK'nın 179/3. maddesi yolu ile 179/2.” ibareleri ile değiştirilmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 17/12/2013 tarihinde oybirliğiyle karar verildi.
