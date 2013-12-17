@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/2227 E. , 2013/19952 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı... Genel Müdürülğü'ne izafeten ... Orman İşletme Müdürlüğü vekili Avukat ... tarafından, davalı ... aleyhine 04/02/20110 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 06/06/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiilden kaynaklanan tazminat istemine ilişkindir. Yerel mahkemece açılan davanın kısmen kabulüne karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Davacı,...İli, ... İlçesi,... Beldesi, ...mevki 175 ve 188 nolu bölmede bulunan devlet ormanında yangın çıktığını, yapılan incelemelerde yangının davalı Belediyece çöplük olarak kullanılan arazide çöplerin gaz sıkışması sonucu yanması ve rüzgarın etkisiyle ormanlık alana ateş sıçraması neticesinde meydana geldiğinin anlaşıldığını ve davalı idarece yangının önlenmesi için etkin önlemler alınmadığını iddia ederek uğranılan zararın davalıdan tazminini talep etmiştir.
+Davalı idare, yangının çöplükten çıktığına dair hiçbir emare olmadığını beyanla açılan davanın reddini savunmuştur.
+Davaya konu zarar, kamu hizmeti niteliğindeki idari faaliyetlerin yürütülmesi sırasında meydana gelmiştir. 2577 sayılı İdari Yargılama Usulü Kanunu 2. maddesi hükmünce talep bir tam yargı davası niteliğindedir ve bu davalara bakma görevi idari yargı yerine aittir. 6100 sayılı HMK.114 maddesinde de yargı yolu dava şartları arasında sayılmış olup dava şartlarının mevcudiyeti mahkemece yargılamanın her aşamasında kendiliğinden gözetilecektir. Bu durumda, mahkemece dava dilekçesinin yargı yolu bakımından reddedilmesi gerekirken uyuşmazlığın esastan incelenmesi usul ve yasaya uygun değildir. Kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA; bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 17/12/2013 gününde oybirliğiyle karar verildi.
