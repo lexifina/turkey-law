@@ -1,0 +1,16 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/14134 E. , 2013/18286 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece yapılan araştırma ve inceleme ile alınan bilirkişi raporu hüküm kurmaya yeterli değildir.
+Şöyle ki;
+Kamulaştırma Yasası'nın 10. maddesi ile bedelin tespiti esaslarını düzenleyen 11. maddenin (g) bendi hükmüne göre; kamulaştırılacak taşınmazın arsa olarak kabulü halinde kamulaştırma (değerlendirme) gününden önceki özel amacı olmayan emsallerin satış değeri esas alınarak değerinin tespit edilmesi gerekir.
+Bu esaslara göre gerçekçi ve doğru sonuçlara ulaşılabilmesi için ana amaç; emsal alınan taşınmazın satış tarihinin değerlendirme tarihinden önce ve değerlendirme tarihine yakın bulunması, dava konusu taşınmaza örnek teşkil edebilecek nitelikte, dava konusu taşınmaz ile aynı veya yakın semtlerde bulunması, topografik yapısı, manzarası, konumu, üzerinde yapılabilecek inşaat ve katlar için izin ve ruhsat sınırları, yüzölçümleri, imar uygulamasına konu edilmiş olup olmadıkları, sokak, cadde veya şehir alanlarına cepheleri ve mesafeleri gibi yönlerden benzer ya da yakın özelliklere sahip bulunması gereklidir. Hükme esas alınan bilirkişi raporunda Soğukkuyu Mahallesi 640 ada 12 parsel sayılı 656,38m² yüzölçümlü taşınmazın tamamının 16.06.2009 tarihinde 367.000,00 TL bedelli satışının emsal alındığı belirtilmiş ise de, dosyaya getirtilen tapu kayıtlarında emsal alınan 640 ada 12 parsel sayılı taşınmazın 16.06.2009 tarihinde böyle bir satışının olmadığı, dosya içerisinde yer alan 16.06.2009 tarihli resmi satış akit tablosuna göre 656,38m² yüzölçümlü arsa nitelikli taşınmazın 4/75 hissesinin 88.000,00 TL bedelle satıldığı anlaşılmış olup, mahkemece bu çelişkiler giderilmeden gerçekte varolmayan bir satışı emsal olarak inceleyen bilirkişi raporuna göre hüküm kurulmuş olması doğru görülmemiştir.
+Mahkemece tarafların vereceği ya da re'sen getirtilecek kayıtlar üzerinden yukarıda açıklanan ilkelere uygun taşınmaz satışları araştırılarak emsal olabilme niteliklerine uygun bulunanlar tespit edilip bu emsallerin 11. maddenin (d) bendinde öngörülen vergiye esas olmak üzere ilgili belediyelerce bulundukları cadde veya sokak için değerlendirme tarihindeki asgari m² değerleri getirtilip, dava konusu taşınmazın değerlendirme, emsal taşınmazların ise değerlendirmeye esas alınan satış tarihleri itibarıyla imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıkları da belediye imar ve tapu müdürlüklerinden araştırılıp bu emsallere göre ve ayrıntılı olarak karşılaştırma yapan raporlar alınarak oluşacak duruma göre karar verilmelidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 17.12.2013 gününde oybirliğiyle karar verildi.
