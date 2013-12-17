@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/16977 E. , 2013/12288 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ...'ın yapılan yargılanması sırasında; ... 10. Sulh Ceza Mahkemesiyle Fatih 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Fatih 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 10. Sulh Ceza Mahkemesinin 18/02/2011 gün ve 2011/267 E. 2011/169 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/12/2013 tarihinde oybirliğiyle karar verildi.
