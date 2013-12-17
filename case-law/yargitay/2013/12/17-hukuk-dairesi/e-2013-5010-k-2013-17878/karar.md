@@ -1,0 +1,12 @@
+(Kapatılan)17. Hukuk Dairesi 2013/5010 E. , 2013/17878 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda verilen hükmün temyizen tetkiki davacı ve davalı ... vekilince istenmiş davalı ... vekilince duruşma talep edilmiş olmakla duruşma için tayin edilen 17.12.2013 Salı günü davacı ... vekili Av. ... ve davalı ... vekili Av....geldi. Davalı ... tarafınadn gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı ve davalı ... vekilleri dinlendikten sonra dosya incelendi, gereği düşünüldü.
+-K A R A R-
+
+Davacı ... vekili, davalı borçlu ... aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunamadığını ileri sürerek borçlunun, dava konusu taşınmazını davalı ...’e satışına ilişkin tasarrufun iptalini talep etmiştir.
+Davalı ... vekili davanın reddini savunmuştur.
+Mahkemece, iptal koşullarının gerçekleştiği ancak taşınmazın davalı ... elinden çıkmış olması nedeni ile adı geçen davalının elden çıkarma tarihindeki taşınmaz bedeli olan 140.000 TL ile sorumlu tutulmasına karar verilmiş hüküm davacı vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, davalı ...’in borçlu olan ...’ın alacaklılarından mal kaçırmak ya da alacaklılarını ızrar kastı ile hareket ettiğini bilebilecek kişilerden olduğunun Dairemiz 2010/11858 Esas ve 2011/6857 Karar sayılı ilamı ile belirlenmiş olmasına, davacı takibinde alacağına faiz talep edilmiş olduğundan işbu davadaki bedele faiz yürü-
+tülmemesinde bir yanlışlık olmamasına ve kararda yazılı diğer gerekçelere göre davacı vekili ve davalı ... vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, 990.00 TL vekalet ücretinin davacıdan alınarak duruşmada vekille temsil olunan davalı ...'na verilmesine, 990.00 TL vekalet ücretinin davalı ...'ndan alınarak duruşmada vekille temsil olunan davacıya verilmesine, duruşmada vekille temsil olunmayan davalı ... yararına vekalet ücreti takdirine yer olmadığına, aşağıda dökümü yazılı 3,15 TL kalan onama harcının temyiz eden davacıdan alınmasına, aşağıda dökümü yazılı 7.483,40 TL kalan onama harcının temyiz eden davalı ...'ndan alınmasına 17/12/2013 tarihinde karar düzeltme yolu açık olmak üzere oybirliği ile karar verildi.
