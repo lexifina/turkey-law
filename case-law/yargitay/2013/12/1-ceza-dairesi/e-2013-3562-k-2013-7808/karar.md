@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2013/3562 E. , 2013/7808 K.
+
+"İçtihat Metni"Tebliğname No: 12 - 2012/182241
+MAHKEMESİ : Adana 3. Ağır Ceza Mahkemesi
+TARİHİ VE NO: 01/03/2012, 2009/225 (E) ve 2012/81 (K)
+SUÇ : Taksirle ölüme neden olma
+
+TÜRK MİLLETİ ADINA
+
+1-Toplanan deliller karar yerinde incelenip, sanığın mağdura yönelik eyleminin sübutu kabul, takdiri indirim nedeninin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre kurulan hükümde bozma nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta, takdiri indirim nedeninin uygulanması gerektiğine, Cumhuriyet Savcısının ceza miktarına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddine;
+Ancak,
+Dosya kapsamına göre; polis olan sanığın olay günü sabahı nöbetten çıktıktan sonra eşi ve çocuğunu bıraktığı annesinin evine geldikten sonra bir müddet dinlendiği, bu esnada maktulenin çocuğu üç yaşındaki M.. F..'a yemek yedirmeye çalıştığı, çocuğun yemek yemek istememesi nedeniyle daha önceden de yaptıkları gibi eşinden beylik tabancasını oynaması için çocuğa vermesini istediği, sanığın kardeşi Ömer'den silahı getirmesini istediği, Ömer'in tabancayı getirmesinden sonra sanığın şarjörünü çıkartıp silahın mekanizmasını çekerek silahın boş olduğunu kontrol ettikten sonra şarjör ile tabancayı yere bıraktığı, sırtını yattığı kanepede maktule ile oğlu M.. F..'a dönüp uyumaya çalıştığı sırada tabancanın patlama sesini duyup geriye döndüğünde tabancanın yerde olduğunu ve eşi olan maktulenin göğsünden yaralandığını görüp, hemen evdeki annesine seslenip maktuleyi kendi arabasına bindirip hastaneye götürdüğü ancak maktulenin kurtarılamayarak vefat ettiği, olaydan sonra yapılan olay yeri incelemesinde alınan svap örneklerinden sanık ile maktule de atış artıklarının bulunduğunun, küçük M.. F...'da bulunmadığının, maktuleye isabet eden merminin duvarda yerden 95 cm yükseklikte iz bıraktığı, otopsi raporuna göre maktulenin sol göğüs bölgesinden giren merminin sağ arka bölgesinden çıktığının anlaşıldığı olayda; sanığın dikkat ve özen yükümlülüğüne aykırılık göstererek suçun kanuni tanımında belirtilen neticesini öngörmeyerek şarjörü çıkartılmış dahi olsa tabancayı küçük çocuğa vermek tedbirsizliğinde bulunarak gerçekleştirdiği anlaşıldığından, sanık hakkında taksirle ölüme neden olma suçundan hüküm kurulması yerine suç vasfında yanılgıya düşülerek bilinçli taksirle ölüme neden olma suçundan yazılı şekilde hüküm kurulması suretiyle sanığa fazla ceza tayini,
+Bozmayı gerektirdiği anlaşılmakla, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün tebliğnamedeki düşünceye aykırı olarak (BOZULMASINA), 17/12/2013 gününde oybirliği ile karar verildi.
