@@ -1,0 +1,17 @@
+3. Hukuk Dairesi 2013/14303 E. , 2013/18067 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen alacak davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davacı tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dilekçesinde, müvekkili olan davacı şirketin, kendileri ile herhangi bir bağlantısı olmayan dava dışı .... kişi şirketin borcunu, haciz tehdidi altında ve ihtirazi kayıt ile davalı alacaklıya ödediklerini beyan ederek, ödenen 39.200 TL alacağın yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı savunmasında, sebepsiz zenginleşenin asıl borçlu olduğunu, kendilerinin alacaklarını tahsil ettiklerini, davanın asıl borçluya yöneltilmesi gerektiğini beyan ederek, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, icra takibi kapsamında alınan ihtiyati haciz kararına istinaden borçluya ait olduğu iddia edilen adrese haciz için gidildiği ve davacıya ait bir kısım menkullerin haczedildiği, davacı .... kişinin borç miktarını yatırınca, alacaklı davalının hacizden vazgeçtiği, İİK ... maddesi uyarınca icra dairesinin borçlu veya ....kişi tarafından ödenen parayı kabule mecbur olduğu, borçlunun ödenen bu para nisbetinde borcundan kurtularak, bu miktar sebepsiz zenginleşeceğinden bu davanın da borçluya karşı açılması gerektiği gerekçesi ile, davanın pasif husumet yönünden reddine (gerekçeli kararda sehven aktif husumet olarak yazılmıştır) karar verilmiştir.
+Dava konusu uyuşmazlık, davacının borçlu olmadığı bedeli, haciz tehdidi altında davalı alacaklıya ödediği iddiasına dayalı sebepsiz zenginleşmeden kaynaklı alacağın tahsili talebine ilişkindir.
+818 sayılı BK.'nun 61-66.maddelerine (6098 sayılı TBK.'nun 77-82.maddelerinde) sebepsiz zenginleşme, bir kimsenin mal varlığının geçerli (haklı) bir sebep olmaksızın diğer bir kimsenin mal varlığı aleyhine çoğalması (zenginleşmesi) demektir. Sebepsiz zenginleşmeye dayalı alacak talep edilebilmesi için borçlunun mal varlığından bir başkasının aleyhine olarak bir zenginleşme meydana gelmeli, zenginleşme ve zenginleştirici olay arasında illiyet bağı bulunmalı ve zenginleşme haklı bir sebebe dayanmamalıdır.
+
+Somut olayda, davacının işyerinde yapılan hacize dayanak teşkil eden icra takibinin kambiyo senedine dayalı olduğu, haciz için gelinen davacının işyeri adresi ile, dava dışı asıl borçlunun adresinin farklı olduğu, icra takibinin dava dışı borçlu aleyhine yapıldığı, davacı ile dava dışı borçlunun aynı şirket olduğunun ya da ,aralarındaki bağın ispat edilemediği, bu nedenle de, davacının borcu ödemesi nedeni ile sebepsiz zenginleşenin davalı alacaklı olduğu, çünkü; davacının ödediği bedelin, davalının malvarlığına dahil olduğu anlaşılmıştır.
+Öyle ise mahkemece, bu ilke ve esaslar gözetilerek, dava konusu olayda sebepsiz zenginleşenin davalı olduğu kabul edilip, yapılacak yargılama neticesinde hasıl olacak sonuca göre bir karar verilmesi gerekirken, yanılgılı değerlendirme sonucu yazılı şekilde hüküm tesisi bozmayı gerektirmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, ........2013 tarihinde oybirliğiyle karar verildi.
