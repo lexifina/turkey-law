@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/10646 E. , 2013/13454 K.
+
+"İçtihat Metni"Elektrik enerjisi hakkında hırsızlık ve mühür bozma suçlarından sanık ...'in yapılan yargılaması sonunda; atılı suçlardan beraatine dair ... 2. Asliye Ceza Mahkemesinden verilen 17.12.2012 gün ve 2012/483 Esas, 2012/1535 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi müşteki Tedaş ... Elektrik Dağıtım Müessesi vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamenin içeriğine, sevke, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesini yapma görevi Yüksek 2. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.12.2013 tarihinde oybirliğiyle karar verildi.
