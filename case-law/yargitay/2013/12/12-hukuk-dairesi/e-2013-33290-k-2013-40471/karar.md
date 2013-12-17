@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2013/33290 E. , 2013/40471 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine başlatılan bonolara dayalı kambiyo senetlerine mahsus takipte borçlu ikametgahının Batman ilinde olduğunu bu nedenle Batman İcra Müdürlüklerinin yetkili olduğunu belirterek, İcra Müdürlüğünün yetkisine ,imzaya ve borca itiraz etmiştir. Mahkemece borçlunun mernis adresinin Batman olduğu yine ödeme emrinin Batman'da tebliğ edildiği, bononun ödenmek üzere borçlunun ikametgahında ibraz edilmesi gerektiği açıklanarak HMK.'nun 6. maddesi gereğince yetki itirazının kabulüne karar verilmiştir.
+6102 Sayılı TTK'nun 777/3. ( 6762 Sayılı TTK'nun 689/3.) maddesine göre, açıklık bulunmadığı takdirde senedin düzenlendiği yer, ödeme yeri ve aynı zamanda düzenleyenin yerleşim yeri sayılır. Yine aynı maddenin son fıkrası gereğince düzenlendiği yer gösterilmeyen bir bono düzenleyenin adının yanında yazılı olan yerde düzenlenmiş sayılacağından bononun tanzim yerinde icra takibi yapılabilir.
+Somut olayda dayanak bonolarda tanzim yeri belirtilmemiştir. Ancak bonoları düzenleyenin ismi yanında Fatih /... yazdığı anlaşılmaktadır. Bu durumda ... İcra Müdürlüğünde takip yapılmasında bir sakınca yoktur.
+O halde, mahkemece, borçlunun yetki itirazının reddi ile diğer itiraz nedenleri incelenerek oluşacak sonuca göre karar verilmesi gerekirken yazılı gerekçe ile yetki itirazının kabulüne karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17/12/2013 gününde oybirliğiyle karar verildi.
