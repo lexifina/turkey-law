@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2009/584 E. , 2013/12322 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Beraet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 22/10/2013 tarih, 2012/1275 Esas, 2013/419 sayılı Kararında belirtildiği üzere, zimmet suçunun kamu görevlileri ile özel yasalarında kamu görevlisi gibi cezalandırılacakları öngörülen kişiler tarafından işlenebileceği, 5252 sayılı Yasanın geçici 1. maddesi uyarınca TCK'nın 6/1-c maddesinin de ancak 01/01/2009 tarihinden itibaren özel yasalarda uygulanabileceği dikkate alındığında, suç tarihi itibariyle 5253 sayılı Dernekler Kanununda Türkiye ... Derneği görevlilerinin veya dernek malına karşı suç işleyenlerin kamu görevlisi gibi cezalandırılacağına dair bir düzenleme bulunmaması nedeniyle sanıkların zimmet suçunun faili olamayacağı, eylemlerinin sübutu halinde ancak TCK'nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçunu oluşturabileceği, bu suçun ise kanun maddesinde öngörülen cezasının üst sınırı itibariyle 765 sayılı TCK'nın 102/4 ve 104/2. maddelerinde belirtilen 5 yıllık asli ve 7 yıl 6 aylık eklemeli zamanaşımına tabi olduğu, zamanaşımını kesen son işlem olan sanıkların sorgularının yapıldığı 21/03/2006 tarihi ile inceleme günü arasında bu sürelerin gerçekleştiği anlaşıldığından, 5237 sayılı TCK'nın 7/2. maddesi ile 5320 sayılı Yasanın 8/1. maddesi gözetilmek suretiyle hükümlerin CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca kamu davalarının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE, 17/12/2013 tarihinde oybirliğiyle karar verildi.
