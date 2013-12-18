@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/12161 E. , 2013/12869 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonrasında ... Mahallesi çalışma alanında bulunan 2076 ada 15 parsel sayılı 471,43 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmaz ve üzerindeki 2 katlı binanın 25 yıldan beri ... evladı ...'un kullanımında olduğu şerhi verilerek Hazine adına tespit ve tescil edilmiştir. Davacı ... kullandığı alandan fazla yer için adına zilyetlik şerhi verildiğini öne sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesindeki şerhin kaldırılarak, beyanlar hanesine" işbu taşınmazın 06.02.2013 tarihli Harita Mühendisi bilirkişi raporunda kırmızı renkle (A) harfi ile gösterilen ve üzerinde 2 katlı bina bulunan 286.00 m2'lik kısmı 25 yıldan beri ... evladı ...'un fiili kullanımındadır" ibaresinin şerhine karar verilmiş; hüküm, davalı Hazine ve Kadastro Müdürlüğü vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz edenler harçtan muaf olduğundan harç alınmasına yer olmadığına, 18.12.2013 gününde oybirliği ile karar verildi.
