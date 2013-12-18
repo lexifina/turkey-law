@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/10392 E. , 2013/13528 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda; atılı suçtan açılan kamu davalarının şikâyet yokluğu nedeniyle düşürülmesine dair ... Sulh Ceza Mahkemesinden verilen 08.05.2012 gün ve 2011/295 Esas, 2012/200 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar hakkında verilen düşme kararlarının katılan ... tarafından temyiz edildiği, ancak temyiz edilen hükümler hakkında 12.10.2013 tarihli 14-2012/171570 sayılı tebliğnamede görüş bildirilmediği anlaşıldığından, bu noksanlığın tamamlaması için ek tebliğname düzenlenmek üzere, incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.12.2013 tarihinde oybirliğiyle karar verildi.
