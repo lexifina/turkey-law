@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/12050 E. , 2013/12862 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 198 ada 17 parsel sayılı 3222,07 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın 1990 yılından beri davalı ... kullanımında olduğu şerhi verilerek Hazine adına tespit edilmiştir. Davacı ... çekişmeli taşınmazın 1.000 metrekaresinin kendi kullanımında olduğunu öne sürerek bu bölüm üzerinde adına zilyetlik şerhi verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın kadastro tespitinin iptali ile, fen bilirkişi raporunda (A) harfi ile gösterilen 986,78 metrekare yüzölçümündeki bölümün davacı ... kullanımda olduğunun, kalan 2235,29 metrekare yüzölçümündeki bölümün davalı ... kullanımında olduğunun belirtilerek davalı Hazine adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve Hazine açıkça davaya karşı çıktığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 18.12.2013 gününde oybirliği ile karar verildi.
