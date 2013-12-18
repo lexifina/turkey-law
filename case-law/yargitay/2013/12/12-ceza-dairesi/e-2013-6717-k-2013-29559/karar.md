@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/6717 E. , 2013/29559 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62, 53/6, 63. maddeleri gereğincemahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin sanık hakkında bilinçli taksir hükümlerinin uygulanması ve takdiri indirim maddesinin uygulanmaması gerektiğine ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, ölen ve yaralı sayısı, yaralanma derecesi, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın tamamen kusurlu olduğunun mahkemece de kabul edildiği somut olayda, iki kişinin öldüğü ve şikayetçi olan beş kişinin de yaralandığı ve bu kişilerden ... ..., ... ve ...'ın kırıklı, ayrıca yine ...'ın organ kaybı olacak şekilde, diğer katılanların da basit tıbbi müdahale ile giderilebilir nitelikte yaralandıkları hususu dikkate alındığında, olaydaki ölenlerin sayısı, mağdurların yaralanma dereceleri ve sanığın taksirinin yoğunluğu gözetilerek, alt sınır daha fazla aşılarak hak ve nasafete uygun bir ceza tayin edilmesi yerine yazılı şekilde ceza uygulanması,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı kanunun 8.maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 18/12/2013 tarihinde oybirliğiyle karar verildi.
