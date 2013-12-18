@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/11919 E. , 2013/12847 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 1446 ada 2 parsel sayılı 596,82 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı şerhi verilerek arsa niteliği ile Hazine adına tespit edilmiştir. Davacı ... kendisine ait iki adet taşınmazın çekişmeli taşınmaz içinde kaldığını öne sürerek tespit tutanaklarının iptali ile adına tespit yapılması istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesine taşınmazın ... oğlu ...'ın kullanımında olduğu ve taşınmaz üzerindeki bir katlı evin ... oğlu ...'a ait olduğu ibarelerinin eklenerek tespit gibi davalı Hazine adına tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, dava niteliği ve içeriği itibariyle kullanım kadastrosuna itiraz niteliğinde olduğuna göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 18.12.2013 gününde oybirliği ile karar verildi.
