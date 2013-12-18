@@ -1,0 +1,6 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/18993 E. , 2013/22580 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 180 ada 1 ve 109 ada 1 parsel sayılı sırasıyla 76,79 m2 ve 29,67 m2 yüzölçümündeki taşınmazlar miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... dava konusu taşınmazların kadastro tespitlerinin iptali ile köy yolu olarak terkinini talep etmiştir. Mahkemece davanın reddine taşınmazların tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dava konusu taşınmazların kamu malı niteliğinde yol olmadığı mahkemece yapılan keşif, uygulama toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve kararda gösterilen diğer gerekçelere göre mahkemece yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından davacının yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 18.12.2013 gününde oybirliğiyle karar verildi.
