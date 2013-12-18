@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2013/15410 E. , 2013/18166 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE ... MAHKEMESİ
+
+Dava, taraflar arasında yapılan, noterlikte düzenlenmiş gayrimenkul satış vaadi sözleşmesi gereğince taşınmazın satışa konu edilen hisselerinin iptali ve davacı adına tescili veya satış bedelinin güncelleştirilmiş şekliyle tahsili istemine ilişkin olup mahkemece, taraflar arasındaki geçerli olan satış vaadi sözleşmesine göre hüküm kurulmuş olmasına ve sebepsiz zenginleşme hukuki nitelendirmesinin yapılmamış olmasına ilişkindir.
+....02.2011 gün ve 27846 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 09.02.2011 gün ve 6110 sayılı bazı kanunlarda değişiklik yapılmasına dair Kanunun ....maddesiyle ... Yasasının ....maddesinde yapılan değişiklik uyarınca 01.03.2012 tarihinden itibaren uygulanmaya başlanan iş bölümü kararının ... ....... Dairesi için Borçlar Kanunun ikinci kısmında yer alan sözleşmelerden (istisna akdi hariç akdin muhtelif nevilerinden) kaynaklanan davalar bakımından Sulh ve Asliye ayrımının yapılmadığı ve incelemenin bu nedenlerle ... ....... Dairesince yapılacağından uyuşmazlık konusu dosyanın temyiz incelemesi Dairemizin görevi dışındadır.
+Ancak, anılan daire dosyayı dairemize göndermiş olduğundan; dosyanın ... Daireleri Başkanlar Kurulunca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın ... Birinci Başkanlığına gönderilmesine, ........2013 gününde oybirliğiyle karar verildi.
