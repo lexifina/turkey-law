@@ -1,0 +1,24 @@
+14. Hukuk Dairesi 2013/12518 E. , 2013/15836 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalılar aleyhine 25.10.2011 gününde verilen dilekçe ile geçit irtifakı kurulması istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 22.01.2013 günlü hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü: K A R A R
+
+Dava, Türk Medeni Kanununun 747. maddesine dayalı geçit hakkı kurulması istemine ilişkindir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece davanın kabulüne karar verilmiş, 152 ada 12 parsel sayılı taşınmaz lehine, 152 ada 13 ve 14 parsel sayılı taşınmazlar üzerinden geçit kurulmuştur.
+Hükmü, davacı temyiz etmiştir.
+Ülkemizde arazi düzenlenmesinin sağlıklı bir yapıya kavuşmamış olması ve her taşınmazın yol ihtiyacına cevap verilmemesi geçit davalarının nedenidir. Geçit hakkı verilmesiyle genel yola bağlantısı olmayan veya yolu bulunsa bile bu yol ile ihtiyacı karşılanamayan taşınmazın genel yolla kesintisiz bağlantısı sağlanır. Uygulama ve doktrinde genellikle bunlardan ilkine “mutlak geçit ihtiyacı” veya “geçit yoksunluğu”, ikincisine de “nispi geçit ihtiyacı” ya da “geçit yetersizliği” denilmektedir.
+Geçit hakkı verilmesine ilişkin davalarda, bu hak taşınmaz leh ve aleyhine kurulacağından leh ve aleyhine geçit istenen taşınmaz maliklerinin tamamının davada yer alması zorunludur. Ancak, yararına geçit istenen taşınmaz paylı mülkiyete konu ise dava paydaşlardan biri veya birkaçı tarafından açılabilir.
+Türk Medeni Kanununun 747/2 maddesi gereğince geçit isteği, önceki mülkiyet ve yol durumuna göre en uygun komşuya, bu şekilde ihtiyacın karşılanmaması halinde geçit tesisinden en az zarar görecek olana yöneltilmelidir. Zira geçit hakkı taşınmaz mülkiyetini sınırlayan bir irtifak
+hakkı olmakla birlikte, özünü komşuluk hukukundan alır. Bunun doğal sonucu olarak yol saptanırken komşuluk hukuku ilkeleri gözetilmelidir. Geçit gereksiniminin nedeni, taşınmazın niteliği ile bu gereksinimin nasıl ve hangi araçlarla karşılanacağı davacının sübjektif arzularına göre değil, objektif esaslara uygun olarak belirlenmeli, taşınmaz mülkiyetinin sınırlandırılması konusunda genel bir ilke olan fedakârlığın denkleştirilmesi prensibi dikkatten kaçırılmamalıdır.
+Uygun güzergâh saptanırken önemle üzerinde durulması gereken diğer bir yön ise, aleyhine geçit kurulan taşınmaz veya taşınmazların kullanım şekli ve bütünlüğünün bozulmamasıdır. Şayet başka türlü geçit tesisi olanaklı değil ise bunun gerekçesi kararda açıkça gösterilmelidir.
+Yararına geçit kurulacak taşınmazın tapuda kayıtlı niteliği ve kullanım amacı nazara alınarak özellikle tarım alanlarında, nihayet bir tarım aracının geçeceği genişlikte (emsaline göre 2,5-3 m.) geçit hakkı tesisine karar vermek gerekir. Bu genişliği aşan bir yol verilecekse, gerekçesi kararda dayanakları ile birlikte gösterilmelidir.
+Saptanan geçit nedeniyle yükümlü taşınmaz malikine ödenmesi gereken bedel taşınmazın niteliği gözetilerek uzman bilirkişiler aracılığı ile objektif kıstaslar esas alınarak belirlenmelidir. Saptanacak bedel de hükümden önce depo ettirilmelidir. Hemen belirtmek gerekir ki, bedelin saptanmasından sonra hüküm tarihine kadar taşınmazın değerinde önemli derecede değişim yaratabilecek uzunca bir süre geçmiş veya bedel tespitinden sonra yörede taşınmazın değerini artıracak değişiklikler meydana gelmiş olabilir. Bu gibi durumlarda mülkiyet hakkı kısıtlanan taşınmaz malikinin mağduriyetine neden olmamak ve diğer tarafın hakkın kötüye kullanılması sonucunu doğuracak olası davranışlarını önlemek için hüküm tarihine yakın yeni bir değer tespiti yapılmalıdır.
+Kurulan geçit hakkının Türk Medeni Kanununun 748/3 maddesi uyarınca tapu siciline kaydı da gereklidir.
+Geçit hakkı kurulmasına ilişkin davalarda davanın niteliği gereği yargılama giderleri davacı üzerinde bırakılmalıdır.
+Yukarıda belirtilen ilkeler ışığında, somut olaya gelince;
+Mahkemece uygun seçenekten geçit kurulmuş ise de davacı tarafından 11 parsel sayılı taşınmaz lehine geçit istenmesi ve 15.05.2012 tarihli raporda 11 sayılı parsel lehine geçit alternatifleri gösterilmesine rağmen hüküm sonucunda 12 parsel lehine geçit irtifakı kurulması doğru olmamıştır.
+Ayrıca depo edilen geçit bedelinin aleyhine geçit kurulan her bir parsel malikine ne, miktarda ödeneceğinin açıkça belirtilmesi gerektiği halde infazda tereddüte sebep olacak şekilde depo edilen geçit bedelinin genel olarak davalılara ödenmesine karar verilmesi de doğru görülmemiş, belirtilen sebeplerle kararın bozulması gerekmiştir.
+Kabule göre de, davalılar aleyhine yargılama giderlerinden olan vekalet ücretine hükmolunması da doğru olmamıştır.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcın istek halinde yatırana iadesine, 18.12.2013 tarihinde oybirliğiyle karar verildi.
