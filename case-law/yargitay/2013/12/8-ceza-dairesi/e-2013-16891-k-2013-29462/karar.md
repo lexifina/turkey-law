@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2013/16891 E. , 2013/29462 K.
+
+"İçtihat Metni" Hükümlü ... hakkında 5237 sayılı TCK.nun lehe hükümlerinden yararlanması konusundaki vaki talep üzerine yapılan yargılaması sonunda; hükümlülüğüne dair (BANDIRMA) 2. Asliye Ceza Mahkemesinden verilen 12.04.2012 gün ve 2012/145 esas, 2012/322 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi hükümlü ve müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen kanıtlara, mahkemenin yargılama sonuçlarına uygun olarak oluşan kanaat ve takdirine göre hükümlünün ve hükümlü müdafiinin yerinde görülmeyen sair itirazlarının reddine, ancak:
+Hükümlünün lehine olan ve uyarlamaya esas alınan 01.05.2005 tarihindeki düzenlemelere göre temel para cezasının 450 TL olacağı gözetilmeden, hükümlü aleyhine olacak şekilde 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasa ile değişik 6136 sayılı Yasanın 13/1. madde ve fıkrasına göre gün adli para cezası belirlenmesi suretiyle fazla adli para cezası tayini,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, 6136 sayılı Yasaya aykırılık suçundan kurulan hükümden 6136 sayılı Yasanın 13/1 ve TCK.nun 62. ve 52/2. madde ve fıkraları uyarınca tayin edilen 500 TL adli para cezası ile cezalandırılmasına ilişkin kısım çıkarılarak, hükümlü hakkında 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hapis cezası yanında verilen para cezasının 450 TL adli para cezası, TCK.nun 62. maddesine göre mahkemenin takdiri doğrultusunda 1/6 oranında indirilerek 375 TL olarak düzeltilmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün (DÜZELTİLEREK ONANMASINA), 18.12.2013 gününde oybirliğiyle karar verildi.
