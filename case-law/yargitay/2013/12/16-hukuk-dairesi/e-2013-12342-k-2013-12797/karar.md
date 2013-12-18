@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/12342 E. , 2013/12797 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "davacıların ... ... mirasçıları lehine zilyetlik şerhi verilmesi istemiyle dava açtıkları, davalı tarafın da tüm mirasçılar adına şerh verilmesi talebini uygun gördüğü, ... ... ... terekesinin mirasçılar arasında taksim edilmediği gözetildiğinde davanın tarafları dışındaki ... ... ... mirasçıları adlarına da zilyetlik şerhi verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda; davanın kabulüne, çekişmeli 144 ada 1089 parsel sayılı taşınmazın tarla vasfıyla Hazine adına tapuya tesciline, tapu kaydının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, taşınmazın ve üzerindeki kagir ev ile zeytin ağaçlarının ... ... ...'in tüm mirasçılarına ait olup payları oranında fiili kullanımlarında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 18.12.2013 gününde oybirliği ile karar verildi.
