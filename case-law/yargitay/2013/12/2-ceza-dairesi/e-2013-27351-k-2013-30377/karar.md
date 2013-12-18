@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2013/27351 E. , 2013/30377 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : CYY'nın 223/8.maddesi gereğince kamu davasının zamanaşımı nedeniyle düşürülmesine
+
+Dosya incelenerek gereği düşünüldü;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 18/12/2013 gününde oybirliğiyle karar verildi.
