@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/10917 E. , 2013/12762 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Beldesi çalışma alanında bulunan 269 ada 47, 49 ve 50 parsel sayılı, 3511.26, 19799.66 ve 17240.99 metrekare yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, 269 ada 47 parsel sayılı taşınmazın 1971 yılından 2001 yılına kadar ..., ...'in, 2001 yılından beri ...'ın, 269 ada 49 ve 50 parsel sayılı taşınmazın 1971 yılından 2001 yılına kadar ..., ...'in, 2001 yılından beri ...'un fiili kullanımında olduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacılar ... ve ... kendi lehlerine zilyetlik şerhi verilmesi istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 269 ada 47, 49 ve 50 parsel sayılı taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacılar ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve 269 ada 48 parsel sayılı taşınmaz hakkında dava bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 18.12.2013 gününde oybirliği ile karar verildi.
