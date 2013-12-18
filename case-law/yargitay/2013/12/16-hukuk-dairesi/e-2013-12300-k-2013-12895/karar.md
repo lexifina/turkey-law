@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/12300 E. , 2013/12895 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 1607 ada 4 parsel sayılı 861.19 metrekare yüzölçümündeki taşınmaz bahçe niteliğiyle, beyanlar hanesinde "taşınmaz ve üzerindeki kargir 2 katlı binanın kullanıcısının bilinemediği" şerhi verilerek Hazine adına tespit edilmiştir. Davacı ..., taşınmaz üzerindeki 2 katlı binanın kendisine ait bulunduğunu ileri sürerek; bu hususun beyanlar hanesinde gösterilmesi istemi ile dava açmıştır. Mahkemece usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne ve çekişme konusu 1607 ada 4 sayılı parselin Hazine adına tesciline, beyanlar hanesinde “iş bu taşınmaz ve üzerindeki 2 katlı ikiz binanın kullanıcısının bilinemediği, Hazine adına tespit yapıldı” ibaresi kaldırılarak yerine “iş bu taşınmaz ve üzerindeki 2 katlı kargir bina ...'in kullanımındadır” sözlerinin yazılmasına karar verilmiş; hüküm, davalı Hazine ve Kadastro Müdürlüğü vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine ve Kadastro Müdürlüğü harçtan muaf olduğundan harç alınmasına yer olmadığına, 18.12.2013 gününde oybirliği ile karar verildi.
