@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2013/12054 E. , 2013/12865 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda Puğkaracadağ Köyü çalışma alanında bulunan 1267 parsel sayılı 75.995,85 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmaz ve üzerindeki bağın davalı ... kullanımında olduğu şerhi verilerek Hazine adına tespit ve tescil edilmiştir. Davacı ... çekişmeli taşınmazın bir bölümünün kendi kullanımında olduğunu öne sürerek bu bölüm üzerinde adına zilyetlik şerhi verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın fen bilirkişi krokisinde (A) harfi ile gösterilen 10.377,14 metrekare yüzölçümündeki bölümünün zilyedinin davacı ... olduğunun beyanlar hanesine şerhine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre sair temyiz itirazları yerinde değildir. Ancak; davada taraf sıfatı bulunmayan ... yönünden davanın husumet nedeniyle reddine ve kendini vekille temsil ettiren ... lehine vekalet ücretine hükmedilmesine karar verilmesi gerekirken bu konuda bir karar verilmemiş olması isabetsiz olup, açıklanan nedenle temyiz isteminin kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine, 18.12.2013 tarihinde oybirliği ile karar verildi.
