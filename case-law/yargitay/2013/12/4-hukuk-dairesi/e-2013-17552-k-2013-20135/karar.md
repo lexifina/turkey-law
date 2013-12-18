@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2013/17552 E. , 2013/20135 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 08/02/2013 gününde verilen dilekçe ile rücuan tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 15/03/2013 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince; dava rucuan tazminat istemine ilişkindir. Davacı idare, davalının fiili ile yaralanan davadışı polis memuru ... 2330 sayılı Yasa gereğince ödediği tazminatın rucuan tahsilini talep etmiş; mahkemece, kabul kararı verilmiş; hüküm, davalı tarafça temyiz edilmiştir.
+Dava konusu tazminat miktarının belirlendiği .... Genel Müdürlüğü Nakdi Tazminat Komisyonu'nun 07.11.2012 tarihli kararında, karar tarihindeki en yüksek devlet memuru brüt aylığının (ek gösterge dahil) yüz maaş tutarının iş gücüne engel bulunan her gün için % 1 oranında hesaplanarak ödeme yapıldığı görülmektedir. Oysa zarar haksız eylemin meydana geldiği tarihte gerçekleşmiştir. Davalının sorumluluğu da bu tarihte başladığından tazminatın, haksız eylem tarihi olan 21.05.2010 tarihindeki veriler esas alınarak belirlenmesi gerekir. Olay tarihinden uzun bir süre sonra alınmış karar tarihindeki kıstaslara göre belirlenen tazminatın rücuen tahsiline karar verilmiş olması usul ve yasaya aykırı olup; bu nedenle kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) nolu bentte açıklanan nedenlerle davalı yararına BOZULMASINA; davalının diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 18/12/2013 gününde oybirliğiyle karar verildi.
