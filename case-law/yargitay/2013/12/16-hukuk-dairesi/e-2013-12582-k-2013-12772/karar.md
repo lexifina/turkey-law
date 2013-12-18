@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/12582 E. , 2013/12772 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Karaağaç Köyü çalışma alanında bulunan dava konusu 193 ada 12 parsel sayılı 4032.91 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 2000 yılından itibaren ... ve ...'nın müşterek olarak fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacılar ... ve ..., Kadastro Müdürlüğüne husumet yönelterek paylarına düşen taşınmaz miktarının zeminde bölünerek ayrı ayrı kendi kullanımlarında olduğuna ilişkin şerh verilmesi istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 193 ada 12 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve davanın başlangıçta Kadastro Müdürlüğüne yöneltilmiş olması temsilcide hata niteliğinde bulunduğuna göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 18.12.2013 gününde oybirliği ile karar verildi.
