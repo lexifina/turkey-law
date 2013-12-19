@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/1172 E. , 2013/13632 K.
+
+"İçtihat Metni"Hürriyeti tahdit suçundan sanıklar ..., ... (...), ...'ın yapılan yargılamaları sonunda; kişiyi hürriyetinden yoksun kılma suçundan (2şer kez) atılı suçtan mahkûmiyetlerine dair ... 1.Ağır Ceza Mahkemesinden verilen13.05.2009 gün ve 2009/30 Esas, 2010/130 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar ... ve ... müdafileri ile sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanıklar ... ve ... müdafileri ile sanık ...'in yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,19.12.2013 tarihinde oybirliği ile karar verildi.
