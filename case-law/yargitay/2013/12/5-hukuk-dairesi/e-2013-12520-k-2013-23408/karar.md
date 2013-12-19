@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2013/12520 E. , 2013/23408 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanunun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın ... adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş, davacı idare vekili de temyiz dilekçesinde duruşma isteminde bulunulmuş olmakla, duruşma için belirlenen ........2013 günü temyiz eden davacı idare vekilleri Av. ... ve Av. ...' ın yüzlerine karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalı vekilinin yokluğunda duruşmaya başlanarak, davacı idare vekillerinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın ... adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Taşınmaz malın ... arazisi niteliğinde kabulü ile olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak,
+...-Kamulaştırılan taşınmaz baraj gölü içinde kaldığından, 3402 sayılı Kadastro Kanununun .../C maddesi uyarınca tapudan terkinine karar verilmesi gerekirken, ... adına tesciline karar verilmesi,
+Doğru olmadığı gibi,
+...-Kamulaştırma bedelinin tespiti için açılan davanın dört ay içinde sonuçlandırılamadığı anlaşılmakla, 6459 sayılı Yasanın .... maddesi ile 2942 sayılı Kamulaştırma Kanununun .... maddesine eklenen .... fıkra uyarınca, tespit edilen bedele ... aylık sürenin bitimi tarihinden, karar tarihine kadar kanuni faiz işletilmesi gerektiğinden,
+a-Gerekçeli kararın hüküm fıkrasının ... nolu bendindeki (mülkiyetinin ... adına tapuya tesciline ) kelimelerinin çıkartılmasına, yerine (Kadastro Kanununun .../c maddesi uyarınca tapudan TERKİNİNE,) kelimelerinin yazılmasına,
+b-Gerekçeli kararın hüküm fıkrasının ... nolu bendindeki (tespitine,) kelimesinden sonra gelmek üzere (belirlenen kamulaştırma bedeline ........2012 tarihinden, karar tarihi olan ....01.2013 gününe kadar geçen süre için yasal faiz işletilmesine, ) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine, temyize başvurma harçlarının Hazineye irad kaydedilmesine, temyiz eden davacı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 990,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, ........2013 gününde oybirliğiyle karar verildi.
