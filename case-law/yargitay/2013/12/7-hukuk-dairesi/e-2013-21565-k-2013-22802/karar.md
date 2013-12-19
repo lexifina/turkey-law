@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/21565 E. , 2013/22802 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacılar ...,... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu.Gereği görüşüldü:
+Kadastro sırasında dava konusu 130 ada 69,156 ada 2,157 ada 11,162 ada 8 ve 6 parsel sayılı sırasıyla 17880,82 m2, 1938,42 m2,3042,77 m2, 1265,62 m2 ve 6391,68 m2 yüzölçümündeki taşınmazlar, miras hakkına, paylaşmaya, bağışlamaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... ve ... miras hakkına dayanarak kök miras bırakan Hasan Yavuz mirasçıları adına tescil istemiyle dava açmışlardır. Mahkemece davanın reddine, dava konusu taşınmazların tespit gibi tapuya tesciline karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Dava konusu taşınmazların murisin sağlığında davalı ...'ye bağışlanıp zilyetliğinin devredildiği, davacıların taşınmazlar üzerinde terekeden gelen haklarının bulunmadığı mahkemece toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacıların yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 19.12.2013 gününde oybirliğiyle karar verildi.
