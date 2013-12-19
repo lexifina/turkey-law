@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/13680 E. , 2013/12981 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan temyize konu 142 ada 5 parsel 403,91 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle ... Köyü Tüzel Kişiliği adına tespit edilmiştir. Davacılar, çekişmeli taşınmazların müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak Hazineyi ve ... Köyü Tüzel Kişiliğini hasım göstermek suretiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 142 ada 5 parsel sayılı taşınmazın payları da gösterilmek suretiyle ... mirasçıları adına tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Hazinenin 142 ada 5 sayılı parselin hakkında açılmış bir davası olmadığı gibi, bu parsel yönünden aşağıdaki hususlar dışında aleyhine başkaca bir karar da verilmemiş olduğundan sair temyiz itirazları yerinde bulunmamaktadır. Ancak kadastro davalarının tespit maliklerine yöneltilerek açılması gerektiği ve Hazine dava konusu taşınmazların tespit maliki olmadığı halde davada taraf gösterilmiş olması nedeniyle Hazine hakkındaki davanın husumet yönünden reddine karar verilmesi gerekirken, bu husus gözetilmeden yazılı şekilde hüküm kurulması usulsüz olup, temyiz itirazları açıklanan nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 19.12.2013 gününde oybirilğiyle karar verildi.
