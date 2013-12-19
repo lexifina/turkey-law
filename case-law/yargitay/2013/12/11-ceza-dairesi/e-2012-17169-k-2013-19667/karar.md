@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/17169 E. , 2013/19667 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Sanıkların beraatlerine
+
+Sanıkların tasfiye memuru oldukları şirketin 2005 takvim yılına ait defter ve belgelerinin istenmesine rağmen ibraz edilmediğinin iddia olunması, Vergi Denetmeni ... tarafından yapılan incelemede defreri kebir dışındaki, yevmiye defteri, envanter defteri ile gelir ve gider teşvik edici yasal belgelerin ibraz edilmemiş olduğunun tespit olunması, mahkemece alınan bilirkişi raporunda, yevmiye defteri dışındaki diğer defter ve belgelerin ibraz olunduğunun, yevmiye defterinin verilmemesinin nedeninin bu defterin Ticaret Mahkemesinde bilirkişiye verilmesinden kaynaklandığının belirtilmesi, yevmiye defterinin ise yargılama aşamasında ibraz edildiğinin anlaşılması karşısında, gerçeğin kuşkuya yer vermeyecek bir biçimde belirlenmesi için, ilgili vergi denetmeninden sanıkların 2005 yılına ait defter ve belgelerden hangilerini ibraz ettikleri sorulup, yargılama aşamasında ibraz edildiği anlaşılan yevmiye defteri dışındaki defter ve belgelerden eksik olanlar varsa bunların iddia olunduğu gibi varlık tespiti için Ticaret Mahkemesine sunulup sunulmadığı ve halen bu mahkemede olup olmadığı araştırıldıktan sonra sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321 nci maddesi uyarınca BOZULMASINA, 19.12.2013 gününde oybirliği ile karar verildi.
