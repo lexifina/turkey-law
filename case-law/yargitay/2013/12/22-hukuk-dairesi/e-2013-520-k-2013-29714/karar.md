@@ -1,0 +1,19 @@
+(Kapatılan)22. Hukuk Dairesi 2013/520 E. , 2013/29714 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili; davacının 01.05.1995-31.12.2008 tarihleri arasında davalı ...'nin temizlik işlerinde temizlik işçisi olarak çalıştırıldığını, iş sözleşmesinin emeklilik nedeniyle sona erdiğini, fazlaya ilişkin istem ve dava hakkı saklı kalmak kaydıyla 1.000,00 TL kıdem tazminatı, 250,00 TL yıllık izin ücreti, 2.000,00 TL fazla çalışma ücreti, 2.000,00 TL hafta tatili ücreti, 250,00 TL genel tatil ücretinin faiziyle birlikte davalıdan alınmasına karar verilmesini istemiştir.
+Davalı vekili; belediyeden ihale yolu ile temizlik işini üstlenen firmaların sigortalı çalışanı olan davacının işvereninin Belediye olmadığını, temizlik işini üstlenen firmalar ile Belediye Başkanlığı arasında asıl işveren-alt işveren ilişkisi bulunmadığını davanın reddini istemiştir.
+Mahkemece, iş sözleşmesinin emeklilik nedeniyle sonlandırıldığı, çalıştığı sürece senelik izinlerini kullanmadığı, yaptığı fazla çalışma, hafta tatili ve genel tatil çalışması alacaklarının ödendiğini gösterir kanıt olmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Karar, davalı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir,
+2-Taraflar arasındaki uyuşmazlık, davacının fazla çalışma yapıp yapmadığı noktasında toplanmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+Somut olayda, davacının, alt işverenler ile davalı ... arasında imzalanan hizmet alım sözleşmeleri kapsamında çalıştırıldığı anlaşılmaktadır. Bilirkişi tarafından, davacının fazla mesai alacağı davacı tanıklarının anlatımlarına göre belirlenmiştir. Ancak, davacının, bir kamu kurumu olan belediye nezdinde çalışmasından dolayı, çalışmaları hakkında asıl işveren olan belediye tarafından kayıt ve belge düzenlenmiş olabileceği düşünülerek, bu belgeler de getirtilmeden sonuca gidilmesi isabetli olmamıştır. Öncelikle alt işverenlerle yapılmış olan hizmet alım sözleşmelerine ait şartnameler ile varsa davacı ve arkadaşlarının günlük çalışmaları ile ilgili olarak asıl işveren belediye tarafından tutulmuş kayıt ve belgeler ve ayrıca günlük puantaj kayıtları getirtilmeli, davalı asıl işveren kamu kurumu olduğundan olabildiğince kayıt ve belgelere ulaşılmalı, bundan sonra tüm deliller yeniden değerlendirmeye tabi tutulmalı ve gerekirse bilirkişiden ek rapor alınarak oluşacak sonuca göre karar verilmelidir. Mahkemece belirtilen yönler dikkate alınmaksızın sadece davacı tanıklarının beyanlarına itibar ederek eksik inceleme sonucu yazılı gerekçe ile karar verilmesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 19.12.2013 gününde oybirliğiyle karar verildi.
