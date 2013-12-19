@@ -1,0 +1,19 @@
+3. Hukuk Dairesi 2013/15388 E. , 2013/18330 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE ... MAHKEMESİ
+
+Taraflar arasında görülen menfi tespit davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı, tarımsal sulama abonesi olduğunu, davalı tarafından kaçak elektrik kullanıldığı belirtilerek, tutanak düzenlenip toplam 78.069,30 TL tahakkuk yapıldığını, kaçak elektrik kullanmadığını, talebin haksız olduğunu öne sürerek, davalıya borçlu bulunmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, benimsenen bilirkişi raporuna göre davanın kısmen kabulü ile davacının davalıya ....089,03 TL borçlu olmadığının tespitine karar verilmiştir.
+Kararı, davalı temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davalının aşağıdaki bendin dışında kalan sair temyiz itirazları yerinde değildir.
+4628 sayılı Elektrik Piyasası Kanununa dayanılarak hazırlanan ve 25 Eylül 2002 günlü Resmi Gazetede yayınlanarak ........2003 tarihinde yürürlüğe giren Elektrik Tarifeleri Müşteri Hizmetleri Yönetmeliğinin .../b. maddesi hükmünde, dağıtım lisansı sahibi tüzel kişinin ilgili mevzuata uygun olarak kestiği elektrik enerjisini, yükümlülüklerini yerine getirmeden dağıtım lisansı sahibi tüzel kişinin izni dışında açması kaçak elektrik enerjisi tüketimi olarak tanımlanmış, .... madde hükmünde de, kaçak ve usulsüz elektrik enerjisi kullanımına ilişkin tespit, süre, tüketim miktarı hesaplama, tahakkuk, ödeme yöntemleri ile diğer usul ve esasların dağıtım lisansı sahibi tüzel kişiler tarafından belirlenerek Kuruma sunulacağı ve kurul onayı ile uygulamaya konulacağı açıklanmıştır.
+
+Somut olayda, davalı kurum tarafından düzenlenen kaçak elektrik tespit tutanağında, davacının borcundan dolayı kesilmiş elektriği kurumun bilgisi dışında açarak kullandığının tespit edildiği belirlenmiştir. Mahkemece bilirkişi incelemesi yaptırılmış, elektrik mühendisi tarafından düzenlenen raporda, borcundan dolayı kesilmiş elektriği kurumun bilgisi dışında açarak kullanan davacı eyleminin kaçak elektrik kullanımı olmayıp usulsüz kullanım olduğu açıklanmış, kullanılan elektrik bedeli normal tarife uygulanarak hesaplanmıştır. Mahkemece bu rapor benimsenerek yazılı şekilde karar verilmiştir. Borcundan dolayı kesilmiş elektriği kurumun bilgisi dışında açarak kullanan davacı eyleminin kaçak elektrik enerjisi tüketimi olduğu ve anılan yönetmelik hükümlerine göre kaçak elektrik bedeli hesabı yapılması gerektiği kuşkusuzdur.
+Hal böyle olunca, mahkemece yukarıda açıklanan maddi ve hukuki olgular gözetilerek, mahkemece öncelikle dosyanın önceki bilirkişi dışında oluşturulacak ve aralarında ziraat ve elektrik mühendisi bilirkişilerin de bulunduğu üç kişilik uzman bilirkişi kuruluna verilmesi, bilirkişi heyetinden davalı kurumun davacı taraftan isteyebileceği alacak miktarının hesaplanması konusunda denetime elverişli bir rapor alınması, davalının tahsilini istemekte haklı olduğu alacak miktarının bu şekilde belirlenmesi, daha sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre karar verilmesi gerekirken, yetersiz bilirkişi raporu benimsenerek karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, ........2013 tarihinde oybirliğiyle karar verildi.
