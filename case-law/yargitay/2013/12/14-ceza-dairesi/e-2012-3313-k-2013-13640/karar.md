@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2012/3313 E. , 2013/13640 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma suçundan sanık ...'ün bozma üzerine yapılan yargılanması sonunda; atılı suçtan mahkûmiyetlerine dair ... 1. Ağır Ceza Mahkemesinden verilen 16.03.2010 gün ve 2009/292 Esas, 2010/91 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun hükmün ONANMASINA, 19.12.2013 tarihinde oybirliğiyle karar verildi.
