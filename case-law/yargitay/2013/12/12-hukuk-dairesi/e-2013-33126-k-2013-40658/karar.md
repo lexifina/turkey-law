@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2013/33126 E. , 2013/40658 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 5. İcra Hukuk Mahkemesi
+TARİHİ : 19/09/2013
+NUMARASI : 2013/760-2013/1046
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlu vekilinin, alacaklı tarafından bonoya dayalı olarak yapılan kambiyo senetlerine özgü haciz yolu ile takibe karşı; takip dayanağı senedin teminat senedi olup kambiyo senedi vasfını taşımadığını, senedin arka yüzünde yazılı olduğu gibi teminat olarak verildiğini ve kayıtsız şartsız bir borç ikrarı içermeyip şarta bağlı bir senet olduğunu ileri sürerek takibin iptalini talep ettiği; mahkemece takip dayanağı senedin bonoya ilişkin zorunlu şekil şartlarının tamamını taşıdığı, arka yüzündeki ibarenin ise bonoyu teminat senedi haline getirmediği ve geçersiz kılmadığı, borca karşılık verildiği gerekçesiyle şikayetin reddine karar verildiği anlaşılmıştır.
+6102 Sayılı TTK'nun 776/1. maddesinin (b) bendinde bono veya emre yazılı senedin kayıtsız ve şartsız belirli bir bedeli ödemek vaadini içermesi gerektiği, 777. maddesinde de bu unsuru içermeyen bir senedin bono sayılmayacağı hükme bağlanmıştır.
+Somut olayda, kambiyo takibinin dayanağını oluşturan senedin arka yüzünde; "....Bankası kredi kartına olan 24 ay taksit borcuma istinaden verilmiş teminat senedidir.Her ayın 15.inde 600x24=14.400TL." şeklinde kayıt konulmuş olup bu kayıt, yukarıda açıklanan yasa maddesinde belirtilen ve bononun kayıtsız şartsız muayyen bir bedeli ödeme vaadini içermesi gerektiğine ilişkin hükme aykırıdır. Alacaklı tarafça senedin kredi kartı borcuna karşılık verilmediği kredi kartı borcunun taksitlerinin ödenmemesi halinde teminat olarak verildiği görülmektedir. Bu haliyle senet kayıtsız şartsız bir borç ikrarını içermemekte olup senetten doğan alacağın varlık ve miktarı ile tahsilinin gerekip gerekmediği yargılamaya muhtaçtır. Bu nedenle takibe dayanak senet kambiyo vasfını taşımadığından kambiyo senetlerine özgü takibe konulamaz.
+O halde mahkemece, şikayetin kabulüne karar verilmesi gerekirken, yazılı şekilde istemin reddine karar verilmesi isabetsizdir.
+SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19.12.2013 gününde oybirliğiyle karar verildi.
