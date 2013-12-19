@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/23977 E. , 2013/22726 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen kararın ONANMASINA ilişkin 1.7.2013 gün ve 2013/14169-12426 E.K sayılı ilamın karar düzeltme yoluyla incelenmesi davalı-... Dekorasyon Elektrik Elektronik İnş.Gıda Turizm San.Tic.Ltd.Şti.tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 5219 sayılı Kanunla değiştirilen 440/III-1 maddesi hükmünce miktar ya da değeri Yargıtay kararının verildiği 1.7.2013 günü itibarıyla karar düzeltmeye esas parasal sınır olan 11,103,00 TL'den az olan davalarla ilgili onanma ve bozmaya ilişkin Yargıtay kararına karşı karar düzeltme yoluna gidilemez. Belli edilen değer ( 3.665,70 TL) bu miktarın altındadır. Bu nedenle, davalı-... Dekorasyon Elektrik Elektronik İnş.Gıda Turizm San.Tic.Ltd.Şti.'nin karar düzeltme isteminin REDDİNE, peşin alınan 50,45 TL harcın istek halinde davalıya iadesine, 19.12.2013 gününde oybirliğiyle karar verildi.
