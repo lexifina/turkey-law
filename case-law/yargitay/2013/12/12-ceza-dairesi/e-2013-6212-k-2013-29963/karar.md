@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/6212 E. , 2013/29963 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması.
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde sanık sevk ve idaresindeki aracıyla orta refüjle bölünmüş tek yönlü İstasyon caddesinde seyir halindeyken olay mahalline geldiğinde, yaya geçidi üzerinden karşıya geçişini tamamlamak üzere olan yaya ...'ye çarpması sonucunda yayanın öldüğü olayda; asli ve tam kusurlu olduğu kabul ve tespit edilen sanık hakkında, 5237 sayılı TCK'nın 22. ve 61. maddesinde öngörülen cezanın belirlenmesi ve bireyselleştirilmesi şartları dikkate alınarak; temel cezanın asgari hadden uzaklaşılmak suretiyle tayin edilmesi gerektiği gözetilmeden eksik cezaya hükmedilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendindeki "failin güttüğü amaç ve saik" gerekçelerine dayanılamayacağının gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olduğundan, hüküm fıkrasının 1. bendinde yer alan “suç sebep ve saikleri" ibarelerinin gerekçeden çıkartılması suretiyle eleştiri dışında sair yönleri usul ve yasaya uygun bulunan hükmün kısmen isteme uygun olarak DÜZELTİLEREK ONANMASINA, 19.12.2013 tarihinde oybirliğiyle karar verildi.
