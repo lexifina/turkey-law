@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/22849 E. , 2013/19638 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+SUÇ : Gerçeğe aykırı beyanda bulunmak
+HÜKÜM : Sanıkların İİK'nun 338. maddesi gereğince 3 ay hapis cezası ile cezalandırılmasına ve 295.748,92 TL miktarındaki tazminatın 11.03.2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı şirketten alınarak davacıya verilmesine
+
+İİK’nun 89/4. maddesindeki "üçüncü şahıs, haciz ihbarnamesine müddeti içinde itiraz ederse, alacaklı, üçüncü şahsın verdiği cevabın aksini tetkik merciinde ispat ederek üçüncü şahsın aynı Yasanın 338/1. maddesi hükmüne göre cezalandırılmasını ve ayrıca tazminata mahkum edilmesini isteyebilir. Tetkik mercii, tazminat hakkındaki davayı genel hükümlere göre halleder." şeklindeki düzenleme karşısında, haciz ihbarnamesine verilen cevabın gerçeğe aykırı olduğu iddiası nedeniyle üçüncü kişinin cezalandırılması isteği, cezanın kişiselliği prensibi de dikkate alınmak suretiyle ayrı bir yargılama usulüne göre, tazminat istemi yönünden davanın genel hükümlere göre çözümlenmesi gerekmekte olup, tazminat ve cezalandırılma istemiyle birlikte açılan davalara ceza mahkemesi sıfatıyla bakılacağı gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde mahkumiyet ve tazminata karar verilmesi,
+Yasaya aykırı, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 19.12.2013 gününde oybirliği ile karar verildi.
