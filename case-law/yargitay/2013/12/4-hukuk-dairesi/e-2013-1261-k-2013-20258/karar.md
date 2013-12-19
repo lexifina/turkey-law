@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2013/1261 E. , 2013/20258 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 28/09/2009 gününde verilen dilekçe ile haksız eyleme dayalı maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 16/07/2012 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazına gelince; dava, haksız haciz nedeni ile uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkin olup yerel mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, ödenmiş olan alacağa ilişkin olarak davalı tarafından ilamsız icra takibi başlatıldığını, nakliyecilik yaparak geçimini sağlamakta olduğu kamyonuna bu kapsamda haciz uygulandığını, bunun üzerine menfi tespit davası açtığını, açılan menfi tespit davasında lehine karar çıktığını ve kesinleştiğini belirterek maddi ve manevi tazminat talep etmiştir.
+Davalı, davanın reddine karar verilmesini savunmuştur.
+Mahkemece, şoförler ve otomobilciler odasından davacının aracı ile aynı nitelikteki aracın yıllık geliri sorularak, bilirkişi raporunda bu cevabi yazı üzerinden belirlenen zarara hükmedilmiş ise de; bilirkişi tarafından rapora ve zarara esas alınan bahse konu cevabi yazıda kazanç kaybının hangi yıla ait olduğu ve bildirilen miktarın masraflar düşüldükten sonra kalan net tutar olup olmadığı anlaşılamamaktadır. Şu durumda, davacının maddi zarar hesabı yönünden açıklanan hususlar da gözetilerek gerekli araştırma yapılmalı ve sonucuna göre karar verilmelidir. Bu yön gözetilmeden yazılı şekilde karar verilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) sayılı bentte açıklanan nedenlerle BOZULMASINA, davalının diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 19/12/2013 gününde oybirliğiyle karar verildi.
