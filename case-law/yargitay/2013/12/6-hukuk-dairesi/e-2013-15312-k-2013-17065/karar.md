@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/15312 E. , 2013/17065 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, akde aykırılık nedeni ile kiralananın tahliyesi istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı kiralayan, davalının kira sözleşmesine aykırı olarak proje kapsamı dışında kapalı mekânlar oluşturduğunu, tahsisli alan dışındaki yeşil alana masa ve sandalyeler koyduğunu, ihtara rağmen akde aykırılığın giderilmediğini ileri sürerek kiralananın tahliyesini istemiştir. Davalı ise, sözleşmeye aykırı herhangi bir uygulama veya proje harici kapalı alan oluşturulmasının söz konusu olmadığını, davanın reddini savunmuştur. Mahkemece akde aykırılık nedeniyle sözleşmenin feshi ve kiralananın tahliyesine karar verilmiştir.
+Davada dayanılan ve hükme esas alınan 01.05.2011 başlangıç tarihli ve üç yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık yoktur. Sözleşmeye göre kiralanan 231 m2 yer; belirlenen projeye uygun olarak işletmecisi tarafından yapılıp üç yıl süreyle kullanılması ve süre sonunda bila bedel üniversiteye bağışlanması amacıyla kiraya verilmiştir. Her ne kadar sözleşmenin özel şartlar bölümünün 12/d maddesinde alan genişletilmesi yapılamayacağı kararlaştırılmış ise de; kiralananın doğrudan kullanımı ile ilgili olmayan hususlar akde aykırılık oluşturmaz. Kiralananın dışında kalan yere yapılan tecavüzler her zaman genel hükümlere göre el atmanın önlenmesi talebine konu olabilir. Mahkemece davanın reddine karar verilmesi gerekirken, yazılı gerekçe ile davanın kabulüne karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 19.12.2013 tarihinde oybirliğiyle karar verildi.
