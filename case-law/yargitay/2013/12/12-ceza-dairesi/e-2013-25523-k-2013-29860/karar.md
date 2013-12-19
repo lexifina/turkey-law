@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/25523 E. , 2013/29860 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 13.585,65 TL maddi ve 15.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 14.02.2012 tarihli dilekçesi ile müvekkili davacının tutuklu kaldığını, yapılan yargılama sonunda bu suçtan beraatine hükmedildiğini belirterek CMK’nın 141. vd maddeleri gereğince maddi ve manevi tazminat talebine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Davacı yararına hükmedilen toplam tazminat miktarına göre karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca nisbi vekalet ücreti yerine maktu vekalet ücretine hükmedilmesi,temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre; davalı vekilinin kendileri lehine vekalet ücretine hükmedilmesi gerektiğine ve tazminat miktarına ilişkin temyiz itirazlarının reddine, ancak;
+Yasal faizin tarih belirtilmeksizin talep edilmesi karşısında kabul edilen maddi ve manevi tazminat miktarlarına dava tarihinden itibaren yasal faize hükmedilmesi yerine talepten fazla olacak şekilde tutuklama tarihinden itibaren yasal faize hükmedilmesi,
+Kanuna aykırı olup,davalı vekilinin eksik incelemeye ilişkin temyiz itirazı yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, isteme aykırı olarak BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden , hüküm fıkrasından maddi ve manevi tazminata ilişkin bölümündeki faize ilişkin kısımdan “haksız tutuklama tarihi olan 02.04.2010” ibaresinin hükümden çıkartılarak bunun yerine “dava tarihi olan 14.02.2012” ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 19/12/2013 tarihinde oybirliğiyle karar verildi.
