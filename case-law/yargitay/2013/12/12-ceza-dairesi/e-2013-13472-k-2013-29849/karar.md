@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/13472 E. , 2013/29849 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 1.250 TL maddi ve 11.700 TL manevi tazminatındavalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 13.05.2011 tarihli dilekçesi ile müvekkili davacının 09.09.2005 ile 25.10.2007 tarihleri arasında 776 gün süreyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. vd maddeleri gereğince maddi ve manevi tazminat talebine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davacıvekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Tazminat davasının dayanağı olan ceza dava dosyasında beraat hükmü ile birlikte davacı lehine 1.250 TL vekalet ücretine de hükmedilmesine rağmen, bu miktarın maddi zarar kapsamında davacıya yeniden ödenmesine karar verilmesi temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre; davacı vekilinin eksik incelemeye ilişkin temyiz itirazlarının reddine, ancak;
+1- Manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, gözaltına alınmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar da gözetilmek suretiyle, hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, 776 gün süreyle tutuklu kalan davacı için hükmedilen manevi tazminat miktarının bu ölçütlere uymayıp eksik tayini,
+2- Tutuklandığı tarihte öğrenci olan davacının maddi kaybı ile ilgili itibar edilecek belge ibraz edilmesi halinde bu husus nazara alınarak maddi zararının belirlenmesi, belge ibraz edememesi halinde de tazminat istemine konu işlem tarihindeki yaş durumu dikkate alınarak, bu yaş grubu için belirlenen net asgari ücret üzerinden hesaplanacak miktarın maddi tazminat olarak verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince, isteme aykırı olarak, BOZULMASINA, 19.12.2013 tarihinde oy birliğiyle karar verildi.
