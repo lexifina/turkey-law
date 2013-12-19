@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/8346 E. , 2013/12917 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 173 ada 27 parsel sayılı 357,57 metrekare yüzölçümündeki tarla vasfındaki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve ... oğlu 1964 doğumlu ...'ün 1992 yılından beri kullanımında olduğu şerhleri verilerek davalı ... adına tespit edilmiştir. Davacı ..., beyanlar hanesinde adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece, " davanın Hazine'ye de yöneltilmesi sağlanarak taraf teşkilinin tamamlanması" gereğine değinen bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, 173 ada 27 parsel sayılı taşınmazın 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarıldığının tespitine ve Hazine adına tapuya tesciline ve taşınmazın davalı ... oğlu 1964 doğumlu ...'ün kullanımında olduğunun tutanağın beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 19.12.2013 gününde oybirliği ile karar verildi.
