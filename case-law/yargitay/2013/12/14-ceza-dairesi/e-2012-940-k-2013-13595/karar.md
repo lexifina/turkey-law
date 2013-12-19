@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/940 E. , 2013/13595 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma (2 kez) suçlarından sanıklar ..., ..., ... ve ...'ın yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair ... 1. Asliye Ceza Mahkemesinden verilen 17.09.2009 gün ve 2009/91 Esas, 2009/477 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ... ve sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıkların cezalarında TCK.nın 109/3-a-b maddeleri uyarınca bir kat artırım sonucu 4 yıl hapis cezası yerine yanlış hesaplama nedeniyle 3 yıl olarak eksik belirlenmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık ... ve sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 19.12.2013 tarihinde oybirliğiyle karar verildi.
