@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2013/23805 E. , 2013/23284 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar davacı idare vekilince temyiz edilmiştir.
+Davacı idare vekilinin ise aşağıdaki bent dışındaki temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak;
+Davacı idarece ilk karar ile fazla yatırılan ve davacı idareye iadesi gereken bedelin bankadan alınmış olması halinde davalıdan alınarak, davacıya verilmesi gerektiğinin düşünülmemesi,
+Doğru değilse de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının .... bendinin sonuna (iade edilmesi gereken ....160,62-TL davalı tarafından bankadan alınmışsa, davalıdan alınarak, davacıya verilmesine) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, ........2013 gününde oybirliğiyle karar verildi.
