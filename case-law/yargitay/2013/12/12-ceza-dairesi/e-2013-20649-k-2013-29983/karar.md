@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/20649 E. , 2013/29983 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 765 sayılı TCK'nın 104/2 maddesi uyarınca ortadan kaldırma
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında açılan kamu davasının zamanaşımı nedeniyle ortadan kaldırılmasına ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Mahkemece suç tarihi olarak kabul edilen, Çanakkale Ağır Ceza Mahkemesi'nin 2006/34 Esas, 2006/128 Karar sayılı dosyası kapsamında yapılan keşfin tarihi 02/03/2004 olduğu halde, gerekçeli karar başlığında suç tarihinin “03/04/2004” şeklinde gösterilmesi, mahallinde düzeltilebilir yazım yanlışlığı olarak değerlendirilmiştir.
+Yapılan yargılama sonunda sanık hakkında açılan kamu davasının, sanığın, 1. derece arkeolojik sit alanı içerisindeki suça konu evde, Ağır Ceza Mahkemesi'ndeki keşiften sonra bazı değişiklikler yaptığını ikrar ettiği, ancak anılan değişikliklerin hangi tarihte gerçekleştirildiği kesin olarak belirlenemediğinden, sanık lehine değerlendirme ile keşiften hemen sonra yapıldığının kabul edildiği gerekçeleri gösterilerek mahkemece ortadan kaldırılmasına karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin, sanığın cezalandırılmasına karar verilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Kamu davasının zamanaşımı nedeniyle 765 sayılı TCK'nın 102/4 ve 5271 sayılı CMK'nın 223/8 maddeleri gereğince düşmesine karar verilmesi gerektiği gözetilmeksizin, 5271 sayılı CMK'nın 223. maddesinde hüküm türleri arasında yer almayan ortadan kaldırma kararı verilmesi,
+Kanuna aykırı olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının birinci bendindeki “ortadan kaldırılmasına” ibaresi, “düşmesine” şeklinde düzeltilip hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 19/12/2013 tarihinde oybirliğiyle karar verildi.
