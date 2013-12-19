@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/13241 E. , 2013/19618 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+UYAP üzerinden yapılan sorgulamada Bursa Cumhuriyet Başsavcılığının 06.10.2010 gün ve 2010/24889 esas sayılı iddianamesi ile sanık hakkında 23.07.2010 tarihli fek tutanağına istinaden mühür bozma suçundan kamu davası açıldığı, eldeki davanın suç tarihinin ise 14.04.2010 olduğunun anlaşılması karşısında, sanığın 14.04.2010 tarihli mühür bozma eylemi sebebiyle iddianame tarihine göre hukuki kesinti gerçekleşmediğinden ayrı bir suç olarak kabulünün mümkün olmadığı, bu ikinci eylemin zincirleme suç niteliğinde kabulü ile sanık hakkında TCK'nun 43. maddesinin uygulanması gerektiği, Bursa 6. Asliye Ceza Mahkemesinin 2010/1259-1934 E.-K. sayılı kararı ile sanık hakkında 23.07.2010 tarihli mühür bozma eylemi nedeniyle TCK'nun 203/1, 62 ve 52/2. maddeleri uyarınca 3.000 TL adli para cezasına hükmedildiği ve bu kararın dairemizin 06.09.2013 gün ve 2012/12201esas 2013/12451 karar sayılı kararı ile onanmasına karar verilerek kesinleştiği anlaşıldığından 14.04.2010 tarihli ikinci mühür bozma eylemiyle ilgili olarak ilk eyleminden hükmedilen cezaya TCK'nun 43/1. maddesi uygulanarak belirlenen artırım miktarının tespiti ile bu miktarın hüküm altına alınması gerekirken eylemin ayrı suç olarak kabulü suretiyle yazılı şekilde ceza verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 19/12/2013 gününde oybirliğiyle karar verildi.
