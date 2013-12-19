@@ -1,0 +1,9 @@
+14. Hukuk Dairesi 2013/9836 E. , 2013/15915 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 31.05.2010 gününde verilen dilekçe ile yargılamanın yenilenmesi istenmesi üzerine yapılan duruşma sonunda; dosya hakkında hüküm kurmaya yer olmadığına dair verilen 12.05.2011 günlü hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+
+K A R A R
+
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 19.12.2013 tarihinde oybirliği ile karar verildi.
