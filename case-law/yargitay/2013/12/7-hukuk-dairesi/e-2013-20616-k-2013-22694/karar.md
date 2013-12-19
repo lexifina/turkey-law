@@ -1,0 +1,6 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/20616 E. , 2013/22694 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 138 ada 18 parsel sayılı 2044,79 m2 yüzölçümündeki taşınmaz ham toprak niteliğiyle davalı Hazine adına tespit edilmiştir. Davacı ... ve ... miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın kabulüne, 138 ada 18 parsel sayılı taşınmazın eşit paylarla davacı ... ve ... adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 138 ada 18 parsel sayılı taşınmaz üzerinde tespit gününde adına tescil kararı verilen zilyet davacı taraf yararına 3402 sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve kararda gösterilen diğer gerekçelere göre davalı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 19.12.2013 gününde oybirliğiyle karar verildi.
