@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/9407 E. , 2013/23242 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 7. Sulh Hukuk Mahkemesi’nce verilen 02.05.2012 tarih ve 2011/325-2012/604 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı tarafından müvekkiline 25.05.2007 vadeli, 7.000 TL bedelli bono verildiğini, başlatılan takibe zamanaşımı yönünden itiraz edilmesi üzerine İcra Hukuk Mahkemesi'nce icranın geri bırakılmasına hükmedildiğini, poliçeyi kabul edene karşı açılacak davaların 3 yıl geçmekle zamanaşımına uğrayacağını, ancak TTK'nın 644. maddesi uyarınca sebepsiz zenginleşme hükümlerine göre keşideciye müracaat edilebileceğini ileri sürerek, 7.000 TL alacağın 25.05.2007 tarihinden itibaren ticari faiziyle tahsilini, haksız borca itiraz nedeniyle %40 icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, dava konusu alacağın zamanaşımına uğradığını, senet vade tarihinden itibaren faiz istenemeyeceğini savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davanın bonolar için öngörülen üç yıllık zamanaşımı süresi dolduktan sonra bir yıl içinde açıldığı, davalının sebepsiz zenginleşmediğini kanıtlayamadığı, faizin taraflarca kararlaştırılan ödeme tarihinden başlatılması gerektiği gerekçesiyle, davanın kabulüne, tazminat talebinin reddine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 373,20 TL temyiz ilam harcının temyiz edenden alınmasına, 19.12.2013 tarihinde oybirliğiyle karar verildi.
