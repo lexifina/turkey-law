@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2013/24701 E. , 2013/19674 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, mühürde sahtecilik ve hırsızlık
+HÜKÜM : Mahkumiyet
+
+11.07.2007 gün ve 2007/4840-2765 sayılı iddianame ile, sanıkların gece sayılan zaman dilimi içerisinde çaldıkları aracın motor ve şase numaralarını değiştirerek sahte plaka, sahte trafik ve tescil belgeleri düzenledikleri iddia olunarak TCK.nun 142/1-e, 143, 204/1, 202/2. maddelerinden cezalandırılmaları için kamu davası açıldığı, 5237 sayılı TCK.nun 143. maddesindeki hırsızlık eyleminin geceleyin işlenmesi suçun nitelikli hali olup TCK.nun 142/1-e ve 143. maddelerinde düzenlenen ''kullanımları gereği açıkta bırakılmış eşya hakkında ve geceleyin hırsızlık'' suçu için öngörülen cezanın, aynı Kanunun 204/1. maddesindeki ceza miktarından fazla olması, sahte plaka oluşturma ve kullanma eylemlerinin TCK.nun 204/1. maddesine uyan suçu oluşturduğunun anlaşılması karşısında; 2797 sayılı Yargıtay Kanunu'nun 6110 sayılı Kanun'la değişik 14. maddesinin son fıkrası ve 6110 sayılı Kanun'un geçici 1. maddesinin 2. fıkrası ile 02.06.2011 tarih ve 27952 sayılı Resmi Gazete'de yayımlanarak 01.07.2011 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun iş bölümüne ilişkin 12.05.2011 tarih ve 2011/1 sayılı kararına göre temyiz inceleme görevinin Yüksek 13. Ceza Dairesine ait olduğu anlaşılmakla, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.12.2013 gününde oybirliğiyle karar verildi.
