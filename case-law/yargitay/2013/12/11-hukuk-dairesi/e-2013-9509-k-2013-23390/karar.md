@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/9509 E. , 2013/23390 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Antalya 1. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 28/02/2013 tarih ve 2012/239-2013/49 sayılı kararın Yargıtayca incelenmesi davalı-karşı davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili tarafından elektronik cihaz sigorta sözleşmesi ile sigortalı davalıya ait MR cihazında hasar meydana geldiğini, hasar bedeli olarak 4.048 TL ödeme teklifinin davalı tarafından kabul edilmediğini ve müvekkili hakkında 20.897,21 TL takip başlatıldığını ileri sürerek, müvekkilinin davalıya borçlu olmadığının tesbitini talep ve dava etmiştir.
+Davalı-karşı davacı vekili, hasar bedelinin 17.905 TL olduğunu savunarak, asıl davanın reddini, karşı dava olarak da, hasar bedelinin tahsili için başlatılan takibe davacı-karşı davalının haksız ve kötüniyetli olarak itiraz ettiğini ileri sürerek, itirazın iptali ile icra inkar tazminatının davacıdan tahsilini talep ve dava etmiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama ve dosya kapsamına göre, davacı-karşı davalının hasarın teminat kapsamında olmadığını ispatlayamadığı, esas dava yönünden hükmün kesinleştiği, alacağın likit bulunmadığı gerekçesiyle, esas dava yönünden yeniden hüküm kurulmasına yer olmadığına, karşı davanın kısmen kabulüne, icra inkar tazminatı talebinin reddine karar verilmiştir.
+Kararı, davalı-karşı davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı-karşı davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı karşı davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 825,50 TL temyiz ilam harcının temyiz eden davalı karşı davacıdan alınmasına, 20/12/2013 tarihinde oybirliğiyle karar verildi.
