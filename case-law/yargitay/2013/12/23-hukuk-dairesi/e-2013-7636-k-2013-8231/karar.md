@@ -1,0 +1,15 @@
+23. Hukuk Dairesi 2013/7636 E. , 2013/8231 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+.
+
+Taraflar arasındaki sıra cetveline itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin görevsizliğine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili bankanın takip borçlusundan ipotek alacağı bulunduğunu, borçluya ait taşınmazın satışı sonrası düzenlenen sıra cetvelinde müvekkilinin 25.02.2009 tarihli 39.518,00 TL tutarındaki alacak miktarının dikkate alındığını, oysaki bu tarihten itibaren 11 ay sonra düzenlenen sıra cetvelinde güncel borç bakiyesinin gözönünde bulundurulması gerektiğini ileri sürerek, sıra cetvelinin iptalini istemiştir.
+Davalı ... vekili, davada icra mahkemesinin görevli olduğunu, sıra cetvelinde davacı bankanın dosyaya bildirdiği borç miktarının esas alındığını savunarak, davanın reddini istemiştir.
+Davalı ..., davaya cevap vermemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre; sıra cetveli yapılırken güncel alacak miktarının gözönünde bulundurulması gerektiğini ileri süren davacının bu yöndeki itirazının esas itibariyle takip hukuk hükümlerine aykırı hareket edildiğine ilişkin olduğu, bu bakımdan davaya bakma görevinin icra mahkemesine ait bulunduğu gerekçesiyle, mahkemenin görevsizliğine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin temyiz itirazları yerinde değildir.
+2-HMK'nın 115/2. maddesi uyarınca, mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Bu durumda mahkemece, karar tarihinde yürürlükte olan HMK'nın 114/1-c ve madde hükmü uyarınca göreve ilişkin dava şartı noksanlığı bulunduğu gerekçesiyle, davanın anılan 115/2. madde hükmü uyarınca usulden reddine karar verilmesi gerekirken, karar tarihi itibariyle yürürlükte bulunmayan 1086 sayılı HUMK'nın dava şartı öngörmeyen göreve ilişkin 7. ve 27. madde hükümlerine uygun olarak gerekçede "mahkememizin görevsizliği", hüküm fıkrasında "mahkememizin görevsizliğine" ibarelerine yer verilmesi doğru olmamış ise de sonucu itibariyle doğru olan kararın, HUMK'nın 438/son maddesi uyarınca değişik gerekçe ile ve hüküm fıkrasının 1. bendindeki yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, aşağıda yazılı olduğu şekilde HUMK'nın 438/7. maddesi uyarınca düzeltilmesi suretiyle hükmün onanması gerekmiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, kararın, hüküm fıkrasının 1 numaralı bendinde yer alan "Mahkememizin görevsizliğine" ibaresi çıkartılarak, yerine "Göreve ilişkin dava şartı noksanlığı bulunduğundan HMK'nın 114/1-c ve 115/2. maddeleri uyarınca davanın usulden reddine" ibaresinin yazılmasına ve kararın bu şekilde düzeltilerek ve gerekçesi değiştirilerek ONANMASINA, peşin harcın istek halinde iadesine, karar düzeltme yolu kapalı olmak üzere, 20.12.2013 tarihinde oybirliğiyle karar verildi.
