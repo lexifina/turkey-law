@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/26678 E. , 2013/22843 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava konusu taşınmazın 4753 sayılı kanun ile ek ve tadillerine göre oluşturulan tapu kaydı ve eki haritasının kapsamında kaldığı yanlar arasında uyuşmazlık konusu değildir. Hernekadar davacının dayandığı tapu kaydının oluşturulduğu günde davacı kişi yararına 3402 sayılı K.K. nun l4. maddesinde öngörülen iktisap koşullarının gerçekleştiği mahkemece toplanıp değerlendirilen delillerle saptanmıştır. Kadastro Kanunun 46/1. maddesi hükmünce bu gibi yerler zilyetleri adına tespit yada tescil edilir. Bu nedenle, taşınmazın davalı adına tesciline karar verilmesinde bir isabetsizlik yoktur. Bu nedenlerle Hazine'nin temyiz itirazları yerinde görülmediğinden reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 20.12.2013 gününde oybirliğiyle karar verildi.
