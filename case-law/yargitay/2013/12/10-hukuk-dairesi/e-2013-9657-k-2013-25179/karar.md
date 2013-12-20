@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2013/9657 E. , 2013/25179 K.
+
+"İçtihat Metni"
+
+... ile 1-... Başkanlığı adına Av. ..., 2-Özgür Tur Gıda Temizlik Limited Şirketi aralarındaki dava hakkında ... 19. İş Mahkemesi tarafından verilen 20.12.2012 günlü ve 2011/854 Esas, 2012/1013 Karar sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Gıyabi hükmün davalılardan Özgür Tur Gıda Temizlik Limited Şirketi’ne, ... Ticaret Sicil Memurluğundan bildirilen adrese Tebligat Kanunun 35. maddesine tebliğ edildiği görülmekte ise de, dosya içeriğinden davalı şirketin ... ticaret sicil numarasının 137385 olduğu, ancak Ticaret Sicil Memurluğundan adresi bildirilen şirketin sicil numarasının 274282 olduğu anlaşıldığından, Ticaret Sicil Memurluğundan muhatap şirketin adresi araştırılarak, gıyabi hükmün tebliğ edildiği adres ile farklı olduğu anlaşıldığı takdirde, sicil adresine 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanun ile değişik 7201 sayılı Tebligat Kanunu hükümlerine göre yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra, aynı adres ise şimdiki gibi iadesi ile gönderilmek üzere, dosya mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 20.12.2013 gününde oybirliğiyle karar verildi.
