@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/8763 E. , 2013/30153 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Yeterli sürücü belgesi bulunmayan sanığın gece vakti, aydınlatması olmayan, gevşek zeminli, ve stabilize yolda idaresindeki motosiklet ile seyri sırasında şerit ihlali yapması sonucu karşı yönden gelen askeri araca çarpması şeklinde gelişen olaydan 41 dakika sonra yapılan alkol ölçüm çıktısında alkol miktarının “0.100 %BAC” olarak belirlendiği, Kayseri Adli Tıp Şube Müdürlüğünün 16.08.2012 tarihli raporunda, tespit edilen 0,100 promil alkolün hafif derecede sarhoşluğa neden olup görme ve karanlığa adaptasyonda bozulma, muhakeme ve karar yeteneğinde bozulmaya, kendine güven hissinde artmaya ve sosyal inhibisyonda azalmaya neden olabileceği gibi herhangi bir belirti vermeyebileceği, bu nedenle kişinin emniyetli bir şekilde ... sevk ve idare etme yeteneğinin ortadan kaldıracak nitelikte olmadığının belirtilmesi, olayın alkolün etkisi ile meydana geldiğine ve sanığın alkolün etkisi ile güvenli sürüş yeteneğini kaybettiğine ilişkin bir tespitin de bulunmaması karşısında, sanığın şerit ihlali yapması sonucu kazaya neden olmasının atılı suçun unsurlarının oluşması için yeterli olmayacağından tebliğnamedeki bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılama sonunda yüklenen suçun yasal unsurlarının oluşmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan mahalli Cumhuriyet Savcısının mahkumiyet kararı verilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle beraatine ilişkin hükmün isteme aykırı olarak ONANMASINA; 20.12.2013 tarihinde oybirliğiyle karar verildi.
