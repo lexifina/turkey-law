@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2013/13345 E. , 2013/13107 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1) Davalı ...’nın, çekişmeli 5416 ada 8 parsel sayılı taşınmazın sicil kaydında yer alan mirasçısıyla ilgili satış vaadine ilişkin noter senedinden de yararlanılmak suretiyle mirasçılarını gösterir şekilde aile nüfus kayıt tablosunun veya veraset ilamının temin edilerek mirasçılarına gerekçeli kararın ve davacı Hazine vekilinin temyiz dilekçesinin Tebligat Yasası hükümleri uyarınca usulüne uygun olarak tebliğ edilmesi ve temyiz süresinin beklenilmesi;
+2) Davalı ... mirasçılarından ... ve ...’ın yerleşim yeri adreslerini içerir nüfus kayıtları getirtilerek, gerekçeli kararın ve davacı Hazine vekilinin temyiz dilekçesinin tebliğlerinin usulüne uygun yapılıp yapılmadığı denetlenerek, usulsüz tebliğ halinde Tebligat Yasası hükümleri uyarınca usulüne uygun olarak tebliğ edilmesi ve temyiz süresinin beklenilmesi;
+3) ... Köyü 1211 sayılı ihdas parseli ile dava konusu 5416 ada 7 ve 8 sayılı imar parsellerinin ilk tesislerinden itibaren tüm tedavüllü tapu kayıtlarının (geldi ve gitti kayıtları denetlenebilir biçimde (şerh ve beyanları da gösterir şekilde) kütük sayfalarının) ve dayanak belgelerinin (imar uygulamalarına ilişkin Belediye Encümen kararları, şuyulandırma cetvelleri, vs.) temini;
+4) Dava konusu 1211 (239) sayılı ihdas parselinin tesciline esas tescil bildirim beyannamesinin onaylı sureti temin edilerek, beyanname ile tescil arasında çelişki bulunması halinde bu çelişkinin nedeni açıklattırılarak ilgili belgelerin getirtilmesi;
+5) Yukarıda 3. bentte belirtilen taşınmazların sicil kayıtlarında eldeki dosyadan farklı dosyalardan verilmiş ihtiyati tedbir şerhlerinin mevcut olması halinde 1211 (239) sayılı ihdas parseliyle ilgili olanların karara bağlanmışlarsa ilam örneklerinin (kesinleşmişlerse kesinleşme şerhli olarak), karar verilmemişse dava dilekçelerinin onaylı suretlerinin dosya arasına alınması; bu noksanlıklar tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 20.12.2013 gününde oybirliğiyle karar verildi.
