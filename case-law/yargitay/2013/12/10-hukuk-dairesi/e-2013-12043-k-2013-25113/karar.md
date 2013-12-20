@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2013/12043 E. , 2013/25113 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-..... 3-... adlarına Av.... arasındaki dava hakkında ... 2. İş Mahkemesinden verilen 22.01.2013 günlü ve 2011/258E. 2013/3 K. sayılı hükmün tüm davalılar vekilleri tarafından temyiz edilmesi üzerine doysa incelendi, gereği konuşulup düşünüldü,
+Davalı ... ... vekili olarak davayı takip ve hüküm tefhim edilen Av. ...’e, anılan davalı tarafından verilmiş vekaletname veya yetki belgesi aslı/onaylı örneği dosya içerisinde bulunmamaktadır.
+Hal böyle olunca, Hukuk Muhakemeleri Kanunu’nun 77. maddesi gereğince, anılan avukata davalı ... ...’in vekili olduğunu gösterir vekaletname ibrazı, aksi takdirde anılan davalıya yapılan işlemleri kabul ettiğini dilekçe ile bildirmesi için kesin süre içerir muhtıra ile tebliğ edilip, ibrazı halinde dosyanın aynen, aksi halinde gıyabi hükmün, davalı ... ...’e yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı HMK'nın geçici 3. maddesi gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesinde ki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalılar vekillerinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 20.12.2013 gününde oybirliğiyle karar verildi.
