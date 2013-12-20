@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2013/23443 E. , 2013/25093 K.
+
+"İçtihat Metni"
+Nurhan Okuducu adına Av. ... ile ... adına Av. ... arasındaki dava hakkında Adana 4. İş Mahkemesinden verilen 14.11.2012 günlü ve 2012/204-2012/762 sayılı hükmün, temyizen incelenmesi davacı vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Önceki geri çevirme kararımızla, dosyada mübrez davacının 15.03.2012 tarihli dilekçesine cevaben davalı Kurum tarafından davacıya herhangi bir tebligat yapılıp yapılmadığının araştırılması istenmişse de, geri çevirme kararımızın yerine getirilmediği anlaşılmıştır.
+Bir daha geri çevirmeye mahal bırakmaksızın, 2012/10270-2012/10278 nolu ödeme emirlerinin davacıya tebliği üzerine, davacı tarafından davalı Kuruma verilen 15.03.2012 tarihli ve 5120122 varide sayılı dilekçe üzerine Kurumca herhangi bir işlem yapılıp yapılmadığının, işlem sonucu ile ilgili olarak davacıya herhangi bir tebligat yapılıp yapılmadığının, davacı Kuruma sorulup belirlendikten sonra celbedilen belgeler eklenerek gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 20.12.2013 gününde oybirliğiyle karar verildi.
