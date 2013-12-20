@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/14706 E. , 2013/23365 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 1. Asliye Ticaret Mahkemesi’nce verilen 25.10.2010 gün ve 2007/388-2010/479 sayılı kararı bozan Daire’nin 11.06.2013 gün ve 2011/9516-2013/12163 sayılı kararı aleyhinde davalılardan ..., ... ve ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davalılardan ...'e Dairemizin 2011/9516 Esas, 2013/12163 Karar sayılı bozma ilamının "... Mahallesi 2. Sokak... Apt. C Blok, K:..., N:... Adana" adresinde tebliğine çalışılmışsada anılan tebliğatın ilgilinin taşındığından bahisle iade edildiği ve dosyanın bu haliyle Dairemize karar düzeltme istemlerinin değerlendirilmesi amacıyla gönderildiği anlaşılmıştır. Davalılardan ...'e Dairemiz kararının tebliğine dair tebligat parçasının varsa dosya içerisine konulması, yoksa; adı geçene Yargıtay duruşma günü ve davacı vekilinin temyiz dilekçesinin tebliğ edildiği "... Mah. 63002 Sk. No:2, T.... Apt. K:..., D:... Adana" adresi de gözetilerek Dairemiz bozma ilamının tebliği ile karar düzeltme süresi de geçtikten sonra Dairemize gönderilmesi açısından dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.12.2013 tarihinde oybirliğiyle karar verildi.
