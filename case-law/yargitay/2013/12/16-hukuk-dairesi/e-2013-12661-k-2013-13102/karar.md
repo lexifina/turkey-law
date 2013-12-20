@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2013/12661 E. , 2013/13102 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1) Davalı ...’e gerekçeli kararın ve davacı Hazine vekilinin temyiz dilekçesinin normal tebligat çıkarılmadan ve yerleşim adresi araştırılmadan Tebligat Kanunu'nun 35. maddesi uyarınca tebliğ edildiği ve bu şekildeki tebliğin usulsüz olduğu anlaşılmakla, adı geçen davalının yerleşim yerini gösterir nüfus kaydının temininden sonra gerekçeli kararın ve davacı Hazine vekilinin temyiz dilekçesinin Tebligat Yasası hükümleri uyarınca usulüne uygun olarak tebliğ edilmesi ve temyiz süresinin beklenilmesi,
+2) Davalılar ... ve ...’ün aile nüfus kayıt tablolarının temin edilmesi,
+3) ... Köyü 282; 985; 4986 ada 1, 2; 5476 ada 1; 5527 ada 2, 4973 ada 1, 11; 11267 ada 2 parsel sayılı taşınmazlarının ilk tesislerinden itibaren tüm tedavüllü tapu kayıtlarının (geldi ve gitti kayıtları denetlenebilir biçimde (şerh ve beyanları da gösterir şekilde) kütük sayfalarının) ve dayanak belgelerinin (imar uygulamalarına ilişkin Belediye Encümen kararları, şuyulandırma cetvelleri, vs. ve 5527 ada 2 parselin beyanlarının dayanakları olan belgelerin de) getirtilmesi,
+4) Dosyada mevcut 985 parsel sayılı taşınmazın tescil bildiriminin (ihdas beyannamesinin) tescille ilgili kısmının boş olduğu, düşünceler ve işlem şekli kısmının ise okunamadığı görülmekle, tescile esas okunaklı ve onaylı suretinin teminiyle evraka eklenmesi,
+5) ... Asliye Hukuk Mahkemesi’nin 2008/215 Esas ve 2008/318 Esas; ... Asliye Hukuk Mahkemesi’nin 2008/1004 Esas; ... Asliye Hukuk Mahkemesi’nin 2008/298 Esas; ... Sulh Hukuk Mahkemesi’nin 2008/1004 Esas; ... Sulh Hukuk Mahkemesi’nin 2008/870 Esas, 2008/873 Esas, 2008/996 Esas ve 2008/1118 esas sayılı dosyaları karara bağlanmışlarsa ilam örneklerinin (kesinleşmişlerse kesinleşme şerhli olarak), karar verilmemişse dava dilekçelerinin onaylı suretinin dosya arasına alınması; bu noksanlıklar tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 20.12.2013 gününde oybirliğiyle karar verildi.
