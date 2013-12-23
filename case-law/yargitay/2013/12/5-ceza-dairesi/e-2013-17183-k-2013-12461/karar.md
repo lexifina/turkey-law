@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/17183 E. , 2013/12461 K.
+
+"İçtihat Metni"Hırsızlık ve yaralama suçlarından sanık ...'ın yapılan yargılanması sırasında; Gaziantep 2. Ağır Ceza Mahkemesiyle Gaziantep 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 2. Ağır Ceza Mahkemesinin 09/07/2013 gün ve 2013/297 E. 2013/327 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/12/2013 tarihinde oybirliğiyle karar verildi.
