@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/13497 E. , 2013/13224 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle "Dava konusu taşınmazın hükme dayanak yapılan fen bilirkişisi rapor ve krokisinde (A) harfiyle gösterilen ve Kıyı Çizgisi ile Kıyı Kenar Çizgisi arasında bulunan 95,74 metrekare yüzölçümündeki bölümünün, 3402 sayılı Kadastro Kanunu'nun 16/C maddesi gereğince tespit dışı bırakılmasına; (B) harfiyle gösterilen ve Kıyı Kenar Çizgisi dışında kalan, arızi olarak taşkına maruz kalan 134,49 metrekare yüzölçümündeki bölümünün ise tespit gibi davalı ... adına tesciline karar verilmesi" gereğine değinilmiştir. Mahkemece bozma kararına uyularak yapılan yargılama sonunda davanın kısmen kabulüne, hükme dayanak yapılan fen bilirkişisi raporunda (A) harfi ile gösterilen 95,74 metrekare yüzölçümündeki bölümünün, 3402 sayılı Kadastro Kanunu'nun 16/C maddesi gereğince tespit dışı bırakılmasına; (B) harfiyle gösterilen 134,49 metrekare yüzölçümündeki bölümünün ise tespit gibi davalı ... adına tesciline karar verilmiş; hüküm, Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 23.12.2013 gününde oybirliği ile karar verildi.
