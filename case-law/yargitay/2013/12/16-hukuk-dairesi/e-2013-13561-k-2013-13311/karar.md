@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/13561 E. , 2013/13311 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 27888 ada 157 parsel sayılı 2776.21 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1990 tarihinden itibaren Ethem oğlu Şükrü Gürkaynak'ın fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı ..., taşınmazın kendisinin fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve dava konusu 27888 ada 157 parselin 2776,21 metrekare olarak Hazine adına tapuya tesciline, 6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkartıldığının taşınmazın ölü ... oğlu ... mirasçılarının kullanımında olduğunun tespitine, tapu kütüğünün beyanlar hanesine gösterilmesine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 23.12.2013 gününde oybirliği ile karar verildi.
