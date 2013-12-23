@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/13448 E. , 2013/13298 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 2276, 2277 ve 2278 parsel sayılı 1761.21, 8480.83 ve 1661.65 metrekare yüzölçümündeki taşınmazlar, kadastro tutanaklarının beyanlar hanelerine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldıkları ve 1990 tarihinden itibaren 2276 sayılı parselin ..., 2277 ve 2278 sayılı parsellerin ...'in fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı ..., taşınmazları ...'e sattığını ancak satış bedeli ödenmediğinden satışın bozulduğunu ileri sürerek adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli 2276, 2277 ve 2278 sayılı parsellerin tespit gibi 2/B vasfıyla Hazine adına tapuya tesciline, beyanlar hanesinin aynen bırakılmasına karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 23.12.2013 gününde oybirliği ile karar verildi.
