@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2013/8396 E. , 2013/11996 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ..., Kömürlü Köyü'nde bulunan 12 parsel sayılı taşınmazın 50 - 60 yılı aşkın süredir zilyedi olduğunu ve malik sıfatıyla kullandığını iddia ederek, kendi adına tescili istemiyle dava açmıştır.
+Mahkemece, davanın kısmen kabul kısmen reddine, 150 ada 12 sayılı parsele ait fen bilirkişi raporunda (A) ve (B) harfleri ile gösterilen kısımların tapusunun iptali ile davacı ... adına tapuya kayıt ve tesciline karar verilmiş, hükmün davalı ... Hazinesi tarafından temyiz edilmesi üzerine, Yargıtay 20. Hukuk Dairesinin 2012/7888 - 13844 sayılı kararı ile bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; “Mahkemece, eski tarihli memleket haritası, hava fotoğrafları ve varsa amenajman planı ilgili yerlerden getirtilip, önceki bilirkişiler dışında halen Orman ve Su İşleri Bakanlığı ve bağlı birimlerinde görev yapmayan bu konuda uzman orman yüksek mühendisleri arasından seçilecek bir orman mühendisi ve bir fen elemanı aracılığıyla yeniden yapılacak inceleme ve keşifte, çekişmeli taşınmaz ile birlikte çevre araziye de uygulanmak suretiyle taşınmazın öncesinin bu belgelerde ne şekilde nitelendirildiği belirlenmeli; çekişmeli taşınmazın konumunu çevre parsellerle birlikte haritalar üzerinde gösterecekleri yalnız büro incelemesine değil, uygulamaya ve araştırmaya dayalı, bilirkişilerin onayını taşıyan krokili bilimsel verileri bulunan yeterli rapor alınmalı ve oluşacak sonuç çerçevesinde bir karar verilmesi” gereğine değinilmiştir.
+Mahkemece, bozmaya uyulduktan sonra davanın kısmen kabul kısmen reddine, 150 ada 12 sayılı parsele ait fen bilirkişi raporunda (A) işaretli kısmın tapusunun iptali ile davacı ... adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı ... Hazinesi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu iptal ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde, arazi kadastro çalışmaları 04/12/2008 - 05/01/2009 tarihlerinde ilân edilmiş ve 06/01/2009 tarihinde kesinleşmiştir.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 23/12/2013 gününde oy birliği ile karar verildi.
