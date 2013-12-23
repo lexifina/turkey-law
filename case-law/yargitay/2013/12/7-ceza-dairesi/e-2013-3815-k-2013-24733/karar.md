@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2013/3815 E. , 2013/24733 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Transit rejime tabi eşyaları taşıyan ve hakkında Kazan Cumhuriyet Başsavcılığı' nın 2010/1241 soruşturma numaralı dosyası ile kaçakçılık suçundan işlem yapılan ...' nin, 13.08.2010 tarihli fezlekede şüpheli sıfatıyla ismi geçen ... ile birlikte transit eşyayı rejim hükümlerine aykırı olarak, diğer şüpheli ...'ın Kazan ilçesinde bulunan deposuna boşaltmak suretiyle yurt içerisinde bırakma eylemini gerçekleştirirken yakalandıkları, ayrıca sanık ...' in gümrük görevlisi olup, transit rejime tabi olan araçlara giriş gümrüğünde tatbik edilmesi gereken L-12044266 seri nolu gümrük güvenlik mührünü tatbik etmediğinin iddia edilmesi ve söz konusu mührün ... ' nin tır karnesi ile birlikte ele geçirildiğinin anlaşılması karşısında, dava dışı Nevzat Bilici ile birlikte fezlekede isimleri geçen ... ve ... hakkında herhangi bir işlem yapılıp yapılmadığı, devam etmekte olan soruşturma ya da dava bulunup bulunmadığı araştırılarak, var ise getirtilip, incelenmek suretiyle özetinin duruşma tutanağına yazılması, delillerin birlikte değerlendirilmesi bakımından gerektiğinde dosyaların birleştirilmesi ve buna göre sanığın hukuki durumunun tayin ve taktiri gerekirken eksik araştırma ve incelemeye dayalı olarak yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 23.12.2013 günü oybirliğiyle karar verildi.
