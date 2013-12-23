@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2013/26891 E. , 2013/23007 K.
+
+"İçtihat Metni"
+Mahkemesi :Kadastro Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 130 ada 94 parsel sayılı 15468,10 m2 yüzölçümündeki taşınmaz 4753 sayılı Yasaya göre oluşan tapu kaydına dayanılarak ve davacılar işgalinde olduğu belirtilerek davalı Hazine adına tespit edilmiştir. Davacı ... ve arkadaşları miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlar, ...'da aynı gerekçelerle davaya katılmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın davacı ... ve arkadaşları ile katılan davacı ... adlarına eşit paylarla tapuya tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+3402 sayılı Kadastro Kanununun 46/1.maddesi hükmünce koşullarının varlığı halinde bu nitelikteki taşınmazın zilyedi adına tespit ve tescil edileceği belirtilmiştir. Dava konusu 130 ada 94 parsel sayılı taşınmazın Hazine'ye ait 25.11.1971 tarih 2 sayılı tapu kaydının kapsamında kaldığı, ancak tapu kaydının oluşturulduğu güne kadar zilyet davacı taraf yararına kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşularının gerçekleştiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve kararda gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 23.12.2013 gününde oybirliğiyle karar verildi.
