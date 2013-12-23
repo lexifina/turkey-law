@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2012/19438 E. , 2013/19714 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık ve resmi belgede sahtecilik
+HÜKÜM : 1) 5237 sayılı TCK.nun 204/1, 62, 53. maddeleri gereğince 2 yıl 1 ay hapis cezası ve belirtilen sürelerde belirtilen haklardan yoksunluk,
+2) 765 sayılı TCK.nun 504/3, 61, 59. maddeleri gereğince 8 ay 10 gün hapis ve 162,00 YTL adli para cezası
+
+Sanık müdafiinin vaki duruşmalı inceleme isteminin hükmolunan cezanın süresine göre koşulları bulunmadığından 5320 sayılı yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 318. maddesi gereğince REDDİNE, karar verilip incelenerek gereği görüşüldü.
+I) Sanık hakkında “nitelikli dolandırıcılık” suçundan kurulan hükme yönelik müdafiinin temyiz itirazlarının incelenmesinde:
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “nitelikli dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 24.03.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+II) Sanık hakkında “resmi belgede sahtecilik” suçundan verilen karara karşı müdafiinin temyiz itirazlarına gelince:
+Belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdirinin mahkemeye ait olduğu cihetle, suça konu bononun duruşmaya getirtilip incelenerek, özelliklerinin duruşma tutanağına yazılması ve aldatıcı nitelikte olup olmadığı kararda tartışılıp denetime imkan verecek şekilde dosya içine konulmadan eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 23.12.2013 gününde oybirliğiyle karar verildi.
