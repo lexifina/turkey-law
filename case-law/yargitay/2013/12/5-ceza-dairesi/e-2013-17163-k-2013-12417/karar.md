@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/17163 E. , 2013/12417 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartlarının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ...'nin yapılan yargılanması sırasında; Ünye Ağır Ceza Mahkemesiyle Korgan Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, 5271 sayılı CMK'nın 225/1. maddesi hükmüne ve Ünye Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Korgan Asliye Ceza Mahkemesinin 30/04/2013 gün ve 2013/46 E. 2013/199 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/12/2013 tarihinde oybirliğiyle karar verildi.
