@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/17230 E. , 2013/12448 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Pınarbaşı Asliye Ceza Mahkemesi tarafından verilen görevsizlik kararının sanık ... tarafından temyiz yasa yoluna başvurulması üzerine dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre sanığın 11/06/2013 havale tarihli dilekçesiyle Pınarbaşı Asliye Ceza Mahkemesinin görevsizlik kararına karşı temyiz yasa yoluna başvurduğu, CMK'nın 18/3. maddesi içeriğine göre görevsizlik kararlarına karşı sadece itiraz yasa yoluna başvurulabileceği anlaşılmakla incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 23/12/2013 tarihinde oybirliğiyle karar verildi.
