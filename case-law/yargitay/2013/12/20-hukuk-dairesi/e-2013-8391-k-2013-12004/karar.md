@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2013/8391 E. , 2013/12004 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında... Köyü, 130 ada 114 parsel sayılı 16871,37 m² yüzölçümlü taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle ev ve çayır niteliğiyle davalı adına tesbit edilmiştir.
+Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır.
+Mahkemece davanın kabulüne karar verilmiş, davalılar tarafından hükmün temyiz edilmesi üzerine, Yargıtay 20. Hukuk Dairesinin 2009/6585 E. -8729 K. sayılı kararıyla bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; “Mahkemece, eski tarihli memleket haritası, hava fotoğrafları ve varsa amenajman planı ilgili yerlerden getirtilip, önceki bilirkişiler dışında halen Orman ve Su İşleri Bakanlığı ve bağlı birimlerinde görev yapmayan bu konuda uzman orman yüksek mühendisleri arasından seçilecek üç orman mühendisi ve bir fen elemanı aracılığıyla yeniden yapılacak inceleme ve keşifte, çekişmeli taşınmaz ile birlikte çevre araziye de uygulanmak suretiyle taşınmazın öncesinin bu belgelerde ne şekilde nitelendirildiği belirlenmeli; yalnız büro incelemesine değil, uygulamaya ve araştırmaya dayalı, bilirkişilerin onayını taşıyan krokili bilimsel verileri bulunan yeterli rapor alınması ve oluşacak sonuç çerçevesinde bir karar verilmesi” gereğine değinilmiştir.
+Mahkemece bozma kararına uyulduktan sonra davanın kısmen kabulü ile dava konusu taşınmazın 13.05.2013 tarihli fen bilirkişisi rapor ve krokisinde (A) işaretli 5138,527 m² yüzölçümlü bölümünün iptali ile orman niteliğiyle Hazine adına tapuya tesciline, (B) kısmının tesbit gibi tesciline karar verilmiş, hüküm davacı ... Yönetimi vekili tarafından taşınmazın (B) kısmına yönelik temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 5304 sayılı Kanun ile değişik 3402 sayılı Kanunun 4. maddesi hükmüne göre orman sınırlandırması yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli taşınmazın temyize konu (B) bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 23/12/2013 gününde oy birliği ile karar verildi.
