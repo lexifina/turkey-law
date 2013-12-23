@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/21618 E. , 2013/19737 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişi hüviyet veya sıfatına ilişkin yalan beyanda bulunmak ve sürücü belgesinde sahtecilik
+HÜKÜM : 1) Sanığın 765 sayılı TCK.nun 350, 647 sayılı Yasanın (4), (6), (5) madde ve fıkrası uyarınca 4380 TL adli para cezası ile cezalandırılmasına, taksitlendirme, ertelemeye ilişkin
+2) Sanığın 765 sayılı TCK.nun 343/2, 647 sayılı Yasanın (4), (6), (5) madde ve fıkrası uyarınca 2160 TL adli para cezası ile cezalandırılması ve ertelemeye ilişkin
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "kişi hüviyet veya sıfatına ilişkin yalan beyanda bulunmak ve sürücü belgesinde sahtecilik” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 17.01.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 23.12.2013 gününde oybirliğiyle karar verildi.
