@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/13197 E. , 2013/13276 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 350 ada 15 parsel sayılı 238.14 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı şerhi yazılarak bahçe vasfıyla Hazine adına tespit edilmiştir. Davacılar ..., ... ve ..., zilyetliği devr senetlerine dayanarak taşınmazın kendilerinin fiili kullanımında bulunduğu iddiasına dayanarak ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda; davacı ...'un davasının kabulüne, diğer davacıların davasının reddine ve çekişmeli 350 ada 15 sayılı parselin tespit gibi Hazine adına tapuya tesciline, beyanlar hanesine, "İş bu taşınmaz bahçe ve 1 katlı bina olarak 2009 yılından beri ...'un fiili kullanımındadır" şerhinin yazılmasına karar verilmiş; hüküm, davacı ... vekili ve davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 23.12.2013 gününde oybirliği ile karar verildi.
