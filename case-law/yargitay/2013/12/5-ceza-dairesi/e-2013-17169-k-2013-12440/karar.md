@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/17169 E. , 2013/12440 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Konya 9. Asliye Ceza Mahkemesiyle Konya 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 9. Asliye Ceza Mahkemesinin 11/07/2013 gün ve 2013/616 E. 2013/590 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/12/2013 tarihinde oybirliğiyle karar verildi.
