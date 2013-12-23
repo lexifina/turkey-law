@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2013/17199 E. , 2013/12444 K.
+
+"İçtihat Metni"Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 03/09/2013 tarih ve 2013/3548/52849 sayılı yazıyla;
+Yabancı uyruklu ...'in Suriye Arap Cumhuriyeti'nde aldığı ateşli silah yarası nedeniyle getirildiği ... ... Hastanesi'nde hayatını kaybetmesi nedeniyle Tarsus Cumhuriyet Başsavcılığı tarafından verilen 11/04/2013 tarih ve 2013/259 sayılı yetkisizlik kararı ile ... Cumhuriyet Başsavcılığı'na gönderilen soruşturma dosyası için ... Cumhuriyet Başsavcılığının 24/04/2013 tarih ve 2013/101 sayılı yetkisizlik kararından sonra oluşan olumsuz yetki uyuşmazlığı sebebiyle Ceza Muhakemesi Kanunu'nun 14/3. maddesi gereğince yetkili Cumhuriyet Başsavcılığının tayini talebinde bulunulması üzerine dosya Yargıtay C.Başsavcılığının 06/12/2013 gün ve 2013/297458 sayılı yazısı ekinde Dairemize gönderilmekle incelenerek gereği düşünüldü:
+Adalet Bakanlığının istemine, şüphelilere yüklenen suçun niteliğine, incelenen evrak içeriğine göre TCK'nın 8/1, 12 ve CMK'nın 13, 14/3. maddeleri gereğince Tarsus Cumhuriyet Başsavcılığının ve Mahkemesinin yetkili kılınmasına, 23/12/2013 tarihinde oybirliğiyle karar verildi.
