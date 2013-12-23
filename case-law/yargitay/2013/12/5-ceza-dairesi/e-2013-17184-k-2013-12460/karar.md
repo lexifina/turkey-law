@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/17184 E. , 2013/12460 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'nın yapılan yargılanmaları sırasında; Bolvadin Ağır Ceza Mahkemesiyle Bolvadin Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bolvadin Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolvadin Asliye Ceza Mahkemesinin 06/06/2013 gün ve 2013/85 E. 2013/180 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/12/2013 tarihinde oybirliğiyle karar verildi.
