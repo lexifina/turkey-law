@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2013/16134 E. , 2013/19661 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Takibin taliki veya iptali
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+
+Sair karar düzeltme nedenleri yerinde değil ise de; icra takibinin dayanağı ilamda 3000 gram 24 ayar orjinal altının aynının iadesine, olmadığı takdirde dava tarihindeki değeri olan 135.817,50 TL bedelinin davalıdan tahsili ile davacıya verilmesine karar verildiği ve takipten önce gönderilen paraya ilişkin tahsilat makbuzunun da aynen iade talep hakkı saklı tutularak alındığı görülmektedir. Bu nedenle alacaklı ilamın aynen infazı talebi ile takip başlatabilir.
+Bir başka anlatımla İİK'nun 24/3. maddesi gereği hükmolunan altınların borçlu yedinde bulunması halinde elinden zorla alınmasını ve kendisine ödenen parayı iade etmesi halinde de altınların kendisine teslimini sağlayabilir. Bu halin dışında ilamda teslim edilecek altının değeri açıkça 135.817,50 TL olarak belirlenmiş olup, faize de hükmedilmediğinden karar tarihinden faiz hesabı ile ulaşacağı miktar ve fer'i alacaklar hesaplanıp varsa bakiye alacak için takip yapılabilir. Başlatılan icra takibinde havalenin yapıldığı tarihte altının gram fiyatı olan 98,00 TL'den yapılan hesaplama ile gönderilen paraya tekabül eden altın miktarı düşülerek bakiye altın miktarının aynen iadesi, bu mümkün olmaz ise, ödeme günündeki rayiç bedel üzerinden ödenmesi istenilmiştir. Bu istem, dayanak ilam hükmüne açık aykırılık teşkil eder. Yapılan bu açıklamalar karşısında mahkeme kararının faiz başlangıcına ilişkin kabulü dışındaki gerekçesi ve sonucu doğru olmakla onanması gerekirken bozulduğu görülmekle karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ:Borçlu vekilinin karar düzeltme isteminin kabulü ile Dairemiz'in 05.07.2013 tarih 2013/5801-10540 sayılı bozma kararının kaldırılmasına, ... 4. İcra Hukuk Mahkemesi'nin 06.02.2013 tarih 2013/96-2013/156 sayılı kararının yukarıda yazılı gerekçeyle ONANMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 23.12.2013 tarihinde oybirliğiyle karar verildi.
