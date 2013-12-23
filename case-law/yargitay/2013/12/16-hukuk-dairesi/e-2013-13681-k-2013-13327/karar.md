@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/13681 E. , 2013/13327 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Yavuz Sultan Selim Mahallesi çalışma alanında bulunan 1082 ada 22 parsel sayılı 13.201,99 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 2000 tarihinden itibaren ... tarafından hastane bahçesi olarak kullanıldığı, ölçü krokisinde (A) harfi ile gösterilen 841.58 metrekarelik kısmının ...'A ait yüksek gerilim hattının geçtiği şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı ..., ..., ..., taşınmazın kendi kullanımında olduğu bölümünün adına yazılması istemi ile ayrı ayrı dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davanın reddine ve çekişmeli 1082 ada 22 sayılı parselin tespit gibi tesciline karar verilmiş; hüküm, tüm davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 23.12.2013 gününde oybirliği ile karar verildi.
