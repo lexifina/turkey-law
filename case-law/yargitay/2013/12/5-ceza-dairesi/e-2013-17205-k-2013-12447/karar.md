@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/17205 E. , 2013/12447 K.
+
+"İçtihat Metni" Kanun dışı tutuklanan ...'in tazminat talebi hakkında yapılan yargılanması sırasında; Hakkari Ağır Ceza Mahkemesi tarafından verilen yetkisizlik kararının sanık müdafii tarafından temyiz yasa yoluna başvurulması üzerine dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre sanık müdafiin 18/06/2013 havale tarihli dilekçesiyle Hakkari Ağır Ceza Mahkemesinin yetkisizlik kararına karşı temyiz yasa yoluna başvurduğu, CMK'nın 18/3. maddesi içeriğine göre yetkisizlik kararlarına karşı sadece itiraz yasa yoluna başvurulabileceği, anlaşılmakla incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 23/12/2013 tarihinde oybirliğiyle karar verildi.
