@@ -1,0 +1,12 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/16508 E. , 2013/17201 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kesinleşmiş icra takibine dayalı tahliye istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, kararı davalı temyiz etmiştir.
+HMK.nun hukuki dinlenilme başlıklı 27.maddesi uyarınca davanın tarafları, kendi haklarıyla bağlantılı olarak hukuki dinlenme hakkına sahip olup, bu hak yargılama ile ilgili bilgi sahibi olunmasını da içerir. Bu kapsamda kural olarak, duruşma yapılması zorunlu olan çekişmeli yargıda hakim, Kanunun gösterdiği istisnalar dışında tarafları dinlemeden veya iddia ve savunmalarını bildirmeleri için Kanuna uygun biçimde davet etmeden hükmünü veremez.
+Hukuki dinlenilme hakkının gereği olarak, taraflar duruşmaya çağrılmadan hüküm verilememesi, Anayasa'nın 36.maddesiyle düzenlenen iddia ve savunma hakkının kullanılmasına olanak tanınması ilkesinin, doğal bir sonucudur. Aynı zamanda Avrupa İnsan Hakları Sözleşmelerinin 6.maddesinde düzenlenen adil yargılanma hakkının da en önemli unsurudur. Gerçekten savunma hakkını güvence altına alan T.C. Anayasası'nın 36.maddesi ile 6100 Sayılı HMK.nun 27.maddesinde açıkça belirtildiği üzere, mahkemece davalı taraf, dinlenmek ve savunması alınmak üzere kanuni şekillere uygun olarak davet edilmediği için hüküm verilmesi mümkün bulunmamaktadır.
+Olayımıza gelince; davalı 18/07/2013 tarihli celse için mazeret dilekçesi vermiş, mahkemece "davalı vekilinin mazeretinin kabulü ile yeni duruşma gün ve saatinin Uyap Avukat Portalı üzerinden öğrenilmesine" karar verilmiştir. Davalının vekili olmadığı halde duruşma gününün Uyap Avukat Portalı üzerinden öğrenilmesine karar verilerek davalıya yeni duruşma günü tebliğ edilmemiştir. Mahkemece, davalıya duruşma gün ve saati tebliğ edilmeden, yargılamaya yokluğunda devam edilerek ve savunma hakkı kısıtlanarak karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 23.12.2014 gününde oybirliğiyle karar verildi.
