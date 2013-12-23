@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/17161 E. , 2013/12415 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ...'ün yapılan yargılanması sırasında; Osmaniye 3. Asliye Ceza Mahkemesiyle Karadeniz Ereğli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Karadeniz Ereğli 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Osmaniye 3. Asliye Ceza Mahkemesinin 26/06/2013 gün ve 2013/627 E. 2013/518 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/12/2013 tarihinde oybirliğiyle karar verildi.
