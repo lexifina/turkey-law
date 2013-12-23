@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2013/31191 E. , 2013/20629 K.
+
+"İçtihat Metni"
+
+Mala zarar verme suçundan sanık ...’ın, 5237 sayılı Türk Ceza Kanunu’nun 151/1, 50, 52 ve 31/3. maddeleri gereğince 2.000,00 yeni Türk lirası adli para cezası ile cezalandırılmasına dair Antalya 4. Asliye Ceza Mahkemesinin 15/09/2008 tarih ve 2008/733-709 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 14.11.2013 gün ve 2013/16797/69051 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 21.11.2013 gün ve 2013/363952 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, sanığın kayden 01/01/1992 doğumlu olması, mahkemesince de suç tarihinin 19/12/2006 olarak kabul edilmesi karşısında, suç tarihinde 15 yaşını ikmâl etmediği anlaşılan sanık hakkında tayin olunan cezadan, 5237 sayılı Türk Ceza Kanunu’nun 31/2. maddesi gereğince indirim yapılmamasında isabet görülmediğinden 5271 sayılı CMK'nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemine atfen düzenlenen ihbarname içeriği bu itibarla yerinde görüldüğünden, Antalya 4. Asliye Ceza Mahkemesinin 15/09/2008 gün ve 2008/733 esas, 2008/709 sayılı kararın CMK’ nın 309. maddesinin 4 fıkrasının d bendi uyarınca BOZULMASINA, mahkemenin kabul ve taktirine bağlı kalınıp bozma nedenine göre uygulama yapılarak, hüküm fıkrasında, TCK'nın 155/1. maddesi ile, belirlenen 120 gün adli para cezasından 31/2. madde ile 1/2 oranında indirimle, 60 gün, 50/1-a madde ile bir gün karşılığı 20 TL hesabıyla paraya çevrilerek, 1.200 TL adli para cezası olarak eklenmesine, infazın bu miktar üzerinden yapılmasına, hükümdeki diğer hususların aynen bırakılmasına, 23.12.2013 tarihinde oybirliğiyle karar verildi.
