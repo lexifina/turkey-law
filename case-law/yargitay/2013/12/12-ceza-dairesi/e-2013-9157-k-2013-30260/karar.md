@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/9157 E. , 2013/30260 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3. maddesi yollamasıyla aynı Kanunun 179/2, 62, 50/1-a 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan diğer temyiz itirazlarının reddine; ancak,
+1- Kolluk görevlilerinin “Dur” ihtarına uymayıp, hız sınırlarının üzerinde sevk ettiği otomobil ile ters yöne giren ve kırmızı ışığa rağmen durmayan sanığın takip sonucunda yakalanmasını müteakip 36 promil alkollü olduğunun tespit edildiği olayda, sanığın, almış olduğu alkolün etkisiyle güvenli sürüş yeteneğini kaybettiğine dair dosya kapsamında bir delil bulunmaması nedeniyle sübut bulan eyleminin TCK'nın 179/2. maddesinde tanımlanan trafik güvenliğini tehlikeye sokma suçunu oluşturduğu ve mahkemenin kabulü de bu yönde olduğu halde, temel cezanın tayini sırasında, uygulama yeri bulunmayan TCK'nın 179/3. maddesine de yer verilmesi,
+2- Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanığa hükmedilen hapis cezasının adli para cezasına çevrilmesine karar verilirken, sanık hakkında belirlenen tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususların aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, 2 numaralı hükmün 1. paragrafındaki, “TCK 179/3 maddesi yollamasıyla” ibaresinin hükümden çıkartılması, aynı hükmün 4. paragrafındaki, “10 AY” ibaresinin, “300 gün” olarak değiştirilmesi ve hüküm fıkrasındaki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23.12.2013 tarihinde oybirliğiyle karar verildi.
