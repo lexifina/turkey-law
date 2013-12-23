@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/17246 E. , 2013/12452 K.
+
+"İçtihat Metni"Hırsızlık ve suç işlemek amacıyla kurulan örgüte üye olma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Nazilli 1. Asliye Ceza Mahkemesiyle Kiraz Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Nazilli 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kiraz Asliye Ceza Mahkemesinin 23/10/2012 gün ve 2012/248 E. 2012/268 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/12/2013 tarihinde oybirliğiyle karar verildi.
