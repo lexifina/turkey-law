@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2013/10170 E. , 2013/25216 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+No :2008/34-2013/146
+
+Dava hizmet tespiti istemine ilişkindir
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalılardan Kurum vekili ve Net-G Gümrük Müşavirliği Ltd. Şti. tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava hizmet tespiti istemine yönelik olup, prime esas kazancın tespiti konusunda bir talebin bulunmadığı ve mahkemece bu yönde bir araştırma yapılmadığı halde, davacının, asgari ücret üzerinden çalıştığının tespitine karar verilmesi gerekirken, asgari ücret miktarlarıyla çelişecek miktarda ücretle çalıştığının tespitine karar verilmesi ve dava dilekçesindeki talebe göre de davacının kısmen kabul nedeniyle hüküm altına alınmayan çalışması nedeniyle avukatla temsil edilen davalı Kurum lehine de karar tarihi itibariyle yürürlükte olan tarife uyarınca vekalet ücretine karar verilmesi gerekirken vekalet ücretine hükmedilmemesi, usul ve yasaya aykırı olup, bozma nedenleridir.
+Ne var ki, bu aykırılıkların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç: Hükmün 2 no’lu bendinin silinerek, yerine, “Davacının diğer davalılar hakkındaki davasının kabulüne,
+01/7/1993-30/09/1993 tarihleri arasında 90 gün, 01/10/1993-31/12/1993 tarihleri arasında 90 gün, 01/01/1994-31/03/1994 terihlere arasında 90 gün, 01/04/1994-31/12/1994 tarihleri arasında 270 gün, 01/01/1995-31/03/1995 tarihleri arasında 90 gün, 01/04/1995-31/08/1995 tarihleri arasında 150 gün, 01/09/1995-27/10/1995 tarihleri arasında 57 gün, 20/11/1995-30/06/1996 tarihleri
+arasında 220 gün, 01/07/1996-31/12/1996 tarihleri arasında 180 gün, 01/01/1997-28/02/1997 tarihleri arasında 60 gün, 01/03/1997-30/06/1997 tarihleri arasında 120 gün, 01/07/1997- 31/12/1997 tarihleri arasında 75 gün, 01/01/1998-30/06/1998 tarihleri arasında 60 gün, 01/07/1998-30/09/1998 tarihleri arasında 45 gün, 01/10/1998-31/12/1998 tarihleri arasında 30 gün, 01/01/1999-30/06/1999 tarihleri arasında 119 gün, 01/07/1999-31/12/1999 tarihleri arasında 150 gün, 01/01/2000-31/03/2000 tarihleri arasında 90 gün, 01/04/2000-06/10/2000 tarihleri arasında 186 gün asgari ücretle çalıştığının tespitine,” sözcük ve rakamlarının yazılmasına, yine yedinci bend olarak “Hüküm tarihi itibariyle yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre hesaplanan 1.320,00 TL vekalet ücretinin davacıdan alınarak davalı Kurum' a verilmesine” sözcük ve rakamlarının yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 23.12.2013 gününde oybirliğiyle karar verildi.
