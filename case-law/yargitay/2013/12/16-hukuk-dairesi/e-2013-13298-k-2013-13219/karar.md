@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/13298 E. , 2013/13219 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “çekişmeli taşınmazın krokide (C) harfi ile gösterilen bölümü ifraz edilerek bu bölüme ilişkin ... mirasçılarının davasının kabul edilmesi ve (C) harfi ile gösterilen bölümdeki 1/2 pay iptal edilerek ... mirasçıları adına tescil edilmesi, geri kalan 1/2 payın ve teknik bilirkişi krokisinde (C) harfi ile gösterilen bölüm dışında kalan bölümlerin dava konusu olmadığı gözetilerek tapu kayıt malikleri olan ... ve ...’ın payları oranında uhdelerinde bırakılması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın hükme dayanak yapılan fen bilirkişisi raporunda (C) harfi ile gösterilen 6.806,214 metrekarenin ifraz edilerek 1/2 payının ... mirasçıları adına, (C) harfi ile gösterilen bölümden kalan kısım ve aynı tarihli rapor ve eki haritada (A) ve (B) harfleriyle gösterilen 4.506,35 metrekarenin davalılar ... ve ...'ın payları oranında uhdelerinde bırakılmasına karar verilmiş; hüküm, bir kısım davalılar tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına, 23.12.2013 gününde oybirliği ile karar verildi.
