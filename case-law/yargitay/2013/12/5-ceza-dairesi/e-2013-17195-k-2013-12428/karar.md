@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/17195 E. , 2013/12428 K.
+
+"İçtihat Metni"Dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'in yapılan yargılanması sırasında; Konya 4. Ağır Ceza Mahkemesiyle Konya 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Konya 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 4. Ağır Ceza Mahkemesinin 03/06/2013 gün ve 2012/400 E. 2013/219 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/12/2013 tarihinde oybirliğiyle karar verildi.
