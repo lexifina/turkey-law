@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2013/18240 E. , 2013/20412 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 09/06/2006 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 18/07/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazlarına gelince; dava, haksız eylem nedeni ile maddi ve manevi tazminat ödetilmesi istemine ilişkindir. Mahkemece, istemin bir bölümü kabul edilmiş; karar, davacı tarafından temyiz edilmiştir.
+Davacı, davalının kendisini yaralaması nedeni ile uğradığı maddi ve manevi zararın ödetilmesine karar verilmesini istemiştir. Davalı, davanın reddi gerektiğini savunmuştur.
+Mahkemece, bozmaya uyularak davacının maddi ve manevi tazminat istemlerinin kısmen kabulüne karar verilmiş, davacı yararına tek vekalet ücreti takdir edilmiştir.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 10/4. maddesi uyarınca; davacının maddi ve manevi tazminat istemlerinin bir bölümü kabul edilmiş olduğundan kabul edilen maddi ve manevi tazminat tutarları üzerinden ayrı ayrı vekalet ücretine hükmedilmesi gerekirken, tek bir vekalet ücretine hükmedilmiş olması doğru değildir. Ancak bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, HUMK nun 438. maddesi uyarınca kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) no'lu bentte gösterilen nedenlerle hüküm fıkrasının 5. bendinin silinerek yerine “Davacı kendini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince kabul edilen manevi tazminat yönünden 2.400,00 TL, kabul edilen maddi tazminat yönünden 5.664,19 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,” ibaresinin yazılmasına;davacının diğer temyiz itirazlarının yukarıda (1) no'lu bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 23/12/2013 gününde oybirliğiyle karar verildi.
