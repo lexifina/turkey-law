@@ -1,0 +1,13 @@
+(Kapatılan)15. Ceza Dairesi 2012/2253 E. , 2013/20656 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığı yetkilisi olduğu ... İnş. Taah. Tur. End. San ve Tic A.Ş finansal kiralama sözleşmesi ile katılan firmadan bir adet strafor üretim makinesi ve standart aksesuarları ile bir adet derz dolgusu tesisi ve ekipmanlarını kiraladığı, sanığın kira ücretlerini zamanında ödememesi nedeniyle katılan firma tarafından sanığa kira ücretlerini ödemesi için ihtarname çekildiği, sanığın bu ihtarnameye rağmen de kira ücretlerini ödemediği, bunun üzerine finansal kiralama sözleşmelerinin katılan firma tarafından fesih edildiği ve bunun da çekilen ihtarnameyle sanığa bildirildiği, ancak sanığın buna rağmen söz konusu makineleri katılan firmaya iade etmediği, sanığın böylece hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda, sanık, katılan vekili beyanları ile tüm dosya kapsamına göre suçun sanık tarafından işlendiği sabit olmakla, bu gerekçeye dayanan mahkemenin kabulünde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak
+oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, Ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı yasanın 8.maddesi uyarınca uygulanması gereken CMUK'un 321.maddesi gereğince BOZULMASINA; Fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından, adli para cezasının uygulanmasına ilişkin olarak sırasıyla ''30 gün'', ''25 gün'' ve ''500 TL'' adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla ''5 gün'', ''4 gün'', ''80 TL'' adli para cezası ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 23.12.2013 tarihinde oybirliğiyle karar verildi.
