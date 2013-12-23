@@ -1,0 +1,10 @@
+(Kapatılan)15. Ceza Dairesi 2012/1853 E. , 2013/20700 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Bedelsiz senedi kullanma suçunun oluşabilmesi için; sanığın elinde borçlusunca bedelinin tamamı ya da kısmen ödenmiş bir senet olmalı ve bunu kısmen veya tamamen ödenmemiş gibi tahsile sokması veya bir başkasına devretmesi gerekmektedir. Borcun bir bölümü ödenmiş ve geri kalan miktar için elinde tuttuğu senedi, tümü veya kalandan fazla miktarı için kullanan sanığın fiili de bedelsiz senedi kullanma suçunu oluşturacaktır.
+Somut olayda; sanığın, kendisine ait aracı katılana haricen satmasına rağmen, katılanın sözleşmeden cayması üzerine aracın katılan tarafından 3. kişiye satılması hususunda aralarında yeniden anlaştıkları ve buna istinaden katılandan suça konu senedi aldığı, katılanın aracılığıyla aracın 3. kişiye satılmasına rağmen, araç bedeli olarak verilen çekin sahte çıkması üzerine, sanığın, katılanın verdiği senede ilişkin icra takibi başlatarak bedelsiz senedi kullanma suçunu işlediği iddia olunmuş ise de; sanığın savunmalarında alacağını haricen alamadığından takip yaptığını belirterek suçlamaları kabul etmemesi, dosya kapsamından sanığın, kendisine ait aracın bedelini alamadığının anlaşılması, kaldı ki, Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu’nun 24.03.1989 gün ve 1998/1-1989/2 E-K sayılı içtihadında da açıklandığı üzere, senedin bedelsiz kaldığının ya da anlaşmaya aykırı kullanıldığının yazılı delille ispatlanmasının zorunlu olmasına rağmen, katılanın aracın bedelini ödediğine dair yazılı delil ibraz edememesi hususları gözetilerek, mahkemece suçun yasal unsurlarının oluşmadığından bahisle sanık hakkında verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın temyiz itirazlarının reddiyle hükmün ONANMASINA, 23.12.2013 tarihinde oybirliğiyle karar verildi.
