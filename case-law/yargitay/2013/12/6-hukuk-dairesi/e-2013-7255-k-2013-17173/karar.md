@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/7255 E. , 2013/17173 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Alacak
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava haciz baskısı altında ödenen bir kısım kira parasının iadesi istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmesi üzerine hüküm davalı tarafından temyiz edilmiştir.
+Davacı vekili, dava dilekçesinde, davacının, davaya konu kira sözleşmesinin tarafı olmadığını ancak davacı hakkında yapılan iki ayrı icra takibi sonucu haciz baskısı altında toplam 6.266.50 TL ödeme yaptığını belirterek yapılan ödemelerin iadesini istemiş, davalı olay sebebiyle mağdur olduğunu belirterek davanın reddini savunmuştur. HMK'nın 4. maddesinde '' Sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; Kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları görürler '' düzenlemesiyle sulh hukuk mahkemelerinin görevi belirlenmiş, yine aynı kanunun 1. maddesinde '' Mahkemelerin görevi, ancak kanunla düzenlenir. Göreve ilişkin kurallar, kamu düzenindendir'' hükmüne yer verilmiştir. Bu durumda görev kurallarının yargılamanın her aşamasında dikkate alınacağı, görevli mahkemenin de sulh hukuk mahkemesi olduğu gözetilerek, görevsizlik kararı verilmesi gerekirken yazılı şekilde işin esasının incelenerek karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK'ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK'nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 23.12.2013 tarihinde oybirliğiyle karar verildi.
