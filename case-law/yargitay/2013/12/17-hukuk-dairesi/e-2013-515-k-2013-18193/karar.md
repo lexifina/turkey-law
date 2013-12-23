@@ -1,0 +1,23 @@
+(Kapatılan)17. Hukuk Dairesi 2013/515 E. , 2013/18193 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... vekili ve davacılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili; davalı sürücüsünün kusurlu hareketi ile müvekkillerinin çocuğuna çarparak yaralanmasına sebebiyet verdiği kaza nedeniyle bir çok kez ameliyat olduğunu belirterek fazlaya dair haklarını saklı tutarak 10.684,10-TL tedavi giderinin tüm davalılardan davalı ... bakımından poliçe teminat limiti ile sınırlı olmak üzere, 30.000,00-TL. manevi tazminatın ise davalılardan ... ve ...'dan tahsiline karar verilmesini talep etmiştir.
+Davalı ... vekili, davanın reddini savunmuştur.
+Davalı ..., kusur bulunmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre davanın kısmen kabulü ile davalı ... hakkında açılan davanın konusu kalmadığından esas hakkında karar verilmesine gerek ve yer olmadığına, 4.273,64-TL. maddi tazminatın, -3.000,00-TL.manevi tazminatın davalılardan tahsiline karar verilmiş; hüküm, davalı ... vekili ve davacılar vekilince temyiz edilmiştir.
+1-Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının hükme
+esas alınmasında bir usulsüzlük bulunmamasına göre davacılar vekili ve davalı ... vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
+Yargılama sırasında yürürlüğe giren ve 2918 sayılı yasanın 98.maddesinde değişiklik yapan 6111 sayılı Yasanın 59. maddesinde, “trafik kazaları nedeniyle üniversitelere bağlı hastaneler ve diğer resmi ve özel sağlık kuruluşlarının sundukları sağlık hizmet bedellerinin kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın "Sosyal Güvenlik Kurumu tarafından karşılanacağı",
+Yasanın geçici 1.maddesi ile de "Bu Kanunun yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerinin Sosyal Güvenlik Kurumu tarafından karşılanacağı, sözkonusu sağlık hizmet bedelleri için bu Kanunun 59 uncu maddesine göre belirlenen tutarın %20'sinden fazla olmamak üzere belirlenecek tutarın üç yıl süreyle ayrıca aktarılmasıyla anılan dönem için ilgili sigorta şirketleri ve Güvence Hesabının yükümlülüklerinin sona ereceği" öngörülmüştür.
+2918 sayılı Karayolları Trafik Kanununun 91. maddesi ve Zorunlu Mali Sorumluluk Sigortası Genel Şartları A-1.maddesinde, sigortacı poliçede belirtilen aracın işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olmasından dolayı 2918 sayılı Karayolları Trafik Kanununa göre işletene düşen hukuki sorumluluğu zorunlu sigorta limitlerine kadar temin edeceği, düzenlenmiştir.. Karayolları Trafik Kanuna göre, zorunlu mali sorumluluk sigortası yaptırmak zorunludur.
+Sigorta poliçesinde belirtilen, motorlu aracın işletilmesinden kaynaklanan kaza nedeniyle sigorta şirketi zarar görenlerin tedavisi için ödenen giderleri zorunlu olarak teminat altına alır. Sigorta şirketinin yasadan ve sözleşmeden doğan bu yükümlülüğü, 6111 sayılı Yasa ile getirilen düzenleme ile sona erdirilmiş bulunmaktadır.
+Yukarıda açıklanan yasal düzenlemelere göre, 2918 sayılı Yasanın 98.maddesinde belirtilen tedavi giderleri yönünden sorumluluk "Sosyal Güvenlik Kurumu'na" geçtiğinden
+eldeki davada sigorta şirketi yönünden yasal hasmın "Sosyal Güvenlik Kurumu" olması gerekir.
+Bu durumda mahkemece, "Sosyal Güvenlik Kurumu"nun davaya dahil edilmesi, tarafların delillerinin toplanması, davacı tarafından talep edilen tedavi giderlerinden 2918 sayılı Yasanın 98.maddesi kapsamında kalanların ve Sosyal Güvenlik Kurumunun sorumluluğuna esas olanların belirlenerek 2918 Sayılı Yasanın 98 maddesi kapsamında kalan tedavi giderleri yönünden Sosyal Güvenlik Kurumu'nun, yasa kapsamı dışında kalan giderlerden ise davalı ... şirketinin sorumlu tutulması gerekirken yazılı şekilde eksik inceleme ile hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacılar vekili ve davalı ... vekilinin sair temyiz itirazlarının reddi ile, 2 nolu bentte açıklanan nedenlerle davacılar vekili ve davalı ... vekilinin temyiz itirazlarının kabulüyle hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacılar ve davalı ...'a geri verilmesine 23.12.2013 gününde oybirliğiyle karar verildi.
