@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "11. Hukuk Dairesi",
+  "chamber_as_listed": "11. Hukuk Dairesi",
+  "esas_no": "2013/9015",
+  "karar_no": "2013/23468",
+  "decision_date": "2013-12-23",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=565956200",
+  "source_id": "565956200",
+  "source_sha256": "76451d884bfab973622f82ee3d9ea37f63c968e1547baafd16566e21590efb42",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:565956200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
