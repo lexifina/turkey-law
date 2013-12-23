@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2013/11118 E. , 2013/25271 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+No : 2011/702-2013/220
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği üzere davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalılar avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Sigortalı hizmetlerin saptanmasına yönelik davalarda elde edilecek hükmün sigortalılık hakları yönünden uygulayıcısı konumundaki davalı Kurum tarafından yerine getirilebilmesi için, Kurumun işverenle birlikte (pasif) mecburi dava arkadaşı ve yasal hasım konumunda olduğu doktrin ve Yargıtay tarafından kabul edilmiş bir ilkedir.
+Yargıtay Hukuk Genel Kurulu’nun 28.05.2008 gün ve 10-370/410 sayılı kararında da belirtildiği üzere, Hukuk Muhakemeleri Kanunu'nun 326’ncı maddesi uyarınca vekâlet ücreti de dâhil yargılama giderleri davada haksız çıkan, yani aleyhe hüküm verilen tarafa yükletilir hükmüne rağmen, mahkemece, yargılama giderlerinin ve vekalet ücretinin sadece işverenden tahsiline karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Somut olayda; davacı, davalı işveren nezdinde, 04.02.1982–09.04.1982 tarihleri arasında kesintisiz çalıştığının tespitine karar verilmesini talep etmiştir. Mahkemece,davacının 04.02.1982-09.04.1982 tarihleri arasında 32 gün çalıştığının tespitine karar verilerek davanın kısmen kabul edilmiş olmasına rağmen, yargılama giderlerinin kabul red oranına göre paylaştırılmaksızın sadece davalı ... üzerinde bırakılması ve davalılar lehine vekalet ücretine hükmedilmemesi usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanun’un 30’uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3’üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438’inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle; hüküm fıkrasındaki "Davanın kabulü ile" sözlerinin silinerek yerine "Davanın kısmen kabulü ile" sözlerinin yazılmasına, 3 nolu bendindeki "235,7 TL yargılama gideri" sözünden sonra gelen kısmın silinerek yerine "kabul red oranına göre 116 TL'nin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine,geri kalan kısmın davacı üzerinde bırakılmasına" sözlerinin yazılmasına,vekalet ücretine ilişkin 4 nolu bendindeki "1320 TL. vekalet ücretinin" sözlerinden sonra gelen kısmın silinerek yerine " davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine,dava kısmen reddedildiğinden AAÜT'ne göre hesaplanan 1320 TL vekalet ücretinin davacıdan alınarak davalılara verilmesine" sözlerinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, 23.12.2013 günü oybirliğiyle karar verildi.
