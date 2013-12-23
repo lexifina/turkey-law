@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2013/1445 E. , 2013/20332 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... .... vekili Avukat ... ....tarafından, davalı ... aleyhine 30/09/2011 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 06/11/2012 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince; dava, haksız eylem nedeniyle maddi ve manevi tazminat istemlerine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz olunmuştur.
+Haksız haciz eylemi nedeniyle talep edilen maddi tazminat istemini oluşturan kalemler arasında, istihkak davası nedeniyle ödenmek zorunda kalındığı ileri sürülen avukatlık ücreti de bulunmakta olup; mahkemece, kısmen kabul edilmek suretiyle hüküm altına alınmıştır.
+Bir hukuk davasında, karşı tarafa yükletilmesi gereken yargılama giderleri, o davanın ayrıntısı niteliğinde olup; talep olmasa bile, mahkemece kendiliğinden (re’sen) asıl hükümle birlikte karara bağlanması gerekir. Nitekim bu yön, yargılama gideri anlamında vekalet ücreti bakımından 29.5.1957 tarih ve 4/16 sayılı İBK’da açıklanmıştır.Yargılama giderine, ancak asıl davada hükmedilebilir. Asıl davanın kesinleşmesinden sonra, o davaya ilişkin yargılama giderleri ayrı bir dava konusu yapılamaz. Mahkemece, istihkak davasına ilişkin olarak yapıldığı ileri sürülen avukatlık ücretinin de hükme bağlanması yerinde görülmemiştir. Ancak, bu yanılgının giderilmesi yeniden yargılama yapılmasını da gerektirmediğinden; kararın, HUMK'nun 438. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle hüküm bölümünden 1/b sayılı bendin çıkartılmasına; öteki temyiz itirazlarının ise (1) sayılı bentte açıklanan nedenlerle reddine ve kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 23/12/2013 gününde oybirliğiyle karar verildi.
