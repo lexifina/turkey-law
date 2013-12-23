@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/17194 E. , 2013/12427 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nin yapılan yargılanması sırasında; İstanbul Anadolu 11. Asliye Ceza Mahkemesiyle İstanbul 48. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 48. Asliye Ceza Mahkemesinin 26/03/2013 gün ve 2013/162 E. 2013/536 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/12/2013 tarihinde oybirliğiyle karar verildi.
