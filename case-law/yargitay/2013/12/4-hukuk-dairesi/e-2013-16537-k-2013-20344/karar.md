@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/16537 E. , 2013/20344 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ...Bakanlığı vekili Avukat ... tarafından, davalı ... aleyhine 14/04/2009 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 04/04/2013 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince; dava, rücuen tazminat istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz olunmuştur.
+Davacı, müteselsil sorumlu sıfatıyla üçüncü kişiye ödediği paranın haleflik esasınca rücuen tahsilini istediğine ve davalı önceki davada davalı sıfatıyla bulunmadığına göre iadenin kapsamı, kural olarak davacının mahkum olup ödediği para ile kendisi hakkında açılan davanın sonunda verilen hükmün kesinleşmesine kadar işleyecek faizi ve önceki davada hükmedilen avukatlık ücreti ile yargılama giderleri ve bir de davacı aleyhine ödetme kararı alan üçüncü kişinin hüküm kesinleşmeden önce alacağını tahsil için ilamı icraya koymuş olması halinde hükmün kesinleşmesine kadar yapılan icra giderleri ve avukatlık ücreti ile aynı güne kadar gerçekleşen faizi toplamından davalının payına düşen kısmıdır. Kendi kusurlu davranışı ile icranın sürüp gitmesine yol açan davacı, bu ihmali nedeniyle artan icra giderlerinin ve hükmün kesinleşmesinden sonra geçen sürenin faizini isteyemez. Bu ilkelere aykırı düşüncelerle isteğin tümünün hüküm altına alınmış bulunması doğru görülmemiş kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle BOZULMASINA; öteki temyiz itirazlarının ise (1) sayılı bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 23.12.2013 gününde oybirliğiyle karar verildi.
