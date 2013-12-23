@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/25089 E. , 2013/22921 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... ve ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 115 ada 16 ve 17 parsel sayılı sırasıyla 17458,49 m² ve 2508,62 m² yüzölçümündeki taşınmazlar satın almaya, miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalılar...ve ... adına tespit edilmiştir. Davacı Hazine tapu kaydına dayanarak dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazların davacı Hazine adına tapuya tesciline, taşınmaz üzerindeki ev ve fındık ağaçlarının davalılara ait olduğunun tapu kütüğünün beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davalılar...ve ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davalı ... ve ...’ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 5,90 TL harcın davalılardan alınmasına, 23/12/2013 gününde oybirliğiyle karar verildi.
