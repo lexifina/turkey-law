@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/17193 E. , 2013/12466 K.
+
+"İçtihat Metni"Yaralama, konut dokunulmazlığını ihlal, mala zarar verme ve 6136 sayılı Yasaya muhalefet suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Şanlıurfa 2. Ağır Ceza Mahkemesiyle Şanlıurfa 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 2. Ağır Ceza Mahkemesinin 25/04/2013 gün ve 2013/172 E. 2013/159 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/12/2013 tarihinde oybirliğiyle karar verildi.
