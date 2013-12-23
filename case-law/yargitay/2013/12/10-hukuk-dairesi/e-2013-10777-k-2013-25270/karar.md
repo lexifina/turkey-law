@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2013/10777 E. , 2013/25270 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-.......Pvc Metal Elektrik Malzemeleri Sanayi ve Ticaret Limited Şirketi adına Av. ... 2-... Başkanlığı adına Av ... arasındaki dava hakkında ... 4. İş Mahkemesinden verilen 13.02.2013 günlü ve 2009/392 Esas 2013/93 Karar sayılı hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Tebligat Kanunu'nun 35. maddesine göre tebligat, usulüne uygun olarak bir tebligat yapıldıktan sonra adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde mümkündür.
+
+Bazı maddeleri dışında 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 3. maddesi ile değişik 7201 sayılı Tebligat Kanunu’nun 10/2. maddesine göre “bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.”; Yine, 6099 sayılı Kanunun 5. maddesi ile 7201 sayılı Kanunun 21. maddesine eklenen ikinci fıkrasına göre, “gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.”
+
+Tüm bu düzenlemeler gözetildiğinde, artık, adres kayıt sisteminde yazılı adresi bulunanlara, 7201 sayılı Kanunun 35. maddesine göre tebligat yapılamayacak olup; bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, adres kayıt sisteminde yazılı adresine, 21. maddenin ikinci fıkrasına göre tebliğ yapılması gerekecektir.
+
+Somut olayda; gıyabi hükmün davalı Kemal Pvc Metal Elektrik Malzemeleri Sanayi ve Ticaret Limited Şirketi adına Av. ...'ın baro levhasında kayıtlı olan adresine tebliğe çıkarıldıktan sonra iade gelmesi üzerine daha önce usulüne uygun tebligat yapılmayan aynı adrese Tebligat Kanunu 35. maddesine göre teblig edildiği, dolayısıyla tebligatın usule uygun yapılmadığı anlaşılmıştır.
+
+Mahkemece, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, gıyabi hükmün davalı vekili ...'ın adres kayıt sisteminde yazılı adresine, 21. maddenin ikinci fıkrasına göre tebliğ yapılarak takiben, temyiz süresi geçtikten ve
+01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten, siğortalıya ödenen geçici iş göremezlik ödemelerine ilişkin tüm belgelerin Kurumdan celbiyle eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 23.12.2013 gününde oybirliğiyle karar verildi.
