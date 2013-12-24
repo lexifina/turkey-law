@@ -1,0 +1,15 @@
+(Kapatılan)13. Ceza Dairesi 2013/122 E. , 2013/40925 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Hırsızlık, kasten yararalama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A- Sanık hakkında kasten yaralama suçundan kurulan hükmün temyiz incelemesinde,
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ... müdafiinin temyiz itirazı yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA,
+B- Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesine gelince,
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-5237 Sayılı TCK'nın 61/1.maddesine göre malın değerinin az ya da çok olması cezanın temel cezanın belirlenmesinde alt sınırdan uzaklaşmak için bir kriter olup, hırsızlık suçuna konu malın değerinin az olmasının 5237 Sayılı TCK'nın 145. maddesinde ayrı olarak düzenlenmesi yasa koyucunun hırsızlık suçunda malın değerinin az olmasına verdiği önemi belirtmekte, bu durum malın değerinin azlığının Ceza Genel Kurulu'nun içtihadında belirtildiği şekilde çoğun içinde azın alınması haline indirgenemeyeceğini göstermektedir. Anılan yasanın 145. maddesine göre, faile verilen cezada indirim yapılabilmesi için malın değerinin az olması yeterli olup, hakim indirim oranını TCK'nın 3. maddesinde öngörüldüğü üzere “işlenilen fiilin ağırlığıyla orantılı” olacak şekilde saptamalıdır. Ceza vermekten vazgeçme kararı verilecekse malın değerinin azlığı yanında “suçun işleniş şekli ve özellikleri” de dikkate alınmalıdır.TCK'nın 145. maddesinin uygulanmasında hakime takdir hakkı tanınmış olup, hakim takdir hakkını kullanırken keyfiliğe kaçmadan, her somut olaya uygun, yasal ve yeterli gerekçe göstermek suretiyle uygulama yapmalıdır. Somut olayda ise,5 TL değerindeki bir paket sigarayı çalan sanık hakkında, suçun işleniş şekli ve özellikleri itibariyle ceza vermekten vazgeçilemeyecek ise de, hırsızlık konusunu oluşturan malın değerinin az olması nedeniyle TCK'nın 145. maddesi gereğince verilen cezadan belirlenecek oranda indirim yapılması gerektiğinin gözetilmemesi,
+2-Mahkemece 5271 Sayılı CMK’nın 150/2. maddesi uyarınca, baroya yazı yazılarak sanığın savunmasını yapmak üzere zorunlu müdafii görevlendirilmesi nedeniyle, müdafiiye ödenen avukatlık ücretinin, dosyadaki bilgilerden düzenli mali geliri bulunmadığı anlaşılan sanığa yargılama gideri olarak yükletilmesine karar verilmesi suretiyle Avrupa İnsan Hakları Sözleşmesi’nin 6/3-c maddesindeki düzenlemeye aykırı davranılması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 24.12.2013 tarihinde oy birliği ile karar verildi.
