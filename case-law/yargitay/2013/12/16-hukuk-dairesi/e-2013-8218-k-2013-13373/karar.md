@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/8218 E. , 2013/13373 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında, Gümüşsuyu Mahallesi çalışma alanında bulunan 1883 ada 30 parsel sayılı 1066,11 metrekare yüzölçümündeki taşınmaz, 6831 sayılı Orman Kanunu'nun 2/B maddesi uygulaması ile orman sınırları dışına çıkarılan yerlerden olduğu açıklanarak Hazine adına tespit edilmiş; tutanağın beyanlar hanesinde bu taşınmaz bahçe üzerindeki 1 katlı kargir evin 30 yıldan beri ... kızı ...'ün kullanımında olduğu gösterilmiş ve tespit 08.06.2010 tarihinde kesinleşmiştir. Davacı ... 15.10.2012 tarihli dava dilekçesi ile beyanlar hanesindeki adının "... kızı ..." olarak düzeltilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli taşınmazın beyanlar hanesindeki "... kızı ..." adının "... kızı ..." olarak düzeltilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 26.12.2013 gününde oybirliği ile karar verildi.
