@@ -1,0 +1,12 @@
+(Kapatılan)17. Hukuk Dairesi 2013/19075 E. , 2013/18286 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+(eski Güven Sigorta T.A.Ş.)
+
+Taraflar arasındaki tazminat davasına ilişkin dava dosyasında mahkemece görevsizlik kararı verilmesi nedeni ile Dairemize gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü;
+- K A R A R -
+
+Davacı vekili, dava dışı sigortalısının araç hasarına ilişkin olarak açtığı davadaki talebinin kasko sigorta poliçesine göre teminat dışında olduğu halde ... Asliye Ticaret Mahkemesince hatalı olarak kabulüne karar verildiğini, kararın 17.Hukuk Dairesi tarafından onandığını, yerel mahkemece ve 17.Hukuk Dairesi tarafından görev kusuru niteliğindeki hataları nedeniyle harç, tebliğ masrafı ödemek zorunda kaldıkları gibi 1.140 TL vekalet ücretinden de mahrum kaldıklarını ileri sürerek 17.708 TL'nin faiziyle tahsiline karar verilmesini istemiştir.
+2802 sayılı Hakimler ve Savcılar Kanununun 93/A maddesinde 'Hâkim ve savcıların bir soruşturma, kovuşturma veya davayla ilgili olarak yaptıkları işlem, yürüttükleri faaliyet veya verdikleri her türlü kararlar nedeniyle Ancak Devlet aleyhine tazminat davası açılabileceği' düzenlenmiş olup, 6100 sayılı HMK.nin 47. maddesinde de 'Devlet aleyhine açılan tazminat davası, ilk derece ve bölge adliye mahkemesi hâkimlerinin fiil ve kararlarından dolayı, Yargıtay ilgili hukuk dairesinde; Yargıtay Başkan ve üyeleri ile kanunen onlarla aynı konumda olanların fiil ve kararlarından dolayı Yargıtay Hukuk Genel Kurulunda açılır ve ilk derece mahkemesi sıfatıyla görülür. Yargıtay ilgili hukuk dairesinin tazminat davası sonucunda vermiş olduğu kararlara ilişkin temyiz
+incelemesi Yargıtay Hukuk Genel Kurulunca; bu Kurulun ilk derece mahkemesi sıfatıyla tazminat davası sonucunda vermiş olduğu kararlara ilişkin temyiz incelemesi ise Yargıtay Büyük Genel Kurulunca yapılır.' düzenlemesi getirilmiştir. Davaya konu Karşıyaka Asliye Ticaret Mahkemesinin 200/225-397 esas-karar sayılı kararının Dairemizin 24/11/2009 tarih ve 2009/1473-7993 esas-karar sayılı ilamıyla onanmasına karar verildiği anlaşılmıştir.
+Dava, yargısal faaliyetten dolayı devlet aleyhine açılan tazminat istemine ilişkin olup yukarıda açıklanan nedenlerle dava hakkında yargılama yapma görevi, Yargıtay Hukuk Genel Kuruluna ait olduğundan dosyanın Yargıtay Hukuk Genel Kurulu Başkanlığına GÖNDERİLMESİNE 24.12.2013 tarihinde oybirliğiyle karar verildi.
