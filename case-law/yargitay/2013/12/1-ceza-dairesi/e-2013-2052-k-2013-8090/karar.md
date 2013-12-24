@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2013/2052 E. , 2013/8090 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Taksirle ölüme neden olma
+HÜKÜM : TCK.nun 25/1 maddesi, CMK.nun 223/2 maddeleri uyarınca ceza tayinine yer olmadığına ve beraatine dair karar.
+
+TÜRK MİLLETİ ADINA
+
+1-Dosya içeriğine, mevcut delillere ve gerekçeye göre; sanığın trafikte seyir halinde bulunduğu sırada, maktulün aracıyla hatalı olarak geri geri manevra yaptığını görünce kornaya basarak kendisini uyardığı, maktul ve kullandığı aracın içerisinde bulunan arkadaşlarının tepki gösterip araçtan indikleri, sanığın da araçtan indiği, sanık ve kardeşi Erden ile maktul ve arkadaşları arasında tartışma çıktığı, tartışma sırasında maktulün silahını çekerek sanığa doğru ateş etmeye başlaması üzerine, sanığın zik zak yaparak kaçmak suretiyle kendisini korumaya çalıştığı ve yaşam hakkına yönelik silahlı saldırıyı defetmek ve kendisini korumak amacıyla tabancasını çekerek, maktule doğru ateş edip, maktulü bacağından yaraladığı buna rağmen maktulün kendisine doğru ateş etmeye devam etmesi üzerine tekrar maktule doğru yaptığı rastgele atış sonucu maktulü sağ omuz bölgesinden yaraladığı, aldığı bu isabet sonucu yere düşen maktulün tekrar ateş etmek istediği ancak silahının ateş almadığı olayda; sanığın, kendisine yönelmiş gerçekleşen ve tekrarı muhakkak olan haksız saldırıyı o andaki hal ve koşullara göre saldırı ile orantılı biçimde defetme zorunluluğu ile eylemini meşru savunma koşulları altında gerçekleştirdiği,oluşa göre meşru savunmada sınırı aşmadığı anlaşılmakla, sanık hakkında 5237 sayılı TCK.nun 25/1 ve CMK.nun 223/2-d maddeleri uyarınca uygulama yapılmasında isabetsizlik görülmediğinden, tebliğnamedeki meşru savunma sınırının aşıldığı gerekçesiyle bozma öneren düşünce benimsenmemiştir.
+.../...
+
+2-Toplanan deliller karar yerinde incelenip, sanık ...'in kasten öldürme eylemini, kendisine yönelik silahlı saldırı karşısında, meşru savunma koşulları altında işlediği kabul edilerek, 5237 sayılı TCK.nun 25. maddesi uyarınca sanık hakkında ceza tertibine yer olmadığına ve beraatine karar verilmesinde isabetsizlik görülmediğinden, müdahil Ebru vekilinin eksik incelemeye, meşru savunma koşullarının bulunmadığına, sanığın kasten öldürme suçundan cezalandırılması gerektiğine, delillerin takdirinde hata edildiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında kurulan hükmün tebliğnamedeki düşünce hilafına (ONANMASINA), 24/12/2013 gününde oybirliği ile karar verildi.
