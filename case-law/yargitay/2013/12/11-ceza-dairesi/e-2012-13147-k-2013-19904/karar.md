@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/13147 E. , 2013/19904 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür Bozma
+HÜKÜM : 5237 sayılı TCK'nun 203/1, 62, 52/2-4. maddeleri gereğince ile 3.000 TL apc dair.
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanığın adli sicil kaydında yer alan bir kısım hükümlülüklerinin silinme koşullarının oluşması, bir kısmının suç tarihinden sonra olması, diğer hükümlülüklerinin de 3167 sayılı Yasanın 16/1. maddesine ilişkin olup 20.12.2009 tarih ve 27438 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı “Çek Kanunu” ile 3167 sayılı “Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun”un yürürlükten kaldırılmış olduğu, yine 03.02.2012 tarihinde Resmi Gazete'de yayınlanıp aynı tarihte yürürlüğe giren 6273 sayılı Çek Kanunu’nda Değişiklik Yapılmasına Dair Kanun ve değişiklik hükümleri de dikkate alınarak hükümlülüklerinin silinme koşullarının oluşup oluşmadığı araştırılmak suretiyle sonucuna göre, 5237 sayılı TCK'nun 7/2. maddesince; 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik CMK'nun 231. maddesi uyarınca sanık hakkında hükmün açıklanmasının geri bırakılmasının takdir ve değerlendirilmesi gerektiği gözetilmeden, kasıtlı suçtan sabıkası bulunduğu gerekçesiyle yazılı şekilde CMK'nun 231. maddesinin uygulanmamasına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 24.12.2013 gününde oybirliği ile karar verildi.
