@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/8224 E. , 2013/13379 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Elmalı Köyü çalışma alanında bulunan 165 ada 45 parsel sayılı 392,54 metrekare yüzölçümündeki taşınmaz, 6831 sayılı Orman Kanunu'nun 2/B maddesi uygulaması ile orman sınırları dışına çıkarılan yerlerden olduğu açıklanarak Hazine adına tespit edilmiş; tutanağın beyanlar hanesinde bu taşınmazın bahçe olarak 10 yıldan beri ... oğlu ... ...'in kullanımında olduğu gösterilmiş ve tespit 27.8.2010 tarihinde kesinleşmiştir. Davacı ... 16.10.2012 tarihli dava dilekçesi ile beyanlar hanesinde "..." olarak yazılan adının " ..." olarak düzeltilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli taşınmazın beyanlar hanesinde "... oğlu ... ..." olarak yazılan adının "... oğlu ..." olarak düzeltilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 24.12.2013 gününde oybirliği ile karar verildi.
