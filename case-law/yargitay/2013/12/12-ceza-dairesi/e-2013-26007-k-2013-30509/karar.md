@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/26007 E. , 2013/30509 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Zamanaşımı nedeniyle davanın ortadan kaldırılması
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında açılan kamu davasının zamanaşımı nedeniyle düşmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık tarafından, Adana İli, Yüreğir İlçesi, Eski Misis Mahallesi, Narlı Dede Caddesi üzerinde bulunan ve Adana Kültür ve Tabiat Varlıklarını Koruma Kurulunun 14/10/1993 tarih ve 1550 sayılı kararı ile tescil edilen 1. derece arkeolojik sit alanı içerisinde yer alan taşınmazda, izinsiz olarak tek katlı bir ev ile briketten örülme, üzeri naylon örtülü ahır inşaa edildiği, mahkemece icra edilen keşfe katılan fen ve inşaat mühendisi bilirkişiler tarafından düzenlenen rapor ve inşaat mühendisi bilirkişinin ek beyanı ile tespit tarihi olan 20/04/2006 tarihi itibarıyla ahırın 1 yıllık, ev olarak kullanılan yapının ise 2 yıllık olduğunun belirlendiği, tespit edilen suç tarihi ile karar tarihi arasında, lehe olan 765 sayılı TCK'nın 102/4, 104/2 maddelerinde öngörülen 7 yıl 6 aylık olağanüstü zamanaşımı süresinin dolduğu anlaşılmakla;
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere incelenen dosya kapsamına göre, katılan vekilinin sair temyiz itirazlarının reddine, ancak;
+Kamu davasının zamanaşımı nedeniyle 765 sayılı TCK'nın 102/4 ve 5271 sayılı CMK'nın 223/8 maddeleri gereğince düşmesine karar verilmesi gerektiği gözetilmeksizin, 5271 sayılı CMK'nın 223. maddesinde hüküm türleri arasında yer almayan ortadan kaldırma kararı verilmesi,
+Kanuna aykırı olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının birinci bendindeki “ortadan kaldırılmasına” ibaresinin, “düşmesine” şeklinde düzeltilmesi ile hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 24/12/2013 tarihinde oybirliğiyle karar verildi.
