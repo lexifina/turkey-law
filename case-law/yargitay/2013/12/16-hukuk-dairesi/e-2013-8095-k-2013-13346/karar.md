@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/8095 E. , 2013/13346 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden taraftan gelen olmadı. Aleyhine temyiz istenilen Hazine vekili Avukat ... geldi. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosı sırasında, ... Köyü çalışma alanında bulunan 301 ada 4 parsel sayılı 4835,08 metrekare yüzölçümündeki taşınmaz, 6831 sayılı Orman Kanunu'nun 2/B maddesi uygulaması ile orman sınırları dışına çıkarılan yerlerden olduğu açıklanarak "ağaçlık" niteliğinde Hazine adına tespit edilmiştir. Davacılar ..., ... ve ..., yasal süresi içinde çekişmeli taşınmazın kendi kullanımlarında olduğunun beyanlar hanesinde gösterilmesi istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacılar ..., ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 990,00 TL vekalet ücretinin temyiz eden davacılardan alınarak, duruşmada kendisini vekil ile temsil ettiren davalı Hazineye verilmesine, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 24.12.2013 gününde oybirliği ile karar verildi.
