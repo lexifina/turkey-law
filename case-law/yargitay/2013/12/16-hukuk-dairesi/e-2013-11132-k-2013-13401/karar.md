@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2013/11132 E. , 2013/13401 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Beldesi çalışma alanında bulunan 145 ada 21 parsel sayılı 21.174,54 metrekare yüzölçümündeki taşınmaz kadastro tutanağın beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...'in fiili kullanımında bulunduğu şerhi yazılarak Hazine adına tespit edilmiştir. Davacı ... çekişmeli taşınmaz üzerinde miras hakkı olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda çekişmeli taşınmazın beyanlar hanesine, taşınmazın davacının kullanımında olduğu şerhinin verilmesine karar verilmiş, hüküm davalı tarafından temyiz edilmiş, yapılan temyiz incelemesi neticesinde hüküm mirasçılardan birinin lehine zilyetlik şerhi verilemeyeceği gerekçesi ile bozulmuştur. Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda çekişmeli taşınmazın kadastro tespitindeki niteliği ve miktarı ile Hazine adına tespit ve tesciline, tapunun beyanlar hanesine "6831 sayılı Yasa'ın 2/B maddesine göre Hazine adına orman sınırı dışına çıkarılmıştır. Parsel üzerindeki fındık ağaçlarının 1/3 hissesi ... oğlu ..., 2/3 hissesi ... oğlu ...'in iştirak halinde kullanımında olup halen kendilerine aittir." şerhinin düşülmesine karar verilmiş; hüküm, davacı vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozma ilamına uyulmakla oluşan usuli kazanılmış hakkın ihlali mümkün bulunmadığına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve Yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına,
+24.12.2013 gününde oybirliği ile karar verildi.
