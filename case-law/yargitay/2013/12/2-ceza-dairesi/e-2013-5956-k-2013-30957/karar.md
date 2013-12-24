@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2013/5956 E. , 2013/30957 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2012/75676
+MAHKEMESİ : Pendik 3. Asliye Ceza Mahkemesi
+TARİHİ : 07/12/2011
+NUMARASI : 2010/24 (E) ve 2011/742 (K)
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü;
+Olay tarihinde havaalanı girişinde X-ray cihazından geçtikten sonra sanığın annesi olan tanık M.. Ç..'ın "oğlum cüzdanını unutmuşsun al," dediği, sanığın da müştekiye ait olan cüzdanı alarak cebine koyduğu, ancak diğer tanık H.. K..'un "cüzdan sana ait değil ise yetkililere teslim et" diyerek uyardığı, buna rağmen sanığın cüzdanı teslim etmediği ve havaalanından ayrılarak Bursa'ya doğru yola çıktığı, sanığın soruşturma aşamasında alınan savunmasında, "benim cüzdanıma benzeyen siyah renkli bir cüzdan aldım. Pantolonumun cebine baktığımda cüzdanım yoktu. Ben de cüzdanımı pantolonumun cebine koydum ...... Kendisini polis olarak tanıtan bir erkek şahıs bana sen de başkasına ait cüzdanın olduğunu söyledi. Ben de pantolonumun her iki cebine baktığımda 2 adet siyah renkli cüzdan olduğunu farkettim. Birinin bana ait olmadığını anladım" şeklinde beyanda bulunduğu yine yargılama aşamasında talimatla alınan savunmasında, "havaalanında polis anons yapınca ben de kontrol ettim, daha sonra gelerek cüzdanı sahibine iade ettim." şeklinde çelişkili beyanda bulunduğunun anlaşılması karşısında, tanıkların birbiri ile örtüşen beyanı, sanığın savunması ve dosyadaki tüm belgelerden, sanığın havaalanı girişinde Xray cihazından geçtikten sonra müştekinin cüzdanını alarak cebine koyduğu, tanık H.. K..'un cüzdanı polise teslim etmesi için kendisini uyardığı, daha sonra havaalanından ayrıldığı annesi ve tanık Halil'in uçaktan indirilmesi nedeniyle kendisini telefonla aramaları üzerine geri dönmek zorunda kaldığı ve cüzdanı bu şekilde iade ettiğinin anlaşılması karşısında sanığın açıklanan eylemi müsnet suçu oluşturduğu ve sübuta erdiği halde, yasal ve yeterli olmayan gerekçeyle yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş, O yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 1412 sayılı CMUK.nun 321. maddesi uyarınca bu sebepten dolayı istem gibi BOZULMASINA, 24/12/2013 gününde oybirliğiyle karar verildi.
