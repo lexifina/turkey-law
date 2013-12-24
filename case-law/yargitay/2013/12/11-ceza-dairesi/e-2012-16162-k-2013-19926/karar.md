@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/16162 E. , 2013/19926 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1-3, 53/1. maddeleri uyarınca 3 yıl hapis cezası ve hakkında hak yoksunlukları uygulanmasına ilişkin
+
+Dosyada fotokopisi bulunan ve sahte olduğu iddia olunan “vekaletname”nin Bornova 1. Noterliğince düzenlemiş 09.02.2005 gün, 03995 yevmiye numaralı ...'ya ait olmasına rağmen, 18.05.2010 gün, 2010/28230-5934 sayılı iddianame ile aynı noterlikte, aynı gün düzenlenmiş 03395 yevmiye numaralı ...'ye ait vekaletnamenin sahte olduğu iddia olunarak dava açıldığı, sanığın da savunmalarında, ... isimli birisini tanımadığını belirttiğinden, öncelikle dava konusu yapılan vekaletnamenin, 3995 yevmiye numaralı ... adına düzenlenen vekaletname olup olmadığı, 3395 yevmiye numaralı ... adına düzenlenmiş ayrıca bir vekaletnamenin de bulunup bulunmadığı hususu açıklığa kavuşturulduktan sonra, suç duyurusunun yapıldığı İzmir 6. Ağır Ceza Mahkemesinin 2005/135 esas sayılı dava dosyasının getirtilip incelenerek, özetinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren ve suça konu vekaletnamenin sahteliğini kanıtlayan delillerin onaylı örneklerinin dosyaya intikalinin sağlanması, gerekirse suça konu edilen vekaletname üzerinde yeniden bilirkişi incelemesi yaptırılmasından sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik soruşturmayla yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 24.12.2013 gününde oybirliğiyle karar verildi.
