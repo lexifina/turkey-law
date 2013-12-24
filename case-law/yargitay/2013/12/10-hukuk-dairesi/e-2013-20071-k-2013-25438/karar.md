@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2013/20071 E. , 2013/25438 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... 2-... adlarına Av. ... 3-... 4-... 5-... aralarındaki dava hakkında ... 1. İş Mahkemesinden verilen 29.12.2011 günlü ve 2006/585-2011/1236 sayılı hükmün, temyizen incelenmesi davacı avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Önceki geri çevirme kararımızda belirtildiği halde, davalılar ... ile ... tarafından Av. ... adına düzenlenmiş vekalatname örneğinin eklenmediği ve davalılara gerekçeli kararın tebliğ edilmediği anlaşılmaktadır.
+Yargılamanın daha fazla uzamasına sebebiyet verilmemesi konusunda gerekli özen gösterilerek, davalılar ... ile ... tarafından Av.... adına düzenlenmiş vekaletname var ise celbedilerek eklendikten, şayet yok ise gıyabi hükmün, aleyhine hüküm kurulan ... ile ...'ye yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı SGK Başkanlığı vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 24.12.2013 gününde oybirliğiyle karar verildi.
