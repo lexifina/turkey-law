@@ -1,0 +1,22 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/21578 E. , 2013/23213 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşılmakla, dosya incelendi, gereği görüşüldü:
+Davacı vekili, davacının haklı ve geçerli bir neden olmaksızın işten çıkarıldığını, müvekkilinin işe iadesini ve boşta geçen süre ve işe başlatmama tazminatlarına hükmedilmesini talep etmiştir.
+Davalı vekili, davacının ekonomik kriz nedeniyle işten çıkarıldığını, alınması gereken tüm tedbirlerin alınmasından sonra ücretsiz izin uygulaması yapılarak davacıya ücretsiz izin teklif edildiğini, davacının kabul etmemesi üzerine tüm yasal haklarının ödenerek işten çıkarıldığını savunarak davanın reddine karar verilmesini istemiştir.
+Mahkemece “Davalı işverenin çelik sektöründeki daralma nedeniyle işletmesel karar olarak aldığı tedbirleri objektif olarak uygularken bir kısım işçilere ücretsiz izin teklif ettiği bu teklifi duruşmada dinlenen ... gibi işçilerin kabul ettiği, davacı gibi bir kısım işçilerin ise kabul etmediği, ücretsiz izine ayrılmayı kabul etmeyen işçileri davalı işverenin çalıştırmaya devam etmesini beklemek ücretsiz izne giden işçiler yönünden eşitsizliğe yol açacağından ve bu durum hakkaniyete de uygun düşmeyeceğinden, ayrıca davalının ücretsiz izne gönderme kararı geçerli bir nedene dayandığından davalının, davacının iş akdini son çare olarak feshettiği ve yapılan feshin geçerli nedene dayandığı gerekçesiyle davanın reddine karar verilmiştir.
+İşverence ekonomik kriz sebep gösterilerek önce kısa çalışma uygulanmış, işçilere yıllık izinleri ..../....
+
+kullandırılmış, eğitim çalışmaları uygulanmış en son ücretsiz izin uygulamasına gidilerek kabul etmeyenler işten çıkarılmıştır. Mahkemece alınan bilirkişi raporunda son üç yıla ait şirket bilançoları ayrıntılı olarak incelenmiştir. Fesih sebebinde ''... ve... Bölgelerinde ortaya çıkan halk hareketleri'' gerekçesi ile siparişlerin olumsuz etkilendiği ileri sürülmüşse de 2009 yılında 289.024.738,53 TL, 2010 yılında 373.585.049,34 TL olan yurtdışı satışları 2011 yılında yaklaşık %35 artış göstererek 501.765.686,60 TL'ye ulaşmıştır. Bilançolardan anlaşıldığı üzere işyerinde üretim hiç durma noktasına gelmemiştir 2009 ve 2010 yılında karlılık grafiği artış göstermiş ve feshin gerçekleştiği 2011 yılında brüt satışlar ve net kâr önceki yıllara göre önemli ölçüde artmıştır. Ekonomik krizin ve fesih sebebine gerekçe oluşturan ''... Bölgelerinde ortaya çıkan halk hareketlerinin'' iş sözleşmesinin feshini gerektirecek boyutta işletmeyi etkilemediği bilançolardan açıkça anlaşılmaktadır. İşletmenin, işyerinin veya işin gereklerinden kaynaklanan geçerli bir sebebin varlığı, işveren tarafından kanıtlanamamış, feshin son çare olması ilkesine de uyulmamıştır. Bu nedenle feshin geçerli nedene dayanmadığı sonucuna varılarak, davanın kabulüne karar verilmesi gerekirken reddine karar verilmesi hatalı olup bozmayı gerektirmiştir.
+4857 sayılı İş Yasasının 20/3 maddesi uyarınca Dairemizce aşağıdaki şekilde karar verilmiştir.
+SONUÇ: Yukarda açıklanan gerekçe ile;
+1-Mahkemenin kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-Feshin GEÇERSİZLİĞİNE ve davacının İŞE İADESİNE,
+3-Davacının yasal süre içerisinde başvurusuna rağmen davalı işverence süresi içinde işe başlatılmaması halinde ödenmesi gereken tazminat miktarının davacının kıdemi, fesih nedeni dikkate alınarak taktiren davacının 6 aylık brüt ücreti tutarında BELİRLENMESİNE,
+4-Davacı işçinin işe iadesi için işverene süresi içinde müracaatı halinde hak kazanılacak olan ve kararın kesinleşmesine kadar en çok 4 aya kadar ücret ve diğer haklarının davalıdan tahsilinin GEREKTİĞİNE,
+5-Alınması gereken 24,30 TL harçtan peşin alınan 21,15 TL harcın mahsubu ile geriye kalan 3,15 TL harcın davalıdan alınarak Hazine'ye gelir kaydına,,
+6-Davacının yapmış olduğu peşin ve başvuru harcı 42,30 TL, talimat gideri 61,00 TL, posta gideri 63,00 TL
+olmak üzere toplam 166,30 TL. yargılama giderinin davalıdan tahsili ile davacıya verilmesine, davalının yaptığı yargılama giderinin üzerinde bırakılmasına,
+7-Karar tarihinde yürürlükte bulunan ....'ne göre 1.320,00 TL avukatlık ücretinin davalıdan alınarak davacıya verilmesine,
+8-Artan gider ve delil avansının ilgilisine iadesine,
+9-Peşin alınan temyiz harcının isteği halinde davacıya iadesine KESİN olarak 24.12.2013 gününde oybirliğiyle karar verildi.
