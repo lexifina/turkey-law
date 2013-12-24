@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/8222 E. , 2013/13377 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında, Yavuzselim Mahallesi çalışma alanında bulunan 1650 ada 13 parsel sayılı 223.37 metrekare yüzölçümündeki taşınmaz, 6831 sayılı Orman Kanunu’nun 2/B maddesi uygulaması ile orman sınırları dışına çıkarılan yerlerden olduğu açıklanarak Hazine adına tespit edilmiş; tutanağın beyanlar hanesinde bu taşınmaz ve üzerindeki 2 katlı kargir evin ...’nin kullanımında olduğu gösterilmiş ve tespit 03.08.2010 tarihinde kesinleşmiştir. Davacı ... 17.10.2012 tarihli dava dilekçesi ile beyanlar hanesindeki adının ...kızı ... olarak düzeltilmesi istemiyle dava açmıştır. Mahkeme yapılan yargılama sonunda davanın kabulüne ve çekişmeli taşınmazın beyanlar hanesindeki “...” adının kaldırılarak yerine “...kızı ...” adının yazılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 24.12.2013 gününde oybirliği ile karar verildi.
