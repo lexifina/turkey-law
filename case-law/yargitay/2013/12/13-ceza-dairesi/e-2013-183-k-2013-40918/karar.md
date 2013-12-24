@@ -1,0 +1,16 @@
+(Kapatılan)13. Ceza Dairesi 2013/183 E. , 2013/40918 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A- Sanık ... hakkında hırsızlık ve konut dokunulmazlığını ihlal suçlarından kurulan hükümlerin temyiz incelemesinde,
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların temyizi olanaklı bulunmayıp, 5271 sayılı CMK'nın 231/12. maddesi uyarınca itirazı olanaklı kararlardan olması ve itiraz mercii tarafından itirazın değerlendirildiğinin anlaşılması karşısında; dosyanın incelenmeksizin mahalline İADESİNE, bu nedenle dosyanın Yargıtay Cumhuriyet Başsavcılığı'na tevdiine;
+B- Sanık ... hakkında konut dokunulmazlığını ihlal suçundan kurulan hükmün temyiz incelemesinde,
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ... müdafiinin temyiz itirazı yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+C-Sanık ... hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesine gelince,
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+5237 sayılı TCK'nın 61/1. maddesine göre malın değerinin az ya da çok olması cezanın temel cezanın belirlenmesinde alt sınırdan uzaklaşmak için bir kriter olup, hırsızlık suçuna konu malın değerinin az olmasının 5237 sayılı TCK'nın 145. maddesinde ayrı olarak düzenlenmesi yasa koyucunun hırsızlık suçunda malın değerinin az olmasına verdiği önemi belirtmekte, bu durum malın değerinin azlığının Ceza Genel Kurulu'nun içtihadında belirtildiği şekilde çoğun içinde azın alınması haline indirgenemeyeceğini göstermektedir. anılan yasanın 145. maddesine göre, faile verilen cezada indirim yapılabilmesi için malın değerinin az olması yeterli olup, hakim indirim oranını TCK'nın 3. maddesinde öngörüldüğü üzere “işlenilen fiilin ağırlığıyla orantılı” olacak şekilde saptamalıdır. Ceza vermekten vazgeçme kararı verilecekse malın değerinin azlığı yanında “suçun işleniş şekli ve özellikleri” de dikkate alınmalıdır. TCK'nın 145. maddesinin uygulanmasında hakime takdir hakkı tanınmış olup, hakim takdir hakkını kullanırken keyfiliğe kaçmadan, her somut olaya uygun, yasal ve yeterli gerekçe göstermek suretiyle uygulama yapmalıdır. Somut olayda ise, 25,00 TL değerindeki bisikleti çalan sanık hakkında, suçun işleniş şekli ve özellikleri itibariyle ceza vermekten vazgeçilemeyecek ise de, hırsızlık konusunu oluşturan malın değerinin az olması nedeniyle TCK'nın 145. maddesi gereğince verilen cezadan belirlenecek oranda indirim yapılması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 24.12.2013 tarihinde oybirliği ile karar verildi.
