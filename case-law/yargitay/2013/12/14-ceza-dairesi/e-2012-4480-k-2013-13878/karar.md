@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/4480 E. , 2013/13878 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'in yapılan yargılaması sonunda; atılı suçtan mâhkûmiyetine dair ... 5. Asliye Ceza Mahkemesinden verilen 06.05.2010 gün ve 2007/611 Esas, 2010/268 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yargılamanın yapıldığı yargı çevresi dışındaki cezaevinde başka bir suçtan tutuklu olup, duruşmadan bağışık tutulmayı talep etmediğini ve asıl mahkemesinde ifade vermek istediğini beyan ederek, savunma yapmayan sanık duruşmada hazır bulundurulup yöntemince dinlenmeden savunma hakkından vazgeçtiği kabul edilerek hüküm kurulması suretiyle 5271 sayılı CMK.nın 196/5. maddesine aykırı davranılarak savunma hakkının kısıtlanması,
+Kanuna aykırı, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 24.12.2013 tarihinde oybirliğiyle karar verildi.
