@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2013/5957 E. , 2013/25494 K.
+
+"İçtihat Metni"
+... Başkanlığı adına Av. ... ile 1-Kocatepe Petrol Ürünleri Nak. İnş. Turz. İth. İhr. San. Tic. Ltd. Şti. adına Av. Selçuk Öztürk 2-... 3-Halk Sigorta A.Ş. adına Av. ... aralarındaki dava hakkında Uşak İş Mahkemesi'nden verilen 18.05.2012 günlü ve 2010/677 Esas 2012/553 Karar sayılı hükmün temyizen incelenmesi davalı Halk Sigorta A.Ş. avukatı tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+7201 sayılı Kanunun 11’inci maddesi uyarınca vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Anılan madde gereğince gıyabi hükmün vekil yerine davalı Kocatepe Petrol Ürünleri Nak. İnş. Turz. İth. İhr. San. Tic. Ltd. Şti. tebliği usulsüz olduğundan; gıyabi hükmün anılan davalı vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme de gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 24.12.2013 gününde oybirliğiyle karar verildi.
