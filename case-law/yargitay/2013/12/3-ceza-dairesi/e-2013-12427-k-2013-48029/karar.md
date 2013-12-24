@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2013/12427 E. , 2013/48029 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyetine dair,
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrüre esas alınan Çerkezköy Sulh Ceza Mahkemesinin 06/07/2007 tarih, 2007/181 E 2007/401 K sayılı kararıyla 5237 sayılı TCK'nin 86/2, 86/3-a, 29, 52 maddelerine istinaden verilen 740 TL adli para cezasına dair ilamın 1412 sayılı CMUK'un 305/1. maddesi gereğince kesin nitelikte olması karşısında tekerrüre esas alınmayacağı, ancak sanığın adli sicil kaydında Çerkezköy Sulh Ceza Mahkemesi'nin 23/02/2007 tarih ve 2006/330 E. 2007/102 K. sayılı ilamının tekerrüre esas olduğu gözetilmeden yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasının sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bendinin karar metninden çıkarılarak yerine " Çerkezköy Sulh Ceza Mahkemesi'nin 23/02/2007 tarih ve 2006/330 E. 2007/102 K. sayılı ilamı ile kurulan mahkûmiyet hükmünden dolayı sanığın cezasının 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra sanık hakkında denetimlik serbestlik tedbiri uygulanmasına, kazanılmış hak nedeniyle 5275 sayılı Kanunun 108/2. maddesi yönünden Çerkezköy Sulh Ceza Mahkemesinin 06/07/2007 tarih, 2007/181 E 2007/401 K ilamı ile hükmolunan 740 TL adli para cezasının dikkate alınmasına" cümlesinin eklenmesi diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 24.12.2013 gününde oybirliğiyle karar verildi.
