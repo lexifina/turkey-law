@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/13590 E. , 2013/30672 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : Davanın REDDİ
+
+Davacı vekilinin 30.01.2012 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. vd maddeleri gereğince maddi ve manevi tazminat talebine ilişkin açılan davanın mahkemece reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre; davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Davacının, hakkında yapılan soruşturma sırasında üzerine atılı Uyuşturucu madde ticareti yapmak suçu nedeniyle kanuna uygun olarak 60 gün süreyle tutuklu kaldıktan sonra serbest bırakıldığı, tazminat istemine konu olan Diyarbakır Çocuk Ağır Ceza Mahkemesinin 13.12.2011 tarihli 2011/219 Esas- 2011/216 Karar sayılı ceza dava dosyasında davacı hakkında tutuklandığı uyuşturucu madde ticareti yapmak suçu nedeniyle beraatine hükmedildiği anlaşıldığından, davacının tutuklanmasına konu olan suç ile ilgili olarak beraat etmesi nedeniyle 5271 sayılı CMK’nın 141. vd maddelerinde aranan tazminat davası şartlarının gerçekleştiği, davacının beraat etmesi nedeniyle haksız yere tutuklu kaldığı ve bu nedenle uğradığını iddia ettiği maddi ve manevi zararla ilgili olarak bir karar verilmesi gerektiği gözetilmeden, “tek olan eylemin vasıflandırılmasının bölünerek aynı eylem nedeniyle hem beraat hem de denetimli serbestlik kararı verilmesi” gerekçesiyle tazminat talebinin reddine karar verilmesi,
+Kanuna aykırı olup, davacı vekilinin eksik inceleme ile hüküm verildiğine ilişkin temyiz itirazı bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince, isteme aykırı olarak, BOZULMASINA, 24.12.2013 tarihinde oy birliğiyle karar verildi.
