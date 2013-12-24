@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2013/5308 E. , 2013/25523 K.
+
+"İçtihat Metni"
+....adına Av. ... ile 1 - Sosyal Güvenlik Kurumu Başkanlığı adına Av. ..., 2 – .... adına Av. ... aralarındaki dava hakkında, Suluova Asliye Hukuk (İş) Mahkemesi tarafından verilen 14.11.2012 gün ve 2012/109-2013/465 sayılı hükmün temyizen incelenmesi davalıların vekilleri tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+1 - Kurumdan, davacının tahsis talebini içerir dilekçelerini de kapsayan sigorta sicil dosyası celp edilip, iş bu dosyaya eklenerek,
+2 – Kurumdan ve davalı işverenden; davalı işverenin işyerinden davacı adına verilen dört aylık 1988/3. dönem bordrosunun celp edilerek, iş bu dosyaya eklendikten sonra;
+3 – Davacının çalışmalarına ilişkin davalı işveren tarafından gönderilen çalışma dönem ve kısımlarının gösterildiği listede davacının 14.09.1992 – 31.01.1993 tarihleri arasındaki dönemde rafineri bölümünde çalışmaları olduğunun belirtilmesine rağmen, dosya kapsamındaki davacının işçi sicil kartında davacının 14.09.1992 tarihinde rafineri bölümünde çalışma başlangıcı olduğu, 12.10.1993 tarihinde nakil olarak Ham fabrika bölümünde çalışmaya başladığı, ve ham fabrika bölümündeki çalışmasının 31.01.1993 tarihinde sonlandığı görülmekle; davacının işçi sicil kartı ile işveren tarafından gönderilen çalışma dönem ve kısımlarına ilişkin listedeki anılan dönemdeki çalışmaların hangi bölümde olduğuna dair çelişki giderilecek şekilde davalı işverenden, davacının 14.09.1992 31.01.1993 tarihleri arasındaki çalıştığı bölümün sorularak, alınacak cevabi yazının dosya eklenmesinden sonra;
+Gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 24.12.2013 gününde oybirliğiyle karar verildi.
