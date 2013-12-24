@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/2413 E. , 2013/13841 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan beraatine dair ... Çocuk Mahkemesinden verilen 21.09.2011 gün ve 2009/563 Esas, 2011/442 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi katılan Sosyal Hizmetler ve Çocuk Esirgeme Kurumu (SHÇEK) vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdureye ait nüfus kaydının Ulusal Yargı Ağı Bilişim Sistemi (UYAP) üzerinden alınmış olması nedeniyle buna ilişkin eksiklik bozma nedeni yapılmamıştır.
+Mağdurenin dosyada mevcut nüfus kaydına göre hükümden önce 18 yaşını ikmal ettiği, 2828 sayılı Kanunun 22 ve 24. maddeleri uyarınca koruma kararının sayılan istisnalar hariç, çocuk reşit olana kadar devam edeceği, koruma kararının devam ettiğine dair dosya içeriğinde herhangi bir bilgi ve belgenin bulunmaması karşısında kurum vekilinin temyiz talebinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek, CMUK.nın 317. maddesi uyarınca REDDİNE, 24.12.2013 tarihinde oybirliğiyle karar verildi.
