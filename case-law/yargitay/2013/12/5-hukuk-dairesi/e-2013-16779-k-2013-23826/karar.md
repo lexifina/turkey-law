@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2013/16779 E. , 2013/23826 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: konusuz kalan dava hakkında karar verilmesine yer olmadığına dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, konusuz kalan dava hakkında karar verilmesine yer olmadığına dair hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, dava konusuz kaldığından karar verilmesine yer olmadığına dair hüküm kurulması doğru olduğu gibi, davanın açılmasına davalı idare sebebiyet verdiğinden, davacı lehine vekalet ücretine hükmedilmesinde ve yargılama giderlerinin davalı idareden tahsiline karar verilmesinde de bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 24.....2013 gününde oybirliğiyle karar verildi.
