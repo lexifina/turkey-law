@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2013/26499 E. , 2013/23236 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu.Gereği görüşüldü:
+Kadastro sırasında dava konusu 112 ada 23 Parsel sayılı 23414,75 m2 yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan yerlerden olduğundan söz edilerek ham toprak niteliğiyle davalı Hazine adına tespit edilmiştir. Davacılar ...ve ... miras hakkına ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece davanın kabulüne, dava konusu 112 ada 23 parsel sayılı taşınmazın davacılar adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Dava konusu 112 ada 23 parsel sayılı taşınmaz üzerinde adlarına tescile karar verilen zilyet davacılar yararına 3402 sayılı Kadastro Kanununun 14 maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece toplanan ve doğru olarak değerlendirilen delillerle saptanmıştır. Delillerin değerlendirilmesi mahkemeye aittir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı Hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 24.12.2013 gününde oybirliğiyle karar verildi.
