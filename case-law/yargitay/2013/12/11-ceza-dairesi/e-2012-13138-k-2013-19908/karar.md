@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/13138 E. , 2013/19908 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+1- 03.02.2010 günlü iddianamede, 02.06.2009 tarihinde yapılan mührün 30.06.2009 tarihinde bozulduğundan bahsedilerek dava açılmış ise de; dosya içerisinde bulunan iddianame sureti ve sanığın temyiz dilekçesine ekli Gaziantep 15. Asliye Ceza Mahkemesinin 2010/194 esas, 2010/206 sayılı karar suretinden, 02.06.2009 günü uygulanan mührün, 11.06.2009 tarihinde bozulduğunun tespit edildiği ve bu eylem nedeniyle sanığın mahkumiyetine karar verilerek hükmün açıklanmasının geri bırakıldığı, anılan kararın yasa yollarına başvurulmaksızın kesinleştiğinin anlaşılması karşısında, dava konusu eylemin ve suç tarihinin ne olduğunun kuşkuya yer vermeyecek şekilde tespit edilebilmesi amacıyla, Gaziantep 15. Asliye Ceza Mahkemesinin 2010/194 esas sayılı dosyanın getirtilip incelenmesi, 02.06.2009 tarihli mühürleme tutanağının aynı adrese ait olması halinde 02.06.2009 tarihinden sonra ve 30.06.2009 tarihinden önce başka mühürleme işlemi bulunup bulunmadığının araştırılarak eylemlerin zincirleme suç oluşturup oluşturmadığının tartışılması ve tespiti halinde tutanak düzenleyicileri dinlenerek fiilen mühürleme yapılıp yapılmadığının sorulmasından sonra toplanan delillerin sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik soruşturmayla yazılı şekilde karar verilmesi,
+Kabule göre de;
+2- Yüklenen "mühür bozma" suçu neticesinde meydana gelen somut bir zarar bulunmadığı gibi suç tarihi itibariyle sabıkası da bulunmayan sanık hakkında, karar tarihinde yürürlükte bulunan 5728 sayılı Yasanın 562. maddesi ile değişik CMK'nun 231. maddesi uygulanıp uygulanmayacağının takdir ve değerlendirilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 24.12.2013 gününde oybirliği ile karar verildi.
