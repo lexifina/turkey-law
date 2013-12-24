@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2013/8488 E. , 2013/13350 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden Hazine vekili Avukat.... ve ... vekili Avukat ... geldi. Gelenlerin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Beldesi 366 ada 1 parsel sayılı 14972,02 metrekare yüzölçümündeki hali nitelikteki taşınmaz 2. Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ... vekili tarafından davalılar Hazine ve ... aleyhine Asliye Hukuk Mahkemesinde açılan tescil davası davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda davanın reddine, çekişmeli parselin davalı Hazine adına tesciline, çekişmeli taşınmazın 1. derece doğal sit alanında kaldığının ve taşınmaz üzerinde tespit gününden önce dikilmiş 9 adet zeytin ağacının davacıya ait olduğunun beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davacı vekili ile davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, vekalet ücreti takdirine yer olmadığına, Hazine harçtan muaf olduğundan, davacı taraf da temyiz karar harcını peşin yatırdığından harç alınmasına yer olmadığına,
+24.12.2013 gününde oybirliği ile karar verildi.
