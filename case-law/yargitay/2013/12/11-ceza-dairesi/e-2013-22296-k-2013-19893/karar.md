@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/22296 E. , 2013/19893 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın duruşmalı inceleme isteminin hükmolunan cezanın türü ve süresine göre koşulları bulunmadığından 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 318. maddesi uyarınca reddine oybirliğiyle karar verildikten sonra gereği görüşüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca sanığın eylemine uyan suç tarihinde yürürlükte bulunan 765 sayılı Yasanın 342/1. maddesi ile sonradan yürürlüğe giren 5237 sayılı Yasanın 204/1, 53. maddelerinin uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe Yasanın tespiti gerektiği ve temel cezanın alt sınırdan tayini halinde, hükümde uygulanmamış ise de; 5237 sayılı TCK'nun 53. maddesindeki hak yoksunluğuna ilişkin güvenlik tedbirlerinin, hapis cezasına mahkumiyetinin kanuni sonucu olarak uygulanması gerekeceği, anılan hak yoksunluklarının 765 sayılı Kanunda bulunmaması nedeniyle 5237 sayılı TCK'nun aleyhe olduğu gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin paragrafın tamamen çıkarılıp, "5237 sayılı Yasanın 61/1-f, 204/1, 62, 51" ibareleri yerine sırasıyla "765 sayılı TCK'nun 29, 342/1, 59/2, 647 sayılı Yasanın 6." ibareleri yazılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.12.2013 gününde oybirliği ile karar verildi.
