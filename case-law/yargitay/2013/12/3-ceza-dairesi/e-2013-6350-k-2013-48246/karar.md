@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2013/6350 E. , 2013/48246 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında 5237 sayılı TCK'nin 58/6. maddesi hükmü uyarınca mükerrirlere özgü infaz rejimine karar verildiği, tekerrürre esas ilam olarak Akhisar 1. Asliye Ceza Mahkemesinin 11/05/2005 tarih 2002/550 esas 2005/247 sayılı kararının gösterildiği, ancak bu kararın bihakkın tahliye tarihinin 24/04/2006 olduğu, bu suretle suç tarihi itibariyle 5237 sayılı TCK'nin 58/2-b maddesinde belirtilen 3 yıllık sürenin geçtiği anlaşıldığından bu ilama dayanarak mükerrirlere özgü infaz rejimine karar verilemeyeceği, ancak sanığın sabıkasında bulunan Akhisar 1. Asliye Ceza Mahkemesinin 12/12/2001 tarih 2001/718 esas 2001/1104 karar sayılı kararı ile verilen hapis cezasından dolayı mükerrir bulunması,
+Bozmayı gerektirmiş, sanığın ve o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı yasanın 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince hükmün 5. fıkrasının “sanık hakkında Akhisar 1.Asliye Ceza Mahkemesinin 12/12/2001 tarih 2001/718 esas 2001/1104 karar sayılı kararı ile verilen ilamı tekerrüre esas olmakla sanık hakkında verilen hapis cezasının 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve sanık hakkında cezanın infazından sonra denetimlik serbestlik hükümleri uygulanmasına” şeklinde değiştirilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 24/12/2013 gününde oy birliğiyle karar verildi.
