@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2013/13918 E. , 2013/13409 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 19.09.2013 tarihli geri çevirme kararı yerine getirilmemiştir. Geri çevirme kararı ile gerekçeli kararın, davalı ...'e 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilmesi istenildiği halde, mahkemece davalı adına çıkartılan tebligat üzerinde içeriğinde "Yargıtay ilamı" olduğu belirtilmiştir. Bununla birlikte, Tebligat Kanunu'nun 29/3. fıkrasına göre, tebliğ evrakı tebliğ memurunun adı, soyadı ve imzasını ihtiva etmelidir. Davalı adına yapılan tebligat üzerinde dağıtıcı adı soyadı ve kaşesi de bulunmamaktadır. Bu hali ile davalı adına yapılan tebligatın usulsüz olduğu anlaşılmakla, adı geçene gerekçeli kararın Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi ve temyiz süresi geçtikten sonra, inceleme yapılmak üzere gönderilmesi, gereksiz yazışmalara ve yargılamanın uzamasına meydan verilmemesi bakımından geri çevirme kararı gereklerinin tam olarak yerine getirilmesine azami özen gösterilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 24.12.2013 gününde oybirliğiyle karar verildi.
