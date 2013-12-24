@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2013/10115 E. , 2013/13804 K.
+
+"İçtihat Metni"Eziyet suçundan (2 kez) sanık ...’in yapılan yargılaması sonunda; atılı suçlardan beraatine dair ... 2. Asliye Ceza Mahkemesinden verilen 08.03.2012 gün ve 2011/439 Esas, 2012/134 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi mağdurlar vekili tarafından istenilmiş olduğundan, dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine ve Yargıtay Büyük Genel Kurulunun 21.01.2013 gün ve 2013/1 sayılı Kararına göre temyiz incelemesini yapma görevi Yüksek 8. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye TEVDİİNE, 24.12.2013 tarihinde oybirliğiyle karar verildi.
