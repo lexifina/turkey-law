@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2013/23658 E. , 2013/19840 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Lehe olduğu değerlendirilen 765 sayılı TCK.nun 509. maddesi yollamasıyla 342/1, 59. maddeleri gereğince sanıkların 1 yıl 8 ay hapis cezası ile cezalandırılmalarına 647 sayılı Yasanın 6.maddesi gereğince cezaların ertelenmesine 765 sayılı TCK.nun 94. maddesi. Hükmün açıklanmasının geri bırakılmasına yer olmadığına.
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara atılı “resmi belgede sahtecilik” suçunun yasada gerektirdiği cezasının üst sınırı itibariyle tabi olduğu, suç tarihinden sonra yürürlüğe giren ve lehe olan 5237 sayılı TCK’nun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış , sanık ... ve sanıklar ... ve ... müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e, 67/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 24.12.2013 gününde oybirliğiyle karar verildi.
