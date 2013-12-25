@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2011/16152 E. , 2013/25731 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi (Kapatılan Kadıköy 1.Asliye Ceza Mahkemesi)
+SUÇLAR : Hırsızlık, İşyeri dokunulmazlığını bozma, Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanığa yokluğunda verilen mahkumiyet hükmünü içerir tebligatın, sanığın bilinen en son adresine Tebligat Kanunu'nun 21.maddesi uyarınca tebliğe çıkarılması, tebligat memurunca ilgilinin adresinin değiştiğinin belirlenmesi ve Tebligat Tüzüğü'nün 55/2.maddesi yollamasıyla 28.maddesinde belirtilen usule uygun olarak yapacağı araştırma sonucunda yeni adresinin de tespit edilmemesi nedeniyle iade edilmesi halinde, artık herhangi bir adres araştırması yapılmaksızın Tebligat Kanunu'nun 35. maddesi gereğince tebligat yapılması gerekeceğinden, sanık ...'e duruşmada bildirdiği adrese Tebligat Kanunu'nun 21.maddesi uyarınca usulüne uygun olarak tebligat çıkartıldığına ilişkin belgeye rastlanmadığının ve 23.05.2008 tarihli gerekçeli kararın sanık ...'in aynı konutta oturup oturmadığı tebliğ evrakında belirtilmeyen ablası ...'e 20.06.2008 tarihinde tebliğ edildiği, ancak UYAP sisteminden yapılan sorgulamada sanığın tebliğ tarihinde ... Ceza İnfaz Kurumunda başka suçtan hükümlü olduğu, bu nedenle yapılan tebligatın usulsüz olduğunun anlaşılması karşısında;
+1- Sanık ...'e Tebligat Kanunu'nun 21.maddesi uyarınca usulüne uygun olarak tebligat çıkartılmışsa belgesinin dosyaya konulması, aksi halde anılan kararın, başvurabileceği yasa yolunu, türünü, süresini, merciini, sürenin ne zaman başlayacağını ve nerelere ne biçimde müracaat edebileceğine ilişkin açıklamayla birlikte tebliğ edilip, tebligat belgesi ile verilmesi halinde temyiz dilekçesi,
+2-Sanık ...'e anılan kararın, başvurabileceği yasa yolunu, türünü, süresini, merciini, sürenin ne zaman başlayacağını ve nerelere ne biçimde müracaat edebileceğine ilişkin açıklamayla birlikte tebliğ edilip, tebligat belgesi ile verilmesi halinde temyiz dilekçesi,
+3- Ve bu konuda düzenlenecek ek tebliğname de eklendikten sonra incelenmek üzere iadesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 25.12.2013 tarihinde oybirliğiyle karar verildi.
