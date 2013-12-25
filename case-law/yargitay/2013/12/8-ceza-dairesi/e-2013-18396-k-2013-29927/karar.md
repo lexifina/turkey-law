@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2013/18396 E. , 2013/29927 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik ve nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+
+03.03.1995 tarihinde ölen ...'nun çocukları olan sanıkların, babalarının ölümünü SSK'a bildirmeyerek maaşını bankamatik kartıyla almaya devam ettiklerinden bahisle açılan davada, sanıklar suçlamayı kabul etmemişler ise de, dosya kapsamı itibariyle, ölümden sonra alınan ilk maaşın şubeden çekildiği,daha sonrakilerin ise ATM'lerden çekilmiş olduğu anlaşılmakla, şubeden maaş çekimine ilişkin belgelerin getirtilip incelenmediği, banka kartının teslimine dair belgelerin de dosya içinde mevcut olmadığı, çocukların bir kısmının Diyarbakır dışında ikamet ettiklerini belirtmeleri karşısında, suça konu kartla Diyarbakır ili dışında ATM'lerden çekim yapıldığı da dikkate alındığında sözkonusu yabancı ATM diye tabir edilen yerlerin neresi olduğunun banka dökümünden anlaşılamaması, 18.06.2006 tarihine kadar geçen dönemde sanıklardan ...'ın ilgili nüfus müdürlüğünden 30.01.2006 tarihinde talep edip aldığı belirtilen sahte nüfus kayıt örneği için doldurulan talep formundaki imza incelemesinin sadece sanık ... açısından olup diğer sanıklar ve hakkında takipsizlik kararı verilen ... yönünden imza incelemesi yapılmaması, soruşturma devam ederken maaşın kesilmemesi için ... adına yazılmış dilekçelerin ve ekli sahte nüfus kayıt örneklerinin gönderildiğine ilişkin Çalışma ve Sosyal Güvenlik Bakanlığı'nın yazılarından anlaşıldığı halde, bu belgelerin de dosya içine getirtilip incelenmemesi ve aidiyetinin araştırılmaması karşısında, yukarıda belirtilen eksikliklerin tamamlanıp tüm deliller birlikte değerlendirilip sonucuna göre sübutu halinde bankamatik kartıyla maaş çekme eyleminin TCK.nun 245/1.maddesi kapsamında bulunduğu da gözetilerek sanıkların hukuki durumlarının takdir ve tayini gerekirken eksik incelemeyle yazılı şekilde hüküm kurulması,
+
+Yasaya aykırı, katılan vekilinin temyiz itirazları yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 321. maddesi gereğince (BOZULMASINA), 25.12.2013 gününde oybirliğiyle karar verildi.
