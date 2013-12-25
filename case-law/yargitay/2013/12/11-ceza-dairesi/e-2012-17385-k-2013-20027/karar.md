@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/17385 E. , 2013/20027 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK.nun 204/1, 43/1-2, 62/1, 53. maddeleri gereğince 2 yıl 1 ay hapis cezası, belirtilen sürelerde belirtilen haklardan yoksunluk
+
+Dosyada ibraz edilen görevli tarafından görülüp "aslının aynısıdır" şerhini içerir fotokopisi mevcut suça konu belgelerin heyetimizce incelenmesi ve asıllarının ağırlık kontrol istasyonu görevlisine ibraz edildiğinin sabit bulunması karşısında, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:,
+5237 sayılı TCK.nun 43. maddesinin uygulanabilmesi için “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” gerektiği, aksi halde suçun, aynı anda bir kişiye karşı birden fazla işlenmesi halinde zincirleme suçun gerçekleşmeyeceği cihetle; sanığın ağırlık kontrol görevlisine... plaka sayılı dorse ve ... sayılı çekiciye ait K1 tabir edilen taşıt kartlarını ağırlık kontrol istasyonu görevlisine ibraz ederek kullandığının iddia edildiği olayda, belgelerin farklı tarihlerde düzenlendiğine dair dosyada delil bulunmaması ve aynı anda kullanılmaları nedeniyle zincirleme suç koşullarının oluşmadığı ve tek bir resmi belgede sahtecilik suçundan hüküm kurulması gerektiği, ancak belge sayısı ve çeşitliliğinin temel cezanın belirlenmesinde dikkate alınması gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, kazanılmış hakkın saklı tutulmasına, 25.12.2013 gününde oybirliğiyle karar verildi.
