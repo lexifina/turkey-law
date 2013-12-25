@@ -1,0 +1,8 @@
+(Kapatılan)15. Ceza Dairesi 2013/32132 E. , 2013/20948 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık suçundan sanık ...'nin, katılanlar ...,...,... ile ...'e yönelik eylemleri nedeniyle anılan suçtan üç kez cezalandırılmasına dair Silivri Ağır Ceza Mahkemesinin 06/01/2012 tarihli ve 2009/133 E - 2012/3 K sayılı kararı aleyhine vaki temyiz istemi üzerine, onama ve düzelterek onama talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 19/11/2012 tarih ve 2012/223740 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 05/02/2013 tarih ve 2012/19613 E - 2013/1964 K sayılı kararıyla, sanığın katılanlar Özgür Demir ve Hasan Paşa Güner ile Sevilay Güner'e yönelik eylemi bakımından verilen mahkumiyet kararlarının onanmasına, katılan ...'a yönelik eylemi bakımından verilen mahkumiyet kararının düzelterek onanmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 05/02/2013 tarih ve 2012/19613 E - 2013/1964 K sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 25.12.2013 tarihinde oybirliğiyle karar verildi.
