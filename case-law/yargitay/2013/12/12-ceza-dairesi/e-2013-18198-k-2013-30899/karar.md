@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/18198 E. , 2013/30899 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama, suç üstlenme
+Hükümler : 1)Sanık ... hakkında; TCK'nın 89/1, 22/3,89/3-b, 62/1, 52/2-4, 63, 53/6. maddeleri gereğincemahkumiyet, sürücü belgesinin geri alınması,
+2)Sanık ... hakkında; TCK'nın 270/1,62/1, 50/1-a, 52. maddeleri gereğince mahkumiyet.
+
+Taksirle yaralama suçundan sanık ...'in; suç üstlenme suçundan ise sanık ...'un mahkumiyetlerine ilişkin hükümler, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü :
+Suç tarihinde gece saat 03:50 sıralarında, almış olduğu 1,15 promil alkolün etkisi altında, meskun mahalde, iki yönlü, ıslak, karayolunda, hız limitlerine de riayet etmeyerek, tedbirsizlik ve dikkatsizlikle yönetimindeki otoyla seyrederken, yolun kenarında 3 tekerlekli el arabasını sürerek yürümekte olan koyu giysili 53 yaşındaki katılana, çarpma öncesi 12 m. frenle sağ şeritte çarparak, 15 m. ileri fırlatarak 25 m ilerde durabilerek, katılanın hayati tehlike geçirecek, sol ayak diz altında açık parçalı kırık sonrası ampütasyon yapılması nedeniyle organlarından birinin sürekli işlevini yitirmesine ve toraksta 6 ve 7. kotlarda ve skapulada kemik kırıklarına neden olacak şekilde ağır yaralanmasına asli kusurlu şekilde neden olan sanık hakkında temel ceza tayininde, sanığın kusurunun ve neden olduğu zararın ağırlığı gözetilerek alt sınırdan daha fazla uzaklaşılması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafiinin, suç üstlenme suçunun maddi unsuru olan yetkili makamlara, gerçeğe aykırı olarak suçu işlediği veya suça katıldığını beyan unsurunun gerçekleşmediğine ve sanık ...'ın ise olayda kusuru bulunmadığına ilişkin temyiz itirazlarının reddiyle, mahkumiyet hükümlerinin isteme uygun olarak ONANMASINA, 25/12/2013 tarihinde oybirliğiyle karar verildi.
