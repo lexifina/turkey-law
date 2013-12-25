@@ -1,0 +1,28 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/15828 E. , 2013/23334 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi taraf vekilleri tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, tarafların aşağıdaki bentlerin kapsamı dışındaki temyiz itirazlarının reddine,
+2-Davacı, davalıya ait işyerinde 29/12/2007 tarihinden itibaren tanker şoförü olarak çalışırken iş akdinin haksız ve bildirimsiz olarak 10/01/2011 tarihinde feshedildiğini belirterek kıdem ve ihbar tazminatı ile fazla çalışma, ulusal bayram ve genel tatil, hafta tatili, yıllık izin ücreti alacaklarının tahsilini istemiştir.
+Davalı, davacının çalışmakta olduğu petrol nakliyesi işi bitince ...'da tuz nakliye işinde görevlendirildiğini, ancak davacının bu işte çalışmadığını ve kendi isteği ile işten ayrıldığını, davacının çalışma sürelerine ilişkin beyanlarının hayatın olağan akışına aykırı olduğunu belirterek, davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece, toplanan deliller ve bilirkişi raporu doğrultusunda, davacının iş sözleşmesini fesihte haklı olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Taraflar arasında davacının kıdem tazminatına hak kazanıp kazanmadığı konusunda uyuşmazlık bulunmaktadır.
+Taraflar arasında imzalanmış olan iş sözleşmesinin 2., 3. ve 4. maddelerinde davacının işinin ve görev yerinin
+
+işverence değiştirilebileceği düzenlenmiştir. Gerek davacı ve gerekse de davalı tanıkları, işverenin petrol taşıma işi bittikten sonra davacıya...ilinde tuz taşıması işinde çalışması gerektiğini bildirdiğini beyan etmişlerdir.
+Dosya kapsamından işverenin sözleşme hükümlerine göre davacının iş ve çalışma yerini değiştirmeye yetkili olduğu anlaşılmakta ise de bu görev talimatının samimi olup olmadığı anlaşılamamaktadır. Bu bağlamda davacının yeni çalışma yeri olarak gösterilen...'da davacıya çalışması söylenen davalı şirkete ait işyeri bulunup bulunmadığı, varsa bu yerde davacı işçinin istihdamına imkan olup olmadığı hususunun araştırılarak çıkacak sonuca göre işçi feshi hakkında değerlendirme yapılması gerekirken eksik inceleme ile karar verilmesi hatalı olmuştur.
+3-Ayrıca, davacı işçinin fazla çalışma yapıp yapmadığı, hafta tatili ile ulusal bayram ve genel tatil günlerinde çalışıp çalışmadığı konularında da taraflar arasında uyuşmazlık bulunmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp ispatlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın bu tür yazılı belgelerle ispatlanamaması durumunda tarafların dinletmiş oldukları tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada gözönüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille sözkonusu olabilir. Buna karşın, bordroların imzalı ve ihtirazi kayıtsız olması durumunda dahi, işçinin geçerli bir yazılı belge ile bordroda yazılı olandan daha fazla çalışmayı yazılı delille ispatlaması gerekir. İşçiye bordro imzalatılmadığı halde, fazla çalışma ücreti tahakkuklarını da içeren her ay değişik miktarlarda ücret ödemelerinin banka kanalıyla yapılması
+
+durumunda da ihtirazi kayıt ileri sürülmemiş olması, ödenenin üzerinde fazla çalışma yapıldığının yazılı delille ispatlanması gerektiği sonucunu doğurmaktadır.
+Yukarıda fazla çalışmanın ispatı konusunda anlatılan ilkeler, hafta tatili ile ulusal bayram ve genel tatil günlerinde yapılan çalışmaların ispatı açısından da geçerlidir.
+Mahkemece, <<...davacının yurt içi tanker şoförü olması nedeni ile araç kullanmasına izin verilen yasal düzenlemelerde belirli saatler itibari ile ve bu saatlerin dışında araç kullanması hususunda işverence verilmiş bir talimatın olduğu ıspat edilemediğinden fazla çalışma, hafta tatili ve ulusal bayram, genel tatil alacağının olmadığı..>> gerekçesiyle fazla çalışma, hafta tatili ve ulusal bayram genel tatil ücreti taleplerinin reddine karar verilmiştir.
+Somut olayda, davacı tanker şoförü olarak çalıştırılmaktadır. Davacının kullandığı tankerin akaryakıt dolum tesisine giriş ve çıkış kayıtları ile ayrıca takometre kayıtları getirtilip bilirkişi incelemesi yaptırılarak, davacının çalışma gün ve saatleri tam olarak belirlenmeli, sonucuna göre tüm deliller birlikte değerlendirilerek davacının fazla çalışma yapıp yapmadığı, hafta tatilleri ile ulusal bayram ve genel tatilerde çalışıp çalışmadığı açıkça saptanmalıdır. Eksik inceleme ile yazılı şekilde karar verilmesi usul ve kanuna aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenlerle BOZULMASINA, peşin alınan temyiz harcının istek halinde taraflara iadesine, 25.12.2013 gününde oybirliğiyle karar verildi.
