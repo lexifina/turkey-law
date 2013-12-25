@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/16784 E. , 2013/20010 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nüfus cüzdanı talep belgesinde sahtecilik, motorlu araç trafik tescil müracaat formu ve tescil belgesinde sahtecilik
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılmasına yer olmadığına
+
+I) Sanık ile müdafiinin "nüfus cüzdanı talep belgesinde sahtecilik" suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Sanığın olay tarihinde belgeyi düzenlemeye yetkili muhtarı yanıltarak içeriği itibariyle sahte nüfus cüzdanı talep belgesi düzenletme şeklindeki eyleminin, suç tarihinde yürürlükte bulunan 765 sayılı TCK.'nun 351. maddesi kapsamındaki suçu oluşturduğunun kabulüyle yapılan incelemede gereği görüşüldü:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanığa yüklenen “nüfus cüzdanı talep belgesinde sahtecilik'' suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4, 104/2. maddelerinde öngörülen 7 yıl 6 aylık olağanüstü dava zamanaşımının, 05.11.2003 suç tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık ile müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı Kanun'un 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+II) Sanık ile "müdafiinin motorlu araç trafik tescil müracaat formu ve tescil belgesinde sahtecilik" suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarına gelince;
+Bozmaya uyulmak suretiyle yapılan yargılama sonucunda toplanan deliller karar yerinde incelenip yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı nedenlerin bulunmadığı takdir kılınmış, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık ile müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 25.12.2013 gününde oybirliğiyle karar verildi.
