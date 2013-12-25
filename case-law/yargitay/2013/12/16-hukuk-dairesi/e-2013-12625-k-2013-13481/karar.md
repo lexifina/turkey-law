@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/12625 E. , 2013/13481 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 293 parsel sayılı 76100 metrekare yüzölçümündeki taşınmaz ... Asliye Hukuk Mahkemesi'nin 2006/128 Esas sayılı davası sonucunda davalılar adına hükmen tescil edilmiştir. Davacı ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak, fen bilirkişisinin 07/10/2011 tarihli raporunda (A) harfi ile gösterilen 1935.63 metrekare yüzölçümündeki taşınmazın muris ... mirasçıları adına tescili istemi ile dava açmıştır. Müdahil ..., fen bilirkişisinin 07/10/2011 tarihli raporunda (B) harfi ile gösterilen 1130.33 metrekare yüzölçümündeki taşınmazın muris ... mirasçıları adına tescili istemi ile davaya katılmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, fen bilirkişisinin 07/10/2011 tarihli raporunda (A) ve (B) harfleri ile gösterilen bölümlerin ... Sulh Hukuk Mahkemesi'nin 17/06/2011 tarihli veraset ilamındaki payları oranında ... mirasçıları adına tescillerine karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz eden davalıdan alınmasına, 25.12.2013 gününde oybirliği ile karar verildi.
