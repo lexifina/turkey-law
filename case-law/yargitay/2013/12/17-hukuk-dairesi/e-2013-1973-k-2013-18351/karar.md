@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2013/1973 E. , 2013/18351 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkilinin desteğinin davalıya zorunlu mali sorumluluk poliçesi ile sigortalı aracın sürücüsü olarak aracı sevki sırasında meydana gelen tek taraflı trafik kazası nedeniyle vefat ettiğini belirterek, fazlaya dair hakları saklı kalmak kaydıyla 10.000,00 TL destek tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, kazanın oluşumunda müteveffanın tamamen kusurlu olduğu gerekçesiyle davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan destekanıtlara ve benimsenen bilirkişi raporuna göre; davacının desteği ... ...nin vefatı nedeniyle davacının 3. kişi konumunda bulunması nedeniyle tazminat isteme hakkı bulunduğu belirtilerek, davanın kabulü ile, 10.000,00 TL destek tazminatının davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, davacının ölenin salt mirasçısı sıfatıyla değil, destekten yoksun kalan üçüncü kişi sıfatıyla dava açmasına, ölüm nedeniyle doğrudan davacı üzerinde doğan destekten yoksunluk zararının oluşumundaki kusurun davacıya yansıtılamayacağına, dolayısıyla araç sürücüsünün veya işletenin tam kusurlu olmaları halinde, destekten yoksun
+kalan davacıyı etkilemeyeceğine, 2918 sayılı Karayolları Trafik Kanunu ve Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları’na göre, aracın zorunlu mali sorumluluk sigortacısı davalı ... şirketi, işletenin üçüncü kişilere verdiği zararları teminat altına aldığına ve olayda işleten veya sürücü tam kusurlu olsalar bile, destekten yoksun kalan davacı da zarar gören üçüncü kişi konumunda bulunduğundan, davalı ... şirketinin sorumlu olacağına (HGK'nun 15.6.2011 gün ve 2011/17-142 esas-411 karar, HGK'nun 22.2.2012 gün 2011/17-787 esas 2012/92 karar, HGK'nun 16.01.2013 gün ve 2012/17-1491 esas, 2013/74 karar sayılı ilamları uyarınca) göre, davalı ...Ş vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 534,60 TL kalan onama harcının temyiz eden davalıdan alınmasına 25.12.2013 gününde oybirliğiyle karar verildi.
