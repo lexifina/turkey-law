@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/12463 E. , 2013/13455 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : ELATMANIN ÖNLENMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 210 ada 9 parsel sayılı 1124,21 metrekare yüzölçümündeki taşınmaz Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ... tarafından davalı ... aleyhine Asliye Hukuk Mahkemesinde açılan el atmanın önlenmesi davası, davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. ... miras hakkına dayanarak davaya katılmıştır. Kadastro Mahkemesinde, çekişmeli parsel tutanağı ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda davanın reddine, çekişmeli 210 ada 9 parsel sayılı taşınmazın davalı ... ve ... Vakfı adına tesciline karar verilmiş; hükmün müdahil ... tarafından temyiz edilmesi üzerine Mahkemece temyiz giderlerinin süresi içinde yatırılmadığından temyiz isteminden vazgeçmiş sayılmasına dair verilen ek karar müdahil ... tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve temyiz giderlerinin süresi içinde yatırılmadığı anlaşıldığına göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan ek kararın ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 25.12.2013 gününde oybirliği ile karar verildi.
