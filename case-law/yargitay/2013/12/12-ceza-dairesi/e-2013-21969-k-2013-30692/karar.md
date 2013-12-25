@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/21969 E. , 2013/30692 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Sürücü Belgesinin geri alınması kararına itirazın reddinedair ek karar
+
+Taksirle öldürme suçundan verilen ve kesinleşen mahkumiyet hükmünde sürücü belgesinin geri alınması kararına itirazın reddine dair ek karar, hükümlü müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında taksirle öldürme suçundan yapılan yargılama sonunda Nazilli 1. Ağır Ceza Mahkemesi'nin 03.04.2007 tarih 2006/473 E. 2007 /77 K. nolu ilamı ile TCK'nın 85/1,62 maddeleri gereğince 3 yıl 4 ay hapis cezası ile cezalandırılmasına ve TCK'nın 53/6. maddesi uyarınca 2 yıl süreyle sürücü belgesinin geri alınmasına karar verildiği, kararın Yargıtay 9. Ceza Dairesi'nin 21/12/2010 tarih 2009/1594 esas ve 2010/13031 karar sayılı ilamı ile kesinleşerek infaza verildiği,
+Hükümlü müdafinin 5237 sayılı TCK'nın 53. maddesinin 6. fıkrasının "Yasaklama ve geri alma hükmün kesinleşmesiyle yürürlüğe girer ve süre, cezanın tümüyle infazından itibaren işlemeye başlar" şeklindeki düzenlemeye göre 2 yıllık geri alma süresinin hükmün kesinleşmesi ile başladığı için infazda tereddüt olduğundan bahisle itirazı üzerine mahkemece verilen 12.06.2013 tarihli ek kararın 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 98/1. maddesi gereğince infazdaki tereddütün giderilmesine yönelik olup, aynı Kanunun 101/3. maddesi uyarınca itiraza tabi olduğu, 5271 sayılı CMK'nın 264. maddesi uyarınca kabul edilebilir bir başvuruda mercide yanılmanın başvuranın hakkını ortadan kaldırmayacağı nazara alınarak, hükümlü müdafinin temyiz isteminin, itiraz mahiyetinde değerlendirilmesi suretiyle CMK'nın 264/2. maddesi uyarınca gereği merciince yapılmak üzere dosyanın incelenmeksizin mahkemesine iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.12.2013 tarihinde oybirliği ile karar verildi.
