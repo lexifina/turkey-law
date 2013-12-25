@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/707 E. , 2013/20554 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 18/02/2011 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 26/09/2012 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kişilik haklarına saldırı nedeniyle açılan manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş, hüküm; davalı tarafından temyiz edilmiştir.
+Kamu görevlilerinin yetkilerini kullanırken veya görevlerini yaparken kişilere zarar vermesi ilgili kamu kurumunun hizmet kusurunu oluşturur. Bu durumda sorumlu, kamu görevlisinin emrinde çalışmakta olduğu kamu kurumu olup dava o kurum aleyhine açılmalıdır. (T.C. Anayasası 40/III, 129/V, 657 Sy.K.13, HGK 2011/4-592 E., 2012/25 K.) Bu konuda yasal düzenlemeler emredici hükümler içermektedir. Diğer yandan Sorumluluk Hukukunun temel ilkeleri açısından bakıldığında da bu şekilde düzenlemenin mevzuatta yer almış olması zarar görenin zararının karşılanması yönünde önemli bir teminattır.
+Davaya konu edilen olayda; ...Üniversitesi'nde öğretim üyesi olan davacı, aynı üniversitede bölüm başkanı olarak görev yapan davalının, hukuka aykırı davranışları ve eylemleri sonucu psikolojisinin bozulduğunu, onur ve saygınlığının zedelendiğini, bu nedenle manevi zarara uğradığını ileri sürmektedir. Şu durumda, yerel mahkemece yukarıda açıklanan yasal düzenlemeler ve açıklamalar gözetilerek, davalı hakkındaki davanın husumet yönünden reddine karar vermesi gerekirken, yerinde olmayan gerekçeyle, işin esası yönünden inceleme yapılarak, yazılı şekilde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA; bozma nedenlerine göre davalının diğer temyiz itirazlarının incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 25.12.2013 gününde oybirliğiyle karar verildi.
