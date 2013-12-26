@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2013/7775 E. , 2013/23395 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+6100 Sayılı HMK'nun geçici 3.madde 1.fıkrasına göre; “Bölge adliye mahkemelerinin, 26/9/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2 nci maddesi uyarınca Resmi Gazete'de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur.” 2.fıkrasına göre; Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/09/2004 tarihli ve 5236 sayılı Kanunla değişiklikten önceki 427 ilâ 454'üncü madde hükümlerinin uygulanmasına devam olunur.
+Somut olayda, gerekçeli karar davalı vekiline 28.01.2013 tarihinde usulüne uygun olarak tebliğ edilmiştir. Davalının temyiz talebinin 8 günlük temyiz süresinin son günü olan 05.02.2013 tarihi geçtikten sonra 06.02.2013 tarihinde yapıldığı temyiz defterine kayıt ve harç makbuzlarından anlaşıldığından, davalı temyiz talebinin HUMK'nun 432/4.maddesi gereğince süre aşımı nedeniyle reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz dilekçesinin REDDİNE, temyiz harcının istek halinde davalıya iadesine, 26/12/2013 gününde oybirliğiyle karar verildi.
