@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2013/22943 E. , 2013/23386 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 119 ada 1 parsel sayılı 28,78 m2 yüzölçümündeki taşınmaz miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın sıfat yokluğu nedeniyle reddine, 119 ada 1 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Davacının, dava konusu taşınmazın babası ... ...'in ölümünden sonra yasal mirasçılarına intikal etmesi gereken taşınmaz olduğunu öne sürerek dava açtğı ve yargılama sırasında babasının hayatta olduğunu bildirdiği, dava dilekçesine ekli nüfus kayıt tablosunun incelenmesinde de babası ... ...'in halen sağ olduğu anlaşıldığına göre, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 26.12.2013 gününde oybirliğiyle karar verildi.
