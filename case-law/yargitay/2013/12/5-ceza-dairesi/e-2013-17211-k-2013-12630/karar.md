@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/17211 E. , 2013/12630 K.
+
+"İçtihat Metni"Başkalarına ait kimlik veya kimlik bilgilerini kullanma, iftira suçlarından sanık ...'ün yapılan yargılanması sırasında; ... 4. Asliye Ceza Mahkemesiyle İzmir 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 7. Asliye Ceza Mahkemesinin 05/04/2013 gün ve 2013/358 E. 2013/257 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/12/2013 tarihinde oybirliğiyle karar verildi.
