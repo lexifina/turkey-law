@@ -1,0 +1,8 @@
+14. Ceza Dairesi 2012/5547 E. , 2013/14057 K.
+
+"İçtihat Metni"
+
+Hürriyeti tahdit (3 kez) suçundan sanık ...'in yapılan yargılaması sonunda; sanığın eylemleri İhkâk-ı hak suçu kabul edilerek kamu davalarının zamanaşımı sebebiyle ortadan kaldırılmasına dair Bakırköy 4. Ağır Ceza Mahkemesinden verilen 08.12.2010 gün ve 2008/154 Esas, 2010/274 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı ile katılan ... ve ... vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+İhkâk-ı hak suçunun tâbi olduğu kanun maddelerinde öngörülen cezaların üst sınırları itibarıyla 765 sayılı TCK.nın 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık aslî ve ilave zamanaşımına tâbi oldukları, suç tarihi ile hüküm tarihi arasında bu sürenin gerçekleştiği mahkemece kabul ve takdir kılınmış ise de, CMK.nın 223/8. maddesi uyarınca düşme yerine ortadan kaldırma kararı verilmesi, kanuna aykırı olduğundan, hükümlerin 5237 sayılı TCK.nın 7/2 ile 5320 sayılı Kanunun 8/1. maddeleri gözetilmek suretiyle CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı geretirmediğinden, sanık hakkında açılan kamu davalarının aynı Kanunun 322 ve 5271 sayılı CMK.nın 223/8. maddeleri uyarınca zamanaşımı sebebiyle DÜŞMESİNE, 26.12.2013 tarihinde oybirliğiyle karar verildi.
