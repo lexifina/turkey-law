@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2012/11851 E. , 2013/12249 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, ... Köyünde 1979 yılında yapılan ve kesinleşen orman tahdidi sonucu orman sınırları içinde bırakılan yerlerde, 1990 yılında aplikasyon ve 2/B çalışmaları yapılarak 22.02.1993 - 23.03.1993 tarihleri arasında ilân edilip kesinleştiğini, 2/B vasfı ile orman sınırları dışına çıkarılan parseller üzerinde tapu kadasto müdürlüğünün 24.05.2010 tarih ve 3614 sayılı yazıları ile güncelleme çalışması yapılıp ölçü karnelerine göre ölçümlerinin yapılıp 18.11.2011 - 19.02.2011 tarihleri arasında ilân edildiğini, kadastro müdürlüğünce yapılan düzeltme çalışması ile orman kadastro paftasındaki P.XXI numaralı 2/B parselinde tutanak pafta ve ve zemin uyumunun bulunmadığı için düzeltildiği, düzeltme çalışması sırasında Orman Bölge Müdürlüğünce oluşturulan komisyon tarafından yapılan 2/B çalışmalarının uyumlu olmadığı, PXXI parselini çeviren koordinat değerlerine uyulmadan düzeltme çalışması yapıldığı, 57 ve 2061 orman sınır hattında tespit edilen ve 170 ada 47 parsel numarası ile orman olarak tescil edilen eylemli orman alanının yüzölçümü 1373.46 m² iken, yapılan düzeltme çalışmasında 38.40 m² kadar düşürüldüğü açıklanarak düzeltme işleminin iptaline karar verilmesini istemiştir.
+Mahkemece, Kadastro Kanununun 41. maddesi kapsamında herhangi bir işlem yapılmadığı, bu nedenle, mahkemenin görevsiz olduğu gerekçesiyle mahkemenin görevsizliğine ve dava dilekçesinin reddine, talep halinde ve karar kesinleştiğinde dosyanın görevli ve yetkili Tavşanlı Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş, hüküm davacı ... Yönetimi ve davalı Hazine tarafından temyiz edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 26/12/2013 gününde oy birliği ile karar verildi.
