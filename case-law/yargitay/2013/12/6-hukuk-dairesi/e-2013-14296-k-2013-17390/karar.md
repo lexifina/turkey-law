@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/14296 E. , 2013/17390 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye
+
+Davacı alacaklı tarafından, davalı borçlu hakkında kesinleşen icra takibi nedeniyle kiralananın tahliyesi istemiyle açılan davada mahkemece davanın reddine karar verilmiş kararın davacı alacaklı tarafından temyiz edilmesi üzerine, Dairemizin 16.05.2013 gün ve 2013/7051 Esas, 2013/8693 karar sayılı ilamı ile süre yönünden temyiz isteminin reddine karar verilmiş, bu kararın incelenerek düzeltilmesi davacı tarafından süresi içinde istenilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü;
+Davacı alacaklı tarafından kesinleşen icra takibi nedeniyle kiralananın tahliyesine yönelik olarak açılan davada davanın reddine ilişkin karar, dosya üzerinden yapılan inceleme sonucu tarafların yokluğunda verilmiştir. Davacı vekiline karar 19.03.2013 tarihinde tebliğ olunmuş, temyiz dilekçesi ise yasal on günlük süre içinde 28.03.2013 tarihinde verilmiş olup, yapılan temyizin süresinde olduğu bu defaki incelemeden anlaşılmakla, davacı alacaklının karar düzeltme isteğinin kabulü ile Dairemizin 16.05.2013 gün ve 2013/7051 Esas, 2013/8693 karar sayılı süre yönünden temyiz isteminin reddi kararının kaldırılmasına oybirliği ile karar verilip, davacı alacaklının temyiz itirazları yönünden dosyadaki bütün kağıtlar okunup, gereği görüşülüp düşünüldü;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun kararın ONANMASINA ve karar düzeltme harcı karar düzeltme isteyenden peşin alındığından başkaca harç alınmasına mahal olmadığına, 26.12.2013 tarihinde oybirliğiyle karar verildi.
