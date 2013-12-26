@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2013/17737 E. , 2013/20108 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : Gerçeğe aykırı beyanda bulunmak ve tazminat
+HÜKÜM : Tazminat davasının reddi
+
+Mahkemece, "gerçeğe aykırı beyanda bulunmak" suçundan açılan davada, sanıkların beraatine, tazminat davasının reddine karar verildiği, şikayetçi vekilinin gerekçeli temyiz dilekçesinde temyizinin mahkemece reddedilen tazminata ilişkin olması karşısında, anılan kararın temyiz incelemesi görevinin 2797 sayılı Yargıtay Kanunu'nun 14. maddesine göre Yüksek 12. Hukuk Dairesine ait olduğu anlaşıldığından, 23.05.2013 gün, 2012/17312 Esas ve 2013/8475 sayılı karar ile Dairemizin görevsizliğine karar verilmiş olup, dava dosyası Yargıtay 12. Hukuk Dairesine gönderilmiştir.
+Yargıtay 12. Hukuk Dairesi de 14.06.2013 gün, 2013/18858 Esas ve 2013/22403 sayılı karar ile, Yargıtay Hukuk ve Ceza Dairelerinin görevleri 09.02.2011 tarihli 6110 sayılı Kanun'un 8. maddesiyle değiştirilen 2797 sayılı Yargıtay Kanunu'nun 14. maddesi gereğince 21.01.2013 tarihli ve 2013/1 sayılı kararla Yargıtay Büyük Genel Kurulu tarafından kabul edilen Yargıtay İş Bölümünde gösterildiği ve inceleme konusu karar, İİK.'nun 89/4 ve 338.maddeleri uyarınca açılmış tazminat ve ceza davasına ilişkin olup, yukarıda sözü edilen Yargıtay Büyük Genel Kurulu İş Bölümü kararına göre, belirgin biçimde Dairenin inceleme alanı dışında kaldığı ve niteliği bakımından Yargıtay 11. Ceza Dairesinin görevi içine girdiğinden bahisle dosyayı Dairemize göndermiştir.
+Daha önce görevsizlik kararı veren Dairemiz ile Yüksek 12. Hukuk Dairesi arasında doğan görev uyuşmazlığı doğduğu, uyuşmazlığın giderilmesi için dosyanın Yargıtay Başkanlar Kuruluna gönderilmesi yerine Dairemize gönderilmiş olup, görev uyuşmazlığının giderilmesi için dosyanın Yargıtay Başkanlar Kuruluna gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.12.2013 gününde oybirliği ile karar verildi.
