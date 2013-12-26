@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/16712 E. , 2013/23374 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 17.12.2013 günü belirlenen saatte temyiz edenler davalı ... ve diğerleri vekili Av.Fatih Kabadayı ve Hazine vekili Av.Hatice Sarılkan geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi, gereği görüşüldü:
+Dava konusu 580 ada 138 parsel sayılı taşınmaza komşu 580 ada 1, 3, 4, 126, 129, 130 ve 139 parsel sayılı taşınmazların onaylı tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının ilgili Özel İdare Müdürlüğünden, dava konusu iseler dava dosyalarının mahkemesinden getirtilerek dosyasına konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 26.12.2013 tarihinde oybirliğiyle karar verildi.
