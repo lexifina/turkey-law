@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2013/1452 E. , 2013/20790 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar ... vdl. vekili Avukat ... tarafından, davalı ... aleyhine 01/06/2011 gününde verilen dilekçe ile itirazın iptali ve icra inkar tazminatı istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 08/10/2012 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince;
+Haksız fiil ile verilen zararın rücuen ödenmesi için başlatılan icra takibine yapılan itirazın iptali, takibin devamı ve %40 icra inkar tazminatı istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+İcra takibine konu edilen alacağın temeli haksız fiile dayalı olup uyuşmazlığın çözümü yargılamayı gerektirdiğinden tazminat tutarı belirgin (likid-liquid) değildir. Şu durumda olayda uygulama yeri bulunmayan İcra ve İflas Yasası'nın 67/II. maddesi gereğince davalının icra inkar tazminatı ile sorumlu tutulmasına yasal olanak bulunmamaktadır.
+Mahkemece açıklanan yön gözetilmeyerek davalının icra inkar tazminatı ile sorumlu tutulmuş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de, belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden 6100 sayılı HMK'nın geçici 3. maddesi yollaması ile HUMK'nun 438/VII. maddesi uyarınca kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) no'lu bentte gösterilen nedenle hüküm fıkrasının 3 no'lu bendinde yer alan "Kabul edilen miktarın %40 olan 1.217,35 TL icra inkar tazminatının davalıdan alınararak davacıya verilmesine," sözcük dizisinin karardan çıkartılarak yerine “Alacak likid olmadığından davacının %40 icra inkar tazminatı isteminin reddine” biçimindeki sözcük dizisinin yazılmasına, davalının diğer temyiz itirazlarının (1) no'lu bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 26/12/2013 gününde oybirliğiyle karar verildi.
