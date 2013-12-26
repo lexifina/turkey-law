@@ -1,0 +1,5 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/25086 E. , 2013/23371 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen kararın BOZULMASINA ilişkin olarak Daireden verilen 27/06/2013 gün ve 2013/14983-12125 E.K. sayılı ilamın davacı ... tarafından karar düzeltme yoluyla incelenmesi istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler Daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Davaya konu elektrik tüketim bedeli alacağının 6111 Sayılı Yasa kapsamında kalmasına ve yapılandırma yapma konusunda 6111 Sayılı Kanunun 17/10-(a) maddesi uyarınca özel dağıtım şirketlerinin de yükümlülüğü bulunmasına göre düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 219,00 TL para cezasının karar düzeltme isteğinde bulunan davacıdan alınmasına, red harcı peşin alındığından yeniden alınmasına yer olmadığına, 26.12.2013 gününde oybirliğiyle karar verildi.
