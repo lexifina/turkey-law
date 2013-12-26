@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2011/4716 E. , 2013/25654 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+No : 2010/667-2010/956
+
+Dava, kesilen yaşlılık aylığının yeniden bağlanarak yasal faiziyle birlikte ödenmesi istemine ilişkindir.
+Mahkemece, uyulan bozma ilamı sonrasında davanın reddine karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle; 27.04.2005 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren 5335 sayılı Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanunun 30. maddesinin 2. fıkrasında, herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı alanların bu aylıkları kesilmeksizin; genel bütçeye dahil daireler, katma bütçeli idareler, döner sermayeler, fonlar, belediyeler, il özel idareleri, belediyeler ve il özel idareleri tarafından kurulan birlik ve işletmeler, sosyal güvenlik kurumları, bütçeden yardım alan kuruluşlar ile özel kanunla kurulmuş diğer kamu kurum, kurul, üst kurul ve kuruluşları, kamu iktisadi teşebbüsleri ve bunların bağlı ortaklıkları ile müessese ve işletmelerinde ve sermayesinin %50'sinden fazlası kamuya ait olan diğer ortaklıklarda herhangi bir kadro, pozisyon veya görevde çalıştırılamayacakları ve görev yapamayacakları belirtilmiş olup davacının çalıştığı ... Büyükşehir Belediyesi Su ve Kanalizasyon İdaresi (İZSU) Genel Müdürlüğü’nün anılan fıkra kapsamında yer aldığının belirgin bulunmasına göre yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 26.12.2013 gününde oybirliğiyle karar verildi.
