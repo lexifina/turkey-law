@@ -1,0 +1,8 @@
+(Kapatılan)14. Ceza Dairesi 2012/15647 E. , 2013/14009 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkan sağlama suçundan sanık ...'nın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair ... 2. Sulh Ceza Mahkemesinden verilen 03.05.2011 gün ve 2010/136 Esas, 2011/441 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+CMK.nın 232/6. maddesine aykırı olarak hapis cezasının adli para cezasına dönüştürülmesinin dayanağı olan TCK.nın 50/1-a maddesinin kararda gösterilmemesi, mahallinde düzeltilebilir bir yazım eksikliği olarak görüldüğünden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanık hakkında verilen adli para cezalarının 4 eşit taksitle tahsiline karar verilirken infazda tereddüt oluşturacak şekilde taksit aralığının gösterilmemesi,
+Kanuna aykırı sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın CMUK.nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 6 nolu bendine “4 eşit taksitle” ibaresinden önce gelmek suretiyle “birer ay ara ile” ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 26.12.2013 tarihinde oybirliğiyle karar verildi.
