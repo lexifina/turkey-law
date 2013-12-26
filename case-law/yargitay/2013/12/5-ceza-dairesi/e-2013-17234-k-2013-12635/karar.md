@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/17234 E. , 2013/12635 K.
+
+"İçtihat Metni" Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Uşak 1. Ağır Ceza Mahkemesiyle ... 16. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Uşak 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 16. Ağır Ceza Mahkemesinin 30/04/2013 gün ve 2013/55 E. 2013/262 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/12/2013 tarihinde oybirliğiyle karar verildi.
