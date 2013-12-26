@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2013/20156 E. , 2013/32883 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalının tüketici kredisi kullandığını ancak borcunu ödemediğini, yapılan takibe de haksız olarak itiraz edildiğini ileri sürerek itirazın iptali ile %40 inkar tazminatının tahsilini talep etmiştir.
+Davalı, borcunu ödeyeceğini beyanla davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne, davalının ... 1. İcra Müdürlüğü'nün 2009/5085 sayılı dosyasına vaki itirazının kısmen iptali ile takibin 6.436,02-TL asıl alacağa takip tarihinden itibaren işleyecek yasal faizi ile birlikte devamına, diğer kısma yönelik davanın reddine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davacı, davalının kullandığı tüketici kredisi taksitlerinin ödenmemesi nedeni ile kat ihtarı gönderilerek takip başlatıldığını ancak davalının başlatılan icra takibine itiraz ettiğini belirterek vaki itirazın iptali istemi ile eldeki davayı açmıştır.4077 sayılı Tüketicinin Korunması Hakkındaki Yasanın 10'uncu maddesinde muacceliyet için tüketicinin birbirini izleyen en az iki taksiti ödemede temerrüde düşmesi yanında bir haftalık süre verilerek 2013/20156-32883
+muacceliyet uyarısında bulunulması gerektiğine ilişkin düzenleme getirilmiş olup, mahkemece bilirkişi raporu esas alınarak davanın kısmen kabulüne karar verilmiştir. 4077 sayılı yasanın 10. maddesini değiştiren 4822 sayılı yasa 06.03.2003 tarihinde kabul edilmiş olup usulüne uygun çekilmeyen ihtar ile davalının temerrüde düştüğünden bahsedilemez. Dolayısıyla çekilen ihtar hüküm doğurmaz. O halde vadesi gelmeyen taksitlerin muaccel olduğu kabul edilemez. Davacı ancak muaccel olan alacaklarını isteyebilir. Hal böyle olunca mahkemece taraflardan bu konuya ilişkin delilleri sorulup, davalının takip tarihine kadar ödemediği taksitlerin belirlenerek bu miktar üzerinden itirazın iptaline karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Yukarda (1) nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle temyiz edilen hükmün temyiz eden davalı yararına BOZULMASINA, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 26.12.2013 gününde oybirliğiyle karar verildi.
