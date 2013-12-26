@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/17226 E. , 2013/12627 K.
+
+"İçtihat Metni"Yaralama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Çat Asliye Ceza Mahkemesiyle Erzurum 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Erzurum'da birden fazla Ağır Ceza Mahkemesi bulunmakla Çat Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran Erzurum 1. Ağır Ceza Mahkemesinin kararı kesin nitelikte olup, ortada çözümü gereken bir uyuşmazlık doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline iadesi için, Yargıtay C.Başsavcılığına TEVDİİNE, 26/12/2013 tarihinde oybirliğiyle karar verildi.
