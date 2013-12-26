@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/14247 E. , 2013/13522 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 101 ada 4, 5 parsel sayılı 1276.52, 1163.78 metrekare yüzölçümündeki taşınmazlar kadastro tutanaklarının beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 101 ada 4 parsel sayılı taşınmazın beyanlar hanesine "... oğlu ... kullanımında olduğu, taşınmaz üzerindeki betonarme ev ve ahırın kendisine ait olduğu", 101 ada 5 parsel sayılı taşınmaz beyanlar hanesine ise "... oğlu ... kullanımında olduğu, taşınmaz üzerindeki betonarme evin kendisine ait olduğu" şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı ...; taşınmazların bir bölümünün kendi kullanımında olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli 101 ada 4 ve 5 parsel sayılı taşınmazların tarla vasfıyla Hazine adına tapuya tesciline, taşınmazların beyanlar hanesinin tespit gibi bırakılmasına karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 26.12.2013 gününde oybirliği ile karar verildi.
