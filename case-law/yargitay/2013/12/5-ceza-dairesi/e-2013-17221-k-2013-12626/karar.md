@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/17221 E. , 2013/12626 K.
+
+"İçtihat Metni"İftira suçundan sanık ...'ın yapılan yargılanması sırasında; Kütahya 3. Asliye Ceza Mahkemesiyle Tavşanlı Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tavşanlı Asliye Ceza Mahkemesinin 28/05/2013 gün ve 2013/258 E. 2013/428 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/12/2013 tarihinde oybirliğiyle karar verildi.
