@@ -1,0 +1,19 @@
+2. Ceza Dairesi 2013/30355 E. , 2013/31298 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+..., ...
+SUÇ : Hırsızlık, işyeri dokunulmazlığını ihlal, mala zarar
+verme, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+7201 Sayılı Tebligat Kanunu'nun bilinen adrese tebligatı düzenleyen 10. maddesinin 1. fıkrasına göre tebligat, muhatabın bilinen en son adresinde yapılır. 6099 sayılı Yasa'nın 3. maddesi ile eklenen aynı maddenin 2. fıkrasına göre ise bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat bu adrese yapılır.
+Yine, 7201 sayılı Tebligat Kanunu'nun Tebliğ İmkânsızlığı ve Tebellüğden İmtina başlıklı 21. maddesine 6099 sayılı Yasanın 5. maddesi ile eklenen 2. fıkrasında; “Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.” hükmü yer almaktadır. Bu maddeye göre tebliğ işleminin ne şekilde yapılacağı Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 31/1-c maddesinde düzenlenmiş olup, aynı maddenin son fıkrasında bu bende göre yapılacak tebligatlarda Yönetmeliğin 30. maddesinde öngörülen araştırmanın yapılmayacağı belirtilmiştir. Nitekim Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 30/1. maddesinde de buna paralel olarak; “adres kayıt sistemindeki yerleşim yeri adresine meşruhat verilerek çıkarılan tebligatlar” tebliğ memurunca muhatabın adreste bulunmama sebebinin araştırması zorunluluğu kuralının dışında tutulmuştur.
+T.C. -2-
+YARGITAY
+2. Ceza Dairesi
+
+TÜRK MİLLETİ ADINA
+Y A R G I T A Y İ L A M I
+
+Somut olayda, sanık ...’nun yokluğunda verilen mahkumiyet hükmünün sanığın savunması alınırken bildirdiği adresine, bu adresin aynı zamanda adres kayıt sistemindeki adresi olduğu şerhi konularak tebliğe çıkarıldığı, sanığın bu adresinin kapalı olduğu anlaşılmasına rağmen, adresinin neden kapalı olduğu, taşınmış ise yeni adresi araştırılmadan tebligatın Tebligat Kanununu 21/2. Maddesi uyarınca yapıldığı, eğer sanığın bildirdiği adresine Tebligat kanununun uygulanmasına dair yönetmeliğin 16. Maddesi uyarınca normal tebligat çıkarılsa idi, sanığın burada oturmadığı anlaşılınca yeni adresinin araştırılması gerekeceği, ancak sanığın yeni adresinin belirlenememesi halinde adres kayıt sistemindeki adres olması nedeni ile bu adrese Tebligat Kanununun 21/2 maddesi uyarınca tebligat yapılabileceği halde, çıkarılan tebligata adresin aynı zamanda adres kayıt sistemindeki adres olduğu şerhi konulması nedeni ile bu araştırma yapılmadan tebligatın yapılması nedeni ile tebligatın yasaya uygun yapılmadığı ve geçersiz olduğu ve sanığa usul ve yasaya uygun yeniden gerekçeli kararın tebliği gerektiği, sanık Selçuk Kabak’ın adına çıkarılan gerekçeli karar tebligatında ise daha önce hakkında yakalama kararı çıkarılan sanık bulunamadığı ve yakalama emri infaz edilemediği halde, adresi kapalı denilerek adresinin kapalı olma gerekçesi, taşınmış ise yeni adresi araştırılmadan, yapılan tebligatın geçersiz olduğu anlaşılmakla, gerekçeli hükmün adı geçen sanıklar ... ve ...a usulüne uygun olarak tebliği ile tebligat ilmühaberi ile birlikte verilmesi halinde temyiz dilekçesi de eklenerek incelenmek üzere dairemize gönderilmesi için dosyanın incelenmeksizin mahalline iade edilmek üzere Yargıtay C.Başsavcılığına gönderilmesine, 26/12/2013 tarihinde oybirliğiyle karar verildi.
