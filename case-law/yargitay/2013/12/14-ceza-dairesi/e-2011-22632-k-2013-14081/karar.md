@@ -1,0 +1,4 @@
+(Kapatılan)14. Ceza Dairesi 2011/22632 E. , 2013/14081 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ..., ... ve ...'in; kişiyi hürriyetinden yoksun kılma ve tehdit suçlarından sanıklar ... ve ...'un yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair ... Ağır Ceza Mahkemesinden verilen 06.12.2010 gün ve 2010/202 Esas, 2010/314 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 26.12.2013 tarihinde oybirliğiyle karar verildi.
