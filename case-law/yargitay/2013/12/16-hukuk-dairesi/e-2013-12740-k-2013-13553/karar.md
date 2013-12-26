@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2013/12740 E. , 2013/13553 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacı ... ve müşterekleri vekilinin ... Köyünün merkeze bağlı mahalle olduğunu belirtmiş olması karşısında, ... Köyünün hangi tarihte mahalle olduğu, çekişmeli taşınmazın ne zaman ve hangi imar planı sınırları içerisine alındığı, bu imar planının kesinleşme tarihinin tespit edilmesi ve ayrıca sonraki aşamalarda da yapılan imar planları kapsamında kalıp kalmadığı ile konumunun saptanarak ilgili belgelerin temini;
+2- Dosya içinde 05.07.2010 tarihli ... Tapu Sicil Müdürlüğünün müzekkere cevabında davacılar adına kayıtlı olduğu belirtilen taşınmazların, belgesizden edinilip edinilmediğinin anlaşılamadığı, bu nedenle, davacılar ile kök murisleri ... ... Oğlu ... adlarına aynı çalışma içinde senetsizden zilyetliğe dayalı (senetsiz defteri çıkartılarak) olarak tescil edilen taşınmaz bulunup bulunmadığının Adliye Yazı İşleri Müdürlüğü, Kadastro ve Tapu Sicil Müdürlüklerinden ayrı ayrı sorularak, varsa bu şekilde tespit edilen taşınmazların kadastro tespitlerinin kesinleşme durumlarını da gösterir biçimde tespit tutanaklarının onaylı örneklerinin, kesinleşmiş olanların kadastro sonucu oluşan tapu kayıtlarının,
+3- Çekişmeli taşınmaza komşu 26, 28, 30 ve 130 parsel sayılı taşınmazların kesinleşme durumunu gösterir şekilde kadastro tespit tutanaklarının onaylı örneklerinin, varsa tespit dayanağı belgelerinin (tüm tesis ve tedavülleri ile birlikte), tutanaklar kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının onaylı örneklerinin getirtilerek dosya içine konulması ve bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 26.12.2013 gününde oybirliği ile karar verildi.
