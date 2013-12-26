@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2013/16325 E. , 2013/24343 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili, ecrimisil ve müdahelenin önlenmesi davasından dolayı yapılan yargılama sonunda: müdahelenin men'ine yönelik isteminin reddine, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil isteminin kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili, ecrimisil ve müdahelenin önlenmesi istemine ilişkindir.
+Mahkemece müdahelenin men'ine yönelik isteminin reddine, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil isteminin kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan raporlar hüküm kurmaya elverişli değildir. Şöyle ki;
+...) Arsa niteliğindeki taşınmaza emsal karşılaştırması yapılırken dava konusu taşınmaz ile emsalin zaruret olmadıkça yakın bölgelerden, benzer yüzölçümlü olması ve değerlendirme tarihine yakın satışların emsal alınması gerekir.
+Dava konusu taşınmazlardan 262 ada ... nolu parsel 371.433,00 m2, 263 ada ... nolu parsel ise 107.500,00 m2 yüzölçümünde olup, kıyasi emsal olarak alınan taşınmaz ise küçük yüzölçümlüdür. Bu nedenle emsal olarak alınamaz.
+Bu durumda taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi ve bu emsallere göre değer biçilmesi için yeniden oluşturulacak bilirkişi kuruluyla keşif yapılarak sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+...) Ecrimisil yönünden, dava konusu taşınmazın ne şekilde kullanıldığı davacı tarafa açıklattırılıp, bu konuda emsal kira sözleşmeleri ibraz etmesi için süre verilerek, ecrimisil ile ilgili deliller toplandıktan sonra, bilirkişi kurulundan bu konuda ek rapor alınıp, sonucuna göre hüküm kurulması gerekirken, ecrimisil ile ilgili talep hakkında eksik inceleme ile yazılı şekilde hüküm kurulması,
+Doğru olmadığı gibi,
+...)2942 sayılı Kamulaştırma Kanununun geçici .... maddesinde değişiklik yapan ve ....06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın .... maddesi ile "kamulaştırmasız el atmadan kaynaklanan tazminat davalarında mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespit davalarında öngörülen şekilde maktu olarak belirlenir. ... açılan ve kesinleşmeyen davalarda da uygulanır." hükmünün getirilmiş olduğu gözetildiğinde, harç ve vekalet ücretinin maktu olarak hüküm altına alınması gerektiğinden;
+Mahkeme kararının açıklanan nedenlerle davalı idare vekilininin temyiz itirazları doğrultusunda BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 26.....2013 gününde oybirliğiyle karar verildi.
