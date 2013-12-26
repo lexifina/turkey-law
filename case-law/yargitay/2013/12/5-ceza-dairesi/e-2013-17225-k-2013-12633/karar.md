@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/17225 E. , 2013/12633 K.
+
+"İçtihat Metni"Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 5. Ağır Ceza Mahkemesiyle Samsun 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 1. Ağır Ceza Mahkemesinin 13/06/2013 gün ve 2013/216 E. 2013/244 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/12/2013 tarihinde oybirliğiyle karar verildi.
