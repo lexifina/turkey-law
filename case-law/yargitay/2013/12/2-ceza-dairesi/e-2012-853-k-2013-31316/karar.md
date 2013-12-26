@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2012/853 E. , 2013/31316 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2010/31728
+MAHKEMESİ : Kınık Sulh Ceza Mahkemesi
+TARİHİ : 12/11/2009
+NUMARASI : 2009/169 (E) ve 2009/285 (K)
+SUÇ : Kasten yaralama, hakaret
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+Şikayetçi sanıklar hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK’ nun 231. Maddesinde sayılan nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği,şikayetçi sanıkların adli sicil kayıtlarına göre sabıkasız oldukları dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK’ nun 231/6-a maddesinde gösterilen, “kasıtlı suçtan mahkum olmama” nesnel (objektif) koşulunun bulunduğu, aynı yasanın 231/6-c maddesinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesinde esas alınacak zararın, kanaat verici basit bir araştırmayla belirlenecek maddi zarar olduğu, dosya içindeki bilgi ve belgelerin incelenmesinde ,şikayetçi sanıklara yüklenen hakaret ve kasten yaralama suçlarından doğan maddi bir zararın bulunmaması nedeniyle,hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK’ nun 231. Maddesinin 6. Fıkrasının a ve c bentlerinde gösterilen nesnel (objektif) koşulların gerçekleştiği gözetilerek;şikayetçi sanıklar hakkında 5271 sayılı CMK’nun 231. maddesinin 6. Fıkrasının (b) bendinde belirtilen, “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” öznel (sübjektif) koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre şikayetçi sanıkların hukuki durumunun belirlenmesi gerekirken “Sanıklar arasındaki husumetin devam etmesi ,cezanın örnek olma fonksiyonu birlikte değerlendirilerek ” biçimindeki yasal ve yeterli olmayan gerekçe ile şikayetçi sanıklar hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş şikayetçi sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 26.12.2013 tarihinde oybirliğiyle karar verildi.
