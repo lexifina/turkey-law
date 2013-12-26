@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/23991 E. , 2013/31157 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm :TCK' nın 89/4, 62/1, 53/6 maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 50, 51. maddelerinin sanık hakkında uygulanıp uygulanmamasına karar verilirken, sanığın kişiliği, sosyal ve ekonomik durumu, suçun işlenmesindeki özellikler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılmasının gerektiği, dosya içeriğine göre; olay günü idaresindeki halk otobüsüyle çift yönlü 10 m genişlikteki yolda seyretmekte olan sanığın aracın önüne çıkan köpeğe çarpmamak için direksiyonu sola kırdığında karşıdan gelen araca çarpıp bu araçta bulunan üç kişinin basit tıbbi müdahale ile giderilebilecek bir kişinin de basit müdahale giderilmez şekilde yaralanması ile sonuçlanan olayda, sanığın sabıkasının ve dosyaya yansıyan olumsuz davranışının bulunmadığı, iyi hali nedeniyle cezasında TCK'nın 62. maddesi gereğince indirim yapıldığı halde; “kusurun ağırlığı müştekilerin mağduriyetini gidermemesi karşısında sanığın kişiliği ve tekrar suç işlemeyeceği yönünde kanaat oluşmadığı” şeklindeki yasal ve yeterli olmayan gerekçe ile TCK 51.maddede açıklanan erteleme ve TCK'nın 50/1-a. maddesinde belirtilen paraya çevirme hükümlerinin uygulanmamasına karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 26.12.2013 tarihinde oybirliğiyle karar verildi.
