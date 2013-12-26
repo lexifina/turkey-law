@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/14622 E. , 2013/23586 K.
+
+"İçtihat Metni"MAHKEMESİ : 4.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen maddi-manevi tazminat davasından dolayı İstanbul 4. Fikri ve Sınai Haklar Hukuk Mahkemesi’nce verilen ve yukarıda tarih ve numarası yazılı davanın kısmen kabulüne dair hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosya Dairemize gönderilmiş, Dairemizin 18.04.2013 tarih ve 2011/8138 E., 2013/7703 K. sayılı kararı uyarınca eksik görülen hususlar tamamlanarak dava dosyası Dairemize iade edilmiş olup, mümeyyiz davalı (mirasçısı) vekili Av. ... ile davacı vekili Av. ...’ın müştereken imzaladıkları 19.08.2013 tarihli protokol ile davalı vekilinin temyiz isteminden feragat ettiği gözlenmiş olmakla dosya re’sen ele alındı, içindeki kağıtlar okundu, gereği görüşülüp düşünüldü:
+Feragat, HMK’nın 307. maddesi uyarınca istemde bulunanın talep sonucundan vazgeçmesidir. Mümeyyiz davalı vekilinin 19.08.2013 tarihli beyanı temyiz talebinden vazgeçme mahiyetinde ve bilahare giderilen eksiklik çerçevesinde HMK’nın 74. maddesi de gözetildiğinde sonuç doğurucu niteliktedir. Bu itibarla, davalı vekilinin temyiz isteminin feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin HUMK’nun 432/4. maddesi uyarınca REDDİNE, istek halinde aşağıda yazılı 272,70 TL harcın temyiz edene iadesine, 26.12.2013 tarihinde oybirliğiyle karar verildi.
