@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2013/17222 E. , 2013/12624 K.
+
+"İçtihat Metni"Hırsızlık ve tehdit suçlarından sanık ...'ün yapılan yargılanması sırasında; ... 2. Ağır Ceza Mahkemesiyle ... 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 10/07/2013 gün ve 2013/189 E. 2013/524 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/12/2013 tarihinde oybirliğiyle karar verildi.
