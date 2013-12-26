@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2013/11794 E. , 2013/20751 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı... Genel Müdürlüğü aleyhine 06/03/2012 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 01/10/2012 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince;
+a)Dava, haksız fiil nedeniyle uğranılan zararın tazmini istemine ilişkindir. Mahkemece dava kabul edilmiş, kararı davalı temyiz etmiştir.
+6100 sayılı HMK.'nun 297/1-b maddesi uyarınca hüküm, tarafların ve davaya katılanların kimlikleri ile Türkiye Cumhuriyeti kimlik numarası, varsa kanuni temsilci ve vekillerinin ad ve soyadları ile adreslerini de kapsar.
+Şu durumda, mahkemece, karar başlığında, dava dilekçesinde yer alan on davacının kimliklerinin, varsa kanuni temsilcileri ve vekillerinin ad ve soyadları ile adresleri gösterilmesi gerekli iken, ... dışındaki davacıların adının karar başlığına yazılmaması kararın bozulmasını gerekmiştir.
+b)Dava, davalı tarafından işletilen termik santralin neden olduğu ürün zararının tazminine ilişkindir. Yerel mahkemece bir kısım taşınmazlar üzerindeki irtifaklar, tazminatın hesabında dikkate alınmamıştır. İrtifak hakkı, sınırlı ayni haklardan olup herkese karşı ileri sürülebilen ve sahibine mal üzerinde kullanma, yararlanma ve her ikisini de sağlayan haklardandır. Bir başka deyimle irtifak hakkı ile malikin mülkiyet hakkından doğan kullanma, yararlanma veya her ikisine ilişkin yetkileri kısıtlanmıştır. Şu durumda bir kısım taşınmazlar üzerinde daimi irtifak hakkı kurulduğu hususu ile daimi irtifak hakkı sahibinin davacının ürün ekmesine ve taşınmazı kullanmasına ilişkin rızasına dair bir belge sunulamaması nedeniyle bu kısımlara yönelik davanın reddi gerekirken yanlış değerlendirme ile daimi irtifak hakkı olan kısımlara yönelik davanın da kabulü bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2/a-b) no'lu bentte gösterilen nedenlerle BOZULMASINA, davalının diğer temyiz itirazlarının (1) no'lu bentte gösterilen nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 26/12/2013 gününde oybirliğiyle karar verildi.
