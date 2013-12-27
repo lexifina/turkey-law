@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/6205 E. , 2013/31314 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle yaralama
+Hüküm :TCK'nın 89/4, 62, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+22/10/2009 günü saat 15.45 sıralarında katılan ...'nın sevk ve idaresindeki otomobil ile ...sokağı takiben ... Caddesi istikametine seyrederken olay mahalli 140 numaralı bina önüne geldiğinde, karşı istikametten şerit ihlali yaparak gelen sanığın yönetimindeki otomobilin ön sağ kesimiyle kendi seyir şeridinde çarpışması ve direksiyon hakimiyetini kaybedip seyrine göre yolun solundaki bahçe duvarına çarparak durması sonucunda, katılan ...'nın hayati fonksiyonlarını orta (3.) derecede etkileyen sol patella, sol skapula ve sağ kalkaneus kırıkları oluşacak ve aracında yolcu olan müşteki ...'ın basit tıbbi müdahale ile giderilebilir şekilde yaralandıkları olayda; tamamen kusurlu olduğu kabul ve tespit edilen sanık hakkında, 5237 sayılı TCK'nın 22/4 ve 61. maddelerine göre temel cezanın belirlenmesi ve bireyselleştirilmesi şartları dikkate alınarak, temel cezanın tayini sırasında asgari hadden uzaklaşılması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanık müdafinin, savunma haklarının kısıtlandığına, olayda sanığın kusurunun bulunmadığına ve eksik inceleme ile hüküm kurulduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 27.12.2013 tarihinde oybirliğiyle karar verildi.
