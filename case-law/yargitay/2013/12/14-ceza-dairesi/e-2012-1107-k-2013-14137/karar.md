@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2012/1107 E. , 2013/14137 K.
+
+"İçtihat Metni"Hırsızlık, kişiyi hürriyetinden yoksun kılma ve iftira suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair ... 5. Asliye Ceza Mahkemesinden verilen 13.07.2009 gün ve 2009/126 Esas, 2009/534 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın bina dahilinde hırsızlık yaptığı anlaşılmakla eylemine uyan TCK.nın 142/1-b maddesi uyarınca cezalandırılması gerekirken aynı Kanunun 141. maddesi uyarınca cezalandırılmasına karar verilmesi karşı temyiz olmadığından bozma sebebi yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 27.12.2013 tarihinde oybirliğiyle karar verildi.
