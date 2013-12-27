@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/8227 E. , 2013/13651 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında, ... Mahallesi çalışma alanında bulunan 120 ada 3 parsel sayılı 712,39 metrekare yüzölçümündeki taşınmaz, 6831 sayılı Orman Kanunu'nun 2/B maddesi uygulaması ile orman sınırları dışına çıkarılan yerlerden olduğu açıklanarak Hazine adına tespit edilmiş; tutunağın beyanlar hanesinde taşınmazın 6 yıldan beri ... oğlu ...'nın kullanımında olduğu ile tamamının eylemli orman olduğu gösterilmiştir. Davacı ... vekili yasal süresi içinde beyanlar hanesindeki tamamının orman olduğu gösteriminin çıkarılması istemiyle; davacı ... İdaresi vekili yasal süresi için taşınmazın niteliğinin ağaçlık olarak düzeltilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davacı ... vekilinin davasının reddine, davacı ... İdaresi vekilinin davasının kabulüne, çekişmeli taşınmazın ağaçlık niteliğinde Hazine adına tesciline, beyanlar hanesinde 6831 sayılı Yasanın 2/B maddesi gereğince orman sınırları dışına çıkarıldığının gösterilmesine karar verilmiş; hüküm, davacı ve karşı davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 27.12.2013 gününde oybirliği ile karar verildi.
