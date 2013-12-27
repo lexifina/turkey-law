@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/8026 E. , 2013/13638 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 1997 ada 5 parsel sayılı 705.95 metrekare yüzölçümündeki taşınmaz, 6831 sayılı Orman Kanunu’nun 2/B maddesi uygulaması ile orman sınırları dışına çıkarılan yerlerden olduğu açıklanarak Hazine adına tespit edilmiş; tutanağın beyanlar hanesinde bu taşınmaz ve üzerindeki 2 katlı kargir binanın 20 yıldan beri ... oğlu ...’ın kullanımında olduğu gösterilmiş ve tespit 06.10.2010 tarihinde kesinleşmiştir. Davacılar ... ve müşterekleri vekili çekişmeli taşınmazın babaları ...’ın kullanımında iken ölümü ile tüm mirasçılarına kaldığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli taşınmazın beyanlar hanesindeki muhdesat gösteriminin iptali ile sunulan veraset belgesine göre bu yerin ortak miras bırakan ... mirasçılarının işgalinde olduğu ve onlar tarafından kullanıldığının gösterilmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, 27.12.2013 gününde oybirliği ile karar verildi.
