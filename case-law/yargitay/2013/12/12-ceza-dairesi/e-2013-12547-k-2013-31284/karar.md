@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/12547 E. , 2013/31284 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç :Taksirle yaralama
+Hüküm : TCK'nın 89/1-2b, 52/2-4. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde saat 20.00 sıralarında, sanığın sevk ve idaresindeki otomobili ile bölünmüş tek yönlü Basmane istikametine iki gidiş şeritli, karşı yön trafiğine tek şerit bulunan Gaziler Caddesinin sol şeridini takiben seyri sırasında, olay mahalline geldiğinde, önünde seyreden aracı sollamak üzere karşı istikamet şeridine geçtiğinde, yolun sağından soluna doğru Basmane'ye gidiş şeritlerini tamamladıktan sonra, yolun karşı yön trafiğine ait kısmında geçişine devam etmekte olan yaya ...'a çarpması sonucunda, katılanın hayati fonksiyonlarını ağır (6.) derecede etkileyen sol tibia-fibula ve burun kemiğinde açık parçalı kırıklar oluşacak şekilde yaralandığı olayda; yol zemini boyunca sollama yasağını gösteren devamlı çift çizgi bulunduğu halde, şerit ihlali yapması nedeniyle asli ve tamamen kusurlu şekilde olaya sebebiyet veren sanığın cezasında bilinçli taksir hükmü gereğince artırım yapılması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, savunmalarının değerlendirilmediğine, olayda sanığın kusurunun bulunmadığına, eksik inceleme ile hüküm kurulduğuna ve hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 27.12.2013 tarihinde oybirliğiyle karar verildi.
