@@ -1,0 +1,7 @@
+14. Ceza Dairesi 2012/929 E. , 2013/14113 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'ın yapılan yargılamaları sonunda: atılı suçtan beraatlerine dair Ankara 18. Asliye Ceza Mahkemesinden verilen 04.05.2010 gün ve 2009/1513 Esas, 2010/439 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+05.10.2009 günü saat 18.00 ile 06.10.2009 günü saat 14.00 saatleri arasında katılan mağdurenin mesajlaştığı ve telefonla görüştüğü kişilerin araştırılarak tanık sıfatıyla çağrılmalarından sonra mağdureyi tanıyıp tanımadıkları, mağdurenin kendilerine mesaj gönderip göndermediğinin ve mağdure ile belirtilen saatler arasında telefonla konuşup konuşmadıklarının sorulması ve ayrıca olayla ilgili olarak 06.10.2009 tarihli tutanakta isimleri yazılı kolluk görevlilerinin tutanak içeriği hakkında ayrıntılı beyanlarına başvurulmasından sonra tüm deliller birlikte değerlendirilip, sanıkların hukuki durumlarının tayin ve takdiri gerekirken eksik soruşturma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, katılanın temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 27.12.2013 tarihinde oybirliğiyle karar verildi.
