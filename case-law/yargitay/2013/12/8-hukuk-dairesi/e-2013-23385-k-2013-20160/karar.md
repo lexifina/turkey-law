@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2013/23385 E. , 2013/20160 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Takibin taliki veya iptali
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+
+Şikayetçi borçlu, dayanak ilamın taşınmazın aynına ilişkin olması ve menfi tespit hükmü içermesi sebebiyle kesinleşmeden ilamlı takibe konu yapılamayacağından takibin iptaline karar verilmesini istemiştir
+Mahkemece, istem gibi takibin iptaline karar verilmiş, hüküm alacaklı vekili tarafından süresinde temyiz edilmiştir.
+6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla yürürlükte bulunan HUMK’nun 443/4. maddesine (6100 s. HMK. m. 367/2) göre aile ve şahsın hukukuna ilişkin ilamlar ile taşınmaz mal ile ilgili ayni haklara ilişkin kararlar kesinleşmedikçe infaz edilemez. Takip dayanağı ilamda '' sözleşme öncesi tüketiciye bilgi formu verilmediğinden konut kredisi sözleşmesinin geçersizliğine, bağımsız bölümün davacıya satışına ilişkin taşınmaz alım satımına dair ön protokolün de kredi sözleşmesi geçersiz olduğundan geçersizliğine, bağımsız bölümün tapusunun iptaliyle, davalı ... Gayrimenkul Yatırım İnş. Tur. Müh. Hiz. Pet. ve Tic. A.Ş. adına tapuya kayıt ve tesciline'' hükmedilmiştir. İlamda taraflar arasındaki konut kredi sözleşmesi ve taşınmazın satımına dair ön protokolün geçersizliği tartışılmış olup, tapu iptali ve tescil kararı ise; anılan kredi sözleşmesi ve taşınmazın satımına dair ön protokolün geçersizliğinin doğal sonucu olup, taşınmazın aynı tartışılma konusu değildir. Taraflar arasında gayrimenkulün aynıyla ilgili herhangi bir ihtilaf bulunmadığı ve davanın sözleşmenin iptalinden kaynaklı alacak davası niteliğinde olduğunun kabulü gerekir. Bu durumda icra takibine konulabilmesi için kesinleşmesi gerekli olan ilamlardan olmadığından şikayetin reddi gerekirken yazılı gerekçeyle kabulü doğru olmamıştır.
+SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m. 297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 27.12.2013 tarihinde oybirliğiyle karar verildi.
