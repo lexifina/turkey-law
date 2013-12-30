@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2013/12371 E. , 2013/13775 K.
+
+"İçtihat Metni"MAHKEMESİ : İCRA MAHKEMESİ
+
+Alacaklısını zarara sokmak kastiyle mevcudunu eksiltmek suçundan sanıklar ..., ..., ... ve ...’ın İİK'nın 331, TCK'nın 50, 52. maddeleri gereğince 3.600,00 TL adli para cezası ve 100,00 TL adli para cezası ile cezalandırılmalarına karar verilmiş, hüküm yasal süresi içerisinde sanıklar müdafisi tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Her ne kadar tebliğnamede diğer hacizli malların değeri saptanarak hacizli dosya borçluları ile birlikte bu dosya borcunu karşılayıp karşılamadığı araştırılmadan sanıkların cezalandırılmasına karar verilmesi hususundan bozma istenmiş ise de; mahkeme gerekçesinde bu husus açıklanmış bulunduğu ve Dairemizce de yeterli görüldüğünden eksiklik olarak görülmeyip bozma nedeni olarak kabul edilmemiştir. Ancak;
+Bu dosya ile birleştirilmesine karar verilen 2006/100 esas sayılı dosyada ... mahallesi 7487 ada 3 parsel sayılı taşınmaz yönünden şikayette bulunulduğu, bu tasarrufun iptali ile ilgili olarak ... Asliye Ticaret Mahkemesinin 2011/257 esas sayılı dosyasının bulunduğu anlaşılmakla, tasarrufun iptaline ilişkin dava dosyasının kesinleşmesi beklenilmeden ve sanıkların suça nasıl iştirak ettikleri açıklanmadan yazılı şekilde cezalandırılmalarına karar verilmesi,
+Kabule göre de; Aynı icra dosyası ile ilgili olarak, sanık ... hakkında aynı mahkemenin 2009/475 esas sayılı dosyasının bulunduğu anlaşılmakla, suçun tek suç oluşturup oluşturmadığı veya TCK'nun 43. maddesinin uygulanmasının tartışılması bakımından dosyaların birleştirilmesi gerektiğinin düşünülmemesi,
+İsabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün kısmen istem gibi BOZULMASINA, 30.12.2013 gününde oybirliği ile karar verildi.
