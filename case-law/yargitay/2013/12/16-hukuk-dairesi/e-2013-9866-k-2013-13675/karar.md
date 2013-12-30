@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/9866 E. , 2013/13675 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : AFET KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Afet kadastrosu sonucu 1 ada 1 parsel sayılı 27.100,00 metrekare yüzölçümündeki taşınmazdan ifrazen oluşan 165 ada 8, 167 ada 7, 168 ada 9 parsel sayılı taşınmazlar ile; 1 ada 2 parsel sayılı 57.670,00 metrekare yüzölçümündeki taşınmazdan ise ifrazen oluşan 179 ada 4 parsel, 181 ada 5 parsel, 183 ada 9 ve 11 parsel sayılı taşınmazlar, devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu gerekçesiyle arsa niteliği ile davalı Hazine adına tespit ve tescil edilmiştir. Davacılar ... 165 ada 8 parsel hakkında, ... 167 ada 7 parsel hakkında, ... 168 ada 9 parsel hakkında, ... 179 ada 4 parsel hakkında, ... 181 ada 5 parsel hakkında, ... 183 ada 9 parsel hakkında, ... ise 183 ada 11 parsel hakkında satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davaların kabulüne, çekişmeli parsellerin tespit ve tapu kayıtlarının iptali ile, ayrı ayrı davacılar adına tescillerine karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 30.12.2013 gününde oybirliği ile karar verildi.
