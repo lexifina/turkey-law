@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2013/13571 E. , 2013/13785 K.
+
+"İçtihat Metni"MAHKEMESİ : İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...'in beraatine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Borçlu şirketin kayıtlı olduğu vergi dairesince bilinen adreslerinde yapılan araştırmalarda bulunamaması nedeniyle 31.12.2009 tarihi itibariyle re'sen terk işleminin yapılmış olması karşısında, borçlu şirketin icra takipleri neticesinde makinelerinin haciz edilmesi nedeniyle faaliyetinin durdurulmuş olması, kayıtlı olduğu adresteki işyerinin kapatılmasını gerektirmeyeceği, makinelerin iş yerinden kaldırılıp işyerinin de kapatılması durumunda ticari faaliyetin son bulduğunun ve İİK'nın 44. maddesine göre durumu 15 gün içerisinde kayıtlı bulunduğu ticari siciline bildirme zorunluluğunun doğmuş olduğunun kabülünün gerekmesi nedeniyle ticareti terk suçunun unsurları oluştuğu gerekçesi ile sanığın mahkumiyeti yerine, beraatine karar verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde bulunduğundan hükmün istem gibi BOZULMASINA, 30.12.2013 gününde oybirliği ile karar verildi.
