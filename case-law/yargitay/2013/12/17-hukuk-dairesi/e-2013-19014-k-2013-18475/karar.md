@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2013/19014 E. , 2013/18475 K.
+
+"İçtihat Metni"Davacı alacaklılar ... Teks. A.Ş, ..., ..., ... ile Davalı 3.kişi ... İnş. Tur. Tic. Ltd. Şti., ... aralarındaki dava hakkında ... 2. İcra Hukuk Mahkemesinden verilen 14.09.2011 gün ve 2010/427-2011/1033 sayılı hükmün Dairenin 27.05.2013 gün ve 2012/16417-2013/7818 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı 3.kişi vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 219,00 TL para cezasının davalı 3.kişiden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 50,45 TL peşin harcın karar düzeltme harcına mahsubuna 30.12.2013 tarihinde oybirliğiyle karar verildi.
