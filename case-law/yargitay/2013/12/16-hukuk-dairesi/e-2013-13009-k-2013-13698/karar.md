@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/13009 E. , 2013/13698 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 115 ada 42, 43 ve 44 parsel nolu ve sırasıyla 499,59, 26961,41 ve 9761,15 metrekare yüzölçümlü taşınmazlar, 4753 ve 5618 sayılı Yasa hükümleri uyarınca tesis edilen tapu kaydına dayalı olarak davalı Hazine adına tespit ve tescil edilmiştir. Davacılar; kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptali ve tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda "davanın kabulüne, ... İli, ... İlçesi, ... Köyü, ... Mevkii tapusuna kain, dava konusu 115 ada 42 parsel, 115 ada 43 parsel ve 115 ada 44 parsel nolu taşınmazların Hazine adına olan tapu kayıtlarının iptali ile dava konusu 115 ada 42 parsel nolu taşınmazın davacı ... adına, 115 ada 44 parsel nolu taşınmazın davacı ... adına ve 115 ada 43 parsel nolu taşınmazın davacılar ..., ... ve ... adına 1/3'er hisseyle adlarına tapuya kayıt ve tesciline" karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 30.12.2013 gününde oybirliği ile karar verildi.
