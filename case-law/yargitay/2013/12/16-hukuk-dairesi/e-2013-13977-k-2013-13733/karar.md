@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2013/13977 E. , 2013/13733 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Beldesi, ... Mahallesi çalışma alanında bulunan 173 ada 97 parsel sayılı 309,86 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı şerhi verilerek çalılık niteliği ile Hazine adına tespit ve tescil edilmiş, dava konusu edilen (A) harfi ile gösterilen bölüm hakkında ise tutanak düzenlenmemiştir. Davacı ... zilyedi olduğu 173 ada 83 parsel sayılı taşınmazın eksik ölçüldüğü iddiası ile bu bölümlerin belirlenerek adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece usule ilişkin bozma kararına uyularak yapılan yargılama sonunda davanın kabulüne, dava konusu 173 ada 97 parsel sayılı taşınmazın niteliğinin tarla olarak düzeltilmesine, beyanlar hanesine parsel üzerindeki fındık ağaçlarının ...’ün kullanımında olup kendisine ait olduğu şerhinin yazılmasına, 24.01.2012 tarihli bilirkişi raporu ve eki olan krokide (A) harfi ile gösterilen bölümün yeni parsel numarası verilerek Hazine adına tapuya kayıt ve tesciline, beyanlar hanesine 6831 sayılı Kanun'un 2/b maddesi gereğince orman sınırları dışına çıkarıldığı ve taşınmaz üzerindeki fındık ağaçları, 2 katlı betonarme bina ve ahşap kamelyanın ...’ün kullanımında olduğunun ve ahşap kamelyanın 10,34 metrekaresinin karayolları kamulaştırma sahasında kaldığının yazılmasına karar verilmiş; hüküm, davalı Hazine vekili ve davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine ve ... harçtan muaf olduğundan harç alınmasına yer olmadığına,
+30.12.2013 gününde oybirliği ile karar verildi.
