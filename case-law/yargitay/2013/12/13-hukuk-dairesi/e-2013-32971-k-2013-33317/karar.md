@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2013/32971 E. , 2013/33317 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalı ile aralarında düzenlenen sözleşme uyarınca davalıya hizmet verdiğini, sözleşme süresince 5510 sayılı yasada yapılan değişikliğin davalı tarafından yanlış yorumlandığını ve şirketin istihkaklarından haksız kesintiler yapıldığını, 5510 sayılı yasanın 81 maddesine eklenen bende göre sigorta primlerini düzenli ödeyen ve sigortasız işçi çalıştırmayan işverenleri teşvik etmek amacıyla sigorta pirim oranının %5 lik kısmının hazinece karşılanacağının belirtildiğini, 5510 sayılı yasanın yürürlüğünden itibaren bu kanun gereğince 5 puanlık indirimleri uygulamak suretiyle sigorta primlerini tahakkuk ettirildiğini ve ödendiğini, ancak davalı idarenin söz konusu pirim indirimlerini hak edişlerinden haksız olarak kestiğini ileri sürerek 18.364,00 TL nin davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının temyiz itirazlarının reddi gerekir.
+2-Davacı, kendisinden haksız yere 18.364,00 TL kesinti yapıldığını belirterek eldeki davayı açmıştır. Mahkemece, davanın kısmen kabulü ile;12.997,97 TL alacağın davalıdan alınarak davacı şirkete verilmesine, davacının fazlaya ilişkin talebinin reddine,davalı kendisini vekille temsil ettirdiğinden A.A.Ü.T ne göre 1.320,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine karar verilmiştir. Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre;reddidilen 5.367,00 TL lik kısım için davalı yararına 644,00 TL vekalet ücretine hükmedilmesi gerekirken yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması HUMK.nun 438/2 maddesi hükmü gereğidir.
+SONUÇ; Yukarıda birinci bentte açıklanan nedenlerle davalının temyiz itirazlarının reddine,ikinci bentte açıklanan nedenlerle hüküm fıkrasının beşinci bendinde yer alan 1.320,00 rakamlarının hükümden çıkartılarak yerine “ 644,00” rakamlarının yazılmasına,hükmün düzeltilmiş bu şekliyle ONANMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 30.12.2013 gününde oybirliğiyle karar verildi.
