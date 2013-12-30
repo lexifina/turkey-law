@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/13842 E. , 2013/13711 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 1622 parsel sayılı 4953,05 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın 1985 yılından beri tarla olarak ...’in kullanımında olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacı ..., miras yolu ile gelen hakka ve paylaşmaya dayanarak taşınmazın kendi kullanımında olduğu iddiası ve adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, dava konusu taşınmazın tespit gibi Hazine adına tesciline, beyanlar hanesindeki zilyetlik şerhinin iptali ile yerine "parselin ölü ... mirasçılarının kullanımında olduğu" şerhinin yazılmasına karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve zilyetliği muristen intikal eden taşınmazda fiili kullanım hakkının usulünce paylaşılmış olduğu kanıtlanamağına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 30.12.2013 gününde oybirliği ile karar verildi.
