@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/13972 E. , 2013/13730 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda Fatih Mahallesi çalışma alanında bulunan 1301 ada 43 parsel sayılı 624,73 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmaz ve üzerindeki 1 katlı kargir binanın 35 yıldan beri ...evlatları ...ve ...’ün kullanımında olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacılar ... ve ..., tutanakta hatalı yazılan isimlerinin düzeltilmesi istemi ile dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, beyanlar hanesinde "Gülseren Köymen" olarak yazılı ismin "...", "İbrahim Ulus" olarak yazılan ismin de "..." olarak düzeltilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 30.12.2013 gününde oybirliği ile karar verildi.
