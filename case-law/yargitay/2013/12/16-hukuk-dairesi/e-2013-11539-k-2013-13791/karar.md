@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2013/11539 E. , 2013/13791 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Asliye Hukuk Mahkemesindeki davanın kadastro mahkemesine aktarılmasının sağlanması, dava konusu taşınmazların tutanak aslı ile dava dosyası birleştirilerek gerekli askı ilanlarının yapılması, çekişmeli taşınmazlar başında yöntemince keşif icra edilmesi ve tüm deliler birlikte değerlendirilerek sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda, davacı tarafından açılan el atmanın önlenmesi davasının husumet yokluğu nedeniyle reddine, çekişmeli 293 ada 4 ve 5 parsel sayılı taşınmazların köy boşluğu vasfı ile Hazine adına tapuya tesciline, 293 ada 4 parsel üzerinde bulunan evin davalı ... ve mirasbırakanı ... tarafından, 293 ada 5 parsel sayılı taşınmaz üzerinde bulunan samanlığın ise davalı ... tarafından yaptırıldığının tapu kaydının beyanlar hanesine yazılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 31.12.2013 gününde oybirliği ile karar verildi.
