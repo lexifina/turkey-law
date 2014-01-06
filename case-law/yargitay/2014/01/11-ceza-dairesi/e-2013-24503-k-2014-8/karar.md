@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/24503 E. , 2014/8 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahte nüfus cüzdanı talep belgesi düzenlemek
+HÜKÜM : Mahkumiyet
+
+Nüfus cüzdanı talep belgesi sadece nüfus cüzdanı alımında kullanılan, bunun dışında bir işlemde yararlanılması olanaklı olmayan bir belge olup, bu belge kullanılarak sahte nüfus cüzdanı düzenlettirildiğinin anlaşılması karşısında, suça konu belgeyi bilerek düzenleyen mahalle muhtarı sanığın eyleminin suç tarihinde yürürlükte bulunan 765 sayılı TCK'nun 352. maddesinde düzenlenen suçu oluşturacağı ve 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; değişen suç vasfına göre sanığa yüklenen "sahte nüfus cüzdanı talep belgesi düzenlemek" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu 765 sayılı TCK’nun 102/4. maddesinde öngörülen asli dava zamanaşımının, suç tarihinden sanık hakkında iddianamenin düzenlendiği 08.12.2010 tarihine kadar gerçekleştiği gözetilmeden yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 06.01.2014 gününde oybirliğiyle karar verildi.
