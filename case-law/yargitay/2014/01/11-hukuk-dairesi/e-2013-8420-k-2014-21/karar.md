@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/8420 E. , 2014/21 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 05/02/2013 tarih ve 2009/21-2013/63 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava, 6100 sayılı Kanun'un geçici 3/2. maddesi delaletiyle uygulanması gereken HUMK'nın 3156 sayılı Kanun ile değişik 438/1. maddesi hükmü gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı adına kayıtlı 1996/00742 nolu patentin, patent verilebilirlik şartlarını taşımadığını, buluş basamağını haiz olmadığını ve buluşun, buluş konusunun ilgili olduğu teknik alanda bir uzmanın onu uygulamaya koyabilmesini mümkün kılacak yeterlikte bulunmadığını ileri sürerek hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı vekili, dava konusu patentin yenilik ve buluş basamağı kriterlerini haiz olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve benimsenen bilirkişi raporuna göre, davalı tarafa ait patentin yenilik ve ayırt edicilik şartlarını ihtiva edip buluş basamağına sahip olduğu ve sanayiye uygulanabilir yeterlilikte bulunduğu gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz edenden alınmasına, 06/01/2014 tarihinde oybirliğiyle karar verildi.
