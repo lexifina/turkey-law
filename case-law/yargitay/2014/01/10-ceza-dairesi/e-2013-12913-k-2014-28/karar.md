@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2013/12913 E. , 2014/28 K.
+
+"İçtihat Metni"Esas No : 2013/12913
+Karar No : 2014/28
+Tebliğname No : KYB - 2013/334501
+
+Yüksek Adalet Bakanlığı'nın, kullanmak için uyuşturucu madde bulundurma suçundan sanık S.. K.. hakkında, Manisa 1. Sulh Ceza Mahkemesi'nce 05.03.2013 tarihinde 2012/437 esas ve 2013/61 karar sayı ile verilen mahkûmiyet hükmünün kanun yararına bozulmasına yönelik talebi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nın 23.10.2013 tarihli ihbar yazısı ekinde dosyanın Dairemize gönderildiği anlaşıldı. Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Mahkemece sanığın TCK'nın 191. maddesinin 1. fıkrası ve 62. maddesi gereğince 10 ay hapis cezası ile cezalandırılmasına, sanık hakkında Manisa 1. Ağır Ceza Mahkemesi'nce 2006/804 esas ve 2007/103 karar sayı ile hırsızlık suçundan dolayı verilen mahkûmiyet hükmü nedeniyle, hükmolunan cezanın TCK'nın 58. maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine hükmolunmuştur.
+Kanun yararına bozma talebi ve ihbar yazısında, «Dosya kapsamına göre, sanığın mahkeme kararında tekerrüre esas alınan Manisa Ağır Ceza Mahkemesinin 27/02/2007 tarihli ve 2006/804 esas, 2007/103 sayılı kararına konu fiili işlediği sırada onsekiz yaşından küçük bulunması karşısında, 5237 sayılı Türk Ceza Kanunu’nun 58/5. maddesine göre sanık hakkında tekerrür hükümlerinin uygulanamayacağı gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmemiştir.» denilerek, belirtilen hükmün bozulması istenmiştir.
+Kanun yararına bozma talebi yerinde görüldüğünden; Manisa 1. Sulh Ceza Mahkemesi'nin 05.03.2013 tarihli 2012/437 esas ve 2013/61 karar sayılı hükmünün 5271 sayılı CMK’nın 309. maddesinin 3. fıkrası gereğince kanun yararına BOZULMASINA; aynı Kanun’un 309. maddesinin 4. fıkrasının (d) bendinin verdiği yetkiye dayanılarak; sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nın 58. maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına ilişkin bölümün hüküm fıkrasından ÇIKARILMASINA, hükmün bu şekilde infazına, dosyanın adı geçen Mahkemeye iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na gönderilmesine, 06.01.2014 tarihinde oybirliğiyle karar verildi.
