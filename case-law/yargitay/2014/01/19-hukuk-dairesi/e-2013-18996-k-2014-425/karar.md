@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2013/18996 E. , 2014/425 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Uyuşmazlığın İcra Müdürlüğünce cebri icra yoluyla satılan mallarla ilgili şikayetten kaynaklanmasına ve kararın İcra Mahkemesince verilmiş olmasına göre kararın temyiz incelemesi Dairemizin görevi dışındadır.
+SONUÇ:Yukarıda açıklanan nedenlerle, dosyanın temyiz incelemesini yapmakla görevli Yüksek 12.Hukuk Dairesi Başkanlığı’na gönderilmesine, 06.01.2014 gününde oybirliğiyle karar verildi.
