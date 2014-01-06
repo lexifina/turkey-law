@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2013/10130 E. , 2014/145 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+DAVALILAR : 1- ...
+2- ...GIDA SAN. VE TİC. A.Ş.
+3- ...
+4- ...
+5- ...
+
+Dava, alım satım sözleşmesinden kaynaklanan alacak istemine ilişkindir.
+Yargıtay Büyük Genel Kurulu'nun 21.01.2013 tarih ve 1 sayılı kararı gereğince bu nitelikteki davaların temyiz incelemesi Yargıtay 19. Hukuk Dairesi'ne verilmiş ve dava dosyası 21.03.2012 tarihi itibariyle Dairemize intikal etmiş olmakla dava dosyanın anılan Daire Başkanlığına gönderilmesi gerekiyor ise de, daha önce sırasıyla Yargıtay 23. Hukuk Dairesi ve Yargıtay 19. Hukuk Dairesi Başkanlıkları tarafından da gönderme kararı verildiği anlaşılmakla, dava dosyasının temyiz inceleme yerinin belirlenebilmesi bakımından dosyanın Yargıtay Hukuk Daireleri Başkanlar Kurulu'na gönderilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının Yargıtay Hukuk Daireleri Başkanlar Kurulu'na GÖNDERİLMESİNE, 06.01.2014 tarihinde oybirliğiyle karar verildi.
