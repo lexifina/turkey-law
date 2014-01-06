@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/1 E. , 2014/1 K.
+
+"İçtihat Metni"
+Sanıklar ..., ..., ..., ..., ..., ... ve ... haklarında kasten öldürme, kasten öldürmeye teşebbüs, silahla yaralama, 6136 sayılı Yasaya muhalefet, silahla tehdit, suç üstlenme suçlarından ... Ağır Ceza Mahkemesinde görülmekte olan 2012/28 Esas sayılı kamu davasının CMK.nın 19/2. maddesi uyarınca kamu güvenliği gerekçesi ile başka bir yer ağır ceza mahkemesine nakli istemini içeren Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 24/12/2013 günlü ve 75723908-104-1005-2013-4784/72793 sayılı yazısı ve ekindeki evrak Yargıtay C.Başsavcılığının 27/12/2013 günlü ve ND/2013/405320 sayılı yazısı ile Dairemize gönderilmekle incelenerek gereği düşünüldü:
+Davanın başka bir yere naklinin uygun olacağı yolundaki görüş ve Adalet Bakanlığının bu husustaki istemi nazara alınarak kamu güvenliği gerekçesiyle CMK.nın 19/2. maddesi uyarınca ... Ağır Ceza Mahkemesinin 2012/28 Esasında kayıtlı kamu davasının ... Ağır Ceza Mahkemesine NAKLİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 06/01/2014 tarihinde oybirliğiyle karar verildi.
