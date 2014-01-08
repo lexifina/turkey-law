@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/16357 E. , 2014/238 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik ve dolandırılıcılık
+HÜKÜM : Her iki suçtan mahkumiyet
+
+I - Sanık hakkında, dolandırıcılık suçundan kurulan hükme yönelik müdafiinin temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen asli dava zamanaşımının, mahkumiyet hükmünün kurulduğu 22.06.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+II - Sanık hakkında, resmi belgede sahtecilik suçundan kurulan hükme yönelik müdafiinin temyiz itirazlarının incelenmesine gelince;
+Sanığın, ... adına İstanbul .... Noterliği'nce düzenlenmiş 21.12.2004 tarih ve ... no ile... Şirketi adına sahte olarak imza sirküleri düzenlemesi ve Ziraat Bankası ... Şubesi'ne ait ... nolu çek arkasına bu şirket adına sahte ciro yaparak 28.12.2004 tarihinde kullanması eylemlerinin bir bütün halinde 765 sayılı TCK.nun 342/2, 80 (5237 Sayılı TCK 204/1-3, 43) maddesinde düzenlenen zincirleme şekilde resmi belgede sahtecilik suçunu oluşturacağı gözetilmeden ayrı ayrı suçları oluşturduğu kabul edilerek iki kez cezalandırılması
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, ceza miktarı yönünden kazanılmış hakkın saklı tutulmasına, 08.01.2014 gününde oybirliğiyle karar verildi.
