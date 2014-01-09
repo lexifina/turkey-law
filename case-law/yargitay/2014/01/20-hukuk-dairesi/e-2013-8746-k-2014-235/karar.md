@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2013/8746 E. , 2014/235 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 127 ada 3 parsel sayılı 4396,63 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir.
+Davacı Hazine vekili, taşınmazın Devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla dava açmıştır.
+Mahkemece, davanın reddine ve çekişmeli taşınmazın tesbit gibi tapuya tesciline karar verilmiş, davacı Hazine vekilinin temyizi üzerine, hüküm Yargıtay 20. Hukuk Dairesinin 12/10/2011 tarih ve 2011/7203 Esas - 2011/11473 Karar sayılı kararı ile bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; "Hazinenin davası çekişmeli taşınmazın Devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayalı bulunmasına, dava konusu taşınmazın sınırında 101 ada 1 sayılı orman parseli bulunduğunun belirlenmiş olmasına göre, taşınmazın ormanın devamı niteliğinde orman sayılan yerlerden olup olmadığının belirlenmesinin teminen orman araştırmasının yapılmamış olması, ayrıca, zilyetlik araştırmasında da mahallî bilirkişi ve tutanak tanığının soyut içerikli beyanları ile yetinilmiş olması doğru görülmemiştir. Mahkemece, eski tarihli memleket haritası, hava fotoğrafları ve varsa amenajman planı ilgili yerlerden getirtilip, önceki bilirkişiler dışında bu konuda uzman serbest orman mühendisleri arasından seçilecek bir orman mühendisi , bir ziraat mühendisi ve bir fen elemanı aracılığıyla yeniden yapılacak inceleme ve keşifte, çekişmeli taşınmazlar ile birlikte çevre araziye de uygulanmak suretiyle taşınmazın öncesinin bu belgelerde ne şekilde nitelendirildiği belirlenmeli, açıklanan yöntemle yapılacak araştırma sonucu, taşınmazların orman sayılan yerlerden olmadığı belirlendiği takdirde, bu kez, zilyetlik yolu ile kazanma koşulların araştırılarak toplanacak tüm kanıtlar birlikte değerlendirilip, ulaşılacak sonuca göre bir hüküm kurulması '' gereğine değinilmiştir.
+Mahkemece, bozma kararına uyulduktan sonra davanın reddine ve çekişmeli taşınmazın tesbit gibi tapuya tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Kanunun 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 09.01.2014 gününde oy birliği ile karar verildi.
