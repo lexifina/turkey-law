@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2013/17262 E. , 2014/189 K.
+
+"İçtihat Metni"Esas No : 2013/17262
+Karar No : 2014/189
+Tebliğname No : KYB - 2013/334593
+
+Resmi belgede sahtecilik suçundan meçhul şüpheli hakkında yapılan soruşturma sırasında, suç yeri itibarıyla evrakın Pendik Cumhuriyet Başsavcılığına gönderilmesine dair, Adana Cumhuriyet Başsavcılığının 20/11/2012 tarihli ve 2012/24478 soruşturma, 2012/3588 sayılı yetkisizlik kararını müteakip, bu kez suç yeri bakımından dosyanın Adana Cumhuriyet Başsavcılığına gönderilmesine ilişkin Pendik Cumhuriyet Başsavcılığınca verilen 14/01/2013 tarihli ve 2012/22364 soruşturma, 2013/41 sayılı yetkisizlik kararı üzerine, yetki konusunun çözümü için dosyanın gönderildiği İstanbul 3. Ağır Ceza Mahkemesince verilen Adana Cumhuriyet Başsavcılığının yetkisizlik kararının kaldırılmasına dair 29/03/2013 tarihli ve 2013/504 değişik iş sayılı kararın;
+Dosya kapsamına göre eylemin resmi belgede sahtecilik olarak belirlenmesi karşısında, suç yerinin belgenin düzenlendiği yer olan İstanbul ili Pendik ilçesi olduğu gözetilmeden yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli 30/09/2013 gün ve 94660652-105-01-5987-2013/14899/59869 sayılı Kanun yararına bozmaya atfen Yargıtay Cumhuriyet Başsavcılığından tebliğname ve Yüksek 11. Ceza Dairesince verilen görevsizlik kararı ile Daireye ihbar ve dava evrakı ile birlikte tevdii kılınmakla gereği düşünüldü:
+Kanun yararına bozma istemine dayanan ihbarname münderecatı yerinde görüldüğünden İstanbul 3. Ağır Ceza Mahkemesince verilen 29/03/2013 gün ve 2013/504 Değişik İş sayılı Kararın CMK'nın 309. maddesi uyarınca kanun yararına BOZULMASINA, müteakip işlemlerin merciince yapılmasına, dosyanın mahalline gönderilmesi için Yargıtay C. Başsavcılığına TEVDİİNE, 09/01/2014 tarihinde oybirliğiyle karar verildi.
