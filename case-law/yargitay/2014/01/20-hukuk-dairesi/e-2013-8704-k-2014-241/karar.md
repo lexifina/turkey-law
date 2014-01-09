@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2013/8704 E. , 2014/241 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Tapuda davalı .... adına kayıtlı olan, ... İlçesi, ...Köyü eski 12365 ve 12378 parsel sayılı taşınmazlar, 5304 sayılı Kanunun 6. maddesi ile değişik 3402 sayılı Kanunun 22/2-a maddesine göre yapılan kadastro haritalarının yeniden düzenlenmesi ve tapu sicilinde gerekli düzeltmelerin yapılması işleminde, 12564 ada 40 parsel numarası ile 3800,00 m2 yüzölçümü ve 12564 ada 30 parsel numarası ile 2140,00 m2 yüzölçümü ile malik haneleri “Tapu kütüğünde olduğu gibidir” şeklinde tesbit edilmiştir.
+Davacı ... Yönetimi, taşınmazın, Devlet Ormanı sınırları içinde kalmasına rağmen, tarla olarak yazıldığı, zilyetlikle kazanılmasının mümkün olmadığı iddiasıyla tespitin iptali istemiyle dava açmıştır.
+Mahkemece, .... aleyhine açılan davanın taraf ehliyeti bulunmadığından dava şartı yokluğu nedeniyle reddine, diğer davalılar aleyhine açılan davanın sübut bulmayan davanın reddine, 12564 ada 40 parsel ve 12564 ada 30 parsel sayılı taşınmazları yenileme tesbit çalışmalarındaki gibi tapu kütüğüne aktarılarak tesciline, mülkiyet ve tasarruf iddiası yönünden dava dilekçesinin görev yönünden reddine, mahkemelerinin görevsizliğine talep halinde dosyanın yetkili ve görevli ... Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş, hüküm davacı ... Yönetimi vekili tarafından, taleplerinin reddi ile çalışmaların yönetmeliğe uygun yapıldığının hüküm altına alınmasının usûl ve kanuna aykırı olduğu gerekçesi ile temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 3402 sayılı Kanunun 22/2-a maddesi gereğince yapılan, kadastro haritalarının yeniden düzenlenmesi ve tapu sicilinde gerekli düzeltmelerin yapılması işlemine itiraza ilişkindir.
+Yörede, 29/11/2007 tarihinde ilân edilen 3302 sayılı Kanun ile değişik 6831 sayılı Kanun hükümlerine göre yapılmış orman kadastrosu ve 2/B madde uygulaması, 21/01/1967 tarihinde kesinleşmiş genel arazi kadastrosu ile 17/01/2013 - 15/02/2013 tarihleri arasında ilân edilen 5304 sayılı Kanunun 6. maddesi ile değişik 3402 sayılı Kanunun 22/2-a maddesine göre yapılan düzeltme çalışmaları vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 09/01/2014 gününde oy birliği ile karar verildi.
