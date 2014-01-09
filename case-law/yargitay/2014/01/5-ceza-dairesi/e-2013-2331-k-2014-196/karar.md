@@ -1,0 +1,15 @@
+5. Ceza Dairesi 2013/2331 E. , 2014/196 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İrtikap, rüşvet vermek, rüşvet almak
+HÜKÜM : Sanık ...'nin rüşvet vermek suçundan beraetine, diğer sanıkların değişen suç vasfıyla görevi kötüye kullanmaktan mahkumiyetlerine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+CMK'nın 260/1. maddesine göre katılan sıfatını alabilecek surette suçtan zarar görmüş olan Maliye Hazinesi ile ...Bakanlığının kanun yoluna başvurma haklarının bulunması ve hükümlerin 12/12/2012 havale tarihli dilekçe ile Hazine vekili tarafından temyiz edilmesi karşısında, 3628 sayılı Yasanın 18. maddesinin verdiği yetkiye dayanılarak CMK'nın 237/2. maddesi uyarınca Hazinenin katılma talebinin kabulüne, tayin olunan cezaların miktarına göre sanıklar ... ve ... müdafiinin duruşmalı inceleme talebinin 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK'nın 318. maddesi uyarınca REDDİYLE, incelemenin duruşmasız olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanık ... hakkında kurulan hükmün incelenmesinde;
+Sanığın eyleminin kapsamı, sanıklar ile aralarındaki kamu görevlisinden hizmet alan-hizmet veren ilişkisinin sona ermesini müteakiben olayın gerçekleşmesi hususları gözetildiğinde tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Delilleri takdir ve gerekçesi gösterilmek suretiyle atılı suçtan verilen beraet hükmü usul ve kanuna uygun olduğundan katılan Hazine vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Sanıklar ..., ... ve ... hakkında kurulan hükümlerin incelenmesinde ise;
+Suç tarihinde Karaburun Tapu Sicil Müdür vekili olan ... ile aynı yerde görev yapan diğer sanıkların, farklı zamanlarda iş sahiplerinden mevzuata uygun şekilde yapıldığı anlaşılan tapu işlemlerinin bitimini müteakip onlara yönelik yasada belirtilen boyut ve nitelikte herhangi bir zorlamada bulunmaksızın bağış adı altında para alıp
+aralarında paylaşmaları biçiminde gerçekleşen olayda, belirli bir işin yapılması karşılığında çıkar sağlanacağı konusunda taraflar arasında işin yapılmasından önce gerçekleştirilmiş bir anlaşma bulunmadığı, esasen yapılması gereken bir işin yapılmış olması sebebiyle (iş yapıldıktan sonra) kamu görevlilerine çıkarın sağlandığı, 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Kanunun 105. maddesi ile TCK'nın 257/3. maddesinin yürürlükten kaldırılmış olması da nazara alındığında “hediye kabulü” olarak değerlendirilebilecek sanıklara yüklenen bu eylemlerin yaptırımının bulunmayıp ancak 657 sayılı Devlet Memurları Kanununun 29 ve 125. maddeleri kapsamında disiplin cezası uygulanması gerektirebilecek nitelikte olduğu gözetilmeksizin yazılı şekilde sanıkların mahkumiyetlerine karar verilmesi,
+Kanuna aykırı, sanıklar ..., ... ve ... müdafiileri ile katılan Hazine vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 09/01/2014 tarihinde oybirliğiyle karar verildi.
