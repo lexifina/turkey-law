@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2014/207 E. , 2014/260 K.
+
+"İçtihat Metni"
+
+Kaçakçılık ve sahtecilik suçlarından sanık ...'nin yapılan yargılanması sırasında; ... Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Dosyanın görev uyuşmazlığının çözümü için Dairemize gönderildiği anlaşılmışsa da; Dairemizin 26/02/2009 gün ve 2008/16708 E. 2009/2410 K. sayılı ilamıyla uyuşmazlığın çözülerek ... Asliye Ceza Mahkemesinin görevli olduğuna karar verildiği, halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23/05/2000 gün ve 111-117; 27/12/2011 gün ve 2010/1-158 E. 2011/296 K. sayılı kararlarında vurgulandığı gibi merci tayini kararları kesin olup, görev hususu tekrar değerlendirme konusu yapılmayacağından, ... Asliye Ceza Mahkemesinin 07/02/2008 gün ve 2007/383 E. 2008/65 sayılı Kararının yok hükmünde olduğu anlaşılmakla; istemin reddine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/01/2014 tarihinde oybirliğiyle karar verildi.
