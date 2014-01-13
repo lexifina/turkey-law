@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/11678 E. , 2014/653 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 30. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 21/11/2012 tarih ve 2012/221-2012/260 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacılar vekili, davalı banka tarafından çek ile işleyen hesap sahibi olmaları nedeni ile müvekkillerine çek karneleri verildiğini, keşide edilip arkası yazılan çeklerle ilgili olarak 3167 ve 4814 sayılı yasalar gereğince cezalar ile yasaklama kararlarının bütün sonuçlarıyla ortadan kaldırıldığını, yasal dayanağı kalmayan davalı kayıtlarındaki yasaklamalar nedeni ile müvekkillerinin çek karnesi ve kredi taleplerinin geri çevrildiğini ileri sürerek, davalı banka nezdinde yapılan yasaklama işlemlerinin iptali ile davalı kayıtlarından yasaklamalarının silinmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın husumet ve esas yönünden reddini savunmuştur.
+Mahkemece, davanın kabulüne dair verilen karar Dairemizin 04/07/2012 tarih ve 2011/6032 Esas - 2012/11926 Karar sayılı ilamıyla vekalet ücreti tayinine engel bir durum olmadığından bahisle karar davacılar yararına bozulmuştur. Mahkemece bozmaya uyularak, vekalet ücreti dışında verilen hüküm kesinleşmiş bulunmakla bu konuda yeniden hüküm tesisine yer olmadığına, davacılar lehine vekalet ücreti takdirine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 00,90 TL temyiz ilam harcının temyiz edenden alınmasına, 13.01.2014 tarihinde oybirliğiyle karar verildi.
