@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2013/17165 E. , 2014/979 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, araç satış sözleşmesinden kaynaklanan bakiye fatura alacağının tahsili için başlatılan takibe vaki itirazın iptali istemine ilişkindir.
+Davalı vekili; takibe konu bakiye araç bedeli için taraflar arasındaki anlaşma uyarınca .. ... .... Köyü 247 parselde kayıtlı taşınmazın önce dava dışı... tarafından yine dava dışı .... Turz. Ltd.Şti.'ne vekaletle devrinin yapıldığını, daha sonra anılan dava dışı şirket tarafından bu taşınmazın davacıya devredildiğini, böylece müvekkilinin davacıya borcu kalmadığını belirterek davanın reddini savunmuştur.
+Mahkemece yapılan yargılamada toplanan delillere göre; dava konusu bakiye 71.000-TL alacak yönünden resmi araç satış senedinde satış bedelinin davacı tarafça tamamen alındığı yazılı olmasına rağmen, davalı tarafın savunmasında bakiye 71.000-TL'yi taşınmaz devretmek suretiyle davacıya ödediğini ileri sürüp, resmi senedi talil ederek ispat yükü altına girdiği, ancak davalının bu yöndeki savunmasına ilişkin taşınmaz resmi satışındaki devrin taraflarla bir ilgisinin bulunmadığı gerekçesiyle davanın kabulü ile icra takibinin 71.000-TL asıl alacak üzerinden devamına, hüküm altına alınan miktar üzerinden %20 icra inkar tazminatı olan 14.200-TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin taktirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle, usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 13.01.2014 gününde oybirliğiyle karar verildi.
