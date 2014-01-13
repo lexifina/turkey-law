@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/16188 E. , 2014/139 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bilirkişi kurulu raporu ile Milas İlçe Jandarma Komutanlığının 27.06.2011 tarihli tutanağı dikkate alındığında, suç tarihinin 2000 yılı olduğu gözetilmeksizin gerekçeli karar başlığında “26/10/2005” olarak gösterilmesi mahallinde düzeltilebilir yazım hatası olarak değerlendirilmiştir.
+İzmir II Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 22/04/1992 tarih ve 2622 sayılı kararı ile korunması gerekli taşınmaz kültür varlığı olarak tescilli taşınmazın sol ön tarafına ahşap gölgelik yapıldığının tespit edilmesi üzerine ilgililer hakkında suç duyurusunda bulunulduğu, keşif tarihinde binanın ön cephesine yapılan ahşap gölgeliğin kaldırılmış olduğunu, çevreden yapılan araştırmada suça konu tescilli taşınmazda gerçekleştirilen imalatın 12-13 yıllık olduğunun belirlendiği, Milas İlçe Jandarma Komutanlığının araştırma tutanağında da suça konu gölgeliğin 2000 yılında yapıldığı, gerek sanıkların savunmasından, gerekse araştırma tutanakları ile tüm dosya kapsamından suça konu binanın miras yolu ile sanıklara kaldığı, sanıkların paydaş olan kişilerle birlikte bu binayı fiilen iki kısıma ayırarak kullandıkları, sağ tarafı sanıkların, sol tarafı da diğer maliklerin kullandıkları, suça konu ahşap gölgeliğin de binanın sol ön tarafına yapıldığı anlaşıldığından, sanıkların söz konusu tescilli binaya bir müdahalede bulunmadıkları anlaşılmakla,
+Yapılan yargılama sonunda, yüklenen suçun sanıklar tarafından işlenmediğinin sabit olduğu gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan; katılan vekilinin delillerin hatalı değerlendirildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 13.01.2014 tarihinde oybirliğiyle karar verildi.
