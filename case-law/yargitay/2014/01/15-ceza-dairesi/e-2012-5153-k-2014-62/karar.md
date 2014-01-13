@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2012/5153 E. , 2014/62 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hırsızlık, banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Katılanın, iki yaşındaki çocuğuna bakıcı bulmak amacıyla Hürriyet gazetesine verdiği ilanı gören sanığın, katılanın ikametine gelerek bakıcı olmak istediğini belirtip, katılan ile görüştüğü sırada, katılanın, annesini telefon ile aramak ve görüşünü sormak amacıyla yan odaya geçtiğinde, odanın içerisinde yalnız kalan sanığın, katılana ait çantanın içerisindeki kredi kartını aldığı, katılanın tekrar odaya gelerek, sanığa, Tuzla ilçesinde bulunan annesi ile tanışmasını istediğinde ise sanığın, bir sonraki gün tekrar geleceğini söyleyerek evden ayrıldığı, bir müddet geçtikten sonra çantasının içerisinden cüzdanının çalındığını fark eden katılanın yaptığı araştırmada; HSBC bankasına ait kredi kartı ile müteaddit defalar ve muhtelif iş yerlerinden alıveriş yapıldığını tespit ettiği, soruşturma aşamasında sanığın kimlik bilgilerinin belirlendiği ve resminin katılana gösterildiği, katılanın sanığı teşhis ettiği, banka harcamalarını gösteren kredi kartı sliplerinde bulunan imzalar üzerinde yapılan kiriminal inceleme neticesinde düzenlenen 27.12.2006 tarihli ekspertiz raporuna göre de; söz konusu imzaların sanığın el ürünü olduğunun anlaşıldığı, bu şekilde sanığın, katılana ait ikamette bulunduğu sırada katılanın çantasının içerisinde bulunan kredi kartını aldıktan sonra birden çok kez muhtelif iş yerlerinden harcamalar yaptığının iddia edildiği olayda;
+İddianamedeki sevk maddeleri ile nitelendirmeye ve temyizin kapsamına göre, Yargıtay Kanununun Değişik 14.maddesi gereğince temyiz incelemesi Yüksek (8.) Ceza Dairesinin görevi dahilinde olduğundan dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye gönderilmesine, 13.01.2014 gününde oybirliğiyle karar verildi.
