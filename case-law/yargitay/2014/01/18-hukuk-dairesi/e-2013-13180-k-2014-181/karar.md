@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/13180 E. , 2014/181 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, irtifak kamulaştırma bedelinin tespiti ve taşınmaz üzerinde irtifak hakkı tesisi ile idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Davacı idare dava dilekçesinde, dava konusu kamulaştırılan taşınmazın ... lehine irtifak hakkının tesisine, tapuya kayıt ve tesciline karar verilmesini istediği halde mahkemece infazda ve uygulamada çelişki oluşturabilecek şekilde yalnızca "davacı lehine daimi irtifak hakkı tesisine" şeklinde karar verilmesi ve yine kamulaştırma bedelinin tespiti ve taşınmazın idare adına tesciline ilişkin davaların bu niteliğine göre vekille temsil edilen taraflar yararına maktu avukatlık ücretine hükmedilmesi gerekirken, davacı idare lehine avukatlık ücreti verilmemesi doğru değil ise de, bu eksikliklerin giderilmesi yeniden yargılamayı gerektirmediğinden gerekçeli kararın hüküm fıkrasının birinci bendinin son satırındaki "tesisine" sözcüğünden sonra gelmek üzere ek olarak "ve davacı idare adına tapuya kayıt ve tesciline" cümlesinin yazılmak ve yine gerekçeli kararın 6 numaralı bendinin metinden çıkartılarak yerine “Davacı kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca 1.320,00 TL vekalet ücretinin davalılardan alınarak davacıya verilmesine" cümlesinin yazılmak suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 13.01.2014 gününde oybirliğiyle karar verildi.
