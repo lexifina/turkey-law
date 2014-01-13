@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2013/7606 E. , 2014/382 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptal ve tescil davasından dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 28/01/2013 gün ve 2012/14217 - 2013/402 sayılı ilâmıyla bozulmasına karar verilmiş, süresi içinde davacı Hazine vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+K A R A R
+Karar düzeltme incelemesi yapılabilmesi için;
+1) Çekişmeli taşınmazın bulunduğu ... Köyünde yapılan bütün orman tahdidi ve 2. madde ve 2/B madde çalışmalarına ilişkin (tüm tahditlerin) işe başlama, işi bitirme, özellikle dava konusu ... Köyü, 68 sayılı parseli ilgilendiren çalışma tutanakları ile askı ilân tutanaklarının ve çevresini gösterir orman tahdit haritaları ile aplikasyon ve 2/B haritalarının (yapılan bütün tahditlerdeki haritaların ve üzerinde hangi yılda yapılan orman tahdidine ait olduğu da belirtilerek) orijinalinden çekilmiş renkli fotokopi örneğinin dosya arasına konulması,
+2) ... Köyü 68 sayılı parsel ve çevresinde, tapuda orman niteliğiyle kayıtlı taşınmaz bulunup bulunmadığı, orman niteliğiyle kayıtlı parsel veya parseller bulunması halinde, 68 saylı parsel ve çevresindeki orman parsellerini gösterir orijinal kadastro paftası ile bu orman parsellerine ait tapu kayıt örneklerinin dosya arasına konulması,
+3) Tapulama Hakimliği'nin 16.05.1969 gün 1968/176 Esas - 1969/183 Karar sayılı kararına konu dosya aslının tapu müdürlüğünden getirtilerek dosya arasına konulması; ilgili tapu müdürlüğü tarafından, sözü edilen dosyanın kendilerine gönderilmediğinin bildirilmesi halinde, mahkeme arşiv ve kaleminde sıkı bir araştırma yapılması, buna rağmen dosya bulunamadığı takdirde, davanın taraflarından söz konusu dosya örneğinin bulunup bulunmadığının sorulması; dosya bulunduğu takdirde dosya aslının, bulunamadığı takdirde yapılan araştırma inceleme ve araştırmaya dair tutanak, yazı ve cevabî yazıların dosya arasına konulması,
+İade kararı ile iade kararı gereğince yazılacak cevabi yazılar ve cevabî yazılara ekli belgelerin titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin yukarıda belirtilen eksikliklerin bütünü ile yerine getirilmesinin sağlanması,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 13.01.2014 günü oy birliği ile karar verildi.
