@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/11384 E. , 2014/557 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce bozmaya uyularak verilen 12.03.2013 tarih ve 2012/274-2013/31 sayılı kararın Yargıtayca incelenmesi davalı ... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin 2005/... nolu “şekil+...” ibareli, 20, 22, 23, 24, 25, 26, 27 ve 35. sınıflarda tanınmış markanın sahibi olduğunu, davalı şirkete ait 2007/70360 nolu, 17, 20 ve 24. sınıflarda “...” ibareli tescil başvurusunun müvekkiline ait markalarla benzer olması nedeniyle tescilinin önlenmesi için müvekkilince yapılan itirazın, davalılardan ... tarafından reddedildiğini ileri sürerek, Türk Patent Enstitüsü Yeniden İnceleme ve Değerlendirme Kurulu’nun (...) 2009/M-2779 nolu kararının iptaline ve davalı şirketin markasının hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri davanın reddini istemiştir.
+Mahkemece, Dairemizin bozma ilamına uyularak, tüm dosya kapsamına göre, ...’nın 05/06/2009 tarih 2009-M-2779 sayılı kararının 20. sınıfın 02 ve 14. alt grupları ile 24. sınıfın 1 ve 2. alt gruplarındaki ürünler yönünden iptaline, davalı adına tescilli 2007/70360 kod nolu ... + Şekil markasının tescilli olduğu 20. sınıfın 02 ve 14. alt grupları ile 24. sınıfın 1 ve 2. alt grupları yönünden hükümsüzlüğüne ve sicilden terkinine, fazlaya dair talebin reddine karar verilmiştir.
+Kararı davalı ... vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı ... vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz eden davalı ...'den alınmasına, 13.01.2014 tarihinde oybirliğiyle karar verildi.
