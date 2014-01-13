@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/34880 E. , 2014/160 K.
+
+"İçtihat Metni"MAHKEMESİ : Konya 1. İcra Hukuk Mahkemesi
+TARİHİ : 10/10/2013
+NUMARASI : 2009/1639-2013/728
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ..tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından 4 adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlunun yasal sürede icra mahkemesine başvurarak imzaya itiraz ettiği, mahkemece itirazın kabulü ile tazminat ve para cezasına hükmedildiği anlaşılmaktadır.
+İİK.nun 170/3. maddesine göre; "İcra mahkemesi, 68/a maddesinin dördüncü fıkrasına göre yapacağı inceleme sonunda, inkar edilen imzanın borçluya ait olmadığına kanaat getirirse itirazın kabulüne karar verir." Aynı maddenin son fıkrasında ise; " İcra mahkemesi, itirazın kabulüne karar vermesi halinde, senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde alacaklıyı senede dayanan takip konusu alacağın yüzde yirmisinden aşağı olmamak üzere tazminata ve alacağın yüzde onu oranında para cezasına mahkum eder" hükmü yer almaktadır.
+Somut olayda, mahkemece hükme esas alınan ve Adli Tıp Kurumu Başkanlığı'nca düzenlenen 26.02.2013 tarihli raporda, borçlu adına atılı imzaların borçlunun eli ürünü olup olmadığı hususunun tespit edilemediği bildirilmiştir. Bu durumda,alacaklının kötünüyeti veya ağır kusuru ispatlanamadığından aleyhine tazminata ve para cezasına hükmedilmesi isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile Konya 1. İcra Hukuk Mahkemesi'nin 10.10.2013 tarih ve 2009/1639 Esas, 2013/728 Karar sayılı kararının hüküm bölümünde yer alan ''tazminata'' ilişkin (2) numaralı bendinin ve ''para cezasına'' ilişkin (3) numaralı bendinin karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13.01.2014 gününde oybirliğiyle karar verildi.
