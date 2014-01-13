@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2013/7220 E. , 2014/415 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasından dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 09/04/2013 gün ve 2012/14459-2013/4119 sayılı ilâmıyla onanmasına karar verilmiş, süresi içinde Hazine vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1- ... İlçesi, ... Köyü, ... Mevkiinde bulunan çekişmeli taşınmazın bulunduğu yerde şehir imar planı çalışmaları yapılıp yapılmadığı, yapılmışsa ilk kez hangi tarihte yapılıp onaylandığı, imar revize çalışmaları yapılmışsa hangi tarihte yapıldığı, yapılmışsa buna ilişkin evrak-ı müsbitenin ve imar planı "Haritalarının çıkartılarak dosyaya konulması gerekir. Bundan ayrı Belediye Başkanlığına yazılacak müzekkereye, dosyada bir örneği bulunan ... Köyü Muhtarlığının 14/10/2005 havale tarihli yazısının ve ayrıca 1/5000 ölçekli Komisyon Üyesi ..., Ormancı Üye ..., Ziraatçı Üye ... ve Kontrol Mühendisi ... imzalı ... 036-a2-IIa pafta örneğinin eklenerek 1143, 1141, 1140 sayılı parsellerin kuzeyinde ve 216, 217, 218, 219 ve 252, 253 sayılı parsellerin güneyinde kalan tescile konu taşınmazın yapılmışsa şehir imar planı kapsamında kalıp kalmadığının sorularak alınacak cevabi yazının dosyaya konulması,
+2- Çekişmeli taşınmazın bulunduğu ... İlçesi, ... Köyünde bulunan çekişmeli taşınmazın kuzeyinde kalan 216, 217, 218, 219, 220, 241, 242, 243, 244, 245, 246, 252 ve 253 sayılı parsellere ilişkin kadastro tesbit tutanak fotokopi örnekleri varsa dayanak vergi ve tapu kayıtlarının çıkartılarak, ayrıca çekişmeli taşınmazın güneyinde kalan 1143, 1141, 1140, 1144, 1145 sayılı parsellerin tesbit tutanak örneklerinin, tescil ilâmı ile oluşmuşsa kesinleşmiş ilâm örnekleri ile tapu kayıtlarının çıkartılarak bu dosya içerisine konulması,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 13/01/2014 günü oy birliği ile karar verildi.
