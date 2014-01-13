@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2013/18449 E. , 2014/146 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana 4. Asliye Hukuk Mahkemesi
+TARİHİ : 22/01/2013
+NUMARASI : 2011/1142-2013/30
+
+Davacı İ.. B.. vekili tarafından, davalılar R.. Ş.. vdl. aleyhine 20/12/2011 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 22/01/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazlarına gelince;
+Dava 2330 sayılı Kanundan kaynaklanan rücuan tazminat talebine ilişkindir. Mahkemece, davanın kısmen kabulüne ve davacı taraf yararına Avukatlık Asgari Ücret Tarifesi'nin 12. maddesi gereğince 400,00 TL avukatlık ücretine karar verilmiştir.
+Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 12. maddesi uyarınca dava konusunun para veya para ile değerlendirilebilir olması durumunda avukatlık ücreti, Tarife’nin üçüncü kısmına göre nispi olarak belirlenir. Ancak asıl alacak miktarı 3.666,66 TL'ye kadar olan davalarda avukatlık ücreti, tarifenin ikinci kısmının ikinci bölümünde, icra mahkemelerinde takip edilen davalar için öngörülen maktu ücrettir. Bu ücret asıl alacağı geçemez. Mahkemece 5.451,30 TL'nin kabulüne karar verildiği ve bu miktara göre nispi vekalet ücreti 654,15 TL olması gerekirken 400,00 TL olarak aza karar verilmesi doğru değilse de bu yanılgının giderilmesi yeniden yargılama yapmayı gerektirmediğinden 6100 sayılı HMK'nun geçici 3. maddesi uyarınca temyiz hükümleri bakımından halen yürürlükte bulunan 1086 sayılı HUMK.'nun 438. maddesi uyarınca karar düzeltilerek onanmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle hüküm fıkrasının davacı lehine takdir edilen vekalet ücreti ile ilgili 6. paragrafındaki “400,00” rakamının silinerek yerine “654,15” rakamı yazılmasına, kararın düzeltilmiş bu biçiminin ONANMASINA, davacının diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddine 13/01/2014 gününde oybirliğiyle karar verildi.
