@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/12036 E. , 2014/30 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ...9. İş Mahkemesinden verilen 12.04.2013 günlü ve 2010/338-2013/285 sayılı hükmün, temyizen incelenmesi davacı Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davacının yargılama sırasında 20.10.2012 tarihinde vefat etmiş olması nedeniyle taraf sıfatı ve vekalet ilişkisi son bulduğundan; Hukuk Muhakemeleri Kanunu’nun 77. maddesi gereğince, Av. ...'a, davacının mirasçılarının vekili olduğunu gösterir vekaletname ibrazı, aksi takdirde davacının mirasçılarına yapılan işlemleri kabul ettiklerini dilekçe ile bildirmeleri için; kesin süre içerir muhtıra tebliğ edilip, ibrazı halinde dosyanın aynen, aksi halinde gıyabi hükmün, davacının mirasçılarına yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı HMK'nın geçici 3. maddesi gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 13.01.2014 gününde oybirliğiyle karar verildi.
