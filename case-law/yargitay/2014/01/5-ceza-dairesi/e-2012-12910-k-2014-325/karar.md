@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2012/12910 E. , 2014/325 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, denetim görevini ihmal suretiyle zimmete neden olmak
+HÜKÜM : Mahkumiyet, beraet, hükmün açıklanmasının geri bırakılması
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+CMK'nın 260/1. maddesine göre katılan sıfatını alabilecek surette suçtan zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükümlerin Hazine vekili tarafından temyiz edilmesi karşısında sadece sanıklar ..., ..., ... ve ... haklarında açılan zimmet suçlarıyla ilgili olarak 3628 sayılı Yasanın 18. maddesinin verdiği yetkiye dayanılarak Hazinenin katılma talebinin kabulüne ve Ceza Genel Kurulunun 12/02/2008 günlü 2007/9-230 Esas, 2008/23 sayılı Kararı gereğince sanık ... müdafiinin duruşma talebinin sonuç ceza miktarı itibariyle 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 318. maddesi uyarınca reddiyle incelemenin duruşmasız ve bu 4 sanık hakkındaki hükümlerle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle sanık ... hakkında verilen beraet hükmü usul ve kanuna uygun olduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Sanıklar ..., ... ve ... haklarında kurulan mahkumiyet hükümlerinin incelenmesinde ise;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı Yasanın 53/1-a maddesindeki yetkiyi kötüye kullanmak suretiyle atılı zimmet suçunu işleyen sanıklar haklarında aynı Yasanın 53/5. madde ve fıkrası gereğince cezanın infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar sadece bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiği gözetilmeden infazda tereddüt oluşturacak şekilde hükümler kurulması,
+Kanuna aykırı, temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihetin yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan TCK 53/5. maddesi ile ilgili bölümlerin “sanıkların zimmet suçlarını TCK'nın 53/1-a. fıkrasında sayılan hak ve yetkilerin kötüye kullanması suretiyle işlediği anlaşılmakla aynı Kanunun 53/5. maddesi uyarınca ayrıca cezanın infazından sonra işlemek üzere takdiren İmdat'ın 1 yıl 5 ay 10 gün, Sevgi'nin 1 yıl 6 ay 25 gün ve ...'in 1 yıl 8 ay 25 gün süreyle bu hak ve yetkileri kullanmaktan yasaklanmalarına” şeklinde değiştirilmesi suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 13/01/2014 tarihinde oybirliğiyle karar verildi.
