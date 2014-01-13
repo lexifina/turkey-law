@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2013/17319 E. , 2014/984 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili; müvekkilinin ...plakalı otobüsü davalıya sattığını, davalının noterde yapılan satış işlemine rağmen satış bedelini müvekkiline ödememesi üzerine, müvekkilinin alacağının tahsili amacıyla davalı aleyhine icra takibi başlatıldığını, ancak davalının haksız itirazı ile icra takibinin durduğunu, davalı takibe itirazında fatura konusu malı almadığını beyan etmiş ise de, noterde yapılan araç satım sözleşmesine göre davalının satışa konu otobüsü teslim aldığının anlaşıldığını belirterek, davalının itirazının iptali ile takibin devamına ve %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili; araç satış sözleşmesinde araç bedelinin davacıya tam ve eksiksiz olarak ödendiğinin beyan ve kabul edildiğini, satışa konu otobüsün trafik tescilinde dava dışı 3. kişi adına kayıtlı olduğunu, müvekkiline teslim edilmediğini belirterek davanın reddini savunmuştur.
+Mahkemece yapılan yargılama sonunda; ... Noterliği'nin 19/10/2007 tarihli ve 31570 yevmiye nolu araç satış sözleşmesinde ...plakalı otobüsün davacı tarafından davalı ile dava dava dışı ... Prenses .... Ltd. Şti.'ne 179.600-TL bedelle satıldığı ve tarafların karşılıklı olarak satış bedelinin alınıp aracın teslim edildiğini beyan ve kabul ettikleri, böylece davacının açıkça satış bedelinin tamamen ödendiğini imzası ile beyan ettiği, delilleri arasında yemin deliline dayanmayan davacının noter senedinin aksini kanıtlayacak herhangi bir delili bulunmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 13.01.2014 gününde oybirliğiyle karar verildi.
