@@ -1,0 +1,17 @@
+6. Hukuk Dairesi 2013/16724 E. , 2014/55 K.
+
+"İçtihat Metni"MAHKEMESİ : Gebze 2. Sulh Hukuk Mahkemesi
+TARİHİ : 25/09/2013
+NUMARASI : 2013/802-2013/1063
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, tahliye taahhütnamesine dayalı olarak kiralananın tahliyesi istemine ilişkindir. Mahkemece, dosya üzerinden inceleme yapılarak davanın kabulüne karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+01.11.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK.’nun 320/1 maddesinde: “Mahkeme, mümkün olan hallerde tarafları duruşmaya davet etmeden dosya üzerinden karar verir.” hükmü öngörülmüştür. Mahkemece, bu madde hükmü gözetilerek, dosya üzerinden karar verilmişse de, varılan sonucun maddenin yanlış yorumlanmasından kaynaklandığı anlaşılmıştır.
+Öncelikle belirtmek gerekir ki; anılan maddeye göre, duruşma yapmadan karar verilebilmesi için, hukuken bunun mümkün olması gerekir. Başka bir anlatımla, ancak hukukun cevaz verdiği hallerde duruşma açmadan dosya üzerinden karar verilebilir. (Örneğin ihtiyati tedbir ve ihtiyati haciz kararları gibi) veya kanunun duruşma açılmadan dosya üzerinden karar verilmesinde hakime takdir hakkı tanındığı hallerde dosya üzerinden karar verilebilir. (Örneğin İİK.’nun 17-18. maddelerinde öngörülen şikayet davası gibi) Kanunun açıkça duruşma açılarak yargılama yapılmasını emrettiği hallerde dosya üzerinden karar verilemez.
+Bilindiği üzere HMK.’nın, hukuki dinlenme hakkı başlıklı 27. maddesi uyarınca davanın tarafları, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip olup, bu hak yargılama ile ilgili bilgi sahibi olunmasını da içerir.
+Bu kapsamda kural olarak, duruşma yapılması zorunlu olan çekişmeli yargıda hakim, kanunun gösterdiği istisnalar dışında tarafları dinlemeden veya iddia ve savunmalarını bildirmeleri için kanuna uygun biçimde davet etmeden hükmünü veremez.
+Hukuki dinlenme hakkının gereği olarak, taraflar duruşmaya çağrılmadan hüküm verilememesi, Anayasanın 36. maddesi ile düzenlenen iddia ve savunma hakkının kullanılmasına olanak tanınması ilkesinin, doğal bir sonucudur. Aynı zamanda Avrupa İnsan Hakları Sözleşmesinin 6. maddesinde düzenlenen adil yargılama hakkının da en önemli unsurudur.
+Gerçekten savunma hakkını güvence altına alan T.C.Anayasa’nın 36. maddesi ile 6100 Sayılı HMK.’nun 27. maddesinde açıkça belirtildiği üzere, mahkemece davalı taraf, dinlenmek ve savunması alınmak üzere kanuni şekillere uygun olarak davet edilmedikçe hüküm verilmesi mümkün bulunmamaktadır.
+Somut olayda, mahkemece duruşma açılmaksızın evrak üzerinden davanın esası hakkında karar verildiği gibi, davalıya ek cevap süresi verildiği ve bu süre 30.09.2013 tarihinde dolduğu halde cevap süresinin bitmesi beklenmeden davanın esası hakkında karar verilmiştir. Davacı ve davalının hukuki dinlenilme hakkını kısıtlayacak şekilde duruşma açılmaksızın davanın esası hakkında karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 13/01/2014 tarihinde oybirliğiyle karar verildi.
