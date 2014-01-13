@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2012/5013 E. , 2014/37 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkâr etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın, General Sigorta Şirketi'nin asli bayisi olan ...-Sigorta Aracılık Hizmetleri’nin 1 nolu tali acentesi olarak Sağlam Sigorta adı altında sigortacılık yaptığı, katılanın da, aracını sigorta yaptırmak için sanığın acentesine başvurduğu, katılanın, sigorta karşılığı olarak sanığa 440 TL verdiği, ancak katılanın, sigorta yaptırdığı tarihten sonra 02.08.2009 tarihinde kaza yapması nedeni ile servise başvurduğu, servis tarafından aracın sigortasının geçerli olmadığının söylendiği, bu olaylardan önce ... Sigorta Şirketi’nin katılana 10.05.2009 tarihinde bir yazı göndererek, pirim ödemelerinin yapılmadığını, varsa elindeki ödeme belgelerini istediği, katılanın bu mektuba cevap vermediği, böylece sanığın, katılan prim ödemelerini aldıktan sonra bunu şirkete göndermeyerek hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; sanık ve katılan ifadeleri, poliçe, sözleşme ve tüm dosya kapsamına göre, suçun sanık tarafından işlendiğinin sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazlarının reddiyle hükmün ONANMASINA, 13.01.2014 tarihinde oybirliğiyle karar verildi.
