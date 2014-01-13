@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2013/13246 E. , 2014/70 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+
+Şikayet eden borçlu ... vekili İcra Mahkemesi'ne başvurusunda; ... Şubesi nezdindeki ... nolu hesaba haciz konulduğunu, bu hesabın fiilen kamu hizmetinde kullanıldığını, İİK’nun 82. maddesine göre Devlet mallarının, 5393 sayılı Yasa'nın 15. maddesinin son fıkrası gereğince belediyenin proje karşılığı borçlanma yoluyla elde ettiği gelirleri, şartlı bağışlar ve kamu hizmetlerinde fiilen kullanılan malları ile belediye tarafından tahsil edilen vergi, resim, harç ve gelirlerinin haczedilmeyeceğini açıklayarak, ...nolu hesap üzerindeki haczin kaldırılmasını talep etmiştir.
+Mahkemece aldırılan bilirkişi raporunda haciz konulan borçlu belediyenin banka hesabında vergi, resim ve harç gelirleri olduğu gibi haczi kabil paraların da bulunduğu görülmektedir. Haczedilen hesap bu hali ile havuz hesabı niteliğindedir. Hesabın sürekli işlem görüyor olması ve sürekli yatan ve çekilen paraların bulunması karşısında kalan bakiyenin vergi, resim ve harç gelirinden mi, yoksa haczi kabil paralardan mı oluştuğunun belirlenmesine imkan yoktur. Bu şekilde haczi kabil olmayan paralar ile haczi mümkün olan paraları karıştırmak suretiyle havuz hesabı oluşturan borçlu Belediyenin, iddiasını ispat imkanını kendisi kaldırmıştır. Borçlu Belediyenin haczi kabil olmayan paralar ile haczi mümkün olan paralarını ayrı hesaplarda tutması yerine havuz hesabı oluşturmasının da iyi niyetle bağdaşmayacağı tartışmasızdır. Böyle bir davranış AİHM'nin AİHS'nin 6 § 1. ve Ek 1 no'lu Protokol'ün 1. maddelerinin ihlali sonucunu doğuracağı gibi, hakkın kötüye kullanılması niteliğinde de bulunmakla, hukukça korunamayacağı muhakkaktır. Buna göre borçlu belediyenin, hesaplardaki paraların haczedilmezliğini ispatlayamadığının kabulü gerekir. İcra Mahkemesi'nce istemin bu nedenle reddi gerekirken yazılı gerekçe ile reddine karar verilmesi doğru değil ise de; sonuçta şikayet reddedildiğinden sonucu doğru İcra Mahkemesi kararının onanması gerekmiştir.
+-//-
+2013/13246-2014/70 -2-
+
+SONUÇ: Borçlu vekilinin temyiz itirazlarının reddi ile Mahkeme kararının yukarıda yazılı gerekçe ile İİK'nun 366. ve HUMK'nun 438. maddeleri gereğince ONANMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 24,30 TL peşin harcın onama harcına mahsubu ile kalan 0,90 TL'nin temyiz edenden alınmasına, 13.01.2014 tarihinde oybirliğiyle karar verildi.
