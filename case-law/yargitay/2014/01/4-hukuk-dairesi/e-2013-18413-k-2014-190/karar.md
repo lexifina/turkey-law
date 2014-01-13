@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2013/18413 E. , 2014/190 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ...tarafından, davalılar ... Tic. A.Ş. vdl. aleyhine 25/11/2009 gününde verilen dilekçe ile alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 14/02/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dairemizin 27/05/2012 tarih ve 2012/8449 Esas ve 2013/9945 Karar sayılı ilamı ile davalı ...'e (TC Kimlik no: ...) mahkeme gerekçeli kararının tebliğ edildiğine dair tebligat evrakının dosya arasında bulunmadığı anlaşıldığı gerekçesiyle davalı ...'e mahkeme ilamının tebliğine ilişkin tebliğ evrakının eklenmesi, ilam tebliğ edilmemiş ise davalı ...'e tebliğ edilerek temyiz süresinin beklenmesinden sonra dosyanın incelenmek üzere gönderilmesi için mahalline çevrilmesine karar verildiği, mahkemece geri çevirme kararının gereğinin ifası için mahkeme gerekçeli kararının davalı ...'e (TC Kimlik no: ... tebliğ edilmesi, tebliğ edildi ise bu davalı yönünden tebligat evrakının dosyaya eklenmesi gerekirken sehven diğer davalı ...'e (TC Kimlik No: ...) gerekçeli kararın tebliğine ilişkin tebliğ evrakının dosyaya eklenmesi ile yetinildiği ve dairemizin 27/05/2012 tarih ve 2012/8449 Esas ve 2013/9945 Karar sayılı geri çevirme kararının yerine getirilmediği anlaşılmaktadır.
+SONUÇ: Açıklanan nedenle davalı ...'e (TC Kimlik no: ... mahkeme ilamının tebliğine ilişkin tebliğ evrakının eklenmesi, ilam tebliğ edilmemiş ise davalı ...'e tebliğ edilerek temyiz süresinin beklenmesinden sonra dosyanın incelenmek üzere gönderilmesi için dava dosyasının mahkemesine GERİ ÇEVRİLMESİNE 13/01/2014 gününde oybirliğiyle karar verildi.
