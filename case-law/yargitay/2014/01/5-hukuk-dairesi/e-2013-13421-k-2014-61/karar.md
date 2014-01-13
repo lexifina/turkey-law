@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2013/13421 E. , 2014/61 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm davalı idare vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Arsa niteliğindeki dava konusu taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve alınan rapor uyarınca davanın kabulüne kararverilmesinde bir isabetsizlik görülmemiştir. Ancak;
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın 21. maddesi ile Kamulaştırma Kanununun geçici 6. maddesinde yapılan değişiklik ile "kamulaştırmasız el atmada kaynaklanan tazminat davalarında mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespit davalarında öngörülen şekilde maktu olarak belirlenir. ... açılan ve kesinleşmeyen davalarda da uygulanır." hükmünün getirilmiş olduğu gözetildiğinde, harçın maktu olarak hüküm altına alınması gerektiğinden,
+1)Gerekçeli kararın hüküm fıkrasının harca ilişkin (3) numaralı bendinin tümü ile çıkartılarak yerine (Alınması gereken 24,30-TL. maktu ilam harcı davacı tarafından peşin olarak karşılandığından yeniden harç alınmasına yer olmadığına, davacı tarafından fazla yatırılan harcın talebi halinde davacıya iadesine, davacının karşıladığı 24,30-TL ilam harcının ise davalı idareden alınarak davacıya verilmesine ) ibaresinin yazılmasına,
+2)Gerekçeli kararın hüküm fıkrasının (4) numaralı bendinin karardan tümü ile çıkartılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine temyize başvurma harcının Hazineye irad kaydedilmesine, 13.01.2014 gününde oybirliğiyle karar verildi.
