@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "4. Ceza Dairesi",
+  "chamber_as_listed": "4. Ceza Dairesi",
+  "esas_no": "2012/26527",
+  "karar_no": "2014/161",
+  "decision_date": "2014-01-13",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=244615400",
+  "source_id": "244615400",
+  "source_sha256": "c0a15bb9e7698d8d2de7074f07b03f2de497d071b11337ca035b067235fb7764",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:244615400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
