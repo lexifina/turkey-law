@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2012/10210 E. , 2014/208 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; Başarı Sitesi yönetim kurulu başkanı olan sanığın, 2006-2007 yılları arasında toplam 701,21 TL usulsüz harcama yapıp bu parayı uhdesinde tutmak suretiyle güveni kötüye kullanma suçunu işlediği iddia edilmiş ise de; sanığın savunması, uyuşmazlığı çözmeye yeterli, denetime ve hüküm kurmaya elverişli bulunan bilirkişi raporu ve tüm dosya içeriğine göre, sözü edilen harcamalardan 225 TL'nin site görevlisine her yıl dini bayramlar nedeniyle yapılan bayram harçlığı mahiyetinde ödeme olup, fazla yapıldığı ileri sürülen miktarın görevliden alınarak, site gelirine intikal ettirildiği, 300 TL'nin site görevlisinin emeklilik işlemlerinin takibi için harcandığı, bilahare görevliden tahsil edildiği, 76.21 TL'nin siteye ait bilgisayarın kartuş dolumu, 100 TL'nin ise, karo döşemesi için harcandığı ve olağan masraf niteliğinde olduğu, bu nedenle sanığın site yöneticiliğini yaptığı dönemlerde kendi yararına usulsüz harcamaların tespit edilemediği anlaşılmakla, atılı suçun yasal unsurlarının oluşmadığı gerekçesiyle verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 14.01.2014 gününde oybirliğiyle karar verildi.
