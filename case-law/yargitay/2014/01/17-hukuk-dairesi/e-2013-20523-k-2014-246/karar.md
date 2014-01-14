@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2013/20523 E. , 2014/246 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-KARAR-
+
+Dosya içeriğine göre dava, haksız fiilden kaynaklanan tazminat istemine ilişkindir. Başkanlar Kurulu Kararı ve ... Yasasının 14. maddesine göre temyiz inceleme görevi ... ... 4. Hukuk Dairesine aittir.
+Bu nedenlerle dosyanın anılan Daire Başkanlığına GÖNDERİLMESİNE, 14.01.2014 günü oybirliğiyle karar verildi.
