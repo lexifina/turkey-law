@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/26395 E. , 2014/315 K.
+
+"İçtihat Metni"
+Tebliğname no : 12 - 2012/277351
+Mahkemesi : Bitlis Ağır Ceza Mahkemesi
+Tarihi : 21/06/2012
+Numarası : 2012/251-2012/418
+
+Davacı vekilinin 06.04.2012 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek 466 sayılı Kanun gereğince manevi tazminat talebine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre; davalı vekilinin hükmedilen tazminat miktarına ilişkin temyiz itirazlarının reddine, ancak;
+Dava, 466 sayılı Kanun hükümlerine dayalı tazminat istemine ilişkin olup; Ceza Genel Kurulunun 23/03/2010 tarih ve 2009/256 Esas ve 2010/57 sayılı kararında 466 sayılı Kanunun 2. maddesindeki üç aylık sürenin başlangıcı için 21/04/1975 tarih ve 3-5 sayılı Yargıtay İçtihadı Birleştirme Kararına atıf yapılarak kesinleşen beraat hükmünden davacının haberdar olmasının aranması gerektiği şeklindedir. Ancak adı geçen kararda tazminat davasının ne zamana kadar açılması gerektiğine dair bir açıklama yoktur. Borçlar Kanununun 60. maddesinde tazminat davasının, zarar verici fiil veya olayın vukuundan itibaren her halde 10 yıl sonra zamanaşımına uğrayacağı kabul edilmiştir. Kanun dışı yakalanan veya tutuklanan kimseler bakımından, devletin yaptığı yakalama veya tutuklama haksız fiili ceza davasının kesinleşmesi ile netleştiğinden bu tarih olayın vuku tarihi olup, bu tarihten itibaren 10 yıl dolduktan sonra 466 sayılı Kanuna göre tazminat istenemeyecektir. İncelemeye konu olan dosya kapsamına göre davacı hakkındaki beraat hükmünün 06.03.1998 tarihinde kesinleştiği davacı Kenan Aybay için davanın 06.04.2012 tarihinde, -10 yıl dolduktan sonra- açıldığının anlaşılması karşısında davanın süre yönünden reddine karar verilmesi gerekirken eksik inceleme ve yetersiz değerlendirme ile kısmen kabulüne karar verilmesi,
+Kanuna aykırı olup, davalı vekilinin eksik incelemeye ilişkin temyiz itirazı bu itibarla yerinde görüldüğünden hükmün bu sebepten 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince, isteme uygun olarak, BOZULMASINA, 14.01.2014 tarihinde oy birliğiyle karar verildi.
