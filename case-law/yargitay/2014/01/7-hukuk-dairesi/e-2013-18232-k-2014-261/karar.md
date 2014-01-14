@@ -1,0 +1,4 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/18232 E. , 2014/261 K.
+
+"İçtihat Metni"
+Dava dosyası içeriğinde belirtilen ve Yargıtay denetimi sırasında mahkemece oluşturulan hükmün bozulduğu bir kısım hüküm örneği içeriklerine derç edilen 1984/13 Esas sayılı dava dosyasına ait karar örneği,Yargıtay ilamı, duruşma tutanakları ve de mahkemece yapılan usul ve esasa dair bazı bilgi ve belgeler dosyada bulunamamıştır. Mahkemece tekrar araştırma yapılarak 1984/13 Esas sayılı dava dosyası ile ilgili bilgi ve belgelerin denetim için bulunarak dosya içine konulması, ayrıca dava dosyasının yönetmelik hükümlerine göre evrak ve işlem sırasına göre dizi pusulasına bağlı olarak gönderilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 14.01.2014 gününde oybirliğiyle karar verildi.
