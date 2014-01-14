@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2013/11083 E. , 2014/283 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : İftira
+Hüküm : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlediğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle beraate ilişkin hükmün ONANMASINA, 14.01.2014 tarihinde oybirliğiyle karar verildi.
