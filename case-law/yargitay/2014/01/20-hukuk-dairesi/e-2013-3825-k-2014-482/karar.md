@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2013/3825 E. , 2014/482 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, 19.10.2011 havale tarihli dava dilekçesinde ve eki krokide sınırlarını bildirdiği .... Köyü'nde bulunan 1305 m² yüzölçümlü taşınmazın tapuda kayıtlı olmadığını, 15.03.2005 tarihinde satın alındığından eklemeli kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek, Medenî Kanunun 713. maddesi hükmüne göre adına tescilini istemiştir.
+Davalı Hazine vekili, 16.11.2011 tarihli cevap dilekçesi ile, taşınmaz hakkında Asliye 8. Hukuk Mahkemesine 2011/156 Esas sayı ile dava açıldığını ve 05.07.2011 tarih ve 2011/234 karar sayısı ile yargı yolu nedeniyle davanın reddine karar verildiğini, bu davada taşınmazın 2/B vasfında olduğundan Hazine adına tescilinin talep edildiğini ileri sürerek, davanın reddi ile Medenî Kanunun 713/6. maddesi uyarınca Hazine adına tescili istemiyle dava açmıştır.
+Mahkemece, 20 yıllık zilyetlik süresinin dolduğunun ispat edilemediği gerekçesiyle davacı gerçek kişinin davasının reddine, davalı Hazinenin karşı tescil talebinin kabulüne ve fen bilirkişisi Tuncay Çeçen ve Mehmet Ünal'ın 28.06.2012 tarihli raporunda (A) işaretli 759,05 m², (B) işaretli 62,56 m², (C) işaretli 51,03 m², (D) işaretli 159,66 m² ve (E) işaretli 268,09 m² ile gösterilen toplam 1300,39 m² bölümün tarla niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tescili istemine ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce 1946 yılında 3116 sayılı Kanuna göre yapılıp kesinleşen orman kadastrosu, daha sonra 1975 yılında 1744 sayılı Kanuna göre yapılarak kesinleşen aplikasyon ve 2. madde ile 1987 yılında 3302 sayılı Kanuna göre yapılarak kesinleşen aplikasyon, daha önce sınırlaması yapılmamış ormanlarda orman kadastrosu ve 2/B madde uygulaması vardır.
+Yörede genel arazi kadastrosu işlemi 1963 yılında yapılmış ve sonuçları 24.11.1963 – 23.12.1963 tarihleri arasında ilân edilmiş ve kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının davacı ...'e yükletilmesine 14/01/2014 gününde oy birliği ile karar verildi.
