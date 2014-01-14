@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2013/17083 E. , 2014/721 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi’nce verilen 30/12/2011 gün ve 2008/117-2011/525 sayılı kararı onayan Daire’nin 16/07/2013 gün ve 2012/13861-2013/14736 sayılı kararı aleyhinde davalı şirket vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, ... 11. Kısım villa 42 adresinde oturan ...'a ait müvekkilince sigortalanan konutun davalı idarenin 14/10/2007 tarihinde ... deresinde yapılmakta olan ıslah çalışmaları sırasında köprü menfezlerinin kapatılması nedeniyle aşırı yağan yağmurun dereden taşması sonucu hasar gördüğünü, müvekkili şirketin 4164460 nolu sigorta poliçesiyle sigortalı bulunan konut ve içindeki muhtelif cins ve miktardaki emtiasının hasarlandığını, müvekkili şirketçe sigortalısına 26/10/2007 tarihinde 11.314,00 TL hasar tazminatı ödendiğini, müvekkili şirketin TTK 1301 maddesi gereğince sigortalısının halefi olduğundan söz konusu hasar bedelinin ödenmesi için davalılara ihtar mektubu gönderdiğini, ancak ödenmemesi üzerine bu davanın açıldığını, fazlaya ilişkin hakları saklı kalmak üzere 11.314,00 TL rücuen tazminat alacağının sigortalıya ödeme tarihi olan 26/10/2007 tarihinden itibaren işleyecek faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, davanın reddini istemiştir.
+Davalı ... vekili, davanın reddini istemiştir.
+İhbar olunanlar vekilleri, davanın ayrı ayrı reddini istemişlerdir.
+Mahkemece, davanın kabulüne dair verilen karar davalılar vekillerinin temyizi üzerine Dairemizce onanmıştır.
+Bu kez davalı şirket vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı şirket vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı şirket vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 01,95 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 228,00 TL para cezasının karar düzeltilmesini isteyen davalı şirketden alınarak hazineye gelir kaydedilmesine, 14/01/2014 tarihinde oybirliğiyle karar verildi.
