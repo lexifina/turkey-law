@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/15276 E. , 2014/231 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Davacı vekili 05.08.2013 tarihli temyize cevap dilekçesinde düzelterek onama talebinde bulunduğundan dilekçesinin temyiz dilekçesi niteliğinde olup olmadığı açıklattırılarak, temyiz dilekçesi ise temyiz defterine kayıt yapılıp yapılmadığı ve temyiz harcının alınıp alınmadığı araştırılarak, bunlara ilişkin bilgi ve belgelerin dosyaya getirtilmesi, süresi içinde temyiz defterine kayıt yapılmış ancak harç alınmamış ise HUMK nun 434. maddesinin 3.fıkrası hükmü uyarınca gerekli tebligat yapılarak harcın süresinde tamamlanması ve belgesinin dosyaya konulmasından,
+2-Dava konusu taşınmaza ne zaman el atıldığının (gün-ay-yıl olarak) taraflardan,
+3-El atma tarihi tespit edildikten sonra, bu tarih itibariyle dava konusu taşınmazın imar planı içinde olup olmadığı, imar planı içinde ise ilk olarak imara alınış tarihi, ölçeği ve türü (nazım-uygulama), belediye ve diğer altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskûn bulunup bulunmadığı, nazım imar planı içinde ise bu plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezine uzaklığı, belediye sınırları içinde bulunup bulunmadığı, beldenin gelişme yönünde olup olmadığı hususlarının ilgili belediye başkanlığından,
+4-Dava konusu 6377 ada 2 parsel sayılı taşınmazın 20.01.2012 olan değerlendirme ve somut emsal alınarak incelenen ....Mahallesi 6377 ada 2 parsel sayılı taşınmazın değerlendirmeye esas alınan 15.01.2009 olan satış tarihleri itibariyle imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıklarının, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden,
+5-Dava konusu 6377 ada 2 parsel sayılı taşınmazın bulunduğu cadde ve sokak itibariyle belediyece belirlenen 2012 yılı emlak vergisine esas asgari m² değerinin belediye başkanlığından,
+Sorularak alınacak cevap yazıları ile belgelerin dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 14.01.2014 gününde oybirliğiyle karar verildi.
