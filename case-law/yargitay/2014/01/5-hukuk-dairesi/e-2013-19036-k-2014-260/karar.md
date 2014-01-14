@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2013/19036 E. , 2014/260 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 09.05.2013 gün ve 2013/3760 Esas - 2013/9158 Karar sayılı ilama karşı davacı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R –
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre davacı idare vekilinin aşağıdaki bent kapsamı dışında kalan sair karar düzeltme istekleri HUMK.'nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Ancak;
+Dosyadaki kanıt ve belgelerden dava konusu taşınmazın imar parseli olup olmadığı tam olarak anlaşılamadığı halde, Dairemizin bozma ilamında imar parseli olduğunun kabul edildiği anlaşıldığından,
+Davacı idare vekilinin karar düzeltme talebinin kabulüne, Dairemizin 09.05.2013 gün ve 2013/ 3760-9158 sayılı bozma ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazların davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor ve yapılan inceleme hüküm kurmaya yeterli değildir. Şöyle ki;
+1-Dava konusu taşınmaz ile emsal taşınmazın zaruret olmadıkça yakın bölgelerden, benzer yüzölçümlü ve değerlendirme tarihine yakın satış tarihli ve özel amaçlı satış olmaması gerekir. Oysa somut emsal alınan taşınmaz satışı şirkete yapılan satış olup, özel amaçlıdır. Bu nedenle emsal olarak alınamayacağı gibi ayrıca, dava
+konusu taşınmaz ve somut emsal olarak alınan taşınmazın Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından belirlenen emlak vergisine esas olan m2 değerleri ilgili Belediye Başkanlığı Emlak Vergi Dairesinden araştırılmadan, dava konusu taşınmazın emsal taşınmazdan %88 daha değersiz olduğunu kabul eden inandırıcı ve somut gerekçelere dayandırılmayan geçersiz rapora göre hüküm kurulması doğru değildir.
+Bu nedenle, taraflara emsal göstermesi için yeniden imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi ve bu emsallere göre değer biçilmesi için yeniden oluşturulacak bilirkişi kuruluyla keşif yapıldıktan sonra, dava konusu taşınmaz ve hükme esas alınan bilirkişi raporunda somut emsal kabul edilen taşınmazın değerlendirme tarihi itibariyle; vergi değerleri de karşılaştırılmak suretiyle değer belirleyen, bilirkişi raporu nazara alınarak hüküm kurulması gerektiğinin düşünülmemesi,
+2) 2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6.maddesi ile eklenen hüküm uyarınca, dava dört ay içinde sonuçlandırılamadığından, Anayasa Mahkemesi’nin 19.12.2013 tarih ve 2013/817 başvuru sayılı 1. Bölüm kararı da göz önüne alınarak, kamulaştırma bedeline, dört aylık sürenin bitimi tarihinden ilk karar tarihine kadar geçen süre için yasal faiz yürütülmemesi,
+3) Kabule göre de;
+Dosyadaki kanıt ve belgelerden, dava konusu taşınmazın imar parseli olup olmadığı tam olarak anlaşılamadığı halde, mahkemece Tapu Sicil Müdürlüğü ve Belediye İmar Müdürlüklerinden gerekli belgeler getirtilmeden, eksik inceleme ile dava konusu taşınmazın kadastro parseli olduğunun kabulü ile belirlenen bedelinden % 40 oranında düzenleme ortaklık payı düşen rapora göre bedel tespiti,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz ve davacı idareden peşin alınan karar düzeltme harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 14.01.2014 gününde oybirliğiyle karar verildi.
