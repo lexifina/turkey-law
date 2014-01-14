@@ -1,0 +1,27 @@
+21. Hukuk Dairesi 2013/19792 E. , 2014/195 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 14. İş Mahkemesi
+TARİHİ : 30/07/2013
+NUMARASI : 2013/357-2013/505
+
+Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme bozmaya uyarak ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davacılar vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ..... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, hükmün uyulan önceki Yargıtay bozma ilamına uygun biçimde verilmiş olmasına, bozma ile kesinleşen ve karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin yeniden incelenmesine hukukça ve yasaca cevaz bulunmamasına göre, davacılardan C... ve S.. A.. vekilinin aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava 17.02.2004 tarihinde meydana gelen trafik iş kazası sonucu ölen sigortalının hak sahiplerinin maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece ölenin eşi ve çocuğunun maddi tazminat isteminin reddine, anne ve kardeşinin manevi tazminat isteminin kısmen kabulüne ilişkin önceki kararı, davacı ve M.. A.. dışındaki davalılar tarafından temyiz edilmesi üzerine, Dairemizce davanın kısmen kabul ve reddine şeklinde kurulan kısa kararın hükmün şeffaflığı ilkesine aykırı olduğundan bahisle sair temyiz itirazları incelenmeksizin bozulmasına karar verilmiştir. Mahkemece bozmaya uyularak ölenin eşi ve çocuğunun maddi tazminat isteminin reddine, anne ve kardeşinin manevi tazminat isteminin kısmen kabulüne karar verilmiş ve bu karar süresinde davacılardan C.. ve S.. A.. vekilince temyiz edilmiştir.
+Temyiz edenin sıfatı ve temyiz nedenleri dikkate alındığında manevi tazminatın takdiri isabetlidir.
+Maddi tazminata gelince: Mahkemece, Dairemizin önceki uygulamalarına göre maddi zararın belirlenmesi sırasında, Kurumca bağlanan gelirlerin tüm peşin değeri düşülerek sonuca gidildiği görülmektedir.
+Davanın bu yönüyle yasal dayanağını, 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanununu oluşturmaktadır. Kanunun 55. maddesinde, “ Destekten yoksun kalma zararları ile bedensel zararlar, bu Kanun hükümlerine ve sorumluluk hukuku ilkelerine göre hesaplanır. Kısmen veya tamamen rücu edilemeyen sosyal güvenlik ödemeleri ile ifa amacını taşımayan ödemeler, bu tür zararların belirlenmesinde gözetilemez; zarar veya tazminattan indirilemez” hükmüne yer verilmiştir.
+Öte yandan, 6101 sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanun 01.07.2012 tarihinde yürürlüğe girmiştir. Kanunun 2. maddesine göre “Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kuralları, gerçekleştirildikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanır”. Dairemizin ve giderek Yargıtay'ın yerleşmiş görüşleri, Kurumca bağlanan gelirlerin peşin sermaye değerinin ve geçici iş göremezlik ödeneklerinin hesaplanan zarardan indirilmesi, Kurumun rücu hakkının korunması ve mükerrer ödemeyi önleme ilkesine dayandığından, kamu düzenine ilişkin olarak kabul edilmiştir. Kaldı ki, 6098 sayılı Kanunun 55. maddesi de emredici bir hükme yer verdiğinden gerçekleştiği tarihe bakılmaksızın tüm fiil ve işlemlere uygulanmalıdır.
+Davaya konu iş kazası 5510 sayılı Kanunun yürürlük tarihinden önce meydana geldiğinden, Kurumca rücu edilebilen peşin değer 506 sayılı Kanunun 26. maddesine göre belirlenmelidir. İşverenin 506 sayılı Kanunun 10. maddesine dayanan sorumluluk hali, kendisinin zamanında bildirimde bulunmamasından kaynaklandığından, hiç kimse kendi kusurundan yararlanamayacağından, bu halde dahi 26. maddeye göre rücu edilebilen miktar kadar indirim yapılması gerekecektir.
+Anayasa Mahkemesinin 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve E: 2003/10, K: 2006/106 sayılı Kararı ile 26. maddedeki “sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere...” bölümünün Anayasaya aykırılık nedeniyle iptaline karar verilmiştir. 26. maddedeki anılan cümlenin iptali ile Kurumun rücu hakkının yasadan doğan kendine özgü ve sigortalı ya da hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında, rücu davasında, ilk peşin değerli gelirin tazmin sorumlularının kusuruna isabet eden miktarla sınırlı şekilde hüküm kurulması gerekir.
+Yukarıda açıklanan ilkeler doğrultusunda, Kurumca hak sahiplerine bağlanan gelirlerin ilk peşin değerinin rücu edilebilecek kısmının hesaplanarak, bilirkişi raporunda belirlenen zarar tutarından indirilmesi gerekirken, yazılı şekilde fazla indirim yapılarak hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+Öte yandan davacı C.. A..’nın hesap tarihindeki yaşı, halen evli olmadığı ve çocuk sayısı dikkate alındığında hesaplanan tazminatından yeniden evlenme ihtimaline karşılık % 12 oranında indirime gidilmek gerekirken % 22 oranında indirim yapılarak maddi tazminatın belirlenmesi de isabetsiz olmuştur.
+Mahkemece bu maddi ve hukuki olgulara aykırı biçimde yazalı şekilde karar verilmesi usul ve yasaya aykırıdır.
+O halde davacılar C.. ve S.. A.. vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edenlere iadesine
+14.01.2014 gününde oybirliğiyle karar verildi.
