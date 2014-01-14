@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/25010 E. , 2014/509 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Mahkumiyet
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "2001-2002 takvim yılında sahte fatura kullanmak" suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, en aleyhe kabulle 26.01.2003 olan suç tarihinden karar tarihine kadar gerçekleştiği gözetilmeden, kamu davasının zamanaşımı nedeniyle düşürülmesi yerine bekletici mesele niteliğinde bulunmayan sanık hakkında 2001 takvim yılında sahte fatura kullanma suçundan açılan kamu davasının sonucunun bekletici mesele sayılması suretiyle yazılı şekilde mahkumiyetine hükmolunması,
+Yasaya aykırı, Cumhuriyet savcısı, sanık müdafii ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında "2001-2002 takvim yılında sahte fatura kullanmak" suçlarından açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4 ve 104/2. maddeleri uyarınca DÜŞÜRÜLMESİNE, 14.01.2014 gününde oybirliğiyle karar verildi.
