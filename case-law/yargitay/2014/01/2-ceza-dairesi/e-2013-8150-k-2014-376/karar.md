@@ -1,0 +1,20 @@
+2. Ceza Dairesi 2013/8150 E. , 2014/376 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+KARAR TARİHİ : 17/01/2012
+SUÇ : Hırsızlık, Mala Zarar Verme, Başkasına Ait Kimlik veya Kimlik Bilgilerinin Kullanılması
+
+Dosya incelenerek gereği düşünüldü:
+I-Sanık ... hakkında, mala zarar verme ve hırsızlık suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesinde;
+Yapılan duruşmaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydına konu olan ve tekerrüre esas alınan Gaziantep 3. Sulh Ceza Mahkemesinin 08/02/2007 tarih, 2006/497 Esas - 2007/32 Karar sayılı ilamıyla sanık hakkında resmi belgenin düzenlenmesinde yalan beyan suçundan doğrudan verilen 1500 TL adli para cezasının hüküm tarihinde miktarı itibariyle 1412 sayılı CMUK.nun 5320 sayılı Yasanın 8/1 maddesi gereğince yürürlükte bulunan 305. maddesi gereğince kesin nitelikte olduğu ve aynı Kanunun 305/son maddesi gereğince tekerrüre esas olmayacağı, sanığın suç tarihi itibari ile de adli sicil kaydında başkaca bir mahkumiyet kaydının bulunmadığı gözetilmeden, 5237 sayılı TCK.nun 58/6.maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 1412 sayılı CMUK.nun 321. maddesi uyarınca bu sebepten dolayı istem gibi BOZULMASINA, ancak bu aykırılığın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkralarından "sanık ... hakkında tekerrür hükümlerinin uygulanmasına" ilişkin bölümlerin çıkartılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II-Sanık ... hakkında, mala zarar verme suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+Yapılan duruşmaya toplanan delilere, gerekçeye hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+III-Sanık ... hakkında, hırsızlık ve başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+Kollukça yapılan araştırma sonucu gerçek kimliği tespit edilen sanık hakkında koşulları oluşmadığı halde 5237 sayılı TCK.nun 269/2 maddesinde düzenlenmiş olan etkin pişmanlık hükümlerinin uygulanması suretiyle sanık hakkında eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Yargıtay Ceza Genel Kurulunun 03/02/2009 tarih ve 2008/11-250, 2009/13 sayılı kararında da belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilmesinin objektif koşullarından birisi de suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan
+önceki hale getirme veya tamamen giderilmesi olduğu ancak herhangi bir zararın doğmadığı veya zarar doğurmaya elverişli bulunmayan suçlar yönünden bu koşulun aranmayacağı, dosya içerisindeki bilgi ve belgelerin incelenmesinde sanığa yüklenen hırsızlığa teşebbüs ve başkasına ait kimlik bilgilerini kullanma suçlarından doğan ve hâkimin basit bir araştırma ile saptayabileceği herhangi bir maddi zararın belirlenmediği gözetilerek, sanığın adli sicil kaydına göre de daha önce kasıtlı suçtan mahkumiyetinin bulunmadığı gözetilmeden, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde
+bulundurularak yeniden suç işleyip işlemeyeceği hususundaki kanaat ile hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesi gerekirken “müştekinin zararını gidermemiş oldukları” biçimindeki dosya içeriğine uygun olmayan, yetersiz gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 1412 sayılı CMUK.nun 321. maddesi uyarınca bu sebepten dolayı BOZULMASINA, 14/01/2013 gününde oy birliğiyle karar verildi.
