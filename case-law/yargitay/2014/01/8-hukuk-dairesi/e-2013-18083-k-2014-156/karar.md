@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2013/18083 E. , 2014/156 K.
+
+"İçtihat Metni"MAHKEMESİ :Aile Mahkemesi
+
+Davacı - karşı davalı ... (Beyit) ile davalı - karşı davacı ... aralarındaki katkı payı alacağı davasının kısmen kabulüne ve kısmen reddine dair Ankara 7. Aile Mahkemesi'nden verilen 13.06.2013 gün ve 602/780 sayılı hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davacı - karşı davalı vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 14.01.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davacı - karşı davalı ... (Beyit) bizzat ve vekili Avukat ... ve karşı taraftan davalı - karşı davacı ... vekili Avukat ... geldiler. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+1- Davalı ... vekili tarafından ...Mahallesi, 13493 ada 1 parseldeki 64 numaralı daireye ait ilk oluşumundan itibaren tedavüllü tapu kaydının, satın almaya ilişkin sözleşmenin ilgili Tapu Sicil Müdürlüğü ve gerektiğinde davalı ... ile vekilinden istenmesi,
+2- Büyükçekmece İlçesi, Mimar Sinan Köyü, 3584 parselde 19 numaralı meskene ait davalı İbrahim oğlu ... tarafından edinilme ve satışına ait akit belgelerini de içerir şekilde tedavüllü tapu kaydının, el değiştirmelere ilişkin tüm belgeleriyle birlikte ilgili Tapu Sicil Müdürlüğü'nden getirtilmesi,
+3- Davalı ...’in... 29.03.2012 tarihli yazı cevabında bildirilmiş olup, davalı ... tarafından gerek Atakule, gerek ... ve işlettiği anlaşılan işyerine ilişkin açılış, varsa kapanış (veya iflas), işyerinin niteliği, hangi tarihler arası ne sıfatla işletildiği, ticaret siciline tescil durumlarını da içeren ayrıntıları bilgi ve tüm belgelerin ...Ticaret ...'ndan ayrı ayrı sorularak getirtilmesi, gerektiğinde bu hususta taraf ve vekillerinin bilgisine başvurulması, Yerel Mahkeme Hakimi tarafından eksikliğin tam olarak yerine getirilmesi hususunda gerekli denetim de yapıldıktan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın Yerel Mahkemeye İADESİNE, 14.01.2014 tarihinde oybirliğiyle karar verildi.
