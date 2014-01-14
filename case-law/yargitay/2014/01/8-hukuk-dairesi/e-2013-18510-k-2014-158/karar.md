@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2013/18510 E. , 2014/158 K.
+
+"İçtihat Metni"MAHKEMESİ :Aile Mahkemesi
+
+... ile Ayhan Ögettiğ aralarındaki katkı payı alacağı davasının kabulüne dair... Mahkemesi'nden verilen 28.06.2011 gün ve 624/646 sayılı hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davalı vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 14.01.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davalı ... Ögettiğ bizzat ve vekili Avukat ... ve karşı taraftan davacı ... Ögettiğ (Sertkaya) ve vekili Avukat ... Hizer geldiler. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve taktirde bir isabetsizlik bulunmadığına, bu tür davalarda fedakarlığın denkleştirilmesi ve hakkaniyet kuralının da gözetilmesi gerektiğine göre, davalı vekilinin yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan hükmün ONANMASINA, Yargıtay duruşmasının yapıldığı tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümleri uyarınca 1.100,00 TL Avukatlık Ücreti'nin davalıdan alınarak Yargıtay duruşmasında avukat marifetiyle temsil olunan davacıya verilmesine, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve HUMK'nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve aşağıda dökümü yazılı 341,55 TL peşin harcın onama harcına mahsubu ile kalan 1.024,65 TL'nin temyiz eden davalıdan alınmasına, 14.01.2014 tarihinde oybirliğiyle karar verildi.
