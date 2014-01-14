@@ -1,0 +1,5 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/16476 E. , 2014/167 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, süresi içinde Yargıtayca duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle, duruşma için tebliğ edilen 14.01.2014 günü belirlenen saatte temyiz eden davalı ... vekili Av.... ve karşı taraftan davacı ... vekili Av.... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle yargılama aşamasında ileri sürülmeyen nedenlerin temyiz aşamasında ileri sürülmesi halinde dikkate alınmayacağının anlaşılmasına göre davalının yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasında kendisini vekille temsil ettiren davacı taraf yararına takdir olunan 1.100,00 TL avukatlık ücretinin davalıdan alınarak davacıya verilmesine, aşağıda yazılı temyiz harcının davalıya yükletilmesine, 14.01.2014 gününde oybirliğiyle karar verildi.
