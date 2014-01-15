@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/18299 E. , 2014/435 K.
+
+"İçtihat Metni" Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 2-b; 62, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 08.10 sıralarında, meskun mahal içi, 10 metre genişliğinde, tek yönlü, şerit çizgileri olmayan, sol tarafında 2 metre genişliğinde yaya kaldırımı bulunan, sola hafif virajlı, zemin asfalt kaplama ve kuru yolda, idaresindeki otomobili ile seyir halinde olan sanığın, olay yeri olan 3 yönlü T kavşağa hızlı girdiğinden direksiyon hakimiyetini kaybedip, gidiş yönüne göre yolun sağ tarafında bulunan sokaktan Karaağaç Caddesine katılmak amacıyla duraklayarak mevcut ... trafiğini bekleyen mağdur sürücü ...yönetimindeki otomobilin ön kısmına kendi aracının sağ ön ve yan kısmıyla çarpıp savrularak, akabinde yaya kaldırımı üzerinde hareket halinde bulunan katılan yayaya da aracının sol ön kısmı ile çarpması sonucu, katılan yayanın vücudunda 5. (ağır ) derece sağ tibia fibula şaft ve sağ 1. metatars cisim kırığı şeklinde kemik kırıkları oluşturacak şekilde yaralanmasına tam kusurlu şekilde neden olan sanık sürücünün kusurunun ve katılanın yaralanmasının ağırlığı dikkate alınarak temel cezanın tayininde alt sınırdan daha fazla uzaklaşılarak adalet ve nesafet kurallarına uygun bir cezaya hükmedilmesi gerektiğinin gözetilmemesi, temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, kusur durumuna ve lehe hükümlerin uygulanmadığına ilişkin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 15/1/2014 tarihinde oy birliğiyle karar verildi.
