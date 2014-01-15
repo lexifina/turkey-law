@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2012/2003 E. , 2014/241 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma, konut dokunulmazlığının ihlali ve tehdit suçlarından sanık ...'ın yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Erzurum 2. Asliye Ceza Mahkemesinden verilen 10.03.2010 gün ve 2007/588 Esas, 2010/172 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Kamu davasına katılmak istediklerini beyan etmelerine karşın katılma istekleri karara bağlanmamış olan ve CMK.nın 260/1. maddesine göre, kanun yollarına başvurma hakları bulunan şikâyetçiler ... ve ...'a yokluklarında verilen hükmün tebliğ edildiğine ilişkin bilgi ve belgeye rastlanmadığı anlaşıldığından, gerekçeli kararın kendilerine tebliğ edildiğini gösteren bilgi ve belgeler var ise dosyasına eklenmesi, yok ise gerekçeli karar şikâyetçiler ... ve ...'a tebliğ edilip tebellüğ belgeleri ve verildiği takdirde temyiz dilekçelerinin eklenmesi, hükmün temyizi halinde de bu konuda ek tebliğname düzenlendikten sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.01.2014 tarihinde oybirliğiyle karar verildi.
