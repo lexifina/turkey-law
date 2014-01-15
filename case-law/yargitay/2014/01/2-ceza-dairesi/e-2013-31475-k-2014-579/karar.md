@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2013/31475 E. , 2014/579 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu’nun 13.03.2012 gün ve 2011/4–415 esas, 2012/92 karar sayılı kararında da belirtildiği gibi, 5271 Sayılı CMK’nın 327.maddesinin birinci fıkrasında; “hakkında beraat veya ceza verilmesine yer olmadığına karar verilen kişi, sadece kendi kusurundan ileri gelen giderleri ödemeye mahkum edilir” şeklindeki düzenlemeye yer verilmiş olup, maddenin gerekçesinde ise “sanığın kendi kusuruyla sebep olduğu giderler” kavramı ile “hakkında kamu davası açılmış olan kişi kendi savsama veya kusuruyla bilirkişi veya tanıkların dinleneceği veya yüzleştirme yapılacak duruşmaya katılmaması ve bu işlemlerin yenilenmesinin gerekmesi, kendisini suçlama gibi nedenlerden kaynaklanan giderlerin anlaşılması gerektiği” açıklanmıştır.
+Somut olayda ise, katılan lehine hükmolunan vekalet ücretinin sanığın kusurundan kaynaklanan bir gider olarak kabul edilmesi olanağı bulunmadığı gibi, dosya kapsamına göre sanığın kusurundan kaynaklanan herhangi bir yargılama gideri de bulunmadığından, elektrik enerjisi hırsızlığı (karşılıksız yararlanma) suçundan açılan kamu davasında 5271 Sayılı CMK’nın 223/2-c. maddesi gereğince sanık hakkında beraat kararı verildiğinin anlaşılması karşısında, sanığın vekalet ücreti ile diğer yargılama giderlerinden sorumlu tutulamayacağı gözetilmeden, yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün 1412 Sayılı CMUK’nın 321.maddesi uyarınca BOZULMASINA, ancak bu aykırılığın aynı kanunun 322.maddesinin verdiği yetkiyle düzeltilmesi mümkün olduğundan; hüküm fıkrasından “1320 TL vekalet ücretinin sanıktan alınarak katılana verilmesine” ilişkin kısmın çıkartılmasına, yargılama giderlerinin hazine üzerinde bırakılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15.01.2014 tarihinde oybirliğiyle karar verildi.
