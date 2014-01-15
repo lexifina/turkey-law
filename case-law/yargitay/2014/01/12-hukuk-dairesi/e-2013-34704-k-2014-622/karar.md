@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2013/34704 E. , 2014/622 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 3. İcra Hukuk Mahkemesi
+TARİHİ : 19/07/2013
+NUMARASI : 2013/617-2013/613
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İstanbul 21.İcra Müdürlüğü'nün 2011/23232 esas sayılı dosyasının aslının temin edilerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 15.01.2014 gününde oybirliğiyle karar verildi.
