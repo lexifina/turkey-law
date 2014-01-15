@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2013/3088 E. , 2014/286 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma, kasten yaralama ve hakaret suçlarından sanık ...'ün, kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından sanıklar ... ile ...'in, kişiyi hürriyetinden yoksun kılma, kasten yaralama, tehdit ve mala zarar verme suçlarından sanık ...'nın ve kasten basit yaralama suçundan sanık ...'ın yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Karşıyaka 4. Asliye Ceza Mahkemesinden verilen 22.07.2011 gün ve 2010/498 Esas, 2011/280 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar ..., ..., ... ve ... müdafii ile sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında verilen hükmün 29.07.2011 havale tarihli dilekçe ile sanık ... tarafından temyiz edildiği halde, 05.03.2013 gün ve 14/2012/14264 sayılı tebliğnamede bu sanık hakkında verilen hüküm hakkında görüş bildirilmediğinden, bu noksanlığın tamamlanmasından sonra Dairemize iade edilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.01.2014 tarihinde oybirliğiyle karar verildi.
