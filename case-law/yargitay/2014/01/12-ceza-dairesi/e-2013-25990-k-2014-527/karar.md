@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/25990 E. , 2014/527 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 46,20 TL maddi, 100 TL manevi tazminatın davalıdan alınarak davacıya verilmesine.
+Temyiz edenler : Davacı vekili, davalı vekili
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Davacı vekili hükmü süresinde temyiz etmemekle birlikte, davalı hazine vekilinin temyiz dilekçesinin tebliğinden itibaren 7 gün içerisinde verdiği cevap dilekçesinde hükme ilişkin itirazlarını bildirerek, Hukuk Usulü Muhakemeleri Kanununun 366 maddesi delaletiyle 348. maddesi hükümlerine uygun olarak katılma yoluyla temyiz talebinde bulunduğu, davacı vekilinin kanuni süresinden sonra sunduğu temyiz istemini içeren dilekçenin, süre yönünden esasen davalı idare vekilinin temyiz istemine bağlı olarak doğan tamamlayıcı temyiz ve cevap dilekçesi mahiyetinde olduğu ve davalı hazine vekilinin temyiz istemine dayalı olarak varlık kazanmış olan davacı vekilinin temyiz isteminin, hükmolunan tazminat miktarı itibariyle kesinlik yönünden davalı hazine vekilinin temyiz isteğinin reddi nedeniyle davalı vekilinin temyiz istemine bağlı olarak olarak incelenmesi gerektiği anlaşılmakla yapılan incelemede;
+Davacı vekilinin yüzüne karşı 10.09.2012 tarihinde verilen hüküm, CMUK’un 310/1. maddesinde öngörülen yasal bir haftalık süre geçtikten sonra 27.09.2012 tarihinde temyiz ettiğinin anlaşılması karşısında; davacı vekilinin temyiz talebinin süre yönünden reddi ve hükümden önce 21/07/2004 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 2. maddesi ile değişik HUMK'un 427. maddesindeki temyiz sınırı ve hükmolunan tazminat miktarı karşısında, kararın kesin olması nedeniyle davalı Hazine vekilinin temyiz talebinin 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 317. maddesi gereğince REDDİNE, 15.01.2014 tarihinde oybirliğiyle karar verildi.
