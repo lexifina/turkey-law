@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2013/16795 E. , 2014/313 K.
+
+"İçtihat Metni"MAHKEMESİ : Alanya 1. İcra Hukuk Mahkemesi
+TARİHİ : 01/10/2013
+NUMARASI : 2013/379-2013/566
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından, davalı borçlular aleyhine kira alacağının tahsili amacıyla başlatılan tahliye istekli icra takibine davalı borçlulardan M.. Ç..'nın itiraz etmesi üzerine davacı alacaklı, icra mahkemesine başvurarak itirazın kaldırılması ve kiralananın tahliyesi isteminde bulunmuştur. Mahkemece itirazın kaldırılmasına ve davalının kiralanandan tahliyesine karar verilmesi üzerine karar davacı tarafından temyiz edilmiştir.
+HMK.nın 297/2. (HUMK.nun 388/5) maddesine göre hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerekir.
+Takibe dayanak yapılan 17.05.2012 başlangıç tarihli kira sözleşmesinin kiracısı davalı M.. Ç..'dır. Diğer davalı kira sözleşmesinin kefilidir. Ödenmeyen kira parasının tahsili için kiracı ve kefil hakkında başlatılan icra takibine davalı borçlu M.. Ç..'nın itiraz etmesi üzerine borçlular hakkında açılan itirazın kaldırılması ve tahliye istemli davanın yargılaması sonunda mahkemece iki davalı bulunmasına rağmen; itirazın kaldırılmasına, davalının kiralanandan tahliyesine karar verilmiştir. Yukarıda açıklandığı gibi taraflara yüklenen borç ve tanınan hakkın infazda güçlük çıkarmayacak biçimde belirtilmesi gerekir. Bu yön gözetilmeden iki davalı olduğu halde bir davalı varmış gibi yazılı şekilde karar verilmesi usul ve yasaya aykırı olduğundan kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 15.01.2014 tarihinde oybirliğiyle karar verildi.
