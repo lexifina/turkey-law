@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2013/18716 E. , 2014/308 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 17. Asliye Hukuk Mahkemesi
+TARİHİ : 10/10/2013
+NUMARASI : 2013/341-2013/387
+
+Davacı F.. İ.. vekili A.. K..İçtem tarafından, davalı G.. B.. aleyhine 16/11/2011 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonucunda; mahkemenin görevsizliğine dair verilen 10/10/2013 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazına gelince; dava, haksız şikâyet nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, yargı yolu bakımından görevsizliğe karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Mahkeme, Dairemizin 20/06/2013 gün 2012/13262 Esas, 2013/11961 Karar sayılı bozma ilamına uyarak, mahkemenin görevsizliğine, HMK’nın 331/2. maddesi gereğince harç, masraf ve ücreti vekâlet bakımından hüküm kurulmasına yer olmadığına karar vermiştir.
+01/10/2011 tarihinde yürürlüğe giren 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 331/2 maddesinde; “Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmesi hâlinde, yargılama giderlerine o mahkeme hükmeder. Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmemiş ise talep üzerine davanın açıldığı mahkeme dosya üzerinden bu durumu tespit ile davacıyı yargılama giderlerini ödemeye mahkûm eder.” biçiminde düzenleme yapılmıştır.
+Yukarıdaki yasal düzenleme 6100 sayılı HMK’da düzenlenmiş olup hiç kuşkusuz adli yargı yerinde görülecek davalarda ve adli mahkemeler arasındaki görevsizlik kararlarında uygulanmalıdır. Açıklanan maddede “davaya bir başka mahkemede devam edilmesi” hali düzenlenmiştir. Oysa yargı yolu bakımından görevsizlik kararlarında, davaya başka bir mahkemede devam edilmesi söz konusu olmayıp, kendine has usul kuralları bulunan farklı yargı yerinde yeniden açılan bir dava söz konusudur ve bu dava adli yargı yerindeki davanın devamı niteliğinde değildir.
+Buna göre, davacı davasını, yürürlükte bulunan yasal düzenlemelere göre görevsiz yargı yerinde açmış ise “yargı yolu bakımından görevsizliğe” dair verilecek kararla birlikte; harç, masraf ve vekalet ücreti yönünden de hüküm kurulması gerekir. Bu hususun gözetilmemiş olması bozmayı gerektirmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) nolu bentte gösterilen nedenlerle BOZULMASINA, davalının diğer temyiz itirazlarının (1) nolu bentte gösterilen nedenlerle reddine 15/01/2014 gününde oybirliğiyle karar verildi.
