@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/23477 E. , 2014/698 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/193074
+MAHKEMESİ : İstanbul Anadolu 6. (Üsküdar 2.) Ağır Ceza Mahkemesi
+TARİHİ : 10/05/2012
+NUMARASI : 2012/124 (E) ve 2012/189 (K)
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği (Değişen suç vasfına göre görevi ihmal)
+
+Beykoz Belediye Başkanlığında evlendirme memuru olarak görev yapan sanık T.. E.. tarafından onaylanan evlenme beyannamesi ve nüfus cüzdanı örneğinde katılan Tevfika'nın nüfus cüzdanında yer alan kayıt no, verildiği yer, veriliş tarihi ve nedenine ilişkin kısımların boş bırakılması, işlemler sırasında Kadıköy Nüfus Müdürlüğünden alınan ve Beykoz Nüfus Müdürlüğüne ibraz edilmek üzere düzenlenmiş olup başka amaçla kullanılamayacağı ibaresini taşıyan nüfus kayıt örneğinin kullanılmış olması, evlendirme memurluğuna ibraz edilen nüfus cüzdanı örneği ve evlenme beyannamesindeki fotoğrafların da katılana ait dosyada mevcut nüfus cüzdanı fotokopisindeki fotoğrafla aynı olması karşısında; evlendirme başvurusu sırasında katılana ait nüfus cüzdanının ibraz edilmediği ve sanık Tayfun'un sanık Atila ile evlenmek için müracaat eden kişinin katılan Tevfika olmadığını bilerek evlendirme işlemini gerçekleştirdiği anlaşılmakla; sanıkların eylemlerinin 765 sayılı TCK'nun 339/1 (5237 sayılı TCK'nun 204/2) maddesindeki suçu oluşturduğu gözetilmeden ve sanıklardan Tayfun hakkında 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun hükümleri uyarınca soruşturma izni alınması gerektiğine ilişkin Dairemizin 10.02.2012 tarih 2008/12655 Esas 2012/1343 Karar sayılı bozma ilamına uyulmasına rağmen bozmanın gereği yerine getirilmeden, genel hükümlere göre açılan davaya devamla yazılı şekilde hükümler kurulması,
+Yasaya aykırı, sanık A.. Ö.. müdafii ile katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 15.01.2014 gününde oybirliği ile karar verildi.
