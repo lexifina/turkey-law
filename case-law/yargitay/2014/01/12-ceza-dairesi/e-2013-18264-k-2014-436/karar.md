@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/18264 E. , 2014/436 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1,3-b; 62, 52/2. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa ait... Asansör Makine San. Tic. Ltd. Şti. adlı asansör montaj ve bakım işi yapan şirkette olaydan bir gün önce çalışmaya başlayan katılanın, olay günü saat 11:20 sıralarında, katılanın, bakım ve parça değişimini yapacakları asansörün parçalarını sökmek için yine sanığın yanında çalışan diğer iki tanık ile birlikte gittiği zemin + 7 kattan oluşan konut inşaatının en üst katındaki asansör makina dairesinde çalıştığı esnada, dengesini kaybederek üzeri iğreti şekilde zemine sabitlenmemiş tahtalarla kapatılmış ve aralarında yer yer boşluklar olan 250x60 cm ebadındaki asansör boşluğuna düşerek, hayati tehlike geçirecek ve dalağının alınması nedeniyle organlarından birinin işlevinin yitirilmesine neden olacak ölçüde yaralandığı olayda asli kusurlu olan taşeron işveren konumundaki sanık hakkında, sanığın kusurunun ve katılanın yaralanmasının ağırlığı dikkate alınarak temel cezanın tayininde alt sınırdan daha fazla uzaklaşılarak adalete ve nesafet kurallarına uygun bir cezaya hükmedilmesi gerektiğinin gözetilmemesi, temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, eksik incelemeyle karar verildiğine ve hükmün açıklanmasının geri bırakılması gerektiğine ilişkin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 15/1/2014 tarihinde oy birliğiyle karar verildi.
