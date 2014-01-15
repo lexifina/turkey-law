@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/34580 E. , 2014/613 K.
+
+"İçtihat Metni"MAHKEMESİ : Ödemiş İcra Hukuk Mahkemesi
+TARİHİ : 02/10/2013
+NUMARASI : 2013/28-2013/209
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .. tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK.nun 106-144.maddelerinde paraya çevirme ile ilgili hükümler yer almış olup, aynı Kanun'un 129/2.maddesine göre, 2.ihale gününde satış yapılması halinde, artırma bedelinin taşınmaz için tahmin edilmiş olan kıymetin en az %40'ını bulması ve bundan başka paraya çevirme ve paylaştırma masraflarını karşılaması zorunlu kılınmıştır. Bu durumda satış bedelinin, tüm icra masraflarını değil, paraya çevirme ve paylaştırma giderlerini geçmesi gerektiğinin hüküm altına alındığı görülmekte, satış talebinden ihale tarihine kadarki paraya çevirme ve paylaştırma giderlerinin hesaplamada dikkate alınması gerekmektedir. Satışı istenen taşınmazın kıymetinin takdiri hakkındaki İİK.nun 128.maddesi paraya çevirme başlığını taşıyan III.bölümde bulunmaktadır. Bu nedenle taşınmazın kıymetinin belirlenmesi için yapılan keşif ve bilirkişi masraflarının da tıpkı ilan giderleri gibi paraya çevirme masrafı olarak kabulü gerekir.
+Somut olayda, taşınmazın 2.ihale günü 23.000,00 TL'ye satıldığı, muhammen bedelinin 55.800,00 TL olduğu, muhammen bedelinin %40'ının 22.320,00 TL olduğu gazete ilan masrafının 534,03 TL kıymet takdir giderinin 400,00 TL olduğu, masrafların taşınmazın muhammen bedelinin %40'ına eklenmesi halinde 23.254,03 TL'yi bulduğu ve satış bedelinin bu bedeli karşılamadığı anlaşılmıştır. Kaldı ki paraya çevirme giderlerine satış yolluğu ve tebligat giderlerinin de ilavesi gerekir.
+O halde mahkemece, İİK.nun 129/2.maddesinin amir hükmü göz önüne alınarak ihalenin feshi şikayetinin kabulüne karar verilmesi gerekirken yazılı gerekçe ile hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15/01/2014 gününde oybirliğiyle karar verildi.
