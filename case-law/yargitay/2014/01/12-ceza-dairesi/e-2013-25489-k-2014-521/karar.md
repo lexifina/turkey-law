@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/25489 E. , 2014/521 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanuna göre tazminat talebi
+Hüküm : Davanın reddine
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacılar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dava 466 sayılı Kanun hükümlerine dayalı tazminat istemine ilişkin olup, Ceza Genel Kurulu'nun 23.03.2010 tarih, 2009/256 esas-2010/57 sayılı kararında 466 sayılı Kanununun 2. maddesindeki üç aylık sürenin başlangıcı için 21.04.1975 tarih ve 3-5 sayılı Yargıtay İçtihadı Birleştirme Kararına atıf yapılarak kesinleşen beraat kararından davacının haberdar olmasının arandığı, adı geçen kararda tazminat davasının ne zamana kadar açılması gerektiğine dair bir açıklama bulunmadığı, bu itibarla Borçlar Kanununun 60. maddesi gereğince değerlendirme yapılması gerektiği ve haksız fiilin veya zarar ziyanı doğuran olayın vukuundan itibaren her halde 10 yıl geçtikten sonra zaman aşımının gerçekleşeceği kabul edilmekle, kanun dışı yakalanan veya tutuklananlar bakımından ceza davasının kesinleşmesinden itibaren 10 yıl dolduktan sonra 466 sayılı Kanuna göre tazminat istenemeyeceği anlaşılmakla;
+İncelemeye konu olan tazminat davasına dayanak teşkil eden Diyarbakır 3 nolu Devlet Güvenlik Mahkemesinin 23.05.1996 tarih, 1996/61 esas, 1996/223 karar sayılı dosyasındaki kesinleşme şerhi ile dosya inceleme tutanağına göre davacılar hakkındaki beraat hükmünün 11.12.1996 tarihinde kesinleştiği, davanın 15.10.2012 tarihinde, 10 yıl dolduktan sonra açıldığının anlaşılması karşısında, süresinde açılmayan davanın reddine karar verilmesinde isabetsizlik olmadığı anlaşılmakla yapılan incelemede,
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davacılar vekilinin beraat kararında temyiz süresi ile merciinin belirtilmediği, tazminat hakkınının hatırlatılmadığına yönelik temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 15.01.2014 tarihinde oybirliğiyle karar verildi.
