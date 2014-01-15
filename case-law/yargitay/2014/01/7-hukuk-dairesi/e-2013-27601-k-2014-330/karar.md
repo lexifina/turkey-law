@@ -1,0 +1,23 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/27601 E. , 2014/330 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : İşe iade
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı işçi, iş sözleşmesinin haksız ve geçersiz nedenlerle işverence feshedildiğini ileri sürerek feshin geçersizliğine ve işe iadesine karar verilmesini, işe başlatılmama halinde ödenmesi gereken tazminat ile boşta geçen süre ücret ve diğer haklarının belirlenmesini istemiştir.
+Davalı işveren iş sözleşmesinin geçerli nedenle feshedildiğini belirterek davanın reddine karar verilmesini talep etmiştir.
+Mahkemece davacının iş sözleşmesinin "10/05/2013 tarihi itibariyle 4857 sayılı İş Kanunun 17. ve 18. maddeleri gereği iş akdiniz fesih edilmiştir Tarafınıza tebliğ olunur." yazısının davacıya tebliğ edilmesiyle sona erdirildiği, fesih sebebi konusunda ise bir açıklama yapılmadığı, İş sözleşmesinin 4857 sayılı İş Kanunu'nun 17. ve 18. maddelerine dayanarak geçerli sebeple feshinde aynı kanunun 19. maddesine göre fesih bildiriminin yazılı olarak yapılması ve fesih sebebinin açık ve kesin bir şekilde belirtilmesi feshin geçerlilik şartı olup davacının iş sözleşmesinin feshinde "sebep bildirme" şartının yerine getirilmediği bu haliyle feshin geçersiz olduğu gerekçesiyle davalı işveren tarafından yapılan feshin geçersizliğine ve davacının işe iadesine, davacının yasal süre içinde başvurusuna rağmen davalı işverence süresi içinde işe başlatılmaması halinde ödenmesi gereken tazminat miktarının davacının kıdemi, fesih nedeni dikkate alınarak takdiren davacının 5 aylık brüt ücreti tutarında belirlenmesine, ve çalıştırılmadığı süre için en çok 4 aylık ücret ve diğer haklarının belirlenmesine karar verilmiştir.
+Mahkemece feshin geçersizliğine,davacının işe iadesine karar verilmiş olması dosya içeriğine uygun olduğundan, davalının bu yöne ilişkin temyiz itirazları yerinde görülmemiştir.
+4857 sayılı İş Kanunu'nun 21. maddesinin birinci fıkrasında işe başlatmama tazminatının alt ve üst sınırları gösterilmiş olup; söz konusu tazminatın belirtilen sınırlar arasında işçinin kıdemi, fesih sebebi gibi olgular dikkate alınarak belirlenmesi gerekir. Üst sınırın aşılmasının tek istisnası 2821 sayılı Sendikalar Kanunu’nun 31. maddesindeki sendikal nedenle yapılan fesihlerdir. Anılan maddeye göre feshin sendikal nedene dayanması halinde işe başlatmama tazminatının işçinin en az bir yıllık ücreti tutarında belirlenmesi gerekir. Dairemizin uygulaması bu yöndedir. Dairemiz yıllık ücretli izinle ilgili 53. maddedeki kıdem sürelerini dikkate alarak 6 ay ile 5 yıl arasında kıdemi olan işçi için 4, 5 yıl ile 15 yıl arasında kıdemi olan işçi için 5, 15 yıldan fazla kıdemi olan işçi için 6 aylık ücreti tutarında işe başlatmama tazminatın belirlenmesini öngörmekte, fesih sebebine göre bu miktarlarda azami sınır 8 aya kadar da çıkmaktadır.
+Dosya içeriğine göre söz konusu tazminatın davacının 5 aylık ücreti tutarı olarak belirlenmesine karar verilmesi hatalıdır. Fesih nedenine ve davacının kıdemin beş yılın altında olmasına göre davacının 4 aylık ücreti tutarı olarak belirlenmesi dosya içeriğine uygun düşecektir.
+Belirtilen nedenlerle, davalının bu yöndeki temyiz itirazının kabulü ile 4857 sayılı Kanun'un 20. maddesinin 3. fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+HÜKÜM: Yukarıda belirtilen nedenlerle;
+1-Mahkemenin yukarıda tarih ve sayısı belirtilen kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-İşverence yapılan FESHİN GEÇERSİZLİĞİNE ve İŞE İADESİNE,
+3-Davacının yasal sürede işe başvurmasına rağmen, işverenin süresi içinde işe başlatmaması halinde ödenmesi gereken tazminat miktarının işçinin dört aylık ücreti olarak belirlenmesine,
+4-Davacının işe iade için işverene süresi içinde başvurması halinde hak kazanılacak olan ve kararın kesinleşmesine kadar doğmuş bulunan en çok dört aylık ücret ve diğer haklarının davacıya ödenmesi gerektiğinin belirlenmesine,
+5-Alınması gereken 25.20 TL harçtan peşin alınan 24.30 TL harcın tenzili ile bakiye 0,90 TL=1,00 TL harcın davalıdan tahsili ile Hazine'ye gelir kaydına,
+6-Davacı vekille temsil edildiğinden, karar tarihinde yürürlükte olan AAÜT'ne göre 1.500,00 TL avukatlık ücretinin davalıdan alınıp davacıya verilmesine,
+7-Davacı tarafından yapılan 84.35 TL yargılama giderinin davalıdan alınıp davacıya verilmesine, davalının yaptığı yargılama giderinin üzerinde bırakılmasına,
+8-Yatırılan gider ve delil avansından artan miktarın ilgililere iadesine,
+9-Peşin alınan temyiz harcının istek halinde davalıya iadesine, 15.01.2014 tarihinde oybirliğiyle KESİN olarak karar verildi.
