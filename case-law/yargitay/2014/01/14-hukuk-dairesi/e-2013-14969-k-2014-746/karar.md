@@ -1,0 +1,21 @@
+14. Hukuk Dairesi 2013/14969 E. , 2014/746 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Davacı vekili tarafından, davalı aleyhine 21.06.2011 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 04.07.2013 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece, davanın kabulü ile ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+4321, 4322, 4323 ve 112 sayılı parsellere ilişkin olarak;
+1-Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+Ancak, 492 Sayılı Harçlar Kanunu ve eki Tarifenin karar ve ilam harcına ilişkin hükmü uyarınca karar tarihi itibariyle gayrimenkulün satış bedeli üzerinden alınacak harcın binde 11,38 olması gerekirken hüküm sonucunda binde 9 olarak gösterilmesi doğru görülmemiş ise de bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nın 438/7. maddesi uyarınca hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına, bu parseller yönünden diğer temyiz itirazlarının reddine karar vermek gerekmiştir.
+Dava konusu 111 parsel sayılı taşınmaz yönünden ise;
+2- Paydaşlığın (ortaklığın) giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalardır. Bu davalarda davalı da davacı gibi aynı haklara sahiptir. Bu nedenle davacının satış suretiyle paylaşma istemesi davalıların aynen paylaşma istemesine engel teşkil etmez.
+Paydaşlığın giderilmesi davalarında mahkemece malın aynen bölünerek paylaştırılmasına karar verilebilmesi için taşınmazın yüzölçümü, niteliği, pay ve paydaş sayısı ve tarım arazilerinin niteliği ile imar mevzuatına göre aynen bölüşmenin mümkün olup olmadığının araştırılması gerekir. Taşınmazın önemli
+ölçüde bir değer kaybına uğraması söz konusu ise aynen bölünerek paylaştırılmasına karar verilemez. Keza paydaşlar rıza göstermedikleri takdirde taşınmazın bir bölümü paylı bırakılamaz.
+Aynen bölünerek paylaştırmanın (taksimin) mümkün olması durumunda bölünen parçaların değerlerinin birbirine denk düşmemesi halinde eksik değerdeki parçaya para (ivaz) eklenerek denkleştirme sağlanır. Davada paydaşlar arasında anlaşma olmadıkça hakim kendiliğinden bazı taşınmazların bir kısım paydaşlara, kalanın diğer paydaşlara verilmesi şeklinde aynen bölünerek paylaştırmaya karar veremez.
+Aynen bölünerek paylaştırma (taksim) halinde teknik bilirkişiye ifraz (taksim) projesi düzenlettirilerek bu projeye göre taşınmaz Belediye veya mücavir alan hudutları içerisinde ise Belediye Encümeninden karar alınmak suretiyle belediyeden, Belediye dışında ise İl İdare Kurulundan İmar Yasası ve Yönetmeliğine göre bölüşmenin (taksimin) mümkün olup olmadığı sorulur. İfraz projesinde kimlere nerelerin verileceği konusunda paydaşlar anlaşamazlar ise hakim huzurunda kura çekilerek belirlenir.
+Onay makamından olumsuz cevap gelmesi halinde paydaşlığın satış suretiyle giderilmesine karar verilmesi gerekir.
+Somut olaya gelince; 111 sayılı parsele ilişkin 30.05.2013 tarihli Fen Bilirkişisi .... tarafından düzenlenen raporda taşınmazın aynen taksiminin mümkün olduğu belirtildiğinden yukarıdaki esaslar çerçevesinde inceleme ve araştırma yapılarak bir karar verilmesi gerekirken aynen taksimin mümkün olmadığından bahisle satış suretiyle ortaklığın giderilmesine karar verilmesi doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekilinin 4321, 4322, 4323 ve 112 sayılı parsellere yönelik temyiz itirazlarının kabulü ile hüküm sonucunun üçüncü bendinde "%09(binde Dokuz)"
+olan ibarenin "binde 11,38" olarak değiştirilmesi suretiyle düzeltilmesine, hükmün bu yönden DÜZELTİLMİŞ ve değiştirilmiş bu şekli ile ONANMASINA, (2) numaralı bentte açıklanan nedenlerle 111 parsel sayılı taşınmaz yönünden temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 16.01.2014 gününde oybirliği ile karar verildi.
