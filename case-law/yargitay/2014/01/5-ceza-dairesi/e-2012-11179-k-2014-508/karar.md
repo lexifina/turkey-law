@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2012/11179 E. , 2014/508 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kullanma zimmeti
+HÜKÜM : Beraet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 324/1. maddesinde harçlar ve tarifesine göre ödenmesi gereken avukatlık ücretleri yargılama gideri olarak kabul edildiğinden, tebliğnamedeki O yer Cumhuriyet Savcısının vekalet ücreti yönünden temyiz hakkının bulunmadığına dair düşünceye iştirak edilmemiş, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Avukatlık Asgari Ücret Tarifesinin 13/5. maddesinde yer alan "Beraat eden ve kendisini vekil ile temsil ettiren sanıklar yararına Hazine aleyhine maktu avukatlık ücretine hükmedilir." biçimindeki düzenleme ve Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 16/10/1978-2/324-350 sayılı Kararında belirtildiği üzere; Avukatlık Asgari Ücret Tarifesi, vekalet ücretinin tayininde esas ilke olarak sanıkların adedi ya da sanığın birden çok suç işlemiş olmasını değil, usulünce açılan ve avukat tarafından takip edilen davaların adedini esas almış ve taraflara yükletilecek avukatlık parasının her dava için ayrı ayrı tayinini öngörmüş bulunduğundan, ayrı ayrı dava açılmadıkça vekalet ücretinin ayrı ayrı tayin ve takdirinin mümkün olmadığı nazara alınarak, kendilerini aynı vekille temsil ettiren ve beraetlerine karar verilen sanıklar yararına tek bir vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, O yer Cumhuriyet Savcısı ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün belirtilen nedenle 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki vekalet ücreti takdirine ilişkin bölüm çıkartılarak yerine "Sanıklar kendilerini vekil ile temsil ettirdiklerinden 2200 TL vekalet ücretinin Hazineden alınıp sanıklara verilmesine" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 16/01/2014 tarihinde oybirliğiyle karar verildi.
