@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2012/8763 E. , 2014/443 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+TCK'nın 158/1-d bendinde belirtilen, kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasî parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle dolandırıcılık suçunun işlenmesi, nitelikli hâl kabul edilmiştir. Söz konusu kurum yada kuruluşların konumunun suçun işlenmesinde kolaylık sağlayacağı düşüncesi, bu kurum ve kuruluşların bu suçta araç olarak kulanılmasının, ağırlaştırıcı neden olmasını gerektirmiştir.
+Bu nitelikli halin uygulanabilmesi için, bunların isminin kullanılması yeterli olmayıp maddi varlığının kullanılması gerekmektedir. Araç olarak kullanılma, bu kurum veya kuruluşlara ait yazı veya belgeleri amaç dışı olarak kullanmak şeklinde olabilir. Bu kurumlara ait kimlik belgesinin gösterilmesi, basılı evraklarının, kıyafetlerinin, taşıtlarının kullanılması mağdurda güven oluşumunu sağlayacaktır.
+Sanıkların, alacaklısı vefat eden ve hakkında düşme kararı verilen sanık ..., borçlusu katılanların yetkilisi olduğu ... Hazır Beton Limited Şirketi olan 1.500.000 Euro bedelli katılanlardan ...’un imzasını kopyalamak suretiyle bonoya yapıştırıp bu şekilde düzenledikleri sahte senedi icraya koymak sureti ile resmi evrakta sahtecilik ve dolandırıcılığa teşebbüs suçlarını işlediklerinin iddia edildiği somut olayda; suça konu bono alacaklısının yargılama aşamasında ölen sanık ... olduğu ve icraya da bu sanık tarafından konulduğu anlaşılmakla, sanıklar ... ve ...'ın müsnet suçu işlediklerine dair savunmalarının aksine, mahkumiyetlerine yeterli nitelikte kesin ve inandırıcı delil elde edilemediğinden beraatlerine dair kabulde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 16.01.2014 tarihinde oybirliğiyle karar verildi.
