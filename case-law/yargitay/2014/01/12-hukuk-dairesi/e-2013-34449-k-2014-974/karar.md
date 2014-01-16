@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2013/34449 E. , 2014/974 K.
+
+"İçtihat Metni"MAHKEMESİ : Bakırköy 3. İcra Hukuk Mahkemesi
+TARİHİ : 18/11/2013
+NUMARASI : 2013/899-2013/1310
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .. Sarıbaş tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK'nun 16. maddesi gereğince, kanunun hallini mahkemeye bıraktığı hususlar müstesna olmak üzere icra ve iflas dairelerinin yaptığı muameleler hakkında kanuna muhalif olmasından veya hadiseye uygun bulunmamasından dolayı icra mahkemesine şikayet olunabilir. Şikayet bu muamelelerin öğrenildiği tarihten yedi gün içinde yapılır. Bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikayet olunabilir.
+Somut olayda alacaklının bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile başlattığı takipte borçlunun, icra müdürlüğüne yapmış olduğu başvurusunda, menfi tespit davasında verilen, icra veznesindeki paranın alacaklıya ödenmemesi yönündeki tedbir kararı üzerine, icra dosyasına sunmuş olduğu teminat mektuplarına istinaden, dosya kapak hesabı sonrası hesaplanan bakiye borç için gönderilen haciz müzekkerelerinin iptalini ve takibin durdurulmasını talep ettiği, talebin icra dairesince reddedilmesi üzerine, anılan işlemin iptali için icra mahkemesine şikayette bulunduğu, mahkemece, tedbir kararı ve bunun uygulanma şekli ile ilgili itiraz ve şikayetlerin tedbir kararını veren mahkemece değerlendirilmesi gerektiği gerekçesiyle görevsizlik kararı verildiği görülmektedir.
+Borçlunun icra mahkemesine başvurusu İİK'nun 16. maddesi kapsamında icra dairesi işlemini şikayet niteliğinde olup, mahkemece işin esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken yazılı gerekçe ile görevsizlik kararı verilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16/01/2014 gününde oybirliğiyle karar verildi.
