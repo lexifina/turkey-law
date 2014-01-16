@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/18023 E. , 2014/641 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/2-b, 22/3, 52/2-4, 53/6. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın yönetimindeki kamyonet ile gündüz vakti, meskun mahal dışında, olay mahalli ışıklı kavşağa geldiğinde, yola gereken dikkati vermeyerek seyir yönüne kırmızı ışık yanmasına rağmen kavşağa giriş yaparak, aynı kavşağa solundan giriş yapan sürücü ...'ın idaresindeki otomobil ile tam kusurlu olarak çarpışması neticesinde katılanın L-2 vertebrada %30-40 kompresyon kırığının hayat fonksiyonlarını 4. derecede etkileyecek şekilde yaralanmasına neden olduğu olayda, sanık hakkında temel ceza belirlenirken hükmün gerekçesinde gösterilen “olayın oluş şekli, sanığın kusurunun ağırlığı” teşdit sebebi olarak yeterli görüldüğünden ve temel cezanın olayın oluş şekli, sanığın kusurunun yoğunluğu ve meydana gelen neticenin ağırlığı ile orantılı, adalet ve hakkaniyete uygun şekilde alt sınırdan uzaklaşılarak belirlenmesinde bir isabetsizlik bulunmadığından, tebliğnamedeki bozma öneren görüşe iştirak edilmemiş, TCK'nın 61. maddesi uyarınca, bilinçli taksir nedeniyle TCK'nın 22/3. maddesine göre yapılacak artırımın, aynı Kanunun 89/2. maddesindeki artırım nedenlerinden önce uygulanması gerekirken belirtilen hususa uyulmamış olması, sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafilerinin kusur durumuna ve eksik incelemeye ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 16.01.2014 tarihinde oybirliğiyle karar verildi.
