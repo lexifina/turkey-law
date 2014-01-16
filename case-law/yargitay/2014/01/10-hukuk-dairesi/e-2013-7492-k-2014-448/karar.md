@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2013/7492 E. , 2014/448 K.
+
+"İçtihat Metni"Mahkemesi :İstanbul 16. İş Mahkemesi
+Tarihi :19.02.2013
+No :2012/1-2013/47
+
+Dava, ödeme emirlerinin iptali istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanaklarından olan 506 sayılı Kanunun “Primlerin ödenmesi” başlığını taşıyan 80. maddesinde, 08.12.1993 tarihinde yürürlüğe giren 3917 sayılı Kanunun 1. maddesiyle değişiklik yapılarak Kurumun, süresi içinde ödenmeyen prim ve diğer alacaklarının tahsilinde, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerinin uygulanacağı öngörülmüş, 4958 sayılı Sosyal Sigortalar Kanununun 30.09.2003 günü yürürlüğe giren 38. maddesiyle anılan madde yeniden değiştirilerek tahsilde, 6183 sayılı Kanunun 51. maddesi hariç, diğer maddelerinin uygulanacağı belirtilmiş, sonrasında bu maddede 06.07.2004 tarihinde yürürlüğe giren 5198 sayılı Kanunun 11. maddesi ile bir kez daha değişikliğe gidilerek tahsilde, 6183 sayılı Kanunun 51 ve 102. maddeleri hariç, diğer maddelerinin uygulanacağı açıklanmış, böylelikle 3917 sayılı Kanunla yapılan değişiklikten önceki duruma dönülmüştür.
+Şu durumda söz konusu mevzuat kapsamında, zamanaşımı süresi bakımından, 08.12.1993 günü öncesine ve 06.07.2004 sonrasına ilişkin prim ve diğer alacaklar yönünden Kurumun alacak hakkı, Borçlar Kanununun 125. maddesinde öngörülen (10) yıllık zamanaşımı süresine tabi olup, zamanaşımının başlangıç tarihi, anılan Kanunun 128. maddesi gereğince alacağın muaccel olduğu tarihtir ve zamanaşımının kesilmesi ile durmasına ilişkin 132. ve ardından gelen maddelerindeki düzenlemeler de uygulama alanı bulmaktadır. 08.12.1993 – 05.07.2004 dönemine ait prim ve diğer alacaklar yönünden ise, 6183 sayılı Kanunun “Tahsil zamanaşımı” başlığını taşıyan 102. ve ardından gelen maddeleri uygulanmakta, anılan madde hükmüne göre (5) yıl olan zamanaşımı süresinin başlangıcı da, alacağın vadesinin rastladığı takvim yılını izleyen yıl başı olarak kabul edilmektedir.
+Somut olayda; B.. Gıda Ürünleri San. ve Tic. A.Ş.'nin Kuruma olan 2004/9.ay ile 2007/3. ayları arasını kapsayan prim, işsizlik sigortası primi ve damga vergisinden kaynaklanan borçları nedeniyle davacıya gönderilen sekiz adet ödeme emrinin iptali istemiyle dava açılmış olup mahkemece söz konusu ödeme emirlerinin zamanaşımına uğradığından bahisle davanın kabulüne karar verilmiştir.
+Yukarıda belirtilen maddi ve yasal olgular doğrultusunda dava konusu ödeme emirlerinin (10) yıllık zamanaşımı süresine tabi olduğu göz önüne alınarak karar verilmesi gerekirken, yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı Kurum avukatının temyiz istemi kabul olunmalı ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 16.01.2014 gününde karar verildi.
