@@ -1,0 +1,17 @@
+5. Ceza Dairesi 2012/12958 E. , 2014/484 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2012/224545
+MAHKEMESİ : Konya 3. Ağır Ceza Mahkemesi
+TARİHİ : 15/12/2010
+NUMARASI : 2010/194 Esas, 2010/414 Karar
+SUÇ : Zimmet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+CMK'nın 260/1. maddesine göre katılan sıfatını alabilecek surette suçtan zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükmün 01/08/2012 havale tarihli dilekçe ile vekili tarafından temyiz edilmesi karşısında, 3628 sayılı Yasanın 18. maddesinin verdiği yetkiye dayanılarak CMK'nın 237/2. maddesi uyarınca Hazinenin katılma talebinin KABULÜNE, katılan D.. B.. vekilinin yüzüne karşı 15/12/2010 tarihinde tefhim edilen hükmü yasal bir haftalık süreden sonra 24/12/2010 tarihinde temyiz ettiği anlaşılmakla temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 317. maddesi uyarınca REDDİNE, incelemenin sanık müdafii ve katılan Hazine vekilinin temyiz itirazları ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+28/01/2010 tarihli tespit raporunda belirtilen sanığın yaptığı tahsilatlara ilişkin gerçeğe uygun makbuz düzenledikten sonra sistemde tahsilat rakamlarını daha düşük miktarlarla değiştirme ve bu rakamlara göre irsaliye icmal bordrosu düzenleme şeklindeki eylemleri nedeniyle TCK'nın 212. maddesi hükmü de dikkate alınarak sahtecilik suçundan mahallinde işlem yapılması mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı TCK'nın 61. maddesi uyarınca temel ceza belirlenirken söz konusu maddenin 1. fıkrasında yedi bent halinde sayılan hususlarla aynı Kanunun 3. maddesinin 1. fıkrasındaki "suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur" şeklindeki yasal düzenlemeler ile dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, olayın oluş şekli ve süresi, meydana gelen zararın ağırlığı, sanığın suçu sürdürmedeki ısrarlı tutumu göz önüne alınarak temel ceza ve zincirleme suç nedeniyle yapılacak artırımın hak ve nesafete uygun bir şekilde belirlenmesi gerekirken, 5237 sayılı TCK'nın 3/1. maddesindeki orantılılık ilkesine aykırı olacak şekilde takdirde hataya düşülerek temel cezanın alt sınırdan belirlenmesi ve aynı Yasanın 43. maddesi gereğince asgari oranda artırım yapılması suretiyle hüküm kurulması,
+Sanığın zimmet suçunu 5237 sayılı TCK'nın 53/1-a maddesindeki yetkiyi kötüye kullanmak suretiyle işlemesine rağmen hakkında 53/5. maddesi gereğince cezanın infazından sonra işlemek üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 16/12/2008 gün ve 2008/146-235 sayılı Kararına göre mağdurun belli olması ve maddi menfaatin suçun mağduruna iade edilebileceği durumlarda zimmetin maddi konusunu oluşturan değerlerin müsaderesine karar verilemeyeceği gözetilmeden 58.469,86 TL'nin TCK'nın 55/1. maddesi gereğince müsaderesine hükmedilmesi,
+Kanuna aykırı, sanık müdafii ile katılan Hazine vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 16/01/2014 tarihinde oybirliğiyle karar verildi.
