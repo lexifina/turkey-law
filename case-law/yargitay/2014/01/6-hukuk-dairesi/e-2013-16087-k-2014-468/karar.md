@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/16087 E. , 2014/468 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş, mahkeme kararının kesin nitelikli olduğu gerekçesi ile mahkemece 30.10.2013 tarih ve 2013/828-916 sayılı kararla temyiz dilekçesi reddedilmiş, red kararı yasal süre içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Mahkemece davacının temyiz istemi İİK.nun 363/1. maddesi gereğince kararın miktar yönünden kesin olduğundan söz edilerek reddedilmiş ise de uyuşmazlık kiralananın tahliyesi istemine ilişkin olup mahkemece temerrüt gerçekleştiğinden kiralananın tahliyesine karar verilmiştir. İcra ve İflas Kanunu'nun 363/1.maddesi gereğince, alacak, hak veya malın değer veya miktarının kesinlik sınırını geçmesi şartıyla temyiz yoluna başvurulabileceği hükme bağlanmış olup, işbu davada kiralananın tahliyesine karar verilmiş olduğundan kararın temyizi kabildir.
+Bu nedenle yerel mahkemenin 30.10.2013 tarih ve 2013/828-916 sayılı ek kararının bozularak kaldırılmasına oybirliği ile karar verilip, dosyadaki bütün kağıtlar okundu, gereği görüşülüp, düşünüldü.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun kararın ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 16.01.2014 tarihinde oybirliğiyle karar verildi.
