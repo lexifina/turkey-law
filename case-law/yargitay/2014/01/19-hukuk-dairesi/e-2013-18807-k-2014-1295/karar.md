@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2013/18807 E. , 2014/1295 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı tarafından aleyhine ... 3. İcra Müdürlüğü'nün 2011/11323 E. sayılı dosyası ile icra takibi yapıldığını, takibe dayanak bono altındaki keşideci imzasının müvekkiline ait olmadığını belirterek müvekkilinin borçlu olmadığının tespiti ile müvekkili lehine %40 oranında kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı, senedi aval veren olarak imzalayan ....ve ...'in kendisinden .... marka bir araç satın aldıklarını ve karşılığında kendisine senet vereceklerini söylediklerini, ....'in askerde olan oğlunun şeker fabrikasından alacağı olduğunu ve bu sebeple davacıya imzalatıp getirdiklerini ifade ettiği dava konusu senedi kendisine verdiğini, dava konusu bono altındaki keşideci imzasının davacıya ait olup olmadığını bilmediğini beyan etmiştir.
+Mahkemece yapılan yargılama sonucunda toplanan delillere göre dava konusu bono altındaki keşideci imzasının davacıya ait olmadığı gerekçesiyle davanın kabulü ile davacının ... 3. İcra Müdürlüğü'nün 2011/11323 E. sayılı dosyasındaki alacağa dayanak 10/10/2011 tanzim 20/11/2011 ödeme tarihli 26.000,00 TL bedelli senetten dolayı davalıya borçlu olmadığının tespitine, alacağın %20'si oranında hesap edilen 5.200,00 TL tazminatın davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 16.01.2014 gününde oybirliğiyle karar verildi.
