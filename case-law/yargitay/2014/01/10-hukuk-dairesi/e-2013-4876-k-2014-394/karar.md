@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/4876 E. , 2014/394 K.
+
+"İçtihat Metni" SGK Başkanlığı adına Av. ... ile... Tic. Ltd. Şti arasındaki dava hakkında... 8. İş Mahkemesinden verilen 07.02.2013 günlü ve 2008/656 E. 2013/69 K. sayılı hükmün, davacı SGK Başkanlığı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Gıyabi kararın davalı şirkete tebliğ edilmediği anlaşılmakla; gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, davalı...Ltd. Şti' nin tescil adresi olan " A. ...Cad. Prof ... Sok. No: 16/2 ..." adresine usulüne uygun tebliğin sağlanması ile takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip, dosya geldikten sonra incelenmesine, 16.01.2014 gününde oybirliğiyle karar verildi.
