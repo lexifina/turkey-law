@@ -1,0 +1,17 @@
+9. Ceza Dairesi 2013/13425 E. , 2014/354 K.
+
+"İçtihat Metni"Tebliğname No : 9 - 2012/211257
+Mahkemesi : Diyarbakır 5. Ağır Ceza Mahkemesi
+Tarihi : 31.05.2012
+Numarası : 2011/105 - 2012/133
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, silahlı terör örgütünün propagandasını yapma, 2911 sayılı Kanuna muhalefet, görevi yaptırmamak için direnme
+
+Dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında "14.04.2010" olan suç tarihinin "14.04.2009" olarak yazılması mahallinde düzeltilebilir yazım hatası kabul edilmiştir.
+1- 2911 sayılı Kanuna muhalefet ve "14.04.2010" ile "19.12.2010" tarihli silahlı terör örgütünün propagandasını yapma suçlarından kurulan hükümlere yönelik temyiz incelemesinde;
+Sanığa yüklenen suçların tarihi, işlenme yöntemi ve temel şekli itibariyle gerektirdiği cezanın süresine göre; hükümden sonra 05.07.2012 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6352 sayılı Kanunun geçici 1. maddesi kapsamında kaldığı ve anılan maddenin birinci fıkrasının "b" bendinde yer alan "kovuşturma evresinde, kovuşturmanın ertelenmesine karar verilir" şeklindeki düzenleme karşısında; sanığın hukuki durumunun yeniden takdir ve tayininin gerekmesi,
+2- Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, görevi yaptırmamak için direnme ve 06.12.2010 tarihli silahlı terör örgütünün propagandasını yapma suçlarından kurulan hükümlere ilişkin temyize gelince;
+Sanığın örgüt adına işlediği görevi yaptırmamak için direnme ve 2911 sayılı Kanunun 32/1 ve 33/1. maddelerine aykırılık suçlarının hükümden sonra 30.04.2013 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6459 sayılı Kanunun 8. maddesi ile 3713 sayılı Kanunun 7. maddesine eklenen 4. fıkra kapsamında sayılan suçlardan olmadığı ve bu suçlar nedeniyle örgüt adına suç işlemeden ayrıca ceza verilebileceği, kimliğin gizlenmesi amacıyla yüzün kapatılması şeklinde işlenen silahlı terör örgütünün propagandasını yapma suçu için gereken saik de nazara alındığında 3713 sayılı Kanunun 7. maddesinin 2. fıkrasına 6459 sayılı Kanunla yapılan değişiklikle örgüt propagandası ile oluşacak tehlikeyi somutlaştırmak amacıyla getirilen unsurun, aynı fıkrasının (a) bendinde düzenlenen suç için öngörülmediği ve 6352 sayılı Kanunun geçici 1. maddesi kapsamında düşünce ve kanaat açıklama yöntemi olarak kabul edilemeyecek olan 3713 sayılı Kanunun 7/2-a maddesine uygun "terör örgütünün propagandasına dönüştürülen gösteri yürüyüşünde, kimliğin gizlenmesi amacıyla yüzün kapatılması" ve gösteri yürüyüşü sırasında işlenen TCK'nın 265/1. maddesine uygun "kamu görevlisine karşı görevi yaptırmamak için direnme" eylemlerinden açılan davalara ilişkin dosyanın 6352 sayılı Kanunun geçici 2/1. maddesi uyarınca hükmü veren mahkemeye gönderilmeyip incelenmesi gerektiği anlaşılmakla,
+Sanık müdafiinin diğer temyiz itirazlarının reddine, ancak;
+Örgüt adına suç işlemekten kurulan hüküm yönünden, hükümden sonra yürürlüğe giren 6352 sayılı Kanunun 85. maddesiyle TCK’nın 220/6. maddesinde yapılan değişiklik ve silahlı terör örgütünün propagandasını yapma ve direnme suçlarından kurulan hüküm yönünden ise; anılan Kanunun 105/2-b maddesiyle 3713 sayılı Kanunun 13. maddesinin yürürlükten kaldırılmış olması nedeniyle, sanığın hukuki durumunun yeniden takdir ve tayininde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı BOZULMASINA, 16.01.2014 tarihinde oybirliğiyle karar verildi.
