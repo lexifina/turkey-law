@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/5624 E. , 2014/403 K.
+
+"İçtihat Metni" ... adına Av. ... ile 1- ... adına Av. ... 2- ... Taş. Koop. adına Av. ... 3- ... aralarındaki dava hakkında ...Asliye Hukuk (İş) Mahkemesinden verilen 27.12.2012 günlü ve 2010/110 E. 2012/159 K. sayılı hükmün, davacı Kurum vekili, ... vekili ve ...Taş. Koop. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, gıyabi Hükmün, davalı ...'in adres kayıt sisteminde yazılı adresine, 21. maddenin ikinci fıkrasına göre tebliğ yapılarak takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 16.01.2014 gününde oybirliğiyle karar verildi.
