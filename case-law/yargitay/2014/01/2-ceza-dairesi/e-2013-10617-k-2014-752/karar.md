@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2013/10617 E. , 2014/752 K.
+
+"İçtihat Metni"Tebliğname No: 2 - 2012/121025
+MAHKEMESİ : Antalya 16. Asliye Ceza Mahkemesi
+TARİHİ : 12/01/2012
+NUMARASI : 2011/832 (E) ve 2012/7 (K)
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+I-Sanık hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK’nın 231. Maddesinde sayılan nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın sabıka kaydındaki ilam hükmün açıklanmasının geri bırakılmasına ilişkin olup, sanık hakkında hükmün açıklanmasının geri bırakılmasına engel oluşturmadığı, dolayısıyla 5271 sayılı CMK’nın 231. maddesinin 6. fıkrasının (a) bendinde gösterilen ve hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan nesnel (objektif) koşulunun bulunduğu, aynı maddenin (c). bendinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesinde esas alınacak zararın, kanaat verici basit bir araştırmayla belirlenecek maddi zarar olduğu, manevi zararın bu kapsama dahil edilmemesi gerektiği, dosya içerisindeki bilgi ve belgelerin incelenmesinde sanığa yüklenen hırsızlık suçundan, suça konu eşyanın mağdura teslim edildiği gözetilerek sanık hakkında, 5271 sayılı CMK’nın, 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, “kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” öznel (sübjektif) koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken “incelenen adli sicil kaydına göre şartları oluşmadığından... ”
+şeklindeki yasal ve yeterli olmayan gerekçeye dayanılarak sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+II-Ertelemeye engel sabıkası bulunmadığı anlaşılan sanık hakkında hükmolunan hapis cezalarının ertelenmesine yer olmadığına karar verilirken, 5237 Sayılı TCK.nun 51/1-b maddesinde belirtilen; "suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda mahkemede bir kanaat oluşup oluşmaması" hususunun değerlendirilmesi gerektiği gözetilmeden, "incelenen adli sicil kaydına göre şartları oluşmadığından..." biçimindeki yasal ve yeterli olmayan gerekçe ile ertelemeye yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın ve o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 16/01/2014 tarihinde oybirliğiyle karar verildi.
