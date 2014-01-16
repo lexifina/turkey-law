@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2013/15787 E. , 2014/438 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava,... sigortasına giriş olan 18 yaşın ikmal edildiği 23.02.1977 tarihinin Türkiye’de sigorta başlangıcı olarak belirlenmesi, 3201 sayılı Yasa kapsamındaki borçlanmanın 5510 sayılı Yasanın 4/1-a madde kapsamında geçerliliği ile 01.09.2012 tarihinden itibaren yaşlılık aylığına hak kazanıldığının tespiti istemlerine ilişkindir.
+Mahkeme,... sigortasına giriş olan 18 yaşın ikmal edildiği 23.02.1977 tarihinin Türkiye’de sigorta başlangıcı olarak tespitine karar verirken, sair davacı istemlerin ise, reddine karar vermiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle; ... sigortalılık kayıt ve tescili bulunmayan, 18.06.2012 günlü borçlanma başvurusu ve 30.07.2012 günlü ödemeyle, Almanya’da geçen 14.03.1977-14.03.1987 tarihleri arası 3.601 günlük yurtdışı süresini 5510 sayılı Yasanın 4/1-b maddesinde öngörülen sigortalılık niteliğinde borçlanan davacının, Türkiye Cumhuriyeti ile ... Cumhuriyeti arasında imzalanan Sosyal Güvenlik Sözleşmesinin konuya ilişkin 29’uncu maddesinin 4’üncü fıkrası hükmü uyarınca,... sigortasına giriş olan 18 yaşın ikmal edildiği 23.02.1977 tarihinin, Türkiye’de 5510 sayılı Yasanın 4/1-b maddesinde öngörülen sigortalılığa giriş niteliğinde olmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usûl ve kanuna uygun olan hükmün ONANMASINA, 16.01.2014 gününde oybirliğiyle karar verildi.
