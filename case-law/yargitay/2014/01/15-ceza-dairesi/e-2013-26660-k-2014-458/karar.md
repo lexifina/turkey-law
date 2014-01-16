@@ -1,0 +1,16 @@
+15. Ceza Dairesi 2013/26660 E. , 2014/458 K.
+
+"İçtihat Metni"Tebliğname No : 15 - 2012/136893
+MAHKEMESİ : Zonguldak 1. Ağır Ceza Mahkemesi
+TARİHİ : 09/03/2012
+NUMARASI : 2012/37 (E) ve 2012/150 (K)
+SUÇ : Dolandırıcılık
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+TCK'nın 158/1-e bendinde belirtilen, kamu kurum ve kuruluşlarının zararına olarak dolandırıcılık suçunun işlenmesi, nitelikli hal kabul edilmiştir. Hangi kurum ve kuruluşların, kamusal nitelik taşıdığı, o kurumun kadro bakımından bağlı olduğu durumu düzenleyen mevzuata göre belirlenir.Bu nitelikli halin oluşması için, eylemin kamu kurum ve kuruluşlarının mal varlığına zarar vermek amacıyla işlenmesi gerekir.
+Zarar vermek, kamu kurum ve kuruluşlarından hakkı olmayan bir parayı almak ya da bir borcu geri vermemek şeklinde olabilir. Bu suçun zarar göreni kamu kurum ve kuruluşunun tüzel kişiliğidir. Kamu kurum ve kuruluşlarının zarar görmesi söz konusu değilse bu suç oluşmayacaktır.
+Dolandırıcılık suçunun kamu yararına çalışan hayır kurumlarının zararına işlenmesi madde kapsamında değildir.
+Sanıklar resmi nikahlı evli iken, sanık Ş.. K..'un vefat eden babasından yetim maaşını alabilmek için 13.06.2005 tarihinde muvazaalı olarak boşandıkları, ancak aynı evde birlikte yaşamaya devam ettikleri, SGK' dan maaş almak suretiyle haksız menfaat temin ederek kamu Kurumunu dolandırdıkları iddia edildiği somut olayda;
+Yargıtay Ceza Genel Kurulu’nun 19.11.2002 gün ve 272-402 sayılı kararı ile uyum gösteren diğer Genel Kurul ve Daire kararlarında açıklandığı üzere, Ceza Yargılama Kanun'nda mahkemeye gelmemiş sanık hakkında duruşma yapılamayacağına ilişkin temel kuralın istisnalarından biri olarak öngörülen 1412 sayılı CMUK'nın 223/son maddesi ile buna paralel hüküm içeren ve 01.06.2005 tarihinde yürürlüğe giren 5271 sayılı CMK'nın 193/2. maddesinin beraat kararı yönünden dosya kapsamına göre ilk bakışta eylemin suç oluşturmayacağının anlaşılması hali ile sınırlı olarak uygulama yerinin mevcut olduğu, sorgu yapılmadan mevcut kanıtlar tartışılarak delil takdiri suretiyle beraat kararı verilmesinin mümkün bulunmadığı gözetilmeden, sorgusu yapılmayan sanıklar hakkında delil takdirine girilmek suretiyle yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 16.01.2014 tarihinde oybirliğiyle karar verildi.
