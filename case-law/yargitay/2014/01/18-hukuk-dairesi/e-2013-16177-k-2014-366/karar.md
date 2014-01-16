@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/16177 E. , 2014/366 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davada .... 3. Asliye Hukuk Mahkemesince verilen ve Yargıtay’ca incelenmeksizin kesinleşmiş bulunan 18.12.2012 günlü ve 2012/303-608 sayılı kararın yürürlükteki hukuka aykırı olduğu savıyla Yargıtay Cumhuriyet Başsavcılığının 23.09.2013 gün ve 2013/279671 sayılı yazısıyla kanun yararına temyiz edilerek bozulması istenilmiş olmakla, dosyadaki tüm kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Davacı vekili dava dilekçesinde, ... ve ....'dan olma 14.03.1947 doğumlu ... ile 01.03.1960 doğumlu olmak üzere iki tane ...'ın bulunduğu, 1947 doğumlu ...'nin 01.01.1970 tarihindeki ölümünün davacı 1960 doğumlu ...'nin nüfus kaydına işlendiğini bildirerek, 1960 doğumlu ...'nin nüfus kaydındaki ölüm kaydının iptali ile 1947 doğumlu ...'nin nüfus kaydına işlenmesini dolayısı ile sağ ...'nin ölü, ölü ...'nin de sağ olarak nüfus kaydının düzeltilmesini istemiştir. Mahkemece davanın kabulüne karar verilmiş, Nüfus Müdürlüğünce mahkeme kararı ilgililerin nüfus kayıtlarına işlenmiştir.
+..... Cumhuriyet Başsavcılığının 04/04/2013 tarihli Cumhuriyet Savcısı ...... imzalı mütalaa ile; "... Dayanak mahkeme kararı ile ölü kaydının diriye, diri kaydının da ölüye çevrilmesi nedeniyle şahıs mağduriyetinin doğduğu" gerekçesiyle gerçeğe aykırı olan kararın düzeltilmesi için kanun yararına temyiz yoluna başvurulduğu anlaşılmıştır.
+Nüfus kaydında sağ gözüken kişinin ölü olduğunun tespiti için açılan davada, öldüğü iddia olunan kişinin tüm mirasçılarının davacı veya davalı olarak yer alması gerekir.
+İncelenen dosyada, ölü ...'ın mirasçılarının davaya dahil edilmediği görülmektedir.
+Hâkimin nüfus kayıtlarında düzeltme yaparken, kayıtlar arasında çelişki meydana getirmemeye ve hayatın doğal akışına ters düşecek durumlara yol açmamaya özen göstermesi gerekir.
+Mahkemece re'sen gözetilmesi gereken taraf teşkili sağlanmadan davanın esasına girilerek hüküm kurulması, ayrıca mahkeme kararı ile ölü kaydının diriye, diri kaydının da ölüye çevrilmesi nedeniyle şahıs mağduriyetinin doğması, nüfus kayıtlarında çelişki yaratacak şekilde hüküm kurulması usul ve yasaya aykırı bulunmuştur.
+Bu itibarla yukarıda açıklanan nedenlerle Yargıtay Cumhuriyet Başsavcılığının temyiz itirazlarının kabulü ile hükmün HUMK.'nun 427. maddesi gereğince sonuca etkili olmamak kaydıyla kanun yararına BOZULMASINA ve gereği yapılmak üzere kararın bir örneği ile dosyanın Yargıtay Cumhuriyet Başsavcılığına gönderilmesine, 16.01.2014 gününde oybirliğiyle karar verildi.
