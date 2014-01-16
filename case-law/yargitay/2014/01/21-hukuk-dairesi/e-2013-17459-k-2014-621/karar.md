@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2013/17459 E. , 2014/621 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+
+Dairemizin 17/04/2013 tarihli geri çevirme kararı ile, "gıyabi hükmün davalı... -... Makina Tic. Ve San. Müessesesi'ne yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra ve ayrıca davacının Sosyal Güvenlik Kurumundaki tüm çalışmalarını gösterir özlük dosyaları ikmal edilerek gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE," karar verilmiştir. Mahkemece, davacının Sosyal Güvenlik Kurumundaki çalışmalarını gösterir özlük dosyasının eklendiği, ancak gıyabi hükmün davalı...-... Makina Tic. Ve San. Müessesesi'ne yöntemince tebliğ edildiğine dair tebliğ evrakının dosyada mevcut olmadığı görülmüştür. Mahkemenin davayı mümkün olduğunca çabuk ve düzenli bir biçimde sonuçlandırmakla yükümlü kılındığı Anayasa'nın 141/IV ve HMK'nun 30. maddesindeki usul ekonomisi ilkesi doğrultusunda gereken titizlik gösterilmek suretiyle, gıyabi hükmün davalı ... -... Makina Tic. Ve San. Müessesesi'ne yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğince Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklikler giderilip dosya geldikten sonra incelenmesine, 16/01/2014 gününde oybirliğiyle karar verildi.
