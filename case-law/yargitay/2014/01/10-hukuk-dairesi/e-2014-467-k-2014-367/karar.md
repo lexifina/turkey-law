@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2014/467 E. , 2014/367 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... arasındaki dava hakkında ...(1.) İş Mahkemesi’nden verilen 10.09.2013 gün ve 2013/118-2013/343 sayılı hükme karşı davacı Kurum vekilince 8 günlük yasal süresi içinde temyiz yoluna başvurulması üzerine, mahkemece 14.11.2013 tarihinde hükmün, miktar itibarıyla kesinliği nedeniyle temyiz dilekçesinin reddine ilişkin ek karar verildiği, anılan kararın 12.12.2013 günü yöntemince davacı Kurum vekiline tebliğ edilip bu kez işbu ek karara karşı 20.12.2013 tarihinde temyiz başvurusunda bulunulduğu anlaşılmaktadır.
+
+1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesinin 4. fıkrasında, temyizi olanaklı olmayan bir karara karşı temyiz başvurusu yapılması durumunda, kararı veren mahkemece temyiz isteminin reddedileceği ve ret kararının ilgiliye tebliğ edileceği belirtildikten sonra 5. fıkrasında, anılan ret kararının, tebliğ tarihinden başlayarak 7 gün içinde temyiz edilebileceği açıklanmış olup inceleme konusu davada, mahkemenin temyiz isteminin reddine ilişkin ek kararının yasal 7 günlük süresi içinde temyiz edilmediği belirgin bulunduğundan temyiz dilekçesi reddedilmelidir.
+
+S O N U Ç : Yukarıda açıklanan nedenle, 14.11.2013 tarihli temyiz isteminin reddine ilişkin ek karara yönelik olarak yasal 7 günlük sürede temyiz yoluna başvurulmadığından 20.12.2013 tarihli temyiz dilekçesinin süre aşımı nedeniyle REDDİNE, 16.01.2014 gününde oybirliğiyle karar verildi.
