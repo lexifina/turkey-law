@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/15661 E. , 2014/632 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 1- Sanık ... hakkında; 5271 sayılı CMK'nın 223/2-e maddesi uyarınca Beraat
+2- Sanık ... hakkında; 2863 sayılı Kanunun 74/1, 5237 sayılı TCK'nın 62/1, 53, 63, 5271 sayılı CMK'nın 231/5 maddeleri uyarınca hükmün açıklanmasının geri bırakılması
+2863 sayılı Kanuna aykırılık suçundan sanık ... hakkında tesis edilen hükmün açıklanmasının geri bırakılmasına ilişkin karar ve sanık ...'un beraatine ilişkin hüküm, sanık ... müdafii ile katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklar ..., ... ve ... müdafinin temyiz isteminin reddine dair 25/07/2011 tarihli ek karar adı geçen sanıklar müdafii tarafından temyiz edilmediğinden, sanık ... müdafii ile katılan vekilinin temyiz istemleri yönünden yapılan incelemede;
+Hükmün açıklanmasının geri bırakılması kararının 5271 sayılı CMK'nın 231/12 maddesi uyarınca itiraz kanun yoluna tabi bulunduğu, sanık ... hakkında tesis edilen hükmün açıklanmasının geri bırakılması kararına adı geçen sanık müdafii ile katılan vekili tarafından yapılan itirazın Silifke Ağır Ceza Mahkemesince kesin olarak karara bağlandığı anlaşılmakla, sanık ... müdafinin temyiz istemi yönünden dosyanın incelenmeksizin mahkemesine iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+Sanık ...'un, haklarında aynı suçtan hükmün açıklanmasının geri bırakılması kararı verilen diğer sanıklar ile fikir ve eylem birliği içerisinde hareket ederek, kültür varlıkları bulmak amacıyla, 2863 sayılı Kanunun 6. maddesi kapsamında yer alan Elmapınarı Köyü, Yağlıpınar mevkindeki antik bölgede izinsiz kazı yapmak suretiyle atılı suçu işlediğine dair savunmasının aksine delil bulunmadığı anlaşılmakla;
+Yapılan yargılama sonunda yüklenen suçun sanık ... tarafından işlendiğinin sabit olmadığı, sanığın atılı suçu işlediğine dair her türlü şüpheden uzak, kesin ve yeterli delil elde edilemediği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik inceleme ile beraat kararı verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 16/01/2014 tarihinde oybirliğiyle karar verildi.
