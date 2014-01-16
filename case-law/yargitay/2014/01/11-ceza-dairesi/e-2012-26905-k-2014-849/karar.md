@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/26905 E. , 2014/849 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : Hakikate muhalif beyanda bulunmak ve tazminat
+HÜKÜM : Tazminat isteminin reddine dair
+
+Mahkemece, İİK'nun 338. maddesi uyarınca sanıklar hakkında gerçeğe aykırı beyanda bulunmak suçu ve aynı Yasa'nın 89/4. maddesi uyarınca tazminat istemine ilişkin açılan davaların feragat nedeniyle düşürülmesine ve sanıklar müdafiinin kötü niyet tazminat isteminin reddine karar verildiği, müdafiinin gerekçeli temyiz dilekçesinde temyizinin mahkemece reddedilen tazminata ilişkin olması karşısında, Yargıtay Kanununun 14. maddesi ile 21.01.2013 tarihli ve 2013/1 sayılı Yargıtay Büyük Genel Kurulu kararı uyarınca; "... alacaklıların İİK.nun 89. maddesi uyarınca borçluların üçüncü kişilerdeki alacakları ile ilgili 1 ve 2. haciz ihbarnamelerine karşılık üçüncü kişilerin İcra Mahkemelerine vaki şikayetleri üzerine İcra Mahkemesince verilen hüküm ve kararlar ile sözü edilen maddenin 4. fıkrası uyarınca üçüncü kişinin tazminata mahkum edilmesi üzerine İcra Mahkemesince verilen hüküm ve temyiz inceleme görevi 12. Hukuk Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, daha önce görevsizlik kararı veren 12. Hukuk Dairesi ile Dairemizin arasında doğan görev uyuşmazlığının giderilmesi için dosyanın Yargıtay Hukuk ve Ceza Daireleri Başkanlar Kuruluna gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.01.2014 gününde oybirliği ile karar verildi.
