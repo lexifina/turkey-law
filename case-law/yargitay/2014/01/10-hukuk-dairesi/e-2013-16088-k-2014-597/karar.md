@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/16088 E. , 2014/597 K.
+
+"İçtihat Metni" ... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-... Ticaret A.Ş. adına Av. Sıtkı Evren Balay 3-...Tic Ltd Şti. adına Av. ... 4-... Ltd Şti., 5-... A.Ş. arasındaki dava hakkında ...3. İş Mahkemesinden verilen 13.5.2013 günlü ve 2011/234 E. 2013/255 K. sayılı hükmün davalılardan SGK Başkanlığı vekili ve ... Ticaret A.Ş. vekili tarafından temyiz edilmesi üzerine doysa incelendi, gereği konuşulup düşünüldü.
+
+Hükmün davalı ...Tic Ltd Şti.ye tebliğ edilmediği anlaşıldığından, gerekçeli kararın yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalılardan SGK Başkanlığı ve ... A.Ş. vekillerinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 17.01.2014 gününde oybirliğiyle karar verildi.
