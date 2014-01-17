@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2013/1552 E. , 2014/560 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+KARAR
+
+Davacı ... tarafından davalı ... adına kadastro çalışmaları sırasında tespit ve tescil edilen 113 ada 23 sayılı parselin tapu kaydının iptali ile köy tüzel kişiliği adına tapuya kayıt ve tesciline karar verilmesini istediğine, taşınmazın arsa niteliğiyle davalı adına tapuda kayıtlı bulunduğu, dolayısıyla davacı Köy Tüzel Kişiliğinin de bu niteliğiyle adına iptal ve tescile karar verilmesini istediğine, dosyanın 01.02.2013 tarihinden önce Yargıtay’a geldiği anlaşıldığına göre, görevli Daire 8. Hukuk Dairesi'dir. Ne var ki, dava dosyasının daha önce Yargıtay 20. Hukuk Dairesi'ne geldiği, anılan Daire'nin 11.06.2012 tarih ve 2012/8141 Esas, 2012/8118 Karar sayılı kararı ile görevsizlik verilerek 8. Hukuk Dairesi'ne gönderildiği, 8. Hukuk Dairesi'nin de 5.11.2012 tarih ve 2012/6727 Esas, 2012/9855 sayılı kararı ile görevli Dairenin 14. Hukuk Dairesi olduğu gerekçesiyle dosyanın Yargıtay 14. Hukuk Dairesi'ne gönderildiği belirlenmiştir. Ancak, Yargıtay 14. Hukuk Dairesi'nce 24.1.2013 tarih ve 2012/14204 Esas, 2013/9993 Karar sayılı kararı ile Daireler arasında çıkan olumsuz görev uyuşmazlığının Yüksek Hukuk Başkanlar Kurulu'nca çözümlenmesi için Yüksek Yargıtay Birinci Başkanlığı'na gönderilmesi gerekirken, dosyanın 8. Hukuk Dairesi'ne geri çevrildiği belirlenmiştir.
+Yapılan açıklamalar gözetilerek 8. Hukuk Dairesi ile diğer Daireler arasında çıkan olumsuz görev uyuşmazlığının Hukuk Daireleri Başkanlar Kurulu'nca çözümlenmesi için dosyanın Yargıtay Birinci Başkanlığı'na GÖNDERİLMESİNE, 17.01.2014 tarihinde oybirliğiyle karar verildi.
