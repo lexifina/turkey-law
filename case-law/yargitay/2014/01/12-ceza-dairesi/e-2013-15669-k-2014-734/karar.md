@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/15669 E. , 2014/734 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : 5237 sayılı TCK'nın 89/4, 62/2, 50/1-a, 52/2-4-son, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak;
+1-Sanık hakkında hükmedilen 10 ay hapis cezasının TCK'nın 50/1-a maddesi gereğince adli para cezasına çevrilmesi sırasında, hesap hatası yapılarak sonuç cezanın 9.000 TL yerine 7.500 TL olarak eksik belirlenmiş olması,
+2-Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ile kastı" gerekçesine dayanılamayacağının gözetilmemesi,
+3-Sanığa verilen para cezasının taksitlendirilmesi sırasında taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği hususuna hükümde yer verilmemek suretiyle TCK'nın 52/4. maddesine muhalefet edilmesi;
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olmakla, hüküm fıkrasından “ failin kastı ve amacı” ibaresinin çıkartılmasına, yerine “ taksirinin yoğunluğu” ibaresinin eklenmesi, ''7500'' ibaresinin ''9000'' olarak düzeltilmesi, hükmün taksitlendirme ile ilgili 4. paragrafının sonuna “taksitlerden biri zamanında ödenmediği takdirde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği hususunun sanığa ihtarına” ibaresinin eklenmesi suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün, isteme uygun olarak DÜZELTİLEREK ONANMASINA; 17.01.2014 tarihinde oybirliğiyle karar verildi.
