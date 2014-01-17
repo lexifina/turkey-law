@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2013/22419 E. , 2014/482 K.
+
+"İçtihat Metni"... adına Av. ... ile davalılar 1- ... adına Av. ...; 2- ... adına Av. ...arasındaki dava hakkında .... İş Mahkemesi tarafından verilen 13.04.2011 günlü ve 2009/824-2011/177 sayılı hükmün, taraf avukatları tarafından ayrı ayrı temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Kararı temyiz eden davalılar tarafından temyiz harcının eksik yatırıldığını belirleyen ve Hukuk Muhakemeleri Kanunu’nun konuya ilişkin hükümleri uyarınca yapılması gereken işlemleri belirten Dairemizin 03.05.2013 tarih 14078 / 9161 sayılı geri çevirme kararı üzerine; Mahkemece, geri çevrime kararının gereği davalılardan ... yönünden yerine getirilmeksizin, anılan davalının avukatına geri çevirme ilamı tebliğ edilmek suretiyle dosya iade edilmiştir.
+Temyiz yoluna başvuran davalı ... avukatı tarafından temyiz dilekçesinin verildiği sırada ve yasal temyiz süresi içerisinde gerekli harç ve giderlerin tamamının ödenip ödenmediği anlaşılamamaktadır.
+Bu durumda yargılamanın gereksiz yere uzamasının önüne geçilmesi gereği konusundaki yasal yükümlülük gözetilerek, önceki geri çevirme kararı çerçevesinde belirtilen işlemler ivedilikle ve eksiksiz yapılmak üzere, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 17.01.2014 gününde oybirliğiyle karar verildi.
