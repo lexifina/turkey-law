@@ -1,0 +1,8 @@
+22. Hukuk Dairesi 2013/1426 E. , 2014/253 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+5521 sayılı İş Mahkemeleri Kanunu'nun 5. maddesine göre iş mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren 8 gün içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale edildikten sonra temyiz defterine kaydının yaptırılması ve harcının yatırılması gerekir. Temyiz süresi içinde temyiz dilekçesi temyiz defterine kaydedilmiş, ancak harç yatırılmamış ise, harç ve temyiz giderlerinin yatırılması için ilgili tarafa 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 434. maddesi gereğince işlem yapılması ve 7 günlük kesin süre verilmesi gerekir. 8 günlük süre içinde temyiz edilmeyen temyiz defterine kaydı yapılmayan veya verilen kesin süre içinde temyiz harç ve gideri yatırılmayan kararlar kesinleşmiş olur.
+Mahkemece verilen karar 13.07.2012 tarihinde usulüne uygun olarak davalı vekiline tebliğ edilmiş olduğu halde 5521 sayılı İş Mahkemeleri Kanunu'nun 8. maddesinde belirtilen 8 günlük temyiz süresi geçirildikten sonra davalı vekili tarafından 03.08.2012 tarihinde temyiz edilmiş bulunmaktadır. Temyiz isteminin reddine ilişkin mahkemece verilen 16.11.2012 tarihli ek karar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi ile uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432/4. maddesine uygun olduğundan 16.11.2012 tarihli sözkonusu ek karara yönelik temyiz isteminin reddi ile kararın ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine 17.01.2014 gününde oybirliği ile karar verildi.
