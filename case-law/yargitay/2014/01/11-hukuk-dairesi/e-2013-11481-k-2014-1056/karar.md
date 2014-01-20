@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2013/11481 E. , 2014/1056 K.
+
+"İçtihat Metni"MAHKEMESİ : NEVŞEHİR 2.ASLİYE HUKUK MAHKEMESİ
+(TİCARET MAHKEMESİ SIFATIYLA)
+TARİHİ : 28/02/2013
+NUMARASI : 2012/319-2013/109
+
+Taraflar arasında görülen davada Nevşehir 2.Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 28/02/2013 tarih ve 2012/319-2013/109 sayılı kararın Yargıtayca incelenmesi taraf vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının müvekkili şirketin ortağı olduğunu, 04.08.2001 tarihinde yapılmış olan olağan genel kurul toplantısında sermaye artırım kararına davalının da iştirak ederek 6.000 TL sermaye artırım payını ödemeyi taahhüt ettiğini, alınan karar doğrultusunda davalının sermaye borcunun 1/4'lük kısmı 1.500.00 TL'yi en geç 25.12.2001, 3/4'lük kısmı 4.500.00 TL'yi 12.07.2003 tarihinde ödemesi gerektiği halde ödemediğini, hakkında yapılan takibinde itirazla durduğunu, itirazında haksız olduğunu ileri sürerek davalının itirazının iptali ile % 40 inkar tazminatının tahsilini talep ve dava etmiştir.
+Davalı, davaya cevap vermemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda iddia, savunma ve bilirkişi raporuna göre, davanın kısmen kabulü ile davalının itirazının kısmen iptaline, takibin 6.000 TL asıl alacak, 7.716,50 TL işlemiş temerrüt faizi olmak üzere toplam 13.716,50 TL üzerinden temerrüt faizine temerrüt faizi yürütülmemek koşuluyla devamına, hükmedilen asıl alacak üzerinden % 40 icra inkar tazminatının davalıdan tahsiline karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmiştir.
+1- Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+2- Davacı vekilinin temyiz itirazlarına gelince, dava, arttırılan sermaye bedelinin tahsiline yönelik yapılan icra takibine vaki itirazın iptali istemine ilişkin olup, mahkemece bozmadan önceki kararda itiraz edilen tüm miktar üzerinden icra inkar tazminatına hükmedilmesine rağmen, bozmadan sonra asıl alacak üzerinden % 40 icra inkar tazminatına hükmedilmiştir. İİK'nın 67/2. maddesi gereğince, hükmedilen asıl alacak ve işlemiş faizin toplamı üzerinden icra inkar tazminatına hükmedilmesi gerekirken sadece asıl alacak üzerinden icra inkar tazminatına hükmedilmesi doğru görülmemiş hükmün bu nedenle davacı yararına bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin bütün temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz eden davacıya iadesine, aşağıda yazılı bakiye 686,95 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 20.01.2014 tarihinde oybirliğiyle karar verildi.
