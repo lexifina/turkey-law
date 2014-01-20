@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2012/14570 E. , 2014/643 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Katılanın internet üzerinden satışa çıkardığı ... plakalı aracı almak isteyen sanıkların aracı 5.500,00 TL’ye satın alarak katılana 5.000,00 TL’lik senet verdikleri, ayrıca 500,00 TL kaparoyu ödeyerek güven telkin etmek suretiyle aracın devri için vekâletname aldıkları, sonrasında ise aracı başkasına satıp katılanın parasını ödemedikleri gibi alacağını isteyen katılana başkasından usulsüz yolla alacakları aracı vermeye çalıştıkları, bu şekilde sanıkların, ödeyemeyeceklerini bile bile suça konu senedi vermek suretiyle katılanı ikna ederek dolandırıcılık suçunu işlediklerinin iddia edildiği olayda; sanıkların dolandırıcılık kastıyla hareket etmediklerini belirterek suçlamaları kabul etmemeleri, senet ve düzenlenen taahhütname içeriğine göre, sanıklarla katılanın karşılıklı olarak anlaşmaları sonucunda arabanın teslim edilip devir için vekâletname verilmesi, bu şekilde yapılan işlemlerde katılanın polis memuru olması da dikkate alındığında, sanıkların işlemi gerçekleştirmek için katılanın rızasını fesada uğratacak hileli bir hareketlerinin bulunmaması, olayın araba alım satımına dair edimlerin ifa edilmemesinden doğan hukuki nitelikte bir ihtilaf olması hususları gözetilerek, sanıklar hakkında verilen beraat kararlarında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 20.01.2014 tarihinde oybirliğiyle karar verildi.
