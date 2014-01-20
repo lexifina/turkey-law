@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2013/16565 E. , 2014/801 K.
+
+"İçtihat Metni"Mahkemesi : Gaziantep 3. İş Mahkemesi
+Tarihi : 15.05.2013
+No : 2010/264-2013/354
+
+Dava, Ahmet Ateş adına bildirilen çalışmaların davacıya ait olduğunun tespiti istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 7. maddesi uyarınca davanın yasal dayanağı 506 sayılı Kanunun 79/10. maddesidir. Anılan Kanunun 6. maddesinde ifade edildiği üzere, “sigortalı olmak hak ve yükümünden kaçınılamaz ve vazgeçilemez.” Anayasal haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi gözetildiğinde, sigortalı konumunda geçen çalışma sürelerinin ve aidiyetinin saptanmasına ilişkin davalar, kamu düzenine ilişkin olduğundan, özel bir duyarlılık ve özenle yürütülmesi zorunludur.Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde re’sen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+Mahkemece, davaya konu çalışmalara ilişkin olarak davacının murisinin çalışmalarının geçtiği iddia edilen işyerlerindeki şahsi sicil dosyası getirtilip, işyerlerinde uyuşmazlık konusu dönemlerde bordrolara geçmiş müdür, şef, bölüm sorumlusu, ustabaşı vs. gibi esasen çalışanlarla ilgili bilgisi olanlar res'en belirlenerek, beyanlarına başvurulup,çalışanın davacı murisi olup-olmadığı araştırılmalı; davacı murisine ait olduğu iddia edilen 18.08.1967, 01.07.1968, 01.05.1973, 01.11.1975, 20.02.1977, 01.03.1978 tarihli işe giriş bildirgeleri temin edilerek kimlik bilgilerinin ve imzanın davacı murisi A.. A..'a aidiyeti yönünden gerekli inceleme yapılmalı, dava açıldıktan sonra Ahmet Ateş adına geçen ve davacı murisine mal edilmiş çalışma olup olmadığı Kurum'dan sorulmalı, bu çalışmalar yönünden davanın konusuz kaldığı hususu gözönünde bulundurulmalı, davacıya aidiyeti ihtilaflı olan çalışmalar yönünden, uyuşmazlık konusu husus kuşkuya yer vermeyecek şekilde belirlenip, sonucuna göre karar verilmesi gerekirken, yazılı şekilde karar verilmesi isabetsiz bulunmuştur.
+Mahkemenin yukarıda açıklanan maddi ve hukuki esaslar doğrultusunda yargılama yaparak elde edilecek sonuca göre karar vermesi gerekirken, eksik inceleme sonucu yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 20.01.2014 gününde oybirliğiyle karar verildi.
