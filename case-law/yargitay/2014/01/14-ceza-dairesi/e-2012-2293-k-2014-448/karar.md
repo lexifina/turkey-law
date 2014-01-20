@@ -1,0 +1,7 @@
+14. Ceza Dairesi 2012/2293 E. , 2014/448 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ın yapılan yargılaması sonunda; atılı suçtan mahkûmiyetine dair Manisa 4. Asliye Ceza Mahkemesinden verilen 11.02.2009 gün ve 2007/292 Esas, 2009/99 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Oluşa uygun kabule göre, sanığın zorla mağdureyi alıkoyduğu halde, doğrudan TCK.nın 109/2. maddesinden uygulamaya başlanması gerekirken, aşamalı olarak 109/1 den sonra 109/2. maddesinin uygulanması sonuca etkili görülmediğinden ve eylemin cinsel amaçla gerçektirildiğinden bahisle uygulama yapılırken de TCK.nın 109/5 yerine, 109/3-5 olarak gösterilmesi, mahallinde düzeltilebilinir yazım hatası olarak kabul edildiğinden bozma sebebi yapılmamıştır.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, Hakimler ve Savcılar Yüksek Kurulunun 08.06.2010 gün ve 536 sayılı kararı ile kapatılıp dosyaların diğer asliye ceza mahkemeleri arasında eşit olarak dağıtılmasına karar verilmekle dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.01.2014 tarihinde oybirliğiyle karar verildi.
