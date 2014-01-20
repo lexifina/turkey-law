@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/24514 E. , 2014/730 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-.... Ltd. Şti adına Av. ... aralarındaki dava hakkında ...Asliye Hukuk Mahkemesinin İş Mahkemesi Sıfatıyla verilen 15.11.2012 günlü ve 2011/493 Esas, 2012/567 Karar sayılı hükmün davalıların vekilleri tarafından temyiz edilmesi üzerine Dairemizin 28.10.2013 tarih 2013/2023 Esas, 2013/19187 Karar sayılı ilamı ile onanmasına karar verilmiştir. Davalı ...Ltd. Şti vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrası hükmüne göre İş Mahkemelerinden verilen kararlara karşı karar düzeltme yoluna başvurulamayacağı gibi, yasal düzenlemeler gözetildiğinde, Dairemizin kararında maddi hatanın bulunmadığı hususu da gözetildiğinde, davacı vekilinin karar düzeltme isteği niteliğini taşıyan başvurusunun reddi gerekir.
+SONUÇ: Yukarıda yazılı sebepten ötürü karar düzeltme talebinin REDDİNE, 20.01.2014 gününde oybirliğiyle karar verildi.
