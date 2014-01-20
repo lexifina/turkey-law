@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2013/9496 E. , 2014/1034 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması, kabul edilmesi
+HÜKÜM : Beraat
+Dosya incelenerek gereği düşünüldü:
+Yapılan duruşmaya toplanan delillere mahkemenin soruşturma sonuçlarına uygun oluşan kanaat ve takdirine göre sair itirazları yerinde görülmemiştir. Ancak;
+Sanıklara ait hurda dükkanında görülerek, müşteki kuruma ait olduğu gerekçesiyle el konulan kabloların, piyasada satılan ve her yerde bulunabilen eşyalardan olduğuna dair sanıkların ve müşteki kurum işçisi ...'ın beyanları esas alınarak sanıklar hakkında atılı suçtan beraat kararı verilmesi karşısında, sanıklara ait işyerinde yapılan arama sonucunda el konulan kabloların tamamının sanıklara verilmesi yerine, “sanıkların bu kabloları suçtan elde edildiğini bildiklerine dair delil olmadığı için beraatlerine karar verildiğinden ve kabloların müşteki kuruma mı sanıklara mı ait olduğu tam olarak tespit edilemediğinden” şeklindeki gerekçe ile sanık ...' ın kabloların iadesi yönündeki talebinin reddine karar verilmesi ,
+Bozmayı gerektirmiş,o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK.nun 321. maddesi gereğince istem gibi BOZULMASINA, ancak bu aykırılığın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün olduğundan; hüküm fıkrasının 3 numaralı bendinden “Sanıkların bu kabloları suçtan elde edildiğini bildiklerine dair delil olmadığı için beraatlerine karar verildiğinden ve kabloların müşteki kuruma mı sanıklara mı ait olduğu tam olarak tespit edilemediğinden sanık ...' ın kabloların iadesi yönündeki talebinin reddine” dair kısım çıkartılarak yerine “ suça konu kabloların tamamının, karar kesinleştiğinde sanıklara iadesine” karar verilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20/01/2014 tarihinde oybirliğiyle karar verildi.
