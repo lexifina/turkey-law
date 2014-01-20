@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2014/414 E. , 2014/532 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 17/12/2012 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; yargı yolunun caiz olmaması ve pasif husumet yokluğu nedeniyle davanın reddine dair verilen 15/07/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kamu görevlilerinin yetkilerini kullanırken, kusurları sonucu kişilere zarar vermelerinden ve kamu hizmetinin iyi yerine getirilmemesinden kaynaklanan, zarar görenlerin kamu görevlileri aleyhine açtıkları maddi ve manevi tazminat davasıdır.
+Mahkemece, yargı yolunun caiz olmaması ve pasif husumet yokluğundan davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+İdari yargı yerlerinde açılacak davalarda husumetin kimlere yöneltileceğini düzenleyen 2577 sayılı İdari Yargılama Usulü Yasası'nın 2. maddesi gereğince idari yargı yerlerinde sadece ilgili idareye karşı dava açılabilir. Gerçek kişiler hakkında idare mahkemelerinde dava açılamaz. Mahkemece davanın yargı yolu nedeniyle reddine karar verilmesi doğru değil ise de, aynı zamanda davanın pasif husumet yokluğundan da reddine karar verilmiş olması karşısında yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 20/01/2014 gününde oybirliğiyle karar verildi.
