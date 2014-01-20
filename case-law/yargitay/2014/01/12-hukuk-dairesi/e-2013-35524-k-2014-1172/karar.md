@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2013/35524 E. , 2014/1172 K.
+
+"İçtihat Metni"MAHKEMESİ : Kırkağaç İcra Hukuk Mahkemesi
+TARİHİ : 20/09/2013
+NUMARASI : 2013/22-2013/28
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .. tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı vekili tarafından başlatılan bonoya dayalı kambiyo senetlerine mahsus haciz yoluyla takibe karşı borçlular vekilinin, takibin işlemsiz bırakılması nedeniyle zamanaşımı oluştuğunu belirterek icranın geri bırakılması istemi ile icra mahkemesine başvurduğu, mahkemece, şikayetin reddine karar verildiği anlaşılmaktadır.
+İİK.nun 16/1. maddesi gereğince; "konunun hallini mahkemeye bıraktığı hususlar müstesna olmak üzere, icra ve iflas dairelerinin yaptığı muameleler hakkında kanuna muhalif olmasından veya hadiseye uygun bulunmamasından dolayı icra mahkemesine şikayet olunabilir." Aynı Kanunun 18/3.maddesinde de; "Aksine hüküm bulunmayan hallerde icra mahkemesi, şikayet konusu işlemi yapan icra dairesinin açıklama yapmasına ve duruşma yapılmasına gerek olup olmadığını takdir eder; duruşma yapılmasını uygun gördüğü takdirde ilgilileri en kısa zamanda duruşmaya çağırır ve gelmeseler bile gereken kararı verir." düzenlemesine yer verilmiştir.
+O halde icra mahkemesince borçluların şikayeti üzerine tensiple 20.09.2013 tarihi, saat 14:00’e duruşma günü verilerek duruşma davetiyesi tebliğ edildiği halde 20.09.2013 tarihinde 12:19’da, tensip edilen duruşma saati beklenmeksizin tarafların katılımı sağlanmadan ve borçluların hukuki dinlenme hakkı kısıtlanarak karar verilmesi isabetsizdir.
+SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre borçluların sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20/01/2014 gününde oybirliğiyle karar verildi.
