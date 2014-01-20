@@ -1,0 +1,7 @@
+15. Ceza Dairesi 2013/32143 E. , 2014/613 K.
+
+"İçtihat Metni"Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçundan sanıklar ... ve ...’in, Türk Ceza Kanunu'nun 157/1. maddesi gereğince cezalandırılmalarına dair Konya 2. Ağır Ceza Mahkemesinin 14/04/2009 tarihli ve 2007/121 E - 2009/109 K sayılı kararı aleyhine vaki temyiz istemi üzerine, onama talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 27/06/2012 tarih ve 2010/68599 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 18/11/2013 tarih ve 2012/10738 E - 2013/17701 K sayılı kararıyla, hükmün onanmasına karar verilmiştir
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 18/11/2013 tarih ve 2012/10738 E - 2013/17701 K sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 20.01.2014 tarihinde oybirliğiyle karar verildi.
