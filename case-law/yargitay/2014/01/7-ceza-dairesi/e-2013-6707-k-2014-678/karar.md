@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2013/6707 E. , 2014/678 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2011/246965
+MAHKEMESİ : Şanlıurfa 1.Asliye Ceza Mahkemesi
+TARİHİ : 10/05/2011
+NUMARASI : 2010/223 (E) ve 2011/444 (K)
+SUÇ : 5015 sayılı yasaya muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+l) Adli sicil kaydında silinme koşulları oluşmuş suçtan başka mahkumiyet hükmü bulunmayan sanık hakkında hükmolunan hürriyeti bağlayıcı ceza ile ilgili olarak; sadece "sabıkalı geçmişi gözetilerek olumlu kanaat hasıl olmadığından" bahisle, 5237 sayılı TCK'nun 62. maddesi uyarınca takdiri indirim uygulanmaması,
+2) Sanığın adli sicil kaydında yer alan mahkumiyet hükmünün Adli Sicil Kanununa göre silinme koşullarının oluştuğu cihetle, CMK.nun 231. maddesinde düzenlenen hükmün açıklanmasının geriye bırakılması müessesine engel hali bulunmayan sanığın savunmasında, hükmün açıklanmasının geri bırakılmasına karar verilmesini talep ettiği nazara alınarak, "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı” olan miktarın kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunun 231/9 fıkrası da gözetilerek bir karar verilmesi gerekirken, “sanığın kasıtlı suçtan mahkumiyeti bulunduğundan” biçimindeki yasal olmayan ve yetersiz gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığı yönünde karar verilmesi suretiyle hüküm tesisi,
+3) 5237 sayılı TCK.nun 51. maddesinin 1. fıkrasının (a) bendinde; sanığın daha önce üç aydan fazla hapis cezası ile cezalandırılmamış olması koşulu ve (b) bendinde; suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işleyemeyeceği konusunda mahkemede bir kanaatin oluşması hükmü getirilmiş olmakla, adli sicil kaydına göre sanığın sabıkasına konu ilamın silinme koşulları da oluştuğu cihetle, ertelemeye engel sabıkası olmayan sanığın suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda mahkemede bir kanaatin oluşup oluşmamasına göre hapis cezasının ertelenmesine karar verilip verilmeyeceğinin tartışılması gerektiği gözetilmeden, "sanığın üç aydan ziyade kasıtlı suçtan mahkumiyeti bulunduğundan" biçimindeki yasal olmayan ve yetersiz gerekçe ile ertelemeye yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 20.01.2014 günü oybirliğiyle karar verildi.
