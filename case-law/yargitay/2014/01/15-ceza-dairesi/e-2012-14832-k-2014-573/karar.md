@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2012/14832 E. , 2014/573 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Katılana, 30.04.2012 tarihinde tebliğ olunan beraat hükmüne yönelik, katılanın yaptığı, 09.05.2012 havale tarihli temyiz başvurusunun, Salihli Ağır Ceza Mahkemesi tarafından 14.05.2012 tarihinde reddine dair verilen ek kararın, 07.06.2012 tarihinde katılana tebliğ edildiği, temyiz isteminin reddine dair verilen ek kararın yasal süresi içerisinde, 11.06.2012 tarihinde katılan tarafından temyiz edildiği, Salihli Ağır Ceza Mahkemesince, katılanın asıl karara yönelik yaptığı temyiz başvurusunun temyiz harcının yatırılmadığı gerekçesiyle reddedilmiş ise de; temyiz harcı tahsiline dair 6217 sayılı Yargı Hizmetlerinin Hızlandırılması Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 13. ve 492 sayılı Harçlar Kanunu'nun 1/a bendinin, Anayasa Mahkemesinin 29/12/2011 tarihli Resmi Gazete'de yayınlanarak yürürlüğe giren 20/10/2011 gün ve 2011/154 esas, 2011/142 sayılı kararı ile iptal edildiğinden, mezkur ek kararın gerekçesi isabetli görülmemekle birlikte, 30.04.2012 tarihinde tebliğ olunan beraat hükmüne yönelik, katılanın yasal süresi geçtikten sonra yaptığı, 09.05.2012 havale tarihli temyiz başvurusunun reddi kararı sonuç olarak doğru bulunduğundan, posta tarihinin temyiz tarihi sayılması gerektiğine dair görüşe iştirak edilmeyerek, 14.05.2012 tarihli ek karara yönelik temyiz itirazlarının reddiyle, temyiz isteminin reddine dair ek kararın ONANMASINA, 20.01.2014 tarihinde oybirliğiyle karar verildi.
