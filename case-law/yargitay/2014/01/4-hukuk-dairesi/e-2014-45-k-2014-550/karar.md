@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2014/45 E. , 2014/550 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana 2. Asliye Hukuk Mahkemesi
+TARİHİ : 06/09/2013
+NUMARASI : 2011/898-2013/482
+.
+Davacı H.. K.. vekili Avukat A.. S. tarafından, davalı A.. M.. aleyhine 04/10/2011 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 06/09/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, sulama kanalından sızan suların davacının taşınmazına verdiği zararın giderilmesi talebine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Davacı, DSİ sulama kanalından sızan sulardan dolayı değirmen olarak kullandığı taşınmazını su bastığını, bu nedenle taşınmazı kiraya veremediğini, nem nedeniyle bina temelinin zarar gördüğünü belirterek zararının giderilmesini istemiştir.
+Bir kamu kurumunun yasalar uyarınca yapılmış olan tesislere bakım ve o tesisleri kullanım yükümlülüğü yasalardan doğan kamusal bir görevdir. O halde anılan nitelikteki bir kamu tesisinin gerek yapılmasındaki, gerekse kullanılması veya muhafazasındaki kusurdan doğan zararlar, idari karar ve eylemlerden doğan zararlar niteliğinde bulunduğundan onların ödetilmesi istekleri 11.02.1959 günlü ve 17/15 sayılı Yargıtay İçtihadı Birleştirme Kararının II. bendi hükmünce tam yargı davasının konusunu oluştururlar. Bu davaların ise 2577 sayılı İdari Yargılama Usulü Kanununun 2. maddesi hükmünce idari yargı yerinde görülmesi gerekir. Mahkemece davanın yargı yolu nedeniyle usulden reddine karar verilmesi gerekirken işin esasının incelenmesi doğru görülmemiş ve kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle davalı DSİ yararına BOZULMASINA, bozma nedenine göre davacının tüm, davalının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve temyiz eden davalıdan peşin alınan harcın istek halinde geri verilmesine 20/01/2014 gününde oybirliğiyle karar verildi.
