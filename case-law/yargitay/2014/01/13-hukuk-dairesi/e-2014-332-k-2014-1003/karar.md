@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2014/332 E. , 2014/1003 K.
+
+"İçtihat Metni"MAHKEMESİ : Ordu 3. Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+TARİHİ : 10/05/2013
+NUMARASI : 2012/33-2013/104
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabul kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı ile kredi kartı üyelik sözleşmesi imzalandığını, davalının kredi kartı borcunu ödememesi nedeniyle hesabın kat edilerek alacağın tahsili amacıyla icra takibi başlatıldığını, davalı borçlu tarafından itiraz Edilmesi üzerine takibin durduğunu belirterek itirazın iptaline karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulü ile; Ordu 1. İcra Müdürlüğü'nün 2011/5270 esas sayılı takip dosyasında davalının yapmış olduğu itirazının kısmen iptali ile takibin 8.627,77 TL asıl alacak, 301,28 TL işlemiş akdi faiz, 12,21 TL BSMV, 61,26 TL masraf toplamı olan 9.002,52 TL üzerinden devamına, fazlaya ilişkin istemin reddine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Davacı, eldeki davada davalıya kredi kartı verildiğini, kredi kartı borcunun ödenmemesi nedeniyle yapılan icra takibine de itiraz edildiğini belirterek itirazın iptali istemiyle eldeki davayı açmıştır. Taraflar arasında kredi kartı sözleşmesi düzenlendiği, talebin dayanağını bu sözleşmenin oluşturduğu hususunda uyuşmazlık bulunmamaktadır.Uyuşmazlık,kredi kartı sözleşmesine dayanarak banka tarafından açılan davalarda tüketici mahkemesinin mi yoksa asliye ticaret mahkemesinin mi görevli olduğu hususundadır.
+2014/332-1003
+5464 sayılı Banka Kartları ve Kredi Kartları Kanununun 44. Maddesine göre; Kart çıkaran kuruluşlar tarafından kart hamilleri aleyhine açılacak davalarda 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun görev ve yetkiye ilişkin hükümleri uygulanır. 6102 Sayılı Türk Ticaret Kanununun 4/1maddesine göre; her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın; bankalara, diğer kredi kuruluşlarına, finansal kurumlara ve ödünç para verme işlerine ilişkin düzenlemelerde, öngörülen hususlardan doğan hukuk davaları ticari dava sayılır.6102 Sayılı Türk Ticaret Kanununun 5/3. Maddesine göre de; Asliye ticaret mahkemesi ile asliye hukuk mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır. Anılan yasa hükümleri gereği,davacı bankanın kredi kartı hamiline karşı açtığı davaya bakma görevi asliye ticaret mahkemesine aittir. Hal böyle olunca, mahkemece uyuşmazlığın ticaret mahkemesi sıfatı ile görülüp sonuçlandırılması gerekirken tüketici mahkemesi sıfatı ile görülüp sonuçlandırılması usul ve yasaya aykırıdır.Bozmayı gerektirir.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda temyiz olunan kararın 1. bentte gösterilen nedenle BOZULMASINA,2. bentte gösterilen nedenle davalının diğer temyiz itirazlarının incelenmesine yerolmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 20.01.2014 gününde oybirliğiyle karar verildi.
