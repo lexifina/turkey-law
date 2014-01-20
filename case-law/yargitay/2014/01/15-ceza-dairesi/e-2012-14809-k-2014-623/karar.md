@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2012/14809 E. , 2014/623 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Berat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılan ile sanığın yaptıkları anlaşmaya göre; sanığın, kamu kurumlarının ihale yoluyla satışa çıkardığı gayrimenkulleri satın aldıktan sonra anlaşma gereğince katılana devrini yaptığı, sanığın, Mecidiyeköy'de satın aldığı daire için katılan tarafından kendisine 151.363 TL ödendiği halde söz konusu daireyi 126.300 TL' ye satın alarak kalan parayı katılana iade etmediği, Silivri'de alacağı arsalara karşılık olarak katılandan 5.700 TL ve 59.063 TL para aldığı aldığı; ancak aldığı gayrimenkülleri katılana devretmesi gerekirken kendi şirketi üzerine tescil ettirdiği, Bozcaada ve Şişhane'de almayı vaad ettiği gayrimenkuller için ise katılandan 43.000, 4.700, 800, 37.000, 5.000 ve 4.000 TL paraları muhtelif tarihlerde almasına rağmen vaatlerini yerine getirmediği, katılandan 90.000 TL ve 128.000 TL borç para almasına rağmen geri ödemediği ve bu şekilde sanığın, güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Oluşa, sanığın savunmalarına, katılanın aşamalardaki beyanlarına, tanıkların anlatımlarına ve tüm dosya kapsamına göre; iddia edilen eylemlerin sanık tarafından gerçekleştirildiğine ilişkin katılanın iddiasından başkaca, somut ve kesin bir delil elde edilemediğinin anlaşılması karşısında, kuşkudan sanık yararlanır ilkesi dikkate alınarak; sanığın beraatine dair kararda bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 20/01/2014 gününde oybirliğiyle karar verildi.
