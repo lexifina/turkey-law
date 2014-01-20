@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2013/5688 E. , 2014/67 K.
+
+"İçtihat Metni"Tebliğname No : 1 - 2013/41741
+MAHKEMESİ : İstanbul 5. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 22/11/2012, 2012/200 (E) ve 2012/364 (K)
+SUÇ : Kasten öldürmeye teşebbüs, kasten yaralama, 6136 sayılı Yasaya aykırılık
+
+1-Hükmün tefhim edildiği 23.11.2012 tarihli oturuma ait duruşma tutanağının başlık kısmında ve gerekçeli kararda, karar tarihinin 23.11.2012 yerine 22.11.2012 olarak yazılması, mahallinde düzeltilmesi mümkün yazım hatası olarak değerlendirilmiştir.
+2-Toplanan deliller karar yerinde incelenip, sanık M.. S..'nun kasten öldürmeye teşebbüs, silahla yaralama, silahla kardeşini kasten yaralama ve 6136 sayılı Kanuna muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde eleştiri ve düzeltme nedenleri dışında isabetsizlik görülmediğinden, sanık müdafiinin 6136 sayılı Kanuna muhalefet suçu yönünden sübuta, öldürme ve silahla yaralama suçları yönünden meşru savunma koşullarının varlığına, suç vasfına, TCK.nun 27 ve 28 maddeleri ile CMK.nun 231. maddesinin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında mağdur Erkan'ı kasten öldürmeye teşebbüs suçunda haksız tahrik nedeniyle cezadan indirim yapıldığı sırada uygulama maddesinin gösterilmemesi yasaya aykırı ise de bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasının mahsus bölümündeki "sanığın cezasından yarı oranında" ibaresinden önce gelmek üzere "TCK.nun 29. maddesi uyarınca" ibaresinin eklenmesine karar verilmek suretiyle DÜZELTİLEN, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 20/01/2014 gününde oybirliğiyle karar verildi.
