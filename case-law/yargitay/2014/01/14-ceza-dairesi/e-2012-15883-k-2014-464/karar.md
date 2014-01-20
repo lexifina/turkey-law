@@ -1,0 +1,7 @@
+14. Ceza Dairesi 2012/15883 E. , 2014/464 K.
+
+"İçtihat Metni"Tebliğname No : 4 - 2010/316841
+
+Kötü muamele suçundan sanık Y.. F..'nın yapılan yargılaması sonunda; atılı suçtan beraatine dair Lüleburgaz 1. Sulh Ceza Mahkemesinden verilen 28.04.2010 gün ve 2006/299 Esas, 2010/251 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Türkiye Cumhuriyet Anayasasının 141, 5271 sayılı CMK.nın 34/1, 230 ve 1412 sayılı CMUK.nın 308/7. maddeleri uyarınca mahkeme kararlarının, Yargıtay denetimine olanak verecek biçimde açık ve gerekçeli olması ve gerekçe bölümünde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddilen delillerin açıkça gösterilmesi, ulaşılan kanaat, delillerle sonuç arasında bağ kurulması gerektiği ve hükmün CMK.nın 230. maddesine uygun şekilde gerekçe içermemesinin 1412 sayılı CMUK.nın 308/7. maddesinde kesin hukuka aykırılık hali olarak düzenlendiği gözetilmeden gerekçesiz hüküm kurulması,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, esası incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 20.01.2014 tarihinde oybirliğiyle karar verildi.
