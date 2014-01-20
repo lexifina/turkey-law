@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/12953 E. , 2014/762 K.
+
+"İçtihat Metni"... adına Av.... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ...17. İş Mahkemesi tarafından verilen 15.05.2013 günlü ve 2012/74E.-2013/344K. sayılı hükmün temyizen incelenmesi davalı kurum avukatı tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+Dosya kapsamında, davacının 1992 affından faydalandırıldığı anlaşılmış olmakla; 1992 tarihindeki yararlandırılma kapsamında ödemiş olduğu primlerinin hangi süreleri karşıladığı ve 1992 tarihinde faydalandırıldığı aftan sonra kurumca hangi sürelere sigortalı süreler olarak geçerlilik tanındığı hususu ile, 1992 tarihinden sonra tahsis talep tarihi olan 02.07.2010 tarihine kadar davacının prim borcu bulunup bulunmadığı hususlarının ayrı ayrı davalı Kurumdan sorularak celp edilmesi ile gelen belgelerin iş bu dosyaya eklendikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine 20.01.2014 gününde oybirliğiyle karar verildi.
