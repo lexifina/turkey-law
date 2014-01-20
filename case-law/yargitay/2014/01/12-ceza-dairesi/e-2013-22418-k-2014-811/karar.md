@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/22418 E. , 2014/811 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 51/1-3, 53/6. maddeleri gereğince
+mahkumiyet - erteleme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Olay günü gündüz saatlerinde sanığın yönetimindeki kamyonet ile Doğanşehir yönüne seyrederek olay yerine geldiğinde, virajlı yolda aracının direksiyon hakimiyetini kaybetmesi sonucu aracın önce yolun sol tarafından yol dışı kalıp, tekrar seyir şeridine dönmesi ve yol üzerinde takla atması sonucu araçta yolcu olarak bulunan ...'un öldüğü olay nedeni ile Hafik Asliye Ceza Mahkemesinin 25/06/2009 tarihli ilk hükmünde asli kusurlu olan sanığın TCK'nın 85/1, 62, 52 maddeleri gereğince temel cezanın asgari hadden 2 yıl belirlendikten sonra neticeten 12.100 TL adli para cezasına çevrilerek cezalandırılmasına karar verildiği, kararın sanık müdafileri ve katılan vekili tarafından temyiz edilmesi üzerine Dairemizin 16/04/2012 tarihli kararı ile "asli kusurlu olan sanık hakkında asgari hadden ayrılarak temel ceza tayini gerektiğinin dikkate alınmaması," nedeni ile hükmün sanık aleyhine bozulmasına karar verilmiş olmasına rağmen, Hafik Asliye Ceza Mahkemesinin kapanması üzerine Sivas 3. Asliye Ceza Mahkemesinde yapılan yargılamada, mahkemece bozma kararına uyularak verilen ikinci hükümde bozma kararını etkisiz hale getirecek şekilde bu kez temel cezanın 2 yıl 4 ay olarak belirlenmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin alt sınırdan uzaklaşılarak ceza tayinine ve sürücü belgesinin geri alınmasına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 20/01/2014 tarihinde oybirliğiyle karar verildi.
