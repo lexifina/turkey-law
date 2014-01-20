@@ -1,0 +1,7 @@
+14. Ceza Dairesi 2013/11230 E. , 2014/524 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...'nün yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Ankara 28. Asliye Ceza Mahkemesinden verilen 03.07.2008 gün ve 2007/312 Esas, 2008/656 Karar sayılı hükümlerin Yargıtayca incelenmesi sanık ... müdafii ve sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+5237 sayılı TCK.nın 62. maddesinde yer alan takdiri indirim nedenleri sınırlı bir biçimde sayılmadığı gibi, anılan maddenin ikinci fıkrasında takdiri indirim nedenlerinin varlığı halinde kararda gösterileceğinin düzenlenmiş bulunması karşısında, mahkemenin "Sanıklara verilen cezadan başkaca arttırım veya indirim yapılmasına yer olmadığına" şeklindeki uygulamasında isabetsizlik görülmediğinden tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanık ... müdafii ve sanık ...'ın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, Hakimler ve Savcılar Yüksek Kurulunun 13.12.2010 gün ve 798 sayılı kararı ile Ankara 28. Asliye Ceza Mahkemesi kapatıldığından Ankara 2. Asliye Ceza Mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.01.2014 tarihinde oybirliğiyle karar verildi.
