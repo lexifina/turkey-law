@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2013/18381 E. , 2014/1154 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 7. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 03/04/2012
+NUMARASI : 2012/156-2012/120
+
+Hasımsız olarak görülen davada Ankara 7. Asliye Ticaret Mahkemesi’nce verilen 03.04.2012 tarih ve 2012/156-2012/120 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, hamili olduğu ... seri nolu, 17.02.2012 keşide tarihli, 5.000,00 TL bedelli bir adet çeki kaybettiğini ileri sürerek anılan çekin zayi nedeniyle iptalini talep etmiştir.
+Mahkemece, iddia ve tüm dosya kapsamına göre, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nın 382/2. maddesi e-6 bendinde düzenlenen çekişmesiz yargı işlerinden biri olan zayi nedeniyle çek iptali davalarının aynı Kanun'un 383. maddesi uyarınca sulh hukuk mahkemelerinin görevine girdiği gerekçesiyle görevsizlik kararı verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, kıymetli evrakın zayii nedeniyle iptali istemine ilişkindir. Dava tarihinde yürürlükte olan 6762 sayılı Türk Ticaret Kanunu’nun 4. maddesine göre Türk Ticaret Kanunu’nda düzenlenen hususlardan doğan hukuk davaları ticari dava sayılır. Yine aynı Yasa’nın 5/2. maddesi uyarınca bir yerde ticaret mahkemesi varsa asliye hukuk mahkemesinin vazifesi içinde bulunan ve TTK’nın 4. maddesinde ticari sayılan davalara ticaret mahkemesinde bakılır. Bu nedenle TTK’nın 669. ve devamı maddelerinde düzenlenen kambiyo senetlerinin zayi nedeniyle iptaline ilişkin davalarda HMK’nın 383. maddesinde öngörülen aksine düzenleme bulunduğundan sulh hukuk mahkemeleri değil ticaret mahkemeleri görevlidir. Kaldı ki 01.07.2012 tarihinde yürürlüğe giren 6102 sayılı Türk Ticaret Kanunu’nun 757/1. ve 6102 sayılı TTK’nın 5. maddesinde değişiklik yapan 6335 sayılı Kanun'un 2. maddesinde de bu tür işlerde asliye hukuk (ticaret) mahkemelerinin görevli olacağı öngörülmüştür. Bu da yasa koyucunun iradesinin bu tür işlerde ticaret mahkemelerinin görevli olması gerektiği yolunda olduğunu göstermektedir.
+Tüm bu nedenlerle, mahkemece işin esasına girilerek sonucuna göre karar verilmesi gerekirken yazılı gerekçe ile görevsizlik kararı verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararının davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 20.01.2014 tarihinde oybirliğiyle karar verildi.
