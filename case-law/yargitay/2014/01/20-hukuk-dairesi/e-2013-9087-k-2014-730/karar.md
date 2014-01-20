@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2013/9087 E. , 2014/730 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Mahallesi, 101 ada 383 parsel sayılı 362,00 m² yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle arsa niteliğiyle, parsel üzerindeki tek katlı betonarme ev ve ağaçların ...’ne ait olduğu şerhi verilerek davalı adına tesbit edilerek tapuya kaydedilmiştir.
+Davacı ... Yönetimi, dava konusu taşınmazın orman sayılan yerlerden olduğu iddiasıyla tapusunun iptali ile mülkiyetinin orman olduğunun tesbiti istemiyle dava açmış; mahkemece, tapu iptaline yönelik dava hâkem sıfatıyla bakılan davadan ayrılarak reddine karar verilmiş; davacı ... Yönetimi tarafından temyiz edilmesi üzerine hüküm, Yargıtay 20. Hukuk Dairesinin 2010/13395-16032 sayılı kararı ile bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; “Mahkemece, 1947 tarihli hava fotoğrafından elde edilen eski tarihli memleket haritası getirtilmeli, komşu parsellerin tesbit tutanakları ve var ise dayanağı olan tapu ve vergi kayıtları, hava fotoğrafı ve amenajman planı önceki bilirkişiler dışında halen Çevre ve Orman Bakanlığı ( Orman ve Su İşleri Bakanlığı) ve bağlı birimlerinde görev yapmayan bu konuda uzman orman yüksek mühendisleri arasından seçilecek bir uzman orman mühendisi ve bir fen elemanı marifetiyle yeniden yapılacak inceleme ve keşifte, çekişmeli taşınmaz ile birlikte çevre araziye de uygulanmak suretiyle taşınmazın öncesinin bu belgelerde ne şekilde nitelendirildiği belirlenmeli; bilirkişilerin onayını taşıyan krokili bilimsel verileri bulunan yeterli rapor alınmalı ve oluşacak sonuç çerçevesinde bir karar verilmeli” denilmiştir.
+Mahkemece bozma kararına uyulduktan sonra davanın reddine karar verilmiş, hüküm Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescil istemine ilişkindir.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 20/01/2014 gününde oy birliği ile karar verildi.
