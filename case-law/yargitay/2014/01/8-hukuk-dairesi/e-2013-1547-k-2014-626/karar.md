@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2013/1547 E. , 2014/626 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Getirtilen belirtmelik tutanağında Toprak Tevzi Komisyonu tarafından yapılan uygulama ile 801, 802, 803, 804 ve 805 numaralı parsellere 1937 tarih 1188 tahrir numaralı vergi kaydının revizyon gördüğü, miktarı kadar bölümün kayıt maliklerinin zilyetliğinde olduğu, fazlasının meradan açıldığı açıklanarak Hazine adına belirtildiği anlaşılmaktadır. Ancak kayıt miktarı kadar olan bölümünün hangi komisyon parseli ya da parselleri olduğu, bu bölümler yönünden tapu kaydı oluşup oluşmadığı anlaşılamadığından, belirtilen hususların Konya Valiliği İl Özel İdaresi'nden sorulması, revizyonu bulunan tüm parsellere ilişkin belgelerin getirtilmesi,
+1937 tarih 1188 tahrir numaralı vergi kaydının kadastro çalışmaları sırasında herhangi bir taşınmaza revizyon görüp görmediğinin Kadastro Müdürlüğü'nden sorularak, revizyonu mevcut ise, bu taşınmaz ya da taşınmazlara ait tutanak ve tapu kayıtlarının Tapu Müdürlüğü'nden getirtilmesi,
+Dava konusu taşınmazın sınırında bulunan 123 ada 157, 159 ve 160 parsel sayılı taşınmazlara ait kadastro tutanakları ile dayanağı bulunan tapu ve vergi kayıtlarının Kadastro Müdürlüğü'nden, tapu kayıtlarının Tapu Müdürlüğü'nden istenilmesi,
+Komşu 123 ada 208 parsel sayılı taşınmaz ile ilgili ...Mahkemesi'nde görülen 2006/419, 420, 545, 546, 607 ve 694 Esas numaralarında kayıtlı dava dosyalarının Mahkemesi'nden getirtilerek dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın Yerel Mahkemeye GÖNDERİLMESİNE, 20.01.2014 tarihinde oybirliğiyle karar verildi.
