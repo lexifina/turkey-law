@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2012/13183 E. , 2014/755 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; ... Yapı ve Malzemeleri Tur. San. Tic. Ltd. Şirketi yetkilisi olan sanığın, katılan şirket ile 2006 model Forklifti finansal kiralama yöntemi ile kiralayarak teslim aldığı, kira borcunun ödenmemesi üzerine katılan şirket tarafından sözleşmenin fesh edilerek kiralanan malların iadesi yönünde ihtarda bulunulmasına rağmen, sanığın kiralama konusu olan eşyayı iade etmeyerek hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilmiş ise de; taraflar arasındaki finansal kiralama sözleşmesinin 22.03.2006 tarihinde düzenlendiği, kira sözleşmenin fesh edildiğine dair 15.02.2007 tarihli ihtarın, sanığın belirtilen adreste bulunamadığı şerh edilerek 21.02.2007 tarihinde merciine iade edildiği, sanığın, sözleşmenin fesh edildiği 15.02.2007 tarihinden önce 26.11.2006 tarihinde tutuklanarak Eskişehir H Tipi Kapalı Cezaevine alındığı ve başka bir suçtan da hüküm özlü olduğundan cezaevinde kalmaya devam ettiği anlaşılmakla, atılı şuçu işlediğine dair mahkumiyetine yeterli, kesin ve inandırıcı delil elde edilemediği gerekçesiyle sanığın beraatine yönelik mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 21.01.2014 tarihinde oybirliğiyle karar verildi.
