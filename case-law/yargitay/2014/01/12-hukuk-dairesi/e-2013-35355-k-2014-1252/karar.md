@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2013/35355 E. , 2014/1252 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 1. İcra Hukuk Mahkemesi
+TARİHİ : 02/05/2013
+NUMARASI : 2012/639-2013/186
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .. tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İK’nun 128/2.maddesi gereğince, satışa hazırlık işlemleri sırasında icra dairesi taşınmazın kıymetini ehil bilirkişiler aracılığıyla tayin ve tespit ettirir , kıymet takdirine ilişkin rapor, borçluya, haciz koydurmuş alacaklıya ve diğer ipotekli alacaklılara tebligatın yapıldığı icra dosyasındaki, ayrıca bildirilmiş bulunması hali müstesna olmak üzere, tapudaki mevcut adresleri esas alınmak suretiyle tebliğ edilir. İİK.nun 128/a maddesine göre, ilgililer, raporun tebliğinden itibaren yedi gün içinde icra dairesinin kıymet takdiri işlemine karşı şikayet yolu ile icra mahkemesine başvurarak düzenlenen raporun gerçeği yansıtmadığını ileri sürebilirler. Yasanın öngördüğü bu olanağı kullanmayanlar, kıymet takdirinin usulsüz olduğundan bahisle ihalenin feshini talep edemezler. Kendisine kıymet takdiri tebliğ edilmeyen ilgililerin, satış ilanının tebliğinden itibaren yedi günlük sürede kıymet takdirine itiraz etmemeleri halinde, yine bu hususu ihalenin feshi nedeni olarak ileri sürmeleri mümkün değildir.
+Somut olayda, kıymet takdiri raporunun şikayetçi borçluya 25/06/2012 tarihinde bizzat tebliğ edildiği halde süresinde, icra mahkemesine şikayette bulunmadığı görülmektedir.
+O halde, mahkemece, satış ilanın, itiraz edilmeden kesinleşen kıymet takdirine uygun olarak hazırlandığı ve borçlunun, kesinleşen kıymet takdiri işleminin hatalı olduğu iddiasıyla ihalenin feshini talep edemeyeceği dikkate alınarak şikayetin reddi yerine, kabulü ile yazılı gerekçeyle ihalenin feshine karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21.01.2014 gününde oybirliğiyle karar verildi.
