@@ -1,0 +1,34 @@
+17. Hukuk Dairesi 2013/21446 E. , 2014/686 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı tarafa ait alkollü araç sürücüsünün kusurlu hareketi ile meydana gelen kazada hasarlanan karşı araç için davacının ... olarak ödemek zorunda kaldığı 2.800 TL nin davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına, kazanın münhasıran alkolün etkisi ile meydana gelmiş olmasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 191,00 TL peşin harcın onama harcına mahsubuna 21.1.2014 günü üye ... ve üye ...'ın karşı oyu ve oyçokluğuyla karar verildi.
+
+KARŞI OY
+
+Somut uyuşmazlıkta davacının ... sigortacısı, davalının da ... ettireni olduğu aracın dava dışı alkollü sürücü yönetiminde iken sebebiyet verdiği kazada karşı araç malikine ödenen 2.800,00 TL'nın ... genel şartlarının 4/d maddesi gereğince davalı sigortalıdan rücuen tahsili istemi ile dava açılmış,
+Davalı vekili aracın iki yıl süreli kira sözleşmesi ile 3226 sayılı Finansal Kiralama Kanunu hükümlerine göre kiralandığını, olay tarihi itibariyle işleten sıfatının bulunmadığını, ... poliçesinin akidi olmadığını bildirerek davanın reddini savunmuş,
+Yargılama sonucunda mahkemece davanın kabulüne karar verilmiş,
+Kararın davalı vekilince temyizi üzerine sayın çoğunluk görüşü doğrultusunda yerel mahkeme kararı onanmıştır.
+Sayın çoğunluğun onama gerekçesine katılamıyoruz.
+Uyuşmazlık taraflar arasında sözleşme ilişkisinin kurulup kurulmadığı noktasında toplanmaktadır.
+Dava tarihinde yürürlükte bulunan mülga 6762 sayılı TTK.1263 maddesine göre, ... sözleşmesi hiçbir şekle tabi tutulmamış ise de, sözleşme yapmaya ehil kişilerin karşılıklı ve birbirine uygun irade açıklamalarıyla ... sözleşmesinin kurulacağı kuşkusuzdur. Sözleşmenin yazılı bir belgeye bağlanması ancak ispat açısından önem taşır ve 6100 sayılı HMK.200 (mülga 1086 sayılı HUMK.288) maddesinde düzenlenmiş şekilde ispatı gerekir. Sigortacının TTK.1265 ve 1267 maddeleri uyarınca imzalı bir ... poliçesini belli bir süre içerisinde sigortalıya vermesi zorunludur. TTK.1265, 1267 ve 1295/1 maddeleri birlikte incelendiğinde ... şirketinin kendileri tarafından imzalanmış bulunan poliçenin bir örneğini sigortalının ikametgahına götürülerek ona vermek, dilerse bir suretini sigortalıya imzalattırarak almakla yükümlü olduğu görülecektir. (Y.11 H.D. 1.3.2010 gün 2008/11420E.,2010/22995K., 14.2.2011 gün 2010/2367E., 2011/1489K. sayılı kararları)
+5684 sayılı Sigortacılık Kanununun 11/3 maddesinde "... şirketleri ve ... acenteleri tarafından gerek sözleşmenin kurulması, gerekse sözleşmenin devamı sırasında ... ettiren, lehtar ve sigortalıya yapılacak bilgilendirmeye ilişkin hususların yönetmelikte düzenleneceği" öngörülmüş, Anılan yasa hükmüne dayanılarak ... Müsteşarlığınca çıkarılan ve 28.10.2007 günlü Resmi Gazetede yayınlanan ... Sözleşmelerinde Bilgilendirmeye İlişkin Yönetmeliğin 5.maddesinde "Sigortacının bilgilendirme yükümlülüğünün sigortacı tarafından ... ettirene ve ... sözleşmesine taraf olmak isteyen kişilere karşı sözlü ve yazılı şekilde yerine getirileceği, bilgilendirmenin yazılı yapılmasının esas olduğu, sigortacının asgari bilgilendirmenin yapıldığını ispatla yükümlü bulunduğu, bilgilendirme yükümlülüğünün ... sözleşmesinin kurulmasından önce başlacağı ve sözleşmenin geçerli olduğu süre içinde de devam edeceği, sigortacının dürüstlük ilkeleri çerçevesinde davranmak, ... ettireni yanıltıcı her türlü hal ve davranıştan kaçınmak zorunda bulunduğu",
+Yönetmeliğin 7.maddesinde "bilgilendirme yükümlülüğünün gereği gibi yerine getirilmemiş, bilgilendirme formu gereği gibi teslim edilmemiş veya bilgiler gerçeğe aykırı düzenlenmiş ise bu hallerden her hangi birinin ... ettirenin kararına etkili olmuş ise ... ettirenin ... sözleşmesini feshedebileceği ve uğradığı zararının tazminini de talep edebileceği",
+Yönetmeliğin 8.maddesinde "bilgilendirme formu içeriğinden akdedilecek sözleşmeye ilişkin genel uyarılar, sözleşme ile verilen teminatlar, sözleşmeye eklenebilecek özel hükümler...vs. bulunacağı"
+Yönetmeliğin 9.maddesinde "bilgilendirme formunun en az iki nüsha düzenlenerek sigortacı tarafından kaşelenip imzalandıktan sonra bir nüshasının sözleşmeye taraf olmak isteyen kişiye imza karşılığı verileceği, imzanın ... ettirenin ... sözleşmesi ve işleyişi hakkında bilgi sahibi olduğu hususunda aksi ispat edilebilir karine teşkil edeceği" öngörülmüştür.
+Somut uyuşmazlığı dönüldüğünde;
+Davacı, ... poliçesinin davalı tarafından düzenlendiğini iddia etmekte,
+Davalı ise, uzun süreli kira sözleşmesi nedeni ile işleten olmadıklarını, poliçenin akidi bulunmadıklarını savunmaktadır.
+TTK.1263 maddesi gereğince ... akitlerinin şekle tabi akitlerden olmaması, poliçenin sadece tarafların hak ve yükümlülüklerini gösteren bir ispat aracı olması karşısında özel şartın kasko poliçesi kapsamında bulunduğuna ilişkin savunmanın davalı tarafça 6100 sayılı HMK.200 (mülga 1086 sayılı HUMK.288)vd. maddesi uyarınca kesin delillerle ispatlanması gerekir.
+Dosyaya mübrez tüm poliçe ve nüshaları davacı ... şirketince ibraz edilmiş olup, davalının savunmasında belirttiği gibi hiçbir poliçede davalı sigortalının imzası bulunmamaktadır.
+... poliçesinin, ... Sözleşmelerinde Bilgilendirmeye İlişkin Yönetmelik hükümlerine göre düzenlendiği konusunda sigortalının imzalarını içeren bilgilendiren formlarıda ibraz edilmiş değildir.
+Bu durumda ispat külfeti kendisine düşen davacı ... şirketine ... poliçesinin davalı tarafca düzenlendiğine ilişkin savunmasını ispat zınmında, davalının imzasını içeren poliçe aslını veya poliçenin yönetmelik hükümlerine uygun düzenlendiğine ilişkin davacının imzasını içeren bilgilendirme formunu ibraz etmesi,
+Davalının poliçe akidi olduğuna ilişkin tüm kesin delillerini sunması,
+Gerekirse davacı ... şirketi ile poliçeyi düzenleyen acentenin tüm ticari defter ve kayıtlarında poliçenin davalı tarafından düzenlenip düzenlenmediği konusunuda bilirkişi incelemesi yaptırılması,
+Davacının delil listesinde "hertürlü yasal delil"e dayanması nedeniyle davacıya yemin teklifi hakkının hatırlatılması, hasıl olacak sonuca göre karar verilmek üzere yerel mahkeme kararının bozulması gerekirken onanmasına ilişkin sayın çoğunluk görüşüne karşıyız.
