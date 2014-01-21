@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/25681 E. , 2014/1056 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+hüküm : 1.500 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekili, 05.01.2011 tarihli dilekçesi ile müvekkili davacının Rüşvet almak ve zimmet suçları nedeniyle tutuklandığını, tutukluluk nedeniyle maddi ve manevi yönden zarara uğradığını, büyük sıkıntılar geçirdiğini, ailesinin zor duruma düştüğünü, zor günler geçirdiğini, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini, bu nedenle tutuklamanın haksız hale geldiğini belirterek CMK’nın 141.-144. maddeleri gereğince 100.000 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile tahsilini talep etmiş olup, açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı tarafından süresi içinde temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Tazminat davasının dayanağını oluşturan Söke Ağır Ceza Mahkemesinin 20.04.2010 tarih, 2009/82 Esas, 2010/160 Karar sayılı ceza dava dosyasının incelenmesinden; sanığın (davacının) Görevi kötüye kullanmak suçundan beraatine hükmedildiği, kararın temyiz edilmeksizin 28.04.2010 tarihinde kesinleştiği, davanın da haksız işlem tarihi itibariyle yürürlükte bulunan CMK’nın 142/1. maddesinde öngörülen 1 yıllık süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre davalı vekilinin eksik inceleme ile hüküm kurulduğuna, davacı vekilinin tazminat miktarına ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak, ONANMASINA, 21.01.2014 tarihinde oy birliğiyle karar verildi.
