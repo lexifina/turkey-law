@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/24437 E. , 2014/1043 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : 1.614,60 TL maddi, 3.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine.
+
+Davacı vekilinin 10.02.2006 tarihli dilekçesi ile müvekkili davacının bir soruşturması kapsamında tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek 466 sayılı Kanun gereğince maddi ve manevi tazminat talebine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Bozmaya uyularak, yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre; davalı vekilinin, hükmedilen tazminat miktarına ve kendileri lehine vekalet ücretine hükmedilmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Yasal faizin tarih belirtilmeksizin talep edilmesi karşısında kabul edilen maddi ve manevi tazminat miktarlarına dava tarihinden itibaren yasal faize hükmedilmesi yerine talepten fazla olacak şekilde tutuklama tarihinden itibaren yasal faize hükmedilmesi,
+Kanuna aykırı olup, davalı vekilinin faiz tarihine ilişkin temyiz itirazı bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, isteme uygun olarak BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasındaki hüküm fıkrasında maddi ve manevi tazminata ilişkin bentlerdeki faize ilişkin kısımdan “tutuklama tarihi olan 05/06/2004” ibarelerinin çıkartılarak yerlerine “dava tarihi olan 10/02/2006” ibarelerinin eklenmesi, suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 21/01/2014 tarihinde oybirliğiyle karar verildi.
