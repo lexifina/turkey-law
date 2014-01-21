@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2013/35351 E. , 2014/1287 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 6. İcra Hukuk Mahkemesi
+TARİHİ : 23/10/2013
+NUMARASI : 2013/604-2013/802
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .. tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu B. K.. vs. hakkında kambiyo senetlerine mahsus haciz yoluyla yapılan icra takibi nedeniyle 06.06.2013 tarihinde borçlu adresinde yapılan haciz nedeniyle düzenlenen haciz tutanağında şikayetçi İ.. E..’in icra kefili olduğu ve adı geçene henüz bir icra emri tebliğ edilmeden 13.06.2013 tarihinde icra mahkemesine başvurarak eşinin rızası bulunmaması nedeniyle BK. 584. maddesi uyarınca icra kefaletinin geçersiz olduğunu ileri sürerek iptalini istediği anlaşılmıştır.
+İcra kefaletinin geçersizliği nedeniyle iptali istemi yargılamayı gerektireceğinden, genel mahkemede ileri sürülebilecek bir husus olup, şikayet yoluyla icra mahkemesine başvurularak, iptali talep edilemez.
+Ancak, İİK.nun 38.maddesi uyarınca icra dairesindeki kefaletler, ilamların icrası hakkındaki hükümlere tabidir. Buna göre ilamlı icra takibine konu edilebilmesi, bir diğer ifade ile icra kefiline icra emri tebliğ edilebilmesi için icra kefaletinin yasada öngörülen şekil şartlarına uygun olarak yapılmış olması gerekir. Bu nedenle de icra emri tebliği üzerine İİK. nun 16.maddesine göre şikayet yoluyla icra mahkemesine başvurulması halinde mahkemece icra kefalet işleminin İİK. nun 38.maddesi uyarınca ilamlı icra takibine konu edilip edilmeyeceğini değerlendirerek bir karar vermesi gerekir.
+Somut olayda şikayet tarihinde, icra takip dosyasında şikayetçiye tebliğ edilmiş bir icra emrinin bulunmadığı görülmüştür. Şikayetçinin talebi de icra kefaletinin iptaline ilişkindir.
+Bu durumda, şikayetçinin, şikayet hakkı doğmadığından, mahkemece, şikayetin reddine karar verilmesi gerekirken, yazılı gerekçe ile ret kararı verilmesi isabetsiz ise de sonuçta istem reddedildiğinden, sonucu itibariyle doğru olan kararın onanması gerekmiştir.
+SONUÇ : Şikayetçinin temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), 24,30 TL onama harcı alındığından mahsubuna bakiye, 0,90 TL harcın temyiz edenden alınmasına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21/01/2014 gününde oybirliğiyle karar verildi.
