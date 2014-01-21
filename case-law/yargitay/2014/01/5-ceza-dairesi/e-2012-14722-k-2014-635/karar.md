@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2012/14722 E. , 2014/635 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın Adnan Menderes Üniversitesi'nde öğretim görevlisi olduğu, ... ile koordineli olarak yürüttüğü araştırma projesi kapsamında bursiyer olarak yer alan katılanın banka hesap cüzdanını ve kartını alarak bu şahıs adına aylık olarak tahakkuk ettirilen bursları bankadan çekip yarısını katılana ödediği, kalan kısmını ise uhdesinde tuttuğu oluşa uygun şekilde kabul edilen olayda; ilgilisinin adına tahakkuk ettirildikten sonra bu paralar üzerinde sanığın tasarruf yetkisinin bulunmadığının ve bursların banka hesabına ... tarafından yatırıldığının dosya kapsamından anlaşılması, aylık tanzim olunan “Burslu Öğrenci Bilgi Formlarındaki” imzaların sanık tarafından atıldığı iddiasının 25/03/2010 tarihli savunmasında doğrulanmış ve mahkemece suç duyurusuna konu edilmiş olması ve sanığın eylemi sonucu elde ettiği paraları başka bir amaçla kullanmadığını aşamalarda beyan etmiş olması nedeniyle bu hususun ayrıca araştırılmasına ihtiyaç bulunmaması karşısında tebliğnamedeki bozma isteyen düşüncelere iştirak edilmemiş; görevi kötüye kullanma suçunu zincirleme biçimde ve TCK'nın 53/1-a maddesindeki hak ve yetkiyi kötüye kullanmak suretiyle işleyen sanık hakkında aynı Kanunun 43/1 ve 53/5. maddelerinin uygulanmaması ise karşı temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 21/01/2014 tarihinde oybirliğiyle karar verildi.
