@@ -1,0 +1,17 @@
+20. Hukuk Dairesi 2013/9582 E. , 2014/818 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ....Mahallesi 2420 ada 1 parsel sayılı 8512,62 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyedliği nedeniyle davalılar adlarına tesbit edilmiştir.
+Davacı Hazine, çekişmeli taşınmazın devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu iddiasıyla dava açmıştır.
+Mahkemece, davanın kabulüne ve dava konusu parselin orman niteliği ile Hazine adına tapuya tesciline ilişkin verilen karar, davalılar vekili tarafından temyiz edilmekle, Dairenin 20.03.2012 gün 2012/2737-4161 sayılı karar ile “...davalıların dayandığı tapu kaydının ilk oluşumundan itibaren tüm gittileri ve varsa krokileri, dayanak tapu kaydının revizyon gördüğü tüm parsel tutanakları, revizyon görmemiş ise neden revizyon görmediği, tapu malikleri ile davalı arasındaki akdi veya ırsi ilişkiyi gösteren belgeler, komşu parsel tutanak ve dayanakları, eski tarihli memleket haritası, hava fotoğrafları ve varsa amenajman planı ilgili yerlerden getirtilmeli, taşınmazın öncesinin bu belgelerde ne şekilde nitelendirildiği belirlenmeli, taşınmazın dört yönden renkli fotoğrafları çektirilip, onaylanarak dosyaya eklenmeli, taşınmazların bulunduğu 2419 ve 2420 nolu adaların bir bütün halinde yüzölçümleri dikkate alındığında 6831 sayılı Kanunun 17/2. maddesinde belirtilen orman içi açıklık konumunda bulunmadıkları nazara alınmalı, dayanak tapu kaydı aynı gün temyiz incelemesi yapılan ve ayrı adalarda bulunan parsellere yönelik açılan davalarda da (mahkemenin 2010/519, 2010/513, 2010/632, 2010/531, 2010/643, 2010/491, 2010/629, 2010/600 Esas sayılı dosyalar) bulunduğu nazara alınarak birlikte yapılacak keşifte, tapu kaydının, sabit sınır oluşturan şimalen ve garben belirtilen sınırlarından başlayarak yöntemince zemine uygulanıp, 3402 sayılı Kanunun 20/C ve 32/3. maddeleri gereğince yüzölçümüne değer verilerek kapsamı belirlenmeli, taşınmazın orman sayılan yerlerden olmadığı belirlendiği takdirde, bu kez, zilyedlik yolu ile kazanma koşullarının araştırılması...” gereğine değinilerek bozulmuştur.
+Mahkemece, bozma kararına uyulduktan sonra, çekişmeli taşınmazın dayanılan tapu kaydının miktar fazlası olduğu, ancak, zilyedlik şartlarının davalılar yararına oluştuğu gerekçesiyle davanın reddine ve dava konusu taşınmazın tesbit gibi tesciline karar verilmiş, hüküm davacı Hazine vekili tarafından temyiz edilmiştir.
+Dava, kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 20 nolu orman kadastro komisyonu tarafından 26.12.1989 tarihinde yapılan ve 08.06.1990–08.12.1990 tarihleri arasında
+
+ilân edilerek kesinleşen orman kadastrosu ve 2/B uygulaması bulunmaktadır. Daha sonra 13 nolu Orman Kadastro Komisyonu tarafından 4999 sayılı Kanuna göre yüzölçümü ve fenni hataların düzeltilmesi çalışması 29.01.2010 tarihinde yapılmış ve 02.02.2010 – 02.03.2010 tarihleri arasında ilân edilerek kesinleşmiştir.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 21/01/2014 gününde oy birliği ile karar verildi.
