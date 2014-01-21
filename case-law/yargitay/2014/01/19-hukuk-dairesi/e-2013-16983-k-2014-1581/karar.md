@@ -1,0 +1,15 @@
+19. Hukuk Dairesi 2013/16983 E. , 2014/1581 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 5. Asliye Ticaret Mahkemesi
+TARİHİ : 03/07/2013
+NUMARASI : 2013/36-2013/327
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, davalının müvekkili aleyhine Ankara 7. İcra Müdürlüğü' nün 2012/19836 sayılı dosyasından bonoya dayalı olarak icra takibi başlattığını, takibe konu edilen senette davadışı Ç. İnş.San.ve Tic.A.Ş.' ye ait iki adet kaşenin üzerinde şirket yetkilisi olan müvekkiline ait iki adet imzanın bulunduğunu, davalı yanın kötüniyetli olarak, müvekkilinin açığa attığı bir imza sözkonusu değilken şahsen borçlandırmak amacıyla müvekkiline de ödeme emri gönderdiğini beyanla, sözkonusu takip dosyasından dolayı müvekkilinin borçlu olmadığının tespitine ve davalı aleyhine %40 kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, icra takibine konu edilen senet üzerinde iki adet kaşe ve üzerinde 2 adet imzanın olduğunu, ayrıca en üstte açık ve net olarak davacının isminin yanında kendi elyazısıyla T.C. kimlik numarasının yazılı olduğunu, ismin altına adres olarak şirket kaşesinin basıldığını, en alttaki imzanın açığa atılı olduğunu, davacının mal alırken de bu borcun borçlusunun kendisi olduğunu ve ödeyeceğini beyan ettiğini beyanla, davanın reddine ve davacı aleyhine %20 kötüniyet tazminatına karar verilmesini talep etmiştir.
+Mahkemece yapılan yargılama sonucunda, senette davadışı Ç. Tic.A.Ş.kaşesi üzerine atılmış imza bulunduğu, iki ayrı kaşe üzerine atılmış iki ayrı imza olmakla birlikte hiçbir imzanın kaşe dışına açığa atılı olmadığı, kambiyo evrakında şirket temsilcisinin borçlu olarak sorumlu tutulabilmesi için şirket kaşesinden ayrı açığa atılı imzası bulunması gerektiği belirtilerek, davanın kabulü ile, davacının Ankara 7. İcra Müdürlüğü'nün 2012/19836 sayılı takip dosyası ile dayanağı bonodan dolayı davalıya borçlu olmadığının tespitine, davalı, davacı hakkında takibe geçmekte haksız ise de, ayrıca kötüniyetli olduğu ispatlanamadığından davacının tazminat isteminin reddine karar verilmiş hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı, senetteki düzenleme tarihinin altında bulunan şirket kaşesi üzerine yetkili sıfatıyla imza atmıştır. Aynı kişinin bir de kendi isim, soyisim ve TC kimlik numarasını yazmak suretiyle attığı 2. imzanın aval veren sıfatıyla atıldığının kabulü gerekir. Davacının kaşeyi adres kısmına basmış olması, sadece adres bilgilerinin açıklaması mahiyetinde olup, mahkemece bu hususlar gözardı edilerek, her iki imzanın da şirket yetkilisi sıfatıyla atıldığının ve dolayısıyla davacının kişisel sorumluluğunun bulunmadığının kabulü usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 21.01.2014 gününde oybirliğiyle karar verildi.
