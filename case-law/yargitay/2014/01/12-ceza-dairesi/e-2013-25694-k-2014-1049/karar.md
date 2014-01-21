@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/25694 E. , 2014/1049 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : 796,02 TL maddi ve 2.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekili, 12.03.2004 tarihli dilekçesi ile müvekkili davacının Terör örgütüne yardım ve yataklık suçu nedeniyle tutuklandığını, tutukluluk nedeniyle maddi ve manevi yönden zarara uğradığını, büyük sıkıntılar geçirdiğini, ailesi ve yakın çevresiyle çeşitli sorunlar yaşadığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini, bu nedenle tutuklamanın haksız hale geldiğini belirterek 466 sayılı Kanun gereğince 5.000 TL maddi ve 5.000 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile tahsilini talep etmiş olup, açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili tarafından süresi içinde temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Tazminat davasının dayanağını oluşturan Van 2. Devlet Güvenlik Mahkemesinin 08/10/2003 tarih, 2002/136 Esas, 2003/155 Karar sayılı ceza dava dosyasının incelenmesinden; sanığın (davacının) Terör örgütüne yardım ve yataklık suçundan beraatine hükmedildiği, kararın temyiz edilmeksizin 16/10/2003 tarihinde kesinleştiği, iş bu davanın haksız işlem tarihi itibariyle yürürlükte bulunan 466 sayılı Kanun’un 2. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Bozmaya uyularak, yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre davalı vekilinin, kendileri lehine vekalet ücreti hükmedilmesi gerektiğine, tazminat miktarına ve eksik incelemeye ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak, ONANMASINA, 21.01.2014 tarihinde oy birliğiyle karar verildi.
