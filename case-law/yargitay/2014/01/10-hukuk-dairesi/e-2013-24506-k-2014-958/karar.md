@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/24506 E. , 2014/958 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... 2-... adlarına Av. ..., 3-... aralarındaki dava hakkında... Asliye Hukuk (İş) Mahkemesinden verilen 22.05.2012 günlü ve 2010/672E. - 2012/320K. sayılı hükmün, davalılar ... ve ... vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Dava dilekçesinde davalı olarak "... (... Tic. Ltd. Şti.)" ibaresi bulunması karşısında gıyabi hükmün ... Hizm. ve Tur. San. Tic. Ltd. Şti.'ne de tebliği gerekmekte olup, davalı şirketin ilgili Ticaret Sicil Memurluğundan açık adresi tespit edilerek, gıyabi hükmün davalı şirkete yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 21.01.2014 gününde oybirliğiyle karar verildi.
