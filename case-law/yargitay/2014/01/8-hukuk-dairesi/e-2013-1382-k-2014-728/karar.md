@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2013/1382 E. , 2014/728 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+K A R A R
+
+Davacı ... vekili; 01.12.2011 günlü 11 nolu oturumda müvekkilinin öldüğünü mahkemeye bildirmiştir. Bu oturumda, davacı vekiline 2 nolu ara kararı ile davacı ...'nın veraset belgesinin ve mirasçılarının vekaletnamesinin ibraz edilmesi için bir sonraki oturuma kadar mehil verilmiştir. Bir sonraki oturumda ölenin vekili hazır olduğu halde yargılamaya devam olunarak Harçlar Kanun'un 30, 32 ve HMK'nun 150 m. uyarınca dosyanın işlemden kaldırılmasına karar verilmiştir. Ancak, davacı ... öldüğü bildirildiğine ve yazılı olduğu üzere karar verildiğine göre; ölen davacı ... mirasçılarının davacı vekili olan Avukat ...'a vekaletname vermişler ise anılan vekilden veya ölenlerin mirasçılarından vekaletname örnekleri temin edilerek dosya arasına konulması,şayet ölenin mirasçıları tarafından herhangi bir vekaletname verilmemiş ise, bu takdirde söz konusu kararın davacı ...'nın tüm mirasçılarına Tebligat Kanunu hükümleri uyarınca yöntemine uygun bir biçimde tebliğ edilmesi, temyiz süresinin beklenilmesi, temyiz edildiği taktirde temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın Yerel Mahkeme'ye GÖNDERİLMESİNE, 21.01.2014 tarihinde oybirliğiyle karar verildi.
