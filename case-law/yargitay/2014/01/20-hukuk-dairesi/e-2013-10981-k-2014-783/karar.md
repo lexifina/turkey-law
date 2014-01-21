@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2013/10981 E. , 2014/783 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ..., 26/04/2010 tarihli dava dilekçesinde; Büyük Kumla Köyünde sınırlarını bildirdiği taşınmazın, Devletin hüküm ve tasarrufu altında bulunan taşınmazlardan olmadığı, zilyedlikle mülk edinme koşullarının oluştuğu iddiasıyla, Medenî Kanunun 713. maddesi gereğince adına tesciline karar verilmesini istemiştir.
+Mahkemece, davacı yararına zilyedlikle mülk edinme koşullarının oluştuğu gerekçesiyle davanın kabulüne ve bilirkişi raporuna ekli krokide (A) harfi ile gösterilen 1458,55 m2 yüzölçümlü taşınmazın davacı adına zeytinlik niteliği ile tapuya tesciline karar verilmiş, hüküm davalı Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tescili istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 3116 sayılı Kanun gereğince 1947 yılında yapılıp kesinleşen orman kadastrosu, 24.09.1988 tarihinde kesinleşen, daha önce sınırlaması yapılmamış ormanların kadastrosu, aplikasyon ve 6831 sayılı Kanunun 3302 sayılı Kanunla değişik 2. maddesi gereğince yapılan 2/B uygulaması ile 766 sayılı Kanun gereğince yapılıp 1979 yılında kesinleşen genel arazi kadastrosu işlemi bulunmaktadır. Çekişmeli taşınmaz, kadastro sırasında çalılık niteliği ile tapulama harici bırakılmıştır. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişisi tarafından eski ve yakın tarihli resmî belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada, çekişmeli taşınmazın 1948 yılında kesinleşen orman kadastro sınırları dışında kaldığı, üzerinde 10-50 yaş arası düzenli dikilmiş zeytin ağaçları bulunduğu, davacı yararına zilyedlikle mülk edinme koşullarının gerçekleştiği belirlenerek yazılı biçimde hüküm kurulmasında isabetsizlik bulunmadığına göre, Hazine ve Orman Yönetiminin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 21/01/2014 günü oy birliği ile karar verildi.
