@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2013/14707 E. , 2014/849 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; Bozmaya Uyarak ilamda yazılı nedenlerle 32.525.85 TL. maddi tazminatın yasal faiziyle birlikte davalılardan müştereken ve mütessilen alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davacılar vekilince istenilmesi ve duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 21/01/2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacılar ve davalılardan ... adına gelen olmadı. Davalılardan ... adına Avukat İsmail Yıldızlı geldiler. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü, ve aşağıdaki karar tesbit edildi.
+K A R A R
+
+Dosyadaki yazılara, hükmün uyulan önceki Yargıtay bozma ilamına uygun biçimde verilmiş olmasına, bozma ile kesinleşen ve karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin yeniden incelenmesine hukukça ve yasaca cevaz bulunmamasına göre, davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davalılardan ... yararına takdir edilen 1.100.00 TL. Duruşma Avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının temyiz edenlere yükletilmesine, 21/01/2014 gününde oybirliğiyle karar verildi.
