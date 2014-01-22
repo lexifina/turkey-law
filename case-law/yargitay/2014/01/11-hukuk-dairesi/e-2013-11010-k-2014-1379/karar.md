@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2013/11010 E. , 2014/1379 K.
+
+"İçtihat Metni"
+Taraflar arasındaki davadan dolayı verilen 19.02.2013 gün ve 2010/750-2013/76 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava dosyası davacı vekilinin istemi üzerine temyiz incelemesi için Dairemiz’e gönderilmiştir. Dosyanın incelenmesinde, davalı vekiline gerekçeli kararın ve davacı vekili tarafından ibraz edilen temyiz dilekçesinin, dosyada davalı vekiline ait mevcut bir adres var iken ne şekilde temin edildiği anlaşılamayan bir adrese tebliğe çıkartıldığı anlaşılmış olup, bu durumda gerekçeli karar ve davacı vekilinin temyiz dilekçesinin, gerektiği takdirde davalı vekilinin iş yeri adreslerinin ilgili barodan temin edilmek suretiyle, 7201 sayılı Tebligat Kanunu'nun 11, 17 ve 21. maddeleri çerçevesinde davalı vekiline tebliğinin sağlanması ve temyiz süresinin beklenmesinden sonra dosyanın her halükarda davacı vekilinin temyiz itirazlarının incelenmek üzere Dairemize gönderilmesi için mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 22.01.2014 tarihinde oybirliğiyle karar verildi.
