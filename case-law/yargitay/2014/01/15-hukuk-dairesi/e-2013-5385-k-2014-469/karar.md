@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2013/5385 E. , 2014/469 K.
+
+"İçtihat Metni"
+Davacı-k.davalı.... Konut Yapı Koop. ile davalı-k.davacı:... ile davalılar 1-... 2-... 3-... 4-... 5-... 6-... 7-... 8-... 9-... 10-...arasındaki davadan dolayı ... 1.Asliye Hukuk Hakimliğince verilen 15.06.2012 gün ve 1999/82-2012/633 sayılı hükmü onayan Dairemizin 04.07.2013 gün ve 2013/11-2013/4358 sayılı ilamı aleyhinde davacı-k.davalı vekili ile davalı-k.davacı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında ve özellikle zamanaşımının en son takipsizlik nedeni ile açılmamış sayılmasına karar verilen birleşen 1995/280 Esas sayılı davanın açıldığı 24.05.1985 tarihinde kesildiğinin ve bu tarihten birleşen 2009/207 Esas sayılı davanın açıldığı 03.04.2009 tarihine kadar 818 Sayılı Borçlar Kanunu’nun 126/4. maddesinde öngörülen 5 yıllık zamanaşımı süresinin geçtiğinin anlaşılmasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezası ile bakiye 1,95 TL red harcının karar düzeltme isteyen davacı-k.davalı ...’ne, 226,00 TL para cezası ile bakiye 1,95 TL red harcının karar düzeltme isteyen davalı-k.davacı ...’a yükletilmesine, 22.01.2014 gününde oybirliğiyle karar verildi.
