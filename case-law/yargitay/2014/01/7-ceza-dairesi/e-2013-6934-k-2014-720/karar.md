@@ -1,0 +1,17 @@
+7. Ceza Dairesi 2013/6934 E. , 2014/720 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2011/255477
+MAHKEMESİ : Hatay 1. Asliye Ceza Mahkemesi
+TARİHİ : 13/05/2011
+NUMARASI : 2011/258 (E) ve 2011/358 (K)
+SUÇ : 4926 sayılı yasaya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- 4926 sayılı yasanın 34.maddesi uyarınca ön ödeme müessesinde 30 günlük sürenin belirlendiği, sanığa ön ödeme önerisinin 22.06.2006 tarihinde tebliğ edildiği ve 03.07.2006 tarihinde iddianame düzenlenerek, 30 günlük yasal ön ödeme süresinin beklenilmeden kamu davasının açıldığı anlaşılmakla; 4926 sayılı yasanın 34.maddesinin son fıkrasında öngörülen "bu maddenin uygulanmasında para cezasına esas alınacak değer, gümrük idaresince belirlenen değerdir" düzenlemesindeki "gümrük idaresince" ibaresinin hükümden önce 30.12.2008 gün ve 27096 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 18.09.2008 gün ve 2006/47 Esas, 2008/144 karar sayılı kararı ile Anayasaya aykırı görülerek iptal edildiği de dikkate alınmak suretiyle kurulacak hüküm bakımından maddi gerçeğin belirlenmesinde zorunluluk bulunduğundan, dava konusu eşyanın bilirkişinin belirlediği CİF değerine göre gümrük idaresine hesaplattırılan gümrüklenmiş değer üzerinden yeniden ödeme önerisi tebliğ edilerek sonucuna göre bir karar verilmesinin gerekmesi,
+2- 4926 sayılı Kaçakçılıkla Mücadele Kanununda atılı eylemin müeyyidesi adli para cezasını, 5607 sayılı Kaçakçılıkla Mücadele Kanununda ise hürriyeti bağlayıcı cezanın yanında adli para cezasını da içermekte olduğu; kısa süreli hürriyeti bağlayıcı cezanın 5237 sayılı TCK'nun 50.maddesi gereğince adli para cezasına veya diğer seçenek yaptırımlara çevrilmesi halinde verilen sonuç ceza itibariyle 5607 sayılı yasanın sanık lehine olabileceği gözetilerek;
+Olaya suç tarihinde yürürlükte bulunan 4926 Sayılı Kaçakçılıkla Mücadele Kanunu ile suç tarihinden sonra 31/03/2007 tarihinde yürürlüğe giren 5607 Sayılı Kaçakçılıkla Mücadele Kanununun ilgili bütün hükümleri uygulanarak elde edilecek sonuçların birbiriyle karşılaştırılması ve karar yerinde tartışılması suretiyle lehe olan yasanın belirlenmesi ve sonucuna göre hüküm kurulması gerekirken, denetime olanak verecek şekilde bu husus tartışılmadan yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 22.01.2014 günü 1 no'lu bozma için oyçokluğu, 2 no'lu bozma için oybirliğiyle karar verildi.
+KARŞI OY
+
+1- Sanık 10 gün içinde ödeme yapacağını bildirmediğinden çoğunluğun 1 no'lu bozma kararına katılmıyorum.
+2- Gümrükler Genel Müdürlüğü'nün 18157 sayı ve 22.07.2008 tarihli yazısı ile eşyanın müsaderesinin mümkün olmaması halinde gümrüklenmiş değer ya da kaim değeri eşit tutarda zararın sanıktan tahsili ile kamu zararının karşılanacağı benzer dosyalarda bildirilmiş olması nedeniyle mevcut davada da suç eşyasına el konulmuş ve zoralımına karar verilmiş olmasına göre zoralım nedeniyle idarenin zararı olmamasına rağmen "zararın giderilmediği" gerekçesiyle ayrıca CMK 231/9.fıkraya göre tazminatın denetim süresince de giderilmesi mümkün olduğundan CMK 231.maddenin uygulanmaması usul ve yasaya aykırı olup hükmün bu nedenle de bozulması gerektiği düşüncesindeyim
