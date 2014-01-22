@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2012/11878 E. , 2014/692 K.
+
+"İçtihat Metni"
+
+Hürriyeti tahdit ve müessir fiil suçlarından sanık ...'in bozma üzerine yapılan yargılaması sonunda; hürriyeti tahdit suçundan beraatine ve müessir fiil suçundan açılan kamu davasının zamanaşımı nedeniyle düşmesine dair Osmaniye 1. Ağır Ceza Mahkemesinden verilen 25.01.2011 gün ve 2009/165 Esas, 2011/4 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi katılan Sosyal Hizmetler ve Çocuk Esirgeme Kurumu (...) vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+... vekilinin müdahele talebinin kabulüne karar verilmiş ise de; mağdure hakkında verilmiş koruma kararının bulunmadığı gibi 2828 sayılı Kanunun 22. ve 24. maddeleri uyarınca koruma kararının sayılan istisnalar hariç, çocuk reşit olana kadar devam edeceği, dosyada mevcut nüfus kayıt içeriğine göre mağdurenin hükümden önce, 20.05.2006 tarihinde reşit olduğu, ayrıca mağdurenin, yokluğunda verilen hükmün tebliğ edilmesine rağmen temyiz de etmediği, buna göre katılan Kurum vekilinin temyiz hakkı bulunmadığı anlaşıldığından, temyiz talebinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek, CMUK.nın 317. maddesi uyarınca REDDİNE, 22.01.2014 tarihinde oybirliğiyle karar verildi.
