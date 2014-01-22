@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2013/15152 E. , 2014/1938 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Hükmün esasını teşkil eden kısa kararda, "Sanığın geçmişi, sosyal ilişkileri fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki etkileri değerlendirildiğinde TCK'nin 62/1. maddesi gereğince cezasından 1/6 indirim yapılarak 3 ay 22 gün hapis cezası ile cezalandırılmasına" denildikten sonra, "Sanığın geçmişi, sosyal ilişkileri fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki etkileri değerlendirildiğinde TCK'nin 62/1. maddesi gereğince cezasından indirim yapılmasına yer olmadığına" denilmesi mahallinde düzeltilmesi mümkün yazım hatası olarak kabul edilmiştir.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrür hükümleri uygulanırken 5275 sayılı Kanunun 108/2 dikkate alınarak, en ağır cezayı içeren mahkûmiyetin tekerrüre esas alınması gerektiği gözetilmeden birden fazla mahkûmiyetin tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasının tekerrür hükümlerinin uygulanmasına ilişkin kısmının karar metninden çıkarılarak yerine "Sanığın adli sicil kaydında bulunan ... Asliye Ceza Mahkemesi'nin 03.10.2008 tarihinde kesinleşmiş, 20.05.2008 tarih ve 2006/357 esas, 2008/401 karar sayılı ilamı ile 5237 sayılı TCK'nin 86/2 maddesi gereğince 3 ay 22 gün hapis cezası nedeniyle mükerrir olduğu anlaşıldığından, sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, mükerir olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına" ibaresinin eklenmesi suretiyle,hükmün DÜZELTİLEREK ONANMASINA, 22/01/2014 tarihinde oybirliğiyle karar verildi.
