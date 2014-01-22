@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2012/12682 E. , 2014/664 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, güveni kötüye kullanma
+HÜKÜM : Sanık ...'un zimmet suçundan, sanık ...'ın atılı suçlardan mahkumiyetlerine, sanık ...'ın bir kısım güveni kötüye kullanma eylemlerinden mahkumiyetlerine ilişkin hükmün açıklanmasının geri bırakılmasına
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıklar hakkında zimmet suçundan iddianame ile kamu davası açıldığı, 5362 sayılı Yasanın 58. maddesine göre ... Bakanlığının bu suçun zarar göreni olduğu, bu sıfatının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre de kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek; hükmün bildirilmesinin gerektiği, ancak dosyada ... Bakanlığının duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığı anlaşılmakla; öncelikle davanın ilgili bakanlığa haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlığının giderilmesi ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlendikten sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/01/2014 tarihinde oybirliğiyle karar verildi.
