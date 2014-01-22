@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/1065 E. , 2014/1032 K.
+
+"İçtihat Metni"Davacı SGK Başkanlığı adına Av. ... ile davalı ... adına Av. ... arasındaki dava hakkında ... Asliye Hukuk Hakimliği’nden İş Mahkemesi sıfatıyla verilen 12.07.2012 gün ve 2010/191-2012/296 sayılı hükmün, Dairemizin 05.06.2013 tarih ve 2012/21351-2013/12497 sayılı ilamı ile onanmasına karar verilmiştir. Davalı vekili tarafından bu kez Dairemizin anılan kararının düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup, özellikle bozma ilâmında herhangi bir maddi hata da bulunmadığından davalı vekilinin başvurusunun reddi gerekir.
+S O N U Ç : Yukarıda açıklanan nedenle, maddi hataya dayalı olduğu ileri sürülen Dairemizin 05.06.2013 gün ve 21351/12497 sayılı onama ilâmının düzeltilmesi isteminin REDDİNE, 22.01.2014 gününde oybirliğiyle karar verildi.
