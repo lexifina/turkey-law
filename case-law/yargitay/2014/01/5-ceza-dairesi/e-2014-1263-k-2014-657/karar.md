@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/1263 E. , 2014/657 K.
+
+"İçtihat Metni"
+Sanık ... hakkında birden fazla kişiyi aynı sebeple öldürme, halkı isyana ve birbirini öldürmeye teşvik, cürüm işlemek üzere teşekkül oluşturmak suçlarından ... Ağır Ceza Mahkemesinde görülmekte olan 2013/106 Esas sayılı kamu davasının CMK.nın 19/2. maddesi uyarınca kamu güvenliği gerekçesi ile başka bir yer ağır ceza mahkemesine nakli istemini içeren Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 20/01/2014 günlü ve 75723908-104-1070-2013-113/921 sayılı yazısı ve ekindeki evrak Yargıtay C.Başsavcılığının 21/01/2014 günlü ve ND-2014/26465 sayılı yazısı ile Dairemize gönderilmekle incelenerek gereği düşünüldü:
+Davanın başka bir yere naklinin uygun olacağı yolundaki görüş ve Adalet Bakanlığının bu husustaki istemi nazara alınarak kamu güvenliği gerekçesiyle CMK.nın 19/2. maddesi uyarınca ... Ağır Ceza Mahkemesinin 2013/106 Esasında kayıtlı kamu davasının Ankara Ağır Ceza Mahkemesine NAKLİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 22/01/2014 tarihinde oybirliğiyle karar verildi.
