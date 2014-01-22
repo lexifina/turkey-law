@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/16599 E. , 2014/658 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dairemizin 02.10.2013 tarihli kararı ile incelenmesine gerek duyulan davalı kiraya veren tarafından davacı kiracı hakkında başlatılan ve 2007 yılı Nisan ayından 2008 yılı ekim ayına kadarki aylar toplamı 41800 TL kira bedelinin tahsiline ilişkin takip dosyasının tesbiti ile evraka eklenerek gönderilmesi için dosyanın mahalline geri çevrilmesine karar verilmesi üzerine davalı vekili tarafından mahkemeye... 1. İcra Müdürlüğü'nün 2008/3483 sayılı takip dosyasının bildirildiği görülmekteyse de evraka eklenen ...1. İcra Müdürlüğü'nün 2008/3483 sayılı takip dosyasının kira bedelinin tespitine ilişkin ilamdaki yargılama giderlerinin tahsiline ilişkin olduğu, fark kiranın tahsiline ilişkin olmadığı anlaşıldığından bu kez karar gereği titizlikle yerine getirilerek davalı kiraya veren tarafından davacı kiracı hakkında başlatılan ve 2007 yılı Nisan ayından 2008 yılı ekim ayına kadarki aylar toplamı 41800 TL kira bedelinin tahsiline ilişkin takip dosyasının sorularak tesbiti ile evraka eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 22.01.2014 tarihinde oybirliğiyle karar verildi.
