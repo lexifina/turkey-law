@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2013/31774 E. , 2014/2018 K.
+
+"İçtihat Metni"Tebliğname No : 2013/367423- Kanun Yararına Bozma
+MAHKEMESİ : Şarkikaraağaç Asliye Ceza Mahkemesi
+TARİHİ VE NO : 09.08.2012---- 2006/146 esas, 2007/14 ek karar
+SUÇ : Kasten yaralama suçu
+
+Kasten yaralama suçundan sanık H.. A.. hakkındaki kamu davasının zamanaşaımı nedeniyle düşürülmesine dair Şarkikaraağaç Asliye Ceza Mahkemesinin 25.01.2007 tarihli 2006/146 esas, 2007/14 sayılı kararını müteakip, Cumhuriyet Başsavcılığı'nın müsadere talebi üzerine H.H.M'ya ait S.O... marka .. cal. Av tüfeği, .. adet dolu fişek ve 1 adet fişekliğin, 765 Sayılı Türk Ceza Kanunu'nun 36/1 ve 5237 sayılı Türk Ceza Kanunu'nun 54/1. maddeleri uyarınca müsaderesine dair Şarkikaraağaç Asliye Ceza Mahkemesinin 09.08.2012 tarihli 2006/146 esas, 2007/14 sayılı ek kararına karşı Adalet Bakanlığı'nın 18.11.2013 tarih ve 2013/17150-70089 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 28.11.2013 tarih ve 2013/367423 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, suç tarihinin 26.02.1999 olduğu nazara alındığında, lehe olan 765 Sayılı Türk Ceza Kanunu'nun 36. maddesindeki "Mahkumiyet halinde cürüm veya kabahatte kullanılan veya kullanılmak üzere hazırlanan veya fiilin irtikabından husule gelen eşya fiilde methali olmayan kimselere ait olmamak şartiyle mahkemece zabıt ve müsadere olunur. Kullanılması, yapılması, taşınması, bulundurulması ve satılması cürüm veya kabahat teşkil eden eşya bir ceza mahkumiyeti olmasa ve faile ait bulunmasa bile mutlaka zabıt ve müsadere olunur..." şeklindeki düzenleme uyarınca, söz konusu eşyaların müsadereye konu edilemeyeceği gözetilmeden, yazılı şekilde karar verilmesinde, isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Şarkikaraağaç Asliye Ceza Mahkemesinin 09.08.2012 tarihli 2006/146 esas, 2007/14 sayılı ek kararının 5271 sayılı 309/4. maddesinin ( b ) bendi gereğince kanun yararına BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.01.2014 gününde oybirliğiyle karar verildi.
