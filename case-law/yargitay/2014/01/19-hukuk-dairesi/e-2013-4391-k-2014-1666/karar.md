@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2013/4391 E. , 2014/1666 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av.... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, müvekkili tarafından zamanaşımına uğramış çekten kaynaklanan alacağının tahsili amacıyla ... 4. İcra Müdürlüğü'nün 2012/4474 E. sayılı dosyası ile icra takibi yapıldığını, davalının haksız itirazı ile takibin durduğunu belirterek itirazın iptali ile takibin devamına ve müvekkili lehine %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, takip konusu çekin müvekkili tarafından keşide edilmediğini, ayrıca çek bedeli TTK da belirtilen sürede talep edilmediği için zamanaşımına uğradığını, kambiyo vasfını yitiren çekte lehdara yönelik ileri sürülebilecek tüm defi ve itirazların cirantaya karşı da ileri sürülebileceğini, davacının alacağının temelini oluşturan vakayı ispat ile mükellef olduğunu bildirerek davanın reddini istemiştir.
+Mahkemece yapılan yargılama sonucunda toplanan delillere göre takibe dayanak yapılan çekin zamanaşımına uğradığı, dava konusu icra takibinin bu tarihten itibaren bir yıllık sebepsiz iktisap zamanaşımı süresi geçirildikten sonra açıldığı, davalı borçlunun icra takibine zamanaşımı savunması ile yapılan itirazının yerinde olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 22.01.2014 gününde oybirliğiyle karar verildi.
