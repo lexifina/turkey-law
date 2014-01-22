@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/24518 E. , 2014/1205 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanuna göre tazminat talebi
+Hüküm : Davacılar bakımından: 0,72 TL maddi, 500 TL manevi tazminatın davalıdan alınarak davacılara ayrı ayrı verilmesine.
+
+Davacıların tazminat talebinin kısmen kabulüne ilişkin hüküm, davacılar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dava, 466 sayılı Kanun hükümlerine dayalı tazminat istemine ilişkin olup; Ceza Genel Kurulunun 23/03/2010 tarih ve 2009/256 Esas ve 2010/57 sayılı kararında, 466 sayılı Kanunun 2. maddesindeki üç aylık sürenin başlangıcı için 21/04/1975 tarih ve 3-5 sayılı Yargıtay İçtihadı Birleştirme Kararına atıf yapılarak kesinleşen beraat kararından davacının haberdar olmasının arandığı, adı geçen kararda tazminat davasının ne zamana kadar açılması gerektiğine dair bir açıklama bulunmadığı, bu itibarla Borçlar Kanununun 60. maddesi gereğince değerlendirme yapılması gerektiği ve haksız fiilin veya zarar ziyanı doğuran olayın vukuundan itibaren her halde 10 yıl geçtikten sonra zamanaşımının gerçekleşeceği kabul edilmekle, kanun dışı yakalanan veya tutuklananlar bakımından ceza davasının kesinleşmesinden itibaren 10 yıl dolduktan sonra 466 sayılı Kanuna göre tazminat istenemeyeceği anlaşılmakla,
+İncelemeye konu olan tazminat davasına dayanak teşkil eden Hizan Asliye Ceza Mahkemesinin 11.02.1993 tarih, 1989/69 esas, 1993/4 karar sayılı dosyasındaki kesinleşme şerhine göre davacılar hakkındaki beraat hükmünün 11.03.1993 tarihinde kesinleştiği, davanın 20.07.2011 tarihinde, 10 yıl dolduktan sonra açıldığının anlaşılması karşısında, süresinde açılmayan davanın reddine karar verilmesi gerekirken kabulü ile tazminata hükmedilmesi, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, davacılar vekilinin tazminat miktarına yönelik temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 22.01.2014 tarihinde oybirliğiyle karar verildi.
