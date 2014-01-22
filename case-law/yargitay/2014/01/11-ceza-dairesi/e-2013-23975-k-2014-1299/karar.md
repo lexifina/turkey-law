@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/23975 E. , 2014/1299 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/221461
+MAHKEMESİ : Kocaeli 1. Ağır Ceza Mahkemesi
+TARİHİ : 19/04/2012
+NUMARASI : 2004/4 (E) ve 2012/192 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Sanığın Kocaeli ve Yalova Bağkur İl Müdürlüklerinin açtığı ihaleye katılabilmek için Alemdar Vergi Dairesi'nce düzenlenmiş gibi "vergi borcu yoktur”, Kocaeli Sigorta İl Müdürlüğü tarafından verilmiş gibi "prim borcu yoktur" belgelerini sahte düzenleyip, notere onaylattığı suretlerini kullandığının ve Kocaeli Bağkur İl Müdürlüğünden aldığı ihaleye karşılık teminat olarak sahte hazine bonoları verdiğinin iddia ve kabul olunmasına karşın; suça konu edilen hazine bonolarının asılları veya örneklerinin dosyaya celbedilmediği, soruşturma dosyasında mevcut Kocaeli Bağkur İl Müdürü M.. A..'nın emniyette verdiği ifadesi dışında hazine bonolarının sahteliğine yönelik hiçbir araştırma ve yazışmanın bulunmadığı görülmekle, öncelikle suça konu hazine bonolarının dosyaya getirtilmesi, Merkez Bankası ile yapılacak yazışma sonucu sahte olup olmadıklarının belirlenmesi ve Kocaeli Bağkur İl Müdürlüğüne hangi tarihte ibraz edildiğinin araştırılmasından sonra 765 sayılı TCK'nun 349/2. maddesi uyarınca resmi belge hükmünde bulunan hazine bonolarının sahte olması halinde eylemin 765 sayılı TCK'nun 342/1. maddesindeki suçu oluşturduğu ancak sahteliğin tespit edilememesi halinde dava konusu diğer vergi borcu ve SSK’ya prim borcu olmadığına ilişkin belgelerin TCK.nun 355. maddesinde öngörülen belgeler niteliğinde olup aynı Yasanın 356. maddesinde yaptırıma bağlandığı, anılan belgelerin notere onaylatılmasının belgenin niteliğini değiştirmeyeceği gözetilerek dava zamanaşımı hükümleri dikkate alınmak suretiyle sanığın hukuki durumunun tayin ve takdiri gerekirken eksik soruşturma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 22.01.2014 gününde oybirliği ile karar verildi.
