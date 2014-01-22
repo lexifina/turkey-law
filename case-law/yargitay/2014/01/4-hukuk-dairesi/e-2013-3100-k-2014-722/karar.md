@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2013/3100 E. , 2014/722 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 25/10/2004 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 28/11/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili ile davalı tarafından istenilmekle süresinde olduğu anlaşılan davacının temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Karar, taraflarca temyiz edilmiştir. Davalı ... vekiline gerekçeli karar 10/01/2013 tarihinde, davacının temyiz dilekçesi ise 30/01/2013 tarihinde tebliğ edilmiştir. HUMK’nun 432/1. maddesinde yazılı onbeş günlük ve 427/4 ve 433/2. maddelerinde belirlenen on günlük süreleri geçirdikten sonra 03/04/2013 tarihinde temyiz ettiğine göre davalının temyiz dilekçesi reddedilmelidir.
+2-Davacının temyiz itirazları yönünden; Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine, göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın onanması gerekir.
+SONUÇ: Temyiz olunan kararın yukarıda (1) nolu bentte gösterilen nedenle davalı ... yönünden temyiz dilekçesinin reddine ve (2) nolu bentte gösterilen nedenle davacının temyiz itirazlarının reddiyle hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine 22/01/2014 gününde oybirliğiyle karar verildi.
