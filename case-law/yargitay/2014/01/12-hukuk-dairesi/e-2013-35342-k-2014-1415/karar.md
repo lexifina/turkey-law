@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/35342 E. , 2014/1415 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 6. İcra Hukuk Mahkemesi
+TARİHİ : 15/05/2013
+NUMARASI : 2012/831-2013/431
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafça borçlu aleyhine 05/09/2012 keşide tarihli 146.000 TL bedelli çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibine karşı borçlu icra mahkemesine başvurusunda; yetki itirazı ile birlikte çekin, keşide tarihi olmadan ticari ilişki gereği alacaklı şirket yetkilisine teminat amaçlı verildiğini, kambiyo vasfında olmadığını ileri sürerek takibin iptalini talep etmiştir.
+Takip dayanağı senedin teminat senedi olduğu iddiasının, hangi ilişkinin teminatı olduğu senet üzerine yazılmak suretiyle ya da yazılı bir belge ile ispatlanması gerekir (HGK'nun 06.03.2013 tarih ve 2012/12-768 E, 2013/312 K. sayılı ve yine HGK'nun 20.06.2001 T. ve 2001/12-496 sayılı kararları).
+Somut olayda takip dayanağı çekin teminat senedi olduğu kabul edilerek mahkemece takibin iptaline karar verilmişse de, takibe konu senet aslında teminat senedi olduğuna ilişkin bir ibare yer almadığı gibi, açık senet düzenlenmesi mümkün olup, bu senedin anlaşmaya aykırı doldurulduğu ancak senede açıkca atıf yapan bir belge ile ispatlanabilir. Borçlu tarafından sunulan senet fotokopisine dayanılarak senedin teminat amaçlı verildiğinin ispatı mümkün olmadığı gibi, sunulan senet fotokipisinde “teminat çeki olarak aldım” ibaresinin bulunması, Dairemizin yerleşik içtihatları doğrultusunda neyin teminatı olduğu açıklanmadığı sürece, başlı başına senedin teminat senedi niteliğinde olduğunun kabulünü de gerektirmez.
+O halde mahkemece, borçlunun, senedin teminat olarak verildiğine yönelik itirazının reddine karar verilmesi gerekirken, istemin kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/01/2014 gününde oybirliğiyle karar verildi.
