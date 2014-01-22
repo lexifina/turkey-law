@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2012/4550 E. , 2014/890 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2010/126446
+MAHKEMESİ : Konya 5. Asliye Ceza Mahkemesi
+TARİHİ : 10/11/2009
+NUMARASI : 2008/1205 (E) ve 2009/1068 (K)
+SUÇ : 5072 sayılı Kanuna muhalefet, 5253 sayılı Kanuna muhalefet, hizmet nedeniyle güveni kötüye kullanma
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+1-Konya Plastik Cerrahi Derneği başkanı olan sanığın, dernek adına alınan bağışların bir kısmını plastik cerrahi bölümünde sözleşmeli olarak çalışan temizlik personeline gider makbuzu ile dağıtmak suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu, hasta yakınlarından derneğe bağış kabul edip derneğin kamu kuruluşu hizmet binalarının dışında faaliyet göstermesi gerekirken üniversite içerisinde faaliyet göstermesi nedeniyle de 5072 sayılı Kanuna muhalefet suçunu işlediğinin iddia ve kabul olunduğu olayda; hastanenin plastik cerrahi bölümünde çalışan temizlik personelinin dernek adına işler yapmaları nedeniyle kendilerine her ay 50-100 TL ödendiğine dair beyanları karşısında sanığın dernek uhdesindeki paraları kendisinin veya başkasının menfaatine olarak sarf veya istihlâk veya rehnettiği veya sattığı, gizlediği, imha, inkâr, tahrif veya tağyir ettiğine dair delil bulunmadığı ancak adı geçen derneğin 5072 sayılı Dernek ve Vakıfların Kamu Kurum ve Kuruluşları ile ilişkilerine dair kanunun 2/a-b maddesine aykırı olarak kamu kuruluşu içinde faaliyet gösterdiği, yine yerleşim yeri olarak gösterilen yerin bir giyim mağazası olduğu ayrıca 5072 sayılı Kanunun 2/b maddesine aykırı olarak kamu kurum ve kuruluşlarının sundukları hizmetlerle ilgili olarak gerçek ve tüzel kişilerden ücret, bağış, katkı payı ve benzeri adlar altında bağış topladığı anlaşılmakla hizmet nedeniyle güveni kötüye kullanma suçundan beraati ve 5072 sayılı Kanun'un 2/a-b maddesi delaletiyle aynı yasanın 3/1. maddesi gereğince cezalandırılması yerine yazılı şekilde hüküm kurulması,
+2-Kabule göre de;
+Suç tarihinde yürürlükte bulunan 5253 sayılı Kanun'un 32. maddesinde 23.01.2008 tarihli 5728 sayılı Kanunla yapılan değişikliğin daha fazla ceza öngördüğü gözetilmeden aleyhine olarak sanığa fazla ceza tayin edilmesi,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, 22.01.2014 tarihinde oybirliğiyle karar verildi.
