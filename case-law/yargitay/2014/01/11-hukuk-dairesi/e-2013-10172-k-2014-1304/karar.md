@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/10172 E. , 2014/1304 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada verilen 05.02.2013 tarih ve 2012/1-2013/58 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davacı şirket ile davalı şirketin aynı konuda faaliyet gösterdiklerini, davalı adına tescilli bulunan faydalı model belgesine konu buluşunun yeni olmadığını, davalıdan önce kamuya sunulduğunu ileri sürerek davalı adına tescilli bulunan 2008/09086 sayılı faydalı model belgesinin hükümsüzlüğüne karar verilmesini ve yargılama sonuna kadar faydalı model belgesinin devrinin ve davalının bundan kaynaklanan haklarını davacıya karşı ileri sürmesinin önlenmesi yönünde ihtiyati tedbir kararı verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı şirketin faaliyet konusunun farklı olduğunu, bu nedenle dava açma hakkının bulunmadığını, davadışı ancak davacı şirketin grup şirketlerinden olan başka bir şirket tarafından, işbu davaya konu faydalı model belgesinin hükümsüzlüğü ile ilgili dava açıldığını, bu nedenle derdestlik itirazlarının bulunduğunu, faydalı model belgesine konu buluşlarının yeni olduğunu savunarak davanın reddini sitemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; dava konusu faydalı model belgesinin tüm istemleri itibariyle yeni olmadığı gerekçesiyle davanın kabulü ile davalı adına tescilli bulunan 2008/09086 sayılı faydalı model belgesinin hükümsüzlüğüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz edenden alınmasına, 22.01.2014 tarihinde oybirliğiyle karar verildi.
