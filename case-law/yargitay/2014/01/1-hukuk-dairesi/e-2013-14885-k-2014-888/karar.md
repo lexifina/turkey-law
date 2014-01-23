@@ -1,0 +1,14 @@
+1. Hukuk Dairesi 2013/14885 E. , 2014/888 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU KAYDINDA DÜZELTİM
+
+Taraflar arasında görülen davada;
+Davacı, mirasbırakanı babasının maliki olduğu çekişme konusu 273 ada 9 ve 10 parsel sayılı taşınmazların tapu kayıtlarında Kara olarak yer alan babasının soyadının Köse olarak düzeltilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, iddianın sabit olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Karar, davalı vekilince süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'ın raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+
+-KARAR-
+
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davalının temyiz itirazı yerinde değildir. Reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13. maddesinin j. Bendi gereğince Tapu Müdürlüğünden harç alınmasına yer olmadığına 23.01.2014 tarihinde oybirliğiyle karar verildi.
