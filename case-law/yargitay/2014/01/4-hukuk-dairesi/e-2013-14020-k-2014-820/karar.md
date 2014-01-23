@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/14020 E. , 2014/820 K.
+
+"İçtihat Metni"MAHKEMESİ : Tufanbeyli Asliye Hukuk Mahkemesi
+TARİHİ : 03/07/2013
+NUMARASI : 2013/56-2013/467
+
+Davacı E.. A.. vekili tarafından, davalı İ.. A.. aleyhine 20/05/2013 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 03/07/2013 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazına gelince; Dava, haksız fiilden kaynaklanan manevi zararın ödetilmesi istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, davaya konu olay nedeniyle 20.000,00 TL manevi tazminat isteminde bulunmuş, mahkemece 7.000,00 TL manevi tazminata karar verilmiş, ancak reddedilen miktar üzerinden, kendisini vekil ile temsil ettiren davalı yararına vekâlet ücretine hükmedilmemiştir. Hüküm tarihinde geçerli Avukatlık Asgari Ücret Tarifesi'nin 3/2 ve 10. maddeleri uyarınca, reddedilen miktar gözetilerek davalı yararına da vekâlet ücretine hükmedilmelidir. Ne var ki; bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden mahkeme kararının HUMK'un 438/son maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenle hüküm fıkrasına 5. bend olarak “Davalı kendisini vekille temsil ettirdiğinden, yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'ne göre hesap edilen 1320,00 TL vekâlet ücretinin davacılardan alınarak adı geçen davalıya verilmesine” ifadelerinin eklenmesine, davalının diğer temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 23/01/2014 gününde oybirliğiyle karar verildi.
