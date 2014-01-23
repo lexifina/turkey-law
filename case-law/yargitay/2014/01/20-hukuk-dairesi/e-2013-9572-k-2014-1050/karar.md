@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2013/9572 E. , 2014/1050 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı Hazine vekili, 25.12.2009 tarihli dava dilekçesi ile; ..., ... İlçesi, ... Köyü, ... Mevkiinde kain 1968 parsel sayılı 1550 m²'lik taşınmazın, 6831 sayılı Kanunun 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkartıldığından ve tapuda ... ile ... adına kayıtlı olan taşınmazın tapusunun iptali ve 2/B vasfı ile Hazine adına tapuya kayıt ve tescili istemiyle dava açmıştır.
+Mahkemece, 26/04/2012 tarihinde yürürlüğe giren 6292 sayılı Kanun ile, 6831 sayılı Orman Kanunun 2/B maddesi gereğince, Hazine adına orman sınırları dışına çıkarılan alanlara ilişkin tapu kaydına konan şerhlerin silinmesi, bu yerler için Hazine tarafından dava açılmaması, açılan davalardan vazgeçilmesi, tapusunun iptaline karar verilen taşınmazların tekrar tapu sahiplerine iadesi gibi düzenlemeler getirdiğinden bu bağlamda dava konusu taşınmazın tapu kaydı üzerine konan şerhin terkin edildiğini belirterek, davanın konusuz kalması nedeniyle, karar verilmesine yer olmadığına karar verilmiş, hüküm davacı Hazine vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 2/B nedeniyle tapu iptali ve tescil istemine ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yazılı şekilde karar verilmesinde isabetsizlik bulunmamaktadır.
+Ancak; mahkemece; hükmün birinci bendinde “davadan vazgeçilmiş sayılmasına” şeklinde hüküm tesisi gerekirken, “davacının davasının konusuz kalması nedeniyle karar verilmesine yer olmadığına” şeklinde hüküm kurulması yerinde görülmemiş ise de, bu yanılgının giderilmesi, hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükümün birinci bendin çıkarılarak yerine “davadan vazgeçilmiş sayılmasına” cümlesinin yazılarak düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.’nun 438/7. maddesine göre hükmün düzeltilmiş bu şekliyle ONANMASINA 23/01/2014 günü oy birliğiyle karar verildi.
