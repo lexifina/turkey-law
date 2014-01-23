@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/16154 E. , 2014/1460 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/67553
+MAHKEMESİ : Antalya 14. Asliye Ceza Mahkemesi
+TARİHİ : 29/12/2011
+NUMARASI : 2011/649 (E) ve 2011/689 (K)
+SUÇ : Mühür bozma
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+1- Elektriğin kesilerek sayacın mühürlenmesine rağmen mühür bozulmak suretiyle elektrik kullanıldığı iddiasıyla yapılan yargılamada; UYAP sisteminden yapılan kontrolde sanık hakkında mühür bozma suçundan Antalya 13. Asliye Ceza Mahkemesinin 2011/678, Antalya 15. Asliye Ceza Mahkemesi'nin 2012/628 ve Antalya 10. Asliye Ceza Mahkemesinin 2013/256 Esas sayılı dosyaları bulunduğu anlaşılmakla; ilk iddianame tarihine kadar tespit edilen eylemlerin zincirleme biçimde işlenmiş tek suç olacağı da gözetilerek, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi ve mükerrer yargılama yapılmaması açısından; sanık hakkında açılan ilgili dava dosyasının araştırılıp celbi sağlanarak, derdest olması halinde birleştirilmesi, aksi takdirde dosyadan bu davayı ilgilendiren kısımlarının onaylı örnekleri dosya içerisine konulup suç tarihleri de nazara alınarak zincirleme suç hükümlerinin uygulanıp uygulanmayacağının karar yerinde tartışılması ve sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden yargılamaya devamla yazılı şekilde karar verilmesi,
+2- Kabule göre de; sanığın sabıkasına esas teşkil eden bir kaydın 4616 sayılı Yasa gereği davaların ertelenmesine ilişkin olması; 3167 sayılı Kanunun 16/1. maddesi uyarınca verilen mahkumiyetlerine ilişkin eylemlerin ise, 31.01.2012 tarih ve 28193 sayılı Resmi Gazete'de yayımlanarak 03.02.2012 tarihinde yürürlüğe giren 6273 sayılı Çek Kanununda değişiklik yapılmasına dair Kanun gereğince idari yaptırıma dönüştüğü cihetle, 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK’nun 231. maddesi gereğince, sanık hakkında "hükmün açıklanmasının geri bırakılması" kararı verilip verilmeyeceği hususunun yeniden tartışılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görlümüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 23.01.2014 gününde oybirliği ile karar verildi.
