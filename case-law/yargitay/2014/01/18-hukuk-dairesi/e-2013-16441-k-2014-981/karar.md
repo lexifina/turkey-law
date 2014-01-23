@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/16441 E. , 2014/981 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Davacı vekili mahkeme kararını temyiz etmiş ise de, dilekçenin süresinde temyiz defterine kaydının yapıldığını gösteren belge ya da bilgi dosya içerisinde bulunmamaktadır. Sözkonusu dilekçenin süresinde temyiz defterine kaydedilmediğinin anlaşılması halinde keyfiyetin tutanakla tespit edilip başkaca işlem yapılmadan; süresinde kayıt yapılmışsa kayıt tarihi bildirilmekle birlikte buna dair belgenin,
+2-Dava konusu ......Mahallesi 240 ada 2 parsel sayılı taşınmazın 27.05.2010 tarihi itibariyle imar planı içinde kalıp kalmadığı, imar planı içinde ise tarihi, ölçeği ve türü (nazım-uygulama), belediye ve diğer altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskûn bulunup bulunmadığı, nazım imar planı içinde ise bu plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezine uzaklığı ile belediye sınırları içinde bulunup bulunmadığı ve beldenin gelişme yönünde olup olmadığının ilgili belediye başkanlığından,
+3-Dava konusu taşınmaza emsal alınarak incelenen 251 ada 9 parsel sayılı taşınmazın 04.12.2003 tarihli satışına ilişkin alıcısı, satıcısı ve satış bedelini gösteren tapu kaydı ve resmi satış akit tablosunun onaylı örneğinin ve tapu kayıt örneklerinin tapu müdürlüğünden,
+4-Dava konusu 240 ada 2 parsel sayılı taşınmaz ile emsal alınan 251 ada 9 parsel numaralı taşınmazın bulunduğu cadde, sokak itibariyle belediyece belirlenen 2010 yılındaki emlak vergisine esas asgari m² değerlerinin her bir parselin vergi kaydı ayrı ayrı belirtilmek suretiyle belediye başkanlığından,
+5-Dava konusu 240 ada 2 parsel sayılı taşınmazın 27.05.2010 olan değerlendirme ve somut emsal olarak incelenen 251 ada 9 parsel sayılı taşınmazın değerlendirmeye esas alınan 04.12.2003 olan satış tarihleri itibariyle imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıklarının, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden,
+6-Dava konusu taşınmazın ilk tesisinden itibaren tedavülleriyle birlikte tüm tapu kayıtlarının tapu müdürlüğünden,
+7-... Asliye Hukuk Mahkemesi'nin 2007/25 Esas sayılı dosyasında karar verilmiş ise kararın kesinleşmiş suretinin, karar verilmemiş ise dosyanın onaylı suretinin ilgili mahkemesinden,
+Getirtilip dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 23.01.2014 gününde oybirliğiyle karar verildi.
