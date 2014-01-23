@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2013/3532 E. , 2014/829 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 3. Asliye Hukuk Mahkemesi
+TARİHİ : 29/11/2012
+NUMARASI : 2010/455-2012/695
+
+Davacı Ankara Büyükşehir Belediye Başkanlığı vekili tarafından, davalı A..İnş. Yapı Tic. San. Ltd. Şti aleyhine 08/10/2010 gününde verilen dilekçe ile itirazın iptali ve icra inkar tazminatı istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 29/11/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazına gelince:
+Dava haksız fiilden kaynaklanan alacağın tahsili için başlatılan takibe yapılan itirazın iptali istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dava, haksız eylemden kaynaklanmaktadır. Kural olarak, haksız eylemde bulunan eylem tarihinde temerrüde düşmüş sayılır ve faize de istek bulunduğu takdirde bu tarihten itibaren hükmedilir. Davacı, icra takibinde olay tarihinden faiz isteminde bulunmuştur. Yerel mahkemece, açıklanan bu nedenlere aykırı olarak takip tarihinden dava tarihine kadar hesaplanan faize hükmedilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının 1. maddesinin silinip yerine; "Davanın kısmen kabulü ile Ankara 14. İcra Müdürlüğünün 2010/7059 esas sayılı dosyasındaki davalının itirazının kısmen iptali ile 10.401,30 TL asıl alacağa olay tarihi olan 15/01/2009 tarihinden itibaren yasal faiz yürütülmek suretiyle devamına, fazlaya ilişkin talebin reddine" sözcük dizisinin yazılmasına, davacının öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 23/01/2014 gününde oybirliğiyle karar verildi.
