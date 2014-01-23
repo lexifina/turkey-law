@@ -1,0 +1,16 @@
+15. Ceza Dairesi 2012/7073 E. , 2014/1066 K.
+
+"İçtihat Metni"Tebliğname No : 8 - 2010/327357
+MAHKEMESİ : Sincan 3. Asliye Ceza Mahkemesi
+TARİHİ : 13/10/2009
+NUMARASI : 2008/618 (E) ve 2009/668 (K)
+SUÇ : Dolandırıcılık
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda; sanığın, kuyumcu olan şikayetçinin işyerine gelerek yanında bulunan halkalı boyun zincirini 14 ayar altın olduğunu söyleyip bozdurmaya çalıştığı, şikayetçinin zincire baktırmak için sanığı beklettiği, zincirin sahte olduğunun anlaşılması üzerine sanığın emniyet mensuplarınca yakalandığı, sanığın bozdurmak istediği zincirin kaplama olduğu ve aldatma kabiliyetinin bulunduğu sabit olmakla, dolandırıcılık suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak
+1- Yargıtay Ceza Genel Kurulunun 06.10.2009 gün ve 8-124-224 sayılı kararında açıkça belirlendiği gibi temel cezanın belirlenmesinde hakim somut olayda, TCK'nın 61/1 maddesini gözönünde bulundurarak işlenen suçun kanuni tanımında öngörülen cezanın alt ve üst sınırları arasında temel cezayı belirlerken aynı yasanın 3/1. maddesi uyarınca hüküm ile işlenen fiil arasında "orantı" bulunmasını gözetmek durumundadır. Hakimin temel cezayı belirlerken dayandığı gerekçenin yasal ve yeterli olması denetime izin verecek şekilde açıkça gösterilmesi gereklidir.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde kullanılan gerekçenin TCK'nun 61. maddesi anlamında yasal ve buna bağlı olarak alt sınırdan uzaklaşarak ceza tayin edilmesi doğru bir uygulama olarak kabul edilebilir ise de; suça konu değer gözetildiğinde alt sınırı 1 yıl olan bir suçun temel cezanın en üst hadden 5 yıl olarak belirlenmiş olması orantılılık ilkesi ile bağdaşmadığından takdir hakkının hak ve nesafet kuralları sınırlarını aşar şekilde kullanılması suretiyle ceza tayini,
+2- TCK'nın 157. maddesinde hapis cezasının yanında adli para cezasının da öngörüldüğü halde, sadece hapis cezasına hükmedilmesi,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, 23.01.2014 tarihinde oybirliğiyle karar verildi.
