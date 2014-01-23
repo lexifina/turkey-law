@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2013/24438 E. , 2014/2364 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanıklar müdafiilerinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 23.01.2014 gününde oybirliğiyle karar verildi.
+
+.
