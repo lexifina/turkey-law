@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/373 E. , 2014/749 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve sahte resmi belge kullanma suçlarından sanık ...'un yapılan yargılanması sırasında; ... Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 06/08/2013 gün ve 2013/434 E. 2013/380 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/01/2014 tarihinde oybirliğiyle karar verildi.
