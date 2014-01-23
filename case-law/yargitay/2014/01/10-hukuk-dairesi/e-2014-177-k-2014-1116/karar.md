@@ -1,0 +1,19 @@
+10. Hukuk Dairesi 2014/177 E. , 2014/1116 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, 1 günlük hizmet tespiti istemine ilişkindir.
+
+Mahkemece, davanın kabulüne karar verilmiştir.
+
+Hükmün, davalı SGK Başkanlığı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+1-) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+
+2-) Dava, 01.08.1983 günü dava dışı işverene ait işyerinde hizmet akdine dayalı olarak geçen ve Kuruma bildirilmeyen çalışmanın ve anılan tarihin sigortalılık başlangıcı olarak tespiti istemlerine ilişkindir. Davanın yasal dayanaklarından olan 506 sayılı Kanunun 60. maddesinin (G) fıkrasında, bu maddenin uygulanmasında; 18 yaşından önce malûllük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık süresinin, 18 yaşını doldurdukları tarihte başlamış kabul edileceği, ancak bu tarihten önceki süreler için ödenen malûllük, yaşlılık ve ölüm sigortaları primlerinin, prim ödeme gün sayılarının hesabına dahil edileceği yönünde hüküm öngörülmüş olup düzenlemedeki “malûllük, yaşlılık ve ölüm sigortalarına tabi olanlar” ibarelerinin, sigortalılar yararına bir yorumla, tabi olması gerekenleri de kapsadığının kabulü gerekmektedir. Diğer taraftan, anılan Kanunun geçici 54. maddesinde, 01.04.1981 tarihinden önce malûllük, yaşlılık ve ölüm sigortalarına tescil edilmiş olanlar hakkında 60. maddenin (G) fıkrası hükmünün uygulanmayacağı belirtilmiştir.
+
+İnceleme konusu davada, 01.01.1966 doğumlu olan davacının, söz konusu geçici 54. madde kapsamında 01.04.1981 gününden önce malûllük, yaşlılık ve ölüm sigortalarına tescilinin bulunmadığı belirgin olmakla, dava konusu yapılan ve on sekiz yaşın doldurulduğu 01.01.1984 tarihinden öncesine ait olan bir günlük hizmetin yalnızca prim ödeme gün sayısına dahil edilip, sigortalılık başlangıcı olarak on sekiz yaşın doldurulduğu tarihin benimsenmesi gerekirken, mahkemece eksik inceleme ve araştırma sonucu, yukarıdaki düzenlemeler göz ardı edilerek istemin aynen kabulü yönünde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+
+Ne var ki, bu aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6100 sayılı Kanunun geçici 3. maddesinin yollamasıyla 1086 sayılı Kanunun 438. maddesi gereğince düzeltilerek onanmalıdır.
+
+S O N U Ç : Hükmün birinci paragrafında yer alan sözcüklerin çıkartılarak yerine "davanın kabulüne, davacının 35544 sicil numaralı işyerinde 01.08.1983 tarihinde çalıştığının, anılan bir günlük sürenin prim ödeme gün sayısı olarak değerlendirilmesi gerektiğinin, sigortalılık başlangıç tarihinin 01.01.1984 olduğunun tespitine,” sözcüklerinin yazılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, 23.01.2014 gününde oybirliğiyle karar verildi.
