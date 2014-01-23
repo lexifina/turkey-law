@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2013/22423 E. , 2014/1240 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, malüliyet oranının tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın açılmamış sayılmasına karar verilmiştir.
+Hükmün, davacı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+21.12.2011 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren Avukatlık Asgari Ücret Tarifesi’nin 7. maddesinin birinci fıkrasında, davanın açılmamış sayılmasına, delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce karar verilmesi durumunda Tarife’de yazılı ücretin yarısının, ara kararı gereğinin yerine getirilmesinden sonraki aşamada hükmedilmesi durumunda ise tamamının avukatlık ücreti olarak belirleneceği öngörülmüştür. Davanın, delillerin toplanmasına ilişkin ara karar gereğinin yerine getirilmesinden önce takipsiz bırakıldığı gözetilerek davalı Kurum lehine maktu vekalet ücretinin yarısına hükmedilmesi gerekirken, maktu vekalet ücretine hükmedilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle, hükmün vekalet ücretine ilişkin paragrafı silinerek yerine “davalı Kurum kendini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT ne göre hesaplanan 1320,00 TL maktu vekalet ücretinin yarısı olan 660,00 TL nin, davacıdan alınarak, davalıya verilmesine” ibaresinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davacıdan alınmasına, 23.01.2014 gününde oybirliği ile karar verildi.
