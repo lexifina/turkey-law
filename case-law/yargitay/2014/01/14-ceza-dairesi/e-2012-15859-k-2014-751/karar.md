@@ -1,0 +1,9 @@
+14. Ceza Dairesi 2012/15859 E. , 2014/751 K.
+
+"İçtihat Metni"
+
+Kumar oynanması için yer ve imkân sağlama suçundan sanık ...'un yapılan yargılanması sonunda; atılı suçtan mahkûmiyetine dair Milas 1. Sulh Ceza Mahkemesinden verilen 25.02.2011 gün ve 2011/56 Esas, 2011/152 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazlarının reddine,
+Ancak;
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 05.05.2009 gün ve 2009/2-2 Esas, 2009/115 Karar sayılı ilamında vurgulandığı gibi sanık hakkında Milas 1. Sulh Ceza Mahkemesinin 01.05.2008 gün ve 2007/129 Esas, 2008/1193 Karar sayılı ilamıyla kumar oynanması için yer ve imkân sağlama suçundan tayin olunan adli para cezalarının miktarı itibarıyla 1412 sayılı CMUK.nın 305/2. maddesi gereğince hüküm tarihine göre, kesin nitelikte olduğu ve aynı Kanunun 305/son maddesi gereğince tekerrüre esas olmayacağı gözetilmeden, 5237 sayılı TCK.nın 58. maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün, 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasındaki T.C.K.nın 58. maddesinin uygulanmasına ilişkin bölüm hükümden çıkartılmak suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 23.01.2014 tarihinde oybirliğiyle karar verildi.
