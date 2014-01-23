@@ -1,0 +1,19 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/17010 E. , 2014/983 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+.
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Davalılar ..., ... ve ...'ya mahkeme kararı ve davacı tarafın temyiz dilekçesinin tebliği ilgililerin mernis adresi şerhi ile yapıldığı anlaşılmış olup, dosyada bu ilgililerin adreslerinin mernis adresi olduğuna ilişkin bilgi ve belgelerin bulunmadığı anlaşılmıştır. Adı geçen davalılara mahkeme kararının ve davacı tarafın temyiz dilekçesinin tebliğ edildiği adresin mernis adresi olduğuna ilişkin belgeler dosya içerisine konularak, mernis adresi olduğunun anlaşılması halinde işlemsiz olarak, mernis adresinin olmadığının anlaşılması halinde ise tespit edilen mernis adreslerine mahkeme kararı ve davacı tarafın temyiz dilekçesi tebliğ edilip temyiz ve cevap sürelerinin beklenmesinden,
+2-Tebligat Yasasının 16. maddesine göre kendisine tebliğ yapılacak şahıs adresinde bulunmazsa, tebliğ kendisi ile aynı konutta oturan kişilere veya hizmetçilerinden birine yapılır. Bu Yasa hükmüne göre davalılar ..., ... ve ...'e davacı tarafın temyiz dilekçesinin tebliğinde tebliğ yapılan kişi ile aynı konutta oturdukları tebligat mazbatasında yazılmadığı için yapılan tebligatlar geçerli değildir. Bu nedenle adı geçen davalılara davacı tarafın temyiz dilekçesinin yöntemince tebliğ edilerek temyiz ve cevap sürelerinin beklenmesinden,
+3-Davacı vekili mahkeme kararını temyiz etmiş ise de, dilekçenin süresinde temyiz defterine kaydının yapıldığını gösteren belge ya da bilgi dosya içerisinde bulunmamaktadır. Sözkonusu dilekçenin süresinde temyiz defterine kaydedilmediğinin anlaşılması halinde keyfiyetin tutanakla tespit edilip başkaca işlem yapılmadan; süresinde kayıt yapılmışsa kayıt tarihi bildirilmekle birlikte buna dair belgenin dosyasına konulmasından,
+4-Dava konusu ....Mahallesi 240 ada 3 parsel sayılı taşınmazın 27.05.2010 tarihi itibariyle imar planı içinde kalıp kalmadığı, imar planı içinde ise tarihi, ölçeği ve türü (nazım-uygulama), belediye ve diğer altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskûn bulunup bulunmadığı, nazım imar planı içinde ise bu plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezine uzaklığı ile belediye sınırları içinde bulunup bulunmadığı ve beldenin gelişme yönünde olup olmadığının ilgili belediye başkanlığından,
+5-Dava konusu taşınmaza emsal alınarak incelenen 251 ada 9 parsel sayılı taşınmazın 04.12.2003 tarihli satışına ilişkin alıcısı, satıcısı ve satış bedelini gösteren tapu kaydı ve resmi satış akit tablosunun onaylı örneğinin ve tapu kayıt örneklerinin tapu müdürlüğünden,
+6-Dava konusu 240 ada 3 parsel sayılı taşınmaz ile emsal alınan 251 ada 9 parsel numaralı taşınmazın bulunduğu cadde, sokak itibariyle belediyece belirlenen 2010 yılındaki emlak vergisine esas asgari m² değerlerinin her bir parselin vergi kaydı ayrı ayrı belirtilmek suretiyle belediye başkanlığından,
+7-Dava konusu 240 ada 3 parsel sayılı taşınmazın 27.05.2010 olan değerlendirme ve somut emsal olarak incelenen 251 ada 9 parsel sayılı taşınmazın değerlendirmeye esas alınan 04.12.2003 olan satış tarihleri itibariyle imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıklarının, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden,
+8-Dava konusu taşınmazın ilk tesisinden itibaren tedavülleriyle birlikte tüm tapu kayıtlarının tapu müdürlüğünden,
+Getirtilip dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 23.01.2014 gününde oybirliğiyle karar verildi.
