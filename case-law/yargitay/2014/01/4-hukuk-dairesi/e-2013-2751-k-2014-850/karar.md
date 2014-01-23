@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2013/2751 E. , 2014/850 K.
+
+"İçtihat Metni"MAHKEMESİ : Malatya 3. Asliye Hukuk Mahkemesi
+TARİHİ : 01/11/2012
+NUMARASI : 2008/192-2012/527
+
+Davacı İçişleri Bakanlığı vekili Avukat E..T.. tarafından, davalı R.. A.. vdl aleyhine 08/05/2008 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 01/11/2012 günlü kararın Yargıtay’ca incelenmesi davalılardan R.. A.., R.. A.., M.. A.., M.. A.. ve A.. A.. tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davalıların diğer temyiz itirazına gelince;
+Dava, 2330 sayılı Yasa uyarınca ödenen tazminatın rücuen tahsili istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalılardan R.. A.., R.. A.., M.. A.., M.. A.. ve A.. A.. tarafından temyiz edilmiştir.
+Davacı idare, davalılar tarafından kasten yaralandığı iddia edilen dava dışı polis memurlarına, 2330 sayılı Yasa gereğince ödediği tazminatın rücuen tahsilini talep etmektedir. Dava konusu tazminat miktarının belirlendiği İçişleri Bakanlığı Emniyet Genel Müdürlüğü Nakdi Tazminat Komisyonu’nun 05/02/2008 tarihli kararında, karar tarihindeki en yüksek devlet memuru brüt aylığının (ek gösterge dahil) yüz maaş tutarının iş gücüne engel bulunan her gün için % 1 oranında hesaplanarak ödeme yapıldığı görülmektedir. Oysa zarar, haksız eylemin meydana geldiği tarihte gerçekleşmiştir. Davalıların sorumluluğu da bu tarihte başladığından tazminatın, haksız eylem tarihindeki miktar esas alınarak belirlenmesi gerekir. Olay tarihinden sonra alınmış, karar tarihindeki kıstaslara göre belirlenen tazminatın rücuen tahsiline karar verilmiş olması, usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) nolu bentte gösterilen nedenlerle kararı temyiz eden davalılar R.. A.., R.. A.., M.. A.., M.. A.. ve A.. A.. yararına BOZULMASINA, davalıların diğer temyiz itirazlarının (1) nolu bentte gösterilen nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 23/01/2014 gününde oybirliğiyle karar verildi.
