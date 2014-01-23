@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/25836 E. , 2014/1431 K.
+
+"İçtihat Metni"Tebliğname No : IC - 2012/70217
+MAHKEMESİ : Antalya 4. İcra Ceza Mahkemesi
+TARİHİ : 14/12/2011
+NUMARASI : 2011/542 (E) ve 2011/2083 (K)
+SUÇ : Ticareti usulüne aykırı terk etmek.
+
+1- Anayasa’nın 36. maddesi ve Avrupa İnsan Hakları Sözleşmesinin 6. maddesinde belirtilen adil yargılanma hakkı gözönünde bulundurularak, ticareti terk suçlarında duruşmaya çağrı kağıdının ya da mahkeme kararının sanığın terk ettiği ileri sürülen adresine Tebligat Kanunu’nun 35. maddesine göre tebliğ edilmesi geçersiz olup, savunma hakkının kısıtlanması sonucunu doğuracağından, sanık Ö.. A..'a Tebligat Kanununda 11/01/2011 tarih ve 6099 sayılı Kanunla yapılan değişiklikler de dikkate alınmak suretiyle yeniden usulüne uygun olarak duruşmaya çağrı kağıdının tebliğini müteakip yargılamaya devam edilmesi gerekirken, eksik araştırma ile yazılı şekilde karar verilmesi,
+2- Ayrıntıları, Yargıtay Ceza Genel Kurulunun 14.02.2012 tarih ve 2011/505, 509 ve 513 Esas sayılı kararlarında da açıklandığı üzere, İİK'nun 337/a maddesinde düzenlenen “ticareti usulüne aykırı terk etmek” suçunun ticaret şirketleri müdür ve yetkililerince de işlenmesinin mümkün olduğu cihetle; ticaret şirketi yetkilisi olan sanığa isnat edilen suçun oluşabilmesi için tacirin fiili olarak ticareti terk etmesi bu durumu onbeş günlük süre içerisinde kayıtlı olduğu ticaret siciline bildirmemesi, bütün aktif ve pasifi ile alacaklılarının isim ve adreslerini içeren bir mal beyannamesi vermemesinin gerekmesi nedeniyle, borçlu ticaret şirketinin kayıtlı olduğu Kemer Vergi Dairesi Müdürlüğünün 29.06.2011 tarih ve 3347 sayılı cevabi yazısında şirketin gayrifaal mükellef olup 2008/09 vergilendirme döneminden itibaren beyannamelerini vermediği belirtildiğinden şikayet tarihi itibariyle mükellefiyetin devam edip etmediği sorularak, devam ediyorsa buna ilişkin beyanname örnekleri getirtilerek sonucuna göre hukuki durumunun takdir edilmesi gerekirken, eksik inceleme ile yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, şikayetçi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 23.01.2014 gününde oybirliği ile karar verildi.
