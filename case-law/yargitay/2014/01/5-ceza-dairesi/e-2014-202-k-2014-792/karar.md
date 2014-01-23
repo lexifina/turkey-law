@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/202 E. , 2014/792 K.
+
+"İçtihat Metni"
+Uyuşturucu ve uyarıcı madde ticareti yapma, suç işlemek amacıyla örgüt kurma ve üye olma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesiyle ... (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesinin 03/07/2013 gün ve 2013/36 E. 2013/65 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/01/2014 tarihinde oybirliğiyle karar verildi.
