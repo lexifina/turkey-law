@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2013/35270 E. , 2014/1500 K.
+
+"İçtihat Metni"MAHKEMESİ : Elmalı İcra Hukuk Mahkemesi
+TARİHİ : 26/09/2013
+NUMARASI : 2013/38-2013/78
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .. tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından 08.04.2002 tarihli maili inhidam kararı uygulamasına dayalı olarak yıkım bedelinin tahsili amacıyla genel haciz yoluyla ilamsız icra takibi yapıldığı, borçlunun bu dosyadan gönderilen muhtıraya itiraz ettiği görülmektedir.
+Mahkemece Dairemiz bozma ilamına uyularak inceleme yapılmışsa da aşağıda belirtilen kıstaslara uygun değerlendirme yapılmamış, yıkım tarihinden (21.05.2002) itibaren yasal faiz oranına göre hesaplama yaptırılıp bakiye borç miktarı tespit edilmiştir. Takip tarihinden itibaren değişen oranlarda faiz oranlarının uygulanabilmesi için; talep edilen faiz oranının takip tarihi itibariyle ticari veya yasal faiz oranına denk olması gerekir.
+Somut olayda, takipte istenen işleyecek faiz oranı, takip tarihinde (19.08.2002) geçerli olan ticari veya yasal faiz oranına denk gelmediğinden, takip öncesi işlemiş faiz talebi bulunmayıp takip sonrası istenen %84 faiz oranı kesinleşmiştir. Ancak alacaklı vekilinin gerek 19.09.2013 tarihli dilekçesinde gerekse temyiz dilekçesinde avans faiz oranının uygulanmasını talep ettiği, 6100 Sayılı HMK'nun 26. maddesi talep sonucundan fazlasına karar verilemeyeceğinden, takip sonrası içinde avans faiz oranı üzerinden hesaplama yapılması gerekli olup mahkemece gerektiğinde ek bilirkişi raporu alınarak oluşacak sonuca göre hüküm kurulması gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23/01/2014 gününde oybirliğiyle karar verildi.
