@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/16749 E. , 2014/940 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu 1587 parsel sayılı taşınmazın 06.08.2012 olan dava tarihi, emsal alınarak incelenen Hacıisaklı Köyü 1616 parsel sayılı taşınmazın 25.11.2010 olan satış tarihi itibariyle; imar uygulaması sonucu oluşan imar parseli olup olmadıkları ve imar uygulaması görmüşlerse düzenleme ortaklık payının düşülüp düşülmediği, düşülmüşse ne oranda düşüldüğüne ilişkin belgelerin belediye imar ve tapu müdürlüklerinden,
+2-Dava konusu 1587 parsel sayılı taşınmaz ile emsal alınarak incelenen Hacıisaklı Köyü 1616 parsel sayılı taşınmazların bulundukları cadde, sokak itibariyle belediyece belirlenen 2010 yılındaki emlak vergisine esas asgari m² değerlerinin ilgili belediye başkanlığından,
+Getirtilip dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 23.01.2014 gününde oybirliğiyle karar verildi.
