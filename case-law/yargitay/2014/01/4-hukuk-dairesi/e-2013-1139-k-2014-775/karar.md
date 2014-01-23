@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2013/1139 E. , 2014/775 K.
+
+"İçtihat Metni"MAHKEMESİ : Van 1. Asliye Hukuk Mahkemesi
+TARİHİ : 05/10/2012
+NUMARASI : 2011/268-2012/367
+
+Davacı F.. E.. vekili Avukat C..T.. tarafından, davalı Van T.E.D.A.Ş. Müessese Müdürlüğü aleyhine 28/04/2011 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 05/10/2012 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, faiz alacağı istemine ilişkindir. Mahkemece, istem kabul edilmiş; karar davalı tarafından temyiz olunmuştur.
+Davacı, davalının haksız eylemi nedeniyle yaralanarak malul kalmasından dolayı uğradığı zararın ödetilmesi amacıyla açtığı davada ıslah ile artırdığı maddi tazminat bölümü yönünden faiz istemediği gerekçesi ile faize hükmedilmediğini, asıl alacağı tahsil ederken faiz hakkını saklı tuttuğunu iddia ederek şimdilik 10.000,00 TL faiz alacağının dava tarihinden itibaren yasal faizi ile birlikte hüküm altına alınmasını istemiştir.
+Davalı, süresi içinde verdiği cevap dilekçesi ile zamanaşımı definde bulunmuş, esas yönden de davanın reddi gerektiğini savunmuştur.
+Mahkemece, zamanaşımının dolmadığı kanaati ile istemin kabulüne karar verilmiştir.
+818 sayılı Borçlar Yasası'nın 131/1. maddesi gereğince asıl borç ödeme veya başka bir nedenle sona ererse diğer fer'i haklar da hükümsüz kalır. Asıl alacağı sona erdiren nedenlerden birisi de asıl alacağın zamanaşımına uğramış olmasıdır. Başlı başına bir hukuki varlığı olmayıp asıl alacağa bağlı fer'i bir hak niteliğinde olan faiz alacağı da asıl alacağın bağlı olduğu yasal düzenlemelere bağlıdır ve asıl alacağa uygulanacak olan zamanaşımı süresi onun fer'i olan faiz alacağına da uygulanır. Diğer bir anlatımla, asıl alacak hakkında zamanaşımı gerçekleştiğinde faiz ve sair fer'i haklar da zamanaşımına uğrar.
+Davacının faiz alacağına konu ettiği yüksek gerilim hattının koparak yere düşmesi sonucu davacının yaralanması olayı 27/11/1995 gününde gerçekleşmiştir. Haksız eylemden doğan davalarda zamanaşımı süresinin belirlenmesinde BK 60/1-2 maddelerinin uygulanması gereklidir. Buna göre zamanaşımı süresi, zarar görenin, haksız eylem ve failini öğrendiği tarihten itibaren 1 yıl, her halükarda zarar veren eylemin gerçekleşmesinden itibaren 10 yıldır. Eldeki davanın açıldığı 28/04/2011 gününde asıl alacağın bağlı olduğu 1 ve 10 yıllık zamanaşımı süreleri geçtiğine göre asıl alacağın fer'i niteliğinde olan faiz alacağı da zamanaşımına uğramıştır.
+Mahkemece, açıklanan yönler gözetilerek zamanaşımı nedeniyle istemin tümden reddedilmesi gerekirken, yerinde olmayan yanılgılı gerekçeyle, istemin kabul edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre öteki temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 23/01/2014 gününde oybirliğiyle karar verildi.
