@@ -1,0 +1,12 @@
+9. Ceza Dairesi 2013/17188 E. , 2014/1000 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2013/337001
+Mahkemes : Bursa 4. Ağır Ceza Mahkemesi
+Tarihi : 15.07.2013
+Numarası : 2013/801 değişik iş
+
+İnfaz kurumuna veya tutukevine yasak eşya sokma suçundan sanık Y.. A..’un, 5237 sayılı Türk Ceza Kanununun 297/1 ve 62/1. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu’nun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına, sanığın 5 yıl süreyle denetimli serbestlik tedbirine tabi tutulmasına dair Bursa 7. Asliye Ceza Mahkemesinin 11.06.2013 tarihli ve 2009/1884 esas, 2013/714 sayılı kararına karşı yapılan itirazın reddine ilişkin mercii Bursa 4. Ağır Ceza Mahkemesinin 15.07.2013 tarihli ve 2013/801 değişik iş sayılı kararı ile ilgili olarak;
+Mercii Bursa 4. Ağır Ceza Mahkemesince, hükmün açıklanmasının geri bırakılması kararı verilmesinde usul ve yasaya aykırı bir durum bulunmadığından bahisle itirazın reddine karar verilmiş ise de, sanığın adli sicil kaydında yer alan uyuşturucu madde ticareti yapmak suçuna ait ilâmların infazının halen devam ettiği gibi söz konusu mahkûmiyetlere ilişkin adlî sicil kayıtlarının 6290 sayılı Kanun ile değişik 5253 sayılı Adli Sicil Kanununun 12. maddesinin l/b-2 maddesi uyarınca 30 yıllık silinme koşuluna tabi bulunduğu ve silinme koşullarının oluşmadığı nazara alındığında, 5271 sayılı Ceza Muhakemesi Kanununun 231/6-a bendinde yer alan, “Sanığın daha önce kasıtlı bir suçtan mahkûm olmamış bulunması,” koşulunun olayda gerçekleşmemiş olduğu gözetilmeden, itirazın kabulü yerine, yazılı gerekçeyle reddine karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 04.10.2013 gün ve 2013/15161/61172 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 30.10.2013 gün ve 2013/337001 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden,
+Bursa 4. Ağır Ceza Mahkemesinin 15.07.2013 tarih, 2013/801 değişik iş sayılı kararının CMK’nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.01.2014 tarihinde oybirliğiyle karar verildi.
