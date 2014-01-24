@@ -1,0 +1,6 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/487 E. , 2014/875 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Uyuşmazlık, sebepsiz zenginleşmeden kaynaklanan alacak istemine ilişkindir.
+Bu durumda temyiz incelemesi dairemizin görevi dışında bulunduğundan dosyanın görevli Yargıtay 3.Hukuk Dairesi Başkanlığı'na gönderilmesine, 24.01.2014 tarihinde oybirliğiyle karar verildi.
