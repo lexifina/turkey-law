@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "14. Ceza Dairesi",
+  "chamber_as_listed": "14. Ceza Dairesi",
+  "esas_no": "2012/3497",
+  "karar_no": "2014/923",
+  "decision_date": "2014-01-27",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=300241900",
+  "source_id": "300241900",
+  "source_sha256": "a072ca5d4ae1177369676c0b369b6a61f8b0c8bda7c96114ca267ec9a245db2a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:300241900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
