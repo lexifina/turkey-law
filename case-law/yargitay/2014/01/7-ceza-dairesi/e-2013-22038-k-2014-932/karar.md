@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2013/22038 E. , 2014/932 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaçakçılığa konu eşyayı bu özelliğini bilerek ticari amaçla satmak
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK'nun 231/12 madde fıkrası uyarınca, hükmün açıklanmasının geri bırakılması kararları itiraza tabi olup, kararın temyizi olanaklı bulunmadığından ve hükmün açıklanmasının geri bırakılması kararları dava konusu eşyanın müsaderesi ya da iadesi kararlarını da kapsayacağından temyiz dilekçesi itiraz mahiyetinde kabul edilerek, dilekçenin de gereği mahallinde yerine getirilmiş olmakla dosyanın incelenmeksizin iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.01.2014 günü oybirliğiyle karar verildi.
