@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2013/34753 E. , 2014/1990 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun 27.12.2011 tarih, 2011/8-377 Esas 2011/301 Karar sayılı ilamında da belirtildiği üzere, mesleği bir kamu hizmeti niteliğindeki avukat olan, sanığın savunmasını üstlenen ve bu bağlamda savunma ve yasa yollarına başvurma açısından yeterli düzeyde hukuki bilgiye sahip olan müdafiin temyiz süresinin, kararın yüze karşı verildiği hallerde tefhimden itibaren işlemeye başlayacağını ve başvurunun hangi mercie ne şekilde yapılacağını bilmemesi düşünülemeyeceğinden, yasa yolu bildirimindeki bu eksiklik müdafii açısından bir yanılgı ve bu bağlamda hakkın kullanılması yönünde bir engel oluşturmayacağı, kaldı ki sanık müdafii süresinden sonra verdiği temyiz dilekçesinde, bildirimdeki eksikliğin kendisini temyiz süresinin başlangıcı konusunda yanılgıya düşürdüğüne ilişkin bir iddiada bile bulunmadığı anlaşılmakla yapılan incelemede;
+Sanık müdafiinin, 5320 sayılı Yasanın 8/1. maddesi yollaması ile 1412 sayılı CMUK'nun 310/1. maddesinde öngörülen bir haftalık süre geçtikten sonra hükmü temyiz ettiği anlaşıldığından, anılan Yasanın 317. maddesi gereğince isteme aykırı olarak temyiz isteminin REDDİNE, 27.01.2014 tarihinde oybirliğiyle karar verildi.
