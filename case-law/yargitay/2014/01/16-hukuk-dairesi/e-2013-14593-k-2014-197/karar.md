@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/14593 E. , 2014/197 K.
+
+"İçtihat Metni"MAHKEMESİ : KAHRAMANMARAŞ 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 12/09/2013
+NUMARASI : 2011/854-2013/453
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı O.. K.., M.. M..çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmaz bölümü hakkında tespit harici bırakılma tarihinden sonraki kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine, fen bilirkişisisinin 27.03.2013 tarihli raporuna ekli krokide (A) harfi ile gösterilen turuncu ile boyalı 1.459,54 metrekarelik taşınmazın TMK'nın 713/6. maddesi gereğince Hazine adına tesciline karar verilmiş; hüküm, davacı O.. K.. vekili tarafından temyiz edilmiştir.
+Mahkemece, dava konusu taşınmazın zilyetlik ile kazanılabilecek taşınmaz niteliğinde olmadığı gibi davacı taraf yararına kazanmayı sağlayacak sürenin de dolmadığı gerekçesi ile yazılı şekilde hüküm kurulmuş ise de varılan sonuç dosya kapsamına uygun bulunmamaktadır. Dosya içerisindeki hava fotoğrafı, tanık ve yerel bilirkişi sözleri ile taşınmaz üzerinde yaşları 2 ila 35 arasında muhtelif meyve ağaçlarının bulunduğunu bildirir ziraat bilirkişi raporu dikkate alındığında, taşınmaz üzerinde ekonomik amaca uygun şekilde zilyetlik sürdürüldüğü ve dava günü itibariyle davacı taraf yararına 3402 sayılı Yasa'nın 14. maddesi koşulları oluştuğu anlaşıldığından, davanın kabulüne karar verilmesi gerekirken yazılı şekilde karar verilmesi isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davacıya iadesine, 27.01.2014 gününde oybirliğiyle karar verildi.
