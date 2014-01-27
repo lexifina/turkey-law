@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2013/8736 E. , 2014/1206 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 293 ada 8 parsel sayılı 4568,80 m² yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliğine dayanılarak ... adına tesbit edilmiştir.
+Davacı Hazine, taşınmazın Hazineye ait olan 20/02/2001 tarih 44 sırada kayıtlı tapu kayıtları kapsamında kaldığı iddiası ile dava açmıştır.
+Mahkemece davanın kabulüne, 293 ada 8 parsel sayılı taşınmazın orman vasfıyla Hazine adına tapuya kayıt ve tesciline karar verilmiş, davalı ... mirasçıları ve ... tarafından temyiz edilmesi üzerine hüküm, Yargıtay 20. Hukuk Dairesinin 11/04/2013 gün ve 2012/13563 - 4187 sayılı kararı ile bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; “... Köyünde 2/B maddesi gereğince orman sınırları dışına çıkarılan yerlerin tescilinin istendiği ve talep sonucunda tahdit dosyasında mevcut orman sayılmayan alanların da 2/B maddesi kapsamında değerlendirilerek zuhulen 293 ada 8 parsel için zabıt kaydının ... Köyü için 20/02/2001 tarih 44 sırada kayıtlı tapu kaydı ile Hazine adına 2/B maddesi ile orman sınırları dışına çıkarılan yerlerden olduğu belirtilmek sureti ile tescilinin yapıldığı, iş bu zabıt kaydının 2/B maddesi ile ilgisinin bulunmadığı, çekişmeli 293 ada 8 sayılı parselin yörede 11/09/1998 tarihinde ilân edilerek kesinleşen orman sınırları dışında ziraat alanı olarak bırakılan kısımda kaldığı ve Hazinenin dayandığı tapu kaydının yolsuz olarak oluştuğu, çekişmeli taşınmaza komşu 293 ada 5, 6, 7, 9 ve 10 sayılı parsellerin hükmen şahıs olduğu ve bu parsellere yönelik mahkeme kararlarının Yargıtay aşamasında geçerek onanarak kesinleştiği, çekişmeli 293 ada 8 parsel sayılı taşınmazın orman içi açıklık niteliği taşımadığı anlaşıldığından, Hazinenin bu parsele yönelik davasının reddi ile taşınmazın tesbit gibi ... mirasçıları adına tapuya kayıt ve tesciline karar verilmesi” gereğine değinilmiştir.
+Mahkemece, bozma kararına uyulduktan sonra davanın reddine, çekişmeli 293 ada 8 parselin tesbit gibi tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce yapılan ve 11/09/1998 tarihinde ilân edilerek kesinleşen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 27/01/2014 gününde oy birliği ile karar verildi.
