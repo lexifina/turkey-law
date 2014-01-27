@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2013/6686 E. , 2014/2035 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dairemizce de benimsenen ve Yargıtay CGK'nın 26.03.2013 günlü, 2012/6-1232 esas ve 2013/106 karar sayılı içtihadında belirtildiği üzere, çalınan malın 3. kişiye satılması halinde; 5237 sayılı TCK'nın 168. maddesinin uygulanabilmesi için hırsızlık suçunun failinin, sattığı yeri veya kişiyi söyleyerek çalınan malın, hırsızlık suçunun mağduruna iadesini sağlamasının yetmeyeceği, failin bizzat pişmanlık göstererek, satın alan iyi niyetli ise; sattığı yeri veya kişiyi söyleyerek çalınan malın hırsızlık suçunun mağduruna iadesini sağlaması yanında aynen geri verme veya tazmin suretiyle satın alanın zararını da gidermesi, kötü niyetliyse; satın alandan elde ettiği para veya sağladığı menfaati, kazanç müsaderesine konu edilmek üzere soruşturma makamlarına teslim etmesi gerekmektedir.
+Somut olayda, hırsızlık suçunun faili olan sanık ...'ın suça konu matkabı sattığı ve hakkında bu dosyada suç eşyasını satın almak suçundan beraat kararı verilen sanık ...'ı kolluk görevlilerine bildirerek çalınan malzemenin kolluk tarafından muhafaza altına alınıp müştekiye iadesini sağladığı anlaşılmış ise de; satın alanın zararını aynen iade ya da tazmin yoluyla gidermediği ya da satın alandan elde ettikleri parayı kazanç müsaderesine konu edilmek üzere soruşturma makamlarına teslim etmediği gözetildiğinde, sanık hakkında uygulanma koşulları bulunmadığı halde etkin pişmanlık hükümlerinin uygulanması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...'un temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 27.01.2014 tarihinde oybirliğiyle karar verildi.
