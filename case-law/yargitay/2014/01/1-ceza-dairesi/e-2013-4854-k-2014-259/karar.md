@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2013/4854 E. , 2014/259 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Çocuğu veya beden veya ruh bakımından kendisini savunamayacak durumdaki kimseyi öldürme, bu suça yardım
+HÜKÜM : 1-Sanık ...: Çocuk yaştaki maktul ...'ı kasten öldürme suçundan TCK.nun 82/1-e, TC.nun 62/1 maddeleri uyarınca neticeten sanığın müebbet hapis cezası ile cezalandırılmasına.
+2-Sanık ..., Sanık ...: Çocuk yaştaki maktul ...'ı kasten öldürmeye yardım etme suçundan TCK.nun 82/1-e, 39/1, 62/1 maddeleri uyarınca neticeten sanıkların ayrı ayrı 12'şer yıl 6'şar ay hapis cezası ile cezalandırılmalarına.
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten çocuğu öldürme, sanıklar ... ve ...'ın kasten çocuğu öldürmeye yardım suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmediğinden, sanık Feti müdafiinin temyiz dilekçesi ve duruşmalı incelemede eksik incelemeye, sübuta, delillerin takdirinde hata edildiğine vesaireye, sanık Bilal müdafiinin temyiz dilekçesi ve duruşmalı incelemede eksik incelemeye, sübuta, savunma hakkının kısıtlandığına,
+delillerin takdirinde hata edildiğine vesaireye, sanık Mustafa müdafiinin temyiz dilekçesi ve duruşmalı incelemede eksik incelemeye, sübuta, delillerin takdirinde hata edildiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanıklar hakkında kurulan ve kısmen re'sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarına ve tutukluluk süresine göre sanıklar müdafiilerinin tahliye istemlerinin reddine, 27/01/2014 gününde oybirliğiyle karar verildi.
