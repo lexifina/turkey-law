@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2013/17601 E. , 2014/1681 K.
+
+"İçtihat Metni"MAHKEMESİ : Terme 1. Asliye Hukuk Mahkemesi
+TARİHİ : 23/11/2012
+NUMARASI : 2012/212-2012/457
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı karşılığının tespiti ve bu hakkın Hazine adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı karşılığının tespiti ve bu hakkın Hazine adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Arazi niteliğindeki taşınmazın zeminine net geliri esas alınarak; değer biçilmesi yöntem itibari ile doğrudur.Ancak;
+1 ) Dava konusu taşınmaza değer biçmede esas alınan fındığın değerlendirme tarihi olan 2012 yılındaki üretim masrafları ile hasat dönemindeki toptan kilogram satış fiyatları karar tarihinde belli olacağından, ilgili kuruluşlardan 2012 yılına ait üretim masrafları ile kilogram satış fiyatları getirtilip, bu resmi veriler üzerinden hesaplama yapılması için ek rapor alınması gerektiği düşünülmeden, 2011 yılı verilerine göre hesaplama yapan rapora göre değer biçilmesi,
+2) Dava konusu taşınmazın tamamının yüzölçümü, geometrik durumu ve doğalgaz boru hattının taşınmazdan geçiş güzergahı dikkate alındığında, irtifak hakkı nedeniyle meydana gelecek olan değer düşüklüğünün taşınmazın tüm değerinin % 2.25'i oranında olacağı gözetilmeden, daha düşük oranda kabulüyle az bedele hükmedilmesi,
+3) 4646 sayılı Doğalgaz Piyasası Kanununun 12/A maddesi gereğince kullanma hakkının davacı idareye ait olduğu belirtilerek irtifak hakkının Hazine adına tescil edilmesi gerektiği gözetilmeden, davacı idare adına tesciline karar verilmesi,
+Doğru olmadığı gibi,
+4) 2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava 4 aylık süre içinde sonuçlandırılamadığından Anayasa Mahkemesi’nin 19.12.2013 tarih ve 2013/817 başvuru numaralı 1. bölüm kararı da göz önüne alınarak, acele el koyma kararından sonra davalılar adına bankaya bloke edilen miktarın tespit edilen kamulaştırma bedelinden mahsubundan sonra kalan fark bedele, bu sürenin bitim tarihi olan 19.08.2012 tarihinden karar tarihine kadar geçen süre için faiz işletilmesi gerektiğinden,
+Mahkeme kararının açıklanan nedenlerle davalı vekilinin temyiz itirazları doğrultusunda BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 27.01.2014 gününde oybirliğiyle karar verildi.
