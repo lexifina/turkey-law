@@ -1,0 +1,9 @@
+23. Hukuk Dairesi 2013/7553 E. , 2014/460 K.
+
+"İçtihat Metni"MAHKEMESİ : Kırıkkale 2. Asliye Hukuk Mahkemesi
+TARİHİ : 25/12/2012
+NUMARASI : 2010/272-2012/448
+
+-KARAR-
+Mahkeme gerekçeli kararı, davalı müflis şirket adına Adana 1. İcra ve İflas Müdürlüğü ( 2006/7 ) iflas idaresi adına tebliğe çıkarılmıştır. Dosyada bulunan Adana 1. İcra ve İflas Müdürlüğü'nün 13.01.2012 tarihli yazısında müflis şirkete ait 1. alacaklılar toplantısının 18.05.2007 tarihinde yapıldığı, 2. alacaklılar toplantısının 20.09.2010 tarihinde yapıldığı bildirilmiş ancak, iflas tasfiyesinin şekli ve iflas idare memuru seçilip seçilmediği hususlarında bilgi verilmemiştir. Bu durumda Adana 1. İcra Dairesi'ne yeniden müzekkere yazılarak İİK'nın 223. maddesi uyarınca iflas idare memurları seçilmiş ve adi tasfiyeye geçilmiş ise, iflas idare memurlarının isim ve adresleri ile münferiden ya da müştereken temsile yetkili olup olmadıkları sorularak, gerekçeli kararın davalı İflas İdaresine tebliğe çıkarılması, münferiden ya da müştereken temsile yetkili memurlardan Tebligat Kanunu'nun 12. maddesi uyarınca birine bu kararların ve temyiz dilekçesinin usule uygun olarak tebliğ edildiğinin tespiti halinde, temyiz süresi işlemeye başlayacağından, temyiz süresinin beklenilmesi; kararı münferiden temsile yetkili olan iflas idare memurlarından birinin ya da diğer olasılıkta hepsinin birlikte kaleme almaları gereken dilekçe ile temyiz etmeleri halinde temyiz dilekçesinin eklenmesi, şayet adi tasfiyeye geçilmemesi ve basit usule devam edilmesi halinde ise başka işlem yapılmaksızın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 27.01.2014 tarihinde oybirliğiyle karar verildi.
