@@ -1,0 +1,25 @@
+9. Hukuk Dairesi 2011/52412 E. , 2014/1643 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Davacı, kıdem tazminatı ile ihbar tazminatı alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkeme, isteği hüküm altına almıştır.
+Hüküm süresi içinde davalılardan T.C. Sağlık Bakanlığı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı, davalı Bakanlığa ait hastanede alt işveren işçisi ve teknik personel olarak çalışırken haksız şekilde işten çıkarıldığını iddia ederek, kıdem-ihbar tazminatının ödetilmesini istemiştir.
+B) Davalı Cevabının Özeti:
+Davalı T.C. Sağlık Bakanlığı vekili, asıl işveren olmadıklarından husumet ehliyetlerinin bulunmadığını savunarak, davanın reddini istemiştir.
+Davalı ... Şirketi vekili, ihale süresinin dolması sebebiyle akdin sona erdiğini savunarak, davanın reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı, davalı T.C. Sağlık Bakanlığı vekili temyiz etmiştir.
+E) Gerekçe:
+1- Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalı T.C. Sağlık Bakanlığı'nın aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- 492 sayılı Harçlar Kanunu’nun 13/J maddesine göre davalı Bakanlığın harçtan muaf olmasına rağmen, yargılama giderlerine harç katılarak Bakanlığın harca mahkûm edilmesi hatalı olup bozma sebebi ise de, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden, hükmün 6100 sayılı yasanın geçici 3/1 maddesi yollaması ile 1086 sayılı HUMK'un 438/7 maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+F) Sonuç:
+Kararının hüküm kısmının altıncı paragrafının çıkartılarak yerine;
+“Davacının yargılama gideri olarak yaptığı harç hariç 350,60 TL.’nin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, 72,05 TL. harç masrafının davalı şirketten alınarak davacıya verilmesine” paragrafının yazılmasına, hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, 27.01.2014 gününde oybirliği ile karar verildi.
