@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2013/6532 E. , 2014/1181 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılardan Hazine vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+26.04.2012 gün ve 28275 sayılı Resmî Gazetede yayımlanarak, aynı tarihte yürürlüğe giren 19.4.2012 tarihli ve 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi İle Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanunun “2/A veya 2/B belirtmelerinin terkini ve iade edilecek taşınmazlar” başlıklı 7. maddesinin birinci fıkrasının (a) bendinde, tapu ve kadastro veya imar mevzuatına göre ilgilileri adına oluşturulan ve tapuda halen kayıtlı olan taşınmazlardan Hazine adına orman sınırı dışına çıkarıldığı gerekçesiyle tapu kütüklerine 2/A veya 2/B belirtmesi bulunan veya konulan taşınmazların tapu kayıtlarının bedel alınmaksızın geçerli kabul edileceği ve tapu kütüklerindeki 2/A veya 2/B belirtmelerinin terkin edilerek tescillerinin aynen devam edeceği,...” öngörülmüştür. Sözü edilen 6292 sayılı Kanunun 7 ve 9. maddelerinde öngörülen hükümler çerçevesinde, ... Köyü 2378 parsel sayılı taşınmazın beyanlar hanesindeki 2/B belirtmesinin terkin edilip edilmediği tapu müdürlüğünden sorularak, terkin yapılmamış ise nedeni, yapılmış ise buna ilişkin belgeler ile 2378 parsel sayılı taşınmazın terkin işleminden sonraki tapu kayıt örneğinin dosya arasına konulması,
+İade kararı ile iade kararı gereğince gönderilecek cevabî yazı ile varsa cevabî yazı ekindeki belgelerin bizzat mahkeme hâkimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin yukarıda belirtilen eksikliklerin bütünü ile yerine getirilmesinin sağlanması,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 27/01/2014 günü oy birliği ile karar verildi.
