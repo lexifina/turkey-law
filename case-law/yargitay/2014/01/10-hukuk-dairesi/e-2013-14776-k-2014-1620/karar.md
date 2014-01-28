@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/14776 E. , 2014/1620 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ..., 2-... arasındaki dava hakkında ... 1. İş Mahkemesinden verilen 07.02.2013 gün ve 2010/106-2013/164 sayılı hükmün, davalılardan Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Gıyabi hükmün davalılardan ...’ne tebliğ edildiğine dair tebligat evrakının dosyasında bulunmadığı anlaşılmakla, aleyhine hüküm kurulan davalı ...'nün adresinin, ilgili İl Spor Müdürlüğü ve Türkiye Futbol Federasyonundan araştırılarak tespit edilen adresine gıyabi hükmün yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum’un temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 28.01.2014 gününde oybirliğiyle karar verildi.
