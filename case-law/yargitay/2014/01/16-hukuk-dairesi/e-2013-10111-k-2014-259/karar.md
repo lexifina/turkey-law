@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/10111 E. , 2014/259 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vs. vekili Avukat ... ... ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 120 ada 30 parsel sayılı 1099,59 metrekare yüzölçümündeki taşınmaz komisyon tutanağı ile satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu ... adına tespit ve 30.....2008 tarihinde tescil edilmiştir. Satış suretiyle ........2011 tarihinde ... oğlu ... ... ve ........2011 tarihinde ... kızı ... adına intikal etmiştir. Davacılar ..., ..., .., ... ve ... vekili, 26.....2011 tarihli dava dilekçesi ile çekişmeli taşınmazın anneleri ... ... tarafından satın alındığı ölümü ile tüm mirasçılarına kaldığı iddiasına dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli parselin payları oranında .. kızı ... ... mirasçıları ... ve müşterekleri adına tesciline karar verilmiş; hüküm, davalılar ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına, 28.01.2014 gününde oybirliği ile karar verildi.
