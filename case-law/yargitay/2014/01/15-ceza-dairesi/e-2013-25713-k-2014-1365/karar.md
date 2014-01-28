@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/25713 E. , 2014/1365 K.
+
+"İçtihat Metni"Tebliğname No : 15 - 2012/82787
+MAHKEMESİ : Kuyucak(Kapatılan) Asliye Ceza Mahkemesi
+TARİHİ : 20/07/2011
+NUMARASI : 2011/7 (E) ve 2011/155 (K)
+SUÇ : Dikili ağaç, fidan veya bağ çubuğuna zarar verme
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanık A.. A..'ın S...Köyü muhtarı olduğu, diğer sanığın da DSİ Aydın Bölge Müdürlüğünde Dozer operatörü olduğu, şüpheli Ali'nin köy ihtiyar heyetiyle birlikte köy etrafında bulunan bağ ve bahçe yollarının düzenlenmesi konusunda karar aldıkları, bu kapsamda sanık Ali'nin DSİ'den iş makinesi talep ettiği, diğer sanık İhsan'ın talep üzerine Savcıllı köyüne iş makinesi ile geldiği, yol düzenlemesi çalışmaları sırasında, sanık Ali'nin söz konusu yolu katılana ait taşınmazda bulunan ağaçları da alacak şekilde açması talimatı vermesi üzerine sanık İhsan'ın katılana ait İncir ve Zeytin ağaçlarını yıkarak yolu genişlettiği ve katılanın ağaçların zarar gördüğü dosya içerisinde mevcut olay yeri görgü ve tespit tutanağı yapılan keşif ve bilirkişi raporlarıyla sabit olduğu, yol çalışmaları öncesinde herhangi bir ölçüm yaptırmaksızın ve katılana ait ağaçlarının zarar göreceği sanıklarca öngörülmesine rağmen yol çalışmalarına devam etmeleri şeklindeki eylemlerinin dikili ağaç, fidan veya bağ çubuğuna zarar verme suçunu oluşturduğu gözetilmeden sanıkların mahkumiyeti yerine yazılı şekilde oluşa aykırı ve yerinde olmayan gerekçelerle beraatlerine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 28.01.2014 tarihinde oybirliğiyle karar verildi.
