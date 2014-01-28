@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/9 E. , 2014/282 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin, 01.....2013 tarihli geri çevirme kararının gerekleri tam olarak yerine getirilmemiştir. Davacı yanında katılan ..., 29.03.2013 havale tarihli dilekçesi ile mahkeme hükmünü katılma yolu ile temyiz ettiği, ancak temyiz harcını yatırmadığı, bu nedenle katılandan temyiz başvuru ve karar harcının alınması, harcın ödenmemesi halinde ise katılan ... taraf yönünden HUMK'nın 434/.... maddesi gereğince işlem yapılması gereğine değinildiği; Mahkemece verilen kesin süre içerisinde ise, temyiz harcı yatırılmadığına göre hükmün “temyiz edilmemiş sayılmasına” karar verilmesi gerektiği halde bu yönde bir karar verilmeksizin dosyanın gönderildiği anlaşılmaktadır. Hal böyle olunca, 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen "Geçici ....madde" atfıyla uygulanmakta olan 1086 sayılı HUMK'nın 434/....maddesi uyarınca işlem yapılması (karar verilmesi); vericek kararın, katılan ...'a tebliğ edildikten sonra “... günlük” yasal temyiz süresinin beklenilmesi, geri çevirme kararında belirtilen eksikliklerin tam olarak yerine getirilmesi, bundan sonra dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 28.01.2014 gününde oybirliğiyle karar verildi.
