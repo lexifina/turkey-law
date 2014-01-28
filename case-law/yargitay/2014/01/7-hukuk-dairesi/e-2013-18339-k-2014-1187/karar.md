@@ -1,0 +1,5 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/18339 E. , 2014/1187 K.
+
+"İçtihat Metni"
+1-Hükmü davalı ... A.Ş adına vekili sıfatıyla temyiz eden Av....'un adı geçen davalıdan alınmış vekaletnamesine dosyada rastlanmamıştır. Bu halde Av....'un davalı ... A.Ş'ye ait vekaletnamesinin dosyaya konulması, anılan vekil davalı ... A.Ş'ye ait vekaletnameyi ibraz etmez ise davalı ... A.Ş.'ne 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak gerekçeli kararın tebliğ edilerek temyiz süresi dolduktan ve gerekirse HUMK.nun 434.maddesindeki prosedör işletildikten sonra,
+2-Davacının işe giriş ve çıkış tarihlerini, bildirilen ücreti ,çalışma gün ve süresi ile davacı işçinin çalıştığı işyerleri ile bu işyerlerinin açık Unvan,isim ve adreslerini gösterir hizmet döküm bilgileri ile işe giriş bildirgelerinin onaylı birer örneklerinin SGK İl Müdürlüğü'nden getirtilerek, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 28.01.2014 gününde oybirliğiyle karar verildi.
