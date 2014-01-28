@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/314 E. , 2014/2223 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 1. İcra Hukuk Mahkemesi
+TARİHİ : 13/11/2012
+NUMARASI : 2012/775-2012/891
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 09.05.2013 tarih, 8841/17870 E.K. sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme nedenleri yerinde değil ise de;
+Alacaklı tarafından borçlu aleyhine kambiyo senetlerine mahsus haciz yoluyla başlatılan takipte borçlu vekili, icra mahkemesine başvurarak iflasın ertelenmesi davasında verilen tedbir ara kararı nedeniyle takibin iptalini ve hacizlerin kaldırılmasını talep etmiş; mahkemece şikayetin kabulü ile takibin iptaline, hacizlerin kaldırılmasına karar verilmiştir.
+Ankara 12.Asliye Ticaret Mahkemesi'nin 2012/155 Esas sayılı dosyasında borçlu tarafça iflasın ertelenmesi davası açıldığı, bu dosyada mahkemece 23.07.2012 tarihinde; " 2- Rehnin paraya çevrilmesi yoluyla başlatılan takipler ile İİK.'nun 206/1. sırasında belirlenen takiplerin dışında kalan ilamlı ve ilamsız takipler ile 6183 sayılı yasaya göre yapılanlar da dahil olmak üzere tüm takiplerin, bulundukları durum itibariyle her türlü muhafaza altına almayı da kapsamak üzere ihtiyati tedbir yoluyla durdurulmasına " yönelik tedbir ara kararı verildiği, takibin ise tedbir kararından sonra 31.07.2012 tarihinde başlatıldığı anlaşılmıştır.
+Anılan mahkemece ihtiyati tedbir kararı verildikten sonra alacaklı tarafından borçlu aleyhinde icra takibi başlatılmış ise de; ihtiyati tedbir kararında, icra takibi yapılmamasına veya yapılacak takiplerin iptaline şeklinde bir hüküm mevcut olmayıp, açılmış ve açılacak tüm icra takiplerinin durdurulmasına karar verildiği anlaşıldığından mahkemece, alacaklı tarafından başlatılan icra takibinin durdurulmasına karar verilmesi gerekirken takibin iptali yönünde hüküm tesisi isabetsiz olup kararın Dairemizce bozulması gerekirken onandığı anlaşılmakla karar düzeltme isteminin kısmen kabulü gerekmiştir.
+SONUÇ : Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 09.05.2013 tarih ve 2013/8841 E. -2013/17870 K. sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA), 28.01.2013 gününde oybirliğiyle karar verildi.
