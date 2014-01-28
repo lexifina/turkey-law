@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2013/16243 E. , 2014/1770 K.
+
+"İçtihat Metni"MAHKEMESİ : Sincan 3. Asliye Hukuk Mahkemesi
+TARİHİ : 02/05/2013
+NUMARASI : 2012/13-2013/147
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın usulden reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4721 sayılı TMK'nun 1007. maddesi uyarınca tazminat istemine ilişkindir.
+Mahkemece davanın reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 28.01.2014 gününde oybirliğiyle karar verildi.
