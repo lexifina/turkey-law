@@ -1,0 +1,5 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/15296 E. , 2014/990 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davacılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+İncelenmesine gerek görülen davalılardan ... ile davalı arasında düzenlenen 07.11.2008 başlangıç tarihli ve 6 yıl süreli kira sözleşmesinde yazılı kiralanan taşınmazlara ait tapu kayıtları önceki gere çevirme kararımız ile istenilmiş ancak geri çevirme kararımızın gerekleri tam olarak yerine getirilmemiştir. Bu kez Dairemizin geri çevirme kararı gerekleri titizlilikle yerine getirilerek “davalılardan ... ile davalı arasında düzenlenen 07.11.2008 başlangıç tarihli ve 6 yıl süreli kira sözleşmesinde yazılı kiralanan taşınmazlara ait tapu kayıtlarının” ilgili tapu sicil müdürlüğünden temini ile evraka eklenmesi ve ondan sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 28.01.2014 tarihinde oybirliğiyle karar verildi.
