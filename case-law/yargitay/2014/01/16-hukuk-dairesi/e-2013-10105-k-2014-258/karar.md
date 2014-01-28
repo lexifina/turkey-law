@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/10105 E. , 2014/258 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... ... ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelen tarafın yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "taraflar arasındaki uyuşmazlığın çekişmeli taşınmaz üzerinde davacı taraf adına mı yoksa davalı taraf adına mı edinme koşullarının oluştuğu hususunda olduğu; mahkemece bu hususta yapılan araştırma, inceleme ve uygulamanın karar vermeye yeterli bulunmadığı belirtilerek; mahallinde yerel bilirkişiler, taraf tanıkları ve tüm tespit bilirkişileri hazır olduğu halde yeniden keşif yapılarak, çekişmeli taşınmazın kime ait olduğu, kim tarafından hangi tarihten beri ve ne şekilde kullanıldığı, zilyetliğin kimden kime ve ne suretle geçtiğinin ve kadastro tespit günü itibariyle hangi taraf adına edinme koşullarının oluştuğunun araştırılması ile ulaşılacak sonuca göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine ve çekişmeli Kılavuz Beldesi ... Mahallesi 151 ada 130 parsel sayılı taşınmazın davalı ... oğlu ... adına tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 28.01.2014 gününde oybirliği ile karar verildi.
