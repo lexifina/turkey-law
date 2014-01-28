@@ -1,0 +1,5 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/9563 E. , 2014/1000 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı menfi tespit ve istirdat davasına dair karar Dairemizin 06.03.2013 gün ve 11341-3914 sayılı ilamı ile onanmasına karar verilmesi üzerine bu defa birleşen dosya davalısı tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davalılardan ...' ne yargıtay ilamının Tebligat Yasasının 35.maddesine göre tebliğ edildiği görülmüştür. Bu tebliğin usulüne uygun olduğu kabul edilemez. Adı geçen şirkete Yargıtay İlamının tebligat yasasına uygun şekilde Ticaret Sicil Gazetesindeki adresi tespit edilerek Ticaret Sicil Gazetesindeki tespit edilen adresine tebliğ edilmesi ve tebligat parçasının yasal karar düzeltme süresi beklenildikten sonra evraka eklenmesi ve ondan sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 28.01.2014 tarihinde oybirliğiyle karar verildi.
