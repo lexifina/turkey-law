@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/6229 E. , 2014/1667 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/4-1a, 52/4, 63, 53/6. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, olayda sanığın kusurunun bulunmadığına, eksik inceleme ile hüküm kurulduğuna, cezanın ertelenmesine veya hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine, katılan vekilinin, bir nedene dayanmayan diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen 1 yıl 11 ay 10 gün hapis cezası, TCK'nın 49/2. maddesi gereğince uzun süreli hapis cezası olduğundan, TCK'nın 50/4-1a, 52/2. maddeleri gereğince adli para cezasına çevrilmesi yerine, sadece 50/4-1a. maddesine göre çevrilip, hapis cezasından çevrilen gün para cezasının adli para cezasına çevrilmesine karar verilmesi sırasında hapis cezasının kaç gün üzerinden çevrildiğinin belirtilmemesi suretiyle 5271 sayılı CMK'nın 232/6, 5237 sayılı TCK'nın 52/3 maddelerine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının 4. bendinde yer alan "TCK'nun 50/4 maddesi gözetilerek TCK'nun 50/1-a maddesi" ibaresinin "5237 sayılı TCK'nın 50/4-1a, 52/2. maddeleri" olarak değiştirilmesi, "gereğince" kelimesinden sonra gelmek üzere "705 gün karşılığı adli para cezasına çevrilmesine ve" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.01.2014 tarihinde oybirliğiyle karar verildi.
