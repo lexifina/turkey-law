@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2013/16914 E. , 2014/1239 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+... ve müşterekleri ile ... ve müşterekleri aralarındaki istihkak davasının reddine dair.. Mahkemesi'nden verilen 25.04.2013 gün ve 365/155 sayılı hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davacılar vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 28.01.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davacılar vekili Avukat ... ve karşı taraftan davalı ... vekili ... geldiler. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+Hükmü temyiz eden ve aralarında zorunlu dava arkadaşlığı da bulunmayan davacı üçüncü kişilerin (ayrı ayrı mahcuzlara ilişkin istihkak iddiasında bulunmaları karşısında) her birinden ayrı ayrı temyiz harcı alınması gerekirken tek temyiz harcının alınması ile yetinildiği görülmüştür.
+Temyiz harcının yatırılması ile ilgili sayman mutemedi alındısında, harcı yatıran taraf olarak davacı ... gösterilmiştir. Bu durumda diğer davacı ...'den de maktu karar harcı ile birlikte temyiz başvuru harcının alınması gerekmektedir.
+HUMK.nun 434/2. maddesine göre, temyiz isteği harca tabi ise harcın yatırıldığı tarihte hükmün temyiz edildiği kabul edilir. 5766 sayılı Kanun’un 11. maddesi hükmü gereği 492 sayılı Harçlar Kanunu’nun (1) sayılı Tarifesi’nin A) Mahkeme Harçları bölümünün sonuna (IV) nolu bölüm halinde eklenen 119,00.-TL “temyiz başvuru harcı” ile maktu temyiz karar harcının yedi günlük kesin sürede yatırılması konusunda davacı üçüncü kişi ... adına muhtıra çıkartılması (HUMK’nun 434/2. maddesi, 10.05.1965 tarih, 1965/1 Esas, 1965/1 Karar sayılı Yargıtay İçtihadı Birleştirme Kurulu kararı, 25.01.1985 gün 5/1 sayılı Yargıtay İçtihadı Birleştirme Kurulu kararı ve HUMK.nun 434/3. maddesi) aksi halde temyizden vazgeçilmiş sayılacağının ve mahkeme kararının temyiz edilmemiş sayılmasına karar verileceğinin ihtarı, verilen süre içinde harç ve giderler tamamlandığı takdirde dosyanın temyiz incelemesi yapılmak üzere geri çevrilmesi için mahal mahkemesine İADESİNE, 28.01.2014 gününde oybirliğiyle karar verildi.
