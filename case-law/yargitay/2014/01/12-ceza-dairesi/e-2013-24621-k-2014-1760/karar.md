@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/24621 E. , 2014/1760 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : 11,98 TL maddi ve 200 TL manevi tazminatın
+davalıdan alınarak davacıya verilmesine
+
+Davacı vekili, 05.06.2006 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklandığını, tutukluluk nedeniyle maddi ve manevi yönden zarara uğradığını, tutuklamanın sosyal yaşamında ve manevi dünyasında yıkıcı etkiler yarattığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini, bu nedenle tutuklamanın haksız hale geldiğini belirterek 466 sayılı Kanun gereğince 10.000 TL maddi ve 20.000 TL manevi tazminatın tutuklanma tarihinden itibaren işleyecek yasal faizi ile tahsilini talep etmiş olmakla, açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından süresi içinde temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Tazminat davasının dayanağını oluşturan Doğubayazıt Ağır Ceza Mahkemesinin 04/04/2003 tarih, 2002/101 Esas, 2003/30 Karar sayılı ceza dava dosyasının incelenmesinden; sanığın (davacının) Cürüm için teşekkül oluşturmak suçundan beraatine, Görevli memura menfi mukavemet suçundan netice olarak 50.89 TL ağır para cezasına hükmedildiği, kararın temyiz edilmeksizin 02/05/2003 tarihinde kesinleştiği, iş bu davanın haksız işlem tarihi itibariyle yürürlükte bulunan 466 sayılı Kanun’un 2. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Bozmaya uyularak yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davalı vekilinin, davanın süresinde açılmadığına, faize, tazminat miktarına ve eksik incelemeye, davacı vekilinin tazminat miktarına ve eksik incelemeye ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 28.01.2014 tarihinde oy birliğiyle karar verildi.
