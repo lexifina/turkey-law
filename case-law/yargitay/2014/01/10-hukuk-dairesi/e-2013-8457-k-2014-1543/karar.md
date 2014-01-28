@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/8457 E. , 2014/1543 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... aralarındaki dava hakkında Birecik Asliye Hukuk (İş) Mahkemesinden verilen 17.11.2011 günlü ve 2010/643-2011/575 sayılı hükmün, temyizen incelenmesi davalı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, Hukuk Usulü Muhakemeleri Kanununun 489. maddesinin yollamada bulunduğu, aynı Kanunun 388. maddesindeki unsurları içerir biçimde yapılmadığı gibi, tebliğ de edilmediği anlaşıldığından, (6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. Maddesi uyarınca) gerekçeli kararın davacı Kurum vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosya mahalline geri çevrilmelidir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının mahalline GERİ ÇEVRİLMESİNE, davalı tarafın temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 28.01.2014 gününde oybirliğiyle karar verildi.
