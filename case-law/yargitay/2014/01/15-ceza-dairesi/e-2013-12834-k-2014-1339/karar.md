@@ -1,0 +1,16 @@
+15. Ceza Dairesi 2013/12834 E. , 2014/1339 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, hakaret
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder.Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+1- Sanık hakkında hakaret suçundan verilen karara yönelik yapılan incelemede;
+5271 sayılı CMUK'nın 231. maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "Hükmün açıklanmasının geri bırakılmasına" ilişkin karara karşı aynı Kanun'un 231/12. maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığından 5271 sayılı CMUK'nın 264. maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda merciin belirlenmesinde yanılma, başvuran sanığın haklarını ortadan kaldırmayacağından temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile görevli ve yetkili ilk derece mahkemesince itiraz konusunda inceleme yapılması için, dosyanın incelenmeksizin iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE,
+2-Sanık hakkında mala zarar verme suçundan kurulan mahkumiyet hükmüne yönelik yapılan temyiz incelemesinde;
+Somut olayda; sanığın, katılan'ın kayın biraderi olduğu, aralarında ailevi sebeplerden dolayı önceye dayalı anlaşmazlık bulunduğu, sanığın, katılan ve ablasını düğüne davet etmek için evlerine gittiği, düğüne gelemeyeceklerini söylemelerine sinirlenen sanığın, evden ayrıldıkran sonra apartmanın camlarını tekmeleyerek kırmak suretiyle zarar verdiği anlaşılmakla, atılı suçun sübut bulduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanık hakkında tayin edilen hapis cezasının, adli para cezasına çevrilmesi karşısında, 5237 sayılı TCK'nın 51. maddesi gereğince adli para cezasının ertelenemeyeceği gözetilmeden yazılı şekilde ertelemeye karar verilmesi,
+Bozmayı gerektirmiş, temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümde yer alan 5237 sayılı TCK'nın 51. maddesi gereğince adli para cezasının ertelenmesine ilişkin bölümün çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.01.2014 tarihinde oybirliğiyle karar verildi.
