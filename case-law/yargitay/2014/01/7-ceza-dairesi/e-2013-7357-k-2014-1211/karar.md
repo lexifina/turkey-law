@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2013/7357 E. , 2014/1211 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5275 sayılı Kanunun 108. maddesinin 2. fıkrası gereği sanığın birden fazla tekerrüre esas alınabilecek sabıkasının bulunması halinde bunlardan en ağırının esas alınması gerektiği gözetilmeksizin sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilirken üç ayrı ilamın tekerrürre esas alındığı belirtilmiş olup, belirtilen ilamlardan Kırıkkale 1. Asliye Ceza Mahkemesinin 2004/360 E-2007/345 K sayılı ve 2007/328 E-597 K sayılı ilamları ile tayin olunan adli para cezalarının tazmini nitelikte olmaları nedeniyle tekerrüre esas alınamayacağı ve yine Kırıkkale 1. Asliye Ceza Mahkemesinin 2008/218 E-505 K sayılı ilamı ile tayin olunan adli para cezasının da karar tarihinde miktarı itibariyle 1412 sayılı CMUK'nun 305/2. maddesi gereğince kesin olduğu ve aynı yasanın 305/son maddesi gereğince tekerrüre esas olmayacağı gözetilmeden başka tekerrüre esas adli sicil kaydı bulunmayan sanık hakkında 5237 sayılı TCK'nun 58. maddesi gereğince mükerirlere özgü infaz rejiminin uygulanmasına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden ve 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca bu hususlar yeniden yargılamayı gerektirmediğinden "TCK.nun 58. maddesi uyarınca sanığa hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına ilişkin kısımın hüküm fıkrasından çıkartılması, diğer hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 29.01.2014 günü oybirliğiyle karar verildi.
