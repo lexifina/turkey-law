@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2012/8120 E. , 2014/1394 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda; sanığın, kuyumculuk yapan mağdurun işyerine gelerek elinde bulunan sahte künyeyi takas ederek altın bilezik almak istediği, mağdurun da kendisine bir adet altın bilezik ve 80 TL para verdiği, sanığın ayrılmasından sonra künyeyi altın hurdacılarına götürdüğü ve sahte olduğunu anladığı, sanığın, bu şekilde dolandırıcılık suçunu işlediğine yönelik kabulde bir isabetsizlik görülmemiştir.
+Emanette yer alan bir adet sahte künyenin müsaderesine karar verilmesi yasal ve yerinde olduğundan tebliğnamedeki 1 nolu düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığa kasten işlemiş olduğu suçtan dolayı verilen hapis cezasının kanuni sonucu olarak 5237 sayılı Kanun'un 53. maddesi 1. fıkrasının c bendinde yer alan hak yoksunluğunun koşullu salıverilmeye kadar uygulanabileceği gözetilmeden yazılı şekilde hüküm kurulması bozmayı gerektirmiş olduğundan hükmün, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu durum aynı Kanun'un 322. maddesi gereğince yeniden yargılamayı gerektirmediğinden hükümde 5237 sayılı Kanun'un 53. maddesinin uygulamasıyla ilgili paragrafa 5237 sayılı Kanun'un 53. maddesi 1. fıkrasının a.b.d.e bendinde yer alan haklardan hapis cezasının infazı tamamlanıncaya kadar, 5237 sayılı Kanun'un 53. maddesi 1. fıkrasının c bendinde yer alan haklardan koşullu salıvermeye kadar yoksun bırakılmasına cümlesi eklenmek suretiyle diğer yönleri usül ve yasaya uygun hükümlerin DÜZELTİLEREK ONANMASINA, 29.01.2014 tarihinde oy birliğiyle karar verildi.
