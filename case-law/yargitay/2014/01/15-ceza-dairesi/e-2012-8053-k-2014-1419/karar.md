@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2012/8053 E. , 2014/1419 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma, özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; katılan şirkette çalışan sanığın Birleşik Arap Emirlikleri Konsolosluğunun düzenlediği 23.12.2008 tarih, 005464 seri nolu 5850 TL tutarındaki makbuzun suretinde tahrifat yaparak 9850 TL yazdığı, aradaki 4000 TL'yi kendisine maledindiği, ayrıca katılan şirket adına satılan gayrimenkullerle ilgili olarak abonelik devir işlemlerinde İski, ..., ... Müdürlüklerine yatırılan 1000 TL tutarındaki depozito miktarlarını şirket kayıtlarına geçirmeyerek uhdesinde tuttuğu anlaşılmakla güveni kötüye kullanma ve özel belgede sahtecilik suçlarının işlendiğine dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+1-Sanık hakkında özel belgede sahtecilik suçundan kurulan hüküm bakımından yapılan temyiz isteğinin incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, yerinde görülmeyen katılan vekilinin temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2-Sanık hakkında güveni kötüye kullanma suçundan kurulan hüküm bakımından yapılan temyiz isteğinin incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında güveni kötüye kullanma suçundan kurulan hüküm bakımından hapis cezası alt sınırdan tayin olunduğu halde ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye düşülmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki adli para cezasının belirlenmesine ilişkin bölümlerdeki "60 gün", "100.00 TL" ibarelerinin yerine sırasıyla "5 gün", "100,00 TL" ibarelerinin eklenmesi, suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29.01.2014 tarihinde oybirliğiyle karar verildi.
