@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2013/16215 E. , 2014/3326 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Beraate dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Duruşmaları vekil ile takip eden ve beraat eden sanık ... lehine Avukatlık Asgari Ücret Tarifesinin 13/5 maddesi gereğince vekalet ücreti tayin edilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama gerektirmediğinden CMUK'un 322. maddesi gereğince "Avukatlık Asgari Ücret Tarifesinin 13/5 maddesi gereğince kendisini vekil ile temsil ettiren sanığa 550 TL vekalet ücretinin hazineden alınarak sanığa ödenmesine" cümlesinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA,, 29.01.2014 gününde oybirliğiyle karar verildi.
