@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/213 E. , 2014/300 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 220 ada ... ve ... parsel sayılı 5423 ve 7297 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tespit edilmiştir. Davacılar çekişmeli taşınmazların evveliyatında müşterek murisleri ... ait iken sağlığında taşınmazlarını mirasçıları arasında paylaştırdığını, ama bu paylaşımda davalı ...'a daha fazla yer verdiğini, oysa ki davalıya verilen yerlerle kendilerine verilen yerlerin eşit olması gerektiği iddiasına dayanarak çekişmeli taşınmazların tespitinin iptaliyle davacılar ve davalı adına eşit paylarla tapuya tesciline karar verilmesi istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonucunda davanın reddine, çekişmeli 220 ada ... ve ... parsel sayılı taşınmazların davalı ... adına tesciline karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davalı lehine eklemeli zilyetlik yolu ile 3402 sayılı Yasa'nın .... maddesinde öngörülen koşullar gerçekleşmiş olduğuna göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden ayrı ayrı alınmasına, 29.01.2014 gününde oybirliği ile karar verildi.
