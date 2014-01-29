@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/27203 E. , 2014/1857 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulu'nun 13/11/1976 gün ve 9514 sayılı kararı ile kentsel sit alanı olarak tescil edilen kısım içerisinde yer alan Edirne İli, Yakşifakih Mahallesi, Kule Kapı Mevkii, 71 ada 5 parsel sayılı taşınmazın Edirne Belediyesi Encümeni tarafından alınan 14/02/2006 tarihli karar ile sanıklardan ...'in yönetim kurulu başkanı olduğu Edirne Spor Kulübüne 100 YTL işgaliye bedeli karşılığında tahsis edilmesi üzerine bahse konu taşınmazın 20/02/2006 tarihinde Edirne Spor Kulübü tarafından sanık ...'ya kiralanıp bu tarihten sonrada otopark olarak işletilmesi ile ilgili olarak sanıklar hakkında açılan kamu davası sırasında dosyaya sunulan 13/07/2007 tarihli fen bilirkişi raporunda, suça konu olan taşınmazın sanık ... tarafından otopark olarak işletilmesi ile ilgili olarak taşınmaza doğrudan veya dolaylı olarak herhangi bir inşaai veya fiziki müdahalede bulunulmadığının belirtildiği, suça konu olan taşınmaz üzerinde Edirne Belediyesi Encümeni tarafından alınan 14/02/2006 tarihli karardan önce veya sonra tescilli bir yapının bulunmadığının anlaşılması karşısında, mahkeme tarafından sanıkların atılı suçtan beraatlerine karar verilmesinde herhangi bir isabetsizlik görülmemekle;
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan vekilinin, eksik inceleme ile karar verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve kanuna uygun bulunan hükmün, isteme uygun olarak ONANMASINA, 29/01/2014 tarihinde oybirliğiyle karar verildi.
