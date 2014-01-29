@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2012/7941 E. , 2014/1370 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Bilişim sistemlerinin,banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçu, TCK’nın 158/1-f maddesinde düzenlenmiştir. Maddenin gerekçesinde de; “Dolandırıcılık suçunun, bilişim sistemlerinin,banka veya kredi kurumlarının araç olarak kullanılması suretiyle işlenmesi de, birinci fıkranın (f) bendinde bu suçun bir nitelikli unsuru olarak kabul edilmiştir. Bilişim sistemlerinin, banka veya kredi kurumlarının, özellikle bu kurum ve kuruluşları temsil edenlerin, kurum ve kuruluşları adına hareket eden kişilerin, başkalarını kolaylıkla aldatabilmeleri bir güven kurumu olan bu kuruma güvenin sarsılması bu kurumların araç olarak kullanılması suretiyle dolandırıcılık suçunu, nitelikli hâl saymıştır.
+Banka ya da kredi kurumlarının araç olarak kullanıldığından söz edilebilmesi için, dolandırıcılık fiili
+
+gerçekleştirilirken bankaların olağan faaliyetlerinden ya da bu faaliyeti yürüten sujelerden hileli araçlar kullanılarak yararlanılması veya banka ve kredi kurumlarının olağan faaliyetleri nedeniyle üretmiş oldukları maddi varlıkların suçta araç olarak kullanılarak haksız çıkarın elde edilmesi gerekir. Bankaların, ödeme aracı olarak kullanılması halinde bu fıkra uygulanamayacaktır.
+Yukarıdaki ilkeler ışığında somut olay incelendiğinde;
+Sanığın hangi şekilde ve kimden temin ettiği belirlenemeyen tamamen sahte olarak oluşturulmuş suça konu çeki, katılan ...'tan satın aldığı mermer karşılığında verip kullandığı iddia ve kabul olunan olayda, mahkemenin "banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık" ve "resmi belgede sahtecilik" suçlarının oluştuğuna yönelik kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 29.01.2014 tarihinde oybirliğiyle karar verildi.
