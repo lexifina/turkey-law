@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2012/6468 E. , 2014/2220 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+I- Yokluğunda verilip kendisine 10.05.2010 tarihinde tebliğ olunan hükmü 1412 sayılı CMUK’nun 310. maddesinde öngörülen yasal süreden sonra 18.05.2010 tarihinde temyiz eden sanık ...'in temyiz isteğinin aynı kanunun 317. maddesi gereğince istem gibi REDDİNE
+II- Sanık ... hakkında hakaret suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Sanık hakkında 5237 sayılı TCK.nun 125/3-b, 4 maddesi uyarınca belirlenen 1 yıl 2 ay hapis cezasından aynı Kanunun 62. maddesi uyarınca 1/6 oranında indirim yapılırken 11 ay 20 gün yerine 11 ay hapis verilmesi ve buna bağlı olarak sonuç cezanın eksik tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır. Ancak;
+1- Kalorifer tesisatı işçiliği yapan tanık ...'nin malzeme taşımak üzere gelen ve nakliyeci olan sanık ...'ın traktörünün römorkunda bir adet bilgisayar çıktısı olan ve içinde katılan ...'ye hakaret içeren sözler yazılı kağıdı bulduğu ve sanık ...'ye römorkta böyle bir kağıt bulduğunu söyleyip verdiği, sanık ...'nin bu notu okuyarak arkadaşı olan diğer sanık ...'e gösterdiği, sanık ...'ün kağıdı alarak yan tarafta bulunan tanık ...'nin çay ocağını işlettiği belediye işçilerine ait sendika lokaline götürdüğü ve arkadaşı tanık ...e verdiği, tanığın notu okuyarak kağıdı yırtıp çöpe attığı ve olay yerinde bulunan zabıta görevlisi tanık ...'nın kağıdı birleştirip ilçe parti başkanı olan tanık ...'a verdiği ve tanık...'in söylemesiyle katılanın haberdar olduğu olayda, sanık ...'nin bu notu yazmadığını ve dağıtmadığını, tanık ...'ın açıkta bulunan traktör römorkunda bularak kendisine verdiğini savunması ve savunmasının aksine tek delilin “kağıdın birkaç tane olduğu ve sanık ... tarafından dağıtıldığını ...'dan duyduğunu” belirten tanık ...'ın beyanının olduğu gözetilerek, bu husus tanık ...'dan sorulup gerektiğinde tanık... ile yüzleştirilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik kovuşturma ile yazılı şekilde sanığın mahkumiyetine karar verilmesi,
+2- Kabule göre de;
+a-Katılan ...'nin bir siyasi partinin kadın kolları başkanlığını yürüttüğü ve aynı zamanda bir hastanede çalıştığı, ilçe parti başkanı olan tanık ...'ın beyanına göre sanık ile söz konusu parti arasında herhangi bir husumet bulunmadığı ve suça konu notun içeriği de dikkate alındığında hakaretin muhatabının katılan olduğu, katılanın siyasi görüşüne yönelik tahkir kastının bulunmadığı gözetilmeden, 5237 Sayılı TCK'nun 125/1. maddesi yerine suç vasfının hatalı değerlendirilmesiyle uygulama yeri bulunmayan aynı kanunun 125/3-b maddesi gereğince cezalandırılmasına karar verilmesi,
+b- Hükmün gerekçe bölümünde seçimlik cezalardan adli para cezası tercih edildiği belirtildiği halde, kısa kararda hapis cezası uygulanmak suretiyle çelişki yaratılması,
+c- Olayda aleniyet unsurunun oluşmadığı gözetilmeden sanık hakkında belirlenen cezadan 5237 sayılı TCK.nun 125/4. maddesi ile artırım yapılması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 30.01.2014 tarihinde oybirliğiyle karar verildi.
