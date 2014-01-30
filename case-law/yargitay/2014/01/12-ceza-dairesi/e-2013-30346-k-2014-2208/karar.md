@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/30346 E. , 2014/2208 K.
+
+"İçtihat Metni"Tebliğname no : KYB - 2013/368222
+Mahkemesi : Tokat Ağır Ceza Mahkemesi
+Tarihi : 14/06/2013
+Numarası : 2013/933 Değişik İş
+
+Hamiline çek defteri yaprağı kullanmadan hamiline çek düzenlemek eyleminden kabahatli Y.. Ü.. Gıda Hayvan Pet. San. Tic. Ltd. Şti. hakkında yapılan soruşturma evresi sonucunda eylem yeri itibarıyla evrakın Zara Cumhuriyet Başsavcılığına gönderilmesine dair İstanbul Cumhuriyet Başsavcılığının 11/10/2012 tarihli ve 2012/23398 kabahat, 2012/916 sayılı İdarî yetkisizlik kararını müteakip, bu kez eylem yeri bakımından dosyanın İstanbul Cumhuriyet Başsavcılığına gönderilmesine ilişkin Zara Cumhuriyet Başsavcılığınca verilen 06/12/2012 tarihli ve 2012/34 kabahat, 2012/1 sayılı yetkisizlik kararı üzerine, yetki konusunun çözümü için dosyanın gönderildiği Tokat Ağır Ceza Mahkemesince verilen İstanbul Cumhuriyet Başsavcılığının yetkisizlik kararının kaldırılmasına dair 14/06/2013 tarihli ve 2013/933 değişik iş sayılı kararını kapsayan dosya incelendi.
+Dosya kapsamına göre;
+5326 sayılı Kabahatler Kanunu'nun, "yer bakımından uygulama" başlıklı 6. maddesinde " 5237 sayılı Türk Ceza Kanununun yer bakımından uygulamaya ilişkin 8 inci maddesi hükümleri, kabahatler bakımından da uygulanır. Ancak, kanunlarda aksine hüküm bulunan haller saklıdır." aynı Kanun’un 22/4. maddesinde" 4.12.2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanununun yer bakımından yetki kuralları kabahatler açısından da geçerlidir." şeklindeki düzenlemeler karşısında; çek hesabının bulunduğu banka şubesi olan Zara banka şubesinin olduğu yerin yetkili olduğu gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle, 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 18.11.2013 gün ve 94660652-105-34-6917-2013/17120/70059 sayılı yazılı istemlerine müsteniden ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine atfen düzenlenen tebliğnamedeki bozma isteği, incelenen dosya kapsamına göre yerinde görüldüğünden, Tokat Ağır Ceza Mahkemesi'nin 14/06/2013 tarihli ve 2013/933 Değişik İş sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.01.2014 tarihinde oybirliğiyle karar verildi.
