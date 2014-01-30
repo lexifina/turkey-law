@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2013/9837 E. , 2014/1435 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine ve katılan ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+... Köyü 101 ada 13 parsel sayılı 8634,28 m2 yüzölçümündeki taşınmaz, tapuda davalılar adına kayıtlıdır.
+Davacı Hazine, çekişmeli taşınmazın orman sayılan yerlerden olduğu iddiasıyla, taşınmazın tapusunun iptali ile Hazine adına tapuya tescili istemiyle dava açmış, Orman Yönetimi davaya harçlı olarak katılmıştır.
+Mahkemece, davanın kısmen kabul kısmen reddi ile ... Köyünde kain 101 ada 13 parsel sayılı taşınmazın krokide (A) harfi ile gösterilen 6462,62 m2'lik kısmının tapusunun iptali ile ayrı bir parsel numarası verilmek sureti ile orman vasfıyla Hazine adına tapuya tesciline, (B) harfi ile gösterilen 2171,66 m2'lik kısma yönelik davanın ise reddine karar verilmiş; hüküm, davacı Hazine ve katılan ... Yönetimi tarafından (B) harfi ile gösterilen bölüme yönelik olarak, geçmişinin orman olduğu gerekçesi ve re'sen gözönüne alınacak nedenlerle temyiz edilmiştir.
+Dava, tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede, 3116 sayılı Kanun hükümlerine göre yapılıp 22/10/1947 tarihinde ilân edilip kesinleşen orman kadastrosu, 1744 sayılı Kanun ile değişik 6831 sayılı Kanun hükümlerine göre yapılıp 30/09/1975 tarihinde ilân edilip kesinleşen orman kadastrosu ve 2. madde uygulama çalışmaları ile 27/12/2006 - 25/01/2007 tarihleri arasında ilân edilip kesinleşen kadastro çalışmaları vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişisi tarafından orman kadastrosu, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli taşınmazın temyize konu (B) harfi ile gösterilen bölümünün orman sayılmayan yerlerden ve eylemli olarak da fındık bahçesi niteliğinde olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 30/01/2014 gününde oy birliği ile karar verildi.
