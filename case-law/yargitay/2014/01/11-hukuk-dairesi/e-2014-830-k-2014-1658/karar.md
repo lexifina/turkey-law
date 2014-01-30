@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2014/830 E. , 2014/1658 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen navlun alacağından kaynaklanan icra takibine itirazın iptali davasından dolayı .... 28. Asliye Ticaret Mahkemesi’nce verilen yukarıda tarih ve numarası yazılı davanın kısmen kabulüne dair hükmün duruşmalı olarak Yargıtayca incelenmesi taraf vekilleri tarafından ayrı ayrı istenilmekle dosya Dairemize gönderilmiş olup,. Dairemizin 31.10.2013 tarih ve 2012/7515 E., 2013/19334 K. sayılı kararı uyarınca eksik görülen hususlar tamamlanarak dava dosyası Dairemize iade edilmiş olup, müştereken imzaladıkları 11.9.2013 tarihli dilekçe ile mümeyyiz taraf vekillerinin temyiz istemlerinden feragat ettiği gözlenmiş olmakla dosya re’sen ele alındı, içindeki kağıtlar okundu, gereği görüşülüp düşünüldü:
+Feragat, HMK’nın 307. maddesi uyarınca istemde bulunanın talep sonucundan vazgeçmesidir. Mümeyyiz taraf vekillerinin 11.09.2013 tarihli beyanları temyiz talebinden vazgeçme mahiyetinde ve bilahare giderilen eksiklik çerçevesinde HMK’nın 74. maddesi de gözetildiğinde sonuç doğurucu niteliktedir. Bu itibarla, taraf vekillerinin temyiz istemlerinin feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, mümeyyiz taraf vekillerinin temyiz istemlerinin HUMK’nın 432/4. maddesi uyarınca REDDİNE, aşağıda yazılı bakiye 4,05 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, istek halinde aşağıda yazılı 423,20 TL harcın temyiz eden davalıya iadesine, 30.01.2014 tarihinde oybirliğiyle karar verildi.
