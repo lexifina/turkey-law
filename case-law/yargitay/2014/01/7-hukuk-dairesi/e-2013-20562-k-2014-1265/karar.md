@@ -1,0 +1,5 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/20562 E. , 2014/1265 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle mahkemece kararın gerekçesinde davacının 18.05.1997 tarihinde alt işverene verdiği dilekçe ile istifa ettikden sonra ertesi gün 19.05.1997 tarihinde davalı nezdinde işe başladığı belirtilmişse de; dosya kapsamından, davacının alt işverenden 18.05.1997 tarihinde ayrıldıktan sonra 23.08.1997 tarihinde askere gittiği ve döndükten sonra davalı nezdinde 25.03.1999 tarihinde işe başladığı anlaşıldığından işten ayrılışı ve askere gidişi arasındaki üç aylık süre makul karşıladığından asıl ve birleşen davanın kabulüne dair verilen kararın sonuç itibariyle doğru bulunmasına göre davalı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalıya yükletilmesine, 30.01.2014 gününde oybirliğiyle karar verildi.
