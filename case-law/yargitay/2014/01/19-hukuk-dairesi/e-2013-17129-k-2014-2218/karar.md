@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2013/17129 E. , 2014/2218 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalılar 1-... A. Ş. vek. Av. ... 2-... vek. Av. ... aralarındaki itirazın iptali davası bozma kararına uyularak yapılan yargılamada ... 28. Asliye Ticaret Mahkemesinden verilen 25.12.2012 gün ve 2012/174 E.- 267 -K. sayılı hükmün davalı ... vekili tarafından her ne kadar duruşmalı olarak temyiz edilmiş ise de bu istemin miktar itibariyle reddi ile incelemenin evrak üzernide yapılmasına karar verildikten sonra dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Dosya içerisinde bulunan karar tebliğine ilişkin tebligat parçasında muhatap olarak “davalı ... ve diğerleri vekili Av. ...” gösterilmiş ise de bu tebligatta adı geçen avukatın davalı TMSF' nin avukatı olduğu, nitekim anılan tebligatın da TMSF' nin adresinde TMSF evrak memuruna tebliğ edildiği anlaşılmıştır. Hal böyle olunca yerel mahkeme hükmünün hükmü temyiz eden davalı ... vekiline kararın tebliğ edildiğine ilişkin belgeye dosya da rastlanılamadığından, adı geçene yerel mahkeme hükmü tebliğ edilmişse tebliğ belgesinin dosyaya konulması ya da kayıtlar üzerinde inceleme yapılmak suretiyle tebliğ tarihinin saptanması, bu belirlemeye göre temyizin süresinde olmadığı sonucuna varıldığı takdirde HMK' nun 432/4 maddesi uyarınca bir karar verilmesi, aksi halde temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 30.01.2014 gününde oybirliğiyle karar verildi.
