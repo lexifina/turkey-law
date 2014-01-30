@@ -1,0 +1,15 @@
+5. Ceza Dairesi 2013/14031 E. , 2014/1050 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2013/308054
+MAHKEMESİ : Ankara 4. Ağır Ceza Mahkemesi
+TARİHİ : 30/01/2013
+NUMARASI : 2011/322 Esas, 2013/22 Karar
+SUÇ : İhaleye fesat karıştırma, örgüt kurmak ve üye olmak
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+İhaleye fesat karıştırma suçundan zarar gören müşteki H.. H.. vekilinin 22/08/2013 havale tarihli dilekçeyle verilen hükümleri temyiz ettiğinin anlaşılması karşısında, 3628 sayılı Kanunun 17 ve devamı maddeleri ile CMK'nın 237/2. maddesinin verdiği yetkiye dayanılarak sadece bu suçtan davaya katılmasına ve Ceza Genel Kurulunun 12/02/2008 günlü 2007/9-230 Esas, 2008/23 sayılı Kararı gereğince sanık Mehmet Salim Tanrıverdi müdafiinin duruşmalı inceleme isteminin sonuç ceza miktarı itibariyle 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 318. maddesi uyarınca reddiyle, sanıklar A. B.. ve Ç. O.. müdafiilerinin 27/02/2013 ve 03/04/2013 günlü dilekçeler ile temyiz isteğinden vazgeçtikleri gözetilerek incelemenin sanıklar B.. B.., M.. B.., T.. B.., M.. B.. ve M.. T.. müdafiileri ile katılan H.. H.. vekilinin temyiz talepleriyle sınırlı ve duruşmasız olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Hükümden sonra 30/04/2013 tarihinde yürürlüğe giren 6459 sayılı Kanunun 12. maddesi ile 5237 sayılı TCK'nın 235. maddesinde düzenlenen ihaleye fesat karıştırma suçu için aynı maddenin 1. fıkrasında öngörülen hapis cezasının alt ve üst sınırlarının değiştirilmesi, bu suç sonucunda ilgili kamu kurumu veya kuruluşu açısından bir zarar meydana gelmesi durumunda cezanın yarı oranında artırılmasını öngören 3. fıkranın ise;
+“İhaleye fesat karıştırma suçunun:
+a) Cebir ve tehdit kullanmak suretiyle işlenmesi halinde temel cezanın alt sınırı beş yıldan az olamaz. Ancak, kasten yaralama veya tehdit suçunun daha ağır cezayı gerektiren nitelikli hallerinin gerçekleşmesi durumunda, ayrıca bu suçlar dolayısıyla cezaya hükmolunur.
+b) İşlenmesi sonucunda ilgili kamu kurumu veya kuruluşu açısından bir zarar meydana gelmemiş ise, bu fıkranın (a) bendinde belirtilen haller hariç olmak üzere, fail hakkında bir yıldan üç yıla kadar hapis cezasına hükmolunur.” şeklinde yeniden düzenlenmesi karşısında; TCK'nın 7/2. madde-fıkrasındaki "suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur" hükmü nazara alınıp haklarında mahkumiyet kararı verilen sanıklar ile beraet kararı verilen sanıkların suçları arasındaki bağlantı ve iştirak ilişkisi de gözetilerek hukuki durumlarının birlikte mahkemesince yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanıklar B.. B.., M.. B.., T.. B.., M.. B.. ve M.. T.. müdafiileri ile katılan H.. H.. vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, esası incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 30 /01/2014 tarihinde oybirliğiyle karar verildi.
