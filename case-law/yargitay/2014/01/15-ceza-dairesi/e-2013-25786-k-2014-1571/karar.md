@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/25786 E. , 2014/1571 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Katılan ...'ın eşi olan Avukat ...'ın, sanıkların evinde icra takibi yaptığı, bu olay nedeniyle sanıklar ile katılan ve eşi arasında husumet bulunduğu, sanıkların bu çerçevede katılanın sahibi olduğu park halinde bulunan ... plakalı araca boya dökmek ve lastiklerini patlatmak suretiyle zarar verdiklerinin iddia edildiği olayda, katılanın eşi olan Avukat ...'ın olay öncesinde sanık ...'e yönelik icra takibi yapması nedeniyle aralarında bir husumet bulunduğu ve katılanın aracına dökülen boyanın rengi ile sanıkların evlerinin kapısının renginin aynı olduğu kabul edilse dahi, mevcut bu delillerin atılı suçun sanıklardan biri veya her ikisi ya da bir başkasının işlediğini tespite yeterli olmadığı, ceza hukukunun şüpheden sanık yaralanır ilkesi gereğince sanıkların müsnet suçtan beraatlerine karar verilmesi gerektiği gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 30.01.2014 tarihinde oy birliğiyle karar verildi.
