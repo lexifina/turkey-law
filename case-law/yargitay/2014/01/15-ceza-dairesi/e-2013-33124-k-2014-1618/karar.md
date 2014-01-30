@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2013/33124 E. , 2014/1618 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ... ve ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 204/1, 43, 62, 53. maddeleri gereğince 2 yıl 1 ay hapis, aynı kanunun 158/1-f-son, 62, 52/2-3, 53/1. maddeleri gereğince 2 yıl 6 ay hapis ve 24.000 Türk Lirası adli para cezası ile cezalandırılmalarına dair Elmalı Ağır Ceza Mahkemesi'nin 15.02.2011 tarihli ve 2007/43 esas, 2011/32 sayılı karar aleyhine vaki temyiz istemi üzerine onama talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 26.06.2012 tarih ve 2011/264166 sayılı tebliğnamesi ile dairemize gönderilmiş, Dairemizin 21.11.2013 tarih ve 2012/10872 Esas, 2013/18234 sayılı kararıyla resmi belgede sahtecilik suçundan kurulan hükmün onamasına, nitelikli dolandırıcılık suçundan kurulun hükmün ise bozulmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine Dosya incelenerek gereği düşünüldü,
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 21.11.2013 tarih ve 2012/10872 Esas, 2013/18234 sayılı Kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 30.01.2014 tarihinde oybirliğiyle karar verildi.
