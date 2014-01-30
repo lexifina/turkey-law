@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/13430 E. , 2014/1231 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan icra takibine vaki itirazın kaldırılması ve tahliye istemine ilişkindir.Mahkemece 2012 Temmuz dönemine ait 600 TL'lik kira alacağına yönelik itirazın kaldırılmasına ve tahliyeye karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+1-Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre, davalının takip konusu 2012 yılı Temmuz dönemine ait 600,00 TL kira borcunu verilen 30 günlük süre içinde ödemediğinden tahliyeye yönelik temyiz itirazları yerinde değildir.
+2-Davalının alacağa yönelik temyiz itirazına gelince; Davacı tarafından 12/07/2012 tarihinde başlatılan icra takibinde ödeme emri davalıya 17.07.2012 tarihinde tebliğ edilmiş, davalı 27.07.2012 tarihinde icra takibine itirazda bulunmuştur. Yapılan itiraz süresinde olmadığından icra müdürlüğünce takibin durdurulmasına karar verilmesi yerinde değildir. Bu nedenle alacak yönünden takip kesinleşmiş olduğundan itirazın kaldırılması talebinde bulunmasında hukuki yararı bulunmamaktadır. Mahkemece alacak yönünden itirazın kaldırılması talebinin reddine karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarda 1 nolu bentte yazılı nedenle tahliye istemine ilişkin karar kısmının ONANMASINA, 2 nolu bentte açıklanan nedenle alacağa ilişkin karar kısmının BOZULMASINA ve onanan kısım için aşağıda yazılı temyiz giderinin temyiz edenden alınmasına, 30/01/2014 tarihinde oybirliğiyle karar verildi.
