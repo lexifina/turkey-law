@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/13269 E. , 2014/1619 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, başkalarına ait kimlik ya da kimlik bilgilerini kullanma
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+İstanbul Büyükşehir Belediyesi Yol Bakım Onarım Müdürlüğü'nde çalışan şikayetçilerin, belediyeye ait olan ... plaka sayılı araç ile su kanallarını kontrol ettikleri esnada, sanığın aracın sol dikiz aynası ile arka stop lambalarını kırdığı, yakalandığında bilerek kimlik bilgilerini gizleyerek kendisini ... olarak tanıttığı, ... hakkında açılan kamu davasında İstanbul 4. Asliye Ceza Mahkemesi tarafından eylemi gerçekleştiren şahsın sanık ... olduğu gerekçesi ile beraat kararı verilip, suç duyurusunda bulunduğu somut olayda; sanığın ikrarı, olay yeri görgü tespit tutanağı ve şikayetçi beyanları ve İstanbul 4. Asliye Ceza Mahkemesinin suç duyurusu kapsamına göre başkalarına ait kimlik ya da kimlik bilgilerini kullanma ve kamu malına zarar verme suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 30.01.2014 tarihinde oybirliğiyle karar verildi.
