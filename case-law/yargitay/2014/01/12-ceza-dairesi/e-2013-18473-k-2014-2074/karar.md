@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/18473 E. , 2014/2074 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1-2-b-d-3-b, 62/1, 52/2-4, 53/6. maddeleri
+uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, cezanın ertelenmesi ve hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Taksirli eylemi sonucunda katılanın hayat fonksiyonlarını 4. derecede etkileyen kırık oluşacak, yüzünde sabit iz meydana gelecek, duyularından ve organlarından birinin işlevinin sürekli yitirilmesine neden olacak şekilde yaralanmasına neden olan sanık hakkında, TCK'nın 89/1. maddesi gereğince belirlenen temel cezanın, 89/3-b maddesi uyarınca bir kat arttırılması gerekirken, hükümde TCK'nın 89/1. maddesi uyarınca tayin edilen temel cezanın önce TCK'nın 89/2-b-d madde ve fıkrası uyarınca yarı oranında arttırılması, daha sonra temel cezanın bu defa bir kat arttırılarak 240 gün karşılığı adli para cezası belirlenip bu cezada TCK'nın 62. maddesi gereğince 1/6 oranında takdiri indirim yapılırken hesap hatası sonucu 200 gün karşılığı adli para cezası yerine 300 gün tam karşılığı olarak 4000 TL yerine 6000 TL adli para cezasına hükmedilerek fazla ceza tayini,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün ikinci paragrafının hükümden tümüyle çıkartılması, 3. paragrafındaki “360” ibaresinin “240” olarak, 4. paragrafındaki “300” ibaresinin “200” ve beşinci paragrafta yer alan "300" ve "6000" ibarelerinin "200" ve "4000" olarak değiştirilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30.01.2014 tarihinde oybirliğiyle karar verildi.
