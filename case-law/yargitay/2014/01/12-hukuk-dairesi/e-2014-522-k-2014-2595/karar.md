@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/522 E. , 2014/2595 K.
+
+"İçtihat Metni"MAHKEMESİ : Eskişehir 2. İcra Hukuk Mahkemesi
+TARİHİ : 14/06/2013
+NUMARASI : 2013/399-2013/402
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizine ilişkin dilekçenin reddini mutazammın 19.09.2013 tarih, 27402/29301 sayılı daire ilamının müddeti içinde tashihen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İİK.nun 363.maddesi uyarınca icra mahkemesince verilen kararlar tefhim veya tebliğ tarihinden itibaren on gün içinde temyiz edilebilir. Temyiz tarihi ise temyiz harcının yatırıldığı veya temyiz dilekçesinin temyiz defterine kaydedildiği tarihtir.
+Somut olayda, icra mahkemesince temyiz talebinin kesin kararlardan olduğu gerekçesiyle reddine dair ek kararın 08.07.2013 tarihinde alacaklı vekiline tebliğ edildiği, alacaklı vekilinin 18.07.2013 tarihinde temyiz dilekçesi verdiği ve aynı gün Uyap sistemine kaydının yapıldığı bu suretle kararı 10 günlük yasal süre içinde temyiz ettiği anlaşılmış olup, Dairemizce maddi yanılgı sonucu deftere kaydedilmediği ve harçlandırılmadığı gerekçesiyle temyiz dilekçesinin reddine karar verilmesi yerinde olmadığından, alacaklının karar düzeltme isteminin kabulü ile Dairemizin temyiz dilekçesinin reddine ilişkin 19.09.2013 tarih ve 2013/27402 E., 2013/29301 K. sayılı kararının oy birliği ile kaldırılmasına karar verildikten sonra davalının temyiz itirazlarının incelenmesine geçildi;
+İlk karar İİK.nun 363. maddesi gereğince temyizi kabil olmayan bir karardır. Bu nedenle temyiz isteğinin reddine ilişkin son karar İİK.nun 365 ve HUMK.nun 432. maddeleri gereği yasaya uygun bulunmakla İİK. 366.nun ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 24,30 TL onama harcının mahsubuna bakiye 0,90 TL harcın temyiz edenden alınmasına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30.01.2014 gününde oybirliğiyle karar verildi.
