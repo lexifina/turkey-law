@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/1335 E. , 2014/1078 K.
+
+"İçtihat Metni"
+Hırsızlık ve örgüt kurma suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... Asliye Ceza Mahkemesinin 2013/78 Esas sayılı dava dosyası ile ... Asliye Ceza Mahkemesinin 2012/1835 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/01/2014 tarihinde oybirliğiyle karar verildi.
