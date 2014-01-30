@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/3420 E. , 2014/1403 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 22. Asliye Hukuk Mahkemesi (Kadıköy 6. AHM)
+TARİHİ : 17/10/2012
+NUMARASI : 2012/386-2012/310
+
+Davacı A.. A.. vekili tarafından, davalı E.. B.. aleyhine 28/03/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 17/10/2012 günlü kararın Yargıtay’ca incelenmesi davacı ve davalı vekilleri tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddolunmalıdır.
+2-Davacının diğer temyiz itirazlarına gelince; dava haksız fiilden kaynaklanan manevi tazminat istemine ilişkindir. Yerel mahkemece davanın kısmen kabulüne karar verilmiş; karar taraflarca temyiz edilmiştir.
+Dava, haksız eylemden kaynaklanmaktadır. Kural olarak, haksız eylemde bulunan, eylem tarihinde temerrüde düşmüş sayılır ve faize de (istek bulunduğu takdirde) bu tarihten itibaren hükmedilir. Yerel mahkemece, açıklanan bu nedenlere aykırı olarak; olay tarihinden itibaren faiz talep edilmesine rağmen dava tarihinden itibaren faize hükmedilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının 1.maddesindeki "dava tarihinden" ifadesinin silinerek yerine "olay tarihi olan 13/02/2010 tarihinden" ifadelerinin yazılmasına, davalının tüm, davacının öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna, temyiz eden davacıdan peşin alınan harcın istek halinde geri verilmesine 30/01/2014 gününde oybirliğiyle karar verildi.
