@@ -1,0 +1,12 @@
+10. Ceza Dairesi 2010/37292 E. , 2014/814 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Yargıtay Ceza Genel Kurulu'nun 07.06.2011 tarih, 2011/2-60 esas ve 2011/126 karar sayılı ilamında; "Sanığın adli sicil kaydında yer alan ve 5237 sayılı TCK'nın 58. maddesi uyarınca tekerrür hükümlerinin uygulanmasını gerektireceği belirtilen mahkûmiyete ilişkin ilâmın onaylı sureti mahkemesinden getirtilip, adli scil kaydına konu bu ilamla ilgili olarak hükmü tarihinden sonra yürürlüğe giren yasa hükümleri uyarınca uyarlama yapılıp yapılmadığına ilişkin araştırmanın hüküm kesinleştikten sonra infaz aşamasında yapılmasının da olanaklı olduğu ve Cumhuriyet savcılığınca tekerrüre esas alınan ilam ile ilgili gerektiğinde uyarlama yapılmasının mahkemesinden istenebileceği kabul edilmelidir. Bu kabul, davaların sabıka kaydında yer alan ilamların uyarlama yargılamalarının sonuçlarının beklenmesi için gereksiz yere uzaması, bunun sonucunda da zamanaşımına uğramasına ve sabıkası olan sanık ile sabıkasız olan sanıklar arasında yargılama sürecine ilişkin olarak oluşacak adaletsizliklerin önlenebilmesi açısından da gereklidir." şeklindeki kararı gözetilerek sanık ... hakkındaki tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile aşağıda belirtilenin dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Hükmolunan adli para cezalarının, 5083 sayılı Kanun'un 1. maddesi ile hükümden sonra 01.01.2009 tarihinde yürürlüğe giren Bakanlar Kurulu'nun 04.04.2007 tarih ve 2007/11963 sayılı kararının 1. maddesi uyarınca Türk Lirası (TL) olarak belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin CMUK'nın 321. maddesi gereğince BOZULMASINA; ancak bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; YTL olarak hükmolunan adli para cezalarının TL'ye dönüştürülmesi suretiyle, hükümlerin DÜZELTİLEREK ONANMASINA, 31/01/2014 tarihinde oybirliğiyle karar verildi.
