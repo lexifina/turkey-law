@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/16730 E. , 2014/1971 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-... ve Lokalleri Dinlenme Tesis adına Av. ... arasındaki dava hakkında ... 3. İş Mahkemesinden verilen 03.06.2013 günlü ve 2011/494 E. 2013/325 K. sayılı hükmün davalılar vekillerince temyiz edilmesi üzerine doysa incelendi, gereği konuşulup düşünüldü,
+Davalı kurum başkanlığınca, davacının 03.05.1991 tarihinde ... Tic A.Ş. tarafından ilk girişinin bildirildiğinin belirtildiği ancak buna ilişkin İşe giriş bildirgesi ile davacı tanığı olarak dinlenen ...’in çalışma kayıtlarının dosyada mevcut olmadığı anlaşılmakla ikmal edilerek gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalılar vekillerinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 31.01.2014 gününde oybirliğiyle karar verildi.
