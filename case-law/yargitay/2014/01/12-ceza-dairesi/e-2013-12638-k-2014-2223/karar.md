@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/12638 E. , 2014/2223 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1-3-b, 62, 52/2-4. maddeleri
+gereğince mahkumiyet
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sanığın kusurunun bulunmadığına ilişkin temyiz itirazlarının reddine, ancak;
+Katılanın vücudunda kemik kırığı oluşacak ve duyu veya organlarından birinin işlevinin sürekli zayıflamasına neden olacak şekilde yaralanması nedeniyle sanık hakkında tayin olunan temel cezanın, Türk Ceza Kanunun 89. maddesinin 2. fıkrasının b ve a bendleri gereğince yarı oranda arttırılması gerekirken, aynı maddenin 3. fıkrasının b bendi gereğince bir katı oranda arttırılması suretiyle fazla ceza tayini,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 2 numaralı bendinin çıkarılarak yerine ''Olay nedeniyle katılanın, vücudunda kemik kırığı oluşacak ve duyu veya organlarından birinin işlevinin sürekli zayıflamasına neden olacak şekilde yaralandığı anlaşıldığından sanığın cezasının TCK'nın 89/2-a-b. maddesi uyarınca yarı oranda arttırılarak 270 GÜN KARŞILIĞI ADLİ PARA CEZASI İLE CEZALANDIRILMASINA'' ibaresinin yazılması, hükmün 3 numaralı bendindeki ''300'' ibaresinin çıkarılarak yerine ''225'' ibaresinin yazılması, hükmün 5 numaralı bendindeki ''6000 TL'' ibaresinin çıkarılarak yerine ''4.500 TL'' ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 31.01.2014 tarihinde oybirliğiyle karar verildi.
