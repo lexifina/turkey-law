@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/24500 E. , 2014/2227 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62/1, 53/6, 63. maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, teşdiden ceza tayininin hukuka aykırı olduğuna, sanığın kusurunun bulunmadığına, katılan vekilinin, sanık hakkında tayin olunan cezanın az olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+5320 sayılı Kanunun 5560 sayılı kanunla değişik 13. maddesinin "Ceza Muhakemesi Kanunu gereğince soruşturma ve kovuşturma makamlarının istemi üzerine baro tarafından görevlendirilen müdafii ve vekile, avukatlık ücret tarifesinden ayrı olarak, Türkiye barolar Birliğinin görüşü de alınarak Adalet ve Maliye Bakanlıkları tarafından birlikte tespit edilecek ücret, Adalet Bakanlığı bütçesinde bu amaçla yer alan ödenekten ödenir. Bu ücret, yargılama giderlerinden sayılır" yönündeki açık hükmü karşısında yaşı küçük katılana CMK'nın 239. maddesi uyarınca baro tarafından atanan vekil için, bu miktarın sanıktan yargılama gideri olarak tahsili gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 3 numaralı bölümündeki ''toplam 659,88 TL'' ibaresinin çıkarılarak yerine ''659,88 TL ile zorunlu vekil ücreti 462,00 TL toplamı olan 1.121,88 TL'' ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 31.01.2014 tarihinde oybirliğiyle karar verildi.
