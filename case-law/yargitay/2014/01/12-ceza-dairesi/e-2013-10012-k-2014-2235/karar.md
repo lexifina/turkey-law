@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/10012 E. , 2014/2235 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62, 51/1-a maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ile mahalli Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanık ile mahalli Cumhuriyet Savcısının yerinde görülmeyen sair temyiz itirazlarının reddine; ancak;
+Sanığın adli sicil kaydında bulunan Keşan Asliye Ceza Mahkemesinin 2008/104-371 sayılı erteli 3 ay hapis cezasına ve cezanın ertelenmesi nedeniyle 1 yıl denetim süresinin belirlenmesine ilişkin hükmünün, 17.07.2008 tarihinde kesinleştiği ve kesinleşme tarihinden itibaren işlemeye başlayan 1 yıllık denetim süresinin sona erdiği tarih olan infaz tarihinden itibaren TCK nın 58. maddesi gereğince 3 yıllık sürenin suç tarihi itibariyle dolmaması nedeniyle tekerrüre esas olmasına ve uygulanma koşulları gerçekleşmesine rağmen TCK'nın 58 maddesinin uygulanmaması,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükme " Sanığın adli sicil kaydında bulunan Keşan Asliye Ceza Mahkemesinin 2008/104-371 sayılı hükmünün tekerrüre esas olduğu anlaşılmakla, sanık hakkında TCK 58 madde gereğince mükerrirlere özgü infaz rejiminin uygulanmasına, 58/6 maddesi gereğince Cezanın infazından sonra Denetimli Serbestlik Uygulanmasına" bendinin eklenmesi suretiyle sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 31.01.2014 tarihinde oybirliğiyle karar verildi.
