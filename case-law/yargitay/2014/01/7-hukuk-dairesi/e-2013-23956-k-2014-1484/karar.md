@@ -1,0 +1,5 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/23956 E. , 2014/1484 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davalı şirketin unvanı ...Ltd.Şti. olmasına rağmen karar başlığında "...." yazılması yanlış ise de bu maddi hatanın mahkemece her zaman düzeltilmesinin mümkün olduğunun anlaşılmasına ve davacının çalıştığı toplam 15 yıl 8 ay gibi uzun bir süre boyunca hiç yıllık izin kullanmaması hayatın olağan akışına aykırı ise de davalının izin kullandığına dair belge sunmaması ve yine davalı tarafın delil listesinde açıkça yemin deliline dayanmamış olması, yargılama aşamasında da yemin teklif etmemiş olması nedeniyle davalının yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 31.01.2014 gününde oybirliğiyle karar verildi.
