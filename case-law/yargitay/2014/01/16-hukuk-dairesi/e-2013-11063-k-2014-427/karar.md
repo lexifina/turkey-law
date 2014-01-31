@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2013/11063 E. , 2014/427 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+...) Davacılar vekilinin ....04.2012 havale tarihli dilekçesinde belirttiği ... 601 ada 60 parsel sayılı taşınmazın ilk tesisinden itibaren tedavüllü tapu kayıtlarının (geldi ve gitti kayıtları denetlenebilir biçimde (şerh ve beyanları da gösterir şekilde) kütük sayfalarının) ve dayanakları olan tüm belgelerin (imar uygulaması görmüşse Belediye Encümen kararı, dağıtım cetvelleri, analiz cetvelleri, vs.) ve de krokisinin (imar uygulaması görmüşse imar parselleriyle çakıştırmalı krokisinin de) temin edilmesi;
+...) ... Mahallesi 38183 ada ... 38184 ada ... parsel sayılı taşınmazların ilk tesislerinden itibaren tedavüllü tapu kayıtlarının (geldi ve gitti kayıtları denetlenebilir biçimde (şerh ve beyanları da gösterir şekilde) kütük sayfalarının) ve dayanakları olan tüm belgelerin (imar uygulaması varsa Belediye Encümen kararı, dağıtım cetvelleri, vs.) ve de bu taşınmazlar imar parselleriyse altlığında kalan kadastral parselle birlikte çakıştırmalı krokilerinin getirtilmesi; ayrıca imar parselleri olmaları halinde üzerinde oluşturuldukları kadastral parsellerin de tespit edilerek tedavüllü kayıtlarının celbi ile evraka eklenmesi;
+...) Davacılar ile davacıların miras bırakanı ...’ın 775 sayılı Yasa veya 2981 sayılı Yasa uyarınca Belediye veya Hazineye başvurusu olup olmadığı, adı geçenlere tapu tahsis belgesi verilip verilmediğinin ... Büyükşehir Belediyesi, .. Belediyesi ve ... ... .... Müdürlüğü’nden araştırılarak ilgili belgelerin teminiyle evraka eklenmesi; bu noksanlıklar tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 31.01.2014 gününde oybirliğiyle karar verildi.
