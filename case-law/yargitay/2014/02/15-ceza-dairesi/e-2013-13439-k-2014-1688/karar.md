@@ -1,0 +1,18 @@
+15. Ceza Dairesi 2013/13439 E. , 2014/1688 K.
+
+"İçtihat Metni"Tebliğname No : 9 - 2011/223909
+MAHKEMESİ : Ankara 18. Asliye Ceza Mahkemesi
+TARİHİ : 02/03/2011
+NUMARASI : 2010/735 (E) ve 2011/199 (K)
+SUÇ : Mala zarar verme, basit yaralama, hakaret
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Hakaret suçunun oluşabilmesi için, bir kimseye onur, şeref ve saygınlığını incitecek ölçüde, somut bir fiil veya olgu isnat etmek yada yakıştırmalarda bulunmak yada sövmek gerekmektedir. Kişiye isnat edilen somut fiil veya olgunun gerçek olup olmamasının bir önemi yoktur. İsnadın ispatın konusu ayrıdır. Somut bir fiil ve olgu isnat etmek; isnat, mağdurun onur şeref ve saygınlığını incitecek nitelikte olacaktır.
+Mağdura yüklenen fiil ve olgunun belirli olması şarttır. Fiilin somut sayılabilmesi için, şahsa, şekle, konuya, yere ve zamana ilişkin unsurlar gösterilmiş olmalıdır. Bu unsurların tamamının birlikte söylenmesi şart değildir. Sözlerin isnat edilen fiilî belirleyecek açıklıkta olması yeterlidir. Çoğu zaman isnat edilen fiil ve olgunun, hangi zaman ve yerde meydana geldiğinin belirtilmesi, onur ve saygınlığı incitecek niteliği tespit için yeterli olmaktadır. Tarafların sosyal durumları, sözlerin söylendiği yer ve söyleniş şekli, söylenmeden önceki olaylar nazara alınarak suç vasfı tayin olunmalıdır.
+Hakaretin kişiyi küçük düşürmeye yönelik olması gerekir. Kişiye onu toplum nazarında küçük düşürmek amaçlı belli bir siyasi kanaatin isnat edilmesi hâlinde de suç oluşacaktır. Bir kişiye yönelik sözlerin veya yapılan davranışın o kişiyi küçük düşürücü nitelikte olup olmadığını tayin ederken, topluma hâkim olan anlayışlar, örf ve adetler göz önünde bulundurulmalıdır.
+Taksi şoförü olan katılanın aracına binen sanığın araç içerisinde katılan ile tartışmaya başladığı, bunun üzerine katılana hakaret ettiği, ayrıca vurarak basit tıbbi müdahale ile giderilebilir şekilde yaraladığı, daha sonrasında araçtan inerek aracın üzerinde bulunan taksi yazılı levhayı söktüğü ve aracın çamurluğuna tekme attığı, bu şekilde üzerine atılı suçları işlediğinin iddia edildiği olayda, sanık, tanık ve katılan beyanları ile tüm dosya kapsamına göre atılı suçların sanık tarafından işlendiği sabit olmakla, bu gerekçeye dayanan mahkemenin kabulünde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, Ancak;
+CMK 231. maddesindeki hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken yasal ve yeterli gerekçe gösterilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, 03.02.2014 tarihinde oybirliğiyle karar verildi
+.
