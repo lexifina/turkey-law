@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2013/21737 E. , 2014/1554 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : 1- 2001, 2002, 2003 yıllarında işlenen suçlar nedeniyle açılan davaların zamanaşımı nedeniyle düşürülmesi
+2- 213 sayılı Kanunun 359/b-1. maddesi uyarınca 18 ay hapis, vekalet ücreti.
+
+I- Katılan vekilinin "2001 takvim yılında sahte fatura düzenlemek" suçundan verilen düşme hükmüne yönelen temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "2001 takvim yılında sahte fatura düzenlemek" suçunun yasada öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4. maddesinde öngörülen asli dava zamanaşımının, suçun işlendiği 25.01.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği gerekçeleri gösterilerek kabul ve takdir kılınmış bulunduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II- Sanık müdafiinin "2004 takvim yılında sahte fatura düzenlemek" suçundan verilen mahkumiyet hükmüne yönelen temyiz itirazlarının incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "2004 takvim yılında sahte fatura düzenlemek" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 25.01.2005 tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 03.02.2014 gününde oybirliğiyle karar verildi.
