@@ -1,0 +1,23 @@
+9. Ceza Dairesi 2012/8785 E. , 2014/1215 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, silahlı terör örgütünün propagandasını yapma, görevi yaptırmamak için direnme
+Hüküm : 1- Sanıklar hakkında: a- 3713 sayılı Kanunun 2/2. maddesi yollaması ile 314/2, TCK'nın 31/3, 62. maddeleri uyarınca mahkumiyet b- TCK'nın 265/1-3, 31/3, 62, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet 2- Sanık ... hakkında ayrıca: 3713 sayılı Kanunun 7/2, TCK'nın 43/1, 31/3, 62, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+
+1- Sanık ... hakkında görevi yaptırmamak için direnme suçundan kurulan hükme ilişkin incelemede;
+Sanığın kastı da dikkate alındığında; 6352 sayılı Kanunun geçici 1. maddesi kapsamında düşünce ve kanaat açıklaması yöntemi olarak kabul edilemeyecek olan TCK'nın 265/1. maddesine uygun gösteri yürüyüşü sırasında işlenen "görevi yaptırmamak için direnme" eyleminden açılan davaya ilişkin dosyanın 6352 sayılı Kanunun geçici 2/1. maddesi uyarınca hükmü veren mahkemeye gönderilmeyip incelenmesi gerektiği anlaşılmakla,
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2- Sanık ... hakkında görevi yaptırmamak için direnme suçundan kurulan hükme yönelik temyiz incelemesinde;
+Sanığın 14.02.2011 tarihinde meydana gelen yasadışı gösteriler sırasında olaya müdahale eden güvenlik güçlerine direndiğine dair her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı gözetilmeden atılı suçtan beraati yerine mahkumiyetine karar verilmesi,
+3- Sanık ... hakkında silahlı terör örgütünün propagandasını yapma suçundan kurulan hükme ilişkin incelemede;
+Sanığa yüklenen suçun tarihleri, işlenme yöntemi ve temel şekli itibariyle gerektirdiği cezanın süresine göre, hükümden sonra 05.07.2012 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6352 sayılı Kanunun geçici 1. maddesi kapsamında kaldığı ve anılan maddenin birinci fıkrasının "b" bendinde yer alan "kovuşturma evresinde, kovuşturmanın ertelenmesine karar verilir" şeklindeki düzenleme karşısında; sanığın hukuki durumunun yeniden takdir ve tayininin gerekmesi,
+4- Sanıklar ... ve ... hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işlemeden kurulan hükümlere yönelik temyize gelince;
+21.04.2011 tarihli fotoğraf teşhis ve tespit tutanağı, bilirkişi raporu ve tüm dosya kapsamına göre sanık ... hakkında 14.02.2011 tarihli eylem nedeniyle patlayıcı madde bulundurma suçundan her zaman dava açılması,
+Sanık ... hakkında 14.02.2011 tarihli, sanık ... hakkında 06.04.2011 tarihli kabulde de yer alan eylemlere ilişkin olarak; iddianamenin kapsamına göre patlayıcı madde bulundurma ve nakletme suçlarından açılan davalar hakkında her zaman bir karar verilmesi mümkün görülmüştür.
+Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işlemeden kurulan hükme dayanak yapılan 3713 sayılı Kanunun 2/2. maddesindeki "örgüt mensubu gibi cezalandırılır" ibaresi, hükümden sonra yürürlüğe giren 6352 sayılı Kanunun 74. maddesiyle yürürlükten kaldırılmış ise de; anılan maddenin yürürlükten kaldırılmasına ilişkin madde gerekçesi ile suç tarihinde ve halen yürürlükte olan ve genel hüküm niteliğinde bulunan TCK'nın 220/6. maddesi hükmü karşısında bu husus sonuca etkili görülmemiştir.
+Sanık ...'in 14.02.2011 tarihli, sanık ...'in 06.04.2011 tarihli davaya ve kabule konu edilmiş molotof kokteyli bulundurma ve nakletme eylemlerine ilişkin suçun hüküm tarihinde yürürlükte bulunan 6008 sayılı Kanunun 3. maddesiyle ekli 2911 sayılı Kanunun 34/A maddesinde yer alan ve hükümden sonra yürürlüğe giren 6459 sayılı Kanunun 8. maddesi ile 3713 sayılı Kanunun 7. maddesine eklenen 4. fıkra kapsamında sayılan suçlardan olmadığı ve TCK'nın 220/6. maddesi uyarınca yapılacak uygulamaya esas alınabileceği belirlenerek yapılan incelemede;
+Sanıklar müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine ancak;
+Hükümden sonra 05.07.2012 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6352 sayılı Kanunun 85. maddesiyle TCK'nın 220/6. maddesinde yapılan değişiklik karşısında sanıkların hukuki durumunun yeniden takdir ve tayininde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı BOZULMASINA, 03.02.2014 tarihinde oybirliğiyle karar verildi.
