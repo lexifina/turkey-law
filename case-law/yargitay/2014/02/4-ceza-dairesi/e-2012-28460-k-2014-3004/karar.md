@@ -1,0 +1,8 @@
+4. Ceza Dairesi 2012/28460 E. , 2014/3004 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Konut dokunulmazlığının ihlali, yaralama
+HÜKÜMLER : Mahkumiyet, temyiz isteğinin reddi
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz süresinin geçmesi, nedeniyle Yerel Mahkemece verilen temyiz isteğinin reddine ilişkin karara karşı sanık ..... tarafından yapılan itirazın, tebliğnameye kısmen aykırı olarak REDDİNE, yerel mahkemenin redde ilişkin kararının ONANMASINA, 03.02.2014 tarihinde oybirliğiyle karar verildi.
