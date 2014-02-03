@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/15564 E. , 2014/1273 K.
+
+"İçtihat Metni"
+Davacılar ... vd. ile davalı ... aralarındaki kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin tahsili davasına dair ... 6.Asliye Hukuk Mahkemesinden verilen 11.03.2013 günlü ve 2013/59-2013/85 sayılı hükmün düzeltilerek onanması hakkında Dairece verilen 11.06.2013 günlü ve 2013/7810-2013/10256 sayılı ilama karşı davacılar vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacılar vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda; kamulaştırmasız el atılan taşınmaz bedelinin tahsiline dair açılan ilk davada saklı tutulan bölümün tahsili için açılan bu davada, ilk davanın açıldığı tarihten itibaren faize hükmedilmesi doğru olduğu halde bu yöndeki kararın Dairemizce ek dava tarihinden faiz işletilmesi şeklinde düzeltilerek onandığı ve yapılan bu düzeltmenin yerinde olmadığı bu kez yapılan incelemeden anlaşıldığından davacılar vekilinin karar düzeltme isteminin kabulüne, Dairemizin 11.06.2013 gün ve 2013/7810 Esas-2013/10256 Karar sayılı düzeltilerek onama ilamındaki "Ancak" sözcüğünden sonra gelen "Hükmedilen bedele ek davanın açıldığı tarihten itibaren faize hükmedilmesi gerekirken ilk davanın açıldığı tarihten itibaren faize hükmedilmesi ile" sözcüklerinin ve ("birinci bendindeki 27.09.2011 ilk dava" ibaresinin metinden çıkarılarak yerine "dava tarihi olan 28.01.2013 ibaresi yazılarak") sözcüklerinin metinden çıkartılmasına, düzeltilerek onama kararındaki diğer hususların aynen muhafazasına, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 03.02.2014 gününde oybirliğiyle karar verildi.
