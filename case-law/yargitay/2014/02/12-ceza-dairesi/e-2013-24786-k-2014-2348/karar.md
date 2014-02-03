@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2013/24786 E. , 2014/2348 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2012/235673
+Mahkemesi : Aydın 2. Ağır Ceza Mahkemesi
+Tarihi : 15/06/2012
+Numarası : 2012/208 - 2012/205
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davalı ve davacı vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, ''dava'' ibaresi yerine, ''suç'' ibaresine yer verilmiş olması mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı ve davacı vekillerinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1 Haziran 2005 tarihinde yürürlüğe giren 5320 sayılı CMK'nın Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 18. maddesi ile 07.05.1964 gün ve 466 sayılı Kanun Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkındaki Kanun yürürlükten kaldırılmış ve 5271 sayılı CMK'nın Yedinci Bölümünde, Koruma Tedbirleri Nedeniyle Tazminat ana başlığı altında, 141 ilâ 144. maddelerinde, tazminat isteme koşulları ve sonuçları yeniden kapsamlı bir şekilde düzenlenmiş ise de; 5320 sayılı Kanunun 6/2. maddesindeki Ceza Muhakemesi Kanununun 141 ilâ 144. madde hükümlerinin 1 Haziran 2005 tarihinden itibaren yapılan işlemler hakkında uygulanacağı bu tarihten önceki işlemler hakkında ise, 07.05.1964 tarihli ve 466 sayılı Kanun Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkında Kanun hükümlerinin uygulanmasına devam olunacağının belirtilmiş olması karşısında, yapılan işlemden kasıt davacının tutuklandığı tarih olup bu tarih itibariyle de tazminat istemi hakkında 466 sayılı Kanun hükümleri esas alınarak bir karar verilmesi gerektiği ve 466 sayılı Kanunun 2/1. maddesinde dava açma süresinin kesinleşmiş beraat kararının bizzat sanığa (davacıya) tebliği ile başlayacağının öngörülmüş olması ve dosya kapsamında kesinleşmiş beraat kararının davacıya tebliğ edildiğine ilişkin tebligat evrakına rastlanılmadığının anlaşılması karşısında, yargılamaya devamla esas hakkında bir karar verilmesi gerektiği gözetilmeden eksik araştırma ve inceleme sonucu yazılı gerekçe ile haksız gözaltı ve tutuklama işleminin yapıldığı tarihte yürürlükte olmayan 5271 sayılı CMK'nın 142/1. maddesi gereğince davanın süre yönünden reddine karar verilmesi,
+Kabule göre de;
+Davanın tamamen reddedilmesi karşısında, kendisini vekil ile temsil ettiren davalı hazine lehine vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, davalı ve davacı vekillerinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 03.02.2014 tarihinde oybirliğiyle karar verildi.
