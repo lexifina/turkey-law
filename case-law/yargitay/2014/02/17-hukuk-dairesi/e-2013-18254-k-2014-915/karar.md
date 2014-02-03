@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2013/18254 E. , 2014/915 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+Hükmüne uyulan bozma ilamında, davanın İİK.nun 277 ve devamı maddelerine dayalı olarak açılan tasarrufun iptali isteğine ilişkin olduğu, borçlu davalı ... tarafından taşınmazın diğer davalı ...’a satış tarihinin 19.06.2002, dava tarihinin ise 12.03.2009 olduğu, İİK'nin 284. maddesine göre tasarrufun iptali davalarının tasarruf tarihinden itibaren 5 yıllık süre içinde açılmasının öngörüldüğü, sürenin hak düşürücü süre olup, mahkemece resen nazara alınması gerektiğinden mahkemece davanın hak düşürücü süre yönünden reddine karar vermek gerekirken yazılı olduğu üzere davanın kabulüne karar verilmiş olmasının doğru olmadığına değinilmiştir.
+Mahkemece, bozmaya uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, bozma ile kesinleşen hususlarda yeniden inceleme yapılmasının mümkün olmamasına B.K. 18 (TBK.19.) maddesi kapsamında dava açılmasının her zaman mümkün bulunmasına ve kararda yazılı diğer gerekçelere göre davacı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 0,90 TL kalan onama harcının temyiz eden davacılardan alınmasına 3.2.2014 karar düzeltme yolu açık olmak üzere gününde oybirliğiyle karar verildi.
