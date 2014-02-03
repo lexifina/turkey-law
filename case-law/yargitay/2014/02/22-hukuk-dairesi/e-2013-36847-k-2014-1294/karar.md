@@ -1,0 +1,30 @@
+22. Hukuk Dairesi 2013/36847 E. , 2014/1294 K.
+
+"İçtihat Metni"MAHKEMESİ : Bodrum 1. Asliye Hukuk Mahkemesi
+TARİHİ : 08/11/2012
+NUMARASI : 2011/70-2012/1124
+
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, iş sözleşmesinin haksız feshedildiğini ileri sürerek, ödenmeyen kıdem tazminatı, ihbar tazminatı, fazla mesai ve yıllık izin ücreti alacaklarını istemiştir.
+Davalı, davanın reddini istemiştir.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davalının iş sözleşmesini fesihte haksız olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında davacının fazla mesai ücret alacağına hak kazanıp kazanmadığı hususu da tartışmalıdır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları, delil niteliğindedir. Ancak, fazla çalışmanın bu tür yazılı belgelerle kanıtlanamaması durumunda tarafların dinletmiş oldukları tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla
+çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille sözkonusu olabilir. Buna karşın, bordroların imzalı ve ihtirazi kayıtsız olması durumunda dahi, işçinin geçerli bir yazılı belge ile bordroda yazılı olandan daha fazla çalışmayı yazılı delille kanıtlaması gerekir. İşçiye bordro imzalatılmadığı halde, fazla çalışma ücreti tahakkuklarını da içeren her ay değişik miktarlarda ücret ödemelerinin banka kanalıyla yapılması durumunda da ihtirazi kayıt ileri sürülmemiş olması, ödenenin üzerinde fazla çalışma yapıldığının yazılı delille ispatlanması gerektiği sonucunu doğurmaktadır.
+Somut olayda, AVM’nin açılış ve kapanış saatleri ilgili merciden sorulup tespit edilmeden, sadece tanık anlatımlarının değerlendirilmesi suretiyle fazla mesai alacağının belirlenmesi yerinde görülmemiştir. AVM’nin çalışma saatleri de tespit edilip belgelendikten sonra deliller yeniden bir değerlendirmeye tabi tutularak fazla mesai alacağının belirlenmesi gerekirken, yazılı şekilde eksik inceleme ile karar verilmesi hatalıdır.
+3-Davacı işçinin hafta tatili ücretine hak kazanıp kazanmadığı hususu taraflar arasında uyuşmazlık konusudur.
+4857 sayılı İş Kanunu'nun 46. maddesinde, işçinin tatil gününden önce aynı Kanun'un 63. maddesine göre belirlenmiş olan iş günlerinde çalışmış olması koşuluyla, yedi günlük zaman dilimi içinde yirmidört saat dinlenme hakkının bulunduğu belirtilmiş, işçinin hafta tatili gününde çalışma karşılığı olmaksızın bir günlük ücrete hak kazanacağı da 46. maddenin ikinci fıkrasında hüküm altına alınmıştır.
+Hafta tatili izni kesintisiz en az 24 saattir. Bunun altında bir süre haftalık izin verilmesi durumunda, usulüne uygun şekilde hafta tatili izni kullandığından söz edilemez.
+Ayrıca, hafta tatili bölünerek kullandırılamaz. Buna göre hafta tatilinin 24 saatten az olarak kullandırılması halinde hafta tatili hiç kullandırılmamış sayılır.
+2429 sayılı Ulusal Bayram ve Genel Tatiller Hakkında Kanunun 3. maddesine göre hafta tatili Pazar günüdür kural bu şekilde olmakla birlikte, işçiye Pazar günü dışında hafta tatili izni kullandırılması mümkündür.
+Hafta tatili gününde çalıştığını iddia eden işçi norm kuramı uyarınca bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda yer alan hafta tatili ücreti ödemesinin yapıldığı varsayılır. Bordroda ilgili bölümünün boş olması ya da bordronun imza taşımaması halinde işçi, hafta tatilinde çalışma yaptığını her türlü delille ispat edebilir.
+Hafta tatillerinde çalışıldığının ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları yazılı delil niteliğindedir. Ancak, sözü edilen çalışmanın bu tür yazılı belgelerle kanıtlanamaması durumunda tarafların dinletmiş oldukları tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada gözönüne alınabilir.
+Somut olayda davacının işyerinde hafta tatillerinde de çalıştığı kabul edilerek hesaplanan hafta tatili ücretine hükmedilmiştir. Hafta tatili konusunda taraf tanık anlatımları çelişkilidir. Davalı tanıkları haftada bir gün izin kullandıklarını belirtmişlerdir. Her Pazar günü çalışılması hafta tatilinin kullandırılmadığı anlamına gelmez. Davacı tanıkları tekrar dinlenerek haftada bir gün haftanın herhangi bir gününde izin kullanıp kullanmadıkları sorulup tespit edilmeli, bundan sonra davacının hafta tatillerinde çalışıp çalışmadığı tespit edilerek sonuca göre karar verilmesi gerekirken, yazılı şekilde eksik inceleme ile karar verilmesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan hükmün yukarıda açıklanan sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 03.02.2014 gününde oybirliğiyle karar verildi.
