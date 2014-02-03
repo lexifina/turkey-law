@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/22680 E. , 2014/1529 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosyada mevcut adli sicil kaydına göre, 26.11.1998 tarihinde yerine getirilmiş ve hırsızlık suçundan verilmiş tekerrüre esas geçmiş hükümlülüğü bulunduğu anlaşılan sanık hakkında, 5237 sayılı Yasada tekerrürün infaz kurumu olarak kabul edilmesi ve tekerrür nedeniyle artırım öngörülmediği de gözetilerek, 5252 sayılı Türk Ceza Kanunun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca, suç tarihinde yürürlükte bulunan 765 sayılı TCK’nun 342/1, 81, 59. maddeleriyle, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Yasanın 204/1, 62. maddeleri uygulanarak bulunacak sonuçların karşılaştırılması suretiyle lehe yasanın tespiti gerektiği gözetilmeden yazılı şekilde hüküm kurulmuş ise de; 5237 sayılı Yasanın 204/1. maddesinin uygulanması ile bulunan sonucun 765 sayılı TCK’nun 342/1, 81. maddeleriyle yapılacak uygulamaya göre daha lehine olduğundan bu husus bozma nedeni yapılmamıştır.
+Sanık hakkında toplanan deliller karar yerinde incelenip, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, ertelemeye ve hükmün açıklanmasının geri bırakılmasına karar verilmeme gerekçesi gösterilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmediğinden sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 03.02.2014 gününde oybirliğiyle karar verildi.
