@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2013/20071 E. , 2014/873 K.
+
+"İçtihat Metni"Davacı ... ile davalılar T.C. Sağlık Bakanlığı vd. arasındaki dava hakkında ... 2.Asliye Hukuk Mahkemesinden verilen 24.6.2011 gün ve 2009/2-2011/351 sayılı hükmün Dairemizin 16.5.2013 gün ve 2013/5826-7090 sayılı kararı ile bozulmasına karar verilmişti. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+Dosyadaki yazılara, Yargıtay ilamında belirtilen gerektirici sebeplere göre, 6100 Sayılı HMK.nun geçici 3. maddesinin 2. fıkrası delaletiyle, 1086 Sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan davacı vekilinin karar düzeltme isteminin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca davacıdan harç alınmamasına 3.2.2014 tarihinde oybirliğiyle karar verildi.
