@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2013/5173 E. , 2014/1521 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 2. Asliye Hukuk Mahkemesi
+TARİHİ : 11/12/2012
+NUMARASI : 2006/24-2012/615
+
+Davacı A.. Ç.. vekili tarafından, davalı R.. T.. vdl aleyhine 20/01/2006 gününde verilen dilekçe ile haksız eylem nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 11/12/2012 günlü kararın Yargıtay’ca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davalıların diğer temyiz itirazına gelince; dava, haksız eylem nedeni ile manevi tazminat ödetilmesi istemine ilişkindir. Mahkemece istemin bir bölümü kabul edilmiş; karar, davalılar tarafından temyiz edilmiştir.
+Davacı, dava dilekçesinde manevi tazminat istemini açıklamış, dava dilekçesinde sehven faiz talebinin unutulduğunu belirterek 04/10/2007 tarihli ıslah dilekçesi ile dava tarihinden itibaren yasal faiz talebinde bulunmuştur. Bu durumda faize dava tarihinden itibaren hükmedilmesi gerekirken HUMK'nun 74. maddesinde belirtilen hakimin tarafların iddia ve savunmaları ile bağlı olup ondan fazlasına veya başka bir şeye karar veremeyeceğine ilişkin düzenlemeye aykırı olarak ve istek aşılarak belirlenen tazminata olay gününden itibaren faiz yürütülmesi doğru değil ise de anılan yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirecek nitelikte olmadığından HUMK.’nun 438. maddesi uyarınca, kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenlerle hüküm fıkrasının (1) nolu bendinde yer alan “…… olay tarihi 23/08/2002 tarihinden itibaren'' sözcük dizisinin silinerek yerine “…..dava tarihinden itibaren….” sözcük dizisinin eklenmesine, davalının diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddiyle kararın düzeltilmiş bu biçimi ile ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 03/02/2014 gününde oybirliğiyle karar verildi.
