@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2012/16331 E. , 2014/1541 K.
+
+"İçtihat Metni"Tebliğname No : 4 - 2011/129468
+MAHKEMESİ : Mersin 6. Asliye Ceza Mahkemesi
+TARİHİ : 02/12/2010
+NUMARASI : 2007/21 (E) ve 2010/740 (K)
+SUÇ : Mühür bozma
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK’nun 231. maddesinde sayılan nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın adli sicil kaydına göre sabıkasız olduğu, dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK’nun 231/6-a maddesinde gösterilen, “kasıtlı suçtan mahkum olmama” nesnel (objektif) koşulunun bulunduğu, aynı Yasanın 231/6-c maddesinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesinde esas alınacak zararın, kanaat gerici basit bir araştırmayla belirlenecek maddi zarar olduğu, manevi zararın bu kapsama dahil edilmemesi gerektiği, somut olayda sanığa yüklenen suçtan dolayı doğrudan herhangi bir zarar doğmadığı ve yargılama sırasında gösterdiği pişmanlık dolayısıyla bir daha suç işlemeyeceği konusunda kanaat oluştuğundan cezasının ertelendiği de gözetilerek, sanık hakkında 5271 sayılı CMK’nun 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları” göz önünde bulundurularak sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, mağdurun zararı giderilmediği biçimindeki yasal ve yeterli olmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2- Hükmün esasını teşkil eden kısa kararda sanık hakkında takdiri indirim nedeni olan TCK'nun 62/1. maddesinin uygulanmamasına karar verildiği halde, gerekçeli kararda “Sanığın geçmişi, fiilden sonraki davranışları, cezanın failin geleceği üzerindeki etkileri de dikkate alınarak sanık hakkında TCK'nun 62/1. maddesi uygulanmıştır.” denilmek suretiyle hükmün karıştırılması,
+
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 03.02.2014 gününde oybirliği ile karar verildi.
