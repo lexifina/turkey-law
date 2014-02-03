@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/921 E. , 2014/1178 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanunu'nun değiştirilen Geçici 6. maddesinin 7 ve 13. fıkralarında “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir” ve “Bu fıkra hükmü, bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” hükmü getirildiğinden davacı lehine maktu vekalet ücreti takdir edilmesi ve maktu harca hükmedilmesi gerektiğinin düşünülmemesi doğru değil ise de, bu yanılgının düzeltilmesi yeniden yargılamayı gerektirmediğinden, gerekçeli kararın hüküm fıkrasının 6. bendinin hükümden çıkartılması, yerine "alınması gerekli 21,15 TL maktu karar ve ilam harcının peşin yatırılan 382,45 TL harçtan mahsubu ile bakiye 361,30 TL'nin talep halinde yatırana iadesine," ibaresinin yazılması, gerekçeli kararın hüküm fıkrasının 7. bendindeki "2.929,70 TL" ibaresinin hükümden çıkarılması, yerine "1.200 TL maktu" ibaresinin yazılması, gerekçeli kararın hüküm fıkrasının 8. bendendeki "382,45 TL peşin harç" ve "1.404,65" ibaresinin hükümden çıkartılması, ikinci rakam yerine "1.022,20" rakamları yazılmak suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı fazla alınan temyiz peşin harcının istek halinde temyiz edene iadesine, 03.02.2014 gününde oybirliğiyle karar verildi.
