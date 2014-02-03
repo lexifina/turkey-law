@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2013/18318 E. , 2014/916 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ..., ... ve ... arasındaki dava hakkında ... Asliye 2. Hukuk Mahkemesinden verilen 21/12/2011 gün ve 2010/149 E. ve 2011/459 K. sayılı hükmün Dairenin 24/06/2013 gün ve 2013/6423 Esas ve 2013/9781 Karar sayılı ilamı ile düzeltilerek onanmasına karar verilmişti. Süresi içinde davacı Hazine vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nin geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının Hazineden alınarak Hazineye gelir kaydettirilmesine ve 492 Sayılı Harçlar Yasasının 13/J maddesi uyarınca davacıdan harç alınmamasına, 03.02.2014 tarihinde oybirliğiyle karar verildi.
