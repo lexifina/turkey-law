@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/1104 E. , 2014/658 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda ... Köyü çalışma alanında bulunan ... ada ... parsel sayılı 171584.71 metrekare yüzölçümündeki taşınmaz, tarım alanına dönüştürülmesi mümkün olduğundan söz edilerek Hazine adına tespit ve mahkeme kararıyla da tescil edilmiştir. Davacı, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli ... ada ... parsel sayılı taşınmazın 21.09.2011 tarihli fen bilirkişi raporunda (A) harfi ile gösterilen 3069.282 metrekare yüzölçümündeki bölümünün tapu kaydının iptali ile davacı adına tapuya tesciline karar verilmiş; hüküm, davacı ... ve davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı fazla yatırılan bakiye nispi temyiz karar harcının talep halinde temyiz eden davacıya iadesine, 03.02.2014 gününde oybirliği ile karar verildi.
