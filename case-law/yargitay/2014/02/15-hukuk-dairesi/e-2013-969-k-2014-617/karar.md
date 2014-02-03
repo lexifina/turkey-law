@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2013/969 E. , 2014/617 K.
+
+"İçtihat Metni"Mahkemesi :Ulubey Asliye Hukuk Hakimliği
+Tarihi :11.05.2010
+Numarası :2008/150-2010/67
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Davacı yüklenici açmış olduğu davada ödenmeyen iş bedelinin davalılardan tahsiline karar verilmesini istemiş; mahkemece yapılan yargılama sonunda davalı İl Özel İdare Müdürlüğü yönünden davanın husumet nedeniyle, diğer davalı Ulubey Kaymakamlığı yönünden ise taraf ehliyeti yokluğu nedeniyle reddine, davalılardan Köylere Hizmet Götürme Birliği yönünden ise davanın kabulüne karar verilmiş ve verilen karar temyiz edilmeksizin kesinleşmiştir. Kesinleşen bu karara karşı Yargıtay Cumhuriyet Başsavcılığı’nca davalı İl Özel İdaresi Müdürlüğü yararına maktu yerine nispi tarife üzerinden vekâlet ücretine hükmedilmesinin doğru olmadığı gerekçesiyle kanun yararına bozulması istenmiştir.
+Dosyanın incelenmesinden davalı İl Özel İdare Müdürlüğü aleyhine açılan davanın husumet yokluğu nedeniyle reddine, 10.886,00 TL nispi vekâlet ücretinin davacıdan alınarak bu davalıya verilmesine karar verildiği anlaşılmıştır.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin "Görevsizlik, yetkisizlik, dava ön şartlarının yokluğu veya husumet nedeniyle davanın reddinde, davanın nakli ve açılmamış sayılmasında ücret" başlıklı 7/2. maddesinde; davanın dinlenebilmesi için kanunlarda öngörülen ön şartın yerine getirilmemiş olması ve husumet nedeniyle davanın reddine karar verilmesinde, davanın görüldüğü mahkemeye göre Tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçmemek üzere üçüncü kısımda yazılı avukatlık ücretine hükmedileceği düzenlemesine yer verilmiştir. Tarifenin bu hükmü uyarınca davada kendisini vekille temsil ettiren ve hakkındaki dava husumet nedeniyle reddedilen davalı İl Özel İdare Müdürlüğü yararına 1.000,00 TL maktu vekâlet ücretine hükmedilmesi gerekirken 10.886,00 TL nispi vekâlet ücretine hükmedilmesi doğru olmamış, kararın açıklanan bu nedenle bozulması gerekmiştir.
+SONUÇ:Yargıtay Cumhuriyet Başsavcılığı’nın temyiz itirazlarının kabulü ile hükmün 6100 Sayılı HMK'nın geçici 3. maddesinin yollamasıyla uygulanması gereken 1086 Sayılı HUMK'nın 429.maddesi gereğince sonuca etkili olmamak kaydıyla kanun yararına BOZULMASINA, gereği yapılmak üzere kararın bir örneği ile dosyanın Yargıtay Cumhuriyet Başsavcılığı'na gönderilmesine, 03.02.2014 gününde oybirliğiyle karar verildi.
