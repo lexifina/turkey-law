@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2013/6124 E. , 2014/1687 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/40090
+MAHKEMESİ : Erzurum 1. Ağır Ceza Mahkemesi
+TARİHİ : 15/09/2011
+NUMARASI : 2010/64 (E) ve 2011/158 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, katılan vekili ile sanık Y.. Y.. müdafii ve diğer sanık C.. Ö..'in yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+İstanbul Barosu avukatlarından olan sanık Y.. Y.. tarafından 01.09.2004 ile 04.10.2005 tarihleri arasında yanında avukatlık stajını tamamlayan, ancak staj bitirme raporunun Baro Başkanlığına ulaşmaması nedeniyle baro siciline kaydına karar verilmeyen ve avukat sıfatını kazanmayan sanık C.. Ö.. adına, 05.09.2006 ve 22.02.2007 tarihlerinde, 1136 sayılı Avukatlık Kanununun 56. maddesi gereğince “yetki belgesi” düzenlenmesi ve sanık Cengizhan'ın bu yetki belgelerini kullanarak Erzurum 1.Asliye Hukuk Mahkemesinin 2005/382 esas sayılı davasının 07.09.2006 tarihli duruşmasına davalı vekili olarak katılması, İstanbul 10. İcra Müdürlüğünün 2006/99 esas sayılı ve Erzurum 4. İcra Müdürlüğünün 2007/199 Tal. sayılı icra takip dosyalarında işlemler yapmasından ibaret olayda; sanıkların, Erzurum 1.Asliye Hukuk Mahkemesindeki davanın davalısı konumunda olmaları nedeniyle duruşmaya katılmasalar dahi, davacı tarafın katılımı ile yargılamanın devam edeceği, dolayısıyla davalı tarafın duruşmaya katılmamasının kendileri bakımından sonuca etkili olmadığı; diğer yandan yetki belgesinin kullanılmasının icra takip işlemleri yönünden değerlendirildiğinde de, 1136 sayılı Avukatlık Kanununun 26. maddesine göre verilecek muvafakatname ile stajyer avukatların dahi icra takip işlemlerini yapma yetkisinin bulunduğu, sanık Cengizhan’ın da yetki belgesi verildiği tarih itibariyle bu statüye sahip olduğunun ve dolayısıyla suça konu yetki belgelerinin kullanılması ile elde edilebilecek olan hukuki sonuçların elde edilmesi mümkün olduğunun anlaşılması karşısında; bu haliyle yapılan sahteciliğin “faydasız sahtecilik” olarak nitelenmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+
+Yasaya aykırı, katılan vekili, sanık Y.. Y.. müdafii ve sanık C.. Ö..'in temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 04.02.2014 gününde oybirliğiyle karar verildi.
