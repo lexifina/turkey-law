@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2013/21152 E. , 2014/1155 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında, Hakem Heyetince verilen 24.04.2013 gün 2012/2069,33E-2013/674 Karar sayılı kararının davacılar vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+Davacı vekili, müvekkillerinin murisinin sürücüsü olduğu, davalıya trafik sigortalı aracın kaza yapması sonucu murisin hayatını kaybettiğini belirterek müvekkilleri için toplam 150.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddine karar verilmesini talep etmiştir.
+Hakem Heyetince, iddia, savunma ve toplanan delillere göre; talebin kabulü ile 150.000,00 TL destekten yoksun kalma tazminatının 10.07.2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, karar verilmiş; karar davacılar vekili tarafından temyiz edilmiştir.
+Dava, trafik kazası nedeni ile destekten yoksun kalma tazminat istemine ilişkindir.
+Hakem Heyeti kararında, davacının kendisini vekille temsil ettirmiş olması gözetilerek Sigortacılık Kanunu'nun 30. maddesinin 17. fıkrası gereğince 1/5 nispetinde hesaplanan 2.690,00 TL vekalet ücretinin davalıdan alınarak davacıya ödenmesine karar verilmiştir. Oysa anılan hüküm, talebin kısmen ya da tamamen reddi halinde davacı aleyhine hükmedilecek vekalet ücreti yönünden düzenleme getirmiş olup davacı lehine vekalet ücreti belirlenirken .... Genel Hükümleri'nin 16. maddesi uyarınca karar tarihindeki Tarife hükümleri aynen esas alınmalıdır. Hakem Heyetinin yanılgılı değerlendirme sonucu yazılı şekilde karar vermesi doğru değil bozma nedeni ise de; bu yanılgının giderilmesi için 6100 sayılı HMK'nın geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK'un 438/7 maddesi uyarınca kararın düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ :Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile, Hakem Heyeti Kararı'nın c bendindeki “2.690,00 TL” ibaresinin karardan kaldırılarak yerine “13.450,00 TL” ibaresinin yazılmasına ve kararın bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 4.2.2014 gününde oybirliğiyle karar verildi.
