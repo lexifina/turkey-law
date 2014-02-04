@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2012/12408 E. , 2014/978 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+1-Dava konusu Yüreğir 130 parsel,373 parsel,239 ada 1 parsel, 240 ada 1 parsel, 173 ada 2 parsel nolu taşınmazların satışına ilişkin davalılar ... ile ... arasındaki 30.3.2007 tarihli tapu satış sözlemesi ile aynı taşınmazların ... tarafından dava dışı varafından da davalı ... satışına ilişkin 10.3.2009 tarihli tapu satış sözleşmelerinin (anılan parseller yönünden davalı ...'ten sonraki tüm malikleri gösterir tapu kayıtları ile anılan kayıtlara ait satış sözleşmelerinin tamamının) ilgili tapu sicil müdürlüğünden istenerek dosyaya eklenmesi,
+2-Yerel Mahkeme kararında isimleri geçmemekle birlikte davanın tarafları arasında yer alan davalı borçlu ... ile 3.kişi ... vekillerine yerel mahkeme kararı ve davacının temyiz dilekçesinin tebliğ edilmediği, ancak anılan karar ile adı geçen davalı borçlu ... ve ... aleyhine de hüküm kurulduğu anlaşıldığından yerel mahkeme kararı ve davacı vekilinin temyiz dilekçesinin adı geçen ... ve ... vekiline tebliği ile temyiz ve temyize cevap süreleri beklendikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel Mahkemesine GERİ ÇEVRİLMESİNE 4.2.2014 tarihinde oybirliğiyle karar verildi.
