@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/26035 E. , 2014/2498 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 475,02 TL maddi ve 1.300 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan ..... Asliye Ceza Mahkemesinin 12.05.2008 tarih, 2007/1568 Esas, 2008/400 Karar sayılı ceza dava dosyasının incelenmesinden; sanığın (davacının) Resmi belgede sahtecilik suçundan beraatine hükmedildiği, kararın temyiz edilmeksizin 21.05.2008 tarihinde kesinleştiği, iş bu davanın CMK’nın 142/1. maddesinde öngörülen 1 yıllık süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmıştır.
+Bozmaya uyularak,yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davalı vekilinin hükmedilen tazminat miktarına ve davacının kendi kusuru ile tutuklandığına ilişkin temyiz itirazının reddine, ancak;
+Davacının maddi ve manevi tazminat talepleri için yasal faizin tarih belirtilmeksizin talep edilmesi karşısında kabul edilen tazminat miktarlarına dava tarihinden itibaren yasal faize hükmedilmesi yerine manevi tazminat miktarı için talepten fazla olacak şekilde tutuklama tarihinden itibaren yasal faize hükmedilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazı bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasında manevi tazminata ilişkin b) bendinde yer alan faize ilişkin kısımdan “tutuklama tarihi olan 18/11/2007” ibaresinin hükümden çıkartılarak yerine “dava tarihi olan 30/06/2008” ibaresinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün, isteme uygun olarak, DÜZELTİLEREK ONANMASINA, 04/02/2014 tarihinde oybirliğiyle karar verildi.
