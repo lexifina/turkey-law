@@ -1,0 +1,7 @@
+14. Ceza Dairesi 2012/12599 E. , 2014/1087 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2010/293865
+
+Çocuğun kaçırılıp alıkonulması suçundan sanıklar Ş.. G.., G.. G.. ve H.. G..'ün yapılan yargılamaları sonunda; atılı suçtan mahkûmiyetlerine dair Mucur Sulh Ceza Mahkemesinden verilen 31.05.2010 gün ve 2010/33 Esas, 2010/98 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Katılanın aynı olayla ilgili daha öncede şikâyetçi olduğunu ve 2009/928 soruşturma numarası üzerinden soruşturma yapıldığını belirtmesi ve sanık Şevki'nin de katılan aleyhine velâyetin nezi ve vasi tayini için açtığı davanın Asliye Hukuk Mahkemesinin 2009/186 Esas sayılı dosyasında devam ettiğinin anlaşılması karşısında, bu dosyaların sonuçlanıp sonuçlanmadığı araştırılarak 2009/928 sayılı soruşturma dosyasının aynı eyleme ilişkin olup olmadığı ile mağdurenin velâyeti hakkında tedbir kararı verilip verilmediğinin belirlenmesinden ve katılanın beyanında geçen tanık Abdullah Gündüz'ün dinlenilmesinden sonra sanıkların hukuki durumunun tayin ve takdiri gerekirken eksik soruşturma ile yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 04.02.2014 tarihinde oybirliğiyle karar verildi.
