@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/13809 E. , 2014/677 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ...çalışma alanında bulunan ....ve 3679,45 metrekare yüzölçümündeki taşınmazlar, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davacıların miras bırakanı ... adına...sayılı 5034,60 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davacı ... adına tespit edilmiştir. Davalı ...’ın itirazı Kadastro Komisyonunca kabul edilerek çekişmeli taşınmazların eşit paylarla davacıların miras bırakanı ... ve bir kısım davalıların miras bırakanı ... adına tespitine karar verilmiştir. Davacılar..., dava konusu taşınmazların ...’a ait olduğunu ileri sürerek dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit maliklerinin ölü olması nedeniyle miras payları oranında Hasan ve ... mirasçıları adına tapuya tesciline karar verilmiş; hüküm, davacı ... ve ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 04.02.2014 gününde oybirliği ile karar verildi.
