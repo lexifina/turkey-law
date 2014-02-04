@@ -1,0 +1,24 @@
+22. Hukuk Dairesi 2013/3010 E. , 2014/1362 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa 6. İş Mahkemesi
+TARİHİ : 01/11/2012
+NUMARASI : 2011/1532-2012/765
+
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı davalıya ait işyerinde 07.05.2005-06.07.2011 tarihleri arasında çalıştığını, yaş koşulu dışında emeklilik hakkını elde etmesi nedeni ile sözleşmesini feshettiğini ileri sürerek, kıdem tazminatı ile bir kısım işçilik alacaklarının davalıdan tahsiline karar verilmesini istemiştir.
+Davalı vekili, davacının iş sözleşmesini feshetmesinden hemen sonra bir başka işyerinde çalışmaya başlaması nedeni ile gerçek fesih sebebinin emeklilik olmadığını savunarak davanın reddini talep etmiştir.
+Mahkemece, işçinin iş sözleşmesini emeklilik nedenine dayalı olarak feshetmesine rağmen, başka bir işte çalışmaya başladığı, bu durumun kanuni hakkın kötüye kullanılması olarak kabul edilmesi gerektiği kanaatine varılarak davanın reddine karar verilmiştir.
+Karar davacı tarafça temyiz etmiştir.
+1- Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir
+2- İş sözleşmesinin işçi tarafından yaşlılık aylığı tahsisi amacıyla feshedilip feshedilmediği ve buna göre kıdem hakkının doğup doğmadığı konularında taraflar arasında uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanun'un 120. maddesi yollamasıyla, halen yürürlükte olan 1475 sayılı Kanunu'nun 14. maddesinin birinci fıkrasının dördüncü bendinde, işçinin bağlı bulunduğu kurum veya sandıktan yaşlılık, emeklilik veya malullük aylığı yahut toptan ödeme almak amacıyla ayrılması halinde, kıdem tazminatına hak kazanılabileceği hükme bağlanmıştır. O halde anılan hüküm uyarınca, fesih bildiriminde bulunulabilmesi için işçinin bağlı bulunduğu kurum veya sandıktan yaşlılık, emeklilik, malullük ya da toptan ödemeye hak kazanmış olması şarttır.
+4447 sayılı Kanun'un 45. maddesi ile 1475 sayılı Kanun'un 14. maddesinin birinci fıkrasına (5) numaralı bent eklenmiştir. Anılan hükme göre, işçinin emeklilik konusunda yaş hariç diğer kriterleri yerine getirmesi halinde kendi isteği ile işten ayrılması imkânı tanınmıştır. Başka bir anlatımla, sigortalılık süresini ve prim ödeme gün sayısını tamamlayan işçi, yaş koşulu sebebiyle emeklilik hakkını kazanamamış olsa da, anılan bent gerekçe gösterilmek suretiyle iş yerinden ayrılabilecek ve kıdem tazminatına hak kazanabilecektir.
+Ancak, işçinin işyerinden ayrılmasının yaş hariç emekliliğe dair diğer kriterleri tamamlaması üzerine çalışmasını sonlandırması şeklinde gelişmesi ve bu durumu işverene bildirmesi gerekir.
+Somut olayda, davacı işçi, işverene ibraz ettiği 06.07.2011 tarihli dilekçesinde 15 yıl ve 3600 gün sigortalılık süresini doldurduğunu belirterek, emeklilik nedeni ile iş sözleşmesini sona erdirdiğini bildirmiştir. Sosyal Güvenlik Kurumunun 06.07.2011 tarihli yazısı ile de davacının yaş koşulu dışında emekliliğe hak kazandığı sabittir.
+İşçinin, iş sözleşmesini emeklilik nedenine dayalı olarak feshetmesine rağmen, başka bir işte çalışmaya başlamasının kanuni hakkın kötüye kullanımı olup olmadığı uyuşmazlığın çözümü açısından tartışılması gereken noktayı oluşturmaktadır.
+İşçinin emeklilik nedeni ile iş sözleşmesini feshetmesinden kısa bir süre sonra, yeniden çalışmasını gerektirecek durumlar ortaya çıkabileceği gibi, işçinin bu hakkını kendisi için daha olumlu sonuçlar doğurabileceğini düşündüğü bir başka işyerinde çalışma amacı ile de kullanması mümkündür. Sosyal Güvenlik Hukuku alanında, yaş koşulunu da gerçekleştirmek sureti ile emekli olan işçilere sigorta destek primi ödeyerek çalışma imkanı tanındığı da dikkate alındığında, 1475 Sayılı İş Kanun'un 14/1-5. maddesindeki düzenleme açısından, yasa koyucunun amacının işçinin çalışma yaşamını aktif olarak sonlandırması olduğundan bahsedilemez. Çalışmakta olduğu iş yerinde yıpranmış olan ve bu arada sigortalılık yılı ile prim ödeme süresine ilişkin yükümlülüklerin tamamlayan işçinin, kendisi için çalışma koşullarının daha olumlu olduğunu düşündüğü bir işyerinde çalışma amacı ile bu hakkını kullanması halinde Medeni Kanunun 2. maddesinde öngörülen dürüstlük kuralına aykırı davrandığı kabul edilemez. Kanun ile tanınmış emeklilik nedeni ile fesih hakkının kullanması ile birlikte kıdem tazminatına hak kazanılacağının kabulü gerekir. İşçinin hangi amaçla bu hakkı kullandığı, kıdem tazminatına hak kazanması açısından önem arz etmemektedir. Bu nedenle davanın kabulü gerekirken reddine karar verilmesi isabetsizdir.
+Sonuç:
+Temyiz olunan kararın, yukarıda yazılı nedenlerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 04.02.2014 tarihinde oy birliğiyle karar verildi.
