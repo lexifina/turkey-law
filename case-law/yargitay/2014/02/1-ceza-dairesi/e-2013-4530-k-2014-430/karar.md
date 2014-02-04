@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2013/4530 E. , 2014/430 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, bu suça azmettirme
+HÜKÜM : 1-Sanıklar ... hakkında, diğer sanıkları maktul ...'u öldürmelerine azmettirdiği iddiası ile TCK.nun 38. maddesi delaletiyle TCK.nun 81. maddesi uyarınca ve sanık ... hakkında, maktul ...'u kasten öldürdüğü iddiası ile TCK.nun 81 maddesi uyarınca cezalandırılmaları istemiyle mahkememize kamu davası açılmış ise de; sanıkların bu suçu işledikleri hususunda cezalandırılmalarına yetecek, her türlü şüpheden arınmış, yeterli ve inandırıcı delil elde edilemediğinden, sanıkların müsnet suçtan ayrı ayrı beraatlerine.
+2-Sanıklar Babajan ve Shatlyk haklarında; TCK.nun 81/1, 29, 62, 53 maddeleri uyarınca 15'er yıl hapis cezaları.
+
+TÜRK MİLLETİ ADINA
+
+1-Sanıklar ... ve ... hakkında verilen 28.05.2012 tarihli hüküm, 04.06.2012 ve 31.05.2012 tarihli dilekçe ile sanıklar tarafından, 04.06.2012 tarihli dilekçeler ile de sanıklar müdafiileri tarafından temyiz edilmiş ise de, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 05/02/2008 tarih ve2008/1-9/15 sayılı kararı uyarınca, dosyanın onanması istemini içeren sanıkların 10.01.2013-23.07.2013-30.10.2013-25.11.2013 tarihli dilekçeleri temyizden vazgeçme olarak kabul edildiğinden, sanıklar ve müdafiilerinin temyiz istemlerinin reddine karar verilmiştir.
+2-Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'un kasten maktul Kakajan'ı öldürme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı tahrike ve takdire ilişen sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, sanıklar .... ve ... hakkında elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınarak beraatlerine hükmedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, Cumhuriyet Savcısının sanıklar Aysoltan ve Atajan yönünden sübuta ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanıklar Aysoltan Hasanov ve ... hakkında verilen beerat hükümleri ile sanıklar ... ve ...'un kasten maktul Kakajan'ı öldürme suçlarından kurulan ve re'sen de temyize tâbi bulunan mahkumiyet hükümlerinin tebliğnamedeki düşünce gibi (ONANMASINA), 04/02/2014 gününde oybirliği ile karar verildi.
