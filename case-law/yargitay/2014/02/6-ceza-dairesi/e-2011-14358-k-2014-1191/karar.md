@@ -1,0 +1,22 @@
+6. Ceza Dairesi 2011/14358 E. , 2014/1191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+I-) Hükümlü hakkında yakınanlar ... ve...'a yönelik eylemleri nedeniyle kurulan hükümlerin temyiz incelemesinde;
+Kasten işlemiş olduğu suç nedeniyle mahkum olan hükümlü hakkında 5237 sayılı TCY’nın 53. maddesinde belirtilen hak yoksunluklarına hükmedilmemiş ise de, hapis cezasına mahkûmiyetin kanuni sonucu olarak infaz aşamasında gözetilmesi olanaklı kabul edilmiş, dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+5377 sayılı Yasanın 2. maddesiyle 29/6/2005 tarihinde, 5237 sayılı Yasanın 7/3. maddesinde yapılan değişiklik uyarınca, 01.06.2005 tarihinden önce işlenen suçlar yönünden, aynı Yasanın 58/6-8. maddelerinde düzenlenen mükerrirlere özgü infaz rejimi hükümlerinin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, hükümlü ... ve savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden,
+5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkralarından TCY’nın 58. maddesinin uygulanmasına ilişkin bölümlerin çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II-) Yakınan ...’e yönelik eylemi nedeniyle kurulan hükmün temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-) 5252 sayılı Yasanın 9/3. maddesi uyarınca, hükümlü yararına olan hüküm önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle bulunacağından, 765 sayılı Yasaya göre hırsızlık suçunu; 5237 sayılı Yasaya göre hırsızlık, işyeri dokunulmazlığını bozma ve mala zarar verme suçlarını oluşturan eylemi nedeniyle 5237 sayılı TCK’nun 73/8. maddesi ile 5560 sayılı yasanın 24 ve 25. maddeleri ile değişik 5271 sayılı CMK’nun 253 ve 254. maddeleri uyarınca işyeri dokunulmazlığını bozma ve mala zarar verme suçlarından uzlaştırma girişiminde bulunulduktan sonra, sonucuna göre anılan suçlardan uygulama yapılıp, her iki yasaya göre uygulanan yasa maddeleriyle, verilmesi gereken cezalar denetime olanak sağlayacak şekilde ayrı ayrı tespit edilip, sonuç cezalar karşılaştırılarak lehe olan yasa belirlenerek uygulama yapılması gerekirken, işyeri dokunulmazlığını bozma ve mala zarar verme suçları yönünden değerlendirme yapılmadan yazılı biçimde hüküm kurulması,
+2-) Kasten işlemiş olduğu suç nedeniyle mahkum olan hükümlü hakkında 5237 sayılı TCY’nın 53. maddesinde belirtilen hak yoksunluklarına hükmedilmemesi,
+3-) 5377 sayılı Yasanın 2. maddesiyle 29/6/2005 tarihinde, 5237 sayılı Yasanın 7/3. maddesinde yapılan değişiklik uyarınca, 01.06.2005 tarihinden önce işlenen suçlar yönünden, aynı Yasanın 58/6-8. maddelerinde düzenlenen mükerrirlere özgü infaz rejimi hükümlerinin uygulanamayacağının gözetilmemesi,
+4-) Hükümlünün eylemine uyan 765 sayılı TCY’nın 493/1 ve 81/2-3. maddeleriyle hükümden sonra 1.6.2005 tarihinde yürürlüğe giren 5237 sayılı TCY’nın aynı suça uyan 142/1-b, 53, 116/2, 53, 151/1 ve 53. maddelerinde öngörülen özgürlüğü bağlayıcı cezaların türü, alt ve üst sınırları bakımından, anılan Yasanın 7/2, 5252 sayılı Yasanın 9/3. maddeleri ışığında; işyeri dokunulmazlığını bozma ve mala zarar verme suçları için 5271 sayılı CMK'nun 5560 sayılı Yasa ile değişik 253 ve 254. maddelerinde öngörülen “uzlaşma” hükümlerinin uygulanması durumunda 5237 sayılı TCK'nın hükümlü lehine olduğu, uygulanmadığı takdirde lehe olan yasanın uygulamaya göre belirlenmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, hükümlü ... ve savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, infaz aşamasında verilen uyarlama kararlarının kazanılmış hak oluşturmayacağının gözetilmesine, 04.02.2014 tarihinde oybirliğiyle karar verildi.
