@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2014/935 E. , 2014/1001 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasında ... 7. Asliye Hukuk Mahkemesi ve ... 18.Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+Dava, trafik kazası nedeniyle araçta meydana gelen hasar bedeli değer kaybı ve kazanç kaybının tahsili istemine ilişkindir.
+Asliye Hukuk Mahkemesi'nce, davacının tacir olması ve ticari işletmeye ait araçta meydana gelen zararın davacının ticari işlerine yönelik olmasından kaynaklandığından, davanın ticari dava niteliğinde olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+Asliye Ticaret Mahkemesi ise, uyuşmazlıkta mutlak veya nisbi ticari dava olmadığını ve zarara neden olan gerçek şahıs hakkında açılan davada, talebin haksız fiilden kaynaklandığı gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+Türk Ticaret Kanunun 4.maddesinde, bu kanundan doğan hukuk "davalarının" ticari dava sayıldığı, aynı kanunun 5.maddesinin 2.fıkrasında, bir yerde ticaret mahkemesi varsa asliye hukuk mahkemesinin vazifesi içinde bulunan ve bu kanunun 4.maddesi hükmünce ticari sayılan "davalara", ticaret mahkemesinde bakılacağı hususları düzenlenmiştir.
+Türk Ticaret Kanunun 3. Maddesinde ise, ” Bu Kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiiller ticari işlerdendir.” düzenlenmiştir.
+Bir hukuki işlemin veya fiilin ...'nın kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen bu kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bir hukuki işlemin veya fiilin olması gerekir.
+Somut olayda, davacı şirkettin oto kiralama işi ile işgal ettiği anlaşılmış ise de, davacı, şirketine ait ... plakalı araç ile davalıya ait... plakalı aracın sebebiyet verdiği trafik kazası sonucunda, davacıya ait araçta hasar meydana geldiğini belirterek 1500,00 TL değer kaybı ve 100,00 TL kazanç kaybının davalıdan tahsilini talep etttiği, taraflar arasındaki uyuşmazlığın, araç kiralamadan veya ticari ilişkiden kaynaklanmadığı, davacının kiralamakta kullandığı araç ile davalıya ait aracın karıştığı maddi hasarlı trafik kazasından kaynaklanmaktadır. Bu haliyle uyuşmazlığın haksız fiile dayalı tazminat davası olduğu anlaşıldığından, davanın genel hükümler çerçevesinde Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ:Yukarıda açıklanan nedenlerle;6100 sayılı HMK.'nun 21.ve 22. Maddeleri gereğince ... 7.Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 04.02.2014 gününde oybirliğiyle karar verildi.
