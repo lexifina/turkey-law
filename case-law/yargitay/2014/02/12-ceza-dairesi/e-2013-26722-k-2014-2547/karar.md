@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/26722 E. , 2014/2547 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddine
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili ve davalı vekili tarafından vekalet ücreti ile sınırlı olarak temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davanın, sanık (davacı ) hakkındaki tazminat davasının dayanağını teşkil eden Çanakkale Ağır Ceza Mahkemesinin 10.04.2012 tarih, 2011/416 esas, 2012/129 karar sayılı ilamı ile sanığın eyleminde yağma suçunun unsurlarının oluşmadığı, kasten müessir fiil suçunu oluşturduğu, anılan suçun mağdurun şikayetinden vazgeçmesi nedeniyle davanın CMK'nın 323/8 maddesi gereğince düşmesine karar verildiği, CMK'nın 144/1-c maddesi gereğince "şikayetten vazgeçme nedeniyle davanın düşmesine karar verilenlerin " tazminat isteyemeyeceği gerekçesiyle reddine ilişkin hükme yönelik davacı vekilinin tüm, davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Davanın tamamen reddine karar verilmesi karşısında kendisini vekille temsil ettiren davalı hazine lehine karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesi gereğince maktu vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasına "hüküm tarihi itibariyle 2400 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine" ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04.02.2014 tarihinde oybirliğiyle karar verildi.
