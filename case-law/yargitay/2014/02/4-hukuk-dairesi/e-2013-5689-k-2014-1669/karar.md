@@ -1,0 +1,18 @@
+4. Hukuk Dairesi 2013/5689 E. , 2014/1669 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 10. Sulh Hukuk Mahkemesi
+TARİHİ : 20/12/2012
+NUMARASI : 2008/2639-2012/1987
+
+Davacı B.. M.. vekili Avukat S. A..tarafından, davalı A.. B.. aleyhine 17/12/2008 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 20/12/2012 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince;
+Dava, haksız eylem sonucu uğranılan zararın giderimi için girişilen icra takibine itirazın iptali istemine ilişkindir. Mahkemece istem kısmen kabul edilmiş, kararı davalı temyiz etmiştir.
+Mahkemece, bilirkişi raporunda asıl alacak miktarı hesaplanırken malzeme bedeli yanında montaj (işçilik) bedelinin de miktara dahil edilmesi sonucu bulunan bedel hükme esas alınmıştır.
+Uyuşmazlık, davalı tarafından yapılan kazı çalışmaları sırasında davacıya ait kablolara hasar verildiği iddiasına dayalı haksız eylem sonucu uğranılan zararın giderimi için girişilen icra takibine, itirazın iptali istemine ilişkindir. Haksız fiilden kaynaklanan tazminat davalarında kural olarak gerçek zarar ilkesi geçerli olup, zarar gören ancak haksız fiil sebebiyle uğradığı gerçek zararını haksız fiil sorumlularından isteyebilir. Zarar görenin zararı giderebilmek için kendi çalıştırdığı işçilerine ödediği ücretler genel idare giderleri olup, haksız fiil meydana gelmese dahi ödenmesi gereken giderlerdir. Bunların zarar ile ilgisi bulunmamaktadır Özel olarak adam tutulup çalıştırıldığı kanıtlanmadıkça haksız fiil meydana gelmeseydi dahi yapılacak bu nitelikteki giderler zarar kapsamına dahil edilemez.
+Öte yandan, zarar gören tarafından zararı giderebilmek için kullanılan kablo ve ek muflar toplu satın alınıp, satın alındığı zaman kabul testleri yapıldığından oluşan zarar sebebiyle yeniden kablo test bedeli istenemez.
+Somut olaya gelince, dosya içeriğinden mahkemece hüküm altına alınan asıl alacak miktarının bir bölümünün davacının kendi çalıştırdığı işçilerine ödediği ücretler, bir başka deyişle genel idare giderleri olduğu anlaşılmaktadır. Hal böyle olunca, yukarıda açıklanan hukuksal olgular göz önüne alınarak hasarın giderilmesi için özel olarak işçi tutup çalıştırma veya harcama yapma sözkonusu ise bunların kanıtlanması için davacı taraftan delilleri sorulup saptanmalı, bu konuda gösterilecek deliller toplanmalı, yeniden bilirkişi raporu alınmalıdır. Bu yön gözetilip gerçek zarar miktarı araştırılmadan, işçilik bedeline ve kablo test bedeline hükmedilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ; Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenlerle davalı yararına BOZULMASINA, davalının diğer temyiz itirazlarının (1) sayılı bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 05/02/2014 gününde oybirliğiyle karar verildi.
+KARŞI OY YAZISI
+
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanması görüşünde olduğumdan sayın çoğunluğun bozma kararına katılmıyorum. 05/02/2014
