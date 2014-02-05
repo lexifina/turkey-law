@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2013/13342 E. , 2014/1925 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, hakaret
+HÜKÜM : Mahkumiyet, beraat
+
+Dosya incelenerek gereği düşünüldü;
+1- Sanık müdafiinin mala zarar verme suçundan verilen mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Sanık ve müdafiinin yokluğunda verilen mahkumiyet hükmünün, sanık müdafiine 31.03.2011 tarihinde usulüne uygun olarak tebliğine rağmen, sanık müdafiinin yasal süresi geçtikten sonra 26.04.2011 tarihinde temyiz inceleme başvurusunda bulunduğu anlaşılmakla;
+Temyiz isteminin reddine dair 02.05.2011 gün ve 2009/555E., 2011/86 K. sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik temyiz itirazlarının reddiyle, temyiz isteminin reddine dair ek kararın ONANMASINA,
+2- O yer Cumhuriyet savcısının hakaret suçundan verilen beraat kararına yönelik temyiz itirazlarının incelenmesinde;
+Hakaret suçunun oluşabilmesi için, bir kimseye onur, şeref ve saygınlığını incitecek ölçüde, somut bir fiil veya olgu isnat etmek yada yakıştırmalarda bulunmak yada sövmek gerekmektedir. Kişiye isnat edilen somut fiil veya olgunun gerçek olup olmamasının bir önemi yoktur. İsnadın ispatın konusu ayrıdır. Somut bir fiil ve olgu isnat etmek; isnat, mağdurun onur şeref ve saygınlığını incitecek nitelikte olacaktır. Mağdura yüklenen fiil ve olgunun belirli olması şarttır. Fiilin somut sayılabilmesi için, şahsa, şekle, konuya, yere ve zamana ilişkin unsurlar gösterilmiş olmalıdır. Bu unsurların tamamının birlikte söylenmesi şart değildir. Sözlerin isnat edilen fiilî belirleyecek açıklıkta olması yeterlidir. Çoğu zaman isnat edilen fiil ve olgunun, hangi zaman ve yerde meydana geldiğinin belirtilmesi, onur ve saygınlığı incitecek niteliği tespit için yeterli olmaktadır. Tarafların sosyal durumları, sözlerin söylendiği yer ve söyleniş şekli, söylenmeden önceki olaylar nazara alınarak suç vasfı tayin olunmalıdır.
+Hakaretin kişiyi küçük düşürmeye yönelik olması gerekir. Kişiye onu toplum nazarında küçük düşürmek amaçlı belli bir siyasi kanaatin isnat edilmesi hâlinde de suç oluşacaktır. Bir kişiye yönelik sözlerin veya yapılan davranışın o kişiyi küçük düşürücü nitelikte olup olmadığını tayin ederken, topluma hâkim olan anlayışlar, örf ve adetler göz önünde bulundurulmalıdır.
+Trafikte yaşanan tartışma üzerine sanığın katılana sinkaflı sözlerle küfrettiği ve bu şekilde hakaret suçunu işlediği iddia olunan somut olayda; sanığın savunmasında suçlamayı kabul etmemesi ve görgüye dayalı bilgisi bulunan tanık olmaması karşısında, sanığın, katılana hakaret ettiğine dair her türlü şüpheden uzak, kesin ve inandırıcı deliller elde edilemediğinden hakaret suçundan verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, O yer Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, beraat hükmü ile 05.02.2014 tarihli ek kararın ONANMASINA, 05.02.2014 tarihinde oybirliğiyle karar verildi.
