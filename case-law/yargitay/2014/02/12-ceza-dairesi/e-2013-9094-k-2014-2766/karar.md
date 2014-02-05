@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/9094 E. , 2014/2766 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/1-a, 52/2,4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü :
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, eksik incelemeye, kusura ve cezanın fazla olduğuna ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen hapis cezası TCK'nın 49/2. maddesine göre uzun süreli hapis cezası olması nedeniyle TCK 50/1"a",4 maddesi uyarınca adli para cezasına çevrilebileceğinden, paraya çevirme işleminde uygulanan TCK'nın 50/4. maddesinin hükümde gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine; hapis cezasından çevrilen gün para cezasının adli para cezasına çevrilmesine karar verilmesi sırasında adlî para cezasının belirlenmesinde esas alınan tam gün sayısının gösterilmeyerek TCK'nın 52/3. maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının 3. bendinin hükümden çıkartılarak yerine, "Sanığa verilen hapis cezasının, TCK'nın 50/1"a",4. maddesi uyarınca 910 gün adli para cezasına çevrilmesine ve bu cezanın sanığın ekonomik durumu ve diğer şahsi halleri göz önünde buulundurularak TCK'nın 52/2. maddesi uyarınca bir gün karşılığı 20 TL hesabıyla 18.200 TL adli para cezasına çevrilmesine ” ibarelerinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 05/02/2014 tarihinde oybirliğiyle karar verildi.
