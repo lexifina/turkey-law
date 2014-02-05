@@ -1,0 +1,13 @@
+14. Ceza Dairesi 2011/17967 E. , 2014/1180 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ... ile kişiyi hürriyetinden yoksun kılma ve hakaret suçlarından sanık ...'nın yapılan yargılamaları sonunda; atılı suçlardan mahkûmiyetlerine dair Ereğli (Konya) 1. Asliye Ceza Mahkemesinden verilen 26.05.2009 gün ve 2008/382 Esas, 2009/254 Karar sayılı hükümlerin Yargıtayca incelenmesi sanık ... tarafından ve aynı Mahkemece verilen 15.07.2009 gün ve aynı sayılı temyiz isteminin reddine dair Ek Kararın Yargıtayca incelenmesi sanık ... tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ...'un temyiz isteminin reddine dair Ek Karara yönelik temyizinin incelenmesinde;
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair Ek Karar usul ve kanuna uygun olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle Ek Kararın ONANMASINA,
+Sanık ... hakkında kurulan hükmün incelenmesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı TCK.nın 53/3. maddesine göre 53/1-c maddesinde yer alan sadece kendi alt soyu üzerindeki velâyet, vesayet ve kayyımlık yetkileri ile ilgili hak yoksunluğunun koşullu salıvermeden sonra uygulanamayacağı, kendi alt soyu dışındakiler üzerindeki vesayet ve kayyımlık yetkileri bakımından cezanın infazının tamamlanmasına kadar uygulanacağı gözetilmeden, 53/1-c maddesindeki hakların tamamından yoksunluğun koşullu salıverilme tarihine kadar uygulanmasına karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma
+yapılmaksızın CMUK.nın 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün bulunduğundan hükümde yer alan 5237 sayılı TCK.nın 53. maddesi gereğince hükmedilen hak yoksunluğu ile ilgili bölüm çıkartılarak, yerine “Sanığın 5237 sayılı TCK.nın 53/3. maddesine göre 53/1-c maddesinde yer alan kendi alt soyu üzerindeki velâyet, vesayet ve kayyımlık yetkileri ile haklarından koşullu salıverilme tarihine, 53/1. maddesinde yazılı diğer haklardan 53/2. maddesi gereğince hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına'' ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 05.02.2014 tarihinde oybirliğiyle karar verildi.
