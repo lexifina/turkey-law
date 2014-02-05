@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2013/5261 E. , 2014/497 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bir suçu gizlemek delillerini ortadan kaldırmak ya da yakalanmamak amacıyla öldürme, yağma
+HÜKÜM : 1-5237 sayılı TCK.nun 82/1-h maddesi gereğince ağırlaştırılmış müebbet hapis cezası ile cezalandırılmasına.
+2-5237 sayılı TCK.nun 149/1-a-h maddesi gereğince 12 yıl hapis cezası ile cezalandırılmasına.
+
+Sanık Sedat hakkında nitelikli insan öldürme ve nitelikli yağma suçlarından kurulan mahkumiyet hükümlerinin incelemesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle; Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 30.05.2006 tarih 2006/5-147-149 sayılı kararı uyarınca, 01.06.2005 tarihinden önce işlenen suçlarda, 5237 sayılı TCK.nun lehe kabul edilip uygulandığı hallerde mükerrirlere özgü infaz rejiminin sanık hakkında uygulanamayacağı anlaşıldığı halde, sanık hakkında TCK.nun 58. maddesinin uygulanmasına karar verilmesi yasaya aykırı ise de, bu aykırılık yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak; sanık hakkında nitelikli insan öldürme ve nitelikli yağma suçlarından kurulan hükümlerdeki, 5237 sayılı TCK.nun 58. maddesinin uygulanmasına dair kısmın hüküm fıkrasından çıkartılmasına karar verilmek suretiyle DÜZELTİLEN ve kısmen re'sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 05/02/2014 gününde oybirliği ile karar verildi.
