@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2013/15304 E. , 2014/1201 K.
+
+"İçtihat Metni"Davacı...ile davalılar ..., .Ş arasındaki dava hakkında, ... 2.Asliye Hukuk Mahkemesinden verilen 20.04.2012 gün ve 2011/280-2012/212 sayılı hüküm, Dairemizin 19.03.2013 gün ve 2012/12600-2013/3856 sayılı kararı ile onanmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ..., Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 1,95 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 6.2.2014 tarihinde oybirliğiyle karar verildi.
