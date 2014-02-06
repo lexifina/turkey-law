@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2013/13562 E. , 2014/1217 K.
+
+"İçtihat Metni"Davacı ...i ile davalı ... arasındaki dava hakkında, ... 8.Asliye Ticaret Mahkemesinden verilen 16.04.2012 gün ve 2012/479-2012/103 sayılı hüküm, Dairemizin 21.03.2013 gün ve 2012/12641-2013/3953 sayılı kararı ile onanmasına karar verilmiştir. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davalıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 1,95 TL kalan red harcının karar düzeltme isteyen davalıdan alınmasına 06.02.2014 tarihinde oybirliğiyle karar verildi.
