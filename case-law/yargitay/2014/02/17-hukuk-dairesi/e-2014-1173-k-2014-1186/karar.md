@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2014/1173 E. , 2014/1186 K.
+
+"İçtihat Metni"Davacı alacaklı ... ile davalı 3. Kişiler ... vs. aralarındaki dava hakkında ... 10. İcra Hukuk Mahkemesinden verilen 26.10.211 gün ve 2010/870-2011/1257 sayılı hükmün Dairenin 8.4.2013 gün ve 2013/1481-5025 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı (3. kişiler) vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davalı 3.kişilerden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 1,95 TL kalan red harcının karar düzeltme isteyen davalı 3.kişilerden alınmasına 6.2.2014 tarihinde oybirliğiyle karar verildi.
