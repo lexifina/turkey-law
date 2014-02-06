@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2013/18264 E. , 2014/1202 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 3'ler ... Alışveriş Hiz.San Tic.A.Ş ve ... arasındaki dava hakkında, ... 1.Asliye Hukuk Mahkemesinden verilen 20.11.2012 gün ve 2011/152-2012/352 sayılı hüküm, Dairemizin 01.07.2013 gün ve 2013/5476-2013/10314 sayılı kararı ile onanmasına karar verilmiştir. Süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davalı ...'ndan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 1,95 TL kalan red harcının karar düzeltme isteyen davalı ...'ndan alınmasına 6.2.2014 tarihinde oybirliğiyle karar verildi.
