@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2013/17745 E. , 2014/1214 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ..., Betül Yavuz, ...,ve ...arasındaki dava hakkında, ... 2.Asliye Hukuk Mahkemesinden verilen 13.11.2012 gün ve 2012/285-2012/533 sayılı hüküm, Dairemizin 06.05.2013 gün ve 2013/1369-2013/6361 sayılı kararı ile bozulmasına karar verilmiştir. Süresi içinde davalılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+6100 Sayılı HMK.nun Geçici 3/2.maddesi delaletiyle, HUMK.nun 427/5, 440/III-1.maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2013 tarihinden itibaren 11.100,00 TL'sına çıkarılmıştır. Dairemizce bozulan, yerel mahkeme kararının 8.000,00 TL tazminatın reddine ilişkin hükmü anılan tarihten sonra incelenmekle davalılar vekilinin karar düzeltme isteminin REDDİNE, tashihi karar peşin harcının karar düzeltme isteyen davalılara geri verilmesine 6.2.2014 tarihinde oybirliğiyle karar verildi.
