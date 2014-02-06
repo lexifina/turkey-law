@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/18473 E. , 2014/1958 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nun 207/1, 43/1, 211, 62, 50/1. maddeleri uyarınca kısa süreli hapisten çevrilme 7.000.00 TL adli para cezası
+
+Ankara Kriminal Polis Labaratuvarı'nın 15.05.2008 tarihli raporunda suça konu belgelerin iğfal kabiliyetinin bulunduğunun tespit edilmesi, dosya içerisinde bulunan belgelerin heyetimizce incelenmesi neticesinde de iğfal kabiliyetinin bulunduğunun anlaşılması karşısında tebliğnamede bozma isteyen (1) numaralı görüşe iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre katılan vekili ve sanığın yerinde görülmeyen temyiz itirazlarının reddine; ancak:
+1-Üzerinde tahrifat yapılmış tahsilat makbuzlarının Ereğli 2. Asliye Hukuk mahkemesine delil olarak sunulduğunun iddia ve kabul olunması karşısında, 5237 sayılı TCK'nun 43. maddesine göre 'Bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi durumunda ya da aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi' durumunda zincirleme suç hükümlerinin uygulanması mümkün olup; aynı anda işlenen eylemlerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığı halde zincirleme suç hükümleri uygulanmak suretiyle fazla ceza tayini,
+2-Ereğli 2. Asliye Hukuk Mahkemesi'ne hitaben düzenlenmiş 17.07.2008 tarihli bilirkişi raporu kapsamından, sanığın yapmadığı ödemeleri yapmış gibi göstermek amacıyla belgeler üzerinde tahrifat yaptığı anlaşılmakla, olayda, TCK'nun 211. maddesinin uygulanma olanağı bulunmadığı gözetilmeden eksik ceza tayini,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 2 ve 3. paragrafında yer alan 5237 sayılı TCK'nun 43 ile 211. maddelerinin uygulanmasına ilişkin bölümlerin tamamen hükümden çıkartılmak, dördüncü paragrafta yer alan 5237 sayılı
+TCK'nun 62. maddesinin uygulanmasına ilişkin bölümde yazan "9 AY 10 GÜN" ibaresi yerine ise "1 yıl 3 ay", altıncı paragrafta TCK'nun 50/1. maddesinin uygulanmasına ilişkin kısımda yer alan "7000,00" ibaresi yerine "11.375,00" yazılmak suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06.02.2014 gününde oybirliğiyle karar verildi.
