@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2013/16030 E. , 2014/1206 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... ve... arasındaki dava hakkında, ... 3.Asliye Hukuk Mahkemesinden verilen 01.12.2011 gün ve 2009/4-2011/763 sayılı hüküm, Dairemizin 19.03.2013 gün ve 2013/948-2013/3679 sayılı kararı ile bozulmasına karar verilmiştir. Süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+Dosyadaki yazılara, Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davalı ... en alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 1,95 TL kalan red harcının karar düzeltme isteyen davalı ... 'den alınmasına 6.2.2014 tarihinde oybirliğiyle karar verildi.
