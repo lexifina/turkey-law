@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2014/2211 E. , 2014/1752 K.
+
+"İçtihat Metni"MAHKEMESİ :Aile Mahkemesi
+DAVA TÜRÜ : Alacak
+
+K A R A R
+
+Daire'nin 31.10.2013 tarih 2013/3611-15425 sayılı geri çevirme kararı ile "...Birleşen davada, dava konusu ... İli, ... İlçesi, ... Mahallesi 1707 ada 8 parsel sayılı taşınmazın kadastro sonucu oluşan tapu kaydının intikalleri ile maliklerini gösterir biçimde tüm tedavüllerinin ve davacı - karşı davalı ...'in taşınmazı edinmesi ve devretmesine ilişkin tüm belgelerin okunaklı ve onaylı örneklerinin ilgili Tapu Müdürlüğü'nden getirtilerek dosya arasına konulması... " istenilmiştir. Birleşen davanın dava dilekçesinde dava konusu taşınmazın "... ... İli ... İlçesi .... Mahallesi ... Caddesi 116 No; 337 pafta 8 parsel sayılı..." olduğu açıklanmıştır. Dosyaya ibraz edilen inşaat bilirkişi...'ün 13.06.2012 tarihli bilirkişi raporunda; dava konusu taşınmazın 1707 ada 8 parsel sayılı taşınmaz olduğu bildirilmiştir. Ne var ki; geri çevirme kararı üzerine ilgili Tapu Müdürlüğü'ne yazılan müzekkerenin 02.12.2013 tarihli cevabi yazısında 1707 ada 8 parsel sayılı taşınmaza sistemde yapılan aktif ve pasif araştırmasında rastlanılmadığını ve taraflar adına herhangi bir taşınmaz kaydının bulunmadığı bildirilmiştir. Dosya, ilgili Tapu Müdürlüğü'nün cevabi yazısıda eklenerek Daire'ye geri çevrilmiştir.
+Hal böyle olunca; taraflardan, birleşen davada, dava konusu yapılan taşınmazın ada/parsel numaralarını açıklamaları istenilmesi, taşınmazın ada parsel numarası belirlendikten sonra, taşınmazın kadastro sonucu oluşan tapu kaydının intikalleri ile maliklerini gösterir biçimde tüm tedavüllerinin ve davacı - karşı davalı ...'in taşınmazı edinmesi ve devretmesine ilişkin tüm belgelerin okunaklı ve onaylı örneklerinin ilgili Tapu Müdürlüğü'nden getirtilerek dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın Yerel Mahkeme'ye İADESİNE, 06.02.2014 tarihinde oybirliğiyle karar verildi.
