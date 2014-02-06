@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2013/23627 E. , 2014/2838 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 53/6, CMK'nın 231/5-8. maddeleri gereğince hükmün açıklanmasının geri bırakılması,
+
+Taksirle öldürme suçundan sanık hakkında hükmün açıklanmasının geri bırakılmasına ilişkin karar, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53/6. maddesinde yer alan "Belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkumiyet halinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebilir. Yasaklama ve geri alma hükmün kesinleşmesiyle yürürlüğe girer ve süre, cezanın tümüyle infazından itibaren işlemeye başlar." düzenlemesinin, hükmün açıklanmasının geri bırakılmasına karar verilirken uygulanmış olması, hangi sırada yapılmış olursa olsun bu güvenlik tedbirinin hükmün içeriğine dahil olduğu gerçeğini değiştirmeyeceği ve hüküm açıklanmadığı sürece infaz edilemeyeceği, hükmün açıklanmasının geri bırakılması kararının 5271 sayılı CMK'nın 231/12. maddesi uyarınca itiraz kanun yoluna tabi bulunduğu, sanık müdafinin yapmış olduğu itirazın da... Ağır Ceza Mahkemesi tarafından 28/12/2012 tarih 2012/2917 Değişik iş nolu kararı ile kesin olmak üzere değerlendirildiği anlaşılmakla, sanık müdafinin temyiz isteminin, kararın temyiz kabiliyetinin bulunmadığından dosyanın incelenmeksizin mahkemesine iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.02.2014 tarihinde oybirliğiyle karar verildi.
