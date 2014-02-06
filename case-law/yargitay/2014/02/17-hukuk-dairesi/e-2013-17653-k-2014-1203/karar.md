@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2013/17653 E. , 2014/1203 K.
+
+"İçtihat Metni"Davacı ... ile davalı ...arasındaki dava hakkında, ... Asliye Hukuk Mahkemesinden (Ticaret Mahkemesi sıfatıyla) verilen 21.11.2012 gün ve 2010/210-2012/541 sayılı hüküm, Dairemizin 20.06.2013 gün ve 2013/5869-2013/9403 sayılı kararı ile onanmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 1,95 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 6.2.2014 tarihinde oybirliğiyle karar verildi.
