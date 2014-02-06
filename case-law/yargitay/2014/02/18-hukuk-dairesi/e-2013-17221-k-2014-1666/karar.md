@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/17221 E. , 2014/1666 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+.
+Davacı vekili dava dilekçesinde, ortak alana yapılan müdahalenin sona erdirilerek, ortak alanın mimari projeye uygun eski hale getirilmesini talep etmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Mahkemenin gerekçeli kararının, davalılar ....'ya tebliğine ilişkin bilgi ve belgeye dosyada rastlanılmamıştır. Mahkeme kararı, adı geçen davalılara tebliğ edilmiş ise belgesinin dosyaya konulmasından veya kayıtlara dayanılarak tarihinin bildirilmesinden, tebligat işlemi yapılmamışsa mahkeme kararının, adı geçen davalılara,
+2-Davalılardan ... ve ...'a mahkeme kararının tebliği Tebligat Yasası'nın 21. maddesine ve Yönetmelik hükümlerine uygun değildir. Şöyle ki; Muhatabın adreste bulunmama nedeninin tespiti için herhangi bir işlem yapılmamış, muhatabın adreste bulunmama sebebini bilmesi muhtemel kişilerden soruşturup beyanlarının tutanağa yazıp imzaları alınmadığı gibi, durumun haber verildiği komşunun adı ve imzası da alınmamıştır. Bu nedenle mahkeme kararının adı geçen davalılara,
+3-Tebligat Kanunu'nun 35/2 maddesi “Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.” hükmünü içerdiğinden, adres kayıt sisteminde adresleri tespit edilebilen taraflara Tebligat Kanunu'nun 35. maddesine göre tebligat yapılması yerinde değildir. Gerekçeli kararın davalılardan ..., ... ve ...'a Tebligat Yasası'nın 35. maddesine göre tebliğ edilmiş olup, tebligat 6099 Sayılı Yasanın yürürlüğe girmesinden sonra yapılmış olması nedeni ile usulsüzdür. Gerekçeli kararın adı geçen davalıların, kimlik bilgilerine göre adres kayıt sistemindeki son adresi tespit edilerek, tespit edilen adreslerine,
+Yöntemince tebliği ile temyiz sürelerinin beklenmesinden sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 06.02.2014 gününde oybirliğiyle karar verildi.
