@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/476 E. , 2014/2024 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+... (...) 1. Asliye Hukuk Mahkemesi’nce verilen 22.11.2012 tarih ve 2012/238-2012/238 D. İş sayılı kararın Yargıtayca incelenmesi ihtiyati hacze itiraz edenler vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati hacze itiraz edenler vekili, usulsüz ve gerçek olmayan beyanlar ile talep edilen ihtiyati haciz kararının kaldırılmasına karar verilmesini, müvekkilinin davalı bankaya borcu olmadığı gibi herhangi bir borca kefaletinin de bulunmadığını, ayrıca alacağın rehin ile temin edilmiş olması nedeniyle müvekkilleri adına konan ve aleyhine verilen ihtiyati hacizlerin taşkın ve usulsüz olduğunu savunarak, ihtiyati haczin kaldırılmasını talep etmiştir.
+Mahkemece, tüm dosya kapsamı ve toplanan delillere göre, ihtiyati haciz kararının bonoya dayalı olarak verildiği, İİK’nın 45. maddesi yollamasıyla aynı Yasa'nın 167. maddesi uyarınca ipoteğin paraya çevrilmesi yoluyla başlatılan takibin kambiyo senetlerine mahsus haciz yoluyla takip yapılmasına engel teşkil etmediği, itiraz eden vekilinin diğer itirazlarının da İİK'nın 265. maddesinde belirtilen sınırlı itiraz sebepleri kapsamında olmadığı, bu hususların yargılamada ileri sürülebileceği gerekçesiyle, ihtiyati hacze itirazın reddine karar verilmiştir.
+Kararı, ihtiyati hacze itiraz edenler vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, ihtiyati hacze itiraz edenler vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, ihtiyati hacze itiraz edenler vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz edenlerden alınmasına, 06.02.2014 tarihinde oybirliğiyle karar verildi.
