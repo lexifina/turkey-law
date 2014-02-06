@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2013/34998 E. , 2014/3723 K.
+
+"İçtihat Metni"
+Yargıtay Cumhuriyet Başsavcılığının 24/10/2013 gün ve 4-2010/58806 sayılı maddi hatanın düzeltilmesi istemli yazısında;
+“Yüksek Daire kararında, sanık ... hakkında temyiz konusu edilen beraat kararı olduğu halde Daire kararında bu suça ilişkin inceleme yapılan bölümüne “mahkumiyet” yazılmıştır.Gerçekte sanık hakkında beraat kararı verildiği anlaşıldığınadan bu maddi hata dilekçesinin verilmesi zorunluluğu doğmuştur.Bu nedenle, Dairenin 17.06.2013 tarihli ilamına “beraat” yazılması gerektiği değerlendirilmektedir.Yukarıda arz ve izah edilen nedenlerle Yüksek Dairenizce verilen maruz kararda, belirtilen maddi hatanın düzeltilmesi hususu takdirlerinize saygıyla arz olunur” denilmektedir.
+Gereği görüşüldü;
+5320 sayılı Ceza Muhakemesi Kanunu’nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 8/1 maddesine 5560 sayılı Kanun ile eklenen son cümlesinde "Yargıtay ceza daireleri ile Ceza Genel Kurulu kararlarındaki yazıma ilişkin maddi hataların düzeltilmesi için Yargıtay Cumhuriyet Başsavcısı, ilgili ceza dairesi veya Ceza Genel Kuruluna başvurabilir." hükmü yer almaktadır.
+İncelenen somut olayda, Yargıtay Cumhuriyet Başsavcılığının 4-2010/58806 sayılı tebliğnamesiyle temyiz incelemesi için Dairemize gönderilen, ... 6. Asliye Ceza Mahkemesinin 09/07/2009 gün ve 2008/537 esas, 2009/370 karar sayılı dosyasında, tebliğnamedeki istek yerinde görülerek, Dairemizin 17/06/2013 gün ve 2012/7072 esas, 2013/19047 sayılı kararı ile sanık ... hakkında şantaj suçundan onama kararı verildiği, ancak kararda maddi hata sonucu “beraat” yerine “mahkumiyet” yazıldığı anlaşılmıştır.
+Yargıtay Cumhuriyet Başsavcılığının düzenlediği tebliğnamedeki düşünce yukarıda açıklanan nedenlerle yerinde görüldüğünden, 5320 sayılı Yasanın 8/1 maddesi uyarınca,
+Dairemizin 17/06/2013 gün ve 2012/7072 esas, 2013/19047 karar sayılı ilamındaki hükmün niteliğine ilişkin yazım hatasının, kararın ilgili bölümündeki “mahkumiyet” yerine, “beraat” kelimesinin yazılması suretiyle DÜZELTİLMESİNE, kararın diğer yönlerinin olduğu gibi bırakılmasına, 06.02.2014 tarihinde oybirliğiyle karar verildi.
