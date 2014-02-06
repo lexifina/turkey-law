@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/23248 E. , 2014/2818 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 50/4, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın yokluğunda verilen kararın, gerekçeli karar başlığında da belirtilen ve sanığın talimatla ifadesinin alınması sırasında bildirmiş olduğu adresine tebliğ edildiği, ancak bu adrese çıkarılan tebligat evraklarının muhatabın adresinden ayrıldığı şerhi ile iade edilmesi üzerine, mahkemece, kararın sanığın mernis adresine çıkarılarak Tebligat Kanunun 21. maddesine göre usulüne uygun olarak 08.05.2013 tarihinde tebliğ edildiği, karar tarihinden sonra dosyaya vekaletname sunan sanık müdafinin 29.05.2013 tarihinde, sanığın mernis adresi ile bildirdiği adresinin farklı olmasından dolayı tebligatın usulsüz olduğu gerekçesiyle eski hale getirme talebi ile birlikte temyiz talebinde bulunduğu, sanığın bildirdiği adresi ile mernis adresinin farklı yazılmış olsalar da aynı adres olduğu ve Tebligat Kanununun 21.maddesine göre yapılan tebligatın usulüne uygun olduğu, bu nedenle eski hale getirme talebinin yerinde ve geçerli olmadığı değerlendirilmekle;
+Sanığın mernis adresine Tebligat Kanununun 21. maddesine göre 08.05.2013 tarihinde usulüne uygun tebliğ edilen gerekçeli kararın, sanık müdafinin halen uygulanmakta olan 1412 sayılı CMUK'un 310/1. maddesinde öngörülen yasal bir haftalık temyiz süresi geçtikten sonra, 29.05.2013 tarihinde temyiz ettiği anlaşılmakla, temyiz isteminin süresinde olmaması nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 317. maddesi uyarınca sanık müdafinin temyiz isteminin isteme uygun olarak REDDİNE, 06.02.2014 tarihinde oybirliğiyle karar verildi.
