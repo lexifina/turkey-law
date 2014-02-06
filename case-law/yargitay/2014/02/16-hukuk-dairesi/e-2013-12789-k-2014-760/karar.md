@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2013/12789 E. , 2014/760 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan ...l sayılı 51106,35 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve parsel üzerindeki fındık ağaçlarının ... ve ...'ın fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacılar ... ve ..., taşınmazın müşterek murisin sağlığında yapılan taksim neticesinde kendilerine intikal ettiği ve halen fiili kullanımlarında bulunduğu iddiasına dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın tarla vasfıyla Hazine adına tapuya tesciline, tapu kaydının beyanlar hanesine, taşınmazın 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve parsel üzerindeki fındık ağaçlarının Ali evlatları ... ve ...'ın fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına,
+06.02.2014 gününde oybirliği ile karar verildi.
