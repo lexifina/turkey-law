@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/12754 E. , 2014/758 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan ...parsel sayılı 598,69 metrekare yüzölçümündeki taşınmaz irsen intikal, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli ...parsel sayılı taşınmaz ile kendisine ait ...parsel sayılı taşınmazın ortak sınırının hatalı tespit edildiği iddiasına dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile çekişmeli ada 38 parsel sayılı taşınmazın tapu kaydının iptali ile fen bilirkişisi raporunda (A) harfi ile gösterilen 1,61 m2'lik kısmın 1...sayılı taşınmaza ilave edilmesi suretiyle ... parsel sayılı taşınmazın 597,08 m2 olarak, ...sayılı taşınmazın 1409,18 m2 olarak tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, 06.02.2014 gününde oybirliği ile karar verildi.
