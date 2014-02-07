@@ -1,0 +1,17 @@
+9. Ceza Dairesi 2011/5161 E. , 2014/1360 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne yardım etme, silahlı terör
+örgütü üyesi olma
+Hüküm : 1) Sanıklar ..., ..., ..., ..., ..., ..., ... hakkında; Beraat
+2) Sanıklar ..., ..., ... hakkında; CMK'nın 223/7. maddesi uyarınca mükerrer açılan davanın reddi
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanıklar ..., ... ve ... hakkında kurulan hükme yönelik incelemede;
+Yapılan yargılama sonunda yüklenen suçun sanıklar tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle beraata ilişkin hükmün ONANMASINA,
+2-Sanıklar ..., ..., ... ve ... hakkında kurulan hükme yönelik incelemede;
+Sanıklar hakkındaki Maliye Bakanlığı Teftiş Kurulu Başkanlığının inceleme raporu, sanıklar adlarına açılan banka hesaplarından yurtdışından ve yurtiçinden kaynağı açıklanmayan yerli ve yabancı para cinsinden havale işlemleri, silahlı terör örgütüne üye olmak suçundan yargılanan ... ile havale işlemleri, banka
+hesap cetvelleri, el yazılı dökümanlar, kriminal raporlar, arama, el koyma, iletişimin tespiti ve döküman inceleme tutanakları, 23.03.2008 tarihinde MLKP terör örgütüne yönelik olarak İzmir ilinde yapılan operasyonda yakalanan ve terör örgütü üyesi olmak suçundan mahkumiyet kararı bulunan ..., ... ve ...'den elde edilen örgütsel dökümanlarda sanıklar ... ve ... hakkındaki kayıtlar, 08.09.2006 tarihinde MLKP terör örgütüne yönelik olarak Aydın ili Nazilli İlçesi Ocaklı köyünde yapılan operasyonda elde edilen örgütsel dökümanlarda sanık ... hakkındaki kayıtlar, 08.09.2006 tarihinde MLKP terör örgütüne yönelik olarak Kayseri ili Talas mahallesinde bulunan hücre evine yönelik olarak yapılan operasyonda silah ve patlayıcı maddeler ile birlikte elde edilen ve sanık ...'ın el ürünü olan örgütsel dökümanlar, sanık ...'ün adresinde ele geçen örgütsel içerikli dijital belgeler ve tüm dosya kapsamına göre sanıkların sübut bulan ve çeşitlilik, süreklilik, yoğunluk gösteren eylem ve faaliyetlerinin TCK'nın 314/2. maddesi kapsamında silahlı örgüte üye olma suçunu oluşturacağı hukuki durumlarının buna göre takdir ve tayini gerektiği gözetilmeden yazılı gerekçe ile beraatlerine karar verilmesi,
+3-Sanıklar ..., ... ve ... hakkında kurulan hükme yönelik temyize gelince;
+Dosya içeriğine göre, sanıklar ... ve ... hakkında 05.01.2007 tarihli ve sanık ... ve ... hakkında 14.11.2007 tarihli iddianameler ile açılmış ve Mahkemenin 2007/24 esasında görülmekte olan silahlı terör örgütüne üye olma suçundan bir davanın daha bulunduğu silahlı terör örgütüne üye olma suçunun mütemadi suçlardan olduğu suç tarihi de dikkate alındığından; hukuki kesintinin iddianame ile gerçekleşeceği gözetilerek, mükerrer davanın önlenmesi ve delillerin bir bütün halinde değerlendirilmesinin sağlanması bakımından anılan dosyanın akıbetinin araştırılması ve sonucuna göre; davanın halen derdest olması halinde dosyaların birleştirilmesi sonuçlandırılmış olması halinde asıl ya da onaylı örneğinin dosya içerisine konulup incelenerek tüm deliller birlikte değerlendirilmek suretiyle sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 07.02.2014 tarihinde oybirliğiyle karar verildi.
