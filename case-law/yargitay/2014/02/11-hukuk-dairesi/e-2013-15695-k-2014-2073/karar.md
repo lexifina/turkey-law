@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2013/15695 E. , 2014/2073 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada...2. Asliye Hukuk Mahkemesi’nce verilen 19/04/2011 gün ve 2010/312-2011/217 sayılı kararı düzelterek onayan Daire’nin 05.07.2013 gün ve 2011/12459 - 2013/14392 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin ürün sahibi... ile ... Kira ve Bakım Sözleşmesi ile Makbuz Senedi Karşılığı Kredi Kullanım Şartlarını Düzenleyen Sözleşme imzalayarak 2435 ton çeltiğin yerinde emanet alımını yaptığını, söz konusu ürünlerin davalı nezdinde sigortalandığını, emanet edilen çeltik karşılığında kurumca makbuz senetleri düzenlenip ...'e verildiğini, bu kişinin de senetleri kredi çekmek için bankaya ciro ile teslim ettiğini, kurum personellerince 06/03/2009 tarihinde yapılan tespitte depolardan 2435 ton çeltiğin taşınmış olduğunun tespit edildiğini, sözleşmelerin fesh edildiğini, emanetçi hakkında... Asliye Ceza Mahkemesi'ne ceza davası açıldığını, davaya konu poliçelerde müvekkili kurumun lehdar olarak yer aldığını, çeltiğin mülkiyeti bankaya ait olduğundan emanetçinin hiçbir şekilde tasarrufta bulunamayacağını, emanetçinin bankaya olan kredi borcunu müvekkili kurumun ödemesi nedeniyle depolardan çekilen ürün bedelinin tazmini için davalı ... şirketine başvurulmasına rağmen hasarın teminat dışı olduğundan bahisle ödenmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile 7.500,00 TL’nin, ıslahla 325.306,57 TL’nin faizi ile birlikte tahsilini talep ve dava etmiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece davanın reddine dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizin 2011/12459 E, 2013/14392 K sayılı ilamıyla düzeltilerek onanmıştır.
+Davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 01,95 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 07.02.2014 tarihinde oybirliğiyle karar verildi.
