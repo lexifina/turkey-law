@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/1784 E. , 2014/2152 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hüviyet cüzdanı, pasaport gibi belgelerde sahtecilik
+HÜKÜM : 1- Asıl karar; mahkumiyet,
+2- Ek karar; eski hale getirme ve temyiz talebinin reddi,
+
+Hüviyet cüzdanı, pasaport gibi belgelerde sahtecilik suçundan sanık hakkında açılan kamu davası sonucunda; mahkumiyetine ilişkin Adana 6. Asliye Ceza Mahkemesinin 17.10.2006 tarih ve 2006/721-2006/502 Esas-Karar sayılı kararın 18.05.2007 tarihinde 7201 sayılı Tebligat Kanunun 35. maddesine göre tebliğ edildiği, sanığın 31.12.2010 tarihli temyiz dilekçesinde başka bir suç nedeniyle 19.09.2006 tarihinde Adana E tipi Kapalı Cezaevine alındığını, infazı devam etmekte iken Ceyhan M Tipi Kapalı Cezaevine sevk edildiğini ve buradan da 23.07.2007 tarihinde infazının durdurularak tahliye edildiğini beyan etmesi üzerine anılan hususların araştırılması için Dairemizin 2012/29744 Esas sayılı ilamı ile dosyanın tevdii edilmesine karar verildiği, tevdii üzerine yapılan araştırmada sanığın 25.01.2007 tarihinde Adana E Tipi Kapalı Ceza İnfaz Kurumundan Ceyhan Kapalı Cezaevine nakil edildiğinin tespit edildiği, Ceyhan M Tipi Kapalı Ceza İnfaz Kurumunun ise 18.11.2013 tarihli cevabi yazısı ile cezaevi kayıtlarında sanığın kaydının bulunmadığını belirtmesi karşısında, 25.01.2007 tarihinde Ceyhan M Tipi Kapalı Cezaevine nakil olduğu tespit edilen sanığın bu cezaevinden çıkış tarihi dikkatli bir şekilde araştırılıp açıkça tespit edildikten sonra incelenmesi için dosyanın iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 10.02.2014 gününde oybirliğiyle karar verildi.
