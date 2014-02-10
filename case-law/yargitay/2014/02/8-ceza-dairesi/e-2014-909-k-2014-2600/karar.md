@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2014/909 E. , 2014/2600 K.
+
+"İçtihat Metni"İhbarname No : KYB - 2013/398583
+
+Hayvanın tehlike yaratabilecek şekilde serbest bırakılması suçundan sanık R.. K..’nın, 5237 sayılı Türk Ceza Kanunu’nun 177/1 ve 52/2. maddeleri uyarınca 1.800,00 Türk lirası adlî para cezası ile cezalandırılmasına dair (DENİZLİ) 2. Asliye Ceza Mahkemesinin 06.11.2012 tarihli ve 2011/324 esas, 2012/741 sayılı kararını kapsayan dosyasıyla ilgili olarak;
+Benzer bir olay sebebiyle Yargıtay 9. Ceza Dairesinin 04/06/2008 tarihli ve 2008/1245-7347 sayılı ilâmında da belirtildiği üzere, 5237 sayılı Türk Ceza Kanunu'nun 177. maddesinde tanımlanan suçun tehlike suçu olduğu ve bir zarar meydana gelmesi durumunda, eylemin vasıf değiştireceği,
+Sanığın söz konusu eyleminin, 5237 sayılı Türk Ceza Kanunu'nun 177. maddesinde tanımı yapılan suçu aşarak, 5237 sayılı Türk Ceza Kanunu'nun 265. maddesinde tanımlanan görevli memura direnme suçu kapsamında değerlendirilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 17.12.2013 gün ve 77394 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığının 25.12.2013 gün ve KYB/2013-398583 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+Gereği görüşülüp düşünüldü:
+
+Dosya kapsamına göre, hakkındaki bir şikayet nedeniyle kendisi hakkında işlem yapmak isteyen kolluk görevlisinin görevini yapmasına engel olmak amacıyla, gözetimi altındaki köpeği serbest bırakması sonucu, köpeğin katılan polis memuru Bahadır Urhan'ı ısırarak yaralaması şeklinde gelişen olayda, yaralama suçunun gerçekleşmesi nedeniyle tehlike suçundan hüküm kurulamayacağı ve eylemin kül halinde görevi yaptırmamak için direnme suçunu oluşturduğu gözetilmeden, ayrıca hükümlü hakkında hayvanı tehlike yaratabilecek şekilde serbest bırakma suçundan da hüküm kurulması,
+
+Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görül düğünden Denizli 2. Asliye Ceza Mahkemesinin 06.11.2012 gün, 2011/324 esas, 2012/741 sayılı kararının CMK.nun 309/4-d. maddesi uyarınca (BOZULMASINA), mağdurun yaralanması nedeniyle TCK.nun 265/1. maddesi ile hüküm kurulduktan sonra ayrıca TCK.nun 177/1. maddesi uyarınca mahkumiyet hükmü kurulamayacağı cihetle, TCK.nun 177/1. maddesi gereğince kurulan mahkumiyete ilişkin kısımların hükümden çıkarılmasına, dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay C.Başsav- cılığına tevdiine, 10.02.2014 gününde oybirliğiyle karar verildi.
