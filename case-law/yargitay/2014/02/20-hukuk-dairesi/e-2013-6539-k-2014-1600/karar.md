@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2013/6539 E. , 2014/1600 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... Yönetimi vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+Çekişmeli taşınmazın bulunduğu Doğanlar Köyünde yapılan bütün orman tahditlerine ve varsa 2/B madde çalışmalarına ilişkin işe başlama, çalışma, işi bitirme tutanakları ile askı ilân tutanaklarının ve orman tahdit haritaları ile aplikasyon ve 2/B haritalarının orijinalinden çekilmiş renkli fotokopi örnekleri ile (renksiz fotokopi olmayacak) orman kadastro çalışmalarına altlık teşkil eden hava fotoğrafları ve bu hava fotoğraflarından üretilen memleket haritaları bulundukları yerden eksiksiz bir şekilde getirtildikten sonra,
+Dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek; kesinleşmiş orman kadastroları, aplikasyon, 2/B madde haritaları ve orman kadastrosunda altlık olarak kullanılan hava fotoğrafı, memleket haritası ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 5 ya da 6 orman tahdit sınır (OTS) noktası görülecek biçimde orijinal-renkli (renkli fotokopi) orman kadastro haritaları ölçeğinin kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de orman kadastro haritalarının ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte orijinal renkli orman kadastro haritaları üzerinde (bütün orman kadastro haritaları ve tahditlerde altlık olarak kullanılan hava fotoğrafı ve memleket haritası ile kadastro paftasının ayrı ayrı çakıştırılması, çekişmeli taşınmazın yapılan tüm tahditlerdeki konumunun ayrı ayrı açıklanması) gösterecekleri müşterek imzalı, açıklamalı ve krokili ek rapor alınıp dosyaya konulması,
+İade kararı ile iade kararı gereğince gönderilecek cevabî yazı ve varsa ekindeki belgeler ile bilirkişiler tarafından hazırlanacak ek raporun bizzat mahkeme hâkimi tarafından titizlikle incelenerek, dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin yukarıda belirtilen eksikliklerin bütünü ile yerine getirilmesinin sağlanması,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 10.02.2014 günü oy birliği ile karar verildi.
