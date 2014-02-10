@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2013/17912 E. , 2014/1387 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... ve ... arasındaki dava hakkında ... Asliye 2. Hukuk Mahkemesinden verilen 05/07/2011 gün ve 2009/772 E. ve 2011/480 K. sayılı hükmün Dairenin 06/06/2013 gün ve 2013/2353 Esas ve 2013/8417 Karar sayılı ilamı ile onanmasına karar verilmişti. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 1,95 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 10.02.2014 tarihinde oybirliğiyle karar verildi.
