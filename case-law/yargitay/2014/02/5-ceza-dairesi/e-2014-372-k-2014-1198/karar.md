@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/372 E. , 2014/1198 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'ın yapılan yargılanması sırasında; ... 2. Sulh Ceza Mahkemesiyle ... 6. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre, ... 6. Sulh Ceza Mahkemesinin yetkisizlik kararının ... 24. Asliye Ceza Mahkemesince itirazen incelenip kaldırılmış olmasına göre, ortada çözümü gereken bir uyuşmazlık doğmadığından dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/02/2014 tarihinde oybirliğiyle karar verildi.
