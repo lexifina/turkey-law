@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/16283 E. , 2014/1345 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı ortaklığın giderilmesi davasına dair karar, bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, yirmibeş adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece sekiz adet taşınmaz hakkında açılan dava tefrik edilmek suretiyle, onyedi taşınmazın satış suretiyle ortaklığının giderilmesine karar verilmiş, hüküm bir kısım davalılar vekili tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre davalıların 1490, 1493, 1494, 1496, 1497, 1503, 1514, 1526, 1544, 1545, 1710, 1928, 3221 ve 3466 numaralı parsellere ilişkin hükme yönelik temyiz itirazları yerinde değildir.
+2-Davalının 1499, 1500, 1718 numaralı parselere ilişkin hükme yönelik temyiz itirazlarına gelince;
+Yargılama aşamasında kamulaştırma nedeni ile dava konusu taşınmazlardan 1499 parsel sayılı taşınmazın 3723 parsel ve 3724 parsel, 1500 parsel sayılı taşınmazın 3725 parsel ve 3726 parsel, 1718 parsel sayılı taşınmazın 3728 parsel ve 3729 parsel olarak ifraz edildiği, ifraz sonucu yol olarak tescil edilen taşınmazların halen davanın tarafları adına kayıtlı olduğu anlaşılmıştır. Bu durumda mahkemece kamulaştırma işlemi dikkate alınarak karar verilmesi gerekirken eksik inceleme ile yazılı şekilde satış kararı verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda 1 nolu bentte yazılı nedenlerle hükmün 1490, 1493, 1494, 1496, 1497, 1503, 1514, 1526, 1544, 1545, 1710, 1928, 3221 ve 3466 numaralı parsellere ilişkin kısmının ONANMASINA, 2 nolu bentte yazılı nedenlere hükmün 1499, 1500, 1718 numaralı parsellere ilişkin kısmının BOZULMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %011.38 oranında hesaplanacak onama harcından peşin alınan 21.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 10.02.2014 tarihinde oybirliğiyle karar verildi.
