@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/1151 E. , 2014/917 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dava konusu 130 ada 18 parsel sayılı taşınmazın kadastro tutanak aslının Kadastro Mahkemesinin 2007/10786 Esas sayılı dava dosyası içerisinde bulunduğu belirtilmiş ise de, 130 ada 18 parsel sayılı taşınmazın kadastro tutanak aslı bu dosya içerisinde bulunmadığı gibi, dava dosyası da 130 ada 18 parsel sayılı taşınmaz ile ilgili bulunmamaktadır. Kadastro davalarında tutanak aslının dosya içerisinde bulunması zorunludur. Bu nedenle, 130 ada 18 parsel sayılı taşınmaza ait tutanak aslının ve dava konusu taşınmaz hakkında başka bir dava var ise dava dosyasının getirtilerek dosya içine konulması, geri çevirme kararının eksiksiz olarak yerine getirildiğinin yetkili hakim tarafından denetlenmesi, yargılamanın uzamasına neden olabilecek bu gibi davranışların sorumluluğu gerektirdiğinin göz önünde bulundurulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 10.02.2014 gününde oybirliğiyle karar verildi.
