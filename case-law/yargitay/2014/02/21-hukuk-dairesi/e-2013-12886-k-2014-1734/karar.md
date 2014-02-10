@@ -1,0 +1,23 @@
+21. Hukuk Dairesi 2013/12886 E. , 2014/1734 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun 2. İş Mahkemesi
+TARİHİ : 09/04/2013
+NUMARASI : 2013/81-2013/204
+
+Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalılardan Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalı Kurumun aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2- Dava, davacının 1995 yılı Ocak ayından 31.07.2005 tarihine kadar davalı Belediyede geçen ve Kuruma bildirilmeyen sigortalı çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, davanın kısmen kabulü ile hükümde yazılı şekilde karar verilmiş ise de bu sonuca eksik araştırma ve inceleme ile gidilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de, davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Bu tür davalarda öncelikle davacının çalışmasına ilişkin belgelerin işveren tarafından verilip verilmediği yöntemince araştırılmalıdır. Bu koşul oluşmuşsa işyerinin gerçekten var olup olmadığı kanun kapsamında veya kapsama alınacak nitelikte bulunup bulunmadığı eksiksiz bir şekilde belirlenmeli daha sonra çalışma olgusunun varlığı özel bir duyarlılıkla araştırılmalıdır. Çalışma olusu her türlü delille ispat kazanabilirse de çalışmanın konusu niteliği başlangıç ve bitiş tarihleri hususlarında tanık sözleri değerlendirilmeli, dinlenen tanıkların davacı ile aynı dönemlerde işyerinde çalışmış ve işverenin resmi kayıtlara geçmiş bordro tanıkları yada komşu işverenlerin aynı nitelikte işi yapan ve bordrolarına resmi kayıtlarına geçmiş çalışanlardan seçilmesine özen gösterilmelidir. Bu tanıkların ifadeleri ile çalışma olgusu hiçbir kuşku ve duraksamaya yer vermeyecek şekilde belirlenmelidir. Yargıtay Hukuk Genel Kurulunun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555- 3.11.2004 gün 2004/21- 480-579 sayılı kararları da bu doğrultudadır.
+Dosyadaki kayıt ve belgelerden; davalı Belediye tarafından davacı adına 15.04.1998 tarihinden itibaren bir çok işe giriş bildirgesinin verildiği, davalı Belediyenin harcama pusulalarını, vize evraklarını, davacı ile yapılan süresi belirli hizmet sözleşmelerini ve davacının verdiği istifa dilekçelerini ibraz ettiği anlaşılmaktadır.
+Davacının çalışmalarının geçtiğini ileri sürdüğü işyeri Belediye olup bir kamu kuruluşudur. Bu nedenle, davalı işyerinde resmi kayıtlara dayanılması ve ücretlerin yazılı belge ile ödenmesi esastır. Kuruma bildirilmeyen dönemlerdeki ücret belgeleri ve bu dönemde davacıya ücret ödenip ödenmediği, ödeme yapılmışsa kim tarafından ödendiğinin araştırılması gerekir.
+Yapılacak iş, davalı Belediye Başkanlığı nezdindeki ihtilaflı döneme ait ücret tediye bordrolarının ve puantaj kayıtlarının tamamının aslını veya onaylı ve okunaklı örneklerini getirtmek, ücret ödeme bordrolarında davacının imzasının bulunup bulunmadığını saptamak, davacının işyeri özlük dosyasının eksiksiz ve onaylı bir örneğini işyerinden istemek, işveren kuruluşun davacı ile ilgili yetkili şef, amir, müdür, muhasebe çalışanı gibi yetkili kişilerini dinlemek, davacının bildirilen çalışmalarının dışındaki dönemde ücretini ne şekilde aldığını araştırmak, bu dönemde çalıştığına ve ücret aldığına ilişkin belgeleri getirtmek, davalı Belediyenin ibraz ettiği hizmet sözleşmeleri, harcama pusulaları, vize evrakları ve ibraz edeceği diğer yazılı belgeleri hep birlikte değerlendirmek, davacının resmi kayıtlara geçmeyen dönemlerde çalıştığını ve ücretini aldığını gösterir belgelerin ibraz edilememesi halinde bunun nedenini araştırmak ve haklı ve izah edilebilir bir nedene dayanıyor ise bu takdirde tanık sözlerine itibar etmek, davacının çalışmasını somut ve inandırıcı bilgilere dayalı şekilde ortaya koyduktan sonra sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 10.02.2014 gününde oybirliğiyle karar verildi.
