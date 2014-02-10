@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2013/21788 E. , 2014/2104 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, yersiz ödenen yaşlılık aylıklarının faizi ile tahsili istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak hükümde belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı vekili ile davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, tarafların vekillerinin sair temyiz itirazlarının reddi gerekir.
+2-Mahkemece, Dairemizin bozma ilamına uyularak karar verilmiş ise de, davalıya 01.02.1992-30.11.2001 tarihleri arasında yersiz ödenen aylık tutarının 5628,05 TL., dava tarihine kadar işlemiş yasal faizinin ise 15.947,20 TL. olduğu gözetilerek karar verilmesi gerekirken, hatalı hesaplamaya dayalı bilirkişi raporu esas alınarak hüküm kurulması, ayrıca, Kurumca, işlemiş faiz alacağı yönünden de talepte bulunulduğu halde, anılan talep yönünden hüküm kurulmaması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ : Hüküm fıkranın 2. paragrafının silinerek yerine “Davalıya yersiz ödenen 5628,05 TL. aylık tutarının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, yersiz aylıkların ödeme tarihlerinden dava tarihine kadar işleyen 15.947,20 TL. faiz alacağının da davalıdan alınarak davacıya verilmesine,” sözcüklerinin yazılmasına, 4. paragraftaki “777,90” rakamlarının silinerek yerine, “başvuru harcı ile birlikte 1292,76” rakam ve sözcüklerinin yazılmasına, 5. paragraftaki “299,25” rakamlarının silinerek, yerine, “406.41” rakamlarının yazılmasına, 6. paragraftaki “206,43” rakamlarının silinerek yerine, “124,73” rakamlarının yazılmasına, 7. paragraftaki “1366,54” rakamlarının silinerek, yerine, “2589,03” rakamlarının yazılmasına, 8. paragraftaki “1222,56” rakamlarının silinerek, yerine, “ 1041.33” rakamlarının yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 10.02.2014 gününde oybirliğiyle karar verildi.
