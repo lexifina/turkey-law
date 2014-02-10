@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/14098 E. , 2014/956 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında ... Mahallesi çalışma alanında bulunan ve tapuda davacılar ..., ... adına kayıtlı bulunan eski 378 parsel sayılı 16750 metrekare yüzölçümündeki taşınmaz, 29869 ada 7 parsel numarasıyla ve 16545.27 metrekare yüzölçümlü olarak; davalılar murisi ... adına tapuda kayıtlı bulunan eski 380 parsel sayılı 37500 metrekare yüzölçümündeki taşınmaz, 29869 ada 4 parsel numarasıyla ve 37666.85 metrekare yüzölçümlü olarak tespit edilmiştir. Davacılar ..., ... uygulama kadastrosu sırasında kendilerine ait taşınmazın yüzölçümünün eksildiği ve eksikliğin davalılara ait 29869 ada 4 parsel sayılı taşınmazdan kaynaklandığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli 29869 ada 4 ve 7 parsel sayılı taşınmazların uygulama tespiti gibi tapuya tesciline karar verilmiş; hüküm, davacılar ..., ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 10.02.2014 gününde oybirliği ile karar verildi.
