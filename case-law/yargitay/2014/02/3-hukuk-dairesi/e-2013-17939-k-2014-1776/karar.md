@@ -1,0 +1,26 @@
+3. Hukuk Dairesi 2013/17939 E. , 2014/1776 K.
+
+"İçtihat Metni"
+MAHKEMESİ : BATMAN 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 06/06/2013
+NUMARASI : 2013/159-2013/328
+
+Taraflar arasında görülen menfi tespit davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde; davacının kimlik bilgileri kullanılarak ve imzası taklit edilerek davalı ile abonelik sözleşmesi yapıldığını belirterek, sözleşmenin yokluğunun tespitine ve borç miktarı tam olarak bilinmediğinden şimdilik 100.00 TL borçlu olmadığının tespitine karar verilmesini talep etmiştir.
+Davalı vekili cevap dilekçesinde; davanın reddini istemiştir.
+Mahkemece; davacının davayı açmadan önce borç miktarını araştırarak tespit etmesinin davayı aydınlatma yükümlülüğünün gereği olduğu gerekçesi ile davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Kural olarak alacaklı, alacağının tümü için dava açmak zorunda olmayıp, alacağının belli bir bölümünü dava konusu yapabilir. Zira; hiç kimse kendi lehine olan davayı açmaya zorlanamaz. (HMK m.24/2) Borçlar Hukuku bakımından da, alacaklının alacağının bir kısmını istemesine ve dava etmesine bir engel yoktur. (TBK m.84)
+Davacının alacağının şimdilik belli bir kesimi için açtığı dava kısmi dava olarak nitelendirilir. Kısmi dava; 6100 sayılı HMK’nun 109.maddesinde düzenlenmiş olup, maddenin birinci fıkrasında; “Talep konusunun niteliği itibarıyla bölünebilir olduğu durumlarda, sadece bir kısmı da dava yoluyla ileri sürülebilir” denilmiştir.
+Bu bağlamda, kısmi dava açılabilmesi için; talep konusunun niteliği itibari ile bölünebilir olması ve talep miktarının, taraflar arasında tartışmasız veya açıkça belirli olmaması gerekir.
+Talep konusunun miktarı açıkça belli ise ve taraflar arasında bu konuda herhangi bir tartışma yoksa kısmi dava açılamaz (HMK.m 109/2), çünkü böyle durumlarda davacının kısmi dava açmakta hukuki yararı bulunmamaktadır. Hukuki yarar; dava konusuna ilişkin dava şartlarından olup; dava açıldığı anda var olmalıdır. Mahkemece, esas hakkındaki incelemeye geçilmeden önce; talep sahibinin bu hususta hukuki yararının bulunup bulunmadığı incelenmeli, hukuki yarar varsa talebin esasının incelenmesine geçilmelidir.
+Bir davanın kısmi dava olarak nitelendirilebilmesi için, alacağın tümünün aynı hukuki ilişkiden doğmuş olması ve aynı hukuki ilişkiden doğan alacağın şimdilik bir kısmının dava edilmesi gerekir. Dava konusu alacak, bir alacağın belli bir kesimi değil (bilakis bağımsız bir alacak) ise, o zaman dava, kısmi dava olarak nitelendirilemez, bu tam dava olur.
+Davacının kısmi dava mı, yoksa tam dava mı açtığı, dava dilekçesindeki talep neticesinden anlaşılır. Davacı, dava sebebi olarak gösterdiği vakıalardan doğan alacağının tümünü mü, yoksa yalnız bir kesimini mi istediğini açıkça bildirmelidir. (m.119, 1/ğ) Aksi halde, yani davacı alacağının yalnız bir kesimi için dava açtığını bildirmezse, dava tam dava sayılır. Davacının davasını açıkça kısmi olarak nitelendirmesi zorunlu değildir. Dava dilekçesindeki açıklamalardan, davacının alacağının dava edilenden daha fazla olduğunun ve bunun yalnız bir bölümünün dava edildiğinin açıkça anlaşılması gerekli ve yeterlidir.
+Uygulamada, fazlaya ilişkin hakların saklı tutulması, dava açma tekniği bakımından, tümü ihlal ya da inkar olunan hakkın ancak bir bölümünün dava edilmesi, diğer bölümüne ait dava ve talep hakkının bazı nedenlerle geleceğe bırakılması anlamına gelir. Bu durumda; 6100 sayılı HMK'nun 177/2.maddesi hükmü gereğince sözlü veya yazılı olarak ıslah yapılabilir. Sözlü ıslah; bu konudaki talebin duruşma tutanağına geçirilmesi ve tutanağın ıslah yoluna başvuran tarafça imzalanması şeklinde gerçekleştirilebilir. Duruşma dışında ıslah ise; mahkemeye verilecek dilekçe ile yapılır ve karşı taraf duruşmada hazır değil ise veya ıslah talebi duruşma dışında yapılıyor ise ıslah dilekçesi veya mahkeme tutanağı haber vermek amacıyla karşı tarafa bildirilir (177/2-c.2). Davacı, ancak, açıklanan yöntemle ve harcını yatırmak suretiyle müddeabihi artırabilir.
+HMK.'nun 359/2.maddesinde; "Hükmün sonuç kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden herbiri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında, açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir " düzenlemesi yeralmaktadır.
+Mahkeme tarafından davaya konu sözleşmede bulunan imzanın davacıya ait olup olmadığı konusunda inceleme yapılmadan ve ön sorun aşılmadan davacının ikinci talebi olan menfi tespit konusunda inceleme yapılması doğru değildir.
+Mahkemece hükümde tüm taleplerin karşılanması gerekirken yazılı şekilde karar verilmiş olması bozmayı gerektirmiştir. Bozma nedenine göre diğer temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 10.02.2014 tarihinde oybirliğiyle karar verildi.
