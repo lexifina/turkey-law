@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2014/599 E. , 2014/3089 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2013/129458
+Mahkemesi : Diyarbakır 1. Ağır Ceza Mahkemesi
+Tarihi : 20/02/2013
+Numarası : 2013/16 - 2013/78
+Dava : 466 sayılı Kanuna göre tazminat
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+05/05/2006 olan dava tarihinin gerekçeli karar başlığına 02/01/2013 olarak yazılmış olması mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, gözaltına alınmasına neden olan olayın cereyan tarzı, gözaltında kaldığı süre ve benzeri hususlar da gözetilmek suretiyle, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerektiği, bu itibarla tazminat davasının kesinleşeceği tarihe kadar davacının elde edeceği parasal değer dikkate alınıp, birlikte değerlendirildiğinde, davacı lehine belirlenen ölçütlere uymayacak miktarda fazla manevi tazminata hükmolunması,
+2- Dairemizce yapılan temyiz incelemeleri sırasında aynı konu ve haksız tutuklama nedenine dayalı olarak birden fazla dava açıldığının tespit edilmesi nedeniyle, hazine zararına yol açan mükerrer davalara ilişkin ödemelerin önlenmesinin temini ve kamu kaynaklarının etkili, verimli ve hukuka uygun kullanılması bakımından, aynı konu ve haksız tutuklama nedenine dayalı açılmış başka dava olup olmadığının, Ulusal Yargı Ağı Bilişim Sistemi (UYAP) üzerinden sorgulanarak ve ilgili maliye hazinesinden sorularak tespit edilmesi gerektiğinin gözetilmemesi,
+3- 1 Haziran 2005 tarihinde yürürlüğe giren 5320 sayılı CMK'nın Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 18. maddesi ile 07.05.1964 gün ve 466 sayılı Kanun Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkındaki Kanun yürürlükten kaldırılmış ve 5271 sayılı CMK'nın Yedinci Bölümünde, Koruma Tedbirleri Nedeniyle Tazminat ana başlığı altında, 141 ilâ 144. maddelerinde, tazminat isteme koşulları ve sonuçları yeniden kapsamlı bir şekilde düzenlenmiş ise de; 5320 sayılı Kanunun 6/2. maddesindeki Ceza Muhakemesi Kanununun 141 ilâ 144. madde hükümlerinin 1 Haziran 2005 tarihinden itibaren yapılan işlemler hakkında uygulanacağı bu tarihten önceki işlemler hakkında ise, 07.05.1964 tarihli ve 466 sayılı Kanun Dışı
+Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkında Kanun hükümlerinin uygulanmasına devam olunacağının belirtilmiş olması karşısında, yapılan işlemden kasıt davacının tutuklandığı tarih olup bu tarih itibariyle de tazminat istemi hakkında 466 sayılı Kanun hükümleri esas alınarak karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 10.02.2014 tarihinde oybirliğiyle karar verildi.
