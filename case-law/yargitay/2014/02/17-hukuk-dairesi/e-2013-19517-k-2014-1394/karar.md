@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2013/19517 E. , 2014/1394 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... ve ... arasındaki dava hakkında ... 1.Asliye Hukuk Mahkemesinden verilen 10/06/2010 gün ve 2008/220 E. ve 2010/284 K. sayılı hükmün Dairenin 11/04/2013 gün ve 2012/8252 Esas ve 2013/5223 Karar sayılı ilamı ile bozulmasına karar verilmişti. Süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nin geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davalı ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 1,95 TL kalan red harcının karar düzeltme isteyen davalı ...'dan alınmasına 10/02/2014 tarihinde oybirliğiyle karar verildi.
