@@ -1,0 +1,10 @@
+14. Hukuk Dairesi 2014/196 E. , 2014/1715 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki asıl davada irtifak hakkı tesisi veya tapu iptali ve tescil, birleştirilen davada elatmanın önlenmesi davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 24.09.2013 gün ve 2013/8735-12111 sayılı ilamı ile onanmasına karar verilmişti. Süresi içinde asıl davada davacı birleştirilen davada davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+...... Bakanlığı Bilgi İşlem Dairesi Başkanlığının 30/12/2013 tarih ve 9919 sayılı yazıları ile mahkemelerce dosyadaki tüm belgelerin taranarak sisteme aktarılması, dosyanın elektronik ortamda Yargıtay'a gönderilmesinin sağlanması, fiziki dosyanın ise gönderilmemesi gerektiği belirtilmiştir.
+Elektronik olarak dairemize gönderilen temyize konu edilen dava dosyasının UYAP ortamında incelenmesinde; Dairemiz onama ilamının taraflara tebliğine ilişkin tebligat mazbatalarının, dava ve cevap dilekçelerinin, tapu kayıtlarının, bilirkişi raporlarının ve birleştirilen dava dosyasının tüm evraklarının elektronik ortama aktarılmadığı anlaşılmıştır.
+Sağlıklı bir temyiz incelemesi yapılabilmesi dosyada bulunan eksiksiz tüm dilekçe ve evrakların taranması ve UYAP ekranına aktarılması suretiyle mümkündür. Temyize konu dosyada bulunan evrakların elektronik ortamda bulunmaması, evrakın türüne uygun olarak düzenli kaydedilmemesi ve okunaklı taranmaması halinde temyiz incelemesinin sağlıklı bir şekilde yapılması olanaklı değildir.
+Bu nedenle, mahkemece elektronik ortama aktarılan dava dosyasının kontrolünün yapılarak UYAP'taki evrak kayıt ekranları kullanılarak evrakın türüne uygun ve düzenli olarak (örneğin dava dilekçesinin dava dilekçesi, cevap dilekçesinin cevap dilekçesi, tapu kaydının tapu kaydı, tebligat mazbatalarının tebligat mazbatası, delil listesinin delil listesi olarak) kaydedilerek yeniden Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 10.02.2014 tarihinde oybirliği ile karar verildi.
