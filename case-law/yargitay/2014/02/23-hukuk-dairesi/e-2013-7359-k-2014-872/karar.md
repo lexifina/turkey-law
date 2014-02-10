@@ -1,0 +1,11 @@
+23. Hukuk Dairesi 2013/7359 E. , 2014/872 K.
+
+"İçtihat Metni"MAHKEMESİ : Yalova 2. Asliye Hukuk Mahkemesi
+TARİHİ : 21/02/2013
+NUMARASI : 2011/401-2013/122
+
+-KARAR-
+7201 sayılı Tebligat Kanunu'nun 12/1. maddesinde, '' Hükmi şahıslara tebliğ, salahiyetli mümesillerine, bunlar birden ziyade ise, yalnız birine yapılır.'' hükmüne, 13. maddesinde, '' Hükmi şahıslar namına kendine tebliğ yapılacak kimseler her hangi bir sebeple mutad iş saatlerinde iş yerinde bulunmadıkları veya o sırada evrakı bizzat alamayacak bir halde oldukları takdirde tebliğ, orada hazır bulunan memur ve müstahdemlerinden birine yapılır'' hükmüne yer verilmiştir.
+Yukarıda açıklanan hükümler doğrultusunda gerekçeli kararın tasfiye halinde davalı Kooperatif tüzel kişiliğine tebliğ edilmesi gerekirken, dava tarihi itibariyle tasfiye memuru olan M. E..'nin ev adresi olduğu anlaşılan adresine tebliğe çıkarılarak, "eşinin işte olduğunu beyan eden adreste birlikte sakin şirket sahibi M. E..'nin eşi S.. E..'ye tebliğ edilmiştir." şerhiyle tebliği usulsüz olmuştur.
+Mahkemece, Ticaret Sicil Memurluğu'ndan davacı kooperatifin en son sicil adresi ile en son görevde olan tasfiye memurlarının isim ve adresleri sorularak, M. E..'nin tasfiye memuru olduğunun bildirilmesi halinde gerekçeli kararın, M. E..dışında başka tasfiye memurlarının bildirilmesi halinde gerekçeli kararın ve davalı vekilinin temyiz dilekçesinin davalı "kooperatif tüzel kişiliğine" kooperatifin sicil adresine tebliğe çıkarılması, tebliğin, tasfiye memurlarından ya da koşulları oluştuğunda memur veya müstahdemlerinden birine Tebligat Kanunu'nun 12 ve 13. maddeleri ile Tebligat Kanunu'nun uygulamasına dair Yönetmelik'in 20 ve 21. madde hükümleri uyarınca kooperatif adına tebliğ edilmesi halinde işlemeye başlayan temyiz süresi beklendikten sonra, kararı münferiden temsile yetkili olanlardan birinin ya da müştereken temsile yetkili olanların tamamının birlikte kaleme almaları gereken dilekçe ile temyiz etmeleri halinde temyiz dilekçesinin dosyaya eklenmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 10.02.2014 tarihinde oybirliğiyle karar verildi.
