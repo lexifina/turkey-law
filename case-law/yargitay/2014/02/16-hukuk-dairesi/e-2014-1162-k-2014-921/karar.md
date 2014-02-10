@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/1162 E. , 2014/921 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 01.12.2011 tarihli geri çevirme kararının gerekleri tam olarak yerine getirilmemiştir. Bu nedenle, çekişmeli taşınmazın kuzeyindeki ve güneyindeki taşınmazlar ile çekişmeli taşınmazı birlikte gösteren kadastro pafta örneklerinin getirtilerek, getirtilecek pafta örneklerine göre çekişmeli 116 ada 75 parsel sayılı taşınmaza komşu oldukları belirlenecek tüm taşınmazların onaylı kadastro tutanak örneklerinin, varsa tespitlerinin dayanaklarını oluşturan belgelerin ve kadastro tespitleri kesinleşmişse kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosyasına konulması, geri çevirme kararında belirtilen eksikliklerinin titizlikle takip edilerek, tam olarak yerine getirilmemesinde ihmali ya da kusuru bulunanlar hakkında yasal sorumluluğun doğacağı hususunun göz önünde bulundurulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 10.02.2014 gününde oybirliğiyle karar verildi.
