@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2012/8467 E. , 2014/2378 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için;failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp,onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı,sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli,olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Somut olayda; sanığın, ... isimli kişinin iş yerine giderek kendisini ... olarak tanıtıp, Çankaya Belediyesinde çalıştığını, belediyeye terzi alınacağını, işe ihtiyacı olan olup olmadığını sorması üzerine, ...'ın daha önce yanında çalışan şikayetçi...'i arayarak iş yerine gelmesini sağladığı, bilahare sanığın şikayetçiyi Çankaya Belediyesinde terzi olarak işe sokacağını, bunun için bazı belgeler ve para gerektiğini söyleyerek 150 TL parasını alarak ortadan kaybolduğu, sanığın bu şekilde katılandan haksız menfaat temin ettiği anlaşılmakla, sanığın üzerine atılı suçun sübut bulduğuna dair kabulde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8. Maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; sanığa adli para ceza tayin edilmesine ilişkin hükümde yer alan "6 gün" "5 gün" ve "100 TL" ibarelerinin yerine sırasıyla "5 gün" "4 gün" ve "80 TL" yazılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 11.02.2014 tarihinde oybirliğiyle karar verildi.
