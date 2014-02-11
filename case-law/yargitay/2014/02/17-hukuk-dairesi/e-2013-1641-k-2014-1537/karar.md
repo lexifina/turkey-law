@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2013/1641 E. , 2014/1537 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı ... vekilince istenmiş olmakla duruşma için tayin edilen 11.02.2014 Salı günü davacılar ve davalılar tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra dosya incelendi, gereği düşünüldü.
+Davacılar vekili, davalıların işleteni, sürücüsü ve zorunlu mali sorumluluk sigortacısı oldukları aracın davacı yaya ...’a çarparak yaralanmasına neden olduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere, davacı ... için 2.000 TL. maddi, 100.000 TL. manevi ,eşi Adem için 2.000 TL. maddi, 4.000 TL. manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiş, yargılama aşamasında maddi tazminatın davalı sigorta şirketi tarafından ödendiğini belirtmiştir.
+Davalı ... vekili kusur oranı ve tazminat miktarını kabul etmediklerini, davanın reddini savunmuştur.
+Davalı sigorta şirketi vekili davanın reddine karar verilmesini istemiştir.
+Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre;maddi tazminat davasının konusu kalmadığından karar verilmesine yer olmadığına, davalı sigorta şirketi yönünden manevi tazminat davasının reddine, davacı ... için 20.000 TL. Adem için 4.000 TL. manevi tazminatın davalı ... Güntekin’den tahsiline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, duruşmada vekille temsil olunmayan davacılar yararına vekalet ücreti takdirine yer olmadığına, aşağıda dökümü yazılı 1.283,04 TL kalan onama harcının temyiz eden davalı ...'den alınmasına 11.2.2014 gününde oybirliğiyle karar verildi.
