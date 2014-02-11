@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2013/21761 E. , 2014/2194 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+5510 sayılı Yasanın 81/1-1 maddesi gereğince beş puanlık indirimden yararlanmaya ilişkin olarak Kurumca işleme alınmayan aylık prim ve hizmet belgelerinden kaynaklanan 68.602,71 TL'nin talep tarihinden itibaren yasal faiziyle tahsiline ilişkin davanın yapılan yargılaması sonunda; ilâmda yazılı nedenlerle isteğin kabulüne ilişkin hükmün süresi içinde temyizen ve duruşmalı olarak incelenmesi davalı Kurum Avukatınca istenilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 11.02.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü duruşmalı temyiz eden davalı adına Av. ....ile karşı taraf adına Av. ... geldiler. Duruşmaya başlanarak, hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davacı avukatı yararına takdir edilen 1.100,00 TL duruşma avukatlık parasının karşı tarafa yükletilmesine, 11.02.2013 gününde oybirliğiyle karar verildi.
