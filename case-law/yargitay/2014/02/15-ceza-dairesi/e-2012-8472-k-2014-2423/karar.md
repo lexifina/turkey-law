@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2012/8472 E. , 2014/2423 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Emekli maaşını çekerek evine gitmekte olan katılanın yanına gelen sanıklardan ...'in ...parti para dağıtıyor, gel seni oraya götüreyim" diyerek katılan ile yürümeye başladığı, bir süre yürüdükten sonra solda önceden hazırlanmış gerçek 1 dolar kaplanmış para tomarı süsü verilmiş paketi bulmuş gibi yaparak katılan ile paylaşmayı teklif ettiği ve oyaladığı sırada diğer sanık ... 'ın yanlarına gelerek para bulup bulmadıklarını sorduğu sırada katılanın benim cebimdeki para burada diyerek cebindeki 310 TL parayı sanık ...'ye uzattığı, sanığın parayı eline alıp katılanın cebine bırakıyormuş gibi yaparak parayı alıp oradan uzaklaştığı, diğer sanık ...'in de karakola gitme bahanesiyle katılanın yanından ayrıldığı olayda, dolandırıcılık suçunun oluştuğuna dair kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanıkların yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanıklar hakkında hükmedilen 25 gün adli para cezasının 5237 sayılı TCK’nın 52. maddesi uyarınca paraya çevrilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş olduğundan hükmün, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün üçüncü paragrafından sonra gelmek üzere “5237 sayılı TCK'nın 52/2 maddesi gereğince verilen 25 gün adli para cezası karşılığı aynı yasanın 52. maddesi gereğince günlüğü 20 TL'den olmak üzere sonuç olarak 500 TL adli para cezası ile ayrı ayrı cezalandırılmalarına” cümlesi eklenmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 11.02.2014 tarihinde oybirliğiyle karar verildi.
