@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/89 E. , 2014/1101 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında... Köyü çalışma alanında bulunan 148 ada 212 parsel sayılı 608,70 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalıların miras bırakanı ... adına tespit edilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın, davalılar ..., ve ...yönünden kabul nedeniyle kabulüne, davalılar , ... ve ... yönünden ise verilen kesin süre içerisinde keşif giderinin yatırılmaması nedeniyle reddine, çekişmeli 148 ada 212 parsel sayılı taşınmazın tamamının 8 pay itibar edilerek 3 payının davacı ..., 2 payının davalı ... payının davalı ... , 1 payının davalı ..., 1 payının ise davalı ... adlarına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve temyiz edenin sıfatına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 11.02.2014 gününde oybirliği ile karar verildi.
