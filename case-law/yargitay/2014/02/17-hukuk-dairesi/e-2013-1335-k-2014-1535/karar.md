@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2013/1335 E. , 2014/1535 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziosmanpaşa 2. Asliye Hukuk Mahkemesi
+TARİHİ : 03/07/2012
+NUMARASI : 2009/144-2012/400
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacılar vekilince istenmiş olmakla duruşma için tayin edilen 11.2.2014 Salı günü davacılar vekili Av. B... K... geldi. Davalılar tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacılar vekili dinlendikten sonra dosya incelendi, gereği düşünüldü.
+
+-K A R A R-
+
+Davacılar vekili, davalıların işleteni, sürücüsü ve zorunlu mali sorumluluk sigortacısı olduğu aracın davacıların desteği R..K..’a çarparak ölümüne neden olduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere davacı baba Yunus ve anne Mahfuze için ayrı ayrı 10.000 TL. maddi, 5.000 TL. manevi, diğer davacılar için ayrı ayrı 2.500 TL. manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
+Davalı Y.. Y.. vekili, olay tarihinden itibaren zamanaşımı süresinin dolduğunu belirterek davanın reddini savunmuştur. Diğer davalılar duruşmalara katılmamış, savunma yapmamıştır.
+Mahkemece tüm dosya kapsamı ve toplanan delillere göre olayın 15.9.2001 tarihinde meydana geldiği davanın 27.2.2009 tarihinde açıldığı zamanaşımı süresinin dolduğu gerekçesi ile davanın zamanaşımı nedeniyle reddine karar verilmiş hüküm davacılar vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, haksız fiilin gerçekleştiği tarih ile dava tarihi arasında 2918 sayılı yasanın 109/2 maddesi delaletiyle mülga 765 sayılı TCK 455/1 maddesinde öngörülen 5 yıllık zamanaşımı süresinin geçmiş bulunmasına, ceza davasında davacıların şahsi hak talep etmemiş olmasına, davalı Yasin'in zamanaşımı defini süresinde ileri sürmüş bulunmasına göre davacı vekilinin davalı Y.. Y..'ya yönelik temyiz itirazlarının reddi gerekmiştir.
+2-Dava trafik kazasından kaynaklanan destekten yoksun kalma ve manevi tazminat istemine ilişkindir. Davalılar, davacıların desteklerinin ölümüne neden olan aracın işleteni, sürücüsü ve zorunlu mali sorumluluk sigortacısı olup zarar görenlere karşı müşterek ve müteselsil sorumludurlar. TBK.nun 155 (BK.134/1.) maddesi gereğince müteselsil borçlulardan birine karşı kesilen zamanaşımı diğerleri yönünden de kesilmiş olur,ancak zamanaşımı def'i müteselsil sorumlular için ortak savunma değildir.Zamanaşımı definden yalnızca defi ileri süren yararlanır. Bu nedenle davalı Y.. Y..’nın zamanaşımı definde bulunması diğer davalıların da bu savunmadan yararlandırılmasını gerektirmez. Davalılar Ş.. S.. ve Güven Sigorta A.Ş.'nin zamanaşımı savunması yokken bu davalılar hakkındaki davanın da zamanaşımı sebebi ile reddi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 1.100,00 TL vekalet ücretinin davalılardan alınarak duruşmada vekille temsil olunan davacılara verilmesine, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 11.2.2014 tarihinde oybirliğiyle karar verildi.
