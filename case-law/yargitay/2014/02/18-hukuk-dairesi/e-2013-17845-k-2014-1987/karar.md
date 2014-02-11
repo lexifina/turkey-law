@@ -1,0 +1,12 @@
+18. Hukuk Dairesi 2013/17845 E. , 2014/1987 K.
+
+"İçtihat Metni"MAHKEMESİ : Hendek Asliye Hukuk Mahkemesi
+TARİHİ : 05/06/2013
+NUMARASI : 2011/554-2013/272
+
+Davacı vekili dava dilekçesinde, nüfus kayıtlarında müvekkilinin çocuğu olarak görünen B.. Y..'nın gerçek babası olan Y.. Y.. adına kaydedilmesini istemiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, davacı D.. S.. ile davalı A.. Y..'nın bir süre evli kaldıktan sonra boşandıklarını, davalı B.. Y..'nın, davacının kayınpederi olan diğer davalı Y.. Y.. ile kimliği tespit edilemeyen bir kadının evlilik dışı ilişkisinden dünyaya gelmesine rağmen davacı ile davalı Ayhan'ın çocuğuymuş gibi nüfusa kaydedildiğini ileri sürerek, davalı B.. Y..'nın gerçek babası olan Y.. Y.. adına kaydedilmesine ve annesi tespit edilemediğinden anne kaydının açık bırakılmasına karar verilmesini istemiştir. Mahkemece davacının, davalı B.. Y..'nın biyolojik annesi olmadığı, anne hanesinin boş bırakılmasının kamusal yönden mümkün bulunmadığı gerekçesi ile davacının davalı Barış'ın annesi olmadığının tespitine karar verilmiştir.
+Bir davada maddi olguları ileri sürmek taraflara, ileri sürülen maddi olguların nitelendirilmesi hakime aittir. Davacı bu dava ile davalı B.. Y..'nın kendi çocuğu olmayıp, davalı Y.. Y..'nın başka bir kadınla olan evlilik dışı ilişkisinden dünyaya geldiğini belirterek kendi hanesindeki kaydının silinmesini ve başka haneye kaydedilmesini istemektedir. Mahkemece yapılan yargılama sonucunda usulünce toplanan delillerle davacının davalı Barış'ın biyolojik annesi olmadığı tespit edildiğine ve babasının da kayıt babası A.. Y.. olmadığı anlaşıldığına göre davacının hanesindeki kaydının silinerek nüfusa kayıtlı olduğu ... İli ... İlçesi ...Mahallesinin son hanesine buluntu çocuk statüsünde kaydedilmesi gerekirken, davacı D.. S..'in davalı B.. Y..'nın biyolojik annesi olmadığının tespiti ile yetinilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 11.02.2014 gününde oybirliğiyle karar verildi.
