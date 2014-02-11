@@ -1,0 +1,15 @@
+13. Ceza Dairesi 2013/5805 E. , 2014/3666 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık ... hakkında konut dokunulmazlığını ihlal ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ... müdafiinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II-Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz incelemesine gelince;
+Hırsızlık suçuna konu eşyanın önem ve değeri, meydana gelen zararın ağırlığı dikkate alınarak 5237 sayılı TCK'nın 61. maddesi uyarınca temel ceza belirlenirken alt sınırdan hüküm kurulması aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; atılı suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Dosya kapsamına göre, hazırlık aşamasında dinlenen tanık Binnur Bingöl'ün, en son 16.9.2010 günü müştekiye ait ikamete temizlik amacıyla gittiği, ikamette olağan dışı bir durum görmediği, aynı gün saat 17.00 de işini bitirdikten sonra kapıları kilitleyip, ikametten ayrıldığı, ertesi gün yani 17.9.2010 günü saat 15.45 sıralarında müştekinin sekreterinin kendisini arayarak eve hırsız girdiğini söylediği yolundaki beyanı ile 17.9.2010 gün saat 16.15 te tutulan olay yeri görgü tespit tutanağında suç saatinin, 16.9.2010 günü saat 17.00 ile 17.9.2010 günü saat 15.30 arası olarak belirtildiği, gerekçeli karar başlığında da suçun gerçekleştiği zaman diliminin 15.45 olarak gösterildiğinin anlaşılması karşısında, hırsızlık eyleminin gece sayılan vakitte gerçekleştiğinin kesin olarak belli olmaması nedeniyle, şüpheden sanık yararlanır ilkesi gereğince eylemin gündüz vakti işlendiğinin kabulü ile hüküm kurulması gerekirken, 5237 sayılı TCK'nın 143. maddesince verilen cezada artırım yapılarak fazla ceza tayin edilmiş olması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla, 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından 5237 sayılı TCK'nın 143. maddesinin uygulanmasına ilişkin bölümün çıkartılarak, aynı yasanın 142/1-b ve 62. maddeleri gereğince sonuç cezanın 1 yıl 8 ay hapis cezası olarak belirlenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11.2.2014 tarihinde oybirliği ile karar verildi.
