@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2013/9527 E. , 2014/2272 K.
+
+"İçtihat Metni"
+... Başkanlığı adına Av. ... ile 1-... adına Av. ... 2-....Tic.A.Ş. 3-...tic.Ltd.Şti. 4-... aralarındaki dava hakkında ... İş Mahkemesinden verilen 19.02.2013 günlü ve 2009/346-2013/43 sayılı hükmün, davalılardan ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+6099 sayılı Kanunun 9. maddesi ile değişik 7201 sayılı Kanunun 35. maddesine göre, “Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır.
+Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.
+Bundan sonra eski adrese çıkarılan tebliğler muhataba yapılmış sayılır.
+Daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmî kayıtlardaki adresleri esas alınır ve bu madde hükümleri uygulanır.
+Somut olayda, gıyabi hükmün, aleyhine hüküm verilen .…A.Ş:’ye Tebligat Kanununun 35. maddesine göre tebliğ işlemi yapıldığı, oysa dava dilekçesinin, anılan davalıya kanunun gösterdiği usullere göre tebliğ edilmediği, zira tebliğ adresinin Ticaret Sicilinden belirlenmediği, üstelik gıyabi hükmün tebliğ edildiği adresin dava dilekçesinin tebliğ edilmeye çalışıldığı adres olmadığı anlaşılmaktadır.
+Gıyabî hüküm, anılan davalının adresi, ilgili Ticaret Sicil Müdürlüğünde araştırılıp tespit edilen adrese, adresi tespit edilemediğinde ilanen tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca) Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 11.02.2014 gününde oybirliğiyle karar verildi.
