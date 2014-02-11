@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/7589 E. , 2014/3143 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle öldürme
+Hüküm :TCK'nın 85/1, 62, 50/1-a-4, 52/2-4, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması.
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Boyabat Belediyesinde şoför olan sanığın saat11:30 sıralarında resmi çöp kamyonu ile meskun mahalde iki yönlü 5 m. genişliğindeki stabilize eğimsiz, düz ve ıslak zeminli yolun sağından 15 m kadar seyredip, yol dışı kalması ve yolun paralellindeki Koloz çayına devrilmesi sonucu aracında bulunan belediye işçisi ...’ın ölümüne neden olduğu olay nedeniyle soruşturma sırasında alınan ve sanığın kusurlu olmadığını bildiren Adli Tıp Kurumu Trafik İhtisas Dairesi raporu ile mahkemesince yapılan keşif sonrası alınan ve sanığın asli kusurlu olduğunu bildiren bilirkişi heyet raporu arasında kusur durumuna ilişkin çelişki mevcut ise de, dosya içindeki fotoğraflardan ve sanığın duruşmadaki ifadesinden, sanığın kamyonu ile yol dışı kalmadan önce 15 m kadar yolun sağından seyrettiğinin anlaşılmasına göre; olayın ani olarak gelişmediğinin, dolayısıyla sanığın asli derecede kusurlu olduğunun açık olması sebebiyle kabul ve uygulamada herhangi bir isabetsizlik görülmediğinden tebliğnamedeki (1), sanık hakkında sonuç olarak 2 yıl 1 ay hapis cezası tayin edilmiş olmakla, hükmün açıklanmasının geri bırakılması kararı verilmesinin ceza miktarı itibariyle mümkün olmaması nedeniyle de (2) nolu görüşlere iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusurlu olmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 11/02/2014 tarihinde oybirliğiyle karar verildi.
