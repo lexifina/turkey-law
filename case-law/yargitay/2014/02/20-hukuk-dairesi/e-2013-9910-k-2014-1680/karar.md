@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2013/9910 E. , 2014/1680 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılar Hazine ve Orman Yönetimi vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Çekişmeli taşınmazın doğusunda yer alan Köye ait kenarlaştırılmış pafta örneği getirtilip, komşu parsel numaraları tesbit edildikten sonra bu parsellere ait kadastro tutanakları ve eklerinin, davalıysa dava dosyalarının,varsa dayanak tapu ve vergi kayıtlarının tüm tedavülleriyle birlikte, kesinleştilerse kadastroca oluşan tapu kayıt örneklerinin getirtilmesi,
+2) Dava konusu 480 ada 1 sayılı parselin kadastro tutanağında.... Mahallesi yazdığı halde, hükümde Aşağıkatıklı Mahallesi 480 ada 1 sayılı parsel yazıldığı, bu sebeple Aşağıkatıklı Mahallesi 480 ada 1 sayılı parselin kadastro tutanağı,çapı ve ekleri, davalıysa dava dosyalarının, kesinleştiyse tapu kaydının,
+3) Hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek, çekişmeli taşınmazın bulunduğu yerde en eski tarihli olan memleket haritası ve hava fotoğrafları ile 1966 tarihli memleket haritası ile bu memleket haritasının dayanağı hava fotoğraflarının ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de memleket haritaları ve hava fotoğrafları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunun çevre parsellerle birlikte memleket haritaları ve hava fotoğrafları üzerinde gösterilmesi, hava fotoğraflarının streskop vasıtasıyla üç boyutlu incelemesi yapılarak, taşınmaz üzerindeki bitki örtüsünü oluşturan unsurların tek tek sayı olarak tarif edildiği, ağaçların cinsi, ortalama yaşı, kapalılık oranı, hâkim ağaç türü ve kullanım şeklinin detaylı olarak incelendiği ek rapor düzenlettirilerek,
+bu dosya içine konulması; ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 11/02/2014 günü oy birliği ile karar verildi.
