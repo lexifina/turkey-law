@@ -1,0 +1,7 @@
+14. Ceza Dairesi 2012/3516 E. , 2014/1483 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma, tehdit ve hakaret suçlarından sanık ...'ün yapılan yargılaması sonunda; atılı suçlardan mahkûmiyetine dair Ankara 12. Asliye Ceza Mahkemesinden verilen 28.06.2011 gün ve 2010/349 Esas, 2011/413 Karar sayılı hükümlerin süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi:
+14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Kanunun 26. maddesiyle 5320 sayılı Kanuna eklenen geçici 2. madde uyarınca hapis cezasından çevrilenler hariç sonuç olarak hükmedilen 3000 TL’ye kadar (dahil) para cezaları kesin nitelikte olup, kasten yaralama suçundan verilen cezanın tür ve miktarı itibarıyla kesin olan hakaret suçundan kurulan hükme yönelik sanık müdafiin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİYLE, incelemenin sanık hakkında kişiyi hürriyetinden yoksun kılma ve tehdit suçlarından kurulan hükümlerle sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 11.02.2014 tarihinde oybirliğiyle karar verildi.
