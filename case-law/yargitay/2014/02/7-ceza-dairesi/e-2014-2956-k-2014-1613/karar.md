@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/2956 E. , 2014/1613 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B. - 2013/406457
+
+Y A R G I T A Y İ L A M I
+
+4926 sayılı Kaçakçılıkla Mücadele Kanunu’na aykırı davranmak suçundan sanık S.. B..’nın bir kısım suçlardan beraatine, bir kısım suçlardan kamu davasının düşürülmesine, sanıktan tahsil edilen teminatın iadesine dair Ankara 1. Asliye Ceza Mahkemesinin 09/07/2013 tarihli ve 2008/465 esas, 2013/897 sayılı kararın müteakip, sanık müdafıinin teminatın iade edilmesi talebinin, dosyanın Yargıtay aşamasında olması ve henüz kesinleşmemesi sebebiyle reddine ilişkin aynı Mahkemenin 02/09/2013 tarihli ve 2008/465 esas, 2013/897 sayılı kararına yönelik itirazı keza reddine dair Ankara 2. Ağır Ceza Mahkemesinin 27/09/2013 tarihli ve 2013/908 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 17/12/2013 gün ve 77399 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 03/01/2014 gün ve KYB. 2013/406457 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre beraat ettiği anlaşılan sanığın ödemiş olduğu güvence parasının iade edilmesi için kararın kesinleşmesinin gerekmediği, 5271 sayılı Ceza Muhakemesi Kanunu’nun 115/2. maddesi uyarınca sanığa iadesinin mümkün olduğu, nitekim mahkemenin gerekçeli kararında da kararın kesinleşmesi gerektiğinden bahsedilmediği gözetilmeden, itirazın kabulü yerine, yazılı şekilde reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Ankara 2. Ağır Ceza Mahkemesinin 27.09.2013 gün ve 2013/908 değişik iş sayılı kararının CMK'nın 309.maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 11.02.2014 gününde oybirliğiyle karar verildi.
