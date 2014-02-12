@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2013/19840 E. , 2014/2988 K.
+
+"İçtihat Metni"MAHKEMESİ : Dereli Asliye Hukuk Mahkemesi
+TARİHİ : 26/02/2013
+NUMARASI : 2011/283-2013/88
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.
+Fındık bahçesi niteliğindeki taşınmaza net geliri esas alınarak değer biçilmesi yöntem itibariyle doğrudur. Ancak;
+1)Dava konusu taşınmazın bilirkişi kurulu raporunda belirtilen özellikleri dikkate alınarak, tespit edilen metrekare birim fiyatına ilave edilecek objektif değer artırıcı unsurun % 40 oranında olacağı düşünülmeden, daha yüksek oranda kabul eden bilirkişi raporuna göre fazla bedel tespiti,
+2)Davada hüküm altına alınan miktar 3.666,66-TL’nin altında olduğundan, Avukatlık Asgari Ücret Tarifesinin 12/2. maddesi gereğince davacı yararına 440,00-TL maktu vekalet ücreti takdiri gerektiğinin gözetilmemesi,
+Doğru görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 12.02.2014 gününde oybirliğiyle karar verildi.
