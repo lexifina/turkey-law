@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2014/282 E. , 2014/1311 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Birden fazla kişi tarafından birlikte yağma, ihaleye fesat karıştırma, edimin ifasına fesat karıştırmak, zimmet, rüşvet almak, rüşvet vermek, irtikap, görevi kötüye kullanma, görevi ihmal, sahtecilik, örgüt kurmak ve üye olmak
+HÜKÜM : Mahkumiyet, beraet, hükmün açıklanmasının geri bırakılması
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dairemizin 27/05/2013 gün ve 2013/5054 Esas, 2013/5710 sayılı kararı ile " İddianame içeriklerine, sevke, ..., haklarında birden fazla kişi tarafından birlikte yağma suçundan TCK'nın 149/1-c maddesi gereğince cezalandırılması istemiyle açılanlar dahil diğer suçlara ilişkin açılan kamu davalarıyla ilgili verilen tüm beraet hükümlerinin Hazine vekili ve ... vekili tarafından temyiz edilmesine ve Yargıtay Kanunu'nun 14. maddesine
+göre temyiz incelemesi yapma görevi Yargıtay 6. Ceza Dairesine ait bulunduğundan Dairemizin görevsizliğine" karar verilmiş, Yargıtay 6. Ceza Dairesinin 16/12/2013 gün ve 2013/21639 Esas, 2013/25181 sayılı ilamı ile de "Hazine vekilinin 11.1.2013 ve İnegöl Belediye Başkanlığı vekilinin 7.1.2013 tarihli temyiz dilekçelerinin yağma suçuna yönelik olmadığı ve iade kararı sonrası düzenlenen 18.3.2013 tarihli ek tebliğnamede ve anılan dilekçelerinin yağma suçuna yönelik temyiz istemini içermediği yağma suçu kesinleştiğinden bu suç yönünden görüş bildirilmediği" gerekçesiyle karşı görevsizlik kararı verildiği, dosyanın Yargıtay Ceza Daireleri Başkanlar Kuruluna sunulmak üzere C.Başsavcılığına iadesi yerine sehven dairemize gönderildiği anlaşıldığından, görevli dairenin belirlenmesi için dosyanın Yargıtay Ceza Daireleri Başkanlar Kuruluna sunulmak üzere Yargıtay C.Başsavcılığına TEVDİİNE, 12/02/2014 gününde oybirliğiyle karar verildi.
