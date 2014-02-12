@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2014/758 E. , 2014/3605 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya 2. İcra Hukuk Mahkemesi
+TARİHİ : 09/09/2013
+NUMARASI : 2013/939-2013/996
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 297/2. maddesinde; "...Hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, süphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir..." düzenlemesine yer verilmistir.
+Bu biçim, yargıda açıklık ve netlik prensibinin gereğidir; aksi hal, yeni tereddüt ve ihtilaflar yaratır. Hatta giderek denebilir ki, dava içinden davalar doğar, hükmün hedefine ulasılmasını engeller, kamu düzeni ve barışı oluşturulamaz (Yargıtay Hukuk Genel Kurulunun 2011/6-18 esas-2011/30 karar sayılı, 19.6.1991 gün 323/391 sayılı; 10.9.1991 gün 281-415 sayılı; 25.9.1991 gün 355-440 sayılı; 05.12.2007 gün ve 2007/3-981/936 sayılı; 23.01.2008 gün ve 2008/14-29/4 sayılı kararları).
+Somut olayda, şikayetçi 3.kişi taşınmaz üzerindeki sera haczinin iptali ve ihalenin durdurulması istemi ile icra mahkemesine müracaat ettiği, temyize konu Antalya 2. İcra Hukuk Mahkemesi'nin 09.09.2013 tarih ve 2013/939 Esas, 2013/996 Karar sayılı ilamının hüküm kısmında "davanın kabulü ile yapılacak satışın durdurulmasına" şeklinde karar verildiği anlaşılmaktadır.
+Kural olarak satışın durdurulması satışa hazırlık işlemi olup temyize kabil değil ise de, mahkemece verilen hüküm bu haliyle açık olmadığı gibi, şüphe ve tereddüt uyandıracak, infazda zorluk çıkaracak şekildedir. Hukuk Genel Kurulu'nun 08.10.1997 tarih ve 1997/12-517 E.-1997/776 K. sayılı kararında da vurgulandığı üzere, ilamların infaz edilecek kısmı hüküm bölümüdür. Diğer bir anlatımla hüküm içeriğinin aynen infazı zorunludur. İlamın infaz edilecek kısmı yorum yoluyla belirlenemez. Bu nedenle hüküm fıkrasının hiçbir tereddüte yer vermeyecek şekilde açıkça yazılması zorunludur.
+O halde, mahkemece, HMK.nun 297/2.maddesi gözeltilmek suretiyle infazı mümkün ve anlaşılabilir nitelikte tüm taleple ilgili tek tek karar verilmesi gerekirken yazılı şekilde hüküm kurulması isabetsizdir.
+SONUÇ : Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca re'sen (BOZULMASINA), bozma nedenine göre alacaklının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12/02/2014 gününde oybirliğiyle karar verildi.
