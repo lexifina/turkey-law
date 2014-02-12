@@ -1,0 +1,16 @@
+8. Hukuk Dairesi 2013/2851 E. , 2014/2160 K.
+
+"İçtihat Metni"MAHKEMESİ : Gülşehir Sulh Hukuk Mahkemesi
+TARİHİ : 09/11/2012
+NUMARASI : 2011/171-2012/349
+
+T.. E.. ile Hazine ve Terlemez Köyü Tüzel Kişiliği aralarındaki tapu iptali ve tescil davasının kabulüne dair Gülşehir Sulh Hukuk Mahkemesi'nden verilen 09.11.2012 gün ve 171/349 sayılı hükmün Yargıtay'ca incelenmesi davalı Hazine temsilcisi tarafından süresinde istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+Davacı, uyuşmazlık konusu taşınmazın kadastro sırasında adına tespit ve tescil edilen dava dışı 163 ada parsel sayılı taşınmaz ile bir bütün olduğu ve yol niteliğinde bulunmadığı halde, paftasında gösterilmek suretiyle yol olarak tespit harici bırakıldığını açıklayarak adına tapuya tesciline karar verilmesini istemiştir.
+Davalı Hazine temsilcisi, davanın reddine karar verilmesini savunmuştur.
+Mahkemece, davacı yararına zilyetlik yoluyla kazanma koşullarının oluştuğu gerekçesiyle davanın kabulü ile 163 ada parsel ile 164 ada parsel taşınmazlar arasında kadastro çalışmaları sırasında yol olarak bırakılan ve teknik bilirkişinin raporunda A harfi ile gösterilen 359.17 m2 miktarındaki kısmın tapusunun iptal edilerek, 163 ada nolu parsele katılmak suretiyle 1670.19 m2 olarak davacı adına tapuya kayıt ve tesciline karar verilmiştir. Hüküm, süresi içerisinde davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Bilindiği üzere ve kural olarak; kadastro çalışmalarında tespit dışı bırakılan bir yer için tespit öncesi zilyetlik hukuksal nedenine dayanılması halinde tespit dışı bırakılma tarihinden, davanın açıldığı tarihe kadar makul sürenin kaçırılmaması gerekir.Tespit sonrası imar-ihya ve zilyetlik nedenlerine dayalı tescil isteklerinde ise, tespit dışı bırakıldığı tarihten davanın açıldığı tarihe kadar, öncelikle imar ve ihyanın tamamlandığı tarihten itibaren yirmi yıllık sürenin aralıksız-çekişmesiz davacı yararına gerçekleşmesi zorunludur.Yine, 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde açıklanan 10 yıllık hak düşürücü süre; kadastro tutanağı düzenlenen yerlerle ilgili olup, tutanaklarda belirtilen haklara, sınırlandırma ve tespitlere karşı tutanakların kesinleştiği tarihten itibaren 10 yıl geçtikten sonra dava açılamayacağına ilişkindir.
+Somut olaya gelince; uyuşmazlık konusu taşınmaz hakkında tutanak düzenlenmediğine göre, eldeki davada 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinin yukarıda açıklandığı üzere uygulanma imkanı bulunmamaktadır. Davacının nizasız komşu 163 ada parsel sayılı taşınmazın kadastro tespiti 07.06.2005 tarihinde yapılmıştır. Eldeki dava 16.06.2011 tarihinde açılmıştır. Bu durumda, Dairenin kararlılık kazanmış içtihatlarına göre tespit öncesi neden için makul süre geçmiştir. Tespit sonrası neden için ise yirmi yıllık süre dolmamıştır. Açıklanan ilkeler gözönünde tutularak davanın belirtilen nedenlerle reddine karar verilmesi gerekirken, yazılı gerekçe ile kabulüne karar verilmesi doğru olmamıştır.
+Davalı Hazine temsilcisinin temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulüyle usul ve kanuna aykırı görülen yerel mahkeme hükmünün 6100 sayılı HMK.nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK.nun 428. maddesi gereğince BOZULMASINA, HUMK.nun 440/III-2 bendi gereğince ilama karşı karar düzeltme yolu kapalı bulunduğuna, 12.02.2014 tarihinde oybirliğiyle karar verildi.
