@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2013/35682 E. , 2014/3672 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Marmaris İcra Hukuk Mahkemesi
+TARİHİ : 15/05/2013
+NUMARASI : 2013/124-2013/173
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçiler tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Marmaris 1. İcra Müdürlüğü'nün 2010/4015 E. sayılı takip dosyasında borçlu adresinde yapılan 19.09.2011 tarihli haciz işleminde haczedilen malların yediemin sıfatı ile E.. Y..'a teslim edildiği, Aynı icra Müdürlüğü'nün 2011/2982 Es. sayılı takip dosyasında 01.12.2011 tarihinde yapılan haciz işleminde aynı malların haczedildiği ve yine yediemin olarak E.. Y..'a teslim ediliği, 2010/4015 Es. sayılı takip dosyasında 25.04.2012 tarihinde bu takip dosyasının alacaklısının talebi ile yediemin deposunda bulunan hacizli malların borçlu şirket yetkilisi Volkan Zengin'e yediemin sıfatı ile teslim edildiği, 2010/4015 E. sayılı takip dosyasından mahcuzların tespiti için 16.11.2012 tarihinde yedimin adresine gelindiğinde malların borçlu şirket yetkilisine teslim ediliğinin anlaşılması üzerine icra müdürlüğünce şikayetçilere mahcuz malların teslimi ya da bedeli olan 40.550,00 TL'nin 7 gün içinde teslim edilmesi için 18.03.2013 tarihli muhtıra gönderildiği, şikayetçilerin bu muhtıranın iptali istemi ile icra mahkemesine başvurdukları, mahkemece şikayetin reddine karar verildiği görülmüştür.
+Marmaris 1. İcra Müdürlüğü'nün 2010/4015 Es. sayılı takip dosyasında 01.12.2012 tarihinde mahcuzların tespiti için yediemin adresinde yapılan işlemde icra müdürü kararıyla mahcuzların borçlu şirket yetkilisi Volkan Zengin'e teslim edilmesiyle birlikte şikayetçilerin yedieminlik sıfatları sona ereceğinden 2010/4015 Es. sayılı takip dosyasında mahcuz malların teslimi ya da bedelinin teslim edilmesi için muhtıra gönderilmesi hatalıdır.
+O halde mahkemece şikayetin kabulüne karar verilmesi gerekirken yazılı gerekçe ile hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçilerin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12/02/2014 gününde oybirliğiyle karar verildi.
