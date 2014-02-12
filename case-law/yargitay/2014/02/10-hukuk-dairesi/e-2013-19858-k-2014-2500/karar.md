@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/19858 E. , 2014/2500 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile ... İnş. Elk. San. Tic. Ltd. Şti arasındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 04.06.2013 günlü ve 2012/90 Esas 2013/59 Karar sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, davalı şirketin Ticaret Sicil Memurluğundan ticari sicil dosyası getirtilip adresi belirlenerek, davalı şirketin adresi, dosyada Tebliğat Kanunun 35. maddesine göre tebliğ yapılan adresten farklı ise Ticaret Sicilinde kayıtlı en son adresine usulüne uygun tebliğinin sağlanmasına takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 12.02.2014 gününde oybirliğiyle karar verildi.
