@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2013/30978 E. , 2014/4950 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyete dair,
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Mağdur vekiline 26/05/2010 tarihli oturumda katılma talebi sorulmamış ise de kararı temyiz etmekle katılma iradesini gösterdiğinden, CMK’nin 237/2 ve 260. maddeleri uyarınca, suçtan zarar gören mağdurun katılan, mağdur vekilinin de katılan vekili olarak kabulüne karar verilerek ve 24/10/2007 gün ve 2006/114 E. 2007/125 K. sayılı kararla; sanık hakkında üzerine yüklenen "tehdit" suçundan beraat ve üzerine yüklenen "yaralama" suçundan ise mahkumiyet kararı verildiği, bu kararın sadece sanık tarafından "yaralama suçundan verilen mahkumiyet" hükmüne hasren temyiz edildiği, beraat kararının ise kesinleştiği, temyiz incelemesi için gönderilen dosyanın Yargıtay 2. Ceza Dairesi tarafından 18/02/2010 gün ve 2009/41090 E.-2010/4765 K. sayılı kararla bozulması üzerine, Mahkemesince, uygulama yeri bulunmadığı halde, 23/06/2010 günlü kararda sanık hakkında "tehdit" suçundan yeniden hüküm kurulmuş olsa da, yeniden kurulan bu hükmün hukuken geçersiz olup yok hükmünde olduğu ve temyiz hakkı doğurmayacağı değerlendirilerek yapılan incelemede;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Mahkemece kurulan ilk hükmün sanık tarafından temyiz edilmesine ve hükmün Yargıtay 2. Ceza Dairesince sanık lehine bozulmasına göre, bozma sonrası yapılan yargılama giderlerinin sanıktan tahsiline karar verilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasının yargılama giderlerine ilişkin kısmının karar metninden çıkarılarık yerine "Sanığın yargılanması için bozmadan önce yapılan tebligat giderinden ibaret 12,00 TL. yargılama giderinin sanıktan alınarak hazineye irat kaydına, bozmadan sonra yapılan yargılama giderinin kamu üzerinde bırakılmasına" ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 12.02.2014 gününde
