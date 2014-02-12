@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/2949 E. , 2014/1646 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B. - 2013/406302
+
+Y A R G I T A Y İ L A M I
+
+Üçüncü kez alkollü araç kullanmak eyleminden dolayı S.. N.. hakkında 2918 sayılı Karayolları Trafik Kanunu'nun 48/5.maddesi uyarınca Antalya Trafik Denetleme Şube Müdürlüğünce düzenlenen 19.11.2012 tarihli ve I 543352 sayılı trafik suç tutanağı üzerine Muratpaşa Kaymakamlığının 29.11.2012 tarihli ve 2012/3076 kabahat, 2012/3076 sayılı idari yaptırım kararıyla 3.600,00 Türk Lirası idari para cezası uygulanmasını müteakip, sürücü belgesinin 5 yıl süre ile geri alınması talebinin reddine dair Antalya 4.Sulh Ceza Mahkemesinin 19.02.2013 tarihli ve 2012/1282 değişik iş sayılı kararına karşı yapılan itirazın reddine ilişkin ANTALYA 2.Asliye Ceza Mahkemesinin 01.04.2013 tarihli ve 2013/34 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 17.12.2013 gün ve 77417 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 06.01.2014 gün ve KYB. 2013-406302 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, 17.10.2008 tarihinde 1.kez, 19.08.2012 tarihinde 2.kez alkollü araç kullanırken yakalanarak trafik görevlilerince geçici olarak sürücü belgesi geri alınan S.. N..'nın, 19.11.2012 tarihinde 3.kez alkollü araç kullanırken yakalanması karşısında, kabahatli hakkında 2918 sayılı Kanun'un 48/5.maddesi hükmünün uygulanması gerektiği gözetilmeden, itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Antalya 2.Asliye Ceza Mahkemesinin 01.04.2013 gün ve 2013/34 D.İş sayılı kararının 5271 sayılı CMK.nun 309/4-a maddesi uyarınca aleyhe tesir etmemek üzere BOZULMASINA, 12.02.2014 tarihinde oybirliğiyle karar verildi.
