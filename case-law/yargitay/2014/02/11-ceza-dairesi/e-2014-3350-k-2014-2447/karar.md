@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/3350 E. , 2014/2447 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2014/12421
+
+Sanık M.. A.. hakkında resmi belgede sahtecilik suçundan kurulan hüküm Dairemizin 03.04.2013 gün ve 2011/9777 Esas, 2013/5580 sayılı ilamı ile onanarak kesinleştiği, Yargıtay Cumhuriyet Başsavcılığının 01.06.2013 gün 2011/2009151322 sayılı yazısı ile sanık hakkında “kimliği hakkında yalan beyanda bulunmak” suçundan verilen bozma kararına karşı itiraz edilip anılan suç yönünden 25.09.2013 gün ve 2013/13557 Esas, 2013/13656 sayılı karar ile itiraz kabul edilerek yapılan temyiz incelemesinde gereği görüşülüp düşünüldü:
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak;
+Sanığın; hırsızlık suçundan yakalanıp hakkında yapılan adli soruşturma sırasında kendini kardeşi "A. A." olarak tanıtıp bu kimlik bilgileri ile "yakalama ve gözaltına alma tutanağı, adli muayene raporu düzenlettiğinin iddia ve kabul olunması karşısında; beyan ettiği kimlik bilgilerinin gerçek bir kişiye ait olması nedeniyle eyleminin TCK'nun 268/1. maddesi delaletiyle aynı Yasanın 267. maddesi kapsamında düzenlenen "iftira" suçunu oluşturacağı gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması,
+Yasaya aykırı sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ceza miktarı bakımından kazanılmış hakkın saklı tutulmasına 13.02.2014 gününde oybirliği ile karar verildi.
