@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2013/19807 E. , 2014/1656 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... A.Ş arasındaki dava hakkında, ... Asliye Hukuk Mahkemesinden verilen 18.04.2012 gün ve 2010/634-2012/251 sayılı hüküm, Dairemizin 19.03.2013 gün ve 2012/13737-2013/3674 sayılı kararı ile bozulmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+Dosyadaki yazılara, Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 1,95 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 13.2.2014 tarihinde oybirliğiyle karar verildi.
