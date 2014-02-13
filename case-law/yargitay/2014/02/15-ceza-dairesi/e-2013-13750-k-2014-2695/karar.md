@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2013/13750 E. , 2014/2695 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, tehdit
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+... plakalı zarar gören aracın tescil sahibi katılanın abisi... ise de; katılanın suç tarihinde zilyedliğinde (kullanımında) olan araca yönelik suç oluşturan fiilerden dolayı şikayet hak ve yetkisi var ve yeter olduğundan tebliğnamedeki 1 no'lu, sanığın mevcut sabıkaları itibariyle TCK'nın 58.maddesinin tatbikinde sonucu itibariyle bir isabetsizlik görülmediğinden tebliğnamedeki 2 no'lu bozma düşüncesine iştirak edilmemiştir.
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan,söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur.Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; Aralarında geçmişe dayalı husumet olan taraflardan sanığın, idaresindeki... plakalı araçla, ...adına tescilli ve fakat suç tarihinde katılanın zilyedliğinde bulunup, ikametgahının önüne parkedilmiş ... plakalı kamyonete önce arkadan çarpıp, ardında da kamyonet yanından geçerken elindeki dolu bira şişesini fırlatarak aracın şoför mahalli (sol) kapı camının kırılmasına neden olması ve katılana hitaben "seni öldürürüm" gibi sözlerle bağırması eylemlerinin "mala zarar verme" ve "tehdit" suçlarını oluşturduğunu takdir eden mahkemenin kabul ve uygulamalarında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkeminin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,13/02/2014 tarihinde oybirliğiyle karar verildi.
