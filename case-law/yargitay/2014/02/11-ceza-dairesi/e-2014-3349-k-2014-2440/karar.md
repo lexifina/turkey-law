@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2014/3349 E. , 2014/2440 K.
+
+"İçtihat Metni"
+
+Sanık... hakkında Üsküdar 3. Ağır Ceza Mahkemesinden verilen 17.05.2011 gün ve 2010/43 Esas, 2010/105 sayılı karara yönelik sanığın temyiz talebi üzerine Yargıtay Cumhuriyet Başsavcılığının 30.03.2012 tarih ve 2012/86120 tebliğname numarası ile Darimize gönderilen ve 2012/13678 Esasa kaydedilen dosyanın yapılan incelemesi sonucu 10.10.2013 gün 2012/13678 Esas,2013/14760 sayılı tevdi kararı üzerine mahkemenin 10.12.2013 tarih ve 2010/43 sayılı yazısı ve gönderilen dosya aslı ile Uyap'tan yapılan inceleme sonucunda;sanık hakkında mahkemenin yukarıda belirtilen 17.05.2011 tarihli kararına yönelik temyiz isteminin daha önce Yargıtay Cumhuriyet Başsavcılığının 14.03.2012 tarih ve 2011/310515 sayılı tebliğnamesi ile Dairemize gönderilerek incelemesinin yapılıp hükmün Dairemizin 04.09.2013 gün ve 2012/7212 Esas, 2013/12268 sayılı ilamı ile onanarak kesinleştiği anlaşılmakla dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.02.2014 gününde oybirliği ile karar verildi.
