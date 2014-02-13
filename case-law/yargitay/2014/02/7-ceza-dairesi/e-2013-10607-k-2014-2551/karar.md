@@ -1,0 +1,18 @@
+7. Ceza Dairesi 2013/10607 E. , 2014/2551 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2013/186411
+MAHKEMESİ : Şanlıurfa 1.Asliye Ceza Mahkemesi
+TARİHİ : 19/04/2011
+NUMARASI : 2009/980 (E) ve 2011/365 (K)
+SUÇ : 4733 sayılı yasaya muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Suç tarihi ve ele geçen eşyanın niteliğine göre, sanığın 5752 sayılı Yasa ile değişik 4733 sayılı Yasa'nın 8/4. maddesi uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi,
+2- Suçtan doğrudan doğruya zarar görmeyen ve katılma hakkı bulunmayan Gümrük İdaresinin davaya katılan olarak kabul edilip lehine vekalet ücretine hükmolunması,
+3- Sanık hakkında tayin edilen cezaya ilişkin olarak mahkemesince" sanığın daha önceden kasıtlı bir suçtan mahkum olmaması gerekip bu şart oluşmadığından C.M.K”nın 231 maddesinin uygulanmasına yer olmadığına" şeklinde gerekçe gösterilmiş ise de, sanığın adli sicil kaydındaki kararın hükmün açıklanmasının geri bırakılmasına ilişkin olduğu, bu kararın kasıtlı bir suçtan mahkumiyet anlamında olmadığından objektif şartlar bakımından hükmün açıklanmasının geri bırakılmasının yeniden değerlendirilmesine engel teşkil etmeyeceği ile sanığın 19/04/2011 tarihli savunmasında hükmün açıklanmasının geriye bırakılması müessesinden yararlanmak istediğini de beyan ettiği nazara alınarak, eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplamı belirlenerek bu tutarının kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. madde fıkrası da gözetilerek bir karar verilmesi gerekirken, adli sicil kaydındaki hükmün açıklanmasının geri bırakılması kararının varlığından bahisle ve başka bir gerekçede gösterilmeden hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı yasanın 8/1.maddesi uyarınca BOZULMASINA, sanık hakkında CMUK 326/son fıkrasının GÖZETİLMESİNE, 13.02.2014 günü oyçokluğu ile karar verildi.
+
+KARŞI OY
+
+1- 4733 sayılı Yasanın 8/4 fıkrasında "ambalajlarında' bandrol, etiket, hologram pul, damga veya benzeri işaret bulunmayan ürünleri yada taklit işaretleri taşıyan ürünleri ticari amaçla bulunduran, nakleden, satışa arz eden veya satanlar ile ambalajlar üzerinde bulunan ürün bilgileri ile bandrol, etiket, hologram, pul, damga veya benzeri işaretleri içerdiği bilgilerin farklı olması halinde bu ürünleri üreten veya ithal edenlere" müeyyide getirilmiş olup bu fıkranın uygulanabilmesi için ürünün yurt içinde üretilmesi veya yurt dışından yasal olarak ithal edilmesi gerekir. Yurt dışından kaçak getirilen eşyaya bandrol, etiket, pul, hologram vs konması mümkün değildir. Dolayısıyla 4733 sayılı Yasa yönünden işlenemez suç söz konusu olduğundan kaçak sigara bulunduranlar için ancak 5607 sayılı Kaçakçılık Yasası uygulanabilir. İzah edilen nedenlerle mahkemece verilen karar doğrudur.
+2- Gümrükler Genel Müdürlüğü'nün 18157 sayı ve 22/07/2008 tarihli yazısı ile eşyanın müsaderesinin mümkün olmaması halinde gümrüklenmiş değer ya da kaim değeri eşit tutarda zararın sanıktan tahsili ile kamu zararının karşılanacağı benzer dosyalarda bildirilmiş olması nedeniyle mevcut davada da suç eşyasına el konulmuş ve zoralımına karar verilmiş olmasına göre zoralım nedeniyle idarenin zararı olmaması ile adli sicil kaydındaki kararının HAGB. ilişkin olması nazara alındığında sanık hakkında CMK 231.maddenin uygulanmaması usul ve yasaya aykırı olup hükmün bu nedenle bozulması gerektiği düşüncesiyle, çoğunluğun 1 ve 2 numaralı bozma gerekçelerine katılmıyorum.
