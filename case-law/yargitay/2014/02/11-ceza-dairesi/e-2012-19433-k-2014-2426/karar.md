@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2012/19433 E. , 2014/2426 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik ve dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Sanık ... müdafiinin vaki duruşmalı inceleme isteminin hükmolunan cezanın süresine göre koşulları bulunmadığından 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 318. maddesi gereğince REDDİNE karar verilip incelenerek gereği görüşüldü:
+Mahkemenin gerekçesinde açıklandığı üzere aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi nedeniyle TCK'nun 43/2. maddesindeki şartlar mevcut olduğundan tebliğnamedeki bozma düşüncsine iştirak olunmamıştır
+1- Resmi belgede sahtecilik suçundan kurulan hükme ilişkin temyiz itirazlarının incelenmesinde;
+Toplanıp karar yerinde gösterilen delillere göre sanıklara yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlendikten sonra karar verilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanıklar müdafileri ile sanık ...'ın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2- Dolandırıcılık suçundan kurulan hükme ilişkin temyiz itirazlarının incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanıklar müdafileri ile sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1.
+maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 13.02.2014 gününde oybirliği ile karar verildi.
