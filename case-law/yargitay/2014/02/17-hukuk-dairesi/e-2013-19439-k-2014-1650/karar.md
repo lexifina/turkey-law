@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2013/19439 E. , 2014/1650 K.
+
+"İçtihat Metni"Davacı ... ... A.Ş ile davalı ...Ş arasındaki dava hakkında, ... .Asliye Ticaret Mahkemesinden verilen 16.03.2011 gün ve 2010/776-2011/141 sayılı hüküm, Dairemizin 27.06.2013 gün ve 2013/6438-2013/10116 sayılı kararı ile bozulmasına karar verilmiştir. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+6100 Sayılı HMK.nun Geçici 3/2.maddesi delaletiyle, HUMK'nun 427/5, 440/III-1. Maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2013 tarihinden itibaren 11.100,00 TL'sına çıkarılmıştır. Mahkemenin, 5.918,00 TL tazminatın tahsiline ilişkin hükmü anılan tarihten sonra incelenmekle davalı vekilinin karar düzeltme isteminin REDDİNE,13.2.2014 tarihinde oybirliğiyle karar verildi.
