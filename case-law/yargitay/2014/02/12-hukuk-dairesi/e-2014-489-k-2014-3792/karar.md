@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2014/489 E. , 2014/3792 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Anadolu 4. İcra Hukuk Mahkemesi
+TARİHİ : 08/11/2013
+NUMARASI : 2013/820-2013/636
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklının kambiyo senetlerine mahsus haciz yolu ile yaptığı takibin kesinleşmesi üzerine, borçluya ait taşınmazdaki hissesi üzerine 27.06.2011 tarihinde haciz konulduğu, alacaklının talebi üzerine hacizli taşınmaza ait kira parasını icra dairesine ödemesi için icra müdürlüğünce kiracılara muhtıra gönderildiği, muhtıranın tebliğinden itibaren ödenmeyen kira bedelleri kadar şikayetçinin 3. kişilerdeki hak ve alacaklarının haczine yönelik 31.10.2013 tarihli icra müdürlüğü kararının şikayet konusu yapıldığı anlaşılmıştır.
+İİK nun 92.maddesinde “Bir taşınmazın haczi hasılat ve menfaatlerine de şamildir. Haciz taşınmaz kendilerine rehnedilmiş olan alacaklıların haklarına halel getirmez.
+İcra dairesi, taşınmaz kendilerine rehnedilmiş olan alacaklılarla kiracılara hacizden haber verir. Daire, taşınmazın idare ve işletmesi ile eklentinin korunması için gerekli tedbirleri alır. Bu tedbirler meyanında icra dairesi, eğer taşınmazda kiracı varsa bu kiracıya, işleyecek kiraları icra dairesine ödemesini emreder. Zarar görme ihtimali bulunan eklenti, rehin alacaklısının talebi üzerine, işletmenin faaliyetine engel olmayacak şekilde muhafaza altına alınır. İdare ve muhafaza masrafları satış bedelinden öncelikle ödeneceği” hususu düzenlenmiştir.
+Somut olayda borçluya ait taşınmazlara hissesi oranında haciz konulması nedeniyle hacizli taşınmazlardaki kiracıların kira parasını icra dairesine ödemeleri konusunda kiracılara muhtıra gönderildiği anlaşılmaktadır Bir taşınmazın haczi onu hukuki ve tabii semereleri ile hasılat ve menfaatlerini de kapsar. İİK'nun 92/3. maddesi uyarınca icra dairesince taşınmazın haczi halinde kiracıları da hacizden haberdar edip, işleyecek kiraların icra dairesine ödenmesini istemesinde ve çıkarılan bu muhtıraya rağmen kira paralarını icra dosyasına yatırmayan kiracının mallarının haczinin istenmesinde yasaya uymayan bir yön bulunmamaktadır.
+O halde mahkemece yukarıda açıklanan nedenlerle şikayetin reddi yerine yazılı gerekçe ile kabulüne karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13.02.2014 gününde oybirliğiyle karar verildi.
