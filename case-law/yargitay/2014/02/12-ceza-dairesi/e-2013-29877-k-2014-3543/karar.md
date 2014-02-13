@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2013/29877 E. , 2014/3543 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 765 sayılı TCK'nın 455/1, 59/2, 2918 sayılı Kanunun 118/5. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+04.10.2007 tarihli hükümde 765 sayılı TCK'nın 455/1, 59/2, 72, 2918 sayılı Kanun 118/5, 647 sayılı Kanunun 4 ve 6. maddesi gereğince tayin edilen adli para cezasının ertelenmesine hükmedildiği ve hükmün sanık müdafii temyizi yönünden bozulmasından sonra sanık hakkında Bakırköy 8. Ağır Ceza Mahkemesinin 29/12/2009 tarihli kararı ile hükmün açıklanmasının geri bırakılması kararı verildiği, kararın 29.03.2010 tarihinde kesinleştiği, bu tarih itibariyle zamanaşımı süresinin durduğu, denetim süresi içerisinde kasten yaralama suçu işlediğinden sanık hakkında Küçükçekmece 7. Sulh Ceza Mahkemesi'nde yapılan yargılama sonunda mahkumiyet kararı verildiği ve ikinci suç tarihi olan 12/08/2011 tarihi itibariyle zamanaşımı süresinin işlemeye başladığı anlaşılmakla,
+Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem,765 sayılı TCK'nın 455/1.maddesinde yaptırıma bağlanmış olup, anılan suç 765 sayılı TCK'nın 102/4. maddesi uyarınca 5 yıllık zamanaşımına tabidir. Dava zamanaşımını kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 104/2 maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 08/10/2004 tarihinden itibaren 765 sayılı TCK’nın 102/4. ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımı inceleme tarihinden önce gerçekleşmiş olduğu anlaşılmakla, sanığın temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 765 sayılı TCK’nın 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince kamu davasının isteme uygun olarak DÜŞMESİNE, 13.02.2014 tarihinde oy çokluğu ile karar verildi.
+
+MUHALEFET ŞERHİ:
+
+Sanık hakkında, 08/10/2004 tarihli suç nedeniyle kamu davası açılmıştır.
+Yapılan yargılama sonunda; sanık hakkında verilen hapis cezasının hükmün açıklanmasının geri bırakılmasına karar verilmiş, itiraz merciinin 29/03/2010 tarihli kararı ile HAGB, kararı kesinleşmiştir. Bu kesinleşme ile zamanaşımı bu tarihte durmuştur. Sanığın, denetim süresi içinde 12/08/2011 tarihinde işlediği suçtan mahkumiyetinin 20/02/2011 tarihinde kesinleşmesi üzerine, Bakırköy 8.Ağır Ceza Mahkemesi 02/11/2012 tarihinde hükmü açıklamıştır.
+Dolayısıyla HAGB kararının kesinleştiği tarih olan 29/03/2010 ile hükmün açıklandığı 02/11/2012 tarihleri arasında zamanaşımı süresi durmuştur. Suç tarihine eklenecek zamanaşımı süresi 2 yıl 7 ay 3 gündür. Bu durumda zamanaşımının dolma süresi 11/11/2014 olmasına rağmen deneme süresi içinde suçun işlendiği tarihin zamanaşımının işlemeye başladığı tarih kabul edilip, davanın zamanaşımı nedeniyle düşmesine karar verilmesini kabul eden sayın çoğunluğun görüşüne katılmıyoruz.
