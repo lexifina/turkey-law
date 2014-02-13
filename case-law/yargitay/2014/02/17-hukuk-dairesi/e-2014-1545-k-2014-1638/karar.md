@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2014/1545 E. , 2014/1638 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... aralarındaki dava hakkında ... 2.Asliye Hukuk Mahkemesinden verilen 23.10.2008 gün ve 2006/145-2008/309 sayılı hükmün Dairenin 1.10.2013 gün ve 2013/13491-13113 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı alacaklı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davalı alacaklıdan alınarak Hazineye gelir kaydettirilmesine ve 492 Sayılı Harçlar Yasası'nın 13/J maddesi uyarınca davalı alacaklıdan harç alınmamasına 13.02.2014 tarihinde oybirliğiyle karar verildi.
