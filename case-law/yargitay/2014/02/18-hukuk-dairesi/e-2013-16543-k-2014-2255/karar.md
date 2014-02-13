@@ -1,0 +1,18 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/16543 E. , 2014/2255 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Dava konusu taşınmazın 04.10.2011 olan değerlendirme tarihi itibariyle imar planı içinde kalıp kalmadığı, imar planı içinde ise ilk olarak imara alınış tarihi, ölçeği ve türü (nazım-uygulama), belediye ve diğer altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskûn bulunup bulunmadığı, nazım imar planı içinde ise bu plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezine uzaklığı, belediye sınırları içinde bulunup bulunmadığı, beldenin gelişme yönünde olup olmadığının ilgili belediye başkanlığından,
+2-Dava konusu 148 (ifraz 3276) parsel sayılı taşınmazın 04.10.2011 olan değerlendirme, somut emsal olarak incelenen... Köyü 2938 parsel sayılı taşınmazın ise değerlendirmeye esas alınan 14.10.2008 olan satış tarihleri itibariyle imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıklarının, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden,
+3-Dava konusu 148 (ifraz 3276) parsel ile somut emsal alınan Karahüseyinli Köyü 2938 parsel sayılı taşınmazların bulundukları cadde veya sokak itibariyle belediyece belirlenen 2011 yılı emlak vergisine esas asgari m² değerlerinin belediye başkanlığından,
+4-Dava konusu taşınmaza emsal alınan ...Köyü 2938 parsel sayılı taşınmazın değerlendirmeye esas alınan 14.10.2008 tarihli resmi satış akit tablolarının (alıcısı, satıcısı ve satış bedelini gösteren) onaylı örneği ile tapu kaydının tapu müdürlüğünden,
+5-Dava konusu taşınmaza ilişkin kamulaştırma evrakının, taşınmazın tüm maliklerine tebliğ için notere verilip verilmediğinin davalı idareden sorularak notere verilmiş ise veriliş tarihi ile tebliğ tarihinin ilgili noterlikten,
+6-Kamulaştırılan yere ilişkin çekişmesiz kamulaştırma bedelinin bankaya yatırılıp yatırılmadığının yatırılmışsa davacıya ödenip ödenmediğinin ödenmişse hangi tarihte ödendiğinin davalı idareden ve ilgili bankadan,
+7-Dava konusu taşınmazın ilk tesisinden itibaren tedavülleriyle birlikte tüm tapu kayıtlarının tapu müdürlüğünden,
+Sorularak alınacak cevap yazılarının dosyaya konulmasından,
+./..
+8-Davacı ve davalı tarafın temyiz dilekçesinin temyiz defterine kayıt tarihinin mahkeme kayıtlarından araştırılarak buna ilişkin tutulacak tutanağın dosya içerisine konulmasından,
+9-Dosya içerisinde bulunan tapu kaydına göre dava konusu taşınmazın 4/64 hissesi ... adına kayıtlı olup, 1062 sayılı Yasa gereğince Hazine tarafından el konulmuştur. 1062 sayılı Kanun ve bu Kanuna dayanılarak çıkarılan Bakanlar Kurulu Kararları ve Yönetmelik hükümlerine göre,... uyruklu olup...'de taşınmazı bulunan şahıslar yönünden özel bir düzenleme getirilmiş; anılan düzenlemeler sonucu Türkiye'de taşınmazı bulunan şahısların mülkiyet hakları sınırlandırılmış olmasına karşın, ortadan kaldırılmamıştır (Yargıtay Hukuk Genel Kurulunun 23.12.2009 tarih ve 2009/5-422-579 sayılı kararı). Bu halde taşınmazla ilgili her türlü dava hakkı bulunan tapu kayıt maliklerinden yukarıda belirtilen ilgililerine (ölmüşlerse tespit edilecek mirasçılarına) mahkeme kararı ile taraf vekillerinin temyiz dilekçeleri tebliğ edilerek temyiz ve cevap sürelerinin beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 13.02.2014 gününde oybirliğiyle karar verildi.
