@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2013/15588 E. , 2014/1649 K.
+
+"İçtihat Metni"Davacı ... ile davalılar , ... ve ... İl ...arasındaki dava hakkında, ... 10.Asliye Hukuk Mahkemesinden verilen 10.07.2012 gün ve 2011/469-2012/381 sayılı hüküm, Dairemizin 18.04.2013 gün ve 2013/304-2013/5675 sayılı kararı ile bozulmasına karar verilmiştir. Süresi içinde davalı ... Müdürlüğü vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davalı ... Müdürlüğü'nden alınarak Hazineye gelir kaydettirilmesine, 492 Sayılı Harçlar Yasası'nın 13/J maddesi uyarınca davalı ... Müdürlüğü'nden harç alınmamasına 13.02.2014 tarihinde oybirliğiyle karar verildi.
