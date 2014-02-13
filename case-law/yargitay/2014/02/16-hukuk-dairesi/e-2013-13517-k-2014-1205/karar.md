@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/13517 E. , 2014/1205 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğünce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca davalı...'un başvurusu üzerine yapılan düzeltme işlemi sırasında ... Mahallesi çalışma alanında bulunan ve tapuda Hazine adına kayıtlı olan 331 ada 11 parsel sayılı 75,00 metrekare yüzölçümündeki taşınmaz 72,67 metrekare, ... adına kayıtlı bulunan 331 ada 12 parsel sayılı 147,00 metrekare yüzölçümündeki taşınmaz ise 152,12 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacı Hazine, maliki bulunduğu 11 parsel sayılı taşınmazın yüzölçümünün azaldığı iddiasıyla düzeltme işleminin iptali istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 13.02.2014 gününde oybirliği ile karar verildi.
