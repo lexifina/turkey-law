@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2013/2640 E. , 2014/1706 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabul kısmen reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+Davacı vekili, müvekkilinin eşinin yolcusu olduğu araç ile davalıya trafik sigortalı aracın karaştığı trafik kazasında vefat ettiğini belirterek destekten yoksun kalma nedeni ile fazlaya dair haklarını saklı tutarak 10.000,00.-TL maddi tazminatın temerrüt tarihi olan 10.10.2007 tarihinden itibaren işleyecek avans faizi ile tahsilini talep etmiştir.
+Davalı ...Ş. vekili, kusur oranında, gerçek zarardan, poliçe limiti ile sınırlı sorumlu olduklarını belirterek davanın reddini savunmuştur. Mahkemece, iddia, savunma, toplanan kanıtlara ve benimsenen bilirkişi raporuna göre; davalıya trafik sigortalı araç sürücüsünün % 100 oranında kusurlu olduğu kabul edilerek, davanın kısmen kabul kısmen reddi ile 378,81.-TL maddi tazminatın 31.01.2008 tarihinden itibaren işleyecek avans faizi ile tahsiline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 4,05 TL kalan onama harcının temyiz eden davacıdan alınmasına 13.02.2014 tarihinde oybirliği ile karar verildi.
