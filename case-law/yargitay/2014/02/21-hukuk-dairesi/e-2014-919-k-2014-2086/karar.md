@@ -1,0 +1,24 @@
+21. Hukuk Dairesi 2014/919 E. , 2014/2086 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 12. İş Mahkemesi
+TARİHİ : 10/06/2013
+NUMARASI : 2013/137-2013/348
+
+Davacı, yurtdışında geçen çalışmalarını 5510 sayılı Yasa'nın 4/a maddesi kapsamında değerlendirilmesi gerektiğini ve yurtdışında çalışmaya başladığı tarihin sigortalılık başlangıcı olarak tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+1) Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davacının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2) Dava, davacının Almanya'da rant sigortasına girdiği 19.09.1994 tarihinin ülkemizde sigortalılık başlangıç tarihi olarak kabulü ile 5510 sayılı Kanun'un 4/1-(a) bendi kapsamında borçlanma hakkı bulunduğunun tespiti istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+5510 sayılı Kanun'un 38.maddesine göre malûllük, yaşlılık ve ölüm sigortalarının uygulanmasında dikkate alınacak sigortalılık süresinin başlangıcı; sigortalının, 5417, 6900, 506, 1479, 2925, 2926, 5434 sayılı Kanunlar ile 506 sayılı Sosyal Sigortalar Kanununun geçici 20 nci maddesi kapsamındaki sandıklara veya 5510 sayılı Kanuna tâbi olarak malûllük, yaşlılık ve ölüm sigortalarına tabi olarak ilk defa kapsama girdiği tarih olarak kabul edilir. Uluslararası sosyal güvenlik sözleşmeleri hükümleri saklıdır.
+Bu Kanunun uygulanmasında 18 yaşından önce malûllük, yaşlılık ve ölüm sigortalarına tâbi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Bu tarihten önceki süreler için ödenen malûllük, yaşlılık ve ölüm sigortaları primleri, prim ödeme gün sayılarının hesabına dahil edilir.
+3201 sayılı Kanun'un 17.04.2008 tarih ve 5754 sayılı Kanun ile değişik 5.maddesinin son fıkrasında "Sosyal güvenlik sözleşmesi yapılmış ülkelerdeki hizmetlerini, bu Kanuna göre borçlananların, sözleşme yapılan ülkede ilk defa çalışmaya başladıkları tarih, ilk işe giriş tarihi olarak dikkate alınmaz." hükmü bulunmakta ise de Anayasa'nın 90.maddesi uyarınca yöntemine göre yürürlüğe girmiş uluslararası sözleşme hükümleri 3201 sayılı Kanunun 5.maddesinden önce uygulanma önceliğine sahip olduğundan ülkemiz ile sosyal güvenlik sözleşmesi bulunan ülkelerde ilk defa çalışmaya başlanılan tarihin ülkemizde sigortalılık başlangıç tarihi olarak kabul edilmesi gerekmektedir.
+Ülkemiz ile sosyal güvenlik sözleşmesi bulunan ülkelerde ilk defa çalışmaya başlanılan tarihin ülkemizde sigortalılık başlangıç tarihi olarak kabul edilebilmesi için 3201 sayılı Yasa kapsamında borçlanma talebinde bulunulması veya kısmen de olsa borçlanma bedelinin ödenmesi zorunlu değildir.
+Uluslararası sözleşmelere konulan bu yöndeki hükümlerin amacı; yurtdışında çalışan Türk vatandaşlarının ülkemize dönmesi halinde uzun vadeli sigorta kollarından sağlanan haklar yönünden önem arz eden sigortalılık başlangıç tarihinin belirlenmesinde ülkemizde çalışan sigortalılar ile aynı koşullara tabi tutmak olup bu hüküm 3201 sayılı Yasa'da yer alan yurtdışı borçlanma hükümlerinden bağımsız bir sosyal güvence olduğundan uygulanması için borçlanma koşulu da aranmaz.
+Yurtdışında çalışan Türk vatandaşlarının yurtdışında geçen hizmetlerinin borçlandırılarak ülkemiz sosyal güvenlik mevzuatına malullük, yaşlılık ve ölüm (uzun vadeli sigorta kolları) hallerinde Türkiye’de geçmiş hizmet gibi değerlendirilmesini sağlamak amacıyla yürürlüğe giren 30.05.1978 tarih ve 2147 sayılı Kanun ile 08.05.1985 tarih ve 3201 sayılı Kanun'ların kendilerinden önce yürürlüğe giren uluslararası sözleşmeler ile yabancı bir ülkede çalışan Türk vatandaşlarına tanınan sosyal güvenlik haklarını koşula bağlaması, ortadan kaldırması veya sınırlaması da Anayasa'nın 90.maddesinin açık hükmü karşısında mümkün değildir.
+Somut olayda, davacının borçlanma talep tarihinden önce 4/1-(a) bendi kapsamında sigortalı hizmeti bulunmadığından borçlanmanın bu bent kapsamında yapılması gerektiğinin tespitine dair istemin reddi yerinde ise de 17.10.1965 doğumlu davacının 18 yaşını ikmal ettikten sonra yurt dışında fiili çalışmasının bulunduğu 19.09.1994 tarihinin ülkemizde sigortalılık başlangıç tarihi olarak tespitine karar verilmesi gerekirken 3201 sayılı Yasa kapsamında prim ödemesi bulunmadığı gerekçesiyle istemin reddine karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 13.02.2014 gününde oybirliğiyle karar verildi.
