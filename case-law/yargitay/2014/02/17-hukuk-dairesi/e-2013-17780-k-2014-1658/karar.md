@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2013/17780 E. , 2014/1658 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki dava hakkında, ... 4.Asliye Hukuk Mahkemesinden verilen 08.06.2012 gün ve 2011/500-2012/273 sayılı hüküm, Dairemizin 15.04.2013 gün ve 2012/15106-2013/5439 sayılı kararı ile onanmasına karar verilmiştir. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+6100 Sayılı HMK.nun Geçici 3/2.maddesi delaletiyle, HUMK.nun 427/5, 440/III-1.maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2013 tarihinden itibaren 11.100,00 TL'sına çıkarılmıştır. Mahkemenin, 5.232,00 TL tazminatın tahsiline ilişkin hükmü anılan tarihten sonra incelenmekle davalı vekilinin karar düzeltme isteminin REDDİNE, 13.02.2014 tarihinde oybirliğiyle karar verildi.
