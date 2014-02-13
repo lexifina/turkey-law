@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2012/8501 E. , 2014/2630 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp,onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı,sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli,olayın özelliği,fiille olan ilişkisi,mağdurun durumu,kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanık ...'ın, şoförlüğünü yaptığı ve... isimli şahıs adına kayıtlı olan... plaka sayılı araç ile ... Metal Sanayi ve Ticaret A.Ş'ye ait 15671 kg muhtelif pirinç çubuğu Adana ilinde faaliyet gösteren ... Plastik Ltd. Şti'ye götürmek için ... adına tanzim edilmiş sahte sürücü belgesi ile nakliye anlaşması yaparak suça konu malzemeleri teslim aldığı, ancak sanığın söz konusu pirinç çubuğu ilgili yere götürüp teslim etmeyerek katılan ...'a sattığı, akabinde suça konu malzemelerin katılan ... tarafından da diğer katılan ...'na satıldığı, bu şekilde sanığın suç eşyası olduğunu bildiği söz konusu pirinç çubuklarının sahibi olduğunu beyan ederek katılanlara satıp haksız menfaat temin ettiğinin iddia edildiği olayda, mahkemenin dolandırıcılık suçunun oluştuğuna ilişkin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 13.02.2014 tarihinde oy birliğiyle karar verildi.
