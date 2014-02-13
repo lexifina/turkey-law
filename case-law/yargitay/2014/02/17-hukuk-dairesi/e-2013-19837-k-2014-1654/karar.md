@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2013/19837 E. , 2014/1654 K.
+
+"İçtihat Metni"Davacı ...ile davalı ... arasındaki dava hakkında, ... Asliye Hukuk Mahkemesinden verilen 06.03.2013 gün ve 2012/15-2013/52 sayılı hüküm, Dairemizin 23.09.2013 gün ve 2013/9101-2013/12625 sayılı kararı ile onanmasına karar verilmiştir. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+6100 Sayılı HMK.nun Geçici 3/2.maddesi delaletiyle, HUMK.nun 427/5, 440/III-1.maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2013 tarihinden itibaren 11.100,00 TL'sına çıkarılmıştır. Mahkemenin, 2.025,00 TL asıl alacak yönünden davalının takibe itirazının iptali ile takbin bu miktar üzerinden devamına ilişkin hükmü anılan tarihten sonra incelenmekle davalı vekilinin karar düzeltme isteminin REDDİNE, 13.2.2014 tarihinde oybirliğiyle karar verildi.
