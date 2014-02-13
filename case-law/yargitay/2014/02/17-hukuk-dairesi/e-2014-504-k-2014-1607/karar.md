@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2014/504 E. , 2014/1607 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+Davacı vekili davalı ...'ın müvekkiline olan borcu nedeniyle hakkında yaptıkları icra takibi sırasında borcuna yetecek haczi kabil malının bulunmadığını ancak alacaklılardan mal kaçırmak amacı ile kendisine ait taşınmazı diğer davalıya sattığını öne sürerek yapılan tasarrufun iptalini talep etmiştir.
+Davalılar davanın reddini savunmuşlardır.
+Mahkemece tasarrufun amacının mal kaçırmak olmaması nedeniyle davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava İİK.nın 277 ve devamı maddeleri uyarınca açılan tasarrufun iptali isteğine ilişkindir. İptal davasından maksat İİK.nun 278, 279 ve 280. maddelerinde yazıldığı gibi alacağın tahsilini temin için borcun doğumundan sonra borçlu tarafından yapılan tasarrufların iptaline hükmettirmektir. Aynı yasanın 282. maddesi uyarınca iptal davalarının borçlu ve borçlu ile hukuki muamelede bulunan veya borçlu tarafından kendilerine ödeme yapılan kimseler ile bunların mirasçıları aleyhine açılması gerekir.Somut olayda dava konusu taşınmaz 27.01.2009 tarihinde dava dışı Emine İnal tarafından davalı ...'a satılmıştır. Buna göre borçlu tarafından yapılmış bir tasarruf bulunmamaktadır. Bu durumda mahkemece “davacı tarafından yapılmış bir tasarruf bulunmaması nedeniyle davanın reddine” karar verilmesi gerekirken yazılı olduğu üzere davanın değişik gerekçe ile reddine karar veril-
+miş olması doğru olmasa da sonucu itibariyle verilen red kararı doğru olmakla davacı vekilinin temyiz itirazlarının reddi ile sonucu itibariyle doğru olan kararın ONANMASINA ve aşağıda dökümü yazılı 4,05 TL kalan onama harcının temyiz eden davacıdan alınmasına 13.02.2014 gününde oybirliğiyle karar verildi.
