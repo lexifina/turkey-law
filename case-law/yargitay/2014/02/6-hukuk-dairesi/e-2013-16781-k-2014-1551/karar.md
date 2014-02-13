@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/16781 E. , 2014/1551 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde duruşmalı olarak temyiz edilmiş ancak, kararın icra mahkemesinden verilmiş olmasından dolayı duruşmaya tabi olmadığından duruşma isteminin reddine karar verildikten sonra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Tarafların iddia ve savunmalarına dayandıkları belgelere, ayrıca taraflar arasındaki sözleşmesinin 5.2 maddesi gereğince, takibe konu kira alacaklarından 2013 yılı Ocak ve Şubat ayları kira bedellerine ilişkin faturaların usulüne uygun olarak kiracıya tebliğ edildiğinin kanıtlanamamış olmasına ve bu sebeple muacceliyet şartının da gerçekleşmediğinin anlaşılmasına göre davanın bu nedenle reddi gerekirken, tarafların tacir sıfatına haiz oldukları ve 6217 Sayılı Yasanın geçici 2.maddesinde değişiklik yapan 6353 Sayılı Yasanın 53.maddesi gereğince 6098 Sayılı Türk Borçlar Kanununun 346. maddesinin 01/07/2012 tarihinden itibaren 8 yıl süreyle uygulanamayacağı gözetilmeden TBK.nun 346. maddesi gereğince muacceliyet şartının geçersiz olduğundan bahisle davanın reddine karar verilmesi doğru değil ise de, karar redde ilişkin olduğundan, sonucu itibariyle doğru olan kararın yukarıda açıklanan gerekçeyle, gerekçesi düzeltilmiş olarak ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 13.02.2014 tarihinde oybirliğiyle karar verildi.
