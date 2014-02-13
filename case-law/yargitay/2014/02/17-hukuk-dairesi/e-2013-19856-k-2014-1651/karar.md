@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2013/19856 E. , 2014/1651 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... ve ... arasındaki dava hakkında, ... Asliye Hukuk Mahkemesinden verilen 01.11.2011 gün ve 2009/147-2011/560 sayılı hüküm, Dairemizin 17.06.2013 gün ve 2013/4154-2013/9186 sayılı kararı ile bozulmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 1,95 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 13.2.2014 tarihinde oybirliğiyle karar verildi.
