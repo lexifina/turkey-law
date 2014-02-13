@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2014/2532 E. , 2014/2227 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki temyiz eden tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+K A R A R
+
+Davacı üçüncü kişi vekili, ... 2. İcra Müdürlüğü’nün 2011/3388 sayılı Takip dosyasında yapılan 31.10.2012 günlü hacze konu vincin davacı üçüncü kişi şirkete ait olduğunu, borçlu ile ilgisinin bulunmadığını belirterek istihkak iddiasının kabulü ile haczin kaldırılmasına ve tazminata karar verilmesi istemi ile istihkak davası açmış, aynı taraflar arasında aynı Mahkeme’de ... 1. İcra Müdürlüğü’nün 2010/3946, 3947 ve 4724 sayılı Takip dosyalarında bir adet ST makinesinin 19.11.2012’de haczedildiği ileri sürülerek 2012/741 Esas sayı ile açılan istihkak davasının aradaki maddi ve hukuki bağlantı nedeni ile bu dava dosyası ile birleştirilmesine karar verilmiştir.
+Davalı alacaklı vekili, istihkak iddiasının hukuki dayanağının bulunmadığını, haciz sırasında gidilen iş yerinin borçluya ait olduğu yönünde beyanda bulunulduğunu, aynı mahcuzlarla ilgili borçlunun oğlu...’in de istihkak iddiasında bulunduğunu ve Mahkemece reddedildiğini, sunulan delillerin istihkak iddiasını kanıtlamaya elverişli olmadığını, birleşen dosyada yapılan 19.11.2012 tarihli hacizde yine borçlunun kızının hazır bulunduğunu, sunulan delillerin de istihkak iddiasını kanıtlamaya elverişli olmadığını belirterek davanın reddine karar verilmesi gerektiğini savunmuştur.
+Davalı borçlu, usulüne uygun davetiye tebliğine rağmen duruşmalara katılmadığı gibi cevap da vermemiştir.
+Mahkemece toplanan delillere göre: takip borçlusunun ticari faaliyetini, 23 yaşındaki oğluna ait iş yeri üzerinden sürdürdüğü, diğer yandan davacı şirketin 30.06.2011’de satın aldığını iddia ettiği makineleri 17.07.2012’de borçlunun oğluna kiraya vermesinin genel yaşam deneyi kuralları ile bağdaşmadığı gerekçesi ile davanın ve birleşen davanın reddine karar verilmiş; hüküm, davacı üçüncü kişi vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı üçüncü kişi vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren
+ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 25,20 TL onama harcının peşin harca mahsubu ile artan 317,10 TL'nin temyiz edene iadesine, 13.02.2014 gününde oybirliğiyle karar verildi.
