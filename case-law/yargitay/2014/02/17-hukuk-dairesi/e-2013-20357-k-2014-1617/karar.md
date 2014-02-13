@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2013/20357 E. , 2014/1617 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dairenin önceki geri çevirme kararında incelenmesine gerek duyulan ve davanın dayanağını oluşturan ... 2. icra müdürlüğünün 2008/205 sayılı takip dosyasınınmerciinden getirtilip dosya arasına konulması istenilmiş olup mahkemece istenilen takip dosyasının mahkemenin 2009/119 esas sayılı dosyası ile birlikte temyiz incelemesi için Yargıtay'a gönderildiği bildirilerek sözü edilen dosya gönderilmemiştir. Ancak uyap kayıtları üzerinde yapılan araştırmada Mahkemenin 2009/119 esas sayılı dosyası ile gönderilen takip dosyasının geri çevirme kararında istenilen dosya olmayıp ... 1. icra müdürlüğünün aynı numaralı takip dosyası olduğu anlaşılmıştır. Bu nedenle daire geri çevirme kararlarının gereğinin yerine getirilmesinde azami özenin gösterilmesi gerektiğinden önceki geri çevirme kararında sözü edilen ... 2. İcra Müdürlüğünün 2008/205 sayılı takip dosyasının merciinden getirtilip dosya arasına konulması ondansonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 13.02.2014 tarihinde oybirliğiyle karar verildi.
