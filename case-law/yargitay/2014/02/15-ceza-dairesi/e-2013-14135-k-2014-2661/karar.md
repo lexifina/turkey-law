@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2013/14135 E. , 2014/2661 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, rahatsızlığı nedeni ile ambulans çağırdığı, gelen sağlık ekibinin yaptığı muayenede sanığın ambulans ile hastaneye götürülmesini gerektirir bir rahatsızlığının bulunmadığının tespit edildiği, bu duruma sinirlenen sanığın ambulansa yumruk ile vurmak suretiyle arka kapının cam ile sacının birleştiği noktada 5x5 cm çapında göçük meydana getirecek şekilde aracı zarar verdiği somut olayda; kamu malına zarar verme suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yargıtay Ceza Genel Kurulunun 27.05.2008 gün ve 127-147 sayılı kararında da belirtildiği üzere; 5237 sayılı TCK'nın 168. maddesinde yer alan etkin pişmanlık hükmünün uygulanabilmesi için, maddede sınırlı bir şekilde sayılan suçların işlenmesi halinde, failin bizzat pişmanlık göstererek mağdurun uğradığı zararı aynen geri verme veya tazmin suretiyle tamamen gidermesinin gerektiği gözetilmeden servis bakımı sırasında zararın ücretsiz giderilmesi nedeni ile sanık hakkında etkin pişmanlık hükümleri uygulanmak suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 13.02.2014 tarihinde oybirliğiyle karar verildi.
