@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/1849 E. , 2014/1432 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma ve suç eşyasını satın alma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 6. Asliye Ceza Mahkemesiyle ... 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Ağır Ceza Mahkemesinin 23/09/2013 gün ve 2013/328 E. 2013/285 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/02/2014 tarihinde oybirliğiyle karar verildi.
