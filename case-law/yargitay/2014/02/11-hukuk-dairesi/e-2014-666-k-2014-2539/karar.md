@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/666 E. , 2014/2539 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davada verilen 27/09/2012 gün ve sayılı kararı onayan Daire’nin 28/10/2013 gün ve sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili; davalı ... adına 138085 no ile 25. sınıfta tescilli markasını kullanmadığını ve kullanıma 5 yıldır ara verildiğini ”iddia ederek 556 s.KHK’nın 14 ve 42.maddeleri uyarınca ibareli markanın bu sınıf açısından hükümsüzlüğüne ve hükmün ilanına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece bozma ilamına uyularak; davanın kısmen kabulü ile davalı adına tescilli nolu markanın 25. sınıfta yer alan erkek için klasik ve spor gömlek, tek ceket, pantolon, şort, smokin, frak, trençkot, palto, kollu ve kolsuz yelek, anorak, kaşkol, bisiklet ve balıkçı kazak ve süeter emtiası ile kadın için gelinlik, manto, anorak, tuvalet, tayyör, trençkot, pelerin ve tunik emtiası bakımından hükümsüzlüğüne, bu emtianın sicilden terkinine, tescil belgesinde yer alan diğer kadın giyim eşyası yönünden hükümsüzlük talebinin reddine dair verilen kararın taraf vekillerin temyizi üzerine karar dairemizce onanmıştır.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 01,95 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak gelir kaydedilmesine, 14/02/2014 tarihinde oybirliğiyle karar verildi.
