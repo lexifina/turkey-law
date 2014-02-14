@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/1778 E. , 2014/1398 K.
+
+"İçtihat Metni"Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Eskişehir 1. Ağır Ceza Mahkemesiyle Eskişehir 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 1. Ağır Ceza Mahkemesinin 04/06/2013 gün ve 2013/223 E. 2013/218 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/02/2014 tarihinde oybirliğiyle karar verildi.
