@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/1772 E. , 2014/1399 K.
+
+"İçtihat Metni"Kasten yaralama, tehdit ve hakaret suçlarından sanık ...'nın yapılan yargılanması sırasında; ... 18. Sulh Ceza Mahkemesiyle ... 50. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 18. Sulh Ceza Mahkemesinin 08/05/2013 tarih, 2013/454 E. 2013/1117 K. sayılı görevsizlik kararını itirazen inceleyip kaldıran ... 50. Asliye Ceza Mahkemesinin 10/06/2013 tarihli, 2013/80 Değişik İş sayılı Kararı kesin nitelikte olup ortada çözümü gereken bir uyuşmazlık doğmadığından dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/02/2014 tarihinde oybirliğiyle karar verildi.
