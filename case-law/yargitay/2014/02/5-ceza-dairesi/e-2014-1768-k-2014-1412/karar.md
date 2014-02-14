@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/1768 E. , 2014/1412 K.
+
+"İçtihat Metni"İftira nedeniyle mağdurun hürriyetini bağlayıcı ceza almasına neden olma ve dolandırıcılık suçlarından sanık ...'nin yapılan yargılanması sırasında; ... 32. Asliye Ceza Mahkemesiyle ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 32. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 30/01/2013 gün ve 2013/44 E. 2013/22 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/02/2014 tarihinde oybirliğiyle karar verildi.
