@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/357 E. , 2014/1364 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi süresinde duruşmalı olarak istenmiştir. Yargıtay duruşması için gerekli tebligat giderlerinin ödenmemesi nedeniyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ
+Kadastro sırasında ... Köyü çalışma alanında bulunan dava konusu 164 ada 45 parsel sayılı 14813 metrekare yüzölçümündeki taşınmaz, kesinleşmiş mahkeme ilamı ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., aynı nedenle adına tespit edilen 164 ada 44 ile davalı adına tespit edilen 164 ada 45 sayılı parselin bir bütün halinde irsen intikal, taksim ve satın alma nedeniyle kendisine ait olduğu iddiasına dayanarak adına tescil istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kesin hüküm nedeniyle reddine, davaya konu 164 ada 45 sayılı parselin tespit gibi davalı adına tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 17.02.2014 gününde oybirliği ile karar verildi.
