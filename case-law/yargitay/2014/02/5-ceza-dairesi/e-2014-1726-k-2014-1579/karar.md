@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/1726 E. , 2014/1579 K.
+
+"İçtihat Metni"Basit yaralama suçundan sanık ...'in yapılan yargılanması sırasında; ... 2. Çocuk Ağır Ceza Mahkemesiyle ... Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Çocuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Çocuk Ağır Ceza Mahkemesinin 07/06/2013 gün ve 2013/142 E. 2013/125 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/02/2014 tarihinde oybirliğiyle karar verildi.
