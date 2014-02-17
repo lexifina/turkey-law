@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/905 E. , 2014/1386 K.
+
+"İçtihat Metni"MAHKEMESİ :İCRA MAHKEMESİ
+
+Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastiyle ticari işletmenin borçlarını kısmen veya tamamen ödememesi suçundan sanık ...'nin İİK'nın 333/a, TCK'nın 50 ve 52. maddeleri gereğince hapisten çevrili 7200,00 TL ve gün adli para cezasından çevrili 200,00 TL adli para cezası ile cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık müdafisi tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-düşme istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Takibin kesinleştiği 1.04.2004 tarihinden inceleme tarihine kadar suç tarihi itibariyle uygulanması gereken 765 sayılı TCK'nun 102/4 ve 104/2. maddeleri uyarınca 7,5 yıllık zamanaşımı süresinin dolduğu anlaşılmakla sair hususlar incelenmeksizin hükmün BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden 5320 sayılı Kanun'un 8. maddesi ile yürürlükte bulunan CMUK'nın 322. maddesi gereğince davanın zamanaşımı nedeniyle kısmen istem gibi DÜŞÜRÜLMESİNE, 17.02.2014 gününde oybirliğiyle karar verildi.
