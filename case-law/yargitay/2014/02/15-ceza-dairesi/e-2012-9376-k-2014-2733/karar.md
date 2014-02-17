@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2012/9376 E. , 2014/2733 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2010/46584
+MAHKEMESİ : Aydın 1. Asliye Ceza Mahkemesi
+TARİHİ : 15/09/2009
+NUMARASI : 2009/311 (E) ve 2009/1001 (K)
+SUÇ : Güveni kötüye kullanma
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir. Zilyedinin rızası olmadan başkasına ait taşınır bir malı, kendisine veya başkasına bir yarar sağlamak maksadıyla bulunduğu yerden almak, hırsızlık suçunun temel şeklidir. Taşınır malın alınmasının suç oluşturabilmesi için, zilyedinin rızasının bulunmaması gerekir. Güveni kötüye kullanma suçunda ise, başkasına ait olup da, muhafaza etmek veya belirli bir şekilde kullanmak üzere zilyetliği kendisine devredilmiş olan mal üzerinde, kendisinin veya başkasının yararına olarak, zilyetliğin devri amacı dışında tasarrufta bulunan veya bu devir olgusunu inkar eden kişi, şikayet üzerine, cezalandırılmaktadır. Zilyetlik rızayla faile devredilmelidir.
+Sanığın, telefonda oyun oynamak istediğini söyleyerek, müştekinin rızası dahilinde aldığı cep telefonunu iade etmediği ve telefonu alarak uzaklaştığı, bu şekilde güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda, müşteki tarafından zilyetliğin devrinin söz konusu olmaması karşısında, eylemin, Yargıtay Ceza Genel Kurulu'nun 12/06/2012 tarih ve 2011/15-440 Esas ve 2012/229 Karar sayılı kararı gereğince; eylemin 5237 sayılı TCK'nın 141/1 maddesinde öngörülen hırsızlık suçunu oluşturacağı gözetilmeden suç vasfında yanılgıya düşülerek güveni kötüye kullanmak suçundan hüküm kurulması,
+Bozmayı gerektirmiş, olup sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca sonuç ceza yönünden sanığın kazanılmış haklarının saklı tutulmasına, 17/02/2014 tarihinde oybirliğiyle karar verildi.
