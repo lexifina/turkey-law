@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/1327 E. , 2014/1581 K.
+
+"İçtihat Metni"İftira, hakaret ve tehdit suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ...1. Ağır Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ...1. Ağır Ceza Mahkemesinin görevsizlik kararına yapılan itiraz ile ilgili olarak itiraz merciince CMK'nın 5/2 ve 268/3-c maddelerine göre usulünce incelenip bir karar verilerek görevsizlik kararının kesinleşmesi sağlanmadan dosyanın gönderildiği bu haliyle henüz görev ihtilafı oluşmadığı anlaşıldığından, dosyanın gereği yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/02/2014 tarihinde oybirliğiyle karar verildi.
