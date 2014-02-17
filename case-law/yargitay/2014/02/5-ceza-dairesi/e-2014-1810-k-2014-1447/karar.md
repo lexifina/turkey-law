@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/1810 E. , 2014/1447 K.
+
+"İçtihat Metni"Silahla yaralamaya teşebbüs ve hakaret suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ...Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+...Ağır Ceza Mahkemesinin itiraz üzerine verdiği 05/09/2013 gün ve 2013/418 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ...ı Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 28/05/2013 gün ve 2012/415 E. 2013/313 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/02/2014 tarihinde oybirliğiyle karar verildi.
