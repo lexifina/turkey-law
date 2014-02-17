@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2013/5088 E. , 2014/2997 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalı ... Yem Gıda San. Tic. A.Ş. vek. ... aralarındaki alacak davası hakkında ... 6. Asliye Ticaret Mahkemesinden verilen 14.11.2012 gün ve 2007/452 E.- 2012/537 -K. Sayılı hükmün davalı vekilince duruşmalı ve davacı vekilince de duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmiştir. Belli günde davacı vek. Av. ... ile davalı vek. Av. ...'un gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Yerel mahkemenin gerekçesinde sonucunun beklenmesine gerek olmadığı belirtilen ... Ağır Ceza Mahkemesinin, 2010/176 soruşturma 2010/421 Esas nolu ve yine aynı mahkemenin 2010/876 soruşturma 2010/680 Esas nolu ayrıca ... Ağır Ceza Mahkemesinin 2010/772 E. nolu ceza dosyalarının karara çıkıp çıkmadığı araştırılarak; karar çıktı ise karar örnekleri eklenerek verilen bu kararların kesinleşip kesinleşmediği konusunun saptanıp bildirilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 17.02.2014 gününde oybirliğiyle karar verildi.
