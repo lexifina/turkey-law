@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/25669 E. , 2014/3706 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : 5237 sayılı TCK'nın 85/2, 62, 63 maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın tam kusurlu olduğunun mahkemece de kabul edildiği somut olayda, sanığın taksirinin yoğunluğu ve üç kişinin öldüğü ve ondan fazla kişinin de yaralandığı gözetilerek, alt sınırdan daha fazla uzaklaşılması gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma sebebi sayılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin sanığın kusursuz olduğuna, hükmedilen cezanın paraya çevrilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanığın... 2.Ağır Ceza Mahkemesinin 22.10.2003 tarih ve 2003/405 müt. sayılı kararı ile kefaletle tahliyesine karar verilmiş olmakla, bu kefalet bedeli konusunda karar verilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükme B-10' uncu bent olarak "Sanık hakkında Diyarbakır 2.Ağır Ceza Mahkemesinin 22.10.2003 tarih ve 2003/405 müt sayılı kararı ile 3000 TL kefalet bedeli karşılığında tahliyesine karar verilmiş olmakla, güvencenin CMK'nın 113, 115. maddeleri uyarınca geri verilmesine " ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17.02.2014 tarihinde oybirliğiyle karar verildi.
