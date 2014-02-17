@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/1795 E. , 2014/1499 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma, tehdit ve 6136 sayılı Yasaya muhalefet suçlarından sanık ...'ın yapılan yargılanması sırasında; ... 17. Ağır Ceza Mahkemesiyle ... 34. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 34. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 17. Ağır Ceza Mahkemesinin 24/09/2013 gün ve 2013/68 E. 2013/42 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/02/2014 tarihinde oybirliğiyle karar verildi.
