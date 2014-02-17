@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/1725 E. , 2014/1572 K.
+
+"İçtihat Metni"Tehdit ve hakaret suçlarından sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle ... Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 08/05/2013 gün ve 2013/139 E. 2013/243 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/02/2014 tarihinde oybirliğiyle karar verildi.
