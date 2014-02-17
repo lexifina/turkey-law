@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2013/26920 E. , 2014/2707 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2013/298855
+MAHKEMESİ : Tarsus 4. Asliye Ceza Mahkemesi
+TARİHİ : 24/09/2012(Asıl karar), 31.05.2013 (Ek karar)
+NUMARASI : 2012/544 (E) ve 2012/722 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Yokluğunda verilen 24.02.2012 gün ve 2012/544 Esas, 2012/722 sayılı kararın tebliğ edildiği 19.11.2012 tarihinde sanığın yurtdışında olduğu Tarsus Emniyet Müdürlüğünün 15.08.2013 tarihli yazısından anlaşılmakla, tebligatın usulsüz olduğu cihetle hükmün henüz kesinleşmediği, sanığın 17.05.2013 tarihli dilekçesinin öğrenme üzerine süresinde verilmiş eski hale getirme istemi ile temyiz dilekçesi olarak kabulü gerektiği, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 311. maddesi hükmüne göre, eski hale getirme istemiyle birlikte temyiz talebinde bulunulması halinde, inceleme mercii Yargıtay’ın ilgili dairesi olduğundan, hukuki dayanaktan yoksun olarak verilen, temyiz talebinin reddine ilişkin aynı mahkemenin 31.05.2013 gün ve 2012/544 Esas, 2012/722 Karar sayılı ek kararı kaldırılarak, 24.09.2012 günlü asıl karara yönelik temyiz isteminin incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Dosya içinde bulunan suretlerine göre, suça konu senetlerde lehdar olarak yazılı “Sahil Pazarlama” ibaresinin tüzel kişilik ismi olarak kabul edilemeyeceği cihetle, senetlerin Türk Ticaret Kanununda belirtilen ve taşıması gerekli zorunlu unsurlardan olan "lehdarı yani kim ya da kimin emrine ödenecek ise onun adı ve soyadını" içermemesi, ayrıca yine zorunlu unsurlardan olan, senet borçlusu görünen M. F.yönünden tanzim yerinin bulunmaması karşısında, suça konu senetlerin resmi belge niteliğinde olmayıp özel belge hükmünde olduğu gözetilmeden, suç vasfının tayininde hataya düşülerek yazılı şekilde 'resmi belgede sahtecilik' suçundan mahkumiyet hükmü tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, bozmanın mahiyeti gereği hükmün infazının durdurulmasına, sanık başka suçtan hükümlü veya tutuklu değilse derhal salıverilmesinin temini için mahkemesine yazı yazılmasına, 17.02.2014 gününde oybirliğiyle karar verildi,.
