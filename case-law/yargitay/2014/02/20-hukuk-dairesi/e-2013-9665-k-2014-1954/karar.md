@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2013/9665 E. , 2014/1954 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... vekili, 31/01/2012 havale tarihli dilekçesiyle; sınırlarını bildirdiği... Mevkiinde bulunan yaklaşık 507,00 m² yüzölçümünde olan taşınmazın paftada yol olarak tapulama harici bırakıldığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının müvekkili yararına oluştuğunu iddia ederek, taşınmazın Medenî Kanunun 713. maddesi hükmüne göre adına tescili istemiyle dava açmıştır.
+Mahkemece, davacı yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluşmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı ... vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kazanmayı sağlayan imar ve ihya ile zilyetlik hukuksal sebeplerine dayalı olarak TMK.nun 713/1, 3402 sayılı Kadastro Kanununun 14 ve 17. maddeleri gereğince açılan tescil davasıdır.
+Çekişmeli taşınmazın bulunduğu yörede 3116 sayılı Kanuna göre yapılıp, 08.07.1949 tarihinde ilân edilerek kesinleşen orman kadastrosu, daha sonra 2896 sayılı Kanuna göre yapılıp 21.05.1986 tarihinde ilân edilerek kesinleşen aplikasyon ve 6831 sayılı Kanunun 2/B madde uygulaması, yine 3302 sayılı Kanuna göre yapılıp 18.05.1990 tarihinde ilân edilerek kesinleşen aplikasyon ve 6831 sayılı Kanunun 2/B madde uygulamaları vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve dava konusu taşınmazın imar ve ihya edilmediği, bu suretle 3402 sayılı Kadastro Kanununun 14. ve 17. maddeleri gereğince zilyetlik yoluyla mülk edinme koşullarının oluşmadığı belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, davacı ... vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının davacı ...'ya yükletilmesine 17/02/2014 günü oy birliği ile karar verildi.
