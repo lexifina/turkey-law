@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/86 E. , 2014/2713 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2013/393946
+
+Dolandırıcılık suçundan sanıklar S.. M.., S.. M.. ve Ö.. T.. haklarında yapılan yargılama sonucunda, mahkemenin görevsizliğine, 5237 sayılı Türk Ceza Kanunu'nun 158/1-d, 168. maddeleri uyarınca yargılama yapılmak üzere dosyanın yetkili ve görevli Aydın nöbetçi Ağır Ceza Mahkemesine gönderilmesine dair Yenipazar Asliye Ceza Mahkemesinin 03/03/2009 tarihli ve 2007/23 esas, 2009/11 sayılı kararına karşı yapılan itirazın kabulüne ve görevsizlik kararının kaldırılmasına ilişkin Aydın 1. Ağır Ceza Mahkemesinin 24/09/2009 tarihli ve 2009/1061 değişik iş sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 13.12.2013 gün ve 2013/18907/76354 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 20.12.2013 gün ve 2013/393946 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, sanıkların üzerlerine atılı eylemlerin nitelikli dolandırıcılık suçunu oluşturabileceği, bu eylemi yargılama görevinin de 5235 sayılı Kanun’un 10. maddesi gereğince Ağır Ceza Mahkemesine ait olacağı ve delillerin takdiri ile değerlendirilmesinin üst dereceli mahkemeye ait olduğu hususları dikkate alınmaksızın, itirazın reddi yerine yazılı şekilde kabulüne karar verilmiş olmasında isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden; Aydın 1. Ağır Ceza Mahkemesi'nin 24/09/2009 tarih ve 2009/1061 D. İş sayılı kararının 5271 sayılı CMK'nın 309. maddesi gereğince, BOZULMASINA, bozma nedenine göre müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine 17.02.2014 tarihinde oybirliğiyle karar verildi.
