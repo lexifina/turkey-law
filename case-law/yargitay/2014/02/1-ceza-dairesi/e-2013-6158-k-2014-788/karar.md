@@ -1,0 +1,16 @@
+1. Ceza Dairesi 2013/6158 E. , 2014/788 K.
+POLİS MEMURUNUN SİLAH KULLANARAK ÖLÜME SEBEP OLMASI
+DUR İHTARINA UYMAYAN MOTOSİKLETLİ MAKTÜL
+NETİCESİ SEBEBİYLE AĞIRLAŞMIŞ YARALAMA
+ÖLÜME SEBEBİYET VERME
+EKSİK CEZA TAYİNİ
+
+POLİS VAZİFE VE SELAHİYET KANUNU (2559) Madde 16
+
+TÜRK CEZA KANUNU (TCK) (5237) Madde 87
+
+"İçtihat Metni" Toplanan deliller karar yerinde incelenip, sanık Mehmet'in maktul Çağdaş'ın kasten yaralama sonucu ölümüne sebebiyet verme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebeplerin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde bozma sebebi dışında bir isabetsizlik görülmemiş olduğundan, sanık Mehmet müdafiinin vasfa, haksız tahrik indirimi uygulanması gerektiğine, katılanlar vekilinin saire yönelen ve yerinde görülmeyen temyiz itirazlarının reddine;
+Ancak;
+Dosya içeriğine ve gösterilen gerekçeye göre; Önleyici Hizmetler Şube Müdürlüğü Motorize Ekipler Amirliğinde görevli polis memuru sanığın ve ekip arkadaşı tanık Ahmet'in, sanığın yönetimindeki motosiklet ile durumlarından şüphelendikleri, üzerinde yolcu olarak tanık Halil'in de bulunduğu ve maktulün kullandığı motosiklete dur ikazı yaptıkları, yapılan ikaza rağmen durmayan motosikleti takibe başladıkları, takip sonucu durdurulan motosikletten tanık Halil'in inerek polis memurlarına doğru yöneldiği sırada,maktulün tekrar motosikletiyle kaçmaya başladığı, bunun üzerine, sanığın da peşinden koşarak maktule dur ihtarında bulunduğu, herhangi bir suç şüphesi altında bulunmayan maktulün, hakkında yakalama, gözaltına alma, zorla getirme gibi bir karar bulunmadığı, maktulün suç teşkil etmeyen soyut kaçma eylemi dışında polis memurları sanık ve arkadaşı tanık Ahmet'e yönelik herhangi bir direnme eylemi de bulunmadığı, maktulün kullandığı motosiklette yolcu olarak bulunan tanık Halil'in yakalandığı, bu itibarla maktulün açık kimlik ve adres bilgilerine her an ulaşılabilmesi olanağının bulunduğu, yine maktulün kaçtığı motosikletin plakasının okunabilir durumda olduğu, bu şekilde kaçış istikametine doğru ilerideki bir noktada telsiz irtibatı ile durdurulabilme olasılığının ve sanığın kullandığı motosikletin teknik özellikleri itibariyle maktulün kullandığı motosikletten üstün olması nedeniyle takip sonucu yakalanabilmesinin mümkün olduğu, Polis Vazife ve Selahiyetleri Kanunun 5681 sayılı Yasa ile değişik 16. maddesinde belirtilen silah kullanılmasını gerektiren herhangi bir durum bulunmadığı, Antalya ili Y.. Mahallesi .... Sokak üzerinde, gündüz sayılan zaman dilimi içerisinde saat 15:00 sıralarında, kaçan maktulü durdurmak için, maktule doğru iki el ateş ettiği, maktulün ense kısmına aldığı bir adet ateşli silah yaralanması sonucu hayatını kaybettiği olayda;
+12 yıldan 16 yıla kadar hapis cezası öngören 5237 sayılı TCK.nun 87/4 maddesi uyarınca yapılan uygulama sırasında, üst sınırdan ceza tayini yerine yazılı şekilde 12 yıl hapis cezasına hükmolunmak suretiyle eksik ceza tayini,
+Bozmayı gerektirmiş olup, katılanlar vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün tebliğnamedeki düşünceye aykırı olarak (BOZULMASINA), 17/02/2014 gününde oybirliği ile karar verildi.
