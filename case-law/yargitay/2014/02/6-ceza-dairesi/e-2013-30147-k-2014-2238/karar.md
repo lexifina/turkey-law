@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2013/30147 E. , 2014/2238 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanıklar ... ve ...'ın yakınanlar ...ve ...'a yönelik hırsızlık,...a yönelik yağma suçlarından, ... 4. Ağır Ceza Mahkemesi'nin 30.06.2004 gün, 2003/365 esas ve 2004/103 karar sayılı kararının Yargıtay 6.Ceza Dairesi'nin 31.01.2005 gün ve 2004/8499-2005/612 sayılı ilamı ile sanıkların, yakınanlar... ve ...'e yönelik eylemleri nedeniyle kurulan hükmün onanmasına, yakınan...n'a yönelik eylemden dolayı kurulan hükmün ise bozulmasına karar verilerek, sanıkların kararı onanan yakınanlar yönünden hükümlü olduğu, hükümlüler .. ve ... hakkında yakınanlar ...ylemlerinden dolayı anılan mahkemenin 28.12.2006 gün ve 2006/366 – 626 sayılı kararı ile uyarlama yargılaması yapıldığı, hükümlüler ve savunmanlarının temyizi üzerine Dairemize gelen uyarlama yargılaması dosyasının içinde esas yargılama dosyasının bulunmaması nedeniyle Dairemizin 18.11.2013 gün, 2011/2116-2013/22771 sayılı ilamı ile esas yargılama dosyasının eklenmesinden sonra incelenmek üzere Yargıtay Cumhuriyet Başsavcılığı'na iade edildiği, bu iadenin ardından sanık ...'in yakınan...'a yönelik henüz kesinleşmemiş dosyasının gönderildiğinin anlaşılması karşısında, ... 4.Ağır Ceza Mahkemesi'nin 30.06.2004 gün ve 2003/365-2004/103 sayılı uyarlama yargılamasının esas yargılama dosyası ile birlikte incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 17.02.2014 tarihinde oybirliğiyle karar verildi.
