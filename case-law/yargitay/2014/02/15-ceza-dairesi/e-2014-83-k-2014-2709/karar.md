@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/83 E. , 2014/2709 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2013/393342
+
+Dolandırıcılık suçundan şüpheli M.. A.. hakkında yapılan soruşturma evresi sonucunda, Karadeniz Ereğli Cumhuriyet Başsavcılığınca verilen 12/03/2012 tarihli ve 2011/5730 soruşturma, 2012/650 sayılı kovuşturmaya yer olmadığına dair karara yönelik itirazın reddine ilişkin, mercii Bartın Ağır Ceza Mahkemesinin 31/05/2012 tarihli ve 2012/748 değişik iş sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 09/12/2013 gün ve 2013/18575/75097 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 20/12/2013 gün ve 2013/393342 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, şüpheli M.. A.. hakkında verilen kovuşturmaya yer olmadığına ilişkin kararın müştekiye, soruşturmanın başında şikayet dilekçesinde bildirmiş olduğu adrese değil de, şüphelinin adresine tebliğe çıkarıldığı ve her nasılsa bu adreste R..K.. isimli bir şahsa 29/03/2012 tarihinde tebliğ edildiği, müştekinin söz konusu karardan kendiliğinden 25/04/2012 tarihinde haberdar olup ilgili Cumhuriyet savcılığı kaleminde elden tebliğ aldığının ve süresi içerisinde söz konusu karara itirazda bulunduğunun anlaşılması karşısında, müştekinin itirazının süre yönünden reddine karar verilmesinde isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden; Bartın Ağır Ceza Mahkemesi'nin 31/05/2012 tarih ve 2012/748 D. İş sayılı kararının 5271 sayılı CMK'nın 309. maddesi gereğince, BOZULMASINA, bozma nedenine göre müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine 17/02/2014 tarihinde oy birliğiyle karar verildi.
