@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/12736 E. , 2014/2697 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 8. Asliye Ticaret Mahkemesi’nce verilen 30.01.2013 tarih ve 2011/472-2013/11 sayılı kararın Yargıtayca incelenmesi borcu üstlenen ... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacılar vekili, müvekkillerinin .... ... Şubesi'nde açtırdığı hesaptaki paranın ... Şirketi'ne aktarılmış gibi gösterildiğini, ancak paranın gerçekte .... bünyesinde kaldığını, bilahare bankanın fona devredildiğini, banka ortağı ...'in yatırılan paraları diğer şirketlerde kullandırdığının ve müvekkillerinin bu şekilde dolandırıldığının kesinleşen ceza mahkemesi kararı ile sabit olduğunu ileri sürerek, müvekkillerinden ... bakımından 10.400,91 TL'nin, müvekkillerinden ... bakımından 32.900,00 TL'nin davalıdan faizi ile tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacıların ... ... Şubesi'ne yatırdıkları paraların ...hesabına yönlendirildiği, ancak fiilen Kıbrıs'da bulunan off-shore bankasına gönderilmediği, ...'nin hakim ortaklarına ait şirketlere usulsüz olarak kredi verilmek suretiyle kullandırıldığı, bankanın eylemlerinden sorumlu olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, borcu üstlenen ... vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre ve borcu üstlenen ...'nin sorumluluğunun BK’nın 41, 55 ve TTK’nın 321'nci maddelerinden kaynaklanması ve davacının parasını ... Bankası'ndan tahsil etme olanağının kalmadığının anlaşıldığı andan itibaren zamanaşımı süresinin başlaması nedeniyle, borcu üstlenen ... vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle, borcu üstlenen ... vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, borcu üstlenen ... harçtan muaf olduğundan dolayı, harç alınmasına mahal olmadığına, 17.02.2014 tarihinde oybirliğiyle karar verildi.
