@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/25920 E. , 2014/3755 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 22/3, 62, 53/1, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, yönetimindeki otomobille hızını mahal şartları ve far ışığı altındaki görüşüne uydurmadan seyir edip, tali kusurlu olarak bir kişinin ölümüne neden olan, zamanında tehlikeyi fark etmesi ve etkin tedbir almasını geciktirecek ölçüde, güvenli sürüş yeteneğini ortadan kaldıracak şekilde, 174 promil alkollü olarak araç kullandığı tespit edilen sanığın eyleminde bilinçli taksirin koşullarının oluştuğu anlaşılmakla, katılanlar vekilinin bir nedene dayanmayan, mahalli Cumhuriyet savcısı ve sanık müdafinin ceza miktarına ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+1- Sanığa TCK'nın 85/1. maddesi gereğince tayin edilen 2 yıl 6 ay hapis cezasının, aynı Kanunun 22/3. maddesi gereğince 1/3 oranında artırılması sonucu, sanık hakkında, 2 yıl 16 ay hapis cezası tayin edilmesi gerekirken, TCK'nın 61. maddesine aykırılık oluşturacak şekilde, ayların yıla dönüştürülüp, 3 yıl 4 ay hapis cezasına hükmolunması,
+2- Taksirle işlenen suçlarda TCK'nın 53/1. maddesinde öngörülen hak yoksunluklarına hükmedilmeyeceğinin gözetilmemesi,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısı, sanık müdafii ve katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususların aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 2. bendindeki, “3 YIL 4 AY” ibaresinin, “2 YIL 16 AY” şeklinde düzeltilmesi, hükmün 7. bendinin hükümden çıkartılması ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17.02.2014 tarihinde oybirliğiyle karar verildi.
