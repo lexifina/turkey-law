@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2014/4168 E. , 2014/4032 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalı bankadan konut kredisi kullanıldığını, sözleşmenin imzalanmasından sonra dosya masrafı ve sair adlar altında bir kısım tahsilatlar yapıldığını, masraf alınacağına ilişkin sözleşme hükümlerinin müzakere edilmediğini, imzalatılan standart sözleşmedeki hükümlerin haksız şart teşkil etmesi nedeniyle kendisini bağlamadığını ileri sürerek, banka tarafından tahsil edilen 3.250,00 TL nin ödeme tarihinden itibaren mevduat faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile;3.250,00 TL'nin 29/04/2008 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesin karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının sair temyiz itirazlarının reddi gerekir.
+2-Davacı, 3.250,00 TL nin davalı bankadan kesinti tarihinden itibaren mevduat faiziyle tahsili istemiyle eldeki davayı açmıştır.Mahkemece, alacağın 29/04/2008 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.6098 Sayılı Türk Borçlar Kanununun 117.maddesi uyarınca muaccel bir borcun borçlusu ancak alacaklının ihtarı ile mütemerrit olur.Muaccel 2014/4168-4032
+hale gelmiş bir borçtan dolayı alacaklının herhangi bir ihtarı yok ise anılan yasa maddesi uyarınca faize ancak dava tarihinden itibaren hükmedilmesi gerekir.Dava konusu olayda davacı, kendisinden haksız olarak kesilen dava konusu miktarların ödenmesi için dava tarihinden önce davalıya ihtar çekerek onu temerrüde düşürdüğünü iddia ve ispat etmemiştir. Bu itibarla hüküm altına alınan miktara dava tarihinden itibaren faiz uygulanması zorunludur. Mahkemece, davadan önce davalının temerrüde düşmediği gözetilerek hükmedilen alacağa dava tarihinden itibaren faiz uygulanması gerekirken yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, usulün 438/7.maddesi uyarınca hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ; Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine,ikinci bentte açıklanan nedenlerle gerekçeli kararının hüküm başlıklı bölümünün ikinci bendinde yer alan “29/04/2008” tarihinin hükümden çıkartılarak yerine “dava” sözcügünün yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 17.02.2014 gününde oybirliğiyle karar verildi.
