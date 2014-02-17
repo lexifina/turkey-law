@@ -1,0 +1,23 @@
+22. Hukuk Dairesi 2013/37085 E. , 2014/2426 K.
+
+"İçtihat Metni"MAHKEMESİ : Karşıyaka 3. İş Mahkemesi
+TARİHİ : 25/09/2013
+NUMARASI : 2010/289-2013/455
+
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi . tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı, davalı .. Makine Isıtma Soğutma Otomasyon ve Tic. Ltd. Şti işçisi olarak çalıştığını, ancak davalılar arasında fiili ve organik bağ bulunduğunu, .. Makine Isıtma Soğutma Otom. San. Tic. Ltd. Şti.'nin .. Soğutmacılık Klima AŞ'nin yan kuruluşu olduğunu, bu firmanın zorunlu giderlerinin ve işçilerin maaş ödemelerinin dahi... Soğutmacılık Klima AŞ tarafından yapıldığını, her iki şirketin kendi bünyelerindeki işçileri diğer firmanın işçileri ile yer değiştirerek çalıştırmakta olduklarını ve eğittiklerini, iş sözleşmesinin haksız şekilde işverence feshedildiğini ileri sürerek, kıdem ve ihbar tazminatları ile izin ve fazla çalışma alacaklarını istemiştir.
+Davalı Cevabının Özeti:
+Davalı .. Soğutmacılık Klima Soğut Hava Tesisleri İhr. İth. San. Tic. A.Ş., davacı ile aralarında işçi-işveren ilişkisi bulunmadığını, diğer davalı ile aralarında organik bağ bulunmadığı gibi alt işveren- asıl işveren ilişkisi de bulunmadığını, davacı iddialarının doğru olmadığını ve husumet itirazında bulunduklarını savunarak, davanın reddini istemiştir.
+Davalı... Makina Isıtma Soğutma Otom. San. Tic. Ltd. Şti., davaya cevap vermemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davalı şirketler arasında organik bağ bulunmakta ise de birlikte istihdam olgusu bulunmadığından, davalı (Safkar ) .. Soğutmacılık Hava Tesisleri İthalat İhracat San. Tic. A.Ş. yönünden davanın husumetten reddine, .. Makina Isıtma Soğutma Tic. Ltd. Şti. yönünden ise davalının iş sözleşmesini fesihte haksız olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davacı vekili temyiz etmiştir.
+Gerekçe:
+Davalılar arasında organik bağ bulunup bulunmadığı ve davalı (Safkar ) .. Soğutmacılık Hava Tesisleri İthalat İhracat San. Tic. A.Ş.'in dava konusu işçilik alacaklarından sorumlu olup olmadığı hususunda taraflar arasında uyuşmazlık bulunmaktadır.
+Dosyadaki ve Dairemize incelenmek üzere gönderilen emsal dosyalardaki bilgi ve belgelere göre; 2005-2008 yılları arasında ..Soğutmacılık Klima Soğuk Hava Tesisleri İhracat İth. San. ve Tic. A.Ş.'nin .. Makine Isıtma Soğutma Otomasyon ve Tic. Ltd. Şti.'nin %99 sahibi olduğu, her iki şirkette hisse sahibi olan A.. Ü..in 03.02.2009 tarihinde .. Ltd.Şti.'deki payını, 17.06.2009 tarihinde de .. Soğutma A.Ş.'deki payını devrettiği , 2009 yılı mart ayında .. Soğutmacılık A.Ş.'nin .. Ltd. Şti.'nin su faturasını ödediği, yine davacının sunduğu tediye fişlerinden .. Soğutmacılık A.Ş.' nin .. Ltd. Şti.'nin işçi ücretleri ile .. Ltd. Şti.'ne alınan mal bedellerini ödediği ve .. Ltd. Şti.'ne sonradan fatura ettiği, davacı tanıkları tarafından her iki şirket işçilerinin aynı yemekhane ve servisi kullandıklarının, ... Ltd. Şti. 'nin %80-90 oranındaki işinin..Soğutmacılık A.Ş.'ne parça imalatı olduğunun ve şirketler arasında işçi geçişleri bulunduğunun beyan edildiği; şirketlerden birinin 15, birinin 17 numaralı yakın adreslerde faaliyet gösterdiği, sonradan .. Ltd. Şti.'nin taşındığı, her iki şirkette payı bulunan A..Ü...in emsal dosyalarda tanık olarak dinlendiği ve beyanında .. Ltd. Şti.'nin .. Soğutmacılık A.Ş.'nin yan kuruluşu olduğunu, ...r Ltd. Şti.'nin %95 hissesinin .. Soğutmacılık A.Ş.'ye ait olduğunu, davalı firmaların aynı üretim sahasında aynı bölgede faaliyet gösterdiklerini, sahiplerinin de aynı olduğunu, . firmasının klima parçaları ürettiğini, ... Soğutmacılık A.Ş.'nin de bu parçaların montajını yaparak klima haline getirip iç ve dış piyasaya sunduğunu, .. Soğutmacılık A.Ş.'de ihtiyaç olduğu zaman... Ltd. Şti.'nin işçilerinin ... Soğutmacılık A.Ş.'ne hizmet arzı sunduklarını bildirdiği anlaşılmaktadır. Toplanan delillerin tüm dosya kapsamı ile birlikte değerlendirilmesi ile davalılar arasında organik bağ bulunduğu ve bu nedenle dava konusu işçilik alacaklarından davalı (Safkar) ..Soğutmacılık Klima Soğut Hava Tesisleri İhr. İth. San. Tic. A.Ş.'nin de sorumlu tutulması gerektiği gözetilmeden, yanılgılı gerekçe ile davalı .. Soğutmacılık Klima Soğut Hava Tesisleri İhr. İth. San. Tic. A.Ş. aleyhine açılan davanın husumet yokluğundan reddine karar verilmesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ : Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 17.02.2014 tarihinde oybirliğiyle karar verildi.
