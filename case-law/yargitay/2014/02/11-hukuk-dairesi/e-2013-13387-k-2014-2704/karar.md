@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2013/13387 E. , 2014/2704 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davada verilen 07.09.2012 tarih ve 2008/286-2012/377 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının şirket yetkilisi olduğu dönemde şirket adına bono düzenleyip şirketi borçlandırarak davadışı üçüncü kişiye verdiğini ve şirket ortaklığını devrettikten sonra da, bononun tahsile konulduğunu ve şirketin esasen borcu olmayan bir parayı ödemek zorunda kaldığını ileri sürerek 58.140,00 TL'nin fer'ileri ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın zamanaşımı süresi içerisinde açılmadığını savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamı uyarınca davalı hakkında sahtecilik suçlamasıyla açılan ceza davasında sanıkların beraatlerine karar verildiği ve kararın Yargıtay denetiminden geçerek kesinleştiği, sorumluluk davalarının TTK'nın 309. maddesi uyarınca zararın ve mesul olan kişinin öğrenilmesinden itibaren 2 yıl ve her halde 5 yıl içinde açılması gerektiği, davacının yapılan icra takibinde kendisine ödeme emri tebliği ile 03.07.2003 tarihinde zararı ve faili öğrendiği, davanın 14.11.2008 tarihinde açıldığı gerekçesiyle davanın zamanaşımı nedeniyle reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz edenden alınmasına, 17.02.2014 tarihinde oybirliğiyle karar verildi.
