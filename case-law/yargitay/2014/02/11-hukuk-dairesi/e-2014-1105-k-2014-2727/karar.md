@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2014/1105 E. , 2014/2727 K.
+
+"İçtihat Metni"MAHKEMESİ : SİVAS 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 15/04/2013
+NUMARASI : 2013/31-2013/31
+
+Sivas 2. Asliye Hukuk Mahkemesi’nce verilen 15.04.2013 tarih ve 2013/31-2013/31 sayılı kararın Yargıtayca incelenmesi ihtiyati haciz isteyen (alacaklı) vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati haciz isteyen vekili, müvekkili banka müşterilerinden İ. İth. Mad. Paz. ve Tic. A.Ş firmasının 30/01/2013 keşide tarihli 39.350,00 TL bedelli çeki müvekkili bankaya verdiğini, çekin Kuveyt Türk Katılım Bankası S. Şubesi'ne takas odası aracılığı ile ibraz edildiğini, çek bedelinin ödenmediğini, borçlunun mallarını kaçırmaya hazırlandığını ileri sürerek, borçlunun menkul ve gayrimenkul malları ile üçüncü kişilerdeki hak ve alacakları üzerine ihtiyati haciz konulmasına karar verilmesini talep etmiştir.
+Mahkemece, basit yargılama usulüne tabi olan ihtiyati haciz talebi ile ilgili olarak Asliye Hukuk Mahkemesi'nin görevli olduğu yönünde açık düzenleme bulunmadığı, bu durumda basit yargılama usulüne tabi olan işler yönünden genel görevli mahkemenin HMK'nın 114/1-c maddesine göre Sulh Hukuk Mahkemesi olduğu gerekçesiyle, görevsizlik kararı verilmiştir.
+Kararı, ihtiyati haciz isteyen vekili temyiz etmiştir.
+Talep, ihtiyati haciz istemine ilişkindir.
+HMK’nın 316/1-c maddesi uyarınca ihtiyati haciz istemlerinin incelenmesi basit yargılama usulüne tabi ise de, aynı kanun maddesinden de açıkça anlaşılacağı üzere, basit yargılama usulü sadece ve münhasıran sulh hukuk mahkemesinde değil asliye hukuk ve asliye ticaret mahkemelerinin görev alanına giren pek çok dava ve iş bakımından da uygulanan bir yargılama usulü niteliğindedir. Öte yandan, ihtiyati haciz istemi, mahiyeti gereği, 6100 sayılı HMK’nın 2. maddesinde belirtildiği üzere, gerek istemde bulunanın ve gerekse de aleyhine istemde bulunulanın mal varlığı haklarına ilişkin bir “iş” niteliğinde olup aksine bir düzenleme söz konusu olmadığı için bu işler bakımından asıl görevli mahkeme asliye hukuk ve/veya işin mahiyetine göre asliye ticaret mahkemesidir. Bu durumda, açık yasa hükümlerine karşın, yerel mahkemece istemin görevsizlik nedeniyle reddedilmesi doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, ihtiyati haciz isteyen (alacaklı) vekilinin temyiz itirazının kabulüyle kararın BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 17.02.2014 tarihinde oybirliğiyle karar verildi.
