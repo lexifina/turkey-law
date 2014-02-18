@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2013/19404 E. , 2014/3095 K.
+
+"İçtihat Metni"Mahkemesi : Kemer 1. Asliye Hukuk (İş) Mahkemesi
+Tarihi : 30.04.2013
+No : 2007/803-2013/391
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dava, 5510 sayılı Kanun’un geçici 7/1’inci maddesi uyarınca uygulama alanı bulan, mülga 506 sayılı Kanun’un 79/10 hükmü uyarınca açılmış hizmet tespiti davasıdır. Bu tür sigortalı hizmetlerin tespitine ilişkin davalar, kamu düzenine ilişkindir. Bu nedenle özel bir duyarlılıkla ve özenle yürütülmesi zorunludur. Bu çerçevede hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyerek, gerekli araştırmaların re'sen yapılması ve kanıtların toplanması gerektiği göz önünde bulundurulmalıdır.
+Eldeki somut olayda; davacı murisinin, davalı belediye işyerinden 28.12.2001 tarihi itibariyle işe girişinin ve 2001/3, 2002/1 ve 2002/2. dönemlerinden toplam 253 gün hizmetinin bildirildiği, 28.12.2001-31.12.2001 ve 01.01.2002-31.12.2002 tarihleri arasında çalışmak üzere imzalanan sözleşmelerin bulunduğu anlaşılmaktadır.
+Mahkemece, yapılan araştırma ve inceleme, hüküm kurmaya elverişli değildir. Davacının çalışmalarının geçtiğini ileri sürdüğü işyeri, resmi bir işyeridir. Kamu kuruluşlarında çalışanların kayıtlara geçirilmesi ve ücret ödemelerinin belgelere dayandırılması asıldır. Mahkemece, yapılacak iş; çalışmanın geçtiği iddia edilen döneme ilişkin işveren nezdindeki ücret tediye bordroları ve konuya ilişkin tüm belgeler eksiksiz olarak getirtilmeli, İş-Kur kayıtları celbedilmeli, anılan belge ve bordrolardan sigortalının imzasını içerenlerden, imza aidiyeti yönünden çekişme bulunmayanlar ile, hata, hile, ikrah halleriyle sakatlığı iddia ve kanıtlanamayan belgelerin içeriklerinde gösterilen gün kadar çalışmanın karinesini teşkil edeceği göz önüne alınmalı, şayet, işveren hiçbir kayıt ibraz edemiyorsa, bunun sebebi sorularak ve fiili imkansızlık varsa, davacı ile birlikte çalışan bordro tanıkları dinlenilerek, varsa, tarafların göstereceği tüm deliller toplanarak, gerektiğinde bilirkişi incelemesi yaptırıldıktan sonra, Kuruma bildirilmeyen hizmetlerin hangi nedenle bildirim dışı kaldığı yeterince araştırma konusu yapılarak, ortaya çıkacak sonuca göre bir karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular göz ardı edilerek eksik araştırma ve inceleme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalılar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan K.. B..'na iadesine, 18.02.2014 gününde oybirliğiyle karar verildi.
