@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2014/640 E. , 2014/2800 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/257055
+MAHKEMESİ : Karşıyaka 3. Asliye Ceza Mahkemesi
+TARİHİ : 10/04/2012
+NUMARASI : 2009/512 (E) ve 2012/492 (K)
+SUÇ : Sahte fatura kullanmak
+
+Sanıkların ortak ve yetkilisi oldukları S. Petrol Teks. Tur. İnş. Oto Yed. Par. San. Ltd. Şti. hakkında düzenlenen 29.12.2008 gün, VDENR-2008-437/105 sayılı VTR'da, gerçekte hiçbir ticari faaliyeti olmadığı, şirketin 2005 takvim yılında, sahte fatura düzenlediği tespit olunan Karşıyaka Vergi Dairesi mükellefi M.. T..'den (T. Petrol) temin ettiği, KDV hariç 480.560.00 TL tutarlı 20 adet, 2006 yılında ise Bornova Vergi Dairesi mükellefi M. M.'den temin ettiği KDV hariç 10.069.620.00 TL tutarında 428 adet sahte faturayı kullandığının tespiti ile sahte fatura kullanmak suçundan da dava açılmış olması karşısında; Bornova Vergi Dairesi mükellefi Mustafa Merger hakkında yapılan vergi incelemesi sonunda dava açılıp açılmadığı araştırılarak, açılmış ise dava dosyası ile dosyada bulunan onaylı örneklerinden M.. T.. (T. Petrol ünvanlı gerçek kişi mükellefiyeti) hakkında, 16.06.2009 gün, 637/34 sayılı vergi tekniği raporu ve 637/37 sayılı vergi suçu raporuna dayanılarak, Karşıyaka 3.Asliye Ceza Mahkemesine 2009/843 ve 2009/651 Esas sayı ile açıldığı anlaşılan dava dosyalarının getirtilip incelenmesi, bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikalinin sağlanması, suç ve suçlu arasındaki illiyet bağı da dikkate alınarak, suçun oluşumunda rolü olan temsilci veya ortağın kim ya da kimler olduğunun belirlenmesinden sonra tüm deliller birlikte değerlendirilerek, sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerekirken, eksik inceleme ile yazılı şekilde beraatlerine karar verilmesi,
+Yasaya aykırı, katılan idare vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/2. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. madesi uyarınca BOZULMASINA, 18.02.2014 gününde oybirliğiyle karar verildi.
