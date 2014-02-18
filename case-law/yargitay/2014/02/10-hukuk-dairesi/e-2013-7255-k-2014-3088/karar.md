@@ -1,0 +1,33 @@
+10. Hukuk Dairesi 2013/7255 E. , 2014/3088 K.
+
+"İçtihat Metni"Mahkemesi :Elazığ İş Mahkemesi
+Tarihi :13.02.2013
+No :2011/683-2013/51
+
+Dava, oda kaydına istinaden 1479 sayılı Yasa kapsamında Bağ-Kur sigortalılığının ve 6111 sayılı Yasa kapsamında yapılandırmadan faydalanması gerektiğinin tespiti ile aksine Kurum işleminin iptali ve 27.05.2011 tarihi itibariyle yaşlılık aylığına hak kazandığının tespiti istemine ilişkindir.
+
+Mahkemece, ilamında belirtildiği üzere davacının 01.05.1985 – 02.07.2002 tarihleri arasında zorunlu Bağ-Kur sigortalısı olduğunun ve 6111 sayılı Yasaya göre yaptığı başvurusunun geçerli olduğunun tespitine, aksine Kurum işleminin iptaline, davacının yaşlılık aylığına hak kazandığının tespitine yönelik istem yönünden davanın reddine dair davanın kısmen kabulüne karar verilmiştir.
+
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+Davanın yasal dayanağı; 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 7. maddesindeki; “Bu Kanunun yürürlük tarihine kadar 17.07.1964 tarihli ve 506 sayılı, 02.09.1971 tarihli ve 1479 sayılı, 17.10.1983 tarihli ve 2925 sayılı, bu Kanunla mülga 17.10.1983 tarihli ve 2926 sayılı, 08.06.1949 tarihli ve 5434 sayılı Kanunlar ile 17.07.1964 tarihli ve 506 sayılı Kanunun geçici 20. maddesine göre sandıklara tâbi sigortalılık başlangıçları ile hizmet süreleri, fiilî hizmet süresi zammı, itibarî hizmet süreleri, borçlandırılan ve ihya edilen süreler ve sigortalılık süreleri tabi oldukları Kanun hükümlerine göre değerlendirilirler.” düzenlemesi ve genel olarak Kanunların geriye yürümemesi (geçmişe etkili olmaması) kuralı gereği 1479 sayılı Yasanın 24 ve 25 maddeleridir.
+
+01.04.1972 tarihinde yürürlüğe giren 1479 sayılı Kanunun 24 ve 25. maddelerinde “...kendi adına ve hesabına çalışanlar olarak nitelendirilen bağımsız çalışanlardan kanunla kurulu meslek kuruluşlarına yazılı olan gerçek kişiler...”, “meslek kuruluşuna yazılarak çalışmaya başladıkları tarihten itibaren” zorunlu Bağ-Kur sigortalısı sayılmışken, anılan maddelerde 19.04.1979 gün ve 2229 sayılı Kanun ile yapılan değişiklik ile meslek kuruluş kaydı zorunluluğu kaldırılarak, “kendi adına ve hesabına” çalışma koşulu ve belirtilen nitelikte çalışmaya başlama tarihi sigortalılık niteliğini kazanmak için yeterli kabul edilmiştir.20.04.1982 tarihinde yürürlüğe giren 2654 sayılı Kanun ile yapılan düzenlemede, kendi adına ve hesabına çalışma koşuluna ek olarak “gerçek ve götürü usulde gelir vergisi mükellefi olanlar” için mükellefiyetin başlangıç tarihinden, “kendi adına ve hesabına bağımsız çalışmakla beraber gelir vergisinden muaf olanlardan kanunla kurulu meslek kuruluşlarına usulüne uygun olarak kayıtlı olanlar” kayıtlı oldukları tarihten itibaren sigortalı sayılmaktadır.
+
+22.03.1985 tarihinde yürürlüğe giren 3165 sayılı Kanun ile yapılan değişiklikte ise, bu kez, kendi adına ve hesabına bağımsız çalışanlardan; “gerçek ve götürü usûlde gelir vergisi mükellefi olanlar, Esnaf ve Sanatkarlar Siciline kayıtlı bulunanlar veya kanunla kurulu meslek kuruluşuna usulüne uygun kayıtlı bulunanlardan” gelir vergisi mükellefi olanlar, mükellefiyetin başlangıç tarihinden, gelir vergisinden muaf olanlar ile vergi kaydı bulunmayanlar da Esnaf ve Sanatkarlar Siciline veya kanunla kurulu meslek kuruluşlarına kayıt oldukları tarihten itibaren kendiliğinden sigortalı sayılmışlardır.
+
+02.08.2003 tarihinde yürürlüğe giren 4956 sayılı Kanun ile getirilen düzenlemede de; kendi adına ve hesabına bağımsız çalışanlardan; “gelir vergisi mükellefi olanlar ile, gelir vergisinden muaf olanlardan Esnaf ve Sanatkar Sicili ile birlikte kanunla kurulu meslek kuruluşuna usulüne uygun olarak kayıt olanlar” sigortalı sayılmışlardır.
+
+Yukarıda açıklanan tüm bu Kanunlarla yapılan değişiklikler; önceki mevzuatın öngördüğü koşullara sahip olan sigortalıların, sigortalılık niteliklerine son vermemekte, değişikliklerin yürürlüğe girdiği tarihten sonra Bağ-Kur sigortalılık niteliğini kazananlar yönünden yeni düzenlemeler içermektedir. Tersinin kabulü, kazanılmış hakları ortadan kaldırmak olur ki, bu durumun kabulüne yasaca ve hukukça olanak olmadığı açıktır.
+
+Davaya konu somut olayda; 05.02.1985 tarihinden itibaren zorunlu Bağ-Kur sigortalısı olarak tescil edilen davacının, anılan dönemde davacının konfeksiyon mesleğinden dolayı 01.01.1985 – 26.04.1988 tarihleri arasında vergi kaydının olduğu, 25.03.1985 tarihinden devam eden esnaf sicil memurluğu kaydının bulunduğu, 25.03.1985 – 02.07.2002 tarihleri arasında oda kaydı olduğu anlaşılmaktadır.
+
+Davacının, 1479 sayılı Kanun kapsamında zorunlu sigortalı olarak kaydının yapıldığı tarihte yukarıda açıklanan 3165 sayılı Kanun ile getirilmiş şekli yürürlüktedir ve sigortalılık niteliğinin varlığı sorunu da, anılan düzenleme doğrultusunda çözümlenmelidir. Belirtmek gerekirse anılan düzenlemenin açıkça değindiği üzere, sigortalılığın oluşumu yönünden “kendi adına ve hesabına bağımsız çalışma” olgusunun varlığı zorunlu ve asli unsur olup, vergi dairesine ve meslek kuruluşuna kayıtlı olmak; anılan çalışmayı doğrulayan bir şekil şartından ibaret olduğu cihetle aksinin kanıtlanması olanaklıdır. Diğer bir anlatımla, bu gibilerin mesleki faaliyetlerine son verdiklerinin kanıtlanması halinde, artık somut bir çalışmaya dayanmayan, soyut ve sadece evrak üzerindeki oda ve vergi kaydına itibar edilerek kişiyi sigortalı saymak, Kanunun amacına aykırı olacağı açıktır.
+
+Hâl böyle olunca, davacının oda kaydının bulunduğu ihtilaf konusu olan uyuşmazlık konusu olan dönemde, kendi nam ve hesabına çalışmasına ilişkin işyeri kayıtları araştırılarak, işyerinin vergi muafiyeti kapsamında kalıp kalmadığı tespit edilerek, 1479 sayılı Kanunun 26. maddesinde düzenlenen, “sosyal güvenliğin vazgeçilmez ve kaçınılamaz” kamusal yapısı gereği yöntemince ve re’sen araştırma yapılarak, varılacak sonuç uyarınca, açıklanan yasal düzenlemeler çerçevesinde değerlendirme yapılıp, davacının 1479 sayılı Kanun kapsamında kendi nam ve hesabına bağımsız çalışmasının bulunup bulunmadığı tereddütsüz belirlenerek, zorunlu sigortalı olarak kabul edilmesi gereken dönem, kuşku ve duraksamaya neden olmayacak şekilde tespit edilmelidir.
+
+Mahkemece bu maddi ve hukuki olgular gözetilmeksizin, eksik araştırma sonucu, yazılı şekilde hüküm kurulması isabetsizdir.
+
+O hâlde, davalı Kurum vekilinin bu yönlerini amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, 18.02.2014 gününde oy birliğiyle karar verildi.
