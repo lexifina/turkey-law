@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2013/21000 E. , 2014/4828 K.
+
+"İçtihat Metni"
+Tebliğname No : KYB - 2012/282367
+
+Hırsızlık suçundan sanık Mesut Eser'in, 765 sayılı TCK'nın 492/1 ve 522. maddeleri uyarınca 8 ay hapis cezası ile cezalandırılmasına ilişkin Kahramanmaraş 1. Asliye Ceza Mahkemesinin 03.11.1994 gün ve 1994/479 esas, 1994/730 sayılı kararına karşı Yargıtay Cumhuriyet Başsavcılığının 20.06.2013 tarih ve 2012/282367 sayılı ihbarnamesiyle Kanun Yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası dairemize gönderilmekle incelendi.
+MEZKUR İHBARNAMEDE;
+Dosyanın yapılan incelemesinde:
+Sanığın, suç tarihi itibariyle gündüz sayılan zaman dilimi içerisinde hırsızlık eylemini gerçekleştirmesi karşısında, fiiline uyan 765 sayılı Türk Ceza Kanunu'nun 491/4. maddesi yerine yazılı şekilde aynı Kanun'un 492/1. maddesinin uygulanmasına karar verilmesinde isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşılmış olmakla;
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığının ihbar yazısı, incelenen dosya içeriğine göre yerinde görüldüğünden kabulü ile hırsızlık suçundan sanıklar Mesut Eser ile A.. C.. hakkında Karmanamaraş 1. Asliye Ceza Mahkemesinden verilip kesinleşen 03.11.1994 tarihli ve 1994/479 esas, 1994/730 sayılı kararın, 5271 sayılı CMK'nın 309. maddesi gereğince BOZULMASINA, aynı yasanın 309/4-d maddesi uyarınca sanıkların müştekiye ait evden hırsızlık yapmak şeklindeki eylemlerini saat 19:30'da gerçekleştirdiklerinin ve suç tarihi itibariyle güneşin batış saatine göre eylemin gündüz sayılabilecek bir zaman diliminde gerçekleştiğinin ve bu haliyle sanıkların eyleminin 765 sayılı TCK'nın 491/4. maddesi kapsamında cezalandırılması gerektiğinin anlaşılması karşısında hüküm fıkrasında hüküm fıkrasında yer alan 765 sayılı TCK'nın 492/1. maddesi gereğince hükmedilen 2 yıl hapis cezasının hüküm fıkrasından çıkartılarak yerine aynı Kanunun 491/4 maddesi uyarınca 1 yıl hapis cezası ile ayrı ayrı cezalandırılmalarına, aynı kanunun 522. maddesine gereğince cezaları 2/3 oranında indirilerek dörder ay hapis cezası ile cezalandırılmalarına, hüküm kısmındaki diğer hususların aynen muhafazasına, 18.02.2014 tarihinde oybirliğiyle karar verildi.
