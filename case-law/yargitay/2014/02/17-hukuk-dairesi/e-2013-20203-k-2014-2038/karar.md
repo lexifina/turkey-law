@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2013/20203 E. , 2014/2038 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... şirketi vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada davacıya ait aracı hasarlandığını açıklayıp, fazlaya dair haklarını saklı tutarak 4.500 TL hasar bedeli ile 2500 TL kazanç ve değer kaybının kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiştir.Davalılar vekilleri, davanın reddini savunmuştur.Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kısmen kabulü ile, 4.500 TL hasar bedelinin kaza tarihinden itibaren işleyecek yasal faizi ile birlikte (sigorta şirketi dava tarihinden itibaren işleyecek yasal faizden sorumlu olarak) davalılardan tahsiline, 2.500 TL değer kaybının sigorta şirketi dışındaki davalılardan kaza tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmiş; hüküm, davalı ... şirketi vekili tarafından temyiz edilmiştir.
+Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre davalı ... şirketi vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 237,39
