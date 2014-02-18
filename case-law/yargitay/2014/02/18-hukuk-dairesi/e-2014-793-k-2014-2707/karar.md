@@ -1,0 +1,24 @@
+18. Hukuk Dairesi 2014/793 E. , 2014/2707 K.
+
+"İçtihat Metni"MAHKEMESİ : Aydıncık(Mersin) Asliye Hukuk Mahkemesi
+TARİHİ : 06/12/2012
+NUMARASI : 2010/44-2012/145
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece yapılan inceleme ve araştırma ile alınan bilirkişi raporu hükme yeterli değildir.
+Şöyle ki;
+1-Bilirkişi raporlarında emsal incelemesi ve dava konusu taşınmazla karşılaştırma yapılmaksızın genel nitelikteki değerlendirmelerle yetinilmiş olmakla bu raporlara itibar edilemez.
+Mahkemece, dava konusu taşınmazın arsa niteliğinde olduğu kabul edildiğine göre Kamulaştırma Kanununun kıymet takdiri esaslarını gösteren 11. maddesinin 1.fıkrasının özellikle arsalara ilişkin (g) bendi uyarınca kamulaştırma gününden önce özel amacı olmayan emsal satışlara göre satış değerinin tesbiti ve bedelin tesbitinde etkisi olan diğer unsurlar da dikkate alınarak her unsurun gerekçeleri ve değere katkı oranları ayrı ayrı belirlenip dayanakları gösterilmek suretiyle değerlendirilerek kamulaştırma bedelinin saptanması gerekmektedir.
+Emsalin kamulaştırılan taşınmazla aynı konumda olması, taşınmaza yakın mesafede bulunması, aynı nitelik ve özellikleri taşıması, benzer yüzölçümünde olması veya kamulaştırmaya yakın günlerde satılmış olması zorunlu değildir. Aynı özellik ve nitelikleri taşıyan başka yerlerde bulunan ve kamulaştırma gününden önce satılmış olan taşınmazlar da emsal alınabilir. Bu emsalin satış fiyatına Türkiye İstatistik Kurumu üretici fiyat endeksi uygulanmak suretiyle değerlendirme tarihinde oluşan fiyatları bulunduktan sonra dava konusu taşınmazla karşılaştırılıp incelenerek aradaki farklılıklar belirtilip üstün ve eksik yönleri açıklanmalı, bu nitelik ve farklılıkların taşınmazın değerine olan etkilerinin ne olduğu belirtilmeli ve bu suretle yapılacak karşılaştırma ile dava konusu taşınmazın değeri belirlenmelidir.
+Mahkemece tarafların vereceği ya da re'sen getirtilecek kayıtlar üzerinden yukarıda açıklanan ilkelere uygun taşınmaz satışları araştırılarak emsal olabilme niteliklerine uygun bulunanlar tespit edilip bu emsallerin 11. maddenin (d) bendinde öngörülen vergiye esas olmak üzere ilgili belediyelerce bulundukları cadde veya sokak için değerlendirme tarihindeki asgari m² değerleri getirtilip, dava konusu taşınmazın değerlendirme, emsal taşınmazların ise değerlendirmeye esas alınan satış tarihleri itibarıyla imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıkları da belediye imar ve tapu müdürlüklerinden araştırılıp bu emsallere göre ve ayrıntılı olarak karşılaştırma yapan raporlar alınarak oluşacak duruma göre karar verilmelidir.
+İncelenen emsal imar parseli olup da dava konusu taşınmazın bu nitelikte olmaması halinde, dava konusu taşınmazın yapılacak karşılaştırmadan sonra bulunacak değerinden, İmar Kanunu'nun 18. maddesinin 2. fıkrası gözetilerek, düzenleme ortaklık payına tekabül edecek oranda indirim yapılması gerektiği de dikkate alınmalıdır.
+Bu esaslara uygun olmayan şekilde düzenlenen rapora dayalı olarak hüküm kurulmuş olması,
+2-17.01.2011 tarihli fen bilirkişi raporunda (A) harfiyle gösterilen 50,11 m² lik kısma kanal ve servis yolu olarak zeminde fiilen el atıldığı kalan kısmın davacı tarafından kullanıldığı anlaşılmaktadır. Fiilen el atılan 50,11 m² lik kısmın bedeli tespit edilerek davacıya ödenmesine ve bu kısmın tapusunun iptali ile davalı idare adına tesciline karar verilmesi gerekirken kamulaştırma krokisinde yer alan ancak fiilen el atılmayan kısım ve bu kısım içinde yer alan su havuzu için değer belirleyen bilirkişi raporu esas alınarak hüküm kurulması,
+Doğru görülmemiştir.
+Ayrıca 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7 ve 13. fıkralarında getirilen “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir.” ve “…bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” düzenlemeleri karşısında harç ve vekalet ücretinin maktu olarak belirlenmesi gerekir.
+Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 18.02.2014 gününde oybirliğiyle karar verildi.
