@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/24701 E. , 2014/4081 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava sonucunda verilen hükmün, süresi içinde taraflarca temyiz edilmesi Yargıtayca duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle, duruşma için tebliğ edilen 18.02.2014 günü belirlenen saatte duruşma istekli olarak temyiz eden davalı ..... vekili Av.... ve temyiz eden davacı ... vekili Av.... geldiler, Gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosyadaki belgeler incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle sözleşme belirsiz süreli olsa da asgari süresi belirlenmiş belirsiz süreli sözleşme (garanti süreli belirsiz sözleşme) özelliğini taşıdığının anlaşılmasına göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harçlarının taraflara yükletilmesine, taraflar yararına avukatlık ücreti takdirine yer olmadığına, 18.02.2014 gününde oybirliğiyle karar verildi.
