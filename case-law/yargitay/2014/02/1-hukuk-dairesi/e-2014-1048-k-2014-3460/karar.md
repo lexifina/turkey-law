@@ -1,0 +1,16 @@
+1. Hukuk Dairesi 2014/1048 E. , 2014/3460 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İSTANBUL 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 14/02/2013
+NUMARASI : 2009/456-2013/32
+
+Taraflar arasında görülen ecrimisil davası sonunda, yerel mahkemece davanın, kısmen kabul kısmen reddine ilişkin olarak verilen karar davalı Y.. E.. vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+Dava, ecrimisil isteğine ilişkin olup, mahkemece, davalılar Güler ve Nuriya yönünden intifaden men koşulunun gerçekleşmediği gerekçesi ile davanın reddine, davalı Yaşar yönünden ise davanın kabulüne karar verilmiş, hüküm davalı Yaşar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle davanın taraflarının mirasbırakanı Hasan adına kayıtlı 1166 ada 94 parsel sayılı arsa nitelikli taşınmazda yer alan tek katlı binayı davalılar Güler ve Nuriya'nın kullandığı, 3 katlı binanın bir dairesini davalı Yaşar'ın kullandığı kalan daireleri ise kiraya verdiği, davacıların taşınmazda çekişmesiz olarak kullandıkları veya kullanabilecekleri bir bölümün bulunmadığı, tanık beyanlarından da anlaşılacağı üzere davacıların kullanma talebini davalılara ilettiği, ancak davalıların buna izin vermedikleri gözetilerek davalı Yaşar yönünden ecrimisil isteğinin kabul edilmiş olmasında kural olarak bir isabetsizlik yoktur. Davalı vekilinin bu yöne değinen temyiz itirazı yerinde değildir. Reddine,
+Ne var ki; taşınmaz üzerindeki 3 katlı binanın davalı Yaşar tarafından yapıldığı tanık beyanları ile sabit olup davacıların buna itirazları yoktur. Ancak mahkemece hükme esas alınan bilirkişi raporunda 3 katlı bina dikkate alınarak ecrimisil hesabı yapıldığı ve sonuca gidildiği görülmektedir.
+Bilindiği üzere; arsa ve binalarda kira esasına göre talep varsa, taraflardan emsal kira sözleşmeleri istenmeli, gerekirse benzer nitelikli yerlerin işgal tarihindeki kira bedelleri araştırılıp, varsa emsal kira sözleşmeleri de getirtilerek resen emsal araştırılmalı, dava konusu taşınmaz ile emsalin somut karşılaştırması yapılmalı, üstün veya eksik tarafları belirlenmelidir.
+İlke olarak, kira geliri üzerinden ecrimisil belirlenmesinde, taşınmazın dava konusu ilk dönemde mevcut haliyle serbest şartlarda getirebileceği kira parası, emsal kira sözleşmeleri ile karşılaştırılarak, taşınmazın büyüklüğü, niteliği ve çevre özellikleri de nazara alınarak yöredeki rayiçe göre belirlenir. Sonraki dönemler için ecrimisil değeri ise ilk dönem için belirlenen miktara ÜFE artış oranının tamamının yansıtılması suretiyle bulunacak miktardan az olmamak üzere takdir edilir.
+Hal böyle olunca; taşınmaz başında yeniden bilirkişi incelemesi yapılarak, taşınmazın arsa vasfı dikkate alınıp yukarıda belirtilen ilkeler uyarınca belirlenecek ecrimisilin hüküm altına alınması gerekirken, yazılı şekilde karar verilmiş olması doğru değildir.
+Davalı Yaşar vekilinin temyiz itirazları açıklanan yön itibariyle yerindedir. Kabulü ile, hükmün açıklanan nedenlerden ötürü (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'nun 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 18.02.2014 tarihinde oybirliğiyle karar verildi.
