@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2013/20498 E. , 2014/2041 K.
+
+"İçtihat Metni"Davacılar ... davalılar ... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 12.7.2010 gün ve 2010/269 2011/252 sayılı hükmün Dairenin 4.3.2013 gün ve 2012/3830 2013/2679 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... şirketleri tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00'şer TL para cezasının davalılar ... Sigorta ... ve ... Sigorta ...'nden alınarak Hazineye gelir kaydettirilmesine ve aşağıda yazılı 48,50 TL tashihi karar peşin harcının karar düzeltme isteyen davalılar ... Sigorta...ve ... Sigorta...'ne geri verilmesine 18.2.2014 tarihinde
+Dairenin 4.3.2013 gün 2012/3830 esas 2013/2679 karar sayılı bozma ilamında ileri sürülen karşı oy gerekçesi doğrultusunda davalı vekilinin karar düzeltme isteminin kabulü ile yerel mahkeme kararının onanmasına karar verilmesi gerekirken, karar düzeltme isteminin reddine ilişkin sayın çoğunluk görüşüne karşıyız.
