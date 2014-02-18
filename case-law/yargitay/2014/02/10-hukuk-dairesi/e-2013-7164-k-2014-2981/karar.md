@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2013/7164 E. , 2014/2981 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı ... San. Tic. A.Ş. avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle,506 sayılı Kanunun 26. Maddesinde; “İş kazası ve meslek hastalığı, işverenin kastı veya işçilerin sağlığını koruma ve işgüvenliği ile ilgili mevzuat hükümlerine aykırı hareketi veyahut suç sayılabilir bir hareketi sonucu olmuşsa, Kurumca sigortalıya veya haksahibi kimselerine yapılan veya ileride yapılması gerekli bulunan her türlü giderlerin tutarları ile gelir bağlanırsa bu gelirlerinin 22nci maddede belirtilen tarifeye göre hesaplanacak sermaye değerleri toplamı ... Kurumca işverene ödettirilir. (Ek cümle: 29/07/2003 - 4958 S.K./28. md.) İşçi ve işveren sorumluluğunun tespitinde kaçınılmazlık ilkesi dikkate alınır.
+İş kazası veya meslek hastalığı, 3 üncü bir kişinin kasıt veya kusuru yüzünden olmuşsa, Kurumca bütün sigorta yardımları yapılmakla beraber zarara sebep olan 3 üncü kişilere ve şayet kusuru varsa bunları çalıştıranlara Borçlar Kanunu hükümlerine göre rücu edilir.” hükmünün öngörüldüğü, 29.01.2003 tarihli iş kazasında vefat eden sigortalısının hak sahiplerine bağlanan gelirler ile yapılan ödemelerin tahsiline ilişkin iş bu davanın yasal dayanağının 506 sayılı Kanunun 26. maddesi olduğu gözetilmeksizin, davanın yasal dayanağının 1479 sayılı Kanunun 63. Maddesi olarak gösterilmesindeki isabetsizliğin sonuca etkisinin bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalı şirketten alınmasına, 21.01.2014 gününde oybirliği ile karar verildi.
