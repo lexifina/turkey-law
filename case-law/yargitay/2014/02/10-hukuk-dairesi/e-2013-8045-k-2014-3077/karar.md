@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2013/8045 E. , 2014/3077 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, eşi üzerinden ölüm aylığı alan davalının, zorunlu Bağ-Kur sigortalısı olduğunun tespit edilmesi üzerine, 25.01.2002 – 06.03.2006 tarihleri arasında davalıya yapılan sağlık yardımlarının tahsiline yönelik başlatılan ilamsız icra takibine itirazın iptali, takibin devamı ve icra inkar tazminatı istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle; 1479 sayılı Yasanın sağlık sigortasının kapsamını belirleyen Ek 11. maddesindeki, “ancak, diğer Sosyal Güvenlik Kanunlarına ve özel Kanunlara göre sağlık yardımlarından faydalananlar yararlanamazlar.” düzenlemesi, 24.08.2000 tarihli, 619 sayılı Kanun Hükmünde Kararname’nin 28. maddesiyle kaldırılmış olup, 24.07.2003 tarihli, 4956 sayılı Yasanın 37. maddesiyle yapılan düzenlemede de bu yönde engelleyici bir hükme yer verilmemesi, sosyal güvenlik hukukuna ilişkin düzenlemelerin kamusal niteliğiyle yarattığı etki gözetildiğinde, Bağ-Kur sigortalısı eşinden dolayı ölüm aylığı alması nedeniyle sağlık sigortası kapsamında bulunduğu dönemde, yapılan sağlık yardımlarının davalıdan istirdadı, yardımın yapıldığı dönemdeki yasal düzenlemeye aykırılık oluşturacağı gibi, Anayasal sosyal güvenlik hakkından yoksun bırakılma sonucunu yaratarak, hakkaniyet kurallarının ihlali sonucunu doğurmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA, 18.02.2014 gününde oybirliğiyle karar verildi.
