@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2014/384 E. , 2014/2081 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm Çevre ve Orman Bakanlığı (Orman ve Su İşleri Bakanlığı) vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Dosya, eksikliklerin giderilmesi için iade edildiği halde, mahkemece iade gerekleri tam olarak yerine getirilmeden gönderildiği anlaşılmakla, davanın uzamasına ve dosyanın sürüncemede kalmasına neden olunmadan;
+1) Çekişmeli Zeytinli Köyü 996 parsel sayılı taşınmaza komşu 995, 997, 998 ve 999 sayılı parsellerin kadastro tutanak ve eklerinin, davalı ise dava dosyalarının, kesinleşmiş ise tapu kayıtlarının, tapu kaydı mahkeme kararı sonucu oluşmuş ise ilgili dava dosyasının,
+2) Davacı ... Yönetimi tarafından çekişmeli taşınmaza komşu 995, 997, 998 ve 999 sayılı parsellere ilişkin olarak orman kadastrosuna itiraz davası açılıp açılmadığının sorulması, açılmış ise dava dosyalarının,
+3) İncelenmesine gerek görülen ve çekişmeli taşınmazın bulunduğu yörede yapıldığı anlaşılan orman tahdidine ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilân tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin getirtilerek,
+4) 3. bentde belirtilen eksiklik giderildikten sonra dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek;
+a) Keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) memleket haritası, kesinleşen orman kadastrosu, varsa aplikasyon ve 2/B madde uygulama haritalarının ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de bu haritaların ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar birbiri üzerine aplike edilerek düzenlenecek bu haritalarda komşu ve yakın komşu parsellerin birlikte gösterilmesi,
+b) Yine değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde, dava konusu taşınmaz ile komşu taşınmazların, memleket haritası, kadastro paftası, orman kadastro haritası ile aplikasyon ve 2/B madde uygulama haritasına göre konumu ve orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları bu haritalar ile paftaların tümü üzerinde ayrı renkli kalemlerle çizilip gösterilecek şekilde kendilerinden müşterek imzalı krokili rapor alınıp,
+Bu dava dosyası içine konulması; ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 18/02/2014 günü oy birliği ile karar verildi.
