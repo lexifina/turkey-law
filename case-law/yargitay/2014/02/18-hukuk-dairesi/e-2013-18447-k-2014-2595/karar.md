@@ -1,0 +1,14 @@
+18. Hukuk Dairesi 2013/18447 E. , 2014/2595 K.
+
+"İçtihat Metni"MAHKEMESİ : Yenişehir Asliye Hukuk Mahkemesi
+TARİHİ : 24/12/2012
+NUMARASI : 2012/461-2012/496
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davacı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davalı vekili Av.Z. Ö.. geldi. Aleyhine temyiz olunan davacı adına gelen olmadı. Gelen vekilin sözlü açıklamaları dinlendikten sonra dosya eksiklik nedeniyle mahkemesine geri çevrilmiş, bu kez iade edilmekle dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Dava konusu taşınmazın, Bursa-Yenişehir ve Bilecik yolu ile bağlantılı olması, mevzi imarlı olarak sanayi yapıları vb. yapılabilmesi, soğuk hava depolarına ve ihracat merkezlerine yakın olması gibi hususların tarım arazisi niteliğindeki taşınmazın diğer özellikleri ile kapitalizasyon faiz oranı belirlemesinde gözetilen hususların dışında değerinde herhangi bir objektif artışa neden olmayacağı düşünülmeden, % 10 oranında objektif artış uygulayan bilirkişi raporuna göre hüküm kurulması,
+2-11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7 ve 13. fıkralarında getirilen “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir.” ve “…bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” düzenlemeleri karşısında harç ve vekalet ücretinin maktu olarak belirlenmesi gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+SONUÇ: Yukarıda belirtilen nedenden dolayı davalı vekilinin temyiz itirazlarının bu nedenlerle yerinde olduğundan kabulü ile, yukarıda gösterilen değişik gerekçe ve nedenlerden dolayı 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 428. maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davalı yararına takdir edilen 1.100,00 TL vekalet ücretinin davacıdan alınarak davalı tarafa verilmesine, temyiz peşin harcının istek halinde temyiz edenlerden davacı tarafa iadesine,18.02.2014 gününde oybirliğiyle karar verildi.
