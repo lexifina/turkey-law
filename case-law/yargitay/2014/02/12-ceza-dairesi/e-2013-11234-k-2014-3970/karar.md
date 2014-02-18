@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/11234 E. , 2014/3970 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 50/1-a, 53/6. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusur durumuna ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen 1 yıl hapis cezasının adli para cezasına çevrilmesi sırasında adli para cezasının belirlenmesine esas tam gün sayısının belirtilmemesi; keza bir gün karşılığı adli para cezasının belirlenmesine yasal dayanak oluşturan TCK'nın 52/2. maddesi ile adli para cezasının taksitlendirilmesine yasal dayanak oluşturan TCK'nın 52/4. maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine ve TCK'nın 52/2-3-4. maddesine aykırı davranılması,
+İsabetsiz olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün adli para cezasına çevirme konulu 4. bendinin karardan çıkartılarak yerine “Sanığa verilen hürriyeti bağlayıcı cezanın TCK’nın 50/1-a maddesi gereğince adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 365 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince bir gün karşılığı adli para cezasının takdiren 20-TL olarak hesabıyla 7300-TL adli para cezası ile cezalandırılmasına” ibaresinin yazılmak, taksitlendirme konulu 5. bendinde cümle başına “TCK'nın 52/4 maddesi gereğince” ibaresinin yazılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.02.2014 tarihinde oybirliğiyle karar verildi.
