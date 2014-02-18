@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2014/648 E. , 2014/3099 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde temlik alan davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkili banka ile davalılar arasında imzalanan genel kredi sözleşmesi uyarınca kullandırılan kredilerin ödenmemesi üzerine hesabın kat edilerek ihtar gönderildiğini, akabinde davalılar aleyhine ... 1. İcra Müdürlüğü' nün 2010/3399 sayılı dosyasından icra takibi yaptıklarını, davalıların itirazı üzerine takibin durduğunu belirterek, itirazın iptaline, takibin devamına ve davalılar aleyhine %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalılar ... ve ..., takibe dayanak gösterilen 20.000-TL' lik kredi borcunun herbiri 5.000-TL' lik olan ve sözleşmeye teminat olarak bankaya verdikleri 4 adet çekin vadesinde tahsili suretiyle ödendiğini, ihtar tarihi itibariyle henüz tahsil edilmemiş olan çek dışında istenen faizin de haksız olduğunu beyanla, davanın reddine ve davacı aleyhine %40 kötüniyet tazminatına karar verilmesini talep etmişlerdir.
+Mahkemece yapılan yargılama sonucunda, hüküm kurmaya elverişli bulunan bilirkişi raporu ile dosyadaki tüm belgelere göre, hesaplanan 811,84-TL yönünden icra takibinin devamının gerektiği, bakiye kısım yönünden icra takibinin haksız olduğunun anlaşıldığı belirtilerek, davanın kısmen kabulü ile, ... 1. İcra Müdürlüğü'nün 2010/3399 sayılı dosyasında yürütülen icra takibine karşı davalıların yapmış olduğu itirazın 811,84-TL' lik kısmı yönünden iptaline, davacının fazlaya ilişkin talebinin reddine, itirazın iptaline karar verilen alacağın 522,075-TL' lik asıl alacak kısmının %40'ı oranında icra inkar tazminatının davalılardan müteselsilen alınarak davacıya ödenmesine karar verilmiş, hüküm davacılardan ... Varlık Yönetimi A.Ş. vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, temlik alan davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 18.02.2014 gününde oybirliğiyle karar verildi.
