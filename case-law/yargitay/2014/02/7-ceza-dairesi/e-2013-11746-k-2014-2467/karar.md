@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2013/11746 E. , 2014/2467 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B. - 2013/218025
+
+Gerçeğe aykırı adres beyanında bulunma eyleminden F.. C.. hakkında 5490 sayılı Nüfus Hizmetleri Kanunu'nun 68/1-c maddesi gereğince Iğdır Valiliği II Nüfus Müdürlüğünün 20/02/2012 tarihli ve 1398/2012/472 sayılı İdarî yaptırım kararı ile verilen 782,00 Türk lirası İdarî para cezasına yönelik başvurunun reddine ilişkin, Iğdır 1. Sulh Ceza Mahkemesinin 28/12/2012 tarihli ve 2012/116 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 05/06/2013 gün ve 35620 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 25/06/2013 gün ve KYB. 2013-218025 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, Iğdır 1. Sulh Ceza Mahkemesince kabahatli F.. C.. hakkında yaptırılan kolluk araştırmasının F.. C.. isimli kişi hakkında yapıldığı, kabahatlinin Iğdır ili T.. Köyünde ikamet ettiğinin anlaşılması karşısında kabahatlinin başvurusunun kabulüne karar verilmesi gerekirken yazılı şekilde başvurusunun reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Iğdır 1. Sulh Ceza Mahkemesinin 28/12/2012 tarihli ve 2012/116 değişik iş sayılı kararının CMK.nın 309/4-d maddesi uyarınca BOZULMASINA, kabahatli F.. C.. hakkındaki idari para cezasının kaldırılmasına, 19.10.2012 günü oybirliğiyle karar verildi.
