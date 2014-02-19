@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2013/23011 E. , 2014/2464 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B.- 2013/375125
+
+6762 sayılı Türk Ticaret Kanunu'na muhalefet suçundan sanık K.. K..'nın, 6762 sayılı Kanun'un 67/3. maddesi gereğince 450,00 Türk lirası adli para cezası ile cezalandırılmasına dair, Tokat Ağır Ceza Mahkemesinin 14/05/2013 tarihli ve 2012/158 esas, 2013/144 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 19/11/2013 gün ve 70454 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 04/12/2013 gün ve KYB. 2013/375125 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, soruşturma aşamasında Niksar Cumhuriyet Başsavcılığınca 08/02/2012 tarihinde yapılan ön ödeme tebliğinin gereğinin sanık tarafından yasal süre zarfında yerine getirilerek, 17/02/2012 tarihinde 450,00 Türk lirası adli para cezasının ödendiğinin anlaşılması karşısında, sanık hakkında düşme kararı verilmesi gerekirken yazılı şekilde mahkumiyetine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Tokat Ağır Ceza Mahkemesinin 14/05/2013 gün ve 2012/158 Esas, 2013/144 Karar sayılı kararının CMK.nın 309/4-d maddesi uyarınca BOZULMASINA, sanık hakkında verilen 450 TL adli para cezasının kaldırılmasına ve infaz edilmemesine, 19/02/2014 günü oybirliğiyle karar verildi.
