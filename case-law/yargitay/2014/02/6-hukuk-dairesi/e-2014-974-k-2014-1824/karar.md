@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/974 E. , 2014/1824 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, işyeri ihtiyacı nedeniyle tahliye istemine ilişkindir. Mahkemece, dava konusuz kaldığından karar verilmesine yer olmadığına ve davalı lehine takdir edilen 660,00 TL vekalet ücretinin davacıdan tahsiline karar verilmiş, hüküm davalı tarafından vekalet ücreti yönünden temyiz edilmiştir.
+Davacı dava konusu taşınmazı yargılama sırasında sattığına göre dava hakkı kalmamıştır. Davacının aktif dava ehliyetinin sona ermesi sebebiyle davanın reddine karar verilmesi gerekirken, davanın konusu kalmadığından karar verilmesine yer olmadığına karar verilmesi doğru değil ise de; bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasına gerek görülmediğinden hükmün 1.bendinde yer alan “Konusu kalmayan davada karar verilmesine yer olmadığına” sözlerinin çıkartılmasına, hükmün 1.bendine “Davanın aktif husumet yokluğu sebebiyle reddine” sözlerinin yazılmasına, bu gerekçeye göre vekalet ücreti konusunda verilen kararda bir usulsüzlük bulunmadığından hükmün düzeltilmiş şekliyle ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 19.02.2014 tarihinde oybirliğiyle karar verildi.
