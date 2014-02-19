@@ -1,0 +1,16 @@
+Hukuk Genel Kurulu 2013/2348 E. , 2014/135 K.
+
+"İçtihat Metni"MAHKEMESİ : Malazgirt Kadastro Mahkemesi
+TARİHİ : 13/02/1991 (30/04/2013)
+NUMARASI : 1989/911-1991/19-2
+
+Taraflar arasındaki "Kadastro (Tespite İtiraza İlişkin)" davasından dolayı yapılan yargılama sonunda; Malazgirt Kadastro Mahkemesince davanın açılmamış sayılmasına dair verilen 13/02/1991 (12/05/2012 ek karar) gün ve 1989/911 E., 1991/19-1 K. sayılı kararın incelenmesi davacı Maliye Hazinesi vekili tarafından istenilmesi üzerine, Yargıtay 7. Hukuk Dairesi'nin 12/02/2013 gün ve 2012/9748 E., 2013/892 K. sayılı ilamıyla bozulmuş, yeniden yapılan yargılama sonunda; mahkemece önceki kararda direnilmiştir.
+
+Hukuk Genel Kurulu'nca incelenerek direnme kararının süresinde temyiz edildiği anlaşıldıktan ve dosyadaki kağıtlar okunduktan sonra gereği görüşüldü:
+Dava kadastro tespitine itiraz istemine ilişkindir. Mahkemece 1086 sayılı HUMK.193 maddesi uyarınca 05.01.1994 tarihi itibariyle açılmamış sayılmasına dair verilen karar davacı vekili tarafından temyiz edilmiş, mahkeme kararı yukarıda başlık bölümünde belirtilen karar ile bozulmuştur.
+Mahkemece dosya üzerinden ve taraf beyanı alınmadan ek karar ile eski hükümde direnilmiş, direnme kararı davacı Maliye Hazinesi vekili tarafindan temyiz edilmiştir.
+6100 sayılı HMK’nun geçici 3.maddesi uyarınca uygulanmakta olan 1086 sayılı HUMK 429.maddesine göre Yargıtay ilgili dairesi temyiz edilen kararı bozarsa, davayı, kararı vermiş olan mahkemeye veya uygun göreceği diğer bir mahkemeye göndereceği, mahkemece, temyiz edenden 434'üncü madde uyarınca peşin alınmış olan gideri kullanmak suretiyle, kendiliğinden tarafları duruşmaya davet edip dinledikten sonra, Yargıtayın bozma kararına uyulup uyulmayacağına karar vereceği, eski kararında direnirse, bu kararın gerekçesi genişletilmiş olsa bile, direnme kararının temyizi halinde temyiz incelemesinin, Yargıtay Hukuk Genel Kurulu'nca yapılacağı düzenlenmiştir.
+Somut olayda Malazgirt Kasastro Mahkemesine ait 12/05/2012 gün ve 1989/911 Esas ve 1991/19-1 Karar sayılı ek kararın, Yargıtay 7.Hukuk Dairesine ait 12/02/2013 gün ve 2012/9748 Esas ve 2013/892 Karar sayılı ilam ile bozulması üzerine, mahkemece esas defterine kayıt edilmeden ve taraflar dinlenmeden ek karar ile direnme kararı verilmiştir.
+Yukarıda ifade edildiği üzere dosya kendisine gönderilen mahkeme dosyayı esas kayıt etmeli, tarafları duruşmaya davet etmeli, tarafların bozmaya karşı beyanlarını aldıktan sonra direnilip direnilmeyeceğine karar vermesi gereklidir.
+Yapılması gereken bu usul işlemine aykırı davranılarak dosya üzerinden ek karar ile direnme kararı verilmesi usul ve yasaya aykırı olup direnme kararının bu nedenle bozulması gerekmiştir.
+S O N U Ç : Direnme kararının yukarıda gösterilen nedenden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen "Geçici madde 3" atfıyla uygulanmakta olan 1086 sayılı H.U.M.K.’nun 429.maddesi gereğince usulden BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, aynı Kanun'un 440. maddesi uyarınca kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 19/02/2014 gününde, oybirliği ile karar verildi.
