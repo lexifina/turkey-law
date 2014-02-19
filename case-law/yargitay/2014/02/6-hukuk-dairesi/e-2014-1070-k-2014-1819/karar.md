@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/1070 E. , 2014/1819 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından, davalı borçlular hakkında, kira alacağı nedeniyle tahliye istekli olarak başlatılan icra takibi nedeniyle düzenlenen ödeme emrine borçlular tarafından itiraz edilmesi üzerine, davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması ve tahliye isteminde bulunmuştur. Mahkemece, davanın kabulüne, itirazın kaldırılmasına ve tahliyeye karar verilmesi üzerine, karar davalı ... tarafından temyiz edilmiştir.
+1-Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre davalı borçlu ...'ın alacağa ilişkin karara yönelik temyiz itirazları yerinde değildir.
+2-Davalı borçlu ...'ın tahliyeye ilişkin karara yönelik temyiz itirazlarına gelince;
+Davacı tarafından, davalı kiracıların ödemediği iddia olunan kira borçlarının tahsili için 07.03.2013 tarihinde başlatılan ilamsız adi ve hasılat kiralarına ait takip talepnamesinde, davacı haciz yolunu tercih etmiş, temerrüt nedeniyle tahliye isteğinde bulunmamıştır. Tahliye isteği bulunmadığı halde icra müdürlüğünce 30 gün ödeme süreli ve tahliye ihtarını taşıyan 13 örnek nolu ödeme emri düzenlenerek davalı borçluya gönderilmiş olması davacıya tahliye isteme hakkı vermez. Bu nedenle mahkemece tahliye isteminin reddine karar verilmesi gerekirken, yazılı şekilde tahliyeye karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle kararın alacağa ilişkin kısmının ONANMASINA, yukarıda (2) nolu bentte açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın tahliyeye ilişkin kısmının BOZULMASINA, onanan kısım için aşağıda yazılı temyiz harcının temyiz edenden alınmasına, 19.02.2014 tarihinde oybirliğiyle karar verildi.
