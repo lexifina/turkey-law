@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2012/9532 E. , 2014/2870 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 1- Sanıklar ... ve ... hakkında; kamu davasının vefat nedeniyle 5237 sayılı TCK'nun 64/1. maddesi uyarınca düşürülmesi,
+2- Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... hakkında; kamu davasının zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e, 67/4. maddeleri uyarınca düşürülmesine,
+
+I- Katılan vekilinin sanıklar ..., ... hakkında verilen "ölüm nedeniyle düşme", sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında verilen 'zamanaşımı nedeniyle düşme' kararlarına yönelik temyiz itirazlarının incelenmesinde;
+Sanıklar ... ile ...'in 27.05.2001 ve 25.02.2004 tarihlerinde vefat ettikleri dosyada bulunan nüfus kayıtlarından anlaşılmakla, haklarındaki kamu davalarının 5237 sayılı TCK'nun 64/1. maddesi uyarınca düşürülmesi gerektiği, 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...'ye yüklenen "resmi belgede sahtecilik" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinden sonra yürürlüğe giren ve lehe olan 5237 sayılı TCK'nun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının yüklenen suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davalarının vaki zamanaşımı nedeniyle düşürüldüğü gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,
+II- Katılan vekilinin sanıklar ..., ... ve ... hakkında "resmi belgede sahtecilik" suçundan verilen zamanaşımı nedeniyle düşme kararlarına yönelik temyiz itirazlarının incelenmesine gelince;
+1- Sanık ...'ın UYAP'tan temin edilen nüfus kayıt örneğine göre hükümden önce 14.10.2007 tarihinde vefat ettiği anlaşıldığından 5237 sayılı TCK’nun 64/1 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca hakkındaki kamu davasının düşürülmesi gerekirken yargılamaya devamla karar verilmesi,
+Yasaya aykırı,
+2- UYAP'tan alınan güncellenmiş nüfus kayıt örneğine göre sanıklar ... ve ...'ın hükümden sonra 10.02.2012 ve 09.11.2013 tarihlerinde vefat ettikleri anlaşıldığından, 5237 sayılı TCK'nun 64/2. maddesi gereğince kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 19.02.2014 gününde oybirliğiyle karar verildi.
