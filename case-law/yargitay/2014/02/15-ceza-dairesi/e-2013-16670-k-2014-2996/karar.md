@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2013/16670 E. , 2014/2996 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Ceza Genel Kurulunun 17/11/2009 tarih ve 2009/8-122-266 sayılı kararında belirtildiği gibi; ceza yargılamasının en önemli ilkelerinden biri olan “in dubio pro reo” yani “kuşkudan sanık yararlanır” kuralı uyarınca, sanığın bir suçtan cezalandırılmasının temel koşulu, suçun kuşkuya yer vermeyen bir kesinlikle ispat edilmesidir. Gerçekleşme şekli kuşkulu ve tam olarak aydınlatılamamış olaylar ve iddialar sanığın aleyhine yorumlanarak mahkûmiyet hükmü kurulamaz. Ceza mahkûmiyeti, yargılama sürecinde toplanan kanıtların bir kısmına dayanılarak ve diğer bir kısmı gözardı edilerek ulaşılan ihtimali kanıya değil, kesin ve açık bir ispata dayanmalıdır. Bu ispat, hiçbir kuşku ve başka türlü bir oluşa olanak vermeyecek açıklıkta olmalıdır. Yüksek de olsa bir olasılığa dayanılarak sanığı cezalandırmak, ceza yargılamasının en önemli amacı olan gerçeğe ulaşmadan,
+varsayıma dayalı olarak hüküm vermek anlamına gelir. O halde ceza yargılamasında mahkûmiyet, büyük veya küçük bir olasılığa değil, her türlü kuşkudan uzak bir kesinliğe dayanmalıdır. Adli hataların önüne geçilmesinin tek yolu budur.
+Yukarıdaki ilkeler ışığında somut olay incelendiğinde;
+Katılanın Sarıkaya Köyü Gökseki Mahallesi ...Mevkiinde bulunan ve kullanmakta olduğu arazisinin etrafındaki taş duvarın sanık tarafından yıkılarak zarar verildiği iddia olunan olayda; mahkemece, katılanın sanıktan kuşkulandığı anlaşılmış ise de sanığın inkara dayalı savunmasının aksine delil bulunmadığı gerekçesi ile "mala zarar verme" suçundan sanığın beraatine karar verilmesinde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 19.02.2014 tarihinde oybirliğiyle karar verildi.
