@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2014/837 E. , 2014/950 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Taksirle yaralamaya neden olma, kasten yaralama
+HÜKÜM : TCK.nun 86/3 maddesi yollamasıyla 87/4-2 cümle, 62, 53/1-2-3 maddeleri uyarınca 12 yıl 6 ay hapis cezası, TCK.nun 86/2, 86/3-c, 62. maddeleri uyarınca 5000 TL adli para cezası.
+
+TÜRK MİLLETİ ADINA
+
+Erciş Cumhuriyet Başsavcılığı'nın 14.09.2009 tarih ve 2009/873 Esas sayılı iddianamesi ile sanık ...'ın TCK'nun 85/2, 22/3, 53/6, 61, 63 maddeleri uyarınca cezalandırılması istemiyle kamu davası açıldığı, Erciş Ağır Ceza Mahkemesi'nin 14.04.2011 tarih ve 2009/255-79 sayılı kararı ile sanığın 86/3-c maddesi yollamasıyla 87/4-2, 62, 86/2, 86/3-c, 62, 58/6 maddeleri uyarınca cezalandırılmasına karar verildiği, kararın sanık müdafii ve Cumhuriyet Savcısı tarafından temyiz edildiği, Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 17.05.2012 tarih ve 2011/336601 sayılı tebliğnamenin görevli Yargıtay 12. Ceza Dairesi'ne gönderildiği, Yargıtay 12. Ceza Dairesi'nin 15.05.2013 gün ve 2012/23483-13664 tarihli ilamı ile "olay nedeniyle yaşamını yitiren Volkan Alıcı'nın mirasçılarının dava ve duruşmaların hiçbir aşamasında bulunmadıkları, ayrıca kendilerine gerekçeli kararın da tebliğ edildiğine dair bir belgeye rastlanılmadığından varsa dosyasına konulması, aksi halde usulünce tebligat yapılarak tebliğ belgesinin, verilmesi halinde temyiz dilekçesinin ve düzenlenecek tebliğnamenin de eklenerek iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine" karar verildiği, Erciş Ağır Ceza Mahkemesi'nce eksikliğin tamamlanarak noksan ikmali ile dosyanın Yargıtay Cumhuriyet Başsavcılığına iade edildiği, Yargıtay Cumhuriyet Başsavcılığınca da dosyanın Yargıtay 12. Ceza Dairesi yerine sehven Dairemize gönderildiği anlaşılmakla,
+Dairemize sehven gönderildiği anlaşılan dosyanın görevli Yargıtay 12. Ceza Dairesine iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na (TEVDİİNE), 19/02/2014 gününde oybirliği ile karar verildi.
