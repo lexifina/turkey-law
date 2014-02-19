@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2014/1925 E. , 2014/2912 K.
+
+"İçtihat Metni"
+MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... Sulh Hukuk Mahkemesi’nce verilen 16/05/2013 gün ve 2013/30-2013/31 sayılı hükmün Yargıtayca incelenmesi aleyine ihtiyati haciz isteyen (borçlular) vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen ihtiyati haciz kararı, aleyhine ihtiyati haciz istenenler vekili tarafından temyiz edilmiş, dosya temyiz incelemesi yapılmak üzere Dairemize gönderilmiştir. Dairemizce dosya incelenmiş ve 28/11/2013 tarihli 2013/16371 Esas 2013/21619 Karar sayılı kararı ile temyiz isteminin reddine karar verilmiştir. Mahkemece, 27/01/2014 günlü dosya gönderme formuyla dosya yeniden Dairemize gönderilmiştir. Yukarıda ayrıntılı olarak açıklandığı gibi, Dairemizce yapılan inceleme sonucunda temyiz isteminin reddine karar verilmiş olmakla bu konuda Dairemizce yapılacak bir işlem bulunmadığından yeniden karar verilmesine yer olmadığına, Dairemiz esasının kapatılarak, temyiz isteminin reddine ilişkin kararın taraflara tebliği ile sonrasında gereği yapılmak üzere dosyanın yerel mahkemesine gönderilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, temyiz istemi konusunda yeniden karar verilmesine yer olmadığına, Dairemiz esasının kapatılarak, temyiz isteminin reddine ilişkin ilam sonrası gereği yapılmak üzere dosyanın mahkemesine gönderilmesine, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz eden aleyine ihtiyati haciz isteyenden (borçlulardan) alınmasına, 19/02/2014 tarihinde oybirliğiyle karar verildi.
