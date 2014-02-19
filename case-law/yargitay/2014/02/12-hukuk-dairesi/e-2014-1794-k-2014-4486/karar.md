@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2014/1794 E. , 2014/4486 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 13. İcra Hukuk Mahkemesi
+TARİHİ : 05/06/2013
+NUMARASI : 2013/422-2013/464
+DAVACI : 3. KİŞİ :M.. Ç..
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibin kesinleşmesi üzerine, borçlu A.. Ş.. hakkında, şikayetçi üçüncü kişi M.. Ç..'nın yanında işçi olarak çalıştığı ve şikayetçi işverene borçlunun almakta olduğu maaşının veya ücretinin haczine dair 05.05.2010 tarihli maaş haciz müzekkeresi gönderildiği, kesinti yapılmaması nedeniyle İİK.nun 355 ve devamı maddeleri gereğince üçüncü şahıs şikayetçinin kamulaştırma alacağı üzerine haciz konulduğu, Vakıfbank tarafından icra dosyasına 13.628,13 TL gönderildiği anlaşılmıştır.
+Borçlunun maaş ve ücretinin haczi İİK.nun 355 ve devam eden madde hükümlerine göre yapılır. İİK.nun 355.maddesine göre, icra müdürü borçlunun çalıştığı işyerine maaş ve ücretin haczedildiğine dair bir haciz yazısı yazar. Haciz yazısını alan işveren, bir hafta içinde haczin icra edildiğini ve borçlunun maaş ve ücretinin miktarını icra dairesine bildirmeye ve borç bitinceye kadar icra dairesinin haciz bildirimine göre haczolunan miktarı borçlunun maaş ve ücretinden keserek, hemen icra dairesine yatırmaya mecburdur. Aksi halde İİK.nun 356.maddesi gereğince kesmedikleri veya ilk vasıta ile göndermedikleri para, ayrıca mahkemece hüküm alınmasına hacet kalmaksızın, icra dairesince maaşlarından ve sair mallarından alınır.
+Somut olayda takip dosyasında bulunan SGK'ya ait cevaba göre şikayetçi işveren konumunda olmakla borçlu A.. Ş.. hakkında şikayetçi işverene borçlunun almakta olduğu maaşının veya ücretinin haczine dair 05.05.2010 tarihli haciz müzekkeresinin tebliği İİK.nun 356.maddesinde yazılı hüküm ve sonuçları doğurur.
+O halde mahkemece şikayetçi işveren tarafından SGK'ya bildirilen ücret bordroları celp edilerek maaş haczi nedeniyle borçlunun maaşından kesinti yapılmayan miktar belirlenip şikayetçinin bu miktarla sorumlu olduğuna karar verilmesi gerekirken, bu hususlar araştırılmaksızın eksik inceleme ile borçlunun şikayetçi 3.kişi nezdinde ücret alacağının bulunmadığı kabul edilip şikayetçinin bankadaki hesabı üzerine konulan haciz işleminin iptaline karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19.02.2014 gününde oybirliğiyle karar verildi.
