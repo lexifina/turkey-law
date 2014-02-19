@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/2477 E. , 2014/1776 K.
+
+"İçtihat Metni"Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'ın yapılan yargılanması sırasında; ... Ağır Ceza Mahkemesiyle ...3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ...Ağır Ceza Mahkemesinin 28/05/2009 gün ve 2009/199 E. 2009/124 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/02/2014 tarihinde oybirliğiyle karar verildi.
