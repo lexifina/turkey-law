@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/14540 E. , 2014/2931 K.
+
+"İçtihat Metni"Tebliğname No : 4 - 2010/138205
+MAHKEMESİ : Küçükçekmece 6. Asliye Ceza Mahkemesi
+TARİHİ : 29/09/2009
+NUMARASI : 2009/375 (E) ve 2009/1275 (K)
+SUÇ : Mühür bozma
+
+Yapılan duruşmaya toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanık hakkında, cezanın ertelenmesine göre daha lehe sonuç doğuran hükmün açıklanmasının geri bırakılmasının nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın sabıkasız olduğu ve hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK'nun 231/6-a maddesinde gösterilen "kasıtlı suçtan mahkum olmama" nesnel (objektif) koşuluna aykırılık olmadığı, aynı Yasanın 231/6-c maddesinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesinde esas alınacak zararın, kanaat verici basit bir araştırmayla belirlenecek maddi zarar olduğu, manevi zararın bu kapsama dahil edilmemesi gerektiği, somut olayda sanığa yüklenen suçtan dolayı herhangi bir somut zarar doğmadığı gözetilerek, sanık hakkında 5271 sayılı CMK'nun 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, "sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması" öznel (sübjektif) koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, cezası ertelendikten sonra "231. maddenin şartları oluşmadığından" bahisle sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 19.02.2014 gününde oybirliğiyle karar verildi.
