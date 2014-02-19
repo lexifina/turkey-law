@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2013/14309 E. , 2014/3013 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1- Sanık hakkında yaralama suçundan kurulan hükme yönelik olarak yapılan incelemede;
+5271 sayılı CMK'nın 231. maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "hükmün açıklanmasının geri bırakılmasına" ilişkin karara karşı aynı kanunun 231/12. maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığı, sanık hakkında 08/05/2012 tarihinde verilen, hükmün açıklanmasının geri bırakılmasına ilişkin karara karşı katılan vekilinin yaptığı itiraz üzerine, Erzurum 3. Ağır Ceza Mahkemesinin yaptığı inceleme sonucunda verdiği ret kararı ile verilen hükmün kesinleştiği anlaşıldığından, katılan vekilinin temyiz isteminin, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi gereğince REDDİNE,
+2- Sanık hakkında kamu malına verme suçundan kurulan hükme yönelik olarak yapılan incelemede;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Bir soruşturma nedeniyle Karayazı İlçe Emniyet Amirliği'nde bulundukları sırada sanıklar ... ve ... arasında tartışma çıktığı, ...'nün önünde katılan ... bulunduğu halde sanıklardan ...'nün ...'ye vurmak amacıyla ...'ye yöneldiği sırada her iki sanığın arasında bulunan katılan polis memuru ...'i ittiği, katılan polis memurunun bu sırada İlçe Emniyet Amirliği'nde bulunan cama elini çarptığı ve bu cama çarpmanın etkisi ile İlçe Emniyet Amirliği'nin camının kırıldığı olayda; meydana gelen zararın taksirle gerçekleşmesi karşısında, eylemin taksirli şeklinin suç olarak düzenlenmemesi nedeniyle yasal unsurları oluşmayan suçtan sanığın beraati yerine yazılı şekilde mahkumiyet kararı verilmesi,
+Bozmayı gerektirmiş, sanığın, temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, 19.02.2014 gününde oybirliğiyle karar verildi.
