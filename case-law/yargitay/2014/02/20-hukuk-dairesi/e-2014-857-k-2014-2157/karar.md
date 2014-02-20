@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2014/857 E. , 2014/2157 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Düzler Köyü 108 ada 1 parsel sayılı 4463,95 m² yüzölçümündeki taşınmaz, yörede 5304 sayılı Kanunla değişik 3402 sayılı Kanunun 4. maddesi gereğince yapılan orman sınırlandırılması sırasında orman vasfı ile Hazine adına tesbit edilmiştir.
+Davacı Muhsin Dursun, 28/06/2010 tarihli dilekçesi ile, Düzler Köyü 108 ada 1 parsel sayılı taşınmazın orman olarak tesbit edilmesine karşın, kendisine ait taşınmazın orman içinde bırakıldığını belirterek kadastro tesbitinin iptali için dava açmış; yargılamanın devamı sırasında kadastro mahkemesinde görülmekte olan bu davaya ..., kendisine ait taşınmazın da 108 ada 1 parsel içinde kaldığını ileri sürerek kadastro tesbitinin iptali ile taşınmazın kendi adına tesbit ve tescilini talep ve dava etmiştir.
+Mahkemece; asli müdahilin açtığı davanın tefrik edildikten sonra, dava konusu taşınmazın orman sayılan yerlerden olduğu gerekçesi ile davanın reddine karar verilmiş, hüküm asli müdahil (davacı) tarafından esasa yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman sınırlandırılmasına itiraza ve tescil istemine ilişkindir.
+Yörede 5304 sayılı Kanunla değişik 3402 sayılı Kanunun 4. maddesi gereğince yapılan orman sınırlandırılması 29/05/2010 – 28/06/2010 tarihleri arasında ilâna çıkarılmış, ancak açılan dava nedeniyle kesinleşmemiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişisi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 20/02/2014 gününde oy birliği ile karar verildi.
