@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/1869 E. , 2014/1870 K.
+
+"İçtihat Metni"Tefecilik, nitelikli yağma ve suç işlemek amacıyla kurulan örgüte üye olma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 1. Ağır Ceza Mahkemesiyle ... 8. (CMK'nın 250. maddesi ile görevli) Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 8. (CMK'nın 250. maddesi ile görevli) Ağır Ceza Mahkemesinin 19/11/2012 gün ve 2012/358 E. 2012/278 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/02/2014 tarihinde oybirliğiyle karar verildi.
