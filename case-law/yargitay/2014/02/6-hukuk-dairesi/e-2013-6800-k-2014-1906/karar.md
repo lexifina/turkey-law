@@ -1,0 +1,5 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/6800 E. , 2014/1906 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kira bedelinin tespiti davasına dair karar, davalılar ve davacı tarafından süresi içinde duruşmalı olarak temyiz edilmiş, ancak davanın niteliği itibari ile duruşmaya tabi olmadığından duruşma isteğinin reddine karar verildikten sonra, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, bozma gereklerine uygun şekilde karar verilmiş olmasına ve delillerin takdirinde de bir isabetsizlik bulunmamasına ve tespit edilen 11.500 TL kira bedelinin brüt olduğunun anlaşılmasına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna ve bozma gereklerine uygun olan hükmün ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz eden davalıdan alınmasına, istek halinde peşin alınan temyiz harcının temyiz eden davacıya iadesine 20.02.2014 tarihinde oybirliğiyle karar verildi.
