@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/2459 E. , 2014/1790 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ...3. Ağır Ceza Mahkemesiyle ... 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 5. Asliye Ceza Mahkemesinin 30/01/2013 gün ve 2012/297 E. 2013/79 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/02/2014 tarihinde oybirliğiyle karar verildi.
