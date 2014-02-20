@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/232 E. , 2014/2842 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... vekili ile davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+1-Dosyada mevcut hükme esas alınan ... Gıda, Tarım ve Hayvancılık İlçe Müdürlüğü'nün 2011 yılına ilişkin olarak tarihsiz veri cetveli ile yine dosyada mevcut davacı vekilinin sunduğu ... Gıda, Tarım ve Hayvancılık İlçe Müdürlüğü'nün 2011 yılına ilişkin olarak tarihsiz veri cetvelinde; münavebeye alınan buğday ve pamuğun dekara ortalama verimleri ve ürün maliyetlerinin farklı bildirildiği görülmüş olup, söz konusu cetveller arasındaki çelişkinin neden ileri geldiği araştırılarak çelişkinin giderilmesi ile düzenlenecek veri cetvellerinin ... Gıda, Tarım ve Hayvancılık İlçe Müdürlüğü'nden getirtilerek dosyaya konulmasından,
+2- Dosya içerisinde bulunan tapu kaydına göre dava konusu taşınmazın 36569/244608 hissesi .... adına kayıtlı olup, 1062 sayılı Yasa gereğince Hazine tarafından el konulmuştur. 1062 sayılı Kanun ve bu Kanuna dayanılarak çıkarılan Bakanlar Kurulu Kararları ve Yönetmelik hükümlerine göre, Suriye uyruklu olup, Türkiye'de taşınmazı bulunan şahıslar yönünden özel bir düzenleme getirilmiş; anılan düzenlemeler sonucu Türkiye'de taşınmazı bulunan şahısların mülkiyet hakları sınırlandırılmış olmasına karşın, ortadan kaldırılmamıştır (Yargıtay Hukuk Genel Kurulu'nun 23.12.2009 tarih ve 2009/5-422-579 sayılı kararı). Bu halde taşınmazla ilgili her türlü dava hakkı bulunan tapu kayıt maliklerinden yukarıda belirtilen ilgililerine (ölmüşlerse tespit edilecek mirasçılarına) mahkeme kararı ile taraf vekillerinin temyiz dilekçeleri tebliğ edilerek temyiz ve cevap sürelerinin beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 20.02.2014 gününde oybirliğiyle karar verildi.
