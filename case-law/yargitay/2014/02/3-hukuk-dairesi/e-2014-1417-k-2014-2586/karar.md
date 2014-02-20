@@ -1,0 +1,21 @@
+3. Hukuk Dairesi 2014/1417 E. , 2014/2586 K.
+
+"İçtihat Metni"
+MAHKEMESİ : KIZILTEPE 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 28/02/2013
+NUMARASI : 2012/175-2013/210
+
+Taraflar arasında görülen menfi tespit davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili, müvekkili hakkında abone olmadan tarımsal sulama amaçlı kaçak elektrik kullandığı belirtilerek davalı tarafından kaçak elektrik tutanağı düzenlendiğini ve kaçak elektrik bedeli tahakkuk ettirdiğini, davacının tutanağa konu yer ile bir ilgisinin bulunmadığını ileri sürerek tahakkuk ettirilen bedelden dolayı davacının davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece; davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Somut olayda, davalı kurum görevlilerince davacının kaçak elektrik kullandığı belirtilerek tutanak tanzim edilmiştir. Mahkemece bilirkişi raporuna itibar edilerek davanın kabulüne karar verilmiş ise de, kaçak elektrik tutanağının düzenlendiği taşınmazda davacının tarımsal sulama yapıp yapmadığı araştırılmadığı gibi tutanak mümzileri de dinlenmemişlerdir.
+Ceza mahkemesi kararlarının hukuk mahkemesindeki davaya etkisini düzenleyen Borçlar Kanunu’nun 53.maddesi hükmünde, "Hakim, kusur olup olmadığına, yahut haksız fiilin failinin temyiz kudretini haiz bulunup bulunmadığına karar vermek için ceza hukukunun sorumluluğa ilişkin hükümleri ile bağlı olmadığı gibi, ceza mahkemesinde verilen beraat kararı ile de mukayyet değildir. Bundan başka ceza mahkemesinin kararı, kusurun takdiri ve zararın miktarının tayini hususunda dahi hukuk hakimini takyit etmez." denilmektedir. Aynı düzenleme yeni Türk Borçlar Kanununun 74.maddesi hükmünde de “Hâkim, zarar verenin kusurunun olup olmadığı, ayırt etme gücünün bulunup bulunmadığı hakkında karar verirken, ceza hukukunun sorumlulukla ilgili hükümleriyle bağlı olmadığı gibi, ceza hâkimi tarafından verilen beraat kararıyla da bağlı değildir. Aynı şekilde, ceza hâkiminin kusurun değerlendirilmesine ve zararın belirlenmesine ilişkin kararı da, hukuk hâkimini bağlamaz.” şeklinde öncekine kanuna paralel şekilde düzenlenmiştir.
+Bu açık hüküm karşısında, ceza mahkemesince verilen beraat kararı, kusur ve derecesi, zarar tutarı, temyiz gücü ve yükletilme yeterliği, illiyet gibi esasların hukuk hakimini bağlamayacağı konusunda duraksama bulunmamaktadır.
+Görülmektedir ki, ceza mahkemesinin “delil yetersizliğine dayanan beraat kararının” hukuk hakimini bağlamayacağı ancak beraat kararı bir maddi olguyu tespit ediyorsa bu kararın hukuk hakimini bağlayacağı, beraat kararı suçun sanıklar tarafından işlenmediğinin kesin olarak tespiti olgusuna dayanıyorsa, bu kararın hukuk hakimini de bağlayacağı, bundan başka kusurun takdiri ve zararın miktarını tayini hususundaki kararın hukuk hakimini bağlamayacağı hüküm altına alınmıştır (Turgut Uygur, Borçlar Kanunu Şerhi, C. 1, s. 844).
+Hal böyle olunca, mahkemece kaçak elektrik tutanağına konu taşınmazın tapu kaydı tapu sicil müdürlüğünden celbedilerek taşınmazın davacı adına kayıtlı olup olmadığı araştırılmalı, tutanak düzenlenen taşınmazda davacının faaliyette bulunup bulunmadığı, faaliyette bulunuyor ise faaliyetin hangi tarihten itibaren başladığı ilgili ilçe tarım müdürlüğü, muhtarlık ve diğer kurumlardan sorularak saptanmalı, kaçak elektrik kullanma fiilinin kim tarafından işlendiği tutanak mümzileri dinlenerek ve zabıta araştırması yapılarak şüpheye yer vermeyecek şekilde tespit edilmeli, toplanan tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 20.02.2014 tarihinde oybirliğiyle karar verildi.
