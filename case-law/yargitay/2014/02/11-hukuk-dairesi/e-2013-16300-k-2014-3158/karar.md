@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/16300 E. , 2014/3158 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye Ticaret Mahkemesi’nce verilen 15.07.2010 gün ve 2008/245-2010/390 sayılı kararı bozan Daire’nin 14.03.2013 gün ve 2011/3741-2013/5047 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili Kurum tarafından posta tekeli dışında kalan gönderilerin ayırım ve işleme hizmetlerinin yaptırılması amacıyla gerçekleştirilen ihale neticesinde davalı şirket ile müvekkili Kurum arasında ihale konusu işin yapımı için 01.12.2003-30.11.2004 dönemini kapsayan bir sözleşme imzalandığını, çalışan işçilerden bir kısmının iş akdinin davalı tarafından feshedilmesi üzerine iş akitleri feshedilen işçiler tarafından kıdem ve ihbar tazminatı ile ücretli izin alacaklarının müvekkili ve davalı şirketten tahsil edilmesi yönünde iş mahkemesinde açılan davalar sonucu verilen kararların kesinleşmesi üzerine müvekkili tarafından dosya borçlarının tamamının icra dosyalarına yatırıldığını, asıl işveren sıfatıyla kesinleşen mahkeme kararları gereğince müvekkili tarafından ödenmek zorunda kalınan miktarın davalı ile akdedilen sözleşme ve eki şartnameler uyarınca davalıdan tahsilinin gerektiğini ileri sürerek, ödenen 268.597,52 TL'nin faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece davanın kabulüne dair verilen kararın davalı vekilince temyizi üzerine karar Dairemizin 2011/3741 E,2013/5047 K sayılı ilamıyla ilamda yer alan gerekçelerle bozulmuştur.
+Davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 01,95 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 20.02.2014 tarihinde oybirliğiyle karar verildi.
