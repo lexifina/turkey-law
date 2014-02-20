@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2013/20783 E. , 2014/2165 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B.- 2013/343779
+
+Yetki belgesiz yolcu taşımacılığı yapmak eyleminden kabahatli A.. Y.. hakkında, 4925 sayılı Karayolları Taşıma Kanunu'nun 26/a maddesi gereğince Bursa Emniyet Müdürlüğü Trafik Denetleme Şube Müdürlüğünün 14/12/2011 tarihli ve UBK-A 071214 sayılı karan ile uygulanan 2.201 Türk lirası İdarî para cezasına itirazın kabulü ile anılan kararın kaldırılmasına dair Bursa 7. Sulh Ceza Mahkemesinin 28/03/2012 tarihli ve 2011/444 değişik iş sayılı karanna vaki itirazın kabulü ile söz konusu mahkeme kararının kaldırılmasına ilişkin Bursa 5. Asliye Ceza Mahkemesinin 24/04/2012 tarihli ve 2012/199 değişik iş sayılı kararına yönelik itirazın kısmen kabulü ile, idarî para cezası yönünden görevsizlik kararının kaldırılmasına ilişkin Tire Asliye Ceza Mahkemesinin 01/04/2013 tarihli ve 2013/148 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 10/10/2013 gün ve 62724 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 06/11/2013 gün ve KYB. 2013/343779 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, muterizin yetki belgesi olmaksızın yolcu taşımacılığı yapmak şeklinde belirlenen eyleminden dolayı hakkında verilen İdarî para cezasının 2.201 Türk lirası olması ve 14/04/2011 tarihli 6217 sayılı Kanun ile değişik 5326 sayılı Kanun’un 28/10. maddesindeki “Üçbin Türk lirası dahil İdarî para cezalarına karşı başvuru üzerine verilen kararlar kesindir” şeklinde yer alan düzenleme karşısında mercii mahkemenin itirazı inceleme yetkisinin bulunmadığı cihetle, itirazın bu yönden reddi yerine yazılı şekilde kabulüne karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Bursa 5. Asliye Ceza Mahkemesinin 24/04/2012 gün ve 2012/199 değişik iş sayılı kararının CMK.nın 309/4-d maddesi uyarınca BOZULMASINA, 20/02/2014 gününde gerekçede oyçokluğuyla sonuçta oybirliğiyle karar verildi.
+
+KARŞI OY
+
+İtiraz merciinin kararı 5271 sayılı CMK'nun 409/4-b fıkrası hükmü kapsamında olup itiraz merciince verilmesi gerekli olan itirazın reddi kararının verilmesi için müteakip işlemler yapılmak üzere bozulması gerektiği görüşünde olduğumdan çoğunluk gerekçesine katılmıyorum.
