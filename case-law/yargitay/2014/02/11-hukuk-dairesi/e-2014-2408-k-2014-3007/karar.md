@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2014/2408 E. , 2014/3007 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava, bonodan kaynaklanan menfi tespit davası olup, 19. Hukuk Dairesinin bozma ilamı mevcuttur.
+Uyuşmazlığın niteliğine ve tarafların sıfatına göre, dosyanın temyiz incelemesi, Yargıtay 19. Hukuk Dairesinin görevine girmektedir.
+SONUÇ: Yukarıdaki açıklanan nedenlerle, dosyanın görevli Yargıtay 19. Hukuk Dairesi Başkanlığı’na GÖNDERİLMESİNE, 20.02.2014 tarihinde oybirliğiyle karar verildi.
