@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/2504 E. , 2014/1886 K.
+
+"İçtihat Metni"Yağma ve kişiyi hürriyetinden yoksun kılma suçlarından hükümlü ...'nun infazın durdurulması talebi üzerine yapılan yargılama sırasında; ... 1. Çocuk Ağır Ceza Mahkemesiyle ... 8. Ağır (CMK'nın 250. maddesiyle görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve ... 1. Çocuk Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 8. Ağır (CMK'nın 250. maddesiyle görevli) Ceza Mahkemesinin 11/10/2013 gün ve 2013/595 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/02/2014 tarihinde oybirliğiyle karar verildi.
