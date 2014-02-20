@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2013/24353 E. , 2014/3009 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, Dolandırıcılık
+HÜKÜM : Beraat
+
+I- Sanık hakkında "dolandırıcılık" suçundan kurulan hükme yönelik katılan vekilinin temyiz isteminin incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği en aleyhe 12.08.2003 tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+II- Sanık hakkında "resmi belgede sahtecilik" suçundan kurulan hükme yönelik katılan vekilinin temyizinin incelenmesine gelince;
+Şirketi temsil yetkisinin bulunmadığı dönemde atılı suça konu çekleri keşide ettiği iddia olunan sanığın, temsil yetkisinin süresi içerisinde ileri tarihli olarak keşide edip, ... ... verdiğini savunması, çeklerin arkasında ciroları bulunan ... ... ve ... ...'nun dinlenmemiş olması karşısında, gerçeğin kuşkuya yer vermeyecek bir biçimde ortaya çıkarılabilmesi için, çeklerin hangi hukuki ilişki çerçevesinde ve tarihte kendilerine verildiği konusunda anılan kişiler dinlenilip, sonucuna göre tüm deliller birlikte değerlendirilerek sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebeplerle 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 20.02.2014 gününde oybirliği ile karar verildi.
