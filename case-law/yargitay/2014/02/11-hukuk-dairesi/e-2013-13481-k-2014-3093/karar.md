@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2013/13481 E. , 2014/3093 K.
+
+"İçtihat Metni"MAHKEMESİ : BURSA 4. SULH HUKUK MAHKEMESİ
+TARİHİ : 21/12/2012
+NUMARASI : 2011/711-2012/2862
+
+Taraflar arasında görülen davada Bursa 4. Sulh Hukuk Mahkemesi’nce verilen 21.12.2012 tarih ve 2011/711 - 2012/2862 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının müvekkilinin taşıma işlerini yaptığını, Hollanda'daki fuarda sergilenmek üzere mal teslim ettiğini, malların yanlışlıkla Fransa'ya gönderilmesi ve fuara az süre kalması nedeniyle Hollanda'da karayoluyla nakli imkansız olduğundan müvekkilinin tüm masrafı kendisi karşılamak üzere malları uçakla Hollanda'ya gönderdiğini, davalının söz konusu masrafların tahsili için başlatılan takibe haksız olarak itiraz ettiğini ileri sürerek, itirazın iptalini, takibin devamını ve % 40'tan az olmamak üzere icra inkar tazminatının davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, yetki itirazında bulunmuş, davanın esastan da reddini savunmuştur.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalının yapması gereken taşıma işini eksik yapması nedeniyle davacının bu taşıma işini kendisi yaptığı, masrafları da davalıdan istediği, davalının inkar etmediği ticari ilişkiden kaynaklanan borcu ödediğine ilişkin belge sunmadığı, alacağın likit olduğu gerekçesiyle, itirazın kısmen iptaline, takibin 2.272,83 TL asıl alacak üzerinden devamına, % 40 icra inkar tazminatının davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+1- Dava, taşıma sözleşmesine dayalı itirazın iptali istemine ilişkin olup, mahkemece yazılı gerekçeyle davanın kısmen kabulüne karar verilmiştir. Ancak, davalı tarafça davanın yetkisiz mahkemede açıldığı belirtilerek süresinde yetki itirazında bulunulmuş ise de mahkemece yetki itirazı konusunda herhangi bir karar verilmeden ve bu husus tartışılmadan işin esası hakkında hüküm kurulmuştur. Bu durumda, öncelikle davalının itirazları ve taraflar arasında düzenlenen 27.06.2006 tarihli sözleşme de değerlendirilerek, yetki itirazı konusunda bir karar verilmek üzere hükmün davalı yararına bozulmasına karar vermek gerekmiştir.
+2- Bozma sebep ve şekline göre davalı vekilinin sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle kararın davalı yararına BOZULMASINA, (2) nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 20.02.2014 tarihinde oybirliğiyle karar verildi.
