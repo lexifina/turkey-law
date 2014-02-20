@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2013/19529 E. , 2014/2140 K.
+
+"İçtihat Metni"Davacı ...ile davalılar ..., Şti arasındaki dava hakkında, ... Asliye Hukuk Mahkemesinden verilen 03.10.2012 gün ve 2009/13-2012/392 sayılı hüküm, Dairemizin 11.06.2013 gün ve 2013/7245-2013/8904 sayılı kararı ile bozulmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+- K A R A R -
+
+6100 Sayılı HMK.nun Geçici 3/2.maddesi delaletiyle, HUMK.nun 427/5, 440/III-1.maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2013 tarihinden itibaren 11.100,00 TL'sına çıkarılmıştır. Karar düzeltmeye konu bölümün bu miktardan az olması durumunda karar düzeltilmesi yoluna gidilemez.
+Somut olayda; yerel mahkemenin davanın kısmen kabulü ile 7.012,50 TL tazminatın tahsiline ilişkin hükmü, davalı ... Şti vekili tarafından temyiz edilmiş ve Dairemizin 11.06.2013 gün ve 2013/7245-2013/8904 sayılı kararı ile yerel mahkeme kararı adı geçen davalı yararına bozulmuştur. Mahkeme hükmünü temyiz etmeyen davacı yönünden incelenmesi gereken miktar 7.012,50 TL'dir. Karar düzeltmeye konu olan bu tutar, yukarıda yazılı karar düzeltme parasal sınırından az olduğundan ve hüküm, anılan tarihten sonra incelenmekle davacı vekilinin karar düzeltme istem ve dilekçesinin miktar itibariyle REDDİNE, tashihi karar peşin harcın karar düzeltme isteyen davacıya geri verilmesine 20.02.2014 tarihinde oybirliğiyle karar verildi.
