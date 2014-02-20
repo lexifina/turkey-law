@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2013/19322 E. , 2014/2141 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki dava hakkında, ... .Asliye Hukuk Mahkemesinden verilen 18.09.01 gün ve 01/34-01/59 sayılı hüküm, Dairemizin 0.04.013 gün ve 013/165-013/4655 sayılı kararı ile bozulmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+- K A R A R -
+6100 Sayılı HMK.nun Geçici 3/.maddesi delaletiyle, HUMK.nun 47/5, 440/III-1.maddesinde öngörülen karar düzeltme parasal sınırı 01.01.013 tarihinden itibaren 11.103,00 TL'sına çıkarılmıştır. Karar düzeltmeye konu bölümün bu miktardan az olması durumunda karar düzeltilmesi yoluna gidilemez.
+Somut olayda; davacı sigortalısına 17.488,00 TL ödediğini bildirerek fazlaya ilişkin haklarının saklı tutulması kaydı ile 3.600,00 TL'nin davalıdan tahsiline karar verilmesini istemiş, mahkemece davanın kabulüne davacının fazlaya ilişkin haklarının saklı tutulmasına karar verilmiştir.
+Davacı vekilinin fazlaya ilişkin hakları yönünden ... Asliye .Hukuk mahkemesinin 010/34 esas sayılı dosyasında açtığı davada 010/547 sayılı karar ile davanın kabulüne 13.888,00 TL'nin davalıdan tahsiline hükmedilmiştir.
+Eldeki davada davacının talep edebileceği fazlaya ilişkin bir hakkı kalmamış olup davacı yönünden incelenmesi gereken miktar 3.600,00 TL'dir. Karar düzeltmeye konu olan bu tutar, yukarıda yazılı karar düzeltme parasal sınırından az olduğundan ve hüküm, anılan tarihten sonra incelenmekle davacı vekilinin karar düzeltme istem ve dilekçesinin miktar itibariyle REDDİNE, tashihi karar peşin harcın karar düzeltme isteyen davacıya geri verilmesine 0..014 tarihinde oybirliğiyle karar verildi.
