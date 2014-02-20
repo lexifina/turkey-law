@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/6177 E. , 2014/4244 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 52/2-4 maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+TCK'nın 85/1. maddesi gereğince sanıklar hakkında hükmolunan 2 yıl hapis cezasından TCK'nın 62/1. maddesi gereğince 1/6 oranında indirim yapılarak, 1 yıl 8 ay hapis cezası ile cezalandırılmasına karar verilmesi gerekirken 1 yıl 2 ay hapis cezası ile cezalandırılmasına hükmedilmiş ise de sonuç adli para cezası doğru hesaplandığından bu husus bozma nedeni yapılmamıştır.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanıklar müdafinin kusura ve sair temyiz itirazlarının reddine ancak;
+Sanıklar hakkında TCK'nın 85/1, 62. maddeleri gereğince hükmolunan 1 yıl 8 ay hapis cezası olan uzun süreli hapis cezasının adli para cezasına çevrilirken TCK'nın 50/4, 1-a. maddesi ile hapis cezasından çevrilen gün para cezasının adli para cezasına çevrilmesine karar verilmesi sırasında esas alınan tam gün sayısının gösterilmesi,
+Kanuna aykırı olup, sanıklar müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususun aynı Kanunun 322. maddesindeki yetkiye dayanılarak, düzeltilmesi mümkün bulunduğundan hükmün 3. paragrafının çıkartılarak yerine, "Sanıklar ... ve ...'e verilen hapis cezasının sanıkların sosyal ve ekonomik durumuna, suçun işlenmesindeki özelliklere göre TCK'nın 50/4-l-a maddeleri uyarınca 605 gün adli para cezasına çevrilmesine ve bu cezanın TCK'nın 52/2 maddesi uyarınca bir gün karşılığı 20 TL hesabıyla, sanıkların 12.100 TL adli para cezasıyla ayrı ayrı cezalandırılmalarına" ibarelerinin yazılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20/02/2014 tarihinde oybirliğiyle karar verildi.
