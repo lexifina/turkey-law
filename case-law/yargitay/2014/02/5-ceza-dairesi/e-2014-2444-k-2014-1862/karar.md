@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/2444 E. , 2014/1862 K.
+
+"İçtihat Metni"1086 sayılı Kanuna aykırılık suçundan sanık ...'un yapılan yargılanması sırasında; ... 2. Fikri ve Sınaî Haklar Hukuk Mahkemesiyle ... 4. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Sulh Ceza Mahkemesinin 07/02/2013 gün ve 2010/1235 E. 2013/118 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/02/2014 tarihinde oybirliğiyle karar verildi.
