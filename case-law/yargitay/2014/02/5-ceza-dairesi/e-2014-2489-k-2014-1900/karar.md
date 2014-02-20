@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/2489 E. , 2014/1900 K.
+
+"İçtihat Metni"Hakaret ve kişisel verileri hukuka aykırı olarak yayma suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 16. Asliye Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi ve... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 16. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 25/04/2013 gün ve 2013/32 E. 2013/141 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/02/2014 tarihinde oybirliğiyle karar verildi.
