@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/522 E. , 2014/1440 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 103 ada 8 ve 9 parsel sayılı 960,59 ve 3.408,25 m2 yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle payları oranında ... adlarına, 103 ada 29 ve 49 parsel sayılı 17.301,60 ve 7.199,19 m2 yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle payları oranında... , Asiye,...adlarına tespit edilmiştir. Davacı ... oğlu ..., taşınmazların babasına ait olduğunu ve babasından kendisine kaldığını da iddia ederek dava açmış, yargılama sırasında 1937 tarih 310 sayılı tapu kaydına da dayanmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 103 ada 8, 9, 29 ve 49 nolu taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 20.02.2014 gününde oybirliği ile karar verildi.
