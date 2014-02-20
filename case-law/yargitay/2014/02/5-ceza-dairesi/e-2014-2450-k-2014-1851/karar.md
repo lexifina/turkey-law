@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/2450 E. , 2014/1851 K.
+
+"İçtihat Metni"Nitelikli yaralama, neticesi sebebiyle ağırlaşmış yaralama ve mala zarar verme suçlarından sanık ...'ün yapılan yargılanması sırasında;... Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 02/04/2013 gün ve 2013/27 E. 2013/117 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/02/2014 tarihinde oybirliğiyle karar verildi.
