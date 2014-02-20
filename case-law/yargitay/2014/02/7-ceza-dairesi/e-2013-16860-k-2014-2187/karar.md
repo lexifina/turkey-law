@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2013/16860 E. , 2014/2187 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B. - 2013/325887
+
+E.. G..nin 10/05/2013 tarihli nüshasının 3 ve 4. sayfalarında “Vali neden gitti ?” başlığı ile yayımlanan yazı nedeniyle ilgilisi C.. S.. vekilinin cevap ve düzeltme isteminin kabulü ile tekzip yazısının yayımlanmasına dair Eskişehir 3. Sulh Ceza Mahkemesinin 17/07/2013 tarihli ve 2013/651 değişik iş sayılı kararma yönelik itirazın kabulüne, bahse konu mahkeme kararının kaldırılmasına ilişkin Eskişehir 4. Asliye Ceza Mahkemesinin 16/08/2013 tarihli ve 2013/334 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 23/09/2013 gün ve 58369 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 07/10/2013 gün ve KYB. 2013-325887 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, Eskişehir 3. Sulh Ceza Mahkemesinin kaldırılmasına karar verilmiş olması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu’nun 271/2. maddesi hükmü gereğince, itirazın konusu hakkında da bir karar verilmesi gerektiği gözetilmeksizin, yazılı şekilde hüküm kurulmasında isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Eskişehir 4. Asliye Ceza Mahkemesi1nin 16.08.2013 gün ve 2013/334 değişik iş sayılı kararının CMK.nun 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 20/02/2014 günü oybirliğiyle karar verildi.
