@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2013/21054 E. , 2014/2122 K.
+
+"İçtihat Metni"Davacı ...Ş. ile davalılar ..., ... ve Star Yağcılar ... aralarındaki dava hakkında ... .Asliye Ticaret Mahkemesinden verilen 03.07.2012 gün ve 2012/145 - 2012/184 sayılı hüküm dairemizin 04.06.2013 gün ve 2012/16403 – 2013/8313 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı Star Yağcılar ...i. vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davalı... Şti.'nden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 1,95 TL kalan red harcının karar düzeltme isteyen davalı....'den alınmasına 20.2.2014 tarihinde oybirliğiyle karar verildi.
