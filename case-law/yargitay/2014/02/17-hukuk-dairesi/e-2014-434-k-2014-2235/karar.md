@@ -1,0 +1,15 @@
+(Kapatılan)17. Hukuk Dairesi 2014/434 E. , 2014/2235 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili, müvekkilinin trafik sigortacısı olduğu aracın, alkollü ve sürücü belgesi bulunmayan dava dışı sürücü tarafından kullanılması sırasında meydana gelen kazada, zarar gören araç için tazminat ödediğini, bu ödemenin rücuan tahsili amacı ile başlatılan icra takibinin davalının haksız itirazı ile durduğunu ileri sürerek itirazın iptaline ve inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili,davanın reddini savunmuştur.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda, iddia, savunma ve toplanan kanıtlara göre, davalının eşinin aracın çalınmasında kusuru bulunduğu, bu nedenle ödenen zararın rücuan tahsil edilebileceği gerekçesi ile davanın kısmen kabulüne, alacağın 8.366,11 TL asıl alacak üzerinden takibine ve inkar tazminatına karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve dava dilekçesinde işlemiş faizin dava konusu yapılmamış olması nedeniyle davanın asıl alacak miktarı üzerinden kabulüne karar verilmesinde bir isabetsizlik görülmemesine göre davalı ... vekilinin aşağıdaki bent kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Dava, trafik sigortası tarafından ödenen tazminatın rücuan tahsiline yönelik icra takibine yapılan itirazın iptali istemine ilişkindir. Trafik sigortasınca rücu edilebilecek tazminat tutarı zarar görenin gerçek zararıdır, bu nedenle ancak yargılama sonucunda belirlenebilir. İİK'nun 67'nci maddesi uyarınca icra inkar tazminatına karar verilebilmesi için borçlunun itiraz ettiği alacağın likid bir alacak olması, yani belirli bir miktar alacak olması gerekir. O halde, somut olayda icra takibine konu alacak tazminata ilişkin olup, yargılamayı gerektirdiğinden likid kabul edilemez. Mahkemece icra inkar tazminatı talebinin reddine karar verilmesi gerekirken, kabulüne karar verilmesi doğru görülmemiş, kararın açıklanan nedenlerle bozulması gerekmiş ise de, bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün MMK'nın geçici 3/2 maddesi delaletiyle HUMK'nun 438/7. maddesi uyarınca aşağıda yazılı olduğu şekilde düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle, davalı ... vekilinin diğer temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle, davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün, üçüncü paragrafın tamamen hükümden çıkarılarak yerine "İcra inkar tazminatı isteminin reddine" ibaresinin eklenmesine, hükmün bu haliyle DÜZELTİLEREK ONANMASINA peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 20.2.2014 gününde oybirliğiyle karar verildi.
