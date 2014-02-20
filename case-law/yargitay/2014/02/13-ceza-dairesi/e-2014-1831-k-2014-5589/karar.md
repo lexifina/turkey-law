@@ -1,0 +1,5 @@
+13. Ceza Dairesi 2014/1831 E. , 2014/5589 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ... hakkında yapılan duruşma sonunda; suç eşyasının satın alınması suçundan mahkumiyetine ilişkin Aydın 1. Asliye Ceza Mahkemesince verilen 01.03.2010 tarih 2009/724 esas ve 2010-186 karar sayılı hükmün sanık ...'in temyizi üzerine Yargıtay 13. Ceza Dairesi’nin 14.11.2013 tarih ve 2012/21289 esas, 2013/33830 karar sayılı kararı ile sanık hakkındaki bozma kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 10.01.2014 tarih ve 2010/199247 sayılı yazısı ile itiraz talebinde bulunulması üzerine dosya Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+TÜRK MİLLETİ ADINA
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle Yargıtay Cumhuriyet Başsavcılığının 10.01.2014 tarih ve 2010/199247 sayılı itiraz istemi yerinde görülmemiş olduğundan itirazın REDDİ ile 5271 sayılı CMK’nın 308/2. fıkrası uyarınca Dairemizin 14.11.2013 tarih ve 2012/21289 esas, 2013/33830 sayılı bozma kararı ile ilgili itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 20.02.2014 gününde oybirliğiyle karar verildi.
