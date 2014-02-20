@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/2478 E. , 2014/1881 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu madde bulundurmak suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; ... 3. Ağır Ceza Mahkemesiyle ... 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Sulh Ceza Mahkemesinin 21/06/2013 gün ve 2013/486 E. 2013/604 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/02/2014 tarihinde oybirliğiyle karar verildi.
