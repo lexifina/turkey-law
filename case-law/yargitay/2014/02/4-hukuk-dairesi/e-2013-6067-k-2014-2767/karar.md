@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2013/6067 E. , 2014/2767 K.
+
+"İçtihat Metni"MAHKEMESİ : Gülnar Asliye Hukuk Mahkemesi
+TARİHİ : 02/01/2013
+NUMARASI : 2011/158-2013/4
+
+Davacı F.. G.. vekili tarafından, davalı M.. F.. aleyhine 29/11/2011 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 02/01/2013 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince;
+Dava, haksız eyleme dayalı manevi tazminat istemine ilişkindir. Mahkemece istemin kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 12/2. maddesine göre hüküm altına alınan alacak miktarı 3.333,33 TL’ye kadar olan davalarda avukatlık ücreti, tarifenin ikinci kısmının, ikinci bölümünde, icra mahkemelerinde takip edilen davalar için öngörülen maktu ücrettir. Bu durumda mahkemece, kendisini vekille temsil ettirmiş olan davacı yararına Avukatlık Asgari Ücret Tarifesi 12/2. maddesine göre belirlenen 440,00 TL vekalet ücretine hükmedilmelidir. Mahkemece, açıklanan bu düzenlemeye aykırı olarak, davacı yararına fazla vekalet ücretine hükmedilmesi usul ve yasaya aykırı olduğundan kararın bozulması gerekirse de; bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen "Geçici madde 3" atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu 438. maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) numaralı bentte gösterilen nedenlerle hüküm fıkrasının davacı yararına avukatlık ücretine ilişkin 5. bendinde yer alan "1.200 " sayısının silinerek yerine "440,00" sayısının yazılmasına, davalının öteki temyiz itirazlarının ilk bentte gösterilen nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 20/02/2014 gününde oybirliğiyle karar verildi.
