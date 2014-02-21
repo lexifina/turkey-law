@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/11333 E. , 2014/3225 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada verilen 23/05/2012 tarih ve 2009/649-2012/235 sayılı kararın duruşmalı olarak incelenmesi davalı vekili tarafından istenmiş olup, duruşma için belirlenen 21.02.2014 günü hazır bulunan davacı vekili Av. ... ile davalı vekili Av. ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı şirketin hissedarı olduğunu, davalı şirket yönetim kurulunun 29/04/2009 tarihli kararına dayanarak ıskat edilecek hisselerden edinmek amacıyla davalı şirket hesabına 80.000,00 TL yatırdığını, aradan geçen zamana rağmen ıskat işleminin yapılmadığını, müvekkilinin verdiği paranın iade edilemediğini ileri sürerek, davalının bu bedelin tahsili istemini içeren icra takibine vaki itirazının iptaline, davalının %40 icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, borcun vadesinin henüz gelmediğini savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davaya konu paranın davacı tarafından ıskat edilecek paylara karşılık gönderildiği, ıskat edilen hissenin bulunmaması nedeniyle davalı şirketin bu miktar yönünden sebepsiz zenginleştiği, senetle ödeme yapıldığının ispatlanamadığı gerekçesiyle, davanın kabulüne, itirazın iptaline, icra inkar tazminatının tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, takdir olunan 1.100,00 TL duruşma vekalet ücretinin davalıdan alınarak davacıya verilmesine, aşağıda yazılı bakiye 4.276,50 TL temyiz ilam harcının temyiz edenden alınmasına, 21.02.2014 tarihinde oybirliğiyle karar verildi.
