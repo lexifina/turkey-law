@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/718 E. , 2014/3204 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 8. Asliye Ticaret Mahkemesi’nce verilen 15.10.2012 gün ve 2011/272-2012/201 sayılı kararı onayan Daire’nin 11.11.2013 gün ve 2013/4607-2013/20160 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin davadışı...’ye verilen 100 adet çek yaprağından kaynaklanan riskin teminat altına alınması için 39.993,00 TL değerli hazine bonosu içerikli yatırım hesabına davalı banka tarafından bloke konulduğunu, daha sonra bu hesabın altın fonuna dönüştürüldüğünü, davadışı...'nin iflas ettiğini, iflas anından itibaren her türlü havale işlemi kendiliğinden sona ermiş olacağından davalı bankanın 5941 sayılı Yasa'nın 3/3. maddesi gereği sorumlu olduğu miktarı ödeme yükümlülüğünün ve teminat altına aldığı riskin tamamen ortadan kalktığını, ihtarnameye rağmen teminat üzerindeki blokenin kaldırılmadığını ileri sürerek, davalı bankanın vaki muaraza ve müdahalesinin men'ine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Daremizce onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 01,95 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 21.02.2014 tarihinde oybirliğiyle karar verildi.
