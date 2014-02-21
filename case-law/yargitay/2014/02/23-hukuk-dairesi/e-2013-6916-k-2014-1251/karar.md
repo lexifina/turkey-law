@@ -1,0 +1,16 @@
+23. Hukuk Dairesi 2013/6916 E. , 2014/1251 K.
+
+"İçtihat Metni"MAHKEMESİ : Edirne 1. Asliye Hukuk Mahkemesi
+TARİHİ : 04/07/2013
+NUMARASI : 2013/308-2013/357
+
+Taraflar arasındaki denetim kurulu kararının yok hükmünde olduğunun tespiti davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hüküm süresi içinde davalı vekilince duruşmalı olarak temyiz edilmiştir.
+Temyize konu karar niteliği gereği duruşmaya tâbi olmadığından duruşma isteminin reddiyle incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz isteğinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-KARAR-
+Davacılar vekili, müvekkillerinin davalı kooperatifin yönetim kurulu üyesi iken, davalı kooperatif denetim kurulunun davacıların anasözleşmenin 43/6. maddesi uyarınca banka veyahut kooperatifin takibine intikal eden borçları bulunduğundan bahisle yönetim kurulu üyeliklerine son verildiğinin bildirildiğini, yönetim kurulu üyelerinin görevlerine son verme yetkisinin yönetim kurulunda bulunduğunu, davacılar aleyhine davalı kooperatif veya dava dışı bankaca başlatılmış icra takibi bulunmadığını, yine anasözleşmenin 43/son ve 1163 sayılı Kooperatifler Yasası'nın 56/3. maddeleri uyarınca davacıların görevlerinin ilk genel kurul toplantısına kadar devam edeceğini ileri sürerek, davalı kooperatif denetim kurulunun davacıların yönetim kurulu üyeliklerinin sona erdirilmesine ilişkin kararının yok hükmünde olduğunun tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, kooperatifin 24.02.2013 tarihli genel kurulda yeni yönetim kurulu üyelerinin seçildiğini, bu nedenle davanın konusuz kaldığını savunarak, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen kararın davacı vekilince temyizi üzerine Dairemizin 29.11.2012 tarih ve 4515 E, 7043 K sayılı ilamı ile, 1163 sayılı Kooperatifler Kanunu ve anasözleşmedeki düzenlemelere göre, denetim kuruluna yönetim kurulunu görevden almaya ilişkin bir görev ve yetkinin verilmediği, bu durumda, mahkemece, davalı kooperatifin denetim kurulunun davacı yönetim kurulu üyelerinin görevlerinin sona erdirilmesine ilişkin aldıkları kararların Kooperatifler Kanunu ve kooperatif anasözleşmesi karşısında yok hükmünde olduğu nazara alınmak suretiyle davanın kabulüne karar verilmesi gerektiği belirtilerek bozulması üzerine, mahkemece bozma ilamına uyularak yapılan yargılama sonucunda; davanın kabulü ile davalı kooperatifin denetim kurulunun davacı yönetim kurulu üyelerinin görevlerinin sona erdirilmesine ilişkin aldıkları 21.02.2012 tarih ve 125, 126, 127, 128, 130 sayılı kararların yok hükmünde olduğunun tespitine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 21.02.2014 tarihinde oybirliğiyle karar verildi.
