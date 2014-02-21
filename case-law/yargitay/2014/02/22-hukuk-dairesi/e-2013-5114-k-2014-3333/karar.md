@@ -1,0 +1,7 @@
+22. Hukuk Dairesi 2013/5114 E. , 2014/3333 K.
+
+"İçtihat Metni"MAHKEMESİ : Gebze 3. İş Mahkemesi
+TARİHİ : 29/11/2012
+NUMARASI : 2011/1099-2012/821
+
+Nispi harca tabi davaların kabulüne ilişkin kararların temyizi halinde, mahkemece hükmedilen miktar üzerinden hesaplanan nispi karar ve ilam harcının dörtte birinin peşin olarak yatırılması gerekirken, kararı temyiz eden davalılardan .. Yufka Kadayıf Unlu Mam. Gıda San. Tic. Ltd. Şti. tarafından temyiz harcı olarak 24,30.-TL yatırılmıştır. Ayrıca, temyiz yoluna başvuru harcı da yatırılmamıştır. Mahkemece eksik yatırılan temyiz harçlarının tamamlanması için çıkartılan muhtırada, ödenmesi gereken bakiye nispi temyiz karar harcının miktarı bakımından kanuna uygun meşruhat bulunmamaktadır. Bakiye nispi temyiz harcının ve temyiz yoluna başvuru harcının yatırıldığına dair dosya içerisinde harç tahsil makbuzu da bulunmamaktadır. Bu durumda, hesaplanan nispi temyiz harcının dörtte birinin (205,50.-TL - 24,30.-TL = 181,20.-TL) ve temyiz yoluna başvuru harcı 119,00.-TL'nin kanunda öngörülen yedi günlük kesin süre içinde tamamlanması, aksi halde temyiz başvurusundan vazgeçilmiş sayılacağı konusunda 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Muhakemeleri Kanunu'nun 432., 426/D. maddeleri uyarınca davalılardan A.... Kadayıf Unlu Mam. Gıda San. Tic. Ltd. Şti.'ne muhtıra çıkartılarak kanuni süre beklendikten sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 21.02.2014 gününde oybirliğiyle karar verildi.
