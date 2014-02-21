@@ -1,0 +1,11 @@
+13. Hukuk Dairesi 2014/5583 E. , 2014/4639 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+KARAR
+
+Dava, ticari nitelikteki alım-satım sözleşmesinden kaynaklanan uyuşmazlığa ilişkindir.
+9.2.2011 gün ve 6110 sayılı Bazı Kanunlarda Değişiklik yapılmasına Dair Kanunun 8.maddesi ile 2797 sayılı Yargıtay Yasasının 14.maddesinde yapılan değişiklik uyarınca; Yargıtay Büyük Genel Kurulunun 24.01.2014 günlü ve 2014/1 sayılı kararı uyarınca Ticari nitelikteki alım-satım sözleşmesinden kaynaklanan her türlü davalar (ihtiyati haciz talebine ve ihtiyati hacze itiraza ilişkin davalar dâhil) sonunda verilen kararların, temyizen incelenme görevi 19.Hukuk Dairesinindir.
+SONUÇ: Dosyanın görevli Yargıtay Yüksek 19.Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 21.02.2014 gününde oybirliğiyle karar verildi.
