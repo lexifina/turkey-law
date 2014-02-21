@@ -1,0 +1,8 @@
+22. Hukuk Dairesi 2013/5127 E. , 2014/3420 K.
+
+"İçtihat Metni"MAHKEMESİ : Tatvan Asliye Hukuk Mahkemesi
+TARİHİ : 12/12/2012
+NUMARASI : 2011/729-2012/791
+
+5521 sayılı İş Mahkemeleri Kanunu'nun 5. maddesine göre iş mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren 8 gün içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale edildikten sonra temyiz defterine kaydının yaptırılması ve harcının yatırılması gerekir. Temyiz süresi içinde temyiz dilekçesi temyiz defterine kaydedilmiş, ancak harç yatırılmamış ise, harç ve temyiz giderlerinin yatırılması için ilgili tarafa 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. madde yollaması ile aynı Kanun'un 434. maddesi gereğince işlem yapılması ve 7 günlük kesin süre verilmesi gerekir. 8 günlük süre içinde temyiz edilmeyen, temyiz defterine kaydı yapılmayan veya verilen kesin süre içinde temyiz harç ve gideri yatırılmayan kararlar kesinleşmiş olur.
+Karar 12.12.2012 tarihinde davacı vekilinin yokluğunda tefhim edilmiş, gerekçeli karar ise davacı vekiline 23.01.2013 tarihinde usulüne uygun olarak tebliğ edilmiş, davacı vekili temyiz harç ve giderini 06.02.2013 tarihinde yatırarak kararı temyiz ettiği, temyiz talebinin 31.01.2013 tarihinde 8 günlük temyiz süresi geçirildikten sonra yapıldığı anlaşıldığından 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi ile uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesi gereğince süre aşımı sebebiyle temyiz isteminin REDDİNE, 21.02.2014 gününde oybirliği ile karar verildi.
