@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/507 E. , 2014/2033 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, Dairemizin 27.02.2013 gün ve 2013/1169-2013/3407 sayılı ilamı ile bozulmasına karar verilmesi üzerine bu defa davacı tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklılar tarafından, davalı borçlular hakkında, kira alacağının tahsili amacıyla başlatılan icra takibine davalı borçlunun itirazı üzerine, davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması isteminde bulunmuştur. Mahkemece davanın kabulü ile itirazın kaldırılmasına karar verilmiştir. Mahkemece verilen kararın davalı kiracı tarafından temyiz edilmesi üzerine, Dairemizin 27.02.2013 gün ve 2013/1169-3407 sayılı ilamında açıklanan nedenle bozulmasına karar verilmiş ise de, davacı tarafından yapılan karar düzeltme istemi neticesinde bu defa ki incelemede, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere temyiz olunan kararda yazılı gerekçelere göre yerel mahkemenin kararı, usul ve kanuna uygun olduğundan, davacının karar düzeltme isteğinin kabulüyle bozma kararının kaldırılarak kararın onanmasına karar vermek gerekmiştir.
+SONUÇ: Davacının karar düzeltme talebinin yukarıda açıklanan nedenlerle kabulü ile atıfta bulunulan mahkeme kararına yönelik, 27.02.2013 gün ve 2013/1169-3407 sayılı bozma kararının kaldırılarak hükmün ONANMASINA, istek halinde peşin alınan karar düzeltme harcının düzeltme isteyen davacıya iadesine, aşağıda yazılı temyiz harcının davalıdan alınmasına, 24.02.2014 tarihinde oybirliğiyle karar verildi.
