@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/2951 E. , 2014/2617 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B. - 2013/406390
+
+Y A R G I T A Y İ L A M I
+
+5326 sayılı Kabahatler Kanunu'na aykırılık eyleminden dolayı H..A.. hakkında aynı Kanun'un 32. maddesi uyarınca 182,00 Türk lirası İdarî para cezası uygulanmasına ilişkin Kocaeli Büyükşehir Belediye Encümenin 24/07/2013 tarihli ve 3027 sayılı idari yaptırım kararına karşı yapılan başvurunun reddine, Avukatlık Asgari Ücret Tarifesine göre takdir olunan 660,00 Türk lirası vekalet ücretinin itiraz edenden alınarak itiraz edilen kuruma verilmesine dair Gebze 1. Sulh Ceza Mahkemesinin 21/10/2013 tarihli ve 2013/786 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 19/12/2013 gün ve 77821 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 03/01/2014 gün ve KYB. 2013-406390 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Avukatlık Asgari Ücret Tarifesinin “Ceza davalarında ücret” başlıklı 13. maddesinin 2. fıkrasında yer alan “Ceza hükmü taşıyan özel yasa, tüzük ve kararnamelere göre yalnız para cezasına hükmolunan davalarda tarifeye göre belirlenecek avukatlık ücreti hükmolunan para cezası tutarını geçemez.” şeklindeki düzenleme nazara alındığında, vekalet ücretinin itiraz konusu para cezasının miktarı olan 182,00 Türk lirasından fazla olamayacağı gözetilmeden, muterizin aleyhine olacak şekilde fazla vekalet ücretine hükmedilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Gebze 1. Sulh Ceza Mahkemesi'nin 21.10.2013 gün ve 2013/786 D.İş sayılı kararının CMK'nun 309/4-d maddesi uyarınca BOZULMASINA, kabahatli hakkındaki vekalet ücretinin 182,00 TL üzerinden infaz edilmesine, 24/02/2014 gününde oybirliğiyle karar verildi.
