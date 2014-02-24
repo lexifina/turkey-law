@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2013/25479 E. , 2014/4369 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün DÜZELTİLEREK ONANMASINA ilişkin olarak daireden verilen 10/09/2013 gün ve 2012/8789-2013/12640 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davalı ... Belediyesi Tüzel Kişiliği ve S.S. Küçüksanayi Sitesi Yapı Kooperatifi tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan karar düzeltme isteğinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesi gereğince REDDİNE, aynı kanunun 442.maddesi hükmünce 226,00 TL para cezası ile peşin alınan ret harcının mahsubu ile geriye kalan 1,45 TL ret harcının karar düzeltme isteğinde bulunan davalı ... Belediyesi Tüzel Kişiliği ile S.S. Küçüksanayi Sitesi Yapı Kooperatifinden ayrı ayrı alınmasına, 24/02/2014 gününde oybirliği ile karar verildi.
