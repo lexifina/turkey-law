@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2013/19442 E. , 2014/3525 K.
+
+"İçtihat Metni"Mahkemesi : Bakırköy 3. İş Mahkemesi
+Tarihi : 24.04.2013
+No : 2009/251-2013/263
+Davacı : C.. K.. adına Av. E.. D..
+Davalılar : 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. N.. A..
+2-N... M...Tic. San. A.Ş. adına Av. Ö.. A..
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, 5510 sayılı Kanun’un geçici 7/1’inci maddesi uyarınca uygulama alanı bulan, mülga 506 sayılı Kanun’un 79/10 hükmü uyarınca açılmış hizmet tespiti davasıdır. Bu tür sigortalı hizmetlerin tespitine ilişkin davalar, kamu düzenine ilişkindir. Bu nedenle, özel bir duyarlılıkla ve özenle yürütülmesi zorunludur. Bu çerçevede hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyerek, gerekli araştırmaların re'sen yapılması ve kanıtların toplanması gerektiği göz önünde bulundurulmalıdır.
+Somut olayda; davacı, 2009 yılı 1. ayından 15.01.2009 tarihine kadar davalı işyerinde bekçi olarak çalıştığının tespitini istemiştir.Mahkemece, davacı tanıklarından O...G..., S... K... ve ... E...nın davacının yakın akrabası ve komşusu olması nedeni ile beyanına itibar edilmesinin mümkün olmadığı, diğer davacı tanığı H... N...'in davacının çalışmasının doğrulamadığı gerekçesi ile davanın reddine karar verilmiş ise de; mahkeme kararı, eksik araştırma ve incelemeye dayalıdır. Zira, davacı tanığı olarak beyanda bulunan H... N...'in davalı şirketin Kayseri'de bulunan işyerinde çalıştığı, davacının ise davalı şirketin Bakırköy şubesinde çalıştığı anlaşılmaktadır.Mahkemece, re'sen araştırma ilkesi doğrultusunda tarafların gösterdiği tanıklar ile yetinilmeyerek, uyuşmazlığa konu dönemin tamamını kapsar şekilde çalışması bulunan bordro tanıkları re’sen belirlenerek, beyanlarına başvurulmalı; talep edilen döneme ilişkin bordro tanıklarına ulaşılamadığı takdirde, sigortalı ile birlikte çalışan kişiler ile aynı çevrede işyeri olan işveren ya da bu işverenlerin çalıştırdığı kişiler re’sen saptanarak bilgi ve görgülerine başvurulmalı, işçilik alacaklarına ilişkin dava dosyasının varlığı araştırılarak celbedilmeli ve işçilik hakları davasında dinlenen tanık anlatımları ile bu dosyada bilgi ve görgüsüne başvurulan tanık anlatımları karşılaştırılmalı, varsa çelişki giderilmeli sigortalının kayıtlarda görünmeyen çalışmalarının hangi nedenlerle kayıtlara geçmediği, ya da, bildirim dışı kaldığı hususu yeterince araştırılmalı; işyerinde Kurum tarafından yapılmış tespit ve müfettiş raporu bulunup bulunmadığı araştırılmalı, çalışmanın, tam zamanlı olup olmadığı, işin ve işyerinin kapsamı gözetilerek belirlenmeli, toplanan tüm kanıtlar birlikte değerlendirildikten sonra elde edilecek sonuca göre bir karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular göz ardı edilerek, eksik araştırma ve inceleme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 24.02.2014 gününde oybirliğiyle karar verildi.
