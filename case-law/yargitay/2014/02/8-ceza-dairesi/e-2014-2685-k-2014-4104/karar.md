@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2014/2685 E. , 2014/4104 K.
+
+"İçtihat Metni"İhbarname No : KYB - 2014/23691
+
+6136 sayılı Ateşli Silahlar ve Bıçaklar İle Diğer Aletler Hakkında Ka- nun'a muhalefet suçundan sanık R.. O..'nun, aynı Kanun'un 13/4,5237 sayılı Türk Ceza Kanunu'nun 62, 50/1 ve 52. maddeleri uyarınca 500 Türk lirası ve 500,00 Türk lirası adlî para cezaları ile cezalandırılmasına dair (AYVALIK) Sulh Ceza Mahkemesi- nin 20.12.2011 tarihli ve 2011/119 esas, 2011/696 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre, sanık hakkında kurulan hükümde temel cezanın takdiren asgari hadden tayin edildiğinin kabul edilmesine göre, sanığın ateşli silahlara ait mermileri bulundurmak olarak değerlendirilen eyleminden dolayı 6136 sayılı Kanun’un 13/4. maddesinde öngörülen cezalardan hapis cezasının alt sınırdan seçilmesine karşın adlî para cezasının alt sınırdan uzaklaşılarak 5 gün yerine yazılı şekilde 25 gün üzerinden adlî para cezasına hükmedilmek suretiyle fazla ceza tayininde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 14.01.2014 gün ve 3157 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığının 27.01.2014 gün ve KYB/2014-23691 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+Gereği görüşülüp düşünüldü:
+
+Hükümlü hakkında temel hürriyeti bağlayıcı ceza alt sınırdan tayin edilmesine karşın, hürriyeti bağlayıcı ceza yanında tayin olunan adli para cezasının farklı gerekçe göstermeksizin alt sınırın üstünde tayini suretiyle çelişkiye neden olunması,
+
+Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görüldüğünden Ayvalık Sulh Ceza Mahkemesinin 20.12.2011 gün, 2011/119 esas, 2011/696 karar sayılı kararının CMK.nun 309. maddesi uyarınca (BOZULMASINA), hükümlü hakkında 6136 sayılı Yasanın 13/4 madde ve fıkrası uyarınca temel hürriyeti bağlayıcı ceza yanında adli para cezasına esas alınan 25 günün 5 güne, TCK.nun 62. maddesinin uygulanması sonucu sehven hükmedilen 25 günün 4 güne, TCK.nun 52/2 maddesinin uygulanması sonucu hükmedilen 500 TL nin 80 TL ye indirilmesine, infazın bu miktar üzerinden yapılmasına, dosyanın Adalet Bakanlığına gönderilmek üzere Yar- gıtay C.Başsavcılığına tevdiine, 24.02.2014 gününde oybirliğiyle karar verildi.
