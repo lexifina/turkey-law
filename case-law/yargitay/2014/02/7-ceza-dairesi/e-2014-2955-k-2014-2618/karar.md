@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/2955 E. , 2014/2618 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B. - 2013/406449
+
+Y A R G I T A Y İ L A M I
+
+5326 sayılı Kabahatler Kanunu'na aykırılık eyleminden dolayı Haşan Akdeniz hakkında aynı Kanun'un 32. maddesi uyarınca 182,00 Türk lirası idari para cezası uygulanmasına ilişkin Kocaeli Büyükşehir Belediye Encümenin 24/07/2013 tarihli ve 3028 sayılı idari yaptırım kararma karşı yapılan başvurunun reddine, Avukatlık Asgari Ücret Tarifesine göre takdir olunan 660,00 Türk lirası vekalet ücretinin itiraz edenden alınarak itiraz edilen kuruma verilmesine dair Gebze 2. Sulh Ceza Mahkemesinin 30/09/2013 tarihli ve 2013/871 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 17/12/2013 gün ve 77398 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 03/01/2014 gün ve KYB. 2013-406449 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Avukatlık Asgari Ücret Tarifesinin “Ceza davalarında ücret” başlıklı 13. maddesinin 2. fıkrasında yer alan “Ceza hükmü taşıyan özel yasa, tüzük ve kararnamelere göre yalnız para cezasına hükmolunan davalarda tarifeye göre belirlenecek avukatlık ücreti hükmolunan para cezası tutarını geçemez.” şeklindeki düzenleme nazara alındığında, vekalet ücretinin itiraz konusu para cezasının miktarı olan 182,00 Türk lirasından fazla olamayacağı gözetilmeden, muterizin aleyhine olacak şekilde fazla vekalet ücretine hükmedilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Gebze 2. Sulh Ceza Mahkemesi'nin 30.09.2013 gün ve 2013/871 D.İş sayılı kararının CMK'nun 309/4-d maddesi uyarınca BOZULMASINA, kabahatli hakkındaki vekalet ücretinin 182,00 TL üzerinden infaz edilmesine, 24/02/2014 gününde oybirliğiyle karar verildi.
