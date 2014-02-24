@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/2980 E. , 2014/1554 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı, kendisine ait ... ada 2 parsel sayılı taşınmazın yüzölçümü miktarı ile davalıya ait ... ada 3 parsel sayılı taşınmazın yüzölçümü miktarlarının imar çalışmaları sonucunda tapuya aktarılırken karıştırılarak 2 parselin miktarının 3 parsele, 3 parselin miktarının ise 2 parsele yazıldığı iddiasıyla taşınmazların yüzölçümünün düzeltilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonucunda davanın kabulüne, davaya konu ... ada 2 parsel sayılı taşınmazın yüzölçümü miktarı ile ... ada 3 parsel sayılı taşınmazın yüzölçümü miktarlarının birbirleriyle değiştirilmesine karar verilmiş, hüküm; davalı ...vekili ve davalı ... Tapu Müdürlüğü vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı ...vekili ve davalı ... Tapu Müdürlüğü vekilinin yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Tapu Müdürlüğü harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davalı ... 'ten alınmasına, 24.02.2014 gününde oybirliği ile karar verildi.
