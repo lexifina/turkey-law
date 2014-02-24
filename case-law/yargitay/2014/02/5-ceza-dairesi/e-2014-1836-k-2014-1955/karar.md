@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/1836 E. , 2014/1955 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'in yapılan yargılanması sırasında; ... 40. Asliye Ceza Mahkemesiyle ... 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 40. Asliye Ceza Mahkemesince ... Asliye Ceza Mahkemesine; bu mahkemece de ... Asliye Ceza Mahkemesine yetkisizlik kararları verildiği ve sanık tarafından bu son karara itiraz edildiği, itirazın karara bağlanmadığı, dosyada karşılıklı kesinleşen iki yetkisizlik kararı ve çözümü gerekli yetki uyuşmazlığının henüz oluşmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/02/2014 tarihinde oybirliğiyle karar verildi.
