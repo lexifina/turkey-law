@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2013/14015 E. , 2014/3307 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... Asliye Hukuk Mahkemesi’nce verilen 13.02.2013 gün ve 2011/71-2013/216 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Taraflar arasındaki davalı Banka'nın kusuruna dayalı tazminat davasında mahkemece davanın kabulüne dair dair verilen karar, davalı Banka vekili tarafından 03.06.2013 havale tarihli dilekçe ile temyiz edilmiş ise de davalı banka tarafından temyiz harcının yatırıldığına ilişkin bir makbuza rastlanılmamıştır.
+Dava konusu uyuşmazlık yukarıda da belirtildiği üzere davalı Banka tarafından verilmiş bir kredi sözleşmesinden kaynaklanmadığından, 5411 sayılı Bankalar Kanunu'nun geçici 13. maddesinde sayılan davalardan değildir. Aynı gerekçeyle 492 sayılı Harçlar Kanunu'nun 123. maddesinde 5766 sayılı Kanun ile yapılan değişiklik de somut uyuşmazlığa uygulanamaz. Ayrıca hüküm tarihi itibariyle yürürlükte bulunan 5230 Sayılı ... TAŞ.’nin Türkiye ... Bankası A.Ş.’ne ... ve Bazı Kanunlarda Değişiklik Yapılmasına İlişkin Kanun’un 11. maddesi uyarınca 4603 Sayılı Kanun’a tabi bankalarca yeniden yapılandırma sürecinde açılmış veya açılacak davalarda yargı harcından muafiyet getirilmiş olup, 4603 sayılı Kanun kapsamındaki bankalardan olan .... ... Bankası’nın anılan yasa maddesi uyarınca mahkemeler nezdinde aleyhine açılmış veya açılacak davalarda yargı harçlarından muafiyeti bulunmamaktadır.
+Bu durum karşısında, davalı Banka'nın kararı temyiz ederken harç yatırmaması doğru bulunmamış, süresinde temyiz dilekçesi temyiz defterine kaydedilmiş olduğundan davalı Banka tarafından temyiz harcı yatırılmış ise buna ilişkin makbuzun dosyaya eklenmesi, aksi halde HUMK 434/son maddesi gereğinin yerine getirilmesi için dosyanın mahaline geri çevrilmesine karar verilmiştir
+SONUÇ:Yukarıda açıklanan nedenlerle eksik hususun ikmali için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 24.02.2014 tarihinde oybirliğiyle karar verildi.
