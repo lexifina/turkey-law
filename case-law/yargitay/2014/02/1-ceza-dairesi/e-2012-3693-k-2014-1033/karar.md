@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2012/3693 E. , 2014/1033 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+Suç : Kasten yaralama, 6136 sayılı Yasaya muhalefet.
+
+Sanık ... hakkında mağdur ...’i kasten yaralama, sanık ... hakkında mağdur ...’u kasten yaralama ve sanık ... hakkında mağdur ...'u kasten yaralama suçlarından kurulan mahkumiyet hükümlerine yönelik sanıklar müdafiilerinin ayrıca sanık ... hakkında 6136 sayılı Kanuna aykırılık suçundan açılan kamu davasında kurulan beraat hükmüne yönelik ise sanık müdafiinin vekalet ücretine hasren yaptığı temyiz istemi üzerine yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanık ...’ın mağdur ...'i kasten yaralama, sanık ...t'ın mağdur ...'u kasten yaralama ve sanık ...'in mağdur ...'u kasten yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin niteliği ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar müdafiilerinin eksik incelemeye, sübuta, sanık Sedat yönünden 6136 sayılı Kanuna aykırılık suçundan vekalet ücretine hükmolunması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 24/02/2014 gününde oybirliğiyle karar verildi.
