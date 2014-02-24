@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2013/23029 E. , 2014/2620 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B.- 2013/374022
+
+2918 sayılı Karayolları Trafik Kanunu'nun Ek/2/3. maddesine aykırılıktan A.. G.. hakkında İstanbul Emniyet Müdürlüğü A Bölgesi Sivil Ekipler Trafik Amirliğinin 28/05/2013 tarihli ve GV 562776 sayılı idarî para cezası karar tutanağı ile verilen 2.102 Türk lirası idarî para cezasına yönelik başvurunun görev yönünden reddine, idari yargının görevli olduğuna dair Bakırköy 4. Sulh Ceza Mahkemesinin 19/06/2013 tarihli ve 2013/1302 değişik iş sayılı kararına yönelik itirazın reddine ilişkin mercii BAKIRKÖY 21. Asliye Ceza Mahkemesinin 05/08/2013 tarihli ve 2013/172 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 21.11.2013 gün ve 71030 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 03.12.2013 gün ve KYB. 2013-374022 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+19/12/2006 tarihli ve 26381 sayılı Resmî Gazetede yayımlanarak yürürlüğe giren 5560 sayılı Çeşitli Kanunlarda Değişiklik Yapılmasına İlişkin Kanun'un 31. maddesiyle değişik 5326 sayılı Kabahatler Kanunu'nun 3. maddesinde "(1) Bu Kanunun;
+a) İdarî yaptırım kararlarına karşı kanun yoluna ilişkin hükümleri, diğer kanunlarda aksine hüküm bulunmaması halinde,
+b) Diğer genel hükümleri, idarî para cezası veya mülkiyetin kamuya geçirilmesi yaptırımını gerektiren bütün fiiller hakkında, uygulanır."
+Şeklindeki düzenleme karşısında, 2918 sayılı Karayolları Trafik Kanunu kapsamında uygulanan idari para cezalarına karşı idari yargıya itiraz edileceğine dair özel bir düzenleme bulunmadığı, itirazın genel görevli olan adlî yargı mahkemelerince incelenmesi gerektiği gözetilmeden, yazılı şekilde hüküm kurulmasında isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Bakırköy 21. Asliye Ceza Mahkemesi'nin 05.08.2013 gün ve 2013/172 D.İş sayılı kararının CMK'nun 309/4-a maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 24.02.2014 gününde oybirliğiyle karar verildi.
