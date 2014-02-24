@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/16095 E. , 2014/3026 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Dava konusu taşınmaza, yaya kaldırımı ve asfalt yol yapılmak suretiyle hangi tarihte (gün, ay, yıl olarak) el atıldığının taraflardan,
+2-El atma tarihi tespit edildikten sonra dava konusu taşınmazın el atma tarihi ve dava tarihi itibariyle imar planı içinde olup olmadığının, imar planı içinde ise ilk olarak imara alınış tarihi, ölçeği ve türü (nazım-uygulama), belediye ve diğer altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumunun, etrafının meskûn bulunup bulunmadığının, nazım imar planı içinde ise bu plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezine uzaklığı ile belediye sınırları içinde bulunup bulunmadığının, beldenin gelişme yönünde olup olmadığının ilgili belediye başkanlığından,
+3-Bilirkişi kurulunca somut emsal olarak incelenen Bozkaya Mahallesi 42332 ada 12 parsel sayılı taşınmazın değerlendirmeye esas alınan 06.04.2004 satış tarihi ve dava konusu Bozyaka Mahallesi 30308 ada 14 parsel sayılı taşınmazın 14.12.2011 olan değerlendirme tarihi itibariyle imar düzenlemesi sonucu oluşmuş imar parseli olup olmadıkları, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediği, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden,
+4-Bilirkişi kurulunca somut emsal olarak incelenen ... Mahallesi 42332 ada 12 parsel sayılı taşınmazın değerlendirme tarihi olan 2011 yılındaki emlak vergisine esas asgari m² değerinin (belediyenin cadde, sokak itibariyle belirlediği m² değeri) belediye başkanlığından,
+5-Bilirkişi kurulunca somut emsal olarak incelenen Bozyaka Mahallesi 42332 ada 12 parsel sayılı taşınmazın 06.04.2004 tarihli satışına esas (alıcısı, satıcısı ve satış bedelini gösterir) resmi satış akit tablolarının tapu müdürlüğünden,
+6-Davaya konu edilen taşınmazın tüm tedavülleri ile birlikte şerhleri de gösterir biçimde takyidatlı tapu kaydının tapu müdürlüğünden,
+Sorularak alınacak cevap yazılarının dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 24.02.2014 gününde oybirliğiyle karar verildi.
