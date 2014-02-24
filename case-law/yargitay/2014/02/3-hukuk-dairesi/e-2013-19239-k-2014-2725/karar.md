@@ -1,0 +1,19 @@
+3. Hukuk Dairesi 2013/19239 E. , 2014/2725 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ANKARA 6. TÜKETİCİ MAHKEMESİ
+TARİHİ : 13/02/2013
+NUMARASI : 2010/285-2013/379
+
+Taraflar arasında görülen kanal katılım ve şebeke bedelinin iadesi talebi davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dilekçesi ile; Müvekkilinin Ankara İli, Yenimahalle İlçesi, Alacaatlı Mah .. ada .. parsel .. Blok . numaralı bağımsız bölüm halindeki mesken için, davalı idare nezdinde su akışının sağlanması amacı ile ferdi su abonesi olmak istediğini, bu aşamada davalı idare ASKİ görevlileri tarafından müvekkilinden toplam 5.000,00 TL kanal katılım payı ve şebeke hisse bedeli talep edildiğini iddia ederek, davalı idarece talep edilen 5.000,00 TL kanal katılım payı ve şebeke hissesi bedelinden müvekkilinin sorumlu tutulmamasına ve abonelik tesis edilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevap dilekçesinde; idarece haksız olarak kanal katılım bedeli ve şebeke ücreti talep edildiği iddiasının yerinde olmadığını savunup, davanın reddini dilemiştir.
+Mahkemece; bilirkişi raporu doğrultusunda, davanın kısmen kabulü ile davacının su aboneliği nedeniyle kanal katılım payı ve şebeke hisse bedeli olarak 369,51 TL'den sorumlu olduğunun, bunu aşan miktardan sorumlu olmadığının tespitine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.
+Ancak, hükme esas alınan bilirkişi raporu, hüküm kurmaya yeterli ve elverişli değildir. Zira, bilirkişi raporunda da belirtildiği gibi, ASKİ Tarifeler Yönetmeliğinin 39. maddesinde; "Su ve kanalizasyon harcamalarına katılma payları: KP=(LXT)/2XN Formülüne göre hesaplanan değerdir. Bu değer gayrimenkulün vergi değerinin %2'sini geçemez." denilmektedir. Yine formülde "Adil bir katılımın sağlanmasına yönelik katsayının": N ile ifade edildiği, "Gayrimenkulün toplam inşaat alanının": S ile ifade edildiği, N'nin ise S/1000 olduğu (N=S/1000) olduğu" belirtilmiş bulunmaktadır. Bilirkişi raporunu hazırlarken, formülde ifade edilen birim değerleri tek tek ele alıp, uygulamak zorundadır. Hükme esas alınan raporda, bilirkişinin; (N=S/1000) yerine, arsa payı oranını uyguladığı anlaşılmaktadır. Bu haliyle, rapor hüküm kurmaya elverişli değildir.
+Mahkemece, ASKİ Tarifeler Yönetmeliğinin 39. maddesinde öngürülen, formülde belirtilen birim değerler gözetilerek; yeniden alınacak bilirkişi raporundan sonra; oluşacak sonuç dairesinde bir hüküm verilmesi gerekmektedir. Eksik inceleme sonucu yazılı şekilde hüküm tesisi doğru görülmemiş, bozmayı gerektirmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 24.02.2014 tarihinde oybirliğiyle karar verildi.
