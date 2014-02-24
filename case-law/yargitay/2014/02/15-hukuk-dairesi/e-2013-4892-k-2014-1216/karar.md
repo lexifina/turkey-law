@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2013/4892 E. , 2014/1216 K.
+
+"İçtihat Metni"Davacılar .. ... Mirasçıları 1-... 2-... 3-... 4-... 5-... 6-... ile davalılar 1-... İnş. Yapı Malz. Ltd. Şti. 2-... ..., birleşen 1995/794 Esas sayılı davada davacı 1-... İnş. Yapı Malz. Ltd. Şti. ile davalılar .. ... Mirasçıları 1-... 2-... 3-... 4-... 5-... 6-..., birleşen 1996/702 Esas sayılı davada davacı 1-... İnş. Yapı Malz. Ltd. Şti. ile davalılar ... Mirasçıları 1-... 2-... 3-... 4-... 5-... 6-..., birleşen 1999/70 Esas Sayılı davada davacı 1-... İnş. Yapı Malz. Ltd. Şti. ile davalılar... Mirasçıları 1-... 2-... 3-... 4-... 5-... 6-... 7-... arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 05.11.2007 gün ve 1998/306-2007/594 sayılı hükmü onayan Dairemizin 08.07.2013 gün ve 2012/7104-2013/4440 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezası ile bakiye 1,95 TL red harcının karar düzeltme isteyen davacı-k.davalılara, 226,00 TL para cezası ile bakiye 1,95 TL red harcının karar düzeltme isteyen davalı-k.davacılara yükletilmesine, 24.02.2014 gününde oybirliğiyle karar verildi.
