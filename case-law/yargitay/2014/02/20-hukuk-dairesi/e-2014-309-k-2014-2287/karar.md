@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2014/309 E. , 2014/2287 K.
+
+"İçtihat Metni"MAHKEMESİ : Sinop 1. Asliye Hukuk Mahkemesi
+TARİHİ : 17/06/2010
+NUMARASI : 2008/52-2010/454
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı Hazine, ... Köyü 196 parsel sayılı taşınmazın tapuda davalılar adına kayıtlı olduğunu, yörede 2006 yılında yapılan 2/B madde uygulaması sonucu Hazine adına orman sınırları dışına çıkartılıp işlemin kesinleştiğini belirterek davalılar adına olan tapu kaydının iptali ile Hazine adına tescili istemiyle dava açmıştır.
+Mahkemece, diğer davalılar hakkındaki davanın kabulüne ve dava konusu parselin (A1), (A3), (B2) (B3), (B4) (B5) ve (B7) işaretli bölümlerinin tapu kaydının iptali ile 2/B niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm Hazine tarafından temyiz edilmiştir.
+Dava, kesinleşen orman kadastrosu sınırları içinde kalıp nitelik kaybı nedeniyle Hazine adına orman rejimi dışına çıkartılan taşınmazın tapu kaydının iptali ve tescil istemine ilişkindir.
+6831 sayılı Orman Kanununun 1744 sayılı Kanun ile değişik 2, 2896 ve 3302 sayılı kanunlar ile değişik 2/B maddesi gereğince, nitelik kaybı nedeniyle Hazine adına orman sınırları dışına çıkarılan yerlerin değerlendirilmesi, yeni orman alanlarının oluşturulması, nakline karar verilen Devlet ormanları içinde veya bitişiğinde bulunan köyler halkının yerleştirilmesi ve orman köylülerinin kalkındırılmasının desteklenmesi ile Hazineye ait tarım arazilerinin satışına ilişkin usul ve esasların belirlenmesi amacıyla düzenlenen, 19/04/2012 tarihli ve 6292 sayılı “Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi İle Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun”, 26/04/2012 tarihli ve 28275 sayılı Resmî Gazetede yayımlanarak, aynı tarihte yürürlüğe girmiş ve aynı Kanunla 17/10/1983 tarihli ve 2924 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi Hakkında Kanun ile 16/2/1995 tarihli ve 4070 sayılı Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun yürürlükten kaldırılmış, 6831 sayılı Kanunun bazı maddelerinde de değişiklikler yapılmış, bu cümleden olarak; diğer bir çok hükmün yanı sıra, 6831 sayılı Kanunun 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkarılan alanlara ilişkin tapu kaydına konulan şerhlerin silinmesi, bu alanlar için Hazine tarafından dava açılmaması, açılan davlardan vazgeçilmesi ya da davaların durdurulması, tapusunun iptaline karar verilen taşınmazların tekrar tapu sahibine iadesi gibi konular düzenlenmiştir. Bu düzenlemelerin, dava konusu taşınmazın niteliğine ve durumuna göre, görülmekte olan davaya etkisinin değerlendirilmesi için yerel mahkeme hükmünün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına 24.02.2014 günü oy birliği ile karar verildi.
