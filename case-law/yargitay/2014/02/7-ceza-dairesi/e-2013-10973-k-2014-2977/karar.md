@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2013/10973 E. , 2014/2977 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B. - 2013/199257
+
+2918 sayılı Karayolları Trafik Kanunu'nun 51/2-A. maddesine aykırı davranmak eyleminden dolayı T.. D.. hakkında, 270,00Türk lirası idari para cezası uygulanmasına dair Bursa İl Emniyet Müdürlüğü Ceza İşlemleri Büro Amirliğince düzenlenen 08/04/2012 tarihli ve 540254 sıra nolu trafik idari para cezası karar tutanağına karşı yapılan başvurunun reddine ilişkin Bursa 3. Sulh Ceza Mahkemesinin 05/10/2012 tarihli ve 2012/608 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 30/05/2013 gün ve 34442 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 12/06/2013gün ve KYB. 2013/199257 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, 5326 sayılı Kabahatler Kanunu'nun 11/1. maddesinde fiili işlediği sırada 15 yaşını doldurmamış çocuk hakkında idari para cezası uygulanamayacağının belirtilmiş olması karşısında, itirazın bu yönden kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Bursa 3. Sulh Ceza Mahkemesinin 05/10/2012 gün ve 2012/608 değişik iş sayılı kararının CMK.nın 309/4-a maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 25/02/2014 günü oybirliğiyle karar verildi.
