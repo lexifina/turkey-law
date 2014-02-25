@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2013/6295 E. , 2014/3046 K.
+
+"İçtihat Metni"MAHKEMESİ : Aydın 2. Asliye Hukuk Mahkemesi
+TARİHİ : 26/12/2012
+NUMARASI : 2012/735-2012/623
+
+Davacı A.. M.. vekili tarafından, davalı A.. B.. aleyhine 09/01/2012 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 26/12/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazına gelince;
+Dava, haksız eylemden kaynaklanan maddi zararın ödetilmesi istemine ilişkindir. Mahkemece, istemin kısmen kabulüne karar verilmiş; hüküm, davacı ve davalı tarafından temyiz edilmiştir.
+Davacı vekili dava dilekçesinde, hükmedilecek tazminata olay tarihinden itibaren yasal faiz işletilmesini talep etmiş, mahkemece; tutanak tarihinin olay tarihi olduğu kabul edilerek tutanak tarihinden itibaren faiz işletilmesine karar verilmiştir.
+Davanın dayanağı olan eylem, haksız fiil niteliğinde olduğundan, olay tarihinden itibaren faiz talep edilebilir. Ceza mahkemesi dosya içeriğine göre, olay tarihinin 2005 yılı Mart-Nisan ayı olduğu anlaşılmaktadır. Talep gözetilerek olay tarihinden itibaren faize hükmedilmesi gerekirken, olay tarihinden sonra düzenlenen tutanak tarihinin hükme esas alınması doğru değildir. Kararın bu nedenle bozulması gerekir ise de, belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, 6100 sayılı HMK'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan Hukuk Usulü Muhakemeleri Yasası'nın 438/7. maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle; hüküm kısmının 1 no'lu bendinde yer alan “...03.12.2005...” biçimindeki ibarenin silinerek yerine “...15.03.2005...” ibaresinin eklenmesine; davalının tüm, davacının diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna, temyiz eden davacıdan peşin alınan harcın istek halinde geri verilmesine 25/02/2014 gününde oybirliğiyle karar verildi.
