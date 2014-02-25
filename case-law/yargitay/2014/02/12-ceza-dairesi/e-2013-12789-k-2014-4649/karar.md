@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/12789 E. , 2014/4649 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/1-a, 52/2-4. maddeleri gereğince mahkûmiyet,
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, mağdur vekili, katılan vekili ile sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 234/2. maddesindeki zorunluluğa rağmen mahkemece barodan kendisine vekil atanmamış olması nedeniyle davaya katılma hakkını kullanamayan mağdur ...'ın, aynı Kanunun 260. maddesi uyarınca katılan sıfatını alabilecek surette suçtan zarar gören sıfatıyla temyiz hakkının bulunduğu kabul edilerek, Dairemizin 06.12.2012 tarihli tevdi kararı üzerine yerel mahkemece barodan atanan vekili aracılığıyla hükmü temyiz etmek suretiyle katılma iradesini ortaya koyan mağdurun, 5271 sayılı CMK'nın 237/2. maddesi uyarınca davaya katılmasına karar verilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanık müdafiinin kusur oranına, katılan ... vekili ile katılan ... vekilinin kararın usul ve yasaya aykırı olduğuna ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak,
+Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanığa hükmolunan kısa süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken, uygulanan kanun maddesinin eksik gösterilmesi ve sanık hakkında belirlenen tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususların aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 3. paragrafına “TCK'nın 50/1-a maddesi” ibaresinin eklenmesi, aynı paragrafta yer alan “4500 TL” ibaresinden önce “225 gün karşılığı” ibaresinin yazılması ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25.02.2014 tarihinde oybirliğiyle karar verildi.
