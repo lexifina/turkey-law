@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/19778 E. , 2014/3322 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Gerekçeli kararda inkara, nedamet gösterilmemesine göre hükmün açıklanmasının geri bırakılması şartlarının oluşmadığının belirtilmesi karşısında tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine; ancak:
+UYAP sistemi üzerinden yapılan sorgulamada ve adli sicil kaydında, sanık hakkında 18.01.2007 tarihinde mühürlenen aynı işyerinin mührü bozularak faaliyetine devam ettiğinin 25.06.2007 tarihli tutanakla tespit edildiği iddiasıyla mühür bozma suçundan 30.10.2007 tarihinde açılan kamu davasında Ankara 11. Asliye Ceza Mahkemesinin 04.04.2008 gün ve 2007/856 Esas- 2008/287 Karar sayılı dosyasında yargılama yapılıp mahkumiyet hükmü kurulduğu ve Yargıtay 5. Ceza Dairesinin 2011/8986 E. - 2012/3795 K. sayılı kararıyla onandığı anlaşılmakla, hukuki kesintinin iddianamenin düzenlenmesi ile meydana geldiği 25.06.2007 tarihli tutanakla yeniden mühürlenen işyerinde 06.06.2008 tarihinde mühür bozmak suretiyle faaliyete devam edildiğinin tespit edilmesi nedeniyle; sanık hakkında zincirleme suç hükümleri uygulanmadan tek bir mühür bozma suçundan mahkumiyetine karar verilmesi gerektiği gözetilmeden yazılı şekilde uygulama yapılması,
+Yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı Yasanın 322. maddesi gereğince karar verilmesi mümkün bulunduğundan; hüküm fıkrasından zincirleme suç hükümlerinin uyulanmasına ilişkin bölümün çıkartılması, adli para cezasının uygulanmasına ilişkin bölümdeki "5.400,00 TL" ibaresinin çıkartılıp yerine, "3.600,00 TL" denilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25.02.2014 gününde oybirliği ile karar verildi.
