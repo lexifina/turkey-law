@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/14408 E. , 2014/3384 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan,söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanık ile katılan kardeş olup....parseldeki taşınmazın müşterek sahipleri oldukları, sanığın bu taşınmazın merdiven ve tuvaletini yıkarak taşınmaza zarar verdiği iddia edilen olayda, tarafların babalarından kalan dava konusu eve iştirak halinde malikleri oldukları, biri alt katta, ikisi üst katta üç adet daire bulunduğu, alt katta sanığın oturduğu, üst katın ise katılan ... adına emlakçı aracılığı ile üniversite öğrencilerine kiraya verildiği, sanığın ikinci katın merdivenini eski ve korkuluksuz olduğu için çocuğunun düşmesini bahane ederek, tuvaleti ise eski olup koku yaptığını bahane ederek yıktırdığı, böylelikle kiracıların eve giriş çıkışlarının imkansız hale getirdiği, önceden yapılan taksim sonucu katılanın hak ve tasarrufunda olan yerin merdiven ve tuvaletini izin almaksızın sanık tarafından yıktırılması ile mala zarar verme suçunu işlediği anlaşılmış olup mahkemenin kabulünde bir isabetsizlik görülmemiştir,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına gore, sanık müdafinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 25.02.2014 tarihinde oybirliğiyle karar verildi.
