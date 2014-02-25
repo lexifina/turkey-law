@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2012/9643 E. , 2014/3476 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, mağdurun durumu, fiille olan ilişkisi, kullanılan hilenin şekli, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Şikayetçinin havale göndermek üzere postahanede bulunduğu sırada, sanığın kimliği tespit edilemeyen suç ortağının şikayetçi ve eniştesinin yanına gelip konuşmaya başladığı, daha sonra yanlarına gelen sanığın "param çalındı, siz mi aldınız" diyerek şikayetçinin üzerindeki parasını çıkarmasını isteyip, şikayetçiden bakmak için aldığı parayı diğer arkadaşına vererek onun kaçmasını sağladığı olayda, dolandırıcılık suçunun oluştuğuna yönelik mahkeme kabulünde bir isabetsizlik görülmemiştir.
+Sanığın adli sicil kaydında tekerrüre esas mahkumiyeti bulunduğu halde TCK'nın 58. maddesinin uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun 2007/10-108 E., 2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, bunun gerekçelerinin gösterilmesi, dayanılan gerekçelerin de yasal olması ve dosya içeriğiyle örtüşmesi gerektiği halde mahkemece adli para cezasının gerekçe gösterilmeksizin alt sınırın üzerinde 6 gün olarak tayin edilmesi suretiyle 5237 sayılı TCK'nın 61. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla “6 gün” adli para cezası teriminin tamamen çıkartılarak yerine, “5 gün” ibaresi eklenmek suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 25.02.2014 tarihinde oybirliğiyle karar verildi.
