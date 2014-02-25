@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2011/18480 E. , 2014/3019 K.
+
+"İçtihat Metni"Tebliğname No : 6 - 2009/76122
+MAHKEMESİ : Bakırköy 2. Ağır Ceza Mahkemesi
+TARİHİ : 21/11/2008
+NUMARASI : 2004/331 (E) ve 2008/385 (K)
+SUÇ : Yağma
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+15.02.2004 günü gece 22:00 sıralarında üç şahsın yakınıcı S.. B..'ın sevk ve idaresindeki 34 ......... plaka sayılı ticari taksiye Bahçelievler mevkinden bindikleri, İkitelli'ye gideceklerini söyledikleri, şahıslardan bir tanesinin ön koltuğa, diğer iki şahsın arka koltuğa oturdukları, belirttikleri yere geldiklerinde ön koltukta oturan şahsın silah doğrulttuğu, arkadaki şahıslardan birininde yakınıcının boğazına elindeki bıçağı dayadığı, şahısların yakınıcıyı araçtan indirip, arka koltuğa yatırdıkları, üzerini arayıp 170 TL parasını ve cüzdanını aldıkları, aracın bagajına kilitleyerek araç ile yola çıktıkları, bagaj kilidini açmayı başaran yakınıcının hareket halindeki araçtan atlayarak kurtulduğu ve akabinde emniyet güçlerine durumu bildirdiği, 24.05.2004 tarihinde başka yağma suçu nedeniyle yakalanan sanıklar A.. A.. ve C.. A..'ı emniyette yaptırılan canlı teşhiste kesin ve net olarak teşhis ettiği anlaşılmakla birlikte, sanıkların aşamalarda suçlarını inkar ettiği, yakınıcı S.. B..'ın 24.05.2004 tarihli ifadeli teşhis tutanağında sanıklardan A.. A..'in ön koltuğa oturduğunu beyan ettiği, 05/04/2007 tarihli duruşmada araç içerisinde önde oturan şahsın yanak kısmında çizik olduğuna ilişkin ayrıntılarda verdiği, bu durumda yargılama aşaması süresince yüz yüze gelmeyen sanıklarla yakınıcının duruşmada tekrar yüzleştirilmesi, ayrıca 16.02.2004 tarihli olay yeri inceleme tutanağında aracın sağ arka kapı iç kısmından elde edilen 1 adet parmak izinin akıbetinin araştırılarak sanıklara ait olup olmadığı tespit edildikten sonra sonucuna göre, sanıkların hukuki durumlarının takdiri gerektiği gözetilmeden eksik soruşturma ile yazılı biçimde hüküm kurulması
+Bozmayı gerektirmiş, sanıklar A.. A.. ve C.. A.. savunmanının temyiz itirazları yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, 25.02.2014 tarihinde oybirliğiyle karar verildi.
