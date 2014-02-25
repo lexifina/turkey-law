@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2013/14463 E. , 2014/3478 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce verilen 07.05.2013 tarih ve 2012/123-2013/247 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirketin 2009/02883 sayılı "Geliştirilmiş katlanır endüstriyel kasa" buluş başlıklı faydalı model belgesiyle ilgili olarak müvekkilinin tecavüzde bulunduğu iddiasıyla müvekkiline ihtarname gönderdiğini, davalıya ait tescilli faydalı modelin dünyada çok uzun yıllardan beri bilinen ve herkes tarafından yaygın olarak kullanılan bir ürün olduğunu ileri sürerek, müvekkili şirketin faaliyetlerinin davalı şirketin faydalı model belgesine tecavüz oluşturmadığının tespiti ile davalı adına tescilli faydalı model belgesinin hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, davaya konu faydalı model belgesinin başvuru tarihinden önce Türkiye'de ve dünyada herkesin ulaşabıleceği şekilde yazılı veya başka yolla açıklanıp açıklanmadığının yöresel veya ülke çapında kullanılıp kullanılmadığının değerlendirildiği, buna göre tüm istemler yönünden yenilik vasfı bulunmadığı, davacının faaliyetlerinin davalı faydalı model belgesine tecavüz sayılamayacağı, 551 sayılı KHK gereğince hükümsüz kılınması gerektiği gerekçesiyle, davanın kabulü ile davacı faaliyetlerinin davalı firmaya ait faydalı model belgesine tecavüz oluşturmadığının tespiti ile davalıya ait faydalı model belgesinin hükümsüz kılınmasına ve sicilden terkinine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz edenden alınmasına, 25.02.2014 tarihinde oybirliğiyle karar verildi.
