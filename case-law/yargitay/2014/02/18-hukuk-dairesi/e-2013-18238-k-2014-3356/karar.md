@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/18238 E. , 2014/3356 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, itirazın iptali takibin devamı %40 icra inkar tazminatı istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Davacı vekilinin 06.09.2013 tarihli cevap dilekçesinin temyiz dilekçesi niteliğinde olup olmadığı açıklattırılarak, temyiz dilekçesi ise temyiz defterine kayıt yapılıp yapılmadığı ve temyiz harcının alınıp alınmadığı araştırılarak, bunlara ilişkin bilgi ve belgelerin dosyaya getirtilmesi, süresi içinde temyiz defterine kayıt yapılmış ancak harç alınmamış ise HUMK nun 434. maddesinin 3.fıkrası hükmü uyarınca gerekli tebligat yapılarak harcın süresinde tamamlanması ve belgesinin dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 25.02.2014 gününde oybirliğiyle karar verildi.
