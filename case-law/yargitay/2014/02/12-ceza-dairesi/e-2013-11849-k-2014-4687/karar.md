@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/11849 E. , 2014/4687 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle yaralama
+Hüküm :TCK'nın 89/4, 22/3, 62, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması.
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+23:30 itibariyle 152 promil alkollü olduğu tespit edilen sanığın saat 20:00 sıralarında motosikleti ile çift yönlü, asfalt kaplama köy yolunda motosikletinin sadece park lambaları açık olduğu halde seyir halinde iken karşı yönden seyreden mağdur ... idaresindeki motosikletle sanığın şeridinde çarpışmaları sonucu kovuşturma aşamasında sanık hakkında şikayetinden vazgeçen mağdur ....’ın yaşamsal tehlike geçirip, vücudunda kemik kırıkları ve yüzünde sabit iz oluşacak, yüzünün sürekli değişikliğine ve duyu ve organlarından birinin işlevinin yitirilmesine neden olacak derecede, sanıktan şikayetçi olmayan mağdur ...’ın da yaşamsal tehlike geçirip, hayat fonksiyonlarını 2. derecede etkileyecek kemik kırığı oluşacak derecede yaralanmasına neden olduğu olayda, sanığın tali kusurlu olduğunun tespit ve kabul edilmesinde bir isabetsizlik yok ise de, yaralanmaların ağırlığı karşısında; iki sınır arasında temel ceza belirlenirken adalet, hakkaniyet ve nasafet kurallarına uygun makul bir cezaya hükmedilmesi gerektiği gözetilmeden, asgari hadden çok az uzaklaşılarak ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusura, sanık hakkında TCK’nın 22/3. maddesinin uygulanamayacağına ve hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 25/02/2014 tarihinde oybirliğiyle karar verildi.
