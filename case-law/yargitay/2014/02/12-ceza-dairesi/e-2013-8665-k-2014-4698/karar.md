@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/8665 E. , 2014/4698 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç :Taksirle öldürme
+Hüküm :TCK'nın 85/2, 22/3, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması.
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Saat 11:10 sıralarında sanığın idaresindeki kamyon ile kavşağa geldiğinde kırmızı ışık yanması sebebiyle 3 şeritli yolun orta şeridinde beklemekte olan (beraat eden) katılan ... idaresindeki araca 29.5 m fren sonrası, onun da önündeki mağdur ... idaresindeki araca çarpması, mağdurun aracının 44 m ileri, yolun sağına doğru savrulması sonucu ...’ın aracındaki 2004 doğumlu ...’in 25/09/2010 günü tedavi gördüğü hastanede ölümüne, katılan ...’ın yaşamsal tehlike geçirip, hayat fonksiyonlarını 2. derecece etkileyen kemik kırığı, katılan ...’ın hayat fonksiyonlarını 5. derecece etkileyen kemik kırıkları, 2008 doğumlu ...’ın yaşamsal tehlike geçirip, hayat fonksiyonlarını 3. derecece etkileyen kemik kırıkları, 2003 doğumlu ...’ın ise basit tıbbi müdahale ile giderilebilir şekilde yaralanmalarına neden olduğu olayda, katılanlar ve mağdurun aşamalarda değişmeyen ifadeleri ile uyumlu kaza tespit tutanağı ve tüm dosya kapsamı itibariyle sanığın idaresindeki kamyon ile kırmızı ışıkta beklemekte olan araçlara arkadan çarptığına dair kabulde bir isabetsizlik bulunmadığından tebliğnamedeki bozma isteyen görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, bilinçli taksirin koşullarının bulunmadığına, sanık hakkında TCK’nın 62. maddesinin uygulanması gerektiğine ve eksik incelemeye ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 25/02/2014 tarihinde oybirliğiyle karar verildi.
