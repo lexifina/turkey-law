@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/14536 E. , 2014/1599 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 175 ada 26 parsel sayılı 17361,09 metrekare yüzölçümündeki taşınmaz kimsenin kullanımında olmadığından davalı Hazine adına tespit edilmiştir. Davacı ..., taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak, dava konusu taşınmazın adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın kadastro tespitinin iptali ile fen bilirkişisinin 29.05.2013 tarihli raporunda (B) harfi ile gösterilen 4889,94 metrekare bölümünün aynı ada 28 parsele eklenerek davacı adına tapuya tesciline, kalan ve aynı raporda (A) harfi ile gösterilen 12471,15 metrekare yüzölçümündeki bölümün tespit gibi tapuya tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 25.02.2014 gününde oybirliği ile karar verildi.
