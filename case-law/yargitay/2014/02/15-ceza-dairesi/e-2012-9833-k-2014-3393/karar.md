@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2012/9833 E. , 2014/3393 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Bedelsiz senedi kullanma suçunun oluşabilmesi için; sanığın elinde borçlusunca bedelinin tamamı yada kısmen ödenmiş bir senet olmalı ve bunu kısmen veya tamamen ödenmemiş gibi tahsile sokması veya bir başkasına devretmesi gerekmektedir. Borcun bir bölümü ödenmiş ve geri kalan miktar için elinde tuttuğu senedi, tümü veya kalandan fazla miktarı için kullanan sanığın fiili de bedelsiz senedi kullanma suçunu oluşturacaktır.
+Somut olayda; sanığın, kendisinden borç alan katılan ile aralarında senet düzenledikleri ancak katılanın vadesinde senedi ödemeyince aynı borç için yeniden senet düzenledikleri bu durumu da protokol altına aldıkları halde düzenledikleri her iki senedi de icraya verdiği şeklinde gerçekleşen eyleminin bedelsiz senedi kullanma suçunu oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1)Hapis cezasının alt sınırdan tayin edilmesine rağmen, adli para cezasının belirlenmesi sırasında, yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeye dayanarak tam gün sayısının asgari hadden uzaklaşılması suretiyle sanığa fazla ceza tayini,
+2)Sanık hakkında belirlenen hapis cezasının adli para cezasına çevrilmesi sırasında uygulanan yasa maddesinin 5237 sayılı TCK'nın "50/1-a maddesi" yerine "52. maddesi" olarak gösterilmesi suretiyle, CMK'nın 232/6. maddesine aykırılık oluşturulması,
+3)Tayin olunan gün para cezasının, taksitlendirilmesi sırasında uygulanan kanun maddesinin karar yerinde gösterilmemesi suretiyle CMK'nın 232/6. maddesine muhalefet edilmesi,
+Bozmayı gerektirmiş olduğundan hükmün, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından, adli para cezasına ilişkin sırasıyla "180 gün”, "150 gün" ve "3000 TL" adli para cezası terimlerinin tamamen çıkarılarak yerine, sırasıyla "5 gün", "4 gün" ve "80 TL" adli para cezası ibarelerinin eklenmesi, hapis cezasının adli para cezasına çevrilmesi ile ilgili kısımdaki "52/1-2-3" ibaresi yerine "50/1-a" ibaresinin eklenmesi ve hükmün ilgili kısımlarına "TCK’nın 52/4. maddeleri uyarınca" ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 25/02/2014 tarihinde oybirliğiyle karar verildi.
