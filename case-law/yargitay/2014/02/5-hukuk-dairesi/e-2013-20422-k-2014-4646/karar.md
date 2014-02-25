@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2013/20422 E. , 2014/4646 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın tapudan terkini davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi davalı vekili tarafından verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 25.02.2014 günü temyiz eden davalı vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden aleyhine temyiz olunan davacı idare vekilinin yokluğunda duruşmaya başlanarak davalı vekilinin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın tapudan terkini istemine ilişkindir.
+Mahkemece, uyulan bozma ilamı uyarınca inceleme ve işlem yapılarak davanın kabulüne karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Davalı vekilinin aşağıdaki bent kapsamı dışında kalan sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak;
+2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, Anayasa Mahkemesi’nin 19.12.2013 tarih ve 2013/817 başvuru numaralı 1. bölüm kararı da göz önüne alınarak, kamulaştırma bedeline 19.12.2010 tarihinden, karar tarihine kadar geçen süre için yasal faiz yürütülmesi gerektiğinden,
+Gerekçeli kararın hüküm fıkrasının (2) numaralı bendinin sonuna (Bu bedelin bozma öncesi hükmedilen 50.741,18-TL’lik kısmına 19.12.2010 tarihinden ilk karar tarih olan 27.10.2011 gününe, bozma sonrası hükmedilen fark bedel olan 3.585,84-TL’ye ise 19.12.2010 tarihinden son karar tarihi olan 16.04.2013 gününe kadar yasal faiz işletilmesine) ibaresinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davalı yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 1.100,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 25.02.2014 gününde oybirliğiyle karar verildi.
