@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/14417 E. , 2014/3578 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar Verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan,söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın katılana ait evin kapı kolunu ve elektrik saatinin camını kırarak zarar verdiği anlaşılmakla mala zarar verme suçunun işlendiğine dair mahkemenin kabulünde bir isabetsizlik görülmemiştir,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanıkla katılanın kardeş olup ayrı konutta oturdukları dikkate alınarak, 5237 sayılı TCK'nın 167/2 maddesi gereğince, sanığın cezasından indirim yapılması gerektiği gözetilmeden yazılı şekilde hüküm kurmak suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.un 321.maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın CMUK’nın 322.maddesine göre düzeltilmesi mümkün bulunduğundan, kurulan hükümde cezanın belirlenmesinden sonraki kısma "sanığın, katılanın aynı konutta oturmayan kardeşi olması sebebiyle cezasının, TCK'nın 167/2.maddesi uyarınca yarı oranında indirilerek 100 gün adli para cezası ile cezalandırılmasına, bu cezanın da TCK'nun 52/2.maddesine göre günlüğü 20 TL'den paraya çevrilerek 2000 TL adli para cezası ile cezalandırılmasına" ibaresinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26.02.2014 tarihinde oybirliğiyle karar verildi.
