@@ -1,0 +1,21 @@
+3. Daire 2012/726 E. , 2014/788 K.
+
+"İçtihat Metni"
+T.C.
+D A N I Ş T A Y
+ÜÇÜNCÜ DAİRE
+Esas No : 2012/726
+Karar No : 2014/788
+
+Temyiz Eden : …
+Karşı Taraf : …
+İstemin Özeti : Davacı şirket adına 2006 takvim yılına ilişkin olarak re'sen salınan vergi ziyaı cezalı kurumlar vergisi, aynı yılın Aralık dönemine ilişkin katma değer vergisi ve 2007 yılının Nisan dönemine ilişkin gelir (stopaj) vergisi tahiyatlarının kaldırılması istemiyle dava açılmıştır. ... Vergi Mahkemesi … gün ve E:…, K:… sayılı kararıyla; dava dilekçesinin 2577 sayılı İdari Yargılama Usulü Kanununun 5'inci maddesine aykırı olduğu gerekçesiyle davanın reddine dair kararın dava dilekçesinde gösterilen adreste davacı şirkete tebliğ edilememesi nedeniyle 7201 sayılı Tebligat Kanununun 35'inci maddesi uyarınca 19.3.2011 tarihinde tebliğ edildiği, anılan tarihi izleyen günden itibaren 30 gün içerisinde yenilenen dilekçeyle dava açılması gerekirken, bu süre geçirilerek 22.7.2011 tarihinde açıldığı gerekçesiyle davayı süre aşımı yönünden reddetmiştir. Davacı tarafından, 20.7.2011 tarihinde kararın kendisine elden tebliğ edilmesiyle karardan haberdar olduğu, yenileme dilekçesinde sokak numarasının yanlışlıkla 113/6 olarak yazıldığı ileri sürülerek kararın bozulması istenmiştir.
+Savunmanın Özeti : Savunma verilmemiştir.
+Tetkik Hakimi : …
+Düşüncesi : Dilekçe ret kararının davacının dava dilekçesinde gösterdiği adreste davacı şirkete tebliğ edilememesi üzerine 7201 sayılı Kanunun 35'inci maddesinin 4'üncü fıkrasına 6099 sayılı Kanunun 9'uncu maddesiyle eklenen hükmün gereği olarak davacı şirketin resmi kayıtlardaki adresi konumundaki dava dilekçesi ekinde yer alan imza sirkülerinde geçen adreste söz konusu yasa maddesi hükmü uygulanmak suretiyle tebligat yapılması gerekirken, dava dilekçesinde gösterilen adreste 35'inci madde hükmünün uygulanması suretiyle davanın süre aşımı nedeniyle reddedilmesinde yasal isabet bulunmadığından, vergi mahkemesi kararının bozulması gerektiği düşünülmüştür.
+TÜRK MİLLETİ ADINA
+Hüküm veren Danıştay Üçüncü Dairesince işin gereği görüşülüp düşünüldü:
+2577 sayılı İdari Yargılama Usulü Kanununun 60'ıncı maddesinde; Danıştay ile bölge idare, idare ve vergi mahkemelerine ait her türlü tebliğ işlerinin Tebligat Kanunu hükümlerine göre yapılacağı hüküm altına alınmış, 7201 sayılı Tebligat Kanununun 35'inci maddesinin 1'inci fıkrasında kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse yenisini hemen tebliğ yaptırmış olan kaza merciine bildirmeye mecbur olduğu, bu takdirde bundan sonraki tebliğlerin bildirilen yeni adrese yapılacağı kuralı öngörülmüş 19.1.2011 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6099 sayılı Tebligat Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 9'uncu maddesiyle 7201 sayılı Kanunun 35'inci maddesinin 4'üncü fıkrası olarak getirilen düzenleme ile de; daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmî kayıtlardaki adreslerinin esas alınacağı ve bu madde hükümlerinin uygulanacağı kurala bağlanmıştır.
+Dosyanın incelenmesinden, dava dilekçesinin 2577 sayılı Kanunun 5'inci maddesine aykırı olduğu gerekçesiyle reddine dair … gün ve E:…, K:… sayılı karar, dava dilekçesinde gösterilen adreste davacı şirkete tebliğ edilemediğinden 7201 sayılı Tebligat Kanununun 35'inci maddesinin 2'nci fıkrasına göre aynı adreste 19.3.2011 tarihinde tebliğ edilmiş bulunmaktadır.
+Olayda, 7201 sayılı Kanunun 35'inci maddesinin 4'üncü fıkrasına 6099 sayılı Kanunun 9'uncu maddesiyle eklenen hüküm esas alınarak davacı şirketin resmi kayıtlardaki adresi araştırıldıktan sonra tespit edilen adreste tebligat yapılması gerekirken, anılan hüküm gözardı edilerek aynı Yasanın 35'inci maddesinin 2'nci fıkrasına göre dava dilekçesinde gösterilen adreste yapılan tebligat sonrasında dilekçenin süresinde yenilenmemesi nedeniyle davanın süre aşımı yönünden reddedilmesinde yasal isabet bulunmadığından vergi mahkemesi kararının bozulması gerekmiştir.
+Açıklanan nedenlerle temyiz isteminin kabulüyle … Vergi Mahkemesinin … gün ve E:…, K:… sayılı kararının bozulmasına, yargılama giderlerinin yeniden verilecek kararda karşılanması gerektiğine, 26.2.2014 gününde oybirliğiyle karar verildi.
