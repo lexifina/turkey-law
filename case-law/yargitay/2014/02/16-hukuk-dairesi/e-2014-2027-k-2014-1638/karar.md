@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/2027 E. , 2014/1638 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 148 ada 16 parsel sayılı 1098.76 metrekare yüzölçümündeki taşınmaz, üzerindeki evle ilgili olarak Asliye Hukuk Mahkemesinde dava bulunduğu belirtilerek ... adına tespit edilmiştir. Davacı ... tarafından davalı ... aleyhine Asliye Hukuk Mahkemesinde açılan elatmanın önlenmesi davası, davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde, çekişmeli parsel tutanağı ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda; davanın reddine, çekişmeli 148 ada 16 parsel sayılı taşınmazın davacı adına tesciline, iş bu taşınmazın üzerinde bulunan iki katlı kargir evin 1. katının davacı ...'e ait olduğunun, 2. katının davalı ...'a ait olduğunun tapunun beyanlar hanesine şerh verilmesine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 26.02.2014 gününde oybirliği ile karar verildi.
