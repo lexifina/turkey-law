@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/2703 E. , 2014/2110 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olmak suçundan sanık ...'nin yapılan yargılanması sırasında; ... 8. (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 8. (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 24/04/2013 gün ve 2012/200 E. 2013/124 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/02/2014 tarihinde oybirliğiyle karar verildi.
