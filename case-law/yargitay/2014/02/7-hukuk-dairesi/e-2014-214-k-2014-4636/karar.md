@@ -1,0 +1,20 @@
+7. Hukuk Dairesi 2014/214 E. , 2014/4636 K.
+
+"İçtihat Metni"Mahkemesi : Kemer 1. Asliye Hukuk Mahkemesi
+(İş Mahkemesi Sıfatıyla)
+Tarihi : 30/05/2013
+Numarası : 2010/258-2013/473
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalıl vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı işyerinde çamaşırhane personeli olarak çalıştığını, hiçbir gerekçe gösterilmeden iş akdinin feshedildiğini belirterek kıdem ve ihbar tazminatı ile bazı işçilik alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı, davacının her hangi bir alacağı bulunmadığını, davacıya işsizlik sigortasından tüm ücretlerinin ödendiğini belirterek davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+İşçi ücretlerinin ödenmesi konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanununun 37 nci maddesine göre, işçiye ücretin elden ya da banka kanalıyla ödenmesi durumunda, ücret hesabını gösteren imzalı ve işyerinin özel işaretini taşıyan “ücret hesap pusulası” verilmesi zorunludur.
+Uygulamada çoğunlukla “ücret bordrosu” adı altında belgeler düzenlenmekte ve periyodik ödemelerde işçinin imzası alınmaktadır. Banka aracılığı ile yapılan ödemelerde banka kayıtları da ödemeyi gösteren belge niteliğindedir.
+Ücretin ödendiğinin ispatı işverene aittir. Bu konuda işçinin imzasını taşıyan bir ödeme belgesi yeterli ise de, para borcu olan ücretin ödendiğinin tanıkla ispatı mümkün değildir.
+4857 sayılı Yasanın 32 nci maddesinde, “Çalıştırılan işçilerin ücret, prim, ikramiye ve bu nitelikteki her çeşit istihkakının özel olarak açılan banka hesabına yatırılmak suretiyle ödenmesi hususunda; tabi olduğu vergi mükellefiyeti türü, işletme büyüklüğü, çalıştırdığı işçi sayısı, işyerinin bulunduğu il ve benzeri gibi unsurları dikkate alarak işverenleri veya üçüncü kişileri zorunlu tutmaya, banka hesabına yatırılacak ücret, prim, ikramiye ve bu nitelikteki her çeşit istihkakının, brüt ya da kanunî kesintiler düşüldükten sonra kalan net miktar üzerinden olup olmayacağını belirlemeye Çalışma ve Sosyal Güvenlik Bakanlığı, Maliye Bakanlığı ve Hazine Müsteşarlığından sorumlu Devlet Bakanlığı müştereken yetkilidir. Çalıştırdığı işçilerin ücret, prim, ikramiye ve bu nitelikteki her çeşit istihkakını özel olarak açılan banka hesapları vasıtasıyla ödeme zorunluluğuna tabi tutulan işverenler veya üçüncü kişiler, işçilerinin ücret, prim, ikramiye ve bu nitelikteki her çeşit istihkaklarını özel olarak açılan banka hesapları dışında ödeyemezler” şeklinde kurala yer verilmiştir. Anılan hükme göre, belli koşulların varlığı halinde ödemeler işçi adına açılacak banka hesabına yatırılmalıdır.
+Uzun süre ücretlerinin ödenmediği iddiası karşısında, işverence cevap dilekçesinde dayanılmak kaydıyla yemin teklifi hakkının olduğu hatırlatılmalı ve gerekirse bu yönde usulü işlemler tamamlandıktan sonra sonuca gidilmelidir. Dairemizce, çok uzun süre ücret ödenmemesinin hayatın olağan akışına aykırı olduğu belirtilerek, hakimce resen yemin teklifinde bulunulabileceği de kabul edilmektedir.
+Somut olayda mahkemece davacının ödenmeyen 2.200.00 TL ücret alacağının tahsiline karar verilmiştir. Ne var ki davalı vekili temyiz aşamasında davacının banka hesabına T.İş Kurumu tarafından gönderilen 25.7.2013 tarihli yazı ile davacıya Ücret Garanti Fon'undan 2009 yılında 1.439,60 TL ödeme yapıldığına dair belgeyi sunmuştur. Borcu sükût ettiren itiraz niteliğindeki bu belgelerin yargılamanın her aşamasında dikkate alınması gerekecektir. Bu nedenle İş Kur ödeme belgesi araştırılıp ücret alacağı yeniden hesaplanarak sonuca gidilmelidir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalıya iadesine, 26.02.2014 gününde oybirliği ile karar verildi.
