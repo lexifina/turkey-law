@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2013/12883 E. , 2014/4787 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle Yaralama
+Hüküm :TCK'nın 89/4, 62, 53/6, 51/1-3-6-7. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve mağdur vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+A.) Mağdur vekilinin temyiz isteminin incelenmesinde;
+Yaşının küçük olması nedeni ile 5271 sayılı CMK'nın 234 ve 239. maddeleri uyarınca yargılama aşamasında baro tarafından görevlendirilen mağdur vekilinin 23.01.2012 günlü oturumda, davaya katılmak istemediğini ifade ettiği ve katılan sıfatını almadığı, vekilin ancak davaya suçtan zarar görenin katılması halinde hükmü vekil sıfatıyla temyiz hak ve yetkisi olacağı anlaşılmakla, ... vekilinin temyiz talebinin 1412 sayılı CMUK'un 317. maddesi uyarınca isteme aykırı olarak REDDİNE,
+B.) Sanık müdafinin temyiz isteminin incelenmesine gelince;
+Sürücü belgesinin onaylı örneği getirtilmeden TCK'nın 53/6. maddesi uyarınca geri alınmasına karar verilmesi, UYAP sisteminden temin edilen ve dosya içine konulan, sanığa ait sürücü belgesinin, suç tarihi itibariyle ve halen geçerli olduğunun anlaşılması sebebiyle bozma konusu yapılmamış; gerekçeli karar başlığında CMK’nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusura, sanığın sadece ...'ın yaralanması nedeniyle sorumlu olduğuna, lehe hükümlerin uygulanmasına, eksik incelemeye ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1- Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saik" gerekçesine dayanılamayacağının gözetilmemesi,
+2- Sanığın sürücü belgesinin TCK'nın 53/6. maddesi uyarınca geri alınma süresinin 3 aydan az olamayacağının gözetilmemesi,
+3- Sanık hakkında 5237 sayılı TCK'nın 51/8. maddesi uyarınca denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılacağının kararda belirtilmemesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 1. paragrafında yer alan “suç sebep ve saikleri” ibaresinin hükümden çıkarılmasına, hükmün 3. paragrafında yer alan “1 AY” ibaresinin, “3 AY” olarak değiştirilmesine, hükmün 9. paragrafının sonuna, “TCK'nın 51/8 maddesi gereğince sanık denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılmasına'' ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 26.02.2014 tarihinde oybirliğiyle karar verildi.
