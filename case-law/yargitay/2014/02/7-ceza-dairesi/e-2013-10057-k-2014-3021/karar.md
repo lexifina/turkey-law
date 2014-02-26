@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2013/10057 E. , 2014/3021 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B. - 2013/156039
+
+2918 sayılı Karayolları Trafik Kanunu'nun 52/1-a. maddesine aykırılıktan S.. S.. hakkında, Kocaeli Bölge Trafik Denetleme Şube Müdürlüğü Trafik Düzenleme ve Denetleme Büro Amirliğince düzenlenen 17/08/2012 tarihli ve GJ 007027 sayılı trafik İdarî para cezası karar tutanağı ile uygulanan 154,00 Türk lirası İdarî para cezasına yönelik başvurunun kabulü ile İdarî yaptırım kararının kaldırılmasına dair İstanbul Anadolu 8. Sulh Ceza Mahkemesinin (kapatılan Kadıköy 1. Sulh Ceza Mahkemesinin) 19/10/2012 tarihli ve 2012/948 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 24.04.2013 gün ve 26740 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 20.05.2013 gün ve KYB. 2013-156039 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre; ceza tutanağının Kocaeli ili hudutları içerisinde düzenlendiği ve bu hâliyle yetkili mahkemenin Kocaeli Sulh Ceza Mahkemesi olduğu gözetilmeyerek yazılı şekilde karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden İstanbul Anadolu 8. Sulh Ceza Mahkemesinin(kapatılan Kadıköy l.Sulh Ceza Mahkemesinin) 19.10.2012 gün ve 2012/948 D.iş sayılı kararının, CMK.nun 309/4-c maddesi uyarınca aleyhe tesir etmemek üzere BOZULMASINA, 26.02.2014 günü oybirliğiyle karar verildi.
