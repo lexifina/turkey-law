@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/1648 E. , 2014/1632 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... köyü çalışma alanında bulunan ... ada 73, 75, 79 ve 80 parsel sayılı ve sırasıyla 2881.50, 4655.58, 5.1706.96 ve 1276.52 metrekare yüzölçümündeki taşınmazlar, ...Komisyonunca oluşturulan tapu kayıtları nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak Hazine'ye karşı; davacı Hazine ise ... ada 75, 79 ve 80 parsel sayılı taşınmazların yüzölçümlerinin, revizyon gören tapu kayıtlarının yüzölçümünden eksik olduğunu ileri sürerek düzeltilmesi istemiyle Kadastro Müdürlüğüne karşı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davacı ...'ın davasının kabulüne, çekişmeli taşınmazların davacı adına tesciline, Hazine tarafından açılan davanın husumet yokluğu nedeniyle reddine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 26.02.2014 gününde oybirliği ile karar verildi.
