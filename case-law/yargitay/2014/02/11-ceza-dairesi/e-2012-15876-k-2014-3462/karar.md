@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/15876 E. , 2014/3462 K.
+MÜHÜR BOZMA SUÇUN UNSURLARI
+MÜHRÜN KONULUŞ AMACINA AYKIRI DAVRANMAK
+
+TÜRK CEZA KANUNU (TCK) (5237) Madde 203
+
+"İçtihat Metni"Dosyada mevcut mühürleme ve mühür bozma tutanakları, sanığın ikrara dayalı savunması, tutanak tanığının oluşa uygun yeminli anlatımı ve tüm dosya kapsamına göre, 08.10.2008 tarihinde elektriği kesilerek mühürlenen sayaçtan, 17.04.2009 günü yapılan kontrolde mühürü fiziken bozmadan, sayaçtan geçirmeksizin elektrik kullanmaya devam edildiğinin tespit edildiği, 5237 sayılı TCK'nın 203. maddesinde düzenlenen "mühür bozma" suçunun konusunun, kanun veya yetkili makamların emri uyarınca bir şeyin olduğu gibi korunması veya üzerinde değişiklik yapılmaması için konulan mühür olduğu, kanunla verilmiş yetkiye dayalı olarak ve usulüne uygun bir şekilde yetkili makam tarafından konulan mührün kaldırılması ya da konuluş amacına aykırı hareket edilmesi ile mühür bozma suçunun oluşacağı, somut olayda sanığın elektrik sayacına konulan mühürü bozmaksızın direkten gelen branşman kablosunun sayaca girmeden yarmak suretiyle elektrik kullanmayı sürdürerek mührün konuluş amacına aykırı hareket ettiği, yüklenen suçun tüm unsurlarıyla oluştuğu ve sübuta erdiği cihetle mahkumiyetine karar verilmesi gerektiği gözetilmeden, sanığın suçu işlemediği yolundaki isabetsiz gerekçeyle yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 26.02.2014 gününde oybirliğiyle karar verildi.
