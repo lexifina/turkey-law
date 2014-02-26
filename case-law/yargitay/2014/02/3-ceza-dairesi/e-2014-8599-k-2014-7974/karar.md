@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2014/8599 E. , 2014/7974 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...’in, 5237 sayılı Türk Ceza Kanunu’nun 86/2 ve 52/2. maddeleri uyarınca 2.000,00 Türk lirası adli para cezası ile cezalandırılmasına dair .... Asliye Ceza Mahkemesinin 19/11/2013 tarihli ve 2010/485 esas, 2013/833 sayılı kararına karşı Adalet Bakanlığı'nın 13.01.2014 tarih ve 2013/1109-3008 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 24.01.2014 tarih ve 2014/8599 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Kasten yaralama suçunun mağduru ...’ün, talimat yoluyla....Asliye Ceza Mahkemesinin 13/01/2011 tarihli duruşmasında alınan beyanında sanık ... hakkındaki şikayetinden vazgeçmesi sebebiyle, sanığın mağdura yönelik basit yaralama biçimindeki eyleminden dolayı düşme kararı verilmesi gerektiği halde, yazılı şekilde ceza tayin olunmasında; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; ... Asliye Ceza Mahkemesinin 19/11/2013 tarihli ve 2010/485 esas, 2013/833 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesinin (d) bendi gereğince kanun yararına BOZULMASINA, sanık hakkında açılan kamu davasının 5237 sayılı Türk Ceza Kanununun 73/4. maddesi delaletiyle 5271 sayılı 223/8. maddesi gereğince mağdur ..'ün şikayetten vazgeçmesi nedeniyle DÜŞÜRÜLMESİNE, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.02.2014 gününde oybirliğiyle karar verildi.
