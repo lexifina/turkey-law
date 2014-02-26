@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2014/4020 E. , 2014/7933 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Temyiz isteminin reddine dair,
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığın temyiz isteğinin CMUK'un 315. maddesi uyarınca reddine ilişkin kararda usul ve yasaya aykırı bir yön bulunmadığından temyiz itirazlarının reddi ile red'de ilişkin 27/11/2013 gün ve 2013/398 E. 2013/681 K. sayılı ek kararın istem gibi ONANMASINA, 26.02.2013 gününde oybirliğiyle karar verildi.
