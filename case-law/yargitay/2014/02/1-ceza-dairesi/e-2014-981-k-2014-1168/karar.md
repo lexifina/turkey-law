@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2014/981 E. , 2014/1168 K.
+
+"İçtihat Metni"
+
+765 sayılı TCK.nun 146/1 maddesi uyarınca ağırlaştırılmış müebbet hapis cezasına hükümlü olan ..., ... ve ...'ün, odalarında el işi faaliyeti yapmalarının yasaklanmasına dair Ankara 1 nolu F Tipi Yüksek Güvenlikli Ceza İnfaz Kurumu Müdürlüğü İdare ve Gözlem Kurulu Başkanlığının 01/04/2013 tarihli ve 2013/426 sayılı kararına yönelik itirazın kabulüne ilişkin Sincan İnfaz Hakimliğinin 19/04/2013 tarihli ve 2013/2492-2490 sayılı kararına vaki itirazın kabulüne dair mercii Sincan 2. Ağır Ceza Mahkemesinin 20/05/2013 tarihli ve 2013/1651 değişik iş sayılı kararını kapsayan dosya incelendi.
+Ceza İnfaz Kurumlarında Bulundurulabilecek Eşya ve Maddeler Hakkında Yönetmeliğin 14. maddesindeki "Hükümlülerin, gerekli malzemeler kantinden temin edilmek koşuluyla, el işi faaliyetlerini, ceza infaz kurumlarının uygun bölümlerinde yapmaları esastır. Ceza infaz kurumunun güvenliğini bozmamak kaydı ile bu faaliyetlerin devamına koğuş, oda ve eklentilerinde izin verilebilir..." şeklindeki düzenleme karşısında, itirazın bu nedenle reddi yerine yazılı gerekçeyle kabulüne karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu'nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü 14.01.2014 gün ve 94660652-105-06-8902-2013/1195/3289 sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının 27.01.2014 tarihli ve 2014/23315 sayılı tebliğnamesine bağlı dosyası Dairemize gönderilmekle, okundu, gereği konuşulup, düşünüldü.
+
+TÜRK MİLLETİ ADINA
+
+Yargıtay Ceza Daireleri Başkanlar Kurulu’nun 27.12.2012 tarih, 2012/Bşk-41 esas ve 2012/41; 27.12.2013 tarih, 2013/Bşk-213 esas ve 2013/219 sayılı kararları ile Yargıtay Kanununun 6110 sayılı Kanunla değişik 14. maddesine dayanarak Yargıtay Büyük Genel Kurulunca hazırlanan işbölümüne göre, özel ceza kanunlarından doğan ve başka bir dairenin görev
+
+alanına girmeyen suçlara ilişkin temyiz incelemesi görevi Yargıtay 7. Ceza Dairesine ait olduğu, Dairemizin görev alanındaki suçlarla doğrudan ilişkili olmayan ve özel ceza kanunu niteliğindeki 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanundan kaynaklanan dava ve işlere yönelik kanun yararına bozma isteminin de Yargıtay 7. Ceza Dairesince incelenmesi gerektiği anlaşılmakla; Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Yargıtay 7. Ceza Dairesine GÖNDERİLMESİNE, 26.02.2014 gününde oybirliği ile karar verildi.
