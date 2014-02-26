@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/77 E. , 2014/1663 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 192 ada 10 ve 11, 517 ada 6 parsel sayılı sırasıyla 371.13, 10523.44 ve 5055.84 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit ve tescil edilmiştir. Davacı ..., miras yoluyla gelen hakka dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda çekişmeli parsellere yönelik açılan davanın kabulü ile dava konusu parsellerin tapu kayıtlarının iptaline, davaya konu parseller 12 pay kabul edilerek 3 payının davacı ... adına, 9 payının davalı ... adına tapuya kayıt ve tesciline, karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davalının murisin ölümünden sonra başlayan zilyetliğinin mirasçılık sıfatı ile olduğunun kabulünde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz eden davalıdan alınmasına, 26.02.2014 gününde oybirliğiyle karar verildi.
