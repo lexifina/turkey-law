@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/27565 E. , 2014/4770 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taşınmaz Kültür ve Tabiat Varlıkları Yüksek Kurulu'nun 13/04/1985 gün 915 sayılı kararı ile 1. derece doğal sit alanı olarak tescil edilen sınırlar dahilinde kalan ..... İli, ... İlçesi, .... Köyü, Kırıklar Mevki, 581 ve 1624 sayılı parseller etrafını çitle çevirip 581 parsel üzerine ayrıca baraka inşa ettirdiğinden bahisle sanık hakkında açılan kamu davası ile ilgili olarak dosya kapsamında mevcut 07/12/2012 tarihli inşaat bilirkişisi raporunda, 581 parsel üzerindeki tek katlı yapının mevcut fiziki durumu, kullanılan malzemeler, imalatlardaki solmalar dikkate alındığında 2003 yılında inşa edilmiş olduğunun belirtildiği, sanığın beyanları ile suça konu 581 parsel sayılı taşınmaza ilişkin dosya kapsamında mevcut kira sözleşmesi incelendiğinde, sanığın bahse konu taşınmazı 01/08/2008 tarihinde kiraladığının anlaşılması karşısında, 581 parsel üzerinde bulunan barakanın sanık tarafından inşa edilmediği, arazi çevresinde bulunan çitlerle ilgili olarak ise Muğla Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'nun 18/02/2010 gün 5800 sayılı kararı ile parsel çevresindeki çitlerin yerinde kalmasında sakınca bulunmadığına karar verilmiş olması sebebiyle sanığa atılı suçun unsurlarının oluşmadığı anlaşılmakla;
+Yapılan yargılama sonunda yüklenen suçun unsurlarının oluşmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilin sanığın mahkumiyetine karar verilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 26/02/2014 tarihinde oybirliğiyle karar verildi.
