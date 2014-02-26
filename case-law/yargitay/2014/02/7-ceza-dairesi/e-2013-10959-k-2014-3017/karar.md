@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2013/10959 E. , 2014/3017 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B. - 2013/199277
+
+2918 sayılı Karayolları Trafik Kanunu'nun 51/2-b. maddesine aykırı davranmak eyleminden dolayı V.. K.. hakkında Hatay Bölge Trafik Denetleme Şube Müdürlüğünün 23/10/2005 tarihli ve DU-697393 sayılı trafik idari para cezası karar tutanağı ile uygulanan 188,00 Türk lirası idari para cezasına yönelik başvurunun reddine ilişkin Hatay 1. Sulh Ceza Mahkemesinin 12/02/2013 tarihli ve 2012/1079 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 24/05/2013 gün ve 33685 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 11/06/2013 gün ve KYB. 2013/199277 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Muterizin 906330 sayılı trafik idari para cezası karar tutanağına karşı yapmış olduğu başvurusu hakkında mahkemesince karar verilebileceği gözetilerek yapılan incelemede;
+Dosya Kapsamına göre, muteriz hakkında uygulanan idari para cezasının miktarına göre 5326 sayılı Kabahatler Kanunu'nun 20/2-c. maddesinin 5560 sayılı Kanunla değişkenlikten önceki halinde öngörülen 2 yıllık soruşturma zamanaşımına bağlı olduğunun anlaşılması karşısında, eylem tarihinin 23/10/2005 olduğu nazara alındığında karar tarihi itibari ile zamanaşımı süresinin gerçekleşmiş olduğu gözetilmeksizin, başvurunun kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Hatay 1. Sulh Ceza Mahkemesinin 12/02/2013 gün ve 2012/1079 değişik iş sayılı kararının CMK.nın 309/4-a maddesi uyarınca BOZULMASINA, idari para cezasının kaldırılmasına, 26/02/2014 günü oybirliğiyle karar verildi.
