@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2013/13801 E. , 2014/3201 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi ve ele geçen eşyanın niteliğine göre, sanığın 5752 sayılı yasa ile değişik 4733 sayılı yasanın 8/4 fıkrası uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+1 -Açılan davanın niteliğine göre, suçtan doğrudan doğruya zarar görmeyen ve katılma hakkı bulunmayan gümrük idaresinin davaya katılan olarak kabul edilip lehine vekalet ücreti hükmedilmesi,
+2- Hükümden önce 01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip, 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infazda yetkisini kısıtlayacak şekilde kısa süreli hapis cezasından çevrilen adli para cezasının ödenmemesi durumunda hapse çevrileceği ihtarına karar verilmesi,
+3- Sanık hakkında verilen 3000 TL adli para cezasının 24 aylık eşit taksitle tahsiline karar verilirken, uygulama maddesinin gösterilmeyerek 5271 sayılı CMK nun 232/6 maddesi hükmüne aykırı karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususların 5320 sayılı yasanın 8/1.maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322.maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden, gümrük idaresi lehine vekalet ücreti verilmesine ilişkin kısmın çıkarılmasına, hüküm fıkrasından “Sanığa verilen 3.000 TL adli para cezasının kararın kesinleşmesinden itibaren C.Savcılığınca yapılan tebliğe rağmen 30 gün içerisinde ödenmemesi veya ödenmeye başlanmaması veya başlanıp ta taksitlerin ödenmemesi halinde TCK'nun 50/6 maddesi uyarınca hapis cezasına çevrileceğinin ihtarına, (ihtar edilemedi)“ ibarelerinin çıkarılmasına, taksitlendirmeye ilişkin hüküm fıkrasına "her ay bir taksit " ibaresinden önce gelmek üzere "5237 sayılı TCK nun 52/4 maddesi gereğince” ibaresinin eklenmesine karar verilmek suretiyle, sair kısımları aynen bırakılan hükmün DÜZELTİLEREK ONANMASINA, 27.02.2014 günü oybirliğiyle karar
