@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/2431 E. , 2014/2118 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurmak suçundan sanık ...'ın yapılan yargılanması sırasında; ... 8. Ağır (TMK'nın 10. maddesiyle görevli) Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 8. Ağır (TMK'nın 10. maddesiyle görevli) Ceza Mahkemesinin 01/04/2011 gün ve 2006/157 E. 2011/81 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/02/2014 tarihinde oybirliğiyle karar verildi.
