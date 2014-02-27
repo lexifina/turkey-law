@@ -1,0 +1,27 @@
+22. Hukuk Dairesi 2014/2876 E. , 2014/4112 K.
+
+"İçtihat Metni"MAHKEMESİ : Konya 2. İş Mahkemesi
+TARİHİ : 28/11/2013
+NUMARASI : 2013/453-2013/809
+
+Hüküm süresi içinde davacı ve davalı ... Mimarlık Müteahhitlik İnş. Akaryakıt Hay. Tic. Ltd. Şti. avukatları tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, davacının Konya Büyükşehir Belediyesi Raylı Sistem Daire Başkanlığı bünyesinde tramvay tamir bakım atölyesinde alt işveren işçisi olarak 2004 yılında çalışmaya başladığını, davacının iş sözleşmesinin yazılı fesih bildirimi yapılmadan sona erdirildiğini belirterek davacının işe iadesini talep etmiştir.
+Davalı Konya Büyükşehir Belediyesi vekili davacının müteahhit firma elemanı olarak belirli süreli bir işte çalıştığını davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, bozma sonrası yapılan yargılama sonucunda davanın kısmen kabulü ile davalı Konya Büyükşehir Belediyesi aleyhine açılan davanın üst işveren olması sebebiyle reddine ve davacının diğer davalı ..hakkında açtığı davanın kabulü ile işe başlatmama halinde ödenecek tazminat miktarının davacının dört aylık brüt ücreti tutarında olmasına karar verilmiştir.
+Karar, davacı ve davalı... Mimarlık Ltd. Şti. tarafından temyiz edilmiştir.
+Dosya içeriğine göre somut uyuşmazlıkta mahkemece, davalılardan alt işveren şirketi tarafından haklı fesih yapıldığının ispatlanamadığına ve yazılı fesih bildirimi bulunmadığından feshin geçersizliğine ve davacının ... Mimarlık Ltd. Şti’ne iadesine karar verilmesi isabetlidir. Ancak, feshin geçersizliği ve işe iade davasının alt işveren ve asıl işveren ilişkisi bulunduğu takdirde her iki işverene birlikte açılmalı ve işverenler arasındaki ilişkide muvazaa bulunmaması halinde ise davacı işçinin alt işveren işçisi olup, iş sözleşmesi alt işveren tarafından feshedildiğinden, feshin geçersizliği ve işe iade yükümlülüğünün alt işverenin olması gerekir. Asıl işveren iş ilişkisinde iş sözleşmesinin tarafı bulunmadığından, asıl işverenin işe iade yönünde bir yükümlülüğünden söz edilemez. Asıl işverenin işe iade kararı sonrası işçinin işe başlamak için başvurması ve alt işverenin işe almamasından kaynaklanan işe başlatmama tazminatı ile dört aya kadar boşta geçen süre ücretinden alt işverenle birlikte sorumluluğu vardır. Ayrıca 4857 sayılı İş Kanunu’nun 21. maddesinin birinci fıkrasında işe başlatmama tazminatının alt ve üst sınırları gösterilmiş olup; söz konusu tazminatın belirtilen sınırlar arasında işçinin kıdemi, fesih sebebi gibi olgular dikkate alınarak belirlenmesi gerekir. Üst sınırın aşılmasının tek istisnası 6356 sayılı Sendikalar ve Toplu İş
+Sözleşmesi Kanunu’nun 25. maddesindeki sendikal sebeple yapılan fesihlerdir. Anılan maddeye göre feshin sendikal sebebe dayanması halinde işe başlatmama tazminatının işçinin en az bir yıllık ücreti tutarında belirlenmesi gerekir.
+Somut uyuşmazlıkta, davalılar arasında asıl işveren-alt işveren ilişkisi kurulduğu sabittir. Ancak mahkemece kurulan hükümde davacının işe iadesine ve işe başlatmama tazminatı ile boşta geçen süre ücretinden davalı .. Ltd. Şti.' nin sorumlu tutulmasına karar verilmiştir. Yapılan açıklamalar ışığında davalı Konya Büyükşehir Belediyesinin işe iade davasında işe iadenin mali sonuçlarından (işe başlatmama tazminatı ve boşta geçen süre ücretinden) diğer davalı ile müteselsilen sorumluluğuna karar verilmesi ve fesih sebebine, davacının davalı işyerindeki çalışma süresine göre davacının işe başlatmama tazminatının beş aylık ücreti tutarı olarak belirlenmesi gerekirken yazılı biçimde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+Belirtilen sebeplerle, 4857 sayılı İş Kanunun 20. maddesinin 3. fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+HÜKÜM: Yukarda açıklanan gerekçe ile;
+1-Mahkemenin yukarıda tarih ve sayısı belirtilen kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-Davanın KABULÜ ile davalı altişveren tarafından gerçekleştirilen feshin GEÇERSİZLİĞİNE ve davacının alt işveren ...Mimarlık Ltd. Şti. işyerine İŞE İADESİNE,
+3-Davacının kanuni sürede başvurusuna rağmen davalı altişverence süresi içinde işe başlatılmaması halinde ödenmesi gereken tazminat miktarının her iki davalının müştereken ve müteselsilen sorumlu olmak kaydı ile miktarının davacının kıdemi, fesih sebebi dikkate alınarak takdiren davacının beş aylık brüt ücreti tutarında belirlenmesine,
+4-Davacı işçinin işe iadesi için davalı alt işverene süresi içinde müracaatı halinde hak kazanılacak olan ve kararın kesinleşmesine kadar en çok dört aya kadar ücret ve diğer haklarının davalılardan müştereken ve müteselsilen tahsiline, davacının işe başlatılması halinde varsa ödenen ihbar ve kıdem tazminatının bu alacaktan mahsubuna,
+5-Karar tarihi itibariyle alınması gerekli olan 25,20 TL karar ve ilam harcından, peşin alınan 24,30 TL harcın mahsubu ile bakiye 0,90 TL karar ve ilam harcının davalıdan tahsili ile hazineye irad kaydına,
+6-Davacı tarafından yapılan 194,70 TL yargılama giderinin davalıdan alınıp davacıya verilmesine, davalının yaptığı yargılama giderinin üzerinde bırakılmasına,
+7-Davacı vekille temsil edildiğinden, karar tarihinde yürürlükte olan tarifeye göre 1.500,00 TL vekâlet ücretinin davalıdan alınıp davacıya verilmesine,
+8-Peşin alınan temyiz harcının istek halinde ilgiliye iadesine, kesin olarak 27.02.2014 tarihinde oybirliğiyle karar verildi.
