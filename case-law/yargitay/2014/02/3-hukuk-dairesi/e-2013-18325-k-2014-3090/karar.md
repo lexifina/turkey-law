@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2013/18325 E. , 2014/3090 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen tazminat davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davacı tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Mahkeme hükmü davacıya, 22.08.2013 tarihinde tebliğ edilmiş, temyiz dilekçesi ise HUMK’nun 432.maddesinde öngörülen onbeş günlük yasal süre geçirildikten sonra 09.09.2013 tarihinde verilmiştir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 3/4 Sayılı İçtihadı Birleştirme Kararı uyarınca, Yargıtay tarafından da karar verilebilir.
+Yukarıda açıklanan nedenlerle davacının temyiz isteminin süre yönünden REDDİNE, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 27.02.2014 tarihinde oybirliğiyle karar verildi.
