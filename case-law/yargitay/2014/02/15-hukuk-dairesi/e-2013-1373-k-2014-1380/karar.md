@@ -1,0 +1,25 @@
+15. Hukuk Dairesi 2013/1373 E. , 2014/1380 K.
+
+"İçtihat Metni"Mahkemesi :Malatya 3. Asliye Hukuk Hakimliği
+Tarihi :06.12.2012
+Numarası :2012/159-595
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava eser sözleşmesinden kaynaklanan ilave iş bedelinin tahsili istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, karar, davalı işsahibi idare vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Davalı vekilinin diğer temyiz itirazlarının incelenmesine gelince:
+Taraflar arasında düzenlenen 05.10.2011 tarihli sözleşmede, yüklenici tarafından 69.500,00 TL anahtar teslimi götürü bedel ile B...Tarım Meslek Lisesi Enerji Nakil Hattı ve Komponzasyon Sistemi Kurulumu işinin yapılması kararlaştırılmıştır. Davacı yüklenici, sözleşme dışında kalan ilave işlerin bedelinin ödenmediğini belirterek şimdilik 10.000,00 TL'nin davalı işsahibi idareden tahsilini istemiş, 07.11.2012 tarihinde harçlandırdığı ıslah dilekçesi ile de dava değerini 2.014,00 TL artırarak 12.014,00 TL'nin davalıdan tahsiline karar verilmesini talep etmiştir. Mahkemece keşif ve bilirkişi incelemesi yaptırılmış, 05.11.2012 tarihli bilirkişi raporunda, davacı alacağının 12.014,00 TL olduğu hesaplandığından davanın kabulüne karar verilmiştir.
+Taraflar arasındaki sözleşmenin 8. maddesinde Yapım İşleri Genel Şartnamesi'nin sözleşmenin eki olduğu ve ilk sırada uygulanacağı, 27. maddesinde ise sözleşme kapsamında yaptırılabilecek ilave işler, iş eksilişi ve işin tasfiyesine ilişkin hususlarda da aynı şartnamenin uygulanacağı kabul edilmiştir. Davada ilave işlerin bedeli istendiğinden, bu bedelin sözleşme tarihinde yürürlükte bulunan Yapım İşleri Genel Şartnamesi'nin 21. maddesi hükümlerine göre hesaplanması gerekir. Anılan Şartnamenin 21. maddesinde, sözleşme kapsamında yaptırılabilecek ilave iş artışının olması ve bu işin: a)sözleşmeye esas proje içinde kalması, b)idareyi külfete sokmaksızın asıl işten ayrılmasının teknik veya ekonomik olarak mümkün olmaması şartlarıyla götürü bedelli işlerde sözleşme bedelinin %10, birim fiyatlı sözleşmelerde %20’sine kadar fazlasının süre hariç sözleşme hükümlerine göre aynı yükleniciye yaptırılabileceği belirtildikten sonra, 22. maddesinde idarenin gerekli görerek yapılmasını istediği ve ihale kapsamında fiyatı verilmemiş yeni iş kalemleri ile 21. maddeye göre sözleşme kapsamında yaptırılacak ilave iş bedellerinin maddenin 2. fıkrasında belirtilen hükümler çerçevesinde yüklenici ile birlikte tespit edilen birim fiyatlar üzerinden yükleniciye ödeneceği hükmü getirilmiştir. 22. maddenin 2. fıkrasında yeni birim fiyatının nasıl tespit edileceği sırasıyla gösterilmiştir. Buna göre,
+a)Yüklenicinin birim fiyatların tesbitinde kullanarak teklifi ekinde idareye sunduğu ve yeni iş kalemi ile benzerlik gösteren iş kalemlerine ait analizlere kıyaslanarak bulunacak analizler,
+b)İdare veya diğer idarelerde mevcut olan ve yeni iş kalemine benzerlik gösteren yeni iş kalemlerine ait analizler,
+c)Yeni iş kaleminin yapılması sırasında tutulacak puantajla tesbit edilecek malzeme miktarları ile işçi ve makinelerin çalışma saatleriyle ilgili diğer tüm girdiler esas alınarak uygulanacak analizler uygulanacaktır.
+Bu analizlerin belirlenmesinde ise, yine sırasıyla;
+a)Yüklenicinin teklifinin ekinde idareye verdiği teklif rayiçleri,
+b)İdarede veya diğer idarede mevcut rayiçler,
+c)İdarece kabul edilmek şartıyla uygulama ayına ait Ticaret ve/veya Sanayi Odalarınca onaylanmış mahalli rayiçler kullanılacaktır.
+Bu durumda, mahkemece hükme esas rapor veren bilirkişi kurulundan alınacak ek raporla sözleşme ve eklerine göre davacı yüklenicinin gerçekleştirdiği ilave işler ve ek imalâtların ayrı ayrı nelerden ibaret olduğu, bunlardan hangilerinin sözleşme kapsamında yaptırılan ilave işler olduğu, hangilerinin de sözleşmede bulunmayan işler kapsamında kaldığı tespit ettirildikten sonra, Yapım İşleri Genel Şartnamesi’nin 22. maddesinin 2. fıkrasına göre; yeni tespit edilecek fiyata göre bedeli denetime elverişli ve gerekçeli olarak hesaplattırılıp sonucuna uygun bir karar verilmesi gerekirken eksik incelemeye dayalı olarak ve sözleşme dışına çıkılarak birim fiyatlarıyla hesaplama yapan bilirkişi raporuyla bağlı kalınarak yazılı şekilde karar verilmesi doğru olmamıştır.
+Açıklanan nedenlerle kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalının sair temyiz itirazlarının reddine, 2. bent uyarınca hükmün temyiz eden davalı yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 27.02.2014 gününde oybirliğiyle karar verildi.
