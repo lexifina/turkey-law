@@ -1,0 +1,9 @@
+14. Ceza Dairesi 2012/1115 E. , 2014/2460 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Çocuk düşürtme
+HÜKÜM : Sanık ... beraat, sanık ... mahkûmiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Suç tarihinden itibaren sanık ...'nın işyerinde çalışmaya başlayan 27 yaşındaki mağdurenin ... ile yaşadığı cinsel ilişki nedeniyle hamile kalmasının ardından kürtaj yaptırmak için başvurduğu doktorların hamilelik süresinin 10 haftadan uzun olduğu gerekçesi ile olumsuz yanıt vermesi üzerine kadın doğum uzmanı olarak sanık ...'ın muayenehanesine gidip kürtaj olmak istediğini beyan ettiği ve varılan anlaşma sonrası sanık...'ın kürtaj işlemi yaptığı sırada mağdurenin ölümüne sebebiyet verdiği olayla ilgili yapılan yargılamada mahkeme tarafından İstanbul Adli Tıp Kurumu Genel Kurulundan aldırılan rapor doğrultusunda sanık ...'ın atılı suçtan mahkûmiyetine karar verildiği ve doktor sanık hakkında 1219 sayılı Tababet ve Şuabatı Sanatlarının Tarzı İcrasına Dair Kanunun 75. maddesi gereğince sanığın mesleki kusurunun olup olmadığı hususunda Yüksek Sağlık Şurasından yazılı görüş alınmaksızın hüküm kurulması nedeniyle kararın bozulması istenilmiş ise de, anılan Kanunun 75. maddesinin Anayasa Mahkemesi tarafından 03.06.2010 gün ve 2009/69 Esas, 2010/79 Karar sayılı ilamı ile iptal edilmesi karşısında tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş beraati ve sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanık ... müdafii ve katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle sanık ... hakkında çocuk düşürtme suçundan kurulan beraat hükmü ile sanık ... hakkında aynı suçtan verilen mahkûmiyet hükmünün ONANMASINA, 27.02.2014 tarihinde oybirliğiyle karar verildi.
