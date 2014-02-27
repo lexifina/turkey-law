@@ -1,0 +1,19 @@
+15. Ceza Dairesi 2013/14388 E. , 2014/3678 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, basit tehdit
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın, Diyarbakır ilinde tekstil işiyle uğraştığı ve bu çerçevede müşterisi olan katılana mal satması nedeniyle 13000 TL alacaklı olduğu, ancak katılanın borcunu ödemediği, bu duruma sinirlenen sanığın da katılanın Antalya İlinde bulunan iş yerine giderek tüm tezgahları yıkıp, tekme ile vurarak dükkanı dağıttığı, akabinde masaya vurup “iki saat içinde paramı hazırlayın yoksa bu dükkanı yıkacağım“ diyerek tehdit ettiğinin iddia edildiği olayda, sanık savunması, katılan ile tanık ifadesi, görgü tespit tutanağı ve tüm dosya kapsamına göre suçların sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+1-Mala zarar verme suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelemesinde;
+Mahkeme tarafından gösterilen gerekçenin yasal ve yeterli olması karşısında, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine; Ancak;
+5237 sayılı TCK’nın 53/4. maddesi gereğince, kısa süreli hapis cezası ertelenen sanık hakkında 5237 sayılı aynı Kanunun 53/1. maddesi maddesinde gösterilen hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından “”TCK 53. madde gereğince sanık hakkında güvenlik tedbirlerine hükmedilmesine” ilişkin kısmın çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2-Basit tehdit suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine; Ancak;
+a-Sanığa yüklenen suçun niteliği itibariyle maddi bir zarar bulunmadığı gözetilmeden, maddeye yanlış anlam verilerek zararın karşılanmadığından bahisle, 5728 sayılı Kanunun 562. maddesiyle değişik CMK'nın 231. maddesindeki "hükmün açıklanmasının geri bırakılmasına" ilişkin hükümlerin sanık hakkında uygulanmasına yer olmadığına karar verilmesi,
+b-Kabule göre de; 5237 sayılı TCK’nın 53/4. maddesi gereğince, kısa süreli hapis cezası ertelenen sanık hakkında 5237 sayılı aynı Kanunun 53/1 maddesi maddesinde gösterilen hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 27.02.2014 tarihinde oybirliğiyle karar verildi.
