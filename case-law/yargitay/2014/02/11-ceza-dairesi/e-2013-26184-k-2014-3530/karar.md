@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2013/26184 E. , 2014/3530 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : 1- 2005 takvim yılı için sanıkların ayrı ayrı mahkumiyetlerine,
+2- 2004 takvim yılı için sanıklar hakkındaki kamu
+davasının ayrı ayrı düşmesine
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; yüklenen “2004 takvim yılında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının; suçun işlendiği 31.12.2004 tarihinden hüküm tarihine kadar gerçekleşmediği gözetilmeden yazılı şekilde karar verilmesi, yasaya aykırı ve “2005 takvim yılında sahte fatura düzenlemek” suçu yönünden ise, suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suçun işlendiği 31.03.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekili, Cumhuriyet savcısı ve sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1. yollamasıyla 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında “2004 ve 2005 takvim yıllarında sahte fatura düzenlemek” suçlarından açılmış olan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı Yasanın 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 27.02.2014 gününde oybirliğiyle karar verildi.
