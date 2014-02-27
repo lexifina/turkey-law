@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2013/10560 E. , 2014/3257 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2011/324155
+MAHKEMESİ : Silifke 1. Asliye Ceza Mahkemesi
+TARİHİ : 11/05/2011
+NUMARASI : 2010/398 (E) ve 2011/176 (K)
+SUÇ : 4926 sayılı Yasaya muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Silifke Cumhuriyet Başsavcılığının 30/07/2010 tarihli iddianamesi ile ele geçmeyen eşyanın gümrüklenmiş değerinin müsaderesi talep edilmiş ve mahkemesinde gümrüklenmiş değeri kadar sanığın adli para cezası ile cezalandırılmasına ilişkin hüküm kurulmuş ise de;
+Sanık hakkında transit rejim kapsamında taşınan eşyayı gümrük bölgesinde bırakmak suçundan dava açılıp, Silifke Asliye Ceza Mahkemesi'nin 2007/259 esas ve 2010/449 karar sayılı doyasında yapılan yargılama sonunda 4926 sayılı Yasanın 3/a-3 maddesi delaletiyle 4/a-2 maddesi gereğince 165.628,80 TL adli para cezası ile cezalandırılmasına ve iddianamede müsadere talep edilmediğinden müsadere konusunda karar verilmesi için kararın kesinleşmesi beklenilmeksizin Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına karar verildiği, anılan suç duyurusuna müteakip C. Başsavcılığınca söz konusu davanın açıldığı anlaşılmakla, ele geçmeyen suç konusu eşyanın gümrüklenmiş değeri kadar para cezasına hükmolunacağını kurala bağlayan 4926 sayılı Yasanın 4/4. Maddesinin son cümlesi müstakil bir suç fiilini yaptırıma bağlayan bir düzenleme olmayıp kaçakçılık fiillerine ilişkin özel bir müsadere maddesi olduğu, kaçakçılık suçuna ilişkin yargılamadan bağımsız olarak ele alınamayacağı, ancak kaçakçılık suçundan verilen hükmün kesinleşmesinden sonra müsadere konusunda karar verilmemesi halinde bu madde uyarınca karar verilebileceği, ayrıca 5607 sayılı Yasanın 13. maddesinde müsadereye ilişkin olarak TCK'nun 54 ve 55. Maddelerindeki eşya ve kazanç müsaderesi hükümlerinin uygulanacağının kurala bağlandığı, TCK'nun 55/2. maddesinde para cezasından bahsedilmeyip eşyanın karşılığı olan değerin müsadere edileceğinin belirtilmesi karşısında,
+Kaçakçılık fiiline ilişkin Dairemizin 2012/2997 esas- 2013/9582 sayılı kararı bozulan Silifke Asliye Ceza Mahkemesi'nin 2007/259 esas ve 2010/449 karar sayılı dosyası akıbeti araştırılarak kesinleşmiş ise evrakın bu dosya içine alınması, kesinleşmediği taktirde birleştirilerek sonucuna göre bir karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, sanık vekilinin temyiz itirazları bu nedenle yerinde gürüldüğünden hükmün 5320 sayılı Yasanın 8/1. Maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27/02/2014 günü oybirliğiyle karar verildi.
