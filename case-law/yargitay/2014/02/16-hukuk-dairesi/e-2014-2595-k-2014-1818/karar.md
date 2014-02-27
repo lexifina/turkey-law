@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/2595 E. , 2014/1818 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 123 ada 4 ve 36 parsel sayılı sırasıyla 370.49 metrekare ve 60.56 metrekare yüzölçümündeki ..., Asliye Hukuk Mahkemesinde davalı olduklarından söz edilerek malik haneleri açık bırakılmak suretiyle tespit edilmiştir. Davacı ... tarafından satışa dayanılarak davalı ... aleyhine Asliye Hukuk Mahkemesinde açılan el atmanın önlenmesi davası, davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Mahkemece Yargıtay 7. Hukuk Dairesinin usule ilişin bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 123 ada 4 ve 36 parsel sayılı ...ın davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 27.02.2014 gününde oybirliği ile karar verildi.
