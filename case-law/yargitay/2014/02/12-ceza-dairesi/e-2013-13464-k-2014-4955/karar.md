@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/13464 E. , 2014/4955 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62, 50/1-a, 52/2. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, kusura, eksik incelemeye, erteleme ve hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak,
+Tayin olunan adli para cezasının taksitlendirilmesi sırasında uygulanan kanun maddesinin gösterilmemesi suretiyle CMK’nın 232/6. maddesine aykırı davranılması,
+5320 sayılı Kanunun 5560 sayılı kanunla değişik 13. maddesinin "Ceza Muhakemesi Kanunu gereğince soruşturma ve kovuşturma makamlarının istemi üzerine baro tarafından görevlendirilen müdafii ve vekile, avukatlık ücret tarifesinden ayrı olarak, Türkiye barolar Birliğinin görüşü de alınarak Adalet ve Maliye Bakanlıkları tarafından birlikte tespit edilecek ücret, Adalet Bakanlığı bütçesinde bu amaçla yer alan ödenekten ödenir. Bu ücret, yargılama giderlerinden sayılır" yönündeki açık hükmü karşısında mağdur vekilinin CMK'nın 239. maddesi uyarınca baro tarafından atanmış olması nedeniyle, bu miktarın sanıktan yargılama gideri olarak tahsili gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 5. paragrafının başına “TCK'nın 52/4. maddesi gereğince “ ibaresinin eklenmesi ve hüküm fıkrasının vekalet ücretine ilişkin bendinin hükümden çıkarılması, hükmün yargılama giderleri konulu paragrafındaki “19.45 TL" ibaresine zorunlu müdafii ücreti olan 274 TL eklenerek "toplam 293.45 TL" olarak değiştirilmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 27.02.2014 tarihinde oybirliğiyle karar verildi.
