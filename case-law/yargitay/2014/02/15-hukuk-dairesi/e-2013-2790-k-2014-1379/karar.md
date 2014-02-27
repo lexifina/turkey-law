@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2013/2790 E. , 2014/1379 K.
+
+"İçtihat Metni"Davacı ... Tıbbi Hizm. Tic. Ltd.Şti. ile davalı ... arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 06.03.2007 gün ve 2006/304-2007/34 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmiş eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dairemizin 06.02.2009 gün ve 2008/4500 Esas, 2009/604 Karar sayılı geri çevirme kararı ile yine Dairemizin 05.03.2013 gün ve 2013/1191 Esas 2013/1515 Karar sayılı geri çevirme kararında gönderilmesi istenilen ... 2. Asliye Hukuk Mahkemesi’nin 2006/145 Esas sayılı dosyasının eklenerek gönderilmediği, gönderilmeme nedeninin de açıklanmadığı bu defa yapılan incelemede anlaşıldığından, dosyanın titizlikte incelenerek geri çevirme kararı gereğinin yerine getirilmesi, geri çevirme kararlarının gereği yerine getirilmeyerek dosyanın sürüncümede kalmasına neden olanlar hakkında gereğinin takdir ve ifa olunması, istenilen dosya eklenmediği veya eklenmeme nedeni bildirilmediği takdirde yasal işlem yapılacağı hususunda dikkatlerinin çekilmesi, son defa ... 2. Asliye Hukuk Mahkemesi’nin 2006/145 Esas sayılı dosyasının temin edilerek eklenmek, temin edilmediğinde açıklayıcı olarak bildirilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.02.2014 gününde oybirliğiyle karar verildi.
