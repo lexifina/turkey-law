@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/4482 E. , 2014/3540 K.
+
+"İçtihat Metni"Tebliğname No : 4 - 2011/22642
+MAHKEMESİ : Marmaris 1. Asliye Ceza Mahkemesi
+TARİHİ : 06/07/2010
+NUMARASI : 2010/175 (E) ve 2010/529 (K)
+SUÇ : Mühür bozma
+
+30.04.2009 tarihli “Yapı Tatil Zaptı” başlığını taşıyan tutanak içeriğine de ruhsat ölçülerine aykırı olarak 73 metrekare emsalde fazlalık olduğunun, mevcut binaya ilave tuğla örülerek kapalı alan oluşturulmak suretiyle emsalin büyütüldüğünün belirtilmesi, sanığın mahkemedeki “..binanın hepsini mühürlediler, dükkanımla hiç bir alakası yoktur, dükkanların üstünde bulunan bir katın ruhsatı olmadığı için mühür yapılmış, yoksa dükkanlar mühürlenmedi ve ben mühür de bozmadım, alt katta trafik takip bürosu işletiyorum,”şeklindeki savunmasına karşın soruşturma aşamasındaki 20.04.2010 tarihli ifadesinde bahse konu binada dedesinin yaklaşık 30 yıl önce yapmış olduğu değişiklik sebebi ile belediye görevlileri tarafından tutanak düzenlenerek hakkında şikayetçi olunduğunu ancak konu ile ilgili Marmaris 3. Asliye Ceza Mahkemesinin 2009/636 Esas sayılı dosyasında yargılandığını ve beraat ettiğini beyan etmesi cihetiyle mührün konuluş amacının gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi bakımından; Marmaris 3. Asliye Ceza Mahkemesinin 2009/636 Esas sayılı dava dosyasının aslı ya da onaylı suretinin dosyaya intikali sağlanıp, mühürlemeye konu olan emsal fazlalığının sanığın iş yerindeki fazlalık nedeniyle olup olmadığı, mühürlemenin sanığın iş yerini kapsayıp kapsamadığı, sanıkla herhangi bir ilgisi olup olmadığı araştırılıp, gerektiğinde mahallinde keşif yapılıp tutanak mümzilerinin de tanık sıfatıyla yeniden dinlenmesi suretiyle sanığın hukuki durumunun belirlenmesi gerekirken eksik inceleme ile yasal ve yeterli olmayan gerekçelerle yazılı şekilde sanığın beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 27.02.2014 gününde oybirliğiyle karar verildi.
