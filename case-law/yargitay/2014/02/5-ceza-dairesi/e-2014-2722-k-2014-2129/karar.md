@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/2722 E. , 2014/2129 K.
+
+"İçtihat Metni"Güveni kötüye kullanma, nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; ... 9. Ağır Ceza Mahkemesiyle ... 21. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 21. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 9. Ağır Ceza Mahkemesinin 30/04/2012 gün ve 2012/147 E. 2012/116 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/02/2014 tarihinde oybirliğiyle karar verildi.
