@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/13384 E. , 2014/1698 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Mahallesi çalışma alanında bulunan ... ada 15 parsel sayılı 10324,54 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit ve tescil edilmiş, daha sonra satın alma nedeniyle davalı ... adına tapuya tescil edilmiştir. Davacı ...miras yoluyla gelen hakka dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın 10 yıllık hak düşürücü süre geçtikten sonra açıldığı gerekçesiyle reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve çekişmeli taşınmazın kadastro tespiti 1995 yılında kesinleşmiş olup, davacı kadastro öncesi doğan hakka ve kadastro tespitinin yanlış yapıldığı iddiasına dayanarak dava açtığına ve Kadastro Kanunu'nun 12/3. maddesinde öngörülen süre geçmiş bulunduğuna göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 27.02.2014 gününde oybirliği ile karar verildi.
