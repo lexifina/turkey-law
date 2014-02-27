@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2013/11766 E. , 2014/2984 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B.- 2013/218131
+
+Araca fazla yük yüklemek eylemi sebebiyle kabahatli O.. Ç.. hakkında 2918 sayılı Karayolları Trafik Kanunu'nun 65/1 -b-e maddesine aykırılıktan Adıyaman Bölge Trafik Denetleme Şube Müdürlüğünün 11/04/2012 tarihli ve GF-353225 sayılı trafik idari para cezası karar tutanağı ile uygulanan 3.562,00 Türk lirası idari para cezasına yönelik başvurunun kabulü ile idari yaptırım kararının kaldırılmasına dair Adıyaman 1. Sulh Ceza Mahkemesinin 10/01/2013 tarihli ve 2012/412 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 12/06/2013 gün ve 37123 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 26.06.2013 gün ve KYB. 2013-218131 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Muterize ait 23 ........ plaka sayılı aracın tartımında, azami yüklü ağırlığının 40.000 kg olması gerekirken, bu ağırlığın % 25 aşılmak suretiyle 55.550 kg olduğunun tespit edilmesi karşısında başvurunun reddi yerine, kabulüne karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Adıyaman 1. Sulh Ceza Mahkemesi'nin 10.01.2013 gün ve 2012/412 değişik iş sayılı kararının CMK.nın 309. maddesi uyarınca aleyhe tesir etmemek üzere BOZULMASINA, 27.02.2014 gününde oybirliğiyle karar verildi.
