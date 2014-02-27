@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2014/5930 E. , 2014/6580 K.
+
+"İçtihat Metni"Tebliğname No : KD - 2013/389856
+
+Hırsızlık ve konut dokunulmazlığını ihlal suçlarından sanık M.. K.. hakkında yapılan duruşma sonunda; hırsızlık ve konut dokunulmazlığını ihlal suçlarından mahkumiyetine ilişkin Antalya 18. Asliye Mahkemesince verilen 22.07.2010 tarih 2009/1037 esas 2010/524 karar sayılı hükmün sanık tarafından temyizi üzerine Dairemizin 14.02.2013 tarih ve 2011/28099 esas 2013/3261 karar sayılı ilamı ile oy birliğiyle verilen onama kararı üzerine, sanığın talebi üzerine Yargıtay Cumhuriyet Başsavcılığı’nın 12.01.2014 tarih ve 2013/389856 sayılı yazısı ile sanık hakkında aynı yargı çevresinde başka suçtan tutuklu olmasına karşın son oturuma getirtilmeden karar verilmesi nedeniyle onama kararının kaldırılarak hükmün bozulmasına karar verilmesi yönündeki itiraz talebi üzerine dairemize gönderilen dosya 6352 sayılı Yasanın 99. maddesi uyarınca itirazla ilgili yeniden değerlendirme yapılmak üzere okunarak gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+Yargıtay Cumhuriyet Başsavcılığı’nın 12.01.2014 tarih ve 2013/389856 sayılı itiraz istemi yerinde görülmüş olduğundan Dairemizin 14.02.2013 tarih ve 2011/28099 esas 2013/3261 karar sayılı sanık M.. K.. hakkında hırsızlık ve konut dokunulmazlığını ihlal suçlarından verilen onama kararı kaldırılarak yeniden yapılan incelemede;
+Sanığın başka suçtan aynı yargı çevresindeki ceza evinde tutuklu bulunduğunun anlaşılması karşısında, hükmün açıklandığı 22.07.2010 tarihli son oturumda hazır bulundurulmadan hükümlülüğüne karar verilmesi suretiyle 5271 sayılı CMK’nın 196.maddesine aykırı davranılarak savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanık M.. K..'nın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle BOZULMASINA, sanık hakkındaki ilamın infazının durdurulmasına, başka suçtan tutuklu ya da hükümlü değilse derhal salıverilmesi için Burdur Cumhuriyet Başsavcılığına yazı yazılmasına, 27.02.2014 gününde oybirliğiyle karar verildi.
