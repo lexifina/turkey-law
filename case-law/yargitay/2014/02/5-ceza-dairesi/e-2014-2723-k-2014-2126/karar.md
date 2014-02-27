@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/2723 E. , 2014/2126 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; ... 1. Asliye Ceza Mahkemesiyle... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan ... 1. Asliye Mahkemesi ile... Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/02/2014 tarihinde oybirliğiyle karar verildi.
