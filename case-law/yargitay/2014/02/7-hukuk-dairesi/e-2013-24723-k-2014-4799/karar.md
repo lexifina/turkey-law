@@ -1,0 +1,14 @@
+7. Hukuk Dairesi 2013/24723 E. , 2014/4799 K.
+
+"İçtihat Metni"Mahkemesi : Mersin 3. İş Mahkemesi
+Tarihi : 16/07/2013
+Numarası : 2012/559-2013/326
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davacı vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine.
+2-Davacı, kötüniyet tazminatı ile fazla mesai, hafta tatili ve ulusal bayram genel tatil alacaklarının davalıdan tahsilini istemiştir.
+Davalı davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, davacının iş güvencesi kapsamında olduğu gerekçesi ile kötüniyet tazminatı talebinin reddine, diğer alacak talepleri bakımından ise bilirkişi raporu ile hesaplanan alacak miktarlarına %50 oranında hakkaniyet indirimi uygulanarak kısmen kabulüne karar verilmiştir.
+Fazla Çalışmaların uzun bir süre için hesaplanması ve miktarın yüksek çıkması halinde Yargıtay’ca son yıllarda hakkaniyet indirimi yapılması gerektiği istikrarlı uygulama halini almıştır. Ancak fazla çalışmanın tanık anlatımları yerine yazılı belgelere ve işveren kayıtlarına dayanması durumunda böyle bir indirime gidilmemektedir. Yapılacak indirim, işçinin çalışma şekline ve işin düzenlenmesine ve hesaplanan fazla çalışma miktarına göre taktir edilmelidir. Hakkın özünü ortadan kaldıracak oranda bir indirime gidilmemelidir. .
+Somut olayda; hükme esas alınan bilirkişi raporu ile davacının fazla mesai, hafta sonu ve ulusal bayram genel tatil çalışmaları davacı tanık beyanlarına göre belirlenmiştir. Mahkemece, davacı tanıklarının işverene karşı davası olduğu ve çalışma düzenini belirlemeye yönelik başkaca da delil olmadığı gerekçesi ile hesaplanan alacak miktarlarından %50 oranında hakkaniyet indirimi uygulanmıştır. Davalı işverene yönelik olarak Dairemizde temyiz incelemesi yapılmış olan 2013/17433 - 2013/18924 - 2013/19422 - 2013/22483 - 2013/23404 E. Sayılı dosyalarda da işyeri çalışma düzeninin benzer şekilde belirlenmiş olduğu ve işyeri niteliği ile tanık beyanlarına göre belirlenmiş olan çalışma düzeninin makul düzeyde olduğu dikkate alındığında, mahkemece %50 oranında hakkaniyet indirimi uygulaması hakkın özünü etkileyecek biçimde yüksek bir oran olup, alacak miktarı ve belirlenen çalışma düzenine göre %30 oranında hakkaniyet indirimi uygulanması dosya kapsamına ve hakkın özüne daha uygun olacaktır. Mahkemece fazla oranda hakkaniyet indirimi uygulanmış olması hatalı olup bozma nedenidir.
+SONUÇ: Hükmün yukarıda açıklanan nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davacıya iadesine, 27/02/2014 tarihinde oybirliği ile karar verildi.
