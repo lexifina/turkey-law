@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2013/7198 E. , 2014/3344 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 21. Asliye Hukuk Mahkemesi
+TARİHİ : 18/12/2012
+NUMARASI : 2011/524-2012/482
+
+Davacı M.. K.. vd vekili tarafından, davalı S.S K.. Konut Yapı Kooperatifi aleyhine 13/07/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl ve birleşen davanın reddine dair verilen 18/12/2012 günlü kararın Yargıtay’ca incelenmesi davacılar vekilleri ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacıların tüm, davalının asağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacıların diğer temyiz itirazına gelince; dava haksız eylem nedeniyle uğranılan manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece, istemin kısmen kabulüne karar verilmiş, karar taraflarca temyiz edilmiştir.
+Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 8. maddesi gereğince:
+Bir davanın takibi sırasında karşılık dava açılması, başka bir davanın bu davayla birleştirilmesi veya davaların ayrılması durumunda, her dava için ayrı ücrete hükmolunur
+Yargılama sırasında asıl davada ve birleşen davada, davalının kendisini vekil ile temsil ettirdiği anlaşılmaktadır. Şu durumda, davalı yararına asıl ve birleşen davada ayrı ayrı vekalet ücretine hükmedilmesi gerekirken davalı yararına tek bir vekalet ücretine karar verilmesi yanlış ise de; bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden HUMK'nun 438. maddesi uyarınca karar düzeltilerek onanmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenle; hükmün 4. bendinin tümden çıkarılarılarak yerine "a) Avukatlık Asgari Ücret Tarifesi'nin 8 ve 10. maddeleri gereğince reddolunan asıl dava yönünden 1.200,00 TL vekalet ücretinin asıl davanın davacılarından alınarak davalıya verilmesine, b) Avukatlık Asgari Ücret Tarifesi'nin 8 ve 10. maddeleri gereğince reddolunan birleşen dava yönünden 1.200,00 TL vekalet ücretinin birleşen davanın davacısından alınarak davalıya verilmesine" cümlelerinin yazılmasına, davacıların tüm, davalının öteki temyiz itirazlarının (1) nolu bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçiminin ONANMASINA ve temyiz eden davalıdan peşin alınan harcın istek halinde geri verilmesine 27/02/2014 gününde oybirliğiyle karar verildi.
