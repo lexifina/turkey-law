@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/12317 E. , 2014/1797 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli 102 ada 1 parsel sayılı taşınmaza batı yönünden komşu ve ... Köyü çalışma alanında kalan taşınmazların ada ve parsel numaraları belirlenerek, bu taşınmazların kesinleşme durumlarını gösterir şekilde onaylı tutanak örneklerinin, davalı iseler düzenlenecek dosya inceleme tutanaklarının, keşifleri yapılmış ise keşif tutanaklarının ve bilirkişi raporlarının onaylı örneklerinin, davaların sonuçlanması halinde onaylı karar örneklerinin ve varsa Yargıtay ilam örneklerinin,
+2- Çekişmeli 102 ada 1 parsel sayılı taşınmaza komşu 103 ada 8, 9, 10, 11, 19, 20, 21, 22, 23, 24, 25 ve 26 parsel sayılı taşınmazlar ile 130 ada 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 ve 14 parsel sayılı taşınmazların kesinleşme durumlarını gösterir şekilde onaylı tutanak örneklerinin, davalı iseler düzenlenecek dosya inceleme tutanaklarının, keşifleri yapılmış ise keşif tutanaklarının ve bilirkişi raporlarının onaylı örneklerinin, davaların sonuçlanması halinde onaylı karar örneklerinin ve varsa Yargıtay ilam örneklerinin getirtilerek dosyasına konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 27.02.2014 gününde oybirliğiyle karar verildi.
