@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/14026 E. , 2014/1712 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "yapılan araştırmanın hüküm kurmaya yeterli bulunmadığı açıklanarak doğru sonuca ulaşılabilmesi için, Hazine tapusunun temelini oluşturan belirtmelik tutanağı ve eklerinin getirtilerek yerel bilirkişiler, tespit bilirkişileri ve taraf tanıklarının katılımı ile yeniden keşif yapılması, taşınmaza dayanak yapılan tapu ve vergi kayıtlarının uygulanması, taşınmazın ne şekilde ve kimler tarafından kullanıldığı, zilyetliğin başlangıç günü, süresi ve sürdürülüş biçimi hakkında ayrıntılı beyan alınması teknik bilirkişiden keşif ve uygulamayı gösterir gerekçeli rapor alınması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine ve çekişmeli ... ada 11 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 27.02.2014 gününde oybirliği ile karar verildi.
