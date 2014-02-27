@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/2731 E. , 2014/2124 K.
+
+"İçtihat Metni"Hükümlü hakkında düzenlenecek olan müddetnameye yansıtılmak üzere önceden infaz ettiği ceza miktarının tespitine ilişkin yapılan yargılama sırasında;... İnfaz Hakimliğiyle... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve... İnfaz Hakimliği Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... 1. Asliye Ceza Mahkemesinin 04/11/2013 gün ve 2006/535 E. 2008/32 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/02/2014 tarihinde oybirliğiyle karar verildi.
