@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2014/2629 E. , 2014/3948 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+- K A R A R -
+
+Uyuşmazlığın Kat Mülkiyeti Yasası’ndan kaynaklanmasına göre kararın temyiz incelemesi Dairemizin görevi dışındadır.
+SONUÇ:Yukarıda açıklanan nedenlerle, dosyanın temyiz incelemesini yapmakla görevli Yüksek 18.Hukuk Dairesi Başkanlığı’na gönderilmesine, 28.02.2014 gününde oybirliğiyle karar verildi.
