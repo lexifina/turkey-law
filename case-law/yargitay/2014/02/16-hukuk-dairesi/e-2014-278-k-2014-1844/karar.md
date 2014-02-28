@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/278 E. , 2014/1844 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., ifraz işlemi sonucu 1975 yılından beri tapuda kendi adına kayıtlı bulunan 441, 414 ve 426 parsel sayılı 753.00, 720.00 ve 300.00 metrekare yüzölçümündeki taşınmazların beyanları hanelerine 18.4.1995 tarih ve 1642 yevmiye numarası ile verilen "6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır." şerhinin iptali istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda, 6292 sayılı Yasa'ya istinaden davalı Hazinenin yazısı üzerine, dava konusu taşınmazların beyanlar hanesindeki 2/B şerhinin kaldırıldığı anlaşıldığından konusu kalmayan dava hakkında hüküm kurulmasına yer olmadığına, 660 TL maktu vekalet ücretinin davacı taraftan alınarak davalı tarafa verilmesine karar verilmiş; hüküm, vekalet ücreti yönünden, davacı ... vekili ile davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 25,20 TL temyiz karar harcının İSKİ Genel Müdürlüğünden alınmasına, 28.02.2014 gününde oybirliği ile karar verildi.
