@@ -1,0 +1,10 @@
+23. Hukuk Dairesi 2013/8066 E. , 2014/1455 K.
+
+"İçtihat Metni"MAHKEMESİ : Kayseri 4. Asliye Ticaret Mahkemesi
+TARİHİ : 16/09/2013
+NUMARASI : 2012/324-2013/173
+-KARAR-
+
+Davalı şirketin tasfiye haline girdiği, dosya kapsamında bulunan Kayseri 1. Asliye Ticaret Mahkemesi'nin 2011/1440 E. 2012/455 K. sayılı kesinleşmiş ilamından anlaşılmıştır. Tasfiye Halinde olan bir Limited Şirketi, dava tarihinde yürürlükte olan 6102 sayılı TTK'nın 643. maddesi yollaması ile 539/3. maddesi uyarınca tasfiye ile ilgili konularda mahkemelerde tasfiye memurları temsil eder. Gerekçeli kararın davalı ''Tasfiye Halinde .....Kargo Taşımacılık Ltd. Şti.'' ye tebliğine ilişkin tebliğ belgesine dosya içerisinde rastlanılmadığı gibi, davacı vekilinin temyiz dilekçesinin davalı tüzel kişilik yerine tasfiye memuruna tebliğe çıkarılması da doğru olmamıştır. Kaldı ki, tebligat parçasında kime tebliğ edildiği ve muhatabın adreste bulunmama nedeni yazılmadığından, tebligat zaten usulsüz olmuştur.
+İlgili Ticaret Sicil Memurluğu'ndan davalı şirketin son sicil kaydı getirtilip son görevde olan tasfiye memurlarının isimleri ve yetkileri sorularak gerekçeli kararın ve davacılar vekilinin temyiz dilekçesinin ''Tasfiye halinde davalı şirket tüzel kişiliğine'' tebliğe çıkarılması, Tebligat Kanunu'nun 12 ve 13. maddeleri ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik'in 20 ve 21. madde hükümleri uyarınca tasfiye memurlarından ya da koşulları oluştuğunda memur veya müstahdemlerinden birine kooperatif adına tebliği ile işlemeye başlayan temyiz ve temyize cevap süresinin beklenmesi, kararı münferiden temsile yetkili olanlardan birinin ya da müştereken temsile yetkili olanların tamamının birlikte kaleme almaları gereken dilekçe ile kararı temyiz etmeleri halinde usulüne uygun kimlik tespiti de yapılarak temyiz dilekçesinin eklenmesi ve temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 28.02.2014 tarihinde oybirliğiyle karar verildi.
