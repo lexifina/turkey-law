@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2014/3007 E. , 2014/4051 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+- K A R A R -
+Uyuşmazlığın sıra cetveline ilişkin olması nedeniyle dosyanın temyiz incelemesi Dairemizin görevi dışındadır.
+SONUÇ:Yukarıda açıklanan nedenle, dosyanın temyiz incelemesini yapmakla görevli Yüksek 23.Hukuk Dairesi Başkanlığı’na gönderilmesine, 28.02.2014 gününde oybirliğiyle karar verildi.
