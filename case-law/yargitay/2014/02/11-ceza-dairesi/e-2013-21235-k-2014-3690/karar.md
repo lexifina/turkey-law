@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/21235 E. , 2014/3690 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek ve kullanmak
+HÜKÜM : Sanıkların ayrı ayrı mahkumiyetlerine
+
+5271 sayılı CMK'nun 225. maddesi uyarınca hükmün konusu, duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup, kamu davasının kaçakçılık suçu, vergi tekniği raporlarına ve mütalaaya uygun olarak “2004 takvim yılında sahte fatura düzenlemek" ve "sahte fatura kullanmak" suçlarından açıldığı, düzenlemek ve kullanmak eylemlerinin birbirinden bağımsız ayrı suçları oluşturduğu gözetilmeden yazılı şekilde tek suçtan karar verilmesi yasaya aykırı ise de;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “2004 takvim yılında sahte fatura düzenlemek ve kullanmak" suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK'nun 102/4, 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar ile katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 28.02.2014 gününde oybirliği ile karar verildi.
