@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/14377 E. , 2014/1834 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan ... parsel sayılı 10.747,15 metrekare yüzölçümündeki taşınmaz, beyanlar hanesinde 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve taşınmazın ... oğlu ...kullanımında olduğu şerhi verilerek, tarla niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmazın babası ... oğlu... kullanımında olduğu halde, tapu kaydının beyanlar hanesinde ... olarak ... verilmek suretiyle hatalı yazıldığını belirterek, sözü edilen hatalı kaydın düzeltilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesindeki ....olarak hatalı yazılan kaydın... olarak düzeltilmesine karar verilmiş; hüküm, davalı ... temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Tapu Sicil Müdürlüğü harçtan muaf olduğundan harç alınmasına yer olmadığına, 28.02.2014 gününde oybirliği ile karar verildi.
