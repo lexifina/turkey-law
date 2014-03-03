@@ -1,0 +1,6 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/17386 E. , 2014/3586 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... aralarındaki kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin tahsili davasına dair İzmir 4. Asliye Hukuk Mahkemesinden verilen 07.02.2013 günlü ve 2013/11-2013/29 sayılı hükmün bozulması hakkında Dairece verilen 28.05.2013 günlü ve 2013/5038-2013/9194 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davaya konu Buca-İnönü Mahallesi 550 ada 21 parsel nolu taşınmazın bozma sonrası dosyaya konulan tapu kaydına göre 29.03.2013 tarihinde kamulaştırma işlemi nedeniyle davalı idare adına tescil edildiği anlaşılmakla bu tescilin dayanağını oluşturan tüm belgelerin (ilgilisi tarafından ferağ verilip verilmediği ya da mahkeme hükmü gereği mi tescil olunduğu hususları araştırılarak) ve dava konusu taşınmazın son durumunu gösteren tapu kaydının bütün tedavül kayıtları ile birlikte tapu müdürlüğünden getirtilip dosyaya konulmasından sonra inceleme yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 03.03.2014 gününde oybirliğiyle karar verildi.
