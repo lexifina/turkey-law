@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2013/17925 E. , 2014/3551 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+
+Dosya kapsamından, Dairemizin 25.04.2013 tarihli geri çevirme kararı sonrasında gerekçeli kararın davalı ... İnş.Taah.Tic.Ltd.Şti'ne Tebligat Kanunu'nun 35. maddesi kapsamında "... .Mah./... ..." adresinde tebliğinin yapıldığı ayrıca davalı bu şirketin iflas ettiğinin diğer davalı ... tarafından 26.06.2012 tarihli dilekçesinde belirtildiği anlaşılmıştır. Hal böyle olunca öncelikle davalı ... İnş.Taah.Tic.Ltd.Şti'nin faal olup olmadığının Ticaret Sicil Müdürlüğünden sorulması, eğer davalı bu şirketin iflası hususunda bir kayıt yok ise (şirket faal ise) Ticaret Sicil Müdürlüğünce bildirilen "... .../..." adresine Tebligat Kanunu'nun 35. maddesine göre gerekçeli kararın tebliğ edilmesi, şirketin iflas ettiğinin anlaşılması durumunda ise bu kez şirketin iflasının kesinleşip kesinleşmediğinin saptanması, sonrasında ise eğer şirketin iflası kesinleşmemiş ise şirket temsilcisine(iflas idaresi memurları veya iflas dairesi'ne) gerekçeli kararın tebliğinin sağlanması, şirket iflasının kesinleşmiş olması durumunda ise bu kez şirketin ihyası için davacılara süre verilerek ihya olunan şirkete gerekçeli kararın tebliğinin sağlanması gerekli olmakla tebliğe ilişkin belirtilen bu eksikliğin giderilip gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 03/03/2014 gününde oy birliğiyle karar verildi.
