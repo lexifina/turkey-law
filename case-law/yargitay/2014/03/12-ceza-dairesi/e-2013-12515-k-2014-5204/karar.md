@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/12515 E. , 2014/5204 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/4, 62, 50/1-a, 52/2-4 maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında hükmedilen adli para cezasının ertelenmesine yasal imkan bulunmadığı ve katılanların yaralanmaları nedeniyle meydana gelen zararlarının karşılanmadığı anlaşıldığından bozma öneren düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin adli rapora, kusura, TCK'nın 51. ve CMK'nın 231. maddelerinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 03.03.2014 tarihinde oybirliğiyle karar verildi.
