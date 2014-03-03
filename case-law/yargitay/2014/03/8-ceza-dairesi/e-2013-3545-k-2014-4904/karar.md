@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2013/3545 E. , 2014/4904 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Parada sahtecilik
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık ... müdafiinin, eksik incelemeye, suçun sabit olmadığına, teşdide; sanıklar ... ve ... mü- dafiinin ise suçun sabit olmadığına ve teşdide yönelik yerinde görülmeyen temyiz itiraz- larının reddiyle hükümlerin (ONANMASINA), 03.03.2014 gününde oybirliğiyle karar verildi.
