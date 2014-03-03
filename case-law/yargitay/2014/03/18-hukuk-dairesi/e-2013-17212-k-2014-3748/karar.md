@@ -1,0 +1,6 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/17212 E. , 2014/3748 K.
+
+"İçtihat Metni"Davacı ... Genel Müdürlüğü ile davalı ... aralarındaki kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili davasına dair Hatay 1. Asliye Hukuk Mahkemesinden verilen 27.12.2012 günlü ve 2012/482-2012/660 sayılı hükmün onanması hakkında Dairece verilen 10.06.2013 günlü ve 2013/9315-2013/10067 sayılı ilama karşı davalı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Y A R G I T A Y K A R A R I
+Yargıtay ilamı davalı vekiline 29.07.2013 gününde tebliğ edilmiş ve karar düzeltme dilekçesi 05.09.2013 gününde verilmiştir.
+6100 Sayılı HUMK nun 103. maddesinin (h) bendinde "Kanunlarda ivedi olduğu belirtilen işlerin" adli tatilde görülecek dava ve işler olduğu, 4650 Sayılı Yasayla değişik 2942 Sayılı Kamulaştırma Kanununun 10. maddesinde kamulaştırma bedelinin tespit ve tescil davalarının belirtilen süreler içerisinde sonlandırılması gerekip buna göre ivedi işlerden olduğunun kabulü zorunlu olduğundan bu tür davalara adli tatil içerisinde bakılacağı bunun sonucu olarak da temyiz ve karar düzeltme süreleri adli tatilde işleyeceğinden HUMK.nun 440. maddesi hükmünde öngörülen 15 günlük temyiz süresi geçmiş bulunduğundan süre bakımından dilekçenin REDDİNE, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 03.03.2014 gününde oybirliğiyle karar verildi.
