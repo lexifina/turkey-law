@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2014/2689 E. , 2014/4843 K.
+
+"İçtihat Metni" Bilişim sistemine hukuka aykırı olarak girme ve orada kalma suçundan şüpheli ... .. ve... haklarında yürütülen soruşturma evresi sonucunda,... Cumhuriyet Başsavcılığınca verilen 11/09/2013 tarihli ve 2013/11927 soruşturma sayılı kovuşturmaya yer olmadığına dair karara yönelik müşteki... tarafından yapılan itirazın reddine ilişkin, mercii ... Ağır Ceza Mahkemesinin 11/11/2013 tarihli ve 2013/991 değişik iş sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre, müştekinin bilgilerinin yayıldığı internet ortamı- na girmek için kullanılan IP numarasının şüpheliler tarafından kullanıldığının anlaşılması karşısında, şüphelilerin ifadelerinin doğruluğu araştırılmadan eksik inceleme sonucunda kovuşturmaya yer olmadığına dair karar verildiği, toplanan delillerin şüpheliler hakkında dava açılması için yeterli olduğu, delillerin takdirinin davayı görecek olan mahkemesine ait bulunduğu gözetilmeden, itirazın kabulü yerine yazılı şekilde reddine karar verilme- sinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anı- lan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 06.01.2014 gün ve 1028 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsav- cılığının 24.01.2014 gün ve KYB/2014-22618 sayılı ihbarnamesi ile dairemize tevdii kı- lınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+
+Şikayetçinin isminin, soy isminin ve telefon numarasının, çeşitli arkadaş- lık ve alışveriş sitelerine verilerek, şikayetçinin başka kişiler tarafından aranması ve şikayetçi adına sahte siparişler verilmesi şeklinde gerçekleşen eylemde, şüphelilerin üze- rine atılı verileri hukuka aykırı olarak verme veya ele geçirme suçuna yönelik kanun yararına bozma isteminin inceleme görevi, Yargıtay Kanununun 14. maddesi ile Yargıtay Büyük Genel Kurulu’nun 02.06.2011 günlü Resmi Gazete’de yayımlanan 12.05.2011 gün ve 2011/1 sayılı kararına göre Yargıtay Yüksek ( 12.) Ceza Dairesine ait olmakla Dairemizin görevsizliğine, dosyanın ilgili Daireye (GÖNDERİLMESİNE), 24.02.2014 gününde oybirliğiyle karar verildi.
