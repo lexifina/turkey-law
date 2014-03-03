@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2014/3776 E. , 2014/4300 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hak sahibi konumunda yer alan davacıya bağlanan ölüm aylığının 5510 sayılı Kanun hükümleri gereğince kesilmesine yönelik Kurum işlemin iptali ile kuruma borçlu olunmadığının tespiti istemine ilişkindir
+Mahkemece, hükümde belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, yerinde görülmeyen, sair temyiz itirazlarının reddi gerekir.
+2-6100 sayılı HMK nun “yargılama giderlerinin kapsamı” başlığını taşıyan 323. maddesinde yargılama giderlerinin hangi kalemleri kapsadığı tek tek sayılmış, “yargılama giderlerinden sorumluluk” başlığını taşıyan 326. maddede “kanunda yazılı hâller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verileceği,” “yargılama giderlerine hükmedilmesi” başlığını taşıyan 332. maddesinde ise “yargılama giderlerine, mahkemece resen hükmedileceği, yargılama gideri, tutarı, hangi tarafa ve hangi oranda yükletildiği ve dökümün hüküm altında gösterileceği,” hüküm altına alınmıştır. Mahkemece, hüküm tarihinde yürürlükte olan tarife uyarınca, reddine karar verilen miktar üzerinden hesaplanan 1,121,97 TL nispi vekalet ücreti yerine, maktu 1,320,00 TL vekalet ücretine hükmedilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının, 2. paragrafının metinden çıkarılarak yerine, “Avukatlık Asgari Ücret Tarifesine göre hesaplanan 1,121,97 TL vekalet ücretinin davacıdan alınarak davalı Kuruma verilmesine,” cümlesinin eklenmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davacıdan alınmasına, 03.03.2014 gününde oybirliğiyle karar verildi.
