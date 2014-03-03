@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/1617 E. , 2014/3680 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+6459 sayılı Kanunun 6. maddesi ile 2942 sayılı Kanunun 10. maddesine eklenen 9. fıkra gereğince tespit edilen kamulaştırma bedeline dava tarihinden itibaren 4. ayın bitimi tarihi olan 24.12.2010 tarihinden bozmadan önceki ilk karar tarihi olan 09.09.2011 tarihine kadar yasal faiz uygulanması gerekirken, mahkemece en son karar tarihi olan 04.11.2013 tarihine kadar yasal faiz hesaplanarak fazla faize hükmedilmişse de bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden gerekçeli kararın hüküm kısmının 1 numaralı bendinin 2. satırından sonraki kısmının hükümden çıkartılarak yerine "dava tarihinden itibaren 4. ayın bitimi olan 24.12.2010 tarihinden 1. karar tarihi olan 09.09.2011 tarihine kadar hesaplanan 2.333,25 TL yasal faiz ile kamulaştırma bedelinin davalıya ödenmesine, mahkemenin önceki kararı ile 3'er ay vadeli hesapta işlemiş 3.723,51 TL'lik mevduat faizinden 2.333,25 TL'nin mahsubuyla bakiye 1.390,26 TL'sı ile yanlış hesap edilerek davacı tarafa bankaya depo ettirilen 6.649,12 TL'nın davacı idareye iadesine" ibaresinin yazılması suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 03.03.2014 gününde oybirliğiyle karar verildi.
