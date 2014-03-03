@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2013/14864 E. , 2014/3950 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davada verilen 09/04/2013 tarih ve 2012/512-2013/403 sayılı kararın Yargıtayca incelenmesi davalılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin istenildiği an geri alınabileceği ve yüksek oranda faiz verileceği vaadi ile davalı şirkete bağlı ödeme yaptığını, anılan şirketin iflas ettiğini, bu şirket aracılığı ile yurtdışında toplanan paraların davalıların hesabına aktarıldığını, müvekkilinin ortak olma amacının bulunmadığını, davalıların aykırı olarak para topladıklarını ileri sürerek, müvekkili ile davalılar arasında var olduğu iddia edilen ilişkinin hükümsüzlüğünü vekarşılığı 5.200,59 YTL’nin temerrüt faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekili, davacının dava dışı sessiz ortak olduğunu ve bu şirkete para verdiğini, davacı ile davalılar arasında ticari ya da hukuki ilişki bulunmadığından davalılara husumet yöneltilemeyeceğini savunarak, davanın reddini istemiştir.
+Mahkemece, bozma sonrası yapılan yargılamada iddia, savunma ve tüm dosya kapsamı uyarınca davacı tarafın sunduğu ödeme belgesi ile paranın holdingin sermaye artırımında kullanılmak sureti ile nakit olarak verildiği, organizasyon çatısının olduğu, yabancı şirketlerin bankadaki hesaplarına tranfer yapılarak sessiz ortaklara geri dönüşün engellenmesi amacı ile holding iştiraki olmayan şirketlere kaynak sağlandığı, davalı gerek haksız fiil gerekse organizasyon çatısı olarak ifade edilen holdingin başkanı olması sebebiyle sorumlu olduğu, dava dışı yurt dışındaki şirket ile organik ve hukuki bir bağın bulunduğu, perde aralanması teorisi uyarınca paranın yatırıldığı şirket ile davalı holdingin tek bir şirket olarak değerlendirilmesi gerektiği gerekçesiyle davacının ödemiş olduğu 5.000 DM karşılığı 5.200,59 TL tahsil tarihi olan 04.03.2000 tarihinden itibaren işletilecek en yüksek avans faiziyle birlikte davalılardan müteselsilen tahsiliyle davacıya ödenmesine karar verilmiştir.
+.../...
+
+-2-
+
+Kararı, davalılar vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalılar vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 330,90 TL temyiz ilam harcının temyiz eden davalılardan alınmasına, 03/03/2014 tarihinde oybirliğiyle karar verildi.
