@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/11140 E. , 2014/4336 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-..., 2-..., 3-... adlarına Av. ... arasındaki dava hakkında Kütahya İş Mahkemesinden verilen 28.03.2013 günlü ve 2012/396 E. 2013/125 K. sayılı hükmün temyizen incelenmesi, davalılar avukatı tarafından istenilmesi üzerine dosyası incelendi, gereği konulup düşünüldü.
+Dosya kapsamında, davalıların murisinin Bağ-Kur dosyasının (5510 sayılı Yasanın 4/1-b) ve davalılar hakkında aylık bağlama kararlarının bulunmadığı görülmekle, bu kararlarla birlikte davalılar murisinin Bağ-Kur dosyasının ve davalılara bağlanan ölüm aylığı tahsis dosyası (4/1-b) ile iş kazası esnasında davalılar murisinin çalıştığı belirtilen 4 4120 02 1128801 006 sıra numaralı ... Asansör San. Tic. Ltd. Şti.’nin Kurumda kayıtlı işyeri dosyasının Kurumdan sorularak belgelerin birer örneğinin dosya arasına celpedilerek, iş bu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 03.03.2014 gününde oybirliğiyle karar verildi.
