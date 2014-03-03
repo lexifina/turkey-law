@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2013/5938 E. , 2014/1190 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İştirak halinde tasarlayarak öldürme, 6136 sayılı Yasaya aykırılık
+HÜKÜM : 1-TCK.nun 37, 82/1-a, 62, 53/1 maddeleri uyarınca müebbet hapis cezası.
+2-6136 sayılı Yasanın 13/1, TCK.nun 62, 52, 53/1 maddeleri uyarınca 10 ay hapis ve 500 TL adli para cezası.
+
+TÜRK MİLLETİ ADINA
+
+1-Katılanların 6136 sayılı Kanuna muhalefet suçlarından açılan kamu davasına katılma ve kurulan hükümleri temyiz etmeye yetkileri bulunmadığından, katılanlar ... ve ... vekilinin bu suçlardan kurulan hükümlere yönelik temyiz isteminin CMUK'nun 317. maddesi gereğince reddine karar verilmiştir.
+2-Temyiz edenleri sıfatları ve dilekçelerinin içerikleri dikkate alınarak, sanıklar ... ve ... hakkında "tasarlayarak öldürme ve 6136 sayılı Kanuna muhalefet" suçlarından kurulan hükümler ile sınırlı olarak yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin eksik incelemeye, sübuta, suçun niteliğine, sanık ... müdafiinin sübuta, suçun niteliğine, katılanlar ... ve ... vekilinin sanıklar hakkında TCK'nun 62. maddesinin uygulanmaması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Türkiye Cumhuriyeti Anayasası'nın 90. maddesinin son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi gereğince, 5271 sayılı CMK'nun 150, 234 ve 239. maddeleri ile 5320 sayılı Yasanın 13. maddesine dayanılarak hazırlanan Ceza Muhakemesi Kanunu gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8. maddesi gereğince sanıklar için baro tarafından görevlendirilen zorunlu müdafii ücretinin sanıklardan alınmasına hükmedilemeyeceği gözetilmeksizin, yazılı biçimde zorunlu müdafii ücretinin sanıklardan tahsiline karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında yargılama giderlerinden zorunlu müdafii ücretinin çıkartılmasına, yargılama giderleri toplamının 188,30 TL olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, kısmen resen de temyize tabi olan hükümlerin tebliğnamedeki düşünceye uygun olarak (ONANMASINA), 03/03/2014 gününde oybirliği ile karar verildi.
