@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/18460 E. , 2014/3574 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vd. aralarındaki projeye aykırılıkların eski hale getirilmesi ve işyeri olarak kullanılan bağımsız bölümlerin mesken olan eski haline dönüştürülmesi davasına dair Şişli 1. Asliye Hukuk Mahkemesinden verilen 30.12.2009 günlü ve 2006/2656-2009/1680 sayılı hükmün düzeltilerek onanması hakkında Dairece verilen 20.05.2013 günlü ve 2013/7416-8556 sayılı ilama karşı bir kısım davalılar vekillerince karar düzeltme isteminde bulunulmuştur.
+Y A R G I T A Y K A R A R I
+1-Yargıtay ilamının davalılardan Agos Yayıncılık Basım Hizmetleri Sanayi ve Ticret Limited Şirketine ya da karar tarihinden sonra vekaletname ibraz eden vekiline tebliğine dair belge dosyasında bulunmamaktadır. İlam tebliğ edilmiş ise tebliğ kağıdının dosyasına konulmasından ya da kayıtlara göre ilamın tebliğ günü saptanarak bildirilmesinden,
+2-Davalılardan ..., ..., ..., ... ve ... dışındaki tüm davalılarla vekillerine Yargıtay ilamının tebliğine dair tebligat parçalarına dosyada rastlanmamıştır. İlam tebliğ edilmiş ise tebliğ belgelerinin dosyasına konulması ya da kayıtlara göre ilamın tebliğ günü saptanarak bildirilmesi, ilam tebliğ edilmemiş ise adı geçen davalılar dışındaki tüm davalılar ve vekili bulunanların da vekillerine yöntemince tebliği sağlanıp karar düzeltme süresi de beklendikten,
+Sonra inceleme yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 03.03.2014 gününde oybirliğiyle karar verildi.
