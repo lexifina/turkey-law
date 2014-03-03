@@ -1,0 +1,21 @@
+5. Hukuk Dairesi 2013/21253 E. , 2014/5585 K.
+
+"İçtihat Metni"MAHKEMESİ : Çatalca 1. Asliye Hukuk Mahkemesi
+TARİHİ : 17/06/2013
+NUMARASI : 2013/316-2013/316
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Dava şartı yokluğundan reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ile ecrimisil istemine ilişkindir.
+Mahkemece, 2942 sayılı Kamulaştırma Kanununun geçici 6. maddesinde değişiklik yapan ve 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın 21. maddesi ile getirilen "Kamulaştırma işlemleri tamamlanmamış veya kamulaştırması hiç yapılmamış olmasına rağmen 9/10/1956 tarihi ile 4/11/1983 tarihi arasında fiilen kamu hizmetine ayrılan veya kamu yararına ilişkin bir ihtiyaca tahsis edilerek üzerinde tesis yapılan taşınmazlara veya kaynaklara kısmen veya tamamen veyahut irtifak hakkı tesis etmek suretiyle malikin rızası olmaksızın fiili olarak el konulması sebebiyle, mülkiyet hakkından doğan talepler, bedel talep edilmesi hâlinde bedel tespiti ve diğer işlemler bu madde hükümlerine göre yapılır. Bu maddeye göre yapılacak işlemlerde öncelikle uzlaşma usulünün uygulanması dava şartıdır." hükmüne dayanılarak uzlaşma görüşmeleri yapılmadığından, dava şartı yokluğundan, mahkemece duruşma açılmadan, dava dilekçesi üzerinden davanın reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+5999 ve 6487 saylı Yasalarda düzenlenen ve Kamulaştırma Kanununa eklenen geçici 6. madde, bir tasfiye yasasıdır. 09.10.1956-04.11.1983 tarihleri arasındaki kamulaştırmasız el atılan taşınmazlarla ilgili olarak açılacak davalarda uygulanacak usul ve esaslara ilişkin hükümler içerdiğinden daha sonraki uyuşmazlıklara uygulanamayacaktır.
+Bu nedenle; dava dilekçesinde dava konusu tşaınmaza fiilen el atıldığı iddia edildiğinden, işin esasına girilerek, öncelikle dava konusu taşınmazın göl mutlak koruma alanında kalıp kalmadığı ve fiilen el atılıp atılmadığı araştırılarak,
+Fiilen el atmanın mevcut ve el atmanın 09.10.1956-04.11.1983 tarihleri arasında olduğunun tespiti halinde uzlaşmanın, yukarıda sözü edilen Yasa uyarınca dava şartı olduğundan bahisle davanın reddi, el atmanın 04.11.1983 tarihinden sonra gerçekleştiğinin anlaşılması durumunda ise işin esası hakkında olumlu-olumsuz hüküm tesisi;
+Fiilen el atmanın olmadığının anlaşılması halinde ise;
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı yasanın 21. maddesi ile Kamulaştırma Kanununun geçici 6. maddesinde yapılan değişiklik ile; “Uygulama imar planlarında umumi hizmetlere ve resmî kurumlara ayrılmak suretiyle veya ilgili kanunların uygulamasıyla tasarrufu kısıtlanan taşınmazlar hakkında, 3/5/1985 tarihli ve 3194 sayılı İmar Kanununda öngörülen idari başvuru ve işlemler tamamlandıktan sonra idari yargıda dava açılabilir. Bu madde hükümleri karara bağlanmamış veya kararı kesinleşmemiş tüm davalara uygulanır.” hükmü getirilmiş,
+Öte yandan Anayasa Mahkemesi’nin 25.09.2013 gün 2013/93 Esas, 2013/101 Karar sayılı ilamında da; “Kamulaştırmasız el atmadan söz edilebilmesi için taşınmaz zilyetliğinin idareye geçmesi ve taşınmazın fiilen kamu hizmetine tahsis edilmiş olması gerektiği; imar kısıtlamalarında taşınmazın zilyetliğinin malikte kalmaya devam etmekte olup, yalnızca malikin tasarruf yetkisinin, ilgili mevzuattan kaynaklanan bazı kısıtlamalara maruz kaldığı, bu nedenle imar kısıtlamalarından kaynaklanan tazminat davalarının idari yargıda açılabileceği” kabul edilmiş olduğundan davanın idari yargıda görülmesi,
+Gerekir.
+Bu durumda açıklanan hususlarda yapılacak araştırma ve inceleme sonucuna göre hüküm kurulması gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 03.03.2014 gününde oybirliğiyle karar verildi.
