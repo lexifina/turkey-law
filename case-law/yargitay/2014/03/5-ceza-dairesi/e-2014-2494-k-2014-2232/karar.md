@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/2494 E. , 2014/2232 K.
+
+"İçtihat Metni"Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 05/11/2013 tarihli ve 2013/4395/64591 sayılı yazısıyla;
+Yabancı uyruklu ...'nun ... Cumhuriyetinde aldığı ateşli silah yarası sonucu ... Çocuk Hastanesinde hayatını kaybetmesi nedeniyle ... Cumhuriyet Başsavcılığı tarafından başlatılan soruşturmada verilen 27/03/2013 tarih ve 2013/901 sayılı yetkisizlik kararı ile gönderilen soruşturma dosyası için ...Cumhuriyet Başsavcılığının 12/04/2013 tarih ve 2013/90 sayılı yetkisizlik kararından sonra oluşan olumsuz yetki uyuşmazlığı sebebiyle Ceza Muhakemesi Kanununun 14/3. maddesi gereğince yetkili Cumhuriyet Başsavcılığının 04/02/2014 gün ve 5-2013/355816 sayılı yazısı ekinde Dairemize gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Adalet Bakanlığının istemine, şüphelilere yüklenen suçun niteliğine ve 5271 sayılı CMK'nın 14/1, 13/3. maddeleri hükümlerine göre ilk usul işleminin yapıldığı yer olan ... Cumhuriyet Başsavcılığının ve Mahkemesinin yetkili kılınmasına CMK'nın 14/3. maddesi uyarınca 03/03/2014 günü oybirliğiyle karar verildi.
