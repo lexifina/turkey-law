@@ -1,0 +1,4 @@
+11. Ceza Dairesi 2014/5870 E. , 2014/3793 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sonucunda; mahkumiyetine ilişkin Diyadin Asliye Ceza Mahkemesince verilen 21.03.2011 gün 2010/42 Esas, 2011/102 Karar sayılı hükmün sanık müdafii tarafından temyizi üzerine Dairemizin 13.01.2014 gün 2013/10536 Esas, 2014/453 karar sayılı bozma kararına karşı Yargıtay Cumhuriyet Başsavcılığının 30.01.2014 tarihli vaki itirazı üzerine dosya Dairemize gönderilmekle incelenerek gereği görüşüldü:
+Dosya içeriği ve dairemizin kararındaki gerekçeye göre Yargıtay Cumhuriyet Başsavcılığının itirazları yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Yasa ile değişik 5271 sayılı CMK'nun 308/3. maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın YARGITAY CEZA GENEL KURULUNA gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.03.2014 gününde oybirliğiyle karar verildi.
