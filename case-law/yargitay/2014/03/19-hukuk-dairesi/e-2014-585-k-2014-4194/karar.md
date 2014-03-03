@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2014/585 E. , 2014/4194 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili; davalı tarafından müvekkili aleyhine kambiyo senetlerine mahsus haciz yoluyla icra takibi başlatıldığını, takibin haksız olduğunu, zira takip konusu senedin davalıdan alınan borç para karşılığında verildiğini ve senet bedelinin ödendiğini, yapılan ödemelerin bir kısmının ... Ltd. Şti. aracılığıyla, bir kısmının ise müvekkilinin şahsi hesaplarından yapıldığını belirterek müvekkilinin takip konusu bono nedeniyle davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili; senet borcunun davacının şahsi borcu olduğunu, senedin 15.000,00 TL'lik kısmının 20/05/2009 tarihinde ödendiğini ve bu hususun bonoya yazıldığını, kalan 22.200,00 TL'nin ise ödenmemesi üzerine takibe konu edildiğini belirterek davanın reddini istemiştir.
+Mahkemece toplanan deliller ve benimsenen bilirkişi raporu doğrultusunda; takip konusu bono arkasındaki ibareye göre 25/10/2009 tarihinde tek seferde davalıya 15.000,00 TL ödeme yapıldığı, bunun yanında davalının yemin beyanı içeriği dikkate alındığında takip konusu senet nedeniyle ... Ltd. Şti. tarafından toplam 18.799,00 TL havale yapıldığı, buna göre davacının yapılan ödemeler düştükten sonra 3.401,00 TL asıl ve bu miktar üzerinden işleyen 1.136,55 TL faiz borcu kaldığı gerekçesiyle davanın kısmen kabulüne, davacının davalıya icra takibinde 18.799,00 TL asıl alacak, 6.019,14 TL faizden dolayı borçlu olmadığının tespitine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 03.03.2014 gününde oybirliğiyle karar verildi.
