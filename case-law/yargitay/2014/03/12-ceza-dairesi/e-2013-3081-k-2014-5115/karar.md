@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/3081 E. , 2014/5115 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : TCK'nın 57/1, 54. maddeleri uyarınca sanığın sağlık kurumunda koruma ve tedavi altına alınması kararı.
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında güvenlik tedbirlerine hükmedilmesine dair karar, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'in, Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulunun 05.02.1982 tarih ve A-3284 sayılı kararı ile I. derece arkeolojik sit alanı ilan edilen ... Antik Kenti'ne kurduğu bir makara sistemi ile ... kalıntılarının lento ve duvar taşlarını yerinden çıkarttığı ve bu kalıntıların devrilerek zarar görmesine sebebiyet verdiği, sanığın olay tarihi olan 24.02.2011 günü kolluk görevlilerince suç aletleriyle birlikte suçüstü yakalandığı, sanığın da ifadesinde olay yerinde define olduğunu duyması nedeni ile taşları yerinden kaldırmak ve altını kazmak istediğini beyan ederek suçunu ikrar ettiği, tüm dosya kapsamı itibariyle suçu sabit olan sanık hakkında düzenlenen ... Devlet Hastanesinin 31.01.2006 tarihli sağlık kurulu raporunda ve ... Üniversitesi Hastanesinin 11.04.2011 tarihli raporunda organik kişilik bozukluğu rahatsızlığının bulunduğunun ve TCK'nın 32/1. maddesinden yararlanması gerektiğinin belirtildiği, böylece akıl hastası olan sanık hakkında TCK'nın 57/1. maddesinde düzenlenen güvenlik tedbirinin uygulanmasına hükmedilmesinin yerinde olduğu anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin bir sebebe dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 03/03/2014 tarihinde oybirliğiyle karar verildi.
