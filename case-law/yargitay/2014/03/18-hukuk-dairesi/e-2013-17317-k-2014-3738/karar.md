@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/17317 E. , 2014/3738 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Elektrik Dağıtım A.Ş. aralarındaki kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin tahsili davasına dair Antalya 8. Asliye Hukuk Mahkemesinden verilen 20.12.2012 günlü ve 2012/186-2012/606 sayılı hükmün onanması hakkında Dairece verilen 04.06.2013 günlü ve 2013/5168-2013/9662 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Y A R G I T A Y K A R A R I
+1-Dava konusu taşınmazın kamulaştırılması nedeniyle davacı idarece bankaya yatırıldığı belirtilen kamulaştırma bedelinin herhangi bir kısıtlama olmaksızın yatırılıp yatırılmadığının, maliklere veya yetkili temsilcilerine ödenip ödenmediğinin, ödenmiş ise hangi tarihte ödendiğinin davacı idareden ve ilgili bankadan sorularak alınacak cevap yazılarının,
+2-Kamulaştırma işleminin ve kamulaştırma evrakının tapu maliki veya mirasçılarına tebliği için notere verilip verilmediğinin davacı idareden sorularak, verilmişse notere veriliş tarihinin ve tebligatların muhataplarına tebliğ tarihlerinin ilgili noterlikten araştırılıp kamulaştırmanın davacıya ilanen tebliğ edilip edilmediğinin incelenerek varsa bunlara ilişkin tüm bilgi ve belgelerin,
+Getirtilerek dosyaya konulmasından sonra inceleme yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 03.03.2014 gününde oybirliğiyle karar verildi.
