@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/15376 E. , 2014/3907 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; başka bir suçtan ...Asayiş Şube Müdürlüğü nezarethanesinde gözaltında bulunan sanığın, tuvalet ihtiyacı nedeniyle bir süre görevli polis memurlarına seslendiği halde, gelen olmayınca sinirlenerek ayakkabısını nezarethane camına fırlatmak suretiyle camı kırması şeklindeki eyleminin kamu malına zarar verme suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiş; suçun haksız bir fiilin meydana getirdiği hiddet ve şiddetli elemin etkisi altında kalarak haksız fiili yapan kişiye karşı işlenmesi halinde haksız tahrik hükmünün uygulama alanı bulabileceği, kamu malına zarar verme suçunun yapısı ve niteliği gereği haksız tahrik hükümlerinin uygulanmasına elverişli bulunmadığı gözetilmeden, sanığın cezasından 5237 sayılı TCK'nın 29. maddesi uyarınca indirim yapılarak eksik ceza tayin edilmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 04/03/2014 tarihinde oy birliğiyle karar verildi.
