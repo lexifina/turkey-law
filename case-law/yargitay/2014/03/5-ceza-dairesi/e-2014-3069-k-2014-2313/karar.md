@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3069 E. , 2014/2313 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ...'in yapılan yargılanması sırasında; ... 2. Çocuk Ağır Ceza Mahkemesiyle ... 3. Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Çocuk Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Çocuk Mahkemesinin 28/05/2013 gün ve 2011/253 E. 2013/350 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/03/2014 tarihinde oybirliğiyle karar verildi.
