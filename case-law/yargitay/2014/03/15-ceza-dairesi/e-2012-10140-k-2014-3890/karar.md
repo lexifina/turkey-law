@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2012/10140 E. , 2014/3890 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, suç uydurma
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; katılan şirketin, 08/07/2006 günü 12.420 kg LPG'yi ... ülkesi... vilayetine götürülmek üzere, sanığın kullandığı ...'a ait ... plakalı ... marka tankere yüklediği, sanığın, transit beyannamesi kapsamında 72 saat içerisinde... plakalı araçta yüklü bulunan 12.420 kg LPG'yi ilgili yere teslim etmesi gerekirken, 09/07/2006 tarihinde... il merkezine gelmeden önce... dinlenme tesislerine aracını park ettiği ve hastalandığını bahane ederek tedavi olmak üzere hastaneye gittiği, sonrasında aracı bulunduğu yerden alarak içindeki LPG yakıtını sattıktan sonra, aracın düz kontak ile çalıştırıldığı izlenimini yaratarak ... karayolunun 30. km'sinde terk edilmiş vaziyette bıraktığı ve 13/07/2006 tarihinde dinlenme tesisine geri döndüğünde aracın yerinde olmadığını beyan etmek sureti ile jandarmaya ihbarda bulunduğu anlaşılmakla; sanığın eylemlerinin hizmet nedeniyle güveni kötüye kullanma ve suç uydurma suçlarını oluşturduğuna yönelik kabul ve uygulamada bir isabetsizlik görülmemiş temel ceza tayin edilirken gün para cezasına hükmedilmemesi aleyhe temyiz konusu yapılmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 04/03/2014 tarihinde oy birliğiyle karar verildi.
