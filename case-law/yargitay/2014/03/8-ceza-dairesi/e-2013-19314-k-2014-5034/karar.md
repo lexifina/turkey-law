@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2013/19314 E. , 2014/5034 K.
+
+"İçtihat Metni"Tebliğname No : 8 - 2013/289137
+
+6136 sayılı Yasaya aykırılık suçundan sanık Ö.. B.. hakkında 08.06.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldı- rılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne ve müsadereye dair; (BAKIRKÖY) 5. Asliye Ceza Mahkemesinin 11.07.2013 gün, 2008/851 esas, 2009/530 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsav- cılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+1- Ekspertiz raporuna göre, suça konu gaz tabancasının gaz ayırıcı parça- sının dairesel yapıda bulunduğu, namlusu içerisindeki gaz ayırıcı parçasının ortasındaki boşluktan uygun bir çapta özel şekil ve nitelikte saçma, kurşun, metal küre vb. bir cisim geçebileceğinin belirtilmesi, sanığın savunmasında silahın namlusunun açık olduğunu bilmediğini iddia etmesi karşısında davaya konu gaz tabancasının marka, model ve üretim yılı tespit edilip Bilim, Sanayi ve Teknoloji Bakanlığından marka, model ve üretim yılı itibariyle bu silahların mevcut haliyle üretilmesine izin verilip verilmediği sorulup, bu silahın üretim şeması getirtilip, üretim şemasının temin edilememesi halinde suça konu silahın gaz ayırıcı parçasının fotoğrafları, varsa faturası ve dosyadaki Polis Kriminal Laboratuvarı'nın raporu eklenip üretici firmadan gaz ayırıcı parçanın mevcut şekli ile imal edilip edilmediği, izne uygun imalattan sonra gaz ayırıcı parça üzerinde mermi çekirdeği geçişine imkan verecek şekilde tadilat yapılıp yapılmadığı sorulup dosya kül halinde Adli Tıp Kurumu'na gönderilerek silahın üretim izni verilen orijinal haline uygun şekilde bilye geçişine imkan verecek nitelikte gaz ayırıcı parçasının tadil edilip edilmediğine dair alınacak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptandıktan sonra sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ile yazılı biçimde hüküm kurulması,
+
+2- Kabul ve uygulamaya göre de; sanık hakkında temel hapis cezası alt sınırdan tayin edildiği halde, aynı gerekçelerle adli para cezasına esas birim gün sayısının alt sınırın üstünde belirlenmesi suretiyle hükümde çelişkiye neden olunması,
+
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 321. maddesi gereğince (BOZULMASINA), 04.03.2014 gününde oybirliğiyle karar verildi.
