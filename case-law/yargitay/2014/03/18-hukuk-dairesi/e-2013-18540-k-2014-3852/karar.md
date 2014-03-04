@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/18540 E. , 2014/3852 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Davacı vekilinin temyiz dilekçesinin davalılardan ...'e tebliğine dair belge dosyasında bulunmamaktadır. Davacı vekilinin temyiz dilekçesi adı geçen davalıya tebliğ edilmiş ise belgesinin dosyasına konulması ya da kayıtlara dayanılarak tarihinin saptanarak bildirilmesi, tebliğ edilmemiş ise, yöntemince tebliği ile cevap süresinin beklenmesinden,
+2-Tebligat Kanunu'nun 35/2 maddesi “Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.” hükmünü içermekte olup, buna göre, adres kayıt sisteminde adresleri tespit edilebilen taraflara Tebligat Kanunu 35. maddesi uyarınca tebligat yapılması yerinde değildir. Gerekçeli karar davalılardan...ya Tebligat Yasası'nın 35. maddesine göre yapılan tebligat 6099 sayılı Yasanın yürürlüğe girmesinden sonra yapıldığından usulsüzdür. Gerekçeli kararın adı geçen davalının, kimlik bilgilerine göre adres kayıt sistemindeki son adresi tespit edilerek, bu adresine tebliğ edilmesi ve temyiz süresinin beklenilmesinden,
+Yine bu davalıya, davacı vekilinin temyiz dilekçesinin tebliğine dair belge dosyasında bulunmamaktadır. Davacı vekilinin temyiz dilekçesi adı geçen davalıya tebliğ edilmiş ise belgesinin dosyasına konulması ya da kayıtlara dayanılarak tarihinin saptanarak bildirilmesi, tebliğ edilmemiş ise, usulüne uygun tebliği ile cevap süresinin beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 04.03.2014 gününde oybirliğiyle karar verildi.
