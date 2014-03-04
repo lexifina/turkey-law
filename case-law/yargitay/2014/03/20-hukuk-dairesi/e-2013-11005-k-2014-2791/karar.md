@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2013/11005 E. , 2014/2791 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+10.04.2008 tarihinde yapılan kadastro sırasında, ... Köyü 322 ada 5 parsel sayılı 212,03 m2 yüzölçümündeki taşınmazın ...'un zilyetliğinde olduğundan ve taşınmaz hakkında kadastro mahkemesinde 2008/3 Esas sayılı dava dosyası bulunduğundan sözedilerek parselin cinsi ve malik hanesi boş bırakılmak suretiyle 3402 sayılı Kanunun 5. maddesi gereğince kadastro mahkemesine gönderilmiştir.
+Davacı ... Yönetimi, 25.02.2008 tarihli dilekçe ile; Hazineyi taraf göstererek dava dilekçesine ekli krokide işaretlenen taşınmazın orman sayılan yerlerden olduğunu belirterek, orman niteliğiyle Hazine adına tapuya tescillerine karar verilmesi istemiyle kadastro mahkemesinde 2008/3 Esas sayılı davayı açmıştır.
+Mahkemece, çekişmeli taşınmazın tutanak aslı, orman kadastrosuna itiraz dosyası ile birleştirilip taşınmazın zilyedi davaya dahil edildikten sonra 322 ada 5 parsel sayılı taşınmaza ilişkin dava ayrılarak yeni esasa kayıt edilmiş ve yapılan yargılama sonucunda davacı ... İdaresinin davasının sübut bulmadığından reddine, dava konusu taşınmazın tarla vasfı ile davalı ... adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... Yönetimi ve davalı Hazine tarafından temyiz edilmiştir.
+Dava, orman kadastrosuna ve kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 sayılı Kanunun 5304 sayılı Kanunla değişik 4. maddesine göre yapılıp kesinleşmeyen orman kadastrosu vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosu, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu ve adına tescil kararı verilen davalı ... yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına ve taşınmaza komşu 322 ada 3, 4 ve 6 parsel sayılı taşınmazlara ilişkin olarak Orman Yönetimince açılmış aynı mahiyetteki davaların reddi ile kişiler adına tesciline dair yerel mahkeme kararları dairemizce onandığına göre yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 04/03/2014 günü oy birliği ile karar verildi.
