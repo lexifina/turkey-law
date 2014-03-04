@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2013/36304 E. , 2014/5855 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/205117
+MAHKEMESİ : Muş 1. Asliye Ceza Mahkemesi
+TARİHİ : 07/03/2013-28.10.2008
+NUMARASI : 2012/628 (E) ve 2013/192 (K)
+SUÇ : Mühür bozma, karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, katılan kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın kurumun zararını 6 aylık süre içinde giderip gidermediği sorularak, gidermediğinin tespiti halinde, “dosyada bilirkişi tarafından hesap olunan katılan kurumun zararını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre hukuki durumunun belirlenmesi gerektiği gözetilmeden, zarar miktarını içerir ihtarlı davetiye gönderilmeden eksik inceleme ve araştırma ile karşılıksız yararlanma suçundan mahkumiyet karar verilmesi,
+2-Yargıtay Ceza Genel Kurulu’nun 03.02.2009 tarih ve 2008/ 11-250 esas 2009/13 karar sayılı kararında da kabul edildiği gibi, hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararda, mahkemece kanaat verici basit bir araştırma ile belirlenecek maddi zararların esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği, dosya içerisindeki bilgi ve belgelerin incelenmesinde; katılan kurumun, sanığa yüklenen mühür bozma suçundan doğan herhangi bir maddi zararlarının bulunmadığı ve sabıkasız olduğu anlaşılan sanık hakkında 5271 Sayılı CMK’nun 231.maddesinin 6.fıkrasının (b) bendinde belirtilen “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, “sanığın müdahili kurumun zararını gidermediği” biçimindeki gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı BOZULMASINA, 04.03.2014 gününde oybirliğiyle karar verildi.
