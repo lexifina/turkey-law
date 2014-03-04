@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3044 E. , 2014/2331 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; ...1. ( ... Anadolu 7.) Asliye Ceza Mahkemesiyle ...2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+.... ... Anadolu 7.) Asliye Ceza Mahkemesinin 15/11/2011 tarih, 2011/15 E. 2011/755 K. sayılı görevsizlik kararını itirazen inceleyip kaldıran ... 2. Ağır Ceza Mahkemesinin 17/07/2012 tarihli, 2012/989 Değişik İş sayılı Kararı kesin nitelikte olup ortada çözümü gereken bir uyuşmazlık doğmadığından dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/03/2014 tarihinde oybirliğiyle karar verildi.
