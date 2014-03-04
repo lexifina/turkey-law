@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2013/2152 E. , 2014/2964 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 3. Asliye Ticaret Mahkemesi
+TARİHİ : 27/11/2012
+NUMARASI : 2009/740-2012/441
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacı vekilince istenmiş olmakla duruşma için tayin edilen 4.3.2014 Salı günü davacı E.. E.. vekili Av. O.. K.. ve davalı R.. S.. vekili Av. E.. A.. geldi. Davalı M.. E.. tarafından gelen olmadı. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı ve davalı R.. S.. vekilleri dinlendikten sonra dosya incelendi, gereği düşünüldü.
+
+-K A R A R-
+
+Davacı vekili davalı M.. E..'in müvekkiline olan borcu nedeniyle hakkında yaptıkları icra takibi sırasında borcuna yetecek haczi kabil malının bulunmadığını ancak alacaklılardan mal kaçırmak amacı ile kendisine ait taşınmazı diğer davalıya sattığını öne sürerek yapılan tasarrufun iptali istemiyle ayrı ayrı açtığı davalar birleştirilmiştir.
+Davalılar davanın reddini savunmuşlardır.
+Mahkemece borcun doğumunun tasarruf tarihinden sonra olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava İİK.nın 277 ve devamı maddeleri uyarınca açılan tasarrufun iptali isteğine ilişkindir. Bu tür davalarda kural olarak borcun doğum tarihinin tasarruf tarihinden önce doğması gerekmektedir. Mahkemece borcun tasarruf tarihinden sonra doğması nedeniyle davanın reddine karar verilmiş ise de verilen karar dosya içeriğine uygun düşmemektedir. Somut olayda davacı alacaklı Antalya 3. İcra Müdürlüğünün 2009/21548 ve Antalya 8. İcra Müdürlüğünün 2010/408 sayılı dosyası ile icra takibine girişmiş takibin dayanağı olarak kefil olarak dava dışı bankaya yaptığı ödemeleri göstermiştir. İptali istenilen tasarruf 28.01.2008 tarihlidir. Davacı alacaklı ile borçlu davalı M.. E.. arasında ilk hukuki ilişki davacının borçlu davalının bankadan almış olduğu kredi nedeniyle kendisine kefil olduğu 20.10.2004 tarihinde başlamış olup bu kredi borcunun asıl borçlu tarafından ödenmemesi nedeniyle davacı tarafından ödenmiş olduğu, daha sonrada yapılan bu ödemeler nedeniyle borçlu davalı Mustafa Safi aleyhine icra takibine başlandığı dosya içeriğinden anlaşılmaktadır. Böylece davacının alacağı dava dışı banka ile 2004 yılında imzalanan kredi sözleşmesi ile doğmuş olup bu tarihten sonraki borçlu tasarrufları için iptal davası açılması mümkündür. Bu durumda mahkemece borcun tasarruf tarihinden önce doğmuş olduğunun kabulü ile işin esasına girerek tarafların delillerinin toplanması ondan sonra hasıl olacak sonuca göre bir karar vermesi gerekirken yazılı olduğu üzere davacının davasının reddine karar vermesi doğru bulunmamıştır.
+SONUÇ : Yukarda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 1.100,00 TL vekalet ücretinin davalılardan alınarak duruşmada vekille temsil olunan davacıya verilmesine, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 4.3.2014 tarihinde oybirliğiyle karar verildi.
