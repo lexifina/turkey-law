@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/19722 E. , 2014/3822 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm bir kısım davalılar vekili ve davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Kamulaştırma bedelinin tespiti ve taşınmazın idare adına tescil davasının niteliğine göre davada kendisini vekille temsil ettiren davacı idare yararına karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 12/2 maddesi uyarınca vekalet ücretine hükmedilmemesi ve 6459 sayılı Kanunun 6. maddesi ile 2942 sayılı Kanunun 10. maddesine eklenen fıkra gereğince taşınmaz malikinin zararının giderilmesi amacıyla dava tarihinden itibaren dört aylık sürenin bittiği tarihten karar tarihine kadar tespit edilen kamulaştırma bedeline (27.madde gereğince tespit edilen bedelin mahsubu ile) faiz uygulanması gerekirken bu hususta karar verilmemesi doğru değil ise de, bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden, gerekçeli kararın hüküm fıkrasına 7. madde olarak "Davacı idare kendisini vekil ile temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesinin 12/2 maddesi gereğince (Dava değeri 3.666,66TL den az olduğundan) takdir olunan 440,00 TL ücreti vekaletin davalılardan alınarak davacı idareye verilmesine" ve gerekçeli kararın 1 numaralı bendindeki “1.891,34 TL'nin” ibaresinden sonra gelmek üzere "21.04.2012 tarihinden karar tarihine kadar
+İşleyecek yasal faizi ile birlikte" cümlesi yazılmak suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harçlarının temyiz edenlere yükletilmesine, 04.03.2014 gününde oybirliğiyle karar verildi.
