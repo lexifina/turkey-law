@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/27201 E. , 2014/5332 K.
+
+"İçtihat Metni"Mahkemesi :Ağır ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Dava, 466 sayılı Kanun hükümlerine dayalı tazminat istemine ilişkin olup; Ceza Genel Kurulunun 23/03/2010 tarih ve 2009/256 Esas - 2010/57 sayılı kararında 466 sayılı Kanunun 2. maddesindeki üç aylık sürenin başlangıcı için 21/04/1975 tarih ve 3-5 sayılı Yargıtay İçtihadı Birleştirme Kararına atıf yapılarak kesinleşen beraat hükmünden davacının haberdar olmasının arandığı ancak adı geçen kararda tazminat davasının ne zamana kadar açılması gerektiğine dair bir açıklama bulunmakla birlikte hiçbir hakkın sonsuza dek dava konusu yapılamayacağı, özel hukuk kapsamında değerlendirilmesi gereken bu talebin de makul bir süre içinde dava konusu edilmesi gerektiği, dava süresi açısından en lehe kabul ile Borçlar Kanununun 60. maddesindeki sürenin kabulü gerektiği ve her koşulda davanın 10 yıllık süre içinde açılması gerektiği kabul edilmekle kanun dışı yakalanan veya tutuklananlar bakımından ceza davasının kesinleşmesinden itibaren 10 yıl dolduktan sonra 466 sayılı Kanuna göre tazminat istenemeyeceği bu kapsamda tazminat talebinin dayanağı olan ceza dava dosyasında davacı hakkındaki beraat hükmünün 12.02.2002 tarihinde kesinleştiği, davacı ... için dava 11.09.2012 tarihinde açıldığından, davanın süre yönünden reddine dair karar verilmesinde isabetsizlik görülmemiştir.
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davacı vekilinin eksik inceleme ile hüküm kurulduğuna ilişkin itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 04.03.2014 tarihinde oy birliğiyle karar verildi.
