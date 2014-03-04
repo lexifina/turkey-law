@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/15349 E. , 2014/3919 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava ve ıslah dilekçesinde, eğitim ve öğretim giderlerinden kaynaklanan 40.752,17 TL borcun 35.646,71 TL'sinden borçlu olmadığının tespiti istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Dosya içerisindeki bilgi ve belgelerin incelenmesinden, davacı adına tahakkuk ettirilen 40.752,17 TL'lik (faiz hariç) borcun hesaplamasında idarece esas alınan noksan hizmet hesabı ve okul masrafı çizelgesinde, "Astsubay Sınıf Okulu (12.09.2005-09.06.2006)" na ait giderler toplamının 14.476,40 TL olduğu bildirildiği halde, yargılama aşamasında idare tarafından dosyaya gönderilen belgelerin içerisinde bu eğitime ait maliyet çizelgesinin yer almadığı, ancak hesaplamaya dahil edilmeyen İstihkam Astsubay Temel Kursu maliyet çizelgesinden davacıya yapılan kurs masrafının 16.916,42 TL olduğu anlaşılmaktadır. Bu nedenle davacının söz konusu eğitim ve kursların hangisine katıldığı araştırılıp belirtilen çelişkinin sebebi idareden sorularak, Astsubay Sınıf Okulu eğitimi ile İstihkam Astsubay Temel Kursu eğitimine ilişkin tüm belgelerin ve güncelleştirilmemiş maliyet çizelgelerinin davalı idareden temin edilerek dosya içerisine konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 04.03.2014 gününde oybirliğiyle karar verildi.
