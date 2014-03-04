@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/8377 E. , 2014/5318 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Taksirle öldürme suçundan sanıkların beraatine ilişkin hüküm, müşteki vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Meydana gelen olayda eşi ve kızı ölen şikayetçi ...'nun, soruşturma aşamasında şikayetinden vazgeçmesi, kovuşturma aşamasında katılan sıfatını almasına engel olmayacağından, mahkemenin katılma isteminin reddine ilişkin ara kararı kaldırılarak, şikayetçi ...'nun suçtan zarar gören olması nedeniyle katılma hakkının bulunduğu ve vekili aracılığıyla kararı temyiz etmiş olması nedeniyle de katılma iradesini ortaya koyduğu anlaşılmakla CMK'nın 237/2. maddesi uyarınca şikayetçi ...'nun davaya katılmasına karar verilerek yapılan incelemede;
+Olay günü akşam saat 20:00 sıralarında, açık havada, meskun mahal dışında, çift yönlü, hafif eğimli, hafif virajlı, kuru ve tozlu stabilize yolda, otomobili ile seyir halindeki katılanın, ... Köyü istikametinden İğmir Köyü istikametine seyrederek, olay mahalli yol bölümüne geldiğinde, aracının direksiyon hakimiyetini kaybetmesi ile gidiş istikametine göre, yolun sol tarafından yol dışı kalıp, dere yatağına düşmesi sonucu, araçta yolcu olarak bulunan eşi ve kızının ölümü ile sonuçlanan olayda, dosyada mevcut ... Kaymakamlığından getirtilen yazı cevabına göre, yol yapım çalışmasının 21.4.2011 tarihinde başladığı ve 7.5.2011 tarihinde sonuçlandığı, böylece sanıkların olay tarihi olan 08.05.2011tarihi itibari ile sorumluluklarının kalmadığı anlaşılmakla, sanıkların beraatine ilişkin hükümde bir isabetsizlik bulunmadığından, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılama sonunda, suç açısından sanıkların taksirinin bulunmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, sanıkların cezalandırılmaları gerektiğine ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme aykırı olarak ONANMASINA, 04.03.2014 tarihinde oybirliğiyle karar verildi.
