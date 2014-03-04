@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2012/19534 E. , 2014/3854 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik ve dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+I-) Sanık ve müdafiinin "resmi belgede sahtecilik" suçundan verilen mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Sanığın farklı keşideciler adına sahte çekleri kullanması eylemleri nedeniyle gerçek içtima kuralları uyarınca sahte belge adedince ayrı ayrı cezalandırılması gerektiği gözetilmeden yazılı şekilde eksik ceza tayini isabetsizliği aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine,incelenen dosya içeriğine göre sanık ve müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Adli emanette kayıtlı olan suçun delili niteliğindeki belgelerin akıbeti hakkında bir karar verilmemesi,
+Yasaya aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına “ Adli emanetin 2004/813 sırasında kayıtlı çeklerin dosyada delil olarak saklanmasına” ibaresi eklenmek suretiyle eleştiri haricinde usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II-)Sanık ve müdafiinin "dolandırıcılık" suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, 16.04.2004 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ve müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında dolandırıcılık suçundan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 04.03.2014 gününde oybirliğiyle karar verildi.
