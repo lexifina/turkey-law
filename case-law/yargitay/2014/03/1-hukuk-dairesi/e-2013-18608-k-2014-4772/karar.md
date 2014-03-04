@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2013/18608 E. , 2014/4772 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ECRİMİSİL
+
+Taraflar arasında görülen davada;
+Davacılar, mirasbırakanları adına kayıtlı 163 parsel sayılı taşınmazın davalı idare tarafından kamulaştırılmasına karar verildiği ve anılan taşınmazın 1212, 1213 ve 1214 parsellere ifraz olduğu, ne varki kamulaştırma kararının mirasbırakanla aynı ismi taşıyan bir başka kişiye tebliğ edildiği, .... Asliye Hukuk Mahkemesi' nin 2007/175 Esas sayılı dosyasına açılan kamulaştırmasız el atmadan kaynaklanan tazminat istekli davanın Yargıtay denetiminden geçerek 16.12.2010 tarihinde kabulle sonuçlandığını, davalı idare tarafından dava konusu taşınmazlardan yol geçirilmek suretiyle kullanma imkanının engellenmiş olduğunu ileri sürerek, müdahale tarihinden itibaren veya geriye dönük 5 yıllık süre için 5.000 TL ecrimisil isteğinde bulunmuşlardır.
+Davalı, kamulaştırmasız elatmadan kaynaklanan tazminat istekli davanın kabul edilerek, davacıların taşınmazla olan mülkiyet bağlarının kalmadığını, açılan davanın zamanaşımına uğradığını belirterek, davanın reddini savunmuştur.
+Mahkemece, 24.5.2007 tarihinde açılan kamulaştırmasız elatmadan kaynaklanan tazminat istekli davada, davacı tarafın bu tarih itibariyle taşınmazın devrine muvafakat ettiği, anılan tarihten öncesi ecrimisil isteğinin ise zamanaşımına uğradığı gerekçesi ile davanın reddine karar verilmiştir.
+Karar, davacılar vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...’ın raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle, 25.5.1938 tarih 29/10 sayılı İçtihatları Birleştirme Kararı gereğince ecrimisil istekleri 818 sayılı Boçlar Kanunu 126 maddesi(6098 sayılı Türk Borçlar Kanunu 147.maddesi) hükmüne göre 5 yıllık zamanaşımına tabi olduğu, davalının süresinde zamanaşımı definde bulunduğu ve 24.05.2007 tarihinde kamulaştırmasız elatma nedeniyle tazminat davası açıldığı, eldeki davanın da 25.7.2012 tarihinde açıldığı gözetilerek dava zamanaşımı süresinin geçtiği gözetilerek yazılı şekilde karar verilmiş olması doğru olduğuna göre; davacıların temyiz itirazı yerinde değildir. Reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 0.90.-TL. bakiye onama harcının temyiz eden davacılardan alınmasına, 04.03.2014 tarihinde oybirliğiyle karar verildi.
