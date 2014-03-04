@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/19720 E. , 2014/3780 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedeli ile ecrimisilin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece ... hakkındaki davanın husumetten reddine, ... yönünden açılan davanın ise kabulüne karar verilmiş, hükmün temyiz incelemesi davalılar vekillerince, incelemenin duruşmalı olarak yapılması ise davalı ... vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalı ... vekili Av.... geldi. Aleyhine temyiz olunan davacı adına gelen olmadı. Gelen vekilin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dava konusu 4317 ada 21 parsel sayılı taşınmaz ile somut emsal olarak incelenen Tahılpazarı 3337 ada 2 parsel sayılı taşınmazın bulunduğu cadde ve sokak itibariyle belediyece belirlenen 2010 yılındaki emlak vergisine esas asgari m² değerlerinin ilgili belediye başkanlıklarından,
+2-Dava konusu 4317 ada 21 parsel sayılı taşınmazın 03.09.2010 olan değerlendirme, somut emsal alınarak incelenen 3337 ada 2 parsel sayılı taşınmazın ise değerlendirmeye esas alınan 22.08.1995 olan satış tarihleri itibariyle imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıkları, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediği, düşülmüşse oranının belediye imar ve tapu müdürlüklerinden,
+3-Emsal olarak incelenen 3337 ada 2 parsel sayılı taşınmazın değerlendirmeye esas alınan 22.08.1995 tarihli (alıcı, satıcı, satış bedeli ve miktarını gösterir) tapu kaydı ile akit tablosunun tapu müdürlüğünden,
+Sorularak alınacak cevap yazılarının ve belgelerinin dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 04.03.2014 gününde oybirliğiyle karar verildi.
