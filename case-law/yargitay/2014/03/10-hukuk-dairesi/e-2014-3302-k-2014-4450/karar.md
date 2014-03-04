@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2014/3302 E. , 2014/4450 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, iş kazası sonucu sürekli iş göremezlik durumuna giren sigortalıya bağlanan gelirler ile yapılan ödemelerin 506 sayılı Yasının 26. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin taktirinde bir isabetsizlik bulunmamasına göre, davacı Kurum vekilinin sair temyiz itirazlarının reddine,
+2-Mahkemece, iş kazası sonucu sürekli iş göremezlik durumuna giren sigortalıya bağlanan gelirler ile yapılan ödemelerin tahsiline dair verilen kararın bozulmakla ortadan kalktığı ve infazı kabil bir hüküm içermediği yönü gözetilerek, Hukuk Muhakemeleri Kanununun 297. maddesinde belirtilen unsurları içeren, tarafların hak ve yükümlülüklerini açıkça gösterir, infazda tereddüde yol açmayacak bir hüküm oluşturulması yasal gereği gözetilmeksizin, yazılı şekilde geçici iş göremezlik ödeneği ve tedavi giderine ilişkin önceki kararın bozma dışı kaldığından bahisle bu talepler hakkında hüküm kurulmasına yer olmadığı şeklinde karar verilmiş olması usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. Maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. Maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 2 numaralı bendinde yer alan “Geçici iş görmezlik ve tedavi giderine ilişkin önceki karar bozma dışında bırakılmış olduğundan yeniden hüküm kurulmasına yer olmadığına” ibaresinin silinerek yerine “346,73 TL geçici iş göremezlik ödeneği ile 3.326,04 TL tedavi giderinin 02.06.2002 tarihinden işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine” ibaresinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 04.03.2014 tarihinde oybirliğiyle karar verildi.
