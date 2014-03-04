@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2013/14479 E. , 2014/2442 K.
+
+"İçtihat Metni"MAHKEMESİ : Bakırköy 5. İcra Hukuk Mahkemesi
+TARİHİ : 19/02/2013
+NUMARASI : 2012/1873-2013/197
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, ödenmeyen kira bedellerinin tahsili amacıyla başlatılan icra takibine vaki itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece davanın reddine karar verilmesi üzerine hüküm davacı vekili tarafından temyiz edilmiştir.
+Takipde dayanılanve hükme esas alınan 12.9.2012 başlangıç tarihli ve beş yıl süreli kantin işletme sözleşmesi kiraya veren olarak Okul Aile Birliği Başkanı Şakir Şahin ile kiracı olarak A.. C.. arasında imzalanmıştır. Kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır.Okul Aile Birlikleri 1739 Sayılı Milli Eğitim Temel Kanununun 16.maddesine göre çıkarılan Milli Eğitim Bakanlığı Okul Aile Birliği Yönetmelik hükümleri doğrultusunda kurulmuş olup, kamu tüzel kişiliği statüsü tanınmamıştır.Buna karşın yönetmelik hükümleri gereğince Okul Aile Birliğine özel hukuk alanında hukuki işlem, kiralama sözleşmesi yapma yetkisi verilmiştir.Bu durumda davacı Okul Aile Birliğinin tüzel kişiliği bulunmadığından dava açma hakkı bulunmamaktadır. Ancak bu durumda dava hemen reddedilmeyip Okul Aile Birliği tarafından açılan davanın Milli Eğitim Bakanlığı adına açıldığının kabulu ile Milli Eğitim Bakanlığına davanın yöneltilerek davaya muvafakatinin ve davacı olarak davada yer almasının sağlanması ,taraf teşkili sağlandıktan sonra işin esasının incelenmesi gerekirken yazılı gerekçeyle davanın reddine karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 04.03.2014 tarihinde oybirliğiyle karar verildi.
