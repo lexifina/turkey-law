@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2013/25349 E. , 2014/5776 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptali nedeniyle uğranılan zararın, 4721 sayılı TMK.nun 1007. maddesi uyarınca tazmini davasının kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 10.06.2013 gün ve 2013/6971 Esas - 2013/12142 Karar sayılı ilama karşı davalı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+
+-K A R A R-
+
+Dosyada bulunan kanıt ve belgelere, Yargıtay kararında yazılı gerekçelere göre karar düzeltme isteği HUMK'nun 440.maddesinde yazılı nedenlerden hiçbirine uymadığından REDDİNE, idare harçtan bağışık olduğundan harç alınmamasına, H.U.M.K’nun 442.maddesi göz önünde bulundurularak takdiren 228,00-TL. para cezasının karar düzeltme isteyenden alınarak Maliye Hazinesine gelir kaydedilmesine 04.03.2014 gününde oybirliğiyle karar verildi.
