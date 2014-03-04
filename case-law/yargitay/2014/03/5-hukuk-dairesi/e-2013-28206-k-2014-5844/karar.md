@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2013/28206 E. , 2014/5844 K.
+
+"İçtihat Metni"MAHKEMESİ : Kargı Asliye Hukuk Mahkemesi
+TARİHİ : 12/07/2013
+NUMARASI : 2012/1228-2013/1775
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davalılar vekilince temyiz edilmiştir.
+Taşınmaz malın tarım arazisi niteliğinde kabulü ile olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tesbit edilmesi; doğru olduğu gibi, kamulaştırılan taşınmaz, baraj gölü içinde kaldığından, 3402 sayılı Kadastro Kanununun 16/C maddesi uyarınca tapudan terkinine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Dosyada bulunan kanıt ve belgeler ile dava konusu taşınmazın bağlı olduğu köy merkezine mesafesi dikkate alındığında, taşınmazın gelir metodu esas alınarak belirlenen metrekare birim fiyatına %10 oranında objektif değer artışı ilave edilmesi gerekirken, daha az oranda uygulanmak suretiyle eksik bedele hükmedilmesi,
+Doğru görülmemiştir.
+Davalılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 04.03.2014 gününde oybirliğiyle karar verildi.
