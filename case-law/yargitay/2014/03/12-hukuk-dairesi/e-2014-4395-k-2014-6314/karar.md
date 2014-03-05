@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/4395 E. , 2014/6314 K.
+
+"İçtihat Metni"MAHKEMESİ : Seydişehir Sulh Hukuk Mahkemesi
+TARİHİ : 13/01/2014
+NUMARASI : 2013/729-2014/33
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Satışa ilişkin olarak düzenlenen şartnamede ve satış ilanında ihaleye katılacakların % 20 teminat yatırması gerektiği yasaya uygun olarak belirtilmiştir. Dairemizin yerleşik içtihatlarına göre, taşınmaz hissedarının, muhammen bedelden hissesine düşen miktarın karşıladığı oranda teminat yatırmasının aranmayacağı kabul edilmektedir.
+Somut olayda şikayetçinin taşınmazdaki hissesinin, teminat miktarını karşılamadığı görülmektedir. Öte yandan ihale başlamadan önce, şikayetçinin ihaleye katılmak istediğine ve bunun için teminat yatırmasının zorunlu tutulduğuna dair bir memurluk işlemine rastlanmamıştır. Satış kararında bu yönde ibare bulunması tek başına yeterli değildir. Nitekim şikayetçinin ihale bittikten sonra satış mahalline geldiği görülmektedir. Bu durumda, şikayetçinin ihale saatinde ihaleye girmek için geldiği, ihaleye katılması için, kendisinden % 20 teminatın tamamını yatırmasının şart koşulduğu ve dolayısıyla ihaleye katılımının engellendiği hususu yazılı bir belge ile kanıtlanamamıştır.
+Bu nedenlerle anılan hususa ilişkin ihalenin feshi isteminin yerinde olmadığının anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 25,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 05/03/2014 gününde oybirliğiyle karar verildi.
