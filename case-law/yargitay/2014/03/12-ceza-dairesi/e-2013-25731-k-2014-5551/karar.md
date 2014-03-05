@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2013/25731 E. , 2014/5551 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 9262 TL maddi, 12000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine.
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı ve davalı vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat davasının dayanağını oluşturan Eskişehir 2. Ağır Ceza Mahkemesinin 03.11.2011 tarih, 2011/167 esas, 2011/231 karar sayılı ceza dava dosyasının incelenmesinden; sanığın (davacının) Kasten adam öldürmek suçundan 17.04.2009-23.05.2011 tarihleri arasında tutuklu kaldığı, beraatine hükmedildiği, kararın temyiz edilmeksizin 11.11.2011 tarihinde kesinleştiği, davanın 04.04.2012 tarihinde, CMK'nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Gerekçeli karar başlığına dava tarihinin 04.04.2012 olarak yazılması yerine suç tarihinin 09.04.2012 olarak yazılması mahallinde düzeltilmesi mümkün yazım hatası olarak kabul edilmiş, davacı tarafından aynı konuda açılmış bir dava olup olmadığının, açılan davalarda davanın tarafı olan idareye açılan dava ile ilgili tebligat yapılıp davadan haberdar edilmesi nedeniyle tebliğnamedeki bir nolu bozma düşüncesine iştirak edilmemiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin tüm, davacı vekilinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1-Asgari ücret üzerinden maddi tazminata hükmedilmiş olması karşısında, hesaplamada hafta sonu, dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması,
+2-Ayrıntıları Yargıtay Ceza Genel Kurulunun 13.03.2007 gün ve 2-63 sayılı kararında açıklandığı üzere: haksız tutuklamadan kaynaklanan tazminat davalarında, ancak davanın tamamen reddi halinde davalı hazine lehine vekalet ücretine hükmolunabileceği, davanın kısmen kabulü halinde ise davalı hazine lehine vekalet ücretine hükmolunamayacağının gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasındaki maddi tazminat miktarının 13436,91 TL'ye yükseltilmesi, davalı idareye vekalet ücreti hükmedilmesine ilişkin kısmın hükümden çıkartılıp sair yönleri usul ve kanuna uygun olan hükmün, DÜZELTİLEREK ONANMASINA, 05.03.2014 tarihinde oybirliğiyle karar verildi.
