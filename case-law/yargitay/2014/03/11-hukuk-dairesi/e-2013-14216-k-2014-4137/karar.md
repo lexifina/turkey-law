@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/14216 E. , 2014/4137 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada verilen 21.05.2013 tarih ve 2012/431-2013/211 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, taraflar arasında düzenlenen işletme devir sözleşmesi gereğince, devir öncesi dönemden kaynaklanan borç ve ödemelerin devralan tarafından yapılacağının düzenlendiğini, davacı olan devredenin, devir öncesi dönemden kaynaklanan toplamda 25.894,58 TL idari para cezasını ödediğini ileri sürerek devir sözleşmesinin anılan hükmü uyarınca 25.894,58 TL'nin ödeme tarihlerinden işleyecek ticari faiziyle tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; taraflar arasında düzenlenen işletme devir sözleşmesiyle davacı-devir edenin işletmesini, tüm demirbaş ve ekipmanları ve devirden önceki ve sonraki tüm borçlarıyla birlikte davalı-devir alana devrettiğinin düzenlediği, devir tarihinden sonra yapılan incelemelerde, tarafından idari para cezası tahakkuk ettirildiği ve bu cezaların davacı tarafından ödendiği, devir sözleşmesinin anılan hükmü gereği davacının ödediği cezayı davalıdan talep edebileceği gerekçesiyle davanın kabulü ile 25.894,58 TL'nin dava tarihinden işleyecek ticari reeskont faiziyle tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.325,80 TL temyiz ilam harcının temyiz edenden alınmasına, 05.03.2014 tarihinde oybirliğiyle karar verildi.
