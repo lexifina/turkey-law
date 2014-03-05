@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/14345 E. , 2014/5451 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2012/128466
+Mahkemesi : Eskişehir 2. Asliye Ceza Mahkemesi
+Tarihi : 13/03/2012
+Numarası : 2011/504 - 2012/241
+Suç : Taksirle Öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin sair temyiz itirazlarının reddine, ancak;
+Suç tarihinde, sanığın sevk ve idaresindeki otomobiliyle E.Caddesinde seyir halideyken, taşıt yolunu soldan sağa doğru ani olarak geçmeye çalışan yayaya tali kusurlu olarak çarparak ölümüne sebebiyet verdiği olayda, 5728 sayılı Kanunun 562. maddesiyle değişik 5271 sayılı CMK’nın 231. maddesindeki “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin sanık hakkında uygulanıp uygulanmamasına karar verilirken, dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek somut gerekçeler gösterilmek suretiyle takdir hakkının kullanılması gerektiği, dosya içeriğine göre; sanığın adli sicil kaydının bulunmadığı, dosyaya yansıyan herhangi bir olumsuz kişilik özelliği de mevcut olmadığı, sanığın olay sonrasında öleni kendi arabasıyla hastaneye götürdüğü, dosya içerisinde mevcut, 21.06.2011 tarihli sözleşme ve ibra belgesine göre, sanığın ölenin yakınlarına 60.000 TL manevi tazminat ödeyerek zararlarını giderdiği ve ölenin yakınlarının şikayetçi olmamaları karşısında, “sanığın inkarcı tutum ve bakış açısı göz önüne alınarak sanığa atfedilen eylemin taksirli olması, bir daha aynı nitelikli bir trafik kusurunu işlemeyeceği ve pişmanlık duyduğu yönünde vicdani kanaatin oluşmaması, trafik kusurlu eylemlerin yarattığı sosyal etki nedenleri ile ssanık hakkında hükmün açıklanmasının geri bırakılmasının düşünülmediği” şeklindeki dosya kapsamına uygun düşmeyen gerekçeyle sanık hakkında “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin uygulanmamasına karar verilmesi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 05.03.2014 tarihinde oybirliğiyle karar verildi.
