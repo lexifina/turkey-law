@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2014/8605 E. , 2014/9293 K.
+
+"İçtihat Metni"Tebliğname No : 2014/33386 - Kanun Yararına Bozma
+MAHKEMESİ :Ankara(Kapatılan) 2. Sulh Ceza Mahkemesi
+TARİHİ :19/10/2012
+NUMARASI :2012/591 / 2012/2625
+
+Kasten yaralama suçundan sanık E.. B..’in, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 29/1 ve 62. maddeleri gereğince 25 gün hapis cezası ile cezalandırılmasına, dair Ankara 2. Sulh Ceza Mahkemesinin 19/10/2012 tarihli ve 2012/591 esas, 2012/2625 sayılı kararına karşı Adalet Bakanlığı'nın 20.01.2014 tarih ve 2014/1536-4540 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 30.01.2014 tarih ve 2014/33386 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+1)5237 sayılı Türk Ceza Kanunu'nun “Daha önce hapis cezasına mahkum edilmemiş olmak koşuluyla, mahkum olunan otuz gün ve daha az süreli hapis cezası ile fiili işlediği tarihte onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş bulunanların mahkum edildiği bir yıl veya daha az süreli hapis cezası, birinci fıkrada yazılı seçenek yaptırımlardan birine çevrilir.” şeklindeki 50/3. maddesinin emredici hükmü karşısında sanık hakkında otuz günden az hükmedilen kısa süreli hürriyeti bağlayıcı cezanın aynı Kanun’un 50/1. maddesinde yazılı seçenek yaptırımlardan birine çevrilmesinde yasal zorunluluk bulunduğunun gözetilmemesinde,
+2) Sanığın tekerrüre esas alınan ve 5271 sayılı Ceza Muhakemesi Kanunu’nun 231/5. maddesi kapsamında hükmün açıklanmasının geri bırakılmasına dair Ankara 15. Asliye Ceza Mahkemesinin 27/10/2009 tarihli ve 2009/335 esas, 2009/1179 sayılı kararının sanık hakkında hukuki bir sonuç doğurmayacağı ve tekerrüre esas alınamayacağı gözetilmeden hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesinde,
+3) Sanığın adli sicil kaydına göre, 5237 Türk Ceza Kanunu’nun 51/1-a maddesi gereğince daha önce kasıtlı bir suçtan dolayı üç aydan fazla hapis cezasına mahkum edilmediği halde, sanığın sabıkalı olduğundan bahisle cezanın ertelenmesine yer olmadığına karar verilmesinde,
+4) Sanığın adli sicil kaydına göre, 5271 sayılı Ceza Muhakemesi Kanunu’nun 231/6-a maddesi gereğince daha önce kasıtlı bir suçtan mahkum olmadığı halde sanığın sabıkalı olduğundan bahisle hükmün açıklanmasının geri bırakılmasına yer olmadığına ilişkin yazılı şekilde karar verilmesinde,; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Ankara 2. Sulh Ceza Mahkemesinin 19/10/2012 tarihli ve 2012/591 esas, 2012/2625 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesi gereğince kanun yararına BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.03.2014 gününde oybirliğiyle karar verildi.
