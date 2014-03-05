@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2014/1206 E. , 2014/5310 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykrılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, cezanın ertelenmediğine ve hükmün açıklanmasının geri bırakılmadığına yönelik temyiz itirazları yerinde görülme- diğinden reddiyle hükmün (ONANMASINA), 05.03.2014 gününde oybirliğiyle karar verildi.
