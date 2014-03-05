@@ -1,0 +1,13 @@
+14. Ceza Dairesi 2012/3823 E. , 2014/2749 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkûmiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, 07.10.2009 tarih ve 27369 sayılı Resmî Gazete'de yayımlanan 23.07.2009 gün ve 2006/65 Esas, 2009/114 sayılı Kararı ile iki bin liraya kadar (iki bin dahil) para cezalarına dair hükümlerin temyiz olunamayacağına ilişkin 1412 sayılı CMUK.nın 305. maddesinin 3842 ve 5219 sayılı Kanunlar ile değişik (1) numaralı bendinin Anayasa'ya aykırı olması nedeniyle iptaline ilişkin kararı 07.10.2010 tarihi itibarıyla yürürlüğe girmiş olmakla birlikte, Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 21.06.2005 gün ve 61 Esas, 82 sayılı Kararında vurgulandığı üzere, hükmün temyiz edilebilir olup olmadığını belirleme bakımından hüküm tarihindeki kanuni düzenlemenin dikkate alınması gerektiğinden, hüküm tarihinde yürürlükte bulunan CMUK.nın 305/1. maddesi gereğince sanıklar hakkında mala zarar verme suçundan verilen cezaların miktarına göre kesin olan hükümlerin temyizi kabil olmadığından sanıklar müdafiin temyiz isteminin bu suç yönüyle 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca reddiyle, incelemenin sanıklar hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükümler ile sınırlı olarak yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+-2-
+
+Ancak; Sanıkların kız kardeşi olan tanık ...'in, telefonla aranıp rahatsız edilmesi ve özellikle müşteki ...'in sık sık telefonla rahatsız etmesi sonucu abileri olan sanıklara bu hususu söylemesi, kız kardeşlerine sabaha karşı çağrı bırakılması, uygunsuz saatlerde mesaj gelmesi üzerine, sanıkların kız kardeşlerinin telefonunu almaları ve arayanlardan birinin de müşteki Mehmet'in olduğunu tesbit etmeleri, ayrıca müştekilerin motorla evin önünde tur atmaları nedeniyle müştekinin kız kardeşleriyle olan arkadaşlığın boyutunu bilmeyen müşteki ...'in kız kardeşlerini rahatsız ettiği konusunda kendilerinde haklı bir kanı oluşan sanıkların eylemi haksız tahrik altında işledikleri gözetilmeden yerinde olmayan gerekçe ile haklarında haksız tahrik hükümlerinin uygulanmaması,
+Kanuna aykırı, sanıklar müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümleri 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nın 321. maddesi uyarınca BOZULMASINA, 05.03.2014 tarihinde oybirliğiyle karar verildi.
