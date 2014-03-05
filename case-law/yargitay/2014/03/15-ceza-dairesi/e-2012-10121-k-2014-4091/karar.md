@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2012/10121 E. , 2014/4091 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı,sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanığın, telefonu ile katılanı arayarak kendisini ... ilçesinde petrol istasyonu işleten arkadaşı ... olarak tanıttığı, bir akrabasının kaza yaptığını, onlara para verip araçlarına yakıt doldurmasını istediği, bir süre sonra katılana ait petrol istasyonuna gelen sanığın katılana kendisini ...'in gönderdiğini söylemesi üzerine katılanın sanığa 500 TL verip aracına 150 TL'lik benzin doldurduğu, katılan akşam geçmiş olsun demek için kendisini arayan numarayı aradığında yanlış numarayı aradığı söylenince bu kez arkadaşı ...'in oğlunu aradığı, kaza yapan yakınları olmadığını öğrendiğinin anlaşıldığı olayda, sanığın eyleminin dolandırıcılık suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 05.03.2014 tarihinde oybirliği ile karar verildi.
