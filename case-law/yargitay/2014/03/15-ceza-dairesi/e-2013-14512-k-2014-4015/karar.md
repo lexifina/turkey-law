@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2013/14512 E. , 2014/4015 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Yukarıdaki ilkeler ışığında somut olay incelendiğinde;
+Sanığın boşanmış olduğu eşinin ağabeyinin evinin camına taş atıp kırdığı olayda, mahkemenin "mala zarar verme" suçunun oluştuğuna yönelik kabulünde bir isabetsizlik görülmemiştir.
+Yargıtay Ceza Genel Kurulu'nun 2012/2-1500 E, 2013/95 K, 19/03/2013 tarihli ilamında belirtildiği üzere, suç tanımında hapis cezası ile adli para cezasının seçenek yaptırım olarak düzenlendiği ahvalde, temel ceza belirlenirken TCK'nın 61/1. maddesi gereğince hapis cezası seçildikten sonra, TCK'nın 50/2. maddesindeki düzenlemeye göre hürriyeti bağlayıcı cezanın adli para cezasına çevrilmesinin mümkün olmaması karşısında, sanığın mükerrir olması nedeniyle TCK'nın 58/3. maddesindeki emredici hüküm uyarınca seçenek olarak düzenlenen cezalardan hapis cezasının tercih edilmesi kanuni zorunluluktan kaynaklanmış olsa bile TCK'nın 50/2. maddesi dikkate alınarak hapis cezasının adli para cezasına çevrilmesinin mümkün olmadığının gözetilmemesi hususu aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'da tekerrür hükümlerinin yalnızca hapis cezaları için öngörüldüğü gözetilmeksizin, hakkında adli para cezasına hükmolunan sanık hakkında anılan yasanın 58.maddesinin uygulanması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki tekerrür uygulamasının tamamen çıkarılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.03.2014 tarihinde oybirliğiyle karar verildi.
