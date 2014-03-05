@@ -1,0 +1,16 @@
+1. Hukuk Dairesi 2013/18191 E. , 2014/5006 K.
+
+"İçtihat Metni"ESAS NO : 2013/18191
+KARAR NO : 2014/5006
+MAHKEMESİ : MENDERES 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 14/03/2012
+NUMARASI : 2011/298-2012/142
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonucunda, yerel mahkemece davanın, reddine ilişkin olarak verilen karar davacı vekili tarafından yasal süre içinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi..'ın raporu okundu, açıklamaları dinlendi gereği görüşülüp düşünüldü;
+
+Dava; koşula bağlı olarak bağışlanan taşınmazın koşulun gerçekleşmemesi nedeniyle tapusunun iptali ve tescil istemine ilişkindir.
+Davacı, kayden maliki olduğu 7438 parsel, 2 numaralı bağımsız bölümü davalı Derneğin İzmir'de yaptıracağı yaşlılar dinlenme ve bakım tesisinde kalmak koşuluyla davalıya bağış suretiyle temlik ettiğini, aradan geçen sürede anılan tesisin yapılmadığını ileri sürerek tapu iptal ve tescil isteğinde bulunmuştur.
+Mahkemece, bağış işleminin kayıtsız ve şartsız yapıldığı, davacının bağış koşuluna ilişkin iddiası ile ilgili başka bilgi ve belge bulunmadığı, bağıştan rücu koşulunun gerçekleşmediği gerekçesiyle davanın reddine karar verilmiştir.
+Dosya içeriği ve toplanan delillerden; davacının kayden maliki olduğu dava konusu 7438 parseldeki, 2 numaralı bağımsız bölüm ile İzmir İli Balçova İlçesi 136 ada, 1 parseldeki 2 numaralı bağımsız bölümü, intifa hakkını üzerinde tutarak 13.04.1999 tarihinde davalı derneğe bağış suretiyle temlik ettiği, dava konusu taşınmazın halen davalı dernek adına kayıtlı olduğu, Balçova ilçesindeki 136 ada, 1 parseldeki, 2 numaralı bağımsız bölüm yönünden davacı tarafça açılan tapu iptal ve tescil davasının (İzmir 1. AHM'nin 2011/208 E, 2012/618 K) kabul edilerek Yargıtayca onandığı, bağışa ilişkin resmi senette bağışlamanın koşula bağlı olduğuna dair bir ibarenin yer almadığı ancak, mahkemece dinlenen tanık beyanlarından ve davacının davalı derneğe hitaben yazdığı 22.2.1999 tarihli dilekçe içeriğinden davacının taşınmazlarını yapılacak olan Yaşlılar Bakım ve Dinlenme Evinde kalmak düşüncesi ve beklentisiyle bağışladığı, İzmir'de Yaşlılar Huzur ve Bakımevi yapımı hususunda önceden bir proje mevcutsa da; aradan 12 yıl geçmesine rağmen bu projenin hayata geçirilmediği anlaşılmaktadır. Bu durumda; kimsesi bulunmayan ve tek başına yaşamını sürdüren davacının davalı T.. D.. tarafından yapılması planlanan Yaşlılar Bakım ve Dinlenme Tesisi'nde kalmak koşulu ile dava konusu taşınmazı bağışladığı, davalı derneğin bağışlama tarihi olan 13/04/1999 tarihinden dava tarihine kadar böyle bir tesis yapmadığı, bağışlama koşulunun gerçekleşmediği ve bağışlamadan dönme hakkının doğduğu, aynı nedenle bağışlanan diğer taşınmaz yönünden açılan iptal-tescil davasının kabul edildiği ve bu dosyanın eldeki dava bakımından güçlü delil niteliğinde olduğu sabit olup davanın kabulü yerine reddine karar verilmesi doğru değildir
+Hal böyle olunca davanın kabulüne karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmesi isabetsizdir.
+Davacı vekilinin temyiz itirazları yerindedir kabulüyle; hükmün açıklanan nedenlerle (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'nun 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 05.03.2014 tarihinde oybirliğiyle karar verildi.
