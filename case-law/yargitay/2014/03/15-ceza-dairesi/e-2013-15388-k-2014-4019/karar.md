@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/15388 E. , 2014/4019 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç,seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanığın olay günü katılanın evin dış kapı penceresini taş ile kırdığı ve bu şekilde mala zarar verme suçunu işlediğine yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Dosyada mevcut nüfus kayıt örneklerinden sanık ile katılanın ayrı konutlarda yaşayan kardeş olduklarının anlaşılması karşısında TCK'nın 167/2. maddesi gereğince cezada indirim yapılması gerektiği gözetilmeyerek fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, anılan suça ilişkin olarak TCK'nın 151. maddesi gereğince tayin olunan 120 gün adli para cezasının aynı Kanun'un 167/2. maddesi gereğince 1/2 oranında indirilerek 60 gün adli para cezasına ve 62. maddesi ile de 1/6 oranında indirim yapılarak sonuç cezanın 50 gün adli para cezasına indirilmesi, TCK'nın 52/2 maddesi gereğince sanığın şahsi ve ekonomik durumu dikkate alınarak 1 gün adli para cezası takdiren 20 TL'den hesap edilerek 1.000 TL adli para cezasıyla cezalandırılmasına denilmek suretiyle sair yönleri usul ve yasaya uygun olan hükmün hükmün DÜZELTİLEREK ONANMASINA, 05.03.2014 tarihinde oybirliğiyle karar verildi.
