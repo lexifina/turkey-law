@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2014/1770 E. , 2014/4046 K.
+
+"İçtihat Metni"Tebliğname No : 15 - 2013/400012
+MAHKEMESİ : Kadıköy 7. Asliye Ceza Mahkemesi
+TARİHİ : 22/07/2010
+NUMARASI : 2010/171 (E) ve 2010/421 (K)
+SUÇ : Dolandırıcılık
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+TCK'nın 158/1-d bendinde belirtilen, kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasî parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle dolandırıcılık suçunun işlenmesi, nitelikli hâl kabul edilmiştir. Söz konusu kurum ya da kuruluşların konumunun suçun işlenmesinde kolaylık sağlayacağı düşüncesi, bu kurum ve kuruluşların bu suçta araç olarak kullanılmasının, ağırlaştırıcı neden olmasını gerektirmiştir.
+Bu nitelikli halin uygulanabilmesi için, bunların isminin kullanılması yeterli olmayıp maddi varlığının kullanılması gerekmektedir. Araç olarak kullanılma, bu kurum veya kuruluşlara ait yazı veya belgeleri amaç dışı olarak kullanmak şeklinde olabilir. Bu kurumlara ait kimlik belgesinin gösterilmesi, basılı evraklarının, kıyafetlerinin, taşıtlarının kullanılması mağdurda güven oluşumunu sağlayacaktır.
+Sanığın, İ.. Servis Eğitim ve Oto Kiralama A.Ş.'ye iş için başvuru yaparken, sahte olarak düzenlenen A.. Üniversitesi lisans diploması fotokopisini ibraz ettiği ve böylece sahte diploma kullanarak işe girmek suretiyle haksız menfaat temin edip dolandırıcılık suçunu işlediği iddia olunan somut olayda; kamu kurumu olan A.. Üniversitesi'nin maddi varlığı olan diplomanın kullanıldığı iddiası karşısında, eylemin 5237 sayılı TCK'nın 158/1-d maddesinde düzenlenen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına dair delilleri tayin ve takdir görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince sair yönleri incelenmeyen hükmün BOZULMASINA, 05.03.2014 tarihinde oybirliğiyle karar verildi.
