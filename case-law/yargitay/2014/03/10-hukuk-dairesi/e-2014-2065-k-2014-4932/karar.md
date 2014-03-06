@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/2065 E. , 2014/4932 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1- .... Taah. Nak. San. Tic. Ltd. Şti. 2-...İnş. Elekt. Nak. İth. İhr. Ltd. Şti. adına Av. ... arasındaki dava hakkında .... İş Mahkemesinden verilen 12.07.2012 günlü ve 2011/712-2012/370 sayılı hükmün, davacı ve davalılardan ... İnş. Elekt. Nak. İth. İhr. Ltd. Şti. avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı .... Taah. Nak. San. Tic. Ltd. Şti. yokluğunda verilen kararın usulüne uygun tebliğ edilemediği anlaşıldığından, Ticaret Sicil Memurluğundan ticari sicil adresine usulüne uygun tebliğinin sağlanmasına (Tebliğat Kanunu 35. maddesine göre) takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 06.03.2014 gününde oybirliğiyle karar verildi.
