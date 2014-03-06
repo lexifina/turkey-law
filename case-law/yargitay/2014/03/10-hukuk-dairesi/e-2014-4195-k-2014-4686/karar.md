@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2014/4195 E. , 2014/4686 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ölüm aylığının kesilmesi ve yersiz ödendiği ileri sürülen aylıklar nedeniyle borç tahakkuku yönündeki SGK Başkanlığı işleminin iptali ile aylığın yeniden bağlanarak yasal faiziyle birlikte ödenmesi gerektiğinin tespiti istemine ilişkindir.
+Mahkemece, uyulan bozma ilamı sonrasında davanın kabulüne karar verilmiştir. Hükmün, taraf avukatlarınca temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, taraf vekillerinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2-) 5510 sayılı Kanunun 56. maddesinin 2. fıkrasına dayalı olarak açılan davada mahkemece yapılan yargılama sonunda hüküm kurulurken maddi yanılgıya dayalı olarak, Kurumca davacıya ödenmiş olup borç tahakkukuna konu yapılan aylık tutarlarının Kurumdan yeniden tahsili yönünde karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesinin yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hükmün birinci paragrafında yer alan sözcüklerin çıkartılarak, yerine “davanın kabulüne, ölüm aylığının kesilmesi ve yersiz ödendiği ileri sürülen aylıklar nedeniyle borç tahakkuku yönündeki Kurum işleminin iptali ile aylığın yeniden bağlanarak yasal faiziyle birlikte ödenmesi gerektiğinin tespitine,” sözcüklerinin yazılmasına, 3. paragrafında yer alan “885,92” rakamlarının çıkartılarak yerine “1.320,00” rakamlarının yazılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 06.03.2014 gününde oybirliğiyle karar verildi.
