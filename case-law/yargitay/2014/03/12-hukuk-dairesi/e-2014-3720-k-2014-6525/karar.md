@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/3720 E. , 2014/6525 K.
+
+"İçtihat Metni"MAHKEMESİ : Keşan İcra Hukuk Mahkemesi
+TARİHİ : 03/05/2013
+NUMARASI : 2013/78-2013/107
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını-bozulmasını mutazammın 31.10.2013 tarih, 24550/33851 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik tarafından düzenlenen rapor dinlendikten ve dosya İçerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme talepleri yerinde değil ise de;
+Alacaklının, genel haciz yoluyla başlattığı takibe, borçlunun itirazı üzerine, itirazın kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece itirazın kaldırılması isteminin reddine hükmedildiği, kararın taraflarca temyizi üzerine Dairemizce alacaklının temyiz itirazlarının reddine, borçlunun temyiz itirazları yönünden ise borçlu lehine tazminata hükmedilmesi gerektiğinden bahisle mahkeme kararının bozulduğu görülmüştür.
+İİK.nun 68/son maddesinin ilk cümlesine göre; "İtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine tazminata mahkum edilir." İcra mahkemesince, alacaklının itirazın kaldırılması istemi, borçlunun takipte taraf olarak gösterilemeyeceğinden bahisle işin esası incelenmeksizin reddedildiğinden ve bu nedenle borçlu yararına tazminat verilmesi için aynı maddenin son bendinde öngörülen "talebin esasa ilişkin nedenlerle reddi" şeklindeki koşul oluşmadığından alacaklı aleyhine tazminata hükmedilmemesine ilişkin karar doğru olduğundan mahkeme kararının dairemizce onanması gerekirken bozulduğu anlaşıldığından alacaklının bu nedene dayanan karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Alacaklının karar düzeltme itirazının kısmen kabulü ile Dairemizin 31.10.2013 tarih, 2013/24550 E 2013/33851 K sayılı ilamının bozmaya ilişkin 2 nolu kararının kaldırılmasına, yukarıda yazılı nedenlerle Keşan İcra Hukuk Mahkemesi'nin 03/05/2013 tarih ve 2013/78 E. - 107 K. sayılı kararının, İ.İ.K. 366 ve H.U.M.K.’nun 438. maddeleri uyarınca (ONANMASINA), 06/03/2014 gününde oybirliğiyle karar verildi.
