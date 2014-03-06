@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2012/8931 E. , 2014/5412 K.
+
+"İçtihat Metni"
+Dava, haksız fiilden kaynaklanan manevi tazminat istemine ilişkindir. Mahkemenin davayı nitelendirmesi de aynı yöndedir.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyizin kapsamı dikkate alındığında 6110 sayılı Kanunla değişik Yargıtay Kanunu'nun 14. maddesi hükmüne göre Başkanlar Kurulu tarafından hazırlanan ve Büyük Genel Kurul'ca kabul edilerek yürürlüğe giren işbölümü kararına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yüksek (4). Hukuk Dairesine ait olmakla birlikte anılan Dairece de aidiyet kararı verilerek dosya Dairemize gönderilmiş olmakla temyiz inceleme yerinin belirlenmesi için dosyanın YÜKSEK HUKUK DAİRELERİ BAŞKANLAR KURULU'NA GÖNDERİLMESİNE, 6.3.2014 tarihinde oybirliğiyle karar verildi.
