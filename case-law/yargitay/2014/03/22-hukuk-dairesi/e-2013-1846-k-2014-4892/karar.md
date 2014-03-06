@@ -1,0 +1,23 @@
+22. Hukuk Dairesi 2013/1846 E. , 2014/4892 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 7. İş Mahkemesi
+TARİHİ : 04/12/2012
+NUMARASI : 2010/26-2012/1092
+
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, davacının iş sözleşmesinin işverence haklı neden olmaksızın feshedildiğini belirterek, ihbar ve kıdem tazminatı, yıllık izin ücreti, ücret, ikramiye, fazla çalışma ücreti alacaklarının tahsiline karar verilmesini istemiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davanın reddini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, istekler kısmen hüküm altına alınmıştır.
+Temyiz:
+Kararı taraflar vekilleri temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-İşyerinde ikramiye uygulaması bulunup bulunmadığı hususu taraflar arasında ihtilaf konusudur. Dosya arasındaki belgelere göre, taraflar arasında ikramiye ödeneceğine dair bir sözleşme bulunmamaktadır. Ayrıca dinlenen tanık beyanlarında da işyerinde bir ikramiye uygulaması bulunduğu ifadesi yer almamaktadır. Davacı tarafından ikramiye uygulamasının varlığı kanıtlanamadığı halde, ikramiyenin hem tazminata esas ücrete giydirilmesi, hem de alacak olarak hesaplanarak hüküm altına alınması hatalıdır. İkramiye alacağının reddi yönünden de hükmün bozulması gerekmiştir.
+Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 06.03.2014 tarihinde oybirliğiyle karar verildi.
