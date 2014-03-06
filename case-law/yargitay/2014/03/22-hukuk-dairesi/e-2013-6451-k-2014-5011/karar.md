@@ -1,0 +1,25 @@
+22. Hukuk Dairesi 2013/6451 E. , 2014/5011 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 4. İş Mahkemesi
+TARİHİ : 19/02/2013
+NUMARASI : 2011/310-2013/208
+
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı, fazla mesai ücreti, yıllık izin, şua alacaklarının ödetilmesine karar verilmesini istemiştir.
+Davalı Cevabının Özeti:
+Davalı bakanlık husumet itirazında bulunarak zamanaşımı defi'nde bulunduğunu, davacının işini yaparken röntgen ünitesinin çalışmadığını savunarak davanın reddini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkeme, davacının şua iznine hak kazanamayacağı kanaatine varılmış ve açılan davanın kısmen kabulü ile fazla çalışma ve yıllık izin ücreti alacaklarının tahsili gerektiğinden davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar, taraflarca temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davacı işçinin fazla çalışma yaptığı hususu taraflar arasında uyuşmazlık konusudur.
+3153 sayılı Radyoloji, Radiyom ve Elektrikle Tedavi ve Diğer Fizyoterapi Müesseseleri Hakkında Kanun ile Radyoloji, Radyom ve Elektirikle Tedavi Müesseseleri Hakkında Nizammenin 21. maddesine göre “Röntgen ve radyom ile daimi olarak günde beş saatten fazla çalışılamaz. Röntgen muayenehanelerinde pazardan maada ayrıca bir gün daha öğleden sonra tatil yapılmalıdır” hükmünü içermektedir.
+30.01.2010 tarihinde Resmi Gazete'de yayınlanan 5947 sayılı Üniversite ve Sağlık Personelinin Tam Gün Çalışmasına ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 9. maddesi ile 19/4/1937 tarihli ve 3153 sayılı Radyoloji, Radiyom ve Elektrikle Tedavi ve Diğer Fizyoterapi Müesseseleri Hakkında Kanuna eklenen ek 1 maddede “İyonlaştırıcı radyasyonla teşhis, tedavi veya araştırmanın yapıldığı yerler ile bu iş veya işlemlerde çalışan personelin haftalık çalışma süresi 35 saattir” hükmünü içermektedir.
+Somut olayda; mahkemece, davacının çalıştığı süre içerisinde yapmış olduğu hizmetleri sırasında bulunduğu ortamda radyasyona maruz kalmayacağının tespit edilmesi sebebiyle davacının şua iznine hak kazanamayacağı kanaatine varılmış ve şua izninin reddi ne karar verilmiş ancak davacının fazla çalışma yaptığı sonucuna varılarak fazla mesai alacağı hüküm altına alınmıştır. 3153 sayılı Kanun'un 6. maddesi uyarınca Röntgen cihazlarının çalıştırılması radyoloji uzmanları veya onların nezareti altındaki personel tarafından yapılabilir. Buna göre Radyoloji uzmanı doktor veya Röntgen teknisyenliği konusunda mesleki eğitimi ve diploması olmayan şahısların radyasyon riski olan işlerde çalıştırılması mümkün değildir. Mahkemece yapılan keşif sırasında davacının görev yaptığı yerler olarak gösterdiği alanların röntgen cihazlarının kurulu olduğu ve radyasyon güvenliği yönetmeliğinde "denetimli alanlar" olarak tanımlanan radyasyona maruz kalma riski taşıyan yerler içerisinde olmadığı bilirkişi raporu ile tespit edilmiştir. Yine aynı keşifte adı geçen hastanede bulunan röntgen cihazlarının kanun ve yönetmeliklere uygun olarak kurulmuş olduğu, radyasyon güvenliği yönetmeliğine uygun olarak korunma tedbirlerinin alınmış olduğu, TAEK tarafından incelendiği ve radyasyon güvenliği lisansı verildiği tespit edilmiştir. Bu sebeple, röntgen servisinde çalışmak veya çalışırken Röntgen cihazlarının "yakınında bulunmak" suretiyle radyasyonun zararlı etkilerine maruz kalmanın mümkün olmadığı da belirtilmiş ve davacının herhangi bir şekilde zararlı radyasyona maruz kaldığı veya bu nedenle sağlığının etkilendiğine dair delil bulunmadığı sonucuna varılmıştır. Dosyada davalı iş yerinde yetkili bulunan Radyoloji Uzmanı doktorun yazısında, davacının çalışmaları sırasında aktif radyasyon alanı dışında, sekreterlik ve filmleri hastalara verme göreviyle çalıştığı belirtilmiştir. Davacı bu göreve rağmen haksız uygulamalarla röntgen filmi çekimi işi yaptırıldığı iddiasını ispatlayacak delil dosyaya sunmamıştır. Davacının çalışma saatleri değerlendirildiğinde 08:00-16:00 saatleri arası haftanın beş günü çalıştığı, bir saat ara dinlenme kullandığı zaman davacının fazla çalışma yapmadığı tespit edilmiştir. Mahkemece davacının şua iznine ilişkin alacağı, yapmış olduğu hizmetleri sırasında bulunduğu ortamda radyasyona maruz kalmayacağının tespit edilmesi nedeniyle hak kazanamayacağı kabul edilmişken fazla çalışma alacağının röntgen ve radyom ile daimi olduğu varsayılarak günde beş saatten fazla çalışmalarının fazla çalışma sayılması çelişki oluşturmuştur. Hal böyle olunca davacının, fazla çalışma yapmadığı anlaşıldığından fazla mesai ücretine ilişkin talebinin reddi yerine kabulü hatalı olup, bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 06.03.2014 gününde oybirliği ile karar verildi.
