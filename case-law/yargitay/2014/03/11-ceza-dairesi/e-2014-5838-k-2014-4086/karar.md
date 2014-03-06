@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/5838 E. , 2014/4086 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2013/406414
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 17.12.2013 gün ve 2013-19117/77207 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 03.01.2014 gün ve KYB. 2013/406414 sayılı ihbarnamesi ile;
+Ödeme şartını ihlâl suçundan sanık T.. S..’ın, 2004 sayılı İcra ve İflas Kanunu’nun 340. maddesi gereğince 3 aya kadar tazyik hapsi ile cezalandırılmasına dair Antalya 2. icra Ceza Mahkemesinin 31/05/2013 tarihli ve 2012/1745 esas, 2013/734 sayılı kararına yönelik itirazın reddine ilişkin Antalya 3. İcra Ceza Mahkemesinin 04/07/2013 tarihli ve 2013/343 değişik iş sayılı kararını kapsayan dosyanın incelenmesinde;
+Taahhüdün yapıldığı 07/11/2012 tarihli haciz sırasında alacaklı şirket yetkilisinin hazır olmadığı ve ilk taksit tarihinden önce alacaklı tarafından taahhüdün kabul edilerek kabul muhtırasının borçluya tebliğ edilmediği cihetle, atılı suçun yasal unsurlarının oluşmadığı gözetilmeden yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istenilmiş olmakla, Dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre, kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden, Antalya 3. İcra Ceza Mahkemesinin 04.07.2013 gün ve 2013/343 değişik iş sayılı kararının 5271 sayılı CMK’nun 309. maddesi uyarınca BOZULMASINA, bu konuda CMK'nun 309/4-d maddesi gereğince karar verilmesi mümkün olduğundan, sanık hakkında hükmolunan tazyik hapsi cezasının çektirilmemesine, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.03.2014 gününde oybirliğiyle karar verildi.
