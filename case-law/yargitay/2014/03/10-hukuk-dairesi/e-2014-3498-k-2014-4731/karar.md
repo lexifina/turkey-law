@@ -1,0 +1,3 @@
+10. Hukuk Dairesi 2014/3498 E. , 2014/4731 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... Asliye Hukuk Mahkemesi tarafından İş Mahkemesi sıfatıyla verilen 16.01.2014 günlü ve 2013/602-2014/3 sayılı hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.Davacı sigortalının 3201 sayılı Kanun kapsamında borçlanmasına ilişkin tahakkuk ve ödeme belgeleri dâhil tüm belgelerin onaylı suretleri davalı Kurumdan celbedilip, dosyaya eklendikten sonra iadesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 06.03.2014 gününde oybirliğiyle karar verildi.
