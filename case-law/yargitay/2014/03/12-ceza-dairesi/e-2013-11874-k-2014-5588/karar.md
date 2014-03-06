@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/11874 E. , 2014/5588 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62/1, 50/4,1-a, 52/2-4, 53/6, 63. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, ölü ve yaralı sayısı ile yaralanma derecesi, suçun işleniş şekli ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın tamamen kusurlu olduğunun mahkemece de kabul edildiği somut olayda, bir kişinin öldüğü, şikayetçi olan iki kişinin yaralandığı ve bu kişilerden birinin yaralanmasının nitelikli olduğu hususları dikkate alındığında, olaydaki ölü ve yaralı sayısı, mağdurların yaralanma dereceleri ile sanığın taksirinin yoğunluğu gözetilerek, alt sınırdan daha fazla uzaklaşılarak ceza tayin edilmesi gerekirken, yazılı şekilde hüküm kurulması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, kusura ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmolunan 2 yıl 1 ay hapis cezasının adli para cezasına çevrilmesi sırasında esas alınan tam gün sayısının belirtilmemesi suretiyle 5237 sayılı TCK'nın 52/3, 5271 sayılı CMK'nın 232/6. maddelerine muhalefet edilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 4. fıkrasındaki ''15.200,00 TL'' ibaresinin başına ''760 gün karşılığı'' ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06.03.2014 tarihinde oybirliğiyle karar verildi.
