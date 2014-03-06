@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/3784 E. , 2014/4937 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... arasındaki dava hakkında ...Asliye Hukuk (İş) Mahkemesi’nden verilen 15.01.2014 günlü ve 2013/210 E. 2014/30 K. sayılı hükmün, temyizen incelenmesi davacı vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü. Hükmün tefhimi yetersiz olup; gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, gerekçeli kararın, davalı ...'e yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme de gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 06.03.2014 gününde oybirliğiyle karar verildi.
