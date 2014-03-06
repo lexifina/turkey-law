@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/3892 E. , 2014/2151 K.
+
+"İçtihat Metni"MAHKEMESİ : DALAMAN KADASTRO MAHKEMESİ
+TARİHİ : 17/11/2011
+NUMARASI : 2010/165-2011/129
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında K. Köyü çalışma alanında bulunan ... ada ... parsel sayılı 1.713,05 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve Yusuf oğlu B.. G..'in kullanımında olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacı E.. Y.. taşınmazın zilyetliğinde olduğunu belirterek adına zilyetlik şerhi verilmesi için dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın kullanıcısı olmaksızın göl yatağı vasfı ile Hazine adına tespit ve tescilline karar verilmiş; hüküm, davalı B.. G.. vekili tarafından temyiz edilmiştir.
+Mahkemece; çekişmeli taşınmazın bataklık olup kullanıma müsait ve tarım arazisi niteliğinde bulunmadığı, davalının keşif sırasında gösterdiği ve satın aldığını belirttiği taşınmazın dava dışı ... ada ... parsel sayılı taşınmaz olduğu kabul edilmek suretiyle davanın reddine karar verilmiş ise de değerlendirme dosya kapsamına uygun bulunmamaktadır. Davaya konu ... ada ... sayılı parsel taşınmaz Kadastro Mahkemesi'nin 2010/232 Esas sayılı dava dosyasında da Hazine'nin açtığı dava nedeniyle davalı olup, aynı taşınmaza ilişkin derdest olan tüm davaların birleştirilerek görülmesi gerekirken, yazılı olduğu şekilde karar verilmesi isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davalıya iadesine, 06.03.2014 gününde oybirliğiyle karar verildi.
