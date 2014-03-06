@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2014/1430 E. , 2014/2968 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm Orman Yönetimi ve davalı ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+Dava konusu ... Köyü 1304 parsel sayılı taşınmazın ... Tapu Müdürlüğü 31.10.2013 tarihli müzekkeresi ile gönderilen tapu kütüğünün incelenmesinde taşınmazdaki imar uygulamasının 10.01.2012 tarihli 840 yevmiye numara ile iptal edildiğinin şerh düşülmesi ve yine aynı tapu kütüğünün beyanlar hanesinde imarın iptali nedeni ile kaydın kapandığının şerh düşülmesi karşısında tapu kaydının imar iptalinden sonraki güncel durumunun değerlendirilmesi için güncel tapu kaydı ile imar uygulasının iptaline ilişkin tüm kayıt ve belgelerin,
+Yörede 29/09/1981 tarihinde kesinleşen arazi kadastrosu ile oluşan dava konusu 1304 parsel sayılı taşınmazı gösteren kadastro pafta örneğinin,
+Çekişmeli 1304 parsel sayılı taşınmazın bulunduğu orman tahdidinin 46 ilâ 52 OTS'leri kapsamında aynı iddia ile açılmış başka dava dosyaları var ise bunların da araştırılıp dosyaya eklenmesi,
+Dava konusu taşınmazın bulunduğu orman tahdidinin 46 ilâ 52 OTS'leri gösterir orijinal orman tahdit haritası getirtildikten sonra dava dosyasının, raporları hükme dayanak yapılan orman ve fen bilirkişilerine verilerek; çekişmeli 1304 parselin 19/03/2004 tarihinde İmar Kanunu 18. maddesi gereği imar uygulamasına tâbi tutularak 3436 m² yüzölçümlü kısmından sadece 1872 m² yüzölçümlü kısmının 1304 parsel içinde kalması ve bakiye 1564 m² yüzölçümlü kısmının imar nedeni ile ifraz olması karşısında aynı kroki üzerinde 1304 parselin imar öncesi 3436 m² yüzölçümü ile tamamının mevcut sınırları ile birlikte değerlendirilmek üzere orman kadastrosu, varsa aplikasyon ve 2/B madde haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde dava konusu taşınmazın ve komşu taşınmazların orman kadastrosu ve aplikasyon hattına göre konumu, orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle kendilerinden müşterek imzalı krokili ek rapor alınıp dosyaya konulması,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 06/03/2014 günü oy birliği ile karar verildi.
