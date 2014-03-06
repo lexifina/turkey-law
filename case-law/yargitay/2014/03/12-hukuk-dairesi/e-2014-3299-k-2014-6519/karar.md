@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/3299 E. , 2014/6519 K.
+
+"İçtihat Metni"MAHKEMESİ : Kayseri 4. İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK.nun 78/2. maddesi gereğince haciz istemek hakkı, ödeme emri tebliğ tarihinden itibaren bir sene geçmekle düşer. Aynı maddenin 4 ve 5. fıkraları gereğince haciz talebi kanuni müddet içinde yapılmaz veya geri alındıktan sonra bu müddet içinde yenilenmez ise dosya muameleden kaldırılır. Yeniden haciz istemek yenileme talebinin borçluya tebliğine bağlıdır. İlama dayalı olmayan takiplerde yenileme talebi üzerine, yeniden harç alınır.
+Bir yıllık süresi (md 78/2) içinde haciz talebinde bulunan alacaklı, haciz talebini geri alabilir. Bu halde yeniden (bir yıllık) haciz isteme süresi işlemeye başlamaz. Alacaklı ancak, ödeme emrinin tebliğinden itibaren işlemeye başlamış olan bir yıllık sürenin (varsa) kalan kesimi içinde yeniden haciz talebinde bulunabilir (Md.78/5).
+Anılan sürelerin geçirilmesi halinde alacaklının "haciz isteme hakkı" düşer. Alacaklı, yeniden haciz isteyebilmek için yenileme talebinde bulunmalı ve bu talep borçluya tebliğ edilmelidir. İlama dayalı olmayan takiplerde yenileme talebi üzerine yeniden harç alınır (md 78/5.).
+Somut olayda borçluya gönderilen ödeme emrinin 28.04.1999 tarihinde tebliğ edildiği ve yasal 1 yıllık süre içinde alacaklının 04.07.1999 tarihinde haciz talebinde bulunduğu görülmüştür. Bu nedenle alacaklının haciz isteme hakkı düşmemiş olup olayda İİK.nun 78/5. maddesi gereğince harç alınması ve borçluya yenileme emrinin tebliğe çıkarılması gerekmez. Haczin birden fazla yenilenmesi anılan kuralın uygulanmasını engellemez.
+O halde, mahkemece şikayetin reddine karar verilmesi gerekirken kabulüne karar verilemsi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 06/03/2014 gününde oybirliğiyle karar verildi.
