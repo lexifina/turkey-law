@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/19254 E. , 2014/4137 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Yargıtay Ceza Genel Kurulu'nun 19.03.2013 gün ve 2012/1500 esas, 2013/95 karar sayılı kararında "....5237 sayılı TCK’nun 50. maddesinin (2) numaralı fıkrasında 'Suç tanımında hapis cezası ile adlî para cezasının seçenek olarak öngörüldüğü hallerde, hapis cezasına hükmedilmişse; bu ceza artık adli para cezasına çevrilmez' hükmü yer almaktadır. Bu fıkraya göre, suçla ilgili kanun maddesinde, hapis cezası ve adli para cezası seçenek yaptırım olarak öngörülmüş, mahkemece adli para cezasına hükmedilmesi mümkün iken, takdir yetkisi kullanılıp hapis cezası tercih edilmiş ise, artık hapis cezası adlî para cezasına çevrilemez." denilmekle, mahkemece 5237 sayılı TCK'nun 203/1. maddesindeki seçenek yaptırımlardan hapis cezası tercih edildikten sonra, 50/2. maddesindeki hüküm nazara alınmaksızın takdiren ve tercihen belirlenen hapis cezasının para cezasına çevrilemeyeceği gözetilmeden yazılı şekilde, belirlenen hapis cezasının para cezasına çevrilmesi şeklinde uygulama yapılması isabetsizliği aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, hükmün açıklanmasının geri bırakılmama nedenleri gösterilmiş ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 06.03.2014 gününde oybirliğiyle karar verildi.
