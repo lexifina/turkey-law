@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2014/387 E. , 2014/2504 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Göçmen kaçakçılığı
+Hüküm : Her iki sanık hakkında; TCK'nın 79/1-b, 53/1, 52/2, 63. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık ... müdafii ve sanık ...'in yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 06.03.2014 tarihinde oybirliğiyle karar verildi.
