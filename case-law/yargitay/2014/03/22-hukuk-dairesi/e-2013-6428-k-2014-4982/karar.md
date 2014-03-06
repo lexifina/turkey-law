@@ -1,0 +1,6 @@
+22. Hukuk Dairesi 2013/6428 E. , 2014/4982 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+Hükmün tefhimi, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297. maddesindeki unsurları içerir biçimde yapılmadığı gibi, gerekçeli kararın da davacı tarafa tebliğ edilmediği anlaşıldığından, gerekçeli kararın yöntemince davacı vekiline tebliğ edilerek temyiz süresi beklendikten sonra gönderilmek üzere dosyasının mahkemesine GERİ ÇEVRİLMESİNE, 06.03.2014 gününde oybirliğiyle karar verildi.
