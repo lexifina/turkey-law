@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2014/1217 E. , 2014/2847 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, 15.04.2010 günlü dava dilekçesiyle; ... Köyü 346 parsel sayılı 1240,00 m² yüzölçümündeki taşınmazın tapuda davalı adına kayıtlı olduğunu, yörede 2006 yılında yapılan ve kesinleşen orman kadastrosu sınırları içinde kaldığını, bu durumun davalı tarafından daha önce açılan orman kadastrosuna itiraz davası sonucu ... Kadastro Mahkemesinin hükmü ile de belirlendiğini ileri sürerek davalı adına olan tapu kaydının iptali ile orman niteliğiyle Hazine adına tescili ve elatmanın önlenmesi istemiyle dava açmıştır.
+Mahkemece, davanın kabulüne ve dava konusu parselin tapu kaydının iptaline, orman niteliğiyle Hazine adına tapuya tesciline, davalının elatmasının önlenmesine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dava, kesinleşen orman kadastrosu sınırları içinde kalan taşınmazın tapu kaydının iptali ve tescil ile elatmanın önlenmesi istemlerine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 24.04.2006’da ilâna çıkarılarak kesinleşen orman kadastrosu ve 2/B madde uygulamaları bulunmaktadır.
+1) İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada, çekişmeli taşınmazın orman tahdit hattı içinde kaldığı, daha önce davalı tarafından altı aylık itiraz süresi içinde açılan orman kadastrosuna itiraz davası sonucu ... Kadastro Mahkemesinin 2006/41 - 2007/351 sayılı kararı Yargıtay 20. Hukuk Dairesinin 2007/18359 - 2008/3807 sayılı 30.06.2008 tarihinde onanarak kesinleşen kararıyla çekişmeli taşınmazın orman sayılan yerlerden olduğu gerekçesiyle davasının reddedildiği belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığından, davalının tapu iptali ve tescil davası yönündeki temyiz itirazlarının reddi ile hükmün onanması gerekmiştir.
+2) Davalı ...’nın elatmanın önlenmesi davasına yönelik temyiz itirazlarına gelince;
+Dava konusu taşınmaz, davalı tarafından dava tarihine kadar tapu kaydına dayanılarak tasarruf edildiğinden ve bu tarihe kadar davalı tarafından çekişmeli taşınmaza haksız elatma söz konusu olmadığından, Orman Yönetiminin elatmanın önlenmesine ilişkin talebinin reddine karar verilmesi gerekirken, mahkemece, davalının taşınmaza yönelik elatmasının önlenmesine karar verilmiş olması, usûl ve kanuna aykırı olup, bozma nedenidir.
+SONUÇ: 1) Yukarıda birinci bentde açıklanan nedenlerle; davalının tapu iptali ve tescil davasına yönelik temyiz itirazlarının reddi ile hükmün ONANMASINA,
+2) İkinci bentde açıklanan nedenlerle; davalı ...’nın elatmanın önlenmesi davasına yönelik temyiz itirazlarının kabulü ile hükmün BOZULMASINA 06.03.2014 günü oy birliği ile karar verildi.
