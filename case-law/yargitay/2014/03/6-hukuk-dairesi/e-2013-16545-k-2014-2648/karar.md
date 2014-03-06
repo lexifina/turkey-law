@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2013/16545 E. , 2014/2648 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 13. Asliye Hukuk Mahkemesi
+TARİHİ : 30/04/2012
+NUMARASI : 2010/542-2012/152
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davacılar ve davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, kira alacağına yönelik icra takibine yapılan itirazın iptali ve icra inkar tazminatına ilişkindir. Mahkemece davanın kısmen kabulü ile 27.067,26 TL üzerinden itirazın iptaline ve icra inkar tazminatı talebinin reddine karar verilmesi üzerine hüküm davacı vekili ve davalı vekili tarafından ayrı ayrı temyiz edilmiştir.
+1- Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre davalı vekilinin temyiz itirazları yerinde değildir.
+2-Davacı vekilinin icra inkar tazminatına ilişkin temyiz itirazlarına gelince;
+İİK'nun 67/2. maddesi gereğince itirazın iptali davasında, itirazının haksızlığına karar verilen borçlu diğer tarafın talebi üzerine icra inkar tazminatına mahkum edilir. Somut olayda, davacı davalı hakkında Şişli 2. İcra Müdürlüğü’ nün 2010/6914 Esas sayılı takip dosyası ile 26.08.2009 tarihinde başlattığı icra takibi ile 2007 yılı Ağustos ayından 2008 yılı 17 Haziran ayına kadar aylık kira farkları olmak üzere toplam 23725 TL asıl alacak ve 3520 TL işlemiş faiz alacağının tahsili için icra takibi yapmış, icra takibine itiraz edilmesi üzerine açılan işbu davada mahkemece, davanın kısmen kabulü ile itirazın 27.067,26 üzerinden iptaline hükmedilmiştir. Ancak davacı dava dilekçesinde davanın kabulü ile birlikte ayrıca davalının % 40'dan az olmamak üzere tazminata mahkum edilmesini de istemiştir. Hüküm altına alınan kira alacağına yönelik alacak likit olup, davalı itirazında haksızdır. Mahkemece davalının itirazının iptaline karar verildiğine ve talep bulunduğuna göre asıl alacak yönünden davacı yararına alacağın % 40'ı oranında icra inkar tazminatına hükmedilmemesi hatalı olup, hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda (2) nolu bentte açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 06.03.2014 tarihinde oybirliğiyle karar verildi.
