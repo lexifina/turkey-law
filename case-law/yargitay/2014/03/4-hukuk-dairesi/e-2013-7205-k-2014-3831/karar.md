@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2013/7205 E. , 2014/3831 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 19. Asliye Hukuk Mahkemesi (Üsküdar 4.AHM)
+TARİHİ : 20/11/2012
+NUMARASI : 2011/126-2012/344
+
+Davacı N.. B.. vekili tarafından, davalı E.. A.. aleyhine 04/04/2011 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 20/11/2012 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince;
+Dava itirazın iptali istemine ilşkindir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Takibe konu alacak, davalının alacaklı olduğu İstanbul 13. İcra Müdürlüğü'nün 2008/3795 takip sayılı icra dosyasında yedieminlik görevi yapan davacının talep ettiği yedieminlik ücretinden kaynaklanmaktadır. Söz konusu dosyada haczedilen eşyalar yediemin olarak davacıya teslim edilmiş ancak teslim sırasında bir yedieminlik ücreti kararlaştırılmamıştır. Şu durumda uyuşmazlığın çözümü yargılamayı gerektirdiğinden alacak tutarı belirgin (likit) değildir. Bu nedenle uygulama yeri bulunmayan İ.İ.K'nun 67/2. maddesi gereğince davalının icra inkar tazminatı ile sorumlu tutulmasına yasal olanak bulunmamaktadır. Mahkemece açıklanan yön gözetilmeyerek davalının icra inkar tazminatı ile sorumlu tutulmuş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de; belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden kararın HMUK'un 438. maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının icra inkar tazminatına ilişkin ikinci bendinin silinerek yerine “Alacak belirgin olmadığından davacının icra inkar tazminatı isteminin reddine” biçimindeki sözcük dizisinin yazılmasına, davalının diğer temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA peşin alınan harcın istek halinde geri verilmesine 06/03/2014 gününde oybirliğiyle karar verildi.
