@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2014/3621 E. , 2014/5042 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı (devredilen SSK) adına Av....ile 1- ... İnş Taah. Tic. Ltd. Şti. 2-... aralarındaki dava hakkında ...2. İş Mahkemesinden verilen 23.06.2010 günlü ve 2008/334-2010/616 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davada, davalı Tasfiye Halinde ...İnş Taah. Tic. Ltd. Şti.’ne gıyabi hükmün Tebligat Kanunu'nun 35. maddesine göre tebliğ edildiği görülmüştür. Oysa, bu şirketin tasfiyeye girdiği, tasfiye memuru olarak ...'ın atandığı anlaşılmakta olup, Mahkemece tasfiye halindeki davalı şirketin tasfiye halinin sonuçlanıp sicilden terkin edilip edilmediğinin, edilmişse terkin tarihinin Ticaret Sicil Memurluğundan sorulup cevabi yazının eklenmesi, buna göre;
+1-)Tasfiye hali devam ediyorsa; gıyabi hükmün anılan şirketin yasal temsilcisi olan adı geçen tasfiye memurunun bilinen adresine tebliğ edilmesi,
+2-)Tasfiye hali sona ermiş ve İflasına karar verildiğinin anlaşılması durumunda ise; iflasına dair mahkeme kararı getirtilip, İcra İflas Kanunu'nun 226/1 fıkra ve maddesine göre, masanın kanuni temsilcisi iflas idaresi olduğundan, iflas idare memurlarının ismi tespit edilerek yöntemince tebliğ edilerek,
+Temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesindeki düzenleme gereği, gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 07.03.2014 gününde oybirliğiyle karar verildi.
