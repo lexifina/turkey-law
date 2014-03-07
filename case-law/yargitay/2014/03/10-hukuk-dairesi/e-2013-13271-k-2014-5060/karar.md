@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/13271 E. , 2014/5060 K.
+
+"İçtihat Metni"
+SGK Başkanlığı adına Av. ... ile 1-... 2-... 3-... 4-... adlarına Av. ... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 23.10.2012 günlü ve 2011/359-2012/135 sayılı hükmün, davalılar Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosyadaki belgelerde sigortalının ölüm tarihinde yaşlılık aylığının 650,00 TL civarında olduğu yazılı olup; Mahkemece, 22.11.2010 tarihinde ölen sigortalının aylık hesabına 12.11.2010 tarihinde Kurum tarafından yatırılan ve sigortalının mirasçıları oldukları anlaşılan davalılardan istirdadı istenilip, iş bu davaya konu olan 2958,56 TL’nin neye ilişkin olduğunun ayrıntısı ile bildirilmesi davacı Kurum’dan istenilip, cevabi yazı dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 07.03.2014 gününde oybirliğiyle karar verildi.
