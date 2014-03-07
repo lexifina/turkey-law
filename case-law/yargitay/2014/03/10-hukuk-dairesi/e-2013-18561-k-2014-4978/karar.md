@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/18561 E. , 2014/4978 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1- ... adına Av. ..., 2- ... ...Okulu'na İzafeten adına Av. ..., 3- ..., 4- ...Gıda Tekstil İnşaat Sanayi Ticaret Limited Şirketi aralarındaki dava hakkında .... İş Mahkemesi'nden verilen 26.03.2013 günlü ve 2009/276 Esas, 2013/181 Karar sayılı hükmün, davalılar Kurum ve ... vekilleri ile ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün davalı ...Gıda Tekstil İnşaat Sanayi Ticaret Limited Şirketi'ne tebliğ edilmediği anlaşılmakla; gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, usulüne uygun tebliğin sağlanmasına mütakiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu noksanlıklar giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 07.03.2014 gününde oybirliğiyle karar verildi.
