@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2014/3342 E. , 2014/3932 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dosya içeriğine, temyizin kapsamına, yerel mahkemece direnme kararı verilmiş bulunmasına göre, temyiz inceleme görevi Yargıtay Yasası’nın 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay Hukuk Genel Kurulu'na aittir.
+SONUÇ: Açıklanan nedenlerle, itirazın incelenmesi için dosyanın Yargıtay Hukuk Genel Kurulu'na gönderilmesine 07/03/2014 gününde oybirliğiyle karar verildi.
