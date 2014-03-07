@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2013/25178 E. , 2014/4985 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, itirazın iptali ile icra inkâr tazminatı istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne hükmedilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davacı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2- İtirazın iptali davalarında icra inkâr tazminatına hükmedilebilmesi için, diğer koşulların yanında takibe konu alacağın likit olması da zorunludur. Anılan tür bir alacaktan söz edilebilmesi için ise gerçek tutarın belli ve sabit olması veya borçlu tarafından belirlenebilmesi için alacağın tüm unsurlarının bilinmesi ya da bilinebilecek durumda bulunması gereklidir. Buna göre, alacağın likit nitelikte olduğunun kabulü için borçlu tarafından tutarın araştırılarak belirlenmesi olanağının varlığı yeterlidir. Ölüm aylıklarını her ay bankadan çeken borçlunun herhangi bir hesaplamaya gerek olmaksızın yalnız başına borç miktarını bilebilecek durumda olması karşısında borçlunun icra inkar tazminatı ile sorumlu tutulmasına karar verilmesi gerekirken eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde icra inkar tazminatı yerinde olmadığından reddine karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 günü yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesinin yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hüküm fıkrasının birinci bendinde yer alan “alacak likit olmadığından davacı Kurum yararına icra inkâr tazminatına hükmedilmesine yer olmadığına” cümlesinin silinerek yerine “Asıl alacağın % 20’si oranında icra inkâr tazminatının davalıdan alınarak davacı Kuruma verilmesine,” sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 07.03.2014 gününde oybirliğiyle karar verildi.
