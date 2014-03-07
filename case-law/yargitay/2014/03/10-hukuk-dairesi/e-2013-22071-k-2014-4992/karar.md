@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2013/22071 E. , 2014/4992 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hak sahibi konumunda yer alan davacıya bağlanan ölüm aylığının 5510 sayılı Kanun hükümleri gereğince kesilmesi yönündeki davalı SGK Başkanlığı işleminin iptali ile aylığın, kesilme tarihi itibariyle yeniden bağlanması gerektiğinin tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın reddine hükmedilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davacı ... n tüm; davalı Sosyal Güvelik Kurumu Başkanlığı'nın ise, aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddi gerekir.
+2- Yargılama giderleri 6100 sayılı Hukuk Muhakemeleri Kanununun 323. maddesinde sayılarak, (ğ) bendinde vekâlet ücretine de yer verilmiştir. 29.05.1957 gün ve 4/16 sayılı İçtihadı Birleştirme Kararında da belirtildiği üzere, karşı tarafa yüklenmesi gereken ve yargılama giderlerinden olan vekâlet ücretine, diğer yargılama giderlerinde olduğu gibi mahkemece kendiliğinden (resen) hükmedilmesi gerekir.
+Kanunda yazılı hâller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verilir (HMK m. 326/I). Davada iki taraftan her biri kısmen haklı çıkarsa, mahkeme, yargılama giderlerini tarafların haklılık oranına göre paylaştırır (HMK m. 326/2). Hukuk Muhakemeleri Kanununun 326. maddesinde tarafların kusuru değil, davada haklı çıkma oranları göz önünde tutulmuştur.
+Eldeki davada, davanın reddine karar verildiği halde, haklı çıktığı belirgin olan davalı Kurum lehine, avukatla temsil edildiğinden, karar tarihi itibariyle yürürlükte olan tarife uyarınca vekalet ücretine karar verilmesi gerekirken, hatalı değerlendirme sonucu davacı lehine vekalet ücretine hükmedilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün 2. fıkrasının 4. satırında yer alan "davalıdan alınarak davacıya" ifadesinin silinerek, yerine "davacıdan alınarak davalıya" ifadesinin eklenmesine, hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 07.03.2014 gününde oybirliğiyle karar verildi.
