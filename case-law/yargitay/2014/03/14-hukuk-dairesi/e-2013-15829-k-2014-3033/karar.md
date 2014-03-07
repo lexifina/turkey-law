@@ -1,0 +1,23 @@
+14. Hukuk Dairesi 2013/15829 E. , 2014/3033 K.
+
+"İçtihat Metni"MAHKEMESİ : Alaca Asliye Hukuk Mahkemesi
+TARİHİ : 09/10/2013
+NUMARASI : 2011/250-2013/204
+
+Davacı vekili tarafından, davalı aleyhine 17.11.2011 gününde verilen dilekçe ile geçit hakkı istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 09.10.2013 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_ K A R A R _
+
+Dava, TMK'nın 747. maddesi gereğince geçit hakkı kurulması isteğine ilişkindir.
+Davalı Hazine vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile 109 ada 615 parsel sayılı taşınmaz lehine, .. ada .. parsel sayılı taşınmaz üzerinden geçit hakkı kurulmasına karar verilmiştir.
+Hükmü, davalı Hazine vekili temyiz etmiştir.
+Bu tür davalar ülkemizde arazi düzenlenmesinin sağlıklı bir yapıya kavuşmamış olması ve her taşınmazın yol ihtiyacına cevap verilmemesi nedeniyle zorunlu olarak açılmaktadır. Geçit hakkı verilmesiyle genel yola bağlantısı olmayan veya yolu bulunsa bile bu yol ile ihtiyacı karşılanamayan taşınmazın genel yolla kesintisiz bağlantısı sağlanır. Uygulama ve doktrinde genellikle bunlardan ilkine “mutlak geçit ihtiyacı” veya “geçit yoksunluğu”, ikincisine de “nispi geçit ihtiyacı” ya da “geçit yetersizliği” denilmektedir.
+Geçit hakkı verilmesine ilişkin davalarda, bu hak taşınmaz leh ve aleyhine kurulacağından leh ve aleyhine geçit istenen taşınmaz maliklerinin tamamının davada yer alması zorunludur. Ancak, yararına geçit istenen taşınmaz paylı mülkiyete konu ise dava paydaşlardan biri veya birkaçı tarafından açılabilir.
+Geçit tesisi davalarında başlangıçta davacı tarafından öngörülemediğinden dava dilekçesinde talep edilen yer dışındaki güzergahlardan da geçit kurulması gerekebilir. Bu güzergah üzerindeki taşınmazların maliklerine dava dilekçesi ile husumet yöneltilmemiş olması kabul edilebilir bir yanılgıya dayandığından 6100 sayılı HMK’nın 124. maddesi gereğince dürüstlük kuralına aykırı olmayan bu taraf değişikliği talebi kabul edilerek davacının bu kişilerin harçsız olarak davaya katılmalarını sağlamasına imkan verilmelidir.
+TMK'nın 747/2 maddesi gereğince geçit isteği, önceki mülkiyet ve yol durumuna göre en uygun komşuya, bu şekilde ihtiyacın karşılanmaması halinde geçit tesisinden en az zarar görecek olana yöneltilmelidir. Zira geçit hakkı taşınmaz mülkiyetini sınırlayan bir irtifak hakkı olmakla birlikte, özünü komşuluk hukukundan alır. Bunun doğal sonucu olarak yol saptanırken komşuluk hukuku ilkeleri gözetilmelidir. Geçit ihtiyacının nedeni, taşınmazın niteliği ile bu ihtiyacın nasıl ve hangi araçlarla karşılanacağı davacının sübjektif arzularına göre değil, objektif esaslara uygun olarak belirlenmeli, taşınmaz mülkiyetinin sınırlandırılması konusunda genel bir ilke olan fedakârlığın denkleştirilmesi prensibi dikkatten kaçırılmamalıdır.
+Uygun güzergah saptanırken önemle üzerinde durulması gereken diğer bir yön ise, aleyhine geçit kurulan taşınmaz veya taşınmazlar bölünerek kullanım şekli ve bütünlüğünün bozulmamasıdır. Şayet başka türlü geçit tesisi mümkün değilse bunun gerekçesi kararda açıkça gösterilmelidir.
+Yararına geçit kurulacak taşınmazın tapuda kayıtlı niteliği ve kullanım amacı nazara alınarak özellikle tarım alanlarında, nihayet bir tarım aracının geçeceği genişlikte (emsaline göre 2,5-3 m.) geçit hakkı tesisine karar vermek gerekir. Bu genişliği aşan bir yol verilmesinin zorunlu olduğu hallerde, gerekçesi kararda dayanakları ile birlikte gösterilmelidir.
+Somut uyuşmazlıkta; mahkemece, yerinde yapılan keşif sonucu alınan 26.03.2013 tarihli bilirkişi raporunda belirlenen (1) no'lu alternatifin esas alınarak hüküm kurulduğu anlaşılmaktadır. Geçit davalarında uygulanan fedakarlığın denkleştirilmesi ilkesi gereğince öncelikle yüzölçümü büyük olan parsellerden geçit kurulması gerekir. Bu nedenle dosya içerisindeki pafta suretinden 622 parsel sayılı taşınmazın yüzölçümünün aleyhine geçit hakkı tesis edilen .. parsel sayılı taşınmazdan daha büyük olduğu anlaşıldığından öncelikle 622 parsel sayılı taşınmaz üzerinden genel yola ulaşacak şekilde geçit kurulmasının mümkün olup olmadığı araştırılmalı ve mümkün olmadığı takdirde başkaca alternatifler de değerlendirilerek sonucuna göre hüküm kurulmalıdır.
+Mahkemece, eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 07.03.2014 tarihinde oybirliği ile karar verildi.
