@@ -1,0 +1,6 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/20152 E. , 2014/4156 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vd. aralarındaki kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili davasına dair Karşıyaka 2. Asliye Hukuk Mahkemesinden verilen 27.03.2012 günlü ve 2009/37-2012/148 sayılı hükmün düzeltilerek onanması hakkında Dairece verilen 27.05.2013 günlü ve 2013/6911-2013/8986 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı vekilinin karar düzeltme dilekçesi ve eklerinin ve tüm dosya kapsamının yeniden incelenmesi sonucunda; düzeltilerek onama ilamında terkin yerine tescil kararı verilmesi hususunda düzeltme yapılırken tapunun iptali ile ilgili hüküm bölümü de çıkartılarak infazda tereddüt yaratılmış olduğu anlaşıldığından, davacı vekilinin karar düzeltme isteminin kabulüne, Dairenin 27.05.2013 gün ve 2013/6911-8986 sayılı düzeltilerek onama kararında yer alan "416 sayılı parselde kayıtlı 1/3 payın iptali ile" sözcüklerinin çıkarılması suretiyle ilamın düzeltilmesine ve ilamdaki diğer hususların aynen muhafazasına, temyiz peşin harcının istek halinde temyiz edene iadesine, 10.03.2014 gününde oybirliğiyle karar verildi.
