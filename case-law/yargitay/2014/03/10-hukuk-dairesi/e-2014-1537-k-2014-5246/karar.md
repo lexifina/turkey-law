@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2014/1537 E. , 2014/5246 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, davacının ödeme emrinin iptali istemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın reddine karar verilmiştir.
+Hükmün, davacılar vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun “Görevsizlik ve Yetkisizlik Kararı Üzerine Yapılacak İşlemler” başlığını taşıyan 20. maddesinde, “(1) Görevsizlik veya yetkisizlik kararı verilmesi hâlinde, taraflardan birinin, bu karar verildiği anda kesin ise bu tarihten, süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde kararı veren mahkemeye başvurarak, dava dosyasının görevli ya da yetkili mahkemeye gönderilmesini talep etmesi gerekir. Aksi takdirde, bu mahkemece davanın açılmamış sayılmasına karar verilir.
+(2) Dosya kendisine gönderilen mahkeme, kendiliğinden taraflara davetiye gönderir.” hükmüne yer verilmiş olup, ... İş Mahkemesince verilen 10.01.2013 tarihli 754/3 sayılı yetkisizlik kararının 14.02.2013 tarihinde kesinleştiği ve davacılar vekilince kesinleşme beklenmeksizin 07.02.2013 tarihinde yetkili mahkemeye dava dosyasının gönderilmesi için başvuruda bulunulduğu anlaşılmakla, anılan yasal düzenleme çerçevesinde davacıların vekilinin süresinde yetkisiz mahkemeye başvurduğunun ve bu halde yetkili mahkemede görülen davanın yetkisiz mahkemede açılan davanın devamı olduğunun kabulü zorunludur.
+Hal böyle olunca, eldeki davada, ödeme emrinin davacılara, 13.12.2012 tarihinde tebliğ edildiği ve davacılar tarafından yetkisiz mahkemede 19.12.2012 tarihinde 6183 sayılı Yasanın 58. maddesinde belirtilen yedi günlük hak düşürücü süre içerisinde dava açtığı belirgin olmakla, mahkemece işin esasına girilerek, yapılacak inceleme sonucuna göne karar verilmesi gerekirken, hatalı değerlendirme sonucu, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacılar vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem halinde davacılara iadesine, 10.03.2014 gününde oybirliğiyle karar verildi.
