@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/19715 E. , 2014/4360 K.
+
+"İçtihat Metni"Tebliğname No : 15 - 2011/254857
+MAHKEMESİ : Sivaslı Asliye Ceza Mahkemesi
+TARİHİ : 14/04/2011
+NUMARASI : 2010/115 (E) ve 2011/99 (K)
+SUÇ : Dolandırıcılık
+
+Sanığın ticari ilişkisi bulunan müştekiye 8.000 TL tutarında senet verdiği, olay tarihinde müştekinin işyerine giderek bankadan para çekip ödeme yapacağını söyleyip senedi geri aldığı ve işyerinden ayrıldığı, senedi alan sanığın bir daha geri dönmediği iddiası ile açılan kamu davasında, sanığın savunmasında borcuna karşılık olmak üzere müştekiye 7.000 TL tutarında kömür verdiğini, buna ilişkin depo giriş-çıkış fişinin mevcut olduğunu, daha önce de geriye kalan borcunun 750 TL'nı nakit olarak, 250 TL'nı ise Hüseyin Kervan aracılığı ile ödediğini, müştekiye borcunun kalmadığını, buna rağmen müştekinin senedi kendisine iade etmediğini beyan etmesi, katılanın ise senetten dolayı sanığın kendisine 5.150 TL borcu kaldığını, olay tarihinde sanığın borcunu ödeyeceğini ve geriye kalan kısım için yeniden senet vereceğini söyleyerek senedi kendisinden aldığını iddia etmesi, sanığın savunmasında belirttiği depo giriş-çıkış fişini dosyaya ibraz etmesi ve savunma tanıklarının sanığın beyanlarını doğrulaması karşısında, müştekinin ayrıntılı olarak ifadesine başvurulup, suça konu senet tutarının sanık tarafından ödenip ödenmediği yöntemince araştırıldıktan sonra, ödenmiş olması nedeniyle bedelsiz kalan senedin sanık tarafından geri alınmasının suç teşkil etmeyeceği, aksi durumda ise iddianamedeki anlatımdan ve suça konu senedin ele geçirilemediği ve unsurlarını taşıyıp taşımadığının belirlenemediği de dikkate alındığında, eylemin 5237 sayılı TCK'nun 208. maddesi kapsamında özel belgeyi bozma, yok etme veya gizleme suçunu oluşturacağı gözetilmeden, suç vasfında yanılgıya düşülerek dolandırıcılık suçundan yargılama yapılıp hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 10.03.2014 gününde oybirliğiyle karar verildi.
