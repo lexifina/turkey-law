@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/20935 E. , 2014/4303 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... aralarındaki kamulaştırma bedelinin artırılması davasına dair Bursa 2. Asliye Hukuk Mahkemesinden verilen 12.12.2012 günlü ve 2012/622-2012/765 sayılı hükmün onanması hakkında Dairece verilen 21.10.2013 günlü ve 2013/10068-2013/13622 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda mahkeme kararının aşağıda açıklanan nedenle bozulması gerekirken onandığı anlaşılmakla, davacı vekilinin karar düzeltme isteminin kabulüne; Dairemizin 21.10.2013 gün 2013/10068-13622 sayılı onama kararının kaldırılmasına karar verildikten sonra dosyadaki tüm bilgi ve belgelerin incelenmesi sonucunda;
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7. maddesinin 2. bendine göre, davanın dinlenebilmesi için kanunlarda öngörülen ön şartın yerine getirilmemiş olması nedeniyle davanın reddine karar verilmesinde, davanın görüldüğü mahkemeye göre tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçmemek üzere üçüncü kısımda yazılı avukatlık ücretine hükmolunur. Mahkemece bu hüküm dikkate alınarak kendisini vekille temsil ettiren davalı yararına 1.200 TL vekalet ücretine hükmedilmesi gerektiği düşünülmeden daha fazla vekalet ücretine hükmedilmiş olması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz onama harcı ile karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 10.03.2014 gününde oybirliğiyle karar verildi.
