@@ -1,0 +1,20 @@
+13. Ceza Dairesi 2013/13049 E. , 2014/8134 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, hırsızlık malı bilerek satın almak
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I- Sanık ... hakkında kurulan hükmün temyiz incelemesinde;
+Sanığa yüklenen suçun gerektirdiği cezanın, türü ve süresine göre 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımının suç tarihi olan 05.02.2005 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, bozma sebebi yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, 5271 sayılı CMK’nın 223/8. maddesi uyarınca sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, müsaderesine karar verilen ... plakalı aracın ruhsat sahibine iadesine,
+II- Sanıklar ... ve ... hakkında müşteki Sevda Us'a yönelik eylemleri nedeniyle kurulan hükümlerin temyiz incelemesinde;
+Sanıklar hakkında lehe yasanın belirlenmesi konusunda; 5252 sayılı Yasanın 9/3 maddesi uyarınca, önceki ve sonraki yasaların ilgili bütün hükümlerinin somut olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle bulunması gerektiği gözetilmemiş ise de, yapılan uygulamaya göre her durumda 765 sayılı TCK’nın sanıklar lehine olması nedeniyle sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanıklar ... ve ... müdafiilerinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+III--Sanıklar ... ve ... hakkında müştekiler ... ve ...'a yönelik eylemleri nedeniyle kurulan hükümler ile Sanık ... hakkında kurulan hükümlerin temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1- 5252 sayılı yasanın 9/3 maddesi uyarınca sanık yararına olan hükmün, önceki ve sonraki yasaların ilgili bütün hükümlerinin somut olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle bulunması gerektiğinin ve 5237 sayılı TCK’nın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCK'nın 493/1. maddesinde yer alan suçun öğelerinin farklı olduğu, somut olayda sanığın eyleminin, 142/1-b maddesinde düzenlenen hırsızlık suçunun yanında aynı Yasanın 116/1, 119/1-c maddelerine uyan konut dokunulmazlığını bozma ve yakınma devam ettiğinden 151/1 maddesine uyan mala zarar verme suçlarını da oluşturduğunun düşünülmemesi,
+2- Dosyadaki tutanaklara göre çalınan bir kısım eşyaların yerlerinin soruşturma aşamasında sanıklar tarafından gösterilip iadesinin sağlandığının anlaşılması karşısında, müştekilerden TCK'nın 168/4 maddesi uyarınca etkin pişmanlık hükümlerinin uygulanmasına rıza gösterip göstermedikleri sorulup sonucuna göre sanıklar hakkında 5237 sayılı TCK'nın 168/1. maddesinin uygulanıp uygulanmayacağının tartışılmaması,
+3-UYAP'tan alınan nüfus kaydına göre sanık ...'ın hükümden sonra 06.02.2011 tarihinde öldüğü anlaşılmakla, 5271 sayılı CMK'nın 223/8 ve TCK'nın 64/1. maddeleri uyarınca bu sanık hakkında kamu davasının düşürülmesine karar verilmesinde zorunlululuk bulunması;
+Bozmayı gerektirmiş, Sanıklar ..., ... ve ... müdafiilerinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, ceza süresi bakımından 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 Sayılı CMUK'un 326/son maddesi uyarınca sanıkların kazanılmış hakkının gözetilmesine, 10.03.2014 tarihinde oy birliğiyle karar verildi.
