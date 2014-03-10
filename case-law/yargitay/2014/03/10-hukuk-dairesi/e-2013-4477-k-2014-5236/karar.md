@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/4477 E. , 2014/5236 K.
+
+"İçtihat Metni"
+... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında, ... İş Mahkemesi tarafından verilen 26.12.2012 gün ve 2011/944-2012/658 sayılı hükmün temyizen incelenmesi davalı vekili tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.Davalı Kurumdan, davacının, dava dosyası içeriğindeki aylık mukteza tablosu ile hizmet cetveli arasındaki sigortalılık sürelerindeki çelişkinin sebebi sorularak, davacının tüm sigortalılık sürelerini gösterir hizmet cetveli ile yıl yıl yaşlılık aylığında esas alınan hizmet sürelerini gösterir aylık mukteza tablosunu içerir sigorta sicil dosyası celp edilerek, iş bu dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 10.03.2014 gününde oybirliğiyle karar verildi.
