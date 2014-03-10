@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/11170 E. , 2014/5286 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... Asliye Hukuk Mahkemesinden iş mahkemesi sıfatıyla verilen 14/02/2013 günlü ve 2007/48E. 2013/92 K. sayılı hükmün, taraf avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava dosyasında toptan ödemenin tespiti bakımından, davalıya 01/09/2005-22/03/2009 tarihleri arasındaki hak edilen maaşlar bakımından davalı Kurum tarafından yapılan toptan ödeme olup olmadığı, yapılmış ise tarihi ve ödemeye dair dekontun onaylı ve okunabilir bir suretinin temin edilmesi için davacı Kurumdan ve davalıdan sorularak gelen cevabi belgenin iş bu dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine 10/03/2014 gününde oybirliğiyle karar verildi.
