@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2013/8909 E. , 2014/2709 K.
+
+"İçtihat Metni"MAHKEMESİ : Erbaa Sulh Hukuk Mahkemesi
+TARİHİ : 13/03/2013
+NUMARASI : 2012/341-2013/178
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kira bedelinin tespiti davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira bedelinin tespitine ilişkindir. Mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Davacı vekili dava dilekçesinde 67 ada 31 parsel de bulunan taşınmazın ½ maliki olduğunu iş yerinde davalının 30.11.2011 tarihinden itibaren kira bedeli ödemeden oturduğunu belirterek, yeni dönem olan 01.01.2012 tarihinden itibaren geçerli olmak üzere yıllık kira parasının 15.000 TL olarak tesbitini istemiştir. Davacı 30.10.2012 tarihli ıslah dilekçesi ile davasını ıslah ederek kira alacağının tahsilini istemiştir.Davalı vekili ise davalının iddialarının gerçeği yansıtmadığını,taşınmazın müşterek hisseli olduğunu yapılan sözleşmeye göre ödenmesi gereken badelleri dahi davacının ödemediğini, borçtan kurtulmak için bu davayı açtığını, aralarında kira sözleşmesi bulunmadığını belirterek davanın reddini savunmuştur.
+Davacı vekili kira bedelinin tespiti davası açtığı halde yargılama sırasında davasını ıslah ederek alacağın tahsilini istemiştir.Mahkemece davacıya 09.01.2013 tarihli oturumunda ara kararı ile HMK. 119/2 maddesi uyarınca usulüne uygun şekilde dava dilekçesini dosyaya sunması için bir hafta kesin süre verilmesine ve sonuçlarının hatırlatılmasına karar verilmiş,davacı ise süresinde önceki dava dilekçesine benzer dilekçe vermiştir.Davacı verilen kesin süre içerisinde dava dilekçesini düzeltmediğinden HMK. 32/2 ve 119/2 maddeleri gereğince davanın açılmamış sayılmasına karar verilmesi gerekirken davanın reddine karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 10/03/2014 tarihinde oybirliğiyle karar verildi.
