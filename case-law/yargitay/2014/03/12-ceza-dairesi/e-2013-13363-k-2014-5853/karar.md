@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/13363 E. , 2014/5853 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Özel hayatın gizliliğini ihlal
+Hüküm : TCK'nın 134/1-2, 62, 53/1. maddeleri gereğince mahkumiyet
+
+Özel hayatın gizliliğini ihlal suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya kapsamına göre, sanığın, kimlikleri tespit edilemeyen mağdurelere yaklaşıp, poşet içerisine gizlediği çalışır vaziyetteki fotoğraf makinesinin çekim yönünü, mağdurelerin etek altına odaklayarak, onların bilgisi ve rızası dışında, fiziksel mahremiyetlerini içeren görüntülerini kaydettiği iddiasına konu olayda,
+Sanığın mağdurelerin etek altı ve erojen bölgelerinin görüntülerini kaydetmesi eyleminin TCK'nın 134/1. maddesinin 2. cümlesinde düzenlenen özel hayatın gizliliğini ihlal suçunu oluşturduğunun kabulünde bir isabetsizlik görülmediğinden,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin atılı suçun yasal unsurlarının oluşmadığına ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+TCK'nın 134/1. maddesinin 2. cümlesinde düzenlenen özel hayatın gizliliğini ihlal suçunun, aynı Kanunun 139/1. maddesi gereğince soruşturulması ve kovuşturulması şikayete bağlı olup, mağdurelerin tespit edilememiş ve sanık hakkında usulüne uygun şikayette bulunulmamış olması karşısında, sanık hakkında açılan kamu davasının şikayet yokluğu nedeniyle TCK’nın 139/1, 73/1 ve CMK’nın 223/8. maddeleri gereğince düşmesine karar verilmesi gerektiği gözetilmeden, yazılı şekilde sanığın mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, TCK’nın 139/1, 73/1 ve CMK’nın 223/8. maddeleri gereğince sanık hakkındaki kamu davasının şikayet yokluğu nedeniyle DÜŞMESİNE, adli emanetin 2011/7597 sırasında kayıtlı bir adet mühürlü poşet içerisindeki ... ... .. Model (...) seri nolu fotoğraf makinesinin sanığa İADESİNE, aynı emanete kayıtlı 23 adet fotoğrafın ve görüntülerin kaydedildiği hafıza kartının DOSYADA DELİL OLARAK SAKLANMASINA, 10.03.2014 tarihinde oybirliğiyle karar verildi.
