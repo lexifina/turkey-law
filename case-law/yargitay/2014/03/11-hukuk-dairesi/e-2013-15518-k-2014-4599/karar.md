@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/15518 E. , 2014/4599 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada verilen 02/05/2013 tarih ve 2010/193-2013/282 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili tarafından davalı ... belediyesine yapılan " isimli heykelinin yetkililerince yerinden sökülerek atıldığını, heykelin sökülmesi sırasında müvekkiline haber verilmediği gibi sökülen heykelin müvekkiline de iade edilmediğini, bu nedenlerle müvekkilinin ile korunmuş olan manevi haklarının ihlal edildiğini ileri sürerek, 20.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini istemişlerdir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, niza konusu eser elde edilemediğinden eser sahibinin hususiyetlerini taşıyıp taşımadığı, fikir ve sanat mahsulü niteliğinde olup olmadığının tespit edilemediği, eser sahibinin kişilik haklarını zedeleyecek herhangi bir eylem belirlenemediği ilçesine verilen çevre ödülü plaketinin belediye hizmet binası önünde sergilenip sergilenmemesinin davalı idarelerin insiyatifi dahilinde olduğu, gazetedeki fotoğraflara göre, verilen çevre ödül belgesinin metal levha üzerine büyütülerek geçirilmesi şeklinde bir eser vücuda getirildiği, bu nitelikteki bir eserin davacının fikir ve sanatının mahsulü sayılamayacağı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına uyuşmazlık konusu ürünün maddesi kapsamında bir güzel sanat eseri olduğunun belirlenememesine göre, davacı vekilinin tüm temyiz itirazlarının reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz edenden alınmasına, 10/03/2014 tarihinde oybirliğiyle karar verildi.
