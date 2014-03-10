@@ -1,0 +1,6 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/20078 E. , 2014/4300 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vd. Aralarındaki depoların projeye uygun hale getirilmesi ve tapu tashihi davasına dair Çeşme Sulh Hukuk Mahkemesinden verilen 30.01.2013 günlü ve 2009/294-2013/39 sayılı hükmün düzeltilerek onanması hakkında Dairece verilen 24.09.2013 günlü ve 2013/9707-2013/12066 sayılı ilama karşı davalılar vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dairemizin düzelterek onama kararından sonra davalılar vekilinin karar düzeltme dilekçesinden sonra ibraz ettiği 27.02.2014 tarihli dilekçe ile davacının davadan feragat ettiğini bildirdiği, davacının da aynı tarihli dilekçesi ile davadan feragat ettiğini buna göre karar verilmesini istediği anlaşıldığından, feragat konusunda bir karar verilmesi gerekmekte olup, bu nedenle davalıların karar düzeltme isteminin kabulüne, Dairenin 24.09.2013 gün ve 2013/9707-12066 Karar sayılı düzelterek onama kararının kaldırılmasına, feragat konusunda bir karar verilmek üzere mahkeme kararının BOZULMASINA, temyiz onama harcı ile karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 10.03.2014 gününde oybirliğiyle karar verildi.
