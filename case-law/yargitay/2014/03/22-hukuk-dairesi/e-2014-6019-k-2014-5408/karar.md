@@ -1,0 +1,5 @@
+22. Hukuk Dairesi 2014/6019 E. , 2014/5408 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+Y A R G I T A Y K A R A R I
+Nispi harca tabi davaların kabulüne ilişkin kararların temyizi halinde, mahkemece hükmedilen miktar üzerinden hesaplanan nispi karar ve ilam harcının dörtte birinin ve temyiz yoluna başvuru harcının peşin olarak yatırılması gerekirken, kararı temyiz eden davalı vekilince nispi temyiz karar harcı yatırılmış, temyiz yoluna başvuru harcı ise yatırılmamıştır. Bu durumda, temyiz yoluna başvuru harcının kanunda öngörülen bir haftalık kesin süre içinde yatırılması, aksi halde temyiz başvurusundan vazgeçilmiş sayılacağı konusunda 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan 1086 Sayılı Hukuk Usulü Muhakemeleri Kanununun 434. maddesi uyarınca davalı ... İnşaat Taah. Elektrik Tel. Ara. Hiz. San. Tic. Ltd. Şti.'ye muhtıra çıkartılarak kanun süre beklendikten sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 10.03.2014 gününde oybirliği ile karar verildi.
