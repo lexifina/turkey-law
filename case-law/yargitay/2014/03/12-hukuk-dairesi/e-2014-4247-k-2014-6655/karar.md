@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/4247 E. , 2014/6655 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 3. İcra Hukuk Mahkemesi
+TARİHİ : 20/03/2013
+NUMARASI : 2012/378-2013/220
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından kambiyo senetlerine mahsus haciz yoluyla icra takibine başlanıldığı ve örnek 10 numaralı ödeme emrinde takip tarihinden itibaren asıl alacağın %70 faiziyle tahsilinin istendiği, yasal sürede itiraz edilmeyerek takibin kesinleşmesinden sonra borçlunun icra müdürlüğüne başvurarak takip sonrası için değişen oranlarda faiz uygulanarak dosya hesabının yapılması talebinde bulunduğu, icra müdürlüğünce takip tarihinden sonrasına %70 faiz oranı üzerinden yapılan hesaplama üzerine borçlunun icra mahkemesine başvurarak hesaplamaya itiraz ettiği anlaşılmıştır.
+Dairemizin yerleşik içtihatlarına göre takip talebinde istenen faiz oranının cinsinin belirtilmesi ya da istenen faiz oranının o tarihte uygulanan yasal veya ticari faiz oranlarından birine denk gelmesi durumunda o cins faiz oranının istendiğinin kabulü gerekeceğinden ödeme emrine yasal sürede itiraz edilmemiş olsa bile faizin istenen faiz türüne göre ve değişen oranlarda hesaplanması gerekir. Ancak, ödeme emrinde talep edilen faiz oranının yasal veya ticari faizin üzerinde olması ve itiraz edilmeksizin kesinleşmesi durumunda anılan faizin uygulanması gerekecektir.
+O halde mahkemece yukarıda yapılan açıklamalar ışığında şikayetin değerlendirilerek oluşacak sonuca göre bir karar verilmesi gerekirken eksik inceleme ile değişen ticari faiz oranlarına göre hesaplama yapan bilirkişi raporuna dayalı olarak yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10.03.2014 gününde oybirliğiyle karar verildi.
