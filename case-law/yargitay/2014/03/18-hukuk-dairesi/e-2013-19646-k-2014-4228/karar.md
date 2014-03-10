@@ -1,0 +1,5 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/19646 E. , 2014/4228 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... vd. aralarındaki kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin tahsili davasına dair Kayseri 5. Asliye Hukuk Mahkemesinden verilen 28.01.2013 günlü ve 2012/22-2013/25 sayılı hükmün bozulması hakkında Dairece verilen 20.05.2013 günlü ve 2013/5306-2013/8689 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Y A R G I T A Y K A R A R I
+Dosya içindeki Harita Mühendisi ....'ün keşif krokisi eklenmek suretiyle krokide P1, P2, P3, P4 ile gösterilen imar planındaki park alanları ile Z harfiyle gösterilen imar planındaki yolun bakım, onarım ve sorumluluğunun hangi belediyeye ait olduğunun ve Z hargiyle gösterilen yolun ana arter niteliğinde olup olmadığının davalı ... ve davalı ...'ndan sorularak alınacak cevap yazılarının dosya içerisine konulmasından sonra iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 10.03.2014 gününde oybirliğiyle karar verildi.
