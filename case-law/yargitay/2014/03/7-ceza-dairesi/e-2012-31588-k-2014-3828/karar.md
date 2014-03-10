@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2012/31588 E. , 2014/3828 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2012/302575
+MAHKEMESİ : Ankara 9. Ağır Ceza Mahkemesi
+TARİHİ : 26/07/2011
+NUMARASI : 2011/69 (E) ve 2011/230 (K)
+SUÇ : Zimmet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+29.01.1990 gün ve 20417 mükerrer sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 399 sayılı KHK'nın 3771 sayılı yasanın 3.maddesiyle yeniden düzenlenen 11/b maddesinde; KİT personelinin, teşebbüslerin ve bağlı ortaklıkların paralarına karşı işledikleri suçlardan dolayı memur sayılarak haklarında 765 sayılı TCK'nun 2. kitap üçüncü ve altıncı bablarındaki hükümlerin uygulanacağı kurala bağlanmış ve buna bağlı olarak, Türkiye Halk Bankası personelinin banka parasını mal edinmesinin diğer koşulların oluşması halinde zimmet suçunu oluşturacağı gözetilerek, 4389 sayılı Bankalar Yasasının 22/11.maddesi yollamasıyla anılan banka personelinin zimmet suçlarında daha ağır hükümler taşıyan 765 sayılı TCK'nun 202.maddesinin uygulanması gerekeceği kabul edilmiş ise de; 25.11.2000 tarihinde yürürlüğe giren 4603 sayılı Kanunun 1.maddesinin 5.bendinde belirtilen 399 sayılı KHK'nın bankalar hakkında uygulanmayacağına dair hüküm uyarınca, TCK'nun uygulanması açısından memur sayılma olanağı bulunmayan Türkiye Halk Bankası A.Ş personelinin Türk Ceza Kanununda yazılı zimmet suçunu İşleyemeyeceği, Dairemizce de sonradan benimsenen Yargıtay Yüksek Ceza Genel Kurulunun 08.02.2005 gün ve 2005/146-7 ve 04.05.2010 gün ve 2009/7-223 esas, 2010/104 karar sayılı ilamlarında da belirtildiği üzere; sanık hakkında 4389 sayılı Bankalar Kanununun 22/3. maddesi ile 5411 sayılı Bankalar Kanununun 160. maddesi uyarınca değerlendirme yapılarak, lehe olan yasa hükümleri uygulanarak hüküm kurulması gerektiği düşünülmeden uygulama yeri bulunmayan 765 sayılı TCK'nun 202.maddesindeki eylemine karşılık geldiği gerekçesiyle 5237 sayılı TCK'nun 247.maddesi uyarınca yazılı şekilde hüküm kurulması,
+Yasaya aykırı, müdahil vekilinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 10.03.2014 günü oybirliğiyle karar verildi.
