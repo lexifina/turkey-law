@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/3936 E. , 2014/6930 K.
+
+"İçtihat Metni"MAHKEMESİ : Ceyhan İcra Hukuk Mahkemesi
+TARİHİ : 16/09/2013
+NUMARASI : 2012/120-2013/113
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlunun sair temyiz itirazlarının reddine
+Alacaklı tarafından bonoya dayalı olarak kambiyo senederine mahsus haciz yolu ile icra takibine başlandığı, borçluya örnek 10 numaralı ödeme emrinin 01.11.2012 tarihinde bizzat kendisine tebliğ edildiği,borçlunun 09.11.2012 tarihinde icra mahkemesine başvurarak, imzaya itiraz ettiği anlaşılmıştır.
+İİK'nun 168/4. maddesinde borçlunun kambiyo senedindeki imzanın kendisine ait olmadığına yönelik iddiasını beş gün içinde açıkça bir dilekçe ile icra mahkemesine bildirmesi gerektiği hükme alınmıştır.
+Somut olayda borçlunun bizzat kendine 01.11.2012 tarihinde yapılan ödeme emri tebliğinden itibaren başlayan İİK'nun 168/4. maddesinde belirtilen beş günlük süre geçtikten sonra yapılan imzaya itiraz nedeni ile işin esasına girilmeden talebin süre aşımı ndeni ile reddi gerekirken mahkemece işin esasına girilerek yaptırılan bilirkişi incelemesi neticesi senetteki keşideci imzasının borçluya ait çıkması nedeni ile imzaya itirazın reddine ve borçlunun takibe konu alacağın %20'si oranında tazminat ile %10'u oranında para cezası ile cezalandırılmasına karar verilmiştir.İtirazın süre aşımı nedeni ile reddine karar verilmesi halinde İİK'nun 170/3. madde kapsamında esasa girilmemekle para cezasına ve tazminata hükmedilmemesi gerekeceğinden kararın bu nedenle bozulması gerekse de sonuç olarak talep reddedildiğinden hükümden tazminat ve para cezasına ilişkin kısımların çıkarılarak kararın düzeltilmiş şekli ile onanması yoluna gidilmiştir.
+SONUÇ :Borçlunun temyiz itirazlarının kısmen kabulü ile Ceyhan İcra Hukuk Mahkemesinin 16.09.2013 tarih ve 2012/120 esas 2013/113 karr sayılı ilamının hüküm bölümünün para cezası ve tazminata ilişkin 3 numaralı bendinin karar metninden çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11/03/2014 gününde oybirliğiyle karar verildi.
