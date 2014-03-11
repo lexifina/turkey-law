@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/23088 E. , 2014/5491 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1) Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2) ... adına Av. ... arasındaki dava hakkında .... İş Mahkemesinden verilen 07.11.2013 günlü ve 2011/277-2013/877 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.Hükmün tefhimi yetersiz olup; gerekçeli kararın, davacı ... ve davalı ... vekillerine yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3.maddesi gereği, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 11.03.2014 gününde oybirliğiyle karar verildi.
