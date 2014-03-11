@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/6828 E. , 2014/2827 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Müdahalenin meni, kiracılığın tespiti
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı müdahalenin meni, kiracılığın tespiti davasına dair karar, asli müdahil tarafından süresi içinde duruşmalı olarak temyiz edilmiş, ancak davanın niteliği itibari ile duruşmaya tabi olmadığından duruşma isteminin reddine karar verildikten sonra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davalı... İnternet ve İletişim Hiz.İnş. Gıda San Tic Ltd Şti'ne hükmün 10.01.2011 tarihinde yürürlüğe giren Tebligat Yasası gereğince Ticaret Sicilde yazılı son adresine tebliğ edilmesi için daha önce Dairemizce verilen geri çevirme kararı gereği tam olarak yerine getirilmemiş,davalı şirketin Ticaret Sicilde yazılı adresine Tebligat Yasasının 35.maddesine göre tebliğ edilmesi için tebligat çıkarılmış ve hükmün 35.maddeye göre tebliğ edilmiştir. Bu kez Dairemizin geri çevirme kararı gerekleri titizlikle yerine getirilerek davalı ... İnternet ve İletişim Hiz.İnş. Gıda San Tic Ltd Şti'ne hükmün 10.01.2011 tarihinde yürürlüğe giren Tebligat Yasası gereğince Ticaret Sicilde yazılı son adresine direkt olarak (35.maddeye göre değil) çıkarılarak tebliğinin sağlanması ve tebligat parçasının evraka evraka eklenmesi ve ondan sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 11.03.2014 tarihinde oybirliğiyle karar verildi.
