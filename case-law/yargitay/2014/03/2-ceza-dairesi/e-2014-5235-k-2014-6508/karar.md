@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2014/5235 E. , 2014/6508 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Düşme ve mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+I- Hükümlü hakkında 08.05.2005 tarihli eylemi nedeniyle kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Hükümlü hakkında 08.05.2005 suç tarihli eylemi nedeniyle elektrik enerjisi hırsızlığı suçundan kurulan 12.02.2008 tarihli hükmün Yargıtay 2. Ceza Dairesi'nin 15.02.2012 günlü ilamı ile onanarak kesinleşmesinden sonra mahkemece verilen 21.03.2013 tarihli kararın hükümlü müdafii tarafından süresinde temyiz edildiği belirlenerek yapılan incelemede;
+Ayrıntısı Yargıtay Ceza Genel Kurulu'nun 17.05.2011 gün, 66-96 sayılı kararında da açıklandığı gibi, 01 Haziran 2005 tarihinden sonra gerçekleştirilen yasa değişiklikleri nedeniyle uyarlama yargılamasının tabi olacağı ilkelerin 5252 sayılı Yasanın 9. maddesine göre değil, 5275 sayılı Ceza Ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun' un 98 ilâ 101. maddelerine göre belirlenmesi gerektiği, uyarlama yargılaması sonucunda verilen kararlara karşı başvurulabilecek yasa yolunun ise 5275 sayılı Yasanın 101/3. maddesi uyarınca itiraz yasa yolu olduğu, bu kararların temyizi mümkün olmadığından, 5271 sayılı CMK'nın 264. maddesine göre de, kanun yolunun ve merciinin belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından, hükümlü müdafiinin dilekçesi itiraz niteliğinde kabul edilerek itirazın merciince incelenmesi için dosyanın istem gibi incelenmeksizin mahalline İADESİNE,
+II- Sanık hakkında 24.11.2004 suç tarihli eylemi nedeniyle kurulan hükme yönelik temyiz itirazlarının incelenmesinde,
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+III- Sanık hakkında 01.06.2005 suç tarihli eylemi nedeniyle kurulan hükme yönelik temyiz itirazlarına gelince;
+02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın eylemi nedeniyle katılan kurumun uğradığı gerçek zarar miktarı bilirkişi tarafında belirlenerek, sanığa “katılan kurumun belirlenen zararını makul süre içerisinde gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına dair karar verileceğine” dair sanığa bildirimde bulunularak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik inceleme ve soruşturma sonucu delil takdiri yoluna gidilmek suretiyle yazılı biçimde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, 11.03.2014 gününde oybirliğiyle karar verildi.
