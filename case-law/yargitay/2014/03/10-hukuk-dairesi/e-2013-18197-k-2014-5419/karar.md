@@ -1,0 +1,3 @@
+10. Hukuk Dairesi 2013/18197 E. , 2014/5419 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... İş Mahkemesinden verilen 12.07.2013 günlü ve 2013/8-2013/744 sayılı hükmün, temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü....İş Mahkemesinin 2006/ 1517 – 1297 sayılı dava dosyasının, kesinleşme şerhi ile birlikte, aslı ya da onaylı örneğinin mahkemesinden celbi ile eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 11.03.2014 gününde oybirliğiyle karar verildi.
