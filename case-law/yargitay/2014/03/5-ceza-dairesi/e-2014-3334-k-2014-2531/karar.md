@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3334 E. , 2014/2531 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ...'ın yapılan yargılanması sırasında; ... 1. Ağır Ceza Mahkemesiyle ... 7. (CMK'nın 250. Maddesi ile görevli) Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, 6526 sayılı yasa hükümlerine ve ... 7. (CMK'nın 250. maddesi ile görevli) Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 18/06/2010 gün ve 2010/130 E. 2010/288 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/03/2014 tarihinde oybirliğiyle karar verildi.
