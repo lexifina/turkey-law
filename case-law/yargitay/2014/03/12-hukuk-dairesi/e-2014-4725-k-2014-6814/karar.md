@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2014/4725 E. , 2014/6814 K.
+
+"İçtihat Metni"MAHKEMESİ : Gemerek Sulh Hukuk Mahkemesi
+TARİHİ : 01/11/2013
+NUMARASI : 2013/31-2013/243
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı ve davalı M.. Ç.. tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Davalı M.. Ç..'ın temyiz itirazlarının incelenmesinde;
+Temyiz harç makbuzu ve temyiz defterine kayıt olmadığından temyiz dilekçesinin bu nedenle REDDİNE,
+2-Davacının temyiz itirazlarının incelenmesinde;
+6100 sayılı HMK'nun 294. maddesi gereğince hükmün tefhimi, her halde hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur. Aynı Kanunun 297/2. maddesine göre hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.
+Yine aynı Kanunun 298/2. maddesinde; gerekçeli kararın tefhim edilen hüküm sonucuna aykırı olamayacağı düzenlenmiştir. Esasen kısa kararı yazıp, tefhim etmekle davadan elini çekmiş olan hakimin artık bu kararını değiştirmesine yasal olanak da yoktur. Kısa kararla gerekçeli kararın birbirinden farklı olması, yargılamanın aleniyeti ve kararların alenen tefhim olunmasına ilişkin Anayasanın 141.maddesi ile HMK'nun yukarıda değinilen emredici nitelikteki maddelerine de aykırı bir durum yaratır. Ayrıca bu husus kamu düzeni ile ilgili olup, re'sen gözetilmesi yasa ile hakime yüklenmiş bir görevdir.
+Somut olayda mahkemece yüze karşı verilen kısa kararda "Davacının davasının reddine, sair hususların bihahare gerekçeli kararda değerlendirilmesine" karar verilmesine karşı gerekçeli kararın hüküm bölümünde "Davacının davasının Reddine" ile birlikte 4.bendinde para cezasına hükmedilerek kısa karar-gerekçeli karar çelişkisi meydana getirilmiştir. 10.4.1992 tarih ve 1991/7E.-1992/4K. sayılı Yargıtay İçtihadı Birleştirme Kararı'na göre kısa kararla gerekçeli kararın çelişkili olması bozma nedeni olup, bu durumda mahkemece, anılan İçtihadı Birleştirme Kararı'nda da belirtildiği gibi, bozmadan önce verilen kararla bağlı olmaksızın aradaki çelişkiyi giderecek şekilde yeniden karar verilebilmesi için hükmün bozulması gerekmiştir.
+SONUÇ : Davacının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11.03.2014 gününde oybirliğiyle karar verildi.
