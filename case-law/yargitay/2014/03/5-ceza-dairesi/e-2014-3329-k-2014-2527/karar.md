@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3329 E. , 2014/2527 K.
+
+"İçtihat Metni"Kasten öldürmeye teşebbüs, tehdit ve hakaret suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle Çankırı Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çankırı Ağır Ceza Mahkemesinin 28/05/2013 gün ve 2013/70 E. 2013/73 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/03/2014 tarihinde oybirliğiyle karar verildi.
