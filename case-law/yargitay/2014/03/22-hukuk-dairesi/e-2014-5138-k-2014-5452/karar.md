@@ -1,0 +1,5 @@
+22. Hukuk Dairesi 2014/5138 E. , 2014/5452 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+Y A R G I T A Y K A R A R I
+Dosyanın daha önce; 15.10.2007 tarihinden sonra davacının çalışma kaydını bildiren 38405 sicil sayılı işyerinin ait olduğu işvereni gösterir Sosyal Güvenlik Kurumu kayıtları ile ilgili şirketle ... A.Ş. arasında imzalandığı ileri sürülen hizmet alım sözleşmesinin eklenerek gönderilmesi için geri çevrildiği ancak 38405 sicil sayılı işyerinin ait olduğu işverenin bildirir Sosyal Güvenlek Kurumu kayıtlarının celp edilmediği ve geri çevirme kararı gereğinin yerine getirilmediği anlaşılmıştır. Dairemizce istenen belgelerin tam ve zamanında gönderilmemesi ve defalarca geri çevirmeye sebebiyet verilmesinin sorumluluk doğurabileceği hatırda tutularak bu kez 38405 sicil sayılı işyerinin ait olduğu işvereni gösterir. Sosyal Güvenlik Kurumu kayıtları ile ilgili şirketle ... A.Ş. arasında imzalandığı ileri sürülen hizmet alım sözleşmesinin eklenerek gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 11.03.2014 gününde oybirliğiyle karar verildi.
