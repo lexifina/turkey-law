@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/19463 E. , 2014/4439 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, memurun resmi belgede sahteciliği
+HÜKÜM : 1-Sahtecilik suçundan: TCK.nun 339/1, 80, 59/2 maddeleri gereğince; 2 yıl 11 ay hapis.
+2-Dolandırıcılık suçundan: TCK.nun 158/1-e, 168/2, 43/1, 62, 52/2-4, 53/1-a, b, d, e, 63. maddeleri gereğince; 1 yıl 15 gün hapis ve 1540 YTL adli para cezası ve yasada sayılı haklardan yoksun bırakılmasına.
+
+I- Sanık müdafiinin "memurun resmi belgede sahteciliği" suçundan kurulan mahkumiyet hükmüne yönelen temyiz itirazlarının incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II- Sanık müdafiinin "nitelikli dolandırıcılık" suçundan kurulan mahkumiyet hükmüne yönelen temyiz itirazlarının incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. madde hükümleri karşısında; sanığa yüklenen "nitelikli dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4. maddesinde öngörülen asli dava zamanaşımının kesici son işlem olan sanık hakkında mahkumiyet kararının verildiği 02.03.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 11.03.2014 gününde oybirliği ile karar verildi.
