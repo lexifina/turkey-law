@@ -1,0 +1,21 @@
+9. Ceza Dairesi 2012/9616 E. , 2014/2697 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, 2911 sayılı Kanuna muhalefet, görevi yaptırmamak için direnme, terör örgütünün propagandasını yapma
+Hüküm : 1- TCK’nın 314/3 ve 220/6. maddeleri yollamasıyla TCK’nın 314/2, 31/3, 62. maddeleri uyarınca mahkumiyet
+2- 2911 sayılı Kanunun 32/1, TCK’nın 31/3, 62, 50. maddeleri uyarınca mahkumiyet
+3-2911 sayılı Kanunun 33/1, TCK’nın 31/3, 62, 50. maddeleri uyarınca mahkumiyet
+4- 2911 sayılı Kanunun 32/2. maddesi yollamasıyla TCK’nın 265/1, 31/3, 62, 50. maddeleri uyarınca mahkumiyet
+5- 3713 sayılı Kanunun 7/2, TCK’nın 31/3, 62, 50. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1- Sanık hakkında görevi yaptırmamak için direnme ve silahlı terör örgütünün propagandasını yapma suçlarından kurulan hükme yönelik temyiz incelemesinde;
+Sanık hakkında görevi yaptırmamak için direnme suçundan tayin olunan cezanın, suçun birden fazla kişi ile birlikte işlenmesi nedeniyle TCK’nın 265/3. maddesi gereğince artırılması gerektiği gözetilmeden eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Kimliğin gizlenmesi amacıyla yüzün kapatılması şeklinde işlenen silahlı terör örgütünün propagandasını yapma suçu için gereken saik de nazara alındığında; 3713 sayılı Kanunun 7. maddesinin 2. fıkrasına 6459 sayılı Kanunla yapılan değişiklikle örgüt propagandası ile oluşacak tehlikeyi somutlaştırmak amacıyla getirilen unsurun, aynı fıkrasının (a) bendinde düzenlenen suç için öngörülmediği ve 6352 sayılı Kanunun geçici 1. maddesi kapsamında düşünce ve kanaat açıklaması yöntemi olarak kabul edilemeyecek olan 3713 sayılı Kanunun 7/2-a maddesine uygun "terör örgütünün propagandasına dönüştürülen gösteri yürüyüşünde, kimliğin gizlenmesi amacıyla yüzün kapatılması" ve gösteri yürüyüşü sırasında işlenen TCK'nın 265/1. maddesine uygun "kamu görevlisine karşı görevi yaptırmamak için direnme" eylemlerinden açılan davalara ilişkin dosyanın 6352 sayılı Kanunun geçici 2/1. maddesi uyarınca hükmü veren mahkemeye gönderilmeyip incelenmesi gerektiği anlaşılmakla,
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde suç vasfı tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2- Sanık hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme ve 2911 sayılı Kanuna muhalefet suçlarından kurulan hükümlere ilişkin temyize gelince;
+a- Örgüt adına suç işleme suçu nedeniyle;
+Terör örgütü adına işlenen suçların tarihi de dikkate alınarak; hüküm tarihinde yürürlükte bulunan 6008 sayılı Terörle Mücadele Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 3. maddesiyle ekli 2911 sayılı Kanunun 34/A maddesinde yer alan “kanuna aykırı toplantı ve gösteri yürüyüşlerine katılarak direnme suçunu veya katıldıkları toplantı ve gösteri yürüyüşleri sırasında propaganda suçunu işleyen çocuklar hakkında bu suçlara bağlı olarak ayrıca 3713 sayılı Terörle Mücadele Kanununun 2. maddesinin ikinci fıkrası hükmü uygulanmaz” şeklindeki düzenlemeye aykırı olarak örgüt adına suç işleme suçundan sanığın mahkumiyetine karar verilmesi,
+b- 2911 sayılı Kanuna muhalefet suçları nedeniyle;
+Sanığa yüklenen suçların tarihi, işlenme yöntemi ve temel şekli itibariyle gerektirdiği cezanın süresine göre; hükümden sonra 05.07.2012 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6352 sayılı Kanunun geçici 1. maddesi kapsamında kaldığı ve anılan maddenin birinci fıkrasının "b" bendinde yer alan "kovuşturma evresinde, kovuşturmanın ertelenmesine karar verilir" şeklindeki düzenleme karşısında; sanığın hukuki durumunun yeniden takdir ve tayininde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı BOZULMASINA, 11.03.2014 tarihinde oybirliğiyle karar verildi.
