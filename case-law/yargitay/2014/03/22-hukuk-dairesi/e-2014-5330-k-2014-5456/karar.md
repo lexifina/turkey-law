@@ -1,0 +1,5 @@
+22. Hukuk Dairesi 2014/5330 E. , 2014/5456 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+Y A R G I T A Y K A R A R I
+Dosyanın daha önce; 19.11.2012 tarihli fesih bildiriminin davacıya tebliğ edildiği tarihi gösterir tebligat evrakının eklenerek gönderilmesi için geri çevrildiği, ilgili fesih bildiriminin posta ile gönderilmesine ilişkin düzenlenen belge yeniden eklenerek gönderilmiş olmasına rağmen ilgili belge içeriğinden davacının gönderiyi teslim aldığı tarihin anlaşılamadığı, bu hususutaki PTT kayıtlarının celp edilmediği ve geri çevirme kararı gereğinin yerine getirilmediği anlaşılmıştır. Dairemizce istenen belgelerin tam ve zamanında gönderilmemesi ve defalarca geri çevirmeye sebebiyet verilmesinin sorumluluk doğurabileceği hatırda tutularak bu kez fesih bildirimine ilişkin posta gönderisinin davacı tarafından teslim alındığı tarihin araştırılması, bu hususutaki PTT kayıtlarının eklenerek gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 11.03.2014 gününde oybirliğiyle karar verildi.
