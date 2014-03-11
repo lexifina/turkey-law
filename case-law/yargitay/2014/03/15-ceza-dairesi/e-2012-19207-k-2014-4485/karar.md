@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2012/19207 E. , 2014/4485 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı,veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Somut olayda; şikayetçi ...'ın babasından miras yoluyla kalan taşınmazdan hissesine düşen bölümün intikali için gerekli işlemleri yapmak üzere ...Noterliğince düzenlenen 03.07.1991 tarih ve ...yevmiye sayılı düzenleme şeklinde vekaletname ile sanığa vekalet verdiği, sanığın da aynı yetkilerle 09/08/1991 tarihinde şikayetçinin kardeşi ...'ı tevkilen vekil tayin ettiği, daha sonra şikayetçinin 10/03/1993 tarihinde sanığı vekillikten azlettiği, buna rağmen sanık tarafından tevkilen vekil tayin edilen ...'ın 01/11/2007 tarihinde şikayetçinin hissesini ...'a devretmesine sebebiyet vermek suretiyle sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilmiş ise de; taraflar arasında miras ilişkisi ve vekaletnameye dayalı satıştan kaynaklanan hukuki mahiyette uyuşmazlık bulunduğu, şikayetçinin kardeşi ... tarafından 01/11/2007 tarihinde yapılan devir işleminde sanığın katkısının olduğu ya da eyleme katıldığına dair mahkumiyetine yeter her türlü şüpheden uzak kesin ve inandırıcı delil elde edilemediği anlaşılmakla, mahkemenin beraate yönelik kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, 11.03.2014 tarihinde oybirliğiyle karar verildi.
