@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2014/1215 E. , 2014/1448 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kızını öldürme, kasten öldürme
+HÜKÜM : a) Kızı ...'i öldürmek suçundan TCK'nun 82/1-d, 62/1, 53/1-2-3, 63, 54. maddeleri uyarınca müebbet hapis cezası;
+b) Damadı ...'i kasten öldürmek suçundan TCK'nun 81/1, 62/1, 53/1-2-3, 63, 54. maddeleri uyarınca 25 yıl hapis cezası.
+
+Sanık ... hakkında kızı maktüle ... ve damadı maktül ...’yi kasten öldürme suçlarından yapılan yargılama sonunda; mahkumiyetine dair ... Ağır Ceza Mahkemesinden verilen 01.10.2012 gün ve 162/300 sayılı hükmün sanık müdafiinin ve Cumhuriyet Savcısının temyizi üzerine, Dairemizin 24.12.2013 gün ve 2013/4165 esas, 2013/8086 karar sayılı ilamı ile hükümlerin onanmasına karar verildiği, Dairemizin onama yönündeki kararına karşı Yargıtay Cumhuriyet Başsavcılığınca sanık ...'ün kızı maktüle ...’yu kasten öldürme suçunda; suç vasfının kasten öldürme değil taksirle öldürme olduğundan bahisle onama kararının kaldırılarak bozulması gerektiği nedeniyle itirazda bulunulduğu; 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında” Yasanın 99. maddesiyle, 5271 sayılı Yasanın 308. maddesinde yapılan değişiklik ve 101. maddesiyle, 5320 sayılı Yasaya eklenen Geçici 5. madde uyarınca itiraz hakkında karar verilmek üzere dosya Dairemize gönderilmekle, 5271 sayılı Ceza Muhakemesi Kanununun 308. maddesinin, 6352 sayılı Yasanın 99. maddesi ile eklenen 3. Fıkrası uyarınca yapılan incelemede;
+Dairemizce verilen onama kararı usul ve yasaya uygun olup, Yargıtay Cumhuriyet Başsavcılığının itiraf gerekçeleri yerinde görülmediğinden İTİRAZIN REDDİNE, dosyanın itiraz konusunda karar verilmek üzere Yargıtay Ceza Genel Kurulu’na gönderilmesi amacıyla Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.03.2014 gününde oybirliğiyle karar verildi.
