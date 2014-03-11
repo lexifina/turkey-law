@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/3686 E. , 2014/6923 K.
+
+"İçtihat Metni"MAHKEMESİ : Korkuteli İcra Hukuk Mahkemesi
+TARİHİ : 02/05/2013
+NUMARASI : 2012/58-2013/38
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK.nun 134/2.maddesi uyarınca "ihalenin feshini, Borçlar Kanunu'nun 226.(6098 Sayılı Türk Borçlar Kanunu'nun 281.) maddesinde yazılı sebepler de dahil olmak üzere yalnız satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler yurt içinde bir adres göstermek koşuluyla icra mahkemesinden şikayet yolu ile ihale tarihinden itibaren yedi gün içinde isteyebilirler." Aynı maddenin 6.fıkrasına göre ise; "satış ilanı tebliğ edilmemiş veya satılan malın esaslı vasıflarındaki hataya veya ihalede fesada bilahare vakıf olunmuşsa şikayet müddeti ıttıla tarihinden başlar. Şu kadar ki, bu müddet ihaleden itibaren bir seneyi geçemez."
+Somut olayda ihalenin feshi, şatış ilanı kendisine tebliğ edilen ve ihalede fesada veya esaslı hataya bilahare vakıf olduğunu da iddia etmeyen davacılar tarafından yukarıda belirtilen yasa maddesi gereğince ihale tarihi olan 05.07.2010 tarihinden itibaren 7 gün içinde istenmesi gerekirken İcra Hukuk Mahkemesi'ne verilen ihalenin feshine ilişkin dava dilekçesinin 23.09.2010 tarihinde havale ettirilip aynı tarihte harcının yatırıldığı anlaşıldığından, mahkemece süresinden sonra olan bu istemin, işin esası incelenmeksizin reddine karar vermek gerekirken, ihalenin feshi yönünde hüküm kurulması isabetsizdir.
+SONUÇ : Davalıların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11.03.2014 gününde oybirliğiyle karar verildi.
