@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2013/18337 E. , 2014/4720 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalılar 1- ... vek. Av....2- ... aralarındaki itirazın iptali davası hakkında ... 2. Asliye Hukuk Mahkemesinden verilen 10.07.2013 gün ve 2012/272 E. - 2013/242 K. Sayılı hükmün davalılar vekili tarafından duruşmalı olarak temyiz edilmiş ise de 03.03.2014 tarihli dilekçeleri ile ayrı ayrı temyiz isteminden feragat ettiklerinin anlaşılması üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+Hükmü 10.10.2013 tarihli dilekçe ile temyiz eden davalı asillerin, 03.03.2014 tarihli dilekçeleri ile ayrı ayrı temyiz isteminden feragat ettiklerini bildirdikleri anlaşıldığından, temyiz istemlerinin vazgeçme nedeniyle reddi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalıların temyiz isteminin REDDİNE, peşin harcın istek halinde iadesine, 11.03.2014 gününde oybirliğiyle karar verildi.
