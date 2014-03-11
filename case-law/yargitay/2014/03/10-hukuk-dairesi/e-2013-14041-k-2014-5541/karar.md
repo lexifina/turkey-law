@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/14041 E. , 2014/5541 K.
+
+"İçtihat Metni"
+... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ...İş Mahkemesi tarafından verilen 27.05.2013 günlü ve 2013/158-2013/187 sayılı hükmün temyizen incelenmesi davacı vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.Kurumun, davacı ...'ın 26.02.2013 tarih ve 3.557.467 sayılı dilekçesine ilişkin 26.02.2013 tarihli B.13.2.SGK..4.59.00.00.VIII-II İCRA- 3.557.467 sayılı cevabi yazısının davacıya tebliğ tarihinin Kurumdan sorularak tebligat parçasının okunaklı suretinin Kurumdan celp edileıek evrakın iş bu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 11.03.2014 gününde oybirliğiyle karar verildi.
