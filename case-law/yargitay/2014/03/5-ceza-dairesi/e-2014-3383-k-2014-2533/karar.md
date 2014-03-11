@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3383 E. , 2014/2533 K.
+
+"İçtihat Metni"Suçtan kaynaklanan mal değerlerini aklama suçundan sanık ...'nun yapılan yargılanması sırasında; ... 13. (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesiyle ... 21. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 13. (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 21. Asliye Ceza Mahkemesinin 06/06/2013 gün ve 2010/355 E. 2013/357 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/03/2014 tarihinde oybirliğiyle karar verildi.
