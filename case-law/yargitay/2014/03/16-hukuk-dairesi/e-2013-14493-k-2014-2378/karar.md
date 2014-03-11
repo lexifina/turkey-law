@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2013/14493 E. , 2014/2378 K.
+
+"İçtihat Metni"MAHKEMESİ : FETHİYE 1. SULH HUKUK MAHKEMESİ
+TARİHİ : 31/07/2013
+NUMARASI : 2013/242-2013/1155
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucu Karaçulha Köyü çalışma alanında bulunan ... parsel sayılı 700,00 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve çekişmeli taşınmazın davalı O.. K..'ın kullanımında olduğu şerhi verilerek, tarla niteliği ile davalı Hazine adına tespit ve tescil edilmiştir. Davacı Z.. G.., çekişmeli taşınmazın bir bölümünün kendi kullanımında olduğu iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı Z.. G.. vekili tarafından temyiz edilmiştir.
+Dava, kesinleşen kullanım kadastro tutanağına karşı, tapu kaydının beyanlar hanesinde yazılı şerhin iptali ve davacının fiili kullanıcı olduğu şerhinin yazılması istemine yöneliktir. Bu nitelikteki davalar, şerhte yer alan isimdeki yazım hatalarının düzeltilmesine ilişkin taleplerden farklı olarak kayıt maliki Hazineye ve lehine kullanım şerhi olan kişilere karşı açılıp, ileri sürülen iddianın ispat yükümlülüğünü içerdiğinden çekişmesiz yargı işi olduğundan söz edilemeyeceği gibi, 6100 sayılı HMK'nın 4. maddesindeki Sulh Hukuk Mahkemesinin görevine giren işler kapsamına da girmemektedir. O halde, 6100 sayılı HMK'nın 1. maddesi uyarınca mahkemelerin görevi kamu düzenine ilişkin olup bu hususun mahkemece re'sen gözetilmesi gerekir. Hal böyle olunca mahkemenin, görevsizliğine ve görevli mahkemenin Asliye Hukuk Mahkemesi olduğuna karar vermesi gerekirken işin esasına girilerek yazılı şekilde karar verilmesi isabetsiz olup, temyiz itirazları açıklanan nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davacıya iadesine,
+11.03.2014 gününde oybirliğiyle karar verildi.
