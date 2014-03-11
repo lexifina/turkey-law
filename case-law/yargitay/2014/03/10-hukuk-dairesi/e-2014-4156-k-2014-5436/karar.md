@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2014/4156 E. , 2014/5436 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, 2926 sayılı Kanun ile 5510 sayılı Kanun'un 4,b/4. maddesi kapsamında tarım Bağ-Kur sigortalılığının tespiti ile 6111 sayılı Kanun kapsamında prim borçlarının yapılandırılmasından yararlandırılması istemine ilişkindir.
+Mahkemece, bozma üzerine, ilamında belirtildiği şekilde, sigortalılık tespitine dair davanın kısmen kabulüne, kısmen reddine, kısmen konusuz kalmakla karar verilmesine yer olmadığına, 6111 sayılı Kanundan yararlandırılmasına karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dairemizin 2012/ 20479 – 24101 sayılı bozma ilamına uyulması sonrasında yapılan yargılama sonunda, davaya konu talepler hakkındaki mahkeme kabulü isabetli ise de; 6100 sayılı Hukuk Muhakemeleri Yasasının 297. maddesinin 2. fıkrasındaki “hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.” yönündeki amir hükme aykırı olarak, aslolan kısa kararda bozmaya uygun olarak ve Kurumun aşamadaki tescil işlemi dikkate alınarak, 01.01.2000-31.12.2003 dönemi hakkında tespit hükmü verilmesine rağmen, sehven hüküm fıkrasında 01.01.2003-31.12.2003 dönemi hakkında tespit hükmünün tesisi, bu şekliyle infazda tereddüt oluşturacak şekilde karar verilmesi isabetsizdir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi gereğince, Hukuk Usulü Muhakemeleri Kanunu’nun 438’inci maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 3. paragrafında yer alan "01.01.2003" tarihinin silinmesine, yerine "01.01.2000" yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 11.03.2014 gününde oybirliğiyle karar verildi.
