@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/16128 E. , 2014/4491 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, eğitim ve öğretim giderlerinden kaynaklanan 901,98 TL asıl alacak ve 2.536,25 TL işlemiş faiz olmak üzere toplam 3.438,23 TL'nin dava tarihinden itibaren asıl alacağa işleyecek faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Mahkemece hükme esas alınan bilirkişi raporunda, yargılama sırasında 03.06.2012 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 6318 sayılı Askerlik Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 47. maddesiyle 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu’nun 112. maddesinin birinci fıkrasında yapılan değişiklik uyarınca davalının borçlu olmadığı belirlendiğine göre, davanın açıldığı tarihte tarafların haklılık durumuna göre vekalet ücretine ve yargılama giderlerine hükmedilmesi gerektiğinin dikkate alınmaması doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın hüküm fıkrasının 3. ve 4. bendinin hükümden tamamen çıkartılarak yerlerine "3-Davacı tarafından yapılan 40,60TL yargılama giderinin davalıdan alınarak davacıya verilmesine", "4-Davacı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 440,00TL vekalet ücretinin davalıdan alınarak davacıya verilmesine" ibarelerinin yazılması suretiyle, 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 11.03.2014 gününde oybirliğiyle karar verildi.
