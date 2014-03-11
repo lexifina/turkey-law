@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2014/247 E. , 2014/2410 K.
+
+"İçtihat Metni"MAHKEMESİ : ÇEKEREK ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 28/03/2013
+NUMARASI : 2011/460-2013/302
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Davacı M.. E.., Ç.Köyü çalışma alanında bulunan kendisine ait ... ada ... parsel sayılı taşınmazın sınırında yer alan ve 2000 yılında yapılan kadastro sırasında çıkmaz yol niteliği ile tespit harici bırakılan taşınmaz hakkında, miras yoluyla gelen hak ve kazandırıcı zamanaşımı zilyetliğine dayanarak adına tescil istemiyle dava açmıştır. Yargılama sırasında M.. E.., satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacının ve katılanın davasının reddine karar verilmiş; hüküm, davacı M.. E.. vekili tarafından temyiz edilmiştir.
+Dava, kadastro sırasında haritasında yol olarak gösterilen ve hakkında kadastro tutanağı düzenlenmeyen taşınmaza ilişkin tescil davasıdır. Mahkemece, davanın makul süre içinde açılmadığı gerekçesi ile ret kararı verilmiştir. Bir taşınmaz hakkında kadastro tutanağı düzenlenmeyerek haritasında yol olarak gösterilmesi işlemi de kadastro işlemi olmakla bu işlem aleyhine dava açılması mümkündür. Gerek Kadastro Kanununda ve gerekse de diğer yasalarımızda, hakkında tutanak düzenlenmeyen taşınmazlar yönünden "kadastro öncesi nedenlere" dayanılarak dava açılmasını sınırlayan ya da yasaklayan bir hüküm bulunmamaktadır. Kadastro Kanunu'nun 12/3. maddesinde düzenlenen hak düşürücü süre ise hakkında kadastro tutanağı düzenlenen taşınmazlara ilişkindir. Hal böyle olunca, işin esasına girilip iddia ve savunması doğrultusunda inceleme ve araştırma yapılarak sonucuna göre bir karar verilmesi gerekirken yasal olmayan gerekçe ile yazılı şekilde hüküm kurulması isabetsizdir. Temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine, 11.03.2014 gününde oybirliğiyle karar verildi.
