@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2013/5149 E. , 2014/4179 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... vdl. vekili Avukat ... tarafından, davalılar ... vd. aleyhine 24/04/2008 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 26/12/2012 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılar vekili tarafından, duruşmasız olarak incelenmesi de davacılar vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 11/03/2014 duruşma günü için yapılan tebligat üzerine temyiz eden davalılar vekili Avukat ... geldi, karşı taraftan davacılar adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine tarafların göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 25,20 TL'sinin davacılara, 2.050,00 TL'sinin de temyiz eden davalılara yükletilmesine, peşin alınan harçların bundan mahsubuna 11/03/2014 gününde oybirliğiyle karar verildi.
