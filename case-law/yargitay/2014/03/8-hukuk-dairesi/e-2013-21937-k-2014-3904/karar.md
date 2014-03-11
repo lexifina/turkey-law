@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2013/21937 E. , 2014/3904 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+... Ltd. Şti ile ... A.Ş. ve ... aralarındaki istihkak davasının kısmen kabulüne ve kısmen reddine dair ... .... İcra Hukuk Mahkemesi'nden verilen ....05.2013 gün ve 70/285 sayılı hükmün duruşma yapılması suretiyle ...'ca incelenmesi davalı vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için ....03.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davalı ... vekili Av. ... ve karşı taraftan davacı vekili Av. ... geldiler. Başka kimse gelmedi. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+HUMK'nun 434/.... maddesine göre, temyiz isteği harca tabi ise harcın yatırıldığı tarihte hükmün temyiz edildiği kabul edilir. Hükmü temyiz eden üçüncü kişinin, 5766 sayılı Kanun'un .... maddesi hükmü gereği 492 sayılı Harçlar Kanunu'nun (...) sayılı Tarifesi'nin A) Mahkeme Harçları bölümünün sonuna (IV) nolu bölüm halinde eklenen 119,00 TL "temyiz başvuru harcı"nı yatırmış olmakla birlikte; maktu temyiz karar harcını yatırmakla yetindiği görülmüştür. Alacak miktarı üzerinden hesaplanacak nispi temyiz karar harcını yedi günlük kesin sürede yatırması konusunda davalı üçüncü kişi adına muhtıra çıkartılması (HUMK'nun 434/.... maddesi, ....05.1965 tarih, 1965/... Esas, 1965/... Karar sayılı ... İçtihadı Birleştirme Kurulu kararı, ....01.1985 gün .../... sayılı ... İçtihadı Birleştirme Kurulu kararı ve HUMK'nun 434/.... maddesi) aksi halde temyizden vazgeçilmiş sayılacağının ve mahkeme kararının temyiz edilmemiş sayılmasına karar verileceğinin ihtarı, verilen süre içinde harç ve giderler tamamlandığı takdirde incelenmesi gerekli bulunduğundan;
+Davacının dayandığı finansal kiralama sözleşmesinin onaylı suretinin ilgilisinden temin edildikten sonra ...Kiralama A.O'ndan kira bedellerinin tamamının ödenip ödenmediği, üçüncü kişinin satın alma hakkını kullanıp kullanmadığı ve mülkiyetin kimde olduğu hususlarının sorularak buna ilişkin yazı cevabının temin edilip eklenmesinden sonra gönderilmesi için dosyanın mahal Mahkemesi'ne İADESİNE, ....03.2014 tarihinden oybirliğiyle karar verildi.
