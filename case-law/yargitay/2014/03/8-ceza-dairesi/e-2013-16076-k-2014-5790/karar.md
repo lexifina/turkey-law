@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2013/16076 E. , 2014/5790 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık, genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş etme ve trafik güvenliğini kasten tehlikeye sokma suçlarından sanık ... hakkında 28.01.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1 ile 5237 sayılı TCK.nun 170/1-c ve 179/3. madde ve fıkraları uyarınca hükümlü- lüğüne dair; (...) 1. Asliye Ceza Mahkemesinin 21.12.2012 gün, 2012/387 esas, 2012/532 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Sanık hakkında genel güvenliğin kasten tehlikeye sokulması suçundan kurulan hükümde uygulanan kanun maddesi TCK.nun 170/1-c madde ve fıkrası yerine TCK.nun 179/3 madde ve fıkrası yazılmış ise de; bu hususun mahallinde düzeltilmesi mümkün görülmüş ve denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümlerde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak, hapis cezasının adli para cezasına çevrilmesine karar verilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçun sabit olmadığına, lehe hükümlerin uygulanmadığına, cezanın ertelenmediğine yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin (ONANMASINA), 11.03.2014 gününde oybirliğiyle karar verildi.
