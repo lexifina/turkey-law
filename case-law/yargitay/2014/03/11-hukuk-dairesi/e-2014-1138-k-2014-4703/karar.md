@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/1138 E. , 2014/4703 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davada verilen 15/10/2012 gün ve 2012/347-2012/410 sayılı kararı onayan Daire’nin 23.09.2013 gün ve 2012/18717 - 2013/16308 sayılı kararı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, müvekkilin ile davalıların dava dışı limited şirketin ortakları olduklarını, 02.04.2002 tarihli protokolle davalıların şirketteki hisselerinin müvekkilinin eşi diğer davacı ...’e devrinin ve karşılıklı edimlerin kararlaştırıldığını, müvekkillerinin protokolde yazılı edimlerini ifa ettikleri halde davalıların edimlerini yerine getirmeyerek temerrüde düştüklerini ileri sürerek, 02.04.2002 tarihli protokolün feshini, davacıların protokolün ifası kapsamında davalılara verdikleri 22.000 USD ile protokolde yazılı 20.000 USD cezai şart olmak üzere toplam 42.000 USD’nin TL karşılığı olan 68.460,00 TL’nin temerrüt faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne ilişkin verilen karar davalılar vekillerinin temyizi üzerine Dairemizce onanmıştır.
+Bu kez, davalı ... vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı ... vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 01,95 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarakgelir kaydedilmesine, 11.03.2014 tarihinde oybirliğiyle karar verildi.
