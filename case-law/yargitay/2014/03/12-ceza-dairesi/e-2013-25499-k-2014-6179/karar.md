@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2013/25499 E. , 2014/6179 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2012/236893
+Mahkemesi : Bolu Ağır Ceza Mahkemesi
+Tarihi : 17/07/2012
+Numarası : 2011/205 - 2012/125
+Davalı : Maliye Hazinesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ile davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Ceza dava dosyasında verilen beraat hükmünün kesinleşmesinden kısa bir süre sonra davacı vekilinin, Düzce 3. Noterliğinin, 24.03.2011 tarih, 03451 yevmiye numaralı genel vekaletnameye istinaden, tazminat talebinin dayanağı olan, haksız tutuklama nedenine dayalı olarak davacı adına koruma tedbirleri nedeniyle tazminat talebinde bulunduğu ve ilgili vekaletnamenin davacı vekiline, davacı adına dava açma hak ve yetkisini içerdiğinin anlaşılması ile birlikte, beraat kararının kesinleşmesinden sonra veya öncesinde vekilin davacı tarafından azledildiğine ilişkin azilnamenin de bulunmadığının anlaşılması karşısında, davacı ile vekili arasında vekalet ilişkisinin devam etmekte olduğunun kabulü gerektiği gözetilerek, tebliğnamedeki (1) nolu bozma düşüncesine iştirak edilmemiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekili ile davalı vekilinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1-Manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre, tutuklama tarihi ile tazminat davasının kesinleştiği tarihe kadar ele geçecek parasal değer ve benzeri hususlar da gözetilmek suretiyle hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacı lehine bu ölçütlere uymayacak miktarda az manevi tazminata hükmolunması,
+2-Dairemizce yapılan temyiz incelemeleri sırasında aynı konu ve haksız tutuklama nedenine dayalı olarak birden fazla dava açıldığının tespit edilmesi nedeniyle, hazine zararına yol açan mükerrer davalara ilişkin ödemelerin önlenmesinin temini ve kamu kaynaklarının etkili, verimli ve hukuka uygun kullanılması bakımından, aynı konu ve haksız tutuklama nedenine dayalı açılmış başka dava olup olmadığının, Ulusal Yargı Ağı Bilişim Sistemi (UYAP) üzerinden sorgulanarak ve ilgili maliye hazinesinden sorularak tespit edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, davacı vekili ile davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, 12.03.2014 tarihinde oybirliğiyle karar verildi.
