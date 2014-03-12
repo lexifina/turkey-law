@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2013/25070 E. , 2014/4480 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 1- Sanıklar ... ve ...: CMK' nun 223/2-e maddesi uyarınca beraatlerine.
+2- Sanıklar ..., ..., ..., ..., ...: 765 sayılı TCK'nun 342/1, 80, 59/2. maddeleri uyarınca, ayrı ayrı 2 yıl 11 ay hapis cezası ile cezalandırılmalarına,
+-.... 3. Asliye Ceza Mahkemesinin 2005/256 esas sayılı birleştirilen dava dosyasının, aynı olayı içermesi, dolayısıyla mükerrer olması nedeniyle, sanıklar hakkında açılan kamu davasının CMK' nun 223/8. maddesi gereğince reddine.
+
+I-Resmi belgede sahtecilik suçundan sanıklar ... ve ...'ın beraatlerine dair hükümlere yönelik katılan vekilinin, sanıklar ..., ..., ... ve ...'in mahkümiyetlerine dair hükümlere yönelik olarak da müdafilerinin temyiz itirazlarının incelenmesinde:
+5237 Sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; yüklenen resmi belgede sahtecilik suçunun, hüküm tarihinden önce yürürlüğe giren ve lehe olan 5237 Sayılı TCK.nun 204/1. maddesindeki cezasının miktarına göre tabi olduğu, aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, en son suçun işlendiği 15.09.2000 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekili ile sanıklar ..., ..., ... ve ... müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davasının, gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e, 67/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+II-Resmi belgede sahtecilik suçundan sanık ....'ün mahkümiyetine dair hükme yönelik müdafiinin temyiz itirazlarına gelince:
+UYAP kanalı ile mernis üzerinden alınan güncellenmiş nüfus kayıt örneğinden sanığın hükümden sonra 11.12.2012 tarihinde vefat ettiğinin anlaşılması karşısında, hakkındaki kamu davasının TCK.nun 64. maddesi uyarınca düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 12.03.2014 gününde oybirliğiyle karar verildi.
