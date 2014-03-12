@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/8840 E. , 2014/6125 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde Karaman İl Jandarma Komutanlığı'na yapılan ihbarda, ... İli, Merkez, ... Kasabası, ... Mevki'nde bulunan eski tarihi köprünün alt kısmında kaçak kazı yapıldığının ihbar edilmesi üzerine başlatılan soruşturma kapsamında kolluk görevlileri tarafından aynı gün saat 01:00 sıralarında bahse konu yere gidildiğinde,... Restaurant sınırları içerisinde bulunan ve Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulu'nun 14/03/1980 gün, 11789 sayılı kararı ile kültürel sivil mimarlık örneği olarak tescilli köprünün temel duvarlarına bitişik olarak inşa edilmiş köpek kulübesinin içinden, köprü duvarlarına 1x1 metre genişliğinde, 1,5 metre derinliğinde bir çukur açıldığının tespit edilmesi üzerine, bahse konu restaurantı işlettiği ileri sürülen sanık hakkında açılan kamu davası ile ilgili olarak, sanığın savunmalarında, suça konu yeri yaklaşık 7-8 ay önce ...'a devrettiğine ilişkin beyanı, aynı suçtan ötürü hakkında hükmün açılanmasının geri bırakılmasına karar verilen ...'ın ise alınan savunmasında, suça konu yeri suç tarihinde kendisinin işlettiğine ilişkin beyanı karşısında, dosya kapsamı itibariyle sanığın ...'ın eylemine katılıp, atılı suçu işlediğine ilişkin mahkumiyeti için yeterli her türlü şüpheden uzak delil bulunmadığı anlaşılmakla;
+Yapılan yargılama sonunda, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, sanığın mahkumiyetine karar verilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 12/03/2014 tarihinde oybirliğiyle karar verildi.
