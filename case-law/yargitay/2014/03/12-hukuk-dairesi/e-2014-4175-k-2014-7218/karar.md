@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/4175 E. , 2014/7218 K.
+
+"İçtihat Metni"MAHKEMESİ : KDZ.Ereğli 1. İcra Hukuk Mahkemesi
+TARİHİ : 28/11/2013
+NUMARASI : 2013/303-2013/451
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu şirket aleyhine genel haciz yoluyla ilamsız icra takibine başlandığı, borçlu şirketin 3. kişilerdeki alacaklarının haczi kapsamında şikayetçi B ... Ltd. Şti.'ne 89/1,2 ve 3. haciz ihbarnamelerinin gönderilmesi üzerine şikayetçi şirket tarafından icra mahkemesine başvurularak, ihbarnamelerin gönderildiği adresin kendilerine ait olduğu ancak tebligatların B ... Ltd. Şti. adına çıkartıldığı, bu nedenle ihbarnamelerin muhatabının şikayetçi şirket olmadığı ileri sürülerek haciz ihbarnamelerinin iptali ile şikayetçi şirketin banka hesaplarına konan haczin kaldırılmasının talep edildiği anlaşılmıştır.
+Mahkemece, şikayet konusu ihbarnamelerin şikayetçi şirketin unvanından farklı olan Birlik ... Ltd. Şti. unvanı ile gönderildiği bu nedenle şikayetçi şirketin unvanına uygun bir haciz ihbarnamesi tebliği bulunmadığı gerekçesiyle şikayetin kabulü ile gönderien 1, 2 ve 3. haciz ihbarnamelerinin iptaline ve şikayetçinin banka hesaplarına konan haczin kaldırılmasına karar verilmiştir.
+Mahkemece, haciz ihbarnamelerinde üçüncü şahıs olarak yazılı olan B ... Ltd. Şti. ile ihbarnamelerin tebliğ edildiği şikayetçi Birlik ... Ltd. Şti.'nin aynı şirket olup olmadıklarının, tebliğ adresinin bulunduğu ilçede Birlik ... Ltd. Şti. ünvanlı başkaca bir şirketin olup olmadığının usulünce tespit edilerek sonucuna göre karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12.03.2014 gününde oybirliğiyle karar verildi.
