@@ -1,0 +1,21 @@
+7. Ceza Dairesi 2013/10581 E. , 2014/4085 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2013/183275
+MAHKEMESİ : Cizre 1. Asliye Ceza Mahkemesi
+TARİHİ : 20/04/2010
+NUMARASI : 2010/18 (E) ve 2010/326 (K)
+SUÇ : 4733 sayılı kanuna muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Suç tarihi ve suça konu eşyanın niteliğine göre, sanığın 5752 sayılı Yasa ile değişik 4733 sayılı Yasa'nın 8/4. maddesi uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi,
+2- Cizre ilçesi Kurumcu- Varlık köy yolu üzerinde yaya olarak geçen sanığın, elinde bulunan poşetler içerisinde muhtelif marka 59 paket suça konu sigara ele geçilmesine ilişkin olayda, suçtan doğrudan zarar görmeyen gümrük idaresinin 20/01/2010 tarihli Cizre Asliye Ceza Mahkemesine yazdığı cevabi yazıda, kurum zararı olarak 240 TL bildirmiş olup, kurum zararını karşılamak üzere mahkemece verilen süre içerisinde, Gümrük idaresinin zarar miktarı olarak bildirdiği 330 TL yi sanığın 14/04/2010 tarihinde ödediği, 07/01/2010 tarihli kaçak eşyaya mahsus tespit varakasında bildirilen vergiler toplamının ise 1.929,01 TL olduğu anlaşılmakla; Mahkemece 5271 sayılı CMK.nun 231.maddesi uyarınca kaçakçılık suçundan doğan ve kamu zararı olarak kabul edilen "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler" toplam tutarını içeren ihtarat yapılarak sonucuna göre karar verilmesi gerekirken bu husus yerine getirilmeksizin, silinme koşulları oluşmuş sabıka kaydı bulunan sanık hakkında “daha önceden kaçakçılık suçundan mahkumiyeti bulunması nedeniyle taktiren...” şeklinde yasal olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3- Hapisten ve gün adli para cezasından çevrilen adli para cezaları taksitlendirilerek 10 eşit taksitte tahsiline karar verilmesine rağmen, 5237 sayılı TCK.nun 52/4.maddesi hükmüne aykırı olarak ve infazda tereddüt oluşturacak şekilde taksit aralığının belirtilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 1412 sayılı CMUK'nun 326/son maddesi uyarınca sanığın kazanılmış hakkının saklı tutulmasına, 12.03.2014 günü (1) nolu bozma nedeninde oyçokluğuyla, diğerlerinde oybirliğiyle karar verildi.
+
+KARŞI OY
+
+Sayın çoğunluğun bozma kararına katılmıyorum;
+Zira, 5607 sayılı KMK nun 3/5 maddesi kapsamında bulunan dava konusu sigaraların aynı zamanda 4733 sayılı Kanunun 8/4 maddesinde sözü edilen ürünler kapsamına girmemektedir.
+4733 sayılı kanun kapsamında olan “ürünler” den maksat yerli üretilen ve yasal olarak yurda ithal edilen ürünlerdir. Diğer bir anlatımla yasal olarak üretilmiş ya da yasal olarak ithal edilmiş ürünler ifadesi, yine yasalara uygun olarak bandrol yapıştırılması zorunlu ve mümkün olan ürünleri kapsamaktadır. Aynı Kanunun 8. maddesinin 1. fıkrası ile 4. fıkrası hükmü birlikte değerlendirildiğinde görüşümüzün isabetli olduğu anlaşılacaktır. Yerli üretilen ürünler ile Gümrük mevzuatına uygun şekilde yurda ithal edilen ürünlerin de ambalajlarında bandrol, etiket, hologram, pul, damga veya benzeri işaret olmadan ticari amaçla bulundurulması, nakledilmesi, satışa arz edilmesi veya satılması halinde bu fiiller hakkında 4733 sayılı Kanunun 8/4 maddesi gereğince işlem yapılacaktır.
+Yurda yasal olmayan yollardan giren ve bu nedenle kaçağa kaldığı kabul edilen sigara ve tütün mamulleri ise 4733 sayılı Kanunun kapsamı dışındadır. Sanık da ele geçen sigara ise yurda yasal olarak değil yasalara aykırı olarak sokulmuş eşya olduğundan istense dahi yasal olarak bandrol yapıştırılması mümkün değildir. Özetle, kaçak eşyaya yasal olarak bandrol alınamaz ve yapıştırılamaz. Bu nedenle söz konusu eşyaların alımı-satımı konusunda 4733 sayılı Kanunun 8/4 maddesi hükmü uygulanamayacaktır. Söz konusu ürünlerin ticari amaçla alım-satımı fiilleri hakkında ise 5607 sayılı Kanunun 3/5 maddesi ile uygun maddesine göre işlem yapılacaktır.
+Bu nedenler ile sanığın eylemi 5607 sayılı kanuna muhalefet suçunun unsurlarını oluşturduğundan (1 nolu) bozma nedenine katılmıyorum..
