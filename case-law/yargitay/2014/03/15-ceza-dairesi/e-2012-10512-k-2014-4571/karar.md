@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2012/10512 E. , 2014/4571 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Katılanın yurtdışında çalıştığı, kendisine miras kalan gayrimenkullerle ilgili kamu kurumlarında takibi gereken işlemler ortaya çıkması halinde sözkonusu işlemleri yapması için satış yetkisi de dahil olarak 10 Eylül 1999 da vekalet verdiği sanığın bu vekalete istinaden ancak katılanın bilgisi dışında sözkonusu garimenkulleri Temmuz 2005 ve 05/09/2005 tarihlerinde sattığı aldığı parayı katılana vermediği, anlaşılan olayda sanığın gayrimenkullerin herçeşit işlemleri için bir nevi idaresi ile yetkilendirildiği anlaşıldığından sanığın eyleminin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğu yönündeki kabulde bir isabetsizlik görülmemiştir
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında temel ceza tayini sırasında hürriyeti bağlayıcı ceza alt sınırdan belirlendiği halde yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle adli para cezası tam gün sayısının asgari hadden uzaklaşılmak suretiyle tespit edilerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8.maddesi uyarınca uygulanması gereken CMUK'nın 321.maddesi gereğince BOZULMASINA; ancak, yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından adli para cezasına ilişkin sırasıyla “120 gün” , “130 gün”“108 gün” ve “2180 TL” adli para cezası terimlerinin tamamen çıkartılarak yerine sırasıyla“ 5 gün” , “ 6 gün”“ 5 gün” ve“ 100 TL” adli para cezası ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12.03.2014 tarihinde oybirliğiyle karar verildi.
