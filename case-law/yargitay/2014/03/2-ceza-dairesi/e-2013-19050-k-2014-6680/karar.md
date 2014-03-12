@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2013/19050 E. , 2014/6680 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+O yer Cumhuriyet savcısının, 26/01/2012 tarihinde verilen hükmü 1412 sayılı CMUK'nın 310/2.maddesinde öngörülen bir aylık süre içerisinde temyiz etmesi gerektiği,temyizin son gününün resmi tatil gününe denk gelmesi nedeniyle 27/01/2012 havale tarihli temyiz isteminin süresi içinde olduğu belirlenerek yapılan temyiz incelemesinde;
+1-Sanık hakkında mala zarar verme suçundan kurulan hükme yönelik yapılan temyiz incelemesinde;
+Sanık hakkında mala zarar verme suçundan doğrudan hükmolunan adli para cezasının miktar ve türüne göre; 14.04.2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Yasanın 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3000 TL dahil adli para cezasına mahkumiyet hükmünün temyizi mümkün olmadığından, sanık müdafiinin ve katılanın temyiz isteğinin 1412 sayılı CMUK.nun 317. maddesi gereğince istem gibi REDDİNE,
+2-Sanık hakkında hırsızlık suçundan kurulan hükme yönelik yapılan temyiz incelemesinde;
+Yapılan duruşmaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun oluşan kanaat ve takdirine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında hırsızlık suçundan verilen hapis cezasında, 5237 sayılı TCK.nun 62. maddesinin uygulanması sırasında, 1/6 oranında indirim yapılarak, 1 yıl 8 hapis cezası yerine, hesap hatası sonucu ,1 yıl 8 ay 10 gün hapis cezası ile cezalandırılmasına karar verilmesi suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, o yer C. Savcısı, sanık müdafii ve katılanın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 1412 Sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; sanık hakkında, TCK.nun 142/1-b maddesi uygulanarak belirlenen 2 yıl hapis cezasından 1/6 indirim yapılan fıkradan; “1 yıl 8 ay 10 gün hapis cezası” kısmının çıkarılarak, yerine “1 yıl 8 ay hapis ”ile cezalandırılmasına karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+3-Sanık hakkında konut dokunulmazlığını bozma suçundan kurulan hükme yönelik yapılan temyiz incelemesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığa atılı konut dokunulmazlığını bozma suçunun 19.12.2006 tarihli Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5560 sayılı Yasa’nın 24. maddesi ile değişik 5271 sayılı CMK.nun 253. maddesinin 1. fıkrasının “b” bendi uyarınca uzlaşma kapsamına alındığı ve 5271 sayılı Yasanın 253.maddesinin 3.fıkrasına 5918 sayılı Yasanın 8. maddesi ile eklenen son cümlenin yürürlük tarihi olan 09.07.2009 gününe kadar uzlaşma kapsamında bulunmayan başka bir suç ile birlikte işlense bile suç tarihi itibari ile uzlaşmaya tabi olduğu,sanık ve müştekinin savcılık aşamasındaki ifadelerinde uzlaşmak istediklerini beyan etmeleri karşısında 5271 sayılı CMK.nun 253 ve 254. maddeleri uyarınca konut dokunulmazlığını bozma suçundan uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik kovuşturma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, o yer C. Savcısının,sanık müdafiinin ve katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 12.03.2014 gününde oybirliğiyle karar verildi.
