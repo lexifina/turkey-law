@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/534 E. , 2014/6198 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddine
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat davasının dayanağını oluşturan Diyarbakır Çocuk Ağır Ceza Mahkemesinin 18.09.2008 tarih, 2008/37 esas, 2008/193 karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) Uyuşturucu madde ticareti yapmak suçundan 10.12.2007-10.04.2008 tarihleri arasında tutuklu kaldığı, beraatine hükmedildiği, kararın temyiz edilmeksizin 29.09.2008 tarihinde kesinleştiği, davanın 19.12.2008 tarihinde, CMK'nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, ancak uyuşturucu ticareti yapmak suçundan beraatine karar verilmekle birlikte davacının amcasının işlediği suçu üstlenmesi nedeniyle TCK'nın 270. maddesi gereğince kamu davası açıldığı, Diyarbakır 2. Çocuk Mahkemesinin 28.10.2009 tarih, 2008/517 esas, 2009/508 karar sayılı ilamı ile anılan suçtan hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın 15.02.2010 tarihinde kesinleştiği anlaşılmakla,
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davanın CMK'nın 144/1-e maddesi gereğince "adli makamlar huzurunda gerçek dışı beyanla suç işlediğini veya suça katıldığını bildirerek gözaltına alınmasına/tutuklanmasına neden olanların" tazminat isteyemeyeceği gerekçesiyle nedeniyle tazminat isteminin reddine ilişkin hükme yönelik davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 12.03.2014 tarihinde oybirliğiyle karar verildi.
