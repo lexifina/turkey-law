@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2013/13997 E. , 2014/6835 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hıorsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+5237 sayılı TCK.nun 50/3. maddesinde daha önce hapis cezası ile mahkum olmayan 18 yaşını doldurmamış çocukların mahkum edildiği bir yıl veya daha az süreli hapis cezalarının aynı maddenin birinci fıkrasında yazılı seçenek yaptırımlardan birine çevrileceği belirtilmiş, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 106/4. maddesinde “çocuklar hakkında hükmedilen adli para cezasının ödenmemesi halinde bu ceza hapse çevrilemez, bu takdirde onbirinci fıkra hükmü uygulanır” şeklinde düzenleme yapılmıştır. Her ne kadar 5237 sayılı TCK.nun 50/6. maddesinde seçenek tedbirin yerine getirilmemesi halinde tedbire çevrilen kısa süreli hapis cezasının tamamen veya kısmen infazına karar verileceği belirtilmiş ise de, yukarıda açıklanan düzenlemeler karşısında 5237 sayılı TCK.nın 50/6. maddesinin çocuklar yönünden uygulanamayacağı, hükmolunan seçenek tedbirin yerine getirilmemesi halinde, diğer seçenek tedbirlerden birine veya adli para cezasına karar verilebileceği sonucuna varılmaktadır.
+Bu itibarla kısa süreli hapis cezasından çevrilen seçenek tedbirin yerine getirilmemesi halinde hapis cezasının tamamen veya kısmen infaz edileceği ihtarı yapılamayacağı gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 1412 sayılı CMUK.nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “TCK 50/6 maddesi gereğince hükmün kesinleşmesinden sonra Cumhuriyet Başsavcılığınca yapılacak tebliğata rağmen seçenek yaptırımın gereklerinin yerine getirilmesine başlanmaması veya başlanıpta devam edilmemesi halinde mahkemece cezanın tamamen veya kısmen infazına karar verileceği ve infazın derhal yapılacağı hususunda sanığa ihtaratta bulunulmasına, (ihtar edildi)” biçimindeki bölümün çıkartılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12/03/2014 tarihinde oybirliğiyle karar verildi.
