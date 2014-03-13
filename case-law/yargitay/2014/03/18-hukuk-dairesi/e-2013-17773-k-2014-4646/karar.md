@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/17773 E. , 2014/4646 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, galle alacağının tahsili istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava dilekçesinde davacı,... Vakfının galleye müstehak evladı olduğunu belirterek söz konusu vakfın gelir fazlasının yasal faiziyle birlikte ödenmesine karar verilmesini talep etmiş, mahkemece 6111 sayılı Kanunun 208 ve 209. maddeleri amir hükümdür ve halen yürürlüktedir, vakıf evladının galleden pay alıp almayacağını takdir ve hesaplama yetkisi anılan hükümler gereğince ...'ne aittir, mahkemesinin galle fazlasını hesaplama ve ödenmesi konusunda karar verme yetkisi bulunmamaktadır şeklindeki gerekçeyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki bilgi ve belgeler ile davacının dayandığı İstanbul 1. Asliye Hukuk Mahkemesi'nin 04.04.1983 gün ve 1979/365 Esas - 1983/175 Karar sayılı ve Beyoğlu 4.Asliye Hukuk Mahkemesi'nin 11.6.1998 gün ve 1998/61 Esas - 331 Karar sayılı ilamların incelenmesinde, bu iki ilamın da davacının söz konusu vakfın galleye müstehak evladı olduğunun tespitine ilişkin olmadığı, bu kararlarla davacının yalnızca tevliyete müstehat ekber ve erşad evlat olduğunun tespiti ile vakfın aslah ve erşah erkek evladı olduğunun tespitine dair hüküm kurulduğu anlaşıldığına göre, davanın davacının vakfın galleye müstehak evladı olduğunu ispatlayamaması sebebiyle reddi gerekirken yazılı şekilde hüküm kurulması doğru değil ise de sonuç itibarıyla doğru olan kararının yukarıda açıklanan gerekçeyle, gerekçe değiştirilmek suretiyle ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 13.03.2014 gününde oybirliğiyle karar verildi.
