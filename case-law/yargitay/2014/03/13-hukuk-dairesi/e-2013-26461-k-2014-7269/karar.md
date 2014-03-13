@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2013/26461 E. , 2014/7269 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki manevi tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabul kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacılar, murisleri ...'in 22.7.2006 tarihinde davalı şirkete ait hastanede diğer davalı tarafından rahimden kist alma ameliyatı olduğunu, ameliyat esnasında doktor kusuru nedeniyle bağırsaklarında kesi oluşarak bilahare 23.8.2008 tarihinde vefat ettiğini, ceza davasında alınan Adli Tıp Kurumu raporu ile davalı doktorun kusurlu olduğunun tespit edildiğini, olay nedeniyle annelerini kaybetmelerinden dolayı manevi zarara uğradıklarını ileri sürerek, her bir davacı için 120.000'er TL manevi tazminatın olay tarihinden itibaren işleyecek avans ticari faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini istemişlerdir.
+Davalılar, davanın reddini dilemişlerdir.
+Mahkemece, davanın kısmen kabulü ile her bir davacı için 25.000TL'den toplam 100.000TL manevi tazminatın ölüm tarihi olan 23.08.2006 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine, fazlaya dair talebin reddine karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalıların tüm, davacıların aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davacılar hükmedilecek miktara avans ticari faizi işletilmesine karar verilmesini istemiş, mahkemece yasal faize hükmedilmiştir. Davalı şirket tacir olup davalıların müteselsilen sorumluluğu bulunduğuna göre davacılar avans faizi isteyebilirler. Mahkemenin bu yönü gözardı ederek yanlış değerlendirme ile yazılı şekilde kabul edilen tazminat miktarına yasal faiz işletilmesine hükmetmiş olması usul ve yasaya aykırı olup bozma nedenidir. Ne var ki yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK.nun 438/7.maddesi gereğidir.
+SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davalıların tüm, davacıların ikinci bendin kapsamı dışında kalan sair temyiz itirazlarının reddine, ikinci bent gereğince temyiz edilen kararın “Hüküm” başlıklı bölümünün 1.fıkrasında bulunan "…yasal…" sözünün karar metninden çıkarılarak yerine "avans" sözünün yazılmasına, hükmün DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 13.03.2014 gününde oybirliğiyle karar verildi.
