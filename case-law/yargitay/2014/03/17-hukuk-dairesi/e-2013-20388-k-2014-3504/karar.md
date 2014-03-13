@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2013/20388 E. , 2014/3504 K.
+
+"İçtihat Metni"Davacılar ..., ... ve ... ile davalılar ...ı Petrol Ür.Tic.Ltd Şti, ..., ve .... A.Ş arasındaki dava hakkında, ...Asliye Hukuk Mahkemesinden verilen 30.01.2012 gün ve 2008/396-2012/37 sayılı hüküm, Dairemizin 29.04.2013 gün ve 2012/8424-2013/5835 sayılı kararı ile bozulmasına karar verilmiştir. Süresi içinde davacı ... vekili ile davalı ... Petrol Ür.Tic.Ltd Şti vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+- K A R A R -
+Dosyadaki yazılara, Yargıtay ilamında benimsenen gerektirici sebeplere göre, 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00'er TL para cezasının davacı ... ile davalı Hamit Karadayı Petrol Ür.Tic.Ltd Şti'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 1,95'er TL kalan red harcının karar düzeltme isteyen davacı ... ile davalı Hamit Karadayı Petrol Ür.Tic.Ltd Şti'den alınmasına 13.3.2014 tarihinde oybirliğiyle karar verildi.
