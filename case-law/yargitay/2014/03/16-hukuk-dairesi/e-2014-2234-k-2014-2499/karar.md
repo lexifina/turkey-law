@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2014/2234 E. , 2014/2499 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 104 ada 49 parsel sayılı 9562,68 metrekare yüzölçümündeki taşınmaz tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına, 104 ada 39 ve 52 parsel sayılı 3052,27 m2, 7738,22 metrekare yüzölçümündeki taşınmazlar satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına, 104 ada 50 parsel sayılı 9342.68 metrekare yüzölçümündeki taşınmaz satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına, 104 ada 51 parsel sayılı 17707,23 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına, 104 ada 40 parsel sayılı 3097,83 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına, 104 ada 38 parsel sayılı 9983,59 metrekare yüzölçümündeki taşınmaz satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiştir. Davacı Hazine tapu kaydına dayanarak ayrı ayrı dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davanın reddine, 104 ada 49 parsel sayılı taşınmazın kadastro tespit tutanağının tespit gibi tesciline, birleşen ... Esas sayılı dosya yönünden davanın reddine, 104 ada 38, 39, 40, 50, 51, 52 parsel sayılı taşınmazların kadastro tespit tutanaklarının tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 13.03.2014 gününde oybirliği ile karar verildi.
