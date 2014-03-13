@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2014/1086 E. , 2014/6306 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 21.05.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülük ve ertelemeye dair; (...) 2. Asliye Ceza Mahkemesinin 18.09.2013 gün, 2009/158 esas, 2009/309 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsav- cılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Suç tarihi itibariyle temel adli para cezasının 450 Türk Lirasından az olamayacağının gözetilmemesi ve deneme süresi içinde yeni bir suç işlemesi nedeniyle hakkındaki hüküm açıklanan sanığa verilen hapis cezasının paraya çevrilemeyeceğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan temyiz itirazı yerinde görülmediğinden reddiyle hükmün (ONANMASINA), 13.03.2014 günün- de oybirliğiyle karar verildi.
