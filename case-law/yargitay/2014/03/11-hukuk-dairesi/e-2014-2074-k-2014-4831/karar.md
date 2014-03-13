@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2014/2074 E. , 2014/4831 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada verilen 12.11.2012 gün ve 2011/102-2012/344 sayılı kararı onayan Daire’nin 29.11.2013 gün ve 2013/6710-2013/21794 sayılı kararı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, müvekkilleri ... ve ... ile davalı arasında 11.11.2008 tarihli davacı şirkete ilişkin hisse devir sözleşmesi tanzim edildiğini, bu sözleşmenin adi yazılı şekilde yapıldığını, 6762 sayılı TTK'nın 520. maddesi gereğince geçerli olmadığını, tarafların verdikleri şeyleri iade ile yükümlü bulunduğunu, aynı tarihte yapılan noter hisse devir sözleşmesinde ise devir bedelinin nakten ve tamamen ödendiğinin belirtildiğini, davalıya borçları olmadığı halde bonoya dayalı olarak haklarında takip yapıldığını ileri sürerek, icra takip dosyasına konu 26.205 TL yönünden borçlu olmadıklarının tespitini talep ve dava etmiştir.
+Davalı vekili, hisse devri gereğince müvekkiline 10 adet bono verildiğini, borcun ödenmemesi üzerine takip yapıldığını savunarak, davanın reddini, %40 kötüniyet tazminatının tahsilini istemiştir.
+Mahkemece, taraflar arasında 11.11.2008 tarihli noter ve aynı tarihli adi yazılı sözleşme ile hisse devri yapıldığı, noter hisse devrinin adi sözleşmeyi ilga edecek nitelikte bulunmadığı, noterde devir bedelinin nakten ve tamamen alındığı belirtilmekle birlikte ödeme detayına ilişkin bilgi olmadığı, adi yazılı sözleşmede ise ödemenin 10 taksitte yapılacağının düzenlendiği, noter onaylı sözleşme ile hisse devrinin gerçekleştirilmesinin, adi sözleşme ile de devir bedelinin ödeme esaslarının belirlenmesinin amaçlandığı, davacıların bono bedelinin ödendiğini ispatlayamadığı, davalının tazminat talebinin yasal şartlarının oluşmadığı gerekçesiyle, davacıların davasının ve davalının tazminat talebinin reddine dair verilen karar taraf vekilleri tarafından temyizi üzerine Dairemizin 29.11.2013 tarihli kararı ile onanmıştır.
+Davacılar vekili, karar düzeltme isteminde bulunmuştur.
+.../....
+
+-2-
+
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacılar vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyen davacılardan alınarak Hazine’ye gelir kaydedilmesine, 13.03.2014 tarihinde oybirliğiyle karar verildi.
