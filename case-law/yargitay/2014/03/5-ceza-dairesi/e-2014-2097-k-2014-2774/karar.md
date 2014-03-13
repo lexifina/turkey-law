@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2014/2097 E. , 2014/2774 K.
+
+"İçtihat Metni"Esas No : 2014/2097
+Karar No : 2014/2774
+Tebliğname No : KYB - 2014/12159
+
+Zimmet suçundan sanık H.. F..'ın, 5237 sayılı Türk Ceza Kanununun 247/1, 249, 248/1 ve 62/1. maddeleri uyarınca 8 ay 10 gün hapis cezası ile cezalandırılmalarına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkında verilen hükmün açıklanmasının geri bırakılmasına dair Denizli 4. Ağır Ceza Mahkemesinin 19/03/2013 tarihli ve 2011/263 Esas, 2013/74 sayılı Kararına yönelik katılan vekili tarafından yapılan itirazın kabulüne ilişkin Denizli 1. Ağır Ceza Mahkemesinin 29/05/2013 tarihli ve 2013/285 değişik iş sayılı kararının;
+Dosya kapsamına göre, mahkemesince sanık müdafii ve katılan vekilinin katıldığı oturumda kararın açıkladığı halde hükmün açıklanmasının geri bırakılmasına dair karara sanık ya da müdafii tarafından itiraz edilmediği cihetle, 5271 sayılı Kanunun 231/5. maddesi uygulamasına zımnen muvafakat edildiği gözetilmeksizin itirazın reddi yerine yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli 31/12/2013 gün ve 94660652-105-20-6738-2013/19868/80308 sayılı kanun yararına bozmaya atfen Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye ihbar ve dava evrakı ile birlikte tevdii kılınmakla gereği düşünüldü:
+Kanun yararına bozma istemine dayanan ihbarname münderecatı yerinde görülmekle Denizli 1. Ağır Ceza Mahkemesince verilen 29/05/2013 gün ve 2013/285 Değişik İş sayılı kararın CMK'nın 309. maddesinin 3. fıkrası uyarınca BOZULMASINA, bozma sebebine nazaran müteakip işlemlerin merciince yapılmasına, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2014 tarihinde oybirliğiyle karar verildi.
