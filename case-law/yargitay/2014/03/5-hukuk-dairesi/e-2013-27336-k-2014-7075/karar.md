@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2013/27336 E. , 2014/7075 K.
+
+"İçtihat Metni"MAHKEMESİ : Çarşamba 1. Asliye Hukuk Mahkemesi
+TARİHİ : 06/11/2012
+NUMARASI : 2011/303-2012/520
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 13.06.2013 gün ve 2013/6687 Esas - 2013/12495 Karar sayılı ilama karşı davalı vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkin davanın kabulüne dair mahkemece verilen karar, taraf vekillerinin temyizi üzerine, Dairemizce bozulmuş, bu karara karşı davalı vekilince karar düzeltme isteğinde bulunulmuştur.
+Davalı vekilinin aşağıdaki bent dışındaki sair karar düzeltme istemleri HUMK'nun 440. maddesinde yazılı maddelerin hiçbirisine uymadığından yerinde değildir. Ancak;
+2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca davanın dört ay içinde sonuçlandırılamadığı gözetilerek faiz yürütülmesi gerektiği anlaşılmakla, davalı vekilinin karar düzeltme isteminin bu nedenle kabulüne, Dairemizin 13.06.2013 gün 2013/6687-12495 sayılı bozma kararının kaldırılmasına karar verildikten sonra işin esasının incelenmesinde;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın terkini istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor geçersizdir. Şöyle ki;
+1-Dava konusu taşınmaz ile somut emsal olarak incelenen taşınmazların Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından belirlenen emlak vergisine esas olan m2 değerlerinin karşılaştırılmasında; dava konusu taşınmaz ile emsal taşınmazların aynı değerde olduğu anlaşılmasına rağmen, emsal taşınmazların dava konusu taşınmazda daha değerli olduğunu kabul eden, bu nedenle inandırıcı ve somut gerekçelere dayandırılmayan rapora göre hüküm kurulması doğru değildir.
+Bu durumda; taraflara dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi, dava konusu taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Sicil Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere olan mesafesini de gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu ile mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi doğru olmadığı gibi,
+2-2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, Anayasa Mahkemesi’nin 19.12.2013 tarih ve 2013/817 başvuru numaralı 1. Bölüm kararı da göz önüne alınarak, kamulaştırma bedeline 12.11.2011 tarihinden, karar tarihine kadar geçen süre için yasal faiz yürütülmesi gerektiğinden,
+Mahkeme kararının açıklanan nedenlerle taraf vekillerinin temyiz itirazları doğrultusunda BOZULMASINA, davalıdan peşin alınan temyiz ve karar düzeltme harçlarının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 13.03.2014 gününde oybirliğiyle karar verildi.
