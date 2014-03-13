@@ -1,0 +1,17 @@
+3. Hukuk Dairesi 2013/19972 E. , 2014/3983 K.
+
+"İçtihat Metni"MAHKEMESİ : AKÇAKOCA ASLİYE HUKUK (TÜKETİCİ) MAHKEMESİ
+TARİHİ : 28/11/2012
+NUMARASI : 2012/458-2012/570
+
+Taraflar arasında görülen tüketici hakem heyeti kararının iptali davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davada, davalı abonenin başvurusu üzerine Akçakoca Tüketici Sorunları Hakem Heyeti Başkanlığı tarafından verilen kayıp kaçak bedelinin iadesine ilişkin 06.08.2012 günlü ve 179 nolu kararın iptali talep edilmiştir.
+Akçakoca Tüketici Sorunları Hakem Heyeti Başkanlığının 06.08.2012 günlü ve 178 nolu kararı; "Tüketiciden haksız yere tahsil edilen kayıp kaçak ve okuma bedellerinin bu kalemlerde kesinti yapıldığı tarihten itibaren ödenen bedellerin yasal faizi ile birlikte satıcı/sağlayıcıdan alınarak tüketiciye iadesine" ilişkindir .
+Mahkemece, tüketici hakem heyeti kararında hangi dönem faturaları için ne kadar bedelin kabul edildiği hususunda açıklık bulunmadığı gibi faiz başlangıç tarihinin de kararda açıkça gösterilmediği, bu hali ile iptali istenen kararda taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmediğinden bahisle davanın kabulü ile Akçakoca Tüketici Sorunları Hakem Heyeti Başkanlığının 06.08.2012 günlü ve 178 nolu kararının iptaline karar verilmiş, davanın kabulüne yol açan usuli eksikliğin davalıdan kaynaklanmadığı ve davanın açılmasına davalının sebebiyet vermediği nazara alınarak davacı lehine vekalet ücreti hükmolunmamış ve yargılama giderinin davacı üzerinde bırakılmasına hükmolunmuştur. Hüküm, davacı vekili tarafından yargılama giderlerine hasren temyiz edilmiştir.
+Taraflar arasında, davalının meskeniyle ilgili olarak elektrik aboneliği sözleşmesinin düzenlendiği, hukuken geçerli bu sözleşme ilişkisi devam ederken, davalının 25.05.2012 tarihli dilekçesi ile Akçakoca Tüketici Sorunları Hakem Heyetine başvurarak faturalarına yansıyan kaçak/kayıp ve sayaç okuma bedelleri adı altında alınan ücretlerin iadesine karar verilmesini talep ettiği, Akçakoca Tüketici Sorunları Hakem Heyetinin de bu başvuru üzerine 06.08.2012 günlü ve 178 sayılı kararı ile şikâyetin kabulü yönünde karar aldığı, toplanan delillerden anlaşılmaktadır.
+Görülmekte olan davada, davalının başvurusunun haksızlığının tespiti ve bu başvuru üzerine tesis edilen Akçakoca Tüketici Sorunları Hakem Heyetinin kararının iptali istenilmiştir.
+Davalının açıklanan işleminin hukuksal nitelikçe mevcut bir sözleşme ilişkisi sırasında yaratılmış bir muaraza (çekişme) olduğu; davadaki istemin de bu muarazanın önlenmesine yönelik bulunduğu açıktır.
+Bu durumda, mahkemece; dava açılmasına davalı tarafın sebebiyet verdiği ve bu nedenle yargılama giderleri ile bu giderlere dahil olan vekalet ücretinin HMK md.326 uyarınca davalı tarafa yükletilmesine karar verilmesi gerekirken, yanılgılı değerlendirme ile yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 13.03.2014 tarihinde oybirliğiyle karar verildi.
