@@ -1,0 +1,23 @@
+21. Hukuk Dairesi 2014/245 E. , 2014/4854 K.
+
+"İçtihat Metni"MAHKEMESİ : Afyonkarahisar İş Mahkemesi
+TARİHİ : 25/10/2013
+NUMARASI : 2012/260-2013/591
+
+Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme, bozmaya uyarak ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı kanuni gerektirici nedenlere göre, davacının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava, davacının 4.4.2003 ile 27.12.2006 tarihleri arası davalı işveren nezdinde geçen ve Kuruma eksik bildirilen çalışmalırın tespiti istemine ilişkindir.
+Dairemizin 16/02/2012 tarih ve 2010/6074 Esas 2012/1859 Karar sayılı bozma ilamı üzerine mahkemece davanın reddine karar verilmiş ise de, bu sonuca eksik araştırma ve inceleme sonucu varılmıştır.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79. ve 5510 sayılı Yasa'nın 86/8. maddeleri gereği bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir. Bu tür davalarda öncelikle davacının çalışmasına ilişkin belgelerin işveren tarafından verilip verilmediği yöntemince araştırılmalıdır.Yönetmelikle tespit edilen belgeleri işveren tarafından verilmeyen veya çalıştıkları Kurumca tespit edilmeyen sigortalılar, çalışmalarını hizmetlerinin geçtiği yılın sonundan başlayarak 5 yıl içerisinde mahkemeye başvurarak alacakları ilam ile ispatlayabilirlerse bu çalışmaların Kurumca dikkate alınacağı belirtilmiştir. Bu koşul oluşmuşsa işyerinin gerçekten var olup olmadığı, kanun kapsamında veya kapsama alınacak nitelikte bulunup bulunmadığı eksiksiz bir şekilde belirlenmeli, daha sonra çalışma olgusunun varlığı özel bir duyarlılıkla araştırılmalıdır. Çalışma olgusu her türlü delille ispat edilebilirse de çalışmanın konusu, niteliği, başlangıç ve bitiş tarihleri hususlarında tanık sözleri değerlendirilmeli, dinlenen tanıkların davacı ile aynı dönemlerde işyerinde çalışmış ve işverenin resmi kayıtlara geçmiş bordro tanıkları yada komşu işverenlerin aynı nitelikte işi yapan ve bordrolarına resmi kayıtlarına geçmiş çalışanlardan seçilmesine özen gösterilmelidir. Bu tanıkların ifadeleri ile çalışma olgusu hiçbir kuşku ve duraksamaya yer vermeyecek şekilde belirlenmelidir. Yargıtay Hukuk Genel Kurulunun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555- 3.11.2004 gün 2004/21- 480-579 sayılı kararları da bu doğrultudadır.
+Dosyadaki kayıt ve belgelerden, davacının 15.7.2003 tarihinden sonra davalı işyerinde çalışmalarının olduğu ve kısmi bildirimde bulunulduğu anlaşılmaktadır.
+Taraflar arasındaki uyuşmazlık davacının çalışmasının kesintisiz olup olmadığı noktasında çıkmaktadır
+Somut olayda, mahkemece bozma kararına uyulmuş ise de, bozma gereği tam olarak yerine getirilmemiştir. Özellikle uyuşmazlık konusu dönemde bordro tanığı veya komşu işyeri tanığı dinlenilmediği görülmektedir. Bozma kararına uyulmuş olmakla artık bozma doğrultusunda işlem yapmak zorunludur. Öte yandan davacının gösterdiği kısmi bordro tanıkları beyanlarında, işyerinde ara ara çalıştıklarını belirttikleri, dolayısıyla davacının çalışmasının net bir şekilde ortaya konulmadığı, davacının çalışma olgusunun yeterli ve gerekli bir araştırmayla hiç bir kuşku ve duraksamaya yer bırakmayacak sağlıklı bir biçimde belirlenmediği anlaşılmaktadır.
+Yapılacak iş; imzalı ücret bordrosu bulunmasa da uyuşmazlık konusu dönemi kapsayacak şekilde farklı zamanlarda çalışmış kişileri resen tespit edip dinlemek, farklı tarihlerde davalı işyeri tarafından Kuruma sunulan işe giriş bildirgelerinin kısmi çalışmaya delil olmayacağını göz önünde tutarak ve davanın nitelikçe kamu düzenini ilgilendirdiği nazara alınıp araştırma genişletilerek tüm deliller birlikte değerlendirilip çalışmanın kesintisiz olup olmadığı belirlenerek sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 13/03/2014 gününde oybirliğiyle karar verildi.
