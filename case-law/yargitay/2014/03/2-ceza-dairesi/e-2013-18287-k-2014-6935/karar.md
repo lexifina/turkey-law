@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2013/18287 E. , 2014/6935 K.
+
+"İçtihat Metni"Tebliğname No : 6 - 2011/345243
+MAHKEMESİ : Şalpazarı Asliye Ceza Mahkemesi
+TARİHİ : 27/05/2011
+NUMARASI : 2011/9 (E) ve 2011/13 (K)
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+
+Dosya incelenerek gereği düşünüldü;
+Açıklanması geri bırakılan hükmün, açıklanması için 5271 sayılı CYY’nın 231. maddesinin 1. fıkrası uyarınca duruşma açılarak ve oluşan yeni durum karşısında, duruşma açıldığından ve yargılamaya devam olunduğundan sanık ile varsa katılan haberdar edilip, hakkındaki hükmün açıklanması geri bırakılan sanığın, denetim süresi içinde kasten yeni bir suç işlediğinin ya da denetimli serbestlik tedbirine ilişkin yükümlülükleri yasal ve geçerli bir mazereti bulunmadığı halde yerine getirmediğinin yapılan duruşma sonunda tespiti halinde, 5271 sayılı CYY'nın 231. maddesinin 11. fıkrası gereğince hüküm ilk şekliyle açıklanır. Bu iki halin gerçekleştiğinin saptanması durumunda, mahkemece yapılacak işlem, önceden verilen ancak hükmün açıklanmasının geri bırakılması kararına konu olması nedeniyle hukuki varlık kazanmayan hükmün açıklanmasından ibarettir. Bu iki koşuldan birine aykırılık nedeniyle hükmün açıklanması halinde mahkemece, uygulanmasında yasal zorunluluk bulunduğu halde, hükmün açıklanmasının geri bırakılması kararı verilmesi nedeniyle 5560 sayılı Yasanın 23. maddesi ile CYY'nın 231. maddesine eklenen 7. fıkra gereğince uygulanamayan yasal hükümler hariç olmak üzere, önceki hükümde bir değişiklik yapılamayacaktır. Açıklanan bu hükümdeki hukuka aykırılıklar ise temyiz ya da kanun yararına bozma yoluyla Yargıtay’ca yapılacak inceleme sonucunda giderilebilecektir.
+Ancak; hakkındaki hükmün açıklanması geri bırakılan sanık denetim süresi içinde kasten yeni bir suç işlemediği halde yalnızca kendisine yüklenen yükümlülükleri yerine getirememiş olabilir.
+Bu durumda ise mahkeme; hükmün açıklanması amacıyla yapılan duruşma sonucunda denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getiremeyen sanığın, söz konusu yükümlülüğü yerine getirememe nedeniyle ilgili durumunu değerlendirerek, cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine, ya da koşulların varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine ilişkin karar vererek yeni bir mahkumiyet hükmü kurabilir. Ancak hiçbir durumda mahkemece, sübut ve nitelendirmeye ilişkin önceki uygulamadan farklı bir uygulama yapılması olanaklı değildir.
+Yapılan açıklamalar gözetilerek somut olay değerlendirildiğinde; denetim süresi içerisinde kasten yeni bir suç işlediği anlaşılan sanık hakkındaki, geri bırakılan hükmün açıklanması ile yetinilmesi yerine, önceki hükümden farklı yeni bir hüküm kurulması,
+Bozmayı gerektirmiş, sanık ve o Yer Cumhuriyet Savcısı'nın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle BOZULMASINA, 13.03.2014 tarihinde oybirliğiyle karar verildi.
