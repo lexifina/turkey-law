@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2014/2360 E. , 2014/4838 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davada verilen 12.02.2013 gün ve 2011/226-2013/80 sayılı kararı onayan Daire’nin 03.12.2013 gün ve 2013/7041-2013/21991 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01.01.2013 tarihinden sonra karar düzeltme sınırı 11.100 TL’ye yükseltilmiştir. 03.12.2013 tarihinde temyiz incelemesi yapılan davada davacı, 5.900 TL maddi ve 29.500 TL manevi tazminatın davalıdan tahsilini talep etmiştir. Mahkemece, davanın kısmen kabulü ile 5.900 TL maddi ve 3.000 TL manevi tazminatın davalıdan faizi ile tahsiline dair verilen karar taraf vekillerinin temyizi üzerine onanmıştır. Karar düzeltme istemine konu miktar 11.100 TL’nin altında olup, davalı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 13.03.2014 tarihinde oybirliğiyle karar verildi.
