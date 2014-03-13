@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2013/15858 E. , 2014/4916 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davada bozmaya uyularak verilen 24/05/2013 tarih ve 2013/143-2013/214 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı, kendisine ait kayısı ürününün, don rizikolarına karşı davalı tarafından sigorta edildiğini, 2010 yılı Mart ayı içinde meydana gelen don olayı nedeniyle kayısı ağaçlarındaki meyvelerin zarar gördüğünü, talep edilmesine rağmen davalı tarafından hasar bedelinin ödenmediğini ileri sürerek, 20.687 TL'nın zarar tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, hasarın ağaçların çiçeklenme döneminde meydana geldiğini, don rizikosunun ise meyve bağlama dönemini kapsadığını, bu nedenle rizikonun sigorta teminatı dışında kaldığını, davacının dava konusu olay nedeniyle uğradığı zararın devlet tarafından karşılandığını savunarak, davanın reddini istemiştir.
+Mahkemece, bozma ilamı kapsamında yapılan yargılama neticesinde, taraflar arasında düzenlenen poliçede ürünün ilk hasat tarihi 11.07.2010, son hasat tarihi 11.08.2010 olarak belirlendiği gerekçesiyle davanın kısmen kabulü ile 15.321,60 TL'nin 11.08.2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 785,00 TL temyiz ilam harcının temyiz edenden alınmasına, 13.03.2014 tarihinde oybirliğiyle karar verildi.
