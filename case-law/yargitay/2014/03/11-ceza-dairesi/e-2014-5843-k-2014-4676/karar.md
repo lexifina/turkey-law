@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/5843 E. , 2014/4676 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/4728
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 25/12/2013 gün ve 2013/19553/78715 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 09/01/2014 gün ve KYB.2014/4728 sayılı ihbarnamesi ile;
+Ödeme şartını ihlal suçundan sanık E.. T.. hakkında ceza tertibine yer olmadığına dair İzmir 11. İcra Ceza Mahkemesinin 09/09/2013 tarihli ve 2013/611 esas, 2013/690 sayılı kararına yönelik itirazın kabulü ile bahse konu kararın kaldırılmasına dosyanın karar verilmek üzere mahkemesine gönderilmesine ilişkin İzmir 12. İcra Ceza Mahkemesinin 23/09/2013 tarihli ve 2013/99 değişik iş sayılı kararını kapsayan dosyanın incelenmesinde;
+İzmir 11. İcra Ceza Mahkemesince verilmiş bulunan karara karşı yapılan itirazın kabul edilmiş olması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu’nun 271/2. maddesi hükmü gereğince, itirazın konusu hakkında da bir karar verilmesi gerektiği gözetilmeksizin, yazılı şekilde hüküm kurulmasında isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istenilmiş olmakla, Dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine, kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden, İzmir 12. İcra Ceza Mahkemesinin 23.09.2013 gün ve 2013/99 değişik iş sayılı kararının 5271 sayılı CMK’nun 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde takdir ve ifasına, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.03.2014 gününde oybirliğiyle karar verildi.
