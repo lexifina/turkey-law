@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2014/4860 E. , 2014/5682 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, davalının, boşandığı eşiyle fiilen birlikte yaşamaya devam ettiği gerekçesiyle kendisine yersiz ödenen aylığın tahsili istemine ilişkindir.
+Mahkemece, bozmaya uyularak hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6100 sayılı HMK nun “yargılama giderlerinin kapsamı” başlığını taşıyan 323. maddesinde yargılama giderlerinin hangi kalemleri kapsadığı tek tek sayılmış, “yargılama giderlerinden sorumluluk” başlığını taşıyan 326. maddede “kanunda yazılı hâller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verileceği,” “yargılama giderlerine hükmedilmesi” başlığını taşıyan 332. maddesinde ise “yargılama giderlerine, mahkemece resen hükmedileceği, yargılama gideri, tutarı, hangi tarafa ve hangi oranda yükletildiği ve dökümün hüküm altında gösterileceği,” hüküm altına alınmıştır. Mahkemece, hüküm tarihinde yürürlükte olan tarife uyarınca, kabulüne karar verilen miktar üzerinden hesaplanan 795,10TL nispi vekalet ücreti yerine, maktu 1,320,00 TL vekalet ücretine hükmedilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. Maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. Maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Hüküm fıkrasının, 4 numaralı bendinin metinden çıkarılarak yerine, “Avukatlık Asgari Ücret Tarifesine göre hesaplanan 795,10 TL nisbi vekalet ücretinin davalıdan alınarak davacı Kuruma verilmesine,” cümlesinin eklenmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 13.03.2014 gününde oybirliğiyle karar verildi.
