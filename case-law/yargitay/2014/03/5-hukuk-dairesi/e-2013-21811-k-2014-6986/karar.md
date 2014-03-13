@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2013/21811 E. , 2014/6986 K.
+
+"İçtihat Metni"MAHKEMESİ : Midyat 1. Asliye Hukuk Mahkemesi
+TARİHİ : 22/05/2013
+NUMARASI : 2013/29-2013/221
+
+Taraflar arasındaki kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor hüküm kurmaya yeterli değildir. Şöyle ki;
+1) Kamulaştırmasız el atma davalarında da, Kamulaştırma Kanununun kıymet tespit esaslarını düzenleyen 11. maddesi kıyasen uygulanır.
+Kamulaştırma Kanununun 11/1-g maddesine göre arsa niteliğindeki taşınmazlara değer biçilirken dava konusu taşınmaz ile emsalin zaruret olmadıkça yakın bölgelerde ve benzer yüzölçümlü olması ve değerlendirme tarihine yakın satışların emsal alınması gerekir.
+Dava konusu taşınmaz 4.876,00 m2 olduğu halde, hükme esas alınan bilirkişi raporunda somut emsal alınan taşınmaz 587,71 m2 olduğu gibi, satış tarihi de, değerlendirme tarihinden yaklaşık 7 yıl öncesine ilişkindir. Ayrıca, dava konusu taşınmaz ile emsal taşınmazın Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından belirlenen emlak vergisine esas olan m2 değerlerinin karşılaştırılmasında; dava konusu taşınmazın emsal alınan taşınmazdan değersiz olduğu anlaşılmasına rağmen, hükme esas alınan bilirkişi raporunda dava konusu taşınmazın emsal ile aynı değerde olduğu kabul edilerek vergi değerlerine ters düşecek şekilde değer biçildiğinden rapor inandırıcı değildir.
+Bu durumda; taraflara dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi, dava konusu taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Sicil Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi doğru olmadığı gibi,
+2) 2942 sayılı Kamulaştırma Kanununun geçici 6. maddesinde değişiklik yapan ve 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın 21.maddesi ile "kamulaştırmasız el atmadan kaynaklanan tazminat davalarında mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespit davalarında öngörülen şekilde maktu olarak belirlenir. ... açılan ve kesinleşmeyen davalarda da uygulanır." hükmünün getirilmiş olduğu gözetildiğinde, harç ve vekalet ücretinin maktu olarak hüküm altına alınması gerektiğinden;
+Mahkeme kararının açıklanan nedenle davalı idare vekilinin temyiz itirazları doğrultusunda BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 13.03.2014 gününde oybirliğiyle karar verildi.
