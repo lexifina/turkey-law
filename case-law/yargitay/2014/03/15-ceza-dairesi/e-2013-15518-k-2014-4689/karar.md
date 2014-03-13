@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/15518 E. , 2014/4689 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, kasten yaralama
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur.Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; Eczacı olup ... eczanesini işleten katılan ...'in ikamet ettiği dairenin bulunduğu bina önüne gelen, bir süre önce katılanla arkadaşlık yapıp ayrılmış olan sanığın, konuşmak için telefon açıp onu aşağıya çağırması üzerine katılanın inmemesine sinirlenerek katılana ait park halindeki otomobiline yerden aldığı kaldırım/döşeme taşları ile vurup 25.06.2007 tarihli tutanakta tespit olunan şekilde zarara yol açması ve oradan ayrılıp katılanın işyeri önüne geldiğinde, o binada bir dairede oturan eczane çalışanı katılan ...'ın olumsuz bir durumu engellemek amacıyla sanığa müdahale ettiğinde, atılan taşlarla aynı tarihli raporda belirtilen şekilde yaralanması eylemlerinin "mala zarar verme"; "kasten yaralama" suçlarını oluşturduğunu taktir eden mahkemenin kabul ve uygulamalarında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 13.03.2014 tarihinde oybirliğiyle karar verildi.
