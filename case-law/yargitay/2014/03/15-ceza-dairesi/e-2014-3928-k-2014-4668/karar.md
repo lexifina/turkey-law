@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/3928 E. , 2014/4668 K.
+
+"İçtihat Metni"Tebliğname No : KD - 2014/35571
+
+Dolandırıcılık suçundan sanık M.. B..'nin dolandırıcılık suçundan 765 sayılı TCK'nın 102/4. ve 104/2. maddeleri uyarınca kamu davasının ortadan kaldırılmasına ilişkin İstanbul 1. Ağır Ceza Mahkemesi'nin 20.06.2011 tarihli ve 2010/96 esas, 2011/219 sayılı kara aleyhine vaki temyiz istemi üzerine bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 09.07.2012 tarih ve 2012-143510 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 26.11.2013 tarih ve 2012/18090 Esas-2013/18401 Karar sayılı kararıyla hükmün Bozulmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görüldüğünden KABULÜNE,
+Yargıtay 15. Ceza Dairesi'nin 26.11.2013 tarih ve 2012/18090 Esas, 2013/18401 karar sayılı ilamın (3) numaralı kısmında yer alan bozma kararının yeniden değerlendirilmesinde;
+5271 sayılı CMK'nın 225. maddesi uyarınca, hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup, Yargıtay Ceza Genel Kurulunun 01.06.1999 tarih ve 137/146 sayılı kararı ile yerleşmiş kararlarında da belirtildiği üzere, bir olayın açıklanması sırasında bir başka olaydan bahsedilmesinin, o olay hakkında da dava açıldığı anlamına gelmeyeceği gözetilmeden iddianamede dava açılmayan eylemle ilgili karar verilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 13.03.2013 tarihinde oybirliğiyle karar verildi.
