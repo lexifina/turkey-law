@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2013/16820 E. , 2014/4732 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık ve kredi kartlarının kötüye kullanılması
+HÜKÜM : 1- Sanık ... hakkında; resmi belgede sahtecilik suçundan mahkumiyet, hükmün açıklanmasının geri bırakılmasına, diğer suçlardan her iki sanığın mahkumiyetine
+
+Sanıklardan ...'ın vekaletnameli müdafiinin bulunmadığı, dava konusu suçların kanunda öngörülen cezalarının alt sınırına göre zorunlu müdafii atanmasının gerekmediği, sanığında daha önceki beyanlarında yüzüne karşı hüküm tefhim edilen Avukat ...'ın müdafii olarak görev yapmasını istemediğini bildirmesi karşısında; adı geçen sanığın öğrenme üzerine yapılan temyizi süresinde olduğu kabul edilerek yapılan incelemede;
+1- Sanık ... hakkında ''resmi belgede sahtecilik'' suçlarından kurulan hükümlere yönelik sanığın temyiz itirazlarının incelenmesinde;
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların 5560 sayılı Yasa ile değişik 5271 sayılı CMK'nun 231/12. maddesi uyarınca temyizinin mümkün olmayıp, itiraza tabi olduğu anlaşılmakla, sanığın vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE, 5271 sayılı Ceza Muhakemesi Kanunu'nun 264/2. maddesi uyarınca başvurunun, itiraz dilekçesi olarak kabulü ile gereğinin mahallinde takdir ve ifası için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2- Sanıklar ... ve ... hakkında ''nitelikli dolandırıcılık, kredi kartlarının kötüye kullanılması'' suçlarından kurulan hükümlere yönelik sanık ... müdafii ile sanık ...'ın temyiz itirazlarının incelenmesine gelince;
+Bozmaya uyularak toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfları tayin, cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, 5271 sayılı CMK'nun 231/5. maddesinin uygulanmama gerekçesi gösterilmiş ve incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan sanık ... müdafii ile sanık ...'ın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA, 13.03.2014 gününde oybirliği ile karar verildi.
