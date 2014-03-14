@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/3677 E. , 2014/5837 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... İş Mahkemesi’nden verilen 08/11/2013 gün 2013/529-2013/979 sayılı hükmün, davalı Kurum vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.Gerekçeli karar, davalı Kurum vekiline 23.12.2013 tarihinde tebliğ edilmiştir. Davalı vekilinin temyiz dilekçesi üzerinde aynı tarihte temyiz defterine 02.01.2014 tarihinde 2014/1 sırasına kaydının yapıldığı not edilmiştir. Temyiz formunun incelenmesinde ise; temyiz dilekçesinin kayıt tarihinin 02.01.2014 tarihi olarak gösterildiği, dosya gönderme kontrol formunda ise 31.12.2013 tarihinin yer aldığı anlaşılmaktadır.
+Davalı vekilinin temyiz talebinin süresinde olup olmadığının denetlenmesi açısından temyiz defterinin ilgili kısmının onaylı fotokopisinin eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE 14.03.2014 tarihinde oybirliğiyle karar verildi.
