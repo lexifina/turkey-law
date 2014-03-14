@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2014/1314 E. , 2014/3418 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 07.10.2011 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 26.07.2013 günlü hükmün Yargıtayca incelenmesi davacı ve davalı vekilleri tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece, ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davacı ve davalı vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre davalı vekilinin tüm temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Davacı vekilinin temyiz itirazlarına gelince; paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç v.s. gibi bütünleyici parçalar (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği yüzdelik (%...) oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesi de bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+
+Bütünleyici parçanın (muhdesat) arzın paydaşlarına (ortaklarına) değil de üçüncü şahsa ait olduğunun anlaşılması halinde bu kimseyi muhdesat sahibi olarak davaya dahil etmek ve ona satış bedelinden pay vermek mümkün değildir.
+Somut olayda; mahkemece, muhdesat bedelinin toplam bedele oranlanması sonucu satış bedelinin % 78'inin muhdesat sahibine, kalan % 22'sinin ise taraflara tapu kaydındaki payları oranında dağıtılmasına karar vermek gerekirken hüküm fıkraları arasında çelişki oluşturacak şekilde % 22'sinin davalıya ödenmesine, sonraki hüküm fıkrasında ise satış bedelinin tapu kaydındaki hisseleri oranında dağıtılmasına karar verilmesi doğru görülmemiş ise de bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nın 438/7. maddesi uyarınca hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddine, 2. bent uyarınca hüküm fıkrasının iki numaralı bendinde yer alan "% 22'sinin" ibaresinden sonra "taraflara tapu kaydındaki payları oranında dağıtılmasına" ibaresinin yazılmasına, "davalı ...'e ödenmesine" ibaresinin ve hüküm sonucunun üçüncü bendinin çıkarılmasına, hükmün HUMK'nın 438/7. maddesi gereğince DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın istek halinde yatıranlara iadesine, 14.03.2014 tarihinde oybirliğiyle karar verildi.
