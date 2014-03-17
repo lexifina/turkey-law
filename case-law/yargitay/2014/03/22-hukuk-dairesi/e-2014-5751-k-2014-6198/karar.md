@@ -1,0 +1,25 @@
+22. Hukuk Dairesi 2014/5751 E. , 2014/6198 K.
+
+"İçtihat Metni"MAHKEMESİ : Bakırköy 9. İş Mahkemesi
+TARİHİ : 03/10/2012
+NUMARASI : 2012/313-2012/546
+
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, davalı aleyhine Bakırköy 17. İcra Müdürlüğünün 2012/5933 Takip sayılı dosyasında başlatmış oldukları takibe davalı tarafça itiraz edildiğini, ancak itirazın haklı sebeplere dayanmadığını belirterek davalı tarafından Bakırköy 17. İcra Müdürlüğünün 2012/5933 takip sayılı dosyasına yapılan itirazın iptali ile davalı aleyhine icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
+
+Davalı Cevabının Özeti:
+Davalı vekili, davacı tarafça başlatılan takibin daha önce İstanbul 2. İcra Müdürlüğünün 2011/8228 takip sayılı dosyasında başlatılan takip olduğunu, bu takibe kendileri tarafından yetki itirazında bulunulduğunu, davacı tarafça İstanbul 2. İş Mahkemesine açılan itirazın iptali davası sonucunda İstanbul 2. İş Mahkemesinin 2011/772 esas sayılı dosyasında mahkemenin yetkisizliğine karar verildiğini, bu karar üzerine takip dosyasının Bakırköy Nöbetçi İş Mahkemesine gönderildiğinin, İstanbul 2. İcra Müdürlüğünün 2011/8228 Takip sayılı dosyasına yapmış oldukları itirazın kaldırılmamış olması sebebiyle Bakırköy İcra Müdürlüğünde yapılan takibin ikinci kez yapılmış olmasından dolayı derdest olduğunu, İstanbul 2. İcra Müdürlüğüne yapmış oldukları itirazın kaldırılmamış olması sebebiyle bu itirazlarını tekrar ettiklerini savunarak, davanın reddini istemiştir.
+
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan delillere dayanılarak, Bakırköy 17. İcra Müdürlüğünün 2012/5933 takip sayılı dosyasının İstanbul 2. İcra Müdürlüğünün 2011/8228 Takip sayılı dosyasının devamı olduğu, davalı tarafça İstanbul 2. İcra Müdürlüğünde yapılan yetki itirazında yetkili İcra Dairelerinin Ankara olarak belirtildiği, İstanbul 2. İş Mahkemesi
+tarafından Bakırköy İcra Dairelerinin yetkili olduğuna dair her hangi bir karar oluşturulmadığı, verilen yetkisizlik kararının mahkemenin yetkisine ilişkin olduğu, dolayısıyla davalı tarafça İstanbul 2. İş Mahkemesinden alınan mahkemenin yetkisizliğine ilişkin karar ile İstanbul 2. İcra Müdürlüğünün 2011/8228 takip sayılı dosyasının Bakırköy İcra Dairesine gönderilmesinin usulüne uygun bir işlem olmadığı, yetki itirazı kaldırılmayan bir dosyada alacaklanın yetki itirazını kabul etmesi halinde dosyanın ancak borçlu tarafından belirtilen yetkili İcra Dairelerine gönderilebileceği, davalı tarafça yetki itirazında Ankara İcra Dairelerinin yetkili olduğunun belirtildiği, Bakırköy İcra Dairelerinin yetkili olduğuna dair bir itirazın bulunmadığı, dolayısıyla davalı tarafça Bakırköy 17. İcra Müdürlüğünden gönderilen ödeme emri üzerine İstanbul 2. İcra Müdürlüğünde başlatılan takipte ileri sürmüş oldukları yetki itirazının kaldırılmadan yeniden ödeme emri gönderilmesi yönünde ki itirazlarının haklı sebeplere dayalı olduğu gerekçesiyle davanın reddine karar verilmiştir.
+Temyiz:
+Kararı davacı vekili temyiz etmiştir.
+Gerekçe:
+Davacı tarafından Bakırköy 17. İcra Müdürlüğünün 2012/5933 esas sayılı takip dosyasından davalıya gönderilen ödeme emrinin usulüne uygun olup olmadığı ve takibin geçerli olup olmadığı hususu taraflar arasında uyuşmazlık konusudur.
+Somut olayda; davacı tarafından önce İstanbul 2. İcra Müdürlüğünün 2011/8228 takip sayılı dosyasında davalı aleyhine takip başlatıldığı, davalı tarafından yetkiye ve borca itiraz edildiği ve yetkili İcra Dairesinin Ankara İcra Daireleri olduğunun belirtildiği, davalının itirazı üzerine davacının İstanbul 2. İş Mahkemesinde itirazın iptali davası açtığı, davalı tarafından mahkemenin yetkisine itiraz edildiği ve yetkili mahkemenin Ankara ya da Bakırköy İş Mahkemeleri olduğunun belirtildiği, İstanbul 2. İş Mahkemesinin 2011/772 Esas sayılı dosyasında mahkemenin yetkisizliği ile talep halinde dosyanın Bakırköy Nöbetçi İş Mahkemesine gönderilmesine karar verildiğini, mahkeme kararının temyiz edilmeksizin kesinleştiği ve davacı tarafından dosyanın yetkili mahkemeye gönderilmesinin talep edilmediği, davacı tarafından İstanbul 2. İcra Müdürlüğündeki dosyanın Bakırköy İcra Müdürlüğüne gönderilmesinin talep edildiği ve Bakırköy 17. İcra Müdürlüğünün 2012/5933 Esas sayılı takip dosyası üzerinden davalıya yeniden ödeme emri gönderildiği anlaşılmaktadır. Davalıya Bakırköy 17. İcra Müdürlüğünden gönderilen ödeme emri yetkili İcra Müdürlüğünden gönderilmiş olup takip de geçerli olduğundan mahkemece davanın reddine karar verilmesi isabetli olmamıştır. Mahkemece işin esasına girilerek tarafların delilleri toplanmalı ve oluşacak sonuca göre itirazın iptali isteği hakkında bir karar verilmelidir. Eksik inceleme ile sonuca gidilmesi hatalı olup bozmayı gerektirmiştir.
+Sonuç: Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 17.03.2014 tarihinde oybirliğiyle karar verildi.
