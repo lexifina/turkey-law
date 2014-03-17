@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/15301 E. , 2014/6509 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/1, 62, 50/4-1.a, 52/2-4 maddeleri gereğince ayrı ayrı mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar müdafileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Ölü muayenesi ve otopsi sırasında hazır bulunarak kesin ölüm nedenini bildiren adli tıp uzmanı bilirkişi doktorlar ... ve ... ... yeminlerinin yaptırılmaması, kesin ölüm nedenine ilişkin tereddüt ve aksi yönde iddia bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafinin bir nedene dayanmayan, sanık ... müdafinin, kusura, illiyet bağına ilişkin temyiz itirazlarının reddine, ancak;
+Sanıklar hakkında hükmedilen hapis cezalarının adli para cezasına çevrilmesi sırasında adli para cezasının belirlenmesine esas tam gün sayısının, keza adli para cezasının bir gün karşılığı olarak takdir edilen miktarın belirlenmesine yasal dayanak oluşturan TCK'nın 52/2. maddesinin gösterilmemesi suretiyle TCK'nın 52/2-3 ve CMK'nın 232/6. maddelerine aykırı davranılması,
+Kanuna aykırı olup, hükümlerin bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 1 nolu bendinin 3. paragrafındaki “50/4-1.a maddesi gereğince” ibaresinden sonra gelmek üzere hükme “910 gün karşılığı adli para cezasına çevrilmesine ve bu cezanın TCK'nın 52/2. maddesi uyarınca”
+ibaresinin, aynı paragraftaki “2 yıl 6 ay karşılığı” ibaresinin hükümden çıkartılarak yerine “910 gün karşılığı” ibaresinin yazılması, hükmün 2 nolu bendinin 3. paragrafındaki “50/4-1.a maddesi gereğince” ibaresinden sonra gelmek üzere hükme “605 gün karşılığı adli para cezasına çevrilmesine ve bu cezanın TCK'nın 52/2. maddesi uyarınca” ibaresinin, aynı paragraftaki “1 yıl 8 ay karşılığı” ibaresinin hükümden çıkartılarak yerine “605 gün karşılığı” ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 17.03.2014 tarihinde oybirliğiyle karar verildi.
