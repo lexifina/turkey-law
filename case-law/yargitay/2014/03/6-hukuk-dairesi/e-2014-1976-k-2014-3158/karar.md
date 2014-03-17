@@ -1,0 +1,14 @@
+6. Hukuk Dairesi 2014/1976 E. , 2014/3158 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 12. Sulh Hukuk Mahkemesi
+TARİHİ : 27/12/2012
+NUMARASI : 2012/527-2012/1817
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tazminat davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, hor kulanma tazminatı istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili dava dilekçesinde, davalının müvekkiline ait taşınmazda kiracı olduğunu, kiralanan tahliye edildikten sonra yaptırılan tespitte, kiralananda 3.960 TL hasar bedeli belirlendiğini, gerçek zararın çok daha fazla olduğunu belirterek 7.500 TL'nin davalıdan tahsilini talep etmiştir. Davalı vekili cevap dilekçesinde, kira sözleşmesinde kiralananın bakımsız olduğunun belirtildiğini, kiralayanın teslim tutanağında itiraz kaydı bulunmadığını, olağan kullanımdan kaynaklanan hasarlardan sorumlu olmadıklarını beyanla davanın reddini savunmuştur. Mahkemece bilirkişi raporu doğrultusunda 3.052 TL alacağın tahsiline karar verilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde değildir.
+2-Davalının hor kullanma tazminatına yönelik temyiz itirazlarına gelince;
+6098 Sayılı TBK.nun 316 (BK 256) maddesi hükmü uyarınca kiracı kiralananı tam bir özenle kullanmak ve aynı Kanunun 334 (BK 266) maddesi gereğince sözleşme sonunda aldığı hali ile kiralayana teslim etmekle yükümlüdür. Ancak kiracı sözleşmeye uygun kullanma dolayısıyla oluşan eskime ve bozulmalardan sorumlu olmayıp münhasıran kötü kullanım nedeniyle oluşan zarar ve hasardan sorumludur. Davalının kiralananı kullandığı süre ve kullanma amacı gözetildiğinde olağan kullanımdan kaynaklanan yıpranma ve eskimelerin olacağı kuşkusuzdur. Hükme esas alınan bilirkişi raporunda hasar kalemlerinin her biri için ayrı ayrı değerlendirme yapılmamıştır. Hasar kalemlerine ilişkin olarak hor kullanım ve olağan kullanım nedeniyle oluşan zarar ve hasar ayrımı yapıldıktan sonra kullanım süresi ile orantılı olarak yıpranma payının hesap edilip, alacaktan düşülmesi gerekir. Mahkemece yukarıda değinilen maddi ve hukuki esaslar doğrultusunda bilirkişiden yeniden rapor alınarak sonucuna göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması hatalı olmuştur.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda 2. bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 17.03.2014 tarihinde oybirliğiyle karar verildi.
