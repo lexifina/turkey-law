@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/17452 E. , 2014/4896 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7. ve 13. fıkralarında “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir” ve “Bu fıkra hükmü, bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” hükmü getirilmiştir. Bu düzenlemeler karşısında davacı lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücretine ve Harçlar Tarifesi uyarınca maktu harca hükmedilmesi gerekirken yazılı şekilde hüküm kurulması doğru değil ise de, bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden; 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek, gerekçeli kararın hüküm fıkrasının 3. bendinin hükümden çıkarılarak yerine "Alınması gereken 24,30 TL maktu karar harcının peşin alınan 3.840,00 TL'den mahsubu ile bakiye 3.455,70 TL'nin talep halinde davacı tarafa iadesine" ibaresinin yazılması, 4. bendinde yer alan "19.964,95 TL nispi" ibaresinin yerine "1.320,00 TL maktu" ibaresinin yazılması, 5. bendinde yer alan "3.861,15 TL harç gideri, 51,00 TL tebligat gideri, 43,75 TL yazışma gideri olmak üzere toplam 3.955,90 TL" ibaresinin yerine "24,30 TL harç gideri, 51,00 TL tebligat gideri, 43,75 TL yazışma gideri olmak üzere toplam 119,05 TL" ibaresinin yazılması suretiyle HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 17.03.2014 gününde oybirliğiyle karar verildi.
