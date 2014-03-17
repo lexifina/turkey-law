@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/17762 E. , 2014/4858 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait banka kartının izinsiz kullanılması suretiyle yarar sağlama
+HÜKÜM : Mahkumiyet
+
+TCK'nun 245/1. maddesi uyarınca hükmolunan 3 yıl hapis cezasının anılan Yasanın 168/1. maddesi uyarınca 2/3 oranında indirilmesi sonucu 1 yıl hapis cezasına hükmedilmesi ve takdiri indirim uygulanması sonucu bulunan netice hapis cezasının TCK'nun 50/1-a maddesi uyarınca adli para cezasına çevrilmesi gerektiği gözetilmeden yanlış hesaplama sonucu sanık hakkında eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyulmak suretiyle yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanık hakkında 5237 sayılı TCK.nun 245/1. maddesi gereğince hükmolunan temel hapis cezası takdiren asgari hadden tayin olunduğu halde hapis cezası yanında hükmolunan adli para cezasının birim gün sayısının adli para cezası düzenlemesine uygun gerekçe gösterilmeden alt sınırından uzaklaşılarak 12 gün olarak belirlenmesi suretiyle çelişkiye düşülmesi,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasında yer alan sanık hakkında 5237 sayılı TCK.nun 245/1. maddesi uyarınca belirlenen hapis cezasının yanında tayin olunan temel adli para cezasının 5 güne, aynı Yasanın 168/1. maddesi gereğince 2/3 oranında indirim uygulanarak 2 güne, ve anılan Yasanın 62/1. maddesi uyarınca 1/6 oranında indirim yapılarak 1 güne ve mahkemenin kabulü gibi, aynı Yasanın 52/2. maddesi uyarınca günlüğü 20 TL.den hesaplanarak sonuç adli para cezasının 20 TL'ye indirilmesi suretiyle eleştiri dışında sair yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 17.03.2014 gününde oybirliğiyle karar verildi.
