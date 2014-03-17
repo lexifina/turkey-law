@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/16561 E. , 2014/5131 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada verilen 17.07.2013 tarih ve 2012/496-2013/461 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirkete emtianın davalı şirket tarafından taşınırken hasarlandığını hasar bedelinin sigortalısına ödendiğini belirterek 3.000 EURO hasar bedelinin ödeme tarihinden itibaren işleyecek ticari faiz ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, olayda 6762 sayılı maddelerinde tatbiki gerektiğini taşımanın hava yolu ile yapıldığını, ihtilaf da uluslararası uygulanacağını sorumluluklarının sınırlı olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamı uyarınca davacı ... şirketine sigortalı emtianın davalı tarafından taşınması sırasında hasara uğradığı, hasardan davalının sorumlu olduğu, uyuşmazlıkta uygulanması gerektiği, Varşova Konvansiyonu'nun 1975 tarihli 4 sayılı ile değişik 22. maddesi uyarınca taşıyıcının sorumluluğunu kg başına 19 özel çekme hakkı ile sınırlı olduğu, taşıyan eşyanın 1 kg ağırlığında olduğu gözetildiğinde davalının sorumluluğunun ile sınırlı bulunduğugerekçesiyle davanın kısmen kabulüne 55,10 TL'nin ödeme tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline, fazla istemin reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz edenden alınmasına, 17.03.2014 tarihinde oybirliğiyle karar verildi.
