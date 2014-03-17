@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2012/15997 E. , 2014/2870 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2012/163490
+MAHKEMESİ : Sivas 1. Ağır Ceza Mahkemesi
+TARİHİ : 19/04/2012
+NUMARASI : 2011/2 Esas, 2012/96 Karar
+SUÇ : İhaleye fesat karıştırma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Katılan Ş.. B..'nın istikrarlı anlatımlarını destekleyen tanık A.. Y..'ın oluşa uygun beyanları Sivas İcra Hukuk Mahkemesinin temyiz edilmeden kesinleşen 14/11/2011 gün, 2010/309 Esas ve 2011/758 sayılı ihalenin feshine ilişkin kararının gerekçesi, katılana ilişkin olarak Sivas Numune Hastanesince verilen adli rapor içeriği, olayın oluş biçimi, hayatın olağan akışı ve tüm dosya kapsamı karşısında, sanıklar E.. G.. ve H.. T..'in fikir ve eylem birliği içerisinde hareket ederek, Sivas 1. İcra Müdürlüğünün 2007/2574 Esas sayılı icra dosyasında borçlu sanık Emrullah adına hacizli gayrimenkullerin 26/04/2010 tarihli 2. satış ihalesine katılmak üzere gelen Ş.. B..'yı kasten yaralamak suretiyle ihaleye ve ihale sürecindeki işlemlere katılmasını engelledikleri hususunun sübuta erdiği ve TCK'nın 235/2-c maddesinde düzenlenen ihaleye fesat karıştırma suçunun bu kişiler yönünden tüm unsurlarıyla oluştuğu, sanıkların katılanı basit şekilde yaralama eyleminin bu suçun unsuru niteliğinde olduğu, Sivas 1. Sulh Ceza Mahkemesine yaralama suçundan açılan 2010/816 Esas sayılı dava ile iş bu dava arasında CMK'nın 8/1. maddesinde yer aldığı şekilde hukuki ve fiili irtibat bulunduğu anlaşılmakla bu davanın akıbeti araştırılarak, halen derdest ise birleştirilmesinden, kesinleşmiş ise aslı veya onaylı suretlerinin getirtilmesinden sonra mahkumiyet kararı varsa ihaleye fesat karıştırma suçundan verilecek cezadan mahsup edilmesi hususu üzerinde de durulmak suretiyle sanıkların hukuki durumunun tayin ve takdiri gerektiği gözetilmeden dosya kapsamı, oluşa uygun düşmeyen gerekçeler ve yanılgılı değerlendirme sonucu yazılı şekilde beraetlerine karar verilmesi,
+Kanuna aykırı, katılanın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 17/03/2014 tarihinde oybirliğiyle karar verildi.
