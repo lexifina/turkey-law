@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/18798 E. , 2014/5945 K.
+
+"İçtihat Metni"... adına Av. ... ile SGK Başkanlığı adına Av. ... aralarındaki dava hakkında.... İş Mahkemesinden verilen 03.07.2013 günlü ve 2010/426-2013/625 sayılı hükmün, davacı Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, Hukuk Muhakemeleri Kanununun 297. ve 321/2. maddesindeki unsurları içerir biçimde yapılmadığı gibi, tebliğ de edilmediği anlaşıldığından, gerekçeli kararın davalı Kurum vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosya mahalline geri çevrilmelidir.
+SONUÇ : Yukarıda açıklanan nedenlerle dava dosyasının mahalline GERİ ÇEVRİLMESİNE, 17.03.2014 gününde oybirliğiyle karar verildi.
