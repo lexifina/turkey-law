@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/20358 E. , 2014/4781 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... aralarındaki kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili davasına dair Adana 3.Asliye Hukuk Mahkemesinden verilen 14.12.2010 günlü ve 2010/247-818 sayılı hükmün bozulması hakkında Dairece verilen 28.05.2013 günlü ve 2013/7171-9248 sayılı ilama karşı davalı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Yargıtay kararı 05.08.2013 tarihinde tebliğ edilen davalı vekili karar düzeltme dilekçesini 22.08.2013 tarihinde vermiştir.
+6100 Sayılı HUMK nun 103. maddesinin (h) bendinde, kanunlarda ivedi olduğu belirtilen işlerin adli tatilde görülecek dava ve işler arasında bulunduğu; 4650 Sayılı Yasayla değişik 2942 Sayılı Kamulaştırma Kanununun 10. maddesinde ise kamulaştırma bedelinin tespit ve tescil davalarının öngörülen süreler içerisinde sonuçlandırılması gerektiği hükme bağlanmış olup; süreli olduğu belirtilen işler de ivedi işlerden olduğundan, bu tür davaların adli tatilde görüleceği ve bunun sonucu olarak temyiz ve karar düzeltme sürelerinin de adli tatilde işleyeceği dikkate alındığında, HUMK nun 440. maddesinde öngörülen onbeş günlük süre geçtiğinden, karar düzeltme isteminin REDDİNE, peşin alınan karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 17.03.2014 gününde oybirliğiyle karar verildi.
