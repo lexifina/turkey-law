@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2014/4097 E. , 2014/4454 K.
+
+"İçtihat Metni"Esas No : 2014/4097
+Karar No : 2014/4454
+Tebliğname No : Kanun Yararına Bozma- 2014/32738
+
+Hırsızlık suçundan sanık A.. K..’nun, 765 sayılı Türk Ceza Kanunu'nun 491/3, 522 ve 80. maddeleri uyarınca 1 yıl 9 ay hapis cezası ile cezalandırılmasına, cezasının 647 sayılı Cezaların İnfazı Hakkında Kanun’un 6. maddesi uyarınca ertelenmesine dair, ADANA 2. Sulh Ceza Mahkemesinin 29/03/1988 tarihli ve 1988/172 esas, 1989/1814 sayılı kararının infazını müteakip, hükümlünün anılan karara yönelik yasal haklarının tarafına verilmesi talebi üzerine, 5352 sayılı Adlî Sicil Kanunu'nun 2/2. maddesi gereğince, söz konusu arşiv kaydının adlî sicil kayıtlarından çıkarılmasına ilişkin, aynı Mahkemenin 16/08/2013 tarihli ve 2013/2021 değişik iş sayılı kararına karşı Adalet Bakanlığının 13/01/2014 gün ve 2013/987/2884 sayılı kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının 29.01.2014 gün ve KYB/2014/32738 sayılı ihbar yazısı ile infaz dosyası 14/02/2014 tarihinde Dairemize gönderilmekle incelendi:
+Anılan Yazıda;
+(Dosya kapsamına göre, adlî sicil kaydından çıkarılarak arşiv kaydına alındığı anlaşılan Adana 2. Sulh Ceza Mahkemesinin 29/03/1988 tarihli ve 1988/172 esas, 1989/1814 sayılı ilâmı ile verilerek oluşturulan kaydıyla ilgili olarak, 5352 sayılı Adli Sicil Kanunu’nun 6290 sayılı Kanun’la değişik geçici 2/3. maddesi gereğince 11/04/2012 tarihinden itibaren bu tür kayıtların şartları oluştuğu takdirde Adalet Bakanlığı Adlî Sicil ve İstatistik Genel Müdürlüğünce silinebileceği gözetilmeden yazılı şekilde karar verilmesinde isabet görülmemiş olduğundan bahisle 5271 sayılı CMK’nun 309. maddesi uyarınca anılan kararın bozulması) Dairemizden istenilmiştir.
+TÜ R K M İ L L E T İ A D I N A
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığının ihbar yazısı, incelenen dosya içeriğine göre yerinde görüldüğünden kabulü ile Adana 2. Sulh Ceza Mahkemesinin 16.08.2013 gün ve 2013/2021 Değişik iş sayılı kararının 5271 sayılı CMK'nın 309. maddesi gereğince BOZULMASINA, yerel Mahkemece kanun yararına bozma kararı doğrultusunda işlem yapılmak üzere dosyanın mahalline gönderilmesine, 17.03.2014 tarihinde oybirliğiyle karar verildi.
