@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/2745 E. , 2014/4781 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/23200
+
+Dolandırıcılık suçundan sanık N.. I..’ın, 5237 sayılı Türk Ceza Kanunu'nun 158/1-f-son, 62/1, 53 ve 52/2 maddeleri uyarınca 2 yıl 6 ay hapis ve 10.000,00 Türk lirası adlî para cezası ile cezalandırılmasına dair Bakırköy 9. Ağır Ceza Mahkemesinin 31/01/2013 tarihli ve 2010/68 esas, 2013/23 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 13/01/2014 gün ve 2013/945/2842 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 27/01/2014 gün ve 2014/23200 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, suç tarihinin 25/06/2005 olmasına göre, sanığın suç tarihinde yürürlükte bulunmayan 5237 sayılı Türk Ceza Kanunu'nun 158/1-son maddesi uyarınca cezalandırılmasına karar verilerek fazla ceza tayininde isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Dosya incelendi, suç tarihinin 25.06.2005, olup ceza tayininde uygulanan kanun maddesi olan TCK'nın 158/1-son fıkranın ise suç tarihinde, '2 yıldan 7 yıla kadar hapis ve 5.000 güne kadar adli para cezası' şeklinde iken 08.07.2005 tarihli Resmi Gazetede yayınlanan 5377 sayılı Kanunun 19. maddesi ile yapılan değişiklikte ise, '...hapis cezasının alt sınırının 3 yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz' cümlesinin ilave edilmiş olması nedeniyle suç tarihi itibariyle değişikliğin aleyhte olup sanık hakkında uygulanamayacağının gözetilmediğinin anlaşılması karşısında,
+Kanun yararına bozma istemine atfen düzenlenen ihbarname içeriği yerinde görüldüğünden, Bakırköy 9. Ağır Ceza Mahkemesinin 01.01.2013 tarih ve 2010/68 esas, 2013/23 sayılı kararın CMK’nın 309. maddesinin 4 fıkrasının d) bendi uyarınca BOZULMASINA, bozma nedenine göre müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, 17/03/2014 tarihinde oy birliğiyle karar verildi.
