@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/25094 E. , 2014/4843 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Nitelikli dolandırıcılık suçundan; Ortadan kaldırma Resmi belgede sahtecilik suçundan; Mahkumiyet
+
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 24.03.1998 gün, 50/105, 01.06.1999 gün, 137/146, 10.10.2000 gün, 175/193, 23.10.2001 gün, 226/227 ve 30.05.2006 gün 173/145 sayılı kararlarında ve benzer nitelikteki içtihatlarında açıklandığı üzere; 5271 sayılı CMK’nun 225. maddesi uyarınca hükmün konusu, duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup, bir olayın açıklanması sırasında başka bir fiilden bahsedilmesinin o konuda da dava açıldığı anlamına gelmeyeceği, Balıkesir Cumhuriyet Başsavcılığınca hazırlanan, iddianamelerde; sanığın gerçeğe aykırı düzenlediği çekleri kullandığının anlatıldığı, şikayetçi ...A.Ş'de sahte kimlikle çek hesabı açılmasının iddianamede dava konusu yapılmadığı cihetle; yüklenen resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından şikayetçi ... A.Ş.'nin doğrudan zarar görmediği usulsüz olarak verilen ve hukuken geçerliliği bulunmayan katılma kararının da hükmü temyiz yetkisi vermeyeceği cihetle, şikayetçi vekilinin vaki temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE, 17.03.2014 gününde oybirliğiyle karar verildi.
