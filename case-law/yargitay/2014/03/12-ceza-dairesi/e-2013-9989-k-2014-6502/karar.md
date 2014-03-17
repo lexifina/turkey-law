@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/9989 E. , 2014/6502 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Özel hayatın gizliliğini ihlal
+Hüküm : TCK'nın 134/2-1, 62, 50, 52, 52/4, 63, 54. maddeleri gereğince mahkumiyet
+
+Özel hayatın gizliliğini ihlal suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin bir nedene dayanmayan diğer temyiz itirazlarının reddine; ancak,
+Dosya kapsamına göre; sanığın, bir süre duygusal boyutta arkadaşlık ilişkisi içerisinde olduğu mağdura ait müstehcen resimleri, facebook adlı sosyal paylaşım sitesinde, başkalarının bilgi ve görgüsüne sunduğu iddiasına konu olayda,
+Sanığa isnat edilen TCK'nın 134. maddesindeki özel hayatın gizliliğini ihlal suçunun, aynı Kanunun 139/1. maddesi uyarınca soruşturulması ve kovuşturulmasının şikayete tabi olduğu, mağdurun, soruşturma aşamasında Beyoğlu Cumhuriyet Başsavcılığına verdiği 15.04.2009 havale tarihli dilekçesinde, sanığa yönelik şikayetinden vazgeçtiğini beyan ettiği, duruşmanın 29.12.2009 tarihli ilk oturumunda savunması ve anılan dilekçeye karşı beyanı alınan sanığın açıkça vazgeçmeye karşı koymadığı anlaşılmakla, dosya içeriği itibariyle de, CMK’nın 223/9. maddesindeki derhal beraat kararı verilmesini gerektirir şartlar bulunmadığından, hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, yeniden yargılama gerektirmeyen bu hususta aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, sanık hakkındaki davanın TCK'nın 134, 139/1, 73/4, 73/6 ve CMK'nın 223/8. maddeleri gereğince DÜŞMESİNE, adli emanetin 2009/2215 sırasında kayıtlı, içinde “...” marka “ASPIRE 5715 Z” ibareli laptop olduğu belirtilen bağlı mühürlü siyah çantanın sanığa İADESİNE, 17.03.2014 tarihinde oybirliğiyle karar verildi.
