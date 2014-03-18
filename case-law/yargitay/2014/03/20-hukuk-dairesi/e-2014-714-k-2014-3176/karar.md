@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2014/714 E. , 2014/3176 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı Hazine vekili 20.01.2010 tarihli dava dilekçesiyle; ... Köyü 1091 parsel numaralı taşınmazın 6831 sayılı Kanunun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarıldığını belirterek, tapunun iptali ile Hazine adına tescilini istemiş, mahkemece; davacı vekilinin 19.11.2012 tarihli celsede 6292 sayılı Kanun gereğince davadan vazgeçmesi nedeniyle davanın feragat nedeniyle reddine, yapılan yargılama giderlerinin Hazine üzerinde bırakılmasına karar verilmiş, hüküm davacı Hazine vekili tarafından temyiz edilmiştir.
+Dava, 6831 sayılı Kanunun 2/B maddesine dayalı tapu iptali ve tescili istemine ilişkindir.
+Somut olayda; Hazine, tapuda gerçek kişiler adına kayıtlı olan taşınmazın 2/B madde kapsamında kalması nedeniyle tapu kaydının iptalini istediğine göre, 6292 sayılı Kanunun 7/1- a maddesinin uygulanacağı ve buna göre; Hazinenin açılan davadan vazgeçmiş sayılacağı kanunun âmir hükmü gereğidir. Buradaki vazgeçme, 6100 sayılı Hukuk Muhakemeleri Kanununun 307. maddesi ve devamında düzenlenen teknik anlamda bir "davadan feragat" olmayıp, kanundan kaynaklanan ve davalının rıza ve muvafakatinin da aranmadığı, kendine özgü (davanın geri alınması niteliğinde) bir vazgeçmedir. Bu nedenlerle; mahkemece, davacı Hazine 6292 sayılı Kanun gereğince davadan vazgeçmiş sayılacağından, konusuz kalan davada karar verilmesine yer olmadığına dair karar verilmesi gerekirken, yazılı olduğu gibi hüküm kurulması doğru değil ise de, bu yanılgının giderilmesi hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün 1. bendinin hükümden çıkarılarak yerine "1- 6292 sayılı Kanunun 7/1-a maddesi gereğince konusuz kalan davada karar verilmesine yer olmadığına" ibaresi yazılmak suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA, 18/03/2014 günü oy birliği ile karar verildi.
