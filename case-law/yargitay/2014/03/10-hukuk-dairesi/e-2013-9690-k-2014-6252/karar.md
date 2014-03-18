@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/9690 E. , 2014/6252 K.
+
+"İçtihat Metni"
+... Plastik San. ve Tic. A.Ş. adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... İş Mahkemesi tarafından verilen 07.03.2013 günlü ve 2012/968-2013/182 sayılı hükmün, temyizen incelenmesi davacı avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hüküm, 13.03.2013 tarihinde davacı avukatı tarafından süresinde temyiz edilmiş ise de, Dairemize gönderilmek üzere yerel mahkemeye verilen 17.09.2013 havale tarihli dilekçe ile davaya konu zararın Kurumca giderildiği ve davanın konusuz kaldığı bu nedenle de temyiz incelemesine gerek olmadığına karar verilmesinin talep edilmesi karşısında, anılan dilekçe içeriğinin temyizden feragat niteliğinde olup olmadığı temyiz eden avukatından sorulup, temyizden feragat niteliğinde ise beyan ve imzasının doğruluğu yöntemince onaylanmak suretiyle işlem yapılması için dosyanın mahalline GERİ ÇEVRİLMESİNE, 18.03.2014 tarihinde oybirliğiyle karar verildi.
