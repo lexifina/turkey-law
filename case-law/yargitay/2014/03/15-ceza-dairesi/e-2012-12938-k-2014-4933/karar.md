@@ -1,0 +1,16 @@
+15. Ceza Dairesi 2012/12938 E. , 2014/4933 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2010/75792
+MAHKEMESİ : Sincan 1. Ağır Ceza Mahkemesi
+TARİHİ : 02/07/2009
+NUMARASI : 2009/32 (E) ve 2009/121 (K)
+SUÇ : Dolandırıcılık
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+5237 sayılı TCK'nın 158/1-i bendinde serbest meslek sahibi kişiler tarafından mesleklerinden dolayı kendilerine duyulan güvenin kötüye kullanılması suretiyle işlenmesi hali nitelikli dolandırıcılık olarak kabul edilmiş, 193 sayılı Gelir Vergisi Kanunu’nun 65/2. maddesinde serbest meslek faaliyeti sermayeden ziyade şahsi mesaiye ilmi veya mesleki bilgiye veya ihtisasa dayanan ve ticari mahiyette olmayan işlerin işverene tabi olmaksızın şahsi sorumluluk altında kendi nam ve hesabına yapılmasıdır” şeklinde tanımlanmış, aynı kanunun 66. maddesi ise “serbest meslek faaliyetini mutat meslek halinde ifa edenler serbest meslek erbabıdır” denilmiştir. Aynı Kanunun 37. maddesinin 4. bendinde ise, gayrimenkullerin alım, satım ve inşa işleriyle uğraşanların bu işlerinden doğan kazançların bu kanunun uygulanmasında ticari kazanç sayılacağı belirtilmiştir. Kanunda kendi nam ve hesabına mesleğin gerektirdiği etik kurallara uygun
+olarak çalışması gereken kişilerin toplumda kendilerine duyulan güveni kötüye kullanmak suretiyle dolandırıcılık suçunu işlemeleri hali nitelikli dolandırıcılık olarak düzenlenmiş ise de, bu bendin uygulanabilmesi için failin serbest meslek mensubu olması ve dolandırıcılık suçunu da mesleği gereği kendisine duyulan güveni kötüye kullanmak suretiyle işlemesi gerekir.
+Sanığın, sahibi olduğu İskon Oto Kiralamadan katılanın araç kiralayıp teslim ettikten iki buçuk yıl sonra karşılaştıklarında katılanın kiraladığı otomobili kullandığı dönemde 123.60 TL trafik cezasını Vergi Dairesine yatırdığını söyleyip vergi dairesi alındı makbuzunu göstererek bu bedeli katılandan talep ettiğinde katılanın böyle bir ceza kesilmedi diyerek parayı vermediği iddia edilen olayda sanığın eyleminin basit yalan kapsamında kaldığı katılanın basit bir araştırma ile sanığın bahsettiği cezanın gerçek olmadığını öğrendiği gözetilerek sanığın beraati yerine yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 18/03/2014 tarihinde oybirliğiyle karar verildi.
