@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2013/18219 E. , 2014/9677 K.
+
+"İçtihat Metni"Tebliğname No : 6 - 2011/306736
+MAHKEMESİ : İstanbul 30. Asliye Ceza Mahkemesi
+TARİHİ : 16/03/2011
+NUMARASI : 2010/773 (E) ve 2011/182 (K)
+SUÇ : Hırsızlık
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dairemizce de benimsenen ve Yargıtay CGK'nın 05.03.2013 günlü, 2012/1-1560 esas ve 2013/81 karar sayılı ve aynı günlü 2013/8-131 esas ve 2013/75 karar sayılı içtihatlarında da belirtildiği üzere, temyiz incelemesinden önce sanığın ölmesi hâlinde, müsadereye tâbi eşya olsa bile TCK'nın 64. maddesi uyarınca, hükmün bozulmasıyla yetinilmesi, müteakip işlemlerin ise; mahkemesince yapılması gerekir.
+UYAP'tan alınan 07.02.2014 tarihli nüfus kayıt örneğine göre, sanığın hükümden sonra, 05.11.2013 tarihinde öldüğünün belirtilmiş olması karşısında 5271 sayılı CMK'nın 223/8 ve TCK'nın 64/1. maddeleri uyarınca sanığın öldüğünün anlaşılmış olması nedeniyle kamu davasının düşürülmesine karar verilmesinde zorunlululuk bulunması,
+Bozmayı gerektirmiş, sanık F.. D..'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 18.03.2014 tarihinde oybirliğiyle karar verildi.
