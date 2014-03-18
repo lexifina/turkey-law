@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2014/4430 E. , 2014/5251 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+- K A R A R -
+Uyuşmazlığın satış sözleşmesinden kaynaklanmasına ve tarafların sıfatına göre, dosyanın temyiz incelemesi Dairemizin görevi dışındadır.
+SONUÇ : Yukarıda açıklanan nedenlerle dosyanın temyiz incelemesini yapmakla görevli Yüksek 13. Hukuk Dairesi Başkanlığına gönderilmesine, 18.03.2014 gününde oybirliğiyle karar verildi.
