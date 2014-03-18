@@ -1,0 +1,21 @@
+9. Hukuk Dairesi 2012/7935 E. , 2014/8712 K.
+
+"İçtihat Metni"MAHKEMESİ : BAKIRKÖY 5. İŞ MAHKEMESİ
+TARİHİ : 22/12/2011
+NUMARASI : 2009/605-2011/834
+
+DAVA :Taraflar arasındaki, kıdem tazminatı, ihbar tazminatı, izin ücreti, fazla çalışma ücreti, hafta tatili ücreti, bayram ve genel tatil ücreti, ücret ile vergi iadesi alacaklarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hüküm süresi içinde duruşmalı olarak temyizen incelenmesi davalı avukatınca istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 18.03.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı adına Avukat Ö. K. geldi. Karşı taraf adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi tarafından düzenlenen rapor sunuldu, dosya incelendi gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı işçi tır şoförü olup açmış olduğu bu davada, iş sözleşmesinin işverence haksız olarak feshedildiğini ileri sürerek kıdem, ihbar tazminatlarıyla yıllık izin, fazla çalışma ücreti, hafta tatili ücreti, bayram ve genel tatil ücreti, ücret ve vergi iadesi alacaklarının ödetilmesini talep etmiştir.
+Davalı işveren devamsızlık sebebiyle haklı fesih savunmasında bulunmuştur.
+Mahkemece isteklerin kısmen kabulüne karar verilmiştir.
+Hükmü davalı temyiz etmiştir.
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davacı işçinin fazla çalışma yapıp yapmadığı konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+Somut olayda davacı işçi fazla çalışmaların ispatı konusunda tanık deliline dayanmıştır. Davacı tanıklarının tamamı işyerinde çalışmış kişiler değildir. Davalı işverenle aynı alanda faaliyet gösteren diğer şirketlerin tır şoförleri olup davacının günlük ve haftalık çalışma saatlerini tam olarak bilmeleri mümkün değildir. İ. firmasından yükleme ve boşaltma işlemleri yapılırken beraber bekledikleri ve bu arada konuştukları tanıklarca ifade edilmiştir. Davacı tanıklarının sözü edilen açıklamaları fazla çalışmanın ispatı konusunda yeterli değildir. Dosyaya sunulan İ. firması giriş kayıtları da saat içermediğinden fazla çalışma hesabına elverişli değildir. Davalı tanığının anlatımına göre davacının fazla çalışması bulunmamaktadır. Bu itibarla davacı işçinin haftalık 45 saati aşan çalışmalarını kanıtlayamadığı kabul edilerek fazla çalışma ücreti isteğinin reddine karar verilmelidir.
+3- Davacı işçi, hafta tatili ile bayram ve genel tatil çalışmaları karşılığı ücretlerini talep etmiş, davacı tanıklarının anlatımlarına göre isteklerin kabulüne karar verilmiştir. Yukarıda açıklandığı üzere davacı tanıklarının belirtilen çalışma düzenini bilmeleri mümkün değildir. Ancak dosyaya İ. firmasına ait araç giriş kayıtları sunulmuş olup, davacının kullandığı işverene ait araç plakası saptanarak davacının hafta tatili ile bayram ve genel tatil günlerinde çalışmasının olup olmadığı belirlenmelidir.
+Sonuç: Temyiz olunan kararın, yukarıda yazılı sebeplerle BOZULMASINA, davalı yararına takdir edilen 1.100.00 TL duruşma avukatlık parasının karşı tarafa yükletilmesine, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 18.03.2014 tarihinde oybirliğiyle karar verildi.
