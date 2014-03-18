@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3289 E. , 2014/2955 K.
+
+"İçtihat Metni"Nitelikli yağma ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 2. Ağır Ceza Mahkemesiyle ... 8. Ağır (TMK'nın 10. maddesiyle görevli) Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, 6526 sayılı Yasa hükümlerine ve ... 8. Ağır (TMK'nın 10. maddesiyle görevli) Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 05/11/2013 gün ve 2011/119 E. 2013/451 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/03/2014 tarihinde oybirliğiyle karar verildi.
