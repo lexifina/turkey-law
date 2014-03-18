@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2014/2602 E. , 2014/3817 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki hakem kararının iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili, davalı sigortalıların sigorta tahkim komisyonuna başvurarak, hayat sigortasına dayanarak sigorta bedeli 26.500,00 TL nin faizi ile birlikte davacıdan tahsilini istediğini, komisyonca 19.687,50 TL zararın yasal faizi ile tahsiline karar verildiğini, anılan komisyon kararının iptalini istemişlerdir.
+İptal Davasında mahkemece, 5684 sayılı Sigortacılık Kanunu 30/12. maddesi gereğince temyiz yolu açık iken veya kesin karar varken hakem kararının iptali için dava açılmasında hukuki yarar olmadığı ve HMK'nun 114/1-b maddesi gereğince dava şartı gerçekleşmediği, gerekçesi ile davanın reddine karar verilmiş; hüküm, davacı vekili temyiz etmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, özellikle 14.06.2007 tarih, 26552 Sayılı Resmi Gazetede yayımlanan ve aynı tarihte yürürlüğe giren 5684 sayılı Sigortacılık Kanunu’nun 30. maddesinin 12. fıkrası “Uyuşmazlığa düşen taraflar arasında, açık ve yazılı şekilde yapılması gereken sözleşme ile daha yüksek bir tutar belirlenmemişse, hakemin verdiği kırk bin Türk Lirasına kadar olan kararlar her iki taraf için kesindir. Kırk bin Türk Lirasının üzerindeki kararlar için temyize gidilebilir”
+hükmünü içermesine, Sigortacılıkta Tahkime ilişkin Sigortacılık Kanunu'nun 30. maddesinde tahkim usulüne ve yargı yollarına yönelik düzenlemenin, 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 407 ve devamı maddelerinde düzenlenen Tahkim usulü ve yargı yollarını gösteren düzenlemesine karşı özel bir düzenleme içermesine, bu anlamda Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Kurulu kararlarına karşı 6100 sayılı HMK'da düzenlenen iptal davası değil ancak Sigortacılık Kanunu'nunda belirtilen yasa yolu olan temyiz yoluna gidilebileceğine göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 0,90 TL kalan onama harcının temyiz eden davacıdan alınmasına 18.03.2014 gününde oybirliğiyle karar verildi.
