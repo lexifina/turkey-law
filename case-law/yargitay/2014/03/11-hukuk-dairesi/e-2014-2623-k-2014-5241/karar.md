@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/2623 E. , 2014/5241 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davada verilen 02.12.2002 gün ve 2002/486-2012/1331 sayılı kararı bozan Daire’nin 11.10.2013 gün ve 2013/1153-2013/18111 sayılı kararı aleyhinde davalılardan Banka vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, giderek vadeli hesap açtıran müvekkiline, bu paranın gerekirse bulunan şubelerinde değerlendirileceği, bu nedenle yüksek faiz uygulanacağı ifade edilerek hesap tarihi itibariyle banka cüzdanı verilmeyip sonradan verildiğini, anılan bankaya el konulduktan sonra cüzdanlar üzerinde ibaresinin bulunduğunun anlaşıldığını,tarafından paravan bir banka kurularak off shore hesabında gözüken paraların Kıbrıs'a gönderilmeden kendi hesaplarında toplandığını ve buradan ... bünyesinde kredi olarak dağıtıldığını, ...'a katıldığından, davalı bankanın da sorumluluğu bulunduğunu ileri sürerek, 22.485.000.215 TL'nin 12.10.1999 tarihinden itibaren faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalılar vekilleri, husumetten ve esastan davanın reddini savunmuştur.
+Mahkemece, davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizce davacı yararına bozulmuştur.
+Bu kez davalılardan Banka vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılardan Banka vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılardan Banka vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 01,95 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 228,00 TL para cezasının karar düzeltilmesini isteyen davalı alınarak gelir kaydedilmesine, 18.03.2014 tarihinde oybirliğiyle karar verildi.
