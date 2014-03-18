@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2014/2163 E. , 2014/3220 K.
+
+"İçtihat Metni"MAHKEMESİ : Silivri 1. İcra Hukuk Mahkemesi
+TARİHİ : 03/01/2014
+NUMARASI : 2013/379-2014/4
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı kiraya veren tarafından davalı kiracı hakkında kira parasının tahsili için tahliye istemli olarak yapılan icra takibine davalı kiracının itiraz etmesi üzerine icra mahkemesinden itirazın kaldırılması,kiralananın tahliyesi ve icra inkar tazminatı isteminde bulunulmuş, icra mahkemesince davanın kısmen kabulü ile davacı kiraya veren vekili tarafından ödemelerin gerçekleştiği beyan edildiğinden itirazın kaldırılması istemi konusunda karar verilmesine yer olmadığına, temerrüt nedeniyle kiralananın tahliyesine karar verilmesi üzerine, karar davalı kiracı tarafından tahliyeye ilişkin olarak temyiz edilmiştir.
+Davacı kiraya veren vekili, kiralananda kiracı olan davalının 01.03.2013 başlangıç tarihli ve bir yıl süreli kira sözleşmesi gereğince Ağustos 2013 ayı bakiye kirası 131.50 TL'yi ödemediğinden bahisle davalı kiracı hakkında icra takibi yapmış, davalı kiracıya Örnek 13 ihtarlı ödeme emri 25.10.2013 tarihinde tebliğ edilmiştir. İhtarlı ödeme emrinde otuz günlük süre verilmiştir. İcra İflas Kanunu’nun 269 / 1 maddesinin göndermesi ile 6098 Sayılı Türk Borçlar Kanunu'nun 315. maddesindeki ( mülga 818 Sayılı Borçlar Kanunu'nun 260. maddesi ) otuz günlük süre beklenmeden 05.11.2013 tarihinde icra mahkemesinden tahliye isteminde bulunulmuştur. Bu nedenle tahliye isteminin reddine karar verilmesi gerekirken, yazılı şekilde tahliyeye karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 18.03.2014 tarihinde oybirliğiyle karar verildi.
