@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2014/3860 E. , 2014/5284 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dava, karz akdine dayalı faiz indirimi istemine ilişkin olup, taraflar tacir değildir.
+Uyuşmazlığın niteliğine ve tarafların sıfatına göre, dosyanın temyiz incelemesi, Yargıtay 13. Hukuk Dairesinin görevine girmektedir.
+SONUÇ: Yukarıdaki açıklanan nedenlerle, dosyanın görevli Yargıtay 13. Hukuk Dairesi Başkanlığı’na GÖNDERİLMESİNE, 18.03.2014 tarihinde oybirliğiyle karar verildi.
