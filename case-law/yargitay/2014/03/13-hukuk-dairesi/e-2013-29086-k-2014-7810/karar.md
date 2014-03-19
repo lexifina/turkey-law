@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2013/29086 E. , 2014/7810 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 9. Asliye Hukuk Mahkemesi
+TARİHİ : 05/02/2013
+NUMARASI : 2010/47-2013/43
+
+Taraflar arasındaki sözleşmenin feshinin iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı eczacı, davalı kurumca 19.11.2009 tarihinde eczanesinde yapılan denetimde , kime ait olduğu belli olmayan ilaç küpürleri ,sağlık raporları ve nüfus cüzdanı fotokobisi bulunduğundan 6 ay süreyle sözleşmesinin fesih edildiğini, ve 250 TL idari para cezası uygulandığını, haksız ve tek taraflı 28.01.2011 tarihli fesih işlemi ile para cezasının iptaline karar verilmesini istemiştir.
+Davalı yapılan işlemin hukuka uygun olduğunu savunarak davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiştir. Hüküm, davacı tarafından temyiz edilmiştir.
+Davacıya ait eczanede yapılan denetim sonucunda 200 adet sağlık raporu fotokobisi ve reçete karşılığı bulunmayan ve kime ait olduğu ispatlanamayan kupürler ve kupürü kesik ilaçlar bulunması sebebiyle 2009 protokolünün 6.3.2 ve 6.3.7 maddeleri uyarınca sözleşmesinin fesh edilerek cezai şart uygulandığı ve yapılan yargılama sonucunda davacının sözleşme hükmüne aykırı davrandığının kabulü ile davanın reddine karar verilmiş ise de davacının gerek yargılama gerek temyiz aşamasında ibraz ettiği 1.02.2012 tarihli Sosyal Güvenlik Kurumu Protokolünün, davaya konu eylemlerle ilgili 2009 protokolünün 6.3.2 ve 6.3.7 maddelerinin protokolün yürürlüğe girdiği 01.02.2012 tarihinden itibaren yürürlükten kaldırıldığı sabit olmakla beraber 6.12 maddesinde" Bu protokolün yürürlük tarihinden önce herhangi bir nedenle Kurumca veya Kuruma devredilen kurumlarca sözleşmesi feshedilen eczacının yazılı talebi halinde; kurumca tespit edilen ve sözleşmesinin feshedilmesine neden olan fiil 2013/29086-2014/7810
+/fiiler için bu protokolün (5) ve (6) numaralı maddelerinde yer alan hükümler uygulanır.Bu protokolün yürürlük tarihinden önce (5.3) numaralı maddede sayılan fıilerden dolayı sözleşmesi feshedilen eczanelerin yazılı talebi üzerine, bu protokoldeki cezai şart ve fesih hükümleri uygulanır, yine 2012 protokolüne eklenen ek Protokolün 7.maddesi uyarınca; "01.02.2012 tarihinde imzalanan protokolden önceki protokollerde sözleşmenin feshi ve cezai şartı gerektiren maddelerden bu protokolde kaldırılmış olanlar nedeniyle sözleşme feshi ve/veya cezai şart uygulanmış olan işlemler, konusu kalmadığından durdurulur ve işlem yapılmaz " hükmünün düzenlendiği yazılıdır. Hal böyle olunca 2012 yılı "...Eczanelerden ilaç teminine ilişkin protokole , eklenen ek protokol 7.maddesi de mahkemece birlikte değerlendirilip sonucuna uygun karar verilmesi gerektiği halde bu husus gözden kaçırılarak yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 19.03.2014 gününde oybirliğiyle karar verildi.
