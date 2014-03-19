@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/1463 E. , 2014/5296 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada e bozmaya uyularak verilen 21/02/2013 tarih ve 2012/255-2013/114 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosyanın incelenmesinde duruşma için gerekli tebligat giderinin yatırılmamış olması nedeniyle 6100 Sayılı Kanun'un geçici 3/2. maddesi delaletiyle uygulanması gereken HUMK'nın 3156 sayılı kanun ile değişik 438/1. maddesi gereğince duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin 05.05.2005 tarihinde davalı şirkete 27.000 TL borç verdiğini, usulüne uygun şekilde ihtarname keşide edildiği halde davalının borcunu ödemediğini ileri sürerek, şimdilik anılan meblağın temerrüt faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin davacıdan borç para almadığını, iki yıldan fazla bir süre bu paranın talep edilmemesinin hayatın olağan akışına uygun olmadığını, müvekkilinin davacıdan alacaklı olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, Dairemiz bozma ilamına uyularak, dosya kapsamına göre; davalının 18.920 TL tutarındaki alacaklı olduğu bedelin davacının 57.000 TL alacağından düşülerek toplamda davacının davalıdan 38.080 TL alacaklı olduğu gerekçesiyle; davanın kabulüne, 27.000 TL alacağın temerrüt faizi ile birlikte davalıdan tahsiline, davacının fazlaya dair haklarının saklı tutulmasına karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.382,40 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 19.03.2014 tarihinde oybirliğiyle karar verildi.
