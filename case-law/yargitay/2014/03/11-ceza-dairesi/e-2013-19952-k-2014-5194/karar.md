@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2013/19952 E. , 2014/5194 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Başbakanlık Özelleştirme İdaresi Başkanlığınca, Dairemize gönderilen 12.11.2013 tarih ve 29415146-2525 sayılı cevabi yazısından, suça konu mühürleme tutanaklarını düzenleyen ...Elektrik Dağıtım A.Ş.'nin, mühürleme tarihlerinden önce özelleştirildiği anlaşılmış olup, mühür bozma suçunun fiil öğesi bağlamında hukuka aykırılık unsurunun oluşması için, mühürleme yetkisinin kanuni dayanağının bulunmasının zorunlu olduğu, ne özelleştirme uygulamaları hakkındaki 4046 sayılı Kanun’da, ne 20.02.2001 tarih ve 4628 sayılı Elektrik Piyasası Kanunu ile 14.03.2013 tarih ve 6446 sayılı Elektrik Piyasası Kanunu’nda, ne de başka bir özel Yasada özelleştirme sonrasında özel şirketlere verilen mühürleme yetkisine aykırı davrananlar hakkında TCK’nun 203. maddesi hükümlerinin uygulanacağına ilişkin bir hükme yer verilmediği/buna göre özel hukuk tüzel kişisi olarak kamusal yetki kullanma hakkı olmadığından, Anayasa ve Kanuna dayalı kamusal yetkiyi kullanan bir makam tarafından konulmuş mühürleme işleminin bulunmaması nedeniyle, sanığa yüklenen "mühür bozma" suçunun unsurları oluşmadığı cihetle, beraat kararı sonucu itibariyle doğru bulunduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün istem gibi ONANMASINA, 19.03.2014 tarihinde oybirliğiyle karar verildi.
