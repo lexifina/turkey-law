@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2014/2594 E. , 2014/5339 K.
+
+"İçtihat Metni"Davacı ... Yapı İnş. Sosyal Hiz. Turz. Nak. San. ve Tic. Ltd. Şti vek. Av. ... ile davalı ... Nakl. Hafriyat İnş. Petrol ürün. Gıda San. ve Dış Tic. Ltd. Şti. vek. Av. ... aralarındaki menfi tespit davası hakkında ... 4. Asliye Hukuk Mahkemesinden verilen 14.06.2013 gün ve 2012/705 E. - 2013/682 K. Sayılı hükmün davalı vekili tarafından temyiz edilmiş ancak mahkemece 11.11.2013 tarihli ek kararla temyiz isteminin süre yönünden reddine karar verilmiş, bu karar da davalı vekilince temyiz edilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+Mahkemenin 14.06.2013 tarih, 2012/705 Esas, 2013/682 sayılı kararının davalı vekili tarafından temyiz edildiği, mahkemenin 11.11.2013 tarihli ek karar ile temyiz isteminin süreden reddine karar verildiği, iş bu ek kararın davalı vekilince 21.11.2013 tarihinde tebliğ edildiği, davalı vekilinin iş bu ek kararı 11.12.2013 tarihinde temyiz ettiği 6100 sayılı HMK'nun geçici 3. maddesi yollamasıyla HUMK'nun 432. maddesine göre temyiz isteminin reddi kararlarının temyiz süresinin 7 gün olduğu, ek kararın süresi içinde temyiz edilmediği anlaşılmakla davalı vekilinin temyiz isteminin reddine karar verilmiştir.
+SONUÇ: Yukarıda açı...an nedenlerle davalı vekilinin 11.11.2013 tarihli ek kararı temyiz talebinin REDDİNE, peşin harcın istek halinde iadesine, 19.03.2014 gününde oybirliğiyle karar verildi.
