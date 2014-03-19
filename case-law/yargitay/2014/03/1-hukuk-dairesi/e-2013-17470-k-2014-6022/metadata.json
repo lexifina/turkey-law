@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "1. Hukuk Dairesi",
+  "chamber_as_listed": "1. Hukuk Dairesi",
+  "esas_no": "2013/17470",
+  "karar_no": "2014/6022",
+  "decision_date": "2014-03-19",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=284551900",
+  "source_id": "284551900",
+  "source_sha256": "725020f374a150a6ba65f2fd57824f025e3d5e8c1e12e8d24262a23aac61daea",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:284551900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
