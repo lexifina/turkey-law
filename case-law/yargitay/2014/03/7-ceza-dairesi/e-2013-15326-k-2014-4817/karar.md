@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2013/15326 E. , 2014/4817 K.
+
+"İçtihat Metni"Tebliğname No : K.Y.B. - 2013/267108
+
+3213 sayılı Maden Kanunu'na muhaelfet eyleminden dolayı P.Maden Enerji Kimya Sanayi ve Ticaret A.Ş.hakkında Enerji ve Tabi Kaynaklar Bakanlığı Maden İşleri Genel Müdürlüğünün 10/11/2011 tarihli ve 578226 sayılı kararı ile uygulanan 865.427,00 Türk lirası idari para cezasına karşı yapılan başvurunun reddine dair Ankara 10. Sulh Ceza Mahkemesinin 04/09/2012 tarihli ve 2012/8 değişik iş sayılı kararına karşı yapılan itirazın reddine dair Ankara 5. Asliye Ceza Mahkemesinin 03/12/2012 tarihli ve 2012/407 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 30.07.2013 gün ve 48630 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 09.10.2012 gün ve KYB. 2013-267108 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Kabahatli P. Maden Enerji Kimya Sanayi ve Ticaret A.Ş.nin Sivas ili Kangal ilçesinde faaliyet göstermesi karşısında, itiraz konusunda karar verme yetkisinin faaliyet alanındaki mahkemelerde olması karşısında itirazın bu yönden kabulü yerine reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Ankara 5.Asliye Ceza Mahkemesinin 03.12.2012 gün ve 2012/407 değişik iş sayılı kararının CMK.nın 309/4. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 19.03.2014 günü oybirliğiyle karar verildi.
