@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3402 E. , 2014/3066 K.
+
+"İçtihat Metni"Silahla neticesi sebebiyle ağırlaşmış kasten yaralama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 1. Ağır Ceza Mahkemesiyle Kulp Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kulp Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 14/11/2013 gün ve 2013/456 E. 2013/427 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/03/2014 tarihinde oybirliğiyle karar verildi.
