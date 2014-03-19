@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3414 E. , 2014/3088 K.
+
+"İçtihat Metni"Yaralama ve tehdit suçlarından sanık ...'nın yapılan yargılanması sırasında; ... ... 10. Ağır Ceza Mahkemesiyle ... 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İsanbul ... 10. Ağır Ceza Mahkemesinin 26/09/2013 gün ve 2013/134 E. 2013/15 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/03/2014 tarihinde oybirliğiyle karar verildi.
