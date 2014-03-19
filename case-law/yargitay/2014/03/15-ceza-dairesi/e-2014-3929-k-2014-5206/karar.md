@@ -1,0 +1,6 @@
+15. Ceza Dairesi 2014/3929 E. , 2014/5206 K.
+
+"İçtihat Metni"
+
+Hırsızlık ve mala zarar verme suçlarından sanıklar ..., ... ve ... hakkında yapılan yargılama sonunda Boğazlıyan Asliye Ceza Mahkemesinin 2012/45 Esas, 2012/177 sayılı kararı ile gelen dosya Dairemizin 06.02.2013 gün ve 2012/22392 Esas, 2013/2128 Karar sayılı ilamındaki maddi hatanın düzeltilmesi talebi üzerine Yargıtay Cumhuriyet Başsavcılığının 2013/406135 sayılı tebliğnamesi ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 06.02.2013 tarih ve 2012/22392 Esas, 2013/2128 Karar sayılı ilamında "sanıklar hakkında ... Köyü içme suyuna ait trafoya yönelik kamu malına zarar verme ve katılanlar ..., ... ve ...'e yönelik mala zarar verme suçlarından kurulan hükümlerin incelenmesinde "kamu malına zarar verme suçlarını oluşturduğu" olarak yazılmakla maddi hatanın yapıldığı anlaşılmakla, 5560 sayılı Kanunun 29. maddesi ile değişik 5320 sayılı Kanunun 8. maddesinin 1. fıkrası gereğince düzeltilmesi mümkün görüldüğünden, ilamın anılan bölümünün "... Köyü içme suyu trafosuna yönelik kamu malına zarar verme, katılanlar ...,..., ...'e yönelik mala zarar verme" olarak düzeltilmesine, dosyanın mahalline gönderilmesi için Yargıtay C. Başsavcılığına TEVDİİNE, 19/03/2014 tarihinde oybirliğiyle karar verildi.
