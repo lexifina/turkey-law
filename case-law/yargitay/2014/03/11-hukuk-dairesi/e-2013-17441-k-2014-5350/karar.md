@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2013/17441 E. , 2014/5350 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davada bozmaya uyularak verilen 26.09.2013 tarih ve 2012/96-2013/417 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline ait ayva bahçelerinin ”rşı davalı tarafından sigorta örtüsüne alındığını, 2007 yılı Nisan ayı içinde meydana gelen don olayı nedeniyle ayva ağaçlarındaki meyvelerin zarar gördüğünü, talep edilmesine rağmen davalı tarafından hasar bedelinin ödenmediğini ileri sürerek, şimdilik 12.400,00 TL’nin temerrüt faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, don olayının meydana geldiği tarihte ağaçlardaki çiçeklenmenin devam ettiğini, meyve oluşumunun başlamadığını, bu nedenle hasarın teminat kapsamı dışında olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda, iddia, savunma bilirkişi kurulu raporu ve tüm dosya kapsamına göre, davacıya ait ayva ağaçlarında meyve oluşumu döneminde nisan ayında meydana gelen don olayı nedeniyle hasar oluştuğu, rizikonun teminat kapsamı içinde kaldığı gerekçesiyle, davanın kısmen kabulüne, 12.400 TL'nin 30/11/2007 tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 635,00 TL temyiz ilam harcının temyiz edenden alınmasına, 19.03.2014 tarihinde oybirliğiyle karar verildi.
