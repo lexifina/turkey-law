@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/13791 E. , 2014/6818 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/1-a, 52/2-4, 53/6 maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki araçla gündüz vakti, yerleşim yeri içerisinde, bölünmüş yolda seyri sırasında, hastane önünden yolun sağından yola giren 1990 doğumlu ...'a çarparak ölümüne sebep olduğu olayda, yayanın yol içinde katettiği mesafe, sanığın aracının çarpmadan sonra 89 metre ilerde durabilmesi, aracında meydana gelen hasarın ağırlığı ve olay yerinin hastane önü olması bir arada değerlendirildiğinde mahkemece hükme esas alınan Adli Tıp Kurumu Ankara Grup Başkanlığı Trafik İhtisas Dairesi'nin 12/12/2011 tarihli ve sanığın alt düzeyde tali kusurlu olduğu yönündeki raporunun oluşa uygun olduğu anlaşılmakla tebliğnamdeki kusur durumunun tespiti için yeniden araştırma yapılması yönündeki düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin ile katılan vekilinin kusura ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında tayin edilen 1 yıl 8 ay hapis cezanın adli para cezasına çevrilmesi sırasında uygulanan maddenin gösterilmemesi ve hesap hatası yapılarak sonuçta "12100 TL" yerine "12000 TL" eksik ceza tayini,
+Kanuna aykırı olup, katılan vekilinin temyizi bu itibarla yerinde görülmekle, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının sonuç cezayı belirleyen 3. paragrafındaki “52/2” maddesinden önce gelmek üzere “50/1-a-4 ve “ ibaresinin eklenmesine, “ 12.000 TL” ibaresinin “ 12.100 TL” olarak düzeltilmesine, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 19.03.2014 tarihinde oybirliği ile karar verildi.
