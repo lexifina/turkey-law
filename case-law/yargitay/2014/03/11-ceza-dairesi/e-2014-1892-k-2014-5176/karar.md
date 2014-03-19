@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/1892 E. , 2014/5176 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Bozma sonrasında yapılan yargılama neticesinde hükmolunan cezanın, bozmaya konu önceki cezadan daha az olduğu cihetle, 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 326/2. maddesindeki düzenleme de dikkate alındığında, bozma ilamına karşı beyanının tespiti amacıyla yaklaşık 6 yıl boyunca aranmasına rağmen yakalanamayan ve beyanı tespit edilemeyen sanığın bozma ilamına karşı diyecekleri sorulmadan, önceki hükümden daha az cezaya mahkum edilmesinde usul ve yasaya aykırı bir durum bulunmadığı cihetle tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Bozmaya uyulmak suretiyle yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca 765 ve 5237 sayılı Yasaların ilgili bütün hükümleri somut olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş, incelenen dosyaya göre kurulan hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 19.03.2014 gününde oybirliğiyle karar verildi.
