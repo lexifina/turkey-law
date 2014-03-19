@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3462 E. , 2014/3070 K.
+
+"İçtihat Metni"Basit tehdit suçundan sanık ... Yüceldal ve suç ortaklarının yapılan yargılanmaları sırasında; ... 4. Asliye Ceza Mahkemesiyle ... 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 1. Sulh Ceza Mahkemesinin görevsizlik kararından sonra dosyanın gönderildiği ... 4. Asliye Ceza Mahkemesince verilen 08/11/2013 tarih ve 2013/683 Esas, 2013/642 Karar sayılı karşı görevsizlik kararının ... 1. Ağır Ceza Mahkemesinin 21/11/2013 tarih 2013/1513 Değişik İş sayılı Kararı ile kaldırılarak CMK'nın 4/2 maddesi gereğince olumsuz görev uyuşmazlığının çözümlendiği anlaşılmakla, dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/03/2014 tarihinde oybirliğiyle karar verildi.
