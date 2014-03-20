@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2014/2869 E. , 2014/5430 K.
+
+"İçtihat Metni" verilen 31/01/2013 tarih ve 2012/675-2013/65 sayılı kararın Yargıtayca incelenmesi ihtiyati hacze itiraz edenler vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati hacze itiraz edenler vekili, müvekkillerinin müşterek borçlu müteselsil kefili olduğu kredi borcunun ipotekle teminat altına alındığını, alacağın muaccel olmadığını, müvekkilleri yönünden yasada öngörülen şartların da oluşmadığını ileri sürerek, ihtiyati haciz kararının kaldırılmasını talep etmiştir.
+İhtiyati haciz isteyen vekili, talebin reddini savunmuştur.
+Mahkemece, ihtiyati haciz isteyen alacaklının, kredi sözleşmesinde müşterek borçlu müteselsil kefil sıfatı taşıyan ihtiyati hacze itiraz eden borçlular aleyhine, kefilin kefaletinin teminatı olarak değil borçlunun borcunun teminatı için tesis edilen rehine başvuru şartı olmaksızın BK'nın 487/1. maddesine dayanarak ihtiyati haciz talebinde bulunmasında engel bir durum bulunmadığı gerekçesiyle, talebin reddine karar verilmiştir.
+Kararı, ihtiyati hacze itiraz edenler vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, ihtiyati hacze itiraz edenler vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, ihtiyati hacze itiraz edenler vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz edenlerden alınmasına, 20/03/2014 tarihinde oybirliğiyle karar verildi.
