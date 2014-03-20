@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/1295 E. , 2014/5388 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davada verilen 17.05.2012 gün ve 2011/537-2012/138 sayılı kararı onayan Daire’nin 22.10.2013 gün ve 2013/2032-2013/18405 sayılı kararı aleyhinde davalı şirket ve fer'i müdahil vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili asıl ve birleşen davada, müvekkillerinin davalı şirket aracılığı ile hisse senedi alım satımı yaptıklarını, davalı gerçek kişinin müvekkillerinin izni olmadan bir kısım hisse senetlerini satarak yine talimat olmadan başka hisse senetleri aldığını, bu nedenle müvekkillerinin zarar ettiğini ileri sürerek, toplam 26.564,00 TL’nin temerrüt faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekilleri ayrı ayrı, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar, davalı şirket vekili ve fer'i müdahil vekilinin temyiz istemi üzerine Dairemizce onanmıştır.
+Bu kez davalı şirket vekili ve fer'i müdahil vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı şirket ve fer'i müdahil vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı şirket ve fer'i müdahil vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 01,95 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, karar düzeltme isteyen fer'i müdahil harç ve cezadan muaf olduğundan harç ve ceza alınmasına mahal olmadığına, 20.03.2014 tarihinde oybirliğiyle karar verildi.
