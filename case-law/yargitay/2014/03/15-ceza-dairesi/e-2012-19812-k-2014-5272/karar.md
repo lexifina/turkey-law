@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2012/19812 E. , 2014/5272 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın, katılan ... Taşımacılık ve Ticaret A.Ş ile yaptığı nakliye sözleşme çerçevesinde, sevk ve idaresinde bulundurduğu ... plakalı araçla Irak ülkesine götürmek için aldığı 27.340 kg motorin yükünün 400 kg'lık kısmını satarak mal edindiği, bu hususun da ...Gümrük Sahası'nda yapılan tartım sonucunda tespit edildiğinin iddia edildiği olayda, sanığın serbest dolaşımda olmayan motorin yükünü aracına yükleyerek... Gümrük Sahası'na getirdiği, yapılan kontrollerde 400 kg yük eksikliğinin farkedildiği, sanığın itirazı üzerine aktarma yapıldığı ve aracın boş ve dolu tartımları neticesinde toplam 400 kg yük eksikliğinin farkedildiği, ancak aktarma esnasında bir miktar yükün yere döküldüğü ve bunun tutanağa geçirilmediği, bir kısım görevlilerin tutanak tanzim edilirken orada olmadıkları ve daha sonra tutanağı imzaladıkları, bu görevliler ile ilgili ayrıca soruşturma başlatıldığı, aracın yapılan ilk kontrolünde mühürlerin sağlam olduğunun tespit edildiği, bu haliyle sanığın üzerine atılı suçu işlediğine dair mahkumiyetine yeterli, her türlü şüpheden uzak kesin ve inandırıcı delil elde edilemediği gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 20.03.2014 tarihinde oy birliğiyle karar verildi.
