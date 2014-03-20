@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2014/315 E. , 2014/1967 K.
+
+"İçtihat Metni"
+Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış, eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Dava, sözleşme yapma vaadi üzerine yapılan giderler bedelinin tahsili istemiyle girişilen takibe vâki itirazın iptâline ilişkindir. Davalı akdî ilişkinin varlığını inkâr etmiş, mahkemece davanın kabulüne dair verilen karar, davalı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle davanın Patoloji Derneği ... Şubesi aleyhine açılmış olmasına mahkeme kararının başlığında ... Patoloji A.B.D isminin yazılmış olmasının maddi hataya dayalı olup mahkemesince her zaman düzeltilebileceğine göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Taraflar arasındaki uyuşmazlık akdî ilişkinin kurulması için ön görüşmenin yapılıp yapılmadığı noktasındadır. Mahkemece yapılan yargılama sonucu davalı karar defterine ve dosyadaki delillere göre bilirkişi incelemesi yaptırılmak suretiyle davacı alacağı hesaplanmıştır. Bu haliyle alacağın likid ve davalının icra takibine itirazında haksız olduğu kabul edilemez. O halde davacının icra inkâr tazminatı isteminin reddine karar verilmesi gerekirken kabulü yönünde hüküm kurulması doğru olmadığından kararın bozulması gerekir ise de, düşülen yanlışlığın giderilmesi yeniden yargılamaya ihtiyaç göstermediğinden hükmün HMK’nın geçici 3. madde yollamasıyla HUMK’nın 438/VII. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2. bent uyarınca hüküm fıkrasının 1. bendinin son paragrafında yer alan “Alacağın likid niteliği gözetilerek kabul edilen asıl alacak üzerinden %40 icra inkâr tutarı 9.227,93 TL’nin davalıdan tahsili ile davacıya ödenmesine” bölümünün çıkarılarak yerine “Koşulları oluşmadığından davacının icra inkâr tazminatı isteminin reddine” kelime dizisinin yazılmasına ve hükmün değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine, 20.03.2014 gününde oybirliğiyle karar verildi.
