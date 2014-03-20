@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3441 E. , 2014/3154 K.
+
+"İçtihat Metni"Hırsızlık, mala zarar verme, konut dokunulmazlığını ihlal ve suç eşyasının satın alınması suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle ...Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi gereğince, yerinde görülmeyen ...Asliye Ceza Mahkemesinin 21/02/2013 gün ve 2012/166 E. 2013/49 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/03/2014 tarihinde oybirliğiyle karar verildi.
