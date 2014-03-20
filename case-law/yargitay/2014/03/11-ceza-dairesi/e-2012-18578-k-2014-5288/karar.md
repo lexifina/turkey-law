@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/18578 E. , 2014/5288 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2011/336744
+MAHKEMESİ : Gelibolu Asliye Ceza Mahkemesi
+TARİHİ : 23/06/2011
+NUMARASI : 2008/258 (E) ve 2011/117 (K)
+SUÇ : Mühür bozma
+
+TCK'nun 203. maddesi, esasta bir şeyin saklanmasını veya varlığının olduğu gibi muhafazasını sağlamak üzere, kanunun veya yetkili makamların emrine uyularak konulmuş mührün kaldırılmasını cezalandırmaktadır. Burada mühürleme işleminin amacı Devlet yönetiminin bir şeyi koruma altına alma ve başkalarının tasarrufunu önleme iradesinin konulan mühürle açıklanması olup, bu iradeyi etkisiz duruma getirerek onu ihlal eden herhangi bir eylem gerçekleştiği takdirde suç işlenmiş olacaktır. Bu nedenle, yasaya uygun biçimde konulan bir mührün varlığı, mühür bozma suçunun ön koşuludur. Elektrik sayaçlarında bulunan ve bakanlık mührü olarak adlandırılan mühürlerin sayaçların imali aşamasında konulup amacının, üretilen sayacın uluslararası standartlara uygun olarak üretildiği ve bu standartlara uygun tüketimi kaydettiğini açıklayıcı mahiyette bulunduğu, bu mühürlerin sayaçlara takılması işlemiyle elektrik dağıtım şirketlerinin bir ilgisinin bulunmaması, sanık hakkında düzenlenen 03.12.2007 tarihli kaçak/usülsüz elektrik tespit tutanağında bakanlık mühürlerine müdahale edildiği tespit edilmiş olup, elektrik dağıtım şirketi tarafından sanığın kaçak elektrik kullanımının engellenmesine yönelik bir mühürleme ve bunun sonucunda gerçekleşen mühür bozma iddiasında bulunulmaması karşısında; sayaçların imali aşamasında konulan bakanlık mührünün anılan Yasa ve maddesinde belirtilen mühür olarak kabul edilemeyeceği cihetle; suçun yasal unsurlarının oluşmadığı gözetilerek sanığın beraatine karar verilmesi gerekirken yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 20.03.2014 gününde oybirliğiyle karar verildi.
