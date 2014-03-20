@@ -1,0 +1,33 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/7174 E. , 2014/6464 K.
+
+"İçtihat Metni"
+
+Mahkemesi :İş Mahkemesi
+Dava Türü : İşe İade
+
+YARGITAY İLAMI
+
+Taraflar arasındaki işe iade davasının yapılan yargılaması sonunda; hüküm duruşmalı olarak süresi içinde davalı ... Eğitim ve Sosyal Yardım Vakfı Sağlık Tesisleri İktisadi İşletmesi vekili tarafından temyiz edilmiş ise de; işin mahiyeti itibariyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Davacı vekili, iş akdinin tek taraflı ve haksız olarak feshedildiğini belirterek işe iadesine ve boşta geçen süre ve işe başlatmama tazminatlarının hüküm altına alınmasını talep etmiştir.
+Davalı işveren vekili, davanın reddini beyan etmiştir
+Mahkeme, davalılar arasında muvazza olduğunu, asıl işverenin ... Eğitim İşletmesi olduğunu ve haklı nedenin işveren tarafından ispatlanamamış olması nedeniyle davanın davalı ... Sağlık Hizmetleri Ltd. Şti.yönünden reddine, .... Eğitim ve Sosyal Yardım Vakfı Sağlık Tesisleri İktisadi İşletmesi yönünden kabulüne, feshin geçersizliğine ve davacının işe iadesine karar vermiştir.
+İş sözleşmesinin hak düşürücü süre içinde feshedilip feshedilmediği hususu taraflar arasında uyuşmazlık konusudur.
+İşçi veya işveren bakımından haklı fesih nedenlerinin ortaya çıkması halinde, iş sözleşmesinin diğer tarafının sözleşmeyi haklı nedenle fesih yetkisinin kullanılma süresi sınırsız değildir. Bu bakımdan 4857 İş Kanununun 26 ncı maddesinde, fesih nedeninin öğrenildiği tarih ile olayın gerçekleştiği tarih başlangıç esas alınmak üzere iki ayrı süre öngörülmüştür. Bu süreler içinde fesih yoluna gitmeyen işçi ya da işverenin feshi, haklı bir feshin sonuçlarını doğurmaz. Bu süre, feshe neden olan olayın diğer tarafça öğretilmesinden itibaren altı işgünü ve herhalde fiilin gerçekleştiği tarihten itibaren bir yıl olarak belirlenmiştir.
+4857 sayılı İş Kanununda, işçinin maddî çıkar sağlamış olması halinde bir yıllık sürenin işlemeyeceği öngörülmüştür. O halde, haklı feshe neden olan olayda işçinin maddî bir menfaati olmuşsa, altı işgününe riayet etmek koşuluyla olayın üzerinden ne kadar süre geçerse geçsin işverenin haklı fesih imkânı vardır.
+Altı iş günlük süre işçi ya da işverenin haklı feshe neden olan olayı öğrendiği günden itibaren işlemeye başlar. Olayı öğrenme günü hesaba katılmaksızın, takip eden iş günleri sayılarak altıncı günün bitiminde haklı fesih yetkisi sona erer.
+İşverenin tüzel kişi olması durumunda altı işgünlük süre feshe yetkili merciin öğrendiği günden başlar. Bu konuda müfettiş soruşturması yapılması, olayın disiplin kurulunca görüşülmesi süreyi başlatmaz. Olayın feshe yetkili kişi ya da kurula intikal ettirildiği gün altı iş günlük sürenin başlangıcını oluşturur. Bir yıllık süre ise her durumda olayın gerçekleştiği günden başlar.
+Haklı fesih nedeninin devamlı olması durumunda hak düşürücü süre işlemez. Örneğin, ücreti ödenmeyen işçi ödeme yapılmadığı sürece her zaman haklı nedenle iş sözleşmesini feshedebilir. Bu örnekte işçi açısından haklı fesih nedeni her an devam etmektedir. Ancak işçinin daimî olarak bir başka göreve atanması veya iş şartlarının esaslı şekilde ağırlaştırılması halinde, bu değişikliğin sonuçları sürekli gibi görünse de işlem anlıktır. Buna göre sözleşmesini feshetmeyi düşünen işçinin bunu altı işgünü içinde işverene bildirmesi gerekir. Yine işyerinde işi yavaşlatma ve üretimi düşürme eyleminin süreklilik göstermesi durumunda, altı iş günlük süre eylemin bittiği tarihten başlar.
+İşçinin ücretinin ödenmemesi temadi eden bir durum olmakla birlikte fesih hakkı ödemenin yapıldığı ana kadar kullanılabilir. Aksi halde Yasanın 24/III-e maddesinde öngörülen neden ortadan kalkmış olur. Fesih iradesinin altı iş günü içinde açıklanması yeterli olup, bu süre içinde tebligatın muhatabına ulaşmış olması şart değildir
+4857 sayılı Yasanın 26 ncı maddesinde öngörülen altı işgünlük ve bir yıllık süreler ayrı ayrı hak düşürücü niteliktedir. Bir başka anlatımla fesih hakkının öğrenmeden itibaren altı iş günü ve olayın gerçekleşmesinden itibaren bir yıl içinde kullanılması şarttır. Sürelerden birinin dahi geçmiş olması haklı fesih imkânını ortadan kaldırır. Hak düşürücü sürenin niteliğinden dolayı taraflar ileri sürmese dahi, hâkim resen dikkate almak zorundadır.
+Bu maddede belirtilen süreler geçtikten sonra bildirimsiz fesih hakkını kullanan taraf, haksız olarak sözleşmeyi bozmuş sayılacağından ihbar tazminatı ile şartları oluşmuşsa kıdem tazminatından sorumlu olur.
+Yukarıda değinilen altı iş günlük ve bir yıllık hak düşürücü süreler, işçi açısından 24/II madde, işveren açısından ise 25/II maddede belirtilen sebeplere dayanan fesihler yönünden aranmalıdır. Bu itibarla, geçerli nedene dayanan fesih durumlarında, 26 ncı maddede öngörülen hak düşürücü süreler işlemez. Dairemizin istikrar kazanmış uygulaması bu yönde olup, geçerli nedene dayanılarak yapılan fesihlerde belirtilen hak düşürücü sürelerin yerine “makul süre” içinde sözleşmenin feshedilebileceğini kabul etmektedir
+Somut olayda davacı işyerinde anestezi uzmanı olarak çalışmıştır. İş sözleşmesi 13.01.2012 tarihinde tazminatsız olarak feshedilmiştir. Yapılan yargılama neticesinde, dinlenen tanık beyanları, tutanaklar, mail yazışmaları birlikte değerlendirildiğinde davalı işveren açısından haklı nedenin oluştuğu sabittir. İşverenin disiplin kurulu kararı 12.12.2011 tarihinde alınmıştır. Söz konusu kararda kendisinden hizmet alımının durdurulmasına karar verilmiştir. Davalı fesih işlemini 13.01.2012 tarihinde gerçekleştirmiştir. Bu nedenle işveren haklı fesih için öngörülen ... günlük hak düşürücü süreyi geçirdiğinden fesih geçerli hale gelmiştir.
+Belirtilen sebeplerle, 4857 sayılı Kanun'un .... maddesinin .... fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+HÜKÜM: Yukarıda belirtilen sebeplerle;
+1-Mahkemenin yukarıda tarih ve sayısı belirtilen kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-Davanın REDDİNE,
+...Alınması gereken 25.... TL harçtan peşin yatırılan ....... TL harcın mahsubu ile bakiye 4.05 TL harcın davalı .... Eğitim ve Sosyal Yardım Vakfı Sağlık Tesisleri İktisadi İşletmesinden alınarak Hazine'ye gelir kaydına,
+4-Davacının yapmış olduğu yargılama giderinin üzerinde bırakılmasına, davalının yaptığı 1.374,00 TL yargılama giderinin davacıdan tahsili ile davalıya ödenmesine,
+...-Karar tarihinde yürürlükte bulunan AAÜT.'ne göre 1.500,00 TL avukatlık ücretinin davacıdan alınarak davalılara verilmesine,
+...-Artan gider ve delil avansının ilgilisine iadesine,
+...-Peşin alınan temyiz harcının isteği halinde davalı .... Eğitim ve Sosyal Yardım Vakfı Sağlık Tesisleri İktisadi İşletmesi iadesine, KESİN olarak, ....03.2014 tarihinde oybirliği ile karar verildi.
