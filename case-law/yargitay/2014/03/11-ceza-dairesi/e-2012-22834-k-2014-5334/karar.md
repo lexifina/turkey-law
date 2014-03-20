@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/22834 E. , 2014/5334 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/261633
+MAHKEMESİ : Lüleburgaz 1. Asliye Ceza Mahkemesi
+TARİHİ : 24/02/2011
+NUMARASI : 2008/43 (E) ve 2011/93 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Sanığın keşide tarihlerinde tahrifat yapılmış suça konu iki adet çeki kullanarak sahtecilik suçunu işlediğinin iddia edildiği olayda; sanığın savcılıkta alınan ifadesinde muhasebecisi S. M. da yanlarında bulunduğu sırada katılanın çeklerin keşide tarihlerini değiştirdiğini beyan etmesine karşın yargılamada çeklerin zamanında ödenmemesi üzerine katılanın kendisini arayarak çeklerin arkasını yazdırmamasını isteyip yerlerine yeni çek vermeyi teklif ettiğini, teklifi kabul ettiğini ve çekleri katılana iade ettiğini, yaklaşık 15 gün sonra işyerinde bulunmadığı bir sırada katılanın eski çekleri keşide tarihleri değiştirilmiş olarak getirip elemanlarına verdiğini savunduğu, yine hazırlıkta tanık olarak dinlenen M. S. M.ise katılanın çeklerin vade tarihlerini bizzat değiştirerek paraf attığını beyan etmesi karşısında; gerçeğin kuşkuya yer vermeyecek bir şekilde belirlenebilmesi için, M. S. M. duruşmaya çağrılıp tanık sıfatı ile olay hakkında ayrıntılı şekilde beyanının alınması, yine sanığın savunmaları arasındaki çelişki giderilerek suça konu çeklerle ilgili olarak karşılıksız çek keşide etmek suçundan katılan hakkında Lüleburgaz 2. Asliye Ceza Mahkemesinin 2006/97 esas sayılı dosyasında devam eden yargılamanın akıbeti araştırılarak mümkün olduğu taktirde davaların birleştirilmesi, bu mümkün olmazsa anılan dosyadan bu davayı ilgilendiren belgelerin onaylı suretlerinin alınarak denetime imkan verecek şekilde incelenip tutanağa geçirilmesinden sonra sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik inceleme ve yetersiz gerekçe ile beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 20.03.2014 gününde oybirliği ile karar verildi.
