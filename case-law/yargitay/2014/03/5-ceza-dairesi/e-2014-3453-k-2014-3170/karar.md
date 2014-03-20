@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3453 E. , 2014/3170 K.
+
+"İçtihat Metni"Basit yaralama suçundan sanık ...'ın yapılan yargılanması sırasında; ... ... 3. Çocuk Mahkemesiyle ... ... 26. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 3. Çocuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 26. Sulh Ceza Mahkemesinin 30/05/2013 gün ve 2013/411 E. 2013/365 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/03/2014 tarihinde oybirliğiyle karar verildi.
