@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/17920 E. , 2014/5137 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, 1994 yılından bu yana eksik ödenen galle miktarı olan 78.042,12 TL'nin tahsili istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava; ... Efendi Vakfı'nın evladı olan davacının fazlaya ilişkin haklar saklı kalmak kaydıyla 78.042,12 TL galle alacağının faiziyle birlikte tahsili istemine ilişkindir. Dosya içindeki bilgi ve belgelerin incelenmesinden, davacının dava konusu vakfın "galle almaya müstahak" vakıf evladı olduğuna dair bir mahkeme kararı bulunmamaktadır. Vakıflar Yönetmeliğinin 53.maddesinde, vakıf için belirlenen gelir fazlası (intifa hakları) vakfiye şartı gereği vakıf evladı veya ilgilisi olduğunu ve galleye hak kazandığını kesinleşen mahkeme kararıyla ispat edenlere vakıf mazbut ise Vakıflar Genel Müdürlüğü, mülhak ise mütevellisi tarafından ödeneceği öngörülmüştür. Davacının böyle bir davayı açabilmesi için galle almaya hak kazanmış vakıf evladı olduğunu kesinleşmiş bir mahkeme kararı ile tespit ettirmesi gerekirken, yukarıda açıklandığı gibi bu ön şart gerçekleşmediğinden böyle bir davayı açabilmesi için aktif dava ehliyetinin bulunmadığı dikkate alınarak, davanın bu gerekçeyle reddi yerine yazılı gerekçeyle reddine karar verilmesi doğru değil ise de, sonucu itibariyle doğru olan kararın gerekçe değiştirilerek ONANMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 20.03.2014 gününde oybirliğiyle karar verildi.
