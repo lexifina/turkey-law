@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/3154 E. , 2014/5158 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.Ancak;
+1-Kamulaştırılan taşınmazın tescil yönündeki talep dikkate alınarak davacı idare adına tapuya tesciline karar vermekle yetinilmesi gerekirken, talebi aşacak ve infazda tereddüt yaratacak şekilde dava konusu taşınmazın terkini ve Hazine adına tesciline karar verilmesi,
+2-Tespit olunan tazminat bedeline işletilecek faize 15.11.2011 olan dava tarihi yerine 25.04.2011 tarihinden itibaren hükmedilmesi,
+3-11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7 ve 13. fıkralarında “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir” ve “Bu fıkra hükmü, bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” hükmü getirildiğinden maktu karar ve ilam harcına hükmedilmesi gerektiğinin düşünülmemesi,
+Doğru değil ise de, bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın hüküm fıkrasının 3. bendindeki "tapu kaydının terkini ve Hazine" kelimelerinin hükümden çıkartılarak yerine "davacı ..." kelimelerinin yazılması, gerekçeli kararın hüküm fıkrasının 1. bendindeki "25.04.2011" tarihinin çıkartılarak yerine "15.11.2011" tarihinin yazılması, gerekçeli kararın 4. bendinin hükümden çıkartılarak yerine "Alınması gerekli 24,30 TL maktu
+ilam ve karar harcının peşin alınan harçtan mahsubu ile bakiye harcın talep halinde yatırana iadesine," ibaresinin yazılması, gerekçeli kararın hüküm fıkrasının 6.bendindeki "mahsubuna karar verilen 74,25 TL harç parası" ve "1.174,25 TL" ibarelerinin hükümden çıkarılarak yerlerine "sırasıyla "24,30 TL maktu harç" ve "1.124,30 TL" ibareleri yazılmak suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 20.03.2014 gününde oybirliğiyle karar verildi.
