@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2014/5391 E. , 2014/8261 K.
+
+"İçtihat Metni"MAHKEMESİ : Çanakkale İcra Hukuk Mahkemesi
+TARİHİ : 06/06/2013
+NUMARASI : 2013/247-2013/331
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İcra mahkemesince verilen kararlar (istihkak, ihalenin feshi isteminin reddi hariç) kural olarak maddi anlamda kesin hüküm teşkil etmediğinden bu kararlara karşı yargılamanın yenilenmesi yoluna başvurulamaz. HMK.nun 375.maddesine göre yargılamanın iadesi istenilebilecek kararlar aynı kanunun 303.maddesi anlamında kesin hüküm niteliği taşıyanlardır. Somut olaya konu edilen mercii kararı da yukarıda açıklanan vasıfta bulunmadığı için bu konu hakkında yargılamanın iadesi istenemeyeceğinin tabii bulunmasına, argıtay ilamında belirtilen bozma sebepleri çerçevesinde işlem yapılarak karar verilmiş, bozma ile kesinleşen hususların yeniden temyiz sebebi yapılmasına usul hükümleri elvermemiş bulunmasına ve temyiz edilen kararda yazılı gerekçelere göre yerinde olmayan temyiz sebeplerinin reddiyle bozma gereğine ve usule uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 25,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20.03.2014 gününde oybirliğiyle karar verildi.
