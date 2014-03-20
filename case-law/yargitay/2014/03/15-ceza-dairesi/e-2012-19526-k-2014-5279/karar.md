@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2012/19526 E. , 2014/5279 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi,failin kendisine verilen malı, veriliş gayesinin dışında,zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanıkların, katılana ait ... Paz. San. Tic. A.Ş'de satış elemanı olarak çalıştıkları, şirketteki işlerinden ayrılırken teslim aldıkları mal ve tahsil ettikleri paraları eksik olarak teslim ettiklerinin iddia edildiği somut olayda; sanıkların aşamalarda değişmeyen savunmalarında işten ayrılmadan önce aldıkları malları eksiksiz olarak şirket yetkililerine teslim ettikleri ve malların şirket yetkilileri tarafından itirazsız olarak teslim alındığına yönelik beyanları ve alınan bilirkişi raporuna göre sanıklara teslim edilen mallar karşılığında verilen tahsilat makbuzlarının seri numaralarının alınmadığı, ayrıca teslim edilen faturalar için bir teslim tutanağının da yapılmadığı, tespit edilen açıkların satılan ürünlerin bir kısmı için fatura düzenlenmemesinden kaynaklandığının anlaşılması karşısında, tek taraflı olarak ve seri numarası ile teslim tutanağı olmayan faturalara itibar edilerek sanıkların üzerlerine atılı suçu işlediklerine hükmedilmeyeceği gözetilerek savunmalarının aksini ispatlar, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilmediği gerekçesi ile verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 20.03.2014 tarihinde oybirliği ile karar verildi.
