@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3442 E. , 2014/3155 K.
+
+"İçtihat Metni"Aile hukukundan kaynaklanan yükümlülüğün ihlali suçundan sanık ...'nin yapılan yargılanması sırasında; ... 1. Sulh Ceza Mahkemesiyle ... 3. Aile Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Aile Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Sulh Ceza Mahkemesinin 14/09/2012 gün ve 2011/1788 E. 2012/2842 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/03/2014 tarihinde oybirliğiyle karar verildi.
