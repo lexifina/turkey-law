@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2014/3324 E. , 2014/6433 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti ve prime esas kazancın tespiti istemine ilişkin olup, davacı, talebini daraltarak, hizmet tespitine karar verilmesini istemiştir.
+Mahkemece, bozma ilamına uyularak, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalılar avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi Dr. ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı 506 sayılı Yasanın 79/10. maddesi olup, dosya içindeki bilgi ve belgeler ile toplanan delillere göre; davacının, kabule konu tarihte davalı işyerinde çalıştığı sabit olmakla, söz konusu tarihteki sigortalı çalışmanın tespitine dair mahkeme kabulünde bir isabetsizlik bulunmamaktadır.
+Ancak, yargılama giderleri 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 323. maddesinde sayılmış olup anılan maddenin (ğ) bendinde de vekâlet ücretine yer verilmiştir.
+29.05.1957 gün ve 4/16 sayılı İçtihadı Birleştirme Kararında da belirtildiği üzere, karşı tarafa yüklenmesi gereken ve yargılama giderlerinden olan vekâlet ücretine, diğer yargılama giderlerinde olduğu gibi mahkemece kendiliğinden (resen) hükmedilmesi gerekir.
+Eldeki davada; dava dilekçesindeki talebe göre, hüküm altına alınmayan prime esas kazancın tespitine ilişkin talep yönünden , avukatla temsil edilen davalılar lehine, karar tarihi itibariyle yürürlükte olan tarife uyarınca vekâlet ücretine ve yargılama giderlerine karar verilmesi gerekirken, hatalı değerlendirme sonucu, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılıkların giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının, yargılama giderine ilişkin 5. paragrafında yer alan "giderinin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine" ibaresinin silinerek yerine “giderinden davanın kabul ve ret oranı gözetilerek 263,00 TL sinin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, bakiye kısmın davacı üzerinde bırakılmasına” hükmünün yazılmasına, yargılama giderine ilişkin 5. paragraftan sonra gelmek üzere “1.320,00 TL vekâlet ücretinin ise davacıdan alınıp davalılara verilmesine” hükmünün eklenmesine, kısa kararın da bu şekilde düzeltilmesine ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalı ...'dan alınmasına, 20.03.2014 gününde oybirliğiyle karar verildi.
