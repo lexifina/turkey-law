@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2014/1812 E. , 2014/3305 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında; ...ı Köyünde kain 126 ada 71 parsel sayılı taşınmaz 4.410,30 m2 yüzölçümü ve bağ vasfıyla davalı adına tesbit edilmiş ve tapuya kaydedilmiştir.
+Davacı ... Yönetimi, çekişmeli taşınmazın bulunduğu yörede yapılan orman kadastro tahdit çalışmalarının kesinleştiğini ve kesinleşen tahdide göre dava konusu 126 ada 71 parsel sayılı taşınmazın tamamının orman tahdidi içinde kaldığını belirterek, davalı 126 ada 71 parsel sayılı taşınmazın tapu kaydının iptali ile, taşınmazın orman vasfı ile Hazine adına tesbit ve tescili ile davalının müdahalesinin menni ve mahkeme hükmü kesinleşinceye kadar üçüncü kişilere devir ve temlikini önlemek amacıyla tapu kaydına ihtiyati tedbir konulmasını talep ve dava etmiştir.
+Mahkemece yapılan yargılama sonunda; açılan davanın kısmen kabulüne, 126 ada 71 parsel sayılı taşınmazın teknik bilirkişinin hazırladığı rapora ekli krokide (A) harfi ile gösterilen 1476,13 m2'lik kısımının ifraz edilerek orman vasfı ile Hazine adına tesciline ve davalının bu yere olan vaki müdehalesinin önlenmesine, krokide (B) harfi ile gösterilen 2933,87 m2'lik kısmın ise aynı parsel numarası ile davalı üzerinde bırakılmasına karar verilmiş, hüküm davacı ... Yönetimi vekili tarafından temyiz edilmiştir.
+Dava, kesinleşen orman tahdidine dayalı olarak açılan tapu iptal ve tescil davasıdır.
+Çekişmeli taşınmazın bulunduğu yörede 3402 sayılı Kanunun hükümlerine göre yapılmış ve 06/04/1995-05/05/1995 tarihleri arasında ilân edilerek kesinleşen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli taşınmazın temyize konu (B) harfi ile gösterilen bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 20/03/2014 gününde oy birliği ile karar verildi..
