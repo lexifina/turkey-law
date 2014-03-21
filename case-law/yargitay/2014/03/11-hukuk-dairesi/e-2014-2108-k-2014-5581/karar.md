@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/2108 E. , 2014/5581 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davada verilen 11.07.2012 gün ve 2011/239-2012/167 sayılı kararı onayan Daire’nin 02.10.2013 gün ve 2012/18825-2013/17312 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin müşterisi olan davalı tarafından muhatap bankanın ve keşidecisinin yabancı olduğu bedelli çekin tahsil için müvekkiline ibraz edildiğini ve çek bedelinin 13/09/2004 tarihide davalı hesabına alacak kaydedildiğini, oysa 15/09/2004 tarihinde muhatap bankanın çekin sahte olduğu iddiası ile ödemenin durdurulması talimatı verdiğini, davalının ise 16/09/2004 tarihinde parayı tahsil ederek çek bedeli kadar sebepsiz zenginleştiğini ileri sürerek nin temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece davanın reddine karar verilmiş, davacı vekilince temyiz edilen karar, Dairemizin 02.10.2013 günlü kararında yazılı gerekçelerle onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak gelir kaydedilmesine, 21.03.2014 tarihinde oybirliğiyle karar verildi.
