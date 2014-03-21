@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2013/7609 E. , 2014/4915 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+KARAR
+
+Davalı, Mahkemece kabul kararı verilen hükmü temyiz etmiştir. 6100 sayılı HMK'nun Geçici ....maddesi yollamasıyla 1086 sayılı HUMK'nun 434/....maddesine göre, temyiz isteği harca tabi ise harcın yatırıldığı tarihte hükmün temyiz edildiği kabul edilir. Temyiz harcının kaynağı HMK'nun 344 (HUMK. m. 434/...) maddesi ve ....05.1965 tarih, 1965/... Esas ve 1965/... Karar sayılı ... İçtihatı Birleştirme Kurulu Kararı'dır. Bu İçtihatı Birleştirme Kararı'na göre, temyiz yoluna başvurmada maktu ilam harcının tamamının ya da nispi ilam harcının .../...'ünün peşin olarak alınması gerekir.
+Davalı, hükmü temyiz isteğinde bulunmuş; dosya arasında bulunan ....02.2013 tarihli makbuz içeriğine göre yatırılması gerekli nispi temyiz karar harcı yerine maktu temyiz karar harcı alındığı görülmüştür. Bu açıklamalara göre, "temyiz karar harcı" eksik alındığından HMK'nun 366.maddesi yollamasıyla aynı Kanun'un 344 (HUMK. m. 434/...) maddesi gereğince, davalı vekiline eksik yatırılan nispi temyiz karar harcının yedi gün içinde yatırılması için muhtıra çıkarılması, verilecek yedi günlük kesin süre içerisinde temyiz karar harcının tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde istenen nispi temyiz karar harcı tamamlanmadığı taktirde Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde uyarı yapılması, tebliğ tarihinden itibaren yedi günlük kesin sürenin dolmasının beklenilmesi, bu konuda ....01.1985 tarih ve .../... sayılı ... İçtihatları Birleştirme Kararı'nın kapsamının gözönünde bulundurulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın Mahal Mahkemesine GÖNDERİLMESİNE, ....03.2014 tarihinde oybirliğiyle karar verildi.
