@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2014/4979 E. , 2014/5030 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (Aile) Mahkemesi
+DAVA TÜRÜ : Katkı payı alacağı
+
+KARAR
+
+Dava dosyası, inceleme için Yargıtay'a elektronik ortamda gönderilmiştir.
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP) kullanılarak Yargıtay'a elektronik ortamda gönderilen dosyaların, elektronik ortamda incelenebilmesi için, fiziki dosyadaki tüm evrakların "taranma" suretiyle elektronik ortama aktarılmış olması zorunludur (HMK md. 445). Hiç kaydedilmemiş veya sisteme kaydedildiği halde taranmamış, eksik ya da hatalı taranmış veya usulüne uygun tarandığı halde doğru isimlendirilmemiş evrak barındıran dosyaların temyiz ve karar düzeltme incelemelerinin elektronik ortamda incelenebilmesi mümkün değildir. Açıklanan sebeple fiziki imkansızlık sebebiyle taranamayan belge varsa veya temyiz incelemesinin duruşmalı yapılması talep edilmiş ise dosyanın elektronik ortamda değil, fiziki olarak gönderilmesi, fiziki olarak gönderilen dosyaların da ayrıca elektronik ortamda gönderilmemesi gerekir.
+Dairemize elektronik ortamda gönderilen ve sisteme kaydedilen dosyanın elektronik ortamda yapılan incelemesinde; dava dilekçesi, karşı dava dilekçesi elektronik ortamda görüntülenememiştir. Bu halde dosyanın Yargıtay'ca elektronik ortamda inceleme imkanı bulunmamaktadır. Yukarıda belirtilen evraklarla beraber dosyadaki tüm evrakın elektronik ortama noksansız ve hatasız olarak, doğru isimlendirme ile aktarılması (taranması), bu durumda "Tüm Evraklar Taranarak Eklenmiştir" seçeneğinin işaretlenmesi, dosyanın ayrıca fiziki olarak gönderilmemesi, elektronik olarak gönderilen dosyaların ayrıca fiziki olarak da gönderilmesi halinde inceleme yapılmaksızın iade edileceğinin bilinmesi, dosyanın elektronik olarak gönderilmesinin fiziki imkansızlık sebebiyle mümkün olmaması halinde, "Dosya Fiziki Gitmesi Zorunlu mu? "seçeneğinin seçilmesi, çıkan metin alanına, dosyadaki taranamayan evrakların, taranamama nedeni ve dosyanın fiziki gönderilme nedeninin bilgi olarak yazılması, temyiz formunun onay sürecinin
+tamamlanması, dosyanın bu halde inceleme için fiziki olarak gönderilmesi; fiziki olarak gönderme halinde de, ayrıca elektronik ortamda gönderilmemesi için elektronik ortamda gönderilen dosyanın aynı ortamda mahalli mahkemesine İADESİNE, 21.03.2014 tarihinde oybirliğiyle karar verildi.
