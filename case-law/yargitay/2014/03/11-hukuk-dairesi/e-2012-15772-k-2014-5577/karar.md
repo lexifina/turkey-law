@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2012/15772 E. , 2014/5577 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada Mahkemesi’nce bozmaya uyularak verilen 29.05.2012 tarih ve 2011/83-2012/112 sayılı kararın duruşmalı olarak incelenmesi davalı vekili tarafından istenmiş olup, duruşma için belirlenen 21.03.2014 günü hazır bulunan davacı vekili ile davalı vekili onra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili ile davalı şirket arasında imzalanan acentelik sözleşmesi gereği araç ve demirbaş bedeli olarak 24.365 Euro’nun davalı şirket hesabına havale edildiğini, davalı tarafın sözleşmeye aykırı olarak davacı acentenin personelini değiştirmesi, yeni personelin işin üstesinden gelememesi nedeniyle davacının zarara uğradığını, müvekkili tarafından sözleşmenin feshi talebinin davalı tarafa bildirilerek 31.05.2006 tarihinde acentelik sözleşmesinin feshedildiğini, müvekkilinin davalı şirketin kurumsal kimliğine güvenerek alacaklarını davalı şirketten almadan devir evraklarını imzaladığını, davacı alacaklarının talep edilmesine rağmen davalı tarafından ödenmediğini ileri sürerek, şimdilik 2.167 TL ile 24.365 Euro’nun faiziyle birlikte davalıdan tashihlini talep ve dava etmiştir.
+Davalı vekili, taraflar arasındaki 03.01.2006 tarihli acentelik sözleşmesinin 29.05.2006 tarihli dilekçe ile 31.05.2006 tarihi itibariyle davacı tarafından haksız olarak feshedildiğini, haklı nedenle yapılmayan bir feshin sonuçlarının sözleşme kapsamında değerlendirilmesi gerektiğini, buna göre davacının müvekkilinden bir bedel talep edemeyeceğini savunarak, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama, bilirkişi raporu ve dosya kapsamına göre, taraflar arasındaki sözleşmenin 26. maddesine göre mevcut personelin üç ay boyunca değiştirilemeyeceği, buna ragmen şube müdürü süre dolmadan acentedeki görevinden alındığı, sözleşmenin davacı tarafından haklı olarak feshedildiği, sözleşme kurulurken araç, demirbaş bedeli olarak yatırılan miktarın iadesi gerektiği, davalıya mehil verilmesinin borcun ifasını sağlamayacağı, diğer talebin yerinde olmadığı gerekçesiyle, davanın kısmen kabulüne, 24.365 Euro miktarın davacıya ödenmesine, fazlaya ilişkin istemin reddine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+
+.../...
+-2-
+
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, takdir olunan 1.100 TL duruşma vekalet ücretinin davalıdan alınarak davacıya verilmesine, aşağıda yazılı bakiye 2.444,40 TL temyiz ilam harcının temyiz edenden alınmasına, 21.03.2014 tarihinde oybirliğiyle karar verildi.
