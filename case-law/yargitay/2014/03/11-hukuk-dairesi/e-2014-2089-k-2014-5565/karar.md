@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2014/2089 E. , 2014/5565 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada verilen 06.06.2012 gün ve 2009/264-2012/296 sayılı kararı reddeden Daire’nin 11.11.2013 gün ve 2013/3101-2013/20119 sayılı kararı aleyhinde fer'i müdahil vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Dairemizin 11.11.2013 günlü, sayılı ilamına karşı karar düzeltme isteminde bulunan ... davanın tarafı olmayıp, davalı taraf yanında davaya katılarak fer'i müdahil sıfatını almıştır. Davanın tarafı olmayan, bu nedenle taraflara tanınmış hakları tek başına kullanma yetkisi bulunmayıp ancak lehine katıldığı tarafla birlikte hareket etme yetkisine sahip olan fer'i müdahilin, kararı tek başına temyiz etmesi üzerine Dairemizin anılan kararı ile temyiz isteminin reddine karar verilmiştir. Bu defa karar düzeltme isteminde bulunulmuş olup kararı tek başına temyiz etme yetkisi bulunmayan fer'i müdahilin karar düzeltme yoluna başvurması da mümkün bulunmamaktadır. Bu durumda karar düzeltme yoluna başvuru hakkı olmayan fer'i müdahilin karar düzeltme isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle fer'i müdahil ... vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen fer'i müdahile iadesine, 21.03.2014 tarihinde oybirliğiyle karar verildi.
