@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/22083 E. , 2014/6499 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ...İş Mahkemesinden verilen 24.09.2013 günlü ve 2012/463-2013/596 sayılı hükmün, temyizen incelenmesi davalı Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava dilekçesinde, davaya konu borçlanma bedelinin ödendiği ileri sürülmüş ise de, dosyada buna ilişkin belge bulunamamış olup; Mahkemece, borçlanma bedelinin ödenip-ödenmediği taraflardan sorularak, ödeme belgesi veya ödendiğine ilişkin yazı dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 21.03.2014 gününde oybirliği ile karar verildi.
