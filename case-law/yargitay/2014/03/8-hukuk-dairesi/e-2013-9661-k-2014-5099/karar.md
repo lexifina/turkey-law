@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2013/9661 E. , 2014/5099 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Alacak
+
+KARAR
+
+Davalı vekili, davanın kabulüne ilişkin hükme karşı temyiz isteğinde bulunmuştur. 6100 sayılı HMK'nun Geçici .... maddesi yollamasıyla 1086 sayılı HUMK'nun 434/.... maddesine göre, temyiz isteği harca tabi ise harcın yatırıldığı tarihte hükmün temyiz edildiği kabul edilir. "Temyiz başvuru harcının" dayanağı 5766 sayılı Kanunun .... maddesi hükmü gereği 492 sayılı Harçlar Kanunu'nun (...) sayılı Tarifesinin (A) Mahkeme Harçları bölümünün sonuna (IV) nolu bölüm halinde eklenen "temyiz başvuru harcı" düzenlemesidir. "Temyiz karar harcının" dayanağı ise HMK'nun 344 (HUMK'nun 434/....) maddesi ve ....05.1965 tarih 1965/... Esas, 1965/... Karar sayılı ... İçtıhadı Birleştirme Kurulu Kararıdır.
+Bu İçtihadı Birleştirme Kurulu Kararına göre, temyiz yoluna başvurmada maktu ilam harcının tamamının ya da nispi ilam harcınının .../...'ünün peşin olarak alınması gerekir.
+Mahkemece, yatırılması gerekli nispi temyiz karar harcı yerine maktu temyiz karar harcı alındığı görülmüştür. Bu açıklamalara göre, "temyiz karar harcı" eksik alındığından HMK'nun 366. maddesi yollamasıyla yanı Kanunun 344. (HUMK'nun 434/....) maddesi gereğince davalı vekiline eksik yatırılan nispi temyiz karar harcının yedi gün içinde yatırılması için muhtıra çıkarılması, verilecek ... günlük kesin süre içerisinde temyiz karar harcının tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde istenen nispi temyiz karar harcı tamamlanmadığı takdirde mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde uyarı yapılması, tebliğ tarihinden itibaren ... günlük kesin sürenin dolmasının beklenilmesi, bu konuda ....01.1985 tarih ve .../... sayılı ... İçtihatları Birleştirme Kararı'nın kapsamının göz önünde bulundurulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın yerel mahkemeye GÖNDERİLMESİNE ........2014 tarihinde oybirliğiyle karar verildi.
