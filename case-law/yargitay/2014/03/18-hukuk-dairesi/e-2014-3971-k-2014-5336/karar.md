@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/3971 E. , 2014/5336 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Dairenin 11.11.2013 tarihli geri çevirme kararı gerekleri tam olarak yerine getirilmemiştir. Şöyle ki;
+Davalılar ... ..., ..., ... ve ...'a (... oğlu) mahkemenin gerekçeli kararı ve temyiz dilekçesi tebliği Tebligat Yasası'nın 21. maddesi gereğince tebliğ edildiği bildirilmiş ise de tebligat mazbatasındaki adresin “adres kayıt sistemi”nde gösterilen adresler ile aynı olup olmadığı belirtilmemiştir. Bu durumda tebliğ işleminin Tebligat Yasası'nın değişik 21/2.maddesinde belirtilen usule uygun olduğu düşünülemez. Öte yandan muhatapların haber verilen komşularının isminin yazılmadığı ve komşulara ait imzanın alınmadığı veya imzadan imtina edildiğine dair şerhin tebliğ mazbatasının üzerinde bulunmadığından yapılan tebligatların Tebligat Kanunu'nun 21/1.maddesinde belirtilen usule de uymadığı anlaşılmıştır. Bu nedenle yapılan tebligatlar usulsüz olup mahkemece gerekçeli kararın ve temyiz dilekçesinin yukarıda adı geçen davalılara yöntemine uygun tebliği ile temyiz ve cevap sürelerinin beklenmesinden ve istenilen hususun yerine getirildiğinin mahkeme hakimince bizzat denetlenmesinden sonra, temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine yeniden GERİ ÇEVRİLMESİNE, 24.03.2014 gününde oybirliğiyle karar verildi.
