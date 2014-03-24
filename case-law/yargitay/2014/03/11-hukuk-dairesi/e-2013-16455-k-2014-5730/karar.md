@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2013/16455 E. , 2014/5730 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davada sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalıya, cari hesap ilişkisine istinaden vermiş olduğu taşıma hizmeti sonucu toplam on sekiz adet fatura keşide ettiğini, cari hesapta yer alan fatura borcunun ödenmemesi sebebiyle borçlu hakkında icra takibi başlatıldığını, davalının takibe itiraz ederek icra takibini haksız ve kötü niyetle durdurduğunu ileri sürerek itirazın iptalini, icra inkar tazminatının tahsilini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin davacıya bir borcunun bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, tarafların kabulünde olan ve imzalarını içeren sözleşmenin 8'inci maddesinde "ihtilafların çözümünde yetkili olacağının" kararlaştırıldığı, HMK'nın 17'inci maddesinde tacir veya kamu tüzel kişilerinin aralarında doğmuş veya doğabilecek bir uyuşmazlık hakkında bir veya birden fazla mahkemeyi sözleşme ile yetkili kılabileceklerinin, taraflarca aksi kararlaştırılmadıkça davanın sadece sözleşme ile belirlenen bu mahkemelerde açılacağının öngörüldüğü, tarafların tacir sıfatını taşıdığı, davacı ve davalıyı bağlayıcı olacak şekilde münhasır yetki sözleşmesi bulunduğu gerekçesiyle mahkemenin yetkisizliği nedeni ile dava dilekçesinin yetki yönünden reddine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara kararın dayandığı deliller ile gerektirici sebeplere göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz edenden alınmasına, 24/03/2014 tarihinde oybirliğiyle karar verildi.
