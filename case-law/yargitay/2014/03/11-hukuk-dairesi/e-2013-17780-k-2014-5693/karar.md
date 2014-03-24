@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/17780 E. , 2014/5693 K.
+
+"İçtihat Metni"
+Taraflar arasındaki davadan dolayı verilen 26/02/2013 gün ve 2012/221-2013/72 sayılı hükmün Yargıtayca incelenmesi fer'i müdahil vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+5219 sayılı Kanun ile yapılan değişiklik sonucu karar tarihinde yürürlükte bulunan HUMK’nın 427. maddesinde öngörülen kesinlik sınırı, 5236 sayılı Kanun'un 19. maddesiyle HUMK'a eklenen Ek- madde 4'te öngörülen yeniden değerleme oranı da dikkate alındığında, 2013 yılı için 1.820,00 TL’dir.
+Mahkemece davanın yönünden miras payı oranında kabulü ile, 9.784,80 TL tazminattan davacı İsmet Köseliören' in mirasçısı ...'in miras payı oranında hesap edilen 1.048,37 TL'nin davalıdan tahsili ile mirasçı ...'e verilmesine, karar verilmiştir. Kabul edilen dava değeri bakımından verilen karar, temyiz talebinde bulunan davalı yönünden karar tarihindeki temyiz kesinlik sınırının altında kalmaktadır. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden, davalının temyiz istemlerinin mahkeme hükmünün davalı yönünden kesin olması nedeniyle miktardan reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, fer'i müdahil vekilinin temyiz isteminin miktardan REDDİNE, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz edenden alınmasına, 24.03.2014 tarihinde oybirliğiyle karar verildi.
