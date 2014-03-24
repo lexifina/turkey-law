@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2014/2763 E. , 2014/5398 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından yapılan yargılama sonucunda sanık ... hakkında, 5237 sayılı Türk Ceza Kanunu'nun 207/1, 62/1, 50/1-a ve 52/2-4. maddeleri gereğince 6000 TL adli para cezası, 158/1-f, 62, 52/4, 53 maddeleri gereğince 2 yıl 6 ay hapis 2500 TL adli para cezası ile cezalandırılmasına dair Samsun 2. Ağır Ceza Mahkemesi’nin 09/10/2008 tarihli ve 2006/274 esas, 2008/232 sayılı karar aleyhine vaki temyiz istemi üzerine onama talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığı’nın 23/03/2012 tarih ve 2011/389539 sayılı tebliğnamesi ile dairemize gönderilmiş, Dairemizin 13/01/2014 tarih ve 2012/5289 esas 2014/94 sayılı kararıyla hükmün özel belgede sahtecilik suçundan onanmasına, nitelikli dolandırıcılık suçundan bozulmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK’nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığı’ndan yapılan itiraz üzerine Dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığı’nın itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 13/01/2014 tarih ve 2012/5289 esas 2014/94 sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay C. Başsavcılığına GÖNDERİLMESİNE, 24/03/2014 tarihinde oybirliğiyle karar verildi.
