@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/25500 E. , 2014/5509 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Suça konu çekin, Türk Ticaret Kanununda sayılan ve taşıması gereken zorunlu unsurlardan olan 'keşide yeri'ni ihtiva etmediği, bu itibarla kambiyo vasfı taşımadığından, resmi belge niteliğinde olmayıp özel belge hükmünde olduğu, yüklenen eylemin de, sabit olması halinde, 'özel belgede sahtecilik' suçunu oluşturacağı gözetilmeden, suç vasfının tayininde hataya düşülerek yazılı şekilde 'resmi belgede sahtecilik' suçundan hüküm tesisi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak, 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen 'özel belgede sahtecilik’ suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 30.08.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 24.03.2014 gününde oybirliğiyle karar verildi.
