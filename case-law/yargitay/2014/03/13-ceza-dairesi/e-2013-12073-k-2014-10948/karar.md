@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2013/12073 E. , 2014/10948 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+31.03.2011 günlü 6217 sayılı Yargı Hizmetlerinin Hızlandırılması Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 13. maddesiyle değiştirilen Harçlar Kanunu'nun (1) sayılı tarifesinin mahkeme harçları bölümünün ''Temyiz, istinaf ve itiraz harçları'' kısmındaki ''Yargıtay ceza dairelerine yapılacak temyiz başvurularında 40 TL temyiz harcı alınacağına'' ilişkin (b) fıkrasının 29.12.2011 gün ve 28157 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 20.11.2011 tarih ve 2011/54-142 Esas ve Karar sayılı kararı ile iptal edildiği ve iptal hükmünün 29.06.2012 tarihinde yürürlüğe girdiğinin anlaşılması karşısında; hak arama özgürlüğünün sınırlanmaması için sanığın temyiz talebinin reddine dair mahkemenin 22.06.2011 tarihli ek kararı kaldırılarak yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+6352 sayılı Yasanın 100. maddesi ile CMK'nın 324. maddesinin 4. fıkrasına eklenen cümle gereğince, sanığa yargılama gideri olarak yüklenen bir davetiye gideri 6,00 TL'nin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olması,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasının yargılama gideri ile ilgili bölümünden “sanıktan tahsiline” tümcesinin çıkarılarak yerine 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olması nedeniyle 5271 sayılı CMK/nun 324/4. maddesi uyarınca Devlet Hazinesine yüklenmesine” cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.03.2014 tarihinde oybirliğiyle karar verildi.
