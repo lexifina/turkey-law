@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/9969 E. , 2014/3525 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiracılığın tespiti ve muarazanın önlenmesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kiracılığın tespiti ve muarazanın önlenmesi davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kiracılığın tespiti istemine ilişkindir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir,
+Hüküm davacı vekiline 10.4.2010 tarihinde tebliğ edilmiştir. Mahkemece 18/04/2013 tarihli tutanakla, "davacı vekili 11.4.2013 tarihli dilekçesi ile hükmü temyiz etmeyeceğini ve temyizden feragat ettiğini bildirir dilekçesini mahalli mahkemeye verdiği ve kimlik tespiti yapıldığı ve temyizden feragat dilekçesinin dosya içine konulduğu, daha sonra davalı vekilinin 12.4.2013 tarihli mahkemeye yapılan müracaatı sonucu yapılan incelemede: davacı vekilinin temyizden feragat dilekçesinin olmadığına dair mahkeme hakimi, yazı işleri müdürü ve davalı vekili imzalı tutanak tutulduğu" anlaşılmaktadır. Bu tutanağa göre davacı vekili dosya içindeki vekaletteki temyizden feragat yetkisine göre temyizden feragat ettiği halde daha sonra 15.4.2013 tarihinde hükmü temyiz ettiğine dair temyiz dilekçesi verdiği görülmektedir. Yukarıda açıklanan, mahkemece tutulan tutanağa göre davacı vekili hüküm tebliğinden sonra temyizinden vazgeçmesi ile hüküm kesinleşmiştir. Kesin hüküm hakkında temyiz yoluna başvurulamayacağından davacının temyiz dilekçesinin REDDİNE, 24.03.2014 tarihinde oybirliğiyle karar verildi.
