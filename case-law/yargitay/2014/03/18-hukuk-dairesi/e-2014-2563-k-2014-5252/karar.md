@@ -1,0 +1,5 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/2563 E. , 2014/5252 K.
+
+"İçtihat Metni"Davacı ... ile davalı Rize Dernekleri Federasyonu aralarındaki dernek genel kurulunu toplantıya çağırmak üzere üye görevlendirilmesi davasına dair Ankara 7. Sulh Hukuk Mahkemesinden verilen 14.02.2013 günlü ve 2013/75-2013/167 sayılı hükmün bozulması hakkında Dairece verilen 22.10.2013 günlü ve 2013/9125-13761 sayılı ilama karşı davacı tarafından karar düzeltme isteminde bulunulmuştur.
+Y A R G I T A Y K A R A R I
+Hüküm, dernek genel kurulunu toplantıya çağırmak üzere üye görevlendirilmesine ilişkin olup, sulh mahkemesince verilmiştir. Hukuk Usulü Muhakemeleri Kanunu'nun 440/III-1. ve 2. maddeleri gereğince, aynı Yasanın 8. maddesinde gösterilen davalara ait hükümlerin onanmasına veya bozulmasına ilişkin kararlara karşı, karar düzeltme yoluna gidilemez.Dava, 440/III-2. maddede ayrık tutulan davalardan da değildir. Bu itibarla inceleme olanağı bulunmayan karar düzeltme dilekçesinin REDDİNE, peşin alınan karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 24.03.2014 gününde oybirliğiyle karar verildi.
