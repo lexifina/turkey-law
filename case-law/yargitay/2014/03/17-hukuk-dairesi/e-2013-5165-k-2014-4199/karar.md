@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2013/5165 E. , 2014/4199 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili, müvekkilinin içinde bulunduğu araca, davalıların işleteni ve sürücüsü olduğu aracın 06.08.2009 tarihinde tam kusurlu olarak çarpması nedeniyle müvekkilinin yaralandığını ileri sürerek, 10.000 TL manevi tazminat ile şimdilik toplam 9.115 TL maddi (4.250 TL araç hasarı, 865 TL tedavi gideri, 4.000 TL geçici iş göremezlik) tazminatın davalılardan müteselsilen tahsilini talep ve dava etmiş, ıslah dilekçesiyle tedavi gideri talebini 5.163 TL’ye yükseltmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, toplanan delillere ve bilirkişi raporuna dayanılarak, davalı sürücü Tayfur'un kazada %100 kusurlu olduğu, davacının araç maliki olmaması nedeniyle hasar talebinin kabul edilmediği, davacının 3.195,50 TL geçici iş göremezlik, 5.163 TL tedavi gideri zararı bulunduğu gerekçesiyle 8.358,50 TL maddi, 5.000 TL manevi tazminatın 08/08/2009 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müteselsilen tahsiline karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+1) Mahkemece toplanıp değerlendirilen delillere göre davalılar vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2) Dava, trafik kazasında yaralanma sebebiyle maddi ve manevi tazminat istemine ilişkindir.
+Davacı tarafça dava dilekçesinde tedavi gideri ve iş göremezlik tazminatı için faiz talebinde bulunulmadığı halde bu kalemlerden oluşan maddi tazminata 08/08/2009 tarihinden itibaren yasal faiz işletilmesi ve davanın kabul-ret oranına göre davalıların yargılama masraflardan sorumluluğuna karar vermek gerekirken yargılama masraflarının tamamından sorumlu tutulmaları doğru değil bozma nedeni ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı HMK.nun geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK.nun 438/7 maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalılar vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalılar vekilinin temyiz itirazlarının kabulü ile, hüküm fıkrasının 1. bendindeki “…8.358,50 TL’nin 08/08/2009 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacıya ödenmesine…” ibarelerinin hükümden çıkarılarak yerine “…8.358,50 TL’nin davalılardan müştereken ve müteselsilen alınarak davacıya ödenmesine…” ibarelerinin yazılmasına, hükmün 8.paragrafındaki "579,00 TL'nin" ibaresinden sonra gelmek üzere "davanın kabul-ret oranı dikkate alınarak 404,00 TL'sinin" ibarelerinin yazılmasına ve hükmün bu hali ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalılara geri verilmesine 24.03.2014 gününde oybirliğiyle karar verildi.
