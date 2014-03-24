@@ -1,0 +1,30 @@
+10. Ceza Dairesi 2011/7096 E. , 2014/1939 K.
+
+"İçtihat Metni"Tebliğname No : 10 - 2011/35012
+Mahkeme : KARAKOÇAN Sulh Ceza Mahkemesi
+Karar Tarihi- Numarası : 04.07.2008- 2008/14 esas ve 2008/56 karar
+Suç : Kullanmak için uyuşturucu madde bulundurma
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Dairemizin 2010/32830 esas sırasında kayıtlı bulunan Elazığ 2. Ağır Ceza Mahkemesi'nin 21.05.2008 tarih, 2008/105 esas ve 2008/210 karar sayılı dosyası ile birlikte yapılan inceleme sonucunda;
+A) Sanık M.. K.. hakkında kullanmak için uyuşturucu madde bulundurma suçundan verilen mahkûmiyet hükmünün incelenmesi:
+Sanığın aynı eylemi nedeniyle Elazığ 2. Ağır Ceza Mahkemesi'ne uyuşturucu madde ticareti yapma suçundan açılan davanın yargılaması sonucunda 21.05.2008 tarih ve 2008/105 esas, 2008/210 karar sayılı kararı ile sanığın eyleminin kullanmak için uyuşturucu madde bulundurma suçu oluşturduğundan bahisle TCK'nın 191/2. maddesi uyarınca tedavi ve denetimli serbestlik tedbiri kararının verilmiş olması, 5271 sayılı CMK'nın 223. maddesinin 7. fıkrasında, "Aynı fiil nedeniyle, aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa davanın reddine karar verilir." hükmünün öngörülmesi karşısında, davanın reddi yerine yargılamaya devam olunarak yazılı şekilde mahkûmiyet kararı verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, 1412 sayılı CMUK’nın 321. maddesi gereğince hükmün BOZULMASINA;
+B) Sanıklar N.. Ç.. ve İ.. K.. hakkında kullanmak için uyuşturucu madde bulundurma suçundan verilen mahkûmiyet hükümlerinin incelenmesi:
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipinin ve aşağıda belirtilen dışında yaptırımların doğru olarak belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulu'nun 21.05.2013 tarih ve 2013/280-250 sayılı, aynı tarih 2012/1536 esas, 2013/251 karar sayılı ve 01.10.2013 tarih ve 2013/444-402 sayılı kararında da belirtildiği üzere 5560 sayılı yasa ile değişik 5237 sayılı TCK'nın 191. maddesinde, uyuşturucu veya uyarıcı madde kullanmış olan sanıklar hakkında, birinci fıkraya göre doğrudan hapis cezası verilmesi veya birinci fıkraya göre cezaya hükmedilmeden ikinci fıkra gereğince sadece tedaviye ve denetimli serbestlik tedbirine hükmedilmesi ya da altıncı fıkranın yollaması uyarınca birinci fıkradaki ceza ile birlikte ikinci fıkradaki tedaviye ve denetimli serbestlik tedbirine hükmedilmesi öngörülmüş olup; bu üç seçenekten biri uygulanırken yasal gerekçe gösterilmesi, gerekçenin somut olgulara ve sanığın davranışlarına bağlı olarak değerlendirilmesi gerektiği gözetilmeden, sanıklar hakkında gerekçesi belirtilmeden TCK'nın 191/1. maddesi uyarınca doğrudan hapis cezasına hükmedilmesi,
+Yasaya aykırı, sanıkların temyiz itirazları bu nedenle yerinde olduğundan, 1412 sayılı CMUK’nın 321. maddesi gereğince hükümlerin BOZULMASINA;
+24.03.2014 tarihinde oybirliğiyle karar verildi.
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Dairemizin 2010/32830 esas sırasında kayıtlı bulunan Elazığ 2. Ağır Ceza Mahkemesi'nin 21.05.2008 tarih, 2008/105 esas ve 2008/210 karar sayılı dosyası ile birlikte yapılan inceleme sonucunda;
+A) Sanık Murat Kaya hakkında kullanmak için uyuşturucu madde bulundurma suçundan verilen mahkûmiyet hükmünün incelenmesi:
+Sanığın aynı eylemi nedeniyle Elazığ 2. Ağır Ceza Mahkemesi'ne uyuşturucu madde ticareti yapma suçundan açılan davanın yargılaması sonucunda 21.05.2008 tarih ve 2008/105 esas, 2008/210 karar sayılı kararı ile sanığın eyleminin kullanmak için uyuşturucu madde bulundurma suçu oluşturduğundan bahisle TCK'nın 191/2. maddesi uyarınca tedavi ve denetimli serbestlik tedbiri kararının verilmiş olması, 5271 sayılı CMK'nın 223. maddesinin 7. fıkrasında, "Aynı fiil nedeniyle, aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa davanın reddine karar verilir." hükmünün öngörülmesi karşısında, davanın reddi yerine yargılamaya devam olunarak yazılı şekilde mahkûmiyet kararı verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, 1412 sayılı CMUK’nın 321. maddesi gereğince hükmün BOZULMASINA;
+B) Sanıklar Nihat Çiçek ve İrfan Kaya hakkında kullanmak için uyuşturucu madde bulundurma suçundan verilen mahkûmiyet hükümlerinin incelenmesi:
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipinin ve aşağıda belirtilen dışında yaptırımların doğru olarak belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulu'nun 21.05.2013 tarih ve 2013/280-250 sayılı, aynı tarih 2012/1536 esas, 2013/251 karar sayılı ve 01.10.2013 tarih ve 2013/444-402 sayılı kararında da belirtildiği üzere 5560 sayılı yasa ile değişik 5237 sayılı TCK'nın 191. maddesinde, uyuşturucu veya uyarıcı madde kullanmış olan sanıklar hakkında, birinci fıkraya göre doğrudan hapis cezası verilmesi veya birinci fıkraya göre cezaya hükmedilmeden ikinci fıkra gereğince sadece tedaviye ve denetimli serbestlik tedbirine hükmedilmesi ya da altıncı fıkranın yollaması uyarınca birinci fıkradaki ceza ile birlikte ikinci fıkradaki tedaviye ve denetimli serbestlik tedbirine hükmedilmesi öngörülmüş olup; bu üç seçenekten biri uygulanırken yasal gerekçe gösterilmesi, gerekçenin somut olgulara ve sanığın davranışlarına bağlı olarak değerlendirilmesi gerektiği gözetilmeden, sanıklar hakkında gerekçesi belirtilmeden TCK'nın 191/1. maddesi uyarınca doğrudan hapis cezasına hükmedilmesi,
+Yasaya aykırı, sanıkların temyiz itirazları bu nedenle yerinde olduğundan, 1412 sayılı CMUK’nın 321. maddesi gereğince hükümlerin BOZULMASINA;
+24.03.2014 tarihinde oybirliğiyle karar verildi.
