@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2013/11787 E. , 2014/8157 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2012/123035
+MAHKEMESİ : Giresun 2. Asliye Ceza Mahkemesi
+TARİHİ : 21/02/2012
+NUMARASI : 2011/177 (E) ve 2012/78 (K)
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre; katılana ait medikal malzemelerinin Ankara İlinde satışına yardımcı olacağını söyleyen sanık Fuat'ın evinin önünde, diğer sanık Ömer'in kamyoneti içerisinde bulunduğu sırada çalınması, olayından sonra kolluğa müracaat eden tanık H.. K..'nun ifadelerinde; sanık Ömer'in medikal malzemelerinin satışı ve diğer sanık Fuat'tan olan alacağını tahsili konusunda kendisinden yardım istediğini ve satılacak malzemelerin listesi ile alacağına ilişkin senedi de kendisine verdiğini söyleyerek, malzeme listesi ile senedin fotokopisini dosyaya sunması, sanık Ömer'in de senet ile malzeme listesinin kendisine ait olduğunu kabul ettiği olayda;
+Katılanın beyanı ve iletişim tespiti bilgilerinde, sanık Fuat'ın adına kayıtlı .... numaralı hattan, katılanın eski ortağı olan ve hakkında kovuşturmama kararı verilen Ahmet ..'ın adına kayıtlı ... numara hat ile suçun güvenlik kamerası görüntülerine göre işlendiği saatte 3 kez görüştükleri ve Ahmet ...'ın beyanında cep telefonunu Ömer ... isimli arkadaşının arabasında unuttuğunu, Ömer ...'nun sanık Fuat'la görüşmüş olabileceğini beyan etmesi, sanık F.. Ö..'in, katılanın medikal malzemesini satması konusunda Ankara'da katılana yardımcı olacağını söyleyerek katılanı ... hat kullanıcısı olan Haydar isimli şahıs ile görüştürmesi, sanık Fuat'ın iletişim bilgilerinde, suç tarihinde hırsızlık olaydan sonra saat:12.37 ve 12.45'te görüştüğü ..... numaralı hat kullanıcısı olarak görülen E.. E.. adına kayıtlı hattın medikal işinde çalışan kız kardeşi tarafından kullanıldığını beyan etmesi ve E.. E..'nın adresinin ise, ... Medikal Sağlık Hizmetleri Tic. Ltd. Şti. Maltepe Mah. Gençlik Cad. ... Sok. No:..... Çankaya Ankara olarak tespit edilmesi karşısında, olay hakkında bilgilileri olduğu anlaşılan, Ömer , Haydar adlı kişi, E.. E.., S.. Medikal şirketinin yetkilisi ile sanık Fuat'ın kız kardeşinin tanık olarak dinlendikten sonra sanıkların hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ve soruşturma sonucunda yazılı şekilde beraat kararları verilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin açıklanan sebeplerden dolayı BOZULMASINA, 25.03.2014 gününde oybirliğiyle karar verildi.
