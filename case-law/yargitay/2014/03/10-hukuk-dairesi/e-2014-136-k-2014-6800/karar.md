@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/136 E. , 2014/6800 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Ölüm aylıklarının kesildiği tarihten yeniden bağlanarak ödenmeyen aylıkların yasal faiziyle tahsili davasının yapılan yargılaması sonunda; ilâmda yazılı nedenlerle bozmaya uyarak gerçekleşen davanın reddine ilişkin hükmün süresi içinde temyizen ve duruşmalı olarak davacı avukatı tarafından incelenmesi istenilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 25.03.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü duruşmalı temyiz eden davacı adına Av. ... ile karşı taraf adına Av. ... geldiler. Duruşmaya başlanarak, hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hâkimi ... tarafından dosya incelendi, gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davalı Kurum Avukatı yararına takdir edilen 1.100 TL duruşma avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının temyiz eden davacıdan alınmasına, 25.03.2014 gününde oybirliğiyle karar verildi.
