@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2014/5146 E. , 2014/8532 K.
+
+"İçtihat Metni"MAHKEMESİ : Osmaniye İcra Hukuk Mahkemesi
+TARİHİ : 21/11/2013
+NUMARASI : 2013/161-2013/268
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazlarının yerinde değil ise de;
+İpoteğin paraya çevrilmesi yoluyla yapılan ilamlı takipte borçlu, sair şikayetlerinin yanında takibin mükerrer olduğu iddiasında da bulunmuş, mahkemece İİK'nun 149.maddesine göre takip yapıldığı, ipoteğin kayıtsız şartsız borç ikrarını içerdiği belirtilerek istemin reddine karar verildiği görülmüştür.
+İİK'nun 149.maddesine göre borçluya icra emri gönderilmesi halinde, borçlunun icra mahkemesinden icranın geri bırakılmasına ilişkin bir karar getirebileceği, aynı Yasanın 149/a maddesinin birinci fıkrasında da icranın geri bırakılmasına ilişkin İİK'nun 33.maddesinin uygulanacağı hususu düzenlenmiş, İİK'nun 33.maddesinde borçlunun icra emrinin tebliğinden itibaren 7 günlük sürede borca itirazlarını icra mahkemesinde ileri sürebileceği öngörülmüştür.
+HMK'nun 114.maddesinin 1.fıkrasının (ı) bendine göre de aynı davanın daha önceden açılmış ve halen görülmekte olmaması durumu dava şartı olarak düzenlenmiştir.
+Somut olayda itiraza konu Osmaniye 1.İcra Müdürlüğü'nün 2013/3877 esas sayılı takip dosyasında alacaklı bankanın 03.12.2008 tarihli ipotek akit tablosuna ve 16.02.2010 tarihli hesap kat ihtarnamesine dayanarak ipoteğin paraya çevrilmesi yoluyla takibe geçtiği, aynı alacaklı tarafından aynı borçluya karşı Osmaniye 2.İcra Müdürlüğü'nün 2011/2068 esas sayılı takip dosyasında da aynı ipotek senedi ve hesap kat ihtarnamesine dayalı ipoteğin paraya çevrilmesi yoluyla ilamlı takip yapıldığı, söz konusu takip dosyasının fotokopisinin incelenmesinde ise bu takibin iptal edildiğine veya alacaklının takipten feragat ettiğine ilişkin bir bilginin bulunmadığı görülmektedir.
+Bu durumda aynı ipotek senedi ve hesap kat ihtarnamesine dayalı olarak alacaklının daha önceden borçlu hakkında takip yaptığı anlaşılmaktadır. Mükerrer takip bulunmaması dava şartı (icra hukukunda takip şartı) olduğuna göre mahkemece, borçlunun mükerrerlik itirazının kabulü ile takibin iptaline karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25/03/2014 gününde oybirliğiyle karar verildi.
