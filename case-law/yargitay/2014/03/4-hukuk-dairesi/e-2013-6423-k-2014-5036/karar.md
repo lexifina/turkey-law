@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2013/6423 E. , 2014/5036 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... vd aleyhine 24/03/2011 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 04/07/2012 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı ... vekili tarafından, duruşmasız olarak incelenmesi davalı ... vekili tarafından istenilmekle, daha önceden belirlenen 25/03/2014 duruşma günü için yapılan tebligat üzerine temyiz eden davalı vekili Avukat ... ile karşı taraftan davacı vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davacı yararına takdir olunan 1.100,00 TL duruşma avukatlık ücretinin davalı ...'e ve aşağıda yazılı onama harcının da her iki davalıya yükletilmesine 25/03/2014 gününde oybirliğiyle karar verildi.
