@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2014/5627 E. , 2014/6792 K.
+
+"İçtihat Metni"
+Muhammer Güzel adına Av. ... ile SGK Başkanlığı adına Av. ... arasındaki dava hakkında...İş Mahkemesi tarafından verilen 18/06/2013 günlü ve 2012/483-2013/501 sayılı hükmün, davacı avukatı ile davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Yargıtay 10’uncu Hukuk Dairesinin iş bölümü alanı, özel Kanunlarda başkaca hüküm bulunmadığı takdirde, Yargıtay Kanununun 14’üncü maddesiyle sınırlıdır. Anılan madde hükmünde ise, Dairemizin hasren 506 ve 1479 sayılı Yasalardan doğan uyuşmazlıklara ilişkin olarak İş Mahkemelerinden verilen hüküm ve kararları inceleyeceği öngörülmüştür.
+İnceleme konusu karar, konut edindirme yardımı ve nemasından kaynaklanan alacağın yasal faiziyle tahsili istemli dava sonucu, Dairemizin 26.06.2012 tarihli bozma ilamı üzerine 18.06.2013 tarihinde tesis edilmiştir. 09.02.2012 ve 21.03.2013 yürürlük tarihli Yargıtay Büyük Genel Kurulu kararı uyarınca; 5664 sayılı Konut Edindirme Yardımı Hak Sahiplerine Ödeme Yapılmasına Dair Kanun kapsamındaki uyuşmazlıklara ilişkin davalar sonucunda verilen hüküm ve kararları inceleme görevi Yargıtay 21. Hukuk Dairesi’ne ait olup, temyize konu karar, niteliği bakımından Yargıtay 21. Hukuk Dairesinin iş bölümü alanı içine girmektedir.
+SONUÇ:Yukarıda açıklanan nedenlerden dolayı dava dosyasının Yargıtay 21. Hukuk Dairesi’ne GÖNDERİLMESİNE, 25.03.2014 gününde oy birliğiyle karar verildi.
