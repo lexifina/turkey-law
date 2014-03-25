@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/1082 E. , 2014/7428 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 7.500 TL manevi tazminatın davalıdan alınarak davacıya verilmesi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat davasının dayanağını oluşturan Trabzon 2. Ağır Ceza Mahkemesinin 07.04.2010 tarih, 2009/80 Esas, 2010/37 Karar sayılı ceza dava dosyasının incelenmesinden; sanığın (davacının) silah ticareti yapma ve izinsiz patlayıcı madde bulundurma suçundan beraatine hükmedildiği, hükmün temyiz edilmeksizin 08.06.2010 tarihinde kesinleştiği, davanın haksız işlem tarihi itibariyle yürürlükte bulunan CMK'nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu, mahkemece belirlenen manevi tazminat miktarının, objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre, tutuklama tarihi ile tazminat davasının kesinleştiği tarihe kadar ele geçecek parasal değer ve benzeri hususlar da gözetilmek suretiyle hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespit edildiği anlaşılmakla tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin, davanın reddinin gerektiğine, tazminat miktarının fazla olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 25.03.2014 tarihinde oybirliği ile karar verildi.
