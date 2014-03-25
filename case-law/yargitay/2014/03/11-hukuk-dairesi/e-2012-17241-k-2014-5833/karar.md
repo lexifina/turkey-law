@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2012/17241 E. , 2014/5833 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada bozmaya uyularak verilen 18/09/2012 tarih ve 2012/145-2012/192 sayılı kararın duruşmalı olarak incelenmesi davacı vekili tarafından istenmiş olup, duruşma için belirlenen 25.03.2014 günü başkaca gelen olmadığı yoklama ile anlaşılıp hazır buluna davacı vekili dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline borçlu olan borçlarının teminatı olarak müvekkiline ciro yolu ile devir ve temlik edilen davalı tarafından keşide edilen 31/05/2006 tarih 30.000 TL bedelli çekin süresinde ibraz edildiği ve karşılığının olmadığının belirtildiğini, müvekkilinin çekle ilgili müracaat hakkını zamanında kullanamadığını, çekin zamanaşımına uğradığını, karşılığı çıkmadığı için keşideciden tahsil edilemediğini ileri sürerek davalının mal varlığından sebepsiz zenginleşme meydana getiren 30.000 TL çek bedelinin dava tarihinden itibaren yasal faizi ile tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın zamanaşımına uğradığını, davacı ile hiçbir ticari ilişkisi olmadığını, çek karşılığında hiçbir mal alınmadığını savunarak davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda davacının uyuşmazlığa konu çeki rehin cirosuyla devir aldığı, çekte rehin cirosunun geçerli olmadığı, davacının yetkili hamil olmadığı, TTK'nın 644. maddesi uyarınca hak sahibi bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 4,05 TL temyiz ilam harcının temyiz edenden alınmasına, 25.03.2014 tarihinde oybirliğiyle karar verildi.
