@@ -1,0 +1,19 @@
+3. Hukuk Dairesi 2013/20242 E. , 2014/4699 K.
+
+"İçtihat Metni"MAHKEMESİ : BURSA 4. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 04/09/2012
+NUMARASI : 2008/353-2012/440
+
+Taraflar arasında görülen tazminat davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm taraf vekillerince temyiz edilmiştir. Hükmün temyiz incelemesinin duruşmalı olarak yapılması davalı vekili tarafından istenilmekle; taraflara yapılan tebligat üzerine duruşma için tayin olunan günde davalı vekili Av. M.. E.. S.. geldi. Başka gelen olmadı. Gelen davalı vekilinin sözlü açıklamaları dinlendikten sonra işin incelenerek karara bağlanması için saat 14.00’e bırakılması uygun görüldü.
+Belli saatte dosyadaki bütün kâğıtlar okunarak, Tetkik Hâkiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dava, davalıya ait köpeğin ısırması sonucu yaralanan davacının uğradığı maddi ve manevi zararın tazmini istemine ilişkindir.
+Mahkemece; tarafların eşit oranda kusurlu olduğunu bildiren bilirkişi raporu benimsenmek suretiyle davanın kısmen kabulüne, 19.796,52 TL maddi ve 15.000 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalı taraftan tahsiline karar verilmiş; hüküm, taraf vekilleri tarafından temyiz edilmiştir.
+Dava, 818 sayılı BK.nun 56. maddesine (6098 sayılı TBK. nun 67. maddesine) dayalı tazminat isteğine ilişkindir.
+Bilindiği gibi, BK.nun 56. maddesinde öngörülen hayvan bulunduranın sorumluluğu, özel bir sorumluluktur. Anılan madde hükmüne göre, hayvana dikkat, özen ve gözetim görevini üzerine alan ve ondan sürekli şekilde faydalanan kişi, hayvanı bulunduran sıfatıyla bu hayvanın sebebiyet vermiş olduğu zararları ödeme yükümlülüğü altındadır. BK.nun 56. maddesi gereğince hayvan bulunduranın sorumluluktan kurtulabilmesi; hayvanı, hal ve şartlara göre, gerekli bulunan özenle gözetmiş olduğunu ya da bu özen gösterilmiş olsaydı bile, zararın önlenemeyeceğini ispat etmesine bağlıdır.
+Kanunun öngördüğü bu özen borcu, zararın gerçekleşmesini önlemeye elverişli ve hayvan bulunduranın almak zorunda olduğu tedbirlerin tümünü kapsar. Gösterilen özen ve gözetim derecesinin yeterli olup olmadığı, somut olayın özelliklerine göre objektif olarak değerlendirilecektir. Durum ve koşullara göre, gereken özenle gözetim gösterilmez, ya da gösterilmiş olsa idi zararın önlenemeyeceği kanıtlanmaz ise, hayvan güden sorumlu olur. Özenle gözetim, hayvanın cinsine, yaşına, muhafaza edildiği yere ve özellikle huyuna ve çevreye gösterdiği tepkiye göre takdir edilir.
+Dava konusu olayda, işletmesinin güvenliği için bekçi köpeği bulunduran davalının özen ve gözetim görevini yerine getirip getirmediği, ayrıca işletmeye bakım için giden davacının olayın meydana gelmesine yol açan bir davranışının bulunup bulunmadığı, uzman bilirkişi aracılığıyla belirlenmelidir. Bu durumda, uzmanlığı anlaşılamayan makine mühendisi bilirkişiden alınan rapora dayanılarak hüküm kurulması doğru değildir.
+Buna göre mahkemece yapılacak iş; işyeri güvenliği ve çevre koruma konularında uzman 3 kişilik bilirkişi kurulundan, tüm dosya kapsamı değerlendirilerek olayın neden kaynaklandığı, meydana geliş sebebi ve tarafların kusur durumları yönlerinden ayrıntılı, gerekçeli ve denetime açık rapor aldırılarak, sonucuna göre bir karar vermek olmalıdır.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve bozma nedenine göre şimdilik tarafların diğer temyiz itirazlarının incelenmesine yer olmadığına, Yargıtay duruşmasında vekille temsil edilen davalı taraf için duruşma tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre takdir edilen 1.100 TL vekâlet ücretinin davacı taraftan alınıp davalı tarafa verilmesine, peşin alınan temyiz harcının istek halinde temyiz eden taraflara iadesine, 25.03.2014 gününde oybirliğiyle karar verildi.
