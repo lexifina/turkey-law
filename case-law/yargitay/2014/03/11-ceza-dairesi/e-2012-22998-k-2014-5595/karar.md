@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/22998 E. , 2014/5595 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık ve resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karara yanlış yazılan suç tarihinin, suça konu çeklerin son ibraz tarihi olan 01.08.2001 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “dolandırıcılık” suçunun yasada gerektiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımı ile “resmi belgede sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinden sonra yürürlüğe giren ve lehe olan 5237 sayılı TCK.nun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçların en son işlendiği 01.08.2001 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, “resmi belgede sahtecilik” suçundan açılan kamu davasının 5237 sayılı TCK.nun 66/1-e ve 67/4, “dolandırıcılık” suçundan açılan kamu davasının ise 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 25.03.2014 gününde oybirliğiyle karar verildi.
