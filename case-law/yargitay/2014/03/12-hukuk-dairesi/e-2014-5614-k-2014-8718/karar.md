@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/5614 E. , 2014/8718 K.
+
+"İçtihat Metni"MAHKEMESİ : Uzunköprü İcra Hukuk Mahkemesi
+TARİHİ : 19/06/2013
+NUMARASI : 2013/70-2013/101
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 26.11.2013 tarih, 29194/37562 sayılı daire ilamının müddeti içinde tashihen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Keşan icra müdürlüğünün 2010/4119 esas sayılı takip dosyasında alacaklı olan şikayetçi Ö.. Yapı Tar. Ür. Güb. İnş. Malz. Tic. Ltd.Şirketi tarafından aynı borçlu hakkında takip yapılan U.. M..nün 2011/2276 esas sayılı dosyasına, üçüncü kişi tarafından 23.146,37 TL ödeme yapılması üzerine yazılan 11.04.2013 tarihli haciz talimatı ile dosya borcu kapatıldıktan sonra arta kalan miktarın haczinin talep edildiği, U.. M..nce 11.04.2013 tarihinde haciz talebinin reddi ile dosyada arta kalan 18.201,47 TL'nin üçüncü kişiye iadesine karar verildiği, icra müdürünün haciz talimatını yerine getirmek zorunda olduğundan bahisle işlemin iptali talebinin mahkemece, paranın üçüncü kişiye iade edilmesi nedeniyle konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verildiği anlaşılmıştır.
+İİK.nun 79 ve 85. maddeleri uyarınca icra müdürü haciz istemini ve haciz talimatını yerine getirmek zorunda olduğundan 11.04.2013 tarihli ret kararı doğru değildir.
+Bu durumda mahkemece, Keşan İcra Müdürlüğü'nün 2010/4219 esas sayılı dosyasından gönderilen haciz talimatının reddine dair U.. M..'nün 2011/2276 esas sayılı dosyasındaki 11.04.2013 tarihli kararın iptaline karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsiz olup hükmün bu nedenle bozulması gerekirken onandığı anlaşılmakla şikayetçinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ :Şikayetçinin karar düzeltme isteminin kabulü ile Dairemizin 26.11.2013 tarih ve 2013/29194 E. - 2013/37562 K. sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), 25.03.2014 gününde oybirliğiyle karar verildi.
