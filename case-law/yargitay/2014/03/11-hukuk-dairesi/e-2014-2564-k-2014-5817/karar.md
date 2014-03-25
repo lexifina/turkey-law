@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/2564 E. , 2014/5817 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davadaverilen 06.12.2011 gün ve 2010/323-2011/275 sayılı kararı onayan Daire’nin 30.10.2013 gün ve 2012/5730-2013/19123 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı adına tescilli “ ibareli markasının 30. sınıf ürünler yönünden davalı tarafından hiç kullanılmadığını ileri sürerek; anılan markanın hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı/karşı davacı vekili, asıl davanın reddini, karşı dava olarak da davacının “” ibaresini marka olarak tescil ettirme girişiminde bulunduğunu, bu durumun müvekkilinin marka hakkına tecavüz edip haksız rekabete neden olduğunu ileri sürerek, markaya tecavüzün ve haksız rekabetin önlenmesini, davacı/karşı davalının yaptığı başvurunun tescille sonuçlanması halinde markanın hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Mahkemece, asıl davanın kabulüne, karşı davanın reddine ilişkin verilen karar davalı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Bu kez, davalı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak e gelir kaydedilmesine, 25.03.2014 tarihinde oybirliğiyle karar verildi.
