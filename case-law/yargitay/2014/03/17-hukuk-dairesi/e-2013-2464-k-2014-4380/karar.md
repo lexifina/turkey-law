@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2013/2464 E. , 2014/4380 K.
+
+"İçtihat Metni"MAHKEMESİ : Hakkari Asliye Hukuk Mahkemesi
+TARİHİ : 18/09/2012
+NUMARASI : 2010/420-2012/335
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalı tarafa zorunlu mali sorumluluk sigortası ile sigortalı araç sürücüsünün kusurlu hareketi ile meydana gelen kazada desteklerinin öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak 10.000 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir. Davacılar vekili ıslah ile davacı Akile için 821,93 TL, Lokman için 1.872,20 TL, Ferhat için 10.208,33 TL, Abdulkadir için 11.121,86 TL, Züleyha için 47.238,39 TL'den toplam 71.262,71 TL destekten yoksun kalma tazminatının davalıdan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
+Davalı sigorta şirketi vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kısmen kabulü ile, davacı Akile için 410,97 TL, Lokman için 936,10 TL, Ferhat için 5.104,17 TL, Abdulkadir için 5.560,93 TL, Züleyha için 23.619,20 TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
+2918 saylı KTK nun 85. maddesi gereği, bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün unvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen biletle işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olurlar. Aynı yasanın 88. maddesi gereği de, bir motorlu aracın katıldığı bir kazada, bir üçüncü kişinin uğradığı zarardan dolayı, birden fazla kişi tazminatla yükümlü bulunuyorsa, bunlar müteselsil olarak sorumlu tutulur. Anılan yasal düzenlemeler, ıslah ile müteselsil sorumluluk ilkelerine göre talepte bulunulması ve ölen desteğin yolcu olup kusuru bulunmaması gereği davalının hesaplanan tazminatların tamamına limit dahilinde karar vermek gerekirken yazılı şekilde kusur oranlarına göre belirlenen miktarlardan sorumlu olacağı şekilde karar verilmesi doğru değil bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 25.3.2014 günü oybirliği ile karar verildi.
