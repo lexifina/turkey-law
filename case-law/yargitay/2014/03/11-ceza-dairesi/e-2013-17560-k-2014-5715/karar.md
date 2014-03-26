@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/17560 E. , 2014/5715 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+28.12.2009 günlü iddianameyle sanık hakkında "elektrik enerjisi hakkında hırsızlık ve mühür bozma" suçlarından kamu davalarının açıldığı, yapılan yargılama sonucunda mahkemenin 23.09.2011 gün 2009/1450 esas 2011/847 karar nolu ilamıyla her iki suçtan mahkumiyet kararları verildiği, anılan kararın sanık tarafından süresinde temyizi üzerine Yargıtay Cumhuriyet Başsavcılığının 17.07.2012 günlü iade kararı ile 6352 sayılı Kanunun geçici 2. maddesi uyarınca sadece "elektrik enerjisi hakkında hırsızlık suçu" ile ilgili olarak uyarlama yargılaması yapılması için dosyanın mahkemesine iade edildiği cihetle Yargıtay Cumhuriyet Başsavcılığının iade kararından sonra mahkemece yapılan duruşma neticesinde sanık hakkında "mühür bozma" suçundan yeniden verilen 25.02.2013 gün 2012/244 esas 2013/72 karar sayılı kararın hukuken geçersiz olduğu anlaşılmakla, sanığın "mühür bozma suçundan" 23.09.2011 günlü ilk karara yönelik yaptığı temyiz başvurusuna hasren yapılan incelemede gereği görüşüldü;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş 5271 sayılı CMK'nun 231/5. maddesinin uygulanmama gerekçesi gösterilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 26.03.2014 gününde oybirliğiyle karar verildi.
