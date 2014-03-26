@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2014/3614 E. , 2014/5817 K.
+
+"İçtihat Metni"Davacılar 1- ... Tur. İnş. Sağlık San. ve Tic. A.Ş. 2- ... ve İml. San. ve Tic. A.Ş. vek. Av. ... ile davalılar 1- ... vek.Av. ... 2- ... Vasisi ... arasında görülen dava hakkında ... 2. Asliye Ticaret Mahkemesinden verilen 05.06.2012 gün ve 2011/420 E.- 2012/261 -K. Sayılı hükmün reddine ilişkin Dairemizin 18.11.2013 gün ve 2013/13406 E.- 2013/18123 -K. Sayılı ilamına karşı davalılardan ... vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davalı ... vekilinin hükme yönelik temyiz isteminin, muhtırada bildirilen yasal sürede eksik temyiz harcını ikmal etmediğinden dolayı, HUMK.nun 432.maddesi uyarınca reddine ilişkin Dairemiz kararına karşı, toplam 11.954,00 TL. eksik temyiz harcının 9.400,00 TL.'lik kısmının muhtırada bildirilen sürede bakiye 2.554,00 TL.'lik kısmının ise daha sonra yatırıldığı, mahkemeden harç ikmali için ek süre talep edildiği ve bu hususta bir karar verilmediği ileri sürülerek başvuruda bulunulması üzerine yapılan incelemede, eksik temyiz harcının ikmali için verilen sürenin yasadan kaynaklandığı ve uzatılmasının yasal olarak mümkün olmadığı, muhtıra ile bildirilen süre içerisinde eksik temyiz harcının ikmali gerekirken anılan davalı vekilinin bakiye temyiz harcını muhtırada bildirilen süreden sonra yatırdığı anlaşılmakla, talebin REDDİNE, 26.03.2014 gününde oybirliğiyle karar verildi.
