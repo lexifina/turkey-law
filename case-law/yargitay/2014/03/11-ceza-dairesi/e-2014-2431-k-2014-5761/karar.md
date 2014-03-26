@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2014/2431 E. , 2014/5761 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında düzenlenen iddianame kapsamına göre, 10.12.2004 tarihinde katılanın kimlik bilgilerine doldurulmuş ancak üzerinde kendisine ait fotoğraf bulunan sahte nüfus cüzdanını düzenlettiren sanığın, nüfus cüzdanı talep belgesi ile nüfus müdürlüğüne başvurup sahte nüfus cüzdanı almaktan ibaret eyleminin suç tarihinde yürürlükte bulunan 765 sayılı TCK'nun 350, 80. maddelerinde öngörülen suçu oluşturacağı, bu suçun cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık olağanüstü dava zamanaşımının, suçun işlendiği 10.12.2004 tarihinden temyiz inceleme tarihine kadar dolduğu anlaşılmış ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle mülga 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 26.03.2014 gününde oybirliğiyle karar verildi.
