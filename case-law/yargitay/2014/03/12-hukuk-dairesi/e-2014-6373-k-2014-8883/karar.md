@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/6373 E. , 2014/8883 K.
+
+"İçtihat Metni"MAHKEMESİ : Kayseri 1. İcra Hukuk Mahkemesi
+TARİHİ : 13/02/2014
+NUMARASI : 2013/947-2014/111
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından bonoya dayalı olarak hakkında başlatılan kambiyo senetlerine özgü haciz yolu ile icra takibinde, borçlu icra mahkemesine başvurusunda takibin kesinleşmesinden önceki (takip öncesi) dönemde bonoya dayanan alacağın zamanaşımına uğradığına yönelik itirazda bulunmuş, mahkemece; zamanaşımı itirazının kabulü ile icranın geri bırakılmasına karar verilmiştir.
+Başvuru bu hali ile takibin kesinleşmesinden önce alacağın zamanaşımına uğradığına yönelik İİK'nun 168/5. maddesi kapsamında zamanaşımı itirazı olup, itirazın kabulü halinde İİK'nun 169/a-5. maddesi gereğince takibin durdurulmasına karar verilmesi gerekir. İİK'nun 71. maddesine göre süresiz olarak ileri sürülebilecek ve kabulü halinde icranın geri bırakılmasına karar verilecek olan, takibin kesinleşmesinden sonraki dönemde zamanaşımının gerçekleşmesi halidir.
+O halde, mahkemece, borçlunun zamanaşımı itirazı İİK'nun 169/a maddesi kapsamında kabul edilerek aynı maddenin beşinci fıkrası gereğince takibin durdurulmasına karar verilmesi gerekirken icranın geri bırakılmasına karar verilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Kayseri 1. İcra Hukuk Mahkemesi'nin 13.02.2014 tarih ve 2013/947 E., 2014/111 K. sayılı kararının hüküm bölümünün birinci bendindeki “icranın geri bırakılmasına” ifadesinin karar metninden çıkarılmasına, yerine “takibin durdurulmasına” sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26/03/2014 gününde oybirliğiyle karar verildi.
