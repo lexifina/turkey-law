@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2013/14490 E. , 2014/5855 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davada bozmaya uyularak verilen 10/06/2013 tarih ve 2013/149-2013/367 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili tarafından 11.10.1999 tarihinde kredi sözleşmesine dayanılarak 550.000 TL tutarında kredi açılıp kullandırıldığını, borçlu kooperatifçe bu kredinin ortaklarına dağıtıldığını ve kredinin teminatı olarak ortaklardan alınan müşterek ve müteselsil borç senetlerinin bankaya temlik edildiğini, bu temlik işlemi ile kooperatifin alacakla ilgili tasarruf hak ve yetkisinin kalmadığını, borçluların borçlarından kurtulmaları için kural olarak alacağı yeni alacaklı olan müvekkili bankaya ödemeleri gerektiğini, kooperatif ile ortakları arasında müşterek borçlu ve müteselsil borç senedi başlığı altında düzenlenen sözleşmelerde yer alan ibarelerle ortakların temlikten haberdar olduklarını ileri sürerek, 24.157 TL alacağın dava tarihinden itibaren işleyecek %26 değişken faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalılar, borcu ödediklerini savunarak davanın reddini istemişlerdir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama ve tüm dosya kapsamına göre, müşterek ve müteselsil borç senedinde senetten doğan borcun önce kooperatife ödeneceğinin belirtildiği, kredi sözleşmesine dayanan alacağın, alacağın temliki hükümlerine göre davacıya temlik edildiği, davacıya herhangi bir ödeme yapılmadığı, ancak borçlular tarafından ibraz edilen kasa tahsil fişleri, ayrıca Müdürlüğünden celp edilen kayıtlara göre davalı borçluların davaya konu borç için kooperatif alacağına mahsuben alacaklarından yapılan kesintilerle ve nakit olarak ödeme yaptıkları, vade tarihinden önce ve sonra yapılan ödemeler mahsup edildikten sonra davalıların yasal faizi ile birlikte toplam 12.423,05 TL borçlarının kaldığı, bu durumda
+.../...
+
+-2-
+
+davaya konu kredi borcunun sözleşmenin 3. maddesinde düzenlenen şekilde kooperatife kısmen ödendiğinin kabulünün gerektiği gerekçesiyle, davanın kısmen kabulüne, 12.423,05 TL'nin dava tarihinden itibaren 3.164,15 TL asıl alacak üzerinden işleyecek tarımsal kredilere uygulanan faiz oranı ile birlikte davalılardan müştereken ve müteselsilen tahsiline, fazlaya ilişkin istemin reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz eden davacı harçtan muaf olduğundan harç alınmasına mahal olmadığına, 26/03/2014 tarihinde oybirliğiyle karar verildi.
