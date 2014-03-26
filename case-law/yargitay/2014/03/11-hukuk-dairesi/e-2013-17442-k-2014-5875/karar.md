@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/17442 E. , 2014/5875 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada bozmaya uyularak verilen 26/09/2013 tarih ve 20 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline ait ayva bahçelerinin davalı nezdinde tarım sigortasıyla teminat altında bulunduğu sırada 16-17 Nisan 2007 tarihlerinde meydana gelen don olayı nedeniyle sigorta kapsamındaki ürünlerin zarar gördüğünü, durumun hemen davalıya bildirildiğini, davalının poliçeler uyarınca ödemede bulunması gerekirken bu sorumluluğunu yerine getirmemesi sonucu müvekkilinin zarara uğradığını ileri sürerek, davaya konu sigorta sözleşmeleri kapsamında doğan 27.250,00 TL alacağın davalıdan avans faiziyle birlikte tahsilini talep ve dava etmiştir.
+Davalı vekili, sigorta poliçelerine göre meyve ağaçlarında don teminatının çiçeklenmenin son bulması yani meyve oluşumu ile başladığını, sigortalı ürünlerde yapılan incelemede hasar anında ürünün çiçeklenme döneminde olup, henüz meyveye dönüşümünün söz konusu olmadığının tespit edildiğini, bu nedenle meydana gelen olayın poliçe teminatı dışında kaldığını savunarak, davanın reddini istemiştir.
+Mahkemece, Dairemiz bozma ilamına uyularak, dosya kapsamına göre; sigortalı üründe meydana gelen don olayının meyve oluşumu döneminde meydana geldiği gerekçesiyle, davanın kısmen kabulüne, 27.244,00 TL'nin 30/11/2007 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.396,00 TL temyiz ilam harcının temyiz edenden alınmasına, 26/03/2014 tarihinde oybirliğiyle karar verildi.
