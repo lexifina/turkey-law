@@ -1,0 +1,19 @@
+15. Ceza Dairesi 2012/13230 E. , 2014/5666 K.
+
+"İçtihat Metni"Tebliğname No : 15 - 2011/260260
+MAHKEMESİ : Ankara 25. Asliye Ceza Mahkemesi
+TARİHİ : 20/04/2011
+NUMARASI : 2008/10 (E) ve 2011/265 (K)
+SUÇ : Dolandırıcılık
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir. Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır. Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Ticarî faaliyeti meslek olarak icra eden kişilerin, güvenilirliğini sağlamak amacıyla, bu suçun, tacir (kişisel olarak ticaretle uğraşan kimseler) veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticarî faaliyetleri sırasında işlenmesi, TCK’nın 158/1-h bendinde nitelikli hâl kabul edilmiştir. Bu kavramlar Türk Ticaret Kanununun ilgili hükümlerine göre belirlenecektir.
+Türk Ticaret Kanunu Madde 14’te, Tacir;
+"(1) Kişisel durumları ya da yaptığı işlerin niteliği nedeniyle yahut meslek ve görevleri dolayısıyla, kanundan veya bir yargı kararından doğan bir yasağa aykırı bir şekilde ya da başka bir kişinin veya resmî bir makamın iznine gerek olmasına rağmen izin veya onay almadan bir ticari işletmeyi işleten kişi de tacir sayılır.” denilmektedir.
+Ticaret şirketleri, aynı kanun Madde 124’te;
+“(1)Ticaret şirketleri; kollektif, komandit, anonim, limited ve kooperatif şirketlerden ibarettir.
+(2)Bu Kanunda, kollektif ile komandit şirket şahıs; anonim, limited ve sermayesi paylara bölünmüş komandit şirket sermaye şirketi sayılır” şeklinde tanımlanmıştır.
+Bu suçun oluşabilmesi için, tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin dolandırıcılık suçunu ticari faaliyetleri sırasında işlemiş olmaları gerekir. Keza, kooperatif yöneticilerinin bu nitelikli halden cezalandırılabilmeleri için suçun kooperatifin faaliyeti kapsamında, işlenmesi gereklidir. Bu suçun faili tacir veya şirket yöneticisi ya da şirket adına hareket eden kişi ya da kooperatif yöneticisi olabilir.
+Müteahhitlik yapan sanıkların, katılana bir daire satmayı vaat ettikleri ve 18.01.2006 tarihinde gayrimenkul alım-satım protokolü imzalayarak, karşılığında katılandan 25.000 TL para aldıkları, ancak daha sonra inşaatı bitirmeden işyerlerini kapatıp ortadan kayboldukları ve böylece nitelikli dolandırıcılık suçunu işledikleri iddia olunan somut olayda; Ticaret Sicili Memurluğu yazısına göre sanık Selim'in E.. Emlak Madencilik Limited Şirketi'nin ortağı ve yetkilisi olması karşısında, eylemin TCK'nın 158/1-h maddesinde öngörülen “tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasındaki dolandırıcılığı” suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirmesinin üst dereceli ağır ceza mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş, O yer Cumhuriyet savcısı ve sanık Adnan müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış hakkın gözetilmesine, 26.03.2014 tarihinde oybirliğiyle karar verildi.
