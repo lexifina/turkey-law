@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/22579 E. , 2014/5873 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığına suç adının mahallinde yazılması olanaklı görülmüş, sahte olarak düzenlendiği iddia olunan suça konu 30.09..2004 tarihli çekte TTK'nun 692. maddesinde öngörülen unsurlardan "tanzim yeri" bulunmaması nedeniyle eylemin özel belgede sahtecilik suçuna uygun bulunduğu ve yasal unsurları içermesi nedeniyle resmi belge konumunda bulunan 30.08.2004 tarihli çek ile zincirleme suçu oluşturacağı anlaşılıp mahkemenin TCK'nun 80. maddesini uygulamasında bir isabetsizlik görülmediğinden tebliğnamedeki bozma isteyen düşünceye iştirak olunmamıştır.
+Hükmolunan ceza miktarı itibariyle 5728 sayılı Yasayla değişik CMK’nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanıp karar yerinde gösterilen delillere göre sanığa yüklenen resmi belgede sahtecilik suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlendikten sonra, karar verilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.03.2014 gününde oybirliğiyle karar verildi.
