@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2013/18925 E. , 2014/7028 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, Kanada ülkesi mevzuatına göre ilk defa sigortaya giriş tarihinin Türkiye’de sigorta başlangıcı olarak tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle; Türkiye Cumhuriyeti ile Kanada arasında imzalanan Sosyal Güvenlik Sözleşmesinin “Kanada ve Türkiye Mevzuatı Uyarınca Süreler” başlıklı 8’inci maddesi 5’inci altı bendinin”..(5) Bir kimsenin Türk sigortasına girişinden önce Kanada mevzuatına göre sigortalanmış bulunması halinde, bu giriş, Türk sigortasına giriş olarak kabul edilir.” hükmünü içermesine, giderek Kanada Sosyal Güvenlik Kurumu’na ait 2012 tarihli sigortalılık belgesine göre de, davacının 01.01.1988 tarihinden itibaren Kanada Ülkesinde işçi olarak çalışmağa başladığının anlaşılmasına göre,yerinde görülmeyen bütün temyiz itirazlarının reddiyle usûl ve kanuna uygun olan hükmün ONANMASINA, 27.03.2014 gününde oybirliğiyle karar verildi.
