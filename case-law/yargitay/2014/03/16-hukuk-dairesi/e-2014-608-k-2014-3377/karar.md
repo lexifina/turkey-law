@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2014/608 E. , 2014/3377 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :... MAHKEMESİ
+DAVALILAR : ..., ...
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında...Köyü çalışma alanında bulunan 1559 ve 1563 parsel sayılı 9683,94 ve 6634,38 metrekare yüzölçümündeki taşınmazlar ... tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca ... sınırları dışına çıkarıldığı ve 1559 parselin davacı ...’un, 1563 parselin davalı ...’ın fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla ... adına tespit edilmiştir. Davacı ..., çekişmeli 1563 parsel sayılı taşınmazın 2.000 metrekarelik bölümünün kendi kullanımında olduğu iddiasına dayanarak bu bölümün 1559 parsele ilave edilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 1559 parsel sayılı taşınmazın tespit gibi tesciline, çekişmeli 1563 parsel sayılı taşınmazın ... tespitinin iptaline, 24.10.2013 tarihli fen bilirkişi raporunda (B) harfi ve ... renk ile gösterilen 4118.54 metrekarelik kısmının tespit gibi 2/B arazisi olarak tarla vasfı ile ... adına tesciline, bu kısımla ilgili tapunun beyanlar hanesine "bu parsel 1981 yılından beri ... kızı ... kullanımındadır, üzerindeki zeytin ağaçları zilyedine aittir" şerhinin yazılmasına, aynı bilirkişi raporunda yeşil renk ile gösterilen kısmının ifrazı ile bu kısmın yeni parsel numarası ile 2/B arazisi olarak tarla vasfıyla ... adına tapuya tesciline, bu kısımla ilgili tapunun beyanlar hanesine "bu parsel ... kızı ... kullanımındadır, üzerindeki zeytin ağaçları zilyedine aittir" şerhinin yazılmasına karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 27.03.2014 gününde oybirliği ile karar verildi.
