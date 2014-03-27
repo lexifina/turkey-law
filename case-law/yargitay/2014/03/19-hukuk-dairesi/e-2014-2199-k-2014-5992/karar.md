@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2014/2199 E. , 2014/5992 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalı ... A.Ş vek. Av. ... aralarındaki ipoteğin kaldırılması davası hakkında ... Sulh Hukuk Mahkemesinden verilen 26.04.2013 gün ve 2012/48 E. - 2013/197 K. sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+Dairemizin 05/11/2013 tarih 2013/11868 E. 2013/17266 K. sayılı kararı ile "Dava konusu ... İlçesi ... Mahallesi 345 ada, 1 parsel (ifrazla 345 ada 20 parsel) nolu taşınmaz üzerinde 12/03/1999 tarih ve 253 yevmiye numara ile davalı banka tarafından konulan ipotekle ilgili ipotek akit tablosunun okunaklı ve onaylı suretinin gönderilmesi" talep edilmiş olup, mahkemece ... Tapu Sicil Müdürlüğü'ne yazılan yazı neticesinde dosya kapsamında bulunan davalı banka ile dava dışı... arasında imzalanan taşıt kredisi sözleşmesinin bir örneği ile ipotek sözleşmesi fotokopisi gönderilmiştir.
+Heyetçe incelemesine gerek görülen dava konusu ... İlçesi ... Mahallesi 345 ada, 1 parsel (ifrazla 345 ada 20 parsel) nolu taşınmaz üzerinde 12/03/1999 tarih ve 253 yevmiye numara ile davalı banka tarafından konulan ipotekle ilgili ipotek akit tablosunun okunaklı ve onaylı suretinin gönderilmesi için dosyanın mahalline bir kez daha GERİ ÇEVRİLMESİNE Yargıtay geri çevirme kararlarının yerine getirilmesi için gerekli dikkat ve özenin gösterilerek gecikmelere neden olunmaması için ilgililerin uyarılmasına, 27.03.2014 gününde oybirliğiyle karar verildi.
