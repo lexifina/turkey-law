@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2013/20725 E. , 2014/7137 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Davacı ıslah dilekçesinde, Alman Rant Sigortasına girdiği 01.01.1980 tarihinin Türkiye’de sigorta başlangıcı olduğunun tespitine karar verilmesini istemiştir.
+Mahkemece, ıslah edilen talep esas alınarak davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Türkiye’de sigortalı olarak tescili bulunmayan davacının, 29.06.2012 tarihli talebine dayalı olarak yapılan borçlanma süresi ile birlikte sigorta başlangıcının da 5510 sayılı Kanunun 4/1-b maddesi kapsamında değerlendirilmesi gerekir.
+2-Dava dilekçesinde sigorta başlangıcı olarak tespiti istenilen tarih 01.04.1978 iken, ıslah dilekçesi ile talep daraltılarak 01.01.1980 tarihinin sigorta başlangıcı olduğunun tespitine karar verilmesi istenilmiş; Mahkemece, ıslah edilen talep esas alınarak karar verilmiştir.
+Davacının, talebinden ıslah dilekçesi ile daraltılıp kabul edilmeyen kısma ilişkin hüküm davanın kısmen reddi olup; Mahkemece, buna göre yargılama gideri taraflar arasında oranlanıp, davalı Kurum lehine vekalet ücretine hükmedilmesi gerektiğinin gözetilmemiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki atıf gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hüküm fıkrasının birinci paragrafında yazılı “davanın” sözcüğünden sonra gelmek üzere “kısmen” sözcüğünün; birinci bendinde yazılı “Alman Rant” sözcüklerinden önce gelmek üzere “5510 sayılı Kanunun 4/1-b maddesi kapsamında olmak üzere” rakam ve sözcüklerinin; vekalet ücretine ilişkin üçüncü bendi sonuna “kendisini vekil ile temsil ettiren davalı Kurum lehine 1320,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine” rakam ve sözcüklerinin; yargılama giderine ilişkin dördüncü bendinde yazılı “davalıdan” sözcüğünden önce gelmek üzere “takdiren 20,00 TL’sinin” rakam ve sözcüklerinin, aynı bent sonuna “fazlasının davacı üzerinde bırakılmasına” sözcüklerinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, 27.03.2014 gününde oybirliğiyle karar verildi.
