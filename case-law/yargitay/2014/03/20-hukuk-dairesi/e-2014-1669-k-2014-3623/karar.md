@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2014/1669 E. , 2014/3623 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana 1. Asliye Hukuk Mahkemesi
+TARİHİ : 22/10/2013
+NUMARASI : 2011/1113 - 2013/662
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine ve katılan Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı dava dilekçesinde; sınırlarını bildirdiği .... Belediyesi sınırları içinde bulunan taşınmazların tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğunu iddia ederek Medenî Kanunun 713. maddesi hükmüne göre adına tescili istemiyle dava açmıştır.
+Orman Yönetimi, 21.10.2013 günlü harçlı dilekçesiyle; dava konusu parsellerin bahse konu kısımlarının orman niteliğiyle Hazine adına tescilleri istemiyle davaya katılmıştır.
+Mahkemece; davalı . Belediyesi hakkındaki davanın husumet yokluğundan dava şartı yokluğundan reddine, dava konusu edilen dava dilekçesinde (C) harfiyle adlandırılan yere ilişkin davanın feragat nedeniyle reddine, dava konusu yapılan 25.04.2013 günlü bilirkişi heyetinin krokili raporunda (B) ile gösterilen yere ilişkin davasının açılmamış sayılmasına, aynı krokide (A) ile gösterilen yere ilişkin davanın esastan reddine, büyükşehir belediyesi sınırları içinde bulunan .. Köyünde kain (A) ve (B) ile gösterilen 4081,64 m²'lik yerin orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davalı Hazine ve katılan Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmüne göre taşınmazın tescili istemine ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 1953 yılında yapılan tapulama çalışmaları sırasında dava konusu taşınmazlar tapulama harici bırakılmıştır. Bölgede 04.12.2006’da ilâna çıkarılarak kesinleşen orman kadastrosu ve 2/B madde uygulamaları bulunmaktadır.
+İncelenen dosya kapsamına göre; davacı vekili 21.12.2012 günlü dilekçesiyle, dava dilekçesinde (A) ile gösterdikleri taşınmazdan feragat ettiklerini, (B)’yi atiye bıraktıklarını, (C) ile gösterilen taşınmazla ilgili ise davalarını sürdürdüklerini açıkladığı halde mahkemece dava konusu edilen ve dava dilekçesinde (C) harfiyle adlandırılan yere ilişkin davanın feragat nedeniyle reddine, dava konusu yapılan 25.04.2013 günlü bilirkişi heyetinin krokili raporunda (B) ile gösterilen yere ilişkin davasının açılmamış sayılmasına, aynı krokide (A) ile gösterilen yere ilişkin davanın esastan reddine karar verilerek harfler ve dava konusu edilen yerler karıştırılmıştır. Bu hali ile hüküm infaza elverişli olmadığından bozma nedenidir.
+Kabule göre de; Menekşe Köyünde bulunan (B) ile gösterilen ve orman niteliğiyle Hazine adına tapuya tesciline karar verilen taşınmazın hükme esas alınan raporlara göre 153 sayılı kadastro parseli içinde kaldığı belirtildiği halde, mahkemece 153 nolu taşınmaz tutanağı ve dayanakları getirtilerek bu yönünde araştırılmamış olması doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı Hazine ve katılan Orman Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer hususların şimdilik incelenmesine yer olmadığına, temyiz harcının istek halinde iadesine 27.03.2014 günü oy birliği ile karar verildi.
