@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2012/20585 E. , 2014/5795 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması,malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın, katılan ... Ajans Reklam Sanayi ve Ticaret Limited Şirketinde müşteri temsilcisi olarak işe başladığı, daha sonra istifa ettiği, ancak uhdesinde bulunan şirkete ait 1880 TL parayı iade etmeyerek üzerine atılı suçu işlediğinin iddia edildiği olayda, sanığın söz konusu şirkette çalışırken şirket tarafından çıkartılan deniz endüstrisi isimli derginin reklam işleriyle de ilgilendiği, 2008 yılının Ocak ayında dergide yapılan toplantıda müşteri bilgilerini içeren dataları kendi mail adresine gönderdiğinin iddia edildiği, sanığın ayrıldıktan sonra yine aynı isimli bir dergi çıkarma hazırlıklarına başladığı ve 2008 yılı Nisan ayında bu dergiyi çıkardığı, bu nedenle hakkında Kartal Fikri ve Sınai Haklar Hukuk Mahkemesinde dava açıldığı, bu aşamada sanığın suça konu paraları vermediği yönünde bir iddia bulunmadığı gibi sanığın 30.01.2008 tarihinde şirketten ayrılırken dosya mevcut aynı tarihli belgeden de anlaşılacağı üzere 2008 yılı Ocak ayında tahsil ettiği toplam 1880 TL parayı şirkete iade ettiği, bu nedenle atılı suçun unsurları itibariyle oluşmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.03.2014 tarihinde oy birliğiyle karar verildi.
