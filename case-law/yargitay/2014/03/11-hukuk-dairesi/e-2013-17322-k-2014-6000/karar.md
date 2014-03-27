@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/17322 E. , 2014/6000 K.
+
+"İçtihat Metni"
+
+Taraflar arasındaki dava, trafik kazasından doğan tazminat istemine ilişkindir.
+Uyuşmazlığın niteliğine ve tarafların sıfatına göre, dosyanın temyiz incelemesi, Yargıtay 17. Hukuk Dairesinin görevine girmektedir.
+SONUÇ: Yukarıdaki açıklanan nedenlerle, dosyanın görevli Yargıtay 17. Hukuk Dairesi Başkanlığı’na GÖNDERİLMESİNE, 27.03.2014 tarihinde oybirliğiyle karar verildi.
