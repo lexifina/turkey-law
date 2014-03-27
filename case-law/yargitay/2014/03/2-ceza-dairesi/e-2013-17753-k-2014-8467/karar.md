@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2013/17753 E. , 2014/8467 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Suç eşyasının satın alınması veya kabul edilmesi suçu için 5237 Sayılı TCK'nın 165/1.maddesinde “altı aydan üç yıla kadar hapis ve onbin güne kadar adli para cezası” yaptırımlarının her ikisinin de birlikte öngörüldüğü, yasada hapisle birlikte öngörülen adli para cezasının gün sayısının alt sınırının gösterilmediği hallerde aynı Yasanın 52/1.maddesi gereğince alt sınırın 5 gün olacağı dikkate alınarak, hükmün gerekçesinde, alt sınırdan hüküm kurulduğu belirtilip, hapis cezaları da alt sınırdan belirlendiği halde, adli para cezalarında alt sınırdan uzaklaşılarak 60'ar gün karşılığı fazla adli para cezasına hükmolunması ve hapisten çevrilen adli para cezaları ile doğrudan hükmolunan adli para cezalarının, gün birimi üzerinden toplanması suretiyle hatalı uygulama yapılması,
+Bozmayı gerektirmiş sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, CMUK.nun 321. maddesi gereğince isteme uygun olarak BOZULMASINA, ancak bu aykırılığın aynı Kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunmakla, sanıklar hakkında 5237 sayılı TCK.nun 165/1. maddesi uyarınca hükmolunan temel adli para cezasının 5 gün olarak belirlenmesine, aynı yasanın 62.maddesi uyarınca 1/6 oranında indirim ile sanıkların 4 gün adli para cezası ile cezalandırılmalarına, aynı yasanın 52/2. maddesi uyarınca mahkemenin takdiri gözetilerek bir gün karşılığı 20 TL'den hesaplanarak sonuç adli para cezalarının 80'er TL. olarak belirlenmesine, TCK.nun 165/1, 62. maddeleri hükmolunan 5'er ay hapis cezalarının, aynı yasanın 50/1-a ve 52/2.maddeleri uyarınca 3,000'er TL.adli para cezalarına çevrilmesine, karar verilmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 27.03.2014 tarihinde oybirliğiyle karar verildi.
