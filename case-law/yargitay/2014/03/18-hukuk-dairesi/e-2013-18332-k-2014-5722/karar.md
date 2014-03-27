@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/18332 E. , 2014/5722 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulhukukahkemesi
+
+Davailekçesinde,aiplikararıerilmesistenilmiştir.ahkemeceetkisizlikararıerilmiş,ükümavacıarafındanemyizdilmiştir
+Temyizstemininüresiçindelduğunlaşıldıktanonraosyadakiütünağıtlarkunupereğiüşünüldü:
+Dosyadakiazılara,ararınayandığıanıtlarleasalerektiriciedenlereöre,erindeörülmeyenemyiztirazlarınıneddilesuleeasayaygunlanükmünNANMASINA,şağıdaazılıakiyenamaarcınınemyizdeneükletilmesine,7.03.2014ünündeybirliğiyleararerildi.
