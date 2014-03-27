@@ -1,0 +1,5 @@
+11. Hukuk Dairesi 2013/8468 E. , 2014/5926 K.
+
+"İçtihat Metni"rilen 02.02.2011gün ve 2011/1rgıtayca incelenmesi davacı arafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Duruşma istemli olarak davacı Tasfiye Hamyiz isteminde bulunduğu, ancak dava dosyasından davalılardan ..., ..., kin tebligatların şimdiye kadar ilanen tebligat yolu ile yapıldığı anlaşılmaktadır. Bu durum karşısında duruşma gününü bildirir tebligatın da ilanen yapılması gerektiğinden, dosyanın mahalli mahkemeye gönderilerek, davacili tarafından; gerekli ilan ücret miktarı olan 700.00 TL nakden ödenmesi gerektiğinden, bizzat davacı vekilince elden ödenmesi veya adresine ödenmek üzere posta havalesi ile gönderilmesi, şayet mümeyyiz davacı duruşma isteminden vazgeçiyor ise bu konudaki beyanının da alınarak gönderilmesi gerektiğinden, bu eksikliklerin giderilmesi için dosyanın yerel mahkemeye geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 27.03.2014 tarihinde oybirliğiyle karar verildi.
