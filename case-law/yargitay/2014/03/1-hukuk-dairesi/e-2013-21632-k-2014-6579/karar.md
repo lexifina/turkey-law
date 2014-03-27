@@ -1,0 +1,19 @@
+1. Hukuk Dairesi 2013/21632 E. , 2014/6579 K.
+
+"İçtihat Metni"MAHKEMESİ : ŞANLIURFA 4. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 03/10/2013
+NUMARASI : 2013/220-2013/468
+
+Taraflar arasında görülen tespit davası sonunda, yerel mahkemece davanın, kabulüne ilişkin olarak verilen karar davalı vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, kayıt maliki ile miras bırakanın aynı kişi olduğunun tespiti isteğine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Dosya içeriği ve toplanan delillerden; 72,77 ve 152 parsel sayılı taşınmazlarda R. D.’ın paydaş olduğu, davacının 07.11.2012 havale tarihli dava dilekçesi ile Sulh Hukuk Mahkemesinde açtığı davada; miras bıkanı Horzum köyü nüfusuna kayıtlı Ahmet ve Zeliha’dan olma R. D. ile kayıt malikinin ayni kişi olduğunun tespitine karar verilmesini istediği, Şanlıurfa 1. Sulh Hukuk Mahkemesinin 25.01.2013 tarihli ve 2012/1499 Esas, 2013/133 sayılı kararı ile davaya bakmaya Asliye Hukuk Mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verildiği, bu kararın temyiz edilmeksizin 21.03.2013 tarihinde kesinleşmesi ve talep üzerine dosyanın Asliye Hukuk Mahkemesine gönderildiği ve mahkemece işin esası yönünden karar verildiği anlaşılmaktadır.
+Bilindiği üzere, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 382/1. maddesinde; "Çekişmesiz yargı, hukukun, mahkemelerce, aşağıdaki üç ölçütten birine veya birkaçına göre bu yargıya giren işlere uygulanmasıdır" hükmüne yer verilmiş; bu ölçütler ise ilgililer arasında uyuşmazlık olmayan haller, ilgililerin ileri sürebileceği herhangi bir hakkın bulunmadığı haller ve hakimin re’sen harekete geçtiği haller olarak ifade edilmiştir.
+Kanunda çekişmesiz yargı işlerinin neler olduğu, önce genel çerçevesi belirlenerek daha sonra da mümkün olduğunca sayılarak belirtilmiştir. Ancak bu sayma sınırlı olmadığından, yasa maddesinde sayılmayan fakat çekişmesiz yargı ölçütlerini taşıyan diğer işlerin de çekişmesiz yargı işi olarak kabulü gerekir. Başka bir ifadeyle, 382. maddede sayılmamakla beraber çekişmesiz yargının ölçütlerinden birini veya birkaçını taşıyan bir iş de çekişmesiz yargı işi olarak değerlendirilebilir.
+Bu tür işlerde, talep eden taraf ile hasım gösterilen Tapu Müdürlüğü arasında bir uyuşmazlık yoktur. Tapu Müdürlüğü davada sadece yasal hasım olarak yer almaktadır. Gerçekte, yargılamada taraf değil, sadece ilgilidir. İlgililerin uzlaşması halinde çekişmenin ortadan kalktığından söz edilemiyeceği gibi, ilgili tarafın davayı kabulü de sonuç doğurmaz. Taraflar arasında bu anlamda gerçek bir çekişmenin varlığı söz konusu değildir.
+Diğer taraftan, 382. maddenin 2-ç/1. fıkrasında "Taşınmaz üzerinde taraf oluşturulmasına ve hak ihlaline sebebiyet vermeyecek düzeltmelerin yapılması" çekişmesiz yargı işi olarak sayılmış olup, niteliği itibariyle tapu kayıt maliki ile davacının murisinin aynı kişi olduğunun tespiti işleri de bu tanıma uymaktadır.
+Hal böyle olunca; 6100 Sayılı HMK’nun 114/1-c ve 115. maddeleri gereğince, görev dava şartlarından olup mahkeme, dava şartlarının mevcut olup olmadığını davanın her aşamasında kendiliğinden araştırmalıdır. Bu tür işlerin asliye hukuk mahkemesinde görülmesi mümkün olmadığından, dava şartının yokluğu nedeniyle davanın görev yönünden reddine, dosyanın görevli sulh hukuk mahkemesine gönderilmesine karar verilmesi gerekirken aksi düşünce ile yazılı şekilde hüküm kurulması doğru değildir.
+Davalı vekilinin temyiz itirazı belirtilen yönler itibariyle yerindedir. Kabulü ile hükmün açıklanan nedenlerle (6100 Sayılı HMK’nun geçici 3. maddesi yollamasıyla) 1086 Sayılı HUMK’nun 428. maddesi uyarınca BOZULMASINA, bozma sebebine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, 27.03.2014 tarihinde oybirliğiyle karar verildi.
