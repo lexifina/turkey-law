@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/5281 E. , 2014/6996 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... adıan Av. ... arasındaki dava hakkında ... Asliye Hukuk Mahkemesinden İş Mahkemesi sıfatıyla verilen 06.11.2013 günlü ve 2010/245-2013/471 karar sayılı hükmün, taraf avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava dosyası UYAP sistemi üzerinden gönderilmiş olup, dava dilekçesi ve eklerinin, cevap dilekçesinin, vekaletnamelerin, Çalışma ve Sosyal Güvenlik Bakanlığı müfettiş raporunun, Sigorta Müfettişi raporunun, hükme esas alınan ceza dosyasının, temyiz harcının yatırıldığına ilişkin makbuzun, davalının temyiz (süre tutum) dilekçesinin dosyada bulunmadığı anlaşılmakla; dava dosyasının tümünün anılan belgeler dahil olmak üzere tam ve okunaklı şekilde taranması sağlandıktan sonra dosya UYAP ortamında; bunun teknik ya da fiili olarak mümkün olmaması durumunda ise dava dosyası aslı fiziki olarak; gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.03.2014 gününde oybirliğiyle karar verildi.
