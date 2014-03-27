@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/23186 E. , 2014/5831 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/129319
+MAHKEMESİ : Ankara 16. Asliye Ceza Mahkemesi
+TARİHİ : 04/10/2011
+NUMARASI : 2011/143 (E) ve 2011/565 (K)
+SUÇ : Vergi Usul Kanununa muhalefet
+
+2005 ve 2006 takvim yıllarında... Hırdavat ... Ltd. Şti ile Kanaat Ticaret (H. A.)'a toplam 29 adet sahte fatura düzenlediği iddia olunan sanığın, suça konu faturaların gerçek mal alım-satımları karşılığı düzenlendiğini savunması karşısında, maddi gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; katılan kurumdan düzenlenen faturaları kullanan şirket ve kişi hakkında düzenlenmiş karşıt inceleme raporları getirtilip, suça konu sahte faturaları kullanan kişiler ve şirket yetkilileri hakkında kamu davası açılıp açılmadığının sorulması, açıldığının tespiti halinde dava dosyasına intikalinin sağlanarak ayrıntılı özetinin tutanağa geçirilmesi ile bu davayı ilgilendiren bilgi ve belgelerin onaylı örneklerinin alınarak dosyaya konulması, faturaları kullanan şirket yetkilileri veya kişiler dinlenerek sözü edilen faturaları hangi hukuki ilişkiye dayanarak aldıkları sanığı tanıyıp tanımadıklarının saptanması, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden satıcı ile alıcı arasında mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedelinin ödendiğine dair ticari teamüle uygun, kanıtlama yeterliliği olan şirket banka hesapları ve kasa mevcuduyla uyumlu geçerli belgelerin olup olmadığı karşılaştırmalı inceleme yaptırılarak araştırılıp, bu belgelerin asılları ya da onaylı örnekleri dosya içerisine alınıp, toplanan tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme sonucu yetersiz bilirkişi raporu esas alınmak suretiyle yazılı şekilde beraatına karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 27.03.2014 gününde oybirliğiyle karar verildi.
