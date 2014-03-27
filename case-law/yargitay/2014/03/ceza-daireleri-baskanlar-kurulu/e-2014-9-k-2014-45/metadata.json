@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Ceza Daireleri Başkanlar Kurulu",
+  "chamber_as_listed": "Ceza Daireleri Başkanlar Kurulu",
+  "esas_no": "2014/9",
+  "karar_no": "2014/45",
+  "decision_date": "2014-03-27",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=465041700",
+  "source_id": "465041700",
+  "source_sha256": "8ead0922cdb9fbaf8e145f5a722781d4bdc79fc9bd4546e2fd575c4dff3163aa",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:465041700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
