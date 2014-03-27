@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2013/5860 E. , 2014/2118 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde taraf vekilleri yapılan tebligata rağmen gelmediklerinden incelemenin evrak üzerinden yapılmasına karar verildikten ve temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan bakiye alacağın tahsili için yapılan ilâmsız icra takibine itirazın iptâli, takibin devamı ve %40 icra inkâr tazminatı istemiyle açılmış, mahkemece verilen ilk kararın Dairemizce bozulması üzerine bozmaya uyularak verilen kabul kararı davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince inceleme yapılarak hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozmanın şümulü dışında kalarak kesinleşen cihetlere ait temyiz itirazlarının incelenmesinin artık mümkün olmamasına göre davalının aşağıdaki bendin kapsamı dışındaki sair temyiz itirazları yerinde görülmemiştir.
+2-Dairemizin hükmüne uyulan bozma ilâmında dava konusu alacağın bankacılık işleminden kaynaklanmamış olması nedeniyle davalının %5 BSMV ile sorumlu tutulmasının doğru olmadığı belirtildiği halde, bozmaya uyularak verilen son kararda alacağa %5 BSMV yürütülmesi doğru olmadığı gibi hüküm altına alınan miktar üzerinden alınması gereken nispi karar ve ilâm harcı 4.576,77 TL olduğu halde hüküm fıkrasında 3.979,80 TL olarak gösterilmesi doğru olmamış değinilen bu yönlerden karar bozmayı gerektirmiş ise de bu
+yanlışlıkların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın 6100 sayılı HMK'nın geçici 3. maddesi yollaması ile 1086 sayılı HUMK'nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalının diğer temyiz itirazlarının reddine, 2. bent uyarınca yerel mahkeme kararının hüküm fıkrası 1. bendinde yer alan “... ve %5 BSMV” ibaresinin hüküm fıkrasından çıkarılmasına, hüküm fıkrası 3. bendinde yazılı olan “3.979,80 TL” rakamının çıkarılarak yerine “4.576,77 TL” rakamının yazılmasına kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, Yargıtay duruşmasında vekille temsil edilmediğinden davalı yararına vekâlet ücreti takdirine yer olmadığına, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 27.03.2014 gününde oybirliğiyle karar verildi.
