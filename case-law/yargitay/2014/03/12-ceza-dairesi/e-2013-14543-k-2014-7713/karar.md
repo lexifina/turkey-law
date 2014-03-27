@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/14543 E. , 2014/7713 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 22/3, 62, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 01.30 sıralarında alkollü sanık sürücü ...’ün idaresindeki kamyonetle yerleşim yeri dışında iki yönlü yolda seyri sırasında, direksiyon hakimiyetini kaybedip 83 metre sürüklenerek yolun soluna boş arazi üzerine takla atarak devrilmesi sonucu aracında yolcu olarak bulunan arkadaşlarından ...’in ölümü ile arkadaşları olup kendisinden şikayetleri bulunmayan ...’in hayati tehlike geçirip hayat fonksiyonlarına etkisi ağır (4). derecede kırık oluşacak, ...’ın basit tıbbi müdahale ile giderilebilecek derecede yaralandığı ve suçun bilinçli taksirle işlendiği dikkate alındığında, TCK'nın 89/5. maddesi uyarınca mağdur ...’in nitelikli şekilde yaralanması nedeniyle şikayetten vazgeçmenin sonuca etkili olmadığı, sanığın TCK'nın 85/2. maddesinde tanımlanan taksirle öldürme suçundan cezalandırılması gerektiği gözetilmeden, suç vasfında yanılgıya düşülerek, sanık hakkında yazılı şekilde TCK'nın 85/1. maddesi uyarınca mahkumiyet hükmü kurulması ayrıca tam kusurlu olan sanık hakkında alt sınırdan daha fazla uzaklaşmak suretiyle ceza tayin edilmesi gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın lehe hükümlerin uygulanmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 27.03.2014 tarihinde oybirliğiyle karar verildi.
