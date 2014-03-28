@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/2781 E. , 2014/6099 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davadasi’nce verilen 11/10/2012 gün ve 2011/115-2012/349 sayılı kararı bozan Daire’nin 02/10/2013 gün ve ayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkiliibareli markanın sahibi olduğunu, davalının müvekkili adına tescilli markasına tecavüz teşkil eden eylemlerde bulunduğunu ileri sürerek, davalının müvekkilinin markasına vaki tecavüzün ve haksız rekabetin tespitine, haksız rekabetin önlenmesine, haksız rekabetin durdurulmasına ve giderilmesine,davalıya ait ilan, reklam, emtia ve ürün yoluyla kullanılan ve sadece müvekkili adına tescilli bulunan tasarımı hakkında tecavüz oluşturan fiillere son verilmesine ve tedbiren davalının, davacının adına tescilli markasına tecavüz teşkil eden tasarımları ve ürünleri kullanmasının durdurulmasına, haksız rekabetin neticesi olan maddi durumun ortadan kaldırılmasına, müvekkilinin markasına tecavüz teşkil eden tasarım ve ürünlerin kaldırılmasına, toplatılmasına veya imha edilmesine ve kararın ilanına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak’ye gelir kaydedilmesine, 28/03/2014 tarihinde oybirliğiyle karar verildi.
