@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2013/17141 E. , 2014/6084 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davada verilen 06/03/2013 tarih ve 2009/79-2013/40 sayılı kararın Yargıtayca incelenmesi davalı vekili ve katılma yoluyla davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı taraf adına zdinde tescilli 2005/04900 nolu faydalı model belgesi ile endüstriyel tasarım belgelerinin yenilik ve ayırt edicilik özelliğinin bulunmadığını, davalının eylemlerinin aynı zamanda haksız rekabet teşkil ettiğini ileri sürerek, davalı adına tescilli endüstriyel tasarım ve faydalı model belgelerinin hükümsüzlüklerine, sicilden terkinine ve davalının haksız rekabetinin tespiti ile men'ine karar verilmesini talep ve dava etmiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, faydalı model belgesinin 1 nolu isteminde belirtilmiş olan unsurların buluş konusu ürün için zorunlu parçalar olduğundan yenilik unsuru taşımadığı, 2, 3, 4, ve 5 nolu istemlerin sektörde kullanılan genel yöntemler olduğundan yenilik unsuru taşımadığı, 6 nolu istem bakımından aynı şekilde standartlarında da bu hususun belirlenmiş olmasına göre sektörde kullanılan genel özelliklerden olduğu ve bu nedenle yenilik unsuru taşımadığı, bu nedenlerle faydalı model belgesinin yenilik unsuru taşımadığı, endüstriyel tasarıma ilişkin olarak yapılan incelemede, endüstriyel tasarım tescil belgesinin davanın açılmasından yaklaşık 9 ay kadar önce dava dışı üçüncü bir şahsa devredildiğinin anlaşıldığı, hükümsüzlüğün istenebilmesi için dava tarihinde tescilli olan kişi aleyhine bu davanın açılmasının gerektiği, tescilli faydalı model belgesinin hükümsüz kılınıncaya kadar kullanımı haksız rekabet sayılamayacağı gerekçesiyle, davalı adına tescilli, nolu faydalı model belgesinin hükümsüzlüğüne, 2005/04229 nolu endistriyel tasarım belgesinin hükümsüzlüğüne dair açılan davanın husumet nedeniyle reddine, davacı tarafın haksız rekabete ilişkin davasının reddine karar verilmiştir.
+Kararı, davalı vekili ve katılma yoluyla davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekili ve katılma yoluyla davacı vekilinin tüm temyiz itirazları yerinde değildir.
+
+./..
+
+-2-
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekili ve katılma yoluyla davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz edenlerden ayrı ayrı alınmasına, 28/03/2014 tarihinde oybirliğiyle karar verildi.
