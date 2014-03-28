@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2014/1779 E. , 2014/6154 K.
+
+"İçtihat Metni"MAHKEMESİ : ANTALYA 1. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 21/11/2013
+NUMARASI : 2012/36-2013/371
+
+Dava, davalı şirketin sermayenin artırılmasına dair ortaklar kurulu kararının iptaline ilişkindir. Mahkemece yukarda tarih ve numarası verilen karar ile davanın kabulüne karar verilmiş, kararın davalı vekili tarafından temyiz edilmesi üzerine dosya Dairemize gönderilmiş olup bu aşamada yerel mahkemenin 12.3.2014 tarihli yazısı ekinde gönderilen 12.03.2014 tarihli ortak imzalı dilekçeyle davacı vekilinin davadan feragat ettiğini bildirdiği, davalı vekilinin ise masraf ve vekalet ücreti talep etmediklerini ifade ettiği gözlenmekle dosya re’sen ele alındı, gereği görüşülüp düşünüldü.
+Uyuşmazlık, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olup davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacı vekilinin davadan feragate ilişkin beyanının, usulen tevsik olunmak ve vekaletnamesinde HMK’nın 74. maddesinde belirtildiği biçimde feragat için özel yetkisi bulunmakla, HMK’nın 307 vd. maddeleri uyarınca sonuç doğurucu nitelikte olduğu anlaşılmış, Yargıtay İBK’nın 11.4.1940 gün ve 70 sayılı ve HGK’nın 21.11.1981 gün ve 1981/2-551 sayılı kararları uyarınca, öncelikle, davacı vekilinin davadan feragatine ilişkin bir hüküm verilmesini teminen yerel mahkeme kararının bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin feragatine yönelik bir karar verilmek üzere yerel mahkeme kararının BOZULMASINA, bozma sebep ve şekline göre davalı vekilinin temyiz isteminin bu aşamada incelenmesine yer olmadığına, ödediği temyiz peşin harcın isteği halinde temyiz eden davacıya iadesine, 28/03/2014 tarihinde oybirliğiyle karar verildi.
