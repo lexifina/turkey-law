@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "4. Hukuk Dairesi",
+  "chamber_as_listed": "4. Hukuk Dairesi",
+  "esas_no": "2014/4590",
+  "karar_no": "2014/5320",
+  "decision_date": "2014-03-28",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=303034000",
+  "source_id": "303034000",
+  "source_sha256": "50900b10c7aecf8a183f8b44db6d467e392921fc7b413e9703d1b21f9d7b1530",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:303034000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
