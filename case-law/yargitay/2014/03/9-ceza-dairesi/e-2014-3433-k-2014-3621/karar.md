@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2014/3433 E. , 2014/3621 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme
+Hüküm : TCK’nın 314/3, 220/6. maddeleri delaletiyle 314/2, 220/6-ikinci cümle, 62, 53, 58/9, 54, 63, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet ve müsadere
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın örgüt adına işlediği 2911 sayılı Kanunun 32/1, 33/1 ve TCK'nın 265. maddelerinde düzenlenen suçların hükümden sonra 30.04.2013 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6459 sayılı Kanunun 8. maddesi ile 3713 sayılı Kanunun 7. maddesine eklenen 4. fıkra kapsamında sayılan suçlardan olmadığı belirlenerek yapılan incelemede;
+Sanık hakkında hüküm kurulurken öncelikle TCK’nın 314/3, 220/6. maddeleri delaletiyle 314/2. maddesiyle temel ceza tayin edilip sonrasında TCK'nın 220. maddesinin 6. fıkrasının 2. cümlesinde öngörülen indirim uygulandıktan sonra devamında 3713 sayılı Kanunun 5. maddesi gereğince arttırım yapılması gerekirken yazılı şekilde uygulama yapılması, sonuç cezanın değişmemesi karşısında sonuca etkili görülmemiştir.
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde aşağıdaki husus dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;Suçun delili niteliğindeki adli emanetin 2011/267 sırasında kayıtlı “kitaplar ile 1 ile numaralandırılan "Sözcü Ercan" ibaresi ile başlayıp "Cuma Erkan" ibaresi ile biten not yazılı dokümanın” dosyada delil olarak saklanmaları yerine, müsaderelerine karar verilmesi,
+Kanuna aykırı olup hükmün bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki müsadereye ilişkin bentden “TCK'nın 54. maddesi gereğince MÜSADERESİNE” ibaresi çıkarılarak yerine " dosyada delil olarak saklanmalarına" ibaresi eklenmek suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.03.2014 tarihinde oybirliğiyle karar verildi.
