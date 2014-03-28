@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/2624 E. , 2014/6103 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava Daire’nin 01.11.2013 gün ve 2013/1993 - 2013/19356 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin davalı ile 26-29 Mart 2011 tarihlerinde Irak/Basra'da yapılacak fuar için 01.02.2011'de katılım sözleşmesi imzaladığını, fuar ücreti olarak iki adet çek verildiğini, sonradan 09.02.2011 tarihinde davalı şirket yetkilisinin fuarın 22-25 Nisan 2011 tarihine ertelendiğini belirttiğini, davalıya ihtarname düzenleyerek bu tarihin iş programlarına uygun olmadığının, fuar tarihinin tek taraflı olarak değiştirilemeyeceğinin bildirilerek, iki adet çekin iadesinin istendiğini, buna rağmen çeklerin iade edilmediğini ileri sürerek, sözleşmenin feshini, iki adet çek bedeli 13.975 TL'nin davalıdan istirdadını talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar dairemizce bozulmuştur.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak gelir kaydedilmesine, 28.03.2014 tarihinde oybirliğiyle karar verildi.
