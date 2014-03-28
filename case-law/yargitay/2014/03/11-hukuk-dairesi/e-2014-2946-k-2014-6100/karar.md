@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/2946 E. , 2014/6100 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davada ahkemesi’nce verilen 03/07/2012 gün ve 2012/20-2012/187 sayılı kararı bozan Daire’nin 09/09/2013 gün ve 2012/17120-2013/15246 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili; ''müvekkilinin 1982 yılından beri Karaman ve Kırklareli illerinde çikolata, gofret, bisküvi ve benzeri yaklaşık 400 çeşit gıda maddesi üretim ve satışı yaptığını, markasının büyük yatırımlar sonucunda tanınmış hale geldiğini, davalının ise İtalya'da kurulu olduğunu, nezdinde no'lu ibareli marka tescilinin bulunduğunu ancak bu markayı emtia listesindeki mallar için kullanmadığını bu nedenle kullanılmayan mallar yönünden kısmi hükümsüzlüğün söz konusu olduğunu iddia ederek 91/001167 no'lu markanın kısmen hükümsüzlüğünü ve sicilden terkinini verilecek kararın gazetede ilanını talep ve dava etmiştir.
+Davalı vekili; davanın reddini istemiştir.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre; davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar dairemizce bozulmuştur.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak gelir kaydedilmesine, 28/03/2014 tarihinde oybirliğiyle karar verildi.
