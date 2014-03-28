@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2013/17274 E. , 2014/6082 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davndan düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı bankanın traktör kredisi sözleşmesi ile kredi kullanan davaememesi nedeniyle ılı takip dosyası ile takip başlattığını, davacının ile davalı bankanın icra dosyasındaki alacağın temliki konusunda anlaştıklarını, müvekkili şirketin davalı bankaya vekili aracılığıyla temlik bedeli olan 15.500 TL'yi ödediğini, dayevmiye sayılı temlik sözleşmesi ile alacağı olan 15.500 TL'yi davacıya temlik ettiğini, ferilerini tahsile ve ahzu kabza yetkili olduğunu, alacağın temlik edildilı dosyasına tebliğ edilmesini beyan ettiğini, davalı bankanın noterde yapılan temlik sözleşmesini kabul etmesine rağmen, söz konusu icra dosyasını temlik beyan edilmeksizin kapattığını, davalı bankanın bedelini tahsil ettiği halde icra dosyasına temlik beyanında bulunmayarak kapatması nedeniyle davacının alacağını tahsil edemediğini ve bu durumun davacı şirketi zarara soktuğunu, davacı şirketin temlik bedelinin kendisine iadesi için davalıya ihtar çektiğini ancak sonuç alamadığını ileri sürerek, davacının ödemiş olduğu 15.500 TL temlik bedelinin davalı bankadan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı banka vekili, davacı şirketin söz konusu kredi sözleşmesini kefil olarak imzaladığını, asıl borçlunun borcunu ödememesi üzerine kefillere ihtarname çekildiğini ve borcun ödenmesi aksi takdirde muhataplar aleyhine yasal yollara müracaat edileceğinin bildirildiğini, muhatapların ihtarnamede belirtilen süre içinde borcu ödememesi üzerine icra takibine geçtiklerini, davacı şirketin de kredi sözleşmesine müşterek borçlu sıfatıyla imzası bulunması nedeniyle hakkında başlatılan icra takibi borcun noterlikçe belge düzenlendiğini, ancak davacı vekilinin icra dosyasının kapatıldığı gerekçesiyle ödedikleri bedelin iadesi için dava açtığını bildirerek, davanın reddine karar verilmesini talep etmiştir.
+.../...
+
+-2-
+
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacı şirketin kullanılan krediyi kefil olarak imzaladığı ve müşterek müteselsil borçlu olduğu, davacının diğer kefiller hakkında hisseleri oranında takibe devam etmesinin mümkün olduğu, bu nedenle kefil sıfatıyla hakkında yapılan takip dosyasına, temliknameye istinaden ödediğini iddia ettiği parayı davalı bankadan istemekte haklı olmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, davaya konu temliknamenin icra dosyasına sunulmuş olmasına ayrı
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, şağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz edenden alınmasına, 28/03/2014 tarihinde oybirliğiyle karar verildi.
