@@ -1,0 +1,18 @@
+23. Hukuk Dairesi 2013/9331 E. , 2014/2408 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 3. Asliye Ticaret Mahkemesi
+TARİHİ : 15/11/2012
+NUMARASI : 2011/366-2012/1241
+
+Taraflar arasında görülen kayıt kabul davası sonucunda verilen hükmün, temyiz isteminin süreden reddine ilişkin Dairemizin 20.06.2013 gün ve 4314 Esas, 4260 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davacı vekilince istenilmekle, dosya incelendi, gereği görüşüldü:
+- KARAR -
+Davacı vekilinin hükme yönelik temyiz isteminin, yasal sürede yapılmadığından dolayı, HUMK'nın 432. maddesi uyarınca reddine ilişkin Dairemiz kararına karşı, istemin süresinde olduğu ileri sürülerek başvuruda bulunulması üzerine yapılan incelemede, temyiz isteminin süresinde olmadığı anlaşılmakla talebin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme isteminin REDDİNE, 1,95 TL harcın karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 31.03.2014 tarihinde oyçokluğuyla karar verildi.
+
+MUHALEFET ŞERHİ
+
+İİK 235/1 uyarınca ticaret mahkemesinde açılan iflasta sıra cetveline itiraz davaları sonunda verilen kararlara karşı temyiz kanun yolu bakımından, temyiz süresinin kaç gün olduğu, sürenin tefhimden mi tebliğden mi başlayacağı konusunda İİK'da açıklık yoktur. Dairemizin sayın çoğunluğu İİK'nın 164/1. maddesi uyarınca temyiz süresinin 10 gün olduğunu kabul etmektedir. İİK'nın 164/1. maddesi iflas davasında kararın tebliğinden itibaren temyiz süresinin 10 gün olduğunu düzenlemiştir. Bu hüküm istisna getiren bir
+düzenleme olup sadece iflas davasına ilişkin verilen kararla sınırlı uygulanabilir. İstisnanın dar yorumlanması, kıyas yoluyla genişletilmemesi ana kural olduğuna göre aynı hükmün ticaret mahkemesinde görülen iflasta sıra cetveline itiraz davalarında uygulanamayacağı açıktır.
+Nitekim İİK, icra mahkemesi dışında görülen davalar bakımından genel uygulamadan ayrılıp istisna getirmişse bunu iflas davası yönünden İİK'nın 164/1. maddesinde olduğu gibi kararın tebliğinden, iflasın ertelenmesinde İİK'nın 181. maddesi atfıyla 164/1. maddesinde kararın tebliğinden, iflasın kaldırılması davasında İİK'nın 182. maddesinde kararın tebliğinden, konkordatonun tasdik ya da reddinde İİK'nın 299. maddesinde kararın tefhiminden, konkordatonun bir alacaklı yönünden feshinde İİK'nın 307. maddesinde kararın tebliğinden, konkordatonun tamamen feshinde İİK'nın 308/2 maddesi atfıyla 299. maddesinde kararın tefhiminden itibaren 10 gün olduğunu, icra mahkemesinden verilen istisnaen temyiz yolu tanınan kararlar için de İİK'nın 363. maddesinde 10 günlük temyiz süresi olduğunu düzenlemiştir.
+Dairemiz kurulmadan önce bu tür davalara bakan Yargıtay 19. Hukuk Dairesi'nin 17.02.2010 tarih 2009/12367 E, 2010/1590 K sayılı kararındaki karşı oydaki görüş ile doktrinde Prof. Dr. B. Kuru, İcra İflas Hukuku El Kitabı Ankara 2013 s. 1332-1333'de temyiz süresinin genel hükümlere uygun olarak 15 gün olduğunu ileri sürmekte, yine Prof. Dr. T. Muşul da İcra İflas Hukuku 5. baskı Ankara 2013 s. 1409-1410'da yukarıda zikredilen karşı oydaki görüşe atıfla gerekçelendirerek temyiz süresinin genel hükümlere göre belirlenebileceğini zikretmektedir.
+Hal bölye olunca iflas sıra cetveline itiraz davalarında iflas davası için hüküm içeren İİK'nın 164/1. maddesinin uygulama yeri bulunmadığını, genel hükümlerin uygulanması ile HUMK'nın 432. maddesi uyarınca temyiz süresinin 15 gün olduğunu (uygulanması halinde 6100 s. HMK'nın 361. maddesi uyarınca bir ay olduğunu) kabul ettiğimden, temyiz süresinde olduğu ve işin esasının incelenmesi görüşüyle aksi yönde oluşan Dairemizin sayın çoğunluğunun görüşüne katılamıyorum. 31.03.2014
