@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2013/12547 E. , 2014/7328 K.
+
+"İçtihat Metni"Mahkemesi :Bakırköy 3. İş Mahkemesi
+Tarihi :21.02.2013
+No :2010/312-2013/97
+
+Dava, Kurumca tahakkuk ettirilen idari para cezasının ve tahsili için gönderilen ödeme emrinin iptali istemine ilişkindir.
+Mahkeme, davanın kabulüne, davacı aleyhine Kurumca yapılan 2010/021242 nolu icra takibinin iptaline karar vermiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz etmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-)Davanın yasal dayanaklarından olan 506 sayılı Yasanın 140. maddesinin 4. fıkrasında, "İdarî para cezaları ilgiliye tebliğ edilmekle tahakkuk eder ve tebliğ tarihinden itibaren onbeş gün içinde Kuruma ödenir veya aynı süre içinde Kurumun ilgili ünitesine itiraz edilebilir. İtiraz takibi durdurur. Kurumca itirazı reddedilenler, kararın kendilerine tebliğ tarihinden itibaren otuz gün içinde yetkili idare mahkemesine başvurabilirler. Bu süre içinde başvurunun yapılmamış olması halinde idarî para cezası kesinleşir. Mahkemeye başvurulması cezanın takip ve tahsilini durdurmaz..." düzenlemesi yer almaktadır.
+Bu yasal düzenleme gereğince, idari para cezasının iptali için idare mahkemesine başvurulması gerekmekte olup, mahkemece davacının bu talebi yönünden davanın tefriki ile bu konuda iş mahkemesinin görevli olmadığı gözetilerek, idari para cezasının iptali istemine ilişkin olarak yargı yolu yanlışlığı nedeniyle dava dilekçesinin reddine karar verilmesi gerekir.
+2-)6183 sayılı Yasanın 55. maddesi, vadesinde ödenmeyen kamu alacaklarının tahsili amacıyla ödeme emri düzenlenmesi olanağını öngörmüş olup; ödeme emrine konu edilen alacağın kesinleşmiş ve tahsil edilebilir aşamaya gelmiş olması zorunluluğu bulunmaktadır. Bu durumda ise, 506 sayılı Yasanın 140. (5510 sayılı Yasanın 102) maddesi uyarınca başlamış olan itiraz prosedürünün bulunup bulunmadığı araştırılarak, (davaya konu idari para cezasının iptali için davacının idare mahkemesine açacağı iptal davasının sonucu beklenerek idari para cezasının iptaline yönelik davada verilen kabul veya red kararının sonucuna göre )idari para cezasının kesinleşip kesinleşmediği belirlenmeli; kesinleşen idari para cezası miktarı tespit edilerek, ancak, bu miktara ilişkin ödeme emri yönünden, 6183 sayılı Yasanın 58. maddesinde sınırlı olarak sayılmış nedenlere dayalı olarak inceleme yapılmak suretiyle sonuca ulaşılmalıdır.
+Somut olayda, davacının, ödeme veya zamanaşımı iddiası bulunmaması karşısında, bu hallerde dahi, artık, maddi hukuk açısından böyle bir borcun olup olmadığının yeniden irdelenmesi de mümkün olmayacağından, kesinleşen idari para cezasının tahsiline yönelik gönderilen ödeme emrinin iptaline yönelik davacı isteminin reddine karar verilmesi gerekecektir.
+Mahkemenin, bu maddi ve hukuki olguları gözetmeksizin eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde karar vermiş olması, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 31.03.2014 gününde oybirliğiyle karar verildi.
