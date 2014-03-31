@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2013/21978 E. , 2014/6314 K.
+
+"İçtihat Metni"
+
+K A R A R
+
+Dosya kapsamından, davalı ...'a 25.09.2013 tarihli gıyabi hüküm tebliğinin Tebligat Kanunu'nun 35. maddesine göre “ Hastanesi” adresine yapıldığı, belirtilen bu adresin davalı ...'e dava dilekçesinin 2002 tarihinde tebliğ edildiği iş yeri adresi olup davalının sonrasında çalıştığı bu hastaneden ayrıldığı anlaşılmaktadır. 7201 sayılı Tebligat Kanunu'nun 35/2 maddesi “Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.” hükmünü içermektedir. Bu madde kapsamında usulünce yapılmış bir tebliğ için muhatabın yeni adresini bildirmeden adres değişikliği yapılması durumu yeterli görülmemiş aynı zamanda bu kişinin adres kayıt sisteminden yerleşim yeri adresinin de tespit edilememesini şart koşmuştur. Bu açıklamalardan olarak davalı ...'ın adres kayıt sistemine kayıtlı bir adresi olup olmadığı araştırılarak eğer böyle bir adresi var ise tespit olunan bu adresine, eğer bu yolla adresi tespit edilemez ise bu kez doktor olduğu anlaşılan davalının tespit olunan iş adresine 25.09.2013 tarihli gıyabi hükmün usulünce tebliğ edilmesi gerekmekle belirtilen bu eksikliğin giderilmesi noktasında dosyanın mahalline GERİ ÇEVRİLMESİNE, 31/03/2014 gününde oy birliğiyle karar verildi.
