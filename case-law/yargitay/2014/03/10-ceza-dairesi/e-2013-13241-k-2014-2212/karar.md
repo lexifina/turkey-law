@@ -1,0 +1,12 @@
+10. Ceza Dairesi 2013/13241 E. , 2014/2212 K.
+
+"İçtihat Metni"Yüksek Adalet Bakanlığı’nın, kullanmak için uyuşturucu madde bulundurma suçundan sanık ... hakkında ...Asliye Ceza Mahkemesi'nce 19.06.2013 tarihinde ve 2013/129 değişik iş sayı ile verilen görevsizlik kararının kaldırılmasına ilişkin kararının kanun yararına bozulması talebi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nın 14.11.2013 tarihli ihbar yazısı ekinde dosyanın Dairemize gönderildiği anlaşıldı.
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık ... hakkında;
+a) ... Cumhuriyet Başsavcılığı'nca kullanmak için uyuşturucu madde bulundurma suçundan TCK'nın 191/1. 53. ve 54. maddeleri uyarınca cezalandırılması için 20.05.2011 tarihinde iddianame düzenlendiği,
+b)... Sulh Ceza Mahkemesi'nce 09.05.2013 tarihinde 2013/369 esas ve 2013/462 karar sayı ile eylemin TCK'nın 188/3. maddesinde düzenlenen uyuşturucu ve uyarıcı madde imal ve ticareti yapma veya sağlama suçu kapsamında kaldığı gerekçesi ile görevsizlik kararı verilerek dosyanın ...Ağır Ceza Mahkemesi'ne gönderildiği,
+c) Bu karara sanığın 10.06.2013 tarihinde itiraz ettmesi üzerine... Asliye Ceza Mahkemesi'nce 19.06.2013 tarihinde 2013/129 değişik iş sayı ile itirazın kabulü ile görevsizlik kararının kaldırılmasına karar verildiği
+Anlaşılmıştır.
+Kanun yararına bozma talebi ve ihbar yazısında; «Dosya kapsamına göre, Sanık ...’un savunmasında suç tarihinde üzerinde bulunan uyuşturucu maddeyi diğer sanık ...’den aldığını beyan etmesi karşısında sanık ...’in eyleminin uyuşturucu madde ticareti suçunu oluşturabileceği, bu eylemi yargılama görevinin de 5235 sayılı Kanun’un 10. maddesinde gereğince Ağır Ceza Mahkemesine ait olacağı ve delillerin takdir ve değerlendirilmesinin üst dereceli mahkemeye ait olduğu dikkate alınmaksızın, itirazın reddi yerine, yazılı şekilde karar verilmiş olmasında isabet görülmemiştir.» denilerek, ...Asliye Ceza Mahkemesi'nin 19.06.2013 tarihli kararının bozulması istenmiştir.
+Kanun yararına bozma isteğinin kapsamına, Yargıtay Kanunu'nun 14. maddesi hükmüne ve Yargıtay Büyük Genel Kurulu’nun 21.01.2013 tarih ve 2013/1 sayılı kararına göre; kanun yararına bozma isteğine konu olan yargı yerini belirleme konusunu inceleme görevi Yüksek Yargıtay (5). Ceza Dairesi’ne ait olduğundan, Dairemizin GÖREVSİZLİĞİNE; gereği için dosyanın Adalet Bakanlığı'na iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na GÖNDERİLMESİNE, 31.03.2014 tarihinde oybirliğiyle karar verildi.
