@@ -1,0 +1,5 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/18648 E. , 2014/5808 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vd. aralarındaki kat irtifakının sona erdirilmesi davasına dair Antalya 2. Sulh Hukuk Mahkemesinden verilen 10.07.2012 günlü ve 2010/234-2012/1279 sayılı hükmün düzeltilerek onanması hakkında Dairece verilen 18.06.2013 günlü ve 2013/7244-2013/10653 sayılı ilama karşı bir kısım davalılar vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Y A R G I T A Y K A R A R I
+Davalılardan Orhun Turan, ..., ..., ... ve ...'a tebliğe çıkarılan Yargıtay ilamı adı geçenlerin tanınmazlığı belirtilerek iade edilmiş olduğundan bu kişilerin nüfus müdürlüğünden adres kayıt sistemindeki adresleri yoksa tebligata yarar açık adresler ilgili kurum ve zabıtadan araştırılarak Yargıtay ilamının usulüne uygun olarak tebliği ile karar düzeltme süresinin beklenmesinden sonra karar düzeltme incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 31.03.2014 gününde oybirliğiyle karar verildi.
