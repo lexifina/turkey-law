@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/29654 E. , 2014/7870 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : Davanın kısmen kabulü ile 2.080 TL maddi, 4.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+13/11/2012 tarihli hüküm duruşmasında hazır bulunduğu anlaşılan Cumhuriyet savcısı ...ün'' isim ve sicil bilgilerinin gerekçeli karar başlığına yazılmamış olması mahallinde tamamlanması mümkün yazım eksikliği olarak kabul edilmiş ve nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, gözaltına ve tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar dikkate alınarak, hak ve nasafet kurallarına uygun bir miktar olarak tayini gerektiği gözetilmeksizin, davacı lehine belirlenen ölçütlere uymayacak miktarda fazla manevi tazminata hükmolunması, temyiz edenin sıfatına göre bozma nedeni yapılmamış ve maddi tazminat miktarının asgari ücret yerine ... Ticaret Odasının 05.11.2012 tarihli yazısına istinaden şehir içi minibüs şoförlüğü yapan bir kişinin gündelik ücreti esas alınarak tayin edildiğinin anlaşılması ve davacı vekilinin hükme yönelik temyiz itirazlarını manevi tazminat miktarının düşük takdir edildiğine hasretmiş olması karşısında, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 31.03.2014 tarihinde oybirliğiyle karar verildi.
