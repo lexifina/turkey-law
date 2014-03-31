@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/17329 E. , 2014/6223 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada bozmaya uyularak verilen 06/09/2013 tarih ve 2013/392-2013/422 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin dava dışı olan 34.500,00 TL alacağının tahsili amacıyla anılan borçlu aleyhine icra takibine geçildiğini, takip sırasında 17.09.2008 tarihinde borçlunun ulunan hesaplarındaki mevduatların üzerine haciz konulması için anılan banka şubesine icra müdürlüğü tarafından müzekkere gönderildiğini, bankanın aynı tarihli cevabi yazısı ile ilgili kişiye ait hesaplar üzerine haciz koyma işleminin tatbik edildiğini bildirdiğini, dava dışı borçlunun banka hesabında 18.09.2008 tarihinde 24.372,81 TL bulunmasına rağmen davalı Banka'nın bu parayı icra dosyasına ödemediğini, haczedilen miktardan dolayı davalı Banka'nın sorumlu olduğunu ileri sürerek, yapılan ıslah sonucu 23.865,00 TL’nin davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, bozma sonrası yapılan yargılamada iddia, savunma ve tüm dosya kapsamı uyarınca davalı bankaya haciz yazısının gönderildiği tarihte dava dışı borçlunun banka nezdindeki hesabında 12.300,23 TL olduğu, davalının haciz yazısının geldiği tarih itibarıyla hesapta bulunan paranın icra dosyasına gönderilmesinden sorumlu bulunduğu gerekçesiyle davanın kısmen kabulü ile 12.300,23 TL alacağın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 695,20 TL temyiz ilam harcının temyiz edenden alınmasına, 31.03.2014 tarihinde oybirliğiyle karar verildi.
