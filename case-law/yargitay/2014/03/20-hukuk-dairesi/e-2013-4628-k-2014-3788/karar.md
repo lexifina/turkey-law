@@ -1,0 +1,17 @@
+20. Hukuk Dairesi 2013/4628 E. , 2014/3788 K.
+ORMAN SINIRLANDIRMASI
+TAPU İPTALİ VE TESCİL
+HAK DÜŞÜRÜCÜ SÜRE
+
+ORMAN KANUNU (6831) Madde 11
+
+KADASTRO KANUNU (3402) Madde 4
+
+"İçtihat Metni"Kadastro sırasında Anaçlı Köyü 1.. ada 1 parsel sayılı taşınmaz, orman niteliği ile Hazine adına tesbit ve tescil edilmiştir. Davacılar, sahibi oldukları ondört parça taşınmazlarının orman parseli içinde bırakıldığını ileri sürerek, zilyetlik iddiasıyla dava açmışlardır. Mahkemece, hak düşürücü sürenin geçtiği gerekçesiyle davanın reddine karar verilmiş, hüküm davacılar tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescile ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 5304 sayılı Kanun ile değişik 3402 sayılı Kanunun 4. maddesi hükmüne göre orman sınırlandırması yapılmıştır.
+Mahkeme kararından sonra Anayasa Mahkemesi tarafından 22.05.2013 tarih ve 2012/108 Esas - 2013/64 Karar sayılı ilâm ile 31.08.1956 günlü, 6831 sayılı Orman Kanununun, 05.11.2003 günlü, 4999 sayılı Orman Kanununda Değişiklik Yapılmasına Dair Kanunun 6. maddesiyle değiştirilen 11. maddesinin birinci fıkrasının “Bu müddet içinde itiraz olmaz ise komisyon kararları kesinleşir. Bu süre hak düşürücü süredir.” biçimindeki üçüncü ve dördüncü cümlelerinin Anayasanın 13, 35 ve 36. maddelerine aykırı görülerek iptallerine karar verilmiştir. Karar 12.07.2013 tarihli Resmî Gazetede yayımlanmış, yayımdan itibaren 6 ay sonra yürürlüğe gireceği düzenlenmiş olup, 13.01.2014 günü itibariyle yürürlüğe girmiştir.
+Anayasa Mahkemesinin iptal kararından sonra 26.02.2014 tarihli ve 6527 sayılı “Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun” 01.03.2014 tarih ve 28928 sayılı Resmî Gazetede yayımlanarak aynı tarihte yürürlüğe girmiş ve 6527 sayılı Kanunla, 31/8/1956 tarihli ve 6831 sayılı Orman Kanununun 11. maddesinin somut davayı ilgilendiren birinci fıkrası, “Orman kadastro komisyonlarınca alınan kararlara ilişkin düzenlenen tutanak ve haritalar askı suretiyle otuz gün süre ile ilân edilir. Bu ilân ilgililere şahsen yapılan tebliğ hükmündedir. Tutanak ve haritalara karşı itirazı olanlar; askı tarihinden itibaren otuz gün içinde kadastro mahkemelerinde, kadastro mahkemesi olmayan yerlerde kadastro davalarına bakmakla görevli mahkemelerde dava açabilirler. İlân süresi geçtikten sonra, dava açılmayan kararlara ilişkin düzenlenen tutanak ve haritalar kesinleşir. Orman kadastro komisyonlarınca düzenlenen tutanak ve haritaların kesinleştiği tarihten itibaren on yıl geçtikten sonra, kadastrodan önceki hukukî sebeplere dayanarak Hazine hariç itiraz olunamaz ve dava açılamaz.” şeklinde değiştirilmiştir.
+Getirilen bu yeni düzenlemeye göre, tutanak ve haritaların kesinleştiği tarihten itibaren on yıllık süre içerisinde tapuya dayalı olsun veya olmasın kadastrodan önceki sebeplere dayalı olarak dava açılabilecektir.
+Eldeki dava 5304 sayılı Kanun ile değişik 3402 sayılı Kadastro Kanununun 4. maddesi uyarınca yapılan kadastro sonucu orman olarak tescil edilen taşınmaza karşı on yıllık süre içerisinde açılmış olup, kanundaki değişikliğin derdest davalarda da uygulanması gerektiğinden tapu kaydı koşulu aranmaksızın işin esasının incelenip sonucuna göre bir karar verilmesini teminen yerel mahkeme hükmünün bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacıların temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer hususların bu aşamada incelenmesine yer olmadığına, temyiz harcının istek halinde iadesine 31.3.2014 günü oy birliği ile karar verildi.
