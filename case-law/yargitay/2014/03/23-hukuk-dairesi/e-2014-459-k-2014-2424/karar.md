@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2014/459 E. , 2014/2424 K.
+
+"İçtihat Metni"MAHKEMESİ : Edremit 2. Asliye Hukuk Mahkemesi
+TARİHİ : 24/01/2013
+NUMARASI : 2011/565-2013/52
+
+Taraflar arasında görülen itirazın iptali davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 05.11.2013 tarih ve 2013/5494 Esas, 2013/6792 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davacı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Davacı vekili, kooperatif üyesi olan davalının davacıya olan bakiye borcu nedeniyle hakkında icra takibi başlatıldığını, davalının süresi içerisinde takibe itiraz etmesi nedeniyle icra takibinin durduğunu, davalının itirazının haksız ve kötüniyetli olduğunu ileri sürerek, davalının icra takibine itirazının iptaline, takibin devamına ve davalının icra inkar tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davalının kooperatif muhasebecisi Taner'in hissesini devralmak suretiyle davacı kooperatife üye olduğunu, devir işlemi yapılmadan davalının yeni üye gibi davacı kooperatife kaydedildiğini, kooperatif muhasebecisi Taner tarafından yapılan ödemelerin davalının borç hesabından düşülmeden borç hesaplaması yaptığını savunarak, davanın reddine karar verilmesini istemiştir.
+Mahkemece, yapılan yargılama ve tüm dosya kapsamına göre; davalının devir işlemi ile ilgili olarak belge veya devir sözleşmesi ibraz etmediği, kooperatiften ayrılarak çıkma payı ödenen ve üyelik hakları ve hissesi kooperatife devredilen eski üye A. Y. B. boşalan hisseye davacı kooperatifin yeni ortak olarak davalıyı aldığı, kooperatif kayıtlarına göre davalının kooperatif hissesini dava dışı A. Y. B. devralmadığı, bunun aksini gösteren bir belgenin de dosyada bulunmadığı, davalının kooperatife olan parasal yükümlülüklerini yerine getirmediği, davacı kooperatifçe parasal yükümlülüklerini yerine getirmeyen davalı hakkında ortaklıktan çıkarma işlemleri yerine icra takibi yapılması seçeneğinin tercih edildiği, davalının takip tarihi itibariyle davacıya borçlu bulunduğu gerekçesiyle davalının Edremit 1. İcra Müdürlüğü'nün 2011/799 esas sayılı dosyasına yaptığı itirazın iptaline, asıl alacağın % 40 tutarında icra inkar tazminatının davalıdan alınarak davacıya verilmesine dair verilen karar, Dairemizin 05.11.2013 tarih ve 2013/5494 Esas, 2013/6792 Karar sayılı ilamı ile bozulmuştur.
+Bu kez, davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nun 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme isteminin REDDİNE, 1,95 TL harç ve takdiren 226,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 31.03.2014 tarihinde oybirliğiyle karar verildi.
