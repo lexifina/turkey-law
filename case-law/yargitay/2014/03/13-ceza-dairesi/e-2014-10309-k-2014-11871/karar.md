@@ -1,0 +1,5 @@
+13. Ceza Dairesi 2014/10309 E. , 2014/11871 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ... hakkında yapılan duruşma sonunda; Hırsızlık suçundan mahkumiyetine ilişkin Beyşehir Asliye Ceza Mahkemesince verilen 24.12.2009 tarih 2007/104 Esas, 2009/365 Karar sayılı hükmün sanık müdafiinin temyizi üzerine Dairemizin 13.01.2014 tarih ve 2012/21609 Esas-2014/54 Karar sayılı ilamı ile oy birliği ile onanması yolundaki kararına karşı, Yargıtay Cumhuriyet Başsavcılığı’nın 17.02.2014 tarih ve 2010/217282 sayılı yazısı ile verilen kararın bozulması yönünde itiraz talebinde bulunulması üzerine dosya okunarak gereği görüşülüp düşünüldü:
+TÜRK MİLLETİ ADINA
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle Yargıtay Cumhuriyet Başsavcılığı’nın 17.02.2014 tarih ve 2010/217282 sayılı itiraz istemi yerinde görülmemiş olduğundan itirazın REDDİ ile 5271 sayılı CMK’nın 308/2. Fıkrası uyarınca Dairemizin13.01.2014 tarih ve 2012/21609 Esas-2014/54 Karar sayılı Onama kararı ile ilgili itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 31/03/2014 gününde oybirliğiyle karar verildi.
