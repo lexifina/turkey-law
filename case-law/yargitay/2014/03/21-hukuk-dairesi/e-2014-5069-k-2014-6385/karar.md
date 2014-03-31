@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2014/5069 E. , 2014/6385 K.
+
+"İçtihat Metni"
+
+K A R A R
+
+Dairemizin 26/06/2012 gün ve 2012/10460-12160 E.K. Sayılı kararı ile davacının 31.12.1999 tarihinde 22. basamakta bulunduğunun kabul edilmesi halinde tahsis tarihi itibarı ile bağlanabilecek (a) ve (b) aylıklarını gösterecek şekilde toplam aylığını hesaplanması, ayrıca dava tarihi olan 27/10/2008 tarihine kadar Kurumca ödenen aylıklar ile basamak intibakı ile hesaplanacak aylıkları arasındaki farkların ayrıntılı olarak belirlenmesi Kurumdan istenip, dosya yeniden temyiz incelemesi için gönderilmek üzere geri çevrilmiş ise de, karar gereği tam olarak yerine getirilmeden dosya temyiz incelemesi için Dairemize gönderilmiştir. Çünkü Kurumun 17/01/2013 ve 19/07/2013 tarihli yazılarında davacının maaşıyla ilgili yapılan hesaplama örneklerinin yazı ekinde gönderildiği belirtilmiş ama bu örneklerin yazı eklerinde bulunmadığı görülmektedir. Bu nedenlerle;
+4447 sayılı Yasa ile 1479 sayılı Yasaya eklenen GEÇİCİ MADDE 11 hükmüne göre davacıya bağlanacak yaşlılık aylığı ; maddede belirtilen (a) ve (b) aylığından oluşmaktadır. Davalı Kurumdan, açık kimliği ve şahsi sicil numarası bildirilerek; davacının, satın aldığı basamak intibakı ile 31.12.1999 tarihinde 22. basamakta bulunduğunun kabul edilmesi halinde tahsis tarihi itibarı ile bağlanabilecek (a) ve (b) aylıklarını gösterecek şekilde toplam aylığının hesaplanması, ayrıca, dava tarihi olan 27/10/2008 tarihine kadar Kurumca ödenen aylıklar ile basamak intibakı ile hesaplanacak aylıkları arasındaki farkları ayrıntılı olarak belirlemesi istenerek, alınacak yazı cevabı eklendikten sonra gönderilmesi için dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE, 31/03/2014 gününde oybirliği ile karar verildi.
