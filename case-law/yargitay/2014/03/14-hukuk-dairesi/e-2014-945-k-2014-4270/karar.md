@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2014/945 E. , 2014/4270 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı mahal mahkemesinden verilen hüküm davalılardan ... A.Ş. vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+_K A R A R_
+
+Tebligat Kanununda 6099 Sayılı Yasa ile değişikliğe gidilmiştir.
+19.01.2011 tarihinde yürürlüğe giren değişiklikle Tebligat Kanununun 10. maddesi "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. Şu kadar ki; kendisine tebliğ yapılacak şahsın müracaatı veya kabulü şartıyla her yerde tebligat yapılması caizdir.
+(Ek fıkra:11.01.2011 - 6099 S.K./3.mad.) Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır "hükmünü,
+Tebligat Kanununun 21/2. maddesi; (Ek fıkra:11.01.2011 - 6099 S.K./5.mad) gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır" hükmünü,
+Tebligat Kanununun 35/2. maddesi ise "Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır" hükümlerini içermektedir.
+
+Açıklanan yasa hükmüne göre, adres kayıt sisteminde (MERNİS) adresleri tespit edilebilen taraflara Tebligat Kanunu 35. maddesine göre tebligat yapılması yerinde değildir.
+Olayımıza gelince; gerekçeli karar, davalılardan Baki Altıntaş'a Tebligat Yasasının 35. maddesine göre tebliğ edilmiş olup, yukarıda açıklanan nedenlerle 6099 Sayılı Yasanın yürürlüğe girmesinden sonra bu şekilde tebligat yapılması usulsüz olduğundan Baki Altıntaş'ın MERNİS adresine Tebligat Kanununun 10 ve 21. maddelerine uygun olarak gerekçeli kararın tebliği sağlanarak ve temyiz süresi de beklenerek Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 31.03.2014 tarihinde oybirliği ile karar verildi.
