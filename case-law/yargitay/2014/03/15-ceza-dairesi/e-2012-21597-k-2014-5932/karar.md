@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2012/21597 E. , 2014/5932 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi, tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Şikayetçinin yetkilisi olduğu ... Çelik Kapı Mobilya İnşaat Sanayi ve Ticaret Limited şirketine ait işyerinde üretilen 2.500,00 TL değerindeki 5 adet çelik kapının, işyerine ait vitrinde sergilenmesi amacıyla şikayetçi tarafından sanığa teslim edildiği, daha sonra iade edilmesi istendiğinde sanığın, kapıları şikayetçiye geri vermediğinin iddia edildiği olayda; sanığın aşamalardaki tüm savunmalarında kendisine çelik kapıların teslim edilmediğini, işyerinden çıkarken parasının ödenmemesi dolayısıyla SGK’ya şikayet edeceğini söylediğinden kendisine iftira attıklarını belirterek suçlamaları kabul etmemesi, kapıların teslim edildiğine dair sözleşme ya da yazılı belgenin bulunmaması, tanıklardan Necati’nin şikayetçinin ortağı, ...’in ise çalışanı olması nedeniyle yanlı beyanda bulunabilecekleri gibi, şikayetçi ile tanıkların ifadelerinin birbiriyle çelişkili olması hususları gözetilerek, sanığın üzerine atılı suçu işlediğine dair, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gerekçesiyle verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 31.03.2014 tarihinde oybirliğiyle karar verildi.
