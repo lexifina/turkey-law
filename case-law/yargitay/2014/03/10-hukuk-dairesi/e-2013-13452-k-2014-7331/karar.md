@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/13452 E. , 2014/7331 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... adına Av.... arasındaki dava hakkında .... İş Mahkemesinden verilen 27.03.2013 günlü ve 2012/145E.-2013/309K. sayılı hükmün, temyizen incelenmesi davacı avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya arasından, davacı ... ve hissedarları adına tescil edilen işyeri dosyası, kardeşi Ali Toprak’ın şahsi sicil dosyası, davacı adına düzenlenen 2012/12248 sayılı ve 2012/12250 sayılı ödeme emirlerinin veya başka bir ödeme emrinin olup olmadığı, var ise bunların onaylı ve okunaklı birer suretleri ile tebliğlerine ilişkin tebligat parçaları, ayrıca davacı ile Keçeli İnşaat temsilcileri arasında düzenlenen kat karşılığı inşaat sözleşmelerinin var olup olmadığının, davacı ve kurumdan sorulmak suretiyle onaylı ve okunaklı bir suretinin celbi ile, iş bu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine 31.03.2014 gününde oybirliğiyle karar verildi.
