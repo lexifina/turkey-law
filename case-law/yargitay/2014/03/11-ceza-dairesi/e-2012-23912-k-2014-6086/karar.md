@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2012/23912 E. , 2014/6086 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Şahadetname niteliğindeki belgede sahtecilik
+HÜKÜM : Beraat
+
+I- Katılan vekillerinin temyiz itirazlarının incelenmesinde:
+Suçtan doğrudan zarar görmeyen müşteki kurum vekilinin kamu davasına katılma hakkı bulunmadığı ve usulsüz verilmesinden dolayı hukuken geçersiz olan katılma kararının hükmü temyiz etme yetkisi vermeyeceği cihetle; müşteki kurum vekillerinin vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II- Cumhuriyet savcısının temyiz itirazlarının incelenmesine gelince;
+“İnşaat Yapı Kullanma İzin Belgesi” alabilmek için SSK'na sigorta prim borcu bulunmadığına dair belgenin, bu işle görevli olmayan sanıklar tarafından düzenlendiğinin iddia olunması karşısında, eylemin, suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 356. maddesindeki suçu oluşturduğu ve hüküm tarihinde uzatmalı dava zamanaşımı süresinin dolduğu gözetilmeden kamu davasının düşürülmesi yerine, yazılı şekilde hüküm kurulması yasaya aykırı ise de;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; değişen suç vasfına göre sanıklara yüklenen “şahadetname niteliğindeki belgede sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suç tarihinden hüküm tarihine kadar gerçekleştiği anlaşılmış, Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususlarda aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 31.03.2014 gününde oybirliğiyle karar verildi.
