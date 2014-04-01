@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3476 E. , 2014/3556 K.
+
+"İçtihat Metni"Mühür bozma ve imar kirliliğine neden olmak suçlarından sanıklar ... ve ...'un yapılan yargılanmaları sırasında; ... ... 22. Asliye Ceza Mahkemesiyle ... ... 31. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı ağır ceza mahkemesi yargı çevresinde bulunan ... ... 22. Asliye Ceza Mahkemesiyle, ... ... 31. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının çözüm yerinin CMK'nın 16/3. maddesi uyarınca ortak yüksek görevli ağır ceza mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C. Başsavcılığı'na TEVDİİNE, 01/04/2014 tarihinde oybirliğiyle karar verildi.
