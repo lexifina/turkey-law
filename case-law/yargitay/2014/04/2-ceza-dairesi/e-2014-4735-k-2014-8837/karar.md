@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2014/4735 E. , 2014/8837 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1- Karşılıksız yararlanma suçuna ilişkin 27.02.2013 tarihli mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde,
+02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesinin gerekmesine göre, dosya kapsamına göre, katılan kurumun belirlediği zararının 488,33 lira olması ve sanığın da borcuna karşılık olarak kuruma 19.12.2012 tarihinde 653,63 lira ödeme yapması karşısında, sanık hakkında, 6352 sayılı Yasanın geçici 2. maddesinin 2. fıkrası uyarınca ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilmeden, yazılı şekilde “mahkumiyetine” karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak 6352 sayılı Kanunun geçici 2/2 ve 5271 sayılı CMK’nın 223/4-a maddeleri gereğince sanık hakkında CEZA VERİLMESİNE YER OLMADIĞINA,
+2- Mühür bozma suçuna ilişkin 19.11.2009 tarihli mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde,
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Yargıtay Ceza Genel Kurulu’nun 03.02.2009 tarih ve 2008/11-250 esas- 2009/13 karar sayılı kararında da kabul edildiği gibi, hükmün açıklanmasının geri bırakılmasına karar verilmesinde dikkate alınacak zararda, mahkemece kanaat verici basit bir araştırma ile belirlenecek maddi zararların esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği, atılı mühür bozma suçundan doğan herhangi bir maddi zararın gerçekleşmediği gibi katılanın da tazminat talebinde bulunmadığı gözetilerek, sabıkasız olan sanık hakkında CMK'nın 231. maddesinin 6. fıkrasının (b) bendinde belirtilen “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre hukuki durumunun belirlenmesi gerekirken, “zararın giderilmemesi” biçimindeki yasal olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan sebepten dolayı istem gibi BOZULMASINA, 01/04/2014 gününde oybirliğiyle karar verildi.
