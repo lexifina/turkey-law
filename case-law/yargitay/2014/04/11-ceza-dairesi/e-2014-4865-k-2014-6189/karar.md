@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2014/4865 E. , 2014/6189 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : 5237 sayılı TCK'nun 66/1-e, 2 ve CMK'nun 223/1-8. maddeleri uyarınca kamu davasının zamanaşımı nedeniyle düşürülmesi
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 343/2. maddesinde öngörülen kimliği hakkında yalan beyanda bulunmak suçununun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4. maddesinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiği ve buna göre karar verilmesi gerektiği anlaşılmış ise de, yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinden sonra yürürlüğe giren 5237 sayılı TCK'nun 66//1-e, 66/2, CMK 223/8. maddelerinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiği, kamu davasının zamanaşımı nedeniyle düşürülmesine karar verilmesi gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddi ile netice olarak doğru olan hükmün istem gibi ONANMASINA, 01.04.2014 gününde oybirliği ile karar verildi.
