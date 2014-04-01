@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2013/9861 E. , 2014/6646 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi ve ele geçen eşyanın niteliğine göre, sanığın 5752 sayılı Yasa ile değişik 4733 sayılı Yasa'nm 8/4.maddesi uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanığın sabıkasına esas olan elektrik hırsızlığı suçunun 05.07.2012 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı kanunun 82.maddesi uyarınca yürürlükten kaldırılarak TCK.nun 163/3.maddesinde yeniden düzenlenmesi ve anılan Kanunun Geçici 2.maddesinin 2.fıkrasında; elektrik enerjisi hakkında hırsızlık suçundan mahkumiyeti bulunan kişinin anılan Kanunun yürürlüğe girdiği tarihten itibaren 6 ... içinde zararı tamamen tazmin etmesi halinde verilen cezanın tüm sonuçlarıyla ortadan kaldırılacağı hükme bağlanmış olması karşısında, sanığın sabıkalı olduğundan bahisle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmiş ise de, kamu zararı giderilmediğinden bu husus bozma nedeni yapılmamıştır.
+Sair temyiz itirazları yerinde değilse de;
+1-Davaya konu kaçak sigaralar hakkında 03.05.2011 tarihinde tasfiye kararı verildiğinin anlaşılması karşısında, sigaralar tasfiye edilmiş ise tasfiye bedelinin hazine adına irad kaydına, tasfiye edilmemiş ise 5607 sayılı Yasanın 13.maddesi yollamasıyla 5237 sayılı TCK.nm 54.maddesi uyarınca müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+2-Atılı suçun niteliğine göre, suçtan zarar görmediği halde davaya katılmasına karar verilen gümrük idaresi lehine vekalet ücretine hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükle bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca, hüküm fıkrasının 8.bendinde yer alan "... kaçak eşya ambarının 2011/103 sırasında kayıtlı bulunan kaçak sigaraların 5237 sayılı yasanın 54.maddesi gereğince MÜSADERESİNE" ibaresi çıkarılarak, yerine "Dava konusu kaçak sigaralar tasfiye edilmiş ise tasfiye bedelinin hazine adına irad kaydına, tasfiye edilmemiş ise 5607 sayılı Yasanın 13.maddesi yollamasıyla 5237 sayılı TCK.nun 54.maddesi uyarınca müsaderesine" ibaresinin eklenmesi ve hüküm fıkrasından gümrük idaresi lehine hükmedilen vekalet ücreti kısmının çıkarılması, diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 01.04.2014 günü oybirliğiyle karar verildi.
