@@ -1,0 +1,13 @@
+18. Hukuk Dairesi 2013/17247 E. , 2014/5979 K.
+
+"İçtihat Metni"MAHKEMESİ : Konya 3. Asliye Hukuk Mahkemesi
+TARİHİ : 21/03/2012
+NUMARASI : 2003/729-2012/102
+
+Dava dilekçesinde, eğitim ve öğretim giderlerinden kaynaklanan 6.139.150.000 TL (6.139,15 YTL) alacağın 15.08.2001 tarihinden itibaren işleyecek yasal faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde; davalının Hv. Uçb. Kd. Bcvş. olarak görev yapmaktayken Yüksek Askeri Şura’nın 01.08.2001 tarihli kararı ile re'sen emekliliğe sevk edildiğini, 926 sayılı TSK Personel Kanununun 112. maddesi gereğince mecburi hizmet süresini tamamlamadan ilişiği kesilen davalıya yapılan öğretim, eğitim ve yetiştirme masraflarının yükümlülük süresinin eksik kalan kısmı ile orantılı olarak tazminat ödenmesi gerektiğini belirterek, 6.139,150.000 TL (6.139,15 YTL) alacağın 15.08.2001 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini istemiş, mahkemece davanın kabulüne karar verilmiştir.
+Dava, 926 Sayılı Türk Silahlı Kuvvetleri Personel Kanunu'ndan kaynaklanan eğitim ve öğretim alacağının tahsili istemine ilişkin olup, taraflar arasındaki uyuşmazlığın, “6000 sayılı Askeri Mahkemeler Kuruluşu ve Yargılama Usulü Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun”, “6191 sayılı Sözleşmeli Erbaş ve Er Kanunu’nun 10. maddesiyle 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu’na eklenen Geçici 32. maddesi”, “6318 sayılı Askerlik Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 47. maddesiyle 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu’nun 112. maddesinin birinci fıkrasında yapılan değişiklik” ile "09.11.2013 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan Türk Silahlı Kuvvetleri Personelinin Öğrenim, Eğitim ve Yetiştirme Masraflarının Tespitine Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik'in 1. maddesi ile yapılan düzenleme" çerçevesinde değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmek üzere mahkeme hükmünün bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 01.04.2014 gününde oybirliğiyle karar verildi.
