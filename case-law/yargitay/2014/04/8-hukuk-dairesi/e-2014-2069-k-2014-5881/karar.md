@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2014/2069 E. , 2014/5881 K.
+
+"İçtihat Metni"MAHKEMESİ :Aile Mahkemesi
+DAVA TÜRÜ : Karşılıklı alacak
+
+Davacı-karşı davalı ... ile davalı-karşı davacı ... aralarındaki karşılıklı alacak davasının kısmen kabulüne ve kısmen reddine dair...3. Aile Mahkemesi'nden verilen 21.05.2013 gün ve 688/377 sayılı hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davalı-karşı davacı vekili, duruşmasız olarak incelenmesi ise davacı-karşı davalı vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 19.11.2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davalı-karşı davacı vekili Avukat ... ve karşı taraftan davacı-karşı davalı vekili Avukat.... geldiler. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların dosyanın incelenmesi sonucu görülen eksikliklerin ikmali için dosyanın mahal mahkemesine iadesine karar verilmesini takiben eksiklik tamamlanmış olmakla dosya yeniden incelendi gereği düşünüldü:
+K A R A R
+
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına, bu tür davalarda fedakarlığın denkleştirilmesi ve hakkaniyet kuralının da gözetilmesi gerektiğine göre yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan hükmün ONANMASINA ve taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve HUMK'nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve aşağıda dökümü yazılı 896,00 TL peşin harcın onama harcına mahsubu ile kalan 2.685,15 TL'nin temyiz eden davacı-karşı davalı ile davalı-karşı davacıdan ayrı ayrı alınmasına, 01.04.2014 tarihinde oybirliğiyle karar verildi.
