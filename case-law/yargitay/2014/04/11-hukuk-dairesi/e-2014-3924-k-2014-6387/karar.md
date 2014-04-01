@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/3924 E. , 2014/6387 K.
+
+"İçtihat Metni"MAHKEMESİ ... 1.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 11...2012 gün ve 2008/198-2012/295 sayılı kararı bozan Daire’nin ......2013 gün ve 2013/6904-2013/22506 sayılı kararı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, müvekkili şirket ile davalı şirket arasındaki sözleşme gereğince müvekkili şirketin mimar olan diğer müvekkili tarafından çizilen projeleri davalı şirkete teslim ettiğini, davalı şirketin müvekkillerinin müellifi olduğu tüm projeleri müvekkillerinin muvaffakati ve izni olmaksızın diğer davalı mimarların imzasıyla belediyeye sunarak ruhsat aldığını ileri sürerek, inşaatlar devam ettiğinden projeye dayalı inşaatlar ile ilgili tecavüzünün önlenmesine ve kaldırılmasına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece,davacılara ait projeye tecavüzün önlenmesine, projenin bundan sonraki kullanımının önlenmesine ancak inşaatlar tamamlandığından tecavüzün kaldırılmasına yönelik talebin reddine dair verilen karar davalılar vekilinin temyizi üzerine Dairemizce davalılar yararına bozulmuştur.
+Bu kez davacılar vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacılar vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/.... maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 01.04.2014 tarihinde oybirliğiyle karar verildi.
