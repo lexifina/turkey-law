@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2013/11923 E. , 2014/7469 K.
+
+"İçtihat Metni" adına Av. ... ile 1. 2-... aralarındaki dava hakkında Mahkemesinden verilen 24.01.2013 günlü ve 2009/642-2013/54 sayılı hükmün, temyizen incelenmesi davacı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+7201 sayılı Tebligat Kanununun 12. ve 13. maddelerine göre, tüzel kişilere tebligat yetkili temsilcilerine, bunlar birden fazla ise yalnız birine yapılır. Tebliğ yapılacak bu kişiler herhangi bir sebeple mutat iş saatlerinde iş yerinde bulunmadıkları veya o sırada evrakı bizzat alamayacakları bir halde oldukları takdirde, bu durum belirtilerek, tebliğ orada hazır bulunan memur veya müstahdemlerinden birisine yapılır.
+
+Gıyabi hükmün, dava dilekçesinin tebliğ edilemediği, sonrasında bilirkişi raporunun da tebliğ edilemediği adreste, yetkili kişilerinin bulunmadığının tebliğ mazbatasına yazılmadığı ve çalışan birine tebliğ edildiğinin yazıldığı davalılardan tebliği usulsüz olup; anılan davalıya yukarıda belirtilen yasal düzenlemeler ve dava dilekçesinin tebliğ edildiğ sevk edilen adres gözetilerek tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde, Hukuk Muhakemeleri Kanununun geçici 3. maddesi gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 01.4.2014 gününde oybirliğiyle karar verildi.
