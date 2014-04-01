@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2013/16385 E. , 2014/6025 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Düşme
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur.Bu bakımdan,söz konusu suç,seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder.Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır.Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Somut olayda; sanığın, mağdur ...'a ait aracın camlarını ve aynasını kırmak suretiyle zarar verdiği iddiasıyla mala zarar verme suçundan cezalandırılması istemi ile kamu davası açılmış ise de, sanığın üzerine atılı suçun şikayete tabi olması ve mağdurun 22/07/2010 tarihli oturumda sanık hakkındaki şikayetinden vazgeçtiğini beyan etmesi karşısında, sanık hakkında açılan kamu davasının TCK 73/4 ve CMK'nın 223/8 maddesi gereğince düşürülmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Sanık hakkında TCK'nın 151/1. maddesi gereğince cezalandırılması için açılan davada atılı suçun takibinin şikayete bağlı olup, müştekinin ise 22/07/2010 tarihli oturumda sanık hakkındaki şikayetinden vazgeçmesi, şikayetin dava ve yargılama şartı olmasına göre, müştekinin vazgeçme beyanına karşı TCK'nın 73/6 maddesi uyarınca sanıktan Diyecekleri sorulmamış ise de; sanığın vazgeçmenin gerçekleştiği oturumda hazır olup vazgeçmeye karşı herhangi bir itirazının bulunmadığından vazgeçmeyi zımmen kabul etmiş sayılacağının anlaşılması karşısında, bu nedenle bozma isteyen tebliğnamedeki düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, o yer Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 25.03.2014 tarihinde oybirliğiyle karar verildi.
