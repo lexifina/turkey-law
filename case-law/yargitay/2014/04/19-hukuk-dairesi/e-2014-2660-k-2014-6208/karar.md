@@ -1,0 +1,9 @@
+19. Hukuk Dairesi 2014/2660 E. , 2014/6208 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalı ... vek. Av. ... arasında görülen menfi tespit davası hakkında ... Asliye Ticaret Mahkemesinden verilen 30.04.2013 gün ve 2012/553 E.- 2013/277 -K. Sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+5957 Sayılı Sebze ve Meyveler ile Yeterli Arz ve Talep Derinliği Bulunan Diğer Malların Ticaretinin düzenlenmesi Hakkındaki Kanun'un 10/5.maddesi "Değeri elli bin Türk Lirasının altında bulunan uyuşmazlıklarda, hal hakem heyetlerine başvuru zorunludur. Bu uyuşmazlıklarda heyetin vereceği kararlar ilam hükmündedir. Bu kararlar 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununun ilamların yerine getirilmesi hakkındaki hükümlerine göre yerine getirilir. Taraflar, bu kararlara karşı on beş gün içinde hal hakem heyetinin bulunduğu yerde ticarî davalara bakmakla görevli asliye ticaret mahkemesine itiraz edebilir. İtiraz, hal hakem heyeti kararının icrasını durdurmaz. Ancak, talep edilmesi şartıyla hâkim, hal hakem heyeti kararının icrasını tedbir yoluyla durdurabilir. Hal hakem heyeti kararlarına yapılan itiraz üzerine asliye ticaret mahkemesinin vereceği karar kesindir." hükmünün içermektedir.
+Temyize konu edilen miktarın 26.838 TL olması nedeniyle 30/04/2013 tarihli karar 5957 sayılı yasa hükmü gereğince kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün ¾ sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebilir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin mahkeme hükmünün kesin olması nedeniyle REDDİNE, peşin harcın istek halinde iadesine, 01.04.2014 gününde oybirliğiyle karar verildi.
