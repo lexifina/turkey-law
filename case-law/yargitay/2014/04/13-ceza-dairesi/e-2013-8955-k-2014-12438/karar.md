@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2013/8955 E. , 2014/12438 K.
+
+"İçtihat Metni"Esas No : 2013/8955
+Karar No : 2014/12438
+Tebliğname No : KYB - 2013/49539
+
+Nitelikli hırsızlık suçundan sanık H.. Ş..'in, 5237 sayılı Türk Ceza Kanunu'nun 142/1-b, 168/2, 62 ve 50. maddeleri uyarınca 6.000,00 Türk Lirası adli para cezası ile cezalandırılmasına, aynı Kanun'un 58/6. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezasının infazından sonra denetimli serbestlik tebdiri uygulanmasına dair, İstanbul 54. Asliye Ceza Mahkemesinin 12.07.2012 tarihli ve 2009/540 esas, 2012/430 sayılı kararına karşı Adalet Bakanlığının 14.02.2013 tarih ve 2013/2663/10766 sayılı Kanun Yararına bozma isteminde bulunulduğundan bu işe ait dava dosyasının Yargıtay Cumhuriyet Başsavcılığının 05.03.2013 tarih ve 2013/49539 sayılı ihbarnamesiyle dairemize gönderilmekle incelendi.
+MEZKUR İHBARNAMEDE;
+Yargıtay 2. Ceza Dairesinin 22.03.2007 tarihli ve 2006/10559 esas, 2007/4396 sayılı ilamında da belirtildiği gibi, 5237 sayılı Türk Ceza Kanunu'nun 58, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 106 ve 108. maddeleri birlikte değerlendirildiğinde, sadece özgürlüğü bağlayıcı cezaların mükerrirlere özgü infaz rejimine göre çektirilmesinin mümkün olduğu, adli para cezalarının mükerrirlere özgü infaz rejimine göre çektirilmesine imkan sağlayan bir düzenlemenin bulunmadığı gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden, 5271 sayılı CMK'nın 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşılmış olmakla;
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığının ihbar yazısı ve incelenen dosya içeriğine göre yerinde görüldüğünden kabulü ile nitelikli hırsızlık suçundan sanık H.. Ş.. hakkında İstanbul 54. Asliye Ceza Mahkemesinden verilip kesinleşen 12.07.2012 tarihli ve 2009/540 esas, 2012/430 karar sayılı kararının 5271 sayılı CMK'nın 309/4-d maddesi gereğince BOZULMASINA, hüküm fıkrasından sanık hakkında 5237 sayılı TCK'nın 58. maddesi gereğince tekerrür hükümlerinin uygulanmasına ilişkin bölümlerin çıkarılmasına, hükümdeki diğer hususların saklı tutulmasına, 02.04.2014 tarihinde oybirliğiyle karar verildi.
