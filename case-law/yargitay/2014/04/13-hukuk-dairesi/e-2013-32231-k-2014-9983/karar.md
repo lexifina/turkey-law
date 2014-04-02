@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2013/32231 E. , 2014/9983 K.
+
+"İçtihat Metni"MAHKEMESİ : Erzincan 2. Asliye Hukuk Mahkemesi
+TARİHİ : 11/10/2013
+NUMARASI : 2012/120-2013/313
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, 7.1.2008 tarihinde imzalanan bireysel kredi hizmet paketi sözleşmesi kapsamında davalıya kredi kartı verildiğini, kredi kartı ve kredi kullanımından dolayı doğan borcu ödememesi sebebi ile başlatılan icra takibine davalının haksız itiraz ettiğini ileri sürerek itirazın iptali ile icra inkar tazminatına hükmedilmesini istemiş, 14.1.2013 havale tarihli dilekçesi ile davalıdan istenen alacağın aslında bireysel ürün ve hizmet paketi sözleşmesine ve 8.4.2004 tarihli genel kredi sözleşmesine dayalı olduğunu belirtmiştir.
+Davalı, davanın reddine karar verilmesini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinin (k) bendinde, mevzuatları gereği tüketicilere nakit kredi vermeye yetkili olan banka özel finans kuruluşu ve finansman şirketlerini, (e) bendinde ise, Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder şeklinde tanımlanmıştır. Öte yandan 4822 Sayılı Yasanın 10. maddesinde de Tüketici kredisine ilişkin düzenlemeler yapılmış olup, bu durumda taraflar arasında yasada tanımlanan kredi sözleşmesi ilişkisi kurulduğu anlaşılmaktadır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut uyuşmazlık bireysel ürün hizmet paketi sözleşmesinden ve genel kredi sözleşmesinden kaynaklanmakta olup, 4077 sayılı yasa kapsamında kaldığı anlaşılmaktadır.
+4077 sayılı yasanın 23. maddesi bu kanunu uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Mahkemece ayrı tüketici mahkemesi var ise görevsizlik kararı yok ise ara kararıyla tüketici mahkemesi sıfatıyla bakılarak karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırıdır.
+2-Bozma nedenine göre davacının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda 1.bentte açıklanan nedenle hükmün BOZULMASINA, 2.bentte gösterilen nedenle davacının diğer temyiz itirazlarının incelenmesine gerek olmadığına, peşin alınan harcın istek halinde iadesine, 02.04.2014 gününde oybirliğiyle karar verildi.
