@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2014/9795 E. , 2014/9045 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyeçt
+
+Dosya incelenerek gereği düşünüldü;
+İddianamedeki sevk ve tavsife göre, Yargıtay Büyük Genel Kurulunun 21/01/2013 tarih ve 2013/1 sayılı kararı gereğince sanıklara atılı hırsızlık suçundan kurulan hükme ilişkin daha önce Yargıtay 6.Ceza Dairesi tarafından temyiz incelemesi yapılarak 20.06.2012 tarihli karar ile hükmün bozulmasına karar verildiği belirlenmekle, temyiz incelemesi Yüksek 6.Ceza Dairesine ait olduğundan Dairemizin görevsizliğine, dosyanın ilgili daireye gönderilmesine, 02.04.2014 tarihinde oybirliğiyle karar verildi.
