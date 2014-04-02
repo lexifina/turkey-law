@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2013/23100 E. , 2014/9283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın tescili davasından dolayı yapılan yargılama sonunda: Dava konusuz kaldığından reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalılardan ... vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın tescili istemine ilişkindir.
+Mahkemece, davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına dair, verilen karar, davalı ... vekili tarafından temyiz edilmiştir.
+Davanın konusuz kalması halinde; mahkemenin, yargılamaya devam edip, dava açıldığı sırada hangi tarafın haksız olduğunun tespiti ile o tarafı vekalet ücretine mahkum etmesi gerekir. Kamulaştırma davalarının özelliğinden ötürü, davanın kabulü durumunda, her iki taraf lehine vekalet ücretine hükmedilmeli ise de; dosyadaki bilgilere göre, davanın konusuz kalmasına yol açan proje değişikliğinin sebebi kamulaştırma güzergahının mezarlığa rastlaması olup, davacı idarenin bu durumu dava açmadan önce tespit edebileceği, dolayısıyla, zamanında proje değişikliği yapmayarak, dava açmak suretiyle, davalının avukat tutup masraf yapmasına sebebiyet verdiği ve davanın, kabul ile sonuçlanmadığı gözetildiğinde davacı vekili yararına vekalet ücreti takdir edilmesi doğru görülmemiştir.
+Bu husus yeniden yargılamayı gerektirmediğinden gerekçeli kararın hüküm fıkrasının 5 nolu bendinin hükümden çıkarılmasına, yerine "davanın açılmasına davacı idare sebebiyet verdiğinden lehine vekalet ücreti takdirine yer olmadığına" cümlesinin yazılmasına,
+Hükmün böylece davalılardan ... vekilinin temyiz itirazı doğrultusunda DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 02.04.2014 gününde oybirliğiyle karar verildi.
