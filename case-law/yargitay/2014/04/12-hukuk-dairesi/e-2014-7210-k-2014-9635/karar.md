@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2014/7210 E. , 2014/9635 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bulancak İcra Hukuk Mahkemesi
+TARİHİ : 20/11/2013
+NUMARASI : 2013/40-2013/72
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Borçlunun ihaleye fesat karıştırıldığını ileri sürerek ihalenin feshi istemi ile icra mahkemesine başvurduğu, mahkemece talebin reddine karar verildiği anlaşılmaktadır.
+İ.İ.K.’nun 106-144. maddelerinde paraya çevirme ile ilgili hükümler yer almış, aynı Kanunun 129. maddesine göre, artırma bedelinin malın tahmin edilen bedelinin yüzde ellisini bulması ve satış isteyenin alacağına rüçhanı olan diğer alacaklar o malla temin edilmişse bu suretle rüçhanı olan alacakların mecmuundan fazla olması ve bundan başka paraya çevirme ve paraların paylaştırılması masraflarını aşması gerekir. Bu durumda satış bedelinin, tüm icra masraflarını değil, paraya çevirme ve paylaştırma giderlerini geçmesi gerektiğinin hüküm altına alındığı görülmekte, satış talebinden ihale tarihine kadarki paraya çevirme ve paylaştırma giderlerinin hesaplamada dikkate alınması gerekmektedir. Satışı istenen taşınmazın kıymetinin takdiri hakkındaki İİK.nun 128. maddesi paraya çevirme başlığını taşıyan III. bölümde bulunmaktadır. Bu nedenle taşınmazın kıymetinin belirlenmesi için yapılan keşif ve bilirkişi masraflarının da tıpkı ilan giderleri gibi paraya çevirme masrafı olarak kabulü gerekir.
+Somut olayda, dava konusu taşınmaz ikinci artırmada 529.300,00 TL bedel karşılığında ihale edilmiştir. Taşınmazın tahmini değeri 1.058.562,40 TL olup %50'si 529.281,20 TL.'dir. Dava konusu taşınmaza ilişkin olarak 1.994,44 TL gazete ilan gideri yapılmış olmakla, bu tutara kıymet takdir ve tebligat masraflarının da eklenecek olması nazara alındığında, taşınmazın muhammen bedelin %50'sinin sadece 18,80 TL fazlası bir bedelle ihale edildiği anlaşıldığından, ihale bedeli, tahmini değerin %50'sine, satış masraflarının eklenmesi halinde oluşan miktarı karşılamamaktadır. İİK. nun 129/2.maddesi gereğince, bu husus tek başına ihalenin feshi nedeni olup mahkemece re’sen gözetilmelidir.
+O halde mahkemece ihalenin feshine karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02/04/2014 gününde oybirliğiyle karar verildi.
