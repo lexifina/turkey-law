@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/1820 E. , 2014/2304 K.
+
+"İçtihat Metni"Davacı ... Gayrimenkul Geliştirme İnş. San. ve Dış Tic. A.Ş. ile davalılar 1-... 2-... arasındaki davadan dolayı ... 6. Asliye Ticaret Mahkemesince verilen 15.05.2012 gün ve 2010/622-2012/122 sayılı hükmü onayan Dairemizin 03.12.2013 gün ve 2013/4471-6406 sayılı ilamı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada, 9.987,97 TL'lik icra takibi yönünden borçlu olmadığının tespiti talep edilmiş, davanın kabulüne karar verilmiştir. 14.07.2004 gün ve 5219 Sayılı Yasa'nın 2 A-e maddesiyle değiştirilen HUMK'nın 440. maddesi uyarınca 01.01.2013 tarihinden itibaren miktar ve değeri 11.100,00 TL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davalı ...'a geri verilmesine, 02.04.2014 gününde oybirliğiyle karar verildi.
