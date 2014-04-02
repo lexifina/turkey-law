@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/1577 E. , 2014/2303 K.
+
+"İçtihat Metni"Davacı ... Zemin Güçlendirme Sistemleri İnş. Müh. Taah. ve Tic. Ltd. Şti. ile davalı ... İnş. Tic. ve San. A.Ş. arasındaki davadan dolayı ... 4. Asliye Ticaret Mahkemesince verilen 07.03.2013 gün ve 2012/215-2013/50 sayılı hükmü onayan Dairemizin 12.12.2013 gün ve 2013/5701-6689 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+6100 Sayılı HMK'nın geçici 3. maddesinin yollamasıyla, HUMK.’nın 440/III,4. maddesi uyarınca, hakemlerin verdiği hükümlerin veya tahkim hükümlerine göre mahkemelerce verilen kararların onanması veya bozulmasına ilişkin Yargıtay kararlarına karşı “karar düzeltme” yoluna başvurulamayacağından, karar düzeltme dilekçesinin REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davacıya yükletilmesine 02.04.2014 gününde oybirliğiyle karar verildi.
