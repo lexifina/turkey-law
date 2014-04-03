@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/7326 E. , 2014/9923 K.
+
+"İçtihat Metni"MAHKEMESİ : Denizli 1. İcra Hukuk Mahkemesi
+TARİHİ : 18/11/2013
+NUMARASI : 2013/579-2013/762
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Denizli 3. Asliye Ticaret Mahkemesinin 2013/493 esas sayılı iflasın ertelenmesi davasında verilen 25.06.2013 tarihli ihtiyati tedbir kararı ile, İİK'nun 206. maddesinin 1. fıkrasında yazılı alacaklar hariç olmak üzere borçlu şirket aleyhine 6183 sayılı kanuna göre yapılan takipler de dahil olmak üzere yapılmış ya da yapılacak takiplerin durdurulmasına karar verildiği görülmüştür.
+Her ne kadar takip alacaklı tarafından bu tedbir kararından sonra 08.10.2013 tarihinde başlatılmış ise de, mahkemece açılmış takiplerin de durdurulmasına karar verildiğinden ve icra hâkimi de mahkemenin vermiş olduğu bu kararı yorumlayamayacağından, tedbirden sonra açılan bu takibin durdurulmasına karar verilmesi gerekirken, ihtiyati tedbir kararında belirtilmediği ve borçlu şirket hakkında da iflasın ertelenmesine karar verilmediği halde (İİK 179 b. maddesi), mahkemece takibin iptaline karar verilmesi isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Denizli 1. İcra Hukuk Mahkemesi'nin 18.11.2013 tarih ve 2013/579 E. - 2013/762 K. sayılı kararının hüküm bölümünün (1). maddesinde yer alan “takibin iptaline” sözcüklerinin silinerek karar metninden çıkarılmasına, yerine “Borçlu O. T. S.. Ve Tic. A.Ş. yönünden takibin durdurulmasına” sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03/04/2014 gününde oybirliğiyle karar verildi.
