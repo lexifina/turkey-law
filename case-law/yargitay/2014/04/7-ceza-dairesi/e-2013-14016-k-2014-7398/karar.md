@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2013/14016 E. , 2014/7398 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2013/288109
+MAHKEMESİ : Doğubayazıt 1. Asliye Ceza Mahkemesi
+TARİHİ : 20/10/2011
+NUMARASI : 2010/694 (E) ve 2011/289 (K)
+SUÇ : 5607 sayılı yasaya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık M.. B.. hakkında Kars Cumhuriyet Başsavcılığı'nca kaçakçılık suçundan yürütülen soruşturma sırasında, Kars Sulh Ceza Mahkemesi'nin 15/01/2010 tarihinde verdiği iletişimin dinlenmesi kararı üzerine, sanık M.. A.. ile sanık Y.. T.. arasında tespit edilen konuşmalar nedeniyle evrak tefrik edilerek Doğubeyazıt Cumhuriyet Başsavcılığına yetkisizlik kararı ile gönderildiği, sanıkların ev ile işyerlerinde yapılan aramalarda kaçakçılılık suçuna konu sigara bulunamadığı, kamu davasının iletişimin tespiti kapsamında kayıt altına alınan konuşmalara dayalı olarak açıldığı; sanık Y.. T..'un soruşturma aşamasında tespiti yapılan telefon konuşmalarını inkar ettiği ve mahkemece tape kayıtlarına dayanılarak sanıkların mahkumiyetlerine karar verilmesine karşın, temyiz incelemesine gönderilen dosyada tape kayıtlarının tutulduğu CD'lerin olmadığı gibi tape kayıtlarının çözümünün yapılarak dosya arasına konulmadığı ve soruşturma evrakı içerisinde sanık M.. B..'de değişik zamanlarda ele geçen sigaralar ile ilgili iddianame ve tutanaklar bulunduğu da gözetilerek,
+Sanık M.. B.. ile hakkında soruşturma yürütülen diğer sanıklar hakkında Kars Cumhuriyet Başsavcılığınca toplu ya da teşekkül halinde kaçakçılıktan açılmış davalar bulunup bulunmadığı araştırılarak, var ise getirtilip incelenerek, bu dava ile ilgili delil ya da dava açılmış ise davalar arasında fiili ve hukuki bağlantı bulunup bulunmadığının tespit edilerek sonucuna göre sanıkların hukuki durumlarının belirlenmesi gerektiği gözetilmeden ve dosyaya iletişimin dinlenmesi yoluyla elde edilen tape kayıtları veya çözümleri getirtilmeden, tapeler dışındaki delillerin ve TCK.nun 43. maddesinin uygulanmasına ilişkin eylemlerin neler olduğu karar yerinde tartışılıp gösterilmeden, eksik inceleme ve yetersiz araştırmaya dayalı olarak yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı yasamn 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 03.04.2014 günü oybirliğiyle karar verildi.
