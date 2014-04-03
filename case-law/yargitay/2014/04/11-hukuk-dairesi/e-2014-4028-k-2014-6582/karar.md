@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2014/4028 E. , 2014/6582 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+Taraflar arasında görülen davada Bakırköy 3. Asliye Ticaret Mahkemesi’nce verilen 17/01/2013 gün ve 2011/582-2013/27 sayılı kararı onayan Daire’nin 16/12/2013 gün ve 2013/8869-2013/22965 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01.01.2013 tarihinden sonra karar düzeltme sınırı 11.104 TL'ye yükseltilmiştir. 16.12.2013 tarihinde temyiz incelemesi yapılan davada davacı 7.285,74 TL hasar bedelinin davalıdan tahsilini talep etmiş, mahkemece davanın kabulüne karar dair verilen karar davalı vekilinin temyizi üzerine Dairemizce karar onanmıştır. Karar düzeltme istemine konu miktar, 11.104 TL'nin altında olup, davalı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme dilekçesinin miktar yönünden REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 03/04/2014 tarihinde oybirliğiyle karar verildi.
