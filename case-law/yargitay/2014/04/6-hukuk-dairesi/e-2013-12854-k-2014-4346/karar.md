@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2013/12854 E. , 2014/4346 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 1. Sulh Hukuk Mahkemesi
+TARİHİ : 16/07/2013
+NUMARASI : 2013/206-2013/709
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan icra takibine itirazın iptali ve tahliye istemine ilişkindir. Mahkemece davanın kabulüne, itirazın iptaline, takibin devamına taşınmazın tahliyesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+6100 Sayılı Hukuk Muhakemeleri Kanununun 297. maddesi gereğince karar tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeleri vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri kapsar. Hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin taleplerden her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların sıra numarası altında açık şüpheye ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir. Hüküm gerekçesi dosya içeriğine uygun olmak zorundadır. Ayrıca hükmün gerekçesi ile sonuç kısmı birbiri ile çelişmemelidir.
+Somut olayda; mahkemece hükmün sonuç kısmında davanın kabulüne, itirazın iptaline ve tahliyesine karar verildiği halde, hükmün gerekçesinde davanın kısmen kabulü yerine zuhulen tam kabulüne karar verildiği, taraflar arasında geçerli olan kira sözleşmesinin aylık 350,00 TL bedelli kira sözleşmesi olduğu şeklinde bir ifade kullanılarak gerekçe ile hüküm arasında çelişki yaratılmıştır. Mahkemece, HMK.nun 297. maddesine aykırı olacak şekilde gerekçe ile hüküm arasında çelişkiye düşülerek ve infazda tereddüte neden olacak surette yazılı şekilde karar verilmesi doğru görülmediğinden hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre sair hususların incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 3.4.2014 tarihinde oybirliğiyle karar verildi.
