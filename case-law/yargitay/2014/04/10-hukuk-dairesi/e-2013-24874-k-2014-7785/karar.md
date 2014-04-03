@@ -1,0 +1,20 @@
+10. Hukuk Dairesi 2013/24874 E. , 2014/7785 K.
+
+"İçtihat Metni"Mahkemesi : Çorlu 2. İş Mahkemesi
+Tarihi : 08.10.2013
+No : 2013/177-2013/284
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf vekillerince temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı 05.04.2010-20.12.2010 tarihleri arasında aylık net 2000,00 TL ve ekleriyle çalıştığının tespitini talep etmiş, mahkemece, davacının 13/04/2010-30/04/2010 tarihleri arasında 18 gün, günlük 115,99 TL, 01/05/2010-31/05/2010 tarihleri arasında 30 gün, günlük 120,47 TL, 01/06/2010-31/08/2010 tarihleri arasında 90 gün, günlük 121,52 TL, 01/09/2010-30/09/2010 tarihleri arasında 30 gün, günlük 128,58 TL, 01/10/2010-20/12/2010 tarihleri arasında 80 gün, günlük 133,51 TL ücretle davalı A.. Ş..nezdinde hizmet akdiyle çalışmış olduğunun tespitine karar verilmiştir.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davacı vekilinin temyiz itirazlarının reddi gerekir.
+2-Yargıtay Hukuk Genel Kurulu’nun, 20.10.2010 T., 2010/10-480 E., 2010/523 K. sayılı ilamında belirtildiği üzere, 5510 sayılı Sosyal Sigortalar Ve Genel Sağlık Sigortası Kanununun Geçici 7. maddesi uyarınca davanın yasal dayanağı 506 sayılı Sosyal Sigortalar Kanununun 79/10. maddesidir.
+Bu kapsamda hizmet tespitine yönelik davalarda, davacının çalışmasının gerçekliği, işin ve işyerinin kapsam ve niteliği dikkate alınarak, ücretinin ve davalı Sosyal Güvenlik Kurumu’na, davalı işveren tarafından ödenen ve ödenmesi gereken primlerin miktarının belirlenebilmesi amacıyla, prime esas kazancın tespitinde, gerçek ücretin esas alınması koşuldur.
+Davanın niteliği gereği, çalışma olgusunun her türlü delille ispatlanabilmesine karşılık ücretin ispatında bu denli bir serbestlik söz konusu değildir. Çalışma olgusunun her türlü delille kanıtlanması olanağı bulunmakla birlikte; Hukuk Genel Kurulu’nun 2005/21-409 E., 2005/413 K. sayılı kararında da belirtildiği üzere, Hukuk Muhakemeleri Kanunu’nun 288. maddesindeki yazılı sınırları aşan ücret alma iddialarının yazılı delille kanıtlanması zorunluluğu bulunmaktadır.
+Ücret miktarı HMK’nun Geçici 1. maddesinin ikinci fıkrası delaletiyle HUMK 288. maddesinde belirtilen sınırları aşıyorsa, tespiti gereken gerçek ücretin; hukuksal geçerliliğe haiz olarak düzenlenmiş bulunmaları kaydıyla, işçinin imzasının bulunduğu aylık ücreti gösteren para makbuzları, banka kayıtları, ticari defter kayıtları, ücret bordroları gibi belgelerle ispatı mümkündür.
+Yazılı delille ispat sınırın altında kalan miktar için yine HMK’nun Geçici 1. maddesinin ikinci fıkrası delaletiyle HUMK’nun 289. maddesi gereğince tanık dinletilebilir. Tespiti istenen miktar sınırı aşıyor olsa bile varlığı iddia edilen çalışmanın öncesine ve sonrasına ait yazılı delil başlangıcı sayılabilecek belgeler bulunuyorsa tanık dinletilmesi mümkündür.
+İncelenen dava dosyasında, mahkemece tespit edilen ücretlere ilişkin dosya içerisinde yazılı delil bulunmadığı anlaşılmakla, ilgili dönemlere ilişkinin varsa şirket kayıtları incelenmeli, hukuksal geçerliliğe haiz olarak düzenlenmiş bulunmaları kaydıyla, davacının imzasının bulunduğu aylık ücreti gösteren para makbuzları, banka kayıtları, ticari defter kayıtları, ücret bordroları gibi belgeler araştırılmalı ve toplanan deliller hep birlikte değerlendirilip takdir edilerek varılacak sonuç uyarınca bir karar verilmelidir
+Mahkemenin, yukarıda açıklanan esaslar doğrultusunda araştırma yaparak elde edilecek sonuca göre karar vermesi gerekirken, eksik inceleme sonucu yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalılar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan A. Alüminyum San. ve Tic. Ltd. Şti.'ne iadesine, 03.04.2014 gününde oybirliğiyle karar verildi.
