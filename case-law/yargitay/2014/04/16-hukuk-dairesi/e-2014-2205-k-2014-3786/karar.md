@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/2205 E. , 2014/3786 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “Tespitte saptanan hukuksal olgu ile keşifte saptanan hukuksal olgu birbirine aykırı düştüğü halde taşınmazlar başında tutanak bilirkişilerinin tümünün dinlenilmemesinin isabetsizliğine değinilerek, sağlıklı bir sonuca varılabilmesi için yöreyi iyi bilen el verdiğince yaşlı ve yansız yerel bilirkişi, taraf tanıkları ve tespit tutanağı bilirkişilerinin tümü hazır olduğu halde taşınmaz başında yeniden keşif yapılması, taşınmazın öncesinin kime ait olduğu, kimden kime kaldığı, zilyetliğin başlangıç günü, süresi ve sürdürülüş biçimi hakkında yerel bilirkişi, tespit bilirkişileri ve tanıklardan olaylara dayalı bilgi alınması, beyanları arasında doğabilecek aykırılıkların giderilmeye çalışılması ve bundan sonra tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi” gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların tespitlerinin iptali ile ... Kadir mirasçıları adına tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davalıdan alınmasına, 03.04.2014 gününde oybirliği ile karar verildi.
