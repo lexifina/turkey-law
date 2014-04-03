@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/6027 E. , 2014/7652 K.
+
+"İçtihat Metni"
+... adına Av. ... ile adına Av. ... arasındaki dava hakkında verilen 19.12.2012 günlü ve sayılı hükmün, davacı vekili davalı şirket vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Sigortalının, 01.02.2011 tarihinde sürekli iş göremezlik kontrol muayene kaydı bulunması nedeniyle, sürekli iş göremezlik oranının kesinleşip kesinleşmediğinin kurumdan araştırılıp, kesinleşmiş sürekli iş göremezlik belgesinin, Kurumdan istenmesi gerekçesi ile geri çevirilmesine karar verilmiştir.
+Mahkemece, geri çevirme kararımız doğrultusunda kuruma yazı yazılmış ise de; Kurumdan, 01.02.2011 tarihinde kontrol muayenesi gerektiğine ilişkin belgelerin gönderildiği, kesinleşmiş sürekli iş göremezlik belgesinin gönderilmediği bu nedenle geri çevirme kararımızın gereginin yerine getirilmediği anlaşılmakla; gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, sigortalının sürekli iş göremezlik oranının kesinleşip kesinleşmediği, kurumdan araştırılıp, kesinleşmiş sürekli iş göremezlik belgesinin Kurumdan celbiyle, gelen cevabın kontrol edilerek, eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 03.04.2014 gününde oybirliğiyle karar verildi.
