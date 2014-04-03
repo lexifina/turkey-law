@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/17484 E. , 2014/6562 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen davada Reyhanlı Asliye Hukuk Mahkemesi’nce verilen 06/09/2013 tarih ve 2012/505-2013/472 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin babası olan müteveffa...'in 08/11/2004 tarihinde vefat ettiğini, babasının vefatından bir gün sonra davalı ...'in murisin hesabından para çektiğini, yapılan işlemin doğru olmadığını zira vefat ile birlikte muris Mehmet'e ait tüm hak ve alacakların terekeye dahil olacağını, davalı bankanın da sorumluluğu bulunduğunu zira hesap sahibi ölü olmasına rağmen hesaptaki paranın aktarılmasının doğru olmadığını savunarak, davalı ... tarafından çekilen paradan müvekkilinin payına isabet eden 24.547,50 TL’nin davalılardan tahsilini talep ve dava etmiştir.
+Davalı banka vekili, davanın reddine karar verilmesini talep etmiştir.
+Davalı ... vekili davanın reddine karar verilmesini istemiştir.
+Mahkemece, tüm dosya kapsamına ve toplanan delillere göre, ibraz edilen veraset ilamına göre davacı ve davalı ...'un haricinde başkaca mirasçılarında bulunduğu, murisin terekesi iştirak halinde olup terekeye dahil bir hakka dayanarak mirasçılardan birinin sadece kendi payına yönelik olarak açtığı davanın dinlenemeyeceği gerekçesi ile, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz edenden alınmasına, 03/04/2014 tarihinde oybirliğiyle karar verildi.
