@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2014/1083 E. , 2014/7528 K.
+
+"İçtihat Metni"Mahkemesi :Malatya 1. İş Mahkemesi
+Tarihi :30.10.2013
+No :2009/470-2013/750
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalılardan SGK Başkanlığı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, sair temyiz itirazlarının reddi gerekir.
+01.04.1999-19.07.1999 döneminde davalı işyerinden adına kısmi bildirim ve prim ödemeleri gerçekleştirilen davacının, 26.08.1997-21.03.2000 döneminde hizmet akdine dayalı olarak ara vermeksizin geçmesine karşın Kuruma bildirilmeyen çalışma sürelerinin tespiti istemli olarak 19.06.2009 tarihinde açtığı işbu davada mahkeme, davacının, davalı işyerinde 26.08.1997-06.01.2000 döneminde çalıştığının tespitine karar vererek istemi kısmen hüküm altına almıştır.
+İnceleme konusu davada, mahkemenin, 01.04.1999-06.01.2000 tarihleri arası döneme ilişkin kabulü isabetli ise de; 26.08.1997-31.03.1999 tarihleri arası döneme ilişkin kabulü yerinde değildir.
+Davanın yasal dayanağı olan 506 sayılı Kanunun “Prim Belgeleri” başlığını taşıyan 79. maddesinin onuncu fıkrasında, yönetmelikle belirlenen belgeleri işveren tarafından verilmeyen veya çalıştıkları, Kurumca saptanamayan sigortalıların, çalıştıklarını, hizmetlerinin geçtiği yılın sonundan başlayarak (5) yıl içerisinde mahkemeye başvurarak alacakları ilâm ile kanıtlayabildikleri takdirde, bunların mahkeme kararında belirtilen aylık kazanç toplamları ile prim ödeme gün sayılarının göz önünde bulundurulacağı açıklanmış olup, anlaşılacağı üzere, çalışmanın tespiti istemiyle hak arama yönünden getirilen süre, doğrudan doğruya hakkın özünü etkileyen hak düşürücü niteliktedir ve dolması ile hakkın özü bir daha canlanmamak üzere ortadan kalkmaktadır. Fıkrada öngörülen hak düşürücü süre uygulamasında, hizmetin ara vermeksizin kesintisiz gerçekleştiği durumlarda, çalışmanın sona erdiği (işten çıkış yapıldığı) yılın sonuna karşılık gelen 31 Aralık gününden başlayarak (5) yıllık sürenin hesaplanması gerekmektedir.
+Yukarıdaki yasal düzenleme ve açıklamalar ışığında yapılan değerlendirmede, 31.12.2000 tarihinden itibaren (5) yıl içerisinde açılmayan işbu davada, 01.04.1999 tarihinden itibaren davalı işyerinden adına bildirim ve prim ödemeleri gerçekleştirilen davacının, 01.04.1999 tarihi öncesi hizmetlerini bildirir işe giriş bildirgesi ya da dönem bordrosu gibi yönetmelikte belirtilen belgelerden herhangi birinin davalı Kuruma verilmediğinin ve davacının çalışmalarının Kurum tarafından tespit de edilmediğinin anlaşılması karşısında, anılan tarih (01.04.1999) öncesine ilişkin istemin hak düşürücü süreye uğradığının gözetilmemesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalılardan SGK Başkanlığı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 03.04.2014 gününde oybirliğiyle karar verildi.
