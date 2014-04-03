@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/22161 E. , 2014/6362 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Değişen suç vasfına göre resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : 1- Sanık ... hakkında; beraat,
+2- Sanık ... hakkında; her iki suçtan ayrı ayrı mahkumiyetine
+
+Suç tarihinin en aleyhe kabulle çekin keşide tarihi olan 10.12.2001 olduğu kabul edilerek yapılan incelemede gereği görüşüldü;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; değişen suç vasfına göre sanıklara yüklenen "resmi belgede sahtecilik” ve “nitelikli dolandırıcılık" suçlarının yasada gerektirdiği cezalarının üst sınırı itibariyle tabi oldukları, resmi belgede sahtecilik suçu yönünden suç tarihinden sonra yürürlüğe giren ve lehe olan 5237 sayılı TCK'nun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımı ile dolandırıcılık suçu yönünden suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, en aleyhe kabulle suçun işlendiği 10.12.2001 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan ..., ... ve ... vekilleri ile sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e, 67/4 ile 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 03.04.2014 gününde oybirliği ile karar verildi.
