@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2014/2281 E. , 2014/4929 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar ... Otomotiv Şirketi ve ... arasındaki dava hakkında, ... ... 19.Asliye Hukuk Mahkemesinden verilen 13.11.2012 gün ve 2009/494-2012/335 sayılı hüküm, Dairemizin 06.11.2013 gün ve 2013/7344-2013/15168 sayılı kararı ile onanmasına karar verilmiştir. Süresi içinde davalı ... Otomotiv Şirketi vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+-K A R A R-
+6100 Sayılı HMK.nun geçici 3/2.maddesi delaletiyle, HUMK.nun 427/5, 440/III-1.maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2013 tarihinden itibaren 11.103,00 TL'sına çıkarılmıştır. Karar düzeltmeye konu bölümün bu miktardan az olması durumunda karar düzeltilmesi yoluna gidilemez.
+Somut olayda; yerel mahkemenin davanın kısmen kabulü ile 5.189,69 TL maddi ve 2.500,00 TL manevi tazminatın tahsiline ilişkin hükmü, davalılar tarafından temyiz edilmiş ve Dairemizin 06.11.2013 günlü kararı ile yerel mahkeme kararı onanmıştır. Davalı ... Otomotiv Şirketi vekili tarafından karar düzeltme isteminde bulunulmuştur. Karar düzeltmeye konu olan bu tutar, yukarıda yazılı karar düzeltme parasal sınırından az olduğundan ve hüküm, anılan tarihten sonra incelenmekle davalı vekilinin karar düzeltme istem ve dilekçesinin miktar itibariyle REDDİNE, tashihi karar peşin harcın istek halinde karar düzeltme isteyen davalı ... Otomotiv Şirketi'ne geri verilmesine 03.04.2014 tarihinde oybirliğiyle karar verildi.
