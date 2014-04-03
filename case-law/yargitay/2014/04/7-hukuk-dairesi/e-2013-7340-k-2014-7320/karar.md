@@ -1,0 +1,12 @@
+7. Hukuk Dairesi 2013/7340 E. , 2014/7320 K.
+
+"İçtihat Metni"Mahkemesi : Boyabat Asliye Hukuk Mahkemesi
+Tarihi : 07/03/2012
+Numarası : 2011/2302-2012/222
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan maddi tazminat alacağının tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir.
+Mahkemece davanın reddine karar verilmiş hüküm davacı tarafından temyiz edilmiştir.
+Dosyada toplanan delillerden, davacı tarafın dava dışı kişi tarafından çeke dayalı başlatılan takip nedeniyle davalı bankaya havale ettiği paranın çek aslı teslim alınmadan ödendiğini bu nedenle zarara uğradığını öne sürerek tazminat olarak çek bedeli için başlatılan icra takibine karşı davalı tarafça yapılan itirazın kaldırılması için görülen davayı açtığı anlaşılmaktadır.
+Davacı dava konusu icra takibinde ve görülen davada haksız fiil hükümlerine dayanmıştır. Bir davada maddi vakaların açıklanması taraflara, açılan davanın hukuki nitelendirmesini yapma ise mahkemeye ait bir görevdir. Somut olayda davacı ile davalı banka arasında sözleşme ilişkisi bulunmamaktadır. Haksız fiilden kaynaklanan alacak istemlerinde (bu nedenle başlatılan takibe itiraz edilmesi halinde itirazın iptali davasında) ispat yükü davacı taraf üzerindedir. Davacı öncelikle haksız fiil unsurlarından olan zararın oluştuğunu kanıtlamakla yükümlü olup zararın kapsamı hakim tarafından belirlenir. Dava tarihi itibariyle dava konusu çeke dayalı takibe devam edildiğinin belirlenmesi halinde zararın doğacağı kuşkusuzdur. Ne var ki mahkemece dava açıklanan şekilde nitelendirilerek uygulama yapılmamış, aksi yöndeki yazılı gerekçelerle davanın reddine karar verilmiştir.
+Hal böyle olunca; davanın haksız fiil hükümleri uyarınca görülüp sonuçlandırılması, bu cümleden olarak kanıt yükü üzerinde olan davacıdan bu yöndeki tüm delilleri sorularak toplanması, daha sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna uygun bir karar verilmesi gerekirken, davanın niteliğinde yanılgıya düşülerek yazılı şekilde hüküm kurulması isabetsiz, davacı tarafın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan temyiz istek halinde davacıya iadesine, 03.04.2014 gününde oybirliğiyle karar verildi.
