@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/1118 E. , 2014/3821 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... Köyü çalışma alanında bulunan, 186 ada 26 parsel sayılı 179,... metrekare yüzölçümündeki taşınmazın beyanlar hanesine taşınmaz üzerindeki evin ..., ... ve .... ... ait olduğu şerhi verilerek kazandırıcı zamanaşımı zilyetliği nedeniyle davacı ... adına tespit ve tescil edilmiştir. Davacı ..., tapu kaydının beyanlar hanesindeki muhdesat şerhinin kaldırılması istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişme konusu 186 ada 26 parsel sayılı taşınmazın beyanlar hanesindeki muhdesat şerhin kaldırılmasına karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı fazla yatırılan bakiye nispi temyiz karar harcının talep halinde temyiz eden davalıya iadesine, 03.04.2014 gününde oybirliği ile karar verildi.
