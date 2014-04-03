@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/4437 E. , 2014/6374 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Uyarlama yapılmasına yer olmadığı
+
+Hükümlü hakkındaki 1995 ve 1996 takvim yıllarında sahte fatura düzenlemek suçlarından açılan kamu davalarının zaman aşımlarının, 30.12.2002 gün ve 2000/18- 2002/543 sayılı mahkumiyet kararının verildiği tarihten sonra fakat hükümlerin kesinleşmesinden önce tebligat aşamasında gerçekleştiği anlaşıldığından bu hususta mahallinde yasal gereğinin yerine getirilmesi mümkün görülmüştür.
+Bozmaya uyulmak suretiyle yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, kurulan mahkumiyet hükmünün kesinleşmesinden sonra 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece duruşma açılarak önceki hükmolunan ceza ile uygulanması gereken 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçlar denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan katılan vekilinin, vekalet ücretine hükmedilmesi gerektiğine, hükümlü müdafiinin ise, lehe yasanın uygulanmadığına, cezanın ertelenmesi gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 03.04.2014 gününde oybirliğiyle karar verildi.
