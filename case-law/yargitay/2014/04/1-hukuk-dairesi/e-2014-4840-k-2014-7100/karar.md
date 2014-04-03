@@ -1,0 +1,15 @@
+1. Hukuk Dairesi 2014/4840 E. , 2014/7100 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ELATMANIN ÖNLENMESİ, ESKİ HALE GETİRME,
+TAŞINMAZIN BOŞ OLARAK TESLİMİ
+
+Taraflar arasında görülen davada;
+Davacı, adına tahsisli üzerinde beş katlı bina bulunan 717 ada 4 parsel sayılı taşınmazın düzenlenen protokol gereğince 3212 Sayılı yasa kapsamında davalıya tahsis edildiğini, ancak taşınmazın protokol hükümleri ile tahsis amacına aykırı kullanılması sebebi ile 20.08.2007 tarihli protokolün fesedilerek taşınmazın tahliyesi istendiği halde sonuç alınamadığını ileri sürerek, elatmanın önlenmesine ve eski hale iadesi ile boş olarak teslimine karar verilmesini istemiştir.
+Davalı, iddiaların doğru olmadığını, yapılan protokolün kira sözleşmesi niteliğinde olduğunu ve davanın sulh hukuk mahkemesinde görülmesi gerektiğini, kira sözleşmesine aykırı faaliyetinin de olmadığını belirterek, görev yönünden ve esastan davanın reddini savunmuştur.
+Sulh Hukuk Mahkemesi'nin görevli olduğu gereçesi ile dava dilekçesinin görev yönünden reddine dair verilen karar, Dairece; ''...Somut olayda; taraflar arasında 20.8.2007 tarihli ve taşınmazın kullanımını belirleyen protokol düzenlendiği; davanın... Bakanlığı tarafından, ... Derneği aleyhine açıldığı; sözü edilen protokolde taşınmazın kısmen veya tamamen bir başkasına devredilemeyeceğinin öngörüldüğü; buna rağmen davalı derneğin dava dışı kişiye burayı kiraya verdiği, bu nedenle 1.7.2009 tarihinde anılan protokolün feshedildiği; böylece davalı derneğin tasarrufunun hukuksal dayanağının kalmadığının anlaşıldığı, esasen, protokolün geçerliliği (hukuksal varlığını koruduğu) bir an için düşünülse bile, protokol hükümlerine aykırı davranılarak kiraya verilmiş olması karşısında davacının TMK'nin 683. ve devamı maddelerinde düzenlenen mülkiyet hakkına dayalı eldeki davayı açabileceği, öte yandan, yanlar arasında bir kira ilişkisi kurulmadığına göre iddia ve davanın 6570 sayılı Yasa hükümleri çerçevesinde tahliye davası gibi yorumlanmasının doğru olmadığı, hal böyle olunca, mülkiyet hakkına dayalı elatmanın önlenmesi davasında işin esasına girilerek, taraf delillerinin değerlendirilmesi ve hasıl olacak sonuca göre bir hüküm kurulması gerektiği '' hususlarına değinilerek bozulmuş, mahkemece bozma ilamına uyularak yapılan yargılama sonunda çekişme konusu yeri davalının protokol hükümlerine aykırı tasarruf ettiği ve protokolün feshi ile davalının haksız işgalci konumuna düştüğü gerekçesi ile davanın kabulüne karar verilmiştir.
+Karar, davalı vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'ın raporu okundu. Düşüncesi alındı. Dosya incelendi. Gereği görüşülüp, düşünüldü.
+
+-KARAR-
+
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davalının temyiz itirazı yerinde değildir. Reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 64.040.50.-TL. bakiye onama harcının temyiz eden davalıdan alınmasına, 03.04.2014 tarihinde oybirliğiyle karar verildi.
