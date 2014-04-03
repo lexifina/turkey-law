@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/2956 E. , 2014/6516 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+Taraflar arasında görülen davada Ankara 2. Asliye Ticaret Mahkemesi’nce verilen 02/02/2012 gün ve 2010/309-2012/49 sayılı kararı bozan Daire’nin 25.10.2013 gün ve 2013/2416 - 2013/18817 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalının, dava dışı ... ile ... Küçükesat Şubesi’nde bulunan teselsülsüz müşterek hesaplarından, kendi payını aşarak diğer hesap sahibinin payına tecavüz oluşturacak şekilde dava dışı ...y’a yetki vererek para çekilmesine neden olduğunu, müvekkilinin kesinleşen mahkeme ilamı doğrultusunda zarara uğrayan diğer hesap sahibine ödeme yapmak zorunda kaldığını ileri sürerek, 132.446,29 TL’nin faizi ile birlikte tahsilini talep ve dava etmiştir.
+Davalı, davaya cevap vermemiştir.
+Mahkemece, davalı ...'in dava dışı kişiyi yetkilendirerek müşterek banka hesaplarından...'in payına düşen parayı tahsil ettirmek suretiyle sebepsiz zenginleştiği, bankaca ödenen bu parayı ferileriyle birlikte iade etmesi gerektiği, kesinleşen mahkeme kararı ve gerekçesi gözetildiğinde iyi niyetli sayılmasının mümkün olmadığı gerekçesiyle davanın kabulüne dair verilen kararın davalı vekili tarafından temyiz edilmesi üzerine karar Dairemizin 25.10.2013 günlü ilamında açıklanan nedenlerle davalı yararına bozulmuştur.
+Davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, 03.04.2014 tarihinde oybirliğiyle karar verildi.
