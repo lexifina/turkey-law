@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/4191 E. , 2014/4357 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+DAVA TÜRÜ : Tazminat-Kiracılık sıfatının tespiti
+Dava, kiracılık sıfatının tespiti istemine ilişkindir. Mahkemece davanın kabulüne ilişkin hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairemizin ........2012 gün 2012/7783 Esas ve 2012/13680 Karar sayılı ilamı ile hükmün onanmasına karar verilmesi üzerine bu kez davalı tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla, dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davacının, 26.....2012 günlü talep dilekçesi vermesi üzerine mahalli mahkemece 24.....2013 tarihli ek karar ile talep reddedilerek davalının karar düzeltme talebinin reddine karar verilmiş, temyiz yolu açık olmak üzere verilen ek karar, davacı tarafından süresinde temyiz edilmiş olmakla, dosya ve ekleri incelendi.
+Davacının karar düzeltme talebinde bulunmasında herhangi bir usulsüzlük yoktur. Ancak bu konuda karar verme yetkisi ilgili ... Dairesine ait bulunduğundan mahalli mahkemece, karar düzeltme talebiyle ilgili ek karar verilmesi doğru olmadığından mahkemenin 24.....2013 günlü 2011/274 Esas, 2012/... Karar sayılı ek kararının kaldırılmasına karar verilerek dosyadaki bütün kağıtlar okunup, gereği görüşülüp düşünüldü.
+Mahkemenin kararında ve ... ilamında yazılı sebeplere göre 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici ....madde hükmü gözetilerek HUMK.nın 440.maddesinde yazılı hallerden hiçbirine uymayan karar düzeltme isteminin REDDİNE ve aynı Yasanın 442.maddesi gereğince takdiren 226.00.-TL para cezası ile aşağıda yazılı harcın karar düzeltme isteyenden alınmasına 03.04.2014 tarihinde oybirliğiyle karar verildi.
