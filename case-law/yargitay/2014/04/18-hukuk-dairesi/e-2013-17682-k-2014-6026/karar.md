@@ -1,0 +1,15 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/17682 E. , 2014/6026 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı idare vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1)11.10.2011 gün ve 662 sayılı Kanun Hükmünde Kararnamenin 58. maddesi ile "10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun eki (I) sayılı cetvelin 48 inci ve 51 inci sıraları ile anılan Kanunun eki (II) sayılı cetvelin ”B) Özel Bütçeli Diğer İdareler" bölümünün 19 uncu sırası yürürlükten kaldırılmış, anılan Kanunun eki (II) sayılı cetvelin ”13) Özel Bütçeli Diğer İdareler" bölümüne "42) Devlet Su İşleri Genel Müdürlüğü" sırası eklenmiştir” hükmü uyarınca yapılan düzenleme ile özel bütçeli idareler kapsamına alınan Devlet Su İşleri Genel Müdürlüğü'nün 492 sayılı Harçlar Yasasının 13/J maddesi hükmünden kaynaklanan yargı harçlarından muafiyetinin ortadan kalktığı gözetilmeden davalı idarenin harçtan muaf tutulması,
+2)11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanunu’nun değiştirilen Geçici 6. maddesinin 7 ve 13. fıkralarında getirilen “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir." ve ".... bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.’' düzenlemeleri karşısında maktu vekalet ücreti takdir edilmesi, karar ve ilam harcının maktu olarak alınması gerektiğinin düşünülmemesi,
+Doğru değil ise de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın hüküm fıkrasının 3. bendinin hükümden çıkartılarak, yerine "Alınması gerekli 24.30 TL maktu karar ve ilam harcının toplam yatırılan harçtan mahsubu ile bakiye harcın talep halinde yatırana iadesine," ibaresinin yazılmasına, gerekçeli kararın hüküm fıkrasının 5.bendinin hükümden çıkartılmasına, gerekçeli kararın hüküm fıkrasının 4.bendindeki "masrafından" ve "1014,50" ibareleri hükümden çıkartılarak, yerlerine sırasıyla "masrafı ile 24,30 TL maktu karar ve ilam harcından" ve "1038,80" ibarelerinin yazılması, gerekçeli kararın hüküm fıkrasının 7. bendindeki "7431.26 TL" ibaresinin hükümden çıkartılarak, yerine "1320 TL maktu" ibaresi yazılmak suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 03.04.2014 gününde oybirliğiyle karar verildi.
