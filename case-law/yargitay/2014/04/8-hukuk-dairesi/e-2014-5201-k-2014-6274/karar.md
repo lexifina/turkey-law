@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2014/5201 E. , 2014/6274 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+K A R A R
+
+Dava konusu kadastronun 130 ada 20 parsel sayılı parselin kadastro tutanağının edinme sebebinde; 3402 sayılı Kadastro Kanunu'nun 7. maddesine göre yapılan sınırlandırmada 130 ada 20 sayılı parselin 4753 sayılı Yasa ile oluşturulan 1964 tarih ve 60 nolu ... Tevzi Komisyonu'nca düzenlenen 28-0 pafta, 1201 parsel numarası ile tablendikatif listesinde .... oğlu .... adına kayıtlı olduğundan ve tesis tarihinden itibaren adı geçenin zilyet ve tasarrufunda bulunması nedeniyle 3402 sayılı Kadastro Kanunu'nun 46. maddesi gereğince ... oğlu .... adına tespit edildiği açıklandığından ... Tevzi Komisyonu'nca düzenlenen tablendikatif cetvelinin onaylı fotokopisi de eklenmek suretiyle 27-0 pafta ( 28 değil) 1201 tablendikatif parsel numarası ile belirlenen ve kadastronun 130 ada 20 sayılı parseli ile işlem gören tablendikatif kapsamı esas alınarak .... oğlu ...... adına ... Tevzi Komisyonu'nca yapılan herhangi bir tapu kaydının oluşup oluşmadığının ....İl Özel İdaresi Çevre Koruma ve Kontrol Şube Müdürlüğü'nden sorulması, dağıtım yapılmış ve bu yer adı geçene verilmiş ise dağıtım cetveli ile ilgili İdare birimince onaylanan ve onay ibaresini içeren sayfanın onaylı örneğinin tapu kaydı ile birlikte ilgili birimden getirtilerek dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın yerel mahkemeye GÖNDERİLMESİNE , 04.04.2014 tarihinde oybirliğiyle karar verildi.
