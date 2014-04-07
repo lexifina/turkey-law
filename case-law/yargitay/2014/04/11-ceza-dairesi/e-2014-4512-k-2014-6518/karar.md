@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2014/4512 E. , 2014/6518 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge ibraz etmemek, sahte fatura kullanmak
+HÜKÜM : Sanıkların beraatine
+
+1-Katılan vekilinin “defter ve belge ibraz etmemek” suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde:
+213 sayılı Kanunun 139/2. maddesinde incelemenin dairede yapılmasını gerektiren nedenlerden birinin varlığı önceden belirlenmeden faaliyetini sürdüren mükelleflere defter ve belgelerin ibrazı için yapılan tebligat hukuken geçerli olmadığından yüklenen suçun yasal unsurları itibariyle oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2- “Sahte fatura kullanmak” suçundan kurulan hükme yönelik temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen 2003 takvim yılında “sahte fatura kullanmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve sanıkların lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddesinde öngörülen dava zamanaşımının, suçun işlendiği tarihten karar tarihine kadar gerçekleştiği gözetilmeden kamu davasının zamanaşımı nedeniyle düşürülmesi yerine yargılamaya devamla yazılı şekilde anılan suçtan sanıkların beraatlerine hükmolunması yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca DÜŞÜRÜLMESİNE, 07.04.2014 gününde oybirliği ile karar verildi.
