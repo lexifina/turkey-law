@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2014/1303 E. , 2014/7958 K.
+
+"İçtihat Metni"
+Dava, tarımsigortalılığının tespiti istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak, hükümde belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı ile davalı Kurum vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı Kurum vekilinin tüm, davacı vekilinin, sair temyiz itirazlarının reddi gerekir.
+2-Kurumca, yargılama aşamasında davacının, talebe konu 01.05.2000-09.04.2010 (dava) tarihleri arasında 2926 sayılı Yasa hükümleri gereğince sigortalı olarak kabul edilmesi karşısında, bu yöndeki taleplerin tümünün konusunun kalmadığı gözetilmeksizin, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 1 ve 2. bentlerinin silinerek, yerine, “1-Davacının sigortalılık süresinin tespiti talebi yönünden davanın konusu kalmadığından karar verilmesine yer olmadığına, 2-Davacının 6111 sayılı Yasa kapsamında prim borçlarını yapılandırma hakkının tespitine” sözcüklerinin yazılmasına, davalı lehine vekalet ücretinin düzenlendiği 5. bendin silinerek hüküm fıkrasından çıkarılmasına, 6. bendin silinerek yerine “6-Davacı tarafından dosyaya yapılan ilk dava gideri 59.60 TL, tanık ücreti 20.00 TL, müzekkere gideri 2.80 TL, temyiz posta masrafı 30,50 TL olmak üzere toplam 112.90 TL yargılama giderinin davalıdan alınarak davacıya verilmesine,” rakam ve sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 07.04.2014 gününde oybirliğiyle karar verildi.
