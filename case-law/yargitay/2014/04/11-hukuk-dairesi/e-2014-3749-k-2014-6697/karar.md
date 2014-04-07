@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/3749 E. , 2014/6697 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+... 27. Asliye Ticaret Mahkemesi’nce verilen ....2013 tarih ve 2013/458-2013/460 sayılı kararın Yargıtayca incelenmesi ihtiyati haciz isteyen vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati haciz kararına itiraz eden vekili, ihtiyati haciz kararına mesnet teşkil eden çekte ... olarak “...Dayanıklı Tüketim Malları İthalat ve İhracat San. A.Ş.” yazılmış olmasına rağmen ihtiyati haciz kararına “... Endüstriyel Mamuller Sanayi ve Tic. A.Ş.” yazıldığını ileri sürerek karara itiraz etmiştir.
+İhtiyati haciz talep eden vekili, verilen ihtiyati haciz kararının usule uygun olduğunu savunarak talebin reddine karar verilmesini talep etmiştir.
+Mahkemece, tüm dosya kapsamına göre, ihtiyati haciz kararına itirazın, “ihtiyati haczin dayandığı sebeplere” itiraz mahiyetinde kabul edilmesi gerektiği, yapılan incelemede, her ne kadar alacaklı vekili vergi numarasından hareketle itiraz eden şirket hakkında ihtiyati haciz kararı aldıklarını savunmuş ise de, alacaklı vekilinin, çek metninden borçlu oldukları anlaşılanlar dışında kimse hakkında ihtiyati haciz istemesinin mümkün olmadığı, itiraz edenin de kaşe ve imzayı inkar ederek davalar açtığı gözetildiğinde gerçek borçlu olup olmadığı bu aşamada belirsiz olduğu gerekçesiyle itirazın kabulü ile itiraz eden ...Endüstriyel Mamulleri Sanayi ve Ticaret A.Ş. hakkındaki ihtiyati haciz kararının kaldırılmasına karar verilmiştir.
+Kararı ihtiyati haciz isteyen vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, ihtiyati haciz isteyen vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, ihtiyati haciz isteyen vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 07.04.2014 tarihinde oybirliğiyle karar verildi.
