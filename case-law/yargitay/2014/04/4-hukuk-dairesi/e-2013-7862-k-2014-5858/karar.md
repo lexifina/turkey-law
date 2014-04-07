@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2013/7862 E. , 2014/5858 K.
+
+"İçtihat Metni"MAHKEMESİ : Malkara Asliye Hukuk Mahkemesi
+TARİHİ : 13/12/2012
+NUMARASI : 2011/118-2012/746
+
+Davacı Ş.. A.. vekili tarafından, davalı E.. A.. aleyhine 29/03/2011 gününde verilen dilekçe ile tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 13/12/2012 günlü kararın Yargıtay’ca incelenmesi davacı ve davalı vekilleri tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarının incelenmesinde;
+Dava, menkul mal mülkiyetinin tespiti istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı ve davalı tarafından temyiz edilmiştir.
+a)Davalı, yargılama sırasında avukatla temsil edildiğine göre karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince davalı yararına maktu vekalet ücretine hükmedilmelidir. Davalı taraf yararına reddedilen istem yönünden maddi yanılgı sonucu vekalet ücretine hükmedilmemiş olması doğru değildir. Ne var ki bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden HUMK'un 438. maddesi uyarınca karar düzeltilerek onanmalıdır.
+b)Davanın reddine karar verildiğine göre davalının yatırdığı 42,00 TL tanık gider avansının kendisine iadesi gerekmektedir. Şu halde, mahkemece “davalı tarafın yargılama masrafı bulunmadığına” biçiminde verilen hüküm doğru değildir. Ancak, anılan bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK'un 438/son maddesi uyarınca davalı yararına kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2/a) sayılı bentte gösterilen nedenle hüküm fıkrasına “6- Davalı taraf yararına reddedilen istem yönünden 1.200 TL vekalet ücreti takdirine, davacı taraftan alınarak davalı tarafa verilmesine” ifadesinin ayrı bir bent olarak yazılmasına; (2/b) sayılı bentte gösterilen nedenle hükmün 4. fıkrası silinerek yerine "Davalıdan tahsil olunan 42,00 TL gider avansının davalıya iadesine” sözcük dizisinin eklenmesine, davacının tüm, davalının diğer temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine, temyiz eden davalıdan peşin alınan harcın istek halinde geri verilmesine 07/04/2014 gününde oybirliğiyle karar verildi.
