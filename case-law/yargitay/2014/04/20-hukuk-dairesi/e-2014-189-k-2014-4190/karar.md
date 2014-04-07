@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2014/189 E. , 2014/4190 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili ve davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, 06/07/2011 havale tarihli dilekçesi ile; ... Köyünde 5304 sayılı Kanun ile değişik 3402 sayılı Kanun hükümlerine göre yapılan kadastro çalışmalarında orman alanlarının kısmî ilâna çıkartıldığını, ...Köyü sınırları içinde bulunan, 102 ada 1 sayılı orman parselinin bitişiğinde yer alan 1062, 1063, 1064 ve 1074 numaralı orman sınır noktalarının doğu istikâmetindeki sahanın orman sayılan yerlerden olduğu halde, orman sınırı dışında bırakıldığını iddia ederek, bu taşınmazların orman niteliğiyle Hazine adına tescilini istemiştir.
+Arazi kadastrosu sırasında 144 ada 14 parsel sayılı taşınmaz yüzölçüm, vasıf ve malik haneleri boş bırakılarak davalı olarak tespit edilmiş ve mahkemeye gönderilmiştir.
+Mahkemece tutanak zilyedi davaya dahil edilerek yapılan yargılama sonucunda: kısmî davanın kabulüne, fen bilirkişilerince hazırlanan ekli krokide (A) harfi ile gösterilen 144 ada 14 sayılı parselin 1268,58 m2 kısmına ilişkin davanın kabulüne, bu kısma ilişkin kadastro tespitinin iptaline orman vasfıyla Hazine adına tapuya kayıt ve tesciline, (B) harfi ile gösterilen 144 ada 14 sayılı parsel içinde kalan 1721,75 m2'lik kısmın kadastro tutanağının yüzölçüm kısmı 1721,75 m2 olacak şekilde fındık bahçesi vasfı ile ... adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... Yönetimi ve davalı Hazine vekillerince taşınmazın (B) harfli kısmına yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna ve kadastro tesbitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde, 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. maddesi hükümlerine göre yapılıp 07/06/2011 - 06/07/2011 tarihleri arasında ilân edilen orman kadastrosu vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada, çekişmeli taşınmazın (B) bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına zilyetlikle kazanma koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 07/04/2014 gününde oy birliği ile karar verildi.
