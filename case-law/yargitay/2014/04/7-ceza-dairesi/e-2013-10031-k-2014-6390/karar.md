@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2013/10031 E. , 2014/6390 K.
+
+"İçtihat Metni"
+
+5809 sayılı Elektronik Haberleşme Kanunu'na muhalefet suçundan şüpheli ... hakkında yapılan soruşturma evresi sonucunda, Kadıköy Cumhuriyet Başsavcılığınca verilen 10/07/2012 tarihli ve 2012/20724 soruşturma, 2012/11739 sayılı kovuşturmaya yer olmadığına dair karara yönleki itirazın reddine ilişkin, mercii Üsküdar 1. Ağır Ceza Mahkemesinin 01/10/2012 tarihli ve 2012/1552 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 06.05.2013 gün ve 28881 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 22.05.2013 gün ve KYB. 2013-165231 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, www.thecaret.com isimli internet sitesinin toplu mesaj gönderim hizmeti verdiğine dair delil bulunmadığı, yalnızca reklam yapıldığı gerekçesiyle kovuşturmaya yer olmadığına dair karar verilmişse de, anılan internet sitesinde toplu mesaj gönderim hizmeti verildiğine ilişkin internet çıktılarının dosya içerisinde mevcut olduğu gözetilerek, delillerin mahkemesince takdir edilmesi amacıyla itirazın kabulü yerine, yazılı şekilde reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Dosya kapsamına göre kovuşturmaya yer olmadığına dair karara yönelik itirazın reddine ilişkin karar usul ve yasaya uygun bulunduğundan Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görülmediğinden REDDİNE, 01.04.2014 gününde oybirliğiyle karar verildi.
