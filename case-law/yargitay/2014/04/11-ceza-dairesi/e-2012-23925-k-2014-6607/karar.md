@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2012/23925 E. , 2014/6607 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1, 43,62, 53. maddeleri gereğince sanığın 2 yıl 1 ay hapis cezası ile cezalandırılmasına.
+
+İddianame içeriğine göre, sanığın 10.01.2005 tarihinde ...'un kimlik bilgilerine göre doldurulmuş ancak üzerinde kendisine ait fotoğraf bulunan sahte nüfus cüzdanı talep belgesi ile nüfus müdürlüğüne başvurup sahte nüfus cüzdanı almaktan ibaret eyleminin suç tarihinde yürürlükte bulunan 765 sayılı TCK'nun 350, 80. maddelerinde öngörülen suçu oluşturacağı, bu suçun cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve sanığın lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddesinde öngörülen dava zamanaşımının, suçun işlendiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 07.04.2014 gününde oybirliği ile karar verildi.
