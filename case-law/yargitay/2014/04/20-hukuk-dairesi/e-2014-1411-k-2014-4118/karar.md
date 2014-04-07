@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2014/1411 E. , 2014/4118 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+1) Dava konusu taşınmazların ifrazen geldiği ... sayılı parsel ile bu parsele komşu ... , ... , ... , ... , ... , ... , ... , ... ve ... sayılı parselleri bir arada gösteren Orijinal kadastro paftasının,
+2) Dava konusu taşınmazların ifrazen geldiği ... sayılı parsel ile bu parsele komşu ... , ... , ... , ... , ... , ... , ... , ... ve ... sayılı parsellerin kadastro tutanak örnekleri ile varsa dayanak tapu kayıtlarının,
+3) Dava konusu taşınmazların ifrazen geldiği ... sayılı parsel ile bu parsele komşu ... , ... , ... , ... , ... , ... , ... , ... ve ... sayılı parselleri bir arada gösteren Orijinal kadastro paftası üzerinde orman tahdit durumunu gösteren orman kadastro haritasının getirtilmesinden sonra;
+Dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek, kendilerinden, keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) memleket haritaları (1/25000 ölçekli olarak ayrı ayrı) ölçeğinin kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita ... , ... , ... , ... , ... , ... , ... , ... , ... ve ... sayılı parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte haritalar üzerinde gösterecekleri, müşterek imzalı rapor alınarak dosya içine konulması; aynı şekilde keşif sırasında uygulanan hava fotoğraflarındaki konumlarının da yine hava fotoğrafları ile orjinal kadastro paftası çakıştırılmak suretiyle gösterilmesi,
+Ayrıca, dava dosyasının da (6100 sayılı Kanunun geçici 3. maddesi atfıyla) HUMK’nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere dosyanın yerel mahkemeye gönderilmesine 07/04/2014 günü oy birliği ile karar verildi.
