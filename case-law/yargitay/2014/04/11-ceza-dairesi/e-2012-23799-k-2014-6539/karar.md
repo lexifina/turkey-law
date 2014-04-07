@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/23799 E. , 2014/6539 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı Kanunun 342/1, 59 ve 647 sayılı Kanunun 6. maddeleri uyarınca 1 yıl 8 ay hapis cezası, erteleme.
+
+Dairemizin 17.02.2010 tarihli bozma kararına uyulmasına rağmen 5271 sayılı CMK'nun 231/5. maddesinde belirtilen hükmün açıklanmasının geri bırakılması koşullarının oluşup oluşmadığı karar yerinde tartışılmamış ise de; suça konu çek kendisine karşı kullanılan ...'in, sanığın 450-500 TL borcu olduğunu ve bu borcuna karşılık suça konu çeki verdiğini kendisinin ayrıca sanığa 800 TL para verdiğini beyan etmesi, bozma sonrası savunması alınan sanığın, zararı giderdiği yolunda bir beyanının bulunmaması karşısında; tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Bozmaya uyularak yapılan yargılama neticesinde, toplanan deliller karar yerinde incelenip yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 07.04.2014 gününde oybirliğiyle karar verildi.
