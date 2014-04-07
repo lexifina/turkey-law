@@ -1,0 +1,22 @@
+3. Hukuk Dairesi 2014/2834 E. , 2014/5551 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 9.SULH HUKUK MAHKEMESİ
+TARİHİ : 23/02/2011
+NUMARASI : 2010/145-2011/422
+
+Taraflar arasında görülen kanal katılım ve şebeke bedelinin iadesi talebi davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dilekçesinde; müvekkilinin . Cad. .. Sok. No 7/40 Kat 17 .. adresindeki bağımsız bölümün su ihtiyacını karşılamak amacıyla davalı kurum ile 09.04.2009 tarihinde abonelik sözleşmesi yapıldığını, sözleşme ile kanal katılım ve şebeke bedeli olarak toplam 7.116,00 TL talep edildiğini, bu bedelin ödendiğini, istenen bedelin yerinde olmadığını belirterek ödemesi gerekli miktarın bilirkişi marifeti ile tesbiti ile fazla tahsil edilen meblağın müvekkiline iadesine karar verilmesini dava ve talep etmiştir.
+Davalı vekili dilekçesinde; idarece haksız olarak kanal katılım bedeli ve şebeke ücreti talep edildiği iddiasının yerinde olmadığını savunup, davanın reddini istemiştir.
+Mahkemece; davanın kısmen kabulü ile 3.410,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+4822 sayılı Yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun “Amaç” başlıklı 1.maddesinde yasanın amacı açıklandıktan sonra “Kapsam” başlıklı 2.maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3.maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Yine anılan yasanın 3/d maddesinde, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyet olarak tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Yasada açıklandığı üzere Tüketici bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek ya da tüzel kişidir.
+Somut uyuşmazlıkta davacı tarafından, su akışının sağlanması amacı ile (abonelik tesisi için) ferdi su abonesi olmak için talep edilen bedelden sorumlu olmadığının tespiti talep edilmekte olup, bu durumda taraflar arasındaki ilişkinin 4077 sayılı yasa kapsamında kaldığı anlaşılmaktadır.
+4077 sayılı yasanın 23.maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağı öngörülmüştür. Taraflar arasındaki uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya Tüketici Mahkemesi görevlidir.
+Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında re'sen gözetilir. Görevle ilgili hususlarda kazanılmış hak sözkonusu olmaz. Somut olaya 4077 sayılı Kanunun uygulanması gerekmektedir.
+Hal böyle olunca, 4077 sayılı Kanunun 23.maddesi gereğince uyuşmazlığın çözümünde Tüketici Mahkemesinin görevli olduğu gözetilerek görevsizlik kararı verilmesi gerekirken yazılı şekilde işin esasına girilip hüküm kurulmuş olması usul ve yasaya aykırı olup ve bozmayı gerektirmiştir.
+Bozma nedenine göre, davalının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 07.04.2014 tarihinde oybirliğiyle karar verildi.
