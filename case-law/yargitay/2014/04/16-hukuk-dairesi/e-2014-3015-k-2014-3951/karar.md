@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/3015 E. , 2014/3951 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... Mahallesi çalışma alanında bulunan, temyize konu 193 ada ... parsel sayılı 667,81 metrekare yüzölçümündeki taşınmaz, pay satışı ve kazandırıcı zamanaşımı zilyetliğine dayanılarak .../... payı davalı-davacı ... adına, .../... payı ise davacı-davalı ... ve arkadaşları adına tespit edilmiştir. Davacı-davalı ..., miras yoluyla gelen hakka, satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın tamamının ... ... mirasçıları adına, birleşen dava davacısı ... ise kardeşleri ... ve ...'nin paylarını satın aldığını ve payının .../... olması gerektiğini öne sürerek dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davacı-davalı ...'ın davasının reddine, davalı-davacı ...'ın davasının kabulüne, 193 ada ... parsel sayılı taşınmazın 60/80 payının ... adına, .../80 payının ... Koçak mirasçıları ... ve arkadaşları adına tesciline karar verilmiş; hüküm, davacı-davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 07.04.2014 gününde oybirliği ile karar verildi.
