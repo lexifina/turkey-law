@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2014/1209 E. , 2014/2378 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış, eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle düzenlenen teslim tutanağında eserin mutabık kalınan tarihte teslim edildiğinin kabul edilmiş bulunmasına, icra takibinin kabul edilen asıl alacağa takip tarihinden itibaren yıllık %16 oranın da aşmamak koşuluyla 3095 sayılı Faiz ve Temerrüt Faizine İlişkin Kanunun 4/a maddesi gereğince Devlet Bankalarınca Euro cinsinden açılmış 1 yıllık vadeli mevduata uygulanan en yüksek değişen faiz oranları uygulanmak suretiyle devam edeceğinin tabîi bulunmasına göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye 465,25 TL temyiz ilâm harcının temyiz eden davalı-k.davacıdan alınmasına, fazla alınan temyiz peşin harcının istek halinde temyiz eden davacı-k.davalıya geri verilmesine, karar düzeltme yolu kapalı olmak üzere 07.04.2014 gününde oybirliğiyle karar verildi.
