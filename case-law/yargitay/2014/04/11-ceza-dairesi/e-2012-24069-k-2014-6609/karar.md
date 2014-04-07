@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2012/24069 E. , 2014/6609 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1. maddesine göre 2 yıl hapis cezası, hükmün açıklanmasının geri bırakılmasına yer olmadığına
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+Resmi belgede sahtecilik suçunun cezası, 765 sayılı TCK'nun 342/1. maddesinde 2 yıldan 8 yıla kadar ağır hapis, 5237 sayılı TCK'nun 204/1. maddesinde ise 2 yıldan 5 yıla kadar hapis olarak öngörülmüş olup alt sınırdan uygulama yapılması halinde edilen temel cezanın eşit olacağı ancak hükümde gösterilmemiş olsa da infazda gözetilecek 5237 sayılı TCK'nun 53. maddesinde düzenlenen ve kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanan güvenlik tedbirlerinin 765 sayılı TCK'da bulunmadığı ve 5252 sayılı Yasa'nın 6. maddesi uyarınca kanunlarda öngörülen “ağır hapis” cezalarının “hapis” cezasına dönüştürüldüğü dikkate alınarak 5237 sayılı TCK'nun aleyhe sonuç doğurduğu gözetilmeden, yazılı şekilde hüküm kurulması,
+Yasaya aykırı, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasa'nın 322. maddesinde verilen yetkiye dayanılarak karar verilmesi mümkün olduğundan; hüküm fıkrasından “5237 sayılı TCK'nun uygulanmasına ilişkin ibarelerin çıkartılarak, yerlerine “765 sayılı Yasa'nın 29, 342/1, 59/2 ve 647 sayılı Kanun'un 6. maddeleri” ibarelerinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 07.04.2014 gününde oybirliği ile karar verildi.
