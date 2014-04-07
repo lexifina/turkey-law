@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2014/6432 E. , 2014/8077 K.
+
+"İçtihat Metni"
+
+Dava, sigortalılık başlangıç tarihinin 03.10.1983 tarihi olduğunun tespiti istemine ilişkindir.
+Mahkemece, davanın, davalı gerçek kişiler yönünden açılmamış sayılmasına, Kurum yönünden ise kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, Kurum vekilinin, sair temyiz itirazlarının reddine;
+2- Davanın yasal dayanağı 506 sayılı Yasanın 108. maddesi olup, mahkemece, davanın kabulüne karar verilmiş ise de, anılan yasanın 60/G maddesinde, "bu maddenin uygulanmasında, 18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak bu tarihten önceki süreler için ödenen malullük, yaşlılık ve ölüm sigortaları primleri, prim ödeme gün sayılarının hesabına dahil edilir." hükmü karşısında, davacının, aynı Yasanın geçici 54. maddesi kapsamında 01.04.1981 tarihinden önce malullük, yaşlılık ve ölüm sigortalarına tabi tescilinin bulunmadığı da nazara alınarak, 05.02.1966 doğumlu olan davacı yönünden sigortalılık başlangıç tarihinin, 18 yaşını doldurduğu 05.02.1984 olarak kabulü gerekirken hatalı değerlendirme sonucu yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi, yeniden yargılama yapılmasını gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+
+SONUÇ: Hüküm fıkrasının 1. bendi (B) alt bendinin dördüncü satırında yer alan “ve” sözcüğünden sonra gelen tüm sözcüklerin silinerek yerine; “506 sayılı Yasanın 60/G maddesi gereğince, malullük, yaşlılık ve ölüm sigortalarına esas olmak üzere sigortalılık başlangıcı olarak 18 yaşını ikmal ettiği 05.02.1984 tarihinin esas alınmasına ve 1 günlük sürenin prim ödeme gün sayısına dahil edilmesi gerektiğinin tespitine" sözcüklerinin yazılmasına, gerekçe ve kısa kararın da bu esasa göre düzeltilmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 07.04.2014 gününde oy birliğiyle karar verildi.
