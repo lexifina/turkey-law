@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/26384 E. , 2014/8579 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : Davanın reddi
+
+Davacının 12.08.2010 tarihli dilekçesi ile bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece reddine ilişkin hüküm, davacı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan Elbistan Ağır Ceza Mahkemesinin 2008/117 Esas -2009/121 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) Adam öldürmeye teşebbüs suçundan 28.06.2007 - 24.10.2007 tarihleri arasında tutuklandığı, yargılama sonunda beraatine hükmedildiği, hükmün temyiz incelemesi sonucunda onanmak suretiyle 09.06.2010 tarihinde kesinleştiği, tazminat davasının 12.08.2010 tarihinde, CMK'nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı anlaşılmış, davacının oğlunun işlediği Adam öldürmeye teşebbüs suçunu üstlenmesi nedeniyle hakkında TCK'nın 270. maddesi gereğince Suç üstlenmekten suç duyurusunda bulunulmuş olması ve CMK'nın 144/1-e bendi gereğince; adli makamlar huzurunda gerçek dışı beyanla suç işlediğini veya suça katıldığını bildirerek gözaltına alınmasına veya tutuklanmasına neden olanların tazminat isteyemeyecekleri yönündeki düzenleme de dikkate alındığında davanın reddine karar verilmesinde isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacının bir nedene dayanmayan temyiz itirazının reddiyle hükmün isteme uygun olarak ONANMASINA, 08.04.2014 tarihinde oy birliğiyle karar verildi.
