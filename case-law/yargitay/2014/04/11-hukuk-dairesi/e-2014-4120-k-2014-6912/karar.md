@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2014/4120 E. , 2014/6912 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 9. Sulh Hukuk Mahkemesi’nce verilen 05/09/2012 gün ve 2007/980-2012/1443 sayılı kararı onayan Daire’nin 07/11/2013 gün ve 2013/3552-2013/19962 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 4146 sayılı Yasa ile değişik 440/III-.... maddesi uyarınca HUMK'nın 8. maddesinde gösterilen davalara ait hükümlerin onanması veya bozulmasına ilişkin kararlara karşı karar düzeltme isteminde bulunulamaz. Davalı vekili, ... 9. Sulh Hukuk Mahkemesi'nin 2007/980 E. 2012/1443 K. sayılı kararının onanmasına dair Dairemizin 07.11.2013 günlü kararına karşı karar düzeltme isteminde bulunmuş olup, davalı vekilinin karar düzeltme dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme isteğinin HUMK'nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/.... maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 08/04/2014 tarihinde oybirliğiyle karar verildi.
