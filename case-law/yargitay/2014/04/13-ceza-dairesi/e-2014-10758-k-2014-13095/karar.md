@@ -1,0 +1,7 @@
+13. Ceza Dairesi 2014/10758 E. , 2014/13095 K.
+
+"İçtihat Metni"Hırsızlık, mala zarar verme ve işyeri donulmazlığının ihlali suçlarından sanık ... hakkında yapılan duruşma sonunda; müsnet suçlardan mahkumiyetine ilişkin Ankara 25.Asliye Ceza Mahkemesi'nce verilen 30.12.2010 tarih 2009/622 Esas ve 2010/1453 Karar sayılı hükmün sanık tarafından temyizi üzerine Yargıtay 13. Ceza Dairesi’nin 21.01.2014 tarih ve 2013/3602-2014/1428 sayılı ilamı ile hırsızlık suçundan kurulan hükmün onanması, işyeri dokunulmazlığının ihlali suçundan kurulan hükmün bozulması yolundaki kararına karşı, Yargıtay Cumhuriyet Başsavcılığı’nın 26.02.2014 tarih ve 6-2011/155732 sayılı yazısı ile verilen kararda maddi hata olup olmadığı yönündeki karar düzeltme talebinde bulunulması üzerine dosya Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+TÜRK MİLLETİ ADINA
+Mala zarar verme suçundan kurulan hükmün temyiz incelenmesinin yapılarak bir karar verilmemesi nedeniyle, Yargıtay Cumhuriyet Başsavcılığı'nın 26.02.2014 tarih ve 6-2011/155732 sayılı karar düzeltme istemi yerinde görülmüş olduğundan yeniden yapılan incelemede;
+Sanık hakkından mala zarar verme suçundan kurulan hükmün temyiz incelelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...'ın temyiz itirazı yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA, 08.04.2014 gününde oy birliğiyle karar verildi.
