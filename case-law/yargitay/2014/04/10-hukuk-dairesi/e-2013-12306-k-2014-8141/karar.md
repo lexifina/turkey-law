@@ -1,0 +1,21 @@
+10. Hukuk Dairesi 2013/12306 E. , 2014/8141 K.
+
+"İçtihat Metni"Mahkemesi : Antalya 4. İş Mahkemesi
+Tarihi : 14.03.2013
+No : 2012/94-2013/165
+
+Dava, rucüan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalılardan G.. A.. vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dava; 16.08.2008 tarihli trafik-iş kazasından doğan rücu tazminatı istemine ilişkin olup, 5510 sayılı Yasanın 21. maddesiyle yeniden getirilen “sigortalı veya hak sahiplerinin işverenden isteyebilecekleri tutarlarla sınırlı” tazmin hükmünün, 5510 sayılı Yasanın yürürlüğü öncesinde gerçekleşen iş kazalarından kaynaklanan rücuan tazminat davalarında uygulanmasına olanak veren bir düzenleme bulunmadığı gözetildiğinde, davanın yasal dayanağı 506 sayılı Yasanın 26/2. maddesidir.
+Davacı Kurum tarafından, trafik- iş kazası sonucu sürekli işgöremezlik durumuna giren sigortalıya bağlanan gelirler ile sigortalıya yapılan tedavi giderlerinin ve ödenen geçici işgöremezlik ödeneklerinin rücuen tazminini istenmiştir.
+Yasa Koyucu tarafından, 25.02.2011 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren, 13.02.2011 tarih 6111 sayılı Yasanın 59. maddesi ile 2918 sayılı Karayolları Trafik Kanununun 98. maddesi değiştirilmiş, anılan değişiklik ile trafik kazaları sebebiyle üniversitelere bağlı hastaneler ve diğer bütün resmî ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedelleri, kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın Sosyal Güvenlik Kurumu tarafından karşılanacağı esası getirilmiştir.
+6111 sayılı Kanunun, yayımı tarihinde yürürlüğe giren Geçici 1. maddesi ile de, bu Kanunun yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerinin, yine Sosyal Güvenlik Kurumu tarafından karşılanacağı belirtilmiştir.
+Hukuk Genel Kurulu’nun 13.03.2013 gün 2012/10-1156 E. 2013/339 K. sayılı kararlarında da belirtildiği üzere, trafik kazası sonucu genel sağlık sigortalısına yapılan sağlık giderlerinin zorunlu mali sorumluluk sigorta poliçesi limiti kapsamında kalan kısmı için, 6111 sayılı Kanununun 59.maddesi ile 2918 sayılı Kanunu’nun 98.maddesinde yapılan değişikliğin yürürlük tarihi olan 25.02.2011 tarihinden itibaren, sigorta şirketlerine, Güvence Hesabına, sürücü ve işletene karşı, Kurumun rücu hakkının sona erdiğinin kabulü gerekir.
+
+Ancak, sigorta sözleşmesinin sağladığı teminattan yararlanmayanlar bu haktan yararlanamazlar. Diğer taraftan, zorunlu sigorta teminat tutarlarını aşan tedavi giderlerinin, zarara sebep olan veya hukuken sorumlu olanlar tarafından karşılanacağı, bu kişiler yönünden poliçe limitini aşan kısım yönünden sorumluğun devam edeceği de kabul edilmelidir.
+2-Somut olayda; davalı sigorta şirketi tarafından, sigortalının vekiline yapılan ödemeye ilişkin bir mahsup fişi sunduğu, ancak mahkemece, bu ödeme iddiasının araştırılmadığı, dolayısıyla, eksik inceleme ile hüküm kurulduğu anlaşılmıştır.
+Davalı G.. A.., poliçe limitleri dahilinde sigortalıya ödeme yaptığı iddiasında bulunmuştur. Şu halde, Mahkemece; davalının ödemeye ilişkin tüm kayıt ve belgeleri ile ödeme iddiasının varlığı usulünce araştırılmalı(belge asılları davalı Şirketten celbedilerek, gerekirse sigorta şirketinin kayıtları üzerinde sigorta ve mali mevzuattan anlayan bilirkişiler marifetiyle inceleme yapılarak), sigorta şirketinin sorumluluğunun poliçeye dayalı akdi bir sorumluluk olması nedeniyle, yaptığı ödeme ölçüsünde akdi sorumluluktan kurtulacağı ve varsa poliçe limiti dahilinde kalanla sorumlu olacağı gözetilmelidir.
+Mahkemece, açıklanan maddi ve hukuki esaslar gözetilmeden, yanılgılı değerlendirme ile yazılı biçimde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı G. Sigorta A.Ş vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalı sigorta şirketine iadesine, 08.04.2014 günü oybirliği ile karar verildi.
