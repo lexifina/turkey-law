@@ -1,0 +1,22 @@
+22. Hukuk Dairesi 2014/6860 E. , 2014/7404 K.
+
+"İçtihat Metni"MAHKEMESİ : Yalova İş Mahkemesi
+TARİHİ : 29/08/2012
+NUMARASI : 2011/285-2012/250
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, müvekkili işçinin iş sözleşmesini emekliliğe hak kazanması sebebiyle feshettiğini, işçilik alacaklarının ödenmediğini ileri sürerek, kıdem tazminatı, yıllık izin, fazla çalışma, hafta tatili ücreti ve asgari geçim indirimi alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı vekili, davacının müvekkiline ait işyerinde 08.10.2003 tarihinde işe girdiğini, davacının haklı sebep olmadan işyerinden ayrıldığını, dava konusu alacaklara hak kazanılmadığını beyanla davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, yazılı gerekçeyle davanın kısmen kabulüne karar verilmiştir.
+Karar davalı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında, davacı işçinin aylık ücret miktarı, yıllık izin ücreti alacağına hak kazanıp kazanmadığı ve kıdem tazminatına uygulanan faizin başlangıç tarihi noktalarında uyuşmazlık bulunmaktadır.
+Çalışma yaşamında daha az vergi ya da sigorta primi ödenmesi amacıyla zaman zaman, iş sözleşmesi veya ücret bordrolarında gösterilen ücretlerin gerçeği yansıtmadığı görülmektedir. Bu durumda gerçek ücretin tespiti önem kazanır. İşçinin kıdemi, meslek unvanı, fiilen yaptığı iş, işyerinin özellikleri ve emsal işçilere ödenen ücretler gibi hususlar dikkate alındığında imzalı bordrolarda yer alan ücretin gerçeği yansıtmadığı şüphesi ortaya çıktığında, bu konuda şahit beyanları gözetilmeli ve işçinin meslekte geçirdiği süre, işyerinde çalıştığı tarihler, meslek unvanı ve fiilen yaptığı iş bildirilerek ilgili işçi ve işveren kuruluşlarından emsal ücretin ne olabileceği araştırılmalı ve tüm deliller birlikte değerlendirilerek bir sonuca gidilmelidir.
+Somut olayda, mahkemece, aylık ücret miktarına yönelik uyuşmazlığın çözümünde emsal ücret araştırması yapılmaması hatalı olmuştur. Anılan sebepler ışığında emsal ücret araştırması yapılarak, tüm dosya kapsamı yeniden değerlendirmeye tabi tutulmalı ve davacının aylık ücret miktarı belirlenmelidir.
+3-Yıllık izinlerin kullandırıldığı noktasında ispat yükü işverene aittir. İşveren yıllık izinlerin kullandırıldığını imzalı izin defteri veya eşdeğer bir belge ile ispatlamalıdır. Bu konuda ispat yükü üzerinde olan işveren, işçiye yemin teklif edebilir.
+Somut olayda mahkemece, davalının ispat yükünü yerine getirmediği gerekçesiyle, davacı işçinin oniki yılı aşkın çalışma süresi boyunca yıllık izin hakkını kullanmadığı kabul edilmiştir. Ne var ki, davalı vekili, "vs deliller" ifadesiyle yemin deliline de dayanmış olup, mahkemece davalıya, yemin teklif etme hakkı bulunduğu hatırlatılmamıştır. Anılan sebeple, yemin deliline dayanan davalı vekiline, yemin teklif etme hakkı hatırlatılarak, sonuca göre 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 225. ve devamı maddeleri uyarınca işlem yapılması gerekirken yazılı şekilde sonuca gidilmesi hatalıdır.
+4- 4857 sayılı İş Kanunu'nun 120. maddesi uyarınca yürürlüğü devam eden mülga 1475 sayılı İş Kanunu'nun 14. maddesinin onbirinci fıkrası hükmüne göre, kıdem tazminatının gününde ödenmemesi durumunda mevduata uygulanan en yüksek faize karar verilmelidir. Faiz başlangıcı ise fesih tarihi olmalıdır. Ancak, yaşlılık, malullük aylığı ya da toptan ödeme almak için işyerinden ayrılma halinde, işçinin bağlı bulunduğu kurum ya da sandığa başvurduğunu belgelemesi şarttır. Bu halde faiz başlangıcı da anılan belgenin işverene verildiği tarihtir. Emekliliğe hak kazanma belgesi işverene bildirilmemişse, işverence kıdem tazminatı olarak ilk taksitin ödendiği tarih bakiye kıdem tazminatı için faiz başlangıcı sayılmalıdır. Böyle bir taksit ödemesi de olmadığı durumlarda faiz başlangıcı, davanın açıldığı ya da icra takibinin yapıldığı tarihtir.
+Somut olayda, davacının emekliliğe hak kazanma belgesini işverene sunduğunun ispatlanmamasına göre, kıdem tazminatı alacağına dava tarihinden itibaren faiz uygulanmasına karar verilmesi gerekirken, yazılı şekilde fesih tarihinin faiz başlangıç tarihi olarak belirlenmesi hatalı olmuştur.
+Yukarıda yazılı sebeplerden, eksik araştırma ve hatalı değerlendirmeyle karar verilmesi bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 08.04.2014 gününde oybirliğiyle karar verildi.
