@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/7534 E. , 2014/10251 K.
+
+"İçtihat Metni"MAHKEMESİ : Düzce İcra Hukuk Mahkemesi
+TARİHİ : 24/09/2013
+NUMARASI : 2013/19-2013/397
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizine ilişkin dilekçenin reddini mutazammın 16.01.2014 tarih, 1166/957 sayılı daire ilamının müddeti içinde tashihen tetkiki şikayetçiler tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Şikayetçiler borçlu kooperatifin tasfiye işlemlerinin tamamlanarak tüzel kişiliğinin sona erdirildiğini belirterek tüzel kişiliği sona erdirilen kooperatife karşı icra takibinin yenilenemeyeceğini beyan ederek yenileme işleminin iptalini talep etmişlerdir.
+Düzce Ticaret Sicil Müdürlüğüne ait 04.07.2013 tarihli yazıdan kooperatifin 04.09.2007 yılında tasfiyeye girdiği ve 20.11.2008 tarihinde de tasfiye kararı alınarak kaydının silindiği anlaşılmıştır.Borçlu kooperatifin ticaret sicil kaydı silinmekle artık tüzel kişiliği sona ermiştir.Tüzel kişiliği sona ermiş kooperatife ise yenileme emri gönderilemez. Mahkemece bu husus gözetilerek tüzel kişiliği sona ermiş kooperatife yenileme emri gönderilmesi ile ilgili işlemin iptaline karar verilmesi gerekirken talebin reddi isabetsiz olmakla kararın bu nedenle bozulması gerekirken temyiz talebinin İİK nun 363. madde kapsamında kalmadığı belirtilerek reddine karar verildiği görülmekle anılan husus yönünden karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ :Şikayetçilerin karar düzeltme istemlerinin kısmen kabulü ile dairemizin 16.01.2014 tarih ve 2014/1166 esas - 2014/957 karar sayılı temyiz dilekçesinin reddine ilişkin kararın borçlu kooperatife yenileme emri gönderilmesine yönelik taleple ilgili olarak kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), 08.04.2014 gününde oybirliğiyle karar verildi.
