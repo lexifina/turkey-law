@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/3665 E. , 2014/3894 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle...Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 01/11/2013 gün ve 2013/423 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve...Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... Asliye Ceza Mahkemesinin 29/05/2013 gün ve 2013/193 E. 2013/298 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/04/2014 tarihinde oybirliğiyle karar verildi.
