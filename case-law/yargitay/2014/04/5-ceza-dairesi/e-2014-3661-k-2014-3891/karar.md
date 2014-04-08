@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3661 E. , 2014/3891 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik, güveni kötüye kullanma ve dolandırıcılık suçlarından sanıklar ... ve ...'nun yapılan yargılanmaları sırasında; ... 5. Asliye Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 21/11/2013 gün ve 2013/385 E. 2013/391 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/04/2014 tarihinde oybirliğiyle karar verildi.
