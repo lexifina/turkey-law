@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2013/14770 E. , 2014/8157 K.
+
+"İçtihat Metni"
+
+Dava, iş kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan gelirler ile diğer ödemelerin 5510 sayılı Kanunun 23. maddesince tazmini istemine ilişkindir.
+Mahkeme, ilamında belirtildiği şekilde, davanın reddine karar vermiştir.
+Hükmü, davacı Kurum avukatı tarafından temyiz etmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle, somut olayda, 5510 sayılı Kanunun 8. maddesinde yer alan, " İşverenler, 4 üncü maddenin birinci fıkrasının (a) bendi kapsamında sigortalı sayılan kişileri, 7 nci maddenin birinci fıkrasının (a) bendinde belirtilen sigortalılık başlangıç tarihinden önce, sigortalı işe giriş bildirgesi ile Kuruma bildirmekle yükümlüdür. Ancak işveren tarafından sigortalı işe giriş bildirgesi; ...b)Yabancı ülkelere sefer yapan ulaştırma araçlarına sefer esnasında alınarak çalıştırılanlar ile Kuruma ilk defa işyeri bildirgesi verilecek işyerlerinde; ilk defa sigortalı çalıştırmaya başlanılan tarihten itibaren bir ay içinde çalışmaya başlayan sigortalılar için, çalışmaya başladıkları tarihten itibaren en geç söz konusu bir aylık sürenin dolduğu tarihe kadar, ...Kuruma verilmesi halinde, sigortalılık başlangıcından önce bildirilmiş sayılır." düzenlemesi kapsamında sigortalı bildiriminin süresinde yapıldığının anlaşılmış olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usûl ve kanuna uygun olan hükmün ONANMASINA, 08.4.2014 gününde oybirliğiyle karar verildi.
