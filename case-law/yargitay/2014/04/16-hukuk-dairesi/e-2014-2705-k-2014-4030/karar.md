@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/2705 E. , 2014/4030 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+...- Dava konusu 344 ada 216 parsel sayılı taşınmaza komşu 344 ada 697 parsel sayılı taşınmaza kadastro sırasında revizyon gören ........1950 tarih ... sıra numaralı tapu kaydının, tesisinden itibaren tüm tedavüllerinin (tapu malikleri ile oluşum nedenlerini de gösterecek şekilde bilgisayar ya da daktilo ile yazılı) varsa haritasının, mahalli Tapu Müdürlüğünden (eski yazı tapu kayıtları varsa ... .... ... Müdürlüğü Arşiv Dairesi Başkanlığından) ayrı ayrı sorulup getirtilerek dosyasına konulması,
+...- Çekişmeli taşınmaza komşu 344 ada 182 parsel sayılı taşınmazın kesinleşme durumunu da belirtecek şekilde kadastro tutanağını onaylı örneği ile tespitinin dayanağı olan belgelerin, tespiti kesinleşmiş ise kadastro sonucu oluşan tapu kaydı ile haritasının, hükmen kesinleşmiş ise mahkeme ilamının onaylı örneğinin getirtilerek dosyasına konulması,
+...- Çekişmeli taşınmaza komşu 344 ada 695 ve 696 parsel sayılı taşınmazların tespitine esas 1937 tarih 2557 ve 2229 tahriri numaralı vergi kayıtlarının getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.04.2014 gününde oybirliğiyle karar verildi.
