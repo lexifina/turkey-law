@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2014/300 E. , 2014/8601 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2013/106160
+Mahkemesi : Muş Ağır Ceza Mahkemesi
+Tarihi : 21/01/2013
+Numarası : 2012/270 – 2013/56
+Dava : 466 sayılı Kanun gereğince tazminat
+
+Davacı vekilinin 10.05.2005 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek 466 sayılı Kanun gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan Diyarbakır 3. Devlet Güvenlik Mahkemesinin 1993/94 Esas - 1995/532 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) Yasadışı örgütün sair efradı olmak suçundan, 20.06.1993 – 03.11.1994 tarihleri arasında tutuklu kaldığı, yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 04.11.1995 tarihinde kesinleştiği, tazminat davasının 10.05.2005 tarihinde haksız işlem tarihi itibariyle yürürlükte bulunan 466 sayılı Kanun gereğince öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Bozmaya uyularak yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davacı vekilinin faiz tarihine ilişkin temyiz itirazlarının reddine, ancak;
+1- Manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, gözaltına alınmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre, tazminat davasının kesinleştiği tarihe kadar davacının elde edeceği parasal değer ve benzeri hususlar da gözetilmek suretiyle, hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, 501 gün süreyle tutuklanan davacı için hükmedilen manevi tazminat miktarının bu ölçütlere uymayıp eksik tayini,
+2- Koruma tedbirleri nedeniyle hükmedilecek tazminatlar olay tarihinde geçerli olan paraya göre hesaplaması yapılarak sonucun bulunması gerekirken 01.05.2005 tarihinde yürürlüğe giren ve Türk Lirasından 6 sıfır atılmasını öngören 5083 sayılı Kanun’a göre hesaplama yapılarak maddi tazminatın eksik tayini,
+Kanuna aykırı olup, davacı vekilinin tazminat miktarına ve maddi tazminatın enflasyona göre uyarlanması gerektiğine ilişkin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince, isteme aykırı olarak, BOZULMASINA, 08.04.2014 tarihinde oy birliğiyle karar verildi.
