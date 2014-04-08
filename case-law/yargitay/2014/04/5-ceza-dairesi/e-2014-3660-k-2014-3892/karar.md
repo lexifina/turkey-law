@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3660 E. , 2014/3892 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 1. Asliye Ceza Mahkemesiyle... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, olumsuz yetki uyuşmazlığından sözedebilmek için iki ayrı mahkemece verilmiş karşılıklı yetkisizlik kararları olması gerekirken, sadece ... 1. Asliye Ceza Mahkemesinin yetkisizlik kararıyla ... Asliye Ceza Mahkemesinin yetkili olduğunun belirtildiği, bu itibarla ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/04/2014 tarihinde oybirliğiyle karar verildi.
