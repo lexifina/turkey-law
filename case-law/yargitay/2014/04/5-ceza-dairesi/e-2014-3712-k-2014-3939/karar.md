@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3712 E. , 2014/3939 K.
+
+"İçtihat Metni"2911 sayılı Yasaya muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; ... 6. (TMK'nın 10. Maddesi ile görevli) Ağır Ceza Mahkemesiyle ...2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, 6526 sayılı Yasa hükümlerine ve ... 6. (TMK'nın 10. Maddesi ile görevli) Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ...2. Asliye Ceza Mahkemesinin 07/03/2013 gün ve 2009/153 E. 2013/194 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/04/2014 tarihinde oybirliğiyle karar verildi.
