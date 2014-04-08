@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2013/13910 E. , 2014/8857 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık ve genel güvenliği tehlikeye sokacak şekilde silahla ateş etme suçlarından sanık ... hakkında 21.03.2013 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. ve 5237 sayılı TCK.nun 170/1-c madde ve fıkraları uyarınca hükümlülüğüne dair;.... Asliye Ceza Mahkemesinin 21.03.2013 gün, 2013/40 esas, 2013/216 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Asıl olan tefhim edilmekle hükmün esasını oluşturan kısa karar olup, gerekçeli kararın, “bulundurma ruhsatı bulunan silahın sanığın babasının rızası dışında kullanıldığından müsaderesine yer olmadığına, suça konu silahın sahibine iadesine” ilişkin bölümünün kısa karara uygun şekilde mahalinde gerekçeden çıkartılması mümkün görülmüş, denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümde, 5271 sayılı CMK.nun 231/11. maddesi gereğince TCK.nun 50 ve 51. maddesi uygulanamayacağından, tebliğnamede yer alan bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan temyiz itirazı yerinde görülmediğinden reddiyle hükümlerin (ONANMASINA), 08.04.2014 gününde oybirliğiyle karar verildi.
