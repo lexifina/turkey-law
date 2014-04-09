@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2013/18489 E. , 2014/6972 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+Taraflar arasında görülen davada ... 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 28/05/2013 tarih ve 2011/217-2013/105 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin “DIVERSEY+şekil” ibareli marka başvurusunda bulunduğunu, diğer davalı ...'ın başvuruya yaptığı itirazın ... tarafından kısmen kabul edildiğini ve marka başvurularının kısmen reddine karar verildiğini, bu kararın haksız ve hukuka aykırı olduğunu, zira müvekkiline ait "DİVERSEY" markasının bir çok ülkede tescilli çok tanınmış bir marka olduğunu müvekkilinin başvurusu ile davalının markası arasında benzerlik ve karıştırma ihtimalinin bulunmadığını ileri sürerek ..., ...’nun 2011-M-3759 sayılı kararının itirazın kısmen kabulüne dair bölümü yönünden iptaline karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, taraf markalarının benzer olduğu, iltibas tehlikesinin bulunduğu, davacı markasının tanınmış olduğunun kanıtlanmadığı, ... kararının isabetli olduğu gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz edenden alınmasına, 09/04/2014 tarihinde oybirliğiyle karar verildi.
