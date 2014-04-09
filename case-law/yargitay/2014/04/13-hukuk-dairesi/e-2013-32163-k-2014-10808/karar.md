@@ -1,0 +1,6 @@
+13. Hukuk Dairesi 2013/32163 E. , 2014/10808 K.
+
+"İçtihat Metni"... vekili avukat... ile ... Başkanlığı vekili avukat ...aralarındaki dava hakkında ... 3.Asliye Hukuk Mahkemesinden verilen 13/07/2004 gün ve 2003/1098-2004/356 sayılı hükmün davalı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Dairemizin 28.02.2005 tarih ve 2004/14934 Esas 2005/2939 Karar sayılı ilamı ile incelenmesine gerek görülen, ... 1. Ağır Ceza Mahkemesi' nin 2003/315 Esas sayılı ceza dosyasının gönderilmesi istenmiş ise de; yapılan inceleme de dosya içerisinde taraflarla bağlantısı bulunmayan ... 2. Ağır Ceza Mahkemesi' nin 2003/315 (bozmalardan sonra 2011/368) Esas sayılı ceza dosyasının bulunduğu böylece yazımız içeriğinin tam olarak karşılanmadığı anlaşılmıştır.
+Dairemizin 28.02.2005 tarih ve 2004/14934 Esas 2005/2939 Karar sayılı ilamı ile incelenmesine gerek görülen, ... 1. Ağır Ceza Mahkemesi' nin 2003/315 Esas sayılı ceza dosyasının bu kez herhangi bir yanlışlığa neden olmaksızın titizlikle araştırma yapılarak ivedilikle gönderilmesi aksi durumun yargılamanın uzamasına sebep olan sorumlular hakkında yasal işlem yapılmasına neden olabileceği dikkate alınması için dosyanın yeniden mahalline GERİ ÇEVRİLMESİNE, 09.04.2014 gününde oybirliğiyle karar verildi.
