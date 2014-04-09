@@ -1,0 +1,4 @@
+13. Hukuk Dairesi 2014/702 E. , 2014/10853 K.
+
+"İçtihat Metni"... İnşaat Nakliye San. ve Tic. Ltd. Şti. vekili avukat ... ile ...Genel Müdürlüğü vekili avukat ... aralarındaki dava hakkında ... 14. Asliye Ticaret Mahkemesinden verilen 27.12.2012 tarih ve 2011/515 2012/31700 sayılı hükmün Dairenin 22.10.2013 tarih ve 2013/14727-25394 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davalı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre ... 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, ve aynı kanunun 442 maddesi hükmünce 228.00 (ikiyüzyirmisekiz) Lira para cezası ile aşağıda dökümü yazılı 1,95 TL. kalan harcın karar düzeltme isteyene yükletilmesine, 9.4.2014 gününde oybirliğiyle karar verildi.
