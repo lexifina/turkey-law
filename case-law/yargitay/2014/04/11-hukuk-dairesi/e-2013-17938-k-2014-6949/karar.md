@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/17938 E. , 2014/6949 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 27/09/2013 tarih ve 2013/118-2013/238 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava konusu meblağ 18.563 TL'nin altında bulunduğundan 6100 Sayılı Kanun'un geçici .../.... maddesi delaletiyle uygulanması gereken HUMK'nın 3156 sayılı Kanun'la değişik 438. maddesi gereğince duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili sigorta şirketi nezdinde “nakliyat emtia sigorta poliçesi” ile sigortalı bulunan dava dışı sigortalısına ait taze mantar emtiasının Türkiye’den Bulgaristan’a nakliyesini davalı şirketin gerçekleştirdiğini, nakliye sırasında emtianın -... derecede taşınması sonucunda donarak hasara uğradığını, ortaya çıkan zarardan davalının sorumlu olduğunu ve hasar nedeniyle dava dışı sigortalıya 16.822,00 TL ödendiğini, ...’nın 1301. maddesine göre dava dışı sigortalısının haklarına halef olduğunu ileri sürerek, bu bedelin ödenmesi talebini içeren icra takibine davalı tarafından yapılan haksız itirazın iptali ile takibin devamına, davalının %40 icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, zamanaşımı def'inde bulunarak davanın reddini istemiştir.
+Mahkemece, Dairemiz bozma ilamına uyularak, dosya kapsamına göre, davanın zaman aşımı nedeniyle reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 09/04/2014 tarihinde oybirliğiyle karar verildi.
