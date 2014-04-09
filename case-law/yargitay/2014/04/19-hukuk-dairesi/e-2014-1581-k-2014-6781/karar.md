@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2014/1581 E. , 2014/6781 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, icra takibine konu senetlerde kefil sıfatıyla imzaları bulunan müvekkilinin 72 yaşında olup okuma yazma bilmediğini bu nedenle HUMK'nun 297. (HMK'nın 206.) maddesi uyarınca imzanın geçersiz olduğunu, icra takip dosyasında imzaya yönelik itirazların ... 2. İcra Hukuk Mahkemesince reddedildiğini ileri sürerek müvekkilinin davalı-alacaklıya borçlu olmadığının tespitine, icra takibinin ve takibe konu senetlerin müvekkili açısından ve müvekkili aleyhine yapılan tüm işlemlerin iptaline, %40 kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, dava konusu senetlerdeki imzaya yönelik itiraza ilişkin ... İcra Hukuk Mahkemesince verilen kararın temyiz edilmiş olup henüz kesinleşmediğini ileri sürerek derdestlik nedeniyle davacının bu davayı açmakta hukuki yararının bulunmadığından bahisle dava şartlarının noksanlığını ileri sürerek davanın reddi ile %40 kötü niyet tazminatına karar verilmesini istemiştir.
+Mahkemece yapılan yargılamaya, toplanan delillere ve benimsenen Adli Tıp Kurumu Fizik İhtisas Dairesi Adli Belge İnceleme Şubesi'nin 28/05/2013 günlü 45256/4494 sayılı raporuna göre; senetlerdeki söz konusu imzaların ... eli ürünü olduğunun tespit edildiği, aynı zamanda ... 2. İcra Hukuk Mahkemesi'nden de alınmış olan raporu teyit eder mahiyette oluşu nedeniyle davacı tarafın rapora itirazla yeniden rapor alınma talebi davanın gereksiz yere sürüncemede kalmasına neden olacağından ve sonuca etkili görülmediğinden davacı vekilinin bu yöndeki talebinin reddi ile davanın reddine, uygulanmış ve takibi erteleten bir ihtiyati tedbir bulunmadığından davalı tarafın yerinde görülmeyen tazminat talebinin de reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 09.04.2014 gününde oybirliğiyle karar verildi.
