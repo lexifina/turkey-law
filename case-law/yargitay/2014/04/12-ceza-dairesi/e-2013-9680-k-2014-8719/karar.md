@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/9680 E. , 2014/8719 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde, ... isimli kişinin, Balıkesir Emniyet Müdürlüğü'ne gelerek, tarihi eserleri pazarlamaya çalışan ... isimli şahsın elinden aldığı 20-25 adet eseri teslim etmek istediğini beyan etmesi üzerine, ...'ın işletmekte olduğu otoparkta bulunan arabanın içerisinde yapılan aramada, bir çuvalın içerisinde, 29 adet tarihi eser niteliğinde olabileceği değerlendirilen çeşitli parçalar bulunduğu, bu parçalarla ilgili olarak tarafsız arkeolog bilirkişi tarafından düzenlenen raporda, ele geçen eserlerin 2863 sayılı Kanun kapsamında tasnif ve tescile tabi, korunması gerekli kültür varlığı niteliğine haiz olduklarının belirtildiği, hakkında atılı suçla ilgili olarak hükmün açıklanmasının geri bırakılmasına karar verilen ...'in savunmasında, ele geçen eserleri sanıklardan aldığını beyan etmesine karşın, sanıkların tüm aşamalarda, ele geçen eserlerle herhangi bir ilgilerinin bulunmadığını beyan ettiği, dosya kapsamı itibariyle, aynı suçla ilgili olarak yargılanıp, hakkında hükmün açıklanmasının geri bırakılmasına karar verilen, ...'in beyanlarının haricince, sanıkların mahkumiyetleri için yeterli, her türlü şüpheden uzak kesin bir delilin bulunmadığı anlaşılmakla,
+Yapılan yargılama sonunda, yüklenen suçun sanıklar tarafından işlendiğinin sabit olmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik inceleme ile karar verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 09/04/2014 tarihinde oybirliğiyle karar verildi.
