@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/8154 E. , 2014/10452 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 3. İcra Hukuk Mahkemesi
+TARİHİ : 19/11/2013
+NUMARASI : 2013/734-2013/1114
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından, borçlu şirket hakkında 7 adet faturaya dayalı olarak başlatılan genel haciz yolu ile ilamsız icra takibinde; ödeme emrinin tebliği üzerine borçlu şirket temsilcisinin icra dairesine yasal süre içerisinde verdiği dilekçesinde borca itiraz ettiği, itirazının kaldırılması istemi ile alacaklının icra mahkemesine yaptığı başvurunun mahkemece reddedildiği görülmüştür.
+İİK'nun 68/1. maddesi gereğince; talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenit ise, alacaklı itirazın kaldırılmasını isteyebilir.
+Somut olayda; takibe dayanak yapılan 7 adet faturanın İİK'nun 68/1.maddesinde yazılı belgelerden olmadığı tartışmasız ise de, borçlu itirazında alacaklı tarafın alacağına dayanak yaptığı toplam bedeli 43.188,00 TL olan farklı tarih ve bedellerdeki faturaların ödendiğini ileri sürdüğüne göre, artık itirazın kaldırılması isteminin icra mahkemesince incelenmesi sırasında, alacaklının dayandığı belgenin İİK.nun 68/1.maddesinde belirtilen belgelerden olup olmadığını araştırmaya gerek yoktur. Çünkü, anılan maddede yazılı belgelerle ispatlanacak olan hukuki ilişki ve borç olup, bu husus da kabul edildiğine göre ayrıca ispatına gerek bulunmamaktadır. Bu ilke HGK.nun 01/12/1985 tarih ve 1984/12-257 E.-984 K.sayılı kararında da aynen benimsenmiştir.
+O halde, mahkemece borçlunun ödeme iddiasının esası incelenerek oluşacak sonuca göre karar verilmesi gerekirken, takip dayanağı belgelerin İİK'nun 68. maddesinde yazılı belgelerden olmadığından bahisle istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09.04.2014 gününde oybirliğiyle karar verildi.
