@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2013/10355 E. , 2014/10758 K.
+
+"İçtihat Metni"1-... 2-... vekili avukat ... ile ... ve arkadaşları aralarındaki dava hakkında ... 2.Asliye Hukuk Mahkemesinden verilen 22/11/2012 gün ve 2010/346-2012/483 sayılı hükmün taraflar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili avukat ... geldi. Karşı taraftan gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+Temyiz incelemesi yapılması için gerekli görülen, 20.07.2010 tarihli ibra belgesinin aslının celbi ile dosyaya eklenmesi, bundan sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için mahalline geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 09.04.2014 gününde oybirliğiyle karar verildi.
