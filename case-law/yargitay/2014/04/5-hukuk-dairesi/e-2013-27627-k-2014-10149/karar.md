@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2013/27627 E. , 2014/10149 K.
+
+"İçtihat Metni"MAHKEMESİ : Vezirköprü 1. Asliye Hukuk Mahkemesi
+TARİHİ : 24/05/2013
+NUMARASI : 2012/155-2013/296
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazların Hazine adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalılardan R.. B.. vd. vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazların Hazine adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davalılardan R.. B.. vd. vekilince temyiz edilmiştir.
+Arazi niteliğindeki taşınmazlara gelir metodu esas alınarak, üzerindeki ağaçlara maktuen, yapıya ise resmi birim fiyatlarına göre yıpranma payı düşülerek değer biçilmesi yöntem olarak doğrudur. Ancak;
+Aynı yöreden Dairemize intikal eden ve taşınmazlara kuru tarım arazisi olarak değer biçen dosyalardaki bilirkişi raporlarında münavebe ürünleri olarak kabul edilen buğday, buğday samanı ve sılajlık mısırın dekara verim miktarları sırasıyla 500-450 ve 3000 kğ alınmasına rağmen, sulu tarım arazisi olarak kabul edilen dava konusu taşınmazların değerinin tespitinde bu miktarlarında altında verim miktarları esas alınmak suretiyle hesaplama yapan bilirkişi raporuna göre düşük bedele hükmedilmesi,
+Doğru görülmemiştir.
+Davalılardan R.. B.. vd. vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 09.04.2014 gününde oybirliğiyle karar verildi.
