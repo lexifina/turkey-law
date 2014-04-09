@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2013/4610 E. , 2014/9154 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Sanığın; mağdurun kimlik bilgilerini kullanarak başvurup bir bankadan aldığı sahte kredi kartını değişik zamanlarda birden çok kez kullanma eyleminde, sahte kredi kartı üretme ve kullanmanın birbirinden bağımsız ayrı suçları oluşturduğu gözetilmeden ve TCK.nun 245/2. maddesine aykırı davranmak suçundan hüküm kurulduğu gözetilerek ''sahte kredi kartını kullanmak'' fiilinden gereğinin mahallinde takdiri mümkün görülmüş ve TCK.nun 158/1-f maddesinin uygulanabilmesi için bilişim sistemi veya banka yahut kredi kurumlarının maddi varlıkları kullanılarak üçüncü kişilerin hileli davranışlarla aldatılıp çıkar sağlanması gerektiği ve TCK.nun 245. maddesine ilişkin gerekçede belirtildiği üzere kredi kartı ile işlenen hırsızlık, dolandırıcılık, görevi kötüye kullanma ve sahtecilik suçlarının bağımsız suç haline getirilip bu maddede düzenlendiğinden tebliğnamenin olayda uygulama yeri bulunmayan TCK.nun 158/1-j maddesinin uygulanması gerektiğine ilişen bozma düşüncesine iştirak edilmemiştir.
+
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, delillerin yetersiz olduğuna yönelik yerinde görülmeyen temyiz itirazlarının reddine, ancak:
+Temel ceza belirlenirken hapis cezası asgari hadden uygulandığı halde, hapis cezası yanında hükmolunan adli para cezasına esas alınan birim gün sayısının ayrı gerekçe gösterilmeksizin alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye neden olun ması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, sanık hakkında TCK.nun 245/2. maddesi uyarınca hapis cezası yanında tayin edilen adli para cezasına esas alınan 100 günün 5 güne, bir gün karşılığı takdir olunan 20 TL ile sonuç gün sayısının çarpılması sonucu bulunan 2000 TL'nin 100 TL'ye indirilmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün (DÜZELTİLEREK ONANMASINA), 09.04.2014 gününde oybirliğiyle karar verildi.
