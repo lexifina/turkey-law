@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2013/21632 E. , 2014/9887 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Oluşa ve dosya içeriğine uygun olan mahkemenin kabul ve değerlendirmesinde bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine katılınmamıştır.
+Sanık hakkında 5237 sayılı TCK'nın 165/1, 62/1. maddeleri uyarınca hükmedilen 25 gün adli para cezasının aynı Kanunun 52/2. maddesi gereği bir günü 20 TL üzerinden paraya çevrildiğinde 500 TL yerine, 100 TL olarak eksik tayini, karşı temyiz olmadığından bozma nedeni yapılmamış, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Hükümden önce 01/03/2008 tarihli Resmi Gazetede yayınlanarak aynı gün yürürlüğe giren 5739 sayılı Yasanın 4. maddesi ile 5237 sayılı TCK'nın 50. maddesinin 6. fıkrasında yer alan “yaptırımın” ibaresi “tedbirin” olarak değiştirilerek, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 106. maddesinin 4 ve 9. fıkraları yeniden düzenlenmiş ve 10. fıkrası yürürlükten kaldırılmış olup, yasa değişikliğinin doğrudan hükmedilen ve hapisten çevrilen adli para cezalarının infazına ilişkin farklı rejimleri ortadan kaldırmak amacıyla gerçekleştirildiği, adli para cezalarının tamamının bu değişiklikten sonra 5275 sayılı Kanunun 106. maddesinde belirtilen yönteme uygun biçimde infaz edileceği ve hapisten çevrilen adli para cezasının yerine getirilmemesi durumunda, sanık hakkında 5237 sayılı TCK'nn 50/6. maddesinin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak bu aykırılıkların aynı Kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, “taksitlerden birinin süresinde ödenmemesi halinde kalanının tamamının muaccel hale geleceğinin ve aynı Kanunun 50/6. maddesi gereğince hüküm kesinleştikten sonra Cumhuriyet Başsavcılığınca yapılan tebligata rağmen 30 gün içinde seçenek yaptırımın gereklerinin yerine getirilmesine başlanmadığı veya başlanıp da devam edilmediği takdirde para cezasının hapse çevrileceğinin sanığa ihtarına” ilişkin bölümün hükümden çıkartılmasına karar verilmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 09/04/2014 gününde oybirliğiyle karar verildi.
