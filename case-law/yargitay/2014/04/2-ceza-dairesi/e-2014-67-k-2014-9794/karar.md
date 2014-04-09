@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2014/67 E. , 2014/9794 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Kaçak elektrik tespit tutanağının düzenlendiği tarihte sayaç üzerinde tespit edilen 18311 KW/saat elektrik tüketiminin, keşif sırasında tespit edilen kurulu güce ve kullanılan süreye göre uyumlu olduğuna dair bilirkişi raporu dikkate alındığında sanığın yüklenen suçu işlediğinin sabit olmadığına ilişkin mahkemenin kabul ve gerekçesinde bir isabetsizlik görülmediğinden, tebliğnamedeki bozma düşüncesine katılınmamıştır.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün isteme aykırı olarak ONANMASINA, 09.04.2014 tarihinde oybirliğiyle karar verildi.
