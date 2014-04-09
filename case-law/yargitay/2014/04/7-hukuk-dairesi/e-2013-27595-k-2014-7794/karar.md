@@ -1,0 +1,17 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/27595 E. , 2014/7794 K.
+
+"İçtihat Metni"
+
+Mahkemesi :İş Mahkemesi
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine.
+2-İtirazın iptali davasında borçlunun haksızlığına karar verilmesi halinde ve alacaklının talep etmiş olması şartıyla, borç miktarının Yasada gösterilen orandan az olmamak kaydıyla icra inkâr tazminatına hükmedilir. İcra inkâr tazminatına karar verilebilmesi için alacağın belirli ya da belirlenebilir olması gerekir. Özellikle, işçinin kıdemi, ücreti gibi hesap unsurları, işverence bilinen ya da belirlenebilecek hususlardır. 4857 Yasanın 8 inci ve 28 inci maddelerinin, işverene bu gibi konularda belge düzenleme yükümü yüklediği de gözden uzak tutulmamalıdır. Ancak, hak tartışmalı ise icra inkâr tazminatına hükmedilemez (Yargıtay HGK. 4.3.2009 gün 2009/ 9-57 E, 2009/ 110 K).
+Borçlu belirli bir alacak için yapılan icra takibinde borcun bir kısmına itiraz etmek istediğinde, itiraz ettiği kısmı açıkça göstermek zorundadır. Borçlu buna uymaz ve borcun tamamına itiraz ederse, itirazın iptali davası sonucunda borçlu olduğu miktar bakımından icra inkâr tazminatı ödemekle yükümlüdür.
+Alacağın likit olması şartıyla, itirazın iptali davası sonunda borçlunun itirazının kısmen kabulü halinde dahi, kabul edilen kısım bakımından icra inkâr tazminatına hükmedilmelidir.
+İcra inkâr tazminatı, asıl alacak bakımından söz konu olur. İşlemiş faiz isteği yönünden icra inkâr tazminatına hükmedilmesi mümkün değildir.
+İcra takibinde işlemiş faiz için de takip tarihinden itibaren faiz talep edilmiş olması durumunda, itirazın iptali ile takibin devamına karar verilmesi, faize faiz yürütülmesi anlamına gelir ki, Borçlar Kanununun 104/son maddesi ile 3095 sayılı Yasanın 3 üncü maddesi uyarınca faize faiz yürütülmesi mümkün olmaz. Bu halde, asıl alacak bakımından takip tarihinden itibaren faiz yürütülmesine karar verilmelidir.
+Somut olayda işçinin kıdemi, ücreti gibi hesap unsurları, işverence bilinen ya da belirlenebilecek hususlar olduğundan alacağın likit olmadığından sözedilemez. Hal böyle olunca, İ.İ.K. 67. maddesinde değişiklik yapan 6352 sayılı Yasanın değişikliğe ilişkin maddesi Resmi Gazetede yayımlandığı 05.07.2012 tarihinde yürürlüğe girdiği ve İİK.'nun 67/2.maddesindeki düzenleme emredici olup kamu düzenini ilgilendirdiğinden yürürlüğe girdiği andan itibaren derhal etkisini göstereceğinden tamamlanmamış tüm hukuki durumlara uygulanması gerekeceği dikkate alındığında, davacı yararına %20 oranında icra inkar tazminatına hükmedilmesi gerekirken, % 40 oranında icra inkar tazminatına hükmedilmesi hatalı olup bozma sebebi ise de, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden karar bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan kararın "Birleşen Dosya olan .... İş Mahkemesinin 2011/4 E.sayılı dosyasında;" başlıklı hüküm fıkrasının 2 nolu bendinde yazılı olan "% 40" ibaresinin hükümden çıkartılarak yerine "% 20" ibaresinin yazılmasına, hükmün düzeltilmiş şekliyle ONANMASINA, peşin alınan temyiz harcının istek halinde davalıya iadesine, 09/04/2014 gününde oybirliğiyle karar verildi.
