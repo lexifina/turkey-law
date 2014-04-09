@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2013/4649 E. , 2014/9156 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması ve özel belgede sahtecilik
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Katılanın akrabası olan sanıktan banka kredisine başvurması için yardımcı olmasını istediği, onun da almış olduğu kimlik fotokopisindeki bilgiler üzerinden online olarak... bankasına kredi başvurusunda bulunduğu, katılana bankanın talebi kabul etmediğini söyleyip başvurduğu ilgili bankadan müracaatta belirttiği adrese gelen kredi kartı sözleşmesini katılan adına imzalaması üzerine banka tarafından gönderilen katılan adına düzenlenmiş olan kredi kartını çalışanı vasıtasıyla teslim alıp 17.09.2007 tarihinden 18.12.2007 tarihine kadar toplam 30 kez kullandığı, kredi kartının borcu ödenmeyince ilgili banka tarafından katılana mesaj gönderilmesi üzerine olayın farkedildiğinden bahisle açılan davada; suça konu kredi kartının adına kart çıkartılanın izni ve haberi olmaksızın oluşturulduğu anlaşılmakla, suçtan zarar görme olasılığı bulunan ... bankasına, iddianame ve duruşma günü ile yokluğunda verilen hükmün tebliğ edildiğine ilişkin belgelere rastlanmadığından, varsa dosyasına konulması, aksi halde gıyabi hükmün yöntemine uygun olarak tebliği sağlanarak, tebellüğ belgesinin ve temyiz etmesi halinde dilekçesinin de eklenip, ek tebliğname düzenlendikten sonra iadesi, temyiz edilmemesi halinde ise sanığın temyizine hasren inceleme yapılmak üzere geri gönderilmesi kaydıyla dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına (TEVDİİNE), 09.04.2014 gününde oybirliğiyle karar verildi.
