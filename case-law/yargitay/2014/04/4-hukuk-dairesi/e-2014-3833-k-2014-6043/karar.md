@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2014/3833 E. , 2014/6043 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Tavas Asliye Hukuk Mahkemesi
+TARİHİ : 11/12/2013
+NUMARASI : 2012/139-2013/523
+
+Davacı U.. K.. vekili Avukat Ç. E. tarafından, davalı A.. Y.. aleyhine 11/07/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 11/12/2013 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Dava, haksız eylem nedeniyle uğranılan manevi zararın ödetilmesi istemine ilişkindir. Mahkemece istemin bir bölümü kabul edilmiş; karar, davalı tarafından temyiz edilmiştir.
+Kişilik hakları hukuka aykırı olarak saldırıya uğrayan kimse manevi tazminat ödetilmesini isteyebilir. Yargıç, manevi tazminatın tutarını belirlerken, saldırı oluşturan eylem ve olayın özelliği yanında tarafların kusur oranını, sıfatını, işgal ettikleri makamı ve diğer sosyal ve ekonomik durumlarını da dikkate almalıdır. Tutarın belirlenmesinde her olaya göre değişebilecek özel durum ve koşulların bulunacağı da gözetilerek takdir hakkını etkileyecek nedenleri karar yerinde nesnel (objektif) olarak göstermelidir. Çünkü yasanın takdir hakkı verdiği durumlarda yargıcın, hukuk ve adalete uygun karar vereceği Medeni Yasa'nın 4. maddesinde belirtilmiştir. Takdir edilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir işlevi (fonksiyonu) olan özgün bir nitelik taşır. Bir ceza olmadığı gibi malvarlığı hukukuna ilişkin bir zararın karşılanmasını da amaç edinmemiştir. O halde bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek tutar, var olan durumda elde edilmek istenilen doyum (tatmin) duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır.
+Dava konusu olayın tarihi, gelişimi, davalının ekonomik, sosyal durumu ve yukarıdaki ilkeler göz önünde bulundurulduğunda, hükmedilen manevi tazminat miktarı fazladır. Daha alt derecede manevi tazminata hükmedilmesi gerekirken, fazla miktarda manevi tazminata hükmedilmesi doğru görülmemiş; bozmayı gerektirmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen nedenle BOZULMASINA; diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 09/04/2014 gününde oybirliğiyle karar verildi.
