@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/784 E. , 2014/4177 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda ... Mahallesi çalışma alanında bulunan 113 ada ... parsel sayılı 161,... metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın .../B maddesi uyarınca orman sınırları dışına çıkarıldığı ve bahçe ile ... katlı binanın 1989 tarihinden itibaren ...’un fiili kullanımında bulunduğu şerhi yazılarak Hazine adına tespit ve tescil edilmiştir. Davacı ..., taşınmaz üzerindeki binanın ... ve .... katındaki dairelerin kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli taşınmazın beyanlar hanesindeki zilyetlik şerhinin iptali ile .../... hisseye isabet eden .... katttaki dairenin 1990 tarihinden beri davacı ...’un, .../... hisseye isabet eden ..., ... ve .... kattaki dairelerin 2006 tarihinden beri davalı ...’un zilyetliğinde olduğu şerhinin yazılmasına karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ....... TL. temyiz karar harcının temyiz edenden alınmasına, 09.04.2014 gününde oybirliği ile karar verildi.
