@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2014/6132 E. , 2014/4232 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 26.02.2014 tarihli geri çevirme kararı yerine getirilmemiştir. Bu nedenle çekişmeli taşınmazın kadastro tespitinin yapıldığı ........2007 tarihi itibari ile, ... Mah. ... ... Bul. ... ... Mrk No:... ... ... adresinde olduğu belirtilen ... İnş. Taah. Mad. Ltd. Şti. adıyla faaliyet gösteren tüzel kişilik bulunup bulunmadığının Ticaret Sicilinden sorularak, böyle bir tüzel kişilik varsa, şirketin ilanına ilişkin evrakın getirtilerek dosya içine konulması, gereksiz yazışmalara ve yargılamanın uzamasına meydan verilmemesi bakımından geri çevirme kararı gereklerinin tam olarak yerine getirilmesine azami özen gösterilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 09.04.2014 gününde oybirliğiyle karar verildi.
