@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2013/17473 E. , 2014/8702 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle Yaralama
+Hüküm :TCK'nın 89/4, 62, 51/1-3-5-6-7, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tam kusurlu olarak meydana getirdiği kaza sonucu biri nitelikli şekilde olmak üzere iki kişinin yaralanmasına neden olan sanık hakkında, TCK'nın 3/1. maddesinde düzenlenen orantılılık ilkesi gözetilerek adalet ve hakkaniyet kuralları uyarınca asgari hadden uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurulmak suretiyle eksik cezaya hükmedilmesi aleyhe temyiz bulunmadığından bozma konusu yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+1- Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (f) bendinde yer alan "kastın ağırlığı" ve (g) bendinde yer alan "failin güttüğü amaç ve saik" gerekçesine dayanılamayacağının gözetilmemesi,
+2- Kolluk görevlilerince alınan 05.05.2009 tarihli beyanında sürücü belgesi bulunmadığını ifade eden ve dosya içerisinde sürücü belgesi onaylı suret ya da fotokopisi bulunmayan, UYAP sisteminden yapılan sorgulamada da sürücü belgesine rastlanmayan sanık hakkında TCK'nın 53/6. maddesi uyarınca sürücü belgesinin geri alınmasına karar verilmesi,
+3- Hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 51/8. maddesi uyarınca denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılacağının kararda belirtilmemesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının 1. bendinde yer alan “güdülen amaç ve saik kastın ağırlığı” ibaresinin hükümden çıkarılmasına, hükmün 7. bendinin sonuna ''5237 sayılı TCK’nın 51/8. maddesi gereğince sanık denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılmasına'' ibaresinin eklenmesine, hükmün sürücü belgesinin geri alınmasına ilişkin 9. paragrafının çıkarılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.04.2014 tarihinde oybirliğiyle karar verildi.
