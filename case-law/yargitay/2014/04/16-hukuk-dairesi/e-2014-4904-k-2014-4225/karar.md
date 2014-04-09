@@ -1,0 +1,4 @@
+16. Hukuk Dairesi 2014/4904 E. , 2014/4225 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Davada Orman İdaresi taraf olup, çekişmeli bazı taşınmazların orman niteliği ile Hazine adına tesciline karar verildiğine ve bu husus temyize konu edildiğine göre Yargıtay Büyük Genel Kurulu'nun ....01.2014 gün ve ... sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca dosyanın temyizen incelenmesi görevi Yargıtay Yüksek .... Hukuk Dairesi'ne ait bulunmaktadır. Ancak .... Hukuk Dairesinin 27.02.2014 tarih ve 2014/10662-2503 sayılı Kararı ile dava Kadastro Kanunu'nun Ek-.... maddesi gereğince açılan dava kabul edilerek Dairemize aidiyet kararı verildiği anlaşılmakla temyiz incelemesinde görevli Dairenin belirlenmesi için dosyanın Hukuk Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, 09.04.2014 gününde oybirliği ile karar verildi.
