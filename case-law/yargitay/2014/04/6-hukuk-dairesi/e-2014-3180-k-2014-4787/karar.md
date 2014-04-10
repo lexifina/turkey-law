@@ -1,0 +1,13 @@
+6. Hukuk Dairesi 2014/3180 E. , 2014/4787 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 4. İcra Hukuk Mahkemesi
+TARİHİ : 13/02/2014
+NUMARASI : 2013/811-2014/87
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan icra takibine vaki itirazın kaldırılması istemine ilişkindir. Mahkemece, itirazın kaldırılmasına ve davacı lehine icra inkar tazminatına karar verilmiş, karar davalılar tarafından temyiz edilmiştir.
+1-Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre, davalı kiracı şirketin temyiz itirazları yerinde değildir.
+2- Davalılardan kefil Mert Güler’in temyiz itirazlarına gelince;
+Taraflar arasında 01.06.2012 başlangıç tarihli ve bir yıl süreli kira sözleşmesi düzenlendiği hususunda uyuşmazlık bulunmamaktadır. Davalı borçlulardan M. G. kira sözleşmesini müşterek ve müteselsil kefil sıfatıyla imzalamıştır. Davacı alacaklı, davalı kiracı ve davalı kefil aleyhine 18.09.2013 tarihinde başlatmış olduğu icra takibi ile aylık 3.180,-TL den 2013 yılının Ağustos ve Eylül ayları kira bedeli toplamı olan 6.360,- TL nin faiziyle birlikte tahsilini istemiştir. Müşterek kefaleti düzenleyen T.B.K.nun 586.maddesi ile kefalette şekil şartını düzenleyen 583.maddesine hükmüne göre kefilin sorumlu olacağı azami miktar ile kefalet tarihi belirtilmedikçe kefalet geçerli olamaz. Müteselsil kefilin sorumluluğu kira sözleşmesindeki ilk yıl için geçerlidir. Yenilenen dönemlerde de sorumlu tutulabilmesi için kefalet süresi ile kefil olunan miktarın açıkça kararlaştırılması gerekmektedir. Davacının dayandığı kira sözleşmesinde de kefilin sorumlu olduğu süre ve kefalet miktarı açıkça kararlaştırılmadığına göre yenilenen döneme ait kira parasından kefilin sorumlu tutulması doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ;Yukarıda (1) No'lu bentte açıklanan nedenlerle davalı kiracı hakkındaki kararın ONANMASINA, (2) No'lu bentte yazılı nedenlerle davalı kefil hakkındaki kararın 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA ve onanan kısım için temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 10.04.2014 tarihinde oybirliğiyle karar verildi.
