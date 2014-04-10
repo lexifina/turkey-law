@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/16606 E. , 2014/8874 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/2-3, 62, 58/1-6, 50/1-a,52/2-4. maddeleri
+uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin bir nedene daynamayan temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 58/6. maddesinde tekerrür halinde hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirileceği ve ayrıca mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının öngörüldüğü, mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirlerinin yer aldığı 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 108. maddesinde ise, yalnızca mükerrirler hakkında tayin olunan özgürlüğü bağlayıcı ceza olan hapis cezalarının ne şekilde infaz edileceği belirtilmiş olup, bu maddede adli para cezasının infazı konusunda herhangi bir düzenlemenin bulunmadığı, 5275 sayılı Kanunun 106. maddesinde adli para cezasının infazı düzenlenmiş olup, bu maddede mükerrirler hakkında hükmolunan adli para cezasının infazına ilişkin bir düzenlemeye yer verilmediği, bu durumda, 5237 sayılı TCK'nın 58, 5275 sayılı Kanunun 106 ve 108. maddeleri birlikte değerlendirildiğinde, sanık hakkında adli para cezasına hükmedildiği için, hükümlülük kararında, mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimlik serbestlik tedbirine hükmedilemeyeceğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının tekerrüre ilişkin 2. bendinin beşinci paragrafının hükümden çıkartılması suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 10.04.2014 tarihinde oybirliğiyle karar verildi.
