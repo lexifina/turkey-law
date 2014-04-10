@@ -1,0 +1,16 @@
+9. Hukuk Dairesi 2014/9120 E. , 2014/12073 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Yerel mahkeme, isteği hüküm altına almıştır.
+Hüküm duruşmalı olarak süresi içinde davalı avukatı tarafından temyiz edilmiş ise de; işin mahiyeti itibarıyla duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verilmiş olmakla dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere göre;
+4857 Sayılı İş Kanunu’nun 26. maddesinde düzenlenen 6 iş günlük nispi ve bir yıllık mutlak hak düşürücü süre aynı yasanın 25. maddesindeki haklı nedenlerle bildirimsiz fesihlerde uygulanacak olup, 18 ve devamı maddelerinde düzenlenen geçerli fesih hallerinde uygulanacağına dair bir hüküm bulunmamaktadır. Kısaca 26. maddedeki hak düşürücü süre, işçinin 24. maddenin 2. fıkrasına ve işverenin 25. maddenin 2. fıkrasına dayanan fesihler yönünden aranmalıdır. Yoksa işverenin geçerli nedene dayanan fesihlerinde 26. maddede öngörülen hak düşürücü sürelerin işlemesi düşünülemez. Ancak geçerli nedenlerle fesih beyanı da, yenilik doğurucu bir hak olması nedeni ile bir hak düşürücü süreye tabi tutulması kaçınılmazdır. Yargıtay bu süreyi, makul bir süre olarak belirlemiş ve işverenin feshe konu geçerli nedeni öğrendikten sonra, fesih hakkını makul süre içinde kullanması gerektiğini, bu süre geçtikten sonra yapılan feshin geçersiz olacağını belirtmiştir(9. HD. 12.9.2005 gün ve2005/24429 Esas, 2005/29361 Karar). Geçerli fesih nedeninin doğmasından sonra, feshin etkisizleştiği ve geçersizliğini yitirdiği sonucunun çıkarılabilmesi için ne kadar bir süre geçmesi gerektiği konusunda mutlak bir süre verilemez. Haklı neden için öngörülen 26. maddede belirtilen süre de ölçü olamaz. Süre unsuru, somut olayın özellikleri ile birlikte değerlendirilmelidir. Özellikle davranış ve yeterlilik nedeni ile fesihte, fesih hakkının kullandığı anda işçinin feshe konu edilen davranışı iş yerinde olumsuzluklara neden olmaya devam ediyor ve iş yerinde iş ilişkisinin devamını etkiliyorsa, bir anlamda işçinin davranışı veya diğer geçerli nedenler etkisini yitirmemiş ise, makul süre geçmediğinin kabulü gerekir.
+
+Somut olayda mahkemece davacının iş sözleşmesinin haklı nedenle feshinde 6 iş günlük süreye uyulmadığından feshin geçersiz olduğuna karar verilmişse de, feshin 6 işgünü içerisinde yapılmamış olması feshi haksız kılarsa da doğrudan bu süreye uyulmaması feshin geçersizliği sonucunu ortaya çıkarmayacağından bu gerekçeyle feshin geçersiz olduğuna karar verilmesi yerinde değilse de; davacının feshe neden olan davranışının 19.11.2012 tarihinde gerçekleştiği davacının o gün savunmasının alındığı ancak feshin yaklaşık 5 ay sonra 26.04.2013 tarihinde yapıldığı, feshin makul süre içerisinde de gerçekleştirilmediği bu nedenle feshin geçersiz olduğu, davalının dosyaya sunduğu işyeri belgelerinden feshin geçersiz olduğunun sabit olduğu tanık anlatımlarının dosyaya bir etkisi olmayacağı anlaşıldığından sonucu itibariyle doğru olan kararın bu gerekçeyle ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 10.04.2014 günü oybirliği ile karar verildi.
