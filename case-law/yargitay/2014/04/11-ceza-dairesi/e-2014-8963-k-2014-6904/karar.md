@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2014/8963 E. , 2014/6904 K.
+
+"İçtihat Metni"
+Mühür bozmak suçundan sanık ... hakkında yapılan yargılama sonucunda; mahkumiyetine ilişkin Asliye Ceza Mahkemesince verilen 02/12/2010 tarihli hükmün katılan vekilinin temyizi üzerine Dairemizin 16.01.2014 gün, 2012/12011Esas ve 2014/757 Karar sayılı katılan vekilinin avukatlık ücretine hükmedilmemesine ilişen temyizinin ise sair yönleri incelenmeden yapılan sınırlı inceleme sonucu oy birliği ile verilen düzeltilerek onama kararına karşı Yargıtay Cumhuriyet Başsavcılığı’nın yaptığı itiraz üzerine 05.07.2012 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 6352 sayılı Yasa’nın 99. maddesi ile değişik 5271 sayılı CMK'nun 308. maddesi uyarınca dosya dairemize gönderilmekle gereği görüşüldü:
+Dosya içeriği ve Dairemizin kararındaki gerekçeye göre Yargıtay Cumhuriyet Başsavcılığı’nın itirazları yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Yasa ile değişik 5271 sayılı CMK'nun 308/3. maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kurulu’na GÖNDERİLMESİNE, 10.04.2014 gününde oybirliği ile karar verildi.
