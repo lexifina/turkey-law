@@ -1,0 +1,17 @@
+8. Hukuk Dairesi 2013/17499 E. , 2014/6573 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 4. İcra Hukuk Mahkemesi
+TARİHİ : 14/02/2013
+NUMARASI : 2012/572-2013/83
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+
+Takibin İzmir 2. Tüketici Mahkemesi'nin 03.12.2009 tarih ve 2008/364 Esas 2009/480 Karar sayılı ilamına dayandığı; ilamda davanın kabulü ile dava konusu aracın ayıpsız misli ile değiştirilmesine, bunun mümkün olmaması halinde İİK'nun 24. maddesi gereğince işlem yapılmasına hükmedilmiştir. İcra Dairesi'nce İzmir Ticaret Odası'na müzekkere yazılarak değer tespiti yapıldığı, alacaklı vekili tarafından İİK'nun 24. maddesi uyarınca yaptırılan araç değer tespitine itiraz ve yeniden değer tespiti için İcra Mahkemesi'ne başvuruda bulunulduğu, görülmüştür. Mahkemece bilirkişi raporu alınmışsa da İcra Müdürlüğü'nce Ticaret Sanayi Odası'ndan sorularak, olmadığı taktirde bilirkişi incelemesi yaptırılarak işlem yapılması konusunda İcra Müdürlüğüne talimat verilmesine karar verilmiştir.
+İİK.'nun 24. maddesinin 1, 3, 4 ve 5. fıkralarında, taşınır teslimine dair ilam İcra dairesine verilince, icra müdürünün icra emri tebliği ile 7 gün içinde o şeyin teslimini emredeceği, hükmolunan taşınır veya misli borçlu yedinde bulunursa zorla alınıp alacaklıya verileceği, yedinde bulunmazsa ilamda yazılı değerinin alınacağı, vermezse ayrıca icra emrine gerek kalmaksızın haciz yoluyla tahsil olunacağı, taşınır malın değeri ilamda yazılı olmadığı veya ihtilaflı bulunduğu taktirde icra müdürü tarafından haczin yapıldığı tarihteki rayice göre takdir olunacağı belirtildiği gibi hükmolunan taşınırın değerinin borsa ve ticaret odalarından olmayan yerlerde icra müdürü tarafından seçilecek bilirkişiden sorulup alınacak cevaba göre tayin olunacağı belirtildikten sonra maddenin son fıkrasında “ilgililerin bu hususta İcra Mahkemesine şikayet haklarının olduğu” hükmüne yer verilmiştir.
+Son fıkrada yer verilen bu düzenlemenin, icra müdürünün belirlediği taşınırın değerinin taraflarca şikayet konusu edilmesi halinde, icra mahkemesine denetleme yetkisi tanıdığının, bu denetlemenin de icra hakimi tarafından uzman bilirkişiden yardım alınmak suretiyle gerçekleştirebileceğinin kabulü gerekir. Bu kabul karşısında değer belirleme işleminin bizatihi icra müdürüne ait olduğu yönündeki yerleşik uygulama terk edilmiştir.
+
+Bu durumda, Mahkemece ilamda yenisi ile değiştirilmesine karar verilen dava konusu ayıplı aracın teknik donanımını gösteren bilgi ve belgeler taraflardan temin edilerek 2007 model bahse konu aracın 0 km'sinin haciz tarihi itibari değerinin bu verilere göre yaptırılacak bilirkişi incelemesi ile belirlenmesi ile sonuca gidilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ: Borçlular vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca
+BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine 10.04.2014 tarihinde oybirliğiyle karar verildi.
