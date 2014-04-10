@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/23104 E. , 2014/6906 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre sanıklar müdafilerinin sair temyiz itirazlarının reddine; ancak:
+Mahkumiyet hükmüne ilişkin temyiz itirazlarının incelenmesinde;
+5252 sayılı Yasanın 9/3. maddesi uyarınca lehe yasa belirlenirken suç tarihinde yürürlükte bulunan 765 sayılı TCK ile 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nun ilgili tüm hükümleri ayrı ayrı uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılmasında, temel cezanın asgari hadden verilmesi nedeniyle 765 sayılı TCK'nun 342/1 ve 5237 sayılı TCK.nun 204/1. maddeleri gereğince hükmolunan sonuç cezalar eşit ise de; 5237 sayılı TCK’nun uygulanması durumunda hapis cezasına mahkumiyetin doğal sonucu olarak anılan Yasanın 53. maddesindeki hak yoksunluğunun da uygulanması nedeniyle 5237 sayılı TCK'nun aleyhe olduğu gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı olup, sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “5237 sayılı TCK nun 204/1”, “5237 sayılı TCK nun 62/1” ve “5237 sayılı TCK nun 51/1.” ibareleri çıkartılarak yerlerine sırasıyla “765 sayılı TCK'nun” 342/1, “765 sayılı TCK'nun 59/2” ve “647 sayılı Yasa'nın 6.” ibarelerinin yazılması ve mevcut 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün ise tamamen çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10.04.2014 gününde oybirliği ile karar verildi.
