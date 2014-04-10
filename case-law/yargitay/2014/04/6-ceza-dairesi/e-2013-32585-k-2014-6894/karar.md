@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2013/32585 E. , 2014/6894 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay Cumhuriyet Başsavcılığının 25/09/2013 tarihli kenar yazısı ile Dairemize gönderilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Sanık hakkında erteleme hükümleri değerlendirilirken, tekrar suç işlemeyeceği yönünde olumlu kanaat gelmediğinden bahisle talebinin reddedilmesine karar verildiği, aynı gerekçenin hükmün açıklanmasının geri bırakılmasına ilişkin 5271 sayılı CMK’nun 231/6-b maddesi uyarınca da aranan subjektif şartlardan olduğu dikkate alındığında adı geçen sanık hakkında; 5271 sayılı CMK’nun 231.maddesinin uygulama olanağı bulunmadığı anlaşılmakla yapılan incelemede:
+5252 sayılı Yasanın 9/3. maddesi uyarınca sanık yararına olan hükmün önceki ve sonraki kanunların ilgili bütün hükümlerinin olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı gözetildiğinde; 765 sayılı Yasa hükümleri uyarınca uygulanan yasa maddeleri ve ceza sürelerinin denetime olanak sağlanması bakımından karar yerinde gösterilmesi gerektiği ve sanık hakkında 5237 sayılı Yasa hükümleriyle ceza belirlenmesi karşın, 647 sayılı Yasanın 4-5. maddelerinin uygulanması suretiyle karma uygulama yapılması, eylemin gece sayılan zaman diliminde işlendiğinin anlaşılması karşısında; 5237 sayılı TCY'nın 143. maddesinin sanık hakkında uygulanması gerektiğinin gözetilmemesi karşı temyiz olmadığından, yakınana ait araca sol ön kapı kilit kısmını zorlayarak açıp giren sanığın aracı çalıştırmaya çalışırken yakalandığının anlaşılması karşısında; eylemin 5237 sayılı TCY'nın 142/1-b maddesine uyan suçu oluşturduğu gözetilmeden yazılı biçimde uygulama yapılmasını sonuca etkili olmadığından; bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre, sanık ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün isteme aykırı olarak ONANMASINA, 10/04/2014 tarihinde oybirliğiyle karar verildi.
