@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/16725 E. , 2014/8809 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2013/117830
+Mahkemesi : Selendi Sulh Ceza Mahkemesi
+Tarihi : 20/02/2013
+Numarası : 2012/136- 2013/44
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Oluş ve dosya kapsamına göre, sanığın gündüz vakti, sevk ve idaresindeki otomobil ile meskun mahalde seyir ederken, önündeki aracı sollamak için karşı şeride geçtiği esnada karşı şeritten gelen araç ile çarpışması sonucu meydana gelen olayda, sanığın sadece karşı yoldan gelen trafiğin kullandığı şerit ya da yol bölümüne girilmesinin, 5237 sayılı TCK'nın 179/2. maddesinde düzenlenen trafik güvenliğini tehlikeye sokma suçunu oluşturmayacağı, zira 5237 Sayılı TCK'nın 179. maddesinde trafik güvenliğini tehlikeye sokma suçu, bu maddenin 2. fıkrasında, "kara, deniz, hava ve demiryolu ulaşım araçlarını kişilerin hayat, sağlık ve malvarlığı açısından tehlikeli olabilecek şekilde sevk ve idare etmek..." şeklinde tanımlandığı, aynı Kanunun 180. maddesinde ise, trafik güvenliğini taksirle tehlikeye sokma suçunun düzenlendiği ve bu maddede karayolu ulaşım araçlarına yer verilmediği, dolayısıyla 5237 sayılı TCK'nın 179. maddesinde düzenlenen trafik güvenliğini tehlikeye sokma suçunun ancak kasten işlenebilen suçlardan olduğu ve bu suçun oluşabilmesi için aracın kasıt ya da olası kasıtla kişilerin hayat, sağlık ve malvarlığı açısından tehlike yaratacak bir şekilde sevk ve idare edilmesi gerektiği, suçun taksirle işlenen biçimine 5237 sayılı TCK'da yer verilmediği gibi, koşulları bulunduğu takdirde eylemin 2918 sayılı Karayolları Trafik Kanunu kapsamında değerlendirilebileceği anlaşılmakla, yapılan yargılama sonucunda, olayda sanığın kastının bulunmaması nedeniyle atılı suçun yasal unsurları itibariyle oluşmadığı gerekçesi ile beraat hükmü verilmesi gerektiği gözetilmeksizin yazılı şekilde mahkumiyet hükmü tesis edilmesi,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanununun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 10.04.2014 tarihinde oybirliğiyle karar verildi.
