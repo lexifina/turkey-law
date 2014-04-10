@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2014/1348 E. , 2014/7123 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye Ticaret Mahkemesi’nce verilen 07/07/2011 gün ve 2009/42-2011/223 sayılı kararı bozan Daire’nin 13.09.2013 gün ve 2011/15885 - 2013/15598 sayılı kararı aleyhinde davalılardan Kartan Ltd.Şti ve Wirtschafts Assekuranz Makler GMBH vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili nezdinde emtia nakliyat abonman sigorta poliçesi ile sigorta örtüsü altında bulunan ve Türkiye’den İngiltere’ye taşınması davalı "... Nak. Ltd. Şti. tarafından üstlenilen, fiili taşımasının davalı İdil Trans Ltd. Şti. tarafından yapıldığı kiraz emtiasının varma yerinde donma/üşüme neticesinde hasarlandığının tespit edildiğini, oysa sigortalı "... Tarım Ür. Ltd. Şti. ile taşıyıcı firmalar arasında imzalanan taşıma sözleşmesine göre taşımanın +2 derecede yapılması gerektiğini, ancak teslim sırasında sıcaklığın -3 derece olarak tespit edildiğini, davalı taşıyıcıların yükün teslim alınmasından alıcısına teslimine kadar olan hasarlardan sorumlu olduğunu ileri sürerek, 45.478,26 Euro hasar bedelinin rücuan davalı şirketler ve davalı "... Trans Ltd. Şti’nin ... sigortacısı olan şirketten müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalılar vekilleri davanın reddini istemiştir.
+Mahkemece davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizin 2011/15885 E, 2013/15598 K sayılı ilamıyla ilamda yer alan gerekçelerle bozulmuştur.
+Davalılardan "...Ltd.Şti ve Wirtschafts Assekuranz Makler GMBH vekilleri karar düzeltme isteminde bulunmuşlardır.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılardan "... Ltd.Şti ve"... Assekuranz Makler GMBH vekillerinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılardan Kartan Ltd.Şti ve Wirtschafts Assekuranz Makler GMBH vekillerinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 01,95 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenlerden ayrı ayrı alınarak hazineye gelir kaydedilmesine, 10.04.2014 tarihinde oybirliğiyle karar verildi.
