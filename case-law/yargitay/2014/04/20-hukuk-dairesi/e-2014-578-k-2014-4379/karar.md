@@ -1,0 +1,17 @@
+20. Hukuk Dairesi 2014/578 E. , 2014/4379 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında... Köyünde bulunan 105 ada 572 parsel sayılı 1248,81 m² yüzölçümündeki taşınmaz, bahçe niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir.
+Davacı Hazine, dava konusu taşınmazın Devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu iddiasıyla dava açmıştır.
+Mahkemece davanın reddine ve dava konusu parselin tesbit gibi tapuya tesciline karar verilmiş, Hazine vekilinin temyizi üzerine hüküm, Yargıtay 20. Hukuk Dairesinin 13/02/2012 tarih ve 2012/1457 E. - 2012/1770 K. sayılı kararı ile bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; " Mahkemece taşınmazın Devlete ait yerlerden olmayıp davalı yararına kazandırıcı zamanaşımı zilyetliği yoluyla edinme koşullarının oluştuğu gerekçesiyle davanın reddine karar verilmiş ise de, yapılan araştırma ve inceleme hükme yeterli değildir. Şöyle ki; taşınmazın sınırında 105 ada 660 sayılı orman parseli bulunduğu halde, taşınmazın orman sayılan yerlerden olup olmadığı yönünden araştırma yapılmamış, komşu parsel tutanak suretleri ve varsa dayanak belgeleri getirtilmemiş, çekişmeli taşınmaz üzerindeki zilyetliğin ne zaman başladığı, ne şekilde sürdürüldüğü, imar ve ihyanın ne zaman başlayıp tamamlandığı, davalıların bağımsız 20 yıl süreyle zilyetliğinin bulunup bulunmadığı, taşınmazın davalılara ne şekilde geçtiği yöntemine uygun olarak araştırılmamış, taşınmazın sulu ya da kuru tarım arazisi olup olmadığı, 3402 sayılı Kanunun 14/son maddesi gereğince davalılar adına aynı çalışma alanı içerisinde belgesizden zilyetliğe dayalı olarak tesbit ve tescil edilen taşınmaz olup olmadığı da araştırılmamış'' olduğuna değinilmiştir.
+Mahkemece, bozma kararına uyulduktan sonra davanın reddine, 105 ada 572 parsel sayılı taşınmazın tesbit gibi tesciline karar verilmiş, hüküm, davacı Hazine vekili tarafından esasa yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tesbitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu, 3116 sayılı Kanuna göre yapılmış; 17.05.1947 tarihinde ilân edilerek, 17.08.1947 tarihinde kesinleşmiştir. 21.07.2009 tarihinde ilân edilen 3402 sayılı Kanunun 11. maddesi gereğince yapılan kadastro çalışmaları bulunmaktadır
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak, uzman orman bilirkişisi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada, çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu, ayrıca, çekişmeli taşınmaza komşu 545, 546, 547 ve 567 parsel sayılı taşınmazların gerçek kişi adına hükmen tescillerinin kesinleştiği belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince harç alınmasına yer olmadığına
+10.04.2014 gününde oy birliği ile karar verildi.
