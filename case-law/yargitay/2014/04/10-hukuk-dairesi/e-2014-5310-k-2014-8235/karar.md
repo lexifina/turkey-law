@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2014/5310 E. , 2014/8235 K.
+
+"İçtihat Metni"Mahkemesi : Karaman İş Mahkemesi
+Tarihi : 21.11.2013
+No : 2013/73-2013/211
+
+Dava, sigorta başlangıç tarihi belirlenmek suretiyle yaşlılık aylığına hak kazandığının tespiti ile aylıkların yasal faiziyle birlikte tahsili istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Davacı, Hollanda'da çalışmaya başladığı tarih esas alınarak yurtiçi sigorta başlangıç tarihi belirlenip, 01.12.2012 tarihinden itibaren yaşlılık aylığına hak kazandığının tespitine karar verilmesini istemiştir. Mahkemece, “...davacının sigorta başlangıç tarihi 01.10.1983 olarak kabul edilse bile 25 yıl sigortalılık şartınının oluşmayacağı...” gerekçesiyle davanın reddine karar verilmiştir. Ancak, davacı 06.11.2012 tarihinde davalı Kurumdan yaşlılık aylığı tahsis talebinde bulunmuş olup, sigorta başlangıç tarihinin talep gibi 01.10.1983 olarak kabulü halinde sigortalılık süresinin 29 yıldan fazla olacağı açıktır. Bu nedenle davacının sigorta başlangıç tarihi belirlenerek tahsis şartlarının değerlendirilmesi gerekir.
+2-Türkiye Cumhuriyeti ile Hollanda arasında imzalanan Sosyal Güvenlik Sözleşmesinin, konuya ilişkin 29’uncu maddesi hükmü, Malullük, Yaşlılık ve Ölüm sigortaları hakkındaki Türk mevzuatının uygulanmasında, sigortalı, Türkiye’de yaşlılık sigortasına tabi işe girmeden önce, Hollanda’da bir yaşlılık sigortasına tabi olmuşsa, bahis konusu Hollanda rejimine tabi olduğu ilk günün, Türk mevzuatına göre yaşlılık sigortasına tabi işe ilk defa girdiği gün olarak kabul edileceğini öngörmüştür. Ancak bunun için Hollanda Sigorta Merciinden anılan sözleşmenin 29’uncu maddesine uygun şekilde yurtdışı çalışmalarını gösterir çalışma belgeleri getirtilerek sigortalının Hollanda yaşlılık rejimine ilk tabi olunan tarih tereddüde mahal bırakmayacak şekilde belirlenmelidir.
+
+Somut olayda; her ne kadar Rotterdam Başkonsolosluğu Çalışma ve Sosyal Güvenlik Ateşeliği’nin yazısında, davacının 01.10.1983 – 12.03.2010 tarihleri arasındaki dönemde Hollanda’da çalıştığı işyerleri ve dönemleri gösterilmiş ise de; anılan belgenin, davacının Ateşeliğe ibraz ettiği belgelere istinaden düzenlendiği, Hollanda Sigorta Merciine ait bulunmadığı ve Hollanda yaşlılık sigorta rejimi bilgilerini içermediği anlaşılmaktadır. Bu durumda; yukarıdaki açıklamalar çerçevesinde, davacıya ait Hollanda yaşlılık sigorta rejimine tabi sigortalılık sürelerini gösterir Hollanda Sigorta Mercii hizmet cetvelleri gibi ilgili kayıt ve belgeler davalı Kurum’dan usulünce celbedilip, Hollanda yaşlılık rejimine ilk tabi olunan tarih belirlenerek, sonucuna göre bir karar verilmesi gerekir.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın, eksik inceleme ve araştırmayla yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma gerekir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 10.04.2014 gününde oybirliğiyle karar verildi.
