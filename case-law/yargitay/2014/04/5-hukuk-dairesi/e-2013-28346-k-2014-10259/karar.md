@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2013/28346 E. , 2014/10259 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş, davalı vekili de temyiz dilekçesinde duruşma isteminde bulunuş olmakla, duruşma için belirlenen 10.04.2014 günü temyiz eden davacı idare vekili Av. Gizem Yaşar ile davalı vekilinin yüzlerine karşı duruşmaya başlanarak, taraf vekillerinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince vekilince temyiz edilmiştir.
+Çayır niteliğindeki kabulü ile olduğu gibi kullanılması halinde getireceği net gelirine göre üzerinde bulunan ağaçlara ise yaş cins ve verim durumuna göre maktuen değeri tespit edilmesinde, bir isabetsizlik görülmemiştir. Ancak,
+1- Dava konusu taşınmazın acele el koyma kararından sonra davalı taraf adına bankaya bloke edilen bedelin, tespit edilen kamulaştırma bedelinden mahsup edilerek fark bedelin ödenmesine karar verilmesi gerekirken infazda tereddüt yaratacak şekilde hüküm kurulması,
+Doğru olmadığı gibi
+2-Kamulaştırma bedelinin tespiti için açılan dava dört ay içinde sonuçlandırılamadığından 6459 sayılı Yasanın 6. maddesi ile 2942 sayılı Kamulaştırma Kanununun 10. maddesine eklenen 9. fıkra uyarınca, acele el koyma dosyasında tespit edilen miktarın belirlenen kamulaştırma bedelinden mahsubundan sonra kalan fark bedele dört aylık sürenin bitimi tarihinden karar tarihine kadar kanuni faiz işletilmesi gerektiğinden,
+Gerekçeli kararın hüküm fıkrasının;
+a)3 nolu bendinin hükümden çıkarılmasına yerine (Acele el koyma dosyasında davalı adına bloke edilen bedelin 11.564,08-TL tespit edilen kamulaştırma bedelinden mahsup edilmesinden sonra kalan 9112,47 TL fark bedelin davalıya derhal ödenmesine, bu hususta ilgili bankaya yazı yazılmasına)cümlelerinin yazılmasına
+b)1 nolu tespitine kelimesinden sonra gelmek üzere (Acele el koyma dosyasında davalı adına bloke edilen bedelin tespit edilen kamulaştırma bedelinden mahsup edilmesinden sonra kalan 9.112,47 TL fark bedele , 17.09.2012 tarihinden, karar tarihine kadar geçen süre için yasal faiz işletilmesine,) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, taraflara karşılıklı olarak Avukatlık Asgari Ücret Tarifesi gereğince 1.100,00-TL vekalet ücretinin davalıdan alınarak davacıya, 1.100,00-TL vekalet ücretinin de davacıdan alınarak davalıya verilmesine, 10.04.2014 gününde oybirliğiyle karar verildi.
