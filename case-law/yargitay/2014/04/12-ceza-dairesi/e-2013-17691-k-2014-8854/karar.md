@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/17691 E. , 2014/8854 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2013/180344
+Mahkemesi : Ankara 3. Sulh Ceza Mahkemesi
+Tarihi : 08/11/2012
+Numarası : 2012/483 - 2012/2535
+Suç : Taksirle yaralama
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü :
+Olay günü gündüz saat 18.45 sıralarında, sanığın, idaresindeki oto ile, meskun mahal içi, tek yönlü, 12 metre genişliğindeki Necatibey caddesi üzerinde, yolun sol şeridinden seyir halindeyken, olay yerindeki yaya üst geçidini kullanmadan yolun sağından soluna doğru karşıdan karşıya geçmekte olan katılana, yolun sol tarafında, otonun sağ ön yan kısmıyla çarpması sonucu, katılanın, 2. ( orta) derece medial malleol kemik kırığı meydana gelecek şekilde yaralandığı olayda, olayın sanığın, sürekli yoğun bir araç trafiğinin olduğu Ankara şehir merkezindeki Atatürk Bulvarından yine aynı yoğunluktaki Necatibey Caddesine girdiği sırada ve kavşak başındaki yaya üst geçidinin hemen altında meydana gelmesi, sanığın, olayın katılanın kulağında kulaklık olduğu halde aniden yola çıkması, klakson çalarak uyarıda bulunduğu halde kulaklık nedeniyle kendisini duymaması ve arkasındaki akıcı araç trafiği nedeniyle duramamasından dolayı ve sağ dikiz aynasının katılanın koluna çarpmasıyla katılanın aracın önüne düşmesi şeklinde gerçekleştiği yolundaki savunması ve katılanın, diğer yayaların da üst geçidi kullanmadığı ve yayalarla birlikte yolu karşıdan karşıya geçerken diğer yayaların yolun ortasında durduğunu kendisinin farkedemeyip yoluna devam etmesiyle sanığın aracının kendisine çarptığı yolundaki beyanı birlikte değerlendirildiğinde, hemen yanındaki üst geçidi kullanmayan çevredeki uyaranları duymasına engel olacak şekilde kulaklıkla müzik dinleyerek ve dalgın şekilde araç yolunu geçmeye çalışan katılanın olayda tam kusurlu olduğu ve bu oluş karşısında sanığa yüklenecek kusur bulunmadığı gözetilmeden, beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 10/4/2014 tarihinde oybirliğiyle karar verildi.
