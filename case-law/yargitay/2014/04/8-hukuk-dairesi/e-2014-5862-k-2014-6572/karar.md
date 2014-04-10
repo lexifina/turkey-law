@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2014/5862 E. , 2014/6572 K.
+
+"İçtihat Metni"MAHKEMESİ : Aksaray İcra Hukuk Mahkemesi
+TARİHİ : 30/01/2013
+NUMARASI : 2012/147-2013/47
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+
+1-Kıymet taktirine itiraza ilişkin temyiz incelemesinde: İcra Mahkemesi kararlarından hangilerinin temyiz olunabileceği özel hükümlerle ve genel olarak da İİK'nun 363. maddesinde birer birer açıklanıp gösterilmiştir. Bunların dışında kalan Mahkeme kararları kesindir. Yargıtay'ca incelenmesi istenen karar bu maddelerle tespit edilen kararlar arasına girmeyip kesin nitelikte bulunduğundan temyiz dilekçesinin REDDİNE,
+2-Borca itiraza ilişkin temyiz incelemesinde:
+İİK’nun 150/ı maddesinde: "....ipotek akit tablosu kayıtsız ve şartsız bir para borcunu ihtiva etmese dahi, krediyi kullandıran taraf, krediyi kullanan tarafa ait cari hesabın kesilmesine veya kısa, orta, uzun vadeli kredi hesabının muaccel kılınmasına ilişkin hesap özetinin veya gayrinakdi kredinin ödenmiş olması nedeniyle tazmin talebinin veya borcun ödenmesine ilişkin ihtarın noter aracılığıyla krediyi kullanan tarafa kredi sözleşmesinde yazılı ya da ipotek akit tablosunda belirtilen adrese gönderilmek suretiyle tespit edildiğini veya 68/b maddesi gereğince tebliğ edilmiş sayıldığını gösteren noterden tasdikli bir sureti icra müdürüne ibraz ederse icra müdürü 149. madde uyarınca işlem yapar..." hükmüne yer verilmiştir. Anılan maddenin devamında ihtara itiraz halinde borçlunun İcra Mahkemesi'ne şikayet hakkı bulunduğu, bu halde de krediyi kullandıran tarafın alacağını İİK'nun 68. maddesi çerçevesinde diğer belgelerle ispat etmesi gerekliliğine yer verilmiştir.
+Somut olayda, alacaklı Banka tarafından borçluya anılan maddede belirtildiği şekilde Noter aracılığıyla ihtarname gönderilmiş, bu ihtarnameye borçlu tarafından süresi içinde Aksaray Noterliği'nin 27.03.2012 tarih 04575 yevmiye numaralı İhtarnamesi ile itiraz edilmiştir. Yukarıda açıklandığı üzere ipoteğin limit ipoteği olması ve ihtarnameye süresi içinde itiraz edilmesi borçluya icra emri gönderilmesine engel teşkil etmez. Bu durum sadece krediyi kullanan tarafa İcra Mahkemesi'ne şikayet hakkı verir. O halde Mahkemece İİK'nun 150/ı maddesinin göndermesiyle aynı Kanunun 68/b. maddesi çerçevesinde bilirkişi incelemesi yapılarak değerlendirilmesi ve bu şekilde sonuca gidilmesi gerekirken yazılı gerekçe ile davanın reddi isabetsizdir.
+SONUÇ: Yukarıda açıklanan nedenlerle borçlu vekilinin temyiz itirazlarının kısmen kabulüyle, Usul ve Yasa hükümlerine uygun bulunmayan hükmün İİK'nun 366 ve HUMK'nun 428. maddesi gereğince BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 10.04.2014 tarihinde oybirliğiyle karar verildi.
