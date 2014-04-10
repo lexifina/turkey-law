@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2013/29198 E. , 2014/10250 K.
+
+"İçtihat Metni"MAHKEMESİ : Kargı Asliye Hukuk Mahkemesi
+TARİHİ : 12/07/2013
+NUMARASI : 2013/632-2013/1562
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi, davacı idare ve davalılardan S.. Ç.. vekillerince verilen dilekçeler ile istenilmiş, davalı S.. Ç.. vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 10.04.2014 günü usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden tarafların yokluklarında incelemenin evrak üzerinden yapılmasına karar verilerek, dosyadaki kâğıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm,davacı idare ve davalılar S.. Ç..ve M..a E.. vekillerince temyiz edilmiştir
+Çeltik arazisi niteliğindeki taşınmazlara gelir metodu esas alınarak değer biçilmesi yöntem olarak doğrudur. Ancak;
+4650 sayılı yasa ile değişik 2942 Sayılı Kanunun 10.maddesi gereğince açılan tespit ve tescil davalarında değerlendirme; aynı kanunun 15. maddesi uyarınca dava tarihi itabarıyla yapılır.
+Bu nedenle dava konusu taşınmaza değerlendirme tarihi olan 2013 yılı resmi verileri esas alınarak değer biçilmesi gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Davacı idare ve davalı S.. Ç.. ve M.. E.. vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle HUMK’nun 428.maddesi gereğince BOZULMASINA, temyiz edenlerden peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 10.04.2014 gününde oybirliğiyle karar verildi.
