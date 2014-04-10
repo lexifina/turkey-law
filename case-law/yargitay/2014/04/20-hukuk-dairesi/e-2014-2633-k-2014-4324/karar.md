@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2014/2633 E. , 2014/4324 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı, dava dilekçesinde sınırlarını bildirdiği... Köyü ...mevkiinde bulunan 15 dönüm miktarındaki bir parça taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medenî Kanunun 713. maddesi hükmüne göre adına tescilini istemiştir.
+Mahkemece davanın kabulü ile fen bilirkişileri ...ve ... tarafından müşterek düzenlenen 19/02/2010 havale tarihli rapor ve eki krokisinde (A) harfi ile işaretli ve kırmızı boyalı 18342,14 m² yüzölçümlü bölümün davacı gerçek kişi adına tapuya tesciline karar verilmiş; hüküm, Yargıtay 20. Hukuk Dairesinin 24/01/2011 tarih ve 2010/14861-2011/646 sayılı kararı ile bozulmuştur.
+Hükmüne uyulan bozma kararında özetle: "Mahkemece yapılan araştırma ve incelemenin hüküm kurmaya yeterli olmadığı, bu nedenle yeniden yapılacak keşifte, eski tarihli ve 15 - 20 yıl önceye ait çift hava fotoğrafları ve memleket haritaları incelenerek taşınmazın niteliği ve kullanım durumunun araştırılması, orman sayılmayan ve zilyetlikle kazanılabilecek yerlerden olduğunun saptanması halinde zilyetlikle taşınmaz edinme koşullarının oluşup oluşmadığının araştırılarak sonucuna göre bir karar verilmesi” gereğine değinilmiştir.
+Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne ve dava konusu...Köyünde bulunan 18.09.2012 günlü fen bilirkişi krokisinde (A) ile gösterilen 18342,14 m²'lik taşınmazın tarım arazisi niteliğiyle davacı adına tapuya kayıt ve tesciline karar verilmiş, hüküm, davalılar Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tescili istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+Taşınmazın bulunduğu yerde genel arazi kadastrosu işlemi 1976 yılında yapılmış ve sonuçları 16.08.1976 - 17.09.1976 tarihleri arasında ilân edilmiş ve kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada, çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 10/04/2014 gününde oy birliği ile karar verildi.
