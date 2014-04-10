@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/16557 E. , 2014/8894 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62-1,50/1-a,52/2-4. maddeleri
+gereğince mahkumiyet.
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde gece vakti meskun mahalde, yolun ortasında durarak kimseye yol vermeyen ve ihbar üzerine 50 dakika sonra yapılan ölçümde 248 promil alkollü olduğu anlaşılan sanık hakkında, kasıtlı suçlar açısından temel cezanın belirlenmesinde, TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca, işlenen fiilin ağırlığıyla orantılı olacak şekilde, maddede öngörülen alt ve üst sınırlar arasında, hakkaniyete uygun bir cezaya hükmolunması gerekirken, asgari hadden ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın suçsuz olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 10.04.2014 tarihinde oybirliğiyle karar verildi.
