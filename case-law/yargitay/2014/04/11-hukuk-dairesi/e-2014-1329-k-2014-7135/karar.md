@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2014/1329 E. , 2014/7135 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Malatya 1. Asliye Hukuk Mahkemesi’nce verilen 18.01.2012 gün ve 2010/478-2012/27 sayılı kararı onayan Daire’nin 12.11.2013 gün ve 2012/3445-2013/20288 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkiline ait kayısı bahçelerinin ''don'' rizikosuna karşı davalıya bitkisel ürün sigorta poliçesi ile sigorta teminatı altına alındığını, 2010 yılı Mart ayı içinde meydana gelen don olayı sebebiyle kayısı ağaçlarındaki meyvelerin zarar görmesine rağmen davalının hasar bedelini ödemediğini ileri sürerek, şimdilik 8.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte tahsilini talep etmiş, ıslah dilekçesi ile de 95.200,00 TL'nin tahsilini istemiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece davanın kısmen kabulüne dair verilen kararın davalı vekillince temyizi üzerine karar Dairemizin 2012/3445 Esas, 2013/20288 Karar sayılı ilamıyla onanmıştır.
+Davalı vekili karar düzeltme isteminde bulunmuştur.
+Dava, bitkisel ürün sigortaları poliçesinden kaynaklanan alacak istemine ilişkindir.
+Somut uyuşmazlıkta, davanın dayanağını oluşturan sigorta poliçesinde Tarım Kredi Kooperatifi "Dain ve Mürtehin" olarak gösterilmiştir. Bu durumda Tarım Kredi Kooperatifi'nin rehin hakkı bulunduğundan, sigortadan tazminat talep etme hakkı da öncelikle ona ait olup, sigortalı ancak lehine rehin verilen alacaklının açık muvafakatini almak şartıyla ve kendi menfaati de zedelendiği takdirde tazminat isteme hakkına sahip olur.
+Buna göre mahkemece, asıl dava ve talep hakkına sahip dava dışı kooperatiften alınmış, açılan davaya muvafakat veya icazetleri olduğuna dair gerekli belgeyi sunması için davacı tarafa süre verilmesi ve bu usulü eksiklik tamamlandığı takdirde işin esasına girilmesi gerekirken, davacı ...'ın aktif taraf sıfatının (husumet) varlığına ilişkin olan ve mahkemece re’sen göz önünde bulundurulması gereken bu yön üzerinde durulmadan yazılı şekilde uyuşmazlığın esasına girilerek anılan poliçeye dayalı olarak karar verilmesi doğru görülmediğinden davalı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 2012/3445 Esas, 2013/20288 Karar sayılı onama kararının kaldırılarak yerel mahkeme kararının bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile Dairemizin 2012/3445 Esas, 2013/20288 Karar sayılı onama kararının kaldırılarak yerel mahkeme kararının BOZULMASINA, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 10.04.2014 tarihinde oybirliğiyle karar verildi.
