@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2013/24736 E. , 2014/10271 K.
+
+"İçtihat Metni"MAHKEMESİ : Şenkaya Asliye Hukuk Mahkemesi
+TARİHİ : 28/02/2013
+NUMARASI : 2012/97-2013/27
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş, davalı vekili de temyiz dilekçesinde duruşma isteminde bulunuş olmakla, duruşma için belirlenen 10.04.2014 günü temyiz eden davacı idare vekili Av. ..Y.. ile davalı vekilinin yüzlerine karşı duruşmaya başlanarak, taraf vekillerinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor hüküm kurmaya elverişli değildir. Şöyle ki;
+1-Dava konusu taşınmazın kamulaştırılan kısmı üzerinde ağaç bulunup bulunmadığı ararştırılıp,üzerinde ağaç bulunması halinde ağaçların sayı ve özeliklerine göre bu kısma kapama meyve bahçesi niteliği verip vermediği araştırılıp sonucuna göre karar verilmesi gerekirken, taşınmaza kapama karışık meyve bahçesi olarak kabul eden bilirkişi raporu uyarınca yazılı şekilde karar verilmesi,
+2- Dava konusu taşınmazın acele el koyma kararından sonra davalı taraf adına bankaya bloke edilen bedelin, tespit edilen kamulaştırma bedelinden mahsup edilerek fark bedelin ödenmesine karar verilmesi gerekirken infazda tereddüt yaratacak şekilde hüküm kurulması,
+Doğru olmadığı gibi,
+3-2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, Anayasa Mahkemesi’nin 19.12.2013 tarih ve 2013/817 başvuru numaralı 1. bölüm kararı da göz önüne alınarak, kamulaştırma bedeline17.09.2012 tarihinden, karar tarihine kadar geçen süre için yasal faiz yürütülmesi gerektiğinden,
+Taraf vekillerince temyiz itirazları doğrultusunda hükmün açıklanan nedenle HUMK’nun 428.maddesi gereğince BOZULMASINA, peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, taraflara karşılıklı olarak Avukatlık Asgari Ücret Tarifesi gereğince 1.100,00-TL vekalet ücretinin davalıdan alınarak davacı idareye, 1.100,00-TL vekalet ücretinin de davacı idareden alınarak davalıya verilmesine, 10.04.2014 gününde oybirliğiyle karar verildi.
