@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/7764 E. , 2014/6999 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/62806
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 10.02.2014 gün ve 2013/3156/10281 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 21.02.2014 gün ve KYB 2014/62806 sayılı ihbarnamesi ile;
+Ödeme şartını ihlâl suçundan sanık T.. H.. hakkında yapılan yargılama neticesinde beraatine ilişkin Sivas İcra Ceza Mahkemesinin 24/09/2013 tarihli ve 2013/683-954 sayılı kararına karşı müşteki vekili tarafından yapılan itirazın kabulü ile anılan kararın kaldırılmasına dair Sivas 1. Asliye Ceza Mahkemesinin 23/10/2013 tarihli ve 2013/404 değişik iş sayılı kararını kapsayan dosyanın incelenmesinde,
+Dosya kapsamına göre, Sivas İcra Ceza Mahkemesince verilmiş bulunan karara karşı yapılan itirazın kabul edilmiş olması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu’nun 271/2. maddesi hükmü gereğince, itirazın konusu hakkında da bir karar verilmesi gerektiği gözetilmeksizin, yazılı şekilde hüküm kurulmasında isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istenilmiş olmakla, Dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre, kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden, Sivas 1. Asliye Ceza Mahkemesinin 23.10.2013 gün, 2013/404 değişik iş sayılı kararının 5271 sayılı CMK’nun 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde takdir ve ifasına, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.04.2014 gününde oybirliğiyle karar verildi.
