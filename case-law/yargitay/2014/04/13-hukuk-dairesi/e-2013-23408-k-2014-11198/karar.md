@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2013/23408 E. , 2014/11198 K.
+
+"İçtihat Metni"MAHKEMESİ : Konya Tüketici Mahkemesi
+TARİHİ : 31/05/2013
+NUMARASI : 2013/229-2013/427
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı G.. B.. avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalıların birlikte inşaa ederek satışa sundukları devremülklerden bir adet A grubu tipini harici sözleşme ile 410,00 TL karşılığında satın aldığını, değerini peşin ödediğini, ancak davalıların devre mülkleri teslim etmedikleri gibi, projeninde iptal edildiğini ileri sürerek devre mülk için belirlenen 7.500,00 TL tazminatın 12.08.1997 tarihinden itibaren işleyecek mevduata uygulanan en yüksek faiziyle birlikte tahsilini istemiştir.
+Davalılardan G.. B.. sözleşmede belediyenin imzası olmaması nedeniyle her zaman sözleşme düzenlenebileceğini bu yüzden bedelden sorumlu olmadıklarını belirterek davanın reddini talep etmiştir.
+Mahkemece, devre mülkün rayiç değeri olan 7500 TL'nın dava tarihinden işleyecek yasal faiziyle davalılardan tahsiline karar verilmiş; hüküm, davalı Gazipaşa Belediyesi tarafından temyiz edilmiştir.
+1-Dava devremülk satışından doğan tazminat istemine dayanmaktadır. Davacı delil olarak bilgisayar çıktılı sözleşme ve kuşe kağıtlı kombi antetli ödeme belgesini göstermiştir.Davalı ise YHGK'nun 2010/13-516 E. 2011/6 K. nolu ilamının naylon sözleşmeler düzenlenmesine aracı kılınarak dava kazanılmasının kötüye kullanıldığını, satış tarihinden sonra düzenlenmiş sözleşmeler olabileceğini, ödemelerin belediye kasasına girmemesi nedeniyle tüm belgeler üzerindeki imza, yazı ve rakamların mürekkep yaş
+(yazı yaşı tespiti) yöntemiyle düzenleniş tarihinin belirlenmesi gerektiğini talep etmiştir. Mahkemece dava kabul edilmiştir. Davacının ibraz ettiği sözleşmede belediye adına atılan imzanın temsilci sıfatıyla şirket yetkilisi tarafından atılmasının hukuken bağlayıcılığı yoktur. Sözleşmenin bu haliyle her zaman düzenlenmesi imkan dahilindedir. Sözleşme ve ödeme belgeleri davalı şirketin ticari defter ve belgeleri ile de doğrulanmamıştır. Bu nedenle davalının savunması doğrultusunda sözleşme ve ödeme belgelerinin asılları üzerinde bilirkişi incelemesi yapılması gerekir. Hal böyle olunca sözleşme ve eklerinde kullanılan bilgisayar yazı stili ve kullanılan fontun sözleşme tarihinde kullanımda olup olmadığı, belgelerdeki kaşe, mühür, pul gibi ilişik materyallerin içeriğine ve bilgisayar yazı teknolojisine varıncaya kadar bir bilgisayar mühendisine inceleme yaptırılarak gerek görüldüğünde dosyanın diğer seri dosyalarla birlikte İstanbul Üniversitesi Adli Tıp Enstitüsü’ne gönderilip uzman bilirkişiden taraf ve yargı denetimine uygun rapor alınmalıdır. Mahkemece değinilen bu yön gözardı edilerek, dayanak belgelerin sıhhati ispatlanmış gibi davanın kabulüne karar verilmiş olması usul ve yasaya aykırı olup bozmayı gerektirir.
+2-Bozma nedenine göre davalı belediyenin sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, 2. bentte gösterilen nedenle davalının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, 11.04.2014 gününde oybirliğiyle karar verildi.
