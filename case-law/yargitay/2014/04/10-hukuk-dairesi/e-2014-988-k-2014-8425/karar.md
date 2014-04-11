@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2014/988 E. , 2014/8425 K.
+
+"İçtihat Metni"Mahkemesi : Gaziantep 1. İş Mahkemesi
+Tarihi : 28.11.2013
+No : 2011/514-2013/427
+
+Dava, 01.02.1998-01.02.2006 tarihleri arasında davalı işverene ait minibüste şoför olarak hizmet akdine dayalı geçen çalışmaların tespiti istemine ilişkindir.
+Mahkeme, ilâmında belirtildiği şekilde davanın kabulüne karar vermiştir.
+Hükmün, davalılar vekillerince temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı 506 sayılı Kanunun 79/10. maddesidir. Anılan Kanunun 6. maddesinde ifade edildiği üzere, “sigortalı olmak hak ve yükümünden kaçınılamaz ve vazgeçilemez.” Anayasal haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi gözetildiğinde, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin davalar, kamu düzenine ilişkin olduğundan, özel bir duyarlılık ve özenle yürütülmesi zorunludur. Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde re’sen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır .
+İncelenen dava dosyasında, dosyada yer alan bilgi ve belgeler karar vermeye elverişli görünmemektedir. Bu bakımdan; talep konusu dönemde davalı işverenin aracının kimler tarafından kullanıldığı yöntemince araştırılmalı, mezkur dolmuşta davacı ile birlikte vardiyalı olarak çalışan kişi yada kişiler ve işveren bordrolarında kayıtlı kişiler ile yoksa aynı yörede komşu veya benzeri işleri yapan başka işverenler ve bu işverenlerin çalıştırdığı bordrolara geçmiş kişiler ve gerektiğinde davacının çalışmalarını bilebilecek tarafsız tanıklar yöntemince gerekirse re'sen saptanarak, çalışmaların varlığı ve süresi yönünden bilgi ve görgülerine başvurulmalı, yargılama sürecinde dinlenen tanık anlatımlarının değerlendirilmesinde; tanıkların
+Kurum kayıtlarında görünen çalışmalarına ilişkin belgeler getirtilerek şoför olarak çalışıp çalışmadıkları, çalışmışlarsa işverenlikleri araştırılarak beyanları denetlenmeli, belirdiği takdirde tanık anlatımları arasındaki çelişkiler giderilmeli böylece bu konuda gerekli tüm soruşturma yapılarak uyuşmazlık konusu husus, hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde çözümlenip, deliller hep birlikte değerlendirilip takdir edilerek, varılacak sonuca göre bir karar verilmelidir.
+Mahkemenin, yukarıda açıklanan esaslar doğrultusunda araştırma yaparak elde edilecek sonuca göre karar vermesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalılar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalı M.. B..'e iadesine, 11.04.2014 gününde oybirliğiyle karar verildi.
