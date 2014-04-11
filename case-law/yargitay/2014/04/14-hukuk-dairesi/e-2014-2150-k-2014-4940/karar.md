@@ -1,0 +1,20 @@
+14. Hukuk Dairesi 2014/2150 E. , 2014/4940 K.
+
+"İçtihat Metni"MAHKEMESİ : Bakırköy 6. Sulh Hukuk Mahkemesi
+TARİHİ : 11/07/2013
+NUMARASI : 2011/4-2013/690
+
+Davacı vekili tarafından, davalı aleyhine 03.01.2011 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 11.07.2013 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+Dava, 2502 ada 8 parsel sayılı taşınmazda bulunan 10, 8, ve 2 no'lu bağımsız bölümler üzerindeki ortaklığın aynen taksim, olmadığı takdirde satış suretiyle giderilmesi isteğine ilişkindir.
+Mahkemece, dava konusu 2 no’lu bağımsız bölüm üzerindeki ortaklığın satış suretiyle giderilmesine, 8 no’lu bağımsız bölümün davacı M.. T.. adına tapuya tesciline, 10 no’lu bağımsız bölümün davalı S.. S.. adına tapuya tesciline karar verilmiştir.
+Hükmü, davalı vekili temyiz etmiştir.
+Türk Medeni Kanunu’nun 642. maddesine göre; “Mirasçılardan her biri, sözleşme veya kanun gereğince ortaklığı sürdürmekle yükümlü olmadıkça, her zaman mirasın paylaşılmasını isteyebilir. Her mirasçı, terekedeki belirli malların aynen, olanak yoksa satış yoluyla paylaştırılmasına karar verilmesini sulh mahkemesinden isteyebilir. Mirasçılardan birinin istemi üzerine hakim, terekenin tamamını ve terekedeki malların her birini göz önünde tutarak, olanak varsa taşınmazlardan her birinin tamamının bir mirasçıya verilmesi suretiyle paylaştırmayı yapar. Mirasçılara verilen taşınmazların değerleri arasındaki fark para ödenmesi yoluyla giderilerek miras payları arasında denkleştirme sağlanır…”; 650. maddesinde ise; “Mirasçılar, tereke mallarından mirasçı veya
+ortak kök sayısınca pay oluştururlar. Anlaşma olmazsa, mirasçılardan her biri, payların oluşturulmasını sulh mahkemesinden isteyebilir. Payların oluşturulmasında hakim, yerel adetleri, mirasçıların kişisel durumlarını ve çoğunluğun arzusunu göz önünde bulundurur. Payların özgülenmesi mirasçıların anlaşması uyarınca yapılır. Buna olanak bulunmazsa kur'a çekilir.” hükmü yer almaktadır.
+Bu hükümlerden açıkça anlaşılacağı üzere hakim, miras yoluyla intikal eden terekenin tamamı ve terekedeki malların her birini göz önünde tutarak, olanak varsa taşınmazlardan her birinin tamamını bir mirasçıya vermek suretiyle paylaştırma yapabilir.
+Kanun koyucunun bu hükmü getirmekteki amacı öncelikle aynen paylaştırma isteyen mirasçılar arasındaki paylaşma konusundaki ihtilafın en uygun biçimde çözümlenmesi ve taşınmazların değerleri arasında fark bulunması halinde, gereğinde farkı para ödetmek yoluyla, denkleştirmenin sağlanmasıdır. Ayrıca payların özgülenmesinde mirasçıların anlaşması asıl olup, anlaşamazlarsa kura çekilecektir.
+Bu yolla aynen paylaştırmayı gerçekleştirme olanağı olan mahkemenin mirasçıları satışa zorlayacak bir yöntemi benimsemesi olanaklı olmadığı gibi açıklanan yasal düzenlemelere de aykırıdır.
+Somut olaya gelince; taraflarca 8 ve 10 no’lu bağımsız bölümlerin yukarıda belirtilen ilke ve esaslar doğrultusunda taksim suretiyle ortaklığının giderilmesi istenildiğinden ve 8 no’lu bağımsız bölümün davacıya, 10 no’lu bağımsız bölümün davalıya verilmesi hususunda taraflar anlaştıklarından 28.09.2011 tarihli bilirkişi raporuyla belirlenen 12.500,00 TL ivaz bedeli farkının davalı tarafından hükümden önce depo edilmesi için kesin süre verilmeli, depo edildiği takdirde taksim suretiyle ortaklık giderilmeli, depo edilmediği takdirde aynı hak karşı tarafa tanınmalı, her iki tarafın da ivaz bedelini kesin süre içerisinde depo etmemesi durumunda ise satış suretiyle ortaklığın giderilmesine karar verilmelidir.
+Mahkemece, değinilen hususlar gözetilmeksizin eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde yatırana iadesine, 11.04.2014 gününde oybirliği ile karar verildi.
