@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/4018 E. , 2014/7155 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 7. Asliye Ticaret Mahkemesi’nce verilen 02/11/2012 gün ve 2012/213-2012/527 sayılı kararı bozan Daire’nin 11/11/2013 gün ve 2013/4274-2013/20194 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin 02.03.1998 tarihli sessiz ortaklık katılım fonu ile davalı şirket bünyesindeki ... İnternational Marketing and Trading ... şirketine sessiz ortak olarak katılma talebinde bulunduğunu, ortaklık sözleşmesinin yapıldığını, müvekkilinin 06.03.1998 tarihinde 3.000,00 DM, 24.04.1998 tarihinde 5.000,00 DM, 29.05.1998 tarihinde 2.000,00 DM olmak üzere toplam 10.000,00 DM tutarındaki ortaklık katılım payını ödeyerek davalı şirkete ortak olduğunu, taahhüt edilmesine ve müvekkilince istenmesine rağmen katılım miktarının ve bundan doğan kar ve zararın müvekkiline ödenmediğini, paranın yatırıldığı ... ...'nin davalı şirket ve ortağına para aktarmak amacıyla kurulduğunu, davalıların sermaye piyasası kuruluna başvuru yapmadığını, halka arz izni almadığını, defterlerini usulune uygun şekilde tutmadığını, mevzuatın kendilerine yüklediği vazifeleri kasten yapmadıklarını, bu sebeplerle birinci dereceden sorumlu olduklarını ileri sürerek 10.000,00 DM karşılığı 12.015,00 TL katılım payının ticari faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalılar vekili davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Davalılar vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınmadığı anlaşılan 52,40 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyen davalılardan alınarak Hazine’ye gelir kaydedilmesine, 11/04/2014 tarihinde oybirliğiyle karar verildi.
