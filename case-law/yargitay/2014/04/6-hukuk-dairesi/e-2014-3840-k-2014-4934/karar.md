@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/3840 E. , 2014/4934 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra ... Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın kaldırılması ve tahliye davasına dair karar, davalı ve davacı tarafından süresi içinde alacağa hasren temyiz edilmekle mahkemece uyuşmazlık konusu değerin temyiz sınırının altında kaldığından temyiz isteğinin reddine karar verilmiştir. Red kararı yasal süre içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece itirazın kısmen kaldırılmasına, icra inkar tazminatına ve davalının kiralanandan tahliyesine karar verilmiş, karar davacı vekili tarafından, davalının ........2013 tarihinde yatırdığı ....200 TL ile 300 TL tutarında aidat alacağı için, davalı vekili tarafından ise alacak ve tahliye yönünden temyiz edilmiştir.
+...- Davacının temyiz itirazları yönünden; İ.İ.K.nun 4949 Sayılı Kanunla değiştirilen 363.maddesinin ....fıkrasının son cümlesi ve İ.İ.K.na 4949 Sayılı Kanunla eklenen Ek madde ... uyarınca yeniden değerleme oranı nazara alınarak uyuşmazlık konusu değerin karar tarihi itibariyle ....440.-TL’yi geçmediği anlaşıldığından mahkeme kararının temyiz kabiliyeti yoktur. Bu nedenle temyiz dilekçesinin REDDİNE, istek halinde peşin alınan temyiz harcının temyiz edene iadesine,
+...- Davalının temyiz itirazlarına gelince; Tarafların karşılıklı iddia ve savunmalarına dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun kararın ONANMASINA ve temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına .../04/2014 tarihinde oybirliğiyle karar verildi.
