@@ -1,0 +1,17 @@
+9. Ceza Dairesi 2012/9216 E. , 2014/4583 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, silahlı terör örgütünün propagandasını yapma
+Hüküm : 1- Sanık ... hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme ve silahlı terör örgütünün propagandasını yapma suçlarından: Beraat 2- Sanıklar ..., ..., ... hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan: Beraat 3- Sanıklar ..., ..., ..., ...hakkında: 3713 sayılı Kanunun 7/2, TCK'nın 62/1, 53/1, 63. maddeleri uyarınca mahkumiyet (08.03.2011 tarihli olay nedeniyle)
+4- Sanık ... hakkında:3713 sayılı Kanunun 7/2, TCK'nın 43/1, 62/1, 53/1, 63. maddeleri gereğince mahkumiyet
+Temyiz edenler : 1- Cumhuriyet savcısı, 2- Sanıklar müdafileri
+Dosya incelenerek gereği düşünüldü:
+Sanık ... hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan açılmış bir dava ve kurulmuş hüküm bulunmadığından Cumhuriyet savcısının temyiz talebi konusunda inceleme yapılmasına yer olmadığına,
+1- Sanık ... hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme ve silahlı terör örgütünün propagandasını yapma suçlarına ilişkin incelemede;
+Yapılan yargılama sonunda yüklenen suçların sanık tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle beraate ilişkin hükümlerin ONANMASINA,
+2- Sanıklar ..., ..., ... hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan kurulan hükme yönelik incelemede;
+Hükümden sonra 30.04.2013 tarihinde yürürlüğe giren 6459 sayılı Kanun ile 3713 sayılı Kanunun 7. maddesine eklenen 4. fıkra hükmü uyarınca, terör örgütüne üye olmamakla birlikte örgüt adına; 3713 sayılı Kanunun 7. maddesinin 2. fıkrasında ve 6. maddesinin 2. fıkrasında tanımlanan suçlar ile 06.10.1983 tarihli ve 2911 sayılı Kanunun 28. maddesinin 1. fıkrasında tanımlanan kanuna aykırı toplantı ve gösteri yürüyüşüne katılma suçunu işleyenler hakkında, 5237 sayılı TCK’nın 220. maddesinin 6. fıkrasında tanımlanan suçtan dolayı ayrıca ceza verilmeyecektir.
+TCK’nın 220/6. maddesinde yer alan “örgüt adına suç işleyen kişi, ayrıca örgüte üye olmak suçundan dolayı cezalandırılır” biçimindeki düzenlemenin yürürlükte olması, sanıklara yüklenen ve dosya kapsamına göre sübuta eren fiilin suç olmaktan çıkarılmamış bulunması karşısında; sanıklar hakkında CMK’nın 223/4. maddesi uyarınca ceza verilmesine yer olmadığına karar verilmesinde zorunluluk bulunması,
+3- Sanıklar ..., ..., ..., ...ve ... hakkında silahlı terör örgütünün propagandasını yapma suçundan kurulan hükümlere yönelik temyize gelince;
+Sanıklara yüklenen suçun tarihi, işlenme yöntemi ve temel şekli itibariyle gerektirdiği cezanın süresine göre; hükümden sonra yürürlüğe giren 6352 sayılı Kanunun geçici 1. maddesi kapsamında kaldığı ve anılan maddenin birinci fıkrasının "b" bendinde yer alan "kovuşturma evresinde, kovuşturmanın ertelenmesine karar verilir" şeklindeki düzenleme karşısında; sanıkların hukuki durumunun yeniden takdir ve tayininde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafileri ile Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı BOZULMASINA, 14.04.2014 tarihinde oybirliğiyle karar verildi.
