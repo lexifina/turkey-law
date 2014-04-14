@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2014/11917 E. , 2014/11671 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalı idare ile aralarında düzenlenen sözleşme uyarınca davalıya hizmet verdiğini,sözleşme süresince 5510 sayılı yasada yapılan değişikliğin davalı tarafından yanlış yorumlandığını ve şirketin istihkaklarından haksız kesintiler yapıldığını, 5510 sayılı yasanın 81 maddesine eklenen bende göre sigorta primlerini düzenli ödeyen ve sigortasız işçi çalıştırmayan işverenleri teşvik etmek amacıyla sigorta pirim oranının %5 lik kısmının hazinece karşılanacağının belirtildiğini, 5510 sayılı yasanın yürürlüğünden itibaren bu kanun gereğince 5 puanlık indirimleri uygulamak suretiyle sigorta primlerini tahakkuk ettirildiğini ve ödendiğini, ancak davalı idarenin söz konusu pirim indirimlerini hak edişlerinden haksız olarak kestiğini ileri sürerek 20.057,56 TL.nin davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne; 17.974,66 TL nin davalıdan tahsiline karar verilmiş,hüküm davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının sair temyiz itirazlarının reddi gerekir.
+2-Harçlar Kanunu' nun 13/j. maddesi gereği harç tan muaftır.Mahkemece,davalının harçtan muaf tutulmasına rağmen yargılama giderleri içinde yer alan 21,15 TL harcın davalıdan tahsili ile davacıya verilmesine karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.Ne var ki, bu yanlışlıkların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, usulün 438/7.maddesi uyarınca hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ;Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine,ikinci bentte açıklanan nedenlerle hüküm fıkrasının altıncı bendinin tümüyle hükümden çıkartılarak yerine “Davacı tarafça yapılan 128,00 TL tebligat,350,00 TL bilirkişi ücreti olmak üzere toplam 478,00 TL yargılama giderinden davanın kabul ve ret oranlarına göre 430,20 TL lik kısmının davalıdan alınarak davacıya verilmesine” cümlesinin yazılmasına,hükmün düzeltilmiş bu şekliyle ONANMASINA, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 14.4.2014 gününde oybirliğiyle karar verildi.
