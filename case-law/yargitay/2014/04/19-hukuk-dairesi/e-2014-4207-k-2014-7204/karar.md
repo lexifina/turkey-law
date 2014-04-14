@@ -1,0 +1,16 @@
+19. Hukuk Dairesi 2014/4207 E. , 2014/7204 K.
+
+"İçtihat Metni"MAHKEMESİ : Ordu 3. Asliye Hukuk Mahkemesi
+TARİHİ : 08/11/2013
+NUMARASI : 2013/4-2013/288
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davacı vekili ile davalı şirket temsilcisi tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili; müvekkili tarafından cari hesap alacağının tahsili amacıyla davalı aleyhine icra takibi başlatıldığını, davalının itirazı üzerine takibin durduğunu belirterek itirazın iptali ile takibin devamına ve %40'dan az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili; davanın reddine karar verilmesini istemiştir.
+Mahkemece toplanan deliller ve dosya kapsamına göre; sahibi lehine delil vasfına haiz davacı defterlerine göre davacı şirketin davalı şirketten takip miktarı kadar alacaklı olduğu gerekçesiyle davanın kabulüne, ayrıca alacak likit olduğundan %20 oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davacı şirket vekili ile davalı şirket temsilcisi tarafından temyiz edilmiştir.
+1)Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle gerekçeli kararın hüküm kısmında hükmedilen alacağın 5.734,50 TL olması gerekirken 5.34,50 olarak yazılmasının mahallinde her zaman düzeltilebilecek maddi hata niteliğinde bulunmasına göre, davalı vekilinin yerinde görülmeyen temyiz itirazlarının reddi gerekmiştir.
+2)İİK'nın 67/2 maddesindeki %40'dan ibaresi, 6352 sayılı Kanunun 11. maddesi ile %20'sinden şeklinde değiştirilmiştir. İİK.'nın 67. maddesinde değişiklik yapan 6352 sayılı Kanunun 11. maddesi 05.07.2012 tarihinde yürürlüğe girmiştir. 6352 sayılı Kanunun 38. maddesi ile İİK'ya eklenen geçici 10. maddeye göre, bu kanunun ilgili hükümlerinin yürürlüğe girdiği tarihten önce başlatılan takip işlemleri hakkında değişiklikten önceki hükümlerin uygulanmasına devam edilir. Geçici 10. maddesindeki “ takip işlemleri” ibaresini takip talebi olarak anlamak gerekir. Bu durumda 6352 sayılı Kanunun yürürlüğe girdiği 05.07.2012 tarihinden önce yapılmış olan icra takipleri üzerine açılan ve açılacak olan itirazın iptali davalarında icra inkar tazminatı asgari %40 olarak uygulanacaktır. 6352 sayılı Kanunun yürürlüğe girdiği 05.07.2012 tarihinden sonra yapılan icra takipleri üzerine açılacak itirazın iptali davalarında icra inkar tazminatı asgari % 20 olarak uygulanacaktır. Somut olayda davacının başlattığı icra takibinin tarihi 17.09.2010 olup, 6352 sayılı Kanunun 38. maddesi ile İİK'ya eklenen geçici 10. maddesi uyarınca davacı lehine %40 icra inkar tazminatına hükmedilmesi gerekirken %20 oranında icra inkar tazminatına hükmedilmesi anılan yasa hükmüne aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddine, (2) nolu bentte belirtilen nedenlerle hükmün davacı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 14.04.2014 gününde oybirliğiyle karar verildi.
