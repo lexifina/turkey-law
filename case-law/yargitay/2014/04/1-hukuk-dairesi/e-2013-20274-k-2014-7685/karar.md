@@ -1,0 +1,9 @@
+1. Hukuk Dairesi 2013/20274 E. , 2014/7685 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMES
+
+-KARAR-
+
+Taraflar arasındaki asıl uyuşmazlık kat mülkiyeti kurulu taşınmazda ortak alana elatmanın önlenmesi ve ecrimisil istemine ilişkindir.
+Yargıtay Büyük Genel Kurulunun 24.01.2014 tarih ve 1 sayılı kararı ile aynen kabul edilen ve 29.01.2014 günü Resmi Gazetede yayımlanarak 01.02.2014 tarihinde yürürlüğe giren hukuk dairelerine ilişkin işbölümü uyarınca temyiz incelemesi Yargıtay 18.Hukuk Dairesine ait bulunmaktadır.
+Hal böyle olunca, yukarıda açıklanan nedenlerle, dosyanın ilgisi yönünden anılan Daire Başkanlığına GÖNDERİLMESİNE, 14.42014 tarihinde oybirliğiyle karar verildi.
