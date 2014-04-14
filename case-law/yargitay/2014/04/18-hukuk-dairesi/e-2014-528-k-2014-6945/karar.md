@@ -1,0 +1,16 @@
+18. Hukuk Dairesi 2014/528 E. , 2014/6945 K.
+
+"İçtihat Metni"MAHKEMESİ : Seferihisar Asliye Hukuk Mahkemesi
+TARİHİ : 03/09/2013
+NUMARASI : 2011/276-2013/212
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın davalı U.. B.. yönünden reddine, diğer davalılar yönünden kabulüne karar verilmiştir. Hükmün davalılar vekilleri tarafından temyiz edilmesi üzerine dosya elektronik ortamda Dairemize gönderilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Dava konusu taşınmazın K.. M..'nce fiilen yol yapılmak suretiyle el atılan 6.619,00 m²’lik kısmının değerinin tespiti yönünden mahkemece bilirkişi incelemesi yaptırılmışsa da alınan rapor hüküm kurmaya yeterli değildir.
+Şöyle ki;
+Dava konusu taşınmazın değerlendirme tarihi olan 22/08/2011 gününde kesinleşmiş 1/1000 ölçekli uygulama imar planı içinde bulunup bulunmadığının, bu tarih itibariyle kesinleşmiş imar planı içinde olmadığının anlaşılması halinde belediye veya mücavir alan sınırları içinde olup olmadığının, belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığının, özellikle etrafının meskûn olup olmadığının, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumunun, hangi amaçla plan kapsamına alındığının, yerleşim merkezlerine uzaklığının, altyapı hizmetlerinden yararlanma ve ulaşım olanaklarının, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıklarının belediye başkanlığından araştırılarak, bu konuda taraflara delillerini ibraz etmek üzere süre verildikten sonra, mahallinde yapılacak keşif sonucunda, taşınmaz arsa vasfında ise mahkemece tarafların vereceği ya da re'sen getirtilecek uygun emsallerin 11. maddenin (d) bendinde öngörülen vergiye esas olmak üzere ilgili belediyelerce bulundukları cadde veya sokak için değerlendirme tarihindeki asgari m² değerleri getirtilip, dava konusu taşınmazın değerlendirme, emsal taşınmazların ise değerlendirmeye esas alınan satış tarihleri itibarıyla imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıkları da belediye imar ve tapu müdürlüklerinden araştırılıp bu emsallere göre ve ayrıntılı olarak karşılaştırma yapan raporlar alınarak oluşacak duruma göre, arazi vasfında ise net gelir metodu esas alınarak dava tarihindeki değerinin tespiti için alınacak bilirkişi kurulu raporuna göre hüküm kurulması gerekirken taşınmazın niteliği denetlemeye elverişli şekilde belirlenmeden genel nitelikteki değerlendirmelerle yetinilerek taşınmazın değerini tespit eden rapora göre karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA,14.04.2014 gününde oybirliğiyle karar verildi.
