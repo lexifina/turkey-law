@@ -1,0 +1,12 @@
+18. Hukuk Dairesi 2014/4723 E. , 2014/6964 K.
+
+"İçtihat Metni"MAHKEMESİ : Bodrum Sulh Hukuk Mahkemesi
+TARİHİ : 10/02/2010
+NUMARASI : 2008/740-2010/101
+
+Dava dilekçesinde, 20.07.2008 tarihli olağanüstü toplantıda alınan kararların iptali istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı dava dilekçesinde, 20.07.2008 tarihli kat malikleri kurulu toplantısında alınan kararların iptalini ve karar alınmadan site giriş kapısı için uzaktan kumanda bedeli toplanması nedeniyle hakim müdahalesi istemiş, mahkemece davaya konu edilen toplantıda alınan kararların onaylı karar defterine işlenmediği, genel kurul toplantı tutanağı başlıklı belgenin sadece divan heyeti tarafından imzalandığı, Kat Mülkiyeti Kanunu'nun 32. maddesi uyarınca alınan kararların toplantıya katılan tüm kat maliklerince imzalanmadığı gerekçesi ile davanın kabulüne ve 20.07.2008 tarihli kat malikleri kurulu toplantısında alınan kararların iptaline ve davacının hakim müdahalesine ilişkin talebi hususunda karar verilmesine yer olmadığına karar verilmiştir.
+Dosya içindeki bilgi ve belgelerin incelenmesinden, iptali istenen kat malikleri kurulu toplantısına davacının katıldığı ve hazırun cetvelini imzaladığı toplantı tutanağına göre katılanların oy birliği ile divan heyetinin oluşturulduğu, divan heyetine toplantı tutanaklarına imza atma yetkisinin oyçokluğu ile verildiği, bu toplantıda alınan kararların ayrı bir kağıda yazılarak altının divan heyetince imzalandığı ve toplantı tutanağının içeriğinin karar defterine yazıldığı anlaşıldığına göre, 634 Sayılı Yasanın 32/4 maddesinde belirtilen şekil şartlarına uyulmadığından söz edilerek kat malikleri kurul toplantısı ve alınan kararların iptali istenemez. Buna göre mahkemece iptali istenen kat malikleri kurulu kararının Kat Mülkiyeti Yasası hükümleri çerçevesinde değerlendirilip toplantı ve alınan kararların incelenerek tarafların tüm delilleri toplanıp sonucuna göre karar verilmesi gerekirken, yazılı gerekçeyle iptale karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 14.04.2014 gününde oybirliğiyle karar verildi.
