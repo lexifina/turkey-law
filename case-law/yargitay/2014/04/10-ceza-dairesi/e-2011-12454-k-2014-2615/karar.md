@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2011/12454 E. , 2014/2615 K.
+
+"İçtihat Metni"Tebliğname No : 10 - 2010/81934
+Mahkeme : İSTANBUL (KAPATILAN) 13. Ağır Ceza Mahkemesi
+Karar Tarihi- Numarası : 14/05/2009 - 2007/136 esas ve 2009/185 karar
+Suç : Uyuşturucu madde ticareti yapma
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Hırsızlık, hırsızlığa teşebbüs ve konut dokunulmazlığını ihlal suçları nedeniyle yürütülen soruşturma kapsamında, söz konusu olayın faillerinden birisi olarak tespit edilen ve yakalanan şüpheli Murat Akdeniz'in, suç ortağı olduğunu ve adresini gösterebileceğini beyan ettiği MEHMET isimli şahsın “M. Mahallesi ... (...). Sokak No: ... Esenler/İstanbul” adresine arama için gelindiğinde; kapı çalınmasına ve arama kararı bulunduğu belirtilmesine rağmen kapının açılmaması üzerine zor kullanılarak içeri girildiğinde, sanıklardan Feyyaz, Cumali, Fesih, Mesut ve Yılmaz'ın evde, Ramazan'ın ise evden kaçması sonrası kovalamaca sonucunda sokakta yakalandığı, iki ayrı odadan ibaret olduğu anlaşılan evde yapılan aramada, bir bavul içerisinde suç konusu esrarlar ile birlikte çok sayıda kilitli poşet ve 128 MB (Sony Memory Stick) hafıza kartı ele geçirildiği, 04.12.2006 tarihli olay, yakalama ve ev arama tutanağında evin sahibi olarak F. B.'ın da imzasının bulunduğu, sanıkların savunmalarında evde misafir olarak bulunduklarını ve evin M. D. isimli kişiye ait olduğunu beyan ettikleri, hırsızlık soruşturmasına ilişkin Kadıköy 3. Asliye Ceza Mahkemesi'nin 2007/144 esas sayılı dosyasındaki iddianamede şüpheliler arasında “M. İ.” isimli şahsın yer aldığı anlaşılmakla;
+1-Söz konusu esrarların ele geçirildiği “M. Mahallesi ... (...). Sokak No: ... Esenler/İstanbul” adresinde suç tarihi itibari ile kim veya kimlerin ikamet ettiklerinin muhtarlık kayıtlarından araştırılması, 2-04.12.2006 tarihli olay, yakalama ve ev arama tutanağında evin sahibi olarak imzası bulunan F. B. tanık sıfatıyla çağrılarak, söz konusu esrarların ele geçirildiği yerde, suç tarihi itibari ile kim veya kimlerin kiracı olduklarının, buna ilişkin yazılı bir kira sözleşmesi olup olmadığının sorulması ve sanıklardan Y.. Y..'nın savunmaları da okunarak, söz konusu yerin ikiye bölünmek suretiyle ayrı ayrı kişilerce kullanılıp kullanılmadığının açıklattırılması,
+3-Suç konusu esrarların içerisinde ele geçirildiği bavulda bulunarak, geçici muhafaza altına alınan ve Bakırköy 1. Sulh Ceza Mahkemesinin 04.12.2006 tarihli, 2006/2939 müt. sayılı kararı ile el konulmasına karar verildiği anlaşılan, 128 MB (Sony Memory Stick) hafıza kartı üzerinde bilirkişi incelemesi yaptırılıp, sanıklar ile bir bağlantısı olup olmadığının araştırılması,
+Sonucuna göre sanıkların hukuki durumlarının belirlenmesi gerekirken, eksik araştırma ile hüküm kurulması,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde olduğundan hükümlerin BOZULMASINA, 14/04/2014 tarihinde oybirliğiyle karar verildi.
