@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2012/15601 E. , 2014/6999 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında belirlenen gün sayısı, paraya çevrilirken sevk maddesi olarak TCK'nın 52/2. maddesi gösterilmemiş ise de, bu eksikliğin mahallinde tamamlanması mümkün görülmüştür.
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi,değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın, ...A.Ş.'de plasiyer olarak çalıştığı ve söz konusu şirketin satış mağazalarında biriken paraları şirket adına tahsile yetkili olduğu, sanığın, şirkete ait mağaza ve marketlerden, bir kısmı tahsilat makbuzu karşılığı ve bir kısmı da makbuz kesmeden topladığı 9.000 TL parayı, şirket adına banka hesabına yatırmayarak, kişisel harcamalarında kullandığı, sanığın bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda, sanık, tanık ve katılan beyanları ile tüm dosya kapsamına göre, atılı suçun sanık tarafından işlendiği sabit olmakla, hakkında verilen mahkumiyet kararında bir isabetsizlik görülmemiştir.
+Yargıtay Ceza Genel Kurulu'nun 12.12.2006 tarih ve 2006/11301 esas, 2006/296 sayılı kararında da açıklandığı üzere "belli hakları kullanmaktan yoksun bırakılma" başlığı altında yeni sistemde güvenlik tedbiri olarak düzenlenmiş bulunan ve hapis cezası mahkumiyetinin yasal sonucu olan hak mahrumiyetleri kararda gösterilmemiş olsa bile 5237 sayılı TCK'nın 53. maddesinin infaz sırasında dikkate alınması mümkün görülmüş ve sanığın, 5237 sayılı TCK'nın 43/1. maddesi kapsamında, aynı suç işleme kararıyla kanunun aynı hükmünün birden fazla ihlal ederek, değişik zamanlarda birden fazla kez haksız menfaat temin etmiş olması karşısında, zincirleme suç hükümlerinin uygulanmayarak eksik ceza tayin edilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 14.04.2014 tarihinde oybirliğiyle karar verildi.
