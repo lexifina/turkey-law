@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2013/33249 E. , 2014/6966 K.
+
+"İçtihat Metni"Esas No : 2013/33249
+Karar No : 2014/6966
+Tebliğname No : Kanun Yararına Bozma- 2013/348019
+
+Yağmaya kalkışma suçundan sanık S.. Ö..'in, 5237 sayılı Türk Ceza Kanunu'nun 149/1-a-c, 35/2, 31/3, 62/1. maddeleri gereğince 1 yıl 3 ay hapis cezası ile cezalandırılmasına dair, Üsküdar Çocuk Ağır Ceza Mahkemesinin 07/11/2005 tarihli ve 2005/916 Esas, 2005/1665 Karar sayılı dosyasında tutuklu kaldığı günlerin Diyarbakır 1. Ağır Ceza Mahkemesinin 2006/392 esas, 2007/341 sayılı dosyası ile verilen ve hâlen infaz edilmekte olan cezasından mahsup edilmesi talebinin reddine dair, İstanbul Anadolu Çocuk Ağır Ceza Mahkemesinin 29/07/2013 tarihli ve 2013/285 değişik iş sayılı kararına yönelik itirazın kabulüne ilişkin, İSTANBUL 1. Çocuk Ağır Ceza Mahkemesinin 29/08/2013 tarihli ve 2013/318 değişik iş sayılı kararına karşı Adalet Bakanlığının 28/10/2013 gün ve 2013/15861/64746 sayılı kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının 08/11/2013 gün ve KYB/2013/348019 sayılı ihbar yazısı ile infaz dosyası 26/11/2013 tarihinde Dairemize gönderilmekle incelendi:
+Anılan Yazıda;
+(İstanbul Anadolu Çocuk Ağır Ceza Mahkemesince verilmiş bulunan karara karşı yapılan itirazın kabul edilerek kaldırılmasına karar verilmiş olunmasına göre; 5271 sayılı Ceza Muhakemesi Kanununun 271/2. maddesi hükmü doğrultusunda itirazın konusu hakkında da bir karar verilmesi gerektiği gözetilmeksizin, yazılı şekilde hüküm kurulmasında isabet görülmemiş olduğundan bahisle 5271 sayılı CMK’nun 309. maddesi uyarınca anılan kararın bozulması) Dairemizden istenilmiştir.
+TÜ R K M İ L L E T İ A D I N A
+İstanbul Anadolu Çocuk Ağır Ceza Mahkemesinin 29.07.2013 gün ve 2013/285 değişik iş sayılı mahsup talebinin reddine ilişkin kararına karşı sanık tarafından yapılan itiraz üzerine, İstanbul 1. Çocuk Ağır Ceza Mahkemesi tarafından 29.08.2013 gün ve 2013/318 değişik iş sayılı ilam ile itirazın kabulüne dair kesin mahiyette karar verilmiş ise de; 5271 sayılı CMK'nın 271/2. maddesi uyarınca itiraz konusu hakkında da karar verilmesi gerektiğinin gözetilmemesi
+Usul ve Yasaya aykırı olduğundan,
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığı’nın 08.11.2013 gün ve 2013/348019 sayılı gönderme yazısı incelenen dosya içeriğine göre yerinde görüldüğünden kabulü ile yağmaya kalkışma suçundan sanık S.. Ö.. hakkında İstanbul 1. Çocuk Ağır Ceza Mahkemesi tarafından kesin olarak verilen 29.08.2013 gün ve 2013/318 değişik iş sayılı kararın CMK’nın 309. maddesi gereğince BOZULMASINA, 14.04.2014 tarihinde oybirliğiyle karar verildi.
