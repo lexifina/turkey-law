@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2014/2361 E. , 2014/4482 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, 23.12.2005 günlü dava dilekçesiyle; tapulu ve zilyetliğinde bulunan taşınmazın 1996 yılında yapılan kadastro tesbiti sırasında orman olarak Hazine adına tescil edildiğini iddia ederek, bu bölümün tapusunun iptali ile adına tescilini istemiştir.
+Yargılama sırasında yapılan keşif ile çekişmeli taşınmazın orman niteliğiyle Hazine adına tapuda kayıtlı 105 ada 86 parsel sayılı taşınmaz olduğu tesbit edilmiştir.
+Mahkemece; davanın reddine karar verilmiş, davacı tarafından temyiz edilmesi üzerine hüküm, Yargıtay 20. Hukuk Dairesinin 22/03/2012 gün ve 2011/17149-4377 sayılı kararı ile bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; “ Mahkemece, yapılan tapu uygulaması ve orman araştırmasının yetersiz olduğu, bu nedenle dayanak tapu kaydı ilk oluşumundan itibaren, eski tarihli memleket haritası ve hava fotoğrafları ile tesbit tutanağının düzenlendiği tarihten 15-20 yıl öncesine ait hava fotoğrafları ve bu fotoğraflardan elde edilmiş memleket haritaları, topoğrafik fotogrametri yöntemiyle düzenlenmiş kadastro paftası örneği ilgili yerlerden getirtildikten sonra, önceki bilirkişiler dışında bir orman mühendisi, bir ziraat mühendisi ve bir harita mühendisinden veya olmadığı takdirde bir tapu fen memurundan oluşturulacak bilirkişi kurulu yardımıyla yeniden yapılacak keşifte, eski tarihli memleket haritası ile hava fotoğrafları ile tesbit tutanağının düzenlendiği tarihten 15-20 yıl öncesine ait hava fotoğrafları ile fotoğraflara dayanılarak üretilmiş orijinal renkli memleket haritaları, fotogrametri yöntemiyle düzenlenen 1/5000 ölçekli arazi kadastro paftasının orijinal fotokopi örneği, dava konusu taşınmaz ile çevresine uygulanıp taşınmazın bu belgelerde niteliğinin ne şekilde görüldüğü, taşınmazın bitki örtüsü, toprak yapısı ve eğimleri belirlenip sonucuna göre karar verilmesi" gereğine değinilmiştir.
+Mahkemece bozma kararına uyulduktan sonra davanın reddine karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescil istemine ilişkindir.
+Bölgede, 3402 sayılı Kanunun 4. maddesi hükmüne göre yapılan orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve özellikle keşif sonucu düzenlenen bilirkişi raporunda, taşınmazın üzerinde 80 yaşlarında orman ağaçları bulunup eylemli biçimde orman olduğu ve dayanak tapunun taşınmaza uymadığı saptandığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 14/04/2014 gününde oy birliği ile karar verildi.
