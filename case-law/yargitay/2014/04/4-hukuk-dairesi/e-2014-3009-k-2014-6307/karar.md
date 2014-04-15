@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2014/3009 E. , 2014/6307 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı-karşı davalı ... vekili Avukat ... tarafından, davalı-karşı davacı ... aleyhine 05/03/2004 gününde verilen dilekçe ile kasten yaralama nedeni ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 12/12/2013 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı-karşı davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 15/04/2014 duruşma günü için yapılan tebligat üzerine temyiz eden davalı-karşı davacı vekili Avukat ... ile karşı taraftan davacı-karşı davalı vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA ve davacı-karşı davalı yararına takdir olunan 1.100,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının temyiz eden davalı-karşı davacıya yükletilmesine 15/04/2014 gününde oybirliğiyle karar verildi.
