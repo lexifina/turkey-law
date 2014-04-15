@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2013/14059 E. , 2014/14150 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında hüküm kurulurken, 5237 sayılı TCK'nın 61. maddesine aykırı olarak aynı Kanunun 62. maddesinin, 168. maddesinden önce uygulanması sonuca etkili olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; atılı suçların sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Sanığın tekerrüre esas alınan İzmir 5. Asliye Ceza Mahkemesi'nin 13.12.2010 tarih 2010/678-875 Esas-Karar sayılı ilamının 2 ayrı suça ilişkin cezayı içerdiği, bu halde en ağır cezanın tekerrüre esas alınması gerektiğinin gözetilmemesi,
+2-Bu dava sebebiyle yapılan 6,00 TL davetiye giderinin 6352 sayılı yasanın 100. maddesi ile CMK'nın 324. maddesinin dördüncü fıkrasına eklenen cümle gereğince, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olduğunun ve bu nedenle sanığa yargılama gideri olarak yükletilmeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'nın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, 1-hüküm fıkrasından tekerrür hükümleri ile ilgili bölüm çıkarılarak yerine “sanığın adli sicil kaydında yer alan İzmir 5. Asliye Ceza Mahkemesi'nin 13.12.2010 tarih 2010/678-875 Esas-Karar sayılı 21.12.2010 tarihinde kesinleşen TCK nın 142/1 maddesi gereğince verilen 1 yıl 11 ay 10 gün hapis cezasına ilişkin ilam nedeniyle hakkında tekerrür hükümlerinin uygulanmasına ve koşullu salıverme yönünden bu ilamın gözetilmesine” ibaresinin eklenmesi ile 2-hüküm fıkrasından yargılama gideri ile ilgili bölüm çıkarılarak yerine ''bu dava sebebiyle yapılan 6,00 TL yargılama giderinin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olması nedeniyle 5271 sayılı CMK.nun 324/4. maddesi uyarınca Devlet Hazinesine yüklenmesine” ibaresi eklenmek suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15.04.2014 gününde oy birliğiyle karar verildi.
