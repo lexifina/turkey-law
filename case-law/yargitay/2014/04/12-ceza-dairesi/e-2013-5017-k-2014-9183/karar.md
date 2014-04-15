@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/5017 E. , 2014/9183 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : CMK'nın 223/2-e. maddesi gereğince beraat.
+
+2863 sayılı Kanuna aykırılık suçundan sanık ... hakkında verilen beraate ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kütahya İl Emniyet Müdürlüğü'ne yapılan kaçak kazı ihbarı üzerine alınan arama ve el koyma kararı ile hakkında hükmün açıklanmasının geri bırakılması uygulanan sanık ...'in evinde aramanın yapıldığı ve haklarında hükmün açıklanmasının geri bırakılması uygulanan sanıklar ..., ... ve ...'ın evin kömürlük kısmının içerisinde izinsiz kazı yaptıkları esnada yakalandıkları, her ne kadar olay yerinde sanık ...'in arkadaşı olması nedeniyle bulunan sanık ...'in de yakalanmasıyla sanık ... hakkında soruşturmaya başlanmış ve 2863 sayılı Kanuna aykırılık suçundan dava açılmış ise de, sanık ...'in ifadelerinde atılı suçlamayı kabul etmediği ve arkadaşı...'i ziyarete gittiğini, kazı faaliyetine katılmadığını, sadece sanıkları izlediğini beyan ettiği, mahkum olan ve haklarında hükmün açıklanmasının geri bırakılması uygulanan sanıkların da ...'in ifadesi doğrultusunda beyanda bulundukları ve ...'in kazı faaliyetine iştirak etmediğini beyan ettikleri, tüm dosya kapsamından sanık ...'in kültür varlığı bulmak amacı ile izinsiz olarak kazı yaptığının, diğer sanıkların eylemlerine iştirak ettiğinin delillerinin bulunmadığı ve mahkemece sanığın beraatine karar verilmesinde bir isabetsizlik olmadığı anlaşılmakla,
+Yapılan yargılama sonunda, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin sanığın mahkumiyetine karar verilmesi gerektiğine ilişkin, yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 15/04/2014 tarihinde oybirliğiyle karar verildi.
