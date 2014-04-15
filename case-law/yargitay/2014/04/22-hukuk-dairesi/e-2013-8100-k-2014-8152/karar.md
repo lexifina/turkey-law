@@ -1,0 +1,27 @@
+22. Hukuk Dairesi 2013/8100 E. , 2014/8152 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 2. İş Mahkemesi
+TARİHİ : 27/12/2012
+NUMARASI : 2009/161-2012/1200
+
+DAVA : Taraflar arasındaki, kıdem ve ihbar tazminatı, fazla mesai ve bayram tatili ücret alacaklarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı sebeplerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davalı avukatınca istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 15.04.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı adına Avukat E. E. Ü. geldi. Karşı taraf adına Avukat M. O. T. geldi. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı, iş sözleşmesinin işverence haksız olarak feshedildiğini ileri sürerek, ihbar ve kıdem tazminatı ile fazla çalışma ücreti, ulusal bayram ve genel tatil ücreti alacakları istemiştir.
+Davalı Cevabının Özeti:
+Davalı, davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı temyiz etmiştir.
+Gerekçe:
+Uyuşmazlık, taraflar arasındaki ilişkinin İş Kanunu kapsamında değerlendirilip değerlendirilemeyeceği ve bu bağlamda iş mahkemesinin görevi noktasında toplanmaktadır.
+4857 sayılı İş Kanunu’nun 1. maddesinin ikinci fıkrası gereğince, 4. maddedeki istisnalar dışında kalan bütün işyerlerine, işverenler ile işveren vekillerine ve işçilerine, çalışma konularına bakılmaksızın bu Kanunun uygulanacağı belirtilmiştir.
+5521 sayılı İş Mahkemeleri Kanunu’nun 1. maddesine göre iş mahkemelerinin görevi, İş Kanununa göre işçi sayılan kimselerle işveren veya işveren vekilleri arasında iş sözleşmesinden veya iş kanununa dayanan her türlü hak iddialarından doğan hukuk uyuşmazlıklarının çözülmesidir. İşçi sıfatını taşımayan kişinin talepleriyle ilgili davanın, iş mahkemesi yerine genel görevli mahkemelerde görülmesi gerekir.
+4857 sayılı Kanun’un 4. maddesinin birinci fıkrasının (ı) bendi uyarınca, 507 sayılı Esnaf ve Sanatkarlar Kanununun 2. maddesinin tarifine uygun üç kişinin çalıştığı işyerlerinde bu kanun hükümleri uygulanmaz.
+5362 sayılı Esnaf ve Sanatkârlar Meslek Kuruluşları Kanunu’nun 3. maddesine göre esnaf ve sanatkâr, ister gezici ister sabit bir mekânda bulunsun, Esnaf ve Sanatkâr ile Tacir ve Sanayiciyi Belirleme Koordinasyon Kurulunca belirlenen esnaf ve sanatkâr meslek kollarına dâhil olup, ekonomik faaliyetini sermayesi ile birlikte bedenî çalışmasına dayandıran ve kazancı tacir veya sanayici niteliğini kazandırmayacak miktarda olan, basit usulde vergilendirilenler ve işletme hesabı esasına göre deftere tabi olanlar ile vergiden muaf bulunan meslek ve sanat sahibi kimseler olarak belirtilmiştir. 507 sayılı Kanun, 5362 sayılı Kanun’un 76. maddesi ile yürürlükten kaldırılmış ve maddenin ikinci cümlesi ile diğer kanunların 507 sayılı Kanuna yaptıkları atıfların 5362 sayılı Kanuna yapılmış sayılacağı açıklanmıştır.
+Esnaf ve sanatkâr faaliyeti kapsamında kalan işyerinde üç kişinin çalışması halinde, 4857 sayılı Kanun’un 4. maddesinin (ı) bendi uyarınca, bu işyeri İş Kanununun kapsamının dışında kalmaktadır. Maddede üç işçi yerine “üç kişi”den söz edilmiştir. Bu ifade, işyerinde bedeni gücünü ortaya koyan meslek ve sanat erbabını da kapsamaktadır. İşinde bedeni gücü ile çalışmakta olan esnaf dahil olmak üzere toplam çalışan sayısının üçü aşması durumunda işyeri 4857 sayılı Kanuna tabi olacaktır.
+Somut olayda davacı, davalıya ait ticari minibüs işyerinde 01.02.1999-10.03.2005 ile 16.03.2006-11.02.2009 tarihleri arasında şoför olarak çalıştığını, iş sözleşmesinin bildirimsiz ve tazminatsız olarak feshedildiğini iddia ederek işçilik alacaklarının hüküm altına alınmasını istemiştir. Bu durumda, görev hususu kamu düzenine ilişkin bulunduğundan, mahkemece yapılacak iş, yukarıdaki esaslar çerçevesinde öncelikle işyerinin esnaf ve sanatkar işyeri olup olmadığının belirlenmesidir. Bu itibarla, davalıya ait vergi kayıtları getirtilmeli, esnaf ve sanatkar siciline kayıtlı olup olmadığı, hangi esasa göre defter tuttuğu, ekonomik faaliyetini sermayesi ile birlikte bedeni çalışmasına dayandırıp dayandırmadığı araştırılmalı ve 507 sayılı Kanun'un yürürlükte bulunduğu dönem için davalının geçimini münhasıran dolmuşçuluktan sağlayıp sağlamadığı belirlenmeli, yukarıdaki ilkeler ve değişen yasal düzenlemeler gözönünde tutularak, davacının çalıştığı süre içerisinde 4857 sayılı Kanun kapsamında kalan bir dönem olup olmadığı tespit edilip, varsa bu dönem açısından davacının talepleri değerlendirilmeli, aksi takdirde görevsizlik kararı verilmelidir. Yazılı şekilde eksik inceleme ve araştırma ile hüküm kurulması hatalı olup hükmün bu sebeple bozulması gerekmiştir.
+Sonuç : Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, bozma sebebine göre davalının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, davalı yararına takdir edilen 1.100,00 TL duruşma avukatlık parasının karşı tarafa yükletilmesine, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 15.04.2014 tarihinde oybirliğiyle karar verildi.
