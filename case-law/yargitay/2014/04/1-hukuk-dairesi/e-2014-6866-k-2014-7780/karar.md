@@ -1,0 +1,9 @@
+1. Hukuk Dairesi 2014/6866 E. , 2014/7780 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... Sulh Hukuk Hakimliğinden verilen 3.12.2013 gün ve 379-765 sayılı kararın Yargıtayca incelenmesi davalı vekil tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+
+-KARAR-
+
+Mahkeme kararının davalı tarafa 10.01.2014 tarihinde tebliğ edildiği, temyiz dilekçesinin havale tarihinin de 20.01.2014 olduğu, ancak dosya gönderme formunda temyiz dilekçesinin temyiz defterine kayıt tarihinin 21.01.2014 olarak gösterildiği anlaşıldığından; temyiz dilekçesinin temyiz defterine hangi tarihte kaydedildiğinin ve gecikme var ise hangi sebepten ötürü geciktiğinin bildirilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 15.4.2014 tarihinde oybirliğiyle karar verildi.
