@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2013/2340 E. , 2014/7278 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Her iki suçtan beraat
+
+6110 sayılı Yasanın 8. maddesiyle değişik 2797 sayılı Yargıtay Kanununun 14. maddesinde yer alan "ceza daireleri arasındaki işbölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir." hükmü ile Ceza Daireleri Başkanlar Kurulu’nun yerleşik kararlarında da belirtildiği üzere görevli dairelerin tayininde iddianamedeki açıklama esas alınmalıdır.
+Buna göre ...Cumhuriyet Başsavcılığının 15.04.2009 tarihli iddianamesinde; sanığın katılanı borçlu gösteren sahte bono düzenleyip kamu kurumu olan icra dairesinde katılan aleyhine 21.11.2006 günü takip başlattığının iddia olunması karşısında, 5237 sayılı TCK’nun 204/1 ve 158/1-d maddelerinde öngörülen "resmi belgede sahtecilik ve nitelikli dolandırıcılık" suçları tavsif edilerek dava açıldığı anlaşılmakla, iddianamedeki sevk ve tavsife, temyizin kapsamına ve Yargıtay Kanunu’nun 14. maddesine göre temyiz inceleme görevi Yüksek 15. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, daha önce görevsizlik kararı veren Yüksek 15. Ceza Dairesi ile Dairemizin arasında doğan görev uyuşmazlığının giderilmesi için dosyanın, Ceza Daireleri Başkanlar Kuruluna gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.04.2014 gününde oybirliği ile karar verildi.
