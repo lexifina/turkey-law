@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/25273 E. , 2014/7262 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın, muhtarlıktan temin ettiği sahte nüfus cüzdanı talep belgesini kullanarak nüfus müdürlüğüne müracaat ederek sahte nüfus cüzdanı düzenlettirdiğinin iddia ve kabul olunması karşısında, hakkında zincirleme suça ilişkin hükümlerin uygulanmaması isabetsizliği karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış ve incelenen dosyaya göre kurulan hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 15.04.2014 gününde oybirliği ile karar verildi.
