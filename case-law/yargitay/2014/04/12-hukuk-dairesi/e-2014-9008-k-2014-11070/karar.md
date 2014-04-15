@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/9008 E. , 2014/11070 K.
+
+"İçtihat Metni"MAHKEMESİ : Bakırköy 4. İcra Hukuk Mahkemesi
+TARİHİ : 27/01/2014
+NUMARASI : 2014/7-2014/60
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Bakırköy 6. Asliye Ticaret Mahkemesi'nin 2012/39 Esas sayılı ve 27.01.2012 tarihli kararı ile borçlu şirket hakkında "...6183 Sayılı Kanuna göre yapılan takipler de dahil olmak üzere hiç bir takip yapılmamasına, evvelce başlamış takiplerin durdurulmasına..." yönelik tedbir kararı verildiği; aynı mahkemenin 05.04.2012, 15.06.2012, 20.05.2013 ve 10.06.2013 tarihli kararları ile de, "...davacı şirketler lehine verilen tedbir kararından sonra doğmuş ve doğacak kira alacakları ile kiralanan yerle ilgili ortak giderlerin işletme giderleri olduğundan ve iyileştirme projesinin bir unsuru olarak kabul edilmesi gerektiğinden tedbir kapsamı dışında kaldığına, tedbir tarihinden önce doğmuş olan kira alacaklarının ise ihtiyati tedbir kapsamı içinde kaldığına, ihtiyati tedbir kararına bu şekilde açıklık getirilmesine..." karar verildiği, icra takibinin ise 26.12.2013 tarihinde başlatıldığı görülmektedir.
+Bu durumda mahkemece, takip konusu kira alacağının, Bakırköy 6. Asliye Ticaret Mahkemesi'nin 05.04.2012, 15.06.2012, 20.05.2013 ve 10.06.2013 tarihli kararları da gözönüne alınarak, 27.01.2012 tarihli tedbir kararı kapsamında kalıp kalmadığı tespit edilerek sonucuna göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ :Alacaklıların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15.04.2014 gününde oybirliğiyle karar verildi.
