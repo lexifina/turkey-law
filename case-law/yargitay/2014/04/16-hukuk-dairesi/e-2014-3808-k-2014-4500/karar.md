@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/3808 E. , 2014/4500 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :SULH HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 141 ada ... parsel sayılı 13283.... metrekare yüzölçümündeki taşınmaz vergi kaydı, satın alma, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... ve paydaşları adına tespit ve tescil edilmiştir. Davacı ... satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava konusu taşınmazın bir bölümü hakkında tapu iptal ve tescil, olmadığı takdirde çekişmeli bölüm üzerinde bulunan ... adet ceviz ağacı bedelinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte tahsili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, davacının tapu iptali ve tescil davasının reddine, ceviz ağacı bedeline ilişkin davasının kabulüne, 895.00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacı tarafa verilmesine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, ....04.2014 gününde oybirliği ile karar verildi.
