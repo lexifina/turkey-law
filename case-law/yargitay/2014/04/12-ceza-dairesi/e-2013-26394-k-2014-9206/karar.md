@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/26394 E. , 2014/9206 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 2.610,97 TL maddi, 1.800 TL manevi tazminatın
+davalıdan alınarak davacıya verilmesine.
+
+Davacı vekilinin 23.08.2012 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan Bakırköy 4. Asliye Ceza Mahkemesinin 11.11.2011 tarih, 2011/430 Esas - 2011/831 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) Hırsızlık suçundan, 17.07.2007 – 26.10.2007 tarihleri arasında tutuklu kaldığı, beraatine hükmedildiği, hükmün temyiz edilmeksizin 06.02.2012 tarihinde kesinleştiği, tazminat davasının 23.08.2012 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davalı vekilinin eksik incelemeye, kendileri lehine vekalet ücretine hükmedilmesi gerektiğine ve davacının kendi kusuru ile tutuklanmasına neden olduğuna ilişkin temyiz itirazının reddine, ancak;
+Davacı ...’ın beraat ettiği ceza davasında kendisini vekille temsil ettirdiğinin anlaşılması karşısında, beraat hükmünün verildiği tarihte geçerli Avukatlık Asgari Ücret Tarifesi üzerinden hesaplanacak 1.100 TL vekalet ücreti yerine 1.200 TL’nin maddi zarara ilave edilmesi suretiyle fazla miktarda maddi tazminata hükmedilmesi,
+Kanuna aykırı olup, davalı vekilinin tazminat miktarına ilişkin temyiz itirazı bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasındaki maddi tazminatın 2.510,97 TL’ye indirilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 15.04.2014 tarihinde oybirliğiyle karar verildi.
