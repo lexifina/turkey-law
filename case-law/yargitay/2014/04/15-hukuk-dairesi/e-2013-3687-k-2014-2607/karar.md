@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2013/3687 E. , 2014/2607 K.
+
+"İçtihat Metni" Davacı ... San. ve Tic. Ltd.Şti. ile davalı ... 1)... İnş. San. ve Tic. A.Ş 2)... İnş. Teks. ... San. ve Tic. Ltd.Şti. arasındaki davadan dolayı ... 25. Asliye Ticaret Mahkemesince verilen 28.01.2013 gün ve 2011/80-2013/10 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Mahkeme hükmü davacı vekiline 04.03.2013 tarihinde tebliğ edilmiş, temyiz dilekçesi ise HUMK’nın 432. maddesinin l. fıkrası hükmünde öngörülen 15 günlük yasal süre geçirildikten sonra davacı vekili tarafından 20.03.2013 tarihinde verilmiştir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin süre yönünden REDDİNE, ödediği temyiz peşin ve Yargıtay başvurma harçlarının istek halinde temyiz eden davacıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine, 15.04.2014 gününde oybirliğiyle karar verildi.
