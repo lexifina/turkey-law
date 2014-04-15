@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2013/18243 E. , 2014/7946 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacılar, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle, 80.000,00 TL maddi ve manevi tazminatın yasal faiziyle birlikte davalılardan alınarak davacılara verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi, davacılar ve davalılar vekillerince istenilmesi ve davacılar ile davalılardan ... - Tek İnş. San. ve Tic. A.Ş. vekilince de duruşma talep edilmesi üzerine, dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 15/04/2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü, davalı ... - Tek İnş. San. ve Tic. A.Ş. vekili Avukat ..., davalı TTK Genel Müdürlüğü vekili Avukat ... ile karşı taraf vekili Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü, ve aşağıdaki karar tespit edildi.
+K A R A R
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle ölenin olayda kusurunun bulunmadığının belli bulunmasına davalılar arasındaki kusur dağılımının kendi aralarında görülmesi muhtemel rücu davasında yeniden değerlendirilmesinin mümkün bulunmasına göre taraf vekillerinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz edenlere yükletilmesine, 15/04/2014 gününde oybirliğiyle karar verildi.
