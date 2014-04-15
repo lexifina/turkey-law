@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2013/13412 E. , 2014/7370 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+HÜKÜM : Sanıkların hükümlülüklerine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıklar ... ve ...'in gıyabında verilen 18.02.2009 tarihli ek kararlara ilişkin tebligatların "Aynı katta yeğeni Seyhan Tekin" şerhi ile tebliğ edildiği anlaşılmakla birlikte, tebligatta Seyhan Tekin'in ehil olduğunun ve sanıklarla aynı çatı altında oturduğunun belirtilmemesi karşısında, 18.02.2009 tarihli ek kararların tebliğ edildiği 16.05.2013 tarihinde, sankılar ... ve ...'in yeğeni olan ve kararı tebellüğ eden Seyhan Tekin'in tebliği almaya ehil olup olmadığının araştırılması ve anılan sanıklar ile aynı çatı altında oturup oturmadığının ise muhtarlıktan ve zabıta araştırılması yaptırılması suretiyle tespiti ve bu hususlara ilişkin gerekli belgelerde eklenerek iade edilmesi, tebligatların usulsüz olduklarının anlaşılması halinde ise temyiz talebinin reddine ilişkin ek kararlara karşı başvurulabilecek temyiz yasa yolunun başvuru süresini gösteren yeni bir bildirimin açıklamalı tebligatla sanıklar ... ve ...'e 6099 sayılı Yasa ile değişik 7201 sayılı yasa hükümlerine göre usulüne uygun olarak tebliğ edilerek, temyiz edildiği takdirde temyiz dilekçesi eklenmek ve bu temyize ilişkin ek tebliğname de düzenlenmek suretiyle iade edilmesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.04.2014 gününde oybirliğiyle karar verildi.
