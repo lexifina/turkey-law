@@ -1,0 +1,19 @@
+1. Hukuk Dairesi 2013/20300 E. , 2014/7981 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 18. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 07/05/2013
+NUMARASI : 2010/382-2013/279
+
+Taraflar rasında görülen elatmanın önlenmesi ve ecrimisil davası sonunda, yerel mahkemece davanın, reddine ilişkin olarak verilen karar davacı vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ...raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, çaplı taşınmaza el atmanın önlenmesi ve ecrimisil isteklerine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Dosya içeriği ve toplanan delillerden, dava konusu A. Ç. 21 Parsel 8 Nolu bağımsız bölüm, K. Merkez 20 Parsel, 1, 4 ve 8 nolu bağımsız bölümlerin tam payla, 5431 ada 11 parsel sayılı taşınmazın 4/2490 payla muris S. y.adına kayıtlı olduğu, S. Y. 07.06.1998 tarihinde ölümü ve eşi M.de 2009 yılında ölümü ile geride mirasçı olarak davacı ve davalıları bıraktığı anlaşılmaktadır.
+Hemen belirtilmelidir ki; iddianın içeriği ve ileri sürülüş biçiminden, davanın taşınmaz malın aynına ilişkin olduğu ve konusunu oluşturan hakkın para ile değerlendirilmesinin mümkün bulunduğu; böyle bir davada, 1086 sayılı HUMK'nın 413. ve 492 sayılı Harçlar Kanunu'nun 16. maddeleri uyarınca dava değerinin ve buna göre alınacak harcın, el atılan yerin değeri ile talep edilen ecrimisil toplamından ibaret olacağı kuşkusuzdur (4.3.1953 tarihli ve 10/2 sayılı İBK).
+Bilindiği üzere, 492 sayılı Harçlar Kanunu, harcın alınmasını veya tamamlanmasını tarafların isteklerine bırakmayıp, anılan hususun mahkemece kendiliğinden gözetileceğini düzenlemiş ve buyurucu nitelikteki 32. maddesinde yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemlerin yapılamayacağını öngörmüştür.
+Kabule göre de; yargılamanın sağlıklı bir biçimde sürdürülebilmesi için, iddia ve savunma ile ilgili delillerin eksiksiz toplanması gerekir. HMK'nun 27. maddesi uluslararası sözleşmeler ve Anayasanın 36. maddesiyle en temel yargısal hak olarak kabul edilen hukuki dinlenilme hakkı gözetilerek, mahkeme, tarafları dinlemeden, onların iddia ve savunmalarını bildirmeleri için usûlüne uygun olarak davet etmeden, açıklama ve ispat haklarını kullanmalarını sağlamadan hükmünü veremez. Hukuk Muhakemeleri Kanunu 240. maddesinde ifade edildiği üzere, tanık gösteren taraf, tanık dinletmek istediği vakıayı ve dinlenilmesi istenen tanıkların adı ve soyadı ile tebliğe elverişli adreslerini içeren listeyi mahkemeye sunar.
+Somut olayda,davanın, hükmedilmesi istenen ecrimisil miktarı üzerinden harç ödenmek suretiyle açılmış, el atmanın önlenmesi yönünden harç yatırılmadığı gibi, yargılama sırasında da bu yönden harç ikmali yapılmamış, davacı taraf kendisine verilen süre içerisinde delillerini bildirmiş, delil listesinde tanık deliline dayanmış, mahkemece davacı tarafa tanık listesi vermek üzere süre verilmemiştir.
+Hal böyle olunca;öncelikle davada ileri sürülen isteklerden el atmanın önlenmesi isteği ile ilgili olarak keşfen saptanan ya da saptanacak dava değeri üzerinden peşin harcın alınması, bu zorunluluk yerine getirildiği takdirde davaya devam edilmesi gerekirken, anılan husus gözardı edilerek işin esası bakımından hüküm kurulması doğru olmadığı gibi davacı tarafa tanık dinletmek istediği vakıayı ve dinlenilmesi istenen tanıkların adı ve soyadı ile tebliğe elverişli adreslerini içeren listeyi sunması için süre verilmesi, tanık bildirdiği takdirde dinlenilmesi, toplanan ve toplanacak deliller değerlendirilerek işin esası hakkında bir karar verilmesi gerekirken, noksan soruşturma ile yazılı şekilde karar verilmesi doğru değildir.
+Davacının temyiz itirazı açıklanan nedenden ötürü yerindedir. Kabulüyle, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 16.04.2014 tarihinde oybirliğiyle karar verildi.
