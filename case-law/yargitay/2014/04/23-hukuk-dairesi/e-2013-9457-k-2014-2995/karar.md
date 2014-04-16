@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2013/9457 E. , 2014/2995 K.
+
+"İçtihat Metni"MAHKEMESİ : Erzurum 2. Asliye Hukuk Mahkemesi
+TARİHİ : 18/07/2013
+NUMARASI : 2010/435-2013/552
+-KARAR-
+
+1-Temyiz dilekçesinin verilme usulü HUMK'nın 434. maddesinde açıklanmış olup, buna göre harca tabi ise temyiz dilekçesinin temyiz defterine kayıt ettirilip, temyiz harcının yatırılmış olması gerekmektedir. Temyiz defterine kayıt ettirilip, harcı alınmayan temyiz dilekçeleri bakımından çözüm getiren 21.05.1985 gün ve 1984/5 Esas, 1985/1 Karar sayılı Yargıtay İçtihadı Birleştirme Kararında, harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da HUMK`nın 434/3. maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin, temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Dava, davalı kooperatif genel kurul kararının iptali ve davacıların ayrı ayrı kooperatif üyesi olduklarının tepiti istemine ilişkin olup, üyelik tespiti istemi yönünden davacılar arasında zorunlu dava arkadaşlığı olmamasına rağmen tek bir temyiz başvuru ve temyiz karar harcı ile üç davacı yönünden kurulan hüküm temyiz edilmiştir.Hüküm her bir davacı yönünden bağımsız bir hüküm niteliğinde olup, dolayısıyla temyiz edilmesi durumunda her bir hüküm bağımsız niteliğiyle temyiz harcına tabi olacaktır.
+Hükmü temyiz eden davalı kooperatif temsilcileri tarafından verilen temyiz dilekçesinin 03.04.2012 tarihinde yürürlüğe giren Hukuk Muhakemeleri Kanun'u Yönetmeliği'nin 48. maddesi uyarınca süresinde temyiz kaydı yapılmış ise de; üyelik tespiti istemi yönünden her bir davacı yönünden ayrı ayrı temyiz başvuru harcı ve temyiz karar harcı alınması gerekirken, tek temyiz başvuru ve temyiz karar harcı yatırılmış olup, diğer üç davacı için anılan harçların ayrı ayrı yatırıldığına dair bilgi ve belge bulunmadığından, yatırılmışsa buna ilişkin belgenin dosya içerisine konulması, yatırılmamışsa davalı kooperatif temsilcilerinden hangi davacı için anılan harçların yatırıldığı sorulup yazılı beyanı alındıktan sonra anılan harçları yatırılmayan davacılar yönünden davalı kooperatif temsilcilerine HUMK`nın 434/3. maddesi uyarınca muhtıra çıkarılması, sonucuna göre gerektiğinde aynı madde hükmü uyarınca mahkemece bir karar verilmesi ,
+2-Dava tarihi itibariyle davalı kooperatifin muamele merkezinin ilgili Ticaret Sicil Memurluğu'ndan sorularak cevabi yazının eklenmesi,
+İçin dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 16.04.2014 tarihinde oybirliğiyle karar verildi.
