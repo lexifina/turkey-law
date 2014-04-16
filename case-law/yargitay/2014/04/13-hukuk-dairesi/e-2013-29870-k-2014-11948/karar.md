@@ -1,0 +1,4 @@
+13. Hukuk Dairesi 2013/29870 E. , 2014/11948 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-...A.Ş. vekili avukat ... 2-...aralarındaki dava hakkında ... 3.Tüketici Mahkemesinden verilen 17/05/2012 gün ve 2010/73-2012/371 sayılı hükmün Dairemizin 27.06.2013 tarih ve 2012/21640-2013/17759 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440. Maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442 maddesi hükmünce 228.00 (ikiyüzyirmisekiz) Lira para cezası ile aşağıda dökümü yazılı 1,95 TL. kalan harcın karar düzeltme isteyene yükletilmesine, 16.04.2014 gününde oybirliğiyle karar verildi.
