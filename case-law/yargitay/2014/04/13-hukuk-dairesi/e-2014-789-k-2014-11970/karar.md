@@ -1,0 +1,4 @@
+13. Hukuk Dairesi 2014/789 E. , 2014/11970 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-... 2-... vekili avukat ... 3-...Ltd. Şti. 4-... aralarındaki dava hakkında ... 9.Asliye Hukuk Mahkemesinden verilen 26/06/2012 gün ve 2009/360-2012/362 sayılı hükmün Dairemizin 26.09.2013 tarih ve 2012/26296-2013/23050 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davalılar avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440. Maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442 maddesi hükmünce 228.00 (ikiyüzyirmisekiz) Lira para cezası ile aşağıda dökümü yazılı 1,95 TL. kalan harcın karar düzeltme isteyene yükletilmesine, 16.04.2014 gününde oybirliğiyle karar verildi.
