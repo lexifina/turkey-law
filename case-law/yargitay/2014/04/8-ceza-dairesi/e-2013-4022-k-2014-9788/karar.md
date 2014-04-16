@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2013/4022 E. , 2014/9788 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Şikayetçi bankadan başkası adına 1 adet banka ve 1 adet kredi kartı alıp değişik zamanlarda birden fazla kez kullanıldığının anlaşılması karşısında, sanık hakkında TCK.nun 43. maddesinin uygulanmaması, adli sicil kaydındaki hükümlülüğünün tekerrüre esas olabileceğinin dikkate alınmaması, aleyhe temyiz olmadığından bozma nedeni yapılmamış, sanığın başkasına ait olup üzerindeki resmi değiştirerek oluşturduğu sahte nüfus cüzdanı ve gelir belgesi ile şikayetçi bankaya başvurup suça konu banka ve kredi kartlarını çıkartmak eylemleri bir bütün halinde zincirleme suretiyle işlenen sahte kredi kartı üretmek suçunu oluşturup anılan suç hakkında mahallinde gereğinin ifası mümkün görülmüştür .
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, fazla ceza verildiğine yönelik temyiz itirazı yerinde görülmediğinden reddine, ancak:
+Sanık hakkında kredi kartının kötüye kullanılması suçundan kurulan hükümde, temel hürriyeti bağlayıcı ceza alt sınırdan tayin edilmesine karşın, hürriyeti bağlayıcı ceza yanında tayin olunan adli para cezasının farklı gerekçe göstermeksizin alt sınırın üstünde tayini suretiyle çelişkiye düşülmesi,
+Yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, sanık hakkında TCK.nun 245/3. maddesi uyarınca hapis cezası yanında tayin olunan temel adli para cezasına esas alınan 1460 günün 5 güne, TCK.nun TCK.nun 62. maddesinin uygulanması sonucu hükmedilen 1216 günün 4 güne, TCK.nun 52/2. maddesinin uygulanmasına ilişkin bölümdeki 24.320 TL'nin 80 TL'ye indirilmesi, taksitlendirmeye ilişkin kararın tümüyle çıkartılması suretiyle hükmün (DÜZELTİLEREK ONANMASINA), 16.04.2014 gününde oybirliğiyle karar verildi.
