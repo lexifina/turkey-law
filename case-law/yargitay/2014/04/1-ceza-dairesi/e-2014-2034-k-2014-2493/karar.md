@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2014/2034 E. , 2014/2493 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tehdit, 6136 sayılı Yasaya aykırılık
+HÜKÜM : 1- TCK.nun 106/2-a, 43, 62/1, 53/1-2, 63 maddeleri uyarınca 2 yıl 1 ay hapis cezası.
+2- 6136 sayılı Kanunun 13/1, TCK.nun 62/1, 50/1-a, 52, 51, 53/1-2, 63, 54 maddeleri uyarınca 1 yıl 3 ay hapis ve 1000,00 TL adli para cezası.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ...'in tehdit ve 6136 sayılı Yasaya Aykırılık suçlarından mahkumiyetine ilişkin ... 1. Ağır Ceza Mahkemesinden verilen 09.04.2012 gün 2007/278 esas, 2012/175 karar sayılı hükümlerini, sanık müdafiinin temyizi üzerine, Dairemizin 11.12.2013 gün ve 2013/2187 esas, 2013/7682 karar sayılı ilamı ile ONANMASINA karar verildiği, Dairemizin kararına karşı CMK.nun 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığının, sanık hakkındaki 6136 sayılı Yasaya Aykırılık suçundan kurulan hükümde suç tarihine göre adli para cezasının 450.TL'den fazla olamayacağı gerekçesiyle hükmün düzelterek onanmasına karar verilmesi gerektiğine yönelik itirazda bulunulduğu anlaşılmakla yapılan incelemede;
+Yargıtay Cumhuriyet Başsavcılığı itiraz gerekçesi yerinde görülmekle İTİRAZIN KABULÜNE, sanık hakkında Dairemizce verilen 11.12.2013 gün ve 2013/2187 esas, 2013/7682 karar sayılı kararının, 6136 sayılı Yasaya Aykırılık suçu ile ilgili kısmının KALDIRILMASINA karar verildikten sonra gereği düşünüldü:
+Sanık ... hakkında 6136 sayılı Yasaya Aykırılık suçundan kurulan hükmün incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın, 6136 sayılı Yasaya Aykırılık suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı takdiri indirim nedenlerinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, Dairemizce de benimsenen Ceza Genel Kurulunun 13.12.2005 tarih ve 2005/8-155, 2005/164 sayılı kararı da dikkate alınarak, 5728 sayılı Kanunun 156. maddesiyle değiştirilmeden önceki 6136 sayılı Kanunun 13/1 maddesi uyarınca hapis cezası yanında tayin edilecek temel para cezasının 450.TL olarak hükmedilmesi yerine, yazılı biçimde 60 gün adli para cezasına hükmedilmesi suretiyle fazla ceza tayini yasaya aykırı ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK’nun 322. maddesindeki yetkiye dayanılarak,
+Hüküm fıkrasının (C-1) bendinde yer alan "60 gün" ibaresinin çıkartılarak, yerine "450.TL" ibaresinin, (C-1) bendinde yer alan "50 gün" ibaresinin çıkartılarak, yerine "375.TL" ibaresinin eklenmesine ve (C-3) bendinde hüküm fıkrasından çıkartılarak "4, 5, 6, 7, 8 ve 9." bend numaralarının da sırasıyla "3, 4, 5, 6, 7 ve 8." olarak değiştirilmesine, karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 16.04.2014 gününde oybirliği ile karar verildi.
