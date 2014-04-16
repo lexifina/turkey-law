@@ -1,0 +1,4 @@
+13. Hukuk Dairesi 2014/2610 E. , 2014/11986 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... Başkanlığı vekili avukat ... aralarındaki dava hakkında ... 2. Asliye Hukuk Mahkemesinden verilen 31.1.2013 tarih ve 382-30 sayılı hükmün Dairenin 25.9.2013 tarih ve 12383-22924 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davalı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, ve aynı kanunun 442 maddesi hükmünce 228.00 (ikiyüzyirmisekiz) Lira para cezasının karar düzeltme isteyene yükletilmesine, 16.4.2014 gününde oybirliğiyle karar verildi.
