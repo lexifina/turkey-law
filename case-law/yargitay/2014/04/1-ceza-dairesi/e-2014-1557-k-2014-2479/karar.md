@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2014/1557 E. , 2014/2479 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+HÜKÜM : TCK.nun 81/1, 62, 53 maddeleri uyarınca 25 yıl hapis cezası.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ..., kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin sübuta, katılan ... vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, ...'in teslim ettiği ve adli emanetin 2010/980 sırasına kayıtlı olan toplu tabanca, 6 adet fişek ve 1 adet kovan ile ilgili olarak maktul ... hakkında soruşturma aşamasında tefrik kararı verildiği, mahkemenin bu soruşturma sonucuna göre karar vermesi yerine toplu tabanca, 6 adet fişek ve 1 adet boş kovanı sanığa iadesine karar vermesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak,
+Hükmün, adli emanete kayıtlı eşyaların iadesine ilişkin bölümden "İl Merkez Jandarma Komutanlığınca düzenlenen 27.11.2010 tarihli tutanakta ...'in evden kendi rızası ile getirerek devriyeye teslim ettiği belirtilen; 1 adet seri numarası ve markası olmayan 8 mermi kapasiteli toplu tabanca ve bu tabancaya ait muhtemelen el yapımı olduğu anlaşılan 6 adet çapı belli olmayan dolu fişek ve 1 adet boş kovan" ibaresinin çıkarılmasına, karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 16/04/2014 gününde oybirliği ile karar verildi.
