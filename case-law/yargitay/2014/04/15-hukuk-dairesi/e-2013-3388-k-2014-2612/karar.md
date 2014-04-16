@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2013/3388 E. , 2014/2612 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince (Tic. Mah. Sıf.) verilen 20.02.2013 tarih ve 2009/129-2013/76 sayılı hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı vekilleri Avukat ... ve Avukat ... geldi. Hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Heyetçe incelenmesine gerek görüldüğünden, sözleşme konusu inşaatın yapıldığı ... İlçesi, ... Beldesi ... Mevkii 1463 parsel sayılı taşınmaz üzerinde bulunan binanın tadilatı ya da yıkılıp yeniden yapılmasıyla ilgili Belediye işlem dosyasının temin edilerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 16.04.2014 gününde oybirliğiyle karar verildi.
