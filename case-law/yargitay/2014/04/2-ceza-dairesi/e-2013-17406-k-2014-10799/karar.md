@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2013/17406 E. , 2014/10799 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığını ihlal, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-) Sanık hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükme yönelik temyiz itirazının incelenmesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+2-) Sanık hakkında konut dokunulmazlığını bozma suçundan kurulan hükme yönelik temyiz itirazının incelenmesine gelince;
+Dosya kapsamına göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK’ nın 231. maddesinde sayılan nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanık hakkında daha önce kesinleşmiş hükmün açıklanmasının geri bırakılmasına ilişkin kararların olmasının, sanık hakkında hükmün açıklanmasının geri bırakılmasına engel oluşturmadığı, dolayısıyla 5271 sayılı CMK’nın 231. maddesinin 6. fıkrasının (a) bendinde gösterilen ve hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan nesnel (objektif) koşulunun bulunduğu, aynı maddenin (c). bendinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesinde esas alınacak zararın, kanaat verici basit bir araştırmayla belirlenecek maddi zarar olduğu, manevi zararın bu kapsama dahil edilmemesi gerektiği, konut dokunulmazlığını bozma suçunun zarar doğurmaya elverişli suçlardan olmadığı gözetilerek, sanık hakkında 5271 sayılı CMK’nın 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, “kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” öznel (sübjektif) koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken “…müştekiye verdiği zararı gidermemiş olması ve suç işleme eğilimleri göz önüne alınarak...” şeklindeki yasal ve yeterli olmayan gerekçeye dayanılarak sanık hakkında yakınanlara yönelik konut dokunulmazlığını bozma suçlarından hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 17.04.2014 tarihinde oybirliğiyle karar verildi.
