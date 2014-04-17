@@ -1,0 +1,17 @@
+8. Hukuk Dairesi 2014/7880 E. , 2014/7383 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+.... ile... Çiftliği Gıda ve İhtiyaç Mad. Tic. ve San. Ltd. Şti. aralarındaki istihkak davasının kabulüne dair Aydın 2. İcra Hukuk Mahkemesi'nden verilen 20.09.2013 gün ve 370/277 sayılı hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davalı vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 11.03.2013 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davalı... bizzat ve vekilleri Av. ..., Av. ... ve karşı taraftan davacı ... vekili Av. ... geldiler. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+Davacı alacaklı vekili, Aydın 2. İcra Müdürlüğü’nün 2012/16980 sayılı Takip dosyasında dava konusu 06.11.2012 tarihli haczin ödeme emrinin de tebliğ edildiği, borçlunun faaliyet adresinde yapıldığını, takibe konu borcun doğum tarihinden sonra danışıklı iş yeri devri yapıldığını, yaklaşık. 8.000.000,00.-TL değerinde emtianın bir gün içinde satılmasının bu durumu gösterdiğini, devralan üçüncü kişinin de işletmenin borçlarından sorumlu olduğunu belirterek davanın kabulü ile istihkak iddiasının reddine ve tazminata karar verilmesi gerektiğini savunmuştur.
+Davalı üçüncü kişi vekili, üçüncü kişinin takip borçlusuna ait 7.396.518,00.-TL emtiayı bedelini ödeyerek satın aldığını, muvazaalı devir yapılmadığını, borçlunun içinde bulunduğu mali durumu bilmediklerini belirterek davanın reddine karar verilmesi gerektiğini savunmuştur.
+Davalı borçlu, usulüne uygun davetiye tebliğine rağmen duruşmalara katılmadığı gibi cevap da vermemiştir.
+Mahkemece toplanan delillere göre: davalı üçüncü kişi ve borçlu şirket arasında takibe konu borcun kat edildiği 31.10.2012’den sonra 01.11.2012 tarihli satış sözleşmesinin düzenlendiği, buna göre borçlunun aynı tarihli faturalar kapsamında 24 adet şubesini içindeki eşyalar ve patent hakları ile birlikte toplam 7.396.518,00.-TL bedel karşılığında üçüncü kişiye devrettiği, ödemelerin yapıldığı ve faturaların ticari kayıtlarda yer aldığı, yapılan işlemlerin alacaklıdan mal kaçırmaya yönelik işletme devri olarak kabulü gerektiği,
+TBK’nun 202. maddesi gereğince devralanın da işletmenin borçlarından sorumlu olduğu gerekçesi ile davanın kabulü ile istihkak iddiasının reddine karar verilmiş; hüküm, davalı üçüncü kişi vekili tarafından temyiz edilmiştir.
+Dava, üçüncü kişinin İİK’nun 96. vd. maddeleri uyarınca açtığı “istihkak” davası niteliğindedir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı üçüncü kişi vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca ONANMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 8.302,15 TL peşin harcın onama harcına mahsubu ile kalan 24809,10 TL'nin temyiz edenden alınmasına,
+17.04.2014 gününde oybirliğiyle karar verildi.
