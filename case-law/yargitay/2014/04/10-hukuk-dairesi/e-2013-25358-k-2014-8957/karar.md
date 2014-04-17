@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2013/25358 E. , 2014/8957 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen Karar sayılı dava dosyasının temyiz edilmesi üzerine mahkemesince elektronik ortamda (UYAP ortamında) temyiz incelemesi yapılmak üzere Yargıtay’a gönderildiği; dava dosyasının 27.12.2013 tarihinde Dairemizin 2013/25358 Esasına elektronik ortamda kaydedildiği, ancak bahsi geçen dava dosyasının mükerrer olarak 06.01.2014 tarihinde Yargıtay 21. Hukuk Dairesinin 2014/471 Esasına kaydedildikten sonra anılan Dairece 04.03.2014 tarih 2014/3808 Karar sayılı ilamı ile onanarak mahkemesine iade edildiği anlaşılmakla, Dairemizin 2013/25358 Esas sayılı kaydının mükerrer olarak işlem görmesi nedeniyle esasın bu şekilde kapatılmasına, bahsi geçen dava dosyası ile ilgili işlemlerin Mahkemesince yürütülmesine 17.04.2014 gününde oybirliğiyle karar verildi.
