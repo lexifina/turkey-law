@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2013/15958 E. , 2014/9004 K.
+
+"İçtihat Metni"Mahkemesi : Manavgat İş Mahkemesi
+Tarihi : 27.12.2012
+No : 2011/26-2012/795
+
+Dava, rucüan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraflar avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Sigortalının 02.08.2006 tarihinde elektrik çarpması sonucu zararlandırıcı sigorta olayına maruz kaldığı, Mahkemece 10. madde uygulanarak % 85 davalı kusuruna göre hüküm kurulduğu anlaşılmaktadır.
+Rücu davasının esas itibariyle 506 sayılı Yasanın 10. maddesine yönelik bulunmasına rağmen, 10. madde koşullarının gerçekleşip gerçekleşmediği hususu, yasal çerçevede yöntemince araştırılıp belirlenmeden, yazılı şekilde karar tesis edilmesi yerinde görülmemiştir.
+506 sayılı Yasanın 9. maddesi “(Değişik fıkra: 25.08.1999 - 4447/2 md.) İşveren çalıştıracağı kimseleri, işe başlatmadan önce örneği Kurumca hazırlanacak işe giriş bildirgeleriyle Kuruma doğrudan bildirmekle veya bu belgeleri iadeli-taahhütlü olarak göndermekle yükümlüdür. İnşaat işyerlerinde işe başlatılacak kimseler için işe başlatıldığı gün Kuruma veya iadeli-taahhütlü olarak postaya verilen işe giriş bildirgeleri ile Kuruma ilk defa işyeri bildirgesi verilen işyerlerinde işe alınan işçiler için en geç bir ay içinde Kuruma verilen veya iadeli-taahhütlü olarak gönderilen işe giriş bildirgeleri de süresi içinde verilmiş sayılır...” hükmünü içermektedir.
+Anılan yasanın 10. maddesi ise “Sigortalı çalıştırmaya başlandığının süresi içinde Kuruma bildirilmemesi halinde bildirgenin sonradan verildiği veya sigortalı çalıştırıldığının Kurumca tesbit edildiği tarihten önce meydana gelen iş kazası, meslek hastalığı, hastalık ve analık hallerinde ilgililerin sigorta yardımları Kurumca sağlanır.
+Sigortalı çalıştırmaya başlandığı Kuruma bildirilmiş veya bu husus Kurumca tesbit edilmiş olmakla beraber, yeniden işe alınan sigortalılardan, süresi içinde Kuruma bildirilmiyenler için de, iş kazası, meslek hastalığı, hastalık ve analık hallerinde gerekli sigorta yardımları Kurumca sağlanır. Ancak, yukarıki fıkralarda belirtilen sigorta olayları için Kurumca yapılan ve ilerde yapılması gerekli bulunan her türlü masrafların tutarı ile, gelir bağlanırsa bu gelirlerin 22'nci maddede sözü geçen tarifeye göre hesabedilecek sermaye değerleri tutarı, 26'ncı maddede yazılı sorumluluk halleri aranmaksızın, işverene ayrıca ödettirilir.” hükmünü öngörmektedir.
+Yukarıda belirtilen hükümler karşısında, işyerinin yeni tescil edilen bir işyeri olup olmadığı araştırılmalı, yeni tescil edilen bir işyeri ise işe giriş bildirgesinin tescil tarihinden itibaren bir ay içerisinde verilmesinin mümkün olduğu gözetilmeli, aksi takdirde işe giriş bildirgesinin postaya verildiği tarih araştırılmalı, inşaat işyerlerinde işe başlatılacak kimseler için işe başlatıldığı gün Kuruma veya iadeli-taahhütlü olarak postaya verilen işe giriş bildirgelerinin süresinde verilmiş sayılacağı dikkate alınmalıdır.
+Mahkemece, yukarıda açıklanan ilke ve esaslar çerçevesinde yargılama yapılıp, sonucuna göre bir karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu hüküm kurulması, usul ve yasaya aykırı olup, bozma sebebidir.
+O hâlde; davacı Kurum avukatı ile davalı işveren avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 17.04.2014 gününde oybirliğiyle karar verildi.
