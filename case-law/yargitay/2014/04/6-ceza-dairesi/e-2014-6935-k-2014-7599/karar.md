@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2014/6935 E. , 2014/7599 K.
+
+"İçtihat Metni"Yargıtay Cumhuriyet Başsavcılığının 6 – 2013/212200 sayılı yazılarında özetle; Dairemizin 20.03.2014 gün ve 2013/25472 Esas, 2014/5500 Karar sayılı ilamında; sanık ... hakkında yağma, hürriyeti tahdit ve suç örgütüne üye olmak suçlarına ilişkin mahalli mahkemece verilen mahkumiyet kararının temyiz incelemesi yapılırken, ilamın 3. sayfasının 1 – a bendinin giriş cümlesinde, 4. sayfasının 5. fıkrasının başlangıcında, 4. sayfasının son parağrafının 2. cümlesi ve bitiş cümlelerinde sanığın ... olan soyadının ... olarak maddi hata sonucu yanlış yazıldığı bildirilmekle ve infazda karışıklığa yol açmaması için 5320 sayılı Yasanın 8. maddesinin 1. fıkrasının ikinci cümlesi uyarınca düzeltilmesi istenilmiş olmakla; istemin yerinde olduğu anlaşıldığından;
+
+T Ü R K M İ L L E T İ A D I N A
+
+... 12. Ağır Ceza Mahkemesinin 06.03.2013 gün ve 2012/17 Esas, 2013/22 Karar sayılı kararının Dairemizin 20.03.2014 gün ve 2013/25472 Esas, 2014/5500 Karar sayılı ilamı ile kısmen onanıp, kısmen bozulmasına karar verildiği,
+Dairemizin anılan ilamının sanık ...'ün yağma, hürriyeti tahdit ve suç örgütüne üye olmak suçlarına ilişkin olarak ilamımızın 3. sayfasının 1 – a bendinin giriş cümlesinde, 4. sayfasının 5. fıkrasının başlangıcında, 4. sayfasının son parağrafının 2. cümlesi ve bitiş cümlelerinde sanığın...olan soyadının maddi hata sonucu, ...yazıldığı anlaşılmakla “...” kelimesi yerine, sanığın soyadı olan “...” yazılması suretiyle maddi hatanın 5320 sayılı Yasanın 8. maddesinin 1. fıkrasının ikinci cümlesi uyarınca DÜZELTİLMESİNE, isteme uygun olarak 17.04.2014 tarihinde oybirliği ile karar verildi.
