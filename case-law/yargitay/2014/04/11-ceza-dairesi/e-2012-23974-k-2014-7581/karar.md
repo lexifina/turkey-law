@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/23974 E. , 2014/7581 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2011/386606
+MAHKEMESİ : Eskişehir 4. Asliye Ceza Mahkemesi
+TARİHİ : 13/09/2011
+NUMARASI : 2010/421 (E) ve 2011/776 (K)
+SUÇ : Vergi usul kanununa muhalefet
+
+Sanığın kullandığı ve sahte olduğu iddia olunan faturaları düzenleyen “T..Temizlik Md. Kim. Gıda İş. Sn. Ltd. Şti. ile Ç.. Temizlik Hiz. Güv. Sis. San. Tic. Ltd. Şti." hakkında düzenlenen sırasıyla 04.05.2007 tarih ve VDENR-2007-1115/40 sayılı, 06.09.2007 tarih ve VDENR-2007-1677/34 sayılı, 28.12.2009 tarih ve VDENR-2009-1853/205 sayılı vergi tekniği raporları ile eklerinin tamamı dosyaya getirtilip, ilgili firma yetkilileri hakkında sahte fatura düzenlemek suçundan dava açılıp açılmadığı, açılmışsa akibeti araştırılıp bu dava ile birleştirilememesi halinde, dava dosyası celp edilip incelenerek özetinin duruşma tutanağına geçirilip, bu davayı ilgilendiren ve sahteliği belirleyen delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, gerektiğinde faturaları düzenleyen mükellefler ile sanığın yetkilisi olduğu şirkete ait defter ve belgeler üzerinde bilirkişi incelemesi yaptırılarak, faturaların gerçek alım satım karşılığı olup olmadığının, mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ile satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ve faturaları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılarak toplanan tüm deliller birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik araştırma ve inceleme sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 17.04.2014 gününde oybirliği ile karar verildi.
