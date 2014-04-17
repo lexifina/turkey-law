@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/7258 E. , 2014/8879 K.
+
+"İçtihat Metni"
+... adına Av. ... ile adına Av. ... arasındaki dava hakkında Mahkemesiden verilen 09.10.2012 günlü ve sayılı hükmün, davacı ve davalı vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Gelir bağlandığı tarihi itibariyle okunaklı ilk peşin sermaye değeri tablosu ile gelir bağlama kararı Kurumdan istenerek ve . Sayılı dosyasının aslı veya onaylı bir süreti de celb edilerek eklendikten sonra gönderilmek üzere geri çevirilmesine karar verilmesine rağmen, Mahkemece, gelir bağlandığı tarihi itibariyle okunaklı ilk peşin sermaye değeri tablosu ile gelir bağlama kararının kurumdan istenmediği bu nedenle geri çevirme kararımızın gereginin tam olarak yerine getirilmediği anlaşılmakla; gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, gelir bağlandığı tarihi itibariyle okunaklı ilk peşin sermaye değeri tablosu ile gelir bağlama kararı Kurumdan istenerek şayet gelir bağlama kararında kontrol muayene kaydı gözüküyor ise, Kurumdan kesinleşmiş sürekli iş göremezlik belgesi getirtilerek, eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 17.04.2014 gününde oybirliğiyle karar verildi.
