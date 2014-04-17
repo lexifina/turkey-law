@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2014/2792 E. , 2014/4668 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Tapuda davalılar adına kayıtlı olan,... İli, ...Mahallesinde bulunan 705 parsel sayılı 2400 m² yüzölçümlü taşınmaz, 5304 sayılı Kanunun 6. maddesi ile değişik 3402 sayılı Kanunun 22/2-a maddesine göre yapılan kadastro haritalarının yeniden düzenlenmesi ve tapu sicilinde gerekli düzeltmelerin yapılması işleminde, 11789 ada 3 parsel numarası ile 2393,12 m2 yüzölçümü ile malik hanesi “Tapu kütüğünde olduğu gibidir” şeklinde tesbit edilmiştir.
+Davacı ... Yönetimi, taşınmazın Devlet Ormanı sınırları içinde kalmasına rağmen, tarla olarak yazıldığı, zilyetlikle kazanılmasının mümkün olmadığı iddia ederek, tesbitin iptali istemiyle dava açmıştır.
+Mahkemece, davalılar aleyhine yenileme kadastrosu tesbitine itiraza ilişkin olarak açılan ve sübut bulmayan davanın reddine, 11789 ada 3 parsel sayılı taşınmazın yenileme tesbit çalışmalarındaki gibi tapu kütüğüne aktarılarak tesciline, mülkiyet ve tasarruf iddiası yönünden dava dilekçesinin görev yönünden reddine, mahkemelerinin görevsizliğine, talep halinde dosyanın yetkili ve görevli... Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş, hüküm davacı ... Yönetimi vekili tarafından, taleplerinin reddi ile çalışmaların yönetmeliğe uygun yapıldığının hüküm altına alınmasının usûl ve kanuna aykırı olduğu gerekçesi ile temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 3402 sayılı Kanunun 22/2-a maddesi gereğince yapılan, kadastro haritalarının yeniden düzenlenmesi ve tapu sicilinde gerekli düzeltmelerin yapılması işlemine itiraza ilişkindir.
+Yörede, 3402 sayılı Kanunun 22. maddesinin ikinci fıkrasının (a) bendi hükmüne göre yapılan kadastro haritalarının yeniden düzenlenmesi ve tapu sicilinde gerekli düzeltmelerin yapılması çalışması 17.01.2013 tarihinde ilân edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporlarına göre, dava aynı zamanda 3402 sayılı Kanunun 22/2-a maddesi ve ilgili yönetmelik hükümlerine göre yapılan teknik çalışmaya itiraz niteliği taşıdığından, çalışmanın kanun ve yönetmelik hükümlerine uygun yapıldığı belirlenerek Orman Yönetiminin bu yöne ilişkin davasının reddine, taşınmazın orman niteliğiyle Hazine adına tescili istemi yönünden ise, mülkiyete ilişkin uyuşmazlıkta kadastro mahkemesinin görevli olmadığı gözetilerek, bu yönden mahkemenin görevsizliğine karar verilmesinde isabetsizlik bulunmadığına göre, davacı ... Yönetiminin temyiz itirazlarının reddi ile usûl ve kanuna uygun hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 17/04/2014 günü oy birliği ile karar verildi.
