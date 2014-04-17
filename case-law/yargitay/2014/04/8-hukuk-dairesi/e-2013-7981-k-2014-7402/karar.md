@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2013/7981 E. , 2014/7402 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve terkin
+
+K A R A R
+
+1-Temyiz eden davacı Hazine temsilcisine hükmün tebliğine ilişkin tebliğ parçası dosya arasında bulunmamaktadır. Hüküm, adı geçene tebliğ edilmiş ise tebligat parçasının bulunduğu yerden alınarak dosya arasına konulması veya kayıtlara dayanılarak tebliğ tarihinin açıklanması, hüküm hiç tebliğe çıkarılmamış ise, bu noksanlığın yerine getirilmesi, temyiz süresinin beklenmesi,
+2-Akşehir Sulh Hukuk Mahkemesi'nin 10.05.2001 tarih 2000/922 Esas 2001/398 Karar sayılı görevsizlik kararı sonrası eldeki dava dosyası üzerinden yargılamasına devam edildiği belirtilen Akşehir Sulh Hukuk Mahkemesi'nin 1999/949 Esas ve bu dosyayla birleştiği belirtilen Akşehir Sulh Hukuk Mahkemesi'nin 2000/428 Esas ile aynı Mahkemenin 2000/429 Esas sayılı dava dosyalarının temyize konu dava dosyası içerisinde bulunmadığı; yine söz konusu görevsizlik kararı sonrası eldeki dava dosyası üzerinden yargılamasına devam edildiği belirtilen Akşehir Sulh Hukuk Mahkemesi'nin 2000/922 Esas sayılı dava dosyasına ilişkin olarak yargılama tutanakları ve dava dilekçesi dosya içerisinde mevcut olduğu; ancak dosyaya ait diğer kayıtların temyize konu dava dosyası içerisinde mevcut olmadığı görülmektedir. Bu nedenle, Akşehir Sulh Hukuk Mahkemesi'nin 1999/949 Esas sayılı dava dosyası ve bu dosyayla birleştiği belirtilen Akşehir Sulh Hukuk Mahkemesi'nin 2000/428 Esas ile Akşehir Sulh Hukuk Mahkemesi'nin 2000/429 Esas sayılı dava dosyaları ve Akşehir Sulh Hukuk Mahkemesi'nin 2000/922 Esas sayılı dava dosyasının incelenmek ve iade edilmek koşuluyla bulunduğu yerden getirtilip dosyaya eklenmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Yerel Mahkeme'ye İADESİNE 17.04.2014 tarihinde oybirliğiyle karar verildi.
