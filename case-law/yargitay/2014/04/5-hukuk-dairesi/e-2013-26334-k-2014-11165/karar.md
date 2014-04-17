@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2013/26334 E. , 2014/11165 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesi dayanan kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın Hazine adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş, davacı idare vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 17.04.2014 günü temyiz eden davacı idare vekili Av. Alican Kanar’ın yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalı vekilinin yokluğunda duruşmaya başlanarak, davacı idare vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kâğıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkindir.
+Mahkemece davalılardan ... hakkında açılan davanın husumetten reddine, ... aleyhine açılan davanın ise kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Taşınmazın tarım arazisi niteliğinde kabulü ile olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tespit edilmesinde, tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Belirtilen nedenle taraf vekillerinin aşağıdaki hususlar dışındaki sair temyiz itirazları yerinde değildir. Şöyle ki;
+1)Fen bilirkişi raporuna göre, dava konusu taşınmazın regülatör sahasında kaldığı anlaşıldığından, taşınmazın tapu kaydının iptali ile Hazine adına tesciline karar verilmesi gerektiği halde, baraj gölü olarak terkinine karar verilmesi doğru olmadığı gibi,
+2)2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, Anayasa Mahkemesi’nin 19.12.2013 tarih ve 2013/817 başvuru numaralı 1. Bölüm kararı da göz önüne alınarak, acele elkoyma kararından sonra davalı taraf adına bankaya bloke edilen miktarın tespit edilen kamulaştırma bedelinden mahsubundan sonra kalan fark bedele 11.01.2013 tarihinden, karar tarihine kadar geçen süre için yasal faiz yürütülmesi gerektiğinden,
+Gerekçeli kararın hüküm fıkrasının;
+a) 1 nolu bendindeki (BARAJ GÖLÜ OLARAK TERKİNİNE) ibaresinin çıkartılmasına, yerine (REGÜLATÖR ALANI OLARAK HAZİNE ADINA TESCİLİNE) ibaresinin yazılmasına,
+b) 1 nolu bendinin sonuna (acele el koyma kararı ile tespit edilen miktarın belirlenen kamulaştırma bedelinden mahsubundan sonra kalan fark bedele 11.01.2013 tarihinden karar tarihi olan 10.04.2013 gününe kadar geçen süre için yasal faiz uygulanmasına) ibaresinin eklenmesine,
+Mahkeme kararının açıklanan nedenlerle taraf vekillerinin temyiz itirazları doğrultusunda DÜZELTİLEREK ONANMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 17.04.2014 gününde oybirliğiyle karar verildi.
