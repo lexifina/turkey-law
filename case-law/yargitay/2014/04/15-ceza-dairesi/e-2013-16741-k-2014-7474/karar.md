@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/16741 E. , 2014/7474 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Katılan ...'ın, tanık olan babası ... 'a ait ve... Mahallesi ... Sokak No: 38/3 sayılı yerde bulunan binanın çatı katına verici yerleştirilmesi için Turkcell şirketiyle ile anlaşma yaptığı, bu kapsamda söz konusu vericinin 28.03.2010 tarihinde Turkcell yetkililerince getirilerek monte edilmeksizin aynı binanın garaj bölümüne konulduğu, akabinde binaya verici yerleştirilmesine karşı çıkan ve mahalle sakinlerinden olan sanıklar ..., ... ve ...'nin olay mahalline gelerek vericinin bulunduğu garajın çevresini kapatan sac levhaları söktükleri, yine garaj etrafındaki ahşap malzemeyi yerinden sökerek kırmak suretiyle zarar verdiklerinin iddia edildiği olayda, sanık savunması, katılan ile tanık ifadesi, görgü tespit tutanağı ve tüm dosya kapsamına göre suçun sanıklar tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 17.04.2014 tarihinde oybirliğiyle karar verildi.
