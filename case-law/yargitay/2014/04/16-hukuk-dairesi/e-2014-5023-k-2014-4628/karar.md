@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/5023 E. , 2014/4628 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucu, ... Köyü çalışma alanında bulunan 561 ada 1381 parsel sayılı 1014,47 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın .../B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmazın ... kullanımında olduğu şerhi verilerek bahçe niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı ... çekişmeli taşınmazın kendi kullanımında olduğunu ileri sürerek adına zilyetlik şerhi verilmesi istemiyle dava açmıştır. Mahkemece çekişmeli taşınmazın orman köyü olmadığından bahisle davanın reddine dair verilen önceki tarihli hüküm, Yargıtay .... Hukuk Dairesince, 3402 sayılı Yasa'nın Ek-.... maddesi uyarınca inceleme ve değerlendirme yapılması" gereğine değinilerek bozulmuştur. Bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın tapu kaydının beyanlar hanesindeki kullanıcı şerhinin iptali ile "davacı ...'ın kullanımında olduğunun" tapu kaydının beyanlar hanesine yazılmasına karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, ....04.2014 gününde oybirliği ile karar verildi.
