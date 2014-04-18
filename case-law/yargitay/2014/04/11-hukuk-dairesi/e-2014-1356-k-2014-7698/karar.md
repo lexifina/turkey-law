@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/1356 E. , 2014/7698 K.
+
+"İçtihat Metni"
+MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 07.06.2011 gün ve 2008/233-2011/193 sayılı kararı onayan Daire’nin 26.09.2013 gün ve 2011/14331-2013/16866 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili ile davalı arasında akdedilmiş olan “Müzik Eserleri Radyo ve Televizyon Yayın İzni” sözleşmeleri kapsamında davalının müvekkiline ait repertuvarın “Kanal D” ibareli televizyon kanalından yayınlanması hakkını elde ettiğini, müvekkilinin sözleşme süresi içinde faturalandırmadığı kısımlar için ek olarak toplam 60.428,66 TL miktarlı 14.03.2008 tarihli faturayı düzenleyerek davalıya gönderdiğini ancak davalının borçlu olmadığı gerekçesiyle söz konusu faturayı iade ettiğini, müvekkilinin davalı ile imzaladığı sözleşme hükümlerine ve davalı tarafından verilen saniye bazında müzik eseri listelerine göre davalının fatura konusu miktar kadar daha müvekkiline borçlu olduğunu ileri sürerek, 60.428,66 TL'nin faiziyle birlikte davalıdan tahsilini talep ve dava etmiş, yargılama sırasında yapılan ıslah ile fatura bedeli olan 60.428,66 TL'nin dayanağı olan yayın dönemleri açıkça belirtilmiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece davanın kısmen kabulüne dair verilen kararın davalı vekilince temyizi üzerine karar Dairemizin 2011/14331 E,2013/16866 K sayılı ilamıyla onanmıştır.
+Davalı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 01,95 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 18.04.2014 tarihinde oybirliğiyle karar verildi.
