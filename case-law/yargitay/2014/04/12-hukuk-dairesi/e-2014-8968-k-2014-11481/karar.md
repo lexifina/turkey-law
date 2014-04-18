@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/8968 E. , 2014/11481 K.
+
+"İçtihat Metni"MAHKEMESİ : Turgutlu İcra Hukuk Mahkemesi
+TARİHİ : 19/12/2013
+NUMARASI : 2013/5-2013/257
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İİK'nun 170/4.maddesinde; icra mahkemesince imzaya itirazın kabulüne karar verilmesi halinde, senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde, alacaklının takip konusu alacağın %20’sinden aşağı olmamak üzere tazminatla sorumlu tutulacağı ve alacağın %10'u oranında para cezasına mahkum edileceği hüküm altına alınmıştır.
+Somut olayda, takibe konu çeke itiraz eden borçlunun 3. ciranta olduğu, 4. cirantanın O. D, 5. cirantanın E. K olduğu, takip alacaklısının ise çeki ibraz alan yetkili hamil T. H. B.A.Ş. olduğu görülmektedir. Borçlunun imzaya itirazı üzerine yapılan inceleme sonunda imzanın borçluya ait olmadığı tespit edilmiştir. Takip alacaklısı muteriz borçlu ile doğrudan ilişki içerisinde olmadığından imzanın itiraz eden borçluya ait olup olmadığını bilebilecek durumda değildir. Bu durumda alacaklının kötü niyetli ya da ağır kusurlu olduğundan söz edilemez. Borçlu tarafından, alacaklının senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu da kanıtlanamadığına göre, mahkemece alacaklının tazminat ile sorumlu tutulması isabetsizdir.
+Mahkeme kararının yukarıda açıklanan nedenlerle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ :Alacaklının temyiz itirazlarının kabulü ile Turgutlu İcra Hukuk Mahkemesi'nin 19.12.2013 tarih ve 2013/5 E., 2013/257 K. sayılı kararının hüküm bölümünün tazminata ilişkin “2” numaralı bendinin tamamının silinerek karar metninden çıkartılmasına, kararın düzeltilmiş bu şekli ile İİK'nun 366 ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18.04.2014 gününde oybirliğiyle karar verildi.
