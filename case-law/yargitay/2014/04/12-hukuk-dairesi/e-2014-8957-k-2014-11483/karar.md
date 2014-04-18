@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2014/8957 E. , 2014/11483 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra...Hukuk...Mahkemesi
+
+Yukarıda...tarih...ve...numarası...yazılı...mahkeme...kararının...müddeti...içinde...temyizen...tetkiki...davacı...vekili...tarafından...istenmesi...üzerine...bu...işle...ilgili...dosya...mahallinden...daireye...gönderilmiş...olup, dava...dosyası...için...Tetkik...Hakimi.......tarafından...düzenlenen...rapor...dinlendikten...ve...dosya...içerisindeki...tüm...belgeler...okunup...incelendikten...sonra...işin...gereği...görüşülüp...düşünüldü:
+.......... İcra...Hukuk...Mahkemesi...nin...31...12...2013...tarih...ve...2013...834......., 2013...824....... sayılı...kararının...şikayetçi...borçlu...vekili...tarafından...temyiz...edilmesinden...sonra...davacı...vekilinin...ekinde...kimlik...tespit...belgesi...bulunan...dilekçesi...ile...davadan...feragat...ettiği...anlaşılmıştır.
+Davadan...feragat...geniş...kapsamlı...bir...beyan...olup, HMK...nun...311. maddesi...gereğince...kesin...hüküm...gibi...hukuki...sonuç...doğurur. Feragatin...geçerliliği...karşı...tarafın...muvafakatine...bağlı...değildir. Feragat...beyanı, etkisini, onu...yapanın...tek...yönlü...irade...beyanı...ile...gösterir. Bu...durumda...icra...mahkemesi...kararının, şikayetçinin...davadan...feragati...hakkında...bir...karar...verilmek...üzere...bozulması...gerekmiştir.
+SONUÇ :Davacı...vekilinin...davadan...feragati...hakkında...bir...karar...verilmek...üzere...mahkeme...kararının...yukarıda...yazılı...nedenlerle...İİK...nun...366...ve...HUMK...nun...428. maddeleri...uyarınca (BOZULMASINA), 18...04...2014...gününde...oybirliğiyle...karar...verildi.
