@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2011/23789 E. , 2014/7702 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını bozmak
+HÜKÜM : Mahkumiyet, CMK 231 ve TCK 51. maddelerinin uygulanmasına yer olmadığına, TCK 50/1-f maddesi uyarınca cezasının seçenek yaptırıma çevrilmesine
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Olay günü, gündüz sayılan bir vakitte, oniki yaşından küçük ... ile birlikte yakınana ait eve giren sanık yönünden, konut dokunulmazlığını bozma suçunun birden fazla kişi tarafından birlikte işlendiğinin anlaşılıp, kabul edilmesi karşısında; sanık hakkında 5237 sayılı TCY'nın 119/1-c maddesinin uygulanması gerektiğinin gözetilmemesi ile 5237 sayılı Yasanın 145. maddesinde tanımlanan “değerin azlığının” yeni yasaya özgü ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi, olayın özelliği ve sanığın kastı da gözetilmek suretiyle, daha çoğunu alma olanağı varken yalnızca gereksinimi kadar ve değer olarak da gerekiyorsa ceza vermekten vazgeçilebileceği ölçüdeki düşük değerler esas alınmak, yasal ve yeterli gerekçeleri de açıklanmak koşuluyla uygulanabileceği düşünülmeden, somut olayda koşulları bulunmadığı halde, bu maddeye sevk amacının dışında yorumlar getirilerek anılan madde uyarınca cezadan indirim yapılması karşı temyiz olmadığından ve kabule göre de TCK 145. maddesinin, 31/3. maddesinden önce uygulanması suretiyle aynı kanunun 61. maddesine aykırı davranılmış ise de, sonuç cezaya etkili olmadığından, ayrıca gerekçeli kararın, mahkeme mührü ile mühürlenmemesi yerinde tamamlanması olanaklı eksiklik kabul edildiğinden bozma nedeni yapılmamıştır.
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçların sanık tarafından işlendiğinin kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+
+Ancak;
+
+Sanık hakkında hükmolunan kısa süreli hürriyeti bağlayıcı cezaların 5237 sayılı TCK'nın 50/1-f maddesi uyarınca "kamuya yararlı bir işte çalıştırma seçenek yaptırımına" çevrilmesi ile yetinilmesi gerekirken, infazı kısıtlar şekilde "bir kamu kurumunda, kamuya yararlı bir inşaat yapım, temizlik vs. iş türünde çalıştırılmasına" karar verilmesi,
+Bozmayı gerektirmiş sanık ... savunmanının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla CMUK’nın 322.maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasının seçenek yaptırımlara çevrilmesine ilişkin kısımlarından; “bir kamu kurumunda, kamuya yararlı bir inşaat yapım, temizlik vs. iş türünde çalıştırılmasına” tümcesinin çıkartılarak, yerine “kamuya yararlı bir işte çalıştırma seçenek yaptırımına çevrilmesi” tümcesinin yazılması suretiyle eleştiriler dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.04.2014 tarihinde oybirliğiyle karar verildi.
