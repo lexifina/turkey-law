@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3870 E. , 2014/4403 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle ... 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen ... 8. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği, ... ilinde birden fazla Ağır Ceza Mahkemesi bulunduğu, bu nedenle kararın kanun yararına bozma yoluyla kaldırılmadığı sürece kesin nitelikte olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığı bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/04/2014 tarihinde oybirliğiyle karar verildi.
