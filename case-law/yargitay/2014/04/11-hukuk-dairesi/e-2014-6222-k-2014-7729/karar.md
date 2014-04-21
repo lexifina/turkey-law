@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2014/6222 E. , 2014/7729 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki dava, ticari satım akdinden kaynaklanan alacak istemine ilişkindir.
+Uyuşmazlığın niteliğine ve tarafların sıfatına göre, dosyanın temyiz incelemesi, Yargıtay 19. Hukuk Dairesinin görevine girmektedir.
+SONUÇ: Yukarıdaki açıklanan nedenlerle, dosyanın görevli Yargıtay 19. Hukuk Dairesi Başkanlığı’na GÖNDERİLMESİNE, 21.04.2014 tarihinde oybirliğiyle karar verildi.
