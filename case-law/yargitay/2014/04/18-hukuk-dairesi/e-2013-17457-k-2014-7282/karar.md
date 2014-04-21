@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/17457 E. , 2014/7282 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin ve ecrimisilin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+1-Dava konusu taşınmaza el atma tarihinin (gün-ay-yıl olarak) taraflardan,
+2-El atma tarihi tespit edildikten sonra dava konusu taşınmazın el atma tarihi ve dava tarihi itibariyle imar planı içinde olup olmadığının, imar planı içinde ise ilk olarak imara alınış tarihi, ölçeği ve türü (nazım-uygulama), belediye ve diğer altyapı hizmetlerinden, (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumunun, etrafının meskûn bulunup bulunmadığının, nazım imar planı içinde ise bu plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezine uzaklığı, belediye sınırları içinde bulunup bulunmadığının, beldenin gelişme yönünde olup olmadığının ilgili belediye başkanlığından,
+3-İlçe genelinde 2009 yılı itibari ile kuru ve sulu arazilerde ayrı ayrı ekilmesi mutad ürünlerin ve münavebe planlarının neler olduğu ve bu ürünlerle bilirkişi raporunda münavebeye alınan buğday, buğday samanı, şekerpancarı ve ayçiçeğinin 2009 yılı itibarıyla sulu şartlarda dekar başına asgari-azami verimi, kilogram başına toptan satış fiyatı ve ayrıntılı üretim giderleri çizelgesi (üretim maliyet cetvelini oluşturan masraf kalemlerini -özellikle motopompla sulama gideri varsa bu giderleri- gösterir biçimde tüm harcama kalemlerini açıklayan) gösterir biçimde veri cetvelinin gıda, tarım ve hayvancılık ilçe müdürlüğünden,
+4-Bilirkişi kurulunca ecrimisil hesabında münavebeye alınan şekerpancarının 2005, 2006, 2007, 2008 ve 2009 yılı itibarıyla sulu şartlarda dekar başına asgari ve azami verimi, kilogram başına toptan satış fiyatı ve ayrıntılı üretim giderleri çizelgesi (üretim maliyet cetvelini oluşturan masraf kalemlerini -özellikle motopompla sulama gideri varsa bu giderleri- gösterir biçimde tüm harcama kalemlerini açıklayan) gösterir biçimde veri cetvelinin gıda, tarım ve hayvancılık ilçe müdürlüğünden,
+Getirtilerek dosya içerisine konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 21.04.2014 gününde oybirliğiyle karar verildi.
