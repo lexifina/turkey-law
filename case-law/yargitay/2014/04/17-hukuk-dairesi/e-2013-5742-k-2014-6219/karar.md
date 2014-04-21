@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2013/5742 E. , 2014/6219 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalılar ..... ve ... vekili ile davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın, yolun karşısına geçmek isteyen müvekkiline çarparak ağır şekilde yaralanmasına neden olduğunu, müvekkilinde işgücü kaybı meydana geldiğini belirterek fazlaya ilişkin hakları saklı kalmak üzere şimdilik 1.000,00 TL maddi tazminatın tüm davalılardan, 30.000,00 TL manevi tazminatın ... şirketi dışındaki davalılardan müteselsilen tahsiline karar verilmesini talep etmiş, ıslah dilekçesi maddi tazminat taleplerini 154.665,18 TL'ye yükselttiklerini bildirmiştir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kısmen kabulü ile 154.665,18 TL maddi tazminatın müteselsilen kaza tarihi olan 25/01/2010 tarihinden itibaren işleyecek kanuni faizi ile birlikte davalılardan alınıp davacıya ödenmesine, davalı ... şirketinin temerrüd tarihi 24/03/2010 dan itibaren faizden sorumlu tutulmasına, 25.000,00 TL manevi tazminatın kaza tarihi olan 25/01/2010 tarihinden itibaren işleyecek kanuni faizi ile birlikte ... ve ...'tan alınıp davacıya ödenmesine karar verilmiş; hüküm, davalılar ..... ve ... vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, hüküm altına alınan tedavi giderlerinin 6111 sayılı yasa kapsamında olmadığının anlaşılmış olmasına göre davalılar ..... ve ... vekili ile davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 9.155,33 TL kalan onama harcının (davalı ... 7.447,58 TL'den müştereken ve müteselsilen sorumlu olmak üzere) temyiz eden davalılardan alınmasına 21/04/2014 gününde oybirliğiyle karar verildi.
