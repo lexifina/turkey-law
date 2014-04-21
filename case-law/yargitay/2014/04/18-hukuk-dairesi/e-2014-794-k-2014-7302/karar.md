@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/794 E. , 2014/7302 K.
+
+"İçtihat Metni"
+Davacı Karayolları Genel Müdürlüğü ile davalılar ... vd. aralarındaki kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili davasına dair Gülnar Asliye Hukuk Mahkemesinden verilen 19.01.2011 günlü ve 2010/114-2011/22 sayılı hükmün bozulması hakkında Dairece verilen 18.03.2013 günlü ve 2013/3353-2013/4017 sayılı ilama karşı davalı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davalı vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda, mahkeme kararının aşağıda eklenen nedenle de bozulması gerektiği anlaşılmakla davalı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 18.03.2013 gün ve 2013/3353 Esas- 2013/4017 Karar sayılı ilamının 3. satırı ile başlayan paragrafına "1-" numarası verilmek, "Kabule göre de" sözlerinden sonraki paragrafa "2" numarası verilmek ve altıncı paragrafın sonundaki "doğru görülmemiştir." ibaresinden önce "3-" nolu bozma maddesi olarak;
+"3-Bundan ayrı;
+Anayasa Mahkemesi 1. Bölümünün 19.12.2013 tarih ve 2013/817 sayılı kararında, kamulaştırma bedelinin tespiti için açılan davada uzun süren bir yargılama sonunda, dava tarihi itibarıyla belirlenen bedele hükmedilmesinin Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiği kabul edilerek mal sahibine tazminat ödenmesi gerektiği belirtilmiştir.
+Yasa koyucu da, bu hak ihlalini dikkate alarak, 6459 sayılı Kanunun 6. maddesiyle 2942 sayılı Kanunun 10. maddesine eklenen fıkrada (yürürlük tarihi 30.04.2013) kamulaştırma bedelinin tescili için açılan davanın dört ay içinde sonuçlandırılmaması halinde, tespit edilen bedele bu sürenin bitiminden itibaren faiz uygulanmasına ilişkin düzenleme getirmiştir.
+Her ne kadar, getirilen bu faiz hükmü maddi hukuka ilişkin olup, aynı yasanın 29. maddesi gereğince yayımı tarihinden sonra açılacak davalara uygulanması gerekir ise de; 30.04.2013 tarihinden sonra açılacak davalar için yapılan bu düzenleme ile Anayasa Mahkemesi'nin makul süreyi aşan yargılamanın hak ihlali oluşturduğuna ilişkin kararı birlikte değerlendirildiğinde, 30.04.2013 tarihinden önce açılmış ve henüz kesinleşmemiş kamulaştırma bedelinin tespiti ve tescili davalarında öngörülen dört aylık yargılama süresinin makul süre kabul edilerek, hakkaniyet gereğince taşınmaz malikinin zararının giderilmesi amacıyla dava
+tarihinden itibaren dört aylık sürenin bittiği 31.08.2010 tarihinden karar tarihine kadar tespit edilen kamulaştırma bedeline yasal faiz uygulanması gerektiğinin düşünülmemesi" kısmının eklenmesi suretiyle ilave bozma maddesi yazılmasına, davalı vekilinin sair karar düzeltme istemlerinin reddine, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 21.04.2014 gününde oybirliğiyle karar verildi.
