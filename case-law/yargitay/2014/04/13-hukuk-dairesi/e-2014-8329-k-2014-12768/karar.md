@@ -1,0 +1,4 @@
+13. Hukuk Dairesi 2014/8329 E. , 2014/12768 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında ... 25. Asliye Hukuk Mahkemesinden verilen 09/10/2012 tarih ve 2009/435-2012/412 sayılı hükmün Dairenin 21.11.2013 tarih ve 2013/12712-28938 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davalı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, ve aynı kanunun 442 maddesi hükmünce 228.00 (ikiyüzyirmisekiz) Lira para cezasının karar düzeltme isteyene yükletilmesine, 21.04.2014 gününde oybirliğiyle karar verildi.
