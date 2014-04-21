@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/2301 E. , 2014/2752 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... İnş. Tur. Teks. ... Gıda San. ve Tic. Ltd.Şti. Arasındaki davadan dolayı ... 3. Sulh Hukuk Hakimliğince verilen 04.12.2012 gün ve 2011/1997-2012/1368 sayılı hükmü onayan Dairemizin 24.12.2013 gün ve 2013/5149-7010 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+6100 sayılı HMK'nın geçici 3. maddesinin yollamasıyla uygulanması gereken 1086 sayılı HUMK'nın 440/III, 2. maddesi uyarınca, Sulh Hukuk Mahkemelerince verilen ve maddede belirtilen istisnalar kapsamında kalmayan davaların yargılaması sonucu verilen kararların onanması veya bozulmasına ilişkin Yargıtay ilâmlarına karşı karar düzeltme yoluna başvurulamayacağından, karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davacıya geri verilmesine, 21.04.2014 gününde oybirliğiyle karar verildi.
