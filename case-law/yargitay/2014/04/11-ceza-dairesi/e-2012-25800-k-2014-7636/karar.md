@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/25800 E. , 2014/7636 K.
+
+"İçtihat Metni"Tebliğname No : 15 - 2012/6843
+MAHKEMESİ : İstanbul Anadolu 4. (Kadıköy 2.) Ağır Ceza Mahkemesi
+TARİHİ : 03/11/2011
+NUMARASI : 2010/316 (E) ve 2011/372 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Kendisine ait çeki başka bir şahsa imzalatmak suretiyle sahte hale getirdikten sonra, aldığı mal karşılığı katılana verdiği iddiasıyla 'resmi belgede sahtecilik' suçundan açılan kamu davasında, sanığın; suçlamayı kabul etmeyerek suça konu çeki kendisinin keşide etmediğini ve katılana kendisinin vermediğini savunması, katılan K.. G..'in ise 08.06.2005 tarihli ifadesinde; kendisine ait işyerinden sipariş edilen ürünlerin Ahmet ve M.. A..'in ortak olarak çalıştıkları işyerine teslim edildiğini, bu teslimatı o tarihte kendisinin yanında çalışan G..K..'nın gerçekleştirdiğini, K.. G..'ın kendisine söylediği kadarıyla çekin A.. A.. tarafından düzenlendiği ve işyerinde K.. G..'a teslim edildiğini beyan etmesi, 08.06.2003 tarihli 'sipariş formu'nda da, A.. A.. isim ve imzasının bulunması karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi bakımından; K.. G.. ve A.. A..'in temini ile ifadelerinin alınarak, olayla ilgili bilgi ve görgüleri ile suça konu çeki kimin keşide ettiği, A.. A.. keşide etmişse Mustafa'nın bu durumdan haberinin ve rızasının bulunup bulunmadığı hususlarının sorulması, suça konu çekte bulunan keşideci imzası ve önyüzündeki yazı ve rakamlar ile bahsi geçen sipariş formundaki A.. A.. isim yazısı ve altındaki imzanın A.. A..'in eli ürünü olup olmadığı konusunda bilirkişiden rapor alınması ve tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ve inceleme sonucu yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 21.04.2014 gününde oybirliğiyle karar verildi.
