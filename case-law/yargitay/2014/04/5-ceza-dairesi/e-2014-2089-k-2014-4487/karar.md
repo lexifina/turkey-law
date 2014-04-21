@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2014/2089 E. , 2014/4487 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme
+HÜKÜM : Temyiz isteminin reddi
+
+Mahalli mahkemece verilen ek karar temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair ek karar usul ve kanuna uygun olduğundan yerinde görülmeyen sanığın temyiz itirazlarının reddiyle ONANMASINA, 21/04/2014 tarihinde oybirliğiyle karar verildi.
+
+...
