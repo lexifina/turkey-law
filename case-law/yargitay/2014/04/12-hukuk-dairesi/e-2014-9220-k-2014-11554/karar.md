@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/9220 E. , 2014/11554 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa 4. İcra Hukuk Mahkemesi
+TARİHİ : 21/01/2014
+NUMARASI : 2013/365-2014/23
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Menkul ihalesinde de uygulanan İİK.nun 134/2.maddesinde ihalenin feshini isteyebilecek ilgililer sınırlı olarak sayılmıştır. Bunlar satış isteyen alacaklı, borçlu ve pey sürmek sureti ile ihaleye iştirak edenlerdir. İhaleden önce, menkul hükmünde olan ve satışı yapılan menkuller hakkında, kendi dosyasından satış isteminde bulunmayan haciz alacaklısının, ihalenin feshi davası açmasına yasal imkan yoktur.
+Somut olayda, şikayetçinin takipte taraf olmadığı, ihalesi yapılan menkuller üzerinde haciz alacaklısı olsa da, feshi istenilen ihale tarihinden ve saatinden önce, şikayetçinin alacaklısı olduğu takip dosyasında satış talebi bulunmamaktadır. Yani ihalenin feshini isteyebilecek kişilerden olmadığı görülmektedir. Bu durumda aktif husumet ehliyeti bulunmadığından işin esasına girilmeden istemin reddi gerekirken, işin esası incelenerek sonuca gidilmesi doğru değilse de sonuçta istem reddedildiğinden bu husus bozma nedeni yapılmamıştır. Ancak işin esasına girilmeden istemin reddi gerektiğinden şikayetçinin %10 para cezasına hükmedilmesi isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de anılan yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hüküm düzeltilerek onanmalıdır.
+SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile Bursa 4. İcra Hukuk Mahkemesi'nin 21.01.2014 tarih ve 2013/365E.-2014/23 K. sayılı kararının para cezasına ilişkin 2.bendinde yer alın “İhale bedelinin %10 u oranında 9.100,00-TL para cezasının davacıdan tahsiline” ibaresinin karar metninden silinerek çıkarılmasına, kararın düzeltilen bu haliyle İİK 366 ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21.04.2014 gününde oybirliğiyle karar verildi.
