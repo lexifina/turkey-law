@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/1311 E. , 2014/2783 K.
+
+"İçtihat Metni"Davacı-k.davalı ... Başkanlığı (...) ile davalı ... ve davalı-k.davacı ... İnş. ... ve Tic. A.Ş arasındaki davadan dolayı ... 10 Asliye Ticaret Mahkemesince verilen 01.02.2012 gün ve 2011/407-2012/52 sayılı hükmü bozan Dairemizin 22.11.2013 gün ve 2012/5959-2013/6190 sayılı ilamı aleyhinde davacı-k.davalı ve davalı-k.davacı vekillerince karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Tarafların karar düzeltme talebi üzerine dosya Dairemize gönderilmiş ise de, gönderme formunda usul ekonomisi yönünden 9 adet çuvalın gönderilmediği belirtilmiş, ayrıca dosyanın incelenmesinde dava dilekçesi ve taraflarca verilen dilekçelerin de eklenmediği anlaşılmıştır. Karar düzeltme istemlerinin incelenebilmesi için dosyanın tüm ekleri ile tamamlanmış olarak ve dizi pusulasına eklenmek suretiyle gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.04.2014 gününde oybirliğiyle karar verildi.
