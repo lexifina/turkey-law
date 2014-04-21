@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2013/20645 E. , 2014/7890 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne, müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+CMK.nun 231 .maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine engel hali bulunmayan sanığa, dava konusu eşyanın bilirkişi tarafından belirlenen Cif değeri esas alınarak gümrük idaresince hesaplanan "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı" olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğihde Ceza Muhakemesi Kanunun 231/9 (ıkrası da gözetilerek bir karar verilmesi gerekirken gümrük/enmiş değerin kamu zararı olduğu bildirilerek, bu zararı ödemediğinden bahisle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi, yasal değil ise de, sanığın engel sabıkalına değinilerek "yeniden suç işlemeyeceği hususunda mahkemede olumlu kanaat oluşmadığından'* şeklindeki gerekçesi ile hükmün açıklanmasının geri bırakılmasına yer olmadığına kararı yerinde görüldüğünden bu husus bozma nedeni yapılmamıştır.
+1- Sanığın tekerrüre esas alınan sabıkasının kesin ve tazmini nitelikte adli para cezası olduğu ve 1412 sayılı CMUK'nun 305/son maddesi uyarınca tekerrüre esas alınamayacağı gözetilmeden yazılı şekiide karar verilmesi.
+2-Suçtan doğrudan doğruya zarar görmeyen vc katılma hakkı bulunmayan gümrük idaresinin lehine de olacak şekilde dilekçe yazım ücreti hususunda "...müdahil idareye verilmesine" denilerek infazda tereddüt oluşturulması,
+Yasaya aykırı, sanığın o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322.maddesi uyarınca. 5237 sayılı TCK.nun 58. maddesinin uygulanmasına ilişkin kısımların hüküm fıkrasından çıkarılması, hüküm fıkrasının 13 nolu bendindeki 'Müdahil idare' ibarelerinin çıkarılarak yerlerine 'Katılan ...' ibarelerinin eklenmesine, diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 21.04.2014 günü oybirliğiyle karar verildi.
