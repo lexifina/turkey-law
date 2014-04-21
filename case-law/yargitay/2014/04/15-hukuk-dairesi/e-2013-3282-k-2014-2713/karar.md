@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2013/3282 E. , 2014/2713 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 05.02.2013 gün ve 2011/316-2013/37 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Mahalli mahkemesince verilen karar davalı vekilince temyiz edilmekle Dairemize gönderilmişse de, yapılan incelemede;
+Davacı ... tarafından davayı takip eden Avukat ... adına düzenlenen vekâletname ya da davacı tarafından adına düzenlenmiş vekâletnamesi bulunan Avukat ... tarafından verilmiş yetki belgesi dava dosyası içinde yer almadığından, davacı tarafından Avukat ... adına düzenlenen vekaletnamenin veya adına düzenlenmiş vekâletnamesi bulunan Avukat ... tarafından düzenlenen yetki belgesinin ibraz ettirilmesi, aksi takdirde kararın ve davalı vekilinin temyiz dilekçesinin dosyada davacı tarafından düzenlenmiş vekaletnamesi bulunan Avukat ...'ya tebliği ile temyize cevap süresi de beklenerek gerekli işlemlerin ikmâl edilmesi, bu eksiklikler giderildikten sonra dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 21.04.2014 gününde oybirliğiyle karar verildi.
