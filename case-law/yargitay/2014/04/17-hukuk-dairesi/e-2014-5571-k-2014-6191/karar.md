@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2014/5571 E. , 2014/6191 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Taraflar arasındaki tahkim davası hakkında ... Tahkim Komisyonu Uyuşmazlık Hakemi tarafından verilen 16.07.2012 gün, 2012/H.299.40 Esas, 2012/799 Karar sayılı kararının iptaline yönelik açılan davada davanın reddine ilişkin verilen ... ... 5. Asliye Ticaret Mahkemesinin 28.11.2013 gün, 2012/1065 E. 2013/391 K. sayılı kararının davalı ... şirketi vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkilinin 2001 yılından itibaren davalı şirket tarafından tanzim edilmiş sağlık ... poliçesi ile sigortalı olduğunu, 2006-2011 yılları arasında müvekkilinin talebi olmadığı halde usülsüz işlemlerle sağlık poliçelerine ek prim uygulandığını öğrendiklerini ileri sürerek 42.451,13 TL ek prim ile iddia edilen hastalığın bulunmadığına dair yaptırdığı tetkik ücreti 2.166,22 TL olmak üzere toplam 44.617,35 TL’nin davalıdan tahsilini talep etmiştir.
+Davalı .... vekili, talebin reddini istemiştir.
+... Tahkim Komisyonu Uyuşmazlık Hakemince, iddia, savunma ve toplanan kanıtlara göre; talebin 27.727,62 TL kısmının kabulüne karar verilmiş, davalı ... şirketi kararın iptaline ilişkin dava açmış, mahkemece iptal davasının reddine karar verilmiş; hüküm, davacı ... şirketi vekili tarafından temyiz edilmiştir.
+14.06.2007 tarih, 26552 Sayılı Resmi Gazetede yayımlanan ve aynı tarihte yürürlüğe giren 5684 sayılı Sigortacılık Kanunu’nun 30. maddesinin 12. fıkrasına göre, “Uyuşmazlığa düşen taraflar arasında, açık ve yazılı şekilde yapılması gereken sözleşme ile daha ... bir tutar belirlenmemişse, hakemin verdiği kırk bin Türk Lirasına kadar olan kararlar her iki taraf için kesindir. Kırk bin Türk Lirasının üzerindeki kararlar için temyize gidilebilir.” hükmüne, Sigortacılıkta Tahkime ilişkin Sigortacılık Kanunu'nun 30.
+
+maddesinde tahkim usulüne ve yargı yollarına yönelik düzenlemenin, 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 407 ve devamı maddelerinde düzenlenen Tahkim usulü ve yargı yollarını gösteren düzenlemesine karşı özel bir düzenleme içermesine göre, ... Tahkim Komisyonu Uyuşmazlık Hakem Kurulu kararlarına karşı 6100 sayılı HMK'da düzenlenen iptal davası değil ancak Sigortacılık Kanun’unda belirtilen yasa yolu olan temyiz yoluna gidilebilir.
+Bu durumda, somut olayda ... Tahkim Komisyonu Uyuşmazlık Hakem Kurulu kararına karşı yukarıda belirtildiği gibi iptal davası açılamayacağına göre davanın reddine dair verilen karar doğru olmuştur.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı ... şirketi vekilinin temyiz talebinin reddi ile hükmün ONANMASINA, aşağıda dökümü yazılı 25,20 TL peşin harcın onama harcına mahsubuna 21.4.2014 gününde oybirliğiyle karar verildi.
