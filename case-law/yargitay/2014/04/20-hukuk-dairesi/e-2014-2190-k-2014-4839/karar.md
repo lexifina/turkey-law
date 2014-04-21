@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2014/2190 E. , 2014/4839 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+1) Hüküm tüm davacılar adına Av. ... tarafından temyiz edilmiş ise de, ... mirasçıları ... , ... , ... , ... , ... , ... ve ... , ... , ... ... , ... ’dan alınma vekaletname örneğinin dosya arasında bulunmadığı, kendisi görülmekte olan davada temsil etmek üzere vekil tayin ettiğine dair varsa vekâletnamesi örneğinin bu dosyada yeralması, yoksa ... mirasçılarına usûlünce gerekçeli karar tebliği yapılıp, gerekli temyiz süresinin beklenmesi,
+2) Çekişmeli 109 ada 56, 73, 74, 75, 76 ve 77 parsel sayılı taşınmazların tutanak asılları ile dayanakları, başka bir dosyada itirazlı iseler dava dosyalarının,
+3) Orman bilirkişi raporunda 1959 tarihli memleket haritasından sözedildiği halde 1983 tarihli hava fotoğrafları uygulandığı belirtilmiş, taşınmazlar hava fotoğrafları üzerinde gösterilmemiştir. Bu nedenle, 1959 tarihli memleket haritasının elde edildiği hava fotoğrafları tesbit edilip bulunduğu yerden getirtilerek, dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek keşif sırasında uygulandığı bildirilen 1959 tarihli orijinal-renkli (renkli fotokopi) memleket haritası ve hava fotoğrafları (1/25000 ve 1/5000 ölçekli olarak ayrı ayrı) ölçeğinin kadastro paftasının ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ve hava fotoğrafları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte harita ve hava fotoğrafları üzerinde gösterir ve hava fotoğrafları özellikle stereoskopik alet ile üç boyutlu olarak incelemeye tâbi tutularak çekişmeli taşınmazların niteliği ve taşınmazlar üzerinde neler gözüktüğünü belirtir, ayrıca, memleket haritasındaki yeşil rengin neden kaynaklandığını açıklar şekilde müşterek imzalı, açıklamalı ve krokili ek rapor alınıp, dosyaya konulması,
+Ayrıca, dava dosyasının da 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere dosyanın yerel mahkemeye gönderilmesine 21/04/2014 günü oy birliği ile karar verildi. Başkan
