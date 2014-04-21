@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3901 E. , 2014/4395 K.
+
+"İçtihat Metni"Yaralama ve hırsızlık suçlarından sanık ... Ballı ve suç ortaklarının yapılan yargılanmaları sırasında; ... ... 5. Ağır Ceza Mahkemesiyle ... ... 29. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 29. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 5. Ağır Ceza Mahkemesinin 17/09/2013 gün ve 2013/261 E. 2013/294 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/04/2014 tarihinde oybirliğiyle karar verildi.
