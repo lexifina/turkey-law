@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/900 E. , 2014/4784 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : ANAMUR İCRA MAHKEMESİ
+Alacaklısını zarara sokmak kastiyle mevcudunu eksiltmek suçundan sanık ...'ın İİK'nın 331/..., TCK'nın 62, 50/...-a, 52. maddeleri gereğince neticeten ....080,00 TL adli para cezası ile cezalandırılmasına ve hapis cezasından çevrili adli para cezasının taksitlendirilmesine karar verilmiş, hüküm yasal süresi içerisinde sanık müdafisi tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına göre yerinde görülmeyen sair temyiz itirazlarının reddine; Ancak 5237 sayılı TCK'nunda cezaların içtimaı müessesesinin bulunmamasına rağmen hükmedilen kısa süreli hürriyeti bağlayıcı cezadan çevrili ....000,00 TL adli para cezası ile sanığa doğrudan verilen adli para cezasından çevrili 80,00 TL adli para cezasının toplanarak neticeten ....080,00 TL adli para cezası ile cezalandırılmasına karar verilmesi yasaya aykırı bulunduğundan hükmün bu nedenle BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasından sanığın neticeten ....080 TL adli para cezası ile cezalandırılmasına ifadesinin bulunduğu ... nolu bendin hüküm fıkrasından çıkarılmak suretiyle hükmün istem gibi DÜZELTİLEREK ONANMASINA, ....04.2014 gününde oybirliğiyle karar verildi.
