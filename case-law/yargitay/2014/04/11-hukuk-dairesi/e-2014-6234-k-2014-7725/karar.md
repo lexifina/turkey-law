@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2014/6234 E. , 2014/7725 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVACILAR : ...,...,...,...,...
+DAVALILAR : ...,...,...,...
+
+Taraflar arasındaki dava, trafik kazasından kaynaklanan manevi tazminat istemine ilişkindir.
+Uyuşmazlığın niteliğine ve tarafların sıfatına göre, dosyanın temyiz incelemesi, Yargıtay 17. Hukuk Dairesinin görevine girmektedir.
+SONUÇ: Yukarıdaki açıklanan nedenlerle, dosyanın görevli Yargıtay 17. Hukuk Dairesi Başkanlığı’na GÖNDERİLMESİNE, 21.04.2014 tarihinde oybirliğiyle karar verildi.
