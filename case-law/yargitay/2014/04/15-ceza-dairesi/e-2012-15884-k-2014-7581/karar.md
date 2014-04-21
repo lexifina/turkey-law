@@ -1,0 +1,17 @@
+15. Ceza Dairesi 2012/15884 E. , 2014/7581 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık ...'un hakkındaki hükmü temyiz etmediği anlaşılmakla sanık ... hakkındaki hükme hasren yapılan temyiz incelemesinde;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanık ...'ın, dosya kapsamında yargılanan; ancak hakkında kurulan mahkumiyet hükmünü temyiz etmeyen diğer sanık ... ile birlikte, fikir ve eylem birliği içerisinde hareket ederek, kendisine ait olmayan kavak ağaçlarını şikayetçiye gösterip, kendisinin olduğuna dair yalan söylerek şikayetçiyi bu duruma inandırdıktan sonra, yapılan pazarlık sonucunda kavak ağaçlarını satın alma konusunda kendisi ile anlaşan şikayetçiden kapora olarak 400 TL para almak suretiyle haksız menfaat temin ettiğinin iddia edildiği olayda;
+Oluşa sanığın ikrar içeren savunmalarına, katılanın aşamalardaki beyanlarına, tanık anlatımlarına ve tüm dosya
+kapsamına göre; sanığın, bu şekilde gerçekleştirdiği sabit görülen eyleminin dolandırıcılık suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine,ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükümde yer alan '' 5237 sayılı TCK'nın 157/1, 62, 52/2. maddeleri gereğince sonuç olarak verilen 50 gün adli para cezası karşılığı aynı yasanın 52. maddesi gereğince günlüğü 20.00 TL 'den olmak üzere 1000 TL adli para cezası ile cezalandırılmasına ifadelerinin yerine '' 5237 sayılı TCK'nın 157/1. maddesi gereğince 5 gün adli para cezası ile cezalandırılmasına, aynı yasanın 62. maddesi gereğince cezasından 1/6 oranında indirim yapılarak sanığın 4 gün adli para cezası ile cezalandırılmasına, aynı yasanın 52/2. maddeleri gereğince verilen 4 gün adli para cezası karşılığı günlüğü 20.00 TL 'den olmak üzere sonuç olarak 80.00 TL adli para cezası ile cezalandırılmasına, yazılmak suretiyle hükmün DÜZELTİLEREK ONANMASINA, 21.04.2014 tarihinde oybirliğiyle karar verildi.
