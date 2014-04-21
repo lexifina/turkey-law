@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3917 E. , 2014/4414 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; ... 15. Ağır Ceza Mahkemesiyle ... 14. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 14. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 15. Ağır Ceza Mahkemesinin 26/11/2013 gün ve 2013/49 E. 2013/47 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/04/2014 tarihinde oybirliğiyle karar verildi.
