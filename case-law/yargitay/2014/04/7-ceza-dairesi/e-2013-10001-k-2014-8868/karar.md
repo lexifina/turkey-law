@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2013/10001 E. , 2014/8868 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2013/165056
+MAHKEMESİ : Edirne 1. Asliye Ceza Mahkemesi
+TARİHİ : 18/01/2012
+NUMARASI : 2010/545 (E) ve 2012/389 (K)
+SUÇ : 5607 Sayılı kanuna muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sair temyiz itirazları yerinde değil ise de;
+1-Dosyadaki tüm bilgi ve belgelerden INTERGUM Gıda San. ve Tic.A.Ş. tarafından 12.09.2008 tarih 2008/D1-04009 sayılı, KENT Gıda Maddeleri San.Tic.A.Ş. tarafından 13.02.2009 tarih 2009/D1 -00625 sayılı, KERVAN Gıda San. ve Tic. A.Ş. tarafından 27.03.2009 tarih ve 2009/D1-01293 sayılı ve ANL Gida San. ve Tic.Ltd.Şti tarafından 29.12.2008 tarih ve 2008/D1-05573 sayılı Dahilde İşleme İzin Belgeleri kapsamında oyuncak, kakao içermeyen şeker, çikolata ve kakao içeren gıda ürünlerinin yurda getirildiği ve işlendikten sonra Dahilde İşleme Rejimi çerçevesinde ülkeye getirilen eşyayı tekrar ihraç etmek amacı ile sanık E.. S..'ın şirket müdürü ve diğer sanık E.. G..'in ise depo sorumlusu olarak çalıştığı E..Gıda Tekstil San.Tic.Ltd.Şti'ye satıldığı, daha sonra Kapıkule Gar Gümrük Müdürlüğünde tescilli 11.09.2009 tarihli EX008627 vc EX008641 sayılı çıkış beyannamelerinin düzenlenerek davaya konu eşyaların yurt dışına gönderilmek üzere CE9918AB/CE1490XX plakalı araçlara yüklendiği, risk kriterleri çerçevesinde X-Ray tarama cihazına sevkedilen araçlarda yapılan tespitte, sanıkların dahilde işleme rejimi çerçevesinde yurda getirilen ve işlenip ihraç edilmesi gereken eşyaları ihraç etmeyerek dahilde bıraktıkları, zira suç tarihinde düzenlenen tespit tutanağında belirtilen eşyaların E.. Gıda Tekstil San.Tic.Ltd.Şti.nin depolarında bulunduğu, böylece dahilde işleme rejimi kapsamında getirilen eşyayı ihraç ediyormuş gibi göstererek ihracat beyannamesi ve ekindeki faturanın düzenlenip kullanıldığının
+anlaşılması karşısında, sanıkların eyleminin, iddianamede gösterilen 5607 sayılı yasanın 3/4. maddesinde belirtilen suçu oluşturduğu gözetilmeden, oluşa ve dosya kapsamına uygun düşmeyen gerekçelerle yazılı şekilde 5607 sayılı yasanın 3/14.maddesi uyarınca mahkumiyet karar verilmesi,
+2- Dosya kapsamına göre müsaderesi gereken eşyaların 06.04.2010 tarihli bilirkişi raporunda liste halinde belirtilen ve aracı ihracatçı sıfatı ile hareket eden E.. Gıda Tekstil San. ve Tic.Ltd.Şti.’nin deposunda bulunduğu anlaşılan eşyalar ile nakil aracında ele geçen beyan harici "20 koli Kent sakız" olduğu gözetilmeden, 12.09.2009 tarihli tespit tutanağında yazılı,beyanname kapsamındaki tüm eşyaların müsaderesine karar verilmesi,
+Yasaya aykırı, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca hükmün BOZULMASINA, 21.04.2014 günü oybirliğiyle karar verildi.
