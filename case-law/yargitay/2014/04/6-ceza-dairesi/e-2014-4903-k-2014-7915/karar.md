@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2014/4903 E. , 2014/7915 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Oluş ve dosya içeriğine göre, yakınan...'ın, olay günü gündüz saat 14:00 sularında okul bahçesine arkadaşlarını bulup oyun oynamaya gittiği esnada karşılaştığı sanığın, telefonu olup olmadığını sorduktan sonra tehdit içeren herhangi bir söz söylemeksizin ceplerini kontrol etmeye başlaması üzerine korkarak pantolon cebinde bulunan cep telefonunu sanığa uzattığı, telefonu alıp acil birisini arayarak kısa süre sonra geri getireceğini söyleyip yanından uzaklaşmaya başlayan sanığı arkasından yaklaşık 250-300 metreden takip ettiği, farkeden sanığın “Sen git, ben senin yanına geleceğim” dediği, buna rağmen aralarındaki mesafeyi açarak takibe devam ettiği sanığa " Abi telefonumu ver” dediği, bu seferde telefonun kaybolduğu cevabını veren sanığa “Telefonumun sende olduğunu biliyorum geri ver” deyince, sanığın üzerinden çıkardığı bıçağı açıp doğrultarak " Eğer benim ismimi verirsen, ben yedi yıl yatarım, sonra gerisini sen düşün” diyerek tehdit etmesi şeklinde gelişen olayda; sanığın eyleminin 5237 sayılı TCK'nın 149/1-a maddesinde düzenlenen silahla yağma suçunu oluşturduğu yönündeki mahkemenin kabulünde isabetsizlik görülmediğinden tebliğnamede bozma isteyen düşünce benimsenmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulu'nun takdirine göre; sanık ... ve savunmanı ile O yer Cumhuriyet Savcısının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve yasaya uygun bulunan hükmün isteme aykırı olarak ONANMASINA, 22.04.2014 gününde oybirliğiyle karar verildi.
