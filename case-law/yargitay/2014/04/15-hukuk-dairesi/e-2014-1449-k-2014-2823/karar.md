@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/1449 E. , 2014/2823 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... 3-... 4-... 5-... 6-... ile davallar 1-... 2-... 3-... 4-... arasındaki davadan dolayı ... 3. Asliye Hukuk Hakimliğince verilen 25.05.2012 gün ve 2009/443-2012/285 sayılı hükmü onayan Dairemizin 18.12.2013 gün ve 2013/1287-6869 sayılı ilamı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davalı ... adına ... 3. Noterliği'nin 03 Haziran 2009 gün, 14451 yevmiye nosu ile düzenlenen vekâletnamenin süreli olduğu ve sürenin 03.06.2011 tarihi mesai bitimi ile sona erdiği belirtildiğinden karar, temyiz ve karar düzeltme tarihleri itibari ile de sürenin sona erdiği anlaşıldığından varsa yeniden düzenlenen vekâletname örneğinin ibraz ettirilmesi, aksi takdirde mahkemenin gerekçeli kararı ile davacının temyiz dilekçesi ve onama ilâmının asıla tebliği ile karar düzeltme süresi de beklendikten, karar düzeltme isteminde bulunulduğunda gerekli işlemler ikmâl edildikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 22.04.2014 gününde oybirliğiyle karar verildi.
