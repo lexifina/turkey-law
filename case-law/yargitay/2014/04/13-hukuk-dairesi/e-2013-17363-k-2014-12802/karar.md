@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2013/17363 E. , 2014/12802 K.
+
+"İçtihat Metni"MAHKEMESİ : Bakırköy 1. Tüketici Mahkemesi
+TARİHİ : 04/12/2012
+NUMARASI : 2011/783-2012/824
+
+Taraflar arasındaki tüketiciyi koruma kanunundan kaynaklanan davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı şirket tarafından inşa edilen “G.. Konutlar İnşaat Projesi”nden konut satın aldığını, diğer davalı Bankadan konut kredisi kullanmak suretiyle satış bedelinin tamamını ödediğini, kendisine sunulan katolgda ve şirkete ait web sitesinde, satın almış olduğu konutun toplam alanının, brüt 97,07 m2, net 74,67 m2 olarak belirtilmesine rağmen, aradan geçen sürede katalogların ve web sitesinin değiştirildiğini, yeni katologda bu miktarların 97 m2 ve 69,03 m2 olarak belirtildiğini, bu durumu 2011 Mayıs ayında öğrendiğini, söz konusu ayıbı davalıya bildirip, ihtar gönderdiğini, yaptırmış olduğu tespitte, konutun net m2’sinin, son katalogta belirtilen miktardan da küçük olup, 67,42 m2 olduğunun tespit edildiğini, bu şekilde taahhüt edilen m2 üzerinden teslimin yapılmamış olması ve ayıplı ifa nedeniyle 18.315,31 TL zarara uğradığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile uğramış olduğu zarar ve yaptığı masrafların toplam tutarı olan 18.806,3 TL’nin, dava tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, alınan bilirkişi raporu ve sözleşmenin 6. ve 18. maddeleri gereğince davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+1-Dairemizce temyiz incelemesi yapılan, başka bir davacı tarafından aynı davalı M.. Y... Turizm İnşaat Sanayi ve 2013/17363 2014/12802
+Ticaret A.Ş.’ne karşı açılan Bakırköy 1. Tüketici Mahkemesinin 2012/1762 esas 2013/984 karar sayılı dosyasında, davacı tarafça verilen 13.1.2004 tarihli dilekçede, “Davaya bakan hakim H.. N.. A..’un kızı olan Av.A.. A. K.’nın, 2013 yılı başından itibaren davalı şirkette avukat olarak çalıştığı, Hukuk Muhakemeleri Kanununun 34 ve 35. maddeleri gereğince, mahkemenin tarafsızlığına gölge düşürmemesi açısından, hakimin davadan çekilmesi gerektiği” ileri sürülmüştür.
+6100 sayılı Hukuk Muhakemeleri Kanununun, “Hakimin Davaya Bakmaktan Yasaklılığı ve Reddi” başlıklı 34. maddesinde, hakimin davaya bakamayacağı, talep olmasa bile çekinmek zorunda olduğu haller sayılmış, aynı Kanunun 35. maddesinde de çekinme kararının sonuçları belirtilmiştir. O halde az yukarda belirtilen dava dosyası ile emsal nitelikte bulunan, aynı davalıya karşı aynı nedenlerle açılmış olan ve yine aynı mahkemece karara bağlanan iş bu davada da, öncelikle “hakimin davadan çekilmesi gerektiğine” ilişkin hususlar üzerinde durularak, bu konudaki Yasa hükümleri de birlikte değerlendirilmek suretiyle, sonucuna göre bir karar verilmesi gerektiğinden, mahkeme kararının bozulmasına karar vermek gerekmiştir.
+2-Bozma nedenine göre davacının diğer temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: 1. bentte açıklanan nedenlerle, temyiz edilen hükmün BOZULMASINA, 2. bent gereğince davacının diğer temyiz itirazlarının incelenmesine bu aşamada yer olmadığına, 22.4.2014 gününde oybirliğiyle karar verildi.
