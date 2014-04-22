@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2014/4326 E. , 2014/7825 K.
+
+"İçtihat Metni"Davacı (temlik eden) ...bank AŞ. vek. Av. ..., davacı (temlik alan) ... Yönetimi AŞ. vek. Av. ..., davalılar 1) ... vek. Av. ... 2) ... 3) ... 4) ... 5) ... 6) ... vek. Av. ... aralarındaki itirazın iptali davası hakkında ... 2. Asliye Hukuk mahkemesinden verilen 31.10.2013 gün 2009/315 Esas, 2013/680 Karar sayılı hükmün taraf vekilleri tarafından temyiz edilmesi ve dosyanın temyiz incelemesi yapılması için elektronik ortamdan Dairemize gönderilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+-KARAR-
+
+Adalet Bakanlığı Bilgi İşlem Dairesi Başkanlığı'nın 30.12.2013 tarih 9919 sayılı, Yargıtay 1. Başkanlığı'nın 14.01.2014 gün, 80803665/2013/51/674 sayılı yazıları ile temyiz incelemesi için dosyaların fiziki olarak gönderilmeyeceği dosyadaki tüm belgelerin yerel mahkemece taranarak sisteme aktarılacağı ve bu şekilde dosyanın elektronik ortamda Yargıtay'a gönderileceği, temyiz incelemesinin de elektronik ortamda yapılması gerektiği bildirilmiştir.
+Elektronik ortamdan Dairemize gönderilen temyize konu edilen yukarıda esas nosu yazılı dava dosyasının UYAP ortamında yapılan temyiz incelemesinde;
+Dava dosyası içeriğinde yer alan tüm bilgi ve belgelerin elektronik ortama aktarılmadığı anlaşılmıştır.
+Sağlıklı bir temyiz incelemesi yapılabilmesi dosyada bulunan tüm belgelerin mahkemece UYAP'ta taranması ve UYAP ekranına aktarılması suretiyle mümkündür. Temyize konu dosyada bulunan bir kısım evrakın elektronik ortamda bulunmaması ve türüne uygun, okunaklı şekilde taranmaması halinde temyiz incelemesinin yapılması olanaklı değildir.
+İncelenmesi gereken davalı ... vekili Av. ...' nun ve diğer davalılar vekili olan Av. Av. ...' in vekaletnameleri ile ayrıca ... 2. İcra Müdürlüğünün 2009/3120 esas sayılı dosyası, ... 2. İcra Müdürlüğünün 2008/3617 esas sayılı dosyası, ... 2. İcra Müdürlüğünün 2008/2911 Esas sayılı dosyası ve ... 3. İcra Müdürlüğünün 2008/2985 Esas sayılı dosyasının okunaklı şekilde her sayfası (4 icra dosyasındaki tebligatlar, tüm davalıların itiraz dilekçeleri, tahsilatlar ve sair istisnasız her sayfası) elektronik ortamdan gönderilen dosya içerisinde bulunmamaktadır.
+Bu nedenlerle, mahkemece dava dosyasının yapılacak dizi pusulasına göre eksiksiz ve okunaklı bir şekilde taranması ve UYAP ortamına aktarılarak yeniden gönderilmesi için yerel mahkemesine GERİ ÇEVRİLMESİNE, 22.04.2014 gününde oybirliğiyle karar verildi.
