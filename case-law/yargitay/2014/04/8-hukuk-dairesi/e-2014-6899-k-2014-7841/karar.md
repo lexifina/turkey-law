@@ -1,0 +1,16 @@
+8. Hukuk Dairesi 2014/6899 E. , 2014/7841 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İcra emrine itiraz
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının bozulmasına dair 16.01.2014 tarih, 2013/13061 Esas, 2014/488 Karar sayılı Daire ilâmının müddeti içinde tashihen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü:
+
+KARAR
+
+Sair karar düzeltme itirazları yerinde değil ise de;
+... 13. İş Mahkemesi'nin 2010/620 E. 2012/862 K. sayılı ilamı ile brüt olmak üzere kıdem ve ihbar tazminatına hükmedilmiş; kıdem tazminatı için en yüksek banka mevduat faizi işletilmesine karar verilmiştir.
+Borçlu vekili İcra Mahkemesi'ne başvurusunda; alacakların brüt olarak hesap edilmiş olduğunu, netleştirilmesi gerektiğini, takipte kıdem tazminatı alacağı için %10,15 faiz oranı uygulanmasının hukuka aykırı olduğunu açıklayarak, şikayet konusu hususlar bakımından icra emrinin iptalini talep etmiş, Mahkemece Vakıfbank, Ziraat Bankası, Halk Bankası faiz oranları getirtilerek, yasal kesintiler yapıldıktan sonra Halk Bankası faiz oranlarına göre hesaplama yapan bilirkişi raporu esas alınarak karar verildiği görülmüştür.
+HGK'nun 20.09.2006 tarih, 12-594/534 sayılı kararında da vurgulandığı üzere Mahkemece yapılacak iş; tarafların bildirdikleri bankalardan hakkın doğum tarihinden itibaren birer yıllık devreler halinde bankalarca mevduata fiilen uygulanan en yüksek faiz oranının sorulması ve hakkın doğum tarihinden itibaren takip tarihine kadar istenebilecek faiz miktarının bilirkişiye hesaplattırılması şeklinde olmalıdır.
+Somut olayda, Mahkemece, hükme esas alınan bilirkişi raporunda anılan ilkeye uygun hesaplama yapılmış ise de, alacaklı tarafından başlatılan ilamlı takipte işlemiş faiz, 14.11.2012 tarihine kadar hesaplanarak talepte bulunulmuş ve kıdem tazminatı alacağına %10,15 oranında en yüksek banka mevduat faizi uygulanmıştır. Bu durumda Mahkemece, taleple bağlı kalınarak, brüt alacaklar nete dönüştürüldükten sonra (kıdem tazminatı yönünden %10,15 faiz oranına göre) 14.11.2012 tarihine kadar faiz hesabı yapılarak,bulunan faiz alacaklarının takip talebinde istenenden daha düşük olması halinde bu miktarların, aksi halde takip talebinde ki faiz miktarlarının dikkate alınarak sonuca gidilmesi gerekirken talep aşılarak, bilirkişi tarafından 20.11.2012 takip tarihine kadar (kıdem tazminatı yönünden banka faiz oranları uygulanarak ) ve takip talebinde istenen
+faiz miktarlarından daha yüksek hesaplanan miktarlar dikkate alınarak karar verilmesi isabetsiz olup, kararın bu yönlerden bozulması gerekirken yalnızca faizin hesaplanacağı tarih yönünden bozulduğu anlaşılmakla, borçlu vekilinin bu konulara ilişkin karar düzeltme isteminin kabulü yoluna gidilmiştir.
+SONUÇ: Borçlu vekilinin karar düzeltme isteminin kısmen kabulü ile Dairemizin 16.01.2014 tarih ve 2013/13061 E, 2014/488 K. sayılı bozma kararının kaldırılmasına, Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 22.04.2014 tarihinde oybirliğiyle karar verildi.
