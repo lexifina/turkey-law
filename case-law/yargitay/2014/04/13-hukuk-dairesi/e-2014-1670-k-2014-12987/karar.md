@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2014/1670 E. , 2014/12987 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 1. Tüketici Mahkemesi
+TARİHİ : 17/09/2013
+NUMARASI : 2011/1247-2013/793
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı site yönetimi, sitenin davalı Mopsan tarafından diğer davalıya yüklenici olarak imal ettirildiğini, sitenin tesliminden sonra zaman içinde ortak kullanım alanlarında ayıplı imalattan kaynaklanan zararların oluşmaya başladığını, ayıplı imalatların düzeltilmesi gerektiğini, kapalı otopark ile ilgili zemin ve zemin altlarında sorunlar oluştuğunu, yangın merdivenlerinde, blok dış duvarlarının sıva ve boyasında ayıpların olduğunu ve su sızıntılarının meydana geldiğini belirterek, tüm zararların tespiti ile, 14 yapının temel su yalıtımlarının, 13 adet bloğun tüm dış duvarlarının ve yangın merdivenlerinin su yalıtımlarının, zemin etütlerinin ve buna bağlı olarak yasa, yönetmelik ve teknik şartnamelerin gerektirdiği gibi yapılmasını, oluşan beton, sıva ve boya dökülmelerinin tamiratını, tespit edilen bu zararların tazminine, fazlaya ilişkin hakların saklı tutularak şimdilik 10.000.TL nin davalılardan müştereken ve müteselsilen tahsiline, yargılama giderleri ve vekalet ücretinin de davalılara yükletilmesine karar verilmesini talep etmiştir.
+Davalılar, davanın reddini dilemişlerdir.
+Mahkemece, davanın kabulüne, fazlaya ilişkin hakları saklı kalmak üzere 10.000.TL alacağın davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-Dava, Y.. Y.. tarafından açılmış olup sitenin ortak kullanım alanlarındaki ayıplı imalattan kaynaklanan zararların tazminine ilişkindir. Ada yönetiminin aktif husümet ehliyeti mevcut olmayıp bu tür davaların bizzat kat malikleri tarafından açılması gerekir. Ancak, ada yönetiminde aynı zamanda kat maliki olanlar kendilerine ait bağımsız bölümdeki ayıplı imalat ve eksik iş bedeli ile ortak yerlerdeki eksik iş ve ayıplı imalatların bedelinden kendi bağımsız bölümüne tapudaki arsa payına düşen kısmın tahsilini talep edebilirler. Hal böyle olunca mahkemece, ada yönetiminde aynı zamanda kat maliki olan kişilerin sahip olduğu taşınmazlar nedeni ile hisselerine düşen bölüm yönünden arsa payı oranında talep hakkının olduğu kabul edilmeli ve kayıt maliki olmayan yöneticiler ve davacı ada yönetiminin dava açma ehliyeti bulunmadığından, husumet nedeni ile davanın reddine karar verilmesi gerekirken, aksi düşüncelerle tüm site yönünden işin esası hakkında karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+2-Bozma nedenine göre tarafların diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle kararın davalı yararına BOZULMASINA, 2. bent gereğince davacının tüm, davalının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde iadesine, 22.04.2014 gününde oybirliğiyle karar verildi.
