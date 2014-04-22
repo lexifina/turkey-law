@@ -1,0 +1,16 @@
+12. Hukuk Dairesi 2014/6754 E. , 2014/11801 K.
+
+"İçtihat Metni"MAHKEMESİ : Akşehir İcra Hukuk Mahkemesi
+TARİHİ : 18/12/2013
+NUMARASI : 2013/31-2013/134
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla takibe karşı borçluların mahcuz makinelerin İİK.nun 83/c ve 82/4.maddeleri gereğince haczedilemeyeceğini belirterek haczin kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece, şikayetin reddine karar verildiği anlaşılmaktadır.
+TMK.nun 684.maddesi hükmüne göre mütemmim cüz niteliğindeki şeyler, bütünden ayrı haczedilemez. Kural olarak eklentinin taşınmazdan ayrı olarak haczi mümkündür. Yani alacaklılar otel binasını satmadan binada bulunan eklenti niteliğindeki malları ayrı ayrı haczettirebilir ve sattırabilirler. Zira, eklentinin taşınmaz yok edilmeden, zarara uğratılmadan veya yapısı değiştirilmeden ondan ayrılması mümkündür.
+İrdelenmesi gereken bir başka husus da, gerçekte teferruat niteliği tespit edilen mahcuzların İİK.nun 83/c maddesi gereğince ipotek akit tablosunda yer alması halinde taşınmazdan ayrı hacizleri mümkün değildir. Bir başka anlatımla bu maddenin uygulanabilmesi için, mahcuzun ipotek akit tablosunda yazılı olması yetmez. MK.nun 686.maddesinde tarif edilen şekilde eklenti niteliğini taşıması zorunludur.
+Ayrıca ipotek akit tablosunda yazılı olmasa dahi, TMK'nun 862. maddesi uyarınca da ipotek, taşınmazı, bütünleyici parçaları ve eklentileri ile birlikte yükümlü kılacağı ve taşınmazın haczi onun bütünleyici parçalarını (TMK m.684) ve eklentilerini de (TMK.m.686) kapsayacağından bu madde uyarınca da bütünleyici parça ve eklentilerinin haczi mümkün değildir. Bu maddenin uygulanabilmesi için haczedilen malların yasa maddelerinde gösterildiği şekilde bütünleyici parça ve eklenti olduğunun belirlenmesi gerekir.
+Somut olayda, düzenlenen bilirkişi raporlarından şikayete konu mahcuzların eklenti niteliğinde olduğu anlaşılmaktadır. Bu durumda, yukarıda da açıklandığı üzere eklenti niteliği taşıyan sözkonusu makinelerin ipotek akit tablosunda yazılı olmasa da haczi mümkün değildir.
+O halde, mahkemece, İİK.nun 83/c maddesi gereğince, eklenti niteliğindeki makineler taşınmazdan ayrı haczedilemeyeceğinden haczin kaldırılmasına karar verilmesi gerekirken yazılı gerekçe ile reddi isabetsizdir.
+Öte yandan HMK’nun 297. maddesinin (1). fıkrasının (e) bendi gereği hükümde “gerekçeli kararın yazıldığı tarihin” yer alması zorunlu olup, kanunun bu emredici hükmüne aykırı davranılması da doğru bulunmamıştır.
+SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22.04.2014 gününde oybirliğiyle karar verildi.
