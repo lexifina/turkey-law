@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2014/6921 E. , 2014/7891 K.
+
+"İçtihat Metni" ... . Asliye Ceza Mahkemesinin 31.12.2007 tarih ve 2007/31 Esas, 2007/633 Karar sayılı hükmü ile sanık ... hakkında yapılan yargılama sonucunda hırsızlık suçundan TCK'nun 141/1, 35, 62, 50/1-a, 52/2-4, 54. maddeleri gereğince 3.000 TL adli para cezası ile cezalandırılmasına karar verildiği, hükmün sanık tarafından temyiz edilmesi üzerine Dairemizin 09.07.2013 tarih ve 2010/27690 Esas, 2013/16063 Karar sayılı ilamı ile Onanmasına karar verilmiş, Yargıtay Cumhuriyet Başsavcılığının 09.04.2014 tarih ve 2014/88075 sayılı yazıları ile itiraz yasa yoluna başvurulmuştur.
+Dosya Dairemize gönderilmekle okunarak gereği düşünüldü;
+5271 sayılı CMK'nun 6352 sayılı Yasanın 99. maddesi ile değişik 308. maddesi gereğince yapılan incelemede;
+
+T Ü R K M İ L L E T İ A D I N A
+
+1)Yargıtay Cumhuriyet Başsavcılığının İTİRAZININ KABULÜNE,
+2)Dairemizin 09.07.2013 tarih ve 2010/27690 Esas, 2013/16063 Karar sayılı Onama kararının KALDIRILMASINA,
+3)Sanık ...'nın yakınan ... Genel Müdürlüğüne ait olup... Madencilik Şirketi'nin sahasında bulunan yerde kömür çıkarmak istediği sırada yakalanması olayında, 3213 sayılı Yasa'nın 12/5.maddesine göre "...bu şekilde maden çıkartılması ve/veya sevk edilmesi Devlet malına karşı işlenmiş fiil sayılır. Bu fiili işleyenler adli takibat yapılmak üzere ilgili makamlara bildirilir." hükmü, hüküm tarihinden sonra yürürlüğe giren 27621 sayılı, 24/06/2010 tarihli Resmi Gazete'de yayımlanan 5995 sayılı Maden Kanunu'nda ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 6.maddesiyle 3213 sayılı Maden Kanunu'nun 12. maddesinin 5.fıkrasının değiştirildiği, buna göre; "Ruhsatı olmadan veya başkasına ait ruhsat alanı içerisinde üretim yapıldığının tespiti halinde sevk edilen madene el konulur. Bu fiili işleyenlere, bu fıkra kapsamında üretilmiş olup, el konulan ve el konulma imkanı ortadan kalkmış olan tüm madenin ocak ayı satış bedelinin üç katı tutarında idari para cezası uygulanır..." hükmüne yer verildiği, dolayısıyla söz konusu değişiklik sonrasında sanığın eyleminin suç olmaktan çıkıp sadece idari yaptırımı (para cezası) gerektirdiği, kanunda suç olmaktan çıkmış bir eylemden dolayı kimsenin cezalandırılamayacağı hususlarının gözetilmemesi;
+Bozmayı gerektirmiş, sanık ...'nın temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle BOZULMASINA, 22.04.2014 tarihinde oybirliğiyle karar verildi.
