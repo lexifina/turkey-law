@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2014/5469 E. , 2014/6342 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ...Ş arasındaki dava hakkında, ... 9.Asliye Hukuk Mahkemesinden verilen 02.04.2013 gün ve 2011/284-2013/145 sayılı hüküm, Dairemizin 27.11.2013 gün ve 2013/15429-2013/16759 sayılı kararı ile bozulmasına karar verilmiştir. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+-K A R A R-
+6100 Sayılı HMK.nun geçici 3/2.maddesi delaletiyle, HUMK.nun 427/5, 440/III-1.maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2013 tarihinden itibaren 11.100,00 TL'sına çıkarılmıştır. Karar düzeltmeye konu bölümün bu miktardan az olması durumunda karar düzeltilmesi yoluna gidilemez.
+Somut olayda; dava, ... takibi nedeniyle borçlu bulunmadığının tespiti istemine ilişkin olup, menfi tespit davasına konu ... takibinde asıl alacak miktarının 8.945,00 TL olmasına, yerel mahkemece istemin bir bölümünün kabul edilmesine, ve Dairemizce verilen bozma kararına karşı davalı vekili tarafından karar düzeltme isteminde bulunulmuş olmasına göre, karar düzeltmeye konu olan bu tutar, yukarıda yazılı karar düzeltme parasal sınırından az olduğundan ve hüküm, Dairemizin bozma karar tarihinden sonra incelenmekle davalı vekilinin karar düzeltme istem ve dilekçesinin miktar itibariyle REDDİNE, tashihi karar peşin harcın karar düzeltme isteyen davalıya geri verilmesine 22.04.2014 tarihinde oybirliğiyle karar verildi.
