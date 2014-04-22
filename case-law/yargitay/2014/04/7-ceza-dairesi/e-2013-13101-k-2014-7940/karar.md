@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2013/13101 E. , 2014/7940 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2013/218726
+MAHKEMESİ : Kilis 1. Asliye Ceza Mahkemesi
+TARİHİ : 16/11/2011
+NUMARASI : 2011/447 (E) ve 2011/965 (K)
+SUÇ : 5015 sayılı kanuan muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Mahkeme kararında "hükmün açıklanmasının geri bırakılması için sanığın daha önceden kasıtlı bir suçtan mahkum olmaması gerekip bu şart oluşmadığından hükmün açıklanmasının geri bırakılmasına yer olmadığına" şeklinde gerekçe gösterilmiş ise de, sanığın adli sicil kaydında mahkumiyete esas teşkil eden hükümlülüğünün bulunmadığı ancak, önceki eylemi nedeniyle hükmün açıklanmasının geri bırakılmasına dair karar bulunduğu, bu ilam kasıtlı suçtan mahkumiyet anlamında olmadığından hükmün açıklanmasının geri bırakılmasının yeniden değerlendirilmesine engel teşkil etmediği gözetilmediği gibi, sanığın savunmasında hükmün açıklanmasının geri bırakılması müessesesinden yararlanmak ve zararı ödemek istediğini de beyan ettiği nazara alınarak, eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükümlülükler toplamının kamu zararı olduğunun bildirilerek süre verilmesi ve sonucuna göre, gerektiğinde CMK'nun 231/9 maddesi de gözetilerek bir karar verilmesi gerekirken adli sicil kaydındaki kasıtlı suçtan mahkumiyet kararının varlığından bahisle ve başka bir gerekçe gösterilmeden hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 22.04.2014 günü oybirliğiyle karar verildi.
