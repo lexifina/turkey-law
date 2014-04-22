@@ -1,0 +1,6 @@
+15. Ceza Dairesi 2014/8143 E. , 2014/7842 K.
+
+"İçtihat Metni"İşyeri dokunulmazlığını ihlal suçundan sanık ...'in eylemine uyan TCK'nın 116/4, 53/1, 58. maddeleri uyarınca 2 yıl hapis cezasıyla mahkumiyetine dair Çivril Asliye Ceza Mahkemesi'nin 02.06.2011 tarih ve 2011/217 esas, 2011/472 karar sayı ile mahkumiyetine dair karar, Yargıtay Cumhuriyet Başsavcılığı'nın 19.05.2013 tarihli onama istemi tebliğnamesiyle dairemize gönderilmiş, Dairemizin 04.03.2014 tarih ve 2013/14932 esas, 2014/3978 karar sayılı ilamıyla hükmün bozulmasına karar verilmiş olup,
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin, 04.03.2014 tarih ve 2013/14932 esas, 2014/3978 sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 22.04.2014 tarihinde oybirliğiyle karar verildi.
