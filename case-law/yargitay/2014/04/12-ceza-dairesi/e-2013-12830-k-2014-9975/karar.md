@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/12830 E. , 2014/9975 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2012/108239
+Mahkemesi : Hatay 4. Asliye Ceza Mahkemesi
+Tarihi : 19/01/2012
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafileri ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü :
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin, eksik incelemeye ve olayda olası kastın şartlarının oluştuğuna; sanık müdafilerinin ise, eksik incelemeye, kusura, ceza miktarına ve bilinçli taksir şartlarının oluşmadığına ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+29.08.2011 günü gece saat 05:00 sıralarında sanık sürücünün, idaresindeki otomobil ile, 2,13 promil olarak tesbit edilen yüksek oranda alkollü olduğu halde, meskûn mahal dışı, 5,6 m genişliğindeki dar, zemini asfalt, aydınlatması mevcut, iki yönlü, hafif eğimli, korkuluksuz sert virajlı köy yolunda seyir halindeyken, yola gereken dikkatini vermemesi, tanık yolcular A.. A.. ve M.. A..'ın beyanlarından da anlaşıldığı üzere araçtaki kişilerin devamlı uyarılarına rağmen aracı ısrarlı şekilde çok süratli şekilde kullanıp, seyrini virajlı yol şartlarını dikkate almadan ve kaplama içinde kalacak şekilde sürdürmeye özen göstermeden sürdürmesi ve olay mahalli olan sağa yönelen korkuluksuz sert viraja da hızını düşürmeyip mevcut hızıyla girmesi nedeniyle, tamamen kendi sevk ve idare hatasıyla virajda direksiyon hakimiyetini kaybedip sol taraftan yol dışı kalarak 100-150 metrelik uçuruma yuvarlanması sonucu, araçta yolcu olarak bulunan İ.. B..'nın ölümüne neden olduğu olayda, asli ve tam kusurlu olduğu tespit ve kabul edildiği halde, TCK'nın 22/4 ve 61. maddelerine göre, suçun işleniş şekli, bilinçli taksir düzeyindeki kusurunun ağırlığı dikkate alınarak, temel cezası belirlenirken alt sınırdan daha fazla uzaklaşılması gerekirken asgari hadden çok az uzaklaşılarak ceza tayini,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 24/4/2014 tarihinde oybirliğiyle karar verildi.
