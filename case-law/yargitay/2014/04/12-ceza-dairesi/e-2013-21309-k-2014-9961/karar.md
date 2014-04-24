@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/21309 E. , 2014/9961 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK' nın 85/1, 62, 50/1-a, 52/2-4, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sürücü belgesiz sanığın, olay günü gündüz saat 16:10 sıralarında, meskun mahalde, refüjle bölünmüş, tek yönlü, 9 m. genişliğindeki yolda, yönetimindeki kamyonetle seyri sırasında geldiği olay mahallinde, kural gereği yolun sağ tarafından seyretmesi gerekir iken aksine davranışla bölünmüş yolun sol şeridinde aynı istikamete solunda seyreden ölenin yönetimindeki bisikletin varlığını dikkate almadan, ani, kontrolsüz ve tehlikeli biçimde, -sol şerit içinde kalan önce şeritin sağından başlayıp sonra sola yönelmiş daha sonda tekrar sağa yönelmiş toplam 12 m.fren iziyle- frenli vaziyette sola manevrası sırasında dikkatsizliği, tedbirsizliği ve kurallara aykırı davranışlarıyla kamyonetin sol dikiz aynasıyla bisikletle sol şeritte orta refüje 90 cm mesafede çarpmasıyla, bisiklet sürücüsünün ölümüne neden olduğu olayda, asli kusurlu sanık hakkında temel cezanın tayininde, TCK' nın 61. maddesindeki ölçütler ve hak ve nesafet kuralları dikkate alınarak, alt sınırdan daha fazla uzaklaşılması gerektiğinin gözetilmemesi, temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın taksit sayısının yükseltilmesine ilişkin temyiz itirazlarının reddiyle, eleştirilen husus dışında sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak ONANMASINA, 24/04/2014 tarihinde oybirliğiyle karar verildi.
