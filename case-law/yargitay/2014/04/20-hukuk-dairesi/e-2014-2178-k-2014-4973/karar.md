@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2014/2178 E. , 2014/4973 K.
+
+"İçtihat Metni"MAHKEMESİ : Salihli 1. Asliye Hukuk Mahkemesi
+TARİHİ : 23/03/2012
+NUMARASI : 2012/92-2012/174
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı Orman Yönetimi, kadastro mahkemesinde açtığı davada, 3402 sayılı Kanunun 4. maddesini değiştiren 5304 sayılı Kanunun 3. maddesi gereğince ... Köyünde yapılan ve kısmî olarak askıya çıkartılan orman kadastrosu sırasında dava dilekçesine ekli krokide (33) rakamı ile gösterilen taşınmazın orman sınırları dışında bırakıldığı, oysa, bu yerin orman sayılan yerlerden olduğunu iddia ederek, Köy Tüzel Kişiliği ve Hazineyi hasım göstererek tesbitinin iptali ve çekişmeli yerin orman niteliği ile Hazine adına tescili istemiyle dava açmıştır.
+Mahkemece itiraza konu alan içinde kalan taşınmazların ada ve parsel numaraları belirlenmiş, temyize konu dosyada davaya konu edilen bölümün yol ve dere olarak bırakıldığı tesbit edilerek diğer parsellerle ilgili dava dosyasından tefrik edilip davanın görev nedeniyle reddine, dava dosyasının Salihli Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir. Asliye Hukuk Mahkemesince davanın kabulüne, .. Köyü 139 sayılı parsel içinde kalan ve fen bilirkişi krokisinde (D) harfi ile gösterilen 8347.81 m²'lik alanın orman niteliğinde Hazine adına tapuya tesciline karar verilmiş, karar, Hazine tarafından temyiz edilmiştir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 sayılı Kanunun 5304 sayılı Kanunla değişik 4. maddesi hükmüne göre orman kadastrosu yapılmış ve temyize konu davanın varlığı nedeniyle kesinleşmemiştir.
+Çekişmeli yerler her ne kadar kadastroca yol ve dere olarak belirlenip paftasında gösterilmiş ve tutanağı düzenlenmemişse de, dava, aynı zamanda orman kadasrosuna itiraz davasıdır. 6831 sayılı Kanunun 11. maddesi gereğince orman kadastrosuna itiraz davalarında görevli mahkeme kadastro mahkemesidir. Hal böyle iken, kadastro mahkemesince dava dosyası görevsizlik kararı verilerek asliye hukuk mahkemesine aktarılmış; asliye hukuk mahkemesi ise davaya bakma görevinin kendisine ait olmadığını gözetmeksizin işin esası hakkında hüküm kurmuştur. Görev kamu düzenine ilişkin olup, davanın her aşamasında ileri sürülebileceği gibi, mahkeme tarafından da re'sen gözetilebilir. Bu nedenle, mahkemece, görevsizlik kararı verilerek dosyanın kadastro mahkemesine gönderilmesi gereklidir. Değinilen yön gözardı edilerek kurulan hüküm usûl ve kanuna aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; Hazinenin temyiz itirazlarının kabulüyle hükmün BOZULMASINA 24/04/2014 günü oy birliği ile karar verildi.
