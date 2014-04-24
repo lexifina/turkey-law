@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/5447 E. , 2014/11969 K.
+
+"İçtihat Metni"MAHKEMESİ : Karaman İcra Hukuk Mahkemesi
+TARİHİ : 06/11/2013
+NUMARASI : 2013/32-2013/36
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlunun yasal sürede icra mahkemesine başvurarak takip dayanağı senedin kambiyo vasfında olmadığını ayrıca borcada itiraz ettiğini belirterek şikayetin ve borca itirazının kabulüne takibin tedbiren durdurulmasına karar verilmesini istediği, mahkemece, icra takibinin İİK'nun 22. maddesi gereğince tedbiren ve tensiben durdurulmasına karar verildiği, alacaklı tarafından mahkemenin bu kararının temyiz edildiği anlaşılmıştır.
+İİK.nun 22. maddesi; "Şikayet, icra mahkemesince karar verilmedikçe icrayı durdurmaz" hükmünü düzenlemiştir. İcra mahkemesi, borçlunun itiraz ve şikayet dilekçesi kapsamından veya eklediği belgelerden edindiği kanaate göre iddiaları ciddi görmesi halinde şikayetle ilgili kararına kadar icra takibinin geçici olarak durdurulmasına karar verebilir. Bu maddeye göre icra mahkemesince takibin geçici olarak durdurulması yönünde verilen karar, HMK'nun 389 ve müteakip maddeleri kapsamında olmayıp. İcra ve İflas Kanununda özel olarak düzenlenmiş, takip hukukuna özgü bir karardır. Bu nedenle 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 394.maddesinin olayda uygulanma imkanı yoktur.
+İcra mahkemelerinin verdikleri kararların hangilerinin temyiz edilebileceği 2004 Sayılı İcra ve İflas Kanunu'nun 363.maddesinde tahdidi olarak sayılmış olup, İİK'nun 22. maddesine dayalı olarak icra takibinin geçici olarak durdurulması talebinin reddi ya da kabulüne dair kararlarının temyiz edilebileceğine dair anılan maddede ve 2004 Sayılı İcra ve İflas Kanununda her hangi bir hüküm bulunmadığından, temyiz dilekçesinin reddi gerekmiştir.
+SONUÇ :Alacaklının temyiz dilekçesinin yukarıda açıklanan nedenlerle (REDDİNE), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24.04.2014 gününde oybirliğiyle karar verildi.
+.
