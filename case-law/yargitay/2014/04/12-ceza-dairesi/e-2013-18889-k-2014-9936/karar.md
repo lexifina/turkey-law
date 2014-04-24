@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/18889 E. , 2014/9936 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 22/3, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ... ve mağdur ...'in aşamalardaki istikrarlı beyanlarında ve kaza tespit tutanağında, sanık ...'ın sürücülüğünü yaptığı otomobil ile 101 promil alkollü olarak, gece vakti yerleşim yeri içerisinde yağmurlu havada, aydınlatması ve yol şerit çizgisi bulunan bölünmüş tek yönlü asfalt 13 metre genişliğindeki zemin ıslak düz eğimsiz caddede seyir halinde iken, sağında bulunan daralan yol levhası orta refüj başlangıç ve sağa yön levhasının bulunduğu yerde direksiyon hakimiyetini kaybederek orta refüj üzerine çıkıp sağ yan kısmı ve ön kısmı ile ağaçlara levhaya ve sulama sistemine çarptıktan sonra karşı yönden gelen araçların şeridine girerek ön kısmı ile mağdur ... yönetimindeki otomobilin ön kısmına çarpması sonucu meydana gelen olayda, tam ve asli kusurlu olduğu tespit ve kabul edilen sanık hakkında mahkeme aşamasında müşteki olarak ifadesi alınmayan ve olaydan dolayı basit tıbbi müdahale ile giderilebilecek şekilde yaralanan mağdur ...'ın beyanı ile sanığın temyiz dilekçesinde bu beyan nedeniyle sanık hakkında beraat kararı verilmesi gerektiğine ilişkin bozma öneren tebliğnamedeki görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin ve katılan ...'ın sanığın suçu işlemediğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 24.04.2014 tarihinde oybirliğiyle karar verildi.
