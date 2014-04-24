@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/25242 E. , 2014/8038 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2010/100452
+MAHKEMESİ : İzmir 13. Asliye Ceza Mahkemesi
+TARİHİ : 14/09/2009
+NUMARASI : 2008/114 (E) ve 2009/677 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Daha önce kasıtlı bir suçtan mahkumiyeti bulunması nedeniyle 5728 sayılı Yasa ile değişik CMK.nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1-İzmir Cumhuriyet Başsavcılığının davaya dayanak teşkil eden 25.02.2008 gün ve 2008/5921 esas sayılı iddianamesi ile suç tarihinde yapılan denetim sırasında ele geçirilen 34.... sayılı plakalar ile trafik ve tescil belgelerinin sahte olarak düzenlendiklerinden bahisle dava açıldığı, sahte plakaların da resmi belgede sahtecilik suçu kapsamında değerlendirilip açılan bu davaya konu edildiği ve plakaların resmi belge niteliğinde olup resmi belgede sahtecilik suçu kapsamında kaldığı gözetilmeden, sahte plakalar için açılmış bir dava bulunmadığı, sahte plaka düzenlenmesi eyleminin resmi belgede sahtecilik suçu kapsamında kalmadığı ve bu plakaların ayrı bir suçu oluşturduğu şeklindeki yasal olmayan gerekçeler ile yazılı şekilde hüküm kurulması,
+2-5237 sayılı TCK.nun 43. maddesinde, "değişik zamanlarda" denilmesi karşısında; aynı anda gerçekleşen fiillerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığından, aynı araca ilişkin olup aynı zamanda araçta ele geçirilen sahte plakalar ile trafik ve tescil belgelerinin farklı zamanda düzenlendiklerine ilişkin bir delil bulunmadığı cihetle, eylemin bir bütün olarak tek bir resmi belgede sahtecilik suçunu oluşturduğu ve 5237 sayılı Yasanın zincirleme suç hükmünün uygulanma olanağının bulunmadığı ancak belge sayısı ve çeşitliliğinin TCK.nun 61. maddesine göre temel cezanın belirlenmesinde dikkate alınması gerektiği gözetilmeden TCK.nun 43. maddesi ile sanığın cezasında artırım yapılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA ceza miktarı bakımından kazanılmış hakkın saklı tutulmasına, 24.04.2014 gününde oybirliğiyle karar verildi.
