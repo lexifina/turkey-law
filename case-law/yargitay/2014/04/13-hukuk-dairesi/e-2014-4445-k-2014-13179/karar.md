@@ -1,0 +1,7 @@
+13. Hukuk Dairesi 2014/4445 E. , 2014/13179 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-..., 2-... vekili avukat ..., 3-... , 4-... vekili avukat ... aralarındaki dava hakkında ... 20. Asliye Hukuk Mahkemesinden verilen 5.2.2013 gün ve 370-43 sayılı hükmün Dairemizin 10.11.2013 tarih ve 15619-25008 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+K A R A R
+
+Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440. Maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442 maddesi hükmünce 228.00 (ikiyüzyirmisekiz) Lira para cezasının karar düzeltme isteyene yükletilmesine, 24.4.2014 gününde oybirliğiyle karar verildi.
