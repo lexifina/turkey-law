@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2013/16878 E. , 2014/8018 K.
+
+"İçtihat Metni"Tebliğname No : 9 - 2011/346072
+MAHKEMESİ : Kumluca Asliye Ceza Mahkemesi
+TARİHİ : 17/03/2011
+NUMARASI : 2008/78 (E) ve 2011/60 (K)
+SUÇ : Mala zarar verme, kişilerin malları üzerinde usulsüz tasarruf
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Belen Köyü muhtarı olan sanığın, herhangi bir kamulaştırma işlemi olmadan köyün içme suyu şebekesini katılanın bahçesinin içerisinden geçirdiği, boruları toprak altına gömmek için çalışma yaptığı esnada katılanın bahçesindeki 22 adet üç yaşındaki nar fidanlarını sökmek ve kökten kırmak suretiyle zarar verdiği, bu şekilde sanığın üzerine atılı suçları işlediğinin iddia edildiği olayda,
+Sanığın aşamalarda değişmeyen ifadesinde, suçlamaları kabul etmemesi, İl Özel İdaresi tarafından yapılan projeye uygun olarak köy içme suyuna ait borunun bahçesinden geçecek kişilerin önceden bilgilendirildiğini ve bu kapsamda katılana da haber verip rızasını aldıklarını belirtmesi, bu hususun tanıklar M. S. ve M. Y. beyanlarınca da doğrulanması, söz konusu projenin KÖYDES yapım programı çerçevesinde İl İdare Kurulunun 15.11.2005 tarihli kararına istinaden hayata geçirilmesi ve Antalya İl Özel İdaresinin 05.02.2010 tarihli yazısında bu gibi hizmetler bedelsiz olarak yapıldığından dolayı tesisin bulunduğu arazi güzergahları ile ilgili herhangi bir kamulaştırma ve istimlak bedeli ödenmediğinin belirtilmesi arazi üzerinde tasarruf için zor kullanılmamış olması karşısında, atılı suçların yasal unsurları itibariyle oluşmadıkları gözetilmeden, sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 24.04.2014 tarihinde oy birliği ile karar verildi.
