@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2013/2070 E. , 2014/8278 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2011/151869
+MAHKEMESİ : Gevaş Asliye Ceza Mahkemesi
+TARİHİ : 12/11/2010
+NUMARASI : 2010/219 (E) ve 2010/216 (K)
+SUÇ : 5607 sayılı yasaya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Suç tarihi ve ele geçen eşyanın niteliğine göre, sanığın 5752 sayılı Yasa ile değişik 4733 sayılı Yasa'nın 8/4. maddesi uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi,
+2- 01.03.2008 tarih ve 26803 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 26.02.2008 tarih ve 5739 sayılı Yasa'nın 5.maddesiyle, 5275 sayılı Yasa'nın 106/10.maddesinde yer alan "Türk Ceza Kanununun 50'nci maddesinin birinci fıkrasının (a) bendine göre kısa süreli hapis cezasından çevrilen adli para cezalarının infazında, aynı maddenin altıncı ve yedinci fıkraları hükümleri saklıdır." şeklindeki hükmün yürürlükten kaldırılmış ve yine aynı Yasa'nın 4.maddesi ile 5237 sayılı TCK'nun 50/6.maddesinde yer alan "yaptırımın" ibaresinin "tedbirin" şeklinde değiştirilmiş olması karşısında, hapisten çevrilen adli para cezası ile doğrudan hükmolunan adli para cezasının infaz rejimleri arasında bir fark kalmadığı gözetilmeden yazılı şekilde karar verilmesi,
+3- Suçtan doğrudan doğruya zarar görmeyen ve katılma hakkı bulunmayan Gümrük İdaresinin davaya katılan olarak kabul edilip lehine dilekçe yazım ücretine hükmolunması, yasaya aykırı, ayrıca;
+4- Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan mahkumiyetine ilişkin ilamının elektrik enerjisi hırsızlığı suçuna ilişkin olması ve karar tarihinden sonra 05.07.2012 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı kanunun 82.maddesi uyarınca yürürlükten kaldırılarak TCK.nun 163/3.maddesinde yeniden düzenlenmesi ve anılan Kanunun Geçici 2.maddesinin 2.fıkrasında; elektrik enerjisi hakkında hırsızlık suçundan mahkumiyeti bulunan kişinin anılan Kanunun yürürlüğe girdiği tarihten itibaren 6 ay içinde zararı tamamen tazmin etmesi halinde verilen cezanın tüm sonuçlarıyla ortadan kaldırılacağı hükme bağlanmış olması karşısında, sabıka kaydındaki ilamla ilgili olarak uyarlama yargılaması yapılıp yapılmadığı ve ödeme yapılıp yapılmadığı araştırılarak sanık hakkında TCK.nun 51. ve 58. maddesinin uygulanıp uygulanmayacağının ve hükmün açıklanmasının geri bırakılmasının yasal koşullarının oluşup oluşmadığının mahkemesince değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanık ve o yer Cumhuriyet Savcısı ile katılan TAPDK vekilinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan hükmün 5320 sayılı yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 24.04.2014 günü oybirliğiyle karar verildi.
