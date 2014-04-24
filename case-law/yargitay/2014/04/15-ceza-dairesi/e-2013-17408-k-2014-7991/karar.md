@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/17408 E. , 2014/7991 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Olay günü alkollü olan sanığın elindeki balta ile... Caddesi ve 451/1 Sokak üzerinde park halinde bulunan araçların camına kasten vurarak kırdığı, durumun polise ihbarı üzerine, olay yerine gelen polis ekiplerinin şüpheliyi etkisiz hale getirip suç aleti ile birlikte yakaladığı, kolluk tarafından tutulan tutanaktan şikayetçiler ...'e ait ..., ...'a ait ..., ...'e ait ..., ... a ait ..., ...'a ait ..., ...'e ait 3..., ...7a ait ..., ...'e ait ..., ...'a ait ..., ...'e ait ... plakalı araçlar ile ... Caddesi No:19 adresinde yer alan İzmir Belediyesi ESHOT Genel Müdürlüğüne ait otobüs durağının camını kırdığının tespit edildiği somut olayda; Eshot Genel Müdürlüğüne karşı kamu malına zarar verme ve her bir şikayetçiye karşı ise ayrı ayrı mala zarar verme suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 24.04.2014 tarihinde oybirliğiyle karar verildi.
