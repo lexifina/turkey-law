@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2013/8435 E. , 2014/3216 K.
+
+"İçtihat Metni"MAHKEMESİ : Mersin 1. Asliye Ticaret Mahkemesi
+TARİHİ : 18/09/2013
+NUMARASI : 2013/70-2013/220
+
+Taraflar arasındaki iflasın ertelenmesi davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili müvekkilinin 1940 yılından bu yana taşıma işi ile uğraştığını, 1988 yılında şirketleştiğini, tamamı ödenmiş 500.000,00 TL sermayesinin bulunduğunu, ağırlıkla Ç...A.Ş. ve Paşabahçe ürünlerinin taşınması işini yaptığını, demiryolu nakliyesi için 49 yıllığına lojistik terminal izni aldığını ve işletmeye geçebilmek için 1 lokomotif, 54 taşımaya uygun vagon, 240 konteyner ve 2 de konteyner vinci aldığını, akaryakıttaki fiyat artışı, aşırı rekabet ve iş imkanlarının azalması nedeniyle mali krize girdiğini, bir banka ile yapılan kredi sözleşmesi gereği alınan tutarın 3 yıl vadeli olmasına rağmen, bankanın 2. yılda ödeme istemesinin müvekkilini zor duruma soktuğunu ve şirketin borca batık hale geldiğini, Ç....A.Ş. ile akdedilen sözleşme gereğince taşıma işine devam edileceğini, şirket ortağının taşınmazının aynı şirket tarafından kiralandığını, ayrıca terminalin de bir başka şirketçe kiralanmak istendiğini, faaliyet ve kira gelirleri ile dört yılda 7.200,00 TL ödeme imkanının bulunduğunu ileri sürerek, iflasın bir yıl süreyle ertelenmesine karar verilmesini talep ve dava etmiştir.
+Mahkemece iddia, müdahil beyanları, kayyım ve bilirkişi raporları, Yargıtay bozma kararı ve tüm dosya kapsamına göre; davanın açıldığı günden bu yana davacı şirketin mali durumunda dikkate değer bir gelişme olmadığı, projede dayandığı bir kısım hususların gerçekleşmediği, sözleşmelerin ifa edilemediği; şirketin borca batıklıktan kurtulması için aslolan sermaye arttırımı konusunda bir girişimin bulunmadığı gerekçesiyle, şirketin iflasına karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 25.04.2014 tarihinde oybirliğiyle karar verildi.
