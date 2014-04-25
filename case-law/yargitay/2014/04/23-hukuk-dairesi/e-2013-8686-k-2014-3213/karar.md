@@ -1,0 +1,10 @@
+23. Hukuk Dairesi 2013/8686 E. , 2014/3213 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 7. İcra Hukuk Mahkemesi
+TARİHİ : 26/03/2013
+NUMARASI : 2013/101-2013/240
+-KARAR-
+
+Temyiz dilekçesinin verilme usulü HUMK'nın 434. maddesinde açıklanmış olup, buna göre harca tabi ise temyiz dilekçesinin temyiz defterine kayıt ettirilip, temyiz harcının yatırılmış olması gerekmektedir. Temyiz defterine kayıt ettirilip, harcı alınmayan temyiz dilekçeleri bakımından çözüm getiren 21.05.1985 gün 1984/5 Esas, 1985/1 Karar sayılı Yargıtay İçtihadı Birleştirme Kararı'nda harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçesi hakkında HUMK'nın 434/3. maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Somut olayda, asıl ve birleşen dosyada şikayet olunanlar vekili temyiz dilekçesinde hem asıl dosya, hem de birleştirilen dosya ile ilgili hükmü temyiz ettiği halde tek bir temyiz başvuru ve temyiz karar harcı yatırmıştır. Oysa asıl ve birleştirilen dosyalar bağımsız olup, ayrı ayrı temyiz harcına tabi olduğundan, her bir dosya için ayrı ayrı anılan harçlar yatırılmışsa buna ilişkin belgenin dosya içerisine konulması, yatırılmamışsa hangi dosya için temyiz harcının yatırılmadığı hususunda şikayet olunanlar vekilinden yazılı açıklama alındıktan sonra, harcı yatırılmadığı belirlenen dosya bakımından temyiz başvuru ve temyiz karar harcının yatırılması için şikayet olunanlar vekiline HUMK'nın 434/3. maddesi uyarınca muhtıra çıkarılması, sonucuna göre gerektiğinde harcı yatırılmayan dosya ile ilgili temyiz istemi hakkında aynı madde hükmü uyarınca mahkemece bir karar verilmesi; harcı yatan dosya yönünden ise temyiz incelemesi yapılmak üzere, Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 25.04.2014 tarihinde oybirliğiyle karar verildi.
