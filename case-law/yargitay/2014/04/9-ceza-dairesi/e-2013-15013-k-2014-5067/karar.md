@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2013/15013 E. , 2014/5067 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : İftira
+Hüküm : TCK'nın 267/1, 43/1-2, 53/1, 58/6. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Tekerrüre esas alınan ... Sulh Ceza Mahkemesinin 30.01.2007 tarih ve 2006/39 Esas-2007/4 sayılı kararı ile verilen 11 ay 20 gün hapis cezası TCK'nın 51. maddesi gereğince ertelenerek 1 yıllık denetim süresi belirlenmesine ilişkin hüküm, 20.02.2007 tarihinde kesinleşmiş ise de; aynı maddenin 8. fıkrası uyarınca da erteli hapis cezanın 20.02.2008 tarihinde infaz edilmiş sayılacağı gözetilerek anılan hükmün tekerrüre esas alınmasında bir isabetsizlik bulunmadığından tebliğnamedeki 2 nolu bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirinin ne şekilde uygulanacağı, süresi ve bu konuda karar verecek mercii 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 108. maddesinde düzenlenmiş olup aynı maddenin 5. fıkrası ile de tekerrür dolayısıyla belirlenen denetim süresinde koşullu salıverilmeye ilişkin hükümlerin uygulanacağı hükme bağlanmıştır. Bu nedenlerle denetimli serbestlik tedbirinin süresinin infaz aşamasında 5275 sayılı Kanun hükümleri uyarınca tayin ve tespiti gerektiği gözetilmeden, infazı kısıtlar biçimde 1 yıl süre ile denetimli serbestlik tedbiri uygulanmasına karar verilmesi,Kanuna aykırı olup hükmün bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK’nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan tekerrüre ilişkin bölümden " 1 yıl süreyle" ibaresinin çıkarılması suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25.04.2014 tarihinde oybirliğiyle karar verildi.
