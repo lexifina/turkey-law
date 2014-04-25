@@ -1,0 +1,4 @@
+13. Hukuk Dairesi 2013/32460 E. , 2014/13260 K.
+
+"İçtihat Metni"... vekili avukat ... ile .... vekili avukat ..., A.Ş. ... vekili avukat ... aralarındaki dava hakkında ...Tüketici Mahkemesinden verilen 03/08/2012 tarih ve 2011/622-2012/668 sayılı hükmün Dairenin 03.07.2013 tarih ve 2013/6800-18321 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, ve aynı kanunun 442 maddesi hükmünce 228.00 (ikiyüzyirmisekiz) Lira para cezasının karar düzeltme isteyene yükletilmesine, peşin alınan harcın istek halinde iadesine, 25.04.2014 gününde oybirliğiyle karar verildi.
