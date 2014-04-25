@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2013/3341 E. , 2014/10720 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Genel güvenliği tehlikeye sokacak şekilde kasten yangın çıkarma ve mala zarar verme
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+2797 sayılı Yargıtay Yasasının 6110 sayılı Yasa ile değişik 14. maddesinde “Ceza Dairesinde, Daireler arasındaki işbölümünün belirlenmesinde, dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir” hükmü yer almaktadır. Yasa, sevk maddelerine değil, iddianamedeki tavsife ağırlık tanımıştır. Bu nedenle Ceza Dairelerinin görevinde Ceza Daireleri Başkanlar Kurulunun yerleşik kararlarında da belirtildiği üzere tavsif esas alınmalıdır.
+Çankırı Cumhuriyet Başsavcılığı'nın iddianamesiyle,şüphelinin eşi ile aralarında geçimsizlik olduğu, olay tarihinde gece saat 01.30 sıralarında 161 promil alkollü vaziyette evine geldiği, evde kimsenin bulunmadığı sırada sinirlenerek evinde bulunan 2 adet koltuk, 2 adet kanepe ve 2 adet tekli koltuğu evinin dışına çıkartarak çakmakla yaktığı, yangının şüphelinin komşuları olan şikayetçilere ait evlere sirayet etmesi sonucu şikayetçilerin evlerinin çatılarının ve ev eşyalarının yanarak zarar gördüğü, şüphelinin kendisine ait eşyaları yakarak TCK.nun 170/1-a maddesinde düzenlenen kasten yangına sebebiyet verme suçunu işlediği ancak neticesinde komşularına ait evin ve eşyaların zarar görebileceğini öngörmesine rağmen eylemine devam ederek olası kastla yakarak mala zarar verme suçunu işlediğinin iddia olunması karşısında; şüpheli hakkında düzenlenen iddianamedeki anlatıma ve Yargıtay Kanunun 14. maddesine göre temyiz inceleme görevinin Yüksek (15.) Ceza Dairesine ait olduğu anlaşıldığından; Dairemizin görevsizliğine, dosyanın görevli daireye (GÖNDERİLMESİNE), 25.04.2014 gününde oybirliğiyle karar verildi.
