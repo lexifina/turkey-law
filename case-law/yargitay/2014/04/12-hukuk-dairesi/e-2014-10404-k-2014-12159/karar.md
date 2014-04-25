@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/10404 E. , 2014/12159 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 13. İcra Hukuk Mahkemesi
+TARİHİ : 23/10/2013
+NUMARASI : 2013/699-2013/805
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Borçlunun aleyhinde genel haciz yolu ile başlatılan ilamsız icra takibine itiraz ettiği, mahkemece, alacaklının itirazın kaldırılması talebinin, takibe dayanak faturaların İİK.nun 68.maddesinde sayılanlardan olmadığı gerekçesi ile ve Dairemizin 2012/25562 Esas, 2013/2168 Karar Sayılı, 25.01.2013 tarihli bozma ilamına uyularak, esasa ilişkin olmayan nedenle reddedildiği, bu durumda işin esasına girilmemesi nedeniyle alacaklının İİK.nun 68/7.maddesi uyarınca tazminata mahkum edilmesi isabetsiz olup kararın belirtilen nedenle bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile İstanbul 13.İcra Hukuk Mahkemesi'nin 23.10.2013 tarih ve 2013/699 E. - 2013/805 K.sayılı kararının hüküm bölümünün tazminat ile ilgili 2 No’lu bendinde geçen “İİK'nun 68/ son maddesi gereğince takip konusu asıl alacağın % 40 oranında tazminatın alacaklıdan alınarak borçluya verilmesine, ( alacaklının genel mahkemede dava açması halinde hükmolunan % 40 tazminatın tahsilinin bu davanın sonuna kadar ertelenmesine)” cümlesinin karar metninden tamamen çıkarılmasına, kararın düzeltilen bu şekli ile İİK'nun 366 ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25.04.2014 gününde oybirliğiyle karar verildi.
