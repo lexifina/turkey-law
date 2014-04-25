@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/9366 E. , 2014/12268 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 1. İcra Hukuk Mahkemesi
+TARİHİ : 26/12/2013
+NUMARASI : 2013/361-2013/975
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Borçlu Türkiye J. ve K. F. B. icra mahkemesine başvurusunda, 6215 sayılı yasa 10. maddesi ile değişik 3289 sayılı S.M. 'nün Teşkilat ve Görevleri hakkında Kanun'un ek 9. maddesi ile İİK'nun 82/1 maddesinin 1. bendine dayalı olarak haczedilmezlik şikayetinde bulunmuş, mahkemece; '3289 sayılı yasa ek 9. maddesinin 29.03.2011 tarih ve 6215 sayılı kanun ile değiştirilerek, davacı federasyon mallarının devlet malları hükmünde olduğunun, haczedilemeyeceğinin hüküm altına alındığı' gerekçeleri ile “29.03.2011 tarihinden önceki hacizlere ilişkin şikayetin reddine, 29.03.2011 tarihinden sonraki bütün hacizlerin kaldırılmasına” karar verilmiştir.
+6215 sayılı yasanın kabul tarihinin 29.03.2011 olduğu, yürülük tarihinin ise resmi gazetede yayım tarihi olan 12.04.2011 tarihi olduğu görülmektedir. Bu nedenle 12.04.2011 tarihinden önce konulan hacizler yönünden şikayetin reddi ile 12.04.2011 tarihinden sonra konulan hacizler yönünden şikayetin kabulüne karar verilmesi gerekirken, kanunun kabul tarihi olan 29.03.2011 tarihinin esas alınmazı isabetsiz ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından hükmün düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Ankara 1. İcra Hukuk Mahkemesi'nin 26.12.2013 tarih 2013/361 E., 2013/975 K. sayılı kararının hüküm bölümünün (1). parağrafının “a” ve “b” bentlerinde yer alan “29.03.2011” tarihinin karar metninden çıkarılmasına yerine “12.04.2011” tarihinin yazılmasına kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere 25.04.2014 gününde oybirliğiyle karar verildi
