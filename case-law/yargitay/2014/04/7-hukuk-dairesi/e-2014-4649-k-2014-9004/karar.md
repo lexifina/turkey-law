@@ -1,0 +1,12 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/4649 E. , 2014/9004 K.
+
+"İçtihat Metni"
+
+Mahkemesi :İş Mahkemesi
+
+Dava Türü : İşe İade
+
+YARGITAY İLAMI
+
+Taraflar arasındaki İşe İade davasının yapılan yargılaması sonunda; hüküm duruşmalı olarak süresi içinde davalı vekili tarafından temyiz edilmiş ise de; işin mahiyeti itibariyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalıya yükletilmesine, 25/04/2014 gününde oybirliğiyle KESİN olarak karar verildi.
