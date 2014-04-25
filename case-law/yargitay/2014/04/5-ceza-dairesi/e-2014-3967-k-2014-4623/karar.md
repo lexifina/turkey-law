@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3967 E. , 2014/4623 K.
+
+"İçtihat Metni"Tehdit ve hakaret suçlarından sanık ...'un yapılan yargılanması sırasında; ... 7. Sulh Ceza Mahkemesiyle ... ... 37. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 7. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 37. Sulh Ceza Mahkemesinin 18/06/2013 gün ve 2013/987 E. 2013/309 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2014 tarihinde oybirliğiyle karar verildi.
