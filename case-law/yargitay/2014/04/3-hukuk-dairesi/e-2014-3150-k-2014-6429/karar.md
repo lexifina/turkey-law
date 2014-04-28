@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2014/3150 E. , 2014/6429 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Uyuşmazlık, taraflar arasında kat karşılığı inşaat yapım sözleşmesi uyarınca davacı arsa sahiplerine yapılıp teslim edilmesi gereken parselde inşaatın yapılmaması sebebiyle yapılan kısımda arsa sahiplerinin de sözleşmede kararlaştırılan oranda pay sahibi olacaklarının tesbiti, bu yolda yaratılan muarazanın giderilmesi ve paylarına isabet eden işletme kazancının tesbit ve tahsili istemli dava olup (verilen 30.04.2008 tarihli hüküm Yargıtay 15.Hukuk Dairesinin 16.10.2009 günlü ve 2008/5159 E. - 2009/5400 K. sayılı ilamıyla bozulmuştur.) uyuşmazlık; açıklanan dava uyarınca davacı arsa sahiplerinin pay sahibi olduğu belirlenen turistik otelin işletilmesi için kayyım atanması istemine ilişkindir.
+Davanın bu niteliğine göre inceleme görevi Yargıtay 23.Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 23.Hukuk Dairesine gönderilmesine, 28.04.2014 gününde oybirliğiyle karar verildi.
