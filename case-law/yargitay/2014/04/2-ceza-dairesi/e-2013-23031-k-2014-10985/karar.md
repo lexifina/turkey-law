@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2013/23031 E. , 2014/10985 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+I-) Mala zarar verme suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteğinin incelenmesinde:
+Mala zarar verme suçundan hükmolunan cezanın miktar ve türüne göre hükmün; 14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Yasanın 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük Ve Uygulama Şekli Hakkında Kanuna eklenen geçici 2. maddede, bölge adliye mahkemeleri Faaliyete geçinceye kadar ,hapis cezasından çevrilenler hariç olmak üzere,sonuç olarak belirlenen( üçbin Türk Lirası dahil) üçbin Türk Lirasına kadar adli para cezasına mahkumiyet hükümlerine karşı temyiz yasa yoluna başvurulamayacağı öngörülmekle, hüküm tarihi itibariyle temyizi mümkün olmadığından sanığın mahkumiyet hükmüne ilişkin temyiz isteğinin 1412 sayılı Kanunun 317. maddesi gereğince istem gibi (REDDİNE),
+II-) Hırsızlık suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteğinin incelenmesinde:
+Yapılan duruşmaya toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre,sanığın temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi( ONANMASINA),
+III-) Konut dokunulmazlığını ihlal etme suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteğinin incelenmesinde:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Suçun işlendiği tarihte sanığa yüklenen konut dokunulmazlığını ihlal etme suçunun uzlaşma kapsamında bulunması ve uzlaşma işleminin CMK.nun 253-254. maddelerinde öngörülen yöntemin izlenmesi suretiyle yerine getirilmesinin zorunluluğu karşısında, anılan yasa hükümlerine göre sanığa ve katılana uzlaşmak isteyip istemedikleri sorularak sonucuna göre anılan yasa maddelerine göre uzlaştırma işlemlerine girişilmeden eksik soruşturma ile yazılı şekilde hüküm kurulması,
+2- Yargıtay Ceza Genel Kurulu’nun 03.02.2009 tarih ve 2008/11-250 Esas- 2009/13 Karar sayılı kararında da kabul edildiği gibi, hükmün açıklanmasının geri bırakılmasına karar verilmesinde , mahkemece kanaat verici basit bir araştırma ile belirlenecek maddi zararların esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği, dosya içerisindeki bilgi ve belgelerin incelenmesinde katılanın yüklenen konut dokunulmazlığını ihlal etme suçu sebebiyle uğradığı bir zarar bulunmadığı ve adli sicil kaydına göre sabıkasız olduğu anlaşılan sanık hakkında, 5271 Sayılı CMK.nun 231.maddesinin 6.fıkrasının (b) bendinde belirtilen “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi ve Yargıtay denetimine elverişli olacak şekilde takdirin gerekçelerinin kararda gösterilmesi gerekirken, “sanığın ,mağdurun zararlarını gidermemesi” biçimindeki yasal ve yeterli olmayan gerekçe ile sanık hakkında konut dokunulmazlığını ihlal etme suçundan kurulan mahkumiyet hükümünün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı isteme aykırı olarak (BOZULMASINA), 28/04/2014 tarihinde oybirliğiyle karar verildi.
