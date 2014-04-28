@@ -1,0 +1,4 @@
+13. Hukuk Dairesi 2013/12998 E. , 2014/13469 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-... vekili avukat ..., 2-...Müdürlüğü aralarındaki dava hakkında ... 2. Asliye Hukuk Mahkemesinden verilen 22.11.2012 gün ve 100-451 sayılı hükmün davacı avukatınca duruşmalı, davalı ... avukatınca duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı ... vekili avukat ... ile davalı ... vekili avukat ...' gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+İncelenmesine gerek görülen, ... 3.Asliye Hukuk Mahkemesine ait 2012/195 Esas sırasında kayıtlı dava dosyasının eklenerek gönderilmesi için dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE, 28.4.2014 gününde oybirliğiyle karar verildi.
