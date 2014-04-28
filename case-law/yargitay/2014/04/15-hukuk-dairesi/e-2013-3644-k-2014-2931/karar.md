@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2013/3644 E. , 2014/2931 K.
+
+"İçtihat Metni"Davacı ... Turizm İşl. Tic. A.Ş. ile davalı ... arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 18.04.2013 gün ve 146-259 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, taraflar arasında imzalanan 28.11.2001 tarihli ... Gümrük Kapısı Yeni Hizmet Binaları Ticari Tesisler ile Mütemmimlerinin Yapım, İşletme ve Devri Sözleşmesinden kaynaklanmaktadır. Uyuşmazlık, sözleşmesinin yapım aşamasının tamamlanmasından sonra işletme bölümünün devamı sırasında davalı idarenin sözleşme gereği davacının kullanmakta olduğu tesisleri erken tahliye etmek istemesinden doğmuştur. İhtilaf, Yap-İşlet-Devret sözleşmesinin işletme aşamasıyla ilgili ortaya çıktığından kararın temyizen incelemesi görevi Yargıtay Yüksek 13. Hukuk Dairesi'ne aittir. Ancak anılan Dairece gönderme kararı verildiğinden dosyanın görev uyuşmazlığının halli için Yargıtay Hukuk Daireleri Başkanlar Kurulu'na gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle görevli Dairenin belirlenmesi için dosyanın Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu'na GÖNDERİLMESİNE, 28.04.2014 gününde oybirliğiyle karar verildi.
