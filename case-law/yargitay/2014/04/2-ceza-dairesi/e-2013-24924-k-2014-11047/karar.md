@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2013/24924 E. , 2014/11047 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın, mükerrirliğe esas alınan ilamda da 5237 sayılı TCK'nın 58. maddesinin uygulanmış olması nedeniyle ikinci kez mükerrir sayılması gerekirken, mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi ile yetinilmesi karşı temyiz bulunmadığından bozma nedeni yapılmamış, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+Mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirinin ne şekilde uygulanacağı, süresi ve bu hususta karar verecek merci 5275 sayılı Ceza Ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanunun 108 maddesinde düzenlenmiş olup, aynı maddenin 5 fıkrası ile tekerrür dolayısıyla belirlenen denetim süresinde koşullu salıvermeye ilişkin hükümlerin uygulanacağı belirtilmiştir. Bu nedenlerle denetimli serbestlik tedbirinin süresinin infaz aşamasında 5275 sayılı Kanun hükümleri uyarınca belirlenmesinin gerektiği gözetilerek 5237 sayılı TCK'nun 58 maddesinin 7 fıkrası gereğince hükümlü hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının belirtilmesiyle yetinilmesi gerekirken infazı kısıtlar biçimde bir yıl süreyle denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 1412 sayılı CMUK'nun 321 maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanunun 322 maddesi gereğince düzeltilmesi mümkün bulunduğundan; "C.İ.K kanunun 108/4 maddesi gereğince infazın başlamasından sonra takdiren bu sürenin 1 yıl olarak belirlenmesine ve bu sürede koşullu salıvermeye ilişkin hükümlerin uygulanmasına rehber uzman gönderilmesine yer olmadığına," ilişkin bölümün hükümden çıkartılarak “cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” karar verilmek suretiyle; sair yönleri usul ve yasaya uygun olan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 28.04.2014 gününde oybirliğiyle karar verildi.
