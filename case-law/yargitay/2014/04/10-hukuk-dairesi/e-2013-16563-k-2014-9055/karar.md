@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2013/16563 E. , 2014/9055 K.
+
+"İçtihat Metni"
+Dava, muris adına sigortalılık istemine ilişkindir.
+
+Mahkemece, davanın reddine karar verilmiştir.
+
+Hükmü, davacının avukatının temyiz etmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere, özellikle bu delillerin takdirinde bir isabetsizlik görülmemesiyle, bazı hükümleri dışında 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Kanunun 1479 sayılı Kanuna ilişkin geçiş hükümleri başlığını taşıyan geçici 8. maddesindeki, "Bu Kanunun 4 üncü Maddesinin birinci fıkrasının (b) bendinin (4) numaralı alt bendi hariç diğer alt bentlerine göre sigortalılık niteliği taşıdıkları halde bu Kanunun yürürlük tarihine kadar kayıt ve tescillerini yaptırmayanların sigortalılık hak ve yükümlülüğü bu Kanunun yürürlük tarihinden itibaren başlar. Kanunun 4 üncü Maddesinin birinci fıkrasının (b) bendinin (4) numaralı alt bendine göre sigortalı sayılanların hak ve yükümlülüğü ise 7 nci Maddenin birinci fıkrasının (b) bendine göre başlar. Ancak, bu Kanunun 4 üncü Maddesinin birinci fıkrasının (b) bendinin (1) ve (3) numaralı alt bentlerine göre sigortalı sayılanlardan bu Kanunun yürürlük tarihinden itibaren sigortalılıkları başlatılanların, bu Kanunun yürürlük tarihi ile 4/10/2000 tarihi arasında geçen vergi mükellefiyet süreleri bulunmak kaydıyla, sigortalının bu Kanunun yürürlük tarihinden itibaren 6 ay içinde talepte bulunması halinde, vergi mükellefiyet sürelerinin tamamı için 80 inci Maddenin ikinci fıkrasının (a) bendine göre talep tarihindeki prime esas kazancının % 32’si üzerinden borçlanma tutarı hesaplanır ve sigortalıya tebliğ edilir. Sigortalının kendisine tebliğ edilen borçlanma tutarının tamamını tebliğ tarihinden
+./..
+-2-
+
+itibaren 6 ay içinde ödemesi halinde, bu süreler sigortalılık süresi olarak değerlendirilir. Sigortalıya tebliğ edilen borç tutarının bu süre içerisinde tam olarak ödenmemesi halinde bu süreler sigortalılık süresi olarak değerlendirilmez ve ödenen tutar bu Kanunun 89 uncu Maddesine göre iade edilir..." düzenlemesinde belirtilen sürelerde davacı muris çin sigortalılık tescil ve borçlanma talebi olmadığının anlaşılmış olmasına göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 28.04.2014 gününde oybirliğiyle karar verildi.
