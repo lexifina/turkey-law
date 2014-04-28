@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/4572 E. , 2014/4648 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Ağır (TMK'nın 10. maddesiyle görevli) Ceza Mahkemesiyle...2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, 6526 sayılı Yasa hükümlerine ve ....Ağır (TMK'nın 10. maddesiyle görevli) Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen...2. Ağır Ceza Mahkemesinin 02/01/2014 gün ve 2014/1 E. 2014/1 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/04/2014 tarihinde oybirliğiyle karar verildi.
