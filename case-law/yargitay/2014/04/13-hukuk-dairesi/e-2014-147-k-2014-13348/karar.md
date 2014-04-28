@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2014/147 E. , 2014/13348 K.
+
+"İçtihat Metni"...vekili avukat ... ile 1...vekili avukat ... 2-... vekili avukat ... 3-... aralarındaki dava hakkında...Sulh Hukuk Mahkemesinden verilen 20/03/2013 gün ve 2010/79-2013/307 sayılı hükmün davalılar avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+Temyiz incelemesi yapılması için gerekli olan... Asliye Hukuk Mahkemesinin 2009/294 Esas sayılı dava dosyası ile davalı kooperatif ile davalı ... arasında yapılan 14.04.1995 tarihli kat karşılığı inşaat ve gayrimenkul satış vaadi sözleşmesi ile davalı ... ve Davalı ... arasında yapılan 25.12.2000 tarihli gayrimenkul satış vaadi sözleşmesi ve Davalı ... ile davacı arasında yapıldığı iddia edilen 19.07.2001 tarihli gayrimenkul satış vaadi sözleşmesinin celbi ile, dosyaya eklenmesi, bundan sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için mahalline geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE, 28.04.2014 gününde oybirliğiyle karar verildi.
