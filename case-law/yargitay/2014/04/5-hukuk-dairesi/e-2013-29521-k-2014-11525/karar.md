@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2013/29521 E. , 2014/11525 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nun 1007. maddesi uyarınca tazminin davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nun 1007. maddesi uyarınca tazminin istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelerden; davacının satın almak suretiyle edindiği ... köyü 345 parsel sayılı taşınmazın kesinleşen orman tahdit sınırları içerisinde kalması nedeniyle tapu kaydının mahkeme kararı ile iptal edilmesi üzerine davacı tarafından tazminat istemli işbu davanın açıldığı anlaşılmıştır.
+Bilirkişi incelemesi yaptırılmıştır. Tapu kaydı mahkeme kararı ile iptal edilen arazi niteliğindeki taşınmaza gelir metodu esas alınarak değer biçilmesinde ve alınan rapor uyarınca davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA, idare harçtan bağışık olduğundan harç alınmmasına, 28.04.2014 gününde oybirliğiyle karar verildi.
