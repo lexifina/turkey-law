@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2013/15291 E. , 2014/9152 K.
+
+"İçtihat Metni"
+Dava, itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
+Mahkeme, ilâmında belirtildiği şekilde davanın kabulüne karar vermiştir.
+Hükmün, davalı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davalı avukatının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Dava, 18.09.2007 tarihinde meydana gelen trafik kazası nedeniyle yapılan masrafların tahsili için başlatılan icra takibine vaki itirazın iptali ve icra inkar tazminatı istemine ilişkindir. Alacağın gerçek miktarı belli ve sabit ya da borçlusu tarafından belirlenebilmesi için bütün unsurların bilnmekte veya bilinmesi gerekmekte ve böylece, borçlunun borç tutarını tahkik ve tayin etmesi mümkün ise başka bir ifadeyle, borçlu yalnız başına ne kadar borçlu olduğunu tespit edebilir durumda ise; alacak likid olup, () eldeki davada, kurum alacağı miktarının, yapılacak kusur değerlendirmesi sonrası belirlenmesi mümkün olduğundan, icra inkar tazminatına hükmedilmemesi gerekirken, yanılgılı değerlendirme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmeesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhkemeleri Kanunu'nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : 18.06.2013 tarihli tashih şerhiyle birlikte değerlendirilirek hükmün, 1. bendinin 2. paragrafının tamamen silinerek çıkarılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 28.04.2014 gününde oybirliğiyle karar verildi.
