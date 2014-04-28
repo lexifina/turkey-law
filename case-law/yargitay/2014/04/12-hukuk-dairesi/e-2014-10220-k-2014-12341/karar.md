@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2014/10220 E. , 2014/12341 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Anadolu 6. İcra Hukuk Mahkemesi
+TARİHİ : 23/01/2014
+NUMARASI : 2013/620-2014/36
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu hakkında çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinin kesinleşmesinden sonra oluşan zamanaşımı nedeniyle, borçlu vekilince TTK. nun 726, İİK.nun 71 ve 33/a maddeleri uyarınca icra mahkemesinden icranın geri bırakılmasına karar verilmesinin istendiği, mahkemece borçlu tarafından açılan menfi tespit davası nedeniyle zamanaşımının kesildiğinden bahisle istemin reddine karar verildiği görülmektedir.
+Takip dayanağı belge kambiyo senedi niteliğinde çek olduğundan olaya çekin ibraz süresinin dolduğu tarih itibariyle yürürlükte olan TTK' nun 726 ve aynı Kanunun 730. maddesi göndermesi ile 662 ve 663. maddelerinin uygulanması gerekmektedir. Borçlar Kanunu' nun 133. maddesine nazaran daha özel nitelikte bulunan ve T.T.K.'nun 730/18. maddesi gereğince çekler hakkında da uygulanması gereken aynı Kanunun 662. maddesi, zamanaşımının hangi sebeplerle kesileceğini sınırlı bir şekilde açıklamıştır. Bu sebeplerden biri de dava açılmasıdır. Anılan maddede mücerret dava açılmasından söz edilmekte olup, bu davanın kimin tarafından açılacak bir dava olduğu hususunda bir açıklık bulunmamaktadır. Ancak borçlu tarafından açılacak davada, alacaklı durumundaki davalının itirazını def'i yolu ile ileri sürmesi halinde, açılan menfi tespit davasının da bu nedenle zamanaşımını keseceğinin kabulü gerekir.
+Ancak, borçlunun açtığı Kadıköy 1. Asliye Ticaret Mahkemesinin 2011/48 esasında kayıtlı menfi tespit davasının HMK. nun 150/5. maddesi gereğince açılmamış sayılmasına karar verilmiş olup, bu durumda, anılan davanın zamanaşımının kesilmesi yönünde takibe bir etkisinin bulunduğundan söz edilemez. Hükmün temyizi mümkün ise de zamanaşımı süresinin başlaması için kararın kesinleşmesi gerekmez.
+O halde, mahkemece zamanaşımını kesen veya durduran diğer işlemler incelenerek oluşacak sonuca göre karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 28.04.2014 gününde oybirliğiyle karar verildi.
