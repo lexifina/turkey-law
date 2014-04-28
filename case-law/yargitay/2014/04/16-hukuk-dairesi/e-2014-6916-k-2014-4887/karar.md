@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2014/6916 E. , 2014/4887 K.
+
+"İçtihat Metni"MAHKEMESİ : PALU ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 07/05/2013
+NUMARASI : 2011/81-2013/131
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı H.. D.., S. Köyü çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmaz hakkında kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, fen bilirkişi rapor ve krokisinde (D) harfi ile ve mor renkli kalem ile gösterilen 3778.31 metrekare büyüklüğündeki tarla vasfındaki taşınmazın davacı adına tesciline karar verilmiş; hüküm, davalı Hazine vekili ve davalı P.. B.. vekili tarafından temyiz edilmiştir.
+Dava, tescil harici bırakılan taşınmazın tapuya tescili isteğine ilişkin olup, davada husumet Hazine'nin yanında taşınmazın bulunduğu Köy Tüzel Kişiliğine yöneltilmesi gerekir. Tescil davasında yasal hasım durumunda bulunan Hazineyle birlikte ilgili kamu tüzel kişisi de yasal hasım durumunda olup, somut olayda Hazine yanında taşınmazın bulunduğu S..Köyü Tüzel Kişiliği de yasal hasımdır. Davacının açtığı davada taşınmazın bulunduğu S.Köyü Tüzel Kişiliğinin yer almadığı anlaşılmaktadır. Taraf teşkili tamamlanmadan esastan karar verilmesi isabetsizdir. Taraf teşkili kamu düzeniyle ilgili olup, yargılamanın her safhasında mahkemece kendiliğinden göz önünde tutulur. Hal böyle olunca; mahkemece taşınmazın bulunduğu S.Köyü Tüzel Kişiliği de davaya dahil edilerek husumetin yaygınlaştırılması suretiyle taraf teşkili tamamlanmalı, bundan sonra tarafların iddia ve savunmalarına ilişkin tüm deliller toplanarak ve birlikte değerlendirilerek uyuşmazlık esastan çözümlenmelidir. Taraf teşkili tamamlanmadan yazılı şekilde karar verilmesi isabetsiz olup, temyiz itirazları açıklanan nedenle yerinde bulunduğundan hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden P.. B..na iadesine,
+28.04.2014 gününde oybirliğiyle karar verildi.
