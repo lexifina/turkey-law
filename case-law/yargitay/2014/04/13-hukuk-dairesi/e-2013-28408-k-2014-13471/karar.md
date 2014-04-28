@@ -1,0 +1,3 @@
+13. Hukuk Dairesi 2013/28408 E. , 2014/13471 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... Arıcılık vekili avukat...aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 12.2.2013 gün ve 2009/12 2013/16 sayılı hükmün taraflar avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.İncelenmesine gerek görülen, dava dilekçesinde ve 19.09.2006 tarihli faturada ismi geçen Dağlar ... isimli firmanın yetkili temsilci veya temsilcilerinin tespit edilerek, şirkete ait ana sözleşmenin eklenerek gönderilmesi için dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE, 28.4.2014 gününde oybirliğiyle karar verildi.
