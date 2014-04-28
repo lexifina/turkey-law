@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/8390 E. , 2014/10170 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62/1, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Mahkemenin 12/04/2007 tarihli ara kararı ile davaya katılmasına karar verilen ...'nun gerekçeli karar başlığında müşteki olarak gösterilmesi mahallinde düzeltilebilir yazım yanlışlığı olarak kabul edilmiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekillerinin cezanın az olduğuna, bilinçli taksirin koşullarının oluştuğuna, hapis cezasının adli para cezasına çevrilmemesi gerektiğine ve sanığın kasten öldürme suçundan cezalandırılması gerektiğine, sanık müdafinin ise eksik incelemeye ve alt sınırdan uzaklaşılarak ceza tayinine ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+TCK'nın 53/6. maddesinde “belirli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkumiyet halinde 3 aydan 3 yıla kadar bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceğinin düzenlendiği, bir mesleğin icrasının yasaklanabilmesi için ruhsatnameye bağlı olarak yürütülmesi gerekmekte olup, limited şirket mesul müdürlüğünün ruhsatnameye bağlı olarak yürütülen bir meslek olmadığı gözetilmeden, sanığın 2 yıl süre ile süt ve süt ürünlerinin imalatı ile ilgili mesleğinin icrasından yasaklanmasına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 5237 sayılı TCK'nın 53/6. maddesinin uygulanmasına ilişkin 6. paragrafının hükümden çıkartılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28/04/2014 tarihinde oybirliğiyle karar verildi.
