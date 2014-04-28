@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2014/8722 E. , 2014/14965 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Mühür bozma suçundan beraat, karşılıksız yararlanma suçundan ceza tayinine yer olmadığına
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Katılan vekilinin, inceleme konusu 11.02.2013 gün ve 2012/864 E. 2013/106 K. Karara karşı verdiği temyiz dilekçesinin, itiraza tabi olduğundan bahisle Antalya 4. Ağır Ceza Mahkemesi tarafından 14/05/2013 gün ve 2013/388 D. İş sayılı kararla reddine karar verilmiş olsa da, karar ve talebin niteliğine göre söz konusu kararın temyiz incelemesine tabi olması itibariyle Antalya 4. Ağır Ceza Mahkemesi'nin redde dair kararının yok hükmünde olduğu ve 6352 sayılı Kanunun geçici 2. maddesinin 2. fıkrası uyarınca Yargıtay Cumhuriyet Başsavcılığının iade kararı sadece elektrik enerjisi hakkında hırsızlık suçundan kurulan hükümle ilgili olup, mühür bozma suçundan kurulan ilk hüküm ve bu hükme karşı yapılan temyiz başvuruları geçerli olduğundan, Yargıtay Cumhuriyet Başsavcılığının iade kararından sonra mühür bozma suçu yönünden kurulan 11.02.2013 tarihli ikinci karar yok hükmünde olup katılan kurum vekilinin, mühür bozma suçundan 23.03.2010 tarih,2009/138 esas ve 2010/229 karar sayılı;karşılıksız yararlanma suçundan 11.02.2013 tarih,2012/864 esas ve 2013/106 karar sayılı hükümlere yönelik temyiz taleplerinin incelemesinde,
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre katılan vekilinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,28.04.2014 gününde oy birliğiyle karar verildi.
