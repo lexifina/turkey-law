@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2014/3908 E. , 2014/9287 K.
+
+"İçtihat Metni"
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde, davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum ve davalı ... vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, delillerin taktirinde bir isabetsizlik bulunmamasına ve özellikle temyiz edenin sıfatına göre, sair temyiz itirazlarının REDDİNE;
+Somut davada, davacı, davalı işyerinde 19.05.2004-19.05.2007 tarihleri arasındaki çalışmalarının tespiti talep etmiş olup, Mahkemece kabul kararı verildiği ancak maddi hata yapılarak talebin başlangıcının 19.05.2004 tarihi olmasına rağmen hüküm kısmına 09.05.2004 tarihi olarak yazıldığı anlaşılmıştır. Tespitin 19.05.2004 tarihinden itibaren olması gerekirken 09.05.2004 tarihinden itibaren yapılması isabetsizdir. Ancak, maddi yazım hatası sonucu yapılan bu yanlışlığın mülga HUMK' nun 80. maddesinin “iki tarafın veya hakimin, zahir ve açık olan yazı ve hesap hataları daima tashih olunabilir.” hükmü ve 6100 sayılı HMK’nun 183. maddesinin “Tarafların veya mahkemenin dava dosyasında bulunan belgelerdeki açık yazı ve hesap hataları, karar verilinceye kadar düzeltilebilir.” hükmü gereğince maddi hata kabul edilerek düzeltilmelidir. Bu hususun gözetilmemiş olması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının (1). paragrafında geçen “09.05.2004” rakamlarının silinerek, yerine, “19.05.2004” rakamlarının yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 28.04.2014 gününde oybirliği ile karar verildi.
