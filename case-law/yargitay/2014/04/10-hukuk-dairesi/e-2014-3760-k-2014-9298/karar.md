@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2014/3760 E. , 2014/9298 K.
+
+"İçtihat Metni"
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamda belirtildiği şekilde, davanın konusuz kalması sebebiyle karar verilmesine yer olmadığına karar verilmiştir.
+Hükmün, davalı Kurum ve davalı işyeri vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi
+Davacının, 30.04.2009-08.05.2009 tarihler arasında davalı işyerinde geçen çalışmaların tespitini talep ettiği eldeki davada, Mahkemece, davanın konusuz kalması sebebiyle karar verilmesine yer olmadığına dair karar verilmiştir. 6100 sayılı HMK'nun “yargılama giderlerinin kapsamı” başlığını taşıyan 323. maddesinde yargılama giderlerinin hangi kalemleri kapsadığı tek tek sayılmış, “yargılama giderlerinden sorumluluk” başlığını taşıyan 326. maddede “Kanunda yazılı hâller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verileceği,” “yargılama giderlerine hükmedilmesi” başlığını taşıyan 332. maddesinde ise “yargılama giderlerine, mahkemece resen hükmedileceği, yargılama gideri, tutarı, hangi tarafa ve hangi oranda yükletildiği ve dökümün hüküm altında gösterileceği,” hüküm altına alınmıştır. Mahkeme kabulünde bir isabetsizlik bulunmamakta ise de, mahkemece verilen hükümde davalı ... Başkanlığı'nın, 5502 sayılı Yasanın 36. maddesi uyarınca yargılama harçlarından muaf tutulması yerinde olup harçlar dışında avukatlık ücretinden ve yargılama giderlerinden herhangi bir muafiyetinin bulunmadığı gözetilmeksizin, 6100 sayılı HMK.'nun 312 ve 323. maddelerine aykırı şekilde ve hatalı değerlendirme sonucu, vekalet ücreti ve yargılama giderinin tamamının diğer davalı şirketten tahsiline karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+./..
+-2-
+
+SONUÇ: Hükmün vekalete ilişkin 4. paragraf ve yargılama giderlerine ilişkin 5. paragrafta yer alan, "davalı ... Belediyesinden" ibarelerinin silinerek, yerine “davalılardan müştereken ve müteselsilen" ibarelerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan Aliağa Bel. Başk.'dan alınmasına, 28.04.2014 tarihinde oybirliğiyle karar verildi.
