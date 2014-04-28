@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2014/7376 E. , 2014/9305 K.
+
+"İçtihat Metni"
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamda belirtilen gerekçelerle kısmen kabulüne karar verilmiştir.
+Hükmün, davacı, davalı Kurum ve davalı işyeri vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Somut olayda, davacı 2004-2009 tarihler arası D Blok, 2006- 2008 tarihler arası C Blok , 2006- 2009 tarihler arası E Blok, 2005-2009 tarihler arası ise F Blokta , ekim ile mayıs dönemlerini kapsayacak şekilde ateşçi olarak çalıştığının tespitini istemiştir. Mahkemece, davanın kısmen kabulü ile, davacının davalı Belediye Evleri C Blok Yöneticiliğinde toplam 104 gün, davalı Belediye Evleri D Blok Yöneticiliğinde toplam 244 gün, davalı Belediye Evleri E Blok Yöneticiliğinde toplam 156 gün, davalı Belediye Evleri F Blok Yöneticiliğinde toplam 208 gün hizmet aktine dayalı olarak çalıştığının tespitine, davacının fazlaya ilişkin taleplerinin reddine dair hüküm tesis edilmiştir. Mahkeme kabulünde isabetsizlik yok ise de, hizmetin başlangıç ve bitiş tarihleri belirtilmeksizin, infazda tereddüt oluşturacak şekilde hüküm tesisi usul ve yasaya aykırı olup bozmayı gerektirir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+
+./..
+-2-
+
+SONUÇ : Hüküm fıkrasının ilk paragrafının tamamen silinerek yerine “davanın kısmen kabulü ile,Yöneticiliği açısından, 01.10.2006-15.04.2007 tarihleri arasında 52 gün, 01.10.2007-15.04.2008 tarihleri arasında 52 gün, Belediye evleri D Blok Yöneticiliği açısından, 01.12.2004-15.04.2005 tarihleri arasında 36 gün, 01.10.2005-15.04.2006 tarihleri arasında 52 gün, 201.10.2006-15.04.2007 tarihleri arasında 52 gün, 01.10.2007-15.04.2008 tarihleri arasında 52 gün, 01.10.2008-15.04.2009 tarihleri arasında 52 gün, Yöneticiliği açısından, 01.10.2006-15.04.2007 tarihleri arasında 52 gün, 01.10.2007-15.04.2008 tarihleri arasında 52 gün, 01.10.2008-15.04.2009 tarihleri arasında 52 gün, Yöneticiliği açısından, yer alan 01.10.2005-15.04.2006 tarihleri arasında 52 gün, 01.10.2006-15.04.2007 tarihleri arasında 52 gün, 01.10.2007-15.04.2008 tarihleri arasında 52 gün, 01.10.2008-15.04.2009 tarihleri arasında 52 gün, hizmet akdine dayalı olarak çalıştığının tespitine,” ibarelerinin yazılarak kararın bu biçimiyle DÜZELTİLEREK ONANMASINA, fazla alınan temyiz harcının istek hâlinde davacı ve davalılardan ..., ...,Yönetimive ...'ne iadesine, 28.04.2014 gününde oy birliğiyle karar verildi.
