@@ -1,0 +1,4 @@
+13. Hukuk Dairesi 2014/10875 E. , 2014/13486 K.
+
+"İçtihat Metni"... ve 11 arkadaşı ile ... vekili avukat ... aralarındaki dava hakkında.... Asliye Hukuk Mahkemesinden verilen 4.10.2012 gün ve 57-400 sayılı hükmün Dairemizin 24.10.2013 tarih ve 188-25987 sayılı ilamıyla düzeltilerek onanmasına karar verilmişti. Süresi içinde taraflar avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440. Maddesinde sayılan nedenlerden hiçbirisine uygun olmayan her iki tarafın karar düzeltme isteğinin REDDİNE ve aynı kanunun 442 maddesi hükmünce 228.00 (ikiyüzyirmisekiz) Lira para cezası ile aşağıda dökümü yazılı 1,95 TL kalan harcın karar düzeltme isteyenleree yükletilmesine, 28.4.2014 gününde oybirliğiyle karar verildi.
