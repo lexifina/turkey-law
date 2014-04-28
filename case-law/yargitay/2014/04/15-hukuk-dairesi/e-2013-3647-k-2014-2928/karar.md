@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2013/3647 E. , 2014/2928 K.
+
+"İçtihat Metni"Davacı ... Genel Müdürlüğü ... ile davalı ... Kooperatifi vs. arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 21.03.2012 gün ve 2009/8-2012/29 sayılı hükmün Yargıtayca incelenmesi davacı/davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, 29.02.2000 tarihli Orman Ürünleri İstihsal sözleşmesi uygulamasından kaynaklanmış olup, tazminat istemine ilişkindir. Taraflar arasında sözleşme ve işin yapıldığı tarihte yürürlükte bulunan 818 sayılı BK'nın 355 vd. maddeleri anlamında eser sözleşmesi ilişkisi bulunmamaktadır. Benzer bir olayla ilgili Yargıtay Yüksek 13. Hukuk Dairesi tarafından inceleme yapılarak esas hakkında 2009/5946 E. 2009/11728 K. sayılı ilâm oluşturulmuştur. Uyuşmazlığın belirleyen bu niteliğine ve emsal davada Yüksek 13. Hukuk Dairesince işin benimsenmiş bulunmasına göre kararın temyizen incelenmesi görevi Yüksek 13. Hukuk Dairesi'ne aittir. Ancak anılan dairecede gönderme kararı verildiğinden dosyanın Hukuk Daireleri Başkanlar Kurulu'na gönderilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle görevli dairenin belirlenmesi için dosyanın Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu'na GÖNDERİLMESİNE, 28.04.2014 gününde oybirliğiyle karar verildi.
