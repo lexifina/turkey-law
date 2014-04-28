@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/8143 E. , 2014/9315 K.
+
+"İçtihat Metni"adına Av. ... 2-arasındaki dava hakkında Mahkemesinden verilen 15.12.2011 günlü ve sayılı hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davalı ... tasfiye halinde olması nedeniyle gıyabi hüküm tasfiye memuru adına tebliğe çıkarılmış ise de, tasfiye memurunun ölümüyle görevi sona ereceğinden 30.04.1996 tarihinde vefat ettiği anlaşılan tasfiye memurunun mirasçılarına yapılan tebligat usulsüz olmakla, bu durumda, davacıya davalı şirkete yöntemince tasfiye memuru atanmasını sağlamak üzere süre verilerek, tasfiye memuru atandıktan sonra, gıyabi hükmün usulünce tebliği sağlanarak temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3.maddesi gereği, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 28.04.2014 gününde oybirliğiyle karar verildi.
