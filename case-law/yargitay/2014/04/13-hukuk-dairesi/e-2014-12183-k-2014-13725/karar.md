@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2014/12183 E. , 2014/13725 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Davacı davalı bankadan Konut Kredisi kullandığını, kendisinden dosya masrafı ve komisyon, yapılandırma bedeli adı altında kendisinden tahsil edilen ıslahen 2.700,00 TL 'nin tahsil tarihinden itibaren hesaplanacak yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş, hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının sair temyiz itirazlarının reddi gerekir.
+2-Dava, Konut Kredisi Sözleşmesinden kaynaklanan kesintilerin iadesine ilişkin olup, mahkemece davanın kabulü ile 2.700,00 TL'nin dava tarihinden itibaren hesaplanacak yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir. Davacı dava dilekçesi ile 1.620,00 TL talepte bulunmuş, 26.02.2014 tarihli ıslah dilekçesi ile 1.080,00 TL talebini artırarak davasını ıslah etmiştir. Mahkemece kabul edilen miktarın 1.620,00 TL'sine dava tarihinden; 1.080,00 TL'sine ise ıslah tarihi olan 26.02.2014 tarihinden itibaren yasal faiz işletilerek davalıdan tahsiline karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozma nedenidir. Ne
+2014/12183-13725
+var ki, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün düzeltilerek onanması HMK'nun 370.maddesi gereğidir.
+SONUÇ: Yukarıda açıklanan (1) nolu bent gereğince davalının sair temyiz itirazlarının reddine, (2) nolu bent gereğince temyiz edilen kararın “Hüküm” başlıklı bölümünün 2.bendinde yer alan “Açılan davanın ıslah dilekçesi ile birlikte KABULÜ İLE 2.700,00 TL nin dava tarihinden işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine” ifadesinin çıkarılarak yerine “ Davanın kabulü ile kabul edilen miktarın 1.620,00 TL'sine dava tarihinden, 1.080,00 TL'sine ıslah tarihi olan 26.02.2014 tarihinden itibaren hesaplanacak yasal faizi ile davalıdan alınarak davacıya verilmesine” söz ve rakamlarının yazılarak kararın düzeltilmesine, kararın düzeltilmiş bu şekliyle ONANMASINA, peşin alınan 25.20 TL harcın istek halinde iadesine, 29.4.2014 gününde oybirliğiyle karar verildi.
