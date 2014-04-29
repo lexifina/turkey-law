@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/255 E. , 2014/5030 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vs. vekili Avukat ... ... ile aleyhine temyiz istenilen ... ... vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “çekişmeli taşınmazın tapuda kayıtlı olmadığı ve öncesinde davacıların miras bırakanı olan ... ... ... ait olduğu dosyada mevcut ....09.2000 tarihli senet yanında, dinlenen yerel bilirkişi ve tanıkların beyanlarından çekişmeli taşınmazın davacıların miras bırakanı olan ... ... ... tarafından davalı ...'a satılıp zilyetliğinin devredildiği, tapuda kayıtlı olmayan taşınmazlar menkul mal niteliğinde olup, satış ve zilyetliğin devri ile mülkiyetin alıcıya geçeceği tartışmasız olduğu gibi, satıcının akdi halefi olan alıcının da satıcının zilyetlik süresinden yararlanacağı belirtilerek, mahkemece davanın reddi ile çekişmeli taşınmazın tespit gibi davalı adına tesciline karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1100.00 TL vekalet ücretinin davacılardan alınarak, duruşmada kendisini vekil ile temsil ettiren davalı tarafa verilmesine,
+aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 29.04.2014 gününde oybirliği ile karar verildi.
