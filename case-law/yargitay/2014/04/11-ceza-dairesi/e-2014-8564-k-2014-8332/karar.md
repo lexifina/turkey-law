@@ -1,0 +1,4 @@
+11. Ceza Dairesi 2014/8564 E. , 2014/8332 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar hakkında yapılan yargılama sonucunda; mahkumiyetlerine ilişkin Nizip Asliye Ceza Mahkemesince verilen 27.04.2011 gün 2009/327 Esas, 2011/356 Karar sayılı hükmün sanıklar tarafından temyizi üzerine Dairemizin 21.02.2014 gün 2012/14778 Esas, 2014/3174 Karar sayılı bozma kararına karşı Yargıtay Cumhuriyet Başsavcılığının 20.03.2014 tarihli vaki itirazı üzerinde dosya Dairemize gönderilmekle incelenerek gereği görüşüldü;
+Dosya içeriği ve Dairemizin kararındaki gerekçeye göre Yargıtay Cumhuriyet Başsavcılığının itirazı yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Yasa ile değişik 5271 sayılı CMK.nun 308/3. maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın YARGITAY CEZA GENEL KURULUNA gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.04.2014 gününde oybirliğiyle karar verildi.
