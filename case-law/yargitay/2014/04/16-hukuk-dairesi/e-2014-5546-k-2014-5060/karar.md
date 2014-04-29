@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/5546 E. , 2014/5060 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında .... Mahallesi çalışma alanında bulunan 28210 ada 357 parsel sayılı 838,74 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın .../B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve ...'ın kullanımında olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit edilmiştir. Davacılar ... ve ..., çekişmeli taşınmazın kendi kullanımlarında olduğu iddiasıyla adlarına zilyetlik şerhi verilmesi istemiyle dava açmışlardır. Yargılama sırasında Hazine, beyanlar hanesindeki zilyetlik şerhinin iptali ve taşınmazın ham toprak niteliği ile Hazine adına tapuya tescili istemi ile davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacıların davasının reddine, müdahil davacı Hazinenin davasının kabulü ile çekişmeli taşınmazın ham toprak niteliği ile Hazine adına tesciline ve beyanlar hanesine "kullanımsızdır" şerhinin yazılmasına karar verilmiş; hüküm, davacılar ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve temyiz edenin sıfatına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 29.04.2014 gününde oybirliği ile karar verildi.
