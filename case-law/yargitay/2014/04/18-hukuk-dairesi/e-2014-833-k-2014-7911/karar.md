@@ -1,0 +1,12 @@
+18. Hukuk Dairesi 2014/833 E. , 2014/7911 K.
+
+"İçtihat Metni"MAHKEMESİ : Ermenek Asliye Hukuk Mahkemesi
+TARİHİ : 07/10/2013
+NUMARASI : 2012/688-2013/451
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davalı vekili Av.A. A. tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davalı vekili Av.F. İ. geldi. Davacı adına gelen olmadı. Gelen vekilin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Kamulaştırma Yasası’nın 4650 Sayılı Yasayla değişik 11. maddesinin birinci fıkrasının arazilere ilişkin (f) bendinde taşınmaz malın kamulaştırma (dava) tarihindeki mevki ve şartlarına göre olduğu gibi kullanılması halinde getireceği net gelir üzerinden değerinin belirleneceği öngörülmektedir. Dava konusu taşınmaz 8275,39 m² olup tamamı kamulaştırılmıştır. Taşınmaz üzerinde verim çağında 21 yaşında 5 adet asma, 16 yaşında 4 adet elma, 26 yaşında 1 adet elma, 21 yaşında 9 adet incir, 11 yaşında 2 adet nar, 3, 6 ve 11 yaşında 6 adet şeftali, 16 yaşında 1 adet kayısı ağacı olmak üzere toplam 28 ağacın bulunduğu anlaşılmıştır. Buna göre taşınmazın kamulaştırılan taşınmazın kapama karışık meyve bahçesi yapılarak değerinin tespiti gerekirken, tarım arazisi olarak kabulü ile zemin ve meyve ağaçlarına ayrı ayrı değer verilmesi suretiyle kamulaştırma bedelinin tespit edilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davalı yararına takdir edilen 1.100,00 TL vekalet ücretinin davacıdan alınarak davalı tarafa verilmesine, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 29.04.2014 gününde oybirliğiyle karar verildi.
