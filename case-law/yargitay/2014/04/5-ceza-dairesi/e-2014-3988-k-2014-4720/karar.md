@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3988 E. , 2014/4720 K.
+
+"İçtihat Metni"Kasten öldürmeye teşebbüs suçundan sanık ...'ün yapılan yargılanması sırasında; ... 33. Asliye Ceza Mahkemesiyle ... 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 33. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 14. Ağır Ceza Mahkemesinin 08/10/2013 gün ve 2013/325 E. 2013/437 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/04/2014 tarihinde oybirliğiyle karar verildi.
