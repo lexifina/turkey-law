@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/20716 E. , 2014/7906 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili ile davalı ... vekili tarafından temyiz edilmiş, incelemenin duruşmalı olarak yapılması ise davacılar vekili Av.... tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davacı vekili Av. ... ile davalı ... vekili Av. ... geldiler. Diğer davalı adına gelen olmadı. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Davada kendisini vekille temsil ettiren davalı ... lehine karar tarihinde yürürlükte bulunan AAÜT uyarınca maktu vekalet ücreti verilmesi gerektiğinin düşünülmemesi doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden gerekçeli kararın hüküm fıkrasına ayrı bir bent olarak "Karar tarihinde yürürlükte bulunan AAÜT uyarınca 1.320,00 TL maktu vekalet ücretinin davacıdan alınarak kendisini vekille temsil ettiren davalı ...'na verilmesine" ibaresi eklenmek suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davacı tarafa iadesine, 29.04.2014 gününde oybirliğiyle karar verildi.
