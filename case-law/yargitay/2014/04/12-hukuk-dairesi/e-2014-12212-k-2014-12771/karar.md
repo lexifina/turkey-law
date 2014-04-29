@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/12212 E. , 2014/12771 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Didim(Yenihisar) İcra Hukuk Mahkemesi
+TARİHİ : 21/02/2014
+NUMARASI : 2013/82-2014/27
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Mahkemece, dava dosyası fiziki olarak gönderilmekle beraber, ihalenin gerçekleştirildiği Didim İcra Müdürlüğü'nün 2008/1007 Esas No'lu icra takip dosyasının taranmış evrak olarak UYAP sisteminde ekli olduğunun bildirildiği görülmekte ise de; temyiz bir bütün olup; kısmen fiziki, kısmen de elektronik ortamda inceleme yapılması sureti ile incelemenin ikiye bölünerek sonuçlandırılması mümkün bulunmamaktadır
+Bu durumda, mahkemece dosyanın fiziki ortamda gönderilmesi tercih edildiği takdirde; dava ve icra takip dosyaları ile kararın dayanağını oluşturan belgelerin tamamının fiziki olarak gönderilmesi; elektronik ortamda UYAP sistemi üzerinden temyiz incelemesi yapılmak üzere gönderilen dosyalarda ise anılan dosya ve belgelerin tamamının taranarak UYAP sistemi üzerinden ve birlikte gönderilmesi zorunludur.
+Açıklanan bu hususlara uygun biçimde Didim İcra Müdürlüğü'nün 2008/ 1007 Esas No'lu İcra takip dosyasının tamamı ile birlikte gönderilmesi ve uyuşmazlık konusu ihaleye ilişkin satış kararı tarihinin 05.01.2013'den sonra olduğu anlaşıldığından; satış kararı tarihi itibariyle yürürlükte bulunan 6352 Sayılı Yasa ile değişik İİK'nun 114. maddesinin 3. fıkrasının son cümlesi gereğince satış ilanının elektronik ortamda yapılıp yapılmadığının, yapılmış ise buna ilişkin kayıtların ve ayrıca ihaleye elektronik ortamda katılım olmuş ise Yargıtay incelemesine esas teşkil edecek şekilde bununla ilgili tutanak, belge ve onaylı uyap çıktılarının (icra müdürlüğünün imza ve mührünü taşıyan birer örneğinin) satışı yapan icra müdürlüğünden temin edilerek (imza ve mührü ihtiva etmeyen belgelerin Yargıtay denetimi sırasında incelemeye esas teşkil etmeyeceği gözönünde tutularak) birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 29/04/2014 gününde oybirliğiyle karar verildi.
