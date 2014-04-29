@@ -1,0 +1,4 @@
+13. Hukuk Dairesi 2014/10836 E. , 2014/13987 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-T... vekili avukat ...4.Asliye Hukuk Mahkemesinden verilen 20/01/2011 tarih ve 2010/186-2011/5 sayılı hükmün Dairenin 20.03.2013 tarih ve 2012/27019-2013/7029 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davalı ... tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, ve aynı kanunun 442 maddesi hükmünce 228.00 (ikiyüzyirmisekiz) Lira para cezası ile aşağıda dökümü yazılı 1,95 TL. kalan harcın karar düzeltme isteyene yükletilmesine, 29.04.2014 gününde oybirliğiyle karar verildi.
