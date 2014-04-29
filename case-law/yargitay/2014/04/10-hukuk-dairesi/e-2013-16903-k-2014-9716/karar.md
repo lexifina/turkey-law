@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/16903 E. , 2014/9716 K.
+
+"İçtihat Metni"adına Av. ... ile adına Av. ... arasındaki dava hakkında verilen 07.03.2013 günlü ve 2011/687 E. 2013/295 K. sayılı hükmün, taraf avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Mahkemece, davalı vekiline temyiz harç ve masrafların tamamlatılması için muhtıra çıkarıldığı, muhtıra geregi davalı tarafından yerine getirilmediğinden, 19.07.2013 tarihinde davalı vekilinin temyiz talebinin reddine dair ek karar verildiği ancak ek kararın davalı vekiline tebliğ edilmediği anlaşılmakla; gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, ek kararın davalı vekiline usulüne uygun tebliğinin sağlanmasını takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 29.04.2013 gününde oybirliğiyle karar verildi.
