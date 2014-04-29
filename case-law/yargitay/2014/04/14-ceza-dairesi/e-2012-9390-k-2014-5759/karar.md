@@ -1,0 +1,10 @@
+14. Ceza Dairesi 2012/9390 E. , 2014/5759 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma, 6136 sayılı Kanuna muhalefet
+HÜKÜM : Mahkûmiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanık ... hakkında 6136 sayılı Kanuna muhalefet suçundan tayin edilen 2000 TL adli para cezasına ilişkin hükümle ilgili olarak Anayasa Mahkemesinin 07.10.2009 tarih ve 27369 sayılı Resmî Gazete'de yayımlanan 23.07.2009 gün ve 2006/65 Esas, 2009/114 sayılı, iki bin liraya kadar (iki bin dahil) para cezalarına dair hükümlerin temyiz olunamayacağına ilişkin 1412 sayılı CMUK.nın 305. maddesinin 3842 ve 5219 sayılı Kanunlar ile değişik (1) numaralı bendinin Anayasa'ya aykırı olması nedeniyle iptaline ilişkin kararı 07.10.2010 tarihi itibarıyla yürürlüğe girmiş olmakla birlikte, Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 21.06.2005 gün ve 61/82 sayılı Kararında vurgulandığı üzere, hükmün temyiz edilebilir olup olmadığını belirleme bakımından hüküm tarihindeki kanunî düzenlemenin dikkate alınması gerektiği, bu itibarla hüküm tarihinde yürürlükte bulunan CMUK.nın 305/1. maddesi gereğince cezanın miktarına göre kesin olup temyiz kabiliyeti bulunmadığından, CMUK.nın 317. maddesi uyarınca sanık müdafiin bu suça ilişkin temyiz isteminin reddiyle, incelemenin sanıklar hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan mahkûmiyet hükümleriyle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanıklar hakkında kurulan hükümlerde cezaların TCK.nın 51. maddesi uyarınca ertelenmemesi kanuni olarak tartışılması nedeniyle bu hususta tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma, duruşma göz önünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 29.04.2014 tarihinde oybirliğiyle karar verildi.
