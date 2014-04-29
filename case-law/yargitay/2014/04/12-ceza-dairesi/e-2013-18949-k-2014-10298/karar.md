@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/18949 E. , 2014/10298 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62/1, 50/1-a-4, 52/2-4, 53/6, 63. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Asli kusurlu olarak bir kişinin ölümüne, bir kişinin vücudunda 6. derece kırık meydana gelecek şekilde yaralanmasına neden olan sanık hakkında ceza tayin edilirken alt sınırdan daha fazla uzaklaşılması gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik inceleme ile karar verildiğine ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanığa hükmolunan uzun süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken, uygulanan Kanun maddesinin “TCK'nın 50/4. maddesi atfıyla aynı Kanunun 50/1-a maddesi” yerine, “TCK'nın 50/1a maddesi” olarak gösterilmesi suretiyle CMK'nın 232/6. maddesine ve sanık hakkında belirlenen tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+2- Sanık hakkında tayin edilen gün adli para cezasının miktarının belirlenmesinde TCK'nın 52/2. ve adli para cezasının taksitlendirilmesi sırasında TCK'nın 52/4. maddelerinin gösterilmemesi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususların aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 4. paragrafında yer alan “ TCK.nun 50/4 ve 52 maddesi” ibaresinin “TCK'nın 50/4. maddesi atfıyla aynı Kanunun 50/1-a maddesi ve 52/2” şeklinde düzeltilmesi, aynı paragrafta yer alan “18.200 TL” ibaresinden önce “910”gün karşılığı” ibaresinin yazılması, hükmün 6.paragrafına ''TCK'nın 52/4. maddesi gereğince'' ibaresinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 29.04.2014 tarihinde oybirliğiyle karar verildi.
