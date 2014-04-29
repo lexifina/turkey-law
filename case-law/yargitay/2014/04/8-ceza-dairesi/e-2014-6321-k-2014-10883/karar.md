@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2014/6321 E. , 2014/10883 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 26.11.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca hükümlülüğüne ve müsadereye dair; (NİKSAR) Asliye Ceza Mahkemesinin 20.03.2013 gün, 2013/77 esas, 2013/118 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümde, CMK.nun 231/11. madde ve fıkrası uyarınca cezanın ertelenmesine ve adli para cezasına çevrilmesine karar verilemeyeceği cihetle, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçun sabit olmadığına, suçun dava zamanaşımına uğradığına yönelik yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+Sanık hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan mahkumiyet hükmünde 765 sayılı TCK.nun sanık lehine kabul edildiği ve lehe yasanın bütün halinde uygulanması gerektiği gözetilmeden, 5237 sayılı TCK.nun 53. maddesinde düzenlenen hak yoksunluklarına hükmedilmesi suretiyle karma uygulama yapılması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden 5237 sayılı TCK.nun 53. maddesinin uygulanmasına ilişkin kısmın çıkarılması suretiyle hükmün (DÜZELTİLEREK ONANMASINA), 29.04.2014 gününde oybirliğiyle karar verildi
