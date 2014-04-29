@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2013/13966 E. , 2014/15239 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, işyeri dokunulmazlığını ihlal etme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında hüküm kurulurken, 5237 sayılı TCK'nın 53. maddesi ile yapılan uygulamada, Yasaya aykırılık bulunmadığının anlaşılmış olması karşısında tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiş; dosya kapsamına göre gündüz vakti işlendiği anlaşılan işyeri dokunulmazlığını ihlal suçu nedeniyle temel ceza belirlenirken, uygulama yeri olmadığı halde TCK'nın 116/4 maddesine atıf yapılması, temel cezanın aynı Yasanın 116/2 maddesi uyarınca alt sınırdan 6 ay olarak belirlenmesi karşısında maddi yazım hatası kabul edilerek mahallinde düzeltilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; atılı suçların sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Bu dava sebebiyle yapılan toplamda 26,10 TL davetiye giderinden, sanığın payına düşen 13,05 TL nin, 6352 sayılı yasanın 100. maddesi ile CMK'nın 324. maddesinin dördüncü fıkrasına eklenen cümle gereğince, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olduğunun ve bu nedenle sanığa yargılama gideri olarak yükletilmeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK’nın 322.maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında yargılama gideri ile ilgili bölüm çıkarılarak yerine ''bu dava sebebiyle yapılan ve sanığın sorumlu olduğu 13,05 TL yargılama giderinin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olması nedeniyle 5271 sayılı CMK'nun 324/4. maddesi uyarınca Devlet Hazinesine yüklenmesine” ibaresi eklenmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29.04.2014 tarihinde oybirliğiyle karar verildi.
