@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2011/6698 E. , 2014/8515 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay Cumhuriyet Başsavcılığının 23/02/2011 tarihli kenar yazısı ile Daireye gönderilmekle başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Ayrıntıları Ceza Genel Kurulunun 18.03.2008 günlü 2008/9-7-56 ve 13.05.2008 günlü 2008/10-101-113 sayılı kararlarında açıklandığı üzere, kendisine zorunlu savunman atandığından hükümlünün haberdar edilmediği durumlarda, zorunlu savunmana yapılan tefhim veya tebliğ kendisine bağlanan hukuki sonuçları doğurmayacağı, hükmün hükümlünün kendisine de tebliğ edilmesi ve hükümlü tarafından temyiz dilekçesinin verilmesi halinde, temyiz isteminin kabul edilmesi gerektiğinin anlaşılması karşısında; ... 4.Asliye Ceza Mahkemesinin 02.05.2007 günlü hükmü, hükümlü ...'e uyarlama yargılaması sırasında mahkemenin istemi üzerine atanan savunmanı tarafından süresi içerisinde temyiz edildiği, atanan bu savunmandan hükümlünün haberdar olmadığı ve savunmanın temyizine onay verip vermediği ve kendisine de temyize başvurmak isterse yasa yolunun açıklandığına ilişkin tebliğin usulüne uygun biçimde yapıldığı, ancak hükümlünün savunmanının temyizine onay verdiğine ya da kararı kendilerinin temyiz ettiğine ilişkin herhangi bir belge ibraz etmediği, hükümlü savunmanının temyize yetkisi olmadığı anlaşıldığından, bu konudaki temyiz isteğinin 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK'nın 317.maddesi gereğince REDDİNE, 29.04.2014 tarihinde oybirliğiyle karar verildi.
