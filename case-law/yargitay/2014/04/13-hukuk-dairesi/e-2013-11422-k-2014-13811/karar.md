@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2013/11422 E. , 2014/13811 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... vekili avukat ...aralarındaki dava hakkında ... 7. Asliye Hukuk Mahkemesinden verilen 25.12.2012 gün ve 2009/535 2012/586 sayılı hükmün taraflar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili avukat ... ile davalı vekili avukat ...'nın gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+İncelenmesine gerek görülen; dosyada fotokopisi bulunan dava konusu taraflar arasındaki 20.12.2006 tarihli “Futbolcu Temsilcisi Sözleşmesi”nin aslının eklenerek birlikte gönderilmesi için dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 29.4.2014 gününde oybirliğiyle karar verildi.
