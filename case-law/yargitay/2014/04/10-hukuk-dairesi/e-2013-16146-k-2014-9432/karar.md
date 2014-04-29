@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2013/16146 E. , 2014/9432 K.
+
+"İçtihat Metni"
+
+Dava, trafik kazası sonucu yaralanan sigortalıya yapılan ödemelerin tahsili için yapılan icra takibine vaki itirazın iptali ile takibin devamı istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş, 22.05.2013 günlü hükmü davacı avukatı temyiz etmiş ise de, kararın kesin olması nedeniyle mahkemece Hukuk Usulü Muhakemeleri Kanununun 427. maddesi uyarınca temyiz isteminin reddine karar verilmiştir.
+Kararın kesin olması nedeniyle temyiz isteminin yerel mahkemece reddine ilişkin 04.07.2013 günlü iş bu hükmün davacı tarafından temyiz edilmesi üzerine, isteğin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Temyiz isteminin reddine ilişkin karara yöneltilen temyiz dilekçesi süresinde ise de, işin esasına ilişkin yerel mahkeme kararının kesin olduğu anlaşılmaktadır.
+Gerçekten 21.07.2004 gün ve 25529 sayılı Resmi Gazete’de yayımlanarak, öngördüğü istisnalar dışındaki hükümleri yayım tarihinde yürürlüğe giren, 14.07.2004 tarih ve 5219 sayılı “Çeşitli Kanunlarda Değişiklik Yapılmasına Dair Kanun” ve ayrıca 5236 sayılı Kanun; katsayı artışı da uygulanmak suretiyle bu kanunların yürürlük tarihinden sonra yerel mahkemelerce verilen hükümler yönünden 2013 yılı için 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427.maddesindeki (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. Maddesinde yer alan 1086 sayılı Kanunun temyizi ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) temyiz (kesinlik) sınırını 1.822,00 TL olarak değiştirmiştir.
+Somut olayda, takibe konu edilen toplam alacak tutarı 1.589,74 TL, yukarıda değinilen temyiz (kesinlik) sınırının altında bulunduğundan, anılan karara karşı temyiz yoluna baş vurulmasının miktar itibariyle mümkün olmadığı dosya içeriğinden anlaşılmakla, yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun olan 04.07.2013 tarihli temyiz isteğinin reddine ilişkin hükmün ONANMASINA, 29.04.2014 gününde oybirliği ile karar verildi .
