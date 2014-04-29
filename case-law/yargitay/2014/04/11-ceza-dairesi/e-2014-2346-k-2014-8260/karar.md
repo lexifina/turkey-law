@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/2346 E. , 2014/8260 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Sanıkların beraatine
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen "2002-2003-2004 takvim yılında sahte fatura kullanmak" suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, KDV beyannamelerinde 2002 takvim yılı için 26.01.2003, 2003 takvim yılı için 26.01.2004 ve 2004 takvim yılı için sadece Ocak 2004'te kullanılması nedeniyle 21.02.2004 olan suç tarihlerinden karar tarihine kadar gerçekleştiği gözetilmeden, kamu davasının zamanaşımı nedeniyle düşürülmesi yerine yargılamaya devamla yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında "2002-2003-2004 takvim yılında sahte fatura kullanmak" suçlarından açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4 ve 104/2. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE, 29.04.2014 gününde oybirliği ile karar verildi.
