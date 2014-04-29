@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/4674 E. , 2014/8009 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... .... Asliye Hukuk Mahkemesi’nce verilen .../.../2012 gün ve 2010/...-2012/392 sayılı kararı bozan Daire’nin 14/11/2013 gün ve 2013/1574-2013/20543 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı şirkete ait ....03.2000 tarihli ve 2000/4524 sayılı fit sözcük markasının 556 sayılı Kanun Hükmünde Kararname'nin 7/c ve b maddeleri ile tescil edildiği ürünün vasfını ve amacını göstermesi ve ticaret alanında herkesçe serbestçe kullanılması sebebiyle hükümsüzlüğüne, yine 556 sayılı Kararname'nin 14. maddesine göre tescilden itibaren 5 yıl içerisinde kullanılmaması nedeniyle 556 sayılı KHK'nın 42. maddesi gereğince hükümsüzlüğüne karar verilmesine, 556. sayılı KHK'nın 72. maddesi gereğince hüküm özetinin ve hüküm fıkrasının ... ve ... Gazeteleri'nin bütün Türkiye ve yurtdışı baskılarında 1'er hafta arayla ...'şer defa ilanına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece,davanın kısmen kabulüne dair verilen karar taraf vekillerinin temyizi üzerine Dairemizce taraflar yararına bozulmuştur.
+Bu kez davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/.... maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 29/04/2014 tarihinde oybirliğiyle karar verildi.
