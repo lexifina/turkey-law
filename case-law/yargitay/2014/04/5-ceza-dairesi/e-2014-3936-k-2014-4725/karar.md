@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/3936 E. , 2014/4725 K.
+
+"İçtihat Metni"Silahla tehdit, etkili eylem, korku, kaygı veya panik yaratabilecek tarzda silahla ateş etmek ve mala zarar vermek suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 4. Ağır Ceza Mahkemesiyle ... 13. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 13. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Ağır Ceza Mahkemesinin 27/11/2013 gün ve 2013/518 E. 2013/513 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/04/2014 tarihinde oybirliğiyle karar verildi.
