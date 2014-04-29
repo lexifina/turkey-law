@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/18718 E. , 2014/10294 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Her iki sanık hakkında TCK'nın 89/4, 62/1, 50/1-a, 52/2-4, maddeleri gereğince mahkûmiyet,
+
+Taksirle yaralama suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Oluşa ve dosya kapsamına göre, kırmızı fasılalı ışık yanarken kavşağa girip, solundan sarı fasılalı ışık yanarken kavşağa girmiş bulunan ... idaresindeki araçla çarpışmaları sonucu , katılanlardan birinin basit tıbbi müdahale ile giderilebilir şekilde diğerinin hayat fonksiyonlarına etkisi ağır (5.) derecede kemik kırığı oluşacak şekilde yaralandığı olayda ,sanıkların asli kusurlu olarak kazaya sebebiyet verdiği mahkemece de kabul edildiği halde, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerektiği gözetilmeden, alt sınırdan ceza tayini, aleyhe temyiz bulunmadığından bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanıkların bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanıklara hükmolunan hapis cezasının adli para cezasına çevrilmesine karar verilirken, uygulama maddesi olan TCK'nın 50/1-a maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 3. paragrafına “TCK'nın 50/1-a maddesi” ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29.04.2014 tarihinde oybirliğiyle karar verildi.
