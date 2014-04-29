@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2014/2126 E. , 2014/10274 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : Davanın reddi
+
+Davacı vekilinin 12.05.2008 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklandığını, yapılan yargılama sonunda müvekkili hakkındaki kamu davasının ortadan kaldırılmasına hükmedildiğini belirterek 466 sayılı Kanun gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece reddine ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasına dayanak teşkil eden Ankara 2. Ağır Ceza Mahkemesinin, 2006/272 Esas – 2008/40 Karar sayılı ceza dava dosyasının gerçekleşen zamanaşımı nedeniyle 12.02.2008 tarihinde ortadan kaldırıldığı anlaşılmakla, 466 sayılı Kanun’un 1. maddesinde tazminat davası açmak için aranan şartların gerçekleşmemesi nedeniyle davanın reddine karar verilmesinde isabetsizlik görülmemekle,
+Bozmaya uyularak yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davacı vekilinin eksik incelemeye ilişkin temyiz itirazlarının reddine, ancak;
+Davanın tümüyle reddedilmesi karşısında, davalı ... yararına Avukatlık Asgari Ücret Tarifesine göre maktu vekalet ücretine hükmedilmesi gerekirken bu konuda hüküm kurulmaması,
+Kanuna aykırı olup, davalı vekilinin kendileri lehine vekalet ücretine hükmedilmesi gerektiğine ilişkin temyiz itirazı bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 2. fıkrasının bütünüyle hükümden çıkartılarak yerine bunun yerine 2. fıkra olarak “Avukatlık Asgari Ücreti Tarifesine göre karar tarihinde geçerli olan 2.400 TL vekalet ücretinin davacıdan alınarak davalı hazineye verilmesine" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29.04.2014 tarihinde oybirliğiyle karar verildi.
