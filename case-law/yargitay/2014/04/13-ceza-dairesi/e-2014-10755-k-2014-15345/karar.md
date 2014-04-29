@@ -1,0 +1,7 @@
+13. Ceza Dairesi 2014/10755 E. , 2014/15345 K.
+
+"İçtihat Metni"Hırsızlık, mala zarar verme ve işyeri dokunulmazlığını ihlal suçlarından sanık ... hakkında yapılan duruşma sonunda; hırsızlık, mala zarar verme ve işyeri dokunulmazlığını ihlal suçlarından mahkumiyetine ilişkin Aksaray 1. Asliye Mahkemesince verilen 17.02.2011 tarih 2009/826 Esas 2011/162 Karar sayılı hükmün sanık tarafından temyizi üzerine Dairemizin 21.01.2014 tarih ve 2013/4140 Esas 2014/1436 Karar sayılı ilamı ile oy birliğiyle verilen sanık hakkında hırsızlık suçuna teşebbüs ve mala zarar verme suçlarından onanması, işyeri dokunulmazlığını ihlal suçuna teşebbüs suçundan bozulması yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 26.02.2014 tarih ve 6-2011/142822 sayılı yazısı ile sanık hakkında işyeri dokunulmazlığını ihlal suçuna teşebbüs suçundan kurulan hükmün de onanması yönünde itiraz talebinde bulunulması üzerine dosya Dairemize gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle Yargıtay Cumhuriyet Başsavcılığının 26.02.2014 tarih ve 6-2011/142822 sayılı itiraz istemi yerinde görülmemiş olduğundan itirazın reddi ile 5271 sayılı CMK’nın 308/2. fıkrası uyarınca Dairemizin 21.01.2014 tarih ve 2013/4140 Esas 2014/1436 Bozma kararı ile ilgili itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 29.04.2014 gününde oybirliğiyle karar verildi.
