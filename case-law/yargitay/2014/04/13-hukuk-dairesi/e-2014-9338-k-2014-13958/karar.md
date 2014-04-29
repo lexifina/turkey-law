@@ -1,0 +1,4 @@
+13. Hukuk Dairesi 2014/9338 E. , 2014/13958 K.
+
+"İçtihat Metni"...vekili avukat ... ile 1-... vekili avukat ... 2-... vekili avukat ... 3-... vekili avukat ... aralarındaki dava hakkında ... 16.Asliye Ticaret Mahkemesinden verilen 10/10/2012 gün ve 2011/275-2012/214 sayılı hükmün Dairemizin 24.12.2013 tarih ve 2013/26853-32576 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davalı ... avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440. Maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442 maddesi hükmünce 228.00 (ikiyüzyirmisekiz) Lira para cezasının karar düzeltme isteyene yükletilmesine, 29.04.2014 gününde oybirliğiyle karar verildi.
