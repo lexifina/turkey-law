@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2013/8823 E. , 2014/15286 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını bozmak
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın tekerüre esas alınan ilamlarında 5237 sayılı TCK'nın 58. maddesinin uygulanması karşısında; ikinci kez mükerir olan sanık hakkında şartları oluştuğu halde ikinci defa tekerrür hükümlerinin uygulanması yerine yazılı şekilde karar verilmesi, karşı temyiz olmadığından ve ayrıca hırsızlık suçundan kurulan hükümde 5237 sayılı TCK'nın 53. maddesinde belirtilen haklardan yoksun kılınma kararı verilmemiş ise de; hükümlülüğün yasal sonucu olup, infaz aşamasında gözetilmesi olanaklı görüldüğünden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+5275 sayılı Yasanın 108/2. maddesi uyarınca tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın, tekerrüre esas alınan cezanın en ağırından fazla olamayacağı gözetilmeyerek, sanığa ait en ağır cezayı içeren Üsküdar 5. Asliye Ceza Mahkemesi'nin 401-88 sayılı hükümlülüğü yerine 2 ilamın tekerrür uygulamasına esas alınması suretiyle infazda tereddüde sebebiyet verilmesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesi aracılığıyla CMUK’nun 322.maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından TCK’nın 58. maddesinin uygulanmasına ilişkin bölümler çıkarılarak, hüküm fıkrasına “Sanığın Üsküdar 5. Asliye Ceza Mahkemesi'nin 2008/401-2009/88 sayılı sayılı ilamı ile hırsızlık suçundan verilen 02.03.2010 tarihinde infaz edilen 1 yıl 8 ay hapis cezası dikkate alınarak, hakkında hükmolunan cezanın, 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” cümleleri ayrı ayrı yazılmak suretiyle, eleştiri dışında, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29.04.2014 gününde oybirliğiyle karar verildi.
