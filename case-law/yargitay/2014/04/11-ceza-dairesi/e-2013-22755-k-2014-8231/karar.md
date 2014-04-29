@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2013/22755 E. , 2014/8231 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/216279
+MAHKEMESİ : Tarsus 4. Asliye Ceza Mahkemesi
+TARİHİ : 23/05/2012
+NUMARASI : 2012/156 (E) ve 2012/531 (K)
+SUÇ : Mühür bozma
+
+TCK'nun 203. maddesi, esasta bir şeyin saklanmasını veya varlığının olduğu gibi muhafazasını sağlamak üzere, kanunun veya yetkili makamların emrine uyularak konulmuş mührün kaldırılmasını cezalandırmaktadır. Burada mühürleme işleminin amacı Devlet yönetiminin bir şeyi koruma altına alma ve başkalarının tasarrufunu önleme iradesinin konulan mühürle açıklanması olup, bu iradeyi etkisiz duruma getirerek onu ihlal eden herhangi bir eylem gerçekleştiği takdirde suç işlenmiş olacaktır. Bu nedenle, yasaya uygun biçimde konulan bir mührün varlığı, mühür bozma suçunun ön koşuludur. Elektrik sayaçlarında bulunan ve bakanlık mührü olarak adlandırılan mühürlerin sayaçların imali aşamasında sayacın elektrik tüketimini standartlara uygun olarak kaydettiğini gösterir açıklayıcı mahiyette konulması, ve bu mühürlerin sayaçlara takılması işlemiyle elektrik dağıtım şirketlerinin bir ilgisinin bulunmaması, sanık hakkında düzenlenen 29.04.2009 tarihli “kaçak/usulsüz elektrik tüketimi tespit tutanağında” sayacın T.C. bakanlık mührünün bulunmadığı, ve numaratörlerde oynama yapıldığı tespit edilmiş olup, elektrik dağıtım şirketi tarafından sanığın kaçak elektrik kullanımının engellenmesine yönelik bir mühürleme ve bunun sonucunda gerçekleşen mühür bozulması iddiasında bulunulmaması karşısında, kullanılan sayaçta bakanlık mührünün bulunmaması ve bu şekilde sayaca müdahale edilmesinde mühür bozma suçunun unsurlarının oluşmayacağı gözetilmeden, yasal olmayan gerekçe ile beraati yerine mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 29.04.2014 gününde oybirliği ile karar verildi.
