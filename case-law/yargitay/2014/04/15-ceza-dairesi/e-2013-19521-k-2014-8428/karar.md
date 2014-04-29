@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/19521 E. , 2014/8428 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma,yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Sanığın şikayetçi ...'ın otelinde bir dönem garson olarak çalıştığı, olay günü alkollü bir şekilde geldiği otelin önündeki güvenlik görevlisi olarak çalışan katılan ...'a parasını istediğini söyleyerek patronu çağırmasını istediği, katılanın alkollü olduğunu söyleyip ertesi gün gelmesini söylemesi üzerine elindeki bira şişesini güvenlik kulübesine atarak camını kırdığı, kendisine engel olmak isteyen katılana yumruk ile vurup, alınan adli muayene raporuna göre basit tıbbi müdahale ile giderilebilir şekilde yaraladığı somut olayda; tanık ... ve ...'nın soruşturma aşamasında çelişen ve tanık ...'nın kovuşturma aşamasında değiştirdiği beyanlarına karşı, olay tespit tutanağı içeriği, katılanın ve şikayetçinin beyanları ile olayın meyadana geliş şekli birlikte değerlendirildiğinde mala zarar verme ve kasten yaralama suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 29.04.2014 tarihinde oybirliğiyle karar verildi.
