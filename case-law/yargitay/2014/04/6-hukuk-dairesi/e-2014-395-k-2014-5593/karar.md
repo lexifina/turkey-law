@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/395 E. , 2014/5593 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh ... Mahkemesi
+DAVA TÜRÜ : İtirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Temyiz incelemesine konu dosya daha önce temyiz incelmesine fiziki olarak gönderilmiş, incelenmesine gerek görülen ... .... İcra Müdürlüğünün 2010/1428 E. Sayılı dosyasının dosya içerisinde bulunmaması nedeniyle geri çevrilmesi üzerine bu kez HMK.nın 445 maddesi ve ... Muhakemeleri Kanunu Yönetmeliğinin .... Maddesi gereğince, elektronik ortamda dairemize gönderilmişse de, dosyanın incelenmesinde elektronik ortamda düzenlenmeyen belgelerin ve incelenmek üzere istenilen icra dosyasının elektronik ortama aktarılmadığı anlaşılmaktadır.
+HMK.nun 445 maddesi ve Yönetmeliğin .... maddesi gereğince elektronik ortamda gönderilen dosyalarda, elektronik ortamda oluşturulmayan ve fiziki dosyada bulunan belgelerin tamamının elektronik ortama aktarılması gerektiğinden, dosya içerisinde bulunmayan Karşıyaka .... İcra Müdürlüğünün 2010/1428 E. Sayılı dosyasının ve ayrıca fiziki dosyasında olup da elektronik ortama aktarılmayan başkaca belgeler varsa bu belgelerinde eksiksiz olarak elektronik ortama aktarılarak, bundan sonra gönderilmesi yahut dosyanın kapsamı ve dosyadaki belgelerin mahiyeti gereğince elektronik ortama aktarılması mümkün değil ise elektronik olarak gönderilmeksizin sadece fiziki olarak gönderilmesi için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 30.04.2014 tarihinde oybirliğiyle karar verildi.
