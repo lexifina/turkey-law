@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2013/28043 E. , 2014/11955 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmazlar bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmazlar bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Mahallinde yapılan keşif sonucu, alınan rapor uyarınca taşınmazların dava tarihindeki değerinin biçilmesi ve bedelin davalı idareden tahsiline karar verilmesi doğru olduğu gibi, el atılan taşınmazın, bilirkişi raporunda A ile gösterilen bölümünün baraj gölü olarak, 3402 sayılı Kadastro Kanununun 16/C maddesi uyarınca tapudan terkinine karar verilmesinde bir isabetsizlik görülmemiştir.Ancak;
+Dava konusu 130 ada 65 parselin elatmadan arta kalan ve kulanılamaz hale gelmesi nedeniyle bedelinin tahsiline karar verilen ve fen bilirkişisi raporunda B harfi ile gösterilen 277,33 m2 lik kısmının davalı idare adına tesciline, C harfi ile göterilen 210,63 M2lik kısmının ise yol olarak terkinine karar vermek gerekirken yazılı şekilde göl alanı olarak terkinine karar verilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden
+Gerekçeli kararın hüküm fıkrasının 4. bendinden (aynı tarihli raporda 130 ada 65nolu parselin A, B ve C harfleri ile gösterilen kısımları olmak üzere bu taşınmazlarında tamamının) kelimelerinin çıkartılmasına, sözü edilen bendin sonuna (dava konusu Akdoğan köyü 130 ada 65 parsel sayılı taşınmazın fen bilirkişisi raporunda, A harfi ile gösterilen 280,62 m2lik kısmının tapu kadının iptali ile3402 sayılı Kadastro Kanununun 16/C maddesi uyarınca tapudan göl alanı olarak terkinine, B harfi ile gösterilen 277,33m2 lik kısmının tapu kaydının iptali ile davalı idare adına tesciline ve C harfi ile göterilen 210,63 m2lik kısmının tapu kaydının iptali ile 4721 sayılı T.M.K’nun 999.maddesi uyarınca tapudan yol olarak terkinine) cümlesinin eklenmesine,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 30.04.2014 gününde oybirliğiyle karar verildi.
