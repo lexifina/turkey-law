@@ -1,0 +1,21 @@
+17. Hukuk Dairesi 2014/6466 E. , 2014/6683 K.
+
+"İçtihat Metni"MAHKEMESİ : Küçükçekmece 2. Asliye Hukuk Mahkemesi
+TARİHİ : 11/12/2013
+NUMARASI : 2009/512-2013/739
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı A. Otomotiv Ltd.Şti. vekilince temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkiline kasko sigortalı araca, davalı tarafa ait araç sürücüsünün çarpması ile oluşan hasarın sigortalıya ödendiğini açıklayıp fazlaya dair haklarını saklı tutarak 15.000,00 TL'nin tahsiline karar verilmesini talep etmiştir.
+Davalı K. A.Sigorta Şirketi vekili, davanın reddini savunmuştur.
+Davalı A. O. Ltd.Şti.. vekili, müvekkilinin işleten olmadığını, kazaya karışan aracın dava dışı şirkete uzun süreli kira sözleşmesi ile kiralandığını ileri sürerek davanın reddine karar verilmesini savunmuştur.
+Mahkemece, toplanan delillere ve benimsenen bilirkişi raporuna göre, davanın kabulü ile, 15.000,00 TL'nin tahsiline karar verilmiş; hüküm, davalı A.Otomotiv Ltd.Şti vekilince temyiz edilmiştir.
+1-Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
+2918 sayılı KTK.nun hükümlerine göre, trafik kaydı kesin olarak gösteren bir karine değilse de, onun kim olduğunu belirleyen güçlü bir kanıt niteliğindedir. Ancak, trafik kaydına rağmen işletenliğin 3. kişi üzerinde bulunmasını engelleyen bir yasa hükmü yoktur. Aynı yasanın 3. maddesinde, <İşleten: Araç sahibi olan veya mülkiyeti muhafaza kaydıyla satışta alacı sıfatıyla sicilde kayıtlı görülen veya aracın uzun süreli kiralama, ariyet veya rehin gibi hallerde kiracı, ariyet veya rehin alan kişidir. Ancak, ilgili tarafından başka bir kişinin aracı kendi hesabına ve tehlikesi kendisine ait olmak üzere işlettiği ve araç üzerinde fiili tasarrufu bulunduğu ispat edilirse, bu kimse işleten sayılır.> şeklinde tanımlanmıştır. Aynı kanunun 85. maddesinde ise, hükmüne yer verilmiştir.
+Bu yasal düzenleme karşısında, kazaya karışan araçların meydana getirdikleri zararlardan araç sahiplerinin hukuken sorumlu olacağı ilkesi benimsenmiş ise de, araç malikleri tarafından herhangi bir sebeple yararlanılması için bir başka kimseye devir edilmesi halinde (kısa bir süre için kiralanmaması kaydıyla) artık üzerindeki fiili hakimiyeti kalmaması ve bu sebeple ekonomik yönden de bir yararlanma olanağının kalktığı durumlarda, o araca kaza sırasında fiili hakimiyeti altında bulunduran ve ondan iktisaden yararlanan kimsenin işleten sıfatıyla meydana gelen zarardan sorumlu tutulması gerekir. Bunun sonucu olarak da, araç maliki sorumlu tutulmamalıdır. Gerek doktrinde, gerekse Yargıtay'ın uygulamalarında, kiracının işleten sıfatının belirlenmesinde, kira sözleşmesinin uzun süreli olması, araç üzerinde fiili hakimiyet ve ekonomik yararlanma unsurlarının birlikte bulunması gerekmektedir.
+Somut olayda, 31.08.2007 tarihli kira sözleşmesinde kazaya neden olan araç dava dışı Ba. G. Lojistik Şirketi tarafından kiralanmış olup bu sözleşmenin geçerli olduğunun kabulü halinde işleten sıfatının kiracıya geçtiğinin de kabulü gerekir.
+Davalı, yargılama aşamasında aracı uzun süreli kiralama sözleşmesi ile kiraladığını ve işleten sıfatı bulunmadığını ileri sürmüş, mahkeme tarafından bu konuda bir araştırma yapılmamıştır.
+Bu durumda mahkemece taraflar arasında tanzim edilen kira sözleşmesi olup olmadığı, uzun süreli ve 3.kişileri bağlayacak güçte bir kira sözleşmesinin bulunup bulunmadığı, aracın fiilen teslim edilip edilmediği ekonomik yararlanmanın kime ait olduğu, kira sözleşmesi ve kira bedelinin maliye ve vergi dairelerine bildirilip bildirilmediği gerektiğinde işleten ve kiracının ticari defter ve kayıtlar üzerinde bilirkişi marifetiyle inceleme yaptırılmak suretiyle kira sözleşmesinin fatura, ruhsat ve cari hesap hareketleri gibi yan delillerle desteklenip desteklenmediği, davalının işletenlik sıfatının devam edip etmediği hususları tartışılarak sonucuna göre karar verilmesi gerekirken eksik inceleme ile hüküm kurulması isabetli görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı A. Otomotiv Ltd.Şti. vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı A. Otomotiv Ltd. Şti'ne geri verilmesine 30.4.2014 gününde oybirliğiyle karar verildi.
