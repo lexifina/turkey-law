@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2014/7199 E. , 2014/6617 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar ... ... A.Ş ve ... arasındaki dava hakkında, ... 5.Asliye Ticaret Mahkemesinden verilen 07.02.2013 gün ve 2012/173-2013/44 sayılı hüküm, Dairemizin 07.10.2013 gün ve 2013/9633-2013/13494 sayılı kararı ile yerel mahkeme kararının düzeltilerek onanmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+-K A R A R-
+6100 Sayılı HMK.nun geçici 3/2.maddesi delaletiyle, HUMK.nun 427/5, 440/III-1.maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2013 tarihinden itibaren 11.100,00 TL'sına çıkarılmıştır. Karar düzeltmeye konu bölümün bu miktardan az olması durumunda karar düzeltilmesi yoluna gidilemez.
+Somut olayda; dava dilekçesinde, 2.500,00 TL tazminat istenmiş, fazla haklar saklı tutulmamıştır. Yerel mahkemece, davanın kısmen kabulü ile 2.160,00 TL tazminata karar verilmiştir. Kararı, davacı vekili ile davalı ... . vekili temyiz etmiş; Dairemizin 07.10.2013 gün ve 2013/9633-2013/13494 sayılı kararı ile davacı vekilinin temyiz dilekçesinin hükmün onun yönünden miktar itibariyle kesin olması nedeniyle reddine karar verilmiş, davalı vekilinin temyizi yönünden ise yerel mahkeme kararının düzeltilerek onanmasına karar verilmiştir. Davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Karar düzeltmeye konu olan tutar (reddedilen miktar; 340,00 TL), yukarıda yazılı karar düzeltme parasal sınırından az olduğundan ve hüküm, Dairemizin karar tarihinden sonra incelenmekle davacı vekilinin karar düzeltme istem ve dilekçesinin miktar itibariyle REDDİNE, tashihi karar peşin harcın karar düzeltme isteyen davacıya geri verilmesine 30.04.2014 gününde oybirliğiyle karar verildi.
