@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2014/5088 E. , 2014/10520 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle Öldürme
+Hüküm :TCK'nın 85/1, 50/1-a, 52/2-4, 53/6, 63. maddeleri gereğince
+mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve mağdurlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Mağdurlar vekilinin temyiz isteminin incelenmesinde;
+Mağdurların yokluğunda 02.06.2011 tarihinde verilen hükmün, 19.12.2013 tarihinde usulüne uygun şekilde kendilerine tebliğ edilmesine karşın, CMUK’un 310/1. maddesinde öngörülen yasal bir haftalık süre geçtikten sonra 30.12.2013 tarihinde mağdurlar vekili tarafından temyiz edildiğinin anlaşılması karşısında; 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 317. maddesi gereğince temyiz talebinin, isteme uygun olarak REDDİNE,
+2- Sanık müdafinin temyiz isteminin incelenmesine gelince;
+Gerekçeli karar başlığında CMK’nın 232/2-c maddesi uyarınca suçun işlendiği zaman diliminin gösterilmemesi mahallinde tamamlanabilir eksiklik olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusura, bilirkişi raporuna, sair nedenlere ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmolunan 2 yıl hapis cezasının TCK'nın 49/2. maddesi uyarınca kısa süreli olmaması nedeniyle, hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, hürriyeti bağlayıcı cezayı adli para cezasına çevirmenin yasal dayanağını oluşturan TCK'nın 50/4. maddesinin gösterilmemesi ve sanık hakkında hükmedilen hapis cezası, adli para cezasına çevrilirken, adli para cezasının belirlenmesine esas tam gün sayısının belirtilmemesi suretiyle CMK'nın 232/6. maddesi ile TCK'nın 50, 52/3. maddelerine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 2. bendinin 4. paragrafının çıkarılarak yerine “Sanığa verilen 2 yıl hapis cezasının sanığın kişiliği, sosyal ve ekonomik durumu ve suçun işlenmesindeki özellikler nazara alınarak TCK'nın 50/4. maddesi delaletiyle TCK'nın 50/1-a maddesi gereğince adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 730 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla 14.600 TL adli para cezası ile cezalandırılmasına” ibarelerinin eklenerek, hükümdeki usul ve kanuna uygun bulunan sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 30.04.2014 tarihinde oybirliğiyle karar verildi.
