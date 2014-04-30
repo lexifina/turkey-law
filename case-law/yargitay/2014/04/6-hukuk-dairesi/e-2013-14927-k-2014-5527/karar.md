@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2013/14927 E. , 2014/5527 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh ... Mahkemesi
+
+DAVA TÜRÜ : Alacak
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+İncelenmesine gerek görülen ... .... Asliye ... Mahkemesinin 2010/158-2011/27 sayılı dosyasının getirtilerek evraka eklenmesi ve ondan sonra temyiz incelemesi için gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 30.04.2014 tarihinde oybirliğiyle karar verildi.
