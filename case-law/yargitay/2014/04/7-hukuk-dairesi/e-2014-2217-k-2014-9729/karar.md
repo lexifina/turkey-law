@@ -1,0 +1,19 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/2217 E. , 2014/9729 K.
+
+"İçtihat Metni"
+
+Mahkemesi :İş Mahkemesi
+
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalılar tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1- Davalı .....İnşaat ve Yapı Ürünleri San. ve Tic. Ltd.Şti.'nin temyiz istemi yönünden,
+6100 Sayılı HMK geçici 3. Madde 1. Fıkrasına göre; “Bölge adliye mahkemelerinin, 26/9/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2 nci maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur.” 2. Fıkrasına göre; Bölge adliye mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 Sayılı Kanunun 26/09/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur. Yine geçici 1. Madde 2. Fıkrasına göre; “Bu Kanunun, senetle ispat, istinaf ve temyiz ile temyizde duruşma yapılmasına ilişkin parasal sınırlarla ilgili hükümleri Kanunun yürürlüğe girmesinden önceki tarihte açılmış olan dava ve işlerde uygulanmaz.”
+1086 sayılı Hukuk Usulü Muhakemeleri Kanununun;
+434/1.fıkrasında; Temyiz dilekçesinin hangi mahkemeye verilmişse o mahkemece temyiz defterine kaydolunacağı ve temyiz edene ücretsiz bir alındı kağıdı verileceği,
+434/2.fıkrasında; Temyiz isteğinin harca tabi değilse dilekçenin temyiz defterine kaydedildiği, harca tabi ise harcın yatırıldığı tarihte yapılmış sayılacağı bildirilmiştir.
+Aynı maddenin 3.fıkrasında ise; Temyiz dilekçesinin verilirken gerekli harç ve giderlerin tamamının ödeneceği, bunların eksik ödenmiş olduğunun sonradan anlaşılması halinde kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususunun temyiz edene yazılı olarak bildirileceği, verilen süre içinde harç ve giderlerin tamamlanmaması halinde mahkemece kararın temyiz edilmemiş sayılmasına karar verileceği bildirilmiştir.
+Somut olayda mahkemece davalı....Ltd.'nin yokluğunda verilmiş olan karar 05.12.2013 tarihinde davalıya tebliğ edilmiş, davalı tarafından 09.12.2013 tarihinde temyiz dilekçesi sunulmuş, davalının temyiz harç ve giderlerini yatırmadığı anlaşılmakla mahkemece 14.01.2014 tarihinde temyiz harç ve giderlerinin 7 gün içerisinde yatırılması için muhtıra yazılmış ve aynı gün davalı....vekiline tebliğ edilmiş, buna rağmen eksik temyiz harç ve giderlerinin yatırılmadığı anlaşılmıştır. Yukarıda açıklanan nedenlerle 6100 sayılı HMK. Geçici 3. maddesi yollaması ile 1086 sayılı HMUK. 434. maddesi gereğince davalı .....İnşaat ve Yapı Ürünleri San. ve Tic. Ltd.Şti.'nin 12/11/2013 tarihli mahkeme kararını temyiz etmemiş sayılmasına karar vermek gerekmiştir.
+2-Davalı ... İşl.AŞ.'nin temyiz istemi yönünden,
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalı ... İşl.AŞ.'nin yerinde bulunmayan bütün temyiz itirazlarının reddine.
+SONUÇ: Yukarıda (1) numaralı bentte yazılı nedenle davalı .....İnşaat ve Yapı Ürünleri San. ve Tic. Ltd.Şti.'nin 12/11/2013 tarihli mahkeme kararını temyiz etmemiş sayılmasına, yukarıda (2) numaralı bentte yazılı nedenle davalı ... İşl. A.Ş.'nin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalı ...Ş.'ne yükletilmesine, 30/04/2014 gününde oybirliği ile karar verildi.
