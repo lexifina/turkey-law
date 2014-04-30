@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2014/1020 E. , 2014/3009 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... San ve Tic. Ltd. Şti. Birleşen 2008/233 E. sayılı davada davacı ... San. ve Tic. Ltd. Şti. davalı ... birleşen 2011/363 E. sayılı davada davacı ... San. ve Tic. Ltd. Şti. davalı ... arasındaki davadan dolayı ... 4. Asliye Hukuk Hakimliğince verilen 03.04.2012 gün ve 2007/390-2012/90 sayılı hükmü düzelterek onayan Dairemizin 25.11.2013 gün ve 2013/5471-2013/6194 sayılı ilamı aleyhinde davalı birleşen dosyalarda davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 226,00 TL para cezasının karar düzeltme isteyen davalı birleşen dosyalarda davacıya yükletilmesine, 30.04.2014 gününde oybirliğiyle karar verildi.
