@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2012/3289 E. , 2014/8745 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, Sahte ruhsat düzenlemek
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay Cumhuriyet Başsavcılığının 18.01.2012 günlü kenar yazısı ile Daireye gönderilerek, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+I- Hükümlü ... hakkındaki hükmün temyiz incelemesinde;
+Hükümlü hakkındaki kesinleşmiş 16.06.2003 günlü hükmün, 5237 sayılı Yasa hükümlerine göre uyarlanması için duruşma açılıp, hükümlüye baro tarafından zorunlu savunman atandığı, ancak hükümlünün "Kendisine zorunlu savunman atandığından hükümlünün haberdar edilmediği durumlarda, zorunlu savunmana yapılan tefhim veya tebliğin kendisine bağlanan hukuki sonuçları doğurmayacağı; bu durumda zorunlu savunman, hükümlünün lehine bazı işlemler yapmış, örneğin temyiz dilekçesi vermiş olsa dahi, hükmün sanığa da tebliğ edilmesi ve onun tarafından temyiz dilekçesi verilmesi hâlinde, isteminin kabul edilmesi gerektiğinden," bahisle dairemizin 18.03.2010 tarih 2007/13335 Esas- 2010/2770 Karar sayılı ilamı ile savunmanın temyizine onay verip vermediğinin belirlenmesi için, adı geçen hükümlüye T.C.Anayasası’nın 40/2, 5271 sayılı CMK’nın 34/2, 232/6 ve 291. maddelerinde öngörülen yöntemlere uygun ihtaratları taşıyan tebligat yapılarak söz konusu eksikliğin ikmalinin istendiği, mahkemece ihtaratlı olarak tebliğ yapılmasına karşın, hükümlü ...'in savunmanının temyize onay verdiğine ilişkin bir başvuru ve beyanı olmadığı gibi, kararı da temyiz etmediğinin anlaşılması karşısında; hükümlü ... savunmanı Av. ...'nun hükmü temyiz yetkisi bulunmadığından temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 317. maddesi uyarınca tebliğnameye aykırı olarak REDDİNE,
+II- Hükümlü ... hakkındaki hükmün temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre, hükümlü ... ve savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve yasaya uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 30.04.2014 tarihinde oybirliğiyle karar verildi.
