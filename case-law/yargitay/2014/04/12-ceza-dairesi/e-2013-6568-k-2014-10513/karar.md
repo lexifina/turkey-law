@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/6568 E. , 2014/10513 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Nevşehir İl Jandarma Komutanlığı görevlileri tarafından yürütülmekte olan önleyici kolluk faaliyetleri sırasında, Kayseri Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 28/01/1994 gün 1663 sayılı kararına ekli ...Koruma Amaçlı İmar Planın'da 1. derece kentsel sit alanı içerisinde yer alan, Nevşehir İli, Merkez İlçesi, ...Beldesi, 4 pafta, 756, 757 ve 758 sayılı parseller üzerinde bulunan pansiyonun 2. ve 3. katında bulunan odalarda kaçak inşaat yapıldığının tespit edilmesi üzerine açılan kamu davası ile ilgili olarak, arkeolog ve mimar bilirkişisi tarafından ortak olarak düzenlenen raporda, sanık tarafından suça konu taşınmazın onarımına ilişkin hazırlattırılan projenin Nevşehir Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 11/07/2002 gün 1895 sayılı kararı ile uygun olduğuna karar verildikten sonra 2010 yılında yapılan uygulamaların 2002 yılında Kurul tarafından onaylanan projeye uygun olduğunun, ayrıca ilgi kurul görevlileri tarafından düzenlenen 15/04/2010 tarihli raporda da aynı şekilde suça konu taşınmaz üzerinde yapılan müdahalenin onaylanan projeye uygun olduğunun belirtilmesi karşısında, sanığa atılı suçun oluşmadığı anlaşılmakla;
+Yapılan yargılama sonunda, sanığa yüklenen suçun unsurlarının oluşmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik inceleme ile karar verildiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 30/04/2014 tarihinde oybirliğiyle karar verildi.
