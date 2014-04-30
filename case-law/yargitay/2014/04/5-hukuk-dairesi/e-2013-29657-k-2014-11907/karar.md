@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2013/29657 E. , 2014/11907 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep 7. Asliye Hukuk Mahkemesi
+TARİHİ : 16/04/2013
+NUMARASI : 2012/438-2013/260
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü: - K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş;hüküm,taraf vekillerince temyiz edilmiştir.
+Kamulaştırılan taşınmaz ile emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak zeminine değer biçilmesi yöntem olarak doğru olduğu gibi; resmi birim fiyatları esas alınıp, yıpranma payı da düşülerek binaya değer biçilmesinde de bir isabetsizlik görülmemiştir.Ancak;
+1-Dava konusu parselle aynı yerde olup, aynı amaçla kamulaştırılan ve idarece dava konusu parsel gibi 2012 yılında 350.00-TL m2 değer takdir olunan 2397 ada 8 parsel nolu taşınmazın m²'sine, Gaziantep 6. Asliye Hukuk Mahkemesinin 2012/437 esas sayılı tespit ve tescil dosyasında aynı değerlendirme tarihi itibariyle 1000.00TL değer biçilmiştir.Dava konusu taşınmaza daha az değer belirlendiğinden, bilirkişi kurulundan komşu parsel için tespit edilen m² değerden ayrılma nedenleri konusunda ek rapor alınmadan eksik inceleme ile hüküm kurulması doğru olmadığı gibi,
+2-2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, Anayasa Mahkemesi’nin 19.12.2013 tarih ve 2013/817 başvuru numaralı 1. Bölüm kararı da göz önüne alınarak, acele el koyma kararından sonra davalı adına bankaya bloke edilen miktarın tespit edilen kamulaştırma bedelinden mahsubundan sonra kalan fark bedele 20.01.2013 tarihinden, karar tarihine kadar geçen süre için yasal faiz yürütülmesi gerektiğinden,
+Mahkeme kararının yukarıda açıklanan nedenlerle taraf vekillerinin temyiz itirazları doğrultusunda BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 30.04.2014 gününde oybirliğiyle karar verildi. 30.04.2014 gününde oybirliğiyle karar verildi.
