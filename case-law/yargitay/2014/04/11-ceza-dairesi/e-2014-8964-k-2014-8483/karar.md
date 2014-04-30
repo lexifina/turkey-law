@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/8964 E. , 2014/8483 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Dolandırıcılık suçundan beraat Resmi belgede sahtecilik suçundan mahkumiyet
+
+Sanığın temyiz talebinin ... 2. Ağır Ceza Mahkemesi tarafından 14.12.2010 tarihinde resmi belgede sahtecilik suçundan kurulan mahkümiyet hükmüne ilişkin olduğu belirlenerek yapılan incelemede;
+... 10. Asliye Ceza Mahkemesi, 09.02.2010 tarihli görevsizlik kararı ile sanığın üzerine atılı suçun TCK'nun 158/1-f, 204/1. maddeleri kapsamında kaldığından bahisle dosyanın Ağır Ceza Mahkemesine gönderilmesi üzerine ... 2. Ağır Ceza Mahkemesi tensiple sahtecilik suçu yönünden dosyanın Asliye Ceza Mahkemesine gönderilmesine, (Dosya, karşı görevsizlik verilmesi nedeniyle merci tayini için Yargıtay 5 Ceza Dairesine gönderilmiş) ve dolandırıcılık suçundan yaptığı yargılama neticesinde 14.12.2010 tarihli 2010/148 E.- 2010/549 K. sayılı ilamı ile sanığın dolandırıcılık suçundan beraatine, sahtecilik suçundan ise mahkumiyetine karar verildiği, dosya üzerinden yapılan inceleme neticesinde 17.12.2010 tarihli ek karar ile sahtecilik suçundan açılan kamu davasının tefrik edilerek, görevsizlik kararı verilmesi nedeniyle merci tayini için dosyanın Yargıtay 5 Ceza Dairesine gönderildiği ve aynı suçtan iki defa yargılama yapılamayacağından, sahtecilik suçundan sehven verilen 1 yıl 8 ay hapis cezasının YOK HÜKMÜNDE SAYILMASINA, dair 17.12.2010 tarihli ek karar verildiği anlaşıldığından vaki temyiz isteminin, 5320 sayılı kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 317. maddesi uyarınca REDDİNE, 30.04.2014 gününde oybirliğiyle karar verildi.
