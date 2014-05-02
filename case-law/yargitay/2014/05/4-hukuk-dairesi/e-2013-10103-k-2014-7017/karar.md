@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2013/10103 E. , 2014/7017 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacılar... vd vekili Avukat ... ..., davalılar ... vd aleyhine 21/02/2005 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 26/12/2012 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından istenilmekle tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+İlamın temyiz isteminde bulunan davacılar vekiline 05/03/2013 tarihinde usulüne uygun olarak tebliğ edildiği, ancak her nedense kararın ikinci defa tebliğe çıkarıldığı ve ikinci tebligatın 27/03/2013 tarihinde yapıldığı anlaşılmaktadır. Davacılar vekili ikinci tebligat tarihini esas alarak hükmü 03/04/2013 tarihinde temyiz etmiş ise de; mahkemece usulüne uygun yapılan 05/03/2013 tarihli tebliğ ile temyiz süresi işlemeye başlamıştır. Bu nedenle 15 günlük temyiz süresi geçtikten sonra yapılan temyiz istemine ilişkin dilekçenin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davacıların temyiz dilekçesinin REDDİNE ve peşin alınan harcın istek halinde geri verilmesine 02/05/2014 gününde oybirliğiyle karar verildi.
