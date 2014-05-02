@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/4725 E. , 2014/5175 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında... Köyü çalışma alanında bulunan 103 ada 25, 12 ve 17 parsel sayılı 11013,64, 3311,17 ve 6285,03 metrekare yüzölçümündeki taşınmazlar satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına, 103 ada 19 parsel sayılı 7180,19 metrekare yüzölçümündeki taşınmaz satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle 1/3'er payla..., ...,... adına tespit edilmiştir. Davacı Hazine, 4753 sayılı Yasa uyarınca oluşan tapu kaydına dayanarak ayrı ayrı dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davanın ve birleşen dosya davasının reddine ve çekişmeli 103 ada 12, 17, 19 ve 25 parsel sayılı taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 02.05.2014 gününde oybirliği ile karar verildi.
