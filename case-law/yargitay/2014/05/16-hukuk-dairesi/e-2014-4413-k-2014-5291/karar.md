@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/4413 E. , 2014/5291 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 102 parsel sayılı 12380.00 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ... Köyü Tüzel Kişiliği adına tespit edilmiş, Hazine'nin askı ilan süresi içinde Kadastro Mahkemesinde açtığı dava neticesinde devletin hüküm ve tasarrufu altında bulunan yerlerden olması nedeniyle Hazine adına tescil edilmiştir. Davacılar ... ve ..., kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda çekişmeli taşınmazın kadastro tutanağının kesinleşiği tarih ile dava tarihi arasında 3402 sayılı Kadastro Kanunu'nun 12/3 maddesinde dava açmak için öngörülen 10 yıllık hak düşürücü sürenin geçtiği gerekçesiyle davanın reddine karar verilmiş; hüküm, davacılar ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılardan alınmasına, 02.05.2014 gününde oybirliği ile karar verildi.
