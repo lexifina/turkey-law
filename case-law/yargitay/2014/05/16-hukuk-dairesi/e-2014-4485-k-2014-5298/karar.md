@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2014/4485 E. , 2014/5298 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava; kadastro sırasında tespit harici bırakılan taşınmazın tapuya tescili ve tapulu taşınmaza elatmanın önlenmesi istemleriyle açılmış ise de yargılama sırasında çekişmeli taşınmazın 1473 parsel sayısı ile tapuda kayıtlı olduğunun anlaşılması üzerine son oturumda davacı taraf tescil istemine ilişkin davasını takip etmeyeceğini bildirmiş, mahkemece de bu hususta esasa ilişkin bir karar verilmeyerek sadece elatmanın önlenmesi talebi yönünden hüküm kurulmuştur. Elatmanın önlenmesine yönelik karar bir kısım davalılar tarafından temyiz edilmiştir. Bu itibarla temyize konu uyuşmalık; tapulu taşınmaza elatmanın önlenmesi istemine münhasır olup 2797 sayılı Yargıtay Kanunu'nun 14. maddesi ve Yargıtay Başkanlar Kurulunun 2014/1 sayılı kararı uyarınca hükmü temyizen inceleme görevi 1. Hukuk Dairesine aittir. Ancak anılan Daire tarafından görevsizlik kararı verildiğinden, görevli Dairenin belirlenmesi için dosyanın Yargıtay Hukuk Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, 02.05.2014 gününde oybirliğiyle karar verildi.
