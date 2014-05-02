@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/6377 E. , 2014/8062 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, taşınmazda ortaklığın giderilmesi istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılar ... vekili, ... ve ... tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Tebligat Kanunu'nun 25/a maddesinde “Yabancı ülkede kendisine tebliğ yapılacak kimse Türk vatandaşı olduğu takdirde tebliğ o yerdeki Türkiye Büyükelçiliği veya Konsolosluğu aracılığıyla da yapılabilir. Bu halde bildirimi Türkiye Büyükelçiliği veya Konsolosluğu veya bunların görevlendireceği bir memur yapar. Tebliğin konusu ile hangi merci tarafından çıkarıldığı bilgilerinin yer aldığı ve otuz gün içinde başvurulmadığı takdirde tebliğin yapılmış sayılacağı ihtarını içeren bildirim, muhataba o ülkenin mevzuatının izin verdiği yöntemle gönderilir. Bildirimin o ülkenin mevzuatına göre muhataba tebliğ edildiği belgelendirildiğinde, tebliğ tarihinden itibaren otuz gün içinde Türkiye Büyükelçiliği veya Konsolosluğuna başvurulmadığı takdirde tebligat otuzuncu günün bitiminde yapılmış sayılır. Muhatap Türkiye Büyükelçiliği veya Konsolosluğuna başvurduğu takdirde tebliğ evrakını almaktan kaçınırsa bu hususta düzenlenecek tutanak tarihinde tebliğ yapılmış sayılır. Evrak bekletilmeksizin merciine iade edilir.” hükmü düzenlenmiştir. Türkiye Frankfurt Başkonsolosluğunun 14.10.2013 tarihli yazısından ...'a Almanya Federal Cumhuriyeti tarafından Tebligat Kanunu'na göre tebligat yapılamadığı anlaşıldığından Tebligat Kanunu'nun 25/a maddesindeki hukuki sonuç gerçekleşmez. ...'a mahkeme kararının yöntemine uygun şekilde tebliği sağlandıktan ve temyiz sürelerinin beklenmesinden sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 02.05.2014 gününde oybirliğiyle karar verildi.
