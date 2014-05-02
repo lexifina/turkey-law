@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2013/1356 E. , 2014/10688 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Her iki sanık hakkında; 5271 sayılı CMK'nın 223/2-e maddesi uyarınca Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda, yüklenen suçun sanıklar tarafından işlendiğinin sabit olmadığı, suça konu 2. grup korunması gerekli taşınmaz kültür varlığı binanın kurul kararlarına uygun olarak yıkılıp, yine kurul kararlarına ve projesine uygun olarak yeniden yapıldığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin bir nedene dayanmayan temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 02/05/2014 tarihinde oybirliğiyle karar verildi.
