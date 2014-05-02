@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2013/17920 E. , 2014/6820 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Tazminat hukukuna ilişkin davada ...7.Asliye Hukuk ve ...10.Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, manevi tazminat istemine ilişkindir.
+Asliye Hukuk Mahkemesi'nce, davalı tarafın tacir-tacir konumunda olduğu gerekçesiyle. görevsizlik kararı verilmiştir.
+Asliye Ticaret Mahkemesi ise, maddi ve manevi tazminat isteminde, uyuşmazlığın davalı hekim yönünden vekalet davalı Özel Sağlık tesisi yönünden ise adam çalıştıranın sorumlu yönünde olduğu ve bu durumunda Türk Borçlar Kanun'unda düzenlenmiş bulunduğu gerekçesiyle, görevsizlik yönünde hüküm kurmuştur.
+Dosya kapsamından ,davacılar,davalı doktorun gerekli özeni göstermemesi, yanlış teşhis -tedavi uygulaması sonucu tedavi giderlerine neden olunduğunu belirterek maddi ve manevi tazminat istemiyle eldeki davanın açıldığı Asliye Hukuk Mahkemesi'nce, ticaret mahkemesinin görevli olduğundan bahisle görevsizlik karar verilmiş ise de; 6098 sayılı B.K.' nun 502. (818 sayılı B.K.'nun 386.) maddesi hükmü uyarınca, diğer iş görme sözleşmeleri hakkındaki yasal düzenlemelere tabi olmayan işlerde, vekalet hükümleri geçerlidir.
+Bu durumda, somut olayda olduğu gibi, özel hastane ( ve onun tarafından istihdam edilen doktorlar) ile hasta arasındaki uyuşmazlıkların vekalet sözleşmesine ilişkin hukuksal düzenlemelere göre çözülmesi gerektiği konusunda, öğreti ve Yargıtay’ın istikrar kazanmış uygulaması arasında paralellik bulunmaktadır. (Öğreti ve uygulamaya örnek olarak: Prof. Dr. Haluk Tandoğan, Borçlar Hukuku Özel Borç İlişkileri, Cilt: 2,Sevinç Matbaası, Ankara 1977, sayfa: 176 ve devamı; Dairemizin 4.3.l994 gün ve 1994/8557-2l38 sayılı kararı ve aynı doğrultudaki birçok başka karar.) Davacı ile davalı arasında vekil-müvekkil ilişkisi mevcut olup, davadaki talepler vekillerin vekalet görevini ifada özen borcuna aykırı davrandıkları iddiasına dayalı bulunmakla, uyuşmazlığa vekalet hükümleri uygulanmalı ve doğal olarak, uyuşmazlığın da bu çerçevede değerlendirilmesi gerekir.
+Yukarıda açıklandığı üzere, taraflar arasındaki hukuki ilişkinin ticari ilişkiden kaynaklanmadığı, vekil-müvekkil ilişkisinden kaynaklandığı anlaşılmakla, uyuşmazlığın genel mahkemede görülmesi gerekir. Bu durumda, uyuşmazlığın Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ:Yukarıda açıklanan nedenlerle;6100 Sayılı HMK.’nun 21. ve 22. maddeleri gereğince... 7. Asliye Hukuk Mahkemesi'nin YARGI YERİ OLARAK BELİRLENMESİNE, 02.05.2014 gününde oybirliği ile karar verildi.
