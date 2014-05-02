@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/6000 E. , 2014/5268 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 17,12,2013 tarihli geri çevirme kararı gerekleri tam olarak yerine getirilmemiştir. Geri çevirme kararında; çekişmeli 2452 ada 411, 412 parsel sayılı taşınmazların uygulama kadastro tutanakları ile tüm eklerinin getirtilmesi istenmiş, mahkemece istenilen kadastro tutanaklarının 17.08.1999 depreminde zayi olduğu belirtilmiştir. Ancak dosyadaki belgelerden yenileme çalışmalarının 31.12.2004 tarihinde yapıldığı anlaşılmaktadır. Bu nedenle çekişmeli 2452 ada 411, 412 parsel sayılı taşınmazların uygulama kadastro tutanakları ile tüm eklerinin Kadastro ve Tapu Müdürlüklerinden sorularak getirtilmesi, geri çevirme kararında sözü edilen eksikliklerin titizlikle takip edilmesi, geri çevirme kararlarının tam olarak yerine getirilmemesinde ihmali ya da kusuru bulunanlar hakkında yasal sorumluluğun doğacağı hususunun unutulmaması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 02.05.2014 gününde oybirliğiyle karar verildi.
