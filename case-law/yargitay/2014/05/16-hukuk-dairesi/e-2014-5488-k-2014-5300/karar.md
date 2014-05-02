@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/5488 E. , 2014/5300 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 12.12.2013 gün 2013/9861 Esas, 2013/12495 Karar sayılı geri çevirme kararı ile, Toprak tevzi çalışmaları sırasında çekişmeli taşınmazlara uygulanan 99 ve 127 numaralı vergi kayıtlarının tahrir yılı ile çekişmeli taşınmazlara komşu bir kısım taşınmazların kadastro tutanak örnekleri ve davalı olanların akıbetleri hakkında bilgi istendiği halde, geri çevirme kararının gereklerinin kısmen yerine getirilmediği görülmekle;
+1- Toprak tevzi çalışmaları sırasında çekişmeli taşınmazlara uygulanan 99 ve 127 numaralı vergi kayıtlarının tahrir yılının Özel İdare Müdürlüğünden sorularak alınacak cevabi yazının,
+2- Çekişmeli 116 ada 204 ve 196 parsel sayılı taşınmazlara komşu 116 ada 194 ve 199 parsel sayılı taşınmazların kesinleşme durumlarını gösterir şekilde onaylı tutanak örneklerinin, davalı iseler düzenlenecek dosya inceleme tutanaklarının, dosyalarda keşif yapılmış ise keşif tutanaklarının ve bilirkişi raporlarının onaylı örneklerinin, davaların sonuçlanması halinde onaylı karar örneklerinin ve varsa Yargıtay ilam örneklerinin getirtilerek dosyasına konulması, geri çevirme kararı gereğinin eksiksiz yerine getirilip getirilmediğinin mahkeme hakimi tarafından tekrar geri çevirmeye neden olmayacak şekilde kontrol edilmesi ve bundan sonra inceleme yapılmak üzere gönderilmesi için yeniden dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 02.05.2014 gününde oybirliğiyle karar verildi.
