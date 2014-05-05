@@ -1,0 +1,7 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/2547 E. , 2014/9802 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+1- Dosya içeriğinden Mahkemenin kısa kararının davacı vekili Av. ...'a tefhim edildiği, gerekçeli kararın ise davacı vekili olarak Av. ...'e tebliğe çıktığı, Av. ...'e davacı tarafından verilen vekaletnamenin dosyada olduğu ancak gerekçeli karara ilişkin tebligatın adıgeçen avukatın barodan kaydının silinmiş olması nedeniyle iade edildiği, iadeden sonra ise davacı ya da vekiline gerekçeli kararın tebliğ edilmediği, dosya içerisinde davacının ilk vekili olan Av. ...'i azlettiğine dair bir belge bulunmadığı ancak yargılama sırasında Av. ... ve Av. ...'un davacı tarafından kendilerine verilen vekaletnameyi dosyaya sundukları anlaşılmaktadır. Gerekçeli kararın Av. ... veya Av. ...'a yöntemince tebliğ edilerek temyiz süresinin geçmesinin beklenilmesi;
+2- Çalışma ve Sosyal Güvenlik Bakanlığı'nın ... Başkanlığı tarafından hazırlanan 28.01.2011 tarihli raporda belirtilen davacının 2010 yılı Ağustos ayına ait ücretinin yarısının 07.09.2010 tarihi itibariyle ING Bank ... Şubesindeki hesabına yatırıldığını, diğer yarısının ise 22.09.2010 tarihinde aynı banka şubesine yatırıldığını gösteren banka dekontları dosyada bulunmadığından, ING Bank ... Şubesine müzekkere yazılarak belirtilen dekontların istenilmesi ve yazı cevabının eklenerek gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 05.05.2014 gününde oybirliğiyle karar verildi.
