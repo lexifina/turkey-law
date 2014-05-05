@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/10743 E. , 2014/13004 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 10. İcra Hukuk Mahkemesi
+TARİHİ : 04/02/2014
+NUMARASI : 2013/620-2014/101
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu aleyhine genel haciz yoluyla ilamsız takip başlatıldığı, borçluya örnek (7) ödeme emrinin tebliğ edilerek takibin kesinleşmesinden sonra borçlu vekilinin şikayet yoluyla icra mahkemesine yaptığı başvuruda, borçlu hakkında İİK'nun 89/1. maddesi uyarınca gönderilen haciz ihbarnamelerine ilişkin olarak borçlunun mal ve alacaklarının haczedilemeyeceğini ileri sürerek haciz ihbarnamelerinin iptalini istediği, mahkemece şikayetin reddine karar verildiği anlaşılmaktadır.
+12.07.1982 tarih ve 17753 sayılı Resmi Gazete'de yayımlanan, Türkiye Cumhuriyeti Hükümeti ile İslam Konferansı Örgütü Arasında İslam Ülkeleri İstatistik, Ekonomik ve Sosyal Araştırma ve Eğitim Merkezinin Ankara'da Kurulması Hakkındaki Anlaşma'nın 4. maddesinde; “Merkez binalarının, Merkezin amaçlarına uygun olarak kullanılmak şartıyla, dokunulmazlığı vardır. Bu çerçevede, Merkezin malları ve alacakları, yerleri nerede olursa olsun ve kimin elinde bulunursa bulunsunlar arama, el koyma, haciz, istimlak ve her çeşit idari, adli veya teşrii uygulamalara tâbi tutulamazlar” hükmü yer almaktadır. Belirtilen bu anlaşma, 14.04.1982 tarih ve 2656 Sayılı Kanun ile onaylanması uygun bulunarak resmi gazetede yayımlandığına göre, anlaşmanın yukarıda anılan hükmü uyarınca borçlunun üçüncü kişilerdeki hak ve alacaklarının haczi mümkün değildir.
+O halde mahkemece şikayetin kabulüne karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 05.05.2014 gününde oybirliğiyle karar verildi.
