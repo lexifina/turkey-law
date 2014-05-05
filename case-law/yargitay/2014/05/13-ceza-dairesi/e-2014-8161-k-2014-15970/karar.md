@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2014/8161 E. , 2014/15970 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 42 ve 311. maddeleri hükmüne göre, eski hale getirme istemiyle birlikte temyiz talebinde de bulunulması halinde, inceleme merciinin Yargıtay’ın ilgili dairesi olduğundan, hukuki dayanaktan yoksun olan aynı Mahkemece 09.01.2013 tarihli ek karar ile verilen kabul kararı kaldırılmasıyla, sanık ... müdafiinin eski hale getirme ve temyiz dilekçesiyle, gerekçeli kararın Tebligat Kanunu 35. maddesine göre tebliğ edildiği adresin kamulaştırma nedeniyle yıkıldığını bu nedenle sanığın karardan haberdar olmadığını, söz konusu tebligat mazbatasında da adres yıkıldığından dolayı tebligatın muhtarlık panosuna asıldığının belirtildiği anlaşılmakla, sanığın eski hale getirme talebi kabul edilerek yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede, usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Müştekinin saat 09:30 sıralarında aracının yanına geldiğinde kelebek camının kırılarak araç içerisindeki eşyalarının çalındığını anlaması dikkate alınarak hırsızlık eyleminin gece sayılan zaman dilimi içerisinde gerçekleştiği kesin olarak belli olmaması nedeniyle, şüpheden sanık yararlanır ilkesi gereği hırsızlık eyleminin gündüz vakti işlendiğinin kabul edilmesi gerekirken TCK'nın 143. maddesince artırım yapılıp yazılı şekilde hüküm kurularak sanık hakkında fazla ceza tayin edilmiş olması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasından TCK'nın 143. maddesine ilişkin bölüm karardan çıkartılması suretiyle; sanık hakkında TCK'nın 142/1-b, 53 maddeleri uyarınca sonuç olarak 3 yıl hapis cezası ile cezalandırılması tümcesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.05.2014 tarihinde oybirliği ile karar verildi.
