@@ -1,0 +1,9 @@
+15. Hukuk Dairesi 2014/2377 E. , 2014/3065 K.
+
+"İçtihat Metni" Davacı ... ile davalılar ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 12.04.2011 gün ve 2009/880-2011/302 sayılı hükmü onayan Dairemizin 24.12.2012 gün ve 2012/2438-8059 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış, eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dairemizin 24.12.2012 tarih, 2012/2438E, 2012/8059 sayılı onama kararına karşı yasal süresi içinde davacı vekili tarafından karar düzeltme yoluna müracaat edilmiş ise de, davacı ...'ın vefat etmesi nedeniyle mirasçıları tarafından verilen ve UYAP aracılığıyla Dairemize ulaşan dilekçeleri ile karar düzeltme talebinden vazgeçildiği bildirilmiştir. Dosyada vazgeçme dilekçesinin aslı ile muris ...'a ait veraset ilâmı bulunmadığından anılan eksiklerin ikmâli için dosya Dairemizin 11.12.2013 tarih ve 2013/2371, 2013/6661 sayılı ilâmı ile mahalline geri çevrilmiştir.
+Geri çevirme kararı sonrasında gönderilen davacı muris ...'a ait veraset ilâmı incelendiğinde, mirasçılarının ..., ..., ile ... olduğu anlaşılmıştır. Adı geçen mirasçıların ortak olarak kaleme aldıkları ve imzaladıkları 22.11.2013 günlü dilekçe ile karar düzeltme talep haklarından feragat ettikleri ve dilekçe altındaki imzaların kendilerine ait olduğunun mahkeme yazı işleri müdürü tarafından tevsik edildiği anlaşıldığından vaki feragat nedeni ile davacı muris ... mirasçılarının karar düzeltme istemlerinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı muris ... mirasçılarının karar düzeltme istemlerinin feragat nedeniyle REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davacıya geri verilmesine, 05.05.2014 gününde oybirliğiyle karar verildi.
