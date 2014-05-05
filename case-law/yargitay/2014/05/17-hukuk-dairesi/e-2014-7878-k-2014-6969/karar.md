@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2014/7878 E. , 2014/6969 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı şirket vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı, davalıların işleteni ve sürücüsü olduğu aracın kendisine ait araca çarparak hasara sebebiyet verdiğini ileri sürerek, ıslahla birlikte 4.000,00 TL. değer kaybı tazminatının faiziyle davalılardan tahsiline karar verilmesini talep etmiştir.
+Davalılar vekilleri davanın reddini savunmuştur.
+Mahkemece, toplanan delillere göre, davanın kabulüne karar verilmiş; hüküm, davalı şirket vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı şirket vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 248,04 TL kalan onama harcının temyiz eden davalı şirketten alınmasına 05.05.2014 gününde oybirliğiyle karar verildi.
