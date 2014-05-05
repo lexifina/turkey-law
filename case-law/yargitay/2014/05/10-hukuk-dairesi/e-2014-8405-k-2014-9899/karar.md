@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2014/8405 E. , 2014/9899 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında Edirne İş Mahkemesinden verilen 13.03.2014 günlü ve 2014/70 Esas 2014/112 Karar sayılı hükmün, davacı ve davalı Kurum avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava dosyasından sigortalının borçlanma süresine ilişkin talebinden sonra 16.03.1988-30.04.2002 tarihleri arasındaki sürelere ilişkin 27.12.2012 tarihinde yatırdığı 21.639,62 Avro tutarındaki ödemenin davacının borçlanmayı talep ettiği süreyi karşılayıp karşılamadığı hususunun kurumdan sorularak gelen cevabi belgelerin dosya arasına alınarak, iş bu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 05.05.2014 gününde oybirliğiyle karar verildi.
