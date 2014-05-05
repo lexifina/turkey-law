@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2014/3947 E. , 2014/7112 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 26. Asliye Hukuk Mahkemesi
+TARİHİ : 25/10/2013
+NUMARASI : 2013/175-2013/114
+
+Davacı U.. U.. vekili Avukat A. G.. tarafından, davalılar Ö.. Y.. vd aleyhine 17/07/2013 gününde verilen dilekçe ile kişilik haklarının ihlali nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın usulden reddine dair verilen 25/10/2013 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne, işin niteliğine göre duruşma isteminin reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kişilik haklarının ihlali nedenine dayalı manevi tazminat istemine ilişkindir. Mahkemece, kesin sürede gider avansının yatırılmadığı gerekçesi ile dava şartı yokluğundan davanın usulden reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+6100 HMK'nın 115/2. maddesinde “Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için kesin süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder.” hükmü yer almaktadır. Yine aynı kanunun 120. maddesinde “Davacı, yargılama harçları ile her yıl Adalet Bakanlığınca çıkarılacak gider avansı tarifesinde belirlenecek olan tutarı, dava açarken mahkeme veznesine yatırmak zorundadır. Avansın yeterli olmadığının dava sırasında anlaşılması hâlinde, mahkemece, bu eksikliğin tamamlanması için davacıya iki haftalık kesin süre verilir.” şeklinde düzenleme mevcuttur.
+Eldeki davada; mahkemece 23/09/2013 tarihli ara kararla davacı tarafa gereken harçları ve gider avansını yatırması için 2 haftalık kesin süre verilip, bu ara karar 01/10/2013 tarihinde tebliğ edilmiştir. Davacı vekili ise, bu ihtar üzerine 27/09/2013 gününde gider avansını yatırmıştır. Şu durumda, gider avansının süresinde mahkeme veznesine yatırıldığı görülmekle davanın usulden reddi doğru bulunmamış ve kararın bozulmasını gerektirmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıkalanan nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 05/05/2014 gününde oybirliğiyle karar verildi.
