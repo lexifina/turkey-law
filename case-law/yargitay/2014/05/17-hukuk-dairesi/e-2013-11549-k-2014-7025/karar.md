@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2013/11549 E. , 2014/7025 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili, müvekkiline konut sigorta poliçesi ile sigortalı ev ve müştemilatı niteliğindeki bekçi kulübesinin yangın sonucu hasar gördüğünü, hasar bedeli 20.327,00 TL'nin müvekkil tarafından sigortalıya ödendiğini, yangının, elektrik havai hattında meydana gelen kısa devre sonucu meydana geldiğini belirterek 20.327,00 TL tazminatın ödeme tarihi olan 02/06/2010 tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, hasarın meydana gelmesinde müvekkili idarenin bir kusur ve sorumluluğunun bulunmadığını, yangın raporundan anlaşılacağı üzere güvenlik kulübesinin çatısının tutuştuğu ve yangının gelişerek binanın çatısına da sirayet ettiğinin tahmin edildiğinin yazılı olduğunu, güvenlik kulübesine enerji sağlayan elektrik kablolarının tesisatının duvar yüzeyinden döşeli olduğunun tespit edildiğini, bunun yangına sebep olabileceğinin gözden uzak tutulmaması gerektiğini, dışarıdan bir müdahale olmadan yangının meydana gelmesinin oldukça uzak bir ihtimal olduğunu ileri sürerek davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kabulüne, 20.327,00 TL'nin ödeme tarihi olan 02/06/2010 tarihinden itibaren yürütülecek yasal faizi ile birlikte davalıdan tahsili ile davacıya ödenmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1.041,00 TL kalan onama harcının temyiz eden davalıdan alınmasına 5.5.2014 gününde oybirliğiyle karar verildi.
