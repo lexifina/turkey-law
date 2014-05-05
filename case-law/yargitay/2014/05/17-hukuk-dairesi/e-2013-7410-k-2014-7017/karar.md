@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2013/7410 E. , 2014/7017 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R -
+Davacılar vekili, davalının sevk ve idaresindeki aracın, yolun karşısına geçmek isteyen müvekkillerinin desteği ...'a çarparak ölümüne neden olduğunu belirterek asıl davada, desteğin eşi ... için 5.000,00 TL, desteğin çocukları için 2.500,00'er TL manevi tazminatın, birleştirilen davada, desteğin çocuğu... için 2.500,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, kazanın oluşumunda müvekkilinin kusurunun bulunmadığını, talep edilen tazminatı ödeme gücünün olmadığını ileri sürerek davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; asıl ve birleştirilen davanın kısmen kabulü ile davacı ... için 4.000,00 TL, diğer davacılar ..., ..., ...ve ... için ayrı ayrı 2.000,00'er TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine, fazlaya ilişkin istemin reddine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle, oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının hükme esas alınmasında bir usulsüzlük bulunmamasına ve manevi tazminatın takdirinde 818 sayılı Borçlar Kanunu'nun 47.maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 641,52 TL kalan onama harcının temyiz eden davalıdan alınmasına 05/05/2014 gününde oybirliğiyle karar verildi.
