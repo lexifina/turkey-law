@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/3660 E. , 2014/9856 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... adına Av. ... 2-... arasındaki dava hakkında, Gaziantep 2. İş Mahkemesi tarafından verilen 12.11.2013 gün ve 2010/697-2013/600 sayılı hükmün temyizen incelenmesi, davalı Kurum vekili tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Somut davada, davacı 1991-1997 tarihler arasında davalı işveren yanında geçen çalışmaların tespitini talep etmiştir. Mahkemece, davacının, 1997-2005 tarihler arasında iddiaya göre davalı işverenin ortak olduğu ... Oto. San ve Tic. Ltd. Şti’nden hizmeti olduğu buna göre de, kesintisiz çalışma kabul edilerek yazılı şekilde hüküm tesis edilmiştir. Dosya kapsamında davalı işveren ile şirket arasındaki bağı ortaya koyacak soyut beyan dışında bilgi ve belge bulunmamaktadır.
+Mahkemece, Ticaret Sicil Memurluğundan, davalı işverenin ortak olduğu dava dışı ... Oto. San ve Tic. Ltd. Şti ihtilaf konusu dönemi de kapsayan ve şirketi temsil ve ilzama yetkili kişileri de belirten ticaret sicil kayıtlarının celp edilerek, iş bu dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 05.05.2014 gününde oybirliğiyle karar verildi.
