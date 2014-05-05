@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "3. Hukuk Dairesi",
+  "chamber_as_listed": "3. Hukuk Dairesi",
+  "esas_no": "2014/5",
+  "karar_no": "2014/6809",
+  "decision_date": "2014-05-05",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=290150500",
+  "source_id": "290150500",
+  "source_sha256": "4010f7c1ad35a63bd48d839a03a2194669621c96997f2dab39ed6878401872b8",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:290150500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
