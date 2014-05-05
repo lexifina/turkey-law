@@ -1,0 +1,17 @@
+7. Ceza Dairesi 2013/10468 E. , 2014/8447 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2013/154610
+MAHKEMESİ : Malatya 1. Asliye Ceza Mahkemesi
+TARİHİ : 25/03/2011
+NUMARASI : 2010/720 (E) ve 2011/316 (K)
+SUÇ : 4733 sayılı Yasaya muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükmü temyiz etmiş olan Gümrük idaresi vekili, 05/06/2012 havale tarihli dilekçesiyle temyiz isteğinden vazgeçmiş bulunduğundan, sanığın temyizine hasren yapılan incelemede;
+1-Dairemizin 2013/10470 Esas numarasında kayıtlı olup, Malatya 1.Asliye Ceza Mahkemesinin 2011/35 Esas, 2011/307 Karar sayılı dosyasındaki davaya konu suçun niteliği ile işlendiği tarihe nazaran, sanık hakkında TCK'nun 43.maddesinde öngörülen zincirleme suç hükmünün uygulanıp uygulanmaması bakımından, ayrı iddianamelerle açılan davaların birleştirilmesi suretiyle yargılamanın yapılarak sonucuna göre sanığın hukuki durumunun takdiri gerektiğinin gözetilmemesi,
+Kabule göre de;
+2- Suç tarihi itibariyle sanığın eylemi, 5607 sayılı Yasanın 3/5.maddesinde öngörülen kaçakçılık ve tütün mamullerinin bandrolsüz olmaları nedeniyle aynı zamanda 5752 sayılı Yasa ile değişik 4733 sayılı Yasanın 8/4.maddesinde düzenlenen suçu oluşturduğundan, fikri içtima nedeniyle 5237 sayılı TCK'nun 44.maddesi uyarınca sanığın daha ağır ceza öngören 5752 sayılı Yasa ile değişik 4733 sayılı Yasanın 8/4.maddesi uyarınca cezalandırılması gerektiğinin gözetilmemesi,
+3- 5237 sayılı TCK'nun 51/7.maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi gerektiği halde, infazı kısıtlayacak şekilde ertelenen cezanın tamamının infaz edileceğine karar verilmesi,
+4- Sanığa isnat edilen suçtan zarar görmeyen ve davaya katılma hakkı
+bulunmayan Gümrük İdaresinin davaya katılmasına ve lehine vekalet ücretine hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün BOZULMASINA, 21/04/2014 gününde oybirliğiyle karar verildi.
