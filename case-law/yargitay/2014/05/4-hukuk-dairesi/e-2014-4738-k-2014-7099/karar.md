@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2014/4738 E. , 2014/7099 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+: ... vekili Avukat ...
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 28/09/2011 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 19/09/2013 günlü kararın Yargıtay’ca incelenmesi davacı ... vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince:
+Dava, maddi tazminat istemine ilişkindir. Mahkemece, davanın yargı yolu nedeniyle reddine karar verilmiştir.
+01/10/2011 günü yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 326/2 maddesi gereğince; kural olarak yargılama giderleri, davadaki haklılık oranına göre haksız çıkan tarafa yükletilir. Mahkemece davacı tarafından açılan dava yargı yolu nedeniyle reddededildiği halde davalı lehine vekalet ücretine hükmedilmemesi doğru değilse de, bu yanılgının giderilmesi yeniden yargılama yapmayı gerektirmediğinden 6100 sayılı HMK'nun geçici 3. maddesi uyarınca temyiz hükümleri bakımından halen yürürlükte bulunan 1086 sayılı HUMK.'nun 438.maddesi uyarınca karar düzeltilerek onanmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle hüküm fıkrasının vekalet ücreti ile ilgili 3. bendinin tümden silinerek yerine "3-Karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi gereği 1.320,00 TL vekalet ücretinin davacıdan alınarak davalıya ödenmesine" söz dizisinin yazılmasına, davacının tüm davalının diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddine, kararın düzeltilmiş bu biçimi ile ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine, peşin alınan harcın bundan mahsubuna 05/05/2014 gününde oybirliğiyle karar verildi.
