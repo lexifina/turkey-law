@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/4268 E. , 2014/4901 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu ve uyarıcı madde bulundurmak suçundan sanık ...'in yapılan yargılanması sırasında; ... 6. Ağır Ceza Mahkemesiyle ... 7. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 7. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Ağır Ceza Mahkemesinin 25/10/2013 gün ve 2013/439 E. 2013/326 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/05/2014 tarihinde oybirliğiyle karar verildi.
