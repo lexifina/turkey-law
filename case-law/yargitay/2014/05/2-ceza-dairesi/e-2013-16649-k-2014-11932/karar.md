@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2013/16649 E. , 2014/11932 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2012/143552
+MAHKEMESİ : Torbalı 2. Asliye Ceza Mahkemesi
+TARİHİ : 15/12/2011
+NUMARASI : 2011/510 (E) ve 2011/770 (K)
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü:
+1-UYAP üzerinden temin edilen 30.04.2014 tarihli nüfus kayıt örneğine göre, sanık Alaattin Biçar'in hüküm tarihinden sonra 15.04.2013 tarihinde öldüğünün anlaşılması karşısında hakkında açılan kamu davasının, 5237 Sayılı TCK.nun 64 ve 5271 Sayılı CMK.nun 223/8.maddeleri uyarınca düşürülmesinde zorunluluk bulunması,
+2-Katılanın yaklaşık 2 aydır park halinde bulunan BMC marka çekici ile bu çekiciye bağlı bulunan dorsenin 22.04.2011 tarihinde çalındığının anlaşıldığı, aralarında sanıkların da bulunduğu birçok kişi hakkında suç işlemek amacıyla örgüt kurma, örgüte üye olma ve hırsızlık suçlarından yürütülen soruşturma sırasında sanık A.. Ç.. tarafından işletilen, sanık A.. B.. adına kayıtlı H.. Hurdacılık adlı işyerinde 26.04.2011 tarihinde yapılan aramada branda ile kapatılmış vaziyette numaraları sökülmüş olarak müştekiye ait çekicinin motor ve şanzıman aksamının ele geçirildiği, sanıklardan A.. Ç..'ın bu aracı Y.. K..'dan satın aldığını Y.. K..'ın ise savunmasında, aracı Y.. D..'in A.. Ç..'a satmasına aracılık ettiğini belirttiği, aracı sanık A.. B..'in oğlu sanık S.. B.. ve M.. A..'ın parçaladığı, sanık savunmaları ve telefon dinleme kayıtlarına göre de adı geçen işyerinde sık sık kamyon parçalama işlerinin yapıldığı yine telefon dinleme kayıtlarına göre A.. Ç..'ın S.. B..'e “karanlık çökünce gelin” demesi, A.. Ç..'ın, Y.. K..'a aracı soranlara “Manisa plakasını söyle, Torbalı'dan aldım dersin, adam kendisi söktü, kendi arabası de” şeklinde sözler söylemesi, yine A.. Ç..'ın Muhammet Akçan'a “işin varmı, dükkanda sökülecek var” şeklinde sözler söylemesi, sanıklar M.. A.. e S.. B..'in de aracı söktüklerini kabul etmeleri karşısında tüm sanıkların fikir birliği yaparak müştekiye ait hırsızlık suçuna konu kamyonu kabul edip parçaladıklarının anlaşılması karşısında sanıklar A.. Ç.., Y.. K.., S.. B.. ve M.. A..'ın eylemlerinin 5237 sayılı TCK.nun 165.maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçunu oluşturduğu gözetilmeden yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 05.05.2014 tarihinde oybirliğiyle karar verildi.
