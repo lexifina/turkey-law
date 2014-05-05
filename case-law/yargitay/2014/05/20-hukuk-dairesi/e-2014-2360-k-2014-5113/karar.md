@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2014/2360 E. , 2014/5113 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacılar, ... Mahallesi 1737 ada 3 parsel sayılı taşınmazın tapu kaydındaki, 6831 sayılı Kanunun 2/B şerhinin iptaline karar verilmesini istemiştir.
+Mahkemece davanın reddine karar verilmiş, davacılar vekili tarafından temyiz edilmesi üzerine hüküm, Yargıtay 20. Hukuk Dairesinin 28/01/2013 gün ve 2012/15225-340 sayılı ilâmıyla; “26.04.2012 gün ve 28275 sayılı Resmî Gazetede yayımlanarak, aynı tarihte yürürlüğe giren 19.04.2012 tarihli ve 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi İle Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanunun 7 ve 9. maddesinde öngörülen hükümler çerçevesinde değerlendirme yapılmasının gerektiği”ne değinilerek karar bozulmuştur.
+Mahkemece bozma ilâmına uyulduktan sonra; davanın kabulüne, çekişmeli parselin tapu kaydı üzerinde bulunan 2/B şerhinin kaldırılmasına karar verilmiş, hüküm davalılar Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre yazılı şekilde karar verilmesinde isabetsizlik bulunmamaktadır. Ancak; 6292 sayılı Kanun gereğince sonuçlandırılan bu tür davalarda yargılama giderlerinin taraflar üzerinde bırakılması, taraflar leh ve aleyhine vekâlet ücreti takdir edilmemesi gerekirken, yargılama giderlerinin davalı tarafa yüklenmesi doğru değil ise de; bu yanılgının giderilmesi, hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün 2 ve 3. bendinin hükümden çıkarılarak bunun yerine “Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına” ibaresi yazılmak suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.’nun 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA, temyiz harcının istek halinde iadesine 05/05/2014 günü oy birliğiyle karar verildi.
