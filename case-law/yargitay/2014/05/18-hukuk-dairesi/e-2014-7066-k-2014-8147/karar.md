@@ -1,0 +1,16 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/7066 E. , 2014/8147 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, irtifak bedelinin tespiti ve irtifak hakkının idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+İrtifak hakkının davacı idare adına tesciline karar verilmesi gerekirken, Hazine adına tesciline karar verilmesi,
+11.10.2011 gün ve 662 sayılı Kanun Hükmünde Kararname ile 6200 sayılı Devlet Su İşleri Genel Müdürlüğü'nün Teşkilat ve Görevleri Hakkında Kanun'a eklenen geçici 9. maddenin 3. paragrafında DSİ'nin mülkiyetinde iken 5018 sayılı Kanunun geçici 12. maddesi gereğince Hazineye devredilen ve DSİ faaliyetleri için Hazine adına kamulaştırılan taşınmazlardan bu maddenin yayımı tarihi itibarıyla satışı yapılmamış, başka kurum ve kuruluşlara tahsis edilmemiş ve devredilmemiş olanların mülkiyetinin, bu maddenin yayımı tarihinden itibaren altı ay içinde DSİ adına re'sen tescil edileceği tescil işlemi nedeniyle hiç bir bedel ve harç alınmayacağı hükmünü içerdiğinden, kamulaştırılan taşınmazın davacı Devlet Su İşleri Genel Müdürlüğü adına tesciline karar verilmesi gerekirken Hazine adına tesciline karar verilmiş olması,
+Yine yukarıda sözü edilen kanun hükmünde kararnamenin 58.maddesi ile “10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun eki (I) sayılı cetvelin 48 inci ve 51 inci sıraları ile anılan Kanunun eki (II) sayılı cetvelin "B) Özel Bütçeli Diğer İdareler" bölümünün 19 uncu sırası yürürlükten kaldırılmış, anılan Kanunun eki (II) sayılı cetvelin "B) Özel Bütçeli Diğer İdareler" bölümüne "42) Devlet Su İşleri Genel Müdürlüğü" sırası eklenmiştir” hükmü uyarınca yapılan düzenleme ile özel bütçeli idareler kapsamına alınan Devlet Su İşleri Genel Müdürlüğü'nün 492 sayılı Harçlar Yasasının 13/J maddesi hükmünden kaynaklanan yargı harçlarından muafiyetinin ortadan kalktığı gözetilmeden harç alınmasına yer
+olmadığına karar verilmesi doğru değil ise de, bu hususların düzeltilmesi yeniden yargılamayı gerektirmediğinden,
+Gerekçeli kararın hüküm kısmının 1 numaralı bendindeki "Hazine adına tapuya tesciline" sözcüklerinin metinden çıkartılarak yerine "Devlet Su İşleri Genel Müdürlüğü adına tapuya tesciline" sözcükleri yazılmak ve hüküm fıkrasının sekizinci bendinde yer alan "Davacı idare harçtan muaf olduğundan harç alınmasına yer olmadığına" ifadesinin yerine "Harçlar Yasası gereğince alınması gereken 18,40 TL sı maktu karar harcının davacıdan alınarak hazineye gelir kaydına" ibaresi yazılmak suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 05.05.2014 gününde oybirliğiyle karar verildi.
