@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/20 E. , 2014/5362 K.
+
+"İçtihat Metni"MAHKEMESİ : MERSİN KADASTRO MAHKEMESİ
+TARİHİ : 25/05/2011
+NUMARASI : 2010/162-2011/57
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında I.. Köyü çalışma alanında bulunan 1.. parsel sayılı 71.575,52 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı şerhi yazılarak taşlık ve çalılık vasfıyla Hazine adına tespit edilmiştir. Davacı D.. S.., taşınmazın kendi fiili kullanımında bulunduğu ididasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Mahkemece, çekişmeli taşınmazın kadastro tutanağının kesinleştiği kabul edilmek suretiyle karar verilmiş ise de; değerlendirme usul ve yasaya uygun bulunmamaktadır. Çekişmeli 1312 parsel sayılı taşınmazla ilgili olarak açılmış başka bir davanın bulunduğu, bu davanın Kadastro Mahkemesinin 2010/124 Esasında kayıtlı olduğu belirlenmiştir. Yargılamanın kısa zamanda en az masrafla ve en doğru şekilde sonuçlandırılması için bu davaların birlikte yürütülmesi gerekir. Mahkemece verilecek kararların birbirini etkileyeceği ve delillerin doğru değerlendirilmesi için her iki dosyanın birleştirilmesinden sonra yargılamaya devam edilmesi gerektiği düşünülmeden davaların ayrı ayrı sürdürülüp sonuçlandırılmaya çalışılması isabetsiz olup, temyiz itirazları açıklanan nedenle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davacıya iadesine, 05.05.2014 gününde oybirliğiyle karar verildi.
