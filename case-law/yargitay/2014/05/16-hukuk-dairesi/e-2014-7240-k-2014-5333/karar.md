@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/7240 E. , 2014/5333 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 658 ada 3 parsel sayılı 1248.83 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1980 tarihinden itibaren ... mirasçılarının fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı ..., taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabul nedeniyle kabulüne, çekişmeli taşınmazın bahçe vasfıyla Hazine adına tapuya tesciline, tapu kaydının beyanlar hanesine, taşınmazın 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 2007 tarihinden beri ...'in fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, mahallinde keşif yapılarak davanın Hazineye karşı da ispatlanmış olmasına göre davalı Hazine vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 05.05.2014 gününde oybirliğiyle karar verildi.
