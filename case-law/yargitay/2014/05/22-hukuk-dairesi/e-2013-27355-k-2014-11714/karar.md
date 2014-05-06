@@ -1,0 +1,11 @@
+22. Hukuk Dairesi 2013/27355 E. , 2014/11714 K.
+
+"İçtihat Metni"MAHKEMESİ : Gebze 3. İş Mahkemesi
+TARİHİ : 20/06/2013
+NUMARASI : 2013/43-2013/288
+
+Hüküm süresi içinde duruşmalı olarak davalı avukatı tarafından temyiz edilmiş ise de; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince duruşma isteğinin miktardan reddine ve incelemenin evrak üzerinde yapılmasına karar verildikten sonra Tetkik Hakimi tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Dava kısmi dava olarak açılmış ve 13.06.2013 tarihli ıslah dilekçesiyle, dava dilekçesinde talep edilen miktar artırılmıştır. Davanın belirsiz alacak davası olarak açılmadığı sabittir. Hal böyleyken, mahkemece karar gerekçesinde belirsiz alacak davası şartlarının tartışılması ve davanın belirsiz alacak davası kabul edilerek, ihbar tazminatı bakımından alacağın tamamına dava tarihinden itibaren faiz uygulanmasına karar verilmesi hatalı olmuştur. Anılan husus bozma sebebi ise de yeniden yargılamayı gerektirmediğinden, hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda yazılı sebepten, temyiz olunan kararın hüküm sonucunun (1) nolu bendinde yer alan "İhbar tazminatı olarak; 2.016,74 TL net alacağın, dava tarihinden itibaren yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine" cümlesinin çıkartılarak yerine "Net 2.016,74 TL ihbar tazminatı alacağının, 500,00 TL'sinin dava tarihi olan 28.01.2013 tarihinden itibaren, bakiye miktarın ıslah tarihi olan 13.06.2013 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine" cümlesinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 06.05.2014 gününde oybirliğiyle karar verildi.
