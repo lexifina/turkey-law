@@ -1,0 +1,22 @@
+9. Hukuk Dairesi 2012/9781 E. , 2014/14660 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Y A R G I T A Y K A R A R I
+
+Dosyada Demirkan Arslan isimli şahsın temyiz dilekçesi bulunduğu görülmüştür. Bu kişiye var ise gerekçeli kararın tebliğine dair belgenin, temyiz harcının bu kişiden tahsil edildiğini ve tahsil tarihini gösteren belgenin ve özellikle bu kişinin kat maliki olup olmadığını gösteren belgenin gönderilmesi,
+Tüm kat maliklerini gösteren (davada bahsi geçen taşınmazın tesis tarihinden itibaren) tapu kayıtlarının gönderilmesi (dava tarihi itibari ile kat maliklerini, davacının iş aktinin feshi kararının alındığı tarih ve fesih yazısının gönderildiği tarih itibari ile ve hali hazırda kat maliki olan kişileri de gösterecek şekilde),
+Kat malikleri içinde ölmüş kişi olup olmadığını gösteren nüfus kayıtlarının gönderilmesi,
+... adlı kişinin yönetici seçilmesi hakkındaki kat malikleri kurulu kararının ve bu kararı imzalayan kişilerin kat maliki olup olmadığını gösteren belgelerin gönderilmesi,
+Kat malikleri adına vekaleten hareket eden kişiler var ise bunların kimler adına, hangi tarihten itibaren, ne yetkiler ile vekaleten hareket ettiklerini gösteren vekaletnamelerinin/vekil tayin edilmelerine ilişkin belgelerin/yazıların gönderilmesi,
+Dosyada bahsi geçen 4307 yevmiye sayılı Noter ihtarnamesinin, bu ihtarnamede dayanak gösterilen Ankara 13. Noterliğinin 22/11/2006 tarihli 12882 yevmiye numarası ile tasdi edilmiş karar defterinin 10. sayfasında yer alan 13/3/2009 tarihli kararın, davalı vekilinin vekaletnamesi arkasında dayanak gösterilen Ankara 13. Noterliğinin 22/11/2006 tarihli 12882 yevmiye numarası ile tasdi edilmiş karar defterinin 12. sayfasında yer alan 16/3/2009 tarihli kararın, noterliklerden, ...'dan veya vekilinden, ilgili apartman yöneticiliğinden celbedilerek gönderilmesi (yani bahsi geçen 4307 yevmiye sayılı Noter
+
+ihtarnamesinin, 13/3/2009 tarihli kararın, 16/3/2009 tarihli kararın tüm sayfalarının imzaları atan kişilerin imzaları ve kimlikleri de görünecek şekilde gönderilmesi gerekmektedir),
+...'un apartman yöneticisi seçildiğine varsa başka belgelerin tüm sayfaların ile birlikte , ...'dan veya vekilinden, ilgili apartman yöneticiliğinden celbedilerek gönderilmesi,
+...'un apartman yöneticisi seçildiğine dair belgelerde imzası bulunan kişilerin kat maliki veya kat maliklerinin vekilleri olup olmadıklarına dair belgelerin ...'dan veya vekilinden, ilgili apartman yöneticiliğinden celbedilerek imzaları atan kişilerin imzaları ve kimlikleri de görünecek şekilde gönderilmesi,
+Dava tarihinde, dava tarihinden önce veya yargılama esnasında yahut yargılamadan sonra başka bir kişinin/ başka kişilerin yönetici seçilip seçilmediği ... vekilinden ve ilgili apartman yöneticiliğinden ve gerekirse davacı taraftan sorularak ilgili belgelerin tüm sayfalarının kararı imzalayanların kimlikleri ve imzaları da görünecek şekilde gönderilmesi, ayrıca imzası bulunan kişilerin kat maliki veya kat maliki vekili olup olmadığını gösteren belgelerin de gönderilmesi,
+Yukarda istenen belgeleri de içerir şekilde tüm apartman karar defterlerinin celbi ile gönderilmesi,
+Dosyada bahsi geçen Bölge Çalışma Müdürlüğü soruşturma evrakının, şikayet dilekçesi, rapor, işveren beyanlarına göre tutulan tutanak, delil kabul edilerek rapora esas alınan tüm belgeleri de içerecek şekilde, ilgili, ekli ve dayanağı tüm belgeler ile birlikte gönderilmesi,
+Demirkan Arslan isimli şahsın temyiz dilekçesinde "2011 yılı başında apartman yöneticisi olarak Hamza Tuğsat seçildi ve davacının mirasçılarına 27000 TL. ödenerek ibraname alındı" yönündeki beyanı karşısında, ... adlı kişinin yanitici seçildiğine dair belgenin, imzalayanların kimlikleri ve imzaları da görünecek şekilde gönderilmesi, ayrıca imzası bulunan kişilerin kat maliki veya kat maliki vekili olup olmadığını gösteren belgelerin, davacı mirasçılarından alınan ibranamenin, davacı mirasçılarına yapılan ödemeye/ödemelere dair belgelerin gönderilmesi,
+Davacının iş aktinin feshedilmesine dair apartman/kat malikleri kurulu kararının, imzalayanların kimlikleri ve imzaları da görünecek şekilde gönderilmesi, ayrıca imzası bulunan kişilerin kat maliki veya kat maliki vekili olup olmadığını gösteren belgelerin gönderilmesi,
+Evvelce kat maliklerine gerekçeli kararı tebliğ edilmiş ise, bu tebliğlere ilişkin belgelerin gönderilmesi için dosyanın ilk derece Mahkemesi'ne GERİ ÇEVRİLMESİNE 06/05/2014 gününde oybirliğiyle karar verildi.
