@@ -1,0 +1,14 @@
+1. Hukuk Dairesi 2013/8450 E. , 2014/9257 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ-TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, mirasbırakanı (eşi)...'in 1020 ada 36 parsel sayılı taşınmazdaki 9 numaralı bağımsız bölümün maliki iken, taşınmazı ilk eşinden olma davalı çocuklarına satış suretiyle temlik ettiğini, devirden çok kısa bir süre sonra da kendisi ile evlendiğini, muris tarafından yapılan temlikin gerçek bir satış olmayıp, asıl amacın kendisinden mal kaçırmak olduğunu ileri sürerek, miras payı oranında tapu iptali ve tescil isteğinde bulunmuştur.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, mirasbırakanın yaptığı temlikin mirastan mal kaçırma amaçlı ve muvazaalı olduğu gerekçesiyle davanın kabulüne ilişkin verilen karar, Dairece; ''...davacının evlenmeden önce ücret karşılığı yaşlı ve hasta olan miras bırakanın bakıcılığını yaptığı, daha sonra miras bırakan ile evlendiği, mirasbırakan tarafından temlikin yapıldığı tarihte davalılar dışında mirasçı olabilecek başka kimsenin bulunmadığı gözetildiğinde ve bu durum yukarıdaki ilkelerle birlikte değerlendirildiğinde miras bırakanın mirasçılarından mal kaçırmak amacıyla hareket ettiğini söyleyebilme olanağı yoktur. Hal böyle olunca, davanın reddine karar verilmesi gerekirken delillerin takdirinde hataya düşülerek davanın kabulüne karar verilmiş olması doğru değildir.'' gerekçesi ile hüküm bozulmuş, mahkemece bozma kararına direnilmesine karar verilmiş, ancak Yargıtay Hukuk Genel Kurulunun 10.10.2012 günlü ve 2012/1-492 E- 2012 696 K. sayılı kararı ile Dairenin bozma kararında gösterilen nedenlere dayalı olarak direnme kararı bozulmuş, bunun üzerine mahkemece bozma kararına uyulmak suretiyle davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 06.05.2014 Salı günü için yapılan tebligat üzerine temyiz eden davacı ... ve vekili Avukat ... ile temyiz edilenler vekili Avukat ... geldiler, duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının temyiz itirazı yerinde değildir. Reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, 28.12.2013 tarihinde yürürlüğe giren Avukatlık Ücret Tarifesinin 14. maddesi gereğince gelen temyiz edilenler vekili için 1.100.00.-TL. duruşma avukatlık parasının ve aşağıda yazılı 0.90.-TL bakiye onama harcının temyiz edenden alınmasına, 06.05.2014 tarihinde oybirliğiyle karar verildi.
