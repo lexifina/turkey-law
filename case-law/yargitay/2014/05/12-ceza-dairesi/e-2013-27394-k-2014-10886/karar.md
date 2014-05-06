@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/27394 E. , 2014/10886 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 7.103,47 TL maddi ve 5.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 02.03.2012 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan Mersin 2. Ağır Ceza Mahkemesinin, 2008/197 Esas - 2011/126 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) Kasten öldürmeye teşebbüs ve 6136 sayılı Kanuna aykırılık suçlarından, 18.02.2008 – 12.06.2009 tarihleri arasında tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 08.03.2011 tarihinde kesinleştiği, tazminat davasının 02.03.2012 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmış, asgari ücret üzerinden maddi tazminata hükmedilmiş olması karşısında, hesaplamada hafta sonu, dini ve milli bayram tatilleri nedeniyle indirim yapılamayacağının dikkate alınmaması, temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin tazminat miktarına, eksik incelemeye ve kendileri lehine vekalet ücretine hükmedilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 06.05.2014 tarihinde oy birliğiyle karar verildi.
