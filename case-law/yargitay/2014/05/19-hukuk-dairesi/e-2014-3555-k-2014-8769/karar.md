@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2014/3555 E. , 2014/8769 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, taraflar arasında imzalanan finansal kiralama sözleşmesi gereğince müvekkilinin kullanımında olan otobüsün ihtiyati tedbir kararı üzerine yakalanıp davalıya yediemin olarak teslim edildiğini, malın iadesi için açılan davada itiraz üzerine ihtiyati tedbir kararının kaldırıldığını ve malın iadesi davasının müvekkili lehine red edildiğini, bunun üzerine davalının talebiyle tekrar başka dosyalardan ihtiyati tedbir kararları alındığını, itiraz üzerine bu ihtiyati tedbir kararlarının da kaldırıldığını belirterek fazlaya dair haklar saklı kalmak kaydıyla haksız ihtiyati tedbir kararı nedeniyle aracın kullanılamamasından doğan 10.000 TL maddi tazminatın ve uzun süre aracın bağlı kalmasından dolayı yapılan zorunlu onarım masrafları olan 3.500 TL nin faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili,ihtiyati tedbir kararının haksız olmadığını, kanuni hakkın kullanıldığını belirterek davanın reddine karar verilmesini istemiştir.
+Mahkemece, toplanan delillere göre, Finansal Kiralama Sözleşmesine dayalı temerrüt ihtarnamelerin sözleşmede bulunan adrese gönderilmesinin Yargıtay uygulamalarında yeterli görüldüğü, ancak daha sonra tebliğin yapılmasının zorunlu olunduğu şeklinde görüş değişikliği nedeniyle davalının sorumlu tutulmasının hukuken uygun olmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 06.05.2014 gününde oybirliğiyle karar verildi.
