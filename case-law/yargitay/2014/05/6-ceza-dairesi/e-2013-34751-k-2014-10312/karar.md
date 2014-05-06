@@ -1,0 +1,16 @@
+6. Ceza Dairesi 2013/34751 E. , 2014/10312 K.
+
+"İçtihat Metni"Tebliğname No : 6 - 2013/353499
+MAHKEMESİ : Antalya 1. Ağır Ceza Mahkemesi
+TARİHİ : 14/08/2013
+NUMARASI : 2013/262 (E) ve 2013/242 (K)
+SUÇ : Yağma
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulu'nun takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Oluşa ve dosya içeriğine göre, katılan D...A..'nin yakın bir tarihte arsa satışı yapıp parasının bir kısmını kumarda harcadığı, geriye kalan yaklaşık 30.000-35.000 TL paranın ise eşi olan diğer katılan Döndü tarafından alınıp belinde sarılı kuşak içinde saklandığı yönünde duyumlar alan sanıklar Adem ve İsmail'in bu paraya almayı kararlaştırarak yaptıkları plan dahilinde arkadaşları olan sanık Basri'yi de ikna edip, olay günü sanık İsmail'in elektrikli şok cihazı, sanık Basri'nin bıçak ve sanık Adem'in ise otomobil temin ettikleri, gece saat 23:00 sularında sanık Adem'in kullandığı araçla katılanların ikamet ettiği evin yakınına geldikleri, sanıklar İsmail ve Basri'nin araçtan inerek ellerine eldiven geçirip, tanınmamak için yüzlerini de atkı ve eşarp ile örttükten sonra evin ziline bastıkları, sanık Basri'nin kapıyı açan katılan D..A..'yi boğazından tutup itekleyerek yere düşürdüğü, sanık İsmail'in yere düşen katılan D..A..'ye elektro şok cihazı ile sürekli elektrik verip “ya parayı vereceksin ya da canını alacağız” diyerek tehditte bulunduğu, bu arada sanık Basri'ninde evin içinde yakalayıp ağzını eliyle kapattıktan sonra boğazına bıçak dayadığı katılan Döndü'ye “ya para ya canın” dediği, sanıkların olayın başından beri evde bulunan parayı ele geçirmeyi amaçladıkları ve bu doğrultuda eylemlerine devamla, katılan Döndü'nün korkup belinde sarılı olan içinde yaklaşık 1.500-2.000 TL değerinde altın bileziği ile 300-400 TL civarında parası bulunan kuşağı çıkarıp sanık Basri'ye vermesi üzerine, sanıkların katılanları bırakıp evden ayrılarak kendilerini dışarda bekleyen sanık Adem'in kullandığı araca binip kaçtıkları ve nakit para ile bileziği satıp elde ettikleri parayı paylaştıkları olayda;
+1-) Sanıkların suç işleme kasıt ve iradelerinin aynı malvarlığına yönelik paraya özgülendiği, eylemlerinin tek bir yağma suçunu oluşturduğu düşünülmeden, yazılı biçimde uygulama yapılması,
+2-) Diğer sanıklarla birlikte önceden verdikleri karar uyarınca yağma suçuna doğrudan iştirak eden sanık A.. İ.. hakkında 5237 sayılı TCK'nın 37/1. maddesi yerine aynı Yasanın 39/2-c maddesiyle uygulama yapılması,
+3-) Sanıklar A.. İ.. ve İ.. İ.. hakkında, 5237 sayılı TCK’nun 58/2-b maddesi uyarınca infaz tarihinden itibaren üç yıllık sürenin geçmesi nedeniyle mükerrirlik uygulaması yapılamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar A.. İ.. ve İ.. İ.. savunmanı ile sanık B.. B.. ve savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle istem gibi BOZULMASINA, 06.05.2014 gününde oybirliğiyle karar verildi.
