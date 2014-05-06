@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2014/5205 E. , 2014/7062 K.
+
+"İçtihat Metni"MAHKEMESİ : Fatsa 1. Asliye Hukuk Mahkemesi
+TARİHİ : 17/12/2013
+NUMARASI : 2012/251-2013/498
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı İ.. Y.. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada davacıya ait aracın hasarlandığını açıklayıp, fazlaya dair haklarını saklı tutarak 10.000 TL değer kaybı ile 2.891 TL araç kiralama bedelinin 4.1.2012'den işleyecek yasal faizi tahsiline karar verilmesini talep etmiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kısmen kabulü ile, 2.891 TL araç kiralama bedelinin 4.1.2012'den, 6.000 TL değer kaybının dava tarihinden işleyecek yasal faizi ile davalı İsmail den tahsiline, davalı sigorta hakkındaki davanın reddine karar verilmiş; hüküm, davalı İsmail vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı İsmail vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan değer kaybı ve araç kiralama bedeli istemine ilişkindir. Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının “sigortanın kapsamı” başlıklı A.1.maddesi uyarınca, sigortacı, poliçede tanımlanan motorlu aracın işletilmesi sırasında, bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olmasından dolayı, 2918 sayılı Karayolları Trafik Kanunu'na göre işletene düşen hukuki sorumluluğu, zorunlu sigorta limitlerine kadar temin eder. Araçta meydana gelen hasar bedeli gibi bu hasardan kaynaklanan değer kaybı zararını da ZMSS teminatı kapsamındadır.
+Dairemizce de benimsenen HGK.'nun 4.11.2009 tarih ve 2009/16-428 esas 2009/483 karar sayılı ilamı gereği; değer kaybı zararından davalı sigorta şirketinin sorumlu tutulmadığı hükmü sadece davalı (işleten) ismail vekili temyiz etmiş, davacı tarafında temyiz edilmemiştir. Müteselsil sorumluluk hükümlerinin geçerli olduğu iş bu davada davalı vekilinin, davalılar arasındaki rücu ilişkisinde aleyhine sonuç doğuracak nitelikte olan hükmü temyiz etmekte hukuki yararı mevcuttur.Bu sebeple iş bu dava yönünden icrai nitelikte olmasa da davalılar aracındaki iç ilişki yönünden dava konusu değer kaybı zararından davalı sigorta şirketinin de sorumlu olduğunun tespiti gerekmektedir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenle davalı ismail vekilinin sair temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenle aynı davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı İ.. Y..'e geri verilmesine 6.5.2014 gününde oybirliğiyle karar verildi.
