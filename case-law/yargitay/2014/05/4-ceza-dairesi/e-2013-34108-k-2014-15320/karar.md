@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2013/34108 E. , 2014/15320 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : İş ve çalışma hürriyetinin ihlali
+HÜKÜMLER : Mahkumiyet, temyiz isteğinin reddi
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz süresinin geçmesi,
+Nedeniyle Yerel Mahkemece verilen temyiz isteğinin reddine ilişkin karara karşı yapılan itirazın, tebliğnameye uygun olarak REDDİNE, Yerel Mahkemenin redde ilişkin kararının ONANMASINA, 06/05/2014 tarihinde oybirliğiyle karar verildi.
