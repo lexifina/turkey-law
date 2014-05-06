@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2013/14511 E. , 2014/16246 K.
+
+"İçtihat Metni"Tebliğname No : 6 - 2011/276452
+MAHKEMESİ : Delice Asliye Ceza Mahkemesi
+TARİHİ : 09/06/2011
+NUMARASI : 2011/18 (E) ve 2011/81 (K)
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+15.02.2011 tarihinden iki hafta önce Delice İlçesi mülki sınırları içinde kalan Çerikli Beldesi ile Herekli Köyü yolu üzerinde Türk Telekom'a ait faal telefon kablosunun çalınmasından birkaç gün sonrasında Yerköy İlçesi sınırları içinde Y. köyü ile D. köyü arasında kalan kısımda bulunan Türk Telekom'a ait faal telefon kablosunun çalınması olayı nedeniyle yapılan soruşturmada; sanıklar E. D., O. K. ve S. G. hakkında hırsızlık; çalıntı kabloyu satın aldığı iddiası ile sanık N.. Ö.. hakkında Delice Asliye Ceza Mahkemesinin 2011/14 sırasında kamu davası açıldığının; diğer taraftan Y. İlçesi sınırları içinde meydana gelen hırsızlık nedeniyle sanıklar hakkında yetkisizlik kararı verilip Yerköy Cumhuriyet Başsavcılığına gönderilmesi üzerine, Yerköy Cumhuriyet Başsavcılığının N.. Ö.. hakkında yetkisizlik kararı ile soruşturma evrakını Delice Cumhuriyet Başsavcılığına gönderdiğinin ve Yerköy İlçesi sınırları içinde gerçekleşen hırsızlığa konu kabloları satın aldığından iş bu davanın açıldığının dosya kapsamından anlaşılması karşısında; aynı mağdura ait çalınan kabloların bir defada satın alındığının tespiti halinde eylemin tek bir suç eşyasının satın alınması suçunu ya da bir suç işleme kararı kapsamında aynı suçun değişik zamanda birden fazla işlendiğinin tespiti halinde 5237 sayılı TCK'nın 43/1 maddesi kapsamında zincirleme şekilde bir kez bir kez suç eşyasının satın alınması suçunu veyahut ta olayın gelişimine göre sanığın kastını yenilemek suretiyle birkaç defada satın aldığının tespiti halinde ise her bir eyleminin ayrı suç eşyasının satın alınması suçunu oluşturacağı gözetilip, Delice Asliye Ceza Mahkemesinin 2011/14 esas sayılı dosyası ile bu dava dosyasının birleştirilmesi ve sanığın hukuki durumunun belirlenmesi gerekirken eksik inceleme sonucu yazılı biçimde hüküm kurulması,
+Bozmayı gerektirmiş, sanık N.. Ö..’ın temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, 06.05.2014 tarihinde oybirliğiyle karar verildi.
