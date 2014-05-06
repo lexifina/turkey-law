@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2014/931 E. , 2014/3478 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa 4. Asliye Ticaret Mahkemesi
+TARİHİ : 14/01/2013
+NUMARASI : 2012/21-2013/16
+
+-KARAR-
+
+7201 sayılı Tebligat Kanunu'nun 35. maddesinin 1. fıkrasında, kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimsenin, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecbur olduğu, bu takdirde bundan sonraki tebliğlerin bildirilen yeni adrese yapılacağı, 11.01.2011 tarihinde 6099 sayılı Kanun’un 9. maddesiyle değişik Tebligat Kanunu’nun 35. maddesinin 2. fıkrasında ise, adresini değiştiren kimsenin yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshasının eski adrese ait binanın kapısına asılacağı ve asılma tarihinin tebliğ tarihi sayılacağı öngörülmüştür.
+Somut olayda, asıl davada davalılar G.. Y.. ve N.. S..'in usulüne uygun olarak dava dilekçesinin tebliğ edildiği adreslerine gönderilen tebligatların yeni adres bırakmadan adresten taşındıkları gerekçesiyle iade edilmesi üzerine adrese dayalı kayıt sistemindeki yerleşim yeri adresleri araştırılmadan aynı adreslerine Tebligat Kanunu'nun 35. maddesine göre tebligat yapılmıştır. Adı geçen asıl davada davalıların yeni adreslerini bildirmemiş oldukları anlaşılmış ise de, adres kayıt sistemindeki yerleşim yeri adreslerinin bulunup bulunmadığı, yani Tebligat Kanunu’nun 35/2. maddesindeki şartların oluşup oluşmadığı araştırılmadan gerekçeli kararın anılan maddeye göre adı geçen davalılara tebliği usulsüz olmuştur.
+O halde mahkemece, ilgili Nüfus Müdürlüğü'nden veya UYAP sisteminden anılan davalıların adrese kayıt sistemindeki yerleşim yeri adreslerinin araştırılması, tebligat yapılan adres ya da farklı bir adres bildirilmesi halinde bu adreslere gerekçeli kararın ve asıl davada davacı vekilinin temyiz dilekçesinin, Tebligat Kanunu'nun 21/2 ve Yönetmeliğin ilgili hükümlerine uygun olarak tebliğ edilmesi, temyiz ve cevap sürelerinin geçmesinin beklenilmesi, anılan davalıların hükmü temyiz etmeleri halinde temyiz dilekçesinin eklenmesi, adrese dayalı kayıt sisteminde kayıtlı yerleşim yeri adreslerinin tespit edilememesi halinde ise başka işlem yapılmadan iadesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 06.05.2014 tarihinde oybirliğiyle karar verildi.
