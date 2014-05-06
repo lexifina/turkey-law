@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/1843 E. , 2014/5538 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dava konusu 113 ada 4 ve 5 parsel sayılı taşınmazların tespitlerine esas alınan 27.09.1988 tarih 68 sayılı tapu kaydı ve diğer kayıtlar ile mahkemece keşifte uygulandığı belirtilen 27.09.1988 tarih 58 sayılı tapu kaydının ilk oluştuğu günden itibaren tüm tedavülleri ile birlikte varsa haritalarının Tapu Kadastro Genel Müdürlüğü ve Tapu Müdürlüğünden,
+2- Dava konusu 113 ada 4 ve 5 parsel sayılı taşınmazların tespitlerine esas alınan 27.09.1988 tarih 68 sayılı tapu kaydı ve diğer kayıtlar ile mahkemece keşifte uygulandığı belirtilen 27.09.1988 tarih 58 sayılı tapu kaydının revizyon görüp görmediğinin Tapu Sicil Müdürlüğünden sorulup saptanması, revizyon görmüş ise dava konusu taşınmaz ile revizyon gördüğü dava dışı taşınmazlara komşu taşınmazların tespit tutanakları varsa dayanakları kayıtların Tapu Müdürlüğünden, dava konusu taşınmaz ile revizyon gördüğü dava dışı taşınmazlara komşu taşınmazları bir arada gösterir geniş kapsamlı birleşik haritanın Kadastro Müdürlüğü'nden getirtilerek dosyaya konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 06.05.2014 gününde oybirliği ile karar verildi.
