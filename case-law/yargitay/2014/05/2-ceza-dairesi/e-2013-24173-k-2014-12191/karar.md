@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2013/24173 E. , 2014/12191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması ve kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Tekerrüre esas alınan.. Asliye Ceza Mahkemesinin 05.12.2005 gün ve 2005/709-1034 sayılı 1 yıl hapis cezasına ilişkin mahkumiyet kararının suç tarihinden sonra 10.05.2007 tarihinde kesinleştiği bu nedenle de tekerrüre esas teşkil etmediği ancak sanığa ait adli sicil kaydına göre,... Asliye Ceza Mahkemesinin 07.06.2006 tarih, 2005/836 esas ve 2006/566 karar sayılı 6 ay hapis cezasına ilişkin mahkumiyet kararının tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK'nun 321.maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı kanunun 322.maddesine göre düzeltilmesi mümkün olduğundan, "Sanığın... Asliye Ceza Mahkemesinin 2005/709-1034 E.K. Sayılı 10/05/2006 tarihinde kesinleşmiş geceleyin konut dokunulmazlığını ihlal suçundan verilen 1 yıl hapis cezasına ilişkin tekerrüre esas sabıkası bulunduğu anlaşılmakla, TCK'nun 58/6. Fıkrası gereğince sanığın cezasının mükerrirlere özgü infazından sonra DENETİMLİ SERBESTLİK TEDBİRİ UYGULANMASINA, TCK'nun 58/8.fıkrası gereğince sanığın mahkum olduğu cezanın infazı ile Denetimli Serbestlik Tedbirinin uygulanmasının kanunda gösterildiği şekilde yapılmasına," ilişkin bölümün hüküm fıkrasından çıkartılarak, "....Asliye Ceza Mahkemesinin 07.06.2006 tarih, 2005/836 esas ve 2006/566 karar sayılı 6 ay hapis cezasına ilişkin mahkumiyet kararının tekerrüre esas alınarak sanık hakkında aynı kanunun 58/7.maddesi uyarınca mükerrirlere ilişkin infaz rejiminin, cezanın infazından sonra da denetimli serbestlik tedbirinin uygunlanmasına" karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06.05.2014 tarihinde oybirliğiyle karar verildi.
