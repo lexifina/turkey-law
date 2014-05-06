@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2013/19423 E. , 2014/9116 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-... vekilinin temyizine göre yapılan incelemede;
+Sanığa atılı suçun niteliğine göre suçtan doğrudan doğruya zarar görmeyen ve katılma hakkı bulunmayan ... müdahilliğine karar verilmesi hükmü temyiz hakkı vermediğinden ... vekilinin temyiz isteğinin 5320 sayılı yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK.nun 317.maddesi uyarınca REDDİNE,
+II-Sanığın temyizine göre yapılan incelemede ise;
+Tekerrüre esas alınan ... 2.Asliye Ceza Mahkemesi'nin 2009/432 Esas ve 2010/218 sayılı kararının, mühür bozma ve elektrik hırsızlığı suçlarına ilişkin mahkumiyet hükümlerini içerdiği gözetilerek, kararda hangi mahkumiyet hükmünün tekerrüre esas alındığının gösterilmemesi ve adli para cezasına ilişkin olarak TCK.nun 58.maddesi tekerrür hükümlerinin uygulanmayacağı nazara alınmadan karar verilirken tayin olunan cezalarda ayrım yapmadan sanığın cezasının TCK.nun 58/6 maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Yasaya aykırı ve sanığın temyiz itirazları yerinde ise de, bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca; ilama konu suçlardan cezası ağır olan elektrik hırsızlığı suçundan kurulan mahkumiyet hükmünün tekerrüre esas alınması gerekli ise de; hükümden sonra 05.07.2012 tarih ve 28344 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6352 sayılı Kanunun 82.maddesi ile sabıkaya konu eylemi düzenleyen 5237 sayılı TCK.nun 142/1-f maddesi yürürlükten kaldırılıp 5237 sayılı TCK.nun 163/3.maddesinde yeniden düzenlenmesi anılan 6352 sayılı kanunun geçici 2.maddesi hükmüne nazaran tekerrüre esas alınmasına yasal olanak bulunmadığı nazara alınarak tekerrüre esas alınan ilamdaki mühür bozma suçunun tekerrüre esas alınarak ve sanık hakkında hükmedilen hapis cezasının TCK.nun 58.maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesi ibarelerinin hükme eklenmesine karar verilmek suretiyle, sair kısımları aynen bırakılan hükmün DÜZELTİLEREK ONANMASINA, 06.05.2014 günü oybirliğiyle karar verildi.
