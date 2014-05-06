@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2014/56 E. , 2014/8829 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+... ve müşterekleri, asli müdahiller ... ve müşterekleri ile ... (... oğlu ) ve müşterekleri kayyımı ... Defterdarı, ... ve müşterekleri aralarındaki tapu iptali ve tescil davasının reddine dair ... 1. Asliye Hukuk Mahkemesi'nden verilen 26.03.2012 gün ve 8/105 sayılı hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davacılar vekili ile asli müdahiller vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 06.05.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden ... ve müşterekleri vekili Avukat ... ve ... ve müşterekleri vekili Avukat ... ve karşı taraftan ... (... oğlu) ve müşterekleri kayyımı Avukat ..., ... ve müşterekleri vekili Avukat ..., ... vekili Avukat ..., ..., ..., ..., ... geldiler. Başka kimse gelmedi Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına, her ne kadar mahkeme gerekçesinde dava konusu ... ada ... parselin evveli ... ada ... parsel olduğu doğru olarak belirlenmiş ise de, bu parselin öncesinin ... ada ... parsel olmaması sebebiyle bu yönden red gerekçesi usul ve yasaya aykırı ise de, mahkemenin fiili durum ve zilyetlik göz önüne alınarak davacı lehine malik sıfatıyla zilyetliğin oluşmadığına yönelen gerekçesi dosya kapsamına uygun bulunduğuna göre davacılar vekili ile asli müdahiller vekilinin yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan hükmün ONANMASINA, taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve HUMK'nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama
+karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, aşağıda dökümü yazılı 24,30 TL peşin harcın onama harcına mahsubu ile kalan 0,90 TL'nin temyiz eden davacılar ... ve müşterekleri ile asli müdahiller ... ve müştereklerinden ayrı ayrı alınmasına, 06.05.2014 tarihinde oybirliğiyle karar verildi.
