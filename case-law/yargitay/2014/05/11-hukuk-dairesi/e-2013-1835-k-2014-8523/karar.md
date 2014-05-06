@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2013/1835 E. , 2014/8523 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 09/11/2012 tarih ve 2012/328-2012/461 sayılı kararın duruşmalı olarak incelenmesi davacı vekili tarafından istenmiş olup, duruşma için belirlenen 06.05.2014 günü başkaca gelen olmadığı yoklama ile anlaşılıp hazır bulunan davalı vekili Av. ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili ile davalı ... arasında cam kırılması sigorta poliçesi düzenlendiğini, iki ayrı tarihte otele ait camların kırılması nedeniyle davalı şirkete başvurmalarına karşın oluşan hasar bedelinin ödenmediğini ileri sürerek, 102.723 TL’nın hasar tarihinden itibaren işleyecek en yüksek ticari mevduat faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda hasar tarihlerinde bölgede depremlerin meydana geldiği ve cam kırılmaları nedeninin binanın taşıyıcı sistemleri ile aynı salınıma maruz kalan cam bloklarının düşük şiddetli depremlerin dahi uyguladıkları enerji karşısında elastik davranamayarak önce gözle görünmeyen ancak zaman içerisinde belirgin hale gelen çatlamaların büyümesi ile oluştuğu, bu hasarların cam sigortası genel şartları 3/f maddesi dikkate alındığında teminat dışı olduğu gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, takdir olunan 1.100,00 TL duruşma vekalet ücretinin davacıdan alınarak davalıya verilmesine, aşağıda yazılı bakiye 4,05 TL temyiz ilam harcının temyiz edenden alınmasına, 06.05.2014 tarihinde oybirliğiyle karar verildi.
