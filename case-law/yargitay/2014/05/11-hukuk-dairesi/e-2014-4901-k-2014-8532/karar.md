@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/4901 E. , 2014/8532 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 02/07/2012 gün ve 2011/203-2012/139 sayılı kararı onayan Daire’nin 25/11/2013 gün ve 2013/12863-2013/21296 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili şirkete ait olan "Genel Cerrahi 1-2" adlı eserin aynısının davalı tarafından "Genel Cerrahi Ders Notu I-II" adı altında yayınlandığını, davalı tarafça basılan kitapların tarihlerinin müvekkili kitaplarından sonraki tarihler olduğunu, davalı eyleminin FSEK 71. maddesine aykırılık oluşturduğu gibi haksız rekabet yarattığını ileri sürerek FSEK 68. maddesi gereğince şimdilik 10.000,00 TL maddi tazminatın haksız fiil tarihinden itibaren işleyecek avans faizi ile tahsilne karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece,davacının 11.250,00 TL tazminatın talep edilebileceği, ancak fazlaya ilişkin hakları saklı kalmak şartıyla 10.000 TL talep edildiği gerekçesiyle 10.000 TL'nin haksız fiil tarihinden itibaren işleyecek avans faizi ile davalıdan tahsiline karar verilmiş,davalı vekilinin temyizi üzerine Dairemizce oyçokluğu ile onanmıştır.
+Davalı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 06/05/2014 tarihinde oybirliğiyle karar verildi.
