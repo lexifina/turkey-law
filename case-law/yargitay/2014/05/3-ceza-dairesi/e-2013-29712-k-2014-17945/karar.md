@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2013/29712 E. , 2014/17945 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyete dair.
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer itirazların reddine, ancak;
+Sanık hakkında tekerrür hükümleri uygulanırken, 5275 sayılı Kanunun 108/2 ve 5237 sayılı TcK'nin 58/7 maddeleri dikkate alınarak, tekerrüre esas mahkumiyetlerden en ağır cezayı içeren ... Asliye Ceza Mahkemesinin 26.04.2006 tarih, 2006/38 Esas ve 2006/266 Karar sayılı ilamı ile hükmolunan 2 yıl hapis cezasına ilişkin mahkumiyet hükmünün tekerrüre esas alınması gerektiği gözetilmeden, ... Asliye Ceza Mahkemesinin 12.10.2006 tarih ve 2000/872 Esas, 2006/485 karar sayılı ilamı ile 15 ay hapis cezasının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasının sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bendinin karar metninden çıkarılarak yerine "... Asliye Ceza Mahkemesinin 26.04.2006 tarih, 2006/38 Esas ve 2006/266 Karar sayılı ilamı ile kurulan mahkumiyet hükmünden dolayı sanığın cezasının 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra sanık hakkında denetimlik serbestlik tedbiri uygulanmasına, tekerrüre esas alınan ceza açısından kazınılmış hak nedeniyle 5275 sayılı Kanunun 108/2. maddesi yönünden ... Asliye Ceza Mahkemesinin 12.10.2006 tarih ve 2000/872 Esas, 2006/485 Karar sayılı ilamı ile hokmolunan 15 ay hapis cezasının dikkate alınmasına" ibaresinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 07.05.2014 gününde oybirliğiyle karar verildi.
