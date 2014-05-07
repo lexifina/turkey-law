@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2014/6186 E. , 2014/11700 K.
+
+"İçtihat Metni" Genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş etme suçundan sanık ... hakkında 16.03.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 170/1...c madde ve fıkrası uyarınca hükümlülüğüne dair; (...) 14. Asliye Ceza Mahkemesinin 24.05.2013 gün, 2009/1033 esas, 2010/216 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+
+Sanığın aralarında husumet bulunan ...’ın da çalıştırdığı mağdura ait işyerine korkutmak için tabanca ile ateş etmesinin, TCK.nun 106/2...a maddesinde düzenlenen silahla tehdit suçunu oluşturup oluşturmadığı tartışılmadan yazılı şekilde TCK.nun 170/1...c maddesi uyarınca cezalandırılmasına karar verilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan temyiz itirazları yerinde görülmediğinden reddiyle hükmün (ONANMASINA), 07.05.2014 gününde oybirliğiyle karar verildi.
