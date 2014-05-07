@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/2202 E. , 2014/8657 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 01/11/2013 tarih ve 2012/667-2013/585 sayılı kararın Yargıtayca incelenmesi davacılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacılar vekili, müvekkillerinin murisinin davalıların malik ve sürücüsü olduğu araçta yolcu iken geçirilen kaza sonucu vefat ettiğini, asıl davalarının ... 2. Asliye Hukuk Mahkemesi'nin 1997/449-2002/25 sayılı dosyasında görüldüğünü, o davada fazlaya ait haklarını saklı tuttuklarını ileri sürerek; 32.165,96 TL maddi tazminatın davalılardan faizi ile birlikte tahsilini talep ve dava etmiştir.
+Davalılar, yargılamaya katılmamış, davaya cevaplarını bildirmemişlerdir.
+Mahkemece, Dairemiz bozma ilamına uyularak ve dosya kapsamına göre, davalı ...'nın dava tarihinden önce öldüğü, ölü aleyhine dava açılamayacağı, diğer davalı yönünden verilen kararın kesinleştiği gerekçesiyle; davanın davalı ...yönünden reddine, davalı ... yönünden ise daha önce karar verildiği gibi davanın kısmen kabulüne, davacı ... bakımından 212,50 TL, Kıymet bakımından 809,43 TL, Denizer bakımından 1.206,77 TL, eş Yaşar bakımından 28.373,04 TL'nin temerrüt faizi ile birlikte davalı ...'dan tahsiline karar verilmiştir.
+Kararı, davacılar vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve Dairemizin bozma ilamının 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun yürürlük tarihi olan 01.10.2011 tarihinden sonra, 24.05.2012 tarihli bulunmasına göre, davacılar vekilinin yerinde görülmeyen temyiz itirazlarının reddine karar vermek gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının reddi ile hükmün ONANMASINA, istek halinde aşağıda yazılı 497,40 TL harcın temyiz eden davacılara iadesine, 07/05/2014 tarihinde oybirliğiyle karar verildi.
