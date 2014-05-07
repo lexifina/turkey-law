@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2013/14609 E. , 2014/16472 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazılğını bozmak, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dairemizce de benimsenen ve Yargıtay CGK'nın 26.03.2013 günlü, 2012/6-1232 esas ve 2013/106 karar sayılı içtihadında da belirtildiği üzere, çalınan malın 3. kişiye satılması halinde; 5237 sayılı TCK'nın 168. maddesinin uygulanabilmesi için hırsızlık suçunun failinin, sattığı yeri veya kişiyi söyleyerek çalınan malın, hırsızlık suçunun mağduruna iadesini sağlaması yetmez. Failin bizzat pişmanlık göstererek, satın alan iyiniyetli ise; sattığı yeri veya kişiyi söyleyerek çalınan malın hırsızlık suçunun mağduruna iadesini sağlaması yanında aynen geri verme veya tazmin suretiyle satın alanın zararını da gidermesi, kötü niyetliyse; satın alandan elde ettiği para veya sağladığı menfaati, kazanç müsaderesine konu edilmek üzere soruşturma makamlarına teslim etmesi gerekir. Somut olayda, satın alan hakkında TCK'nın 165. maddesinden işlem yapıldığına göre kötü niyetli kabul edilip yukarıda anlatıldığı üzere satın alandan elde ettiği para veya sağladığı menfaati, kazanç müsaderesine konu edilmek üzere soruşturma makamlarına teslim etmesinin söz konusu olmaması karşısında; tebliğnamedeki sanık ...'a yönelik hırsızlık suçu bakımından istenen bozma düşüncesine iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanıklar ... ve ... müdafiilerinin temyiz istemleri yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye kısmen uygun kısmen aykırı olarak ONANMASINA, 07.05.2014 gününde oybirliğiyle karar verildi.
