@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2014/6997 E. , 2014/8832 K.
+
+"İçtihat Metni"Davacı ..., birleşen dosya davacısı ... vek. Av. ... ile davalılar 1)..., 2)..., 3)..., 4)..., 5)... 6)... vek. Av. ... aralarındaki alacak davası hakkında ... 1. Sulh Hukuk Mahkemesinden verilen 23.05.2012 gün ve 2010/1372 E., 2012/719 K. sayılı hükmün davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+Dairemizin 19.02.2014 tarihli 2014/63 E.- 2014/3171 K. sayılı ilamıyla birleşen davanın davacısı ...'a gerekçeli karar ve davalılar vekili temyiz dilekçesinin tebliği ile birleştirilen ve davacısı ... olduğu anlaşılan ... 2. Sulh Hukuk Mahkemesi'nin 2010/1383 E., 2011/1358 K. sayılı dosyasının dosyaya eklenmesi istenilmiş ise de; bu geri çevirme kararının kısmen yerine getirildiği, ikmali istenen birleşen dava dosyasının dosya arasına alınmadığı görülmüştür. Bu durum karşısında heyetçe incelemesine gerek görülen ... 2. Sulh Hukuk Mahkemesi'nin 2010/1383 E., 2011/1358 K. sayılı dosyasının titizlikle araştırılarak herhangi bir aksamaya yol açılmadan temin edilip dosyaya eklendikten sonra yeniden gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 07.05.2014 gününde oybirliğiyle karar verildi.
