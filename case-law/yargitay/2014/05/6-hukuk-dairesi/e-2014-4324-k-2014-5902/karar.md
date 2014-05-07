@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2014/4324 E. , 2014/5902 K.
+
+"İçtihat Metni"MAHKEMESİ : Karamürsel (İcra Hukuk) Asliye Hukuk Mahkemesi
+TARİHİ : 04/11/2013
+NUMARASI : 2013/63-2013/93
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklılar tarafından, davalı borçlu hakkında, kira alacağının tahsili amacıyla tahliye istekli olarak başlatılmış olan icra takibine davalı borçlunun itirazı üzerine davacı alacaklılar İcra Mahkemesine başvurarak itirazın kaldırılması ve tahliyeye hükmedilmesini istemiştir. Mahkemece,davanın reddine karar verilmesi üzerine, karar davacılar vekili tarafından temyiz edilmiştir.
+Davacı alacaklılar, Karamürsel İcra Müdürlüğünün 2012/1230 esas sayılı icra takip dosyasında, 17.12.2012 tarihli takip talebi ile, aylık 2011 yılı Ağustos ila 2012 yılı Aralık ayları arası artış şartı gereği ödenmesi gereken bakiye kira parası olan 1.314,40 TL'nin davalı kiracıdan tahsilini talep etmiştir. Davalı borçlu süresi içinde vermiş olduğu itiraz dilekçesinde 2010 yılı kira dönemi için sözlü anlaşma sonucu arttırım yapılmadığını,takibe konu 2011 ve 2012 dönemlerine ait kira bedellerinin ise Tüfe oranında arttırım yapılarak ödendiğini,davacıların kira alacağı olmadığını belirterek borca itiraz etmiştir. Kira sözleşmesinde aylık kira parasının 1.100 TL olarak belirlendiği,sözleşmenin hususi şartlar bölümünün 6.maddesinde,kontrat bitiminde kira bedeli artışının TEFE-TÜFE ortalamasına göre yapılacağı kararlaştırılmıştır. Bu artış şartı belli ve muayyen olup geçerlidir,tarafları bağlar. Mahkemece,kira sözleşmesindeki artış oranı esas alınmak suretiyle takip konusu aylara ait kira miktarının hesaplattırılarak bakiye kira bedelinin belirlenmesi ve sonucuna göre bir karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 07/05/2014 tarihinde oybirliğiyle karar verildi.
