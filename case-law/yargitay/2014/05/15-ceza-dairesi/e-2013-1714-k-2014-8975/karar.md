@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2013/1714 E. , 2014/8975 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın müşteki şirketin ana kasa sorumlusu olduğu, müşteki şirketin yemek firmaları ile yemek ve alış-veriş çeki konusunda anlaşmaları olduğu, verilen yemek çeklerinin müşteki şirket personelince anlaşmalı yerlerde yenilen yemek karşılığında veya şirkette alış-veriş karşılığı kullanıldığı, daha sonra kullanılan bu çeklerin sanığın sorumlusu olduğu ana kasada toplandığı, buradan da periyodik aralıklarla ilgili firmaya fatura edildiği ve parasının alındığı, müşteki şirket yetkililerince yapılan bir kontrol sırasında suç tarihinden önce kullanılan yemek çeki kuponunun sanığa teslim edildiği halde ilgili firmalara fatura edilmediği, çeklerin kasada olmadığı, sanığın bu çeklerin nerede olduğunu bilmediğini beyan ettiği, yemek çeklerinin kaybına neden olarak müşteki şirketi zarar uğrattığı, bu eylemi ile hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda, sanık savunması, tanıkların beyanları ve katılan şirketin şikayet dilekçesinde ileri sürdüğü hususlar ile tüm dosya kapsamına göre, karton kutular içinde kilitsiz odada muhafaza edilen yemek çeklerinin sanık tarafından
+kasten kaybedildiği konusunda kesin, inandırıcı, şüpheden uzak, mahkumiyete yeterli delil bulunmadığı, eylemin katılan şirket ve sanık arasında hukuki ihtilaf niteliğinde bulunduğuna ilişkin mahkemenin kabulunde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 07.05.2014 tarihinde oy birliğiyle karar verildi.
