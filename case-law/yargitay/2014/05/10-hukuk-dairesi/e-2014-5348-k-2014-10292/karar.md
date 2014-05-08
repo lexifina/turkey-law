@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2014/5348 E. , 2014/10292 K.
+
+"İçtihat Metni"Mahkemesi : Karabük İş Mahkemesi
+Tarihi : 03.12.2013
+No : 2012/6-2013/282
+
+Dava, sigorta başlangıç tarihinin ve hizmetlerinin tespiti istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla UYAP Doküman sisteminden temin edilen kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu’nun 01.10.2008 tarihinde yürürlüğe giren Geçici 7’nci maddesinde; bu Kanunun yürürlük tarihine kadar 506, 1479, 2925, 2926 ve 5434 sayılı Kanunlar ile 506 sayılı Kanunun geçici 20’nci maddesine göre sandıklara tâbi sigortalılık başlangıçları ile hizmet süreleri, fiilî hizmet süresi zammı, itibarî hizmet süreleri, borçlandırılan ve ihya edilen süreler ve sigortalılık sürelerinin tabi olduğu kanun hükümlerine göre değerlendirileceği yönündeki hükmün öngörülmüş olması ve genel olarak kanunların geriye yürümemesi (geçmişe etkili olmaması) kuralı karşısında davanın yasal dayanağı 506 sayılı Kanunun 79 ve 108’uncu maddeleridir.
+506 sayılı Kanun’un 4’üncü maddesi ile “işveren; ...sigortalıları çalıştıran... kişiler...” olarak tanımlanmış olup, hizmet tespitine yönelik davalarda, çalışma ilişkisinin nitelik ve süresinin belirlenmesinde, bu yöndeki işyeri bilgi ve belgelerine ulaşılmasında, bir başka deyişle, davanın sübutu, kanıtlama yükümlülüğü ve verilen kararın infazı açısından, işverene husumet yöneltilmesi gerekir. Ancak sigorta başlangıç tarihinin tespitine ilişkin işe giriş bildigesine dayalı mülga 506 sayılı Kanunun 108'inci maddesi kapsamındaki uyuşmazlıklarda işverenin zorunlu hasım olarak bulunması gerekmez. Zira işveren sigortalı işe giriş bildirgesini süresinde yöntemine uygun olarak Kuruma intikal ettirmiştir. Uyuşmazlığı belirgin olarak Sosyal Güvenlik Kurumu çıkardığından husumetin doğrudan Kuruma yöneltilmesi gerekli ve yeterlidir.
+Davaya konu somut olayda; davacının işe giriş bildirgesine istinaden sigorta başlangıç tarihinin 20.08.1976 olduğunun tespitine ilişkin istemi nazara alınarak, delillerin değerlendirilmesi ve işverene husumet yöneltilmesi gerekmeksizin davanın esası hakkında bir karar verilmesi gerekirken, açıklanan maddi ve hukuki olgular gözetilmeksizin eksik inceleme ve yanılgılı değerlendirme ile yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir.
+O halde davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 08.05.2014 gününde oybirliğiyle karar verildi.
