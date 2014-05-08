@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2014/855 E. , 2014/5301 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... Yönetimi ve davalı Hazine vekilleri tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+1) Dava konusu taşınmazı gösterir birleşik ve geniş kadastro pafta örneğinin kadastro müdürlüğünden getirtilerek,
+2) Çekişmeli taşınmazın bulunduğu yörede yapıldığı anlaşılan orman tahdidine ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilân tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin getirtilerek,
+3) Dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek; keşif sırasında uygulandığı bildirilen en eski tarihli memleket haritaları ile hava fotoğrafları üzerine birinci bent gereğince getirtilen birleşik pafta ölçekleri eşitlenip, (Net-Cad veya benzeri programlar kullanılarak) aktarılarak, tüm taşınmazın aynı harita üzerinde komşu parselleri ile birlikte (1/10.000 - 1/25.000 ölçekli olarak ayrı ayrı) gösterecekleri müşterek imzalı rapor ve kroki düzenlettirilmesi ve hava fotoğrafları ve memleket haritasında görülen yeşil ya da koyu renkli alanların ne anlama geldiği, taşınmaz üzerinde var ise ağaçların sayısı miktarı ve cinsi de belirlenerek, taşınmazın bölümlere ayrılması halinde ayrı ayrı belirtilmek suretiyle, açıklamalı rapor alınması,
+Ayrıca, kesinleşmiş orman kadastrosu, varsa aplikasyon ve 2/B madde haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde dava konusu taşınmazın ve komşu taşınmazların orman kadastrosu ve aplikasyon hattına göre konumu, orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle kendilerinden müşterek imzalı krokili ek rapor alınması,
+4) Dava dosyasından davalı olduğu anlaşılan ve dava konusu 205 ada 1 parsel sayılı taşınmaza komşu bulunan 205 ada 2 parsel sayılı taşınmazın helen davalı ise dava dosyasının, kesinleşmiş ise tapu kaydının,
+bu dosyaya konulması; ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 08/05/2014 günü oy birliği ile karar verildi.
