@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2013/18035 E. , 2014/12633 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Yapılan duruşmaya toplanan delillere mahkemenin soruşturma sonuçlarına uygun oluşan kanaat ve takdirine göre diğer itirazlar yerinde görülmemiştir, ancak;
+Sanık hakkında mükerrirliğe esas alınan ...Asliye Ceza Mahkemesi'nin 15.05.2008 tarih, 9-158 sayılı ilam ile ilgili olarak, mahkemesince gönderilen 22.08.2011 tarihli yazıda, ilamın 16.09.2008 tarihinde kesinleştirilerek infaza verildiği ancak sanığın temyizi üzerine infaz evraklarının geri istenerek dosyanın Yargıtay'a gönderildiğinin belirtilmesi nedeniyle UYAP üzerinde yapılan incelemede, kararın Yargıtay 13. Ceza Dairesi'nin 19.02.2013 tarih, 32796- 3477 sayılı ilamı ile onanmasına karar verildiği anlaşılmakla, anılan kararın, yargılamaya konu suçun işlendiği 27.05.2011 tarihinden sonra, 19.02.2013 tarihinde kesinleşmesi nedeniyle tekerrüre esas alınmasının mümkün olmadığı, ancak sanığın adli sicil kaydına esas ...Asliye Ceza Mahkemesinin 30.07.2009 tarih, 31-203 sayılı ilamının tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’ nun 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün olduğundan, sanığın ... Asliye Ceza Mahkemesi'nin hırsızlık suçundan 6 yıl 3 ay hapis cezasına ilişkin 30.07.2009 tarih, 31-203 sayılı ilamının mükerrirliğe esas alınmasına, ancak karşı temyiz bulunmaması nedeniyle 1412 Sayılı CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 Sayılı Kanunun 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, ... Asliye Ceza Mahkemesinin 15.05.2008 tarih 9-158 sayılı ilamına konu 1 yıl hapis cezası esas alınarak belirlenmesine, karar verilmesi suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 08.05.2014 gününde oybirliğiyle karar verildi.
