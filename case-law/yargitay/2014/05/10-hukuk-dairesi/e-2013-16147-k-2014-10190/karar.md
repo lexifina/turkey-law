@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/16147 E. , 2014/10190 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... adına Av. ... 2-...ve Yem San. Tic. A.Ş arasındaki dava hakkında Batman İş Mahkemesinden verilen 27.09.2011 günlü ve 2008/543 Esas 2011/730 Karar sayılı hükmün, davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı Kurum vekilinin, 28.11.2011 tarihinde tavzih talepli dilekçe sunduğu, davacı Kurum vekilinin bu talebi yönünden herhangi bir karar verilmediği anlaşılmakla; Şu halde mahkemece, davacı Kurum vekilinin tavzih talepli dilekçesi ile ilgili bir karar verilerek, verilen kararın taraflara tebliğ edilip, temyiz süresi geçtikten ve gerektiğinde Hukuk Muhakemeleri Kanununun geçici 3. maddesi gözetilerek, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 08.05.2014 gününde oybirliğiyle karar verildi.
