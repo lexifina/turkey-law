@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2014/3674 E. , 2014/5923 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Anadolu 15. İcra Hukuk Mahkemesi
+TARİHİ : 12/12/2013
+NUMARASI : 2013/716-2013/913
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir. Mahkemece Dairemizin 20.03.2013 tarihli bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Dairemizin 20.03.2013 gün, 2013/2832 esas, 2013/4912 karar sayılı bozma ilamında "01.07.2012 tarihinde yürürlüğe giren 6098 Sayılı Türk Borçlar Kanunu'nun yürürlüğü ve uygulama şekli hakkındaki 6101 Sayılı Kanun'un 7. maddesinde Türk Borçlar Kanunu'nun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76. faize ilişkin 88. temerrüt faizine ilişkin 120. ve aşırı ifa güçlüğüne ilişkin 138. maddelerinin görülmekte olan davalarda da uygulanacağı hüküm altına alınmıştır. Bu durumda 818 Sayılı Borçlar Kanunu'nun 88. maddesinde düzenlenen faiz konusunun davanın halen derdest olması karşısında 6098 Sayılı Türk Borçlar Kanunu çerçevesinde değerlendirilerek bir karar verilmesi" gerekçesi ile kararın bozulmasına karar verilmiştir.
+Mahkemece bozma ilamına uyulmasına karar verilmiş, ancak bozma ilamı gerekleri yerine getirilmeden ve Dairemiz bozma ilamındaki bozma gerekçesi hatalı değerlendirilerek, 818 Sayılı Borçlar Kanununun 88. maddesinde düzenlenen ve ihtirazı kayıt dermeyen etmeyen davacının ana borcu almakla faizlerinin de tahsil edilmiş sayılacağı gerekçesiyle davanın reddine karar verilmiştir. Mahkemece bozma ilamına uyulduğuna göre bozma içeriğinde açıklanan Türk Borçlar Kanununun 88 ve 120. maddesi gereğince, takipte istenilen aylık faiz oranının tespit edilerek sonucuna göre bir karar verilmesi için kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 08.05.2014 tarihinde oybirliğiyle karar verildi.
