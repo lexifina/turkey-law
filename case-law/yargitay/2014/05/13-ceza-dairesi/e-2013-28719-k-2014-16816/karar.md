@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2013/28719 E. , 2014/16816 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/150627
+MAHKEMESİ : İstanbul Anadolu 23. Asliye Ceza Mahkemesi
+TARİHİ : 12/02/2013
+NUMARASI : 2012/865 (E) ve 2013/55 (K)
+SUÇ : Karşılıksız yararlanma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+02 07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla işlenen Suçlara ilişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun’un geçici 2. maddesinin 1. ve 2 fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi olduğu gözetilerek, sanığa “kurum tarafından hesaplanan normal tarifeye göre vergisiz ve cezasız kaçak kullanım bedelim ödeyerek şikayetçi kurumun zararını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verilmesi gerektığı gözetilerek, sanığın kurumun zararını giderip gidermediği hususunda yazılan müzekkere cevabı beklenmeden ve sonucuna göre de; 07.04.2007 günlü borçtan dolay, kaldırılmış sayacın yerine zati sayaç takmak suretiyle elektrik kullanıldığına dair kaçak elektrik tespit tutanağı kapsamı ve sanığın savunması karşısında; kaçak kullanım şeklinin saptanmas, için tutanak düzenleyici tanıklar dinlenip, sanığın halen aynı adreste bulunduğunun tespiti halinde, iş yerine ait sayacın suçtan önceki ve sonraki birer yıllık tüketimi gösterir tüketim ekstreleri getirtilip, tutanak tanıklarını da dinlemek suretıyle mahallinde yapılacak keşifte bilirkişi marifetiyle kurulu güç belirlenip, tüketim föyleri incelendikten ve tüketimin kurulu güçle orantılı olup olmadığı ve tüketimde suç tarihinden sonra yükselme olup olmadığı ve sanığın karşılıksız yararlanma kastının bulunup bulunmadığı saptandıktan sonra diğer delillerle birlikte hukuki durumunun belirlenmesi gerekirken, eksik incelemeyle yazılı şekilde karar verilmesi,
+
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 08.05.2014 gününde oy birliğiyle karar verildi.
