@@ -1,0 +1,19 @@
+4. Hukuk Dairesi 2013/12853 E. , 2014/7488 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 26/03/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 15/05/2013 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 08/05/2014 gününde oyçokluğuyla karar verildi.
+(M)
+
+KARŞI OY YAZISI
+
+Dava; haksız şikayet nedenine dayalı manevi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş, davalı tarafından temyiz edilmiştir.
+
+-/-
+-2-
+2013/12853-2014/7488
+
+Şikayet hakkı, diğer bir deyimle hak arama özgürlüğü; Anayasa’nın 36. maddesinde; “Herkes, meşru vasıta ve yollardan faydalanmak suretiyle yargı mercileri önünde davacı veya davalı olarak iddia ve savunma ile adil yargılanma hakkına sahiptir”şeklinde yer almıştır. Hak arama özgürlüğü bu şekilde güvence altına alınmış olup; kişiler, gerek yargı mercileri önünde gerekse yetkili kurum ve kuruluşlara başvurmak suretiyle kendilerine zarar verenlere karşı haklarının korunmasını, yasal işlem yapılmasını ve cezalandırılmalarını isteme hak ve yetkilerine sahiptir.
+Anayasanın güvence altına aldığı hak arama özgürlüğünün yanında, yine Anayasanın “Temel Haklar ve Hürriyetlerin niteliği” başlığını taşıyan 12. maddesinde herkesin kişiliğine bağlı dokunulmaz, devredilmez, vazgeçilmez temel hak ve özgürlüklere sahip olduğu belirtildikten başka, 17. maddesinde de, herkesin yaşama, maddi ve manevi varlığını koruma ve geliştirme hakkına sahip bulunduğu da düzenleme altına alınmış bulunmaktadır. Türk Medeni Kanunu’nun 24. maddesinde, kişilik haklarına yapılan saldırının unsurları belirtilmiş ve hukuka aykırılığı açıklanmıştır. 25.maddesinde ise, kişilik haklarına karşı yapılan saldırının dava yolu ile korunacağı açıklanmış, BK.nun 49. maddesinde ise saldırının yaptırımı düzenlemiştir.
+Hak arama özgürlüğü ile kişilik haklarının karşı karşıya geldiği durumlarda; hukuk düzeninin bu iki değeri aynı zamanda koruma altına alması düşünülemez. Daha az üstün olan yararın, daha çok üstün tutulması gereken yarar karşısında o olayda ve o an için korumasız kalmasının uygunluğu kabul edilecektir. Hak arama özgürlüğü, diğer özgürlüklerde olduğu gibi sınırsız olmayıp kişi salt başkasını zararlandırmak için bu hakkı kullanamaz. Bu hakkın hukuken korunabilmesi ve yerinde kullanıldığının kabul edilebilmesi için şikayet edilenin cezalandırılmasını veya sorumlu tutulmasını gerektirecek yeterli kanıtların mevcut olması da zorunlu değildir. Şikayeti haklı gösterecek bazı emare ve olguların zayıf ve dolaylı da olsa varlığı yeterlidir. Bunlara dayanarak başkalarının da aynı olay karşısında davalı gibi davranabileceği hallerde şikayet hakkının kullanılmasının uygun olduğu kabul edilmelidir. Aksi halde şikayetin hak arama özgürlüğü sınırları aşılarak kullanıldığı, kişilik değerlerine saldırı oluşturduğu sonucuna varılmalıdır.
+Yukarıdaki ilkeler ışığında somut olaya bakıldığında; davalının eşinin Bismil Devlet Hastanesi'nde Patoloji Uzmanı olarak çalıştığı dönemde döner sermaye ücretlerinin ödenmesi konusunda ve diğer bazı konularda verdiği dilekçelerine hiç cevap verilmemesi ya da olumsuz cevap verilmesi üzerine eşi olan davalının İl Sağlık Müdürlüğü'ne yakınmalarını dile getirdiği anlaşılmakla davanın tümden reddi gerektiği düşüncesiyle çoğunluğun onama kararına katılmıyorum. 08/05/2014
