@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2014/2862 E. , 2014/5257 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı Orman Yönetimi ve davalı Hazine tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Dairece yapılan incelenmesinde dosya arasında orman kadastrosuna itiraza ilişkin Kadastro Mahkemesinin 1998/190 - 2000/4 sayılı kararı ile eski tarihli tapunun iptaliyle orman niteliğinde tescile ilişkin Asliye Hukuk Mahkemesinin 2002/63 - 2004/74 sayılı kararlarından örneklerin yer aldığı gözlenmiştir. Sözü edilen mahkeme kararlarının temyize konu dava ile bağlantısı kurulamamaktadır.
+Temyiz incelemesi yapılabilmesi için;
+1) Yukarıda sözü edilen kadastro mahkemesi ve asliye hukuk mahkemesine ait dava dosyalarının dosyaya getirtilmesi ve mahkemece, bu kararların temyize konu dava dosyasına ne sebeple konulduğu, temyize konu uyuşmazlık ile bir ilgisinin bulunup bulunmadığının açıklanması,
+2) İncelenmesine gerek görülen ve çekişmeli taşınmazın bulunduğu yörede 1996 yılında ilk kez yapıldığı anlaşılan orman kadastro çalışması ile daha sonra 5304 sayılı Kanunla değişik 3402 sayılı Kanunun 4. maddesi hükmüne göre yapılan çalışmaların herbirine ilişkin ayrı ayrı işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilân tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneklerinin dosyada yer alması,
+3) Daha sonra, dava dosyasının orijinal orman kadastro haritları ve orijinal pafta örneği ile birlikte raporları hükme dayanak yapılan orman ve fen bilirkişilerine verilerek; 1996 yılında yapılıp kesinleşmiş ilk orman kadastrosu ile sonraki çalışmaya ait haritalar ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde dava konusu taşınmazın ve komşu taşınmazların orman kadastrosu ve aplikasyon hattına göre konumu, orman kadastro haritasındaki sınır noktaları ile kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle kendilerinden müşterek imzalı krokili ek rapor alınıp (orijinal orman kadastro haritaları ve pafta esas alınarak) dosyaya konulması,
+Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 08/05/2014 günü oy birliği ile karar verildi.
