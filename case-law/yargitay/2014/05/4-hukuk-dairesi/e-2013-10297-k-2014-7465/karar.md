@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2013/10297 E. , 2014/7465 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun 2. Asliye Hukuk Mahkemesi
+TARİHİ : 19/03/2013
+NUMARASI : 2009/419-2013/179
+
+Davacı A.. G.. vekili Avukat S.. Ş. tarafından, davalılar A.. B.. vdl aleyhine 30/10/2009 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalılardan M.. K.. ve A.. B.. yönünden davanın reddine, davalılardan M.. Y.. yönünden davanın esası hakkında karar verilmesine yer olmadığına dair verilen 19/03/2013 günlü kararın Yargıtay’ca incelenmesi davacı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, basın yoluyla kişilik haklarına saldırı iddiasına dayalı manevi tazminat istemine ilişkindir. Mahkemece; davalılardan M.. K.. ve A.. B.. yönünden davanın reddine, davalılardan M.. Y.. yönünden davanın esası hakkında karar verilmesine yer olmadığına karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dosya kapsamından; davaya konu yayın nedeniyle davalılardan A.. B.. ve M.. Y.. hakkında, basın yoluyla hakaret suçundan açılan ceza davasında, Samsun 2. Asliye Ceza Mahkemesi'nin 2009/1538 E., 2011/40 K. sayılı kararı ile sanıkların mahkumiyetine karar verdiği, ancak dosyanın temyiz incelemesinde olduğu ve hükmün henüz kesinleşmediği anlaşılmaktadır. Her ne kadar, 818 s. Borçlar Kanunu'nun 53. maddesi (6098 s. TBK m.74 ) gereğince ceza mahkemesince verilecek beraat kararı hukuk hakimini bağlamamakta ise de; ceza mahkemesince belirlenecek maddi olgular hukuk hakimi yönünden bağlayıcıdır. Bu nedenle söz konusu ceza davasının neticesinin beklenmesi ve varılacak sonuca göre hüküm kurulması gerekir. Bu yön gözetilmeden karar verilmiş olması doğru görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre davacının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 08/05/2014 gününde oybirliğiyle karar verildi.
