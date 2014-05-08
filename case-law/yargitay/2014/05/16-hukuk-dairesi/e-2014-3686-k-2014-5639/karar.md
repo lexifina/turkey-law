@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/3686 E. , 2014/5639 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda ... Beldesi, ... Mahallesi çalışma alanında bulunan 2768 ada 10 parsel sayılı 12334,54 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmaz ile üzerindeki zeytin ağaçlarının ...’nın kullanımında olduğu şerhi verilerek tarla niteliği ile Hazine adına tespit ve tescil edilmiştir. Davacı ... ve müşterekleri, babalarının tutanakta soy isminin yanlış yazıldığını ve baba adının da yazılmadığını belirterek soy isminin ... olarak düzeltilmesi ve ... olan baba isminin eklenmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda dava konusuz kaldığından esas hakkında karar verilmesine yer olmadığına karar verilmiş; hüküm, davalı Tapu Sicil Müdürlüğüne izafeten Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 08.05.2014 gününde oybirliği ile karar verildi.
