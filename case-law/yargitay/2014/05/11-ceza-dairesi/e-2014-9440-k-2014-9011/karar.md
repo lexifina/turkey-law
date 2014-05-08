@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/9440 E. , 2014/9011 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/98723
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 06.03.2014 gün ve 2014-4496/16924 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 21.03.2014 gün ve KYB. 2014/98723 sayılı ihbarnamesi ile;
+Ödeme şartını ihlâl suçundan sanık H.. A.. hakkında yapılan yargılama sonucunda sanığın beraatine dair Kocaeli 3. İcra Ceza Mahkemesinin 22/10/2013 tarihli ve 2013/71 esas, 2013/808 sayılı kararına karşı yapılan itirazın kabulü ile sanık hakkındaki beraat kararının kaldırılmasına ilişkin Kocaeli 1. İcra Ceza Mahkemesinin 20/01/2014 tarihli ve 2014/5 değişik iş sayılı kararını kapsayan dosya incelendi.
+Yargıtay 11. Ceza Dairesinin 16/05/2013 tarihli ve 2013/11074 esas, 2013/8061 sayılı ilamında da belirtildiği üzere, Kocaeli 1. İcra Ceza Mahkemesince itirazın kabulüne karar verilmiş olunması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu'nun 271/2. maddesi uyarınca, itirazı yerinde gören merciin, aynı zamanda itiraz konusu hakkında da bir karar vermesi gerektiği gözetilmeden, yazılı şekilde hüküm kurulmasında isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, anılan kararın bozulması istenilmiş olmakla, Dairemize gönderilen dosya incelenerek gereği görüşüldü:
+İncelenen dosya içeriğine göre, kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Kocaeli 1. İcra Ceza Mahkemesinin 20.01.2014 tarihli ve 2014/5 Değişik İş sayılı kararının 5271 sayılı CMK’nun 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde takdir ve ifasına, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.05.2014 gününde oybirliğiyle karar verildi.
