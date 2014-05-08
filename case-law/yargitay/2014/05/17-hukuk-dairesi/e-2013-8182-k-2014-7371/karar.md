@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2013/8182 E. , 2014/7371 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabul kısmen reddine dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davacı vekili, davalıların murisi idaresindeki araçla müvekkilinin yolcusu olduğu aracın karıştığı trafik kazasında müvekkilinin yaralandığını belirterek çalışma gücü kaybı nedeni ile fazlaya dair haklarını saklı tutarak 1.000,00.-TL maddi tazminat, ayrıca 20.000,00.-TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile tahsilini talep etmiş, talebini ıslah dilekçesi ile arttırmıştır.
+Davalı ..., ...ve ...vekili, kazada müvekkilleri murisinin kusurunun bulunmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan kanıtlara ve benimsenen bilirkişi raporuna göre; davalıların murisi sürücünün % 100 kusurlu olduğu ve davacının % 14.3 oranında çalışma gücü kaybının bulunduğu kabul edilerek, davanın kısmen kabul kısmen reddi ile geçici ve sürekli çalışma gücü kaybı için 28.432,89.-TL maddi tazminat, ayrıca 10.000,00.-TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile tahsiline karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle manevi tazminat talebi ile ilgili olarak hüküm kurulurken olayın meydana geliş şekli, tarafların ekonomik ve sosyal durumları, olay nedeniyle duyulan acı ve elemin derecesi ve BK'nın 47. maddesindeki (6098 sayılı TBK m.56) özel haller dikkate alınmış bulunduğuna göre, davalılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1.969,00 TL kalan onama harcının temyiz eden davalılardan alınmasına 8.5.2014 gününde oybirliğiyle karar verildi.
