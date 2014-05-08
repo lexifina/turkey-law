@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2013/30426 E. , 2014/12920 K.
+
+"İçtihat Metni"MAHKEMESİ : Büyükçekmece 2. Asliye Hukuk Mahkemesi
+TARİHİ : 01/11/2013
+NUMARASI : 2012/1105-2013/930
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedellerinin tahsili ve 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davalarından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı (davacı) idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+Dava, kamulaştırmasız el atılan taşınmaz bedellerinin tahsili, birleşen dava ise, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, 1135 parsel yönünden kamulaştırmasız el atma, 7958 parsel yönünden ise kamulaştırma bedelinin tesbiti ve tescil davasının kabulüne karar verilmiş; hüküm, davalı (davacı) idare vekilince temyiz edilmiştir.
+Arsa niteliğindeki 7958 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek davacı (davalı) tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Dava konusu 1135 parsel sayılı taşınmaz Büyükçekmece Gölü Mutlak Koruma alanı olarak ayrılmış ise de; mahallinde yapılan keşif sonrası alınan bilirkişi raporlarına göre taşınmaza davalı(davacı) idarece fiilen el atılmadığı anlaşılmıştır.
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasanın 21. maddesi ile Kamulaştırma Kanununun geçici 6. maddesinde yapılan değişiklik ile; “Uygulama imar planlarında umumi hizmetlere ve resmî kurumlara ayrılmak suretiyle veya ilgili kanunların uygulamasıyla tasarrufu kısıtlanan taşınmazlar hakkında, 3/5/1985 tarihli ve 3194 sayılı İmar Kanununda öngörülen idari başvuru ve işlemler tamamlandıktan sonra idari yargıda dava açılabilir. Bu madde hükümleri karara bağlanmamış veya kararı kesinleşmemiş tüm davalara uygulanır.” hükmü getirilmiştir.
+Öte yandan Anayasa Mahkemesi’nin 25.09.2013 gün 2013/93 Esas, 2013/101 Karar sayılı ilamında da; “Kamulaştırmasız el atmadan söz edilebilmesi için taşınmaz zilyetliğinin idareye geçmesi ve taşınmazın fiilen kamu hizmetine tahsis edilmiş olması gerektiği; imar kısıtlamalarında taşınmazın zilyetliğinin malikte kalmaya devam etmekte olup, yalnızca malikin tasarruf yetkisinin, ilgili mevzuattan kaynaklanan bazı kısıtlamalara maruz kaldığı, bu nedenle imar kısıtlamalarından kaynaklanan tazminat davalarının idari yargıda açılabileceği” kabul edilmiştir.
+Yukarıda açıklanan nedenlerle, dava konusu 1135 parsel sayılı taşınmaz yönünden davanın idari yargıda görülmesi gerektiğinden, dava dilekçesinin görev yönünden reddi yerine, yazılı şekilde hüküm kurulması,
+Doğru görülmemiştir.
+Davalı (davacı) idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 08.05.2014 gününde oybirliğiyle karar verildi.
