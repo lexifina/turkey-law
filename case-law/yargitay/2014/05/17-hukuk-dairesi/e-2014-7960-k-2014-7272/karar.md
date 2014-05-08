@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2014/7960 E. , 2014/7272 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 5. Asliye Ticaret Mahkemesi
+TARİHİ : 02/01/2014
+NUMARASI : 2013/463-2014/2
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davalı K.. M.. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkiline kasko sigortalı araçta meydana gelen 2.510,44 TL hasar bedelinin aracın onarımını yapan servislere ödendiğini, davalı idarenin hiçbir işaretleme yapmadan yol üzerine bordür taşları bırakılması nedeniyle %100 kusurlu olduğunu belirterek 2.510 TL'nın ödeme tarihinden işleyecek avans faizi ile davalıdan tahsilini talep etmiştir.
+Davalı vekili, davanın hizmet kusuruna dayanılarak açıldığını, idari yargı mahkemelerinin görevli olduğunu, kusuru, hasar miktarını kabul etmediğini belirterek davanın yükleniciye ihbarını ve reddini savunmuştur.
+Mahkemece, dava dilekçesinin görev yönünden reddine karar kesinleştiğinde ve talep halinde dosyanın görevli Ankara Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş; hüküm, davalı K.. M.. vekili tarafından temyiz edilmiştir.
+Dava, 6102 Sayılı TTK'nun 1472.maddesine dayanılarak açılan rücuen tazminat istemine ilişkindir. Davacıya kasko sigortalı aracın hiçbir işaretleme yapılmadan, orta refüj bordür taşları yapım ve düzenlemesini yapan idare tarafından, yol üzerine bırakılan bordür taşlarına çarparak hasarlandığı iddiasıyla K.. M.. aleyhine açılan davada mahkemece, 6102 Sayılı TTK'nun 4., 5., 1472.maddeleri gereğince davaya bakma görevinin Asliye Hukuk Mahkemesine ait olduğu gerekçesiyle görevsizlik kararı verilmiş ise de; K.. M.. kamu tüzel kişisi olup, kamu hizmeti görmekle yükümlü bulunmaları nedeniyle, kamu hizmetleri sırasında verdikleri iddia olunan zararlardan dolayı oluşan sorumlulukları özel hukuk hükümlerine tabi değildir. Kamu tüzel kişilerinin yasalar tarafından kendilerine verilen görev ve yetkilerinin kullanılması sırasında oluşan zararlar niteliği itibariyle hizmet kusurundan kaynaklanan zararlar olup, bu zararların tazmini amacıyla anılan dairelere karşı 2577 Sayılı İdari Yargılama Usulü Hakkındaki Kanun'un 2.maddesine göre idari yargı yerinde tam yargı davası ikame edilmesi gerekmektedir. 6100 Sayılı HMK'nın 114.maddesinde dava şartları sayılırken yargı yolu, görevden önce düzenlenmiştir. Bir başka ifadeyle mahkemenin görevden önce yargı yolunun caiz olup olmadığı hususunda inceleme yapması gerekir.
+Bu durumda mahkemece, hizmet kusuruna dayanılarak davalı K.. M.. aleyhine açılan bu davada, adli yargının görevsiz olması sebebiyle yargı yolu bakımından dava dilekçesinin reddine karar vermesi gerekirken yazılı olduğu biçimde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı K.. M.. vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA 8.5.2014 gününde oybirliğiyle karar verildi.
