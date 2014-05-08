@@ -1,0 +1,7 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/124 E. , 2014/10239 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmiş ve isteğin kanuni süresinde olduğu anlaşılmış ise de hüküm tarihinde taşınmazın değeri kanunda mürafaa için öngörülen 17.220,00 TL'yi geçmediği anlaşıldığından duruşma isteminin reddine, dosyanın evrak üzerinde incelenmesine karar verildi. Gereği görüşüldü;
+Mahkemece bozma kararına uyulmuştur. Kural olarak bozma kararına uyulmakla orada belirtilen biçimde işlem yapılması yolunda lehine bozma yapılan taraf yararına kazanılmış hak aynı doğrultuda işlem yapılması yolunda yerel mahkeme için zorunluluk doğar. Öte yandan bozma dışında kalan yönler ise kesinleşir. Mahkemece bozma kararına uyulduğu halde gerekleri tam olarak yerine getirilmemiştir. Ne var ki önceki hükmün davacı taraf yararına bozulduğu, bozmadan sonra verilen hükmün ise sadece davalı tarafça temyiz edildiği ve temyiz dilekçesinin içeriği gözetildiğinde hükmün onanmasına karar vermek gerekmiştir.
+Hal böyle olunca; iddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın kısmen kabulüne karar verilmesinde bir isabetsizlik bulunmadığından davalı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 770,65 TL harcın davalı taraftan alınmasına, 08.05.2014 gününde oybirliğiyle karar verildi.
