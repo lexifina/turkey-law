@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2013/926 E. , 2014/7254 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki istihkak davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı 3.kişi vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı 3.kişi vekili,... 11. İcra Müdürlüğünün 2008/4946 sayılı takip dosyasından 2.7.2009 tarihinde haczedilen menkullerin müvekkiline ait olduğunu, haczin müvekkilinin işyerinde yapıldığını, ileri sürerek haczin kaldırılmasını talep etmiştir.
+Davalı alacaklı vekili, haciz sırasında hazır bulunan borçlunun davacının damadı olduğunu, aralarında muvazaalı ilişki bulunduğunu savunarak davanın reddini istemiştir.
+Mahkemece haczin borçlunun huzurunda yapıldığı, davacı ile borçlu arasında akrabalık bağı bulunduğu, mülkiyet karinesinin davalı alacaklı yararına olduğu, karine aksinin davacı 3. Kişi tarafından güçlü delillerle ispat edilemediği gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı 3. Kişi vekilince temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı 3.kişi vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 4,05 TL kalan onama harcının temyiz eden davacı 3.kişiden alınmasına 8.5.2014 gününde oybirliğiyle karar verildi.
