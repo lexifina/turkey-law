@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2014/10101 E. , 2014/13661 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 10. İcra Hukuk Mahkemesi
+TARİHİ : 13/11/2013
+NUMARASI : 2013/402-2013/1169
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla takibe karşı borçlunun , takip dayanağı bonoları şirket yetkilisi olarak imzaladığını ve şahsi sorumluluğu bulunmadığını ileri sürerek takibin iptali istemi ile icra mahkemesine başvurduğu anlaşılmaktadır.
+TTK'nun 776/1-g maddesi gereğince, takip konusu belgenin kambiyo vasfını taşıması için "senedi tanzim edenin imzasını" ihtiva etmesi zorunludur. Anılan maddede sorumluluk için sadece imzadan söz edilmiş, birden fazla imzanın bulunması koşul olarak öngörülmemiştir. TTK'nun 778. maddesi göndermesiyle bonolar hakkında da uygulanması gereken aynı Kanun'un 678. maddesi gereğince şirket yetkilisinin şirket kaşesi dışında senet üzerine atmış olduğu imza bizatihi kendisini sorumlu kılar. Yine TTK'nun 778. maddesi göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanun'un 701 ve 702. maddeleri gereğince, keşideci imzası dışında bononun ön yüzüne konulan her imza aval şerhi sayılır. Aval için sadece imza yeterli olup, ayrıca ad ve soyadın yazılması gerekli değildir.
+Senedin keşideci bölümünde şirket temsilcisinin elinden çıkmış iki imzanın bulunması halinde, imzalardan şirket kaşesi üzerine atılanın şirketi, açığa atılan diğer imzanın ise imza sahibinin şahsı adına atılmış olduğunun kabulü zorunludur. Zira, senetteki borçtan sorumlu olmak için keşidecinin tek imzası yeterli olup, birden fazla imza atılmasına gerek bulunmamaktadır.
+Bu açıklamalar ışığında sorumluluk doğması için keşidecinin atacağı tek imza yeterli olup, bononun ön yüzündeki ikinci imzanın atılması zorunluluğu olmadığından şirket kaşesi dışına atılan imza aval olarak değerlendirilir (HGK.nun 05/10/2011 tarih ve 2011/12-480 sayılı kararı).
+Somut olayda kambiyo takibine konu edilen bonolarda, borçluya ait iki imzanın da şirket kaşesi üzerinde değil açıkta olduğu görülmektedir.
+O halde, mahkemece, borçlunun itirazının reddine karar verilmesi gerekirken, yanılgılı değerlendirmeyle, itirazın kabulü yönünde hüküm tesisi isabetsizdir.
+Öte yandan HMK’nun 297. maddesinin (1). fıkrasının (e) bendi gereği hükümde “gerekçeli kararın yazıldığı tarihin” yer alması zorunlu olup, kanunun bu emredici hükmüne aykırı davranılması da doğru bulunmamıştır.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 08.05.2014 gününde oybirliğiyle karar verildi.
