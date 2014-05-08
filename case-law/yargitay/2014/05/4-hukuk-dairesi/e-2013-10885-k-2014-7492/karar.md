@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2013/10885 E. , 2014/7492 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı ... ..... tarafından, davalı ... vdl. aleyhine 16/03/2009 gününde verilen dilekçe ile haksız haciz nedeniyle tazminat istenmesi üzerine yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 21/12/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili, davalılar ..., ... ve ... vekilleri tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 25.20 TL'sinin davacıya, 735.00 TL'sinin de temyiz eden davalılara sorumlulukları oranında yükletilmesine, peşin alınan harçların bundan mahsubuna 08/05/2014 gününde oybirliğiyle karar verildi.
