@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2013/30164 E. , 2014/16842 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/152270
+MAHKEMESİ : İstanbul Anadolu 23. Asliye Ceza Mahkemesi
+TARİHİ : 20/03/2013
+NUMARASI : 2012/626 (E) ve 2013/155 (K)
+SUÇ : Karşılıksız yararlanma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Kaçak elektrik tespit tutanağında "sözleşmesiz sayaçtan elektrik kullanıldığının" belirtilmesi ve sanığın savunması karşısında; kaçak kullanım şeklinin saptanması için tutanak düzenleyici tanıklar dinlenip, sanığın halen aynı adreste bulunduğunun tespiti halinde, iş yerine ait sayacın suçtan önceki ve sonraki birer yıllık tüketimi gösterir tüketim ekstreleri getirtilip, tutanak tanıklarım da dinlemek suretiyle mahallinde yapılacak keşifle bilirkişi marifetiyle kurulu güç belirlenip, tüketim föyleri incelendikten ve tüketimin kurulu güçle orantılı olup olmadığı ve tüketimde suç tarihinden sonra yükselme olup olmadığı ve sanığın karşılıksız yararlanma kastının bulunup bulunmadığı saptanarak, 02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun’un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı kararı verilmesi gerektiği gözetilerek, sanığın, normal tarifeye göre vergisiz ve cezasız kaçak kullanım bedelini ödeyerek katılan kurumun zararını giderip gidermediği araştırılarak, gidermediği takdirde, “bilirkişiye tespit ettirilecek normal tarifeye göre vergisiz ve cezasız kaçak kullanım bedelini ödeyerek şikayetçi kurumun zararını giderdiği takdirde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+2- Sanık hakkında beraat kararına uygun gerekçe ve uygulama maddesi gösterilerek ceza tertibine yer olmadığı kararı verilmesi suretiyle hükümde çelişkiye neden olunması,
+Bozmayı gerektirmiş, katılan vekilin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 08.05.2014 gününde oybirliğiyle karar verildi.
