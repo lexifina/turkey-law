@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/5062 E. , 2014/5733 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 164 ada 1, 166 ada 2, 180 ada 1 ve 182 ada 1 parsel sayılı 3.197,40; 3.204,77; 7.043,77 ve 4.065,57 metrekare yüzölçümündeki taşınmazlar irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle ölü olduğu beyanlar hanesinde belirtilerek ... adına tespit ve tescil edilmiştir. Davacılar ... ve arkadaşları çekişme konusu taşınmazların kendi murisleri ... ’dan intikal ettiği iddiasına dayanarak tapu iptal ve tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli taşınmazlar üzerinde davacı tarafın zilyetliği bulunmadığı, davacı murisi ... 'ın 1965'te ölümünden sonra davalılar ve murisleri ... 'in 20 yılı aşkın zilyetliği bulunduğu belirlendiğine göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 08.05.2014 gününde oybirliğiyle karar verildi.
