@@ -1,0 +1,18 @@
+9. Ceza Dairesi 2013/10163 E. , 2014/5861 K.
+
+"İçtihat Metni"Tebliğname No : 9 - 2012/93589
+Mahkemesi : Cizre 2. Asliye Ceza Mahkemesi
+Tarihi : 23.11.2011
+Numarası : 2011/10 - 2011/7
+Suç : Silahlı terör örgütünün propagandasını yapma, 2911 sayılı Kanuna muhalefet, görevi yaptırmamak için direnme
+
+Dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında suç adının "silahlı terör örgütünün propagandasını yapma, 2911 sayılı Kanuna muhalefet, görevi yaptırmamak için direnme" yerine "Silahlı terör örgütüne üye olma" olarak yazılması ve 2911 sayılı Kanuna muhalefet suçundan kurulan hükümde uygulanan kanun maddesinin "33/1" yerine "33/a" olarak gösterilmesi mahallinde düzeltilmesi mümkün yazım hatası olarak kabul edilmiştir.
+TCK'nın 265. maddesine uyan suçun sanığın kastı da dikkate alındığında 6352 sayılı Kanunun geçici 1. maddesi kapsamında düşünce ve kanaat açıklama niteliğinde olmadığı ve yine anılan madde kapsamında düşünce ve kanaat açıklama yöntemi olarak kabul edilemeyecek olan 3713 sayılı Kanunun 7/2-a maddesine uygun terör örgütünün propagandasına dönüştürülen toplantı ve gösteri yürüyüşlerinde, kimliklerin gizlenmesi amacıyla yüzün kapatılması eyleminden açılan dosyanın bu suçlar yönünden 6352 sayılı Kanunun geçici 2/1. maddesi uyarınca hükmü veren mahkemeye gönderilmeyip incelenmesi gerektiği anlaşılmakla ve kimliğin gizlenmesi amacıyla yüzün kapatılması şeklinde işlenen silahlı terör örgütünün propagandasını yapma suçu için gereken saik de nazara alındığında; 3713 sayılı Kanunun 7. maddesinin 2. fıkrasına 6459 sayılı Kanunla yapılan değişiklikle örgüt propagandası ile oluşacak tehlikeyi somutlaştırmak amacıyla getirilen unsurun, aynı fıkranın (a) bendinde düzenlenen suç için öngörülmediği belirlenmekle;
+1- Görevi yaptırmamak için direnme ve 18.04.2011 tarihli terör örgütünün propagandasını yapma suçlarından;
+Sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+a) Tüm dosya içeriğine göre, görevi yaptırmamak için direnme suçunun örgütün korkutucu gücünden yararlanılarak işlendiğine dair delil bulunmamakta ise de suçun silahla ve birden fazla kişi ile birlikte işlendiğinin anlaşılması karşısında; TCK’nın 265/1. maddesi uyarınca tayin olunan temel cezanın, anılan maddenin 3. fıkrası uyarınca da artırılarak hüküm kurulması yerine yazılı şekilde uygulama yapılmak suretiyle eksik cezaya hükmedilmesi,
+b) Kabul ve uygulamaya göre de; Suç tarihinde onbeş yaşını doldurup onsekiz yaşını tamamlamadığı anlaşılan çocuk sanık hakkında tayin olunan kısa süreli hapis cezasının TCK'nın 50/3. maddesi gereğince aynı maddenin birinci fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesi gerektiğinin gözeltilmemesi,
+2- 2911 sayılı Kanuna aykırılık ve 04.06.2010 tarihli silahlı terör örgütünün propagandasını yapma suçlarından;
+Sanığa yüklenen suçların tarihi, işlenme yöntemi ve temel şekli itibariyle gerektirdiği cezanın süresine göre; hükümden sonra 05.07.2012 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6352 sayılı Kanunun geçici 1. maddesi kapsamında kaldığı ve anılan maddenin birinci fıkrasının "b" bendinde yer alan "kovuşturma evresinde, kovuşturmanın ertelenmesine karar verilir" şeklindeki düzenleme karşısında; sanığın hukuki durumunun 6526 sayılı Kanunun 2. maddesiyle değişik 5235 sayılı Kanunun 12. maddesindeki görev hususu da nazara alınarak yeniden takdir ve tayininde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin bu sebeplerden dolayı BOZULMASINA, görevi yaptırmamak için direnme suçu açısından CMUK’nın 326/son maddesi uyarınca kazanılmış hakkının saklı tutulmasına, 08.05.2014 tarihinde oybirliğiyle karar verildi.
