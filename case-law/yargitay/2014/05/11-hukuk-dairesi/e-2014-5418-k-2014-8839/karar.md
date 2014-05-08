@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/5418 E. , 2014/8839 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi’nce verilen 30/05/2013 tarih ve 2012/410-2013/199 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosyanın incelenmesinde duruşma için gerekli tebligat giderinin yatırılmamış olması nedeniyle 6100 sayılı Kanun'un geçici 3/2. maddesi delaletiyle uygulanması gereken HUMK'nın 3156 sayılı Kanun ile değişik 438/1. maddesi gereğince duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, dava konusu çekin müvekkilinin organize sanayi bölgesindeki iş yerinden dayısı dava dışı ... tarafından çalındığını, davalı ...'in kötü niyetli olduğunu, müvekkilinin istirdat davasına konu olan çeki davalıya borcuna karşılık ciro ederek vermediğini iddia ederek müvekkilinin hamili olduğu ...San. ve Tic. Ltd. Şti'ye ait Türkiye ... Bor Şubesi'ne ait olan ...nolu 30/08/2012 keşide tarihli 17.500,00 TL'lik çekin davalı tarafından müvekkiline iadesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, tüm dosya kapsamına göre, davacının çek bedelini ödediğine dair herhangi bir iddiada ve ispatta bulunmayışı ile çekin çalındığına yönelik iddialarını da ispat edemediği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz edenden alınmasına, 08/05/2014 tarihinde oybirliğiyle karar verildi.
