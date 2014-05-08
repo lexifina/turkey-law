@@ -1,0 +1,12 @@
+9. Ceza Dairesi 2014/4008 E. , 2014/5624 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/98943
+Mahkemesi : İstanbul Anadolu 35. Sulh Ceza Mahkemesi
+Tarihi : 13.03.2013
+Numarası : 2013/221 - 2013/154
+
+Yedieminlik görevini kötüye kullanmak suçundan sanık Z.. D..’in, 5237 sayılı Türk Ceza Kanununun 289/1, 62 ve 52/2. maddeleri gereğince 1.500.00 Türk lirası ve 500.00 Türk lirası adlî para cezası ile cezalandırılmasına dair İstanbul Anadolu 35. Sulh Ceza Mahkemesinin 13.03.2013 tarihli ve 2013/221 esas, 2013/154 sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, haczedilip yediemin olarak sanığa teslim edilen ev eşyalarının eşiyle birlikte sahibi bulunması nedeniyle TCK’nın 289. maddesinin birinci fıkrasının son cümlesi uyarınca, sanığın cezasından yarı oranında indirim yapılması gerektiğinin gözetilmemesinde, isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 07.03.2014 tarih ve 2014/4537/17067 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 20.03.2014 tarih ve 2014/98943 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, İstanbul Anadolu 35. Sulh Ceza Mahkemesinin 13.03.2013 tarih, 2013/221 esas ve 2013/154 sayılı kararının CMK’nın 309. maddesi uyarınca BOZULMASINA, CMK’nın 309/4-d maddesi uyarınca bozma nedenine göre uygulama yapılarak;
+Muhafaza görevini kötüye kullanma suçundan verilen temel cezanın, hükümlünün bu malın sahibi olması nedeniyle TCK’nın 289/1-2. cümlesi uyarınca yarı oranında indirilerek 1 ay 15 gün hapis ve 15 gün adli para cezası ile cezalandırılmasına, TCK’nın 62/1. maddesinin uygulanması ile cezası 1/6 oranında indirilerek 1 ay 7 gün hapis ve 12 gün adli para cezası ile cezalandırılmasına, kısa süreli hapis cezası TCK’nın 50/1-a ve 52/2. maddeleri uyarınca günlüğü takdiren 20 TL’den adli para cezasına çevrilmesi ile sonuç olarak 740 TL adli para cezası ile cezalandırılmasına; 12 gün adli para cezası ise TCK’nın 52/2. maddesine göre günlüğü takdiren 20 TL’den hesaplanmak suretiyle sonuç olarak 240 TL adli para cezası ile cezalandırılmasına, kararın diğer kısımlarının aynen bırakılmasına, infazın buna göre yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.05.2014 tarihinde oybirliğiyle karar verildi.
