@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2013/14518 E. , 2014/9139 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+KARAR
+
+Karar, davalı alacaklı vekili tarafından temyize cevap dilekçesi ile lehlerine olacak şekilde bozulması için temyiz edilmiştir. Temyiz karar harcı ile temyiz başvuru harcının yatırıldığına ilişkin dosya arasında herhangi bir tahsilât ya da para makbuzu bulunmamaktadır. Bu nedenle, hükmü temyiz eden davalı alacaklı vekilinin temyiz karar harcı ile temyiz başvuru harcını yatırmış ise buna ait tahsilat, saymanlık ya da para makbuzunun ilgilisinden ya da merciinden istenerek dosya arasına konulması, temyiz karar harcı hiç yatırılmamış ise HMK'nun 366. maddesi yollamasıyla aynı Kanunun 344. (HUMK'nun m.434/3.fıkrası) maddesi gereğince temyiz karar harcını yatırması için adına muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz karar harcının tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde istenen temyiz harçları tamamlanmadığı taktirde Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenilmesi, bu konuda 25.01.1985 tarih ve 5/1 sayılı Yargıtay İçtihatları Birleştirme Kararı'nın kapsamının göz önünde bulundurulması, verilen süre içinde harç ve giderler tamamlandığı takdirde buna ilişkin makbuzun eklenmesi, yatırılmazsa bile davacı tarafın temyizinin incelenebilmesi için;
+Tensip tutanağı ile verilen takibin durması kararı kapsamında üçüncü kişi tarafından dava dosyası ya da icra dosyasına teminat yatırılıp yatırılmadığının belirlenerek buna ilişkin makbuz, teminat mektubu, vs. şeklindeki belgenin aslının eklenmesinden sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 09.05.2014 gününde oybirliğiyle karar verildi.
