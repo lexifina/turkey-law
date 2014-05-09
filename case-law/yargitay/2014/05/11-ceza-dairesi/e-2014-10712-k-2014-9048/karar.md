@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2014/10712 E. , 2014/9048 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgeyi bozmak
+HÜKÜM : Düşme
+
+Cumhuriyet savcısının 06.03.2012 günlü oturumda tefhim olunan hükmü 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 310. maddede öngörülen bir aylık süreden sonra 17.05.2012 tarihinde temyiz ettiği anlaşılmakla, temyiz isteminin aynı Kanunun 317. maddesi uyarınca REDDİNE, 09.05.2014 gününde oybirliği ile karar verildi.
