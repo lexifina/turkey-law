@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/2459 E. , 2014/8849 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 3. Asliye Ticaret Mahkemesi’nce verilen 24/06/2010 gün ve 2007/121-2010/335 sayılı kararı bozan Daire’nin 17/09/2013 gün ve 2011/7920-2013/15866 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, ...A.Ş'nin, dava dışı kredi borçlusu ve aralarında müvekkilinin de bulunduğu kefiller aleyhine kredi borcunun tahsili amacıyla icra takibi başlattığını, takibin kesinleşmesi üzerine borcun kredi kullandıran banka şubesine ödendiğini, durumun takip dosyasına bildirilmemesi ve takibe devam edilmesi sonucu müvekkilinin iki ayrı taşınmazının ihale yoluyla satıldığını, kredi kullandıran bankanın bu krediden dolayı alacağının kalmadığına dair yazı vermesine rağmen takibi devam ettirdiğini, müvekkilinin takip nedeniyle borçlu olmadığının tespiti amacıyla açtığı davanın kabul edildiğini, kararın kesinleştiğini, usulsüz ve haksız icra takibi sonucu taşınmazın icra kanalıyla satılarak müvekkili mal varlığından çıktığını, anılan bankanın davalıyla birleştirildiğini, müvekkili zararının doğduğunu ileri sürerek, 1.000.000 YTL maddi zararın tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece davanın kısmen kabulüne dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizin 2011/7920 E,2013/15866 K sayılı ilamıyla ilamda yer alan gerekçelerle bozulmuştur.
+Davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, davalı harç ve cezadan muaf olduğundan harç ve ceza alınmasına yer olmadığına, 09/05/2014 tarihinde oybirliğiyle karar verildi.
