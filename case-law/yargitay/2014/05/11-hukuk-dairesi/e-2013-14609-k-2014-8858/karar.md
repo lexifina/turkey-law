@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2013/14609 E. , 2014/8858 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 7. Asliye Ticaret Mahkemesi’nce verilen 26/05/2009 gün ve 2007/343-2009/324 sayılı kararı onayan Daire’nin 04/07/2013 gün ve 2011/11368-2013/14216 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davalılardan ...tarafından verilen 16.08.2013 tarihli karar düzeltme dilekçesinin 6100 sayılı HMK'nın 32.maddesi uyarınca münasebetsiz evrak niteliğine dönüştüğü,dilekçe suretinin davalıya iadesi ile tebliğ tarihinden 15 gün içerisinde usulünce düzenlenmiş yeni bir karar düzeltme dilekçesi hazırlayıp karşı tarafa tebliği için gerekli posta masrafının yatırılması aksi takdirde karar düzeltme isteğinden vazgeçmiş sayılacağına dair 13.12.2013 tarihli Dairemiz kararının 10.02.2014 tarihinde davalıya tebliğ edildiği ancak yasal 15 günlük süresi içerisinde yeni bir karar düzeltme dilekçesi ile posta giderlerinin yatırılmadığı anlaşılmakla davalılardan ...'nın karar düzeltme isteminden vazgeçmiş sayılmasına karar vermek gerekmiştir.
+SONUÇ: Davalılardan ...'nın karar düzeltme isteminden vazgeçmesi nedeniyle vaki karar düzeltme isteminin reddine, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalı ... ya iadesine, 09/05/2014 tarihinde oybirliğiyle karar verildi.
