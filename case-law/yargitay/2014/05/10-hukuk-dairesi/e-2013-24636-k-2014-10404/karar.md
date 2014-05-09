@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/24636 E. , 2014/10404 K.
+
+"İçtihat Metni"
+1-... 2-... adlarına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında Tekirdağ İş Mahkemesinden verilen 23.10.2013 günlü ve 2011/268-2013/441 sayılı hükmün, davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Somut olayın incelenmesinde, davacının 1986'dan itibaren malul sayılması nedeniyle babasının sağlık yardımından faydalandırılmasına karar verildiği ve kontrol kaydı bulunmadığı, davacının 2011 yılındaki başvurusunun reddi üzerine işbu davanın açıldığı anlaşılmakta olup, davacının 1986'dan itibaren sağlık yardımından faydalandığı ve kontrol kaydı bulunmadığı gözetilerek, davacının 2011 yılında yeniden neden başvurduğunun ve buna ilişkin Kurum işleminin yada iptalinin bulunup bulunmadığının davacı vasisinden ve davalı Kurumdan sorularak alınan cevabi yazı eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 09.05.2014 gününde oybirliğiyle karar verildi.
