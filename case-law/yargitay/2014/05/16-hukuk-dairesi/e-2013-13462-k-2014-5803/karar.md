@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2013/13462 E. , 2014/5803 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında...Köyü çalışma alanında bulunan 201 ada 3 parsel sayılı 14.694,62 metrekare yüzölçümündeki taşınmaz, vergi kaydı, irsen intikal, taksim, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle tamamı 8 pay kabul edilerek payları oranında davalı ... ve müşterekleri adına tespit edilmiştir. Davacı ..., ... intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Yargılama sırasında Hazine, çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğunu ileri sürerek davaya katılmıştır. Mahkemece yapılan yargılama sonunda müdahil davacı Hazinenin davasının kabulüne, çekişmeli 201 ada 3 parsel sayılı taşınmazın tespitinin iptaline, Hazine adına tapuya tesciline karar verilmiş; hüküm, davalılardan ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli taşınmaz üzerinde ekonomik amaca uygun zilyetliğin bulunmadığı belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 12.05.2014 gününde oybirliğiyle karar verildi.
