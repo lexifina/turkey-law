@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2013/8102 E. , 2014/7512 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalılar ... ve ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın, müvekkilleri ... ve ...'in çocuğu, diğer müvekkillerinin kardeşi olan...'a çarparak ölümüne neden olduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere davacı baba... için 1.000,00 TL, davacı anne ... için 1.000,00 TL ve davacı çocukların her biri için 100,00'er TL destekten yoksun kalma tazminatı ile davacı baba... için 20.000,00 TL, davacı anne... için 20.000,00 TL ve davacı çocukların her biri için 3.000,00'er TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; davacı kardeşler yönünden maddi tazminat davasının reddine, davacı ... için 319,52 TL, davacı ... için 1.000,00 TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müteselsilen tahsiline, davacı ... için 7.000,00 TL, davacı ... için 7.000,00 TL, davacı kardeşlerin her biri için 1.500,00'er TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ... ve ...'dan müteselsilen tahsiline, karar verilmiş;
+hüküm, davalılar ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle, manevi tazminatın takdirinde 818 sayılı Borçlar Kanunu'nun 47.maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre, davalılar ... ve ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1.186,15 TL kalan onama harcının temyiz eden davalılar ... ve ...'dan alınmasına 12.5.2014 gününde oybirliğiyle karar verildi.
