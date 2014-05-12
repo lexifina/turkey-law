@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2014/6821 E. , 2014/5883 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ: Dava konusu ... Mahallesi 1735 ada 12 parsel sayılı taşınmazın 17.04.2006 tarihinde orman vasfı ile kullanılmak üzere ... ... Müdürlüğüne teslimine ilişkin tüm belgelerin getirtilerek dosyasına konulması istenmesine rağmen, dosya içerisine Hazinece Orman Genel Müdürlüğüne tahsis edilen taşınmaz mallara ilişkin teslim belgesi konulmuş olup, dava konusu taşınmazın bu teslim işleminde teslim edilip edilmediği belirlenememiştir. Bu nedenle dava konusu taşınmazın Hazine tarafından Orman Genel Müdürlüğüne teslim edilirken hangi ada ve parsel numarası adı altında teslim edildiği sorularak teslime ilişkin evrakın getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 12.05.2014 gününde oybirliğiyle karar verildi.
