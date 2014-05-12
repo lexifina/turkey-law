@@ -1,0 +1,11 @@
+21. Hukuk Dairesi 2014/8655 E. , 2014/10451 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, 01/10/1987-01/10/2008 tarihleri arasında geçen çalışmalarının 1287 günlük süresinin itibari hizmet süresinden sayılması gerektiğinin tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalılardan kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... Çoşkun tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine temyiz edenin sıfatına göre, yerinde bulunmayan bütün itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 12/05/2014 gününde oybirliğiyle karar verildi.
