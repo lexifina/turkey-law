@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/4618 E. , 2014/5813 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında... Köyü çalışma alanında bulunan 112 ada 5 ve 8 parsel sayılı 3548.93 ve 6039.30 metrekare yüzölçümündeki taşınmazlar irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle verasette iştirak halinde davalı ... mirasçıları adına tespit edilmiştir. Davacı ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak... mirasçıları lehine tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabul nedeniyle kabulüne, çekişmeli 112 ada 5 ve 8 parsel sayılı taşınmazların tespitlerinin iptaline, tamamı 120 pay kabul edilerek miras payları oranında ...mirasçıları adına tapuya tesciline karar verilmiş; hüküm, vekalet ücretine yönelik olarak davalı ... mirasçılarından ... tarafından temyiz edilmiştir.Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 12.05.2014 gününde oybirliğiyle karar verildi.
