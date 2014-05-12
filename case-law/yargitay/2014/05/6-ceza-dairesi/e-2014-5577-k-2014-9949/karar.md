@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2014/5577 E. , 2014/9949 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Gerekçeli karar başlığına 10/05/2013 olan suç tarihinin yazılmaması, yerinde eklenmesi, sanığın adli sicil kaydında yazılı olan ....Asliye Ceza Mahkemesi'nin 07.12.2011 gün 2011/218 Esas 2011/417 sayılı, ... Asliye Ceza Mahkemesi'nin 31.01.2013 gün 2011/453 Esas 2013/73 sayılı ve ... .Asliye Ceza Mahkemesi'nin 03.04.2013 gün 2012/392 Esas 2013/231 sayılı kararlarında hükmün açıklanmasının geri bırakılmasına hükmedildiği ve sanığın denetim süreleri içinde yeniden temyiz incelemesine konu olan suçu işlediğinin anlaşılması karşısında; Mahkemece yerinde 5271 sayılı CMK.nın 231/11.maddesi gereğince ihbarda bulunması, olanaklı kabul edilmiştir.
+5237 sayılı TCK'nın 150. maddesinin 2.fıkrasındaki “malın değerinin azlığı” kavramının, 765 sayılı TCK’nın 522. maddesindeki “hafif” veya “pek hafif” ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliği bulunmadığı, “değerin azlığının” 5237 sayılı yasaya özgü ayrı ve yeni bir kavram olduğu, yasa koyucunun amacı ile suçun işleniş biçimi, olayın özelliği ve sanığın özgülenen kastı da gözetilmek suretiyle, daha çoğunu alma olanağı varken yalnızca gereksinimi kadar ve değer olarak da gerçekten az olan şeylerin alınması durumunda, yasal ve yeterli gerekçeleri de açıklanarak uygulanabileceği gözetilmeden, koşulu bulunmadığı halde, 150.maddenin 2. fıkrasına düzenleniş amacının dışında yorumlar getirilerek, sanığın cezalarından indirim yapılması, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanaklan içeriğine, toplanıp karar yerinde tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+
+Ancak;
+
+Mahkemece 5271 sayılı Yasa'nın 150/3. maddesi uyarınca, Baroya yazı yazılarak 15-18 yaş grubunda bulunan sanığın savunmasını yapmak üzere zorunlu savunmanın görevlendirilmesi nedeniyle, savunmana ödenen avukatlık ücretinin, dosyadaki bilgilerden mali geliri bulunmadığı anlaşılan sanığa, yargılama gideri olarak yükletilmesine karar verilmesi, Avrupa İnsan Hakları Sözleşmesi'nin 6/3-c maddesindeki düzenlemeye açıkça aykırı olduğundan,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla CMUK'nın 322.maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından mahkeme masraf dökümü bölümünden “561,00 TL Müdafii ücreti ve 850,35 TL Toplam” kelimeleri çıkarılarak yerine “Toplam 289,35 TL”kelimesi yazılmak suretiyle eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12.05.2014 tarihinde oybirliğiyle karar verildi.
