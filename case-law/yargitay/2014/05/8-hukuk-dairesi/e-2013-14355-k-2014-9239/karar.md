@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2013/14355 E. , 2014/9239 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali ve tescil
+
+K A R A R
+
+TMK'nun 713/1-2. madde ve fıkraları gereğince dava konusu yapılan imarın ... ada ... sayılı parselin esası 2613 sayılı Kanun hükümleri uyarınca yapılan kadastronun ... ada ... sayılı parseli olmaktadır. ... ada ... sayılı parselin mülkiyet tablosunun alt kısmında yer alan bilgiye göre kadastro ekibince kadastro tutanağının ekleriyle birlikte Kadastro Müdürlüğü'nce sorulduğu, kadastro komisyonunca yapılan inceleme sonucu, kadastro paftasında sunulan 3 adet tapunun aynı yere ait olduğunun iddia edilmesi üzerine, malik hanesinin boş bırakıldığının açıklandığı, Mahkemece 23.11.2011 tarih ve 2011/218 Esas sayılı yazıları üzerine ... Tapu Müdürlüğü'nün 02.08.2011 tarih ve 01/1145 sayılı karşılık yazıları ekinde gönderilen imarın ... ada ... sayılı parselin tapu kaydına göre hala davalı bulunduğu bildirildiğinden söz konusu kadastronun ... ada ... (imarın ... ada ...) sayılı parseli hakkında açılmış bir davanın bulunup bulunmadığı hususunun mahkemece belirlenmesi, açılan dava bulunduğu taktirde şayet bitmiş ve kesinleşmiş ise ait olan mahkemeden getirtilerek dosyaya eklenmesi, hala derdest bulunuyor ise dava dilekçesi, kadastro tutanağının onaylı örneği, keşif tutanakları, teknik bilirkişi tutanakları ve dosyanın vardığı aşamaya ilişkin bilginin ilgili mahkemeden istenilmesi, geldiğinde dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın Yerel Mahkemeye GÖNDERİLMESİNE, 12.05.2014 tarihinde oybirliğiyle karar verildi.
