@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2014/1190 E. , 2014/12792 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/202685
+MAHKEMESİ : İstanbul 42. Asliye Ceza Mahkemesi
+TARİHİ : 19/03/2013
+NUMARASI : 2011/894 (E) ve 2013/179 (K)
+SUÇ : Karşılıksız yararlanma
+
+Dosya incelenerek gereği düşünüldü;
+1- 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesi gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın eylemi nedeniyle katılan kurumun uğradığı gerçek zarar miktarı bilirkişi tarafından belirlenerek, sanığa “katılan kurumun belirlenen zararını makul süre içerisinde gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına dair karar verileceğine” dair bildirimde bulunularak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik inceleme ve soruşturma sonucu delil takdiri yoluna gidilmek suretiyle yazılı biçimde hüküm kurulması,
+2- Kabule göre de; sanık hakkında düzenlenen 12/03/2011 tarihli kaçak elektrik tespit tutanağında sanığın "kayıtsız, mühürsüz sayaçtan elektrik kullandığının" belirtilmesi karşısında; kuruma kaydı bulunmayan sayacın kullanıcısı tarafından istenildiği zaman değiştirilmesinin mümkün olduğu da gözetilerek, muhtarlık kayıtları, telefon ve su aboneliğine ilişkin belgeler vergi kayıtları ve evle ile ilgili resmi kurumlarda bulunan diğer belgeler getirtilip incelenerek, gerektiğinde kolluk araştırması da yaptırılarak sanığın hangi tarihten beri kurumda kaydı bulunmayan sayacı evinde kullandığının kesin olarak saptanması, kayıtlı olmayan sayacın kullanıldığı süreye ve evdeki kurulu güce göre kaçak elektrik tespit tutanağında belirtilen endeks değerinin uyumlu olup olmadığı konusunda keşif yapılarak bilirkişiden rapor alınması ve sonucuna göre sanığın karşılıksız yararlanma kastı ile hareket edip etmediğinin değerlendirilmesi gerekirken eksik araştırmaya dayanılarak yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 12/05/2014 tarihinde oybirliğiyle karar verildi.
