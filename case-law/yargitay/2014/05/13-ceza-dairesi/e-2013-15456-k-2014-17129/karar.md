@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2013/15456 E. , 2014/17129 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+İddianamedeki nitelendirmeye, sevke, temyizin kapsamına, Yargıtay Kanununun 14. maddesine Yargıtay Büyük Genel Kurulu'nun 24.01.2013 gün ve 2013/1 sayılı kararına göre, işin incelenmesi Yargıtay Yüksek 2. Ceza Dairesi'nin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE,12.05.2014 tarihinde oybirliği ile karar verildi.
