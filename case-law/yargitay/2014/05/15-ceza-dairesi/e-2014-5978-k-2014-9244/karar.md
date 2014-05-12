@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/5978 E. , 2014/9244 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/76219
+
+Mala zarar verme suçundan sanık C.. K..'ın, 5237 sayılı Türk Ceza Kanunu'nun 151/1, 168/1. maddeleri gereğince 3 ay hapis cezası ile cezalandırılmasına dair, Çan Asliye Ceza Mahkemesinin 04/07/2013 tarihli ve 2012/269 esas, 2013/83 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 18/02/2014 gün ve 2014/3586/12442 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 27/02/2014 gün ve 2014/76219 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, 5237 sayılı Türk Ceza Kanunu'nun 167. maddesinin yağma ve nitelikli yağma dışında mal varlığına karşı işlenen suçlardan birisinin eşe karşı işlenmesi halinde faile ceza verilmeyeceğini hüküm altına alarak şahsi cezasızdık sebebi olarak belirlediği, somut olayda, sanığın suç tarihinde eşi olan katılan G. K. karşı işlemiş olduğu mala zarar verme suçundan belirlenen eylemi sebebiyle, mahkemece sanık hakkında 5237 sayılı Türk Ceza Kanunu'nun 167 maddesi gereğince ceza verilmesine yer olmadığına karar verilmesi gerekirken, Türk Ceza Kanunun 151/1 ve 168/1 maddeleri tatbik edilerek ceza tayininde isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Çan Asliye Ceza Mahkemesi'nin 04/07/2013 tarih 2012/269 esas, 2013/83 karar sayılı hükmünün 5271 sayılı CMK'nın 309. maddesinin 4. fıkrasının “d” bendi gereğince BOZULMASINA, bozma nedenine göre, 5237 sayılı TCK'nın 167/1-a maddesi ve CMK'nın 223/4-b maddeleri gereğince hükümlü hakkında cezaya hükmolunmamasına ve bu nedenle verilen cezanın ÇEKTİRİLMEMESİNE, 12/05/2014 tarihinde oy birliğiyle karar verildi.
