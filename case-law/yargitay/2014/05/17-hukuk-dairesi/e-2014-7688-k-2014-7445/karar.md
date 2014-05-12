@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2014/7688 E. , 2014/7445 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davacının ölüm, maluliyet ve tedavi giderlerine karşı davalı tarafından ... Ferdi Kaza Sigortası Poliçesi ile sigortalandığını, davacının 06.06.2009 tarihinde geçirdiği kazada yaralandığını ve sol kolunun kesilmek zorunda kaldığını, davalının tedavi giderlerini ödemesine rağmen poliçe kapsamındaki sakatlık tazminatını ödemediğini ileri sürerek şimdilik 8.000 TL maddi tazminatın 05.08.2009 tarihinden itibaren faizi ile birlikte davalıdan tahsilini talep etmiş, ıslah dilekçesiyle talebini 25.000 TL’ye yükseltmiştir.
+Davalı vekili, tazminat ödenebilmesi için davacıdan maluliyet oranını gösterir rapor sunmasının istendiğini, ancak davacı tarafça gerekli belgeler sunulmadığından ödeme yapılmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, toplanan delillere ve bilirkişi raporuna dayanılarak, davacının yaralanma nedeniyle sol kolunun dirsek üstü seviyeden kesildiği, maluliyet halinde poliçe limitinin 50.000,00 TL ile sınırlandırıldığı, Ferdi Kaza Sigortası Genel Şartları'nın 8/B maddesi kapsamında sol kolun tamamen kaybında %50 oranında sakatlık oluşacağı, bu durumda maluliyet tazminatının 25.000,00 TL olacağı, davalının 05.08.2009 başvuru tarihinde temerrüde düştüğü gerekçesiyle 25.000,00 TL'nin 05.08.2009 tarihinden itibaren işletilecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1.707,75 TL onama harcının temyiz eden davalıdan alınmasına 12.5.2014 gününde oybirliğiyle karar verildi.
