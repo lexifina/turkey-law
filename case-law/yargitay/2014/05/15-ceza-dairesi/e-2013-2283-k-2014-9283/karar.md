@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2013/2283 E. , 2014/9283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Suçun, meslek ve sanat, ticaret veya hizmet ilişkisinin ya da hangi nedenden doğmuş olursa olsun, başkasının mallarını idare etmek yetkisinin gereği olarak tevdi ve teslim edilmiş eşya hakkında işlenmesi hâlinde, nitelikli hali oluşmaktadır.
+Katılan ... Anonim Ortaklığı ile sanıkların yetkilisi olduğu... Petrol Ürünleri Gemicilik Sanayi ve Ticaret Limited Şirketi arasında, Finansal Kiralama Kanunu çerçevesinde, Beyoğlu 27. Noterliğince düzenlenen, 04/12/2007 tarihli ve 49176 yevmiye numaralı finansal kiralama sözleşmesi imzalanarak buna istinaden bir adet özellikleri belirtilen akaryakıt tankeri niteliğindeki geminin sanıklara kiralandığı; ancak sanıkların, sözleşme hükümlerine göre ödemeleri gereken kira bedellerini ödemediklerinden temerrüde düşmeleri üzerine kendilerine gönderilen 20.03.2008 tarihli ihtarnameye rağmen süresi içerisinde kira borçlarını ödemedikleri gibi söz konusu gemiyi de teslim etmeyerek devir amacı dışında tasarrufta bulunmak suretiyle üzerlerine atılı suçu işlediklerinin iddia edildiği olayda;
+Oluşa, sanıkların savunmalarına, katılan şirket vekilinin aşamalardaki beyanlarına, 04.12.2007 tarihli düzenlenen finansal kiralama sözleşmesi içeriğine, 20.03.2008 tarihli ihtarnameye, İstanbul 9. Asliye Ticaret Mahkemesinin 30.03.2009 tarihli ihtiyati tedbir kararına, Sosyal Güvenlik Kurumu Başkanlığının yazısına,
+
+... Poti Limanı Başkanlığının alıkoymaya ilişkin yazısına, sanıkların ... Konsolosluğuna yaptıkları müracaat dilekçesi içeriğine, Poti İl Mahkemesince 14.11.2008 tarihinde verilen yakalama kararına ve tüm dosya kapsamına göre; sanıkların, finansal kiralamaya konu olan gemiyi katılan şirkete kasten iade etmediklerine dair katılanın iddiasından başkaca, somut ve kesin bir delil elde edilememesi karşısında, kuşkudan sanık yararlanır ilkesi dikkate alınarak; sanıkların beraatlerine dair kararlarda bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 12/05/2014 tarihinde oybirliğiyle karar verildi.
