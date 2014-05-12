@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/7431 E. , 2014/5852 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 337 parsel sayılı 1081 m2 yüzölçümündeki taşınmaz önce kazandırıcı zamanaşımı zilyetliği nedeniyle ölü ... adına tespit edilmiş, sonradan sit alanında olması nedeniyle maliki çizilerek Hazine adına tespit edilmiştir. Davalının itirazı Kadastro Komisyonunca kabul edilerek taşınmazın ... adına tesciline karar verilmiştir. Davacı Hazine taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına davacı ... ise taşınmazın üst muristen kendi murisi ... oğlu ... 'a kaldığından tüm mirasçıları adına tescil istemi ile dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda Hazinenin davasının reddine, diğer davacının davasının kısmen kabulü ile; taşınmazın tamamı 160 hisse kabul edilerek 80 hissenin ölü ... ... ve 80 hissesinin de ... mirasçıları adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 12.05.2014 gününde oybirliği ile karar verildi.
