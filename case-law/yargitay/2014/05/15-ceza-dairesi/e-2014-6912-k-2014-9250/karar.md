@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/6912 E. , 2014/9250 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2014/87439
+
+Kamu malına zarar vermek suçundan sanık F.. S..'ın, 5237 sayılı Türk Ceza Kanunu'nun 152/1-a, 62, 51 maddeleri uyarınca 1 yıl 3 ay hapis cezalandırılmasına, hapis cezasının ertelenmesine dair Şanlıurfa 3. Asliye Ceza Mahkemesinin 29/11/2013 tarihli ve 2013/911 esas, 2013/1023 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 27/02/2014 gün ve 2014/4026/14846 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 10/03/2014 gün ve 2014/87439 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Sanığın 28/11/2013 tarihinde Şanlıurfa Cumhuriyet Başsavcılığında şüpheli sıfatıyla verdiği savunmasında, psikolojisinin bozuk olduğunu, olay öncesinde de Diyarbakır ve Gaziantep devlet hastanelerinde tedavi gördüğünü, keza Şanlıurfa 3. Asliye Ceza Mahkemesinin 29/11/2013 tarihli birinci celsesinde alınan savunmasında, psikolojisinin bozuk olduğunu, tedavi gördüğünü beyan etmesi karşısında, 5237 sayılı Türk Ceza Kanunu'nun 32/1-2. maddesi kapsamında, işlediği fiilin hukuki anlam ve sonuçlarını algılama veya bu fiille ilgili olarak davranışlarını yönlendirme yeteneğinin (önemli derecede) azalmış olup olmadığı hususunda bir rapor alınmadan, yazılı şekilde karar verilmesinde isabet görülmediğinden 5271 sayılı CMK'nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Şanlıurfa 3. Asliye Ceza Mahkemesi'nin 29/11/2013 tarih ve 2013/911 esas, 2013/1023 karar sayılı kararının 5271 sayılı CMK'nın 309. maddesi gereğince, BOZULMASINA, bozma nedenine göre müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine 12/05/2014 tarihinde oy birliğiyle karar verildi.
