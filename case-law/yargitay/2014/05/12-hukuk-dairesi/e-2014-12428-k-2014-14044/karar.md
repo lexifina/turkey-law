@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/12428 E. , 2014/14044 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 6. İcra Hukuk Mahkemesi
+TARİHİ : 27/03/2014
+NUMARASI : 2014/200-2014/212
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından başlatılan genel haciz yolu ile ilamsız icra takibine karşı borçlunun, örnek 7 numaralı ödeme emri tebligatının usulüne uygun yapılmadığını ileri sürerek şikayet yoluyla icra mahkemesine başvurduğu, mahkemece dosya üzerinde yapılan inceleme sonucunda şikayetin kabulüne karar verildiği anlaşılmaktadır.
+Somut olayda, borçlu şirketin şikayeti, maddi vakıalara da dayanarak ödeme emri tebliğ işleminin usulsüzlüğüne yönelik olup, bu iddia mahkemede her türlü delille ispat edilebileceğinden, öncelikle duruşma açılarak şikayetçiye (borçluya) ve karşı tarafa (alacaklıya) anılan konudaki delillerini mahkemeye ibraz etmeleri için imkan tanınmadan talep hakkında dosya üzerinden karar verilmesi usule aykırıdır(HGK.nun 2003/12-600 E.- 2003/606 K.)
+O halde, mahkemece, şikayetin niteliği gereği duruşma açılıp, taraf teşkili sağlandıktan sonra borçluya ve alacaklıya delillerinin sorulup sunmaları için imkan tanınması,tarafların gösterecekleri deliller toplandıktan sonra tüm deliller birlikte değerlendirilmek suretiyle tebligatı alan E.. Ö..'in borçlu şirketin daimi işçisi olup olmadığının tespit edilmesi, tebliğ işleminin usulüne uygun yapılıp yapılmadığının belirlenmesi ve varılacak sonuç çerçevesinde bir karar verilmesi gerekirken;evrak üzerinde ve eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+Kabule göre de; mahkemece, tebligatın usulsüzlüğü kabul edildiğine göre, 7201 sayılı Tebligat Kanunu’nun 32.maddesine göre tebliğ tarihinin öğrenme tarihi olarak düzeltilmesi yerine ödeme emri tebligatının iptali yönünde hüküm kurulması da doğru değildir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12.05.2014 gününde oybirliğiyle karar verildi.
