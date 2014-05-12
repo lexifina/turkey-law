@@ -1,0 +1,17 @@
+21. Hukuk Dairesi 2014/8642 E. , 2014/10448 K.
+
+"İçtihat Metni"MAHKEMESİ : Kayseri 1. İş Mahkemesi
+TARİHİ : 07/02/2014
+NUMARASI : 2013/625-2014/189
+
+Davacı, itibari hizmet süresinin tespitine, fiili hizmet süresine eklenmesine, sigortalılık süresinin fiili ve itibari hizmet süresi toplamı olarak belirlenmesi gerektiğinin tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalılardan Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+K A R A R
+Dava, davacının davalı işveren yanındaki çalışmaları kapsamında itibari hizmet süresinin tespiti ve sigortalılık sürelerine eklenmesi istemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Somut olayda; davacının, işyeri şahsi dosyasından K.. Ş.. Fabrikası ve Boğazlıyan Şeker Mamulleri ve Entegre Tesislerinde (Boğazlıyan -Yozgat )çalışması olduğu anlaşılmaktadır.
+Dava konusu edilen dönemde geçerli, 506 sayılı Yasanın Ek. 5. maddesindeki düzenlemeyle tanınan itibari hizmet süresinden yararlanma olanağı, Yasanın öngördüğü biçimde, işkolu ve işyeri koşullarının birlikte gerçekleşmesi halinde, “Azotlu gübre ve şeker sanayiinde, fabrika, atölye, havuz ve depolarda, trafo binalarında çalışan sigortalılardan, 1. Çelik, demir ve tunç döküm, 2. Zehirli, boğucu, yakıcı, öldürücü ve patlayıcı gaz, asit, boya işleriyle gaz maskesi ile çalışmayı gerektiren işlerde, 3. Patlayıcı maddeler yapılmasında, 4. Kaynak işlerinde çalışanlar” için öngörülmüş olup; anılan madde koşullarının davacı yönünden gerçekleşip gerçekleşmediğinin bilimsel ve teknik veriler ışığında incelenmesi amacıyla oluşturulan kimya ve makine mühendisi ile hekim ve hukukçu bilirkişi kurulu tarafından K.. Ş.. fabrikası yönünden itibari hizmet şartlarının irdelendiği, mahkemece Yozgat Şeker fabrikasındaki davacının çalışmasının 506 sayılı Yasanın Ek 5. maddesi kapsamında çalışma olup olmadığının araştırılmadığı görülmüştür.
+Mahkemece, Yozgat şeker fabrikasında keşif yaptırılarak, işyerinde yapılan işin niteliğine göre, davanın yasal dayanağını oluşturan 506 sayılı Yasanın Ek 5/IV. maddesindeki şeker sanayi işyerinin, sigortalının çalıştığı yerle ilgili olarak, 1-Çelik, demir ve tunç döküm, 2-Zehirli, boğucu, yakıcı, öldürücü ve patlayıcı gaz, asit, boya işleriyle gaz maskesi ile çalışmayı gerektiren işlerde, 3-Patlayıcı maddeler yapılmasında, 4-Kaynak işlerinde çalışanların itibari hizmet süresinden yararlandırılması gereğine ilişkin koşulların oluşup oluşmadığı, davacı işçinin işyerinde yapmakta olduğu işin niteliğine göre hangi zararlı etkenlerden ne şekilde etkilendiği hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde açıklığa kavuşturularak, varılacak sonuca göre karar verilmesi gerekirken, sadece K.. Ş.. fabrikasındaki keşifte hazır edilen bilirkişi raporuna dayanılarak hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 12/05/2014 gününde oybirliğiyle karar verildi.
