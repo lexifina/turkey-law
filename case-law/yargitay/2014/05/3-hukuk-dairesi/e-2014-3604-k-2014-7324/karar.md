@@ -1,0 +1,25 @@
+3. Hukuk Dairesi 2014/3604 E. , 2014/7324 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 11.ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 04/07/2012
+NUMARASI : 2011/562-2012/349
+
+Taraflar arasında görülen alacak davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davalı tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde davalı dağıtım şirketinin kaçak kullanım bedeli adı altında 2.056.89 TL tahsil ettiğini, bunun yasal olmadığını belirterek anılan bedelin ödeme tarihinden yasal faizi ile tahsiline karar verilmesini talep etmiştir.
+Davalı vekili cevap dilekçesinde; elektrik abonelerinin tükettiği enerji bedelinin ne şekilde fiyatlandırılacağının EPDK kararları ile belirlendiğini, kendilerinin EPDK tarafından belirlenen düzenlemeler doğrultusunda işlem yaptıklarını, EPDK kararları dışında başka tür işlem yapmalarının mümkün olmadığını, EPDK kararlarına karşı ancak Danıştay'da dava açılabileceğini belirterek, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece davalının kayıp kaçak bedelini kullanıcıya yansıtmasının yasal olmadığı gerekçesi ile davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dava konusu uyuşmazlık, elektrik faturalarına yansıtılan kayıp kaçak bedelinin tüketiciden alıp alınmayacağına ilişkindir.
+Kayıp-kaçak miktarı, dağıtım sistemine giren enerji ile dağıtım sisteminde tüketicilere tahakkuk ettirilen enerji miktarı arasındaki farkı göstermektedir. Yani kayıp-kaçak bedeli elektrik sisteminde ortaya çıkan teknik ve teknik olmayan kaybın maliyetinin kayıp-kaçak bedeli oranları ölçüsünde karşılanabilmesi amacıyla belirlenen bir bedeldir.
+Davalı Kurum tarafından elektrik enerjisinin üretiminden, tüketicilere ulaştırılıncaya kadar oluşan elektrik eksikliği kayıp bedeli olarak; enerji nakil hatlarından çeşitli sebeplerle sayaçtan geçirilmeksizin, herhangi bir bedel ödemeden kullanılan elektrik bedeli de kaçak bedeli olarak diğer kullanıcı abonelere yansıtılmaktadır.
+4628 sayılı Elektrik Piyasası Kanunu’nun 4.maddesinin 1.fıkrasında, bu Kanun ile verilen görevleri yerine getirmek üzere Enerji Piyasası Düzenleme Kurumu’nun kurulduğunu belirtmiş, aynı maddenin 2.fıkrasında ise; “Kurum, tüzel kişilerin yetkili oldukları faaliyetleri ve bu faaliyetlerden kaynaklanan hak ve yükümlülüklerini tanımlayan Kurul onaylı lisansların verilmesinden, işletme hakkı devri kapsamındaki mevcut sözleşmelerin bu Kanun hükümlerine göre düzenlenmesinden, piyasa performansının izlenmesinden, performans standartlarının ve dağıtım ve müşteri hizmetleri yönetmeliklerinin oluşturulmasından, tadilinden ve uygulattırılmasından, denetlenmesinden, bu Kanunda yer alan fiyatlandırma esaslarını tespit etmekten, piyasa ihtiyaçlarını dikkate alarak serbest olmayan tüketicilere yapılan elektrik satışında uygulanacak fiyatlandırma esaslarını tespit etmekten ve bu fiyatlarda enflasyon nedeniyle ihtiyaç duyulacak ayarlamalara ilişkin formülleri uygulamaktan ve bunların denetlenmesinden ve piyasada bu Kanuna uygun şekilde davranılmasını sağlamaktan sorumludur...” hükmüne yer verilmiştir.
+Madde metninden de açıkça anlaşılacağı üzere, Enerji Piyasası Düzenleme Kurumu’na tüketicilere yapılacak elektrik satışlarında uygulanacak fıyatlandırmaya esas unsurları tespit etme görevi verilmiştir.
+Bu maddede de anlatılmak istenilen hususun 1 kw elektrik enerjisinin tüketicilere ulaşıncaya kadar ki maliyet ve kar payı olup, yoksa Enerji Piyasası Düzenleme Kurumu’na sınırsız bir fiyatlandırma unsuru belirleme yetkisi ve görevi vermediği açıktır.
+Enerji Piyasası Düzenleme Kurumu bu maddeye dayanarak 11.08.2002 gün ve 24843 sayılı Resmi Gazetede yayımlanan “Perakende Satış Hizmet Geliri ile Perakende Enerji Satış Fiyatlarının Düzenlenmesi Hakkında Tebliğ”i yayımlamış ve lisans sahibi şirketlerde bu tebliğe uygun olarak tüketiciden kayıp-kaçak bedeli adı altında bedel tahsil etmişlerdir.
+Ancak, yukarıda açıklandığı üzere tebliğin dayanağı olan 4628 sayılı Elektrik Piyasası Kanunu’nun 4.maddesinde, Elektrik Piyasası Düzenleme Kurumu’na sınırsız bir fiyat belirleme hak ve yetkisi verilmemiştir.
+Bununla birlikte, tüketici olan vatandaşın faturalara yansıtılan kayıp-kaçak bedelinin hangi miktarda olduğunun apaçık denetlenebilmesi ve hangi hizmetin karşılığında ne bedel ödediğini bilmesi, yani şeffaflık hukuk devletinin vazgeçilmez unsurlarındandır.
+Öyle ise mahkemece, bu ilkeler gözetilerek, güncel mevzuat değerlendirilerek, kayıp kaçak bedelinin tüketicilerden tahsil edilip edilemeyeceği tartışılarak, sonucuna göre karar verilmesi gerekirken, yanılgılı değerlendirme sonucu davanın kabulüne karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 12.05.2014 tarihinde oybirliğiyle karar verildi.
