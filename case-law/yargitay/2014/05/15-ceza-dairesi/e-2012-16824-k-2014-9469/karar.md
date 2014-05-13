@@ -1,0 +1,18 @@
+15. Ceza Dairesi 2012/16824 E. , 2014/9469 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitelikte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Hırsızlık suçunda ise; menkul bir malın, sahibinin rızası dışında alınması, mal üzerinde mağdurun zilyetliğine son verilmesi, mağdurun suç konusu eşya üzerindeki zilyetlikten ... tasarruf haklarını kullanmasının olanaksız hale gelmesi söz konusudur.
+Sanığın, Vakıf Gureba Hastanesinde tanıştığı özel güvenlik görevlisi olan şikayetçi ...'la tanışıp kendini istihbaratta çalışan sivil polis memuru olarak tanıttığı, yedi sekiz gün bu şekilde kendisini tanıtıp konuştuğu şikayetçiye maaşlarını henüz alamadıklarından bahisle geri iade etmek üzere 50 TL parasını aldığı, şikayetçi ...'a benzer yalanlarla yaklaşarak görüşüp, iade etmek için cep telefonunu aldığı, konuşuyor gibi yaparak şikayetçinin yanından uzaklaşarak ortadan kaybolduğu iddia olunan somut olaylarda;
+1-Hırsızlık suçundan verilen mahkumiyet kararının temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2-Dolandırıclık suçundan verilen mahkumiyet kararının temyiz incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108-152 sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, bunun gerekçelerinin gösterilmesi, dayanılan gerekçelerin de yasal olması ve dosya içeriğiyle örtüşmesi gerektiği halde mahkemece adli para cezasının gerekçe gösterilmeksizin alt sınırın üzerinde 365 gün olarak tayin edilmesi suretiyle 5237 sayılı TCK'nın 61. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla “365 gün”, "304 gün" ve “6080 TL” adli para cezası terimlerinin tamamen çıkartılarak yerlerine, sırasıyla “5 gün”, "4 gün" ve “80 TL” ibaresi eklenmek suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 13.05.2014 tarihinde oybirliğiyle karar verildi.
