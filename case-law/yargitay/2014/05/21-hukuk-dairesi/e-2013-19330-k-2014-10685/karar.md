@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2013/19330 E. , 2014/10685 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+Davacılar, murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle, davalılardan ... Gen.Müdürlüğüne açılan davanın feragat nedeniyle reddine, 171.724,89.-TL maddi ve manevi tazminatın yasal faiziyle birlikte diğer davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davacılar ile davalılardan.... vekillerince duruşmasız, davalılardan.... ...... vekilince de duruşmalı olarak istenilmesi üzerine, dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 13/05/2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan .... vekili Avukat ...,....... geldiler. Karşı taraf ile diğer davalı ... Gen.Müd. adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Davacı vekilinin temyiz isteminin reddine ilişkin mahkemece verilen 17/09/2013 günlü ek kararın davacı vekiline tebliğ edilmediği görülmekle anılan kararın davacılar vekiline yöntemine tebliğ edilerek temyiz süresi geçtikten sonra ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 13/05/2014 gününde oybirliğiyle karar verildi.
