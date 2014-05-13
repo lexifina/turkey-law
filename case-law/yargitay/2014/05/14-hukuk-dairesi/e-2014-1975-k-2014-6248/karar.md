@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2014/1975 E. , 2014/6248 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacılar vekili tarafından, davalılar aleyhine ....02.2011 gününde verilen dilekçe ile önalım hakkına dayalı ... iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen ....03.2013 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacılar vekili tarafından istenilmekle, tayin olunan ....05.2014 günü için yapılan tebligat üzerine temyiz eden davacılar vekili Av. ... ... ile karşı taraf davalılar vekili Av. ... ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KA R A R
+Mahkeme kararı ve dayandığı gerekçeler, yapılan yargılamaya, toplanan delillere ve dosya içeriğine uygun olduğu gibi özellikle yargılama sırasında HMK'nın 125. maddesi gereğince kendisine husumet yöneltilen ... ... ... İnş. Ltd. Şti'nin gerekçeli karar başlığında davalı olarak gösterilmemesi maddi hataya dayalı olup mahallinde düzeltilmesinin mümkün bulunmasına göre yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, ....100 TL Yargıtay duruşma vekalet ücretinin davacılardan alınarak davalı tarafa verilmesine, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine ....05.2014 tarihinde oybirliği ile karar verildi.
