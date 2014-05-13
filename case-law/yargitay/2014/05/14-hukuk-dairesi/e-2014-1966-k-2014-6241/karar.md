@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2014/1966 E. , 2014/6241 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacılar vekili tarafından, davalılar aleyhine 03.08.2007 gününde verilen dilekçe ile inanç sözleşmesine dayalı ... iptali ve tescil ikinci kademede tazminat ayrıca borçlu olmadığının tespiti; birleştirilen davada ise davacı ... tarafından 07.01.2009 günlü dilekçe ile davalı ... aleyhine elatmanın önlenmesi ve ecrimisil istenmesi üzerine yapılan muhakeme sonunda; asıl ve birleştirilen davaların kısmen kabulüne dair verilen 28.....2012 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı-davalı ... vekili ile duruşmasız temyizi davalı-davacı ... vekili tarafından istenilmekle, tayin olunan ....05.2014 günü için yapılan tebligat üzerine temyiz eden davacı-davalı ... vekili Av. .... ... ile karşı taraftan davalı-davacı ... vekili Av. ... ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_K A R A R_
+Dairemizde yapılan duruşma sırasında taraf vekillerince asıl davanın davalısı, birleştirilen davanın davacısı ...'nın vefat ettiği bildirildiğinden taraf teşkilinin denetlenebilmesi için mirasçılık belgesi temin edilerek Dairemize gönderilmek üzere dosyanın MAHALLİNE İADESİNE, ....05.2014 gününde oybirliği ile karar verildi.
