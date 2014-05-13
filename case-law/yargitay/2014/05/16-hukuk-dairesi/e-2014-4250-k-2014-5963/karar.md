@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/4250 E. , 2014/5963 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 351 ada 88 ve 90 parsel sayılı 8.788,45 ve 15.746,85 metrekare yüzölçümündeki taşınmazlar irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacılar ... ve arkadaşları, miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak, miras payları oranında adlarına tescil istemiyle dava açmışlardır. Yargılama sırasında ... ve arkadaşları davaya dahil edilmişlerdir. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların davalı ... adına olan tapu kayıtlarının 128/192 oranında iptali ile miras payları olan 32/192'şer oranında davacılar ... ve arkadaşları adlarına tapuya tesciline karar verilmiş; hüküm, davalı ... vasisi ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, 13.05.2014 gününde oybirliğiyle karar verildi.
