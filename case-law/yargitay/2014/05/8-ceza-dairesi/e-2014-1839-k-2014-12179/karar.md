@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2014/1839 E. , 2014/12179 K.
+
+"İçtihat Metni"Tebliğname No : 8 - 2013/372407
+MAHKEMESİ : Kocaeli 4. Asliye Ceza Mahkemesi
+TARİHİ : 17/09/2013
+NUMARASI : 2013/105 (E) ve 2013/431 (K)
+SUÇ : 6136 sayılı Yasaya aykırılık
+
+Gereği görüşülüp düşünüldü:
+
+Dosyada mevcut ekspertiz raporuna göre; davaya konu gaz tabancasının namlusu içerisinde bulunan gaz ayırıcı parçasının dairesel(ortasında boşluk bulunan) yapıda olduğu, bu haliyle de özel şekil ve nitelikteki fişeklerin ucunda bulunan kurşun küre veya saçma tanelerinin geçebileceği kadar bir boşluk sağladığı, çapına uygun ses ve gaz fişeklerinden iken bu fişeklerin renkli plastik parçalarının üzerine veya bu plastik parçalar çıkartılarak onların yerine saçma tanesi, kurşun, metal küre vb. yerleştirilmek suretiyle tadil edilerek özel nitelik kazandırılmış fişekleri istimale elverişli olduğu, meka- nik aksamında, özellikle namlu içerisinde ve ortasında boşluk bulunan gaz ayırıcı parçası gibi teknik özelliklerinde sonradan değişiklik yapıldığını gösterir nitelikte herhangi bir bulgu ve emare görülmediğinin belirtilmesi karşısında; davaya konu gaz tabancasının marka, model ve üretim yılı Bilim, Sanayi ve Teknoloji Bakanlığından marka, model ve üretim yılı itibariyle bu silahın mevcut haliyle üretilmesine izin verilip verilmediği soru- lup, silahın üretim şeması getirtilip, üretim şemasının temin edilememesi halinde suça konu silahın gaz ayırıcı parçasının fotoğrafları varsa faturası ve dosyadaki polis kriminal raporu eklenip üretici firmadan gaz ayırıcı parçanın mevcut şekli ile imal edilip edilme- diği, üretim iznine uygun imalattan sonra gaz ayırıcı parça üzerinde mermi çekirdiği geçişine imkan verecek şekilde tadilat yapılıp yapılmadığı sorulup dosya kül halinde Adli Tıp Kurumu'na gönderilerek silahın üretim izni verilen orjinal haline uygun şekilde bilye geçişine imkan verecek nitelikte gaz ayırıcı parçasının tadil edilip edilmediğine dair alına- cak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptan- dıktan sonra sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetil- meden, eksik soruşturma ile yazılı biçimde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş oldu- ğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygu- lanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 13.05.2014 gününde oybirliğiyle karar verildi.
