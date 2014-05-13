@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/4216 E. , 2014/5282 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama, 5464 sayılı Kanuna aykırılık ve sahtecilik suçlarından sanık ...'nın yapılan yargılanması sırasında; .... 1. Asliye Ceza Mahkemesiyle .... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve .... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen .... 1. Asliye Ceza Mahkemesinin 04/12/2012 gün ve 2010/41 E. 2012/848 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2014 tarihinde oybirliğiyle karar verildi.
