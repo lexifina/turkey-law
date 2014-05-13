@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2013/23068 E. , 2014/13314 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesi uyarınca kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasının ... ve ... hakkında açılan davaların reddine, ... aleyhinde açılan davanın ise kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi davalılardan ... vekili tarafından verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 13.05.2014 günü aleyhine temyiz olunan davalı ... vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden diğer taraf vekillerinin yokluklarında duruşmaya başlanarak, davalı ... vekilinin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesi uyarınca kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece, ... ve ... hakkında açılan davaların reddine, ... aleyhinde açılan davanın ise kabulüne karar verilmiş; hüküm, davalılardan ... vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Kamulaştırılan taşınmazın arazi niteliğindeki zeminine gelir metoduna göre, üzerindeki yapılara ise resmi birim fiyatları esas alınıp yıpranma payı da düşülerek değer biçilmesinde ve alınan rapor uyarınca davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, Anayasa Mahkemesi’nin 19.12.2013 tarih ve 2013/817 başvuru numaralı 1. bölüm kararı da göz önüne alınarak, kamulaştırma bedeline 05.09.2012 tarihinden, karar tarihine kadar geçen süre için yasal faiz yürütülmesi gerektiğinden,
+Gerekçeli kararın hüküm fıkrasının (2) numaralı bendine (Acele kamulaştırma nedeniyle belirlenen 21.029,44-TL'nin mahsubu ile bakiye 43.520,96-TL'lik bedele 05.09.2012 tarihinden karar tarihi olan 14.12.2012 gününe kadar yasal faiz işletilmesine) cümlesinin eklenmesine,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalılardan ...'den peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 13.05.2014 gününde oybirliğiyle karar verildi.
