@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2013/18419 E. , 2014/10675 K.
+
+"İçtihat Metni"Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle, 48.913,83.-TL maddi ve manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalı vekilince istenilmesi ve duruşma talep edilmesi üzerine, dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 13/05/2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı vekili Avukat Mehmet Refi Uçakartal geldi. Karşı taraf adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi Bülent Mustafa Şimşek tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Davalı vekilinin 04/03/2013 tarihli dilekçe ile Sosyal Güvenlik Kurumuna başvuruda bulunarak davacıda belirlenen %11,10 oranındaki sürekli iş göremezliğe itiraz ederek sürekli iş göremezlik oranının Yüksek Sağlık Kurulunca değerlendirilmesini talep ettiği dosyadaki bilgi ve belgelerden anlaşılmakla, davalı tarafça yapılan başvurunun sonucunun araştırılarak Yüksek Sağlık Kurulu kararı ile birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 13/05/2014 gününde oybirliğiyle karar verildi.
