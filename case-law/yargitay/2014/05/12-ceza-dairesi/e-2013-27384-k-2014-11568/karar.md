@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2013/27384 E. , 2014/11568 K.
+
+"İçtihat Metni"
+Tebliğname no : 12 - 2013/75133
+Mahkemesi : Van 1. Ağır Ceza Mahkemesi
+Tarihi : 07/12/2012
+Numarası : 2011/238 – 2012/258
+Dava : 466 sayılı Kanun gereğince tazminat
+
+Davacı vekilinin 06.04.2011 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek 466 sayılı Kanun gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan Van 2. Ağır Ceza Mahkemesinin, 2001/148 Esas - 2002/71 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) Adam öldürme suçundan, 27.03.2001 – 10.05.2001 tarihleri arasında tutuklu kaldığı ve yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 27.08.2002 tarihinde kesinleştiği, tazminat davasının 06.04.2011 tarihinde haksız işlem tarihi itibariyle yürürlükte bulunan 466 sayılı Kanun gereğince yetkili ve görevli mahkemeye açıldığı anlaşılmakla,
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davalı vekilinin davanın süresinde açılmadığına ve kendileri lehine vekalet ücretine hükmedilmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+1- Manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, gözaltına alınmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre, tazminat davasının kesinleştiği tarihe kadar davacının elde edeceği parasal değer ve benzeri hususlar da gözetilmek suretiyle, hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, 45 gün süreyle tutuklanan davacı için hükmedilen manevi tazminat miktarının bu ölçütlere uymayıp fazla tayini,
+2- Dairemizce yapılan temyiz incelemeleri sırasında aynı konu ve haksız tutuklama nedenine dayalı olarak birden fazla davanın açıldığının tespit edildiğinin anlaşılması karşısında; hazine zararına yol açan mükerrer davalara ilişkin ödemelerin önlenmesinin temini ve kamu kaynaklarının etkili, verimli ve hukuka uygun kullanılması bakımından, aynı konu ve haksız tutuklama nedenine dayalı açılmış dava olup olmadığının ilgili birimlerden sorulup, Ulusal Yargı Ağı Bilişim Sistemi (UYAP) üzerinden de araştırılarak tespit edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, davalı vekilinin tazminat miktarına ve eksik incelemeye ilişkin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince, isteme aykırı olarak BOZULMASINA, 13.05.2014 tarihinde oy birliğiyle karar verildi.
