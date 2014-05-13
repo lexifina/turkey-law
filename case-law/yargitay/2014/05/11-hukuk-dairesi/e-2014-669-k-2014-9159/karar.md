@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2014/669 E. , 2014/9159 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... Asliye Hukuk Mahkemesi'nce verilen 26.09.2013 gün ve 2011/143-2013/148 sayılı hükmün Yargıtayca incelenmesi davalı ... vekili ve davalı T.C....Bankası A.Ş. vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen karar davalı...Bankası A.Ş. vekili tarafından temyiz edilmişse de davalı banka vekili tarafından yapılan temyiz istemi harçlandırılmamıştır. Yürürlükte bulunan 5230 sayılı ...Türk Anonim Şirketi'nin Türkiye ... Bankası Anonim Şirketine Devri ve Bazı Kanunlarda Değişiklik Yapılmasına İlişkin Kanun'un 11. maddesi uyarınca 4603 sayılı Kanun'a tabi bankalarca yeniden yapılandırma sürecinde açılmış veya açılacak davalar için yargı harcı muafiyeti getirilmiştir. Buna göre kanun kapsamındaki bankalardan olan T.C....Bankası A.Ş'nin harçtan muafiyeti mahkemeler nezdinde açtığı veya açacağı davalara ilişkin olup, aleyhine açılmış veya açılacak davalarla ilgili değildir. Somut olayda, anılan banka davalı konumunda bulunduğundan bir başka anlatımla, aleyhine dava açılmış olduğundan açıklanan kanuni düzenleme uyarınca harçtan muaf değildir.
+Bu itibarla, temyiz isteminin incelenebilmesi için gereken temyiz harcının yatırılması ve buna ilişkin harç tahsil makbuzunun dosyaya konulması gerektiğinden, anılan eksikliğin tamamlanması için dosyanın mahal mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 13.05.2014 tarihinde oybirliğiyle karar verildi.
