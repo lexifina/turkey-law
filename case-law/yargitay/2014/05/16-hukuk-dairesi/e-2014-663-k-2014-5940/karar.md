@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/663 E. , 2014/5940 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden taraftan gelen olmadı. Aleyhine temyiz istenilen Hazine vekili Avukat ... geldiler. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “dava konusu yerin taşlık olarak tapulama dışı bırakıldığı 1969 yılından imar planları kapsamına alındığı 1984 yılına kadar kazanmayı sağlayan 20 yıllık sürenin dolmaması sebebiyle davanın reddine karar verilmesi gerekirken yazılı şekilde kabule karar verilmiş olmasının isabetsizliğine" değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, karar verilmiş; hüküm, müdahil davacılar ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1100.00 TL vekalet ücretinin temyiz edenlerden alınarak duruşmada kendisini vekil ile temsil ettiren davalı Hazineye verilmesine, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 13.05.2014 gününde oybirliği ile karar verildi.
