@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/4213 E. , 2014/5285 K.
+
+"İçtihat Metni"Tehdit, yaralama ve hırsızlık suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 1. Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 05/04/2013 gün ve 2013/173 E. 2013/382 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2014 tarihinde oybirliğiyle karar verildi.
