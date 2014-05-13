@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/6176 E. , 2014/11580 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma Tedbirleri Nedeniyle Tazminat
+Hüküm : 1.478,39 TL maddi ve 3.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 21.05.2008 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, davalı vekilinin temyiz isteminde bulunduktan sonra 09.10.2013 havale tarihli dilekçe ile, davacıya tazminat verilmesine ilişkin hükmün temyizinden defterdarlık makamının 03.10.2013 tarih ve CD-2652-4053 sayılı oluru ile vazgeçtiği anlaşıldığından yalnızca davacı vekilinin temyiz itirazlarına yönelik olarak dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan ... 3. Ağır Ceza Mahkemesinin, 2007/436 Esas - 2008/68 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) Kasten öldürme suçundan, 05.10.2007 – 17.01.2008 tarihleri arasında tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 18.03.2008 tarihinde kesinleştiği, tazminat davasının 21.05.2008 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Bozmaya uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin tazminat miktarına ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 13.05.2014 tarihinde oy birliğiyle karar verildi.
