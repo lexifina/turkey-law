@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2013/12324 E. , 2014/11363 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 1136 sayılı yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Üsküdar Cumhuriyet Başsavcılığı tarafından düzenlenen 01.05.2008 günlü iddianame ekinde bulunan dizi pusulasında, evrakın 3 klasörden oluştuğunun tespit edildiği, temyiz incelemesi sırasında dosyanın ekleri olan klasörlerin bulunamaması üzerine, dairemizin 12.02.2013 günlü tevdi kararında dosyanın eki olan klasörlerin mahalli mahkemesinden temin edilmesinin ve dairemize gönderilmesinin istendiği, İstanbul 9. Ağır Ceza Mahkemesi'nin 18.06.2013 günlü yazısında yapılan tüm aramalara rağmen klasörlerin bulunamadığının, anılan klasörlerin Yargıtay Cumhuriyet Baş Savcılığından 7. Ceza Dairesine sevki sırasında eksikliğin meydana gelmiş olabileceğinin ve mahkemece dosyanın Üsküdar Başsavcılığına eksiksiz olarak teslim edildiğinin bildirildiği,yapılan yazışmalardan dosyanın eklerinin Yargıtay Cumhuriyet Baş Savcılığında da bulunmadığının anlaşıldığı , dosyanın incelenen kısmında, suça konu sanık avukat ... tarafından aslının aynıdır ibaresi ile onaylanan belgelerin bulunmadığı nazara alınarak, iddianameye konu olan sanığın aslının aynıdır ibaresi ile onayladığı belgeler ile 01.05.2008 günlü dizi pusulasında sayılan diğer belgelerin ilgili mahkemelerinden temin edilmesinden sonra dosyaya eklendikten sonra iade edilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.05.2014 günü oybirliğiyle karar verildi.
