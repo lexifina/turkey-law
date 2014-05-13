@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/19532 E. , 2014/11699 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/2-b, 22/3, 62/1, 51/1-3, 53/6. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+TCK'nın 61. maddesi uyarınca, bilinçli taksir nedeniyle TCK'nın 22/3. maddesine göre yapılacak artırımın, aynı Kanunun 89/2. maddesindeki artırım nedenlerinden önce uygulanması gerekirken bu hususa uyulmamış olması, sonuç ceza değişmediğinden bu husus bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın teşdide, suçun unsurları itibarı ile oluşmadığına, mahkumiyete yeter nitelikte delil bulunmadığına ve lehe yasa hükümlerinin uygulanması gerektiğine ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saik" ile (b) bendinde yer alan ''suçun işlenmesinde kullanılan araçlar'' kıstaslarının uygulanamayacağı dikkate alınmadan, ''suçun işlenmesinde kullanılan araçlar'' ve ''güttüğü amaç ve saiki'' kıstaslarının temel cezanın belirlenmesinde gerekçe olarak gösterilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesindeki yetkiye dayanılarak, düzeltilmesi mümkün bulunduğundan sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olmakla, "suçun işlenmesinde kullanılan araçlar", " ve sanığın güttüğü amaç ve saiki'' ibarelerinin hükümden çıkartılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.05.2014 tarihinde oybirliğiyle karar verildi.
