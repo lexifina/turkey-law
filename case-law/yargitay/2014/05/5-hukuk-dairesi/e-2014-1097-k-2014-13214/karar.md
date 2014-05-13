@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2014/1097 E. , 2014/13214 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idareler vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava konusu taşınmazların geldileri 2 ada 14 parsel sayılı taşınmazın 1015 m²’lik kısmının ... Barajı sol sahil yolu, 200 m²’sinin ise ana isale hattı nedeniyle; 2 ada 15 parsel sayılı taşınmazın 6900 m²’sinin ise ... Barajı Rezervuar alanında kalması nedeniyle davalılardan DSİ Genel Müdürlüğü tarafından kamulaştırıldığı, 1015 m²’lik kısım yönünden davacılar murisi ...’a 09.05.1970 gününde gelini ...’ya tebligat yapıldığı, 200 m²’lik kısım yönünden murise yapılmış tebligata dosya içerisinde rastlanılmadığı, 6900 m²’lik kısım yönünden ise muris tarafından ... 2. Asliye Hukuk Mahkemesi’nin 1967/128 Esas sayılı dosyası ile bedel artırım davası açıldığı, mahkemece 17.05.1968 günü “dava konusu taşınmazın mülkiyetinin ihtilaflı olması sebebiyle malikinin henüz belli olmadığı anlaşıldığından Mülkiyet İhtilafı davasının neticesine kadar duruşmanın tehirine” karar verildiği, Ancak; dosyanın ...’ya gönderilmesi nedeniyle akıbetinin tespit edilmediği, daha sonra taşınmazın 23.09.1988 tarihinde davacılar murisi ...’ın da aralarında bulunduğu malikler adına tescil edildiği anlaşılmakla;
+1)Dava konusu taşınmazların kamulaştırılması gereken yerlerden olup olmadığı, idarenin bu taşınmaza ihtiyacı bulunup bulunmadığı, Kamulaştırma Kanununun 21. maddesi uyarınca bu taşınmazın kamulaştırılmasından vazgeçilip geçilmediği davalı DSİ Genel Müdürlüğü’nden,
+2)Dava konusu taşınmazların hali hazırda imar planındaki durumu ... Büyükşehir ve ... İlçe Belediye Başkanlıklarından,
+3)Dava konusu taşınmazlara fiilen hangi tarihte el atıldığının (gün, ay ve yıl olarak) davalı idarelerden,
+Sorularak, alınacak cevaplarla,
+4)DSİ Genel Müdürlüğü tarafından kamulaştırılan 2 ada 14 parsel sayılı taşınmazın 1015 m² ve 200 m²’lik kısımları ile 2 ada 15 parsel sayılı taşınmazın 6900 m²’lik bölümünün ifraz sonrası hangi parsel veya parseller içinde kaldığı, ilgili tapu sicil müdürlüğünden solduktan ve fen bilirkişisine bu yerler (eski ve yeni tapu kayıtlarındaki konumları ve fiilen el atılıp atılmadıkları) işaretlettirildikten sonra,
+Birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 13.05.2014 gününde oybirliğiyle karar verildi.
