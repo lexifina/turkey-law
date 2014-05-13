@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2014/4258 E. , 2014/5966 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dava konusu 148 ada 174, 175 ve 180 parsellerin dava konusu olduğu anlaşılan ... Kadastro Mahkemesinin 2006/7263 Esas sayılı dava dosyasının,
+2- Dava konusu 148 ada 459 parselin dava konusu olduğu anlaşılan ... Kadastro Mahkemesinin 2006/440 Esas ve 2006/657 Esas sayılı dava dosyalarının,
+3- Dava konusu 148 ada 459 parsel ve 127 ada 256 parsel sayılı taşınmazların kesinleşme durumunu da belirtecek şekilde kadastro tutanaklarının onaylı örneğinin ve varsa tespitlerin dayanağı olan belgelerin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kaydının (varsa mera kaydının),
+4- Dava konusu 148 ada 459 parsel ve 127 ada 256 parsel sayılı taşınmazlara komşu olan taşınmazların tespiti için Kadastro Müdürlüğünden geniş kapsamlı pafta örneğinin getirtilerek; tespit edilecek tüm komşu taşınmazların kesinleşme durumlarını da belirtecek şekilde kadastro tutanaklarının onaylı örneklerinin ve varsa tespitlerin dayanağı olan belgelerin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşmiş iseler mahkeme ilamlarının onaylı örneklerinin,
+5- Dosyada, gerekçeli kararın ve temyiz dilekçesinin, davalı Hazineye (...) tebliğine ilişkin bir belge veya bilgi bulunmamaktadır. Bu nedenle karar ve temyiz dilekçesi, Hazineye tebliğ edilmiş ise buna ilişkin tebliğ belgesinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması, tebliğ edilmemişse durumun bildirilmesi; tebligat yapılmış ve temyiz süresi geçirilmiş ise, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3/1. maddesi uyarınca yürürlükte bulunan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432/4-5. maddesi hükümleri uyarınca işlem yapılması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 13.05.2014 gününde oybirliğiyle karar verildi.
