@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2013/21911 E. , 2014/10636 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, davacının davalıya ait işyerinde 01.4.1981-01.8.1981 tarihler arasında çalıştığının tespiti ile yaşlılık aylığı bağlanması istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalılardan Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-1086 sayılı Mülga Hukuk Usulü Muhakemeleri Kanunu ile 6100 sayılı Hukuk Muhakemeleri Kanununda “davanın atiye bırakılması” veya “davanın atiye terki” olarak adlandırılan kavramlara yer verilmemiştir. Davanın atiye bırakılması, somut uyuşmazlıkta olduğu gibi, çoğunlukla davanın geri alınması şeklinde ortaya çıkmaktadır. “Davanın geri alınması”nda davacı hakkından feragat etmemekte, ileride tekrar dava açabilme hakkını saklı tutarak, şimdilik davayı takip etmeyerek, geri almaktadır. Davanın geri alınması ile, dava baştan itibaren açılmamış sayılır ve sonuçları ortadan kalkar.
+Somut olayda, yargılama aşamasında davacı vekilinin hizmet tespiti talebi atiye bıraktıklarına dair beyanının, buna göre Kurum lehine, vekalet ücreti dahil yargılama giderlerinin kural olarak davada haksız çıkan, yani aleyhine hüküm verilen tarafa yükletileceğine dair HMK’nın 326/1. maddesinin gözetilmemiş olması;
+2-Tahsis koşulları yönünden, davanın yasal dayanağı, 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun geçici 7.maddesi delaletiyle mülga 506 sayılı Yasanın 60 ve Geçici 81. maddeleri olup, mahkemenin 17.9.2008 tarihli tahsisi talep tarihi itibariyle davacının yaşlılık aylığı almaya hak kazandığına dair kabulü isabetli ise de, takip eden aybaşından itibaren davacıya yaşlılık aylığı tahsisinin gerektiği gözetilerek karar verilmesi gerekirken, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki bu aykırılıkların giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Mahkemeleri Kanununun geçici 3. maddesi uyarınca, Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi kapsamında düzeltilerek onanmalıdır.
+SONUÇ:Hüküm fıkrasının 1. satırı ile ilk 3 bendinin silinmesine, yerine; "davanın kısmen kabulüne,
+1-Davacının sigortalılık başlangıç tarihinin 01.4.1981 olduğunun tespitine, hizmet tespiti talebi atiye bırakıldığından karar verilmesine yer olmadığına,
+2-01.10.2008 tarihinden itibaren yaşlılık aylığı bağlanmasına,
+3-1.320 TL vekalet ücretinin davacıdan alınıp davalı Kuruma, 1.320 TL vekalet ücretinin davalılardan müştereken müeselsilen alınıp davacıya verilmesine; 335,50 TL yargılama giderinin takdiren 200 TL'sinin davalılardan müştereken müeselsilen alınıp davacıya verilmesine;bakiyesinin davacı üzerinde bırakılmasına" sözcüklerinin yazılmasına, hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 13.5.2014 günü oybirliğiyle karar verildi.
