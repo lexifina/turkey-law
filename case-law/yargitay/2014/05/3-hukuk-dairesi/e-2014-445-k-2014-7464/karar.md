@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2014/445 E. , 2014/7464 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen tazminat davasının yapılan muhakemesi sonunda mahalli mahkemece verilen hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Hükmü temyiz eden davalı vekiline gerekçeli kararın tebliğine ilişkin tebligat parçasına dosya içerisinde rastlanılamamıştır. İlam tebliğ edilmişse tebliğ kağıdının dosyasına konulması ya da kayıtlar üzerinde inceleme yapılmak suretiyle tebliğ tarihinin saptanması, bu belirlemeye göre temyizin süresinde olmadığı sonucuna varıldığı takdirde HUMK.nun 432/4.maddesi uyarınca bir karar verilmesi, aksi halde temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 14.05.2014 gününde oybirliğiyle karar verildi.
