@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2014/6917 E. , 2014/11804 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 765 sayılı TCK'nın 102/4, 104/2. maddeleri ile CMK'nın 223/8. maddesi uyarınca gerçekleşen zamanaşımı nedeni ile kamu davasının düşürülmesine
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında açılan kamu davasının zamanaşımı nedeniyle düşmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+19/04/2005 olan suç tarihinin gerekçeli karar başlığında 13/11/2006 olarak gösterilmesi, mahallinde düzeltilebilir yazım yanlışlığı olarak değerlendirilmiştir.
+Suç tarihinde, Kültür ve Turizm Bakanlığı görevlileri tarafından.....İlçesinde arkeolojik ve doğal sit alanı olarak tescil edilen parseller üzerinden yapılan incelemeler sonucunda düzenlenen raporda, sanık tarafından, Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulu'nun 11/09/1976 gün A-157 sayılı kararı ile arkeolojik sit alanı olarak tescil edilip, ...Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 01/04/1988 gün 119 sayılı kararı ile uygun bulunan koruma amaçlı imar planına göre 3. derece arkeolojik sit alanı olarak belirlenen sınırlar dahilinde kalan .... İli, ....İlçesi, ... Mahallesi, 27 pafta, 1674 parselde kayıtlı taşınmaz üzerindeki binanın, koruma amaçlı imar planına aykırı ve izinsiz olarak arka cephesine ek yapılıp, çatısının yükseltildiğinin belirlendiği, tespit edilen suç tarihi ile karar tarihi arasında, lehe olan 765 sayılı TCK'nın 102/4, 104/2 maddelerinde öngörülen 7 yıl 6 aylık olağanüstü zamanaşımı süresinin dolduğu anlaşılmakla;
+Yapılan yargılama sonunda, sanık hakkında açılan kamu davasının, zamanaşımının dolduğu gerekçe gösterilerek, mahkemece düşmesine karar verilmesinde isabetsizlik bulunmadığından, katılan vekilinin hükmün usul ve yasaya aykırı olduğuna, zamanaşımının gerçekleşmediğine ilişkin temyiz itirazlarının reddiyle, kamu davasının düşmesine ilişkin hükmün isteme uygun olarak ONANMASINA, 14/05/2014 tarihinde oybirliğiyle karar verildi.
