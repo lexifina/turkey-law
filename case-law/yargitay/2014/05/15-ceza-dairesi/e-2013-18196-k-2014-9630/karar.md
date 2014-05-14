@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/18196 E. , 2014/9630 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Müşteki ...'in olay akşamı mağdur sanık ... ile parkta bir süre oturduğu, sonrasında mağdur sanık ...'in telefonunu alıp vermediğini yolda karşılaştığı müşteki sanık ...'a söylediği, sanık ...'ın da ...'in evini bildiğini, telefonunu alabileceğini söylemesi üzerine birlikte mağdur sanık ...'in evine gittikleri, kapıya ...'in babasının çıktığı, arkasından mağdur sanık ...'in geldiği ve tartışmaya başladıkları, sanık ...'in müştekiler Berhan ve ...'e vurarak basit tıbbi müdahale ile giderilebilecek şekilde yaraladığı, sanık ...'ın da mağdur ... ve müşteki Lütfiye'ye sopa ile vurarak basit tıbbi müdahale ile giderilebilecek şekilde yaraladığı, olay yerine gelen kolluk güçleri tarafından tarafların ayrıldığı, karakola götürüldüklerinde sanık ...'in gözlem odasının kamerasını söktüğünün anlaşıldığı olayda, sanık ...'ın eyleminin yaralama, sanık ...'in eyleminin yaralama ve mala zarar verme suçlarını oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 14.05.2014 tarihinde oybirliği ile karar verildi.
