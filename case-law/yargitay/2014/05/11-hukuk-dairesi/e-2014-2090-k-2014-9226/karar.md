@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2014/2090 E. , 2014/9226 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 6. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 09/12/2013
+NUMARASI : 2012/713-2013/736
+
+Taraflar arasında görülen davada Ankara 6. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 09/12/2013 tarih ve 2012/713-2013/736 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ..tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin muhatabının davalı banka olduğu çek yapraklarını çaldırdığını, bankanın başvuruları sonrası çekleri iptal ettiğini, ancak sonradan müvekkilinin rızası hilafına kötü niyetli 3. kişilere 3.110 TL'nı çek hesabından ödediğini, bankanın kusurlu olduğunu ileri sürerek, 3.110 TL'nın faiziyle tahsilini talep ve dava etmiştir.
+Davalı vekili, husumetin çek hamiline karşı yöneltilmesi ve hukuki yolların tüketilmesi gerektiğini, keşidecinin ödemeden men talimatı veremeyeceğini, davacının çek karnesini çaldırdığını bildirdiğini, ancak mahkeme kararı veya tedbir kararı ibraz etmediğini savunarak, davanın reddini istemiştir.
+Mahkemece, Dairemiz bozma ilamına uyularak, iddia, savunma,bilirkişi raporu ve tüm dosya kapsamına göre, davacının, çekin çalındığı hususunda ilgili zabıta birimlerine müracaat ettiği, davalı bankaya da müracaat ederek önlem alınmasını istediği, 6762 sayılı TTK'nın 711/son maddesi yürürlükten kaldırıldığından davacının bahse konu başvuruları dışında şahsen yapabileceği birşey olmadığını, bu nedenle davacıya müterafik kusur izafe edilemeyeceği, zararın davalı bankanın özen borcuna aykırı hareketinden kaynaklandığı gerekçesiyle davanın kabulü ile 3.110,00 TL'nin faiziyle tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+1- Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin aşağıdaki bent kapsamı dışında kalan sair temyiz itirazları yerinde değildir.
+2- Ancak, davacının tanımadığı kişiyi arabaya almasının kusur teşkil ettiği ve bu oranın tespitinin özel bilgiyi gerektirdiği nazara alınıp kusur oranın tespiti için bilirkişi raporu alınarak oluşacak sonuç çerçevesinde bir karar vermek gerekirken mahkemece özel bilgiyi gerektirir hususta gerekçe oluşturularak yazılı şekilde karar verilmesi doğru olmamış kararın bu nedenle davalı yararına bozulmasına karar vermek gerekmiştir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 14.05.2014 tarihinde oybirliğiyle karar verildi.
