@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2013/16691 E. , 2014/6235 K.
+
+"İçtihat Metni"MAHKEMESİ : Balıkesir 1. Asliye Hukuk Mahkemesi
+TARİHİ : 03/10/2013
+NUMARASI : 2013/81-2013/266
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, lojman kirasından kaynaklanan alacağın tahsili istemiyle yapılan takibe vaki itirazın iptali istemine ilişkindir. Mahkemece uyuşmalık kira bedelinden kayaklandığından sulh hukuk mahkemesi görevli olduğundan, ayrıca yetki yönünden de davalının yerleşim yeri mahkemesindeki Sulh Hukuk Mahkemesi yetkili olduğundan, mahkemenin yetkisizliğine ve görevsizliğine karar vermiş, hüküm davacı tarafından temyiz edilmiştir.
+Bir davada mahkemenin yetkisine yönelik itiraz olduğunda veya res'en değerlendirme yapılması gereken kesin yetki kuralının bulunduğu durumlarda, mahkemenin yetkisinin incelenmesi görevli mahkemeye aittir. Bu sebeple, mahkemenin hem yetkisine hem de görevine itiraz edilmiş ise, mahkemenin ilk önce görevli olup olmadığını incelemesi gerekir. Mahkeme, yapacağı inceleme neticesinde görevsiz olduğuna karar verirse, dâva dosyasını görevli mahkemeye gönderir ve yetki itirazı hakkında bu görevli mahkemede karar verilir.
+Somut olayda uyuşmazlık lojman kirasından kaynaklanan alacak davası olup, 6100 Sayılı HMK.nın 4/a maddesi gereğince Sulh Hukuk Mahkemesi görevli olduğundan, mahkemenin görevsizlik kararına yönelik davacının temyiz itirazları yerinde değildir. Ancak Mahkemece görevsiz olduğuna ve Sulh Hukuk Mahkemesinin görevli olduğuna karar verildiğine göre, dosyanın talep halinde görevli Balıkesir Sulh Hukuk Mahkemesine gönderilmesine karar verilmesi ile yetinmesi gerekirken, ayrıca görevli olmadığı dosyada mahkemenin yetkisini de değerlendirerek, Bandırma Sulh Hukuk Mahkemesi yetkili olduğundan bahisle dosyanın Bandırma Sulh Hukuk Mahkemesine gönderilmesine karar verilmesi usul ve yasaya aykırıdır.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı-karşı davalı, davalı-karşı davacının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 14/05/2014 tarihinde oybirliğiyle karar verildi.
