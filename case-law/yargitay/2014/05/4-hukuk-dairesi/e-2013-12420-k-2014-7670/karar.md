@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2013/12420 E. , 2014/7670 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı ... vekili Avukat ...tarafından, davalı ... vdl aleyhine 01/11/2011 gününde verilen dilekçe ile Kara Avcılığı Kanunu'na muhalefet nedeniyle tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 25/04/2013 günlü kararın Yargıtay’ca incelenmesi davalılardan ... ve ... vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Davalılardan ... aleyhine tazminata ve vekalet ücretine hükmedilmiş olup mahkeme kararının tebliğ edildiğine ilişkin dosyada belge ve bu konuda bilgi yoktur. Tebliğ edilmişse belgesinin eklenmesi, belge yoksa kayıtlara dayanılarak bu konuda açıklama yapılması; tebliğ edilmemişse gereğinin yerine getirilmesi, temyiz edildiği takdirde HUMK.nun 433/ilk maddesi uyarınca dilekçenin karşı tarafa tebliği ile tebliğ gününün dilekçenin dosyada kalan aslına işaret edilmesi ve temyiz süresinin geçirilmesi durumunda HUMK.nun 432/4. maddesinin değerlendirilmesi için mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Dosyanın gösterilen nedenlerle mahalline GERİ ÇEVRİLMESİNE 14/05/2014 gününde oybirliğiyle karar verildi.
