@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2014/1467 E. , 2014/3096 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yakın akrabayı öldürme
+HÜKÜM : 5237 sayılı TCK.nun 82/1-d, 29, 62, 53, 63, 54 maddeleri uyarınca 17 yıl 6 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'in eşini kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçeler ile değerlendirilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin tahrikin derecesine, ceza miktarına, katılan vekilinin haksız tahrikin bulunmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, Türkiye Cumhuriyeti Anayasası'nın 90. maddesi delaleti ile Ülkemizin de taraf olduğu Avrupa İnsan Hakları Sözleşmesi'nin 6/3-c maddesi uyarınca, ayrıca Avrupa İnsan Hakları Mahkemesinin, Sözleşmenin anılan maddesinde yer alan ücretsiz müdafii yardımından yararlanma koşullarından "adaletin selametinin gerektirmesi" kıstası ile ilgili yerleşmiş içtihatları da dikkate alınarak; sanığın, CMK'nun 150/2 maddesi uyarınca kendisine atanan müdafii yardımından ücretsiz olarak faydalanma hakkı bulunduğu halde, müdafii ücretinin yargılama giderleri arasında gösterilmesi hukuka aykırı ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322. maddesindeki yetkiye dayanılarak;Hüküm fıkrasının mahsus bölümünde yer alan, sanık ... için soruşturma sırasında 344 TL, kovuşturma sırasında 561 TL tayin edilen müdafii ücretlerinin yargılama giderlerinden çıkartılmasına, sonuç olarak "1.965,50 TL" olarak belirlenen yargılama giderlerinin "1.060,5TL" olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün, tebliğnamedeki düşünce gibi (ONANMASINA), 14/05/2014 gününde oybirliği ile karar verildi.
