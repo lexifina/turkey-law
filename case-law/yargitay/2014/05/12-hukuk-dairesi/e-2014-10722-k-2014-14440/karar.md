@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/10722 E. , 2014/14440 K.
+
+"İçtihat Metni"MAHKEMESİ : Eskişehir 2. İcra Hukuk Mahkemesi
+TARİHİ : 12/12/2013
+NUMARASI : 2013/610-2013/724
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+HMK'nun 20. maddesi gereğince görevsizlik veya yetkisizlik kararı verilmesi halinde, taraflardan birinin, bu karar verildiği anda kesin ise bu tarihten, süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde kararı veren mahkemeye başvurarak, dava dosyasının görevli ya da yetkili mahkemeye gönderilmesini talep etmesi gerekir. Aksi takdirde, bu mahkemece davanın açılmamış sayılmasına karar verilir. Aynı kural takip hukukunda da geçerlidir.
+Somut olayda, alacaklı tarafından yetkisiz Bursa 8. İcra Dairesinde takibe başlanıldığı, borçlunun süresinde yetki itirazında bulunması üzerine Bursa 2. İcra Hukuk Mahkemesi'nin 14.06.2013 tarih ve 2013/323 E., 2013/384 K. sayılı kararı ile Bursa İcra Dairesinin yetkisizliğine, karar kesinleştiğinde ve talep halinde dosyanın yetkili Eskişehir İcra Dairesine gönderilmesine karar verildiği, kararın 16.07.2013 tarihinde kesinleştiği anlaşılmıştır. Alacaklı vekilinin ise HMK.nun 20.maddesinde öngörülen iki haftalık yasal süreden sonra 13.08.2013 tarihinde Bursa 8. İcra Müdürlüğü'ne başvurarak dosyanın yetkili Eskişehir İcra Müdürlüğüne gönderilmesini istediği görülmüştür.
+O halde, mahkemece, kamu düzeni ile ilgili olan HMK'nun 20. maddesi uyarınca re'sen takibin açılmamış sayılmasına karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14.05.2014 gününde oybirliğiyle karar verildi.
