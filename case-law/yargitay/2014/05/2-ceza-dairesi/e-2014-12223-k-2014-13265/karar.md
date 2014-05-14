@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2014/12223 E. , 2014/13265 K.
+
+"İçtihat Metni"
+Nitelikli hırsızlığa teşebbüs suçundan sanık ...'ün 5237 sayılı Türk Ceza Kanunu'nun 142/1 -b, 35/2, 62 ve 50. maddeleri uyarınca 3.000,00 Türk lirası adlî para cezası ile cezalandırılmasına, cezasının anılan Kanun’un 58. maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına dair ... Asliye Ceza Mahkemesinin 27/09/2012 tarihli ve 2009/236 esas, 2012/490 sayılı karar aleyhine ...Bakanlığınca verilen 04.02.2014 gün ve 2013/2765/8347 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 17.02.2014 gün ve 2014/51622 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+GEREĞİ DÜŞÜNÜLDÜ:
+22.05.2013 tarihli kanun yararına bozma istemi hakkında Yargıtay 6.Ceza Dairesince yapılan inceleme sırasında, dairece tespit edilen başka bir hukuka aykırılık nedeniyle kanun yararına bozma isteminin genişletilmesi yönünde ... Bakanlığına ihbarda bulunulduğu belirlenmekle, sehven dairemize gönderildiği anlaşılan dosyanın, daha önce inceleme yaparak, aykırılık ihbarında bulunan Yargıtay 6.Ceza Dairesine GÖNDERİLMESİNE, 14.05.2014 tarihinde oybirliğiyle karar verildi.
