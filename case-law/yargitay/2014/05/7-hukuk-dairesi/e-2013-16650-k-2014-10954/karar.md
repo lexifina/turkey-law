@@ -1,0 +1,17 @@
+7. Hukuk Dairesi 2013/16650 E. , 2014/10954 K.
+
+"İçtihat Metni"Mahkemesi : Manavgat İş Mahkemesi
+Tarihi : 26/11/2012
+Numarası : 2012/113-2012/671
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı işyerinde satış şefi olarak çalıştığını iş sözleşmesinin işveren tarafından haksız olarak feshedildiğini belirterek kıdem ve ihbar tazminatı ile birtakım işçilik alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı davanın reddini istemiştir.
+Mahkemece toplanan deliller ve bilirkişi raporuna göre davanın kısmen kabulüne karar verilmiştir.
+Taraflar arasında davacı işçinin fazla mesai ve ulusal bayram genel tatil çalışması yapıp yapmadığı uyuşmazlık konusudur.
+Fazla mesai ve ulusal bayram genel tatil çalışması yaptığını ispat yükü işçiye, çalışma olgusunun ispatlanması halinde ücretlerinin ödendiğini ispat yükü ise işverene düşmektedir.
+Fazla çalışmanın ve ulusal bayram genel tatil çalışmasın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri yazışmaları delil niteliğindedir. Ancak fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların tanık beyanlarıyla sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalarda bu noktada gözönüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ve ulusal bayram genel tatil çalışması ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma ve ulusal bayram genel tatil çalışması alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille söz konusu olabilir. Buna karşın, bordroların imzalı ve ihtirazi kayıtsız olması durumunda dahi, işçinin geçerli bir yazılı belge ile bordroda yazılı olandan daha fazla çalışmayı yazılı delille kanıtlaması gerekir. İşçiye bordro imzalatılmadığı halde, fazla çalışma ücreti tahakkuklarını da içeren her ay değişik miktarlarda ücret ödemelerinin banka kanalıyla yapılması durumunda da ihtirazi kayıt ileri sürülmemiş olması, ödenenin üzerinde fazla çalışma ve ulusal bayram genel tatil çalışması yapıldığının yazılı delille ispatlanması gerektiği sonucunu doğurmaktadır.
+Somut olayda mahkemece davacının fazla mesai ve ulusal bayram ve genel tatil alacakları hüküm altına alınmıştır. Davacının hizmet süresi 3 yıl 1 ay 5 gün olup, bu süre zarfında 3 parça halinde kullandığı 42 günlük raporu bulunmaktadır. Mahkemece davacının fazla mesai ve ulusal bayram ve genel tatil alacakları hesaplanırken raporlu olduğu bu günler için hesaplama yapılmaması gerekirken bu günler içinde fazla mesai ve ulusal bayram ve genel tatil alacağı hesaplanması hatalı olup bozmayı gerektirmiştir.
+SONUÇ:Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalıya iadesine, 15/05/2014 gününde oybirliği ile karar verildi.
