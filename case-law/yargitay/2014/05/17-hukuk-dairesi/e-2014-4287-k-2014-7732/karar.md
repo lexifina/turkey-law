@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2014/4287 E. , 2014/7732 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Taraflar arasındaki menfi tespit davasında ... Asliye Ticaret Mahkemesi ve ... İş Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R -
+Dava, menfi tespit istemine ilişkindir.
+Asliye Ticaret Mahkemesince; taraflar arasında işçi-işveren ilşkisi olduğu, dava konusu uyuşmazlığın bu ilişkiden kaynaklandığı gerekçesiyle görevsizlik kararı verilmiştir.
+İş mahkemesi ise; taraflar arasında işçi-işveren ilişkisi bulunmadığı ve uyuşmazlığın iş yasasından kaynaklanmadığından bahisle görevsizlik yönünde hüküm kurmuştur.
+6102 Sayılı Türk Ticaret Kanunu'nun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir. Diğer yandan aynı Kanununun 778/I-ı maddesi poliçenin iptale ilişkin 757 ilâ 763. madde hükümlerinin bono yönünden de uygulanacağı yönünde düzenleme sevk etmiş olup, 6102 sayılı TTK'nın 757/I. maddesi ve 30.06.2012 tarihinde yayınlanarak yürürlüğe giren ve 6102 sayılı TTK'nın 4 ve 5. maddelerinde değişiklik öngörün 6335 sayılı Yasa gereğince açıkça bu tür işlerde Ticaret Mahkemesi yetkili kılınmıştır. Somut olayda; davacı, açığa imza atmak suretiyle davalıya teslim ettiği senedin davalı tarafından üzeri doldurularak icra takibine konu edildiğini belirterek dava konusu bono uyarınca davalıya 9500,00 TL borçlu olmadığının tespitini talep etmiştir. Taraflar arasındaki uyuşmazlığın kaynağının işçi-işveren ilişkisi değil, bono olması nedeniyle ticari dava niteliğinde olan uyuşmazlığın Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 Sayılı HMK.’nın 21. ve 22. maddeleri gereğince ... Asliye Ticaret Mahkemesi'nin YARGI YERİ OLARAK BELİRLENMESİNE, 15.05.2014 gününde oybirliğiyle karar verildi.
