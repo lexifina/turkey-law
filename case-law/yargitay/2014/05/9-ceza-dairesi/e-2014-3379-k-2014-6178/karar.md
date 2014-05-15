@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2014/3379 E. , 2014/6178 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Patlayıcı madde bulundurma
+Hüküm : TCK'nın 174/1, 62/1, 52, 53/1-2-3, 58/7-8-9, 3713 sayılı Kanunun 5/2. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Hükmedilen cezanın süresine göre koşulları bulunmadğından sanık müdafii Av. ....duruşmalı inceleme isteminin CMUK'nın 318. maddesi uyarınca REDDİNE,
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde suç vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde aşağıdaki husus dışında bir isabetsizlik görülmemiş olduğundan sanık müdafilerinin ve Cumhuriyet savcısının yerinde görülmeyen diğer itirazlarının reddine, ancak;
+Suç tarihinden sonra 18.07.2006 tarihinde yürürlüğe giren 5532 sayılı Kanunun 3. maddesi ile değişik 3713 sayılı Kanunun 4. maddesi hükmü nazara alındığında, sanık hakkında anılan Kanunun 5. maddesinin uygulama olanağı bulunmadığı düşünülmeden atılı suçtan tayin edilen cezada TCK'nın 174/2. maddesi gereğince 1/2 oranında arttırım yapılması yerine 3713 sayılı Kanunun 5/2. maddesi gereğince 2/3 oranında arttırım yapılması,
+Kanuna aykırı olup hükmün bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 3713 sayılı Kanunun 5/2. maddesinin uygulanmasına ilişkin kısmının hükümden çıkarılarak yerine "5237 sayılı TCK'nın174/2. maddesi gereğince tayin olunan ceza 1/2 oranında artırılarak sanığın 6 yıl hapis ve 135 gün adli para cezası ile cezalandırılmasına" ibaresinin eklenmesi, 3. bendindeki "5 yıl 6 ay 20 gün hapis ve 125 gün" ibaresi çıkarılarak yerine "5 yıl hapis ve 112 gün" ibaresinin eklenmesi, 4. bendindeki adli para cezasına esas miktar kabul edilen 125 olan günlük miktarın çıkarılarak yerine 112 ibaresinin eklenmesi ve yine aynı bendin sonundaki "5 yıl 6 ay 20 gün hapis ve 2500 TL" ibaresinin çıkarılarak yerine "5 yıl hapis ve 2240 TL" ibaresinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun bulunan, hükmün DÜZELTİLEREK ONANMASINA, 15.05.2014 tarihinde oybirliğiyle karar verildi.
