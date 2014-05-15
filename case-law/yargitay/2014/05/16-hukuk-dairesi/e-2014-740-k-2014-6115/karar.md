@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/740 E. , 2014/6115 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 124 ada 3 parsel ve 145 ada 32 parsel sayılı 1.964,27, 5.161,58 metrekare yüzölçümündeki taşınmazlar irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına, 153 ada 194 parsel, 153 ada 353 parsel, 144 ada 31 parsel ve 143 ada 39 parsel sayılı 3.282,61, 1.456,23, 244,15 ve 643,05 metrekare yüzölçümündeki taşınmazlar irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiştir. Davacı ..., çekişmeli taşınmazın müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 124 ada 3, 143 ada 39 ve 145 ada 32 nolu parsellerin tespit gibi tespit maliki adına tapuya kayıt ve tesciline, çekişmeli 144 ada 31, 153 ada 353 ve 194 nolu parsellerin ölü tespit maliki ...mirasçıları adına payları oranında tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına,
+15.05.2014 gününde oybirliği ile karar verildi.
