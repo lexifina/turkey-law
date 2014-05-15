@@ -1,0 +1,9 @@
+19. Hukuk Dairesi 2014/6646 E. , 2014/9224 K.
+
+"İçtihat Metni"Davacı .... vek. Av....ile davalılar 1)...Petrolcülük ... İşletmeleri Tic. Ltd. Şti. vek. Av. ... 2)... vek .Av. ... arasında görülen dava hakkında ... 44. Asliye Ticaret Mahkemesinden verilen 29.01.2013 gün ve 2011/312 E., 2013/18 K. sayılı hükmün onanmasına ilişkin Dairemizin 10.12.2013 gün ve 2013/13260 E., 2013/19658 K. sayılı ilamına karşı davalılardan ... Petrol Ltd. Şti. vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş, ancak davacı vekili 31.03.2014 tarihli dilekçesi ile davadan feragat ettiğini bildirmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Mahkemece, davanın kabulüne dair verilen karar davalılardan... Petrolcülük ... İşletmeleri Tic.Ltd.Şti. vekilinin temyizi üzerine Dairemizin 10.12.2013 günlü kararı ile onanmış olup, bu karara karşı davalılar vekillerinin karar düzeltme istemleriyle yeniden yapılan inceleme sonucu;
+Davalılar vekilleri Dairemiz onama kararına karşı 06.02.2014 ve 26.03.2014 günlü dilekçeleriyle karar düzeltme itirazlarını bildirip, hükmün bozulmasını talep etmişler, davacı vekili ise 31.03.2014 günlü dilekçesiyle davadan feragat edildiğini bildirmiştir.
+Hal böyle olunca, mahkemece davacı vekilinin 31.03.2014 günlü davadan feragat dilekçesi değerlendirilip, varılacak uygun sonuç dairesinde bir karar verilmesi için hükmün bozulması gerektiğinden davalılar vekillerinin karar düzeltme istemlerinin kabulü gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle karar düzeltme taleplerinin kabulüne Dairemizin 10.12.2013 günlü onama kararının kaldırılarak davacının davadan feragat beyanı yönünden bir karar verilmek üzere hükmün BOZULMASINA, davalı Ataköy Petrol Ltd. Şti.'nin evvelce alınan onama harcı ile peşin harcının istek halinde iadesine, 15.05.2014 gününde oybirliğiyle karar verildi.
