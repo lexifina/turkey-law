@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/4958 E. , 2014/6096 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü kadastro çalışma alanında bulunan temyize konu 699 ada 14 parsel sayılı 2566 metrekare yüzölçümündeki taşınmaz, miras yoluyla gelen hak ve kazandırıcı zamanaşımı zilyetliği nedeniyle davacı ..., 699 ada 15 parsel sayılı 5.850,23 metrekare yüzölçümündeki taşınmaz ise davacı ... adına tespit edilmiştir. Davalı Hazinenin itirazı kadastro komisyonunca kabul edilerek taşınmazların Hazine adına tesciline karar verilmiştir. Davacılar ... ve ... vergi kaydına, miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davanın reddine, temyize konu çekişmeli taşınmazların kadastro komisyon kararı gibi tesciline karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 15.05.2014 gününde oybirliği ile karar verildi.
