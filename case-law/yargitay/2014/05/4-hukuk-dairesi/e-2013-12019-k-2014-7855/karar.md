@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2013/12019 E. , 2014/7855 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı ...vekili Avukat ... tarafından, davalılar ... vd aleyhine 10/08/2009 gününde verilen dilekçe ile alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davalılardan Oytaş Çelik Market San ve Tic. A.Ş yönünden karar verilmesine yer olmadığına, davalılardan ... yönünden davanın reddine dair verilen 15/02/2013 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 15/05/2014 gününde oybirliğiyle karar verildi.
