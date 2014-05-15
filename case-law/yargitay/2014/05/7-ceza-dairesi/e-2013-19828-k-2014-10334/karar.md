@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2013/19828 E. , 2014/10334 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2012/205941
+MAHKEMESİ : İzmir 1. Asliye Ceza Mahkemesi
+TARİHİ : 28/05/2012
+NUMARASI : 2012/11 (E) ve 2012/511 (K)
+SUÇ : 4733 sayılı yasaya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Katılan gümrük idaresi adına hazine vekilinin temyiz istemine yönelik yapılan incelemede;
+Suçtan doğrudan doğruya zarar görmeyen Gümrük İdaresi'nin 4733 sayılı yasaya muhalefet suçundan davaya katılma ve hükmü temyize yetkisi bulunmadığından, Gümrük İdaresi adına hazine vekilinin temyiz inceleme isteğinin 5320 sayılı yasanın 8/1 maddesiyle yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE,
+2-Sanık müdafiinin temyiz istemine yönelik yapılan incelemede;
+Uyap kayıtlarında yapılan incelemeye göre, sanık hakkında 29/09/2011 suç tarihli benzer eylem nedeni ile de dava açıldığı gözetilerek, sanığın eylemlerinin aynı suç işleme icrası kapsamında kalıp kalmadığı, aralarında hukuki kesinti olup olmadığı ve TCK'nın 43/1 maddesinin uygulanıp uygulanmayacağının belirlenmesi bakımından, anılan dosyanın derdest olması halinde birleştirilmesi, karara bağlanıp kesinleşmiş olması halinde ise dosyaların getirtilip incelenerek ilgili belge örneklerinin dosya arasına konulmasından sonra tüm delillerin birlikte değerlendirilerek sonucuna göre hüküm kurulması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı yasanın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca hükmün BOZULMASINA, 15.05.2014 günü oybirliğiyle karar verildi.
