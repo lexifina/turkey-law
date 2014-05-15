@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2013/18278 E. , 2014/9723 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, nitelikli hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma,suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+22.05.2011 tarihli olay yakalama tutanağına göre 155 ihbar telefonuna saat 15.40 sıralarında eski üniversite binasından bir kaç kişinin,... plaka sayılı ... marka araçlarına bir şeyler yüklediklerinin ihbar edilmesi üzerine kolluk görevlilerince olay yerine intikal edildiği, yolda belirtilen araç ile karşılaşıldığı ve araç ile kovalamaca başladığı, bir süre sonra aracın.... yolunda durdurulduğunda araç sürücüsü ... ile araç içindeki ..., ..., ... ve ...'ın yaklaşık 85 kg. ağırlığındaki çatı oluğu ve alüminyum pencere çerçeveleri ile beraber yakalandıklarının belirtildiği somut olayda; sanıkların suça
+konu eşyaları okul binasının yanındaki çukurda bulduklarını savunmalarına rağmen yakalama tutanağına göre kolluk görevlilerinden kaçtıklarının anlaşılması ve olay tespit tutanağına göre de çalınan eşyaların okul binasının çatı olukları ile pencere çerçeveleri oldukları ve okulun içerisindeki kapı camlarının tamamen kırıldığının tespit edilmesi karşısında kamu malına zarar verme ve nitelikli hırsızlık suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkları yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 15.05.2014 tarihinde oybirliğiyle karar verildi.
