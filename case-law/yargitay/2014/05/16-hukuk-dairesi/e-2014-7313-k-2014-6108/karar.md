@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2014/7313 E. , 2014/6108 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Dava konusu 680 parsel sayılı taşınmazın kadastro tutanağının edinme sebebi sütununda “bu parselin 766 sayılı Yasa gereğince orman sahası olarak bırakıldığı, tapulamaya tabii tutulmadığı ancak 6831 sayılı Orman Kanunu'nun 2/B maddesi gereğince 71 nolu orman kadastro komisyonu tarafından orman sayılmayan yer olarak çıkarıldığı öne sürülerek 3402 sayılı Kadastro Kanunu'nun geçici 8. maddesine istinaden tespit yapıldığı” belirtilmiştir. Dava konusu taşınmazın öncesinin orman olması, Hazine’nin davalı sıfatıyla dosyada taraf olarak yer alması, çekişmeli parselin sınırında orman niteliğinde taşınmaz bulunması nedenleriyle orman araştırması yapılması gerekmektedir. Davanın açıklanan bu nitelendirmesine ve Yargıtay Büyük Genel Kurulunun iş bölümüne ilişkin 24.01.2014 tarih ve 1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca temyiz incelemesi Yargıtay 20. Hukuk Dairesine ait bulunmaktadır. Bu nedenlerle dosyanın görevli Yargıtay Yüksek 20. Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 15.05.2014 gününde oybirliği karar verildi.
