@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/7293 E. , 2014/7620 K.
+
+"İçtihat Metni"Davacılar ..., ... ve ... ile davalılar ..., ... ve ... A.Ş arasındaki dava hakkında, ... 21.Asliye Hukuk Mahkemesinden verilen 17.07.2012 gün ve 2010/3-2012/297 sayılı hüküm, Dairemizin 12.11.2013 gün ve 2012/15208 - 2013/15638 sayılı kararı ile düzeltilerek onanmasına karar verilmiştir. Süresi içinde davacı ... vekili ile davalılar ... ve ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davacı ...den, 228,00 TL para cezasının ise davalılar ... ve ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 52,40'er TL peşin harcın karar düzeltme harcına mahsubuna 15.5.2014 tarihinde oybirliğiyle karar verildi.
