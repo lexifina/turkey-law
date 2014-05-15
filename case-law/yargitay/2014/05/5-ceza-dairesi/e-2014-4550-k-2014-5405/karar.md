@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/4550 E. , 2014/5405 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında;.... Ağır Ceza Mahkemesiyle.... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve.... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen.... Ağır Ceza Mahkemesinin 11/02/2014 gün ve 2014/49 Esas, 2014/33 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, incelemenin mahiyeti itibarıyla tahliye isteminin mahallinde değerlendirilmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/05/2014 tarihinde oybirliğiyle karar verildi.
