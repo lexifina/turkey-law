@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2014/7925 E. , 2014/7671 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı şirkete kasko sigortalı, müvekkiline ait aracın bir başka araçla karıştığı kazada hasarlandığını, ihbara rağmen davalının zararı karşılamadığını, tespit raporuna göre araçta 9.630,79 TL tutarında hasar oluştuğunu, müvekkilinin kendi imkanları ile aracını tamir ettirdiğini, aracın tamir süresince ticari araç kullandığını, hasarlı aracı servise çektirdiğini, çekici ücreti ödediğini belirterek hasar bedeli, araç mahrumiyeti zararı (kiralık araç klozundan yararlanamaması sebebiyle) çekici ücreti zararı olmak üzere şimdilik 7.000,00 TL'nın ihbar tarihinden işleyecek reestkont faizi ile davalıdan tahsilini talep etmiş; 29.1.2008 tarihliıslah dilekçesi ile talebini 2.630,79 TL daha artırarak toplam 9.630,79 TL'nın davalıdan tazminini istemiştir.
+Davalı vekili, kazanın ihbar edilen yerde ve şekilde gerçekleşmediğini, doğru ihbar mükellefiyetine uyulmadığını, müvekkilince yaptırılan tespite göre araçlardaki hasarların birbiriyle ve kaza mahalli ile uyumlu olmadığını, hasarın teminat kapsamında bulunmadığını, ispat yükünün davacıya geçtiğini, hasarın fahiş olduğunu belirterek davanın reddini savunmuştur.Mahkemece, davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 25,20 TL peşin harcın onama harcına mahsubuna 15.5.2014 gününde oybirliğiyle karar verildi.
