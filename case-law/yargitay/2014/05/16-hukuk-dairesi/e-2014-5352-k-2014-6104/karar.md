@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/5352 E. , 2014/6104 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 162 ada 2 parsel sayılı 32.395,82 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan yerlerden olması nedeniyle ham toprak vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacılar ... ve ..., kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil istemiyle ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davanın kısmen kabulü ile çekişmeli taşınmazın fen bilirkişi raporunda (A) harfi ile gösterilen 334,94 metrekare yüzölçümündeki bölümünün tapu kaydının iptali ile davacı ... adına, (B) harfi ile gösterilen 1.105,35 metrekare yüzölçümündeki bölümünün tapu kaydının iptali ile davacı ... adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 15.05.2014 gününde oybirliğiyle karar verildi.
