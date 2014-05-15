@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/9090 E. , 2014/10994 K.
+
+"İçtihat Metni"
+... adına Av. ...... ile SGK Başkanlığı adına adına Av. ... aralarındaki dava hakkında Elazığ İş Mahkemesinden verilen 18.02.2014 günlü ve 2013/618-2014/207 sayılı hükmün, davalı Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Hükmün tefhiminin, Hukuk Muhakemeleri Kanununun 321/2. maddesi gereğince, aynı Kanunun 297. maddesinde belirtilen unsurları (HUMK 489. maddesinin yollamada bulunduğu, aynı Kanunun 388. maddesindeki unsurları) içerir biçimde yapılmadığı gibi, gerekçeli kararın davacı vekiline tebliğ edilmediği; Yine, Anayasa Mahkemesi'nin 2012/1034 bireysel başvuru numaralı talep konusunda verdiği 10 Mayıs 2014 tarihli ve 28996 sayılı Resmi Gazetede yayımlanan 20.03.2014 tarihli kararı gözetildiğinde gerekçeli kararın davacı vekiline tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki atıf gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu noksanlıklar giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 15.05.2014 gününde oybirliğiyle karar verildi.
