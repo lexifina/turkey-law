@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2014/3052 E. , 2014/6480 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+Taraflar arasındaki davadan dolayı mahal mahkemesinden verilen hüküm davalı ... vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+7201 sayılı Tebligat Kanununda 6099 Sayılı Kanun ile değişikliğe gidilmiştir.
+....01.2011 tarihinde yürürlüğe giren değişiklikle Tebligat Kanununun .... maddesi "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. Şu kadar ki; kendisine tebliğ yapılacak şahsın müracaatı veya kabulü şartıyla her yerde tebligat yapılması caizdir.
+(Ek fıkra:....01.2011 - 6099 S.K./....mad.) Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır "hükmünü,
+Tebligat Kanununun .../.... maddesi; (Ek fıkra:....01.2011 - 6099 S.K./....mad) gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır" hükmünü,
+Tebligat Kanununun 35/.... maddesi ise "Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır" hükümlerini içermektedir.
+Açıklanan yasa hükmüne göre, MERNİS adres kayıt sisteminde adresleri tespit edilebilen taraflara Tebligat Kanununun 35. maddesine göre tebligat yapılması yerinde değildir.
+Somut olaya gelince; gerekçeli karar, davalılardan ... ve ...'e Tebligat Kanununun 35. maddesine göre tebliğ edilmiş olup, yukarıda açıklanan nedenlerle 6099 Sayılı Kanunun yürürlüğe girmesinden sonra bu şekilde tebligat yapılması usulsüz olduğundan adı geçen davalıların MERNİS adreslerine Tebligat Kanununun ... ve .... maddelerine uygun olarak gerekçeli kararın tebliği, MERNİS adresleri tespit edilemediği takdirde aynı kanunun 35. maddesine göre tebliğ edilmesi,
+Davalı ...'na Tebligat Kanununun .... maddesine göre yapılan tebligat adreste bulunmama sebebini beyan eden komşu imzası alınmadığından ya da imtina ettiği belirlenmediğinden usulüne uygun değildir.
+Mahkemece, anılan davalılara usulüne uygun karar tebliği ile temyiz süresinin geçmesinin beklenmesi ve ondan sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, ....05.2014 tarihinde oybirliği ile karar verildi.
