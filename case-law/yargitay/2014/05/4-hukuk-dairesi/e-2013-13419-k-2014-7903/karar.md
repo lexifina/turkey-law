@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2013/13419 E. , 2014/7903 K.
+
+"İçtihat Metni"MAHKEMESİ : Kiraz Asliye Hukuk Mahkemesi
+TARİHİ : 29/05/2013
+NUMARASI : 2013/41-2013/122
+
+Davacı F.. Ç.. vekili Avukat İ.. H.. tarafından, davalı M.. Ç.. aleyhine 25/02/2013 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 29/05/2013 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle kişilik haklarına saldırıdan kaynaklanan manevi tazminat istemine ilişkindir. Mahkemece; davanın kısmen kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Davacı, davalının kendisini fidanlarına zarar vermekle tehdit ettiğini, daha sonrada fidanlarını söktüğünü, ceza mahkemesinde basit tehdit ve mala zarar verme suçundan ceza aldığını belirterek manevi tazminat isteminde bulunmuştur.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davalının davacıyı basit şekilde tehdit ettiği ve malına zarar verdiği gerekçesi ile davacı taraf yararına manevi tazminat takdir edilmiştir.
+Manevi zarar, kişilik değerlerinde oluşan objektif eksilmedir. Duyulan acı, çekilen ızdırap manevi zarar değil onun görüntüsü olarak ortaya çıkabilir. Acı ve elemin manevi zarar olarak nitelendirilmesi sonucu tüzel kişileri ve bilinçsizleri; öte yandan acılarını içlerinde gizleyenleri tazminat isteme haklarından yoksun bırakmamak için yasalar, manevi tazminat verilebilecek olguları sınırlamıştır. Bunlar, kişilik değerlerinin zedelenmesi (TMK 24), isme saldırı (TMK 26), nişan bozulması (TMK 121), evlenmenin feshi (TMK158), bedensel zarar ve ölüme neden olma (BK 47) durumlarından biri ile kişilik haklarının zedelenmesidir (BK 49). Bunlardan TMK’nın 24. maddesi ile BK’nın 49. maddesi daha kapsamlıdır. TMK’nun 24. maddesinin belli yerlere yollaması nedeniyle böyle bir durumun bulunduğu yerde, onu düzenleyen kurallar (örneğin; TMK 26, 174, 287); bunların dışında BK’nun 49. maddesi uygulanır.
+TMK’nın 24. ve BK’nın 49. maddesinde belirlenen kişisel çıkarlar, kişilik haklarıdır. Kişilik hakları ise, kişisel varlıkların korunmasıyla ilgilidir. Kişisel varlıklar, bedensel ve ruhsal tamlık ve yaşam ile nesep gibi insanın, insan olmasından güç alan varlıklar ya da kişinin adı, onuru ve sır alanı gibi dolaylı varlıklar olarak iki kesimlidir. Tekniğin gelişimi ve yaşam koşullarına göre belirlenmiş varlıklar, açıklanan olgularla çevrelendirildiğinde, davaya konu olayın bu çerçeve dışında kalması durumunda manevi tazminat isteği reddedilmelidir.
+Yerel mahkemece, açıklanan yönler gözetilerek manevi tazminat isteminin tümden reddine karar verilmesi gerekirken, yerinde olmayan gerekçeyle, yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 15/05/2014 gününde oybirliğiyle karar verildi.
