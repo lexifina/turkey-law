@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2012/4132 E. , 2014/10321 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar vermek
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+İddianamedeki nitelendirmeye, sevk ve uygulama maddelerine, temyizin kapsamına, tebliğname tarihine ve Yargıtay Kanununun 14.maddesi ile Yargıtay Genel Kurulu kararına göre işin incelenmesi Yüksek 15. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın incelenmek üzere adı geçen Daireye GÖNDERİLMESİNE, 16.05.2014 tarihinde oybirliğiyle karar verildi.
