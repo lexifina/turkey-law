@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/14701 E. , 2014/12012 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/4-1a, 52/4, 53/6, 63/1. maddeleri gereğince mahkûmiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, 5271 sayılı CMK’nın 232/2-c maddesine uygun olarak, suçun işlendiği yer ve zaman diliminin gösterilmemiş olması; mahallinde giderilmesi mümkün yazım eksikliği olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, kusura, eksik inceleme ile hüküm kurulduğuna ve ölenin yakınları şikayetçi olmadığı halde en üst hadden ceza tayin edildiğine ilişkin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen 5 yıl hapis cezası, TCK'nın 49/2. maddesi gereğince uzun süreli hapis cezası olup, TCK'nın 50/4-1a, 52/2. maddeleri gereğince adli para cezasına çevrilmesi yerine, sadece 50/4-1a. maddesine göre çevrilip, hapis cezasından çevrilen gün para cezasının adli para cezasına çevrilmesine karar verilmesi sırasında hapis cezasının kaç gün üzerinden çevrildiğinin belirtilmemesi suretiyle 5271 sayılı CMK'nın 232/6 ve 5237 sayılı TCK'nın 52/3 maddelerine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının 4. bendinde yer alan "TCK.nun 50/4 maddesi delaleti ile TCK.nun 50/1a maddesi" ibaresinin "TCK'nın 50/4-1a, 52/2. maddeleri" olarak değiştirilmesi, "gereğince" kelimesinden sonra gelmek üzere "1825 gün karşılığı adli para cezasına çevrilmesine ve" ibaresinin eklenmesi suretiyle eleştirilen husus dışında sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16.05.2014 tarihinde oybirliğiyle karar verildi.
