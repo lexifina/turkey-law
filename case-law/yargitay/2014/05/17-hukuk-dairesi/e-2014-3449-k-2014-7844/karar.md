@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2014/3449 E. , 2014/7844 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasında... 2. Sulh Hukuk Mahkemesi ve ...Sulh Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R-
+Dava, itirazın iptali istemine ilişkindir.
+... 2.Sulh Hukuk Mahkemesince; yetkili mahkemenin davalının ikametgahı olduğu, davalının ikametgahının ... olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+... Sulh Hukuk Mahkemesi ise; itirazın iptali davasında yetkili mahkemenin icra takibinin yapıldığı yer olduğu gerekçesiyle yetkisizlik yönünde hüküm kurmuştur.
+Dava, taraflar arasında düzenlenen kredi sözleşmesine dayanarak yapılan icra takibine vaki itirazın iptali istemine ilişkindir. İcra takibi ...İcra Müdürlüğünün 2011/2591 sayılı dosyasında yapılmış, borçlu süresinde borca ve icra müdürlüğünün yetkisine itiraz etmiştir. Davalı dava dilekçesi tebliğinden sonra da icra dairesinin yetkisine itiraz etmiş ancak mahkemenin yetkisine itirazda bulunmamıştır. İtirazın iptali davasında yetkili mahkeme davalının ikametgahının bulunduğu yerdeki mahkemedir. Akdi ilişkinin çekişmesiz olduğu durumlarda BK.'nun 73/b-1 hükmüne göre alacaklının ikametgahı mahkemesinde de itirazın iptali davası açılabilir. Akdi ilişkinin varlığı konusunda taraflar arasında uyuşmazlık varsa, bu durumda alacaklının kendi ikametgahı mahkemesinde açtığı itirazın iptali davası yetki itirazı ile karşılaşabilir. Borçlu takibe itirazında sadece borcum yoktur şeklinde itiraz etmişse alacaklı akdi ilişkinin varlığını ve bu ilişki nedeniyle takip konusu meblağ kadar alacaklı olduğunu kanıtlamalıdır. Bu durumda akdi ilişkinin çekişmesiz olduğu kabul edilemeyeceğinden BK'nun 73/b-1 maddesi uygulanmaz. Davalının ikametgahı ... olsa dahi davalının süresinde yetki itirazında bulunmadığı, ...Mahkemelerinin yetkisinin böylece kesinleşmiş olduğu anlaşılmıştır. Buna göre davanın ...2. Sulh Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; HMK.’nın 21. ve 22. maddeleri gereğince ...2. Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 16.05.2014 gününde oybirliğiyle karar verildi.
