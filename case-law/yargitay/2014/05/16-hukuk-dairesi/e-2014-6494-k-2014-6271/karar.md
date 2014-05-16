@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/6494 E. , 2014/6271 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 6298, 6409, 6416, 6417, 6418, 6645, 6519, 6526 parsel sayılı 3.292,34, 415,71, 258,23, 257,15, 259,75, 1.786,23, 488,36, 324,62 metrekare yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve davalılar ... ve arkadaşlarının fiili kullanımında bulunduğu şerhi yazılarak arsa vasfıyla Hazine adına tespit edilmiştir. Davacı Hazine taşınmazda fiili kullanım olmadığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davacı Hazinenin davasının durdurulmasına, taşınmazların mülkiyetine ilişkin bir dava bulunmadığından 6288 parsel sayılı taşınmazın kullanım kadastrosu tespiti gibi Hazine adına tapuya tescili için kullanım kadastrosu tutanağının ... Tapu Müdürlüğüne gönderilmesine; tapu kaydına taşınmazın kullanım kadastrosu tutanağının beyanlar hanesinde yer alan kullanıcı şerhine yönelik olarak Hazine tarafından Kadastro Mahkemesinde açılmış bir dava bulunduğu ve bu davanın 6292 sayılı Yasa'nın 9. maddesi uyarınca durdurulduğu şerhinin yazılmasına, karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 16.05.2014 gününde oybirliği ile karar verildi.
+
+Z.Ö/Ç
