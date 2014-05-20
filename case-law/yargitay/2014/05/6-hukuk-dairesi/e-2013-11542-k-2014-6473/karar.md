@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2013/11542 E. , 2014/6473 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 1. Sulh Hukuk Mahkemesi
+TARİHİ : 02/04/2013
+NUMARASI : 2012/1183-2013/391
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı elatmanın önlenmesi davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, kiracılık sıfatının tespiti, bu konudaki muarazanın giderilmesi ve kiralanana el atmanın önlenmesine ilişkindir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Davada dayanılan 24/10/2011 başlangıç tarihli ve bir yıl süreli kira sözleşmesi kiraya veren olarak Okul Aile Birliği Başkanı ve Merkez Müdürü ile kiracı olarak N.. Ç.. arasında imzalanmıştır. Davalı Okul Aile Birliği 31.01.2005 tarih 25831 sayılı Yönetmelik ve Milli Eğitim Temel Kanun'una göre ilgili yönetmelik hükümleri doğrultusunda kurulmuş olup, kamu tüzel kişiliği statüsü tanınmamıştır. Buna karşın yönetmelik hükümleri gereğince Okul Aile Birliğine özel hukuk alanında hukuki işlem, kiralama sözleşmesi yapma yetkisi verilmiştir. Bu durumda davalı Okul Aile Birliğinin tüzel kişiliği olmadığından davada taraf ehliyeti bulunmamaktadır. Ancak Okul Aile Birliğine karşı açılan davanın Milli Eğitim Bakanlığı adına açıldığının kabulü gerekir. Bu nedenle Milli Eğitim Bakanlığı'na davanın yöneltilerek dava dilekçesinin tebliğ edilmesi taraf teşkili sağlandıktan sonra işin esasının incelenmesi gerekirken taraf teşkili sağlanmadan yazılı gerekçeyle davanın kabulüne karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 20.05.2014 tarihinde oybirliğiyle karar verildi.Başkan
