@@ -1,0 +1,38 @@
+9. Hukuk Dairesi 2012/11911 E. , 2014/16088 K.
+
+"İçtihat Metni"MAHKEMESİ : ESKİŞEHİR 1. İŞ MAHKEMESİ
+TARİHİ : 23/12/2011
+NUMARASI : 2010/2033-2011/1570
+
+DAVA :Davacı, icra takibine yapılan itirazın iptali ile takibin devamına, %40 icra inkar tazminatına karar verilmesini istemiştir.
+Yerel mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı vekilinin dava dilekçesinde özetle; müvekkilinin davalı şirket bünyesinde çalıştığını ancak iş akdi feshedildiğinde ödenmeyen işçilik alacaklarının tahsili için davalı aleyhinde başlatılan icra takibine borçlunun itiraz ettiğini, itirazın yerinde olmadığını beyanla itirazın iptali ile takibin devamına ve icra inkâr tazminat talebine hükmedilmesini talep etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili cevap dilekçesinde özetle; davacının iddialarının yerinde olmadığını, ödenmemiş ücret alacağı bulunmadığını, diğer taleplerin de haksız olduğunu beyanla davanın reddini, davacının kötüniyetli olması nedeni ile aleyhine icra inkâr tazminatının hükmedilmesini talep etmiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı davalı yasal süresi içerisinde temyiz etmiştir.
+E) Gerekçe:
+1- Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Taraflar arasında ihbar önelleri ve ihbar tazminatı konularında uyuşmazlık bulunmaktadır.
+İş sözleşmesi taraflara sürekli olarak borç yükleyen bir özel hukuk sözleşmesi olsa da, taraflardan herhangi birinin iş sözleşmesini bozmak için karşı tarafa yönelttiği irade açıklamasıyla ilişkiyi sona erdirmesi mümkündür.
+Fesih hakkı iş sözleşmesini derhal veya belirli bir sürenin geçmesiyle ortadan kaldırabilme yetkisi veren bozucu yenilik doğuran ve karşı tarafa yöneltilmesi gereken bir haktır.
+Maddede düzenlenen bildirimli fesih, belirsiz süreli iş sözleşmeleri için söz konusudur. Başka bir anlatımla belirli süreli iş sözleşmelerinde fesheden tarafın karşı tarafa bildirimde bulunarak önel tanıması gerekmez.
+Fesih bildirimi bir yenilik doğuran hak niteliğini taşıdığından ve karşı tarafın hukukî alanını etkilediğinden, açık ve belirgin biçimde yapılmalıdır. Yine aynı nedenle kural olarak şarta bağlı fesih bildirimi geçerli değildir.
+Fesih bildiriminde “fesih” sözcüğünün bulunması gerekmez. Fesih iradesini ortaya koyan ifadelerle eylemli olarak işe devam etmeme hali birleşirse bunun fesih anlamına geldiği kabul edilmelidir. Bazen fesih işverenin olumsuz bir eylemi şeklinde de ortaya çıkabilir. İşçinin işe alınmaması, otomatik geçiş kartına el konulması buna örnek olarak verilebilir. Dairemizce, işverenin tek taraflı olarak ücretsiz izin uygulamasına gitmesi halinde, bunu kabul etmeyen işçi yönünden “işverenin feshi” olarak değerlendirilmektedir.
+Fesih bildiriminin yazılı olarak yapılması, 4857 sayılı İş Kanununun 109. maddesinin bir sonucudur. Ancak yazılı şekil şartı, geçerlilik koşulu olmayıp ispat şartıdır.
+Fesih bildirimi karşı tarafa ulaştığı anda sonuçlarını doğurur. Ulaşma, muhatabın hâkimiyet alanına girdiği andır.
+Fesih bildirimi karşı tarafa ulaşması ile sonuçlarını doğurur ve bundan tek taraflı olarak dönülemez. Dairemizce, daha önce verilen kararlarda, derhal yapılan fesihlerde henüz ihbar tazminatı ödenmemişken ve yine ihbar öneli içinde işçinin emeklilik başvurusu hali, işçinin emeklilik suretiyle feshi olarak değerlendirilmekteydi. Bu halde işçi ihbar tazminatına hak kazanamaz ise de, kamu kurumları bakımından kıdem tazminatı hesabında daha önce borçlanmış olduğu askerlik süresinin dikkate alınması gerekmekteydi. Kamu kurumu işyerleri bakımından askerlik borçlanmasının kıdem tazminatına yansıtılması noktasında işçi lehine olarak değerlendirilebilecek bu husus, işçinin ihbar tazminatına hak kazanamaması yönüyle de işçinin aleyhinedir. Dairemizin, derhal feshin ardından önel içinde işçinin emeklilik için dilekçe vermesi halinde feshin işçi tarafından gerçekleştirildiği görüşü, işe iadeyle ilgili iş güvencesi hükümleri de dikkate alındığında, 4857 sayılı İş Kanununun sistematiğine uygun düşmemektedir. Gerçekten açıklanan çözüm tarzında, işveren feshi yerine emeklilik sebebiyle işçinin feshine değer verildiğinden, işçi iş güvencesinden de mahrum kalmaktadır. Bu nedenle, işverenin derhal feshinin ardından, işçinin ihbar tazminatı ödenmediği bir anda yaşlılık aylığı için tahsiste bulunmasının, işveren feshini ortadan kaldırmayacağı düşünülmektedir. Dairemizce, konunun bütün yönleriyle ve yeniden değerlendirilmesi sonucu, işverence yapılan feshin ardından ve henüz ihbar tazminatı ödenmediği bir sırada işçinin emeklilik için başvurusunun işçinin emeklilik sebebiyle feshi anlamına gelmeyeceği sonucuna varılmıştır. Dairemizin 2008 yılı ve sonrasında vermiş olduğu kararlar bu doğrultudadır (Yargıtay 9.HD.26.6.2008 gün 2007/24004 E, 2008/17671 K.).
+Bildirim sürelerine ilişkin 4857 sayılı Yasanın 17 nci maddesindeki kurallar nispî emredici niteliktedir. Taraflarca bildirim süreleri ortadan kaldırılamaz ya da azaltılamaz. Ancak, sürelerin sözleşme ile arttırılabileceği Kanunda düzenlenmiştir. Ancak, bildirim önellerinin arttırılabileceği belirtilmiş olmakla birlikte, Yasada bir üst sınır öngörülmemiştir. Dairemiz tarafından, üst sınırın hâkim tarafından belirlenmesi ve en fazla ihbar ve kötüniyet tazminatlarının toplamı kadar olması gerektiği kabul edilmektedir (Yargıtay 9.HD. 21.3.2006 gün 2006/109 E. 200 6/7052 K., 14.7.2008 gün 2007/24490 E, 2008/20203 K.).
+İhbar tazminatı, belirsiz süreli iş sözleşmesini haklı bir neden olmaksızın ve usulüne uygun bildirim öneli tanımadan fesheden tarafın, karşı tarafa ödemesi gereken bir tazminattır. Buna göre, öncelikle iş sözleşmesinin Kanunun 24 ve 25 inci maddelerinde yazılı olan nedenlere dayanmaksızın feshedilmiş olması ve 17 nci maddesinde belirtilen şekilde usulüne uygun olarak ihbar öneli tanınmamış olması halinde ihbar tazminatı ödenmelidir. Yine haklı fesih nedeni bulunmakla birlikte, işçi ya da işverenin 26 ncı maddede öngörülen hak düşürücü süre geçtikten sonra fesih yoluna gitmeleri durumunda, karşı tarafa ihbar tazminatı ödeme yükümlülüğü doğar.
+İhbar tazminatı, iş sözleşmesini fesheden tarafın karşı tarafa ödemesi gereken bir tazminat olması nedeniyle, iş sözleşmesini fesheden tarafın feshi haklı bir nedene dayansa dahi, ihbar tazminatına hak kazanması mümkün olmaz. İşçinin 1475 sayılı Yasanın 14 üncü maddesi hükümleri uyarınca emeklilik, muvazzaf askerlik, evlilik gibi nedenlerle iş sözleşmesini feshetmesi durumunda ihbar tazminatı talep hakkı bulunmamaktadır. Anılan fesihlerde işveren de ihbar tazminatı talep edemez.
+Somut olayda; davacının 15.10.2011 tarihli fesih ihbarında iş akdini ücretlerinin ödenmemesi nedeni ile haklı olarak feshettiğini bildirdiği anlaşıldığından, iş akdini haklı nedenle de olsa fesheden tarafın ihbar tazminatına hak kazanamayacağı gözetilerek ihbar tazminatı açısından davanın reddine karar verilmesi gerekirken bu alacak yönünden takibin devamına karar verilmesi hatalıdır.
+3- Devamına karar verilen takipteki alacak miktarlarının net yada brüt olduğunun belirtilmeyerek infazda tereddüde yol açacak şekilde hüküm kurulması da ayrıca hatalı olup bozmayı gerektirmiştir.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 20.05.2014 tarihinde oybirliğiyle karar verildi.
