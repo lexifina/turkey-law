@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2012/17377 E. , 2014/9908 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı, veriliş gayesinin dışında, zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi, değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Sanığın, ABD silahlı kuvvetlerine teslim edilmek üzere kullanmakta olduğu ... plakalı tankere, 17.04.2008 günü 19172 litre JP-8 yakıtını Adana ilinden yüklediği, ancak söz konusu yakıtı yerine teslim etmediği, sanığın alınan ifadesinde; Adana ilinden yola çıktıktan sonra, 18.04.2008 günü Ceylanpınar yolunda bulunan ... isimli petrol istasyonuna kamyonunu yükü ile birlikte park ederek ikametinin bulunduğu Ceylanpınar ilçesine gittiğini, 20.04.2008 günü ise geri geldiğinde kamyonun çalınmış olduğunu fark ettiğini beyan ettiği, ancak alınan tanık beyanlarına göre sanığın kullanmakta olduğu tankeri petrol istasyonuna bıraktığına dair herhangi bir kayıt bulunmadığı, dolayısıyla sanığın söz konusu tankerde bulunan JP-8 yakıtını teslim etmesi gereken yere teslim etmeyerek kendisine mal edindiği ve bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda, sanık ve tanık beyanları ile tüm dosya kapsamına göre atılı suçun sanık tarafından işlendiği sabit olmakla, hakkında verilen mahkumiyet kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 20.05.2014 tarihinde oybirliğiyle karar verildi.
