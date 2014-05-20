@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2014/6564 E. , 2014/9541 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Uyuşmazlığın mahkemenin kabulüne göre hafriyat işini konu alan eser sözleşmesinden kaynaklanmasına göre kararın temyiz incelemesi Dairemizin görevi dışındadır.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın temyiz incelemesini yapmakla görevli Yüksek 15. Hukuk Dairesi Başkanlığı'na gönderilmesine, 20.05.2014 gününde oybirliğiyle karar verildi.
