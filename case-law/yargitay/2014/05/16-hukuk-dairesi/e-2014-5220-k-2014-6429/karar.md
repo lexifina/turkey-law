@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/5220 E. , 2014/6429 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu... Köyü çalışma alanında bulunan 102 ada 24, 27, 133 ada 10, 136 ada 36 parsel sayılı sırasıyla 504.42, 2142,46, 552,20 ve 1162,80 metrekare yüzölçümündeki taşınmazlar hükmen davalı ... adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmazların müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile çekişmeli 102 ada 24, 27, 133 ada 10. 136 ada 36 parsel sayılı taşınmazların davalı adına olan tapu kayıtlarının 1/3 oranında iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davalı davaya karşı cevap ve delillerini yapılan tebligata rağmen bildirmediğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 20.05.2014 gününde oybirliği ile karar verildi.
