@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2014/103 E. , 2014/9943 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu iptali, tescil, elatmanın önlenmesi ve yıkım
+
+Davalılar vekili süresi içerisinde karar düzeltme isteğinde bulunmuştur. Davalılar vekilinin karar düzeltme harcı yatırdığına ilişkin herhangi bir tahsilât ya da para makbuzu dosya arasında bulunmamaktadır. Bu nedenle, karar düzeltme isteyen davalılar vekili, karar düzeltme harcını yatırmış ise, buna ait tahsilât, saymanlık ya da para makbuzunun bulunarak dosya arasına konulması, karar düzeltme harcı hiç yatırılmamış ise; HUMK.434/3,441/A ve YİBK.25.01.1985 tarih 5/1 sayılı K. uyarınca karar düzeltme harcını yatırması için adına muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde karar düzeltme harcını yatırması, aksi halde karar düzeltme isteminden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde karar düzeltme harcı yatırılmadığı takdirde Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenilmesi, ondan sonra karar düzeltme incelemesi yapılmak üzere geri çevrilmesi için dosyanın yerel Mahkemesine İADESİNE, 20.05.2014 tarihinde oybirliğiyle karar verildi.
