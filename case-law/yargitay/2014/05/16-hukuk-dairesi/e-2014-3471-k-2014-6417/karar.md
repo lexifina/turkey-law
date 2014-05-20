@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2014/3471 E. , 2014/6417 K.
+
+"İçtihat Metni"MAHKEMESİ : SASON KADASTRO MAHKEMESİ
+TARİHİ : 29/11/2013
+NUMARASI : 2008/5-2013/7
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında M.. A.. Köyü çalışma alanında bulunan 428 ada 1 ve 9 parsel sayılı sırasıyla 11.840,61 ve 12.999,52 metrekare yüzölçümündeki taşınmazlar, devletin hüküm ve tasarrufu altında bulunan yerlerden olması nedeniyle ham toprak vasfıyla davalı Hazine adına tespit edilmiştir. Davacı O.. T.., tapu kaydı ve miras yoluyla gelen hakka dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 428 ada 1 ve 9 parsel sayılı taşınmazların payları oranında N.. T.. ve M.. A.. T.. mirasçıları adlarına tapuya tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı Hazine temsilcisinin sair temyiz itirazları yerinde değildir. Ancak; davacı O.. T.., tapu kayıt maliklerinden N.. T.. mirasçısı olup tapu kayıt maliklerinden M.. A.. T.. mirasçısı değildir, M..sçıları çekişmeli taşınmaz hakkında dava açmadıkları gibi açılan davaya da usulüne uygun şekilde katılmamışlardır. Davacı O.. T..'in, M.. A.. T.. mirasçıları adlarına dava açma yetkisi de bulunmamaktadır. Hal böyle olunca mahkemece çekişmeli taşınmazın tapu kayıt maliklerinden N.. T.. mirasçılarının payları ile sınırlı olacak şekilde kabulüne, dava dışı M.. A.. T.. mirasçıları paylarının ise davalı Hazine üzerinde bırakılmasına karar verilmesi gerekirken, yazılı olduğu şekilde hüküm kurulması isabetsiz olup, davalı Hazine temsilcisinin temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 20.05.2014 gününde oybirliği ile karar verildi.
