@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/4865 E. , 2014/9344 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 3. Asliye Hukuk Mahkemesi’nce verilen 04/09/2012 gün ve 2010/408-2012/487 sayılı kararı onayan Daire’nin 16/12/2013 gün ve 2013/5083-2013/22964 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili şirketin çay, kahve, kakao gibi keyif verici maddelerin ticareti ile uzun zamandır uğraştığını, ilk marka tescilinin 1998 yılında yapıldığını, müvekkiline ait ''...'' ibareli markalarının 913491 uluslararası tescil nosu ile birçok ülkede tescilli tanınmış bir marka olduğunu, davalı adına kayıtlı ''...'' markasının müvekkiline ait markalar ile iltibas yaratma tehlikesinin bulunduğunu, davalının kötüniyetli olduğunu ileri sürerek, davaya konu 2004/19476 nolu ''...'' markasının hükümsüzlüğü ile sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, dava konusu markanın tescil tarihinden itibaren dava tarihine kadar 5 yıllık hak düşürücü sürenin geçtiği ve davalının kötü niyetli olduğunun da kanıtlanamadığı gerekçesi ile davanın reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine karar Dairemizin 16.12.2013 günlü ilamıyla onanmıştır.
+Davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine’ye gelir kaydedilmesine, 20/05/2014 tarihinde oybirliğiyle karar verildi.
