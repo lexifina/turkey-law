@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/21097 E. , 2014/12169 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle öldürme
+Hüküm :TCK'nın 85/1, 62, 50/1-a-4, 52/2-4, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması.
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi gereğince işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekmesine göre, saat 01:14 itibariyle 44 promil alkollü olduğu tespit edilen sanığın saat 00:10 sıralarında aracı ile tek yönlü 3 şeritli otobanda sol şeritte seyretmekte iken direksiyon hakimiyetini kaybederek sağa yönelen 39 m fren izi sonrası yolun sağ bariyerlerine ve sonrasında reklam tabelasına çarpması sonucu kız arkadaşı ...’ın ölümüne neden olduğu olay nedeniyle sanık hakkında 4 yıl temel ceza tayin edilmiş olunmasında bir isabetsizlik bulunmadığından tebliğnamedeki (1) nolu görüşe ve sanığın tutuklu kaldığı sürelerin infaz aşamasında cezasından mahsup edilmesinin mümkün olması sebebiyle tebliğnamedeki (2) nolu görüşe iştirak edilmemiştir,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin ceza miktarına ve sanık hakkında TCK’nın 22/6. maddesinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 20/05/2014 tarihinde oybirliğiyle karar verildi.
