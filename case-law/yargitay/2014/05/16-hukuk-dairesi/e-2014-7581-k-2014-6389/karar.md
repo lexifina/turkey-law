@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/7581 E. , 2014/6389 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 669 ada 14 parsel sayılı 3848.34 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine 6831 sayılı Kanun'un 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkarılmıştır şerhi yazılarak çalılık vasfıyla Hazine adına tespit edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmaz üzerinde bulunan muhdesatların kendi kullanımda olduğunun beyanlar hanesine şerh edilmesi talebiyle dava açmıştır. Yargılama sırasında ..., miras yoluyla gelen hakka dayanarak zilyedin ortak miras bırakan olduğunun beyanlar hanesine şerhi istemi ile davaya katılmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın tespit gibi tesciline karar verilmiş; hüküm, katılan davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 20.05.2014 gününde oybirliği ile karar verildi.
