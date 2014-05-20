@@ -1,0 +1,11 @@
+14. Hukuk Dairesi 2014/2520 E. , 2014/6577 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalılar aleyhine 03.08.2012 gününde verilen dilekçe ile geçit hakkı kurulması istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 05.....2013 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+Dava, Türk Medeni Kanununun 747. maddesi gereğince geçit hakkı kurulması isteğine ilişkindir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile 117 ada ... parsel sayılı taşınmaz lehine, 117 ada ... ve 117 ada ... parsel sayılı taşınmazlar üzerinden geçit hakkı kurulmasına karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+...- Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddine karar vermek gerekmiştir.
+...- Kurulan geçit hakkının Türk Medeni Kanununun 748/... ve 1012. maddesi ile yeni ... Sicil Tüzüğünün “İrtifak hakları ve taşınmaz yükünün tescili” başlıklı 30. maddesi gereğince kütük sayfasında ayrılan özel sütununa tesciline karar verilmelidir. Mahkemece geçit hakkı usulüne uygun bir biçimde kurulmuş ise de, yazılı olduğu şekilde özel sütununa tesciline dair bir karar verilmemiş olması doğru görülmemiş ancak bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/.... maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddine, (...) numaralı bentte açıklanan nedenlerle hüküm sonucunun .... paragrafının sonuna "kurulan geçit hakkının Türk Medeni Kanununun 748/... ve 1012. maddesi ile yeni ... Sicil Tüzüğünün “İrtifak hakları ve taşınmaz yükünün tescili” başlıklı 30. maddesi gereğince kütük sayfasında ayrılan özel sütununa tesciline" cümlesinin yazılması suretiyle düzeltilmesine, hükmün DÜZELTİLMİŞ ve değiştirilmiş bu şekli ile ONANMASINA, peşin harcın talep halinde yatıranlara iadesine, ....05.2014 tarihinde oybirliği ile karar verildi.
