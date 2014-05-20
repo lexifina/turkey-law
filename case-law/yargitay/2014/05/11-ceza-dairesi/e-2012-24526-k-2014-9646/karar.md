@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2012/24526 E. , 2014/9646 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığında bulunan suç tarihlerinin 2003 takvim yılı için en aleyhe kabulle 31.12.2003, 2004 takvim yılı için son faturanın düzenlendiği 20.12.2004 ve 2005 takvim yılı için son faturanın düzenlendiği 11.11.2005 tarihi olarak düzeltilmesi mümkün görülmüş, 2005 takvim yılında sahte fatura düzenlemek suçundan açılan kamu davasında her dönem düzenlenen fatura sayısı dikkate alınarak suç tarihi itibariyle yürürlükte bulunan 5237 sayılı TCK'nun 43. maddesinin uygulanması gerektiğinin gözetilmemesi suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+I- Sanığın 2005 takvim yılında sahte fatura düzenlemek suçundan kurulan mahkumiyet hükmüne yönelen temyiz itirazlarının incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II- Sanığın 2003-2004 takvim yıllarında sahte fatura düzenlemek suçundan kurulan mahkumiyet hükmüne yönelen temyiz itirazlarının incelenmesine gelince,
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. madde hükümleri karşısında; sanığa yüklenen "2003-2004 takvim yıllarında sahte fatura düzenlemek" suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 2003 takvim yılı için en aleyhe kabulle 31.12.2003, 2004 takvim yılı için son faturanın düzenlendiği 20.12.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca
+2
+BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 20.05.2014 gününde oybirliği ile karar verildi.
