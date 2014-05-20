@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2012/26946 E. , 2014/9685 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Değişen suç vasfına göre şahadetname niteliğindeki belgede sahtecilik
+HÜKÜM : Beraat
+
+Yatırılan teminatları iade alabilmek için SSK'na sigorta prim borcu bulunmadığına dair belgenin, bu işle görevli olmayan sanık tarafından düzenlendiğinin iddia olunması karşısında, eylemin, suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 356. maddesindeki suçu oluşturduğu ve hüküm tarihinde uzatmalı dava zamanaşımı süresinin dolduğu gözetilmeden kamu davasının düşürülmesi yerine, yazılı şekilde hüküm kurulması yasaya aykırı ise de;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; değişen suç vasfına göre sanığa yüklenen “şahadetname niteliğindeki belgede sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suç tarihinden hüküm tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususlarda aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 20.05.2014 gününde oybirliği ile karar verildi.
