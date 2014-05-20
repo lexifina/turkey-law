@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/5248 E. , 2014/6434 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı, ...Köyü çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmazın bir bölümü hakkında satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli taşınmazın fen bilirkişi tarafından düzenlenen 16.08.2010 tarihli rapor ve eki krokide (A) harfi ile işaretli 3.984,12 metrekare yüzölçmünündeki bölümün davacı ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre sair temyiz itirazları yerinde değildir. Ancak davanın tescil davası olması nedeniyle davalı Hazine yasal hasım durumunda bulunduğundan vekalet ücreti de dahil hiçbir yargılama giderinden sorumlu tutulamayacağı gözetilmeden davalı Hazine aleyhine vekalet ücretine hükmedilmesi isabetsiz ise de, belirtilen aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün; 8. maddesinin çıkartılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, 20.5.2014 gününde oybirliğiyle karar verildi.
