@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/7654 E. , 2014/6382 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında... Köyü çalışma alanında bulunan 107 ada 126 parsel sayılı 19.942,31 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine" 6831 sayılı Kanunun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılmıştır, bu parsel 2007 yılından beri ... kullanımmdadır" şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı... ve ... irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın belirli bölümlerine yönelik ayrı ayrı dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davacıların davasının reddine, çekişmeli 107 ada 126 parsel sayılı taşınmazın beyanlar hanesindeki şerhler olduğu gibi korunarak tespit gibi tesciline karar verilmiş; hüküm, davacılar ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 20.05.2014 gününde oybirliği ile karar verildi.
