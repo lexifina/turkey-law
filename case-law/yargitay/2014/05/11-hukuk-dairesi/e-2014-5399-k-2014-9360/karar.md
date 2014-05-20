@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2014/5399 E. , 2014/9360 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 9. Asliye Ticaret Mahkemesi’nce verilen 05/06/2012 gün ve 2012/105-2012/208 sayılı kararı onayan Daire’nin 27/11/2013 gün ve 2012/18378-2013/21510 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinin 3. fıkrasının 4 numaralı bendi uyarınca hakemlerin verdiği hükümlerin ve bu Kanun’un tahkim hükümlerine göre mahkemece verilecek kararların onanması veya bozulması kararına karşı karar düzeltme isteminde bulunulamaz.
+Davacı vekilinin karar düzeltme istemi ise; mahkemenin 05.06.2012 tarihli karşı taraf hakeminin belirlenmesi isteminin reddine dair kararını onayan 27.11.2013 tarihli Dairemizin kararına karşı olduğundan, anılan Yasa hükmü gereğince davacı vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme istemli dilekçesinin REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 20/05/2014 tarihinde oybirliğiyle karar verildi.
