@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2013/9481 E. , 2014/7883 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davacının desteği...idaresinde bulunan araçla yaptığı kaza sonucu vefat ettiğini, davalı ... şirketinin aracın Zorunlu Mali Sorumluluk Sigortacısı olduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere 1.000 TL. maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini 74.508,49 TL. olarak ıslah etmiştir.
+Davalı vekili, davacı desteğinin aracın sürücüsü ve işleteni olduğunu, kazaya kendi kusuru ile neden olduğunu, Zorunlu Mali Sorumluluk Sigortasının üçüncü kişilerin zararlarını karşıladığını, davacının talebinin zmss kapsamında olmadığını belirterek davanın reddini savunmuştur.
+Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kabulü ile 74.508,49 TL. maddi tazminatın davalıdan tahsiline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir. Mahkemece ıslah dilekçesine göre davanın kabulüne karar verilmiştir. Davacı davada vekil ile temsil edildiğinden Avukatlık Ücret Tarifesinin 12/1 maddesi gereğince davacı yararına vekalet ücretine hükmedilmesi gerekirken bu hususta olumlu yada olumsuz bir karar verilmemiş olması doğru değil bozma nedeni,bozma nedeni ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı HMK’nın geçici 3/II maddesi delaletiyle 1086 sayılı HMUK’nın 438/7 maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ; Yukarıda açıklanan nedenlerle hüküm fıkrasına “ davacı vekil ile temsil edildiğinden Avukatlık Ücret Tarifesi'nin 12/1. maddesine göre belirlenen 8110,67 TL. vekalet ücretinin davalıdan tahsili ile davacıya ödenmesine” bendinin eklenerek düzeltilmesine ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA ve peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 20.5.2014 gününde oybirliğiyle karar verildi.
