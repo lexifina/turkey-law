@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2013/17277 E. , 2014/5527 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2013/281673
+MAHKEMESİ : Bakırköy 9. Ağır Ceza Mahkemesi
+TARİHİ : 04/12/2012
+NUMARASI : 2011/9 Esas, 2012/485 Karar
+SUÇ : Rüşvet almak, rüşvet vermek
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Yargıtay Ceza Genel Kurulunun 12/02/2008 günlü 2007/9-230 Esas ve 2008/23 sayılı Kararı uyarınca tayin olunan ceza miktarları nazara alınarak sanıklar S. .., M.. K.Y.. T.., T.. G.., M..Ç. müdafiilerinin duruşmalı inceleme taleplerinin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 318. maddesi uyarınca REDDİNE; CMK'nın 260/1. maddesine göre katılan sıfatını alabilecek surette rüşvet alma ve verme suçlarından zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükümlerin 01/07/2013 havale tarihli dilekçe ile vekili tarafından temyiz edilmesi karşısında 3628 sayılı Yasanın 18 ve CMK'nın 237/2. maddelerinin verdiği yetkiye dayanılarak Hazinenin katılma talebinin kabulüne; sanıklar Y.. A.., M.. S.., H. D..n ve Y. .. müdafıinin vaki temyiz talebinden vazgeçmesi nazara alınarak temyiz incelemesinin diğer temyiz itirazlarıyla sınırlı ve duruşmasız olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanıkların üzerine atılı rüşvet alma ve rüşvet verme suçlarının zarar göreni olan İçişleri Bakanlığının, bu sıfatının gereği olarak CMK'nın 233 ve 234. maddeleri gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiği halde, usulen dava ve duruşmalar bildirilmeden, davaya katılma ve Ceza Muhakemesi Kanununun mağdur ve katılanlar için öngördüğü haklardan yararlanma olanağı sağlanmadan yargılamaya devam edilerek yazılı şekilde hükümler kurulması,
+Kanuna aykırı, O yer Cumhuriyet Savcısı, sanıklar ve müdafiileri, katılan Hazine ve müşteki İçişleri Bakanlığı vekillerinin temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, rüşvet alma suçundan tek bir tutuklama kararı bulunmasına, bozmanın mahiyetine, tutuklu kaldığı süreye göre oluşması muhtemel mağduriyetinin önlenmesi açısından sanık Y.. T..'in TAHLİYESİNE, başka suçtan tutuklu veya hükümlü değilse derhal salıverilmesinin mahalline bildirilmesi için Yargıtay Cumhuriyet Başsavcılığına müzekkere yazılmasına, 20/05/2014 tarihinde oybirliğiyle karar verildi.
