@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2014/6941 E. , 2014/8072 K.
+
+"İçtihat Metni"MAHKEMESİ : Erzurum 3. Asliye Hukuk Mahkemesi
+TARİHİ : 14/05/2013
+NUMARASI : 2009/15-2013/460
+
+Davacı İçişleri Bakanlığı vekili Avukat ...tarafından, davalı Ö.. B.. vd aleyhine 14/01/2009 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl ve birleşen davanın kabulüne dair verilen 14/05/2013 günlü kararın Yargıtay’ca incelenmesi davalılardan Ö.. B.. tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının öteki temyiz itirazlarına gelince; dava rücuen tazminat istemine ilişkindir. Davacı idare, davalının neden olduğu olayda yaralanan davadışı polis memuru Ö. B..r'a 2330 sayılı Yasa gereğince ödediği tazminatın rücuen tahsilini talep etmektedir. Dava konusu tazminat miktarının belirlendiği İçişleri Bakanlığı Emniyet Genel Müdürlüğü Nakdi Tazminat Komisyonu’nun 14/07/2008 tarihli kararında, karar tarihindeki en yüksek devlet memuru brüt aylığının (ek gösterge dahil) yüz maaş tutarının iş gücüne engel bulunan her gün için % 1 oranında hesaplanarak ödeme yapıldığı görülmektedir. Oysa zarar haksız eylemin meydana geldiği tarihte gerçekleşmiştir. Davalının sorumluluğu da bu tarihte başladığından tazminatın, haksız eylem tarihindeki miktar esas alınarak belirlenmesi gerekir. Olay tarihinden uzun bir süre sonra alınmış karar tarihindeki kıstaslara göre belirlenen tazminatın rücuen tahsiline karar verilmiş olması, usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle BOZULMASINA; öteki temyiz itirazlarının ise (1) sayılı bentte gösterilen nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 20/05/2014 gününde oybirliğiyle karar verildi.
