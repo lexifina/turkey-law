@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/10698 E. , 2014/12270 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 Sayılı Kanuna Aykırılık
+Hüküm : CMK'nın 223/2-a. maddesi gereğince beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Nevşehir Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 12.11.1999 tarih ve 1123 sayılı kararı ile II. derece doğal sit alanı kapsamına alınan .... ili, ... köyünde bulunan ve sanığın kardeşine ait olan 3211 sayılı parsel üzerine sanık tarafından 4x5 metre genişliğinde, tek katlı, briketten bağ evi yaptığı, izinsiz olarak yapılan bu yapının ... Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu görevlilerince tespit edildiği, her ne kadar sanık hakkında soruşturmaya başlanmış ve 2863 sayılı Kanuna aykırılık suçundan dava açılmış ise de, yargılama aşamasında davaya konu izinsiz yapının sanık tarafından yıktırıldığı, bu durumun 21.09.2011 tarihli olay yeri keşfinde tespit edildiği, olay yeri keşfine iştirak eden mimar ve arkeolog-sanat tarihçi bilirkişilerden alınan 01.10.2011 tarihli raporda da, sanık tarafından izinsiz yapılan yapının tamamiyle yıkıldığı, geriye dönüşümün sağlandığının tespit edildiği, böylece sanık tarafından suça konu yapının yargılama aşamasında tamamen yıkılıp taşınmazın eski hale getirilmesi nedenleriyle sanıkta suç kastının olmadığı ve mahkemece sanığın beraatine karar verilmesinde bir isabetsizliğin bulunmadığı anlaşılmakla,
+Yapılan yargılama sonunda, yüklenen suçun unsurlarının oluşmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin sanığın mahkumiyetine karar verilmesi gerektiğine ilişkin, yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 21/05/2014 tarihinde oybirliğiyle karar verildi.
