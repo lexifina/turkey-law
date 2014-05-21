@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/1278 E. , 2014/12293 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun uyarınca tazminat
+Hüküm : Davanın reddine
+
+Davacının maddi ve manevi tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dava 466 sayılı Kanun hükümlerine dayalı tazminat istemine ilişkin olup, Ceza Genel Kurulunun 23/03/2010 tarih ve 2009/256 esas-2010/57 sayılı kararında 466 sayılı Kanunun 2. maddesindeki üç aylık sürenin başlangıcı için 21/04/1975 tarih ve 3-5 sayılı Yargıtay İçtihadı Birleştirme Kararına atıf yapılarak kesinleşen beraat kararından davacının haberdar olmasının arandığı, adı geçen kararda tazminat davasının ne zamana kadar açılması gerektiğine dair bir açıklama bulunmamakla birlikte, hiçbir hakkın sonsuza dek dava konusu yapılamayacağı, özel hukuk kapsamında değerlendirilmesi gereken bu talebin de makul bir süre içinde dava konusu edilmesi gerektiği, dava süresi bakımından en lehe kabul ile Borçlar Kanununun 60. maddesindeki sürenin kabulü gerektiği ve her koşulda davanın 10 yıllık süre içinde açılması gerektiği kabul edilmekle, tazminat talebinin dayanağı olan ceza dava dosyasında 26.10.1977 tarihinde verilen beraat hükmü ile tazminat davasının açılmış olduğu 15.05.2012 tarihine kadar 34 yıldan fazla süre geçtiği ve davacının bu uzun süre içerisinde hakkındaki beraat hükmünden haberdar olmadığından söz etmenin yaşamın olağan akışına uymayacağı ve davanın süre yönünden reddine karar verilmesinde bir isabetsizlik bulunmadığından,
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davacı vekilinin davanın kabül edilmesi gerektiğine, vekalet ücretine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 21/05/2014 tarihinde oybirliğiyle karar verildi.
