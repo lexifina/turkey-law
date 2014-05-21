@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2014/2210 E. , 2014/9417 K.
+
+"İçtihat Metni"MAHKEMESİ : BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 24/05/2010
+NUMARASI : 2009/1043-2010/314
+
+H.. H.. olarak görülen davada Bakırköy 2. Asliye Ticaret Mahkemesi’nce verilen 24/05/2010 tarih ve 2009/1043-2010/314 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı temsilcisi, davacı şirkettin işyerinde meydana gelen su baskını sonucunda şirkete ait defter ve evrakın zayi olduğunu ileri sürerek, defter ve belgeler hakkında zayi belgesi verilmesini talep ve dava etmiştir.
+Mahkemece, davacı tarafça takip edilmeyen davanın işlemden kaldırılmasına ve ardından davanın açılmamış sayılmasına karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava TTK uyarınca zayi belgesi verilmesi istemine ilişkindir.
+Dosya içeriği itibari ile duruşma gününü içerir evrakın davacı şirket personeline tebliğ edildiği anlaşılmaktadır. 7201 sayılı Tebligat Kanununun 13. maddesi kapsamında tüzel kişiliği haiz kurum ve kuruluşlara yapılacak tebligata ilişkin olarak “Hükmi şahıslar namına kendilerine tebliğ yapılacak kimseler her hangi bir sebeple mütat iş saatlerinde iş yerinde bulunmadıkları veya o sırada evrakı bizzat alamıyacak bir halde oldukları takdirde tebliğ, orada hazır bulunan memur veya müstahdemlerinden birine yapılır.” hükmü getirilmiş olup, aynı düzenlemeye, dava tarihi itibari ile yürürlükte bulunan Tebligat Tüzüğünün 17 ve 18. maddeleri kapsamında da yer verilmiş ve tebligatın hükmi şahsın yetkili temsilcisine, bu gibi kimselerin işyerinde bulunmamaları halinde ise o yerdeki memur ve müstahdeme yapılması öngörülmüştür. Buna karşın dosya içeriği itibari ile tebligat işleminin davacı şirketin çalışanına yapıldığı, bu kişinin yetkili olduğuna dair kayıt olmadığı gibi tebligat evrakı üzerine yetkili temsilcinin bulunmadığına ilişkin olarak bir şerhin de düşülmediği anlaşılmaktadır. Bu durumda davacı tarafın usulüne uygun şekilde duruşma gününden haberdar edildiği söylenemez. O halde mahkemece, davacının usulüne uygun şekilde duruşmaya daveti sağlandıktan sonra sonuca gidilmesi gerekirken, yazılı şekilde hüküm tesisi doğru görülmemiş, hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 21/05/2014 tarihinde oybirliğiyle karar verildi.
