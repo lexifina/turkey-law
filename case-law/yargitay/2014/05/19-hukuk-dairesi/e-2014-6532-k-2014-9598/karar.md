@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2014/6532 E. , 2014/9598 K.
+
+"İçtihat Metni"Davacı ... Kablo ve Sistemleri Ltd. Şti. ve. Av. ... ile davalılar 1- ... Enerji Sist. San. ve Tic. Ltd. Şti. vek. Av. ... 2- ... Yapı İnş.Met. Elekt. Hafr. Orm. Ürünleri San. Tic. Ltd. Şti. vek. Av. ... arasında görülen dava hakkında ... 3. Asliye Ticaret Mahkemesinden verilen 08.11.2012 gün ve 2010/847 E. 2012/1212 K. sayılı hükmün onanmasına ilişkin Dairemizin 10.12.2013 gün ve 2013/3680 E. 2013/19617 K. sayılı ilamına karşı davalı Detur Ltd. Şti. vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalı ... Ltd. Şti. vekilinin karar düzeltme isteminin REDDİNE, takdiren 228,00.-TL. para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 21.05.2014 gününde oybirliğiyle karar verildi.
