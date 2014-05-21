@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/1206 E. , 2014/12288 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddine
+
+Davacının maddi ve manevi tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dava 466 sayılı Kanun hükümlerine dayalı tazminat istemine ilişkin olup, Ceza Genel Kurulunun 23/03/2010 tarih ve 2009/256 esas-2010/57 sayılı kararında 466 sayılı Kanunun 2. maddesindeki üç aylık sürenin başlangıcı için 21/04/1975 tarih ve 3-5 sayılı Yargıtay İçtihadı Birleştirme Kararına atıf yapılarak kesinleşen beraat kararından davacının haberdar olmasının arandığı, adı geçen kararda tazminat davasının ne zamana kadar açılması gerektiğine dair bir açıklama bulunmamakla birlikte, hiçbir hakkın sonsuza dek dava konusu yapılamayacağı, özel hukuk kapsamında değerlendirilmesi gereken bu talebin de makul bir süre içinde dava konusu edilmesi gerektiği, dava süresi bakımından en lehe kabul ile Borçlar Kanununun 60. maddesindeki sürenin kabulü gerektiği ve her koşulda davanın 10 yıllık süre içinde açılması gerektiği kabul edilmekle, tazminat talebinin dayanağı olan ceza dava dosyasında 24.03.1981 tarihinde verilen kovuşturmaya yer olmadığına dair karar ile tazminat davasının açılmış olduğu 14.11.2012 tarihine kadar 31 yıldan fazla süre geçtiği ve davacının bu uzun süre içerisinde hakkındaki kovuşturmaya yer olmadığına dair karardan haberdar olmadığından söz etmenin yaşamın olağan akışına uymayacağı ve davanın süre yönünden reddine karar verilmesinde bir isabetsizlik bulunmadığından,
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin davanın süresinde açılmış olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün istem gibi ONANMASINA 21/05/2014 tarihinde oybirliğiyle karar verildi.
