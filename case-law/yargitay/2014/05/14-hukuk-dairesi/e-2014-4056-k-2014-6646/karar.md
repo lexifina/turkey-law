@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2014/4056 E. , 2014/6646 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+Davacı vekili tarafından, davalılar aleyhine ........2010 gününde verilen dilekçe ile ... iptali ve tescil veya tazminat istenmesi üzerine yapılan muhakeme sonunda; ... iptali ve tescil isteminin kabulüne dair verilen ........2012 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı ... ... vekili tarafından istenilmekle, tayin olunan 09.07.2013 günü için yapılan tebligat üzerine temyiz eden davalı gelmedi. Karşı taraftan davacı vekili Av. ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Dairemizin ....02.2014 gün ve 2013/14061 Esas 20147/2048 Karar sayılı mahalline iade kararı üzerine eksikliğin ikmal edildiği anlaşıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, ....100 TL Yargıtay vekalet ücretinin davalıdan alınarak davacı tarafa verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, ....05.2014 tarihinde oybirliği ile karar verildi.
