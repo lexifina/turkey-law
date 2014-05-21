@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2014/8796 E. , 2014/7964 K.
+
+"İçtihat Metni"MAHKEMESİ : Diyarbakır 3. Asliye Hukuk Mahkemesi
+TARİHİ : 19/03/2009
+NUMARASI : 2006/488-2009/151
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkiline kasko sigorta sözleşmesi ile sigortalı aracın, davalının sorumluluğunda bulunan yoldaki trafik işaretlerinin yetersiz ve yolun gevşek malzemeli oluşundan dolayı meydana gelen kazada hasarlandığını belirtip, fazlaya ilişkin hakları saklı kalmak üzere sigortalıya ödenen hasar bedelinin davalıdan tahsili amacıyla yapılan icra takibine vaki itirazın iptaliyle takibin devamına ve icra inkar tazminatına karar verilmesini istemiştir.
+Davalı vekili zaman aşımı definde bulunup, kusur, hasar ve faize itiraz ederek davanın reddini savunmuştur.
+Mahkemece, toplanan delillere ve tüm dosya kapsamına göre davanın kısmen kabulü ile Diyarbakır 2. İcra Müdürlüğü’nün 2005/2522 sayılı dosyasıyla takibine girişilen toplam 9.476,50 TL’lik borcun 6.172,51 TL’lik kısmına vaki itirazın iptali ile takibin devamına, alacak likit olmadığından icra inkar tazminatı isteminin reddine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dava kasko sigorta sözleşmesinden kaynaklanan rücuen tazminat alacağının tahsili amacıyla yapılan icra takibine vaki itirazın iptali ve takibin devamı istemine ilişkindir.
+Davacıya kasko sigortalı aracın, davalının sorumluluğunda bulunan yoldaki trafik işaretlerinin yetersiz ve yolun gevşek malzemeli olması sonucu meydana gelen kazada hasarlandığı iddiasıyla sigortalıya ödenen bedelin davalı K.. M..’den rücuen tahsili için yapılan icra takibine vaki itirazın iptali istenmiş, davada hizmet kusuruna dayanılmıştır. K.. M..'nün de içerisinde bulunduğu kamu tüzel kişileri, kamu hizmeti görmekle yükümlü bulunmaları nedeniyle kamu hizmetleri sırasında verdikleri iddia olunan zararlardan dolayı oluşan sorumlulukları özel hukuk hükümlerine tabi değildir. Kamu tüzel kişilerinin yasalar tarafından kendilerine verilen görev ve yetkilerin kullanılması sırasında oluşan zararlar niteliği itibariyle hizmet kusurundan kaynaklanan zararlar olup, bu zararların tazmini amacıyla anılan idarelere karşı hizmet kusurlarına dayalı olarak İdari Yargılama Usulü Hakkındaki Kanun’un 2. maddesi hükmü uyarınca idari yargı yerinde tam yargı davası ikame edilmesi gerekmektedir. Görev kuralları kamu düzenine ilişkin olup, mahkemece kendiliğinden (re'sen) dikkate alınması zorunludur.
+O halde mahkemece, adli yargının yargı yolu bakımından görevsiz bulunması nedeniyle dava dilekçesinin görevsizlik nedeniyle reddine karar verilmesi gerekirken yazılı olduğu biçimde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının incelenmesine yer olmadığına, 21.5.2014 gününde oybirliğiyle karar verildi.
