@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2014/4856 E. , 2014/9591 K.
+
+"İçtihat Metni"Davacı ... San. ve Mümes. Dış Tic. Ltd. Şti'ni Temsilen ... ile davalı ... (...) vek. Av. ... arasında görülen dava hakkında ... 1. Asliye Ticaret Mahkemesinden verilen 25.09.2012 gün ve 2012/189 E. - 2012/192 K. Sayılı hükmün bozulmasına ilişkin Dairemizin 23.10.2013 gün ve 2013/11749 E. - 2013/16520 K. Sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Mahkemece verilen 25.09.2012 günlü karar davacı vekilinin temyizi üzerine dairemizin 23.10.2013 günlü kararıyla bozulmuş olup, bu karara karşı davalı vekilinin karar düzeltme isteminde bulunması üzerine yeniden yapılan inceleme sonucunda;
+Aynı gün temyiz incelemesi yapılan dairemizin 2014/6821 sayılı dosyasına konu ... 1. Asliye Ticaret Mahkemesi'nin 2013/175 Esas 2013/177 Karar sayılı dosyasında itirazın iptaline konu takip alacağı ile iş bu menfi tespit davasına konu alacağın aynı kredi sözleşmesinden kaynaklandığı anlaşılmıştır. Bu durumda davacının itirazın iptali davası açıldıktan sonra iş bu menfi tespit davasını açmasında hukuki yararı bulunmadığından menfi tespit davasının reddine ilişkin mahkeme kararında isabetsizlik bulunmadığından hükmün onanması gerekirken ilamda yazılı nedenlerle bozulduğu anlaşıldığından davalı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 23.10.2013 gün 2013/11749 Esas, 2013/16520 Karar sayılı bozma kararının kaldırılmasına, usul ve yasaya uygun olan mahkeme hükmünün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 21.05.2014 gününde oybirliğiyle karar verildi.
