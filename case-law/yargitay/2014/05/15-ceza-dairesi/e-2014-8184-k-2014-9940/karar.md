@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/8184 E. , 2014/9940 K.
+
+"İçtihat Metni"Tebliğname No :KYB - 2014/99167
+
+Mala zarar verme suçundan sanık İ.. O..’ın, 5237 sayılı Türk Ceza Kanunu’nun 151/1, 29, 62/1 ve 52/2. maddeleri uyarınca 1.500,00 Türk lirası adlî para cezası ile cezalandırılmasına dair Sarıkaya Asliye Ceza Mahkemesinin 11/12/2013 tarihli ve 2013/56 esas, 2013/248 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 11/03/2014 gün ve 2014/4845/17809 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 20/03/2014 gün ve 2014/99167 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, sanığa isnat edilen ve 5237 sayılı Türk Ceza Kanunu’nun 151/1. maddesi kapsamında kalan mala zarar verme suçunun takibi şikayete bağlı suçlardan olmasına göre, müştekinin istinabe sureti ile Çayıralan Asliye Ceza Mahkemesince tespit edilen 09/09/2013 tarihli beyanında şikayetinden vazgeçtiği gözetilerek sanık hakkındaki kamu davasının, 5271 sayılı Ceza Muhakemesi Kanunu’nun 223/8. maddesi hükmünce düşürülmesine karar vermek gerekirken yazılı olduğu şekilde mahkumiyet hükmü kurulmasında isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Sanık hakkında TCK'nın 151/1 maddesi gereğince cezalandırılması için açılan davada atılı suçun takibinin şikayete bağlı olması ve katılanın yargılama aşamasında 09/09/2013 günlü talimatla alınan beyanında, zararı ödendiğinden sanık hakkındaki şikayetinden vazgeçtiğini bildirmiş bulunduğunun anlaşılması karşısında,
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki bozma istemi yerinde görüldüğünden; Sarıkaya Asliye Ceza Mahkemesi’nin 11/12/2013 gün ve 2013/56 esas 2013/248 sayılı kararının CMK nın 309.maddesi uyarınca BOZULMASINA, bozma nedenine ve TCK7nın 73/6 maddesine göre, sanığa müştekinin şikayetten vazgeçmesine karşı diyecekleri sorularak sonucuna göre mahallinde mahkemesince bir karar verilmesine, 21/05/2014 tarihinde oy birliğiyle karar verildi.
