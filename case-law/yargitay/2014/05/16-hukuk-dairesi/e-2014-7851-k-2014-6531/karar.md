@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/7851 E. , 2014/6531 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 131 ada 1 parsel sayılı 52.260,35 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan yerlerden olup kimsenin mülkiyet iddiasında bulunmaması sebebiyle ham toprak vasfıyla Hazine adına tespit edilmiştir. Davacı ..., tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 131 ada 1 parsel sayılı taşınmazın teknik bilirkişinin 11.11.2013 tarihli raporunda (A) harfi ile belirtilen 1.027,14 metrekarelik bölümünün ifrazı ile adanın son parsel numarası verilmek suretiyle davacı ... adına tesciline, taşınmazın geriye kalan kısmının tespit gibi Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 21.05.2014 gününde oybirliği ile karar verildi.
