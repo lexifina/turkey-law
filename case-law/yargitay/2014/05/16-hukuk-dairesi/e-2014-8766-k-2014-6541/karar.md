@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/8766 E. , 2014/6541 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ...Köyü çalışma alanında bulunan 144 ada 2 ve 13 parsel sayılı sırasıyla 1.629,69 metrekare ve 1.311,33 metrekare yüzölçümündeki tarla niteliğindeki taşınmazlar, beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve...'ın zilyetliğinde olduğu şerhleri verilerek davalı...Hazine adına tespit edilmiştir. Davacı ..., zileytlik şerhlerinde ..." olarak geçen ismin ... olarak düzeltilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, taşınmazların kadastro tespit tutanaklarının beyanlar hanesindeki zilyetlik tespitlerinin iptaline, taşınmazların Hazine adına tespit gibi tescillerine ve beyanlar hanesine "bu taşınmaz ... oğlu ... tarafından kullanılmaktadır" şerhinin yazılmasına karar verilmiş; hüküm, davalı...Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 21.05.2014 gününde oybirliği ile karar verildi.
