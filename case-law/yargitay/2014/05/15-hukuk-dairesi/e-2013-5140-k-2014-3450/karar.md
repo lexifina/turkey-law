@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2013/5140 E. , 2014/3450 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 21.05.2013 gün ve 2011/96-2013/116 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahalli mahkemesince verilen kararın temyiz edildiğinden bahisle dosya Dairemize gönderilmiş ise de, temyiz incelemesinin yapılabilmesi için;
+Asıl ve birleşen dosyalar davacısı tarafından sunulan temyiz dilekçesi içeriğinden hem asıl davada hem de birleşen davalarda verilen ret kararlarının temyiz edildiği anlaşılmaktadır. 492 sayılı Harçlar Kanunu'nun 6. maddesi uyarınca, asıl ve birleşen dosyalar ayrı birer dosya gibi değerlendirilerek hangi dosyada verilen karar temyiz edilmişse, o dosyada alınması gereken temyiz harçlarının ayrı ayrı alınması gerekir. Temyiz eden tarafça, asıl davanın reddine yönelik kararın temyiz incelemesinin yapılabilmesi için yatırılması gereken maktu temyiz başvuru harcı ile karar harcı yatırılmışsa da, birleşen davalarda verilen ret kararına yönelik temyiz incelemesinin yapılabilmesi için ayrı ayrı yatırılması gereken 119,00 TL maktu temyiz başvuru harcı ile 24,30 TL maktu temyiz karar harçlarının ise yatırılmadığı görülmüştür.
+Harçlar Kanunu’nun 32. maddesi uyarınca eksik yatırılan harçlar ikmâl edilmeden temyiz incelemesi yapılamayacağından, kararın temyiz incelemesinin yapılabilmesi için; her birleşen dava için ayrı olarak 119,00 TL eksik alınan maktu temyiz başvuru ile 24,30 TL maktu temyiz karar harcı olmak üzere toplam 286,60 TL harcın 6100 sayılı HMK’nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK’nın 434/III. maddesinde gösterilen prosedürün uygulanması suretiyle ikmâlinin sağlanması, sonrasında dosyanın temyiz incelemesinin yapılması için Dairemize gönderilmek üzere mahalline geri çevrilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.05.2014 gününde oybirliğiyle karar verildi.
