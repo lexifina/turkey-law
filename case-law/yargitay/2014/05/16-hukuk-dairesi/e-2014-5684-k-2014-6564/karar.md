@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/5684 E. , 2014/6564 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Mahallesi çalışma alanında bulunan 12 ada 173 parsel sayılı 43.098,00 metrekare yüzölçümündeki taşınmaz davalı Hazine adına hükmen tescil edilmiştir. Davacı ..., imar-ihya ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın bir bölümünün adına tescili istemiyle dava açmıştır. Yargılama sırasında ... ve arkadaşları miras yoluyla gelen hakka dayalı olarak miras payı oranında adlarına tescili istemiyle davaya katılmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili ile müdahil davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, davalı Hazine adına kayıtlı tapu kaydının oluştuğu 1987 yılına kadar zilyetlikle iktisap koşullarının oluşmadığının anlaşılmasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı davacı tarafından peşin yatırıldığından harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden müdahil davacılardan alınmasına, 21.05.2014 gününde oybirliğiyle karar verildi.
