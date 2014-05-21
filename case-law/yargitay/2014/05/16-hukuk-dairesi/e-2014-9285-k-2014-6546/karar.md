@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/9285 E. , 2014/6546 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ...Köyü çalışma alanında bulunan 115 ada 5 parsel sayılı 828,30 metrekare yüzölçümündeki taşınmaz ham toprak vasfıyla Hazine adına, aynı ada 6 parsel sayılı 710,55 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle...adına tespit edilmiş, 293 ada 1 parsel sayılı 2.257.170,19 metrekare yüzölçümündeki taşınmaz mera vasfıyla orta malı olarak sınırlandırılmıştır. Davacı ..., irsen intikal, bağış ve kazandırıcı zamanaşımı zilyetliğine dayanarak ... ve ... aleyhine dava açmıştır. Mahkemece yapılan yargılama sonunda davanın husumet yokluğu nedeniyle reddine, çekişmeli 115 ada 5 ve 6 sayılı parsellerin tespit gibi tescillerine, çekişmeli 293 ada 1 sayılı parselin... Köyü orta malı olarak tespit gibi tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 21.05.2014 gününde oybirliğiyle karar verildi.
