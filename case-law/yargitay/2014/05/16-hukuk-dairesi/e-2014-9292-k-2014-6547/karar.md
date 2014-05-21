@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/9292 E. , 2014/6547 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro davalarında tutanak asıllarının dosya içinde bulunması zorunludur. Dosya içinde bulunan çekişmeli 199 ada 2 ve 200 ada 12 parsel sayılı taşınmazlara ait tutanaklarının ilk sayfalarına "aslı gibidir" kaşesi basılıp onaylanmıştır. Bu nedenle dosya içinde bulunan anılan parsellere ait tutanakların asıl mı yoksa renkli fotokopi ile çoğaltılan örnek mi olduğu hususunda tereddüt oluştuğundan; Kadastro ve Tapu Müdürlüğü ile de görüşülüp durumun düzenlenecek bir tutanakla saptanması, dosyada bulunan tutanakların, fotokopi ile çoğaltılan örnek olduğu sonucuna ulaşılması halinde, anılan parsellere ait kadastro tutanağı asıllarının getirtilerek dosya içine konulması, bu parsellere karşı açılmış başka davalar olup olmadığı araştırılarak, varsa diğer dava dosyalarının da getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 21.05.2014 gününde oybirliğiyle karar verildi.
