@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/4270 E. , 2014/6511 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 273 parsel sayılı 360,90 metrekare yüzölçümündeki taşınmaz tapu kaydı, vergi kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve müşterekleri adlarına tespit edilmiş, kadastro tespitinin 18.12.1972 tarihinde kesinleşmesi ile ... ve müşterekleri adlarına tescil edilmiştir. Davacı ...Genel Müdürlüğü vekili, 19.8.1999 tarihli dava dilekçesi ile kadastrodan önce çekişmeli taşınmazın istimlak edildiği iddiasına dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın hak düşürücü sürenin gerçekleşmesi nedeniyle reddine karar verilmiş; hüküm, davacı ... Genel Müdürlüğü vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve kadastro tespitinin kesinleştiği tarih ile dava tarihi arasında 3402 sayılı Kadastro Kanununun 12/3. maddesinde yazılı 10 yıllık hak düşürücü süre geçmiş bulunduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 21.05.2014 gününde oybirliği ile karar verildi.
