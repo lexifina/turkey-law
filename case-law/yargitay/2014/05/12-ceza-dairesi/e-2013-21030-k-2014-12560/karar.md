@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/21030 E. , 2014/12560 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/1, 62, 50/4, maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın daha önceden kasıtlı suçtan sabıkasının bulunması nedeniyle hakkında hükmün açıklanmasının geri bırakılması şartları oluşmadığından, sanığın dosyaya yansıyan ekonomik durumu dikkate alındığında hükmedilen adli para cezasının taksitlendirilmesi konusunda infaz sırasında değerlendirme yapılması mümkün olduğundan tebliğnamedeki bozma düşüncelerine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen 1 yıl 8 ay hapis cezasının adli para cezasına çevrilmesi esnasında ve bir gün karşılığının belirlenmesi sırasında yasal dayanak olan yasa hükümlerinin gösterilmemesi ve adli para cezasının belirlenmesine esas tam gün sayısının ve ödenmemesi halinde sonuçlarının belirtilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı davranılması,
+İsabetsiz olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün adli para cezasına çevirmeye ilişkin 5 nolu bendinin hükümden çıkarılmasına, yerine "Sanığa verilen hapis cezasının sanığın sosyal ve ekonomik durumu, suçun işlenmesi göz önüne alınarak TCK'nın 52/3 maddesi gereğince 605 gün adli para cezasına çevrilmesine, TCK'nun 50/1-a ve 52/2 maddesi gereğince bir günlüğü taktiren 20,00 TL üzerinden paraya çevirilerek 12100 TL ADLİ PARA CEZASINA ÇEVRİLMESİNE, sanığın usulüne uygun ödeme emri tebliğine rağmen adli para cezasını süresinde ödememesi halinde ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına" ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22/05/2014 tarihinde oybirliğiyle karar verildi.
