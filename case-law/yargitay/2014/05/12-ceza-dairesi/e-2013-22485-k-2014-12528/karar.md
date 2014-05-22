@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/22485 E. , 2014/12528 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+İki sınır arasında temel ceza belirlenirken, cezanın alt ve üst sınırını oluşturan ceza miktarları, suçun işleniş biçimi, kusur durumu, meydana gelen zarar ve tehlikenin ağırlığının dikkate alınması esas olup, suç tarihinde, gündüz saat 14.20 sıralarında, sanığın, yönetimindeki kapalı kasa kamyonet ile, meskun mahalde, 6,7 m genişliğindeki, düz, görüşü açık, iki yönlü sokak üzerinde, aracını park ettiği kontrolsüz 4 yönlü kavşak başı konumundaki yolun sol kenarından, geriye doğru arkasını kontrol etmeden ve yol içinde yaya olup olmadığına dikkat etmeden manevra yaparken, dar yaya kaldırımının yürümeye çok müsait olmaması nedeniyle yol içinde yol kenarında, sanığın geri manevra alanı içinde, kamyonete sırtı dönük şekilde yürümekte olan arka tarafındaki 80 yaşındaki ölen yayaya, yol ve kavşak alanı içinde çarparak düşmesine ve aracın tekerlekleri altında kalıp ezilmesine asli kusurlu şekilde sebep olduğu olayda, sanığın asli kusurlu oluşu karşısında, TCK' nın 61. maddesindeki ölçütler ve hak ve nesafet kuralları dikkate alınarak, sanık hakkında temel cezanın tayininde alt sınırdan daha fazla uzaklaşılması gerektiğinin gözetilmemesi suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, kusura ve lehe hükümlerin uygulanmamasına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 22/5/2014 tarihinde oy birliğiyle karar verildi.
