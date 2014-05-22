@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2013/18858 E. , 2014/10168 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Haksız yere sahipli hayvanı öldürme
+HÜKÜM : Ceza verilmesine yer olmadığına
+
+Dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında 05.01.2011 olan suç tarihinin 19.07.2010; sanığın, Fatıma olan anne adının ... olarak yazılması mahallinde düzeltilebilir maddi hata olarak görülmüştür.
+Mala zarar verme suçu başkasının mülkiyetinde bulunan taşınır veya taşınmaz malın kısmen veya tamamen yıkılması, tahrip edilmesi, yok edilmesi, bozulması kullanılamaz hâle getirilmesi veya kirletilmesiyle oluşur. Bu bakımdan, söz konusu suç, seçimlik hareketli bir suçtur. Yıkma, yalnızca taşınmazlar için söz konusudur. Taşınmazın önceki kullanış biçimine uygun olarak bir daha kullanılamaz duruma getirilmesini ifade eder. Yok etme, suça konu şeyin maddî varlığını ortadan kaldırmaktır. Bozma, suça konu şeyin, amacına uygun olarak kullanılması olanağını ortadan kaldırmaktır. Kirletme, başkasının binasının duvarına yazı yazmak, resim yapmak, afiş ve ilân yapıştırmak şeklinde gerçekleştirilmektedir.
+Ava çıkan katılanın arkasından yaklaşan köpeğe, kendisine zarar vereceğini düşünerek elindeki av tüfeği ile ateş edip, yaraladığı, bir kaç gün sonra köpeğin öldüğü somut olayda; tanık ...'nun köpeğin bir kez katılana havlayıp 40-50 metre mesafede durduğunu, sanığın köpeği korkutmak amacıyla havaya ateş etmediğini söylemesine rağmen sanığın, köpeğin hızlı bir şeklide üzerine geldiğini, korkutmak için havaya bir el ateş ettiğine, köpeğin halâ yanına yaklaşması üzerine 5-6 metre mesafeden hedef gözeterek köpeği vurduğuna dair savunması karşısında, ne kadar mesafeden ateş ettiğine dair köpeğin üzerinde herhangi bir inceleme yapılmaması da gözetilerek sanığın savunmasının aksini ispatlar mahkûmiyetine yeter her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilmemesi karşısında, sanığın kendisini korumak amacıyla hayvanı yaraladığına yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 22.05.2014 tarihinde oybirliğiyle karar verildi.
