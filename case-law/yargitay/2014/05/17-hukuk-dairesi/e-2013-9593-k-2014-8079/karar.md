@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2013/9593 E. , 2014/8079 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabul kısmen reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkillerinin murisi ...’ın davalıya trafik sigortalı araçta yolcu olarak bulunduğu sırada meydana gelen kazada vefat ettiğini belirterek destekten yoksun kalma nedeni ile fazlaya dair haklarını saklı tutarak toplam 1.000,00.-TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile tahsilini talep etmiş, talebini ıslah dilekçesi ile arttırmıştır.
+Davalı ...Ş. vekili, kusur oranında, gerçek zarardan, poliçe limiti ile sınırlı sorumlu olduklarını, hatır taşıması olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan kanıtlara ve benimsenen bilirkişi raporuna göre; davacılar desteği ...’nın davalıya trafik sigortalı araçta hatır yolcusu olarak bulunduğunu, % 20 hatır taşıması indirimi yapılması gerektiğini kabul ederek davanın kısmen kabul kısmen reddi ile davacı anne ve baba için toplam 22.703,12.-TL maddi tazminatın temerrüt tarihi olan 05.09.2012 tarihinden itibaren işleyecek yasal faiziyle tahsiline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle dosya içerisindeki bilgi ve belgelerden müteveffanın hatır için taşındığının anlaşılması bakımından BK'nın 43. maddesi gereğince hakimin takdiri indirim uygulaması ve uyguladığı oranın Dairemizin uygulamalarına uygun olmasına göre, davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 0,90 TL kalan onama harcının temyiz eden davacılardan alınmasına 22.05.2014 tarihinde oybirliği ile karar verildi.
