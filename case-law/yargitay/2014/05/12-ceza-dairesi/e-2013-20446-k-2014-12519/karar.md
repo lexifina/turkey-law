@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/20446 E. , 2014/12519 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK’nın 223/2-a maddesi gereğince beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+TCK'nın 179/2. maddesinde düzenlenen trafik güvenliğini tehlikeye sokma suçunun kasten işlenebilen bir suç olması, sürücü belgesiz olmanın suçun unsurları arasında bulunmaması ve salt sürücü belgesiz olarak araç kullanmasının atılı suçun oluşumu için yeterli olmadığı gözetildiğinde, olay günü gündüz saatlerinde, paralel iki çizgiyle bölünmüş hale getirilmiş, meskun mahal içi düz yolda, yönetimindeki otoyla seyir halinde olan -ve hakkında hükmün açıklanmasının geri bırakılması kararı verilmesi nedeniyle temyize gelmeyen diğer sanık- sürücü....'ın olay mahalli olan kontrolsüz 4 yönlü yol kavşağına geldiğinde sola dönüş yapmak isterken, bölünmüş yolun diğer bölümünde en sağda güvenlik şeridinde karşı yönden nizami şekilde seyirle gelmekte olan sürücü belgesiz sanık sürücü ...'in yönetimindeki motosiklete ilk geçiş hakkını bırakmaması nedeniyle tam kusurlu şekilde kavşak içinde yandan çarpması sonucu motosiklet sürücüsünün basit şekilde yaralanmasına ve maddi hasara neden olması şeklinde gerçekleşen olayda, dosya içinde araç kullanmayı bilmediğine dair delil ve bilgi bulunmayan sanık ...'in unsurları oluşmayan suçtan beraatine karar verilmesinde bir isabetsizlik bulunmadığı anlaşılmakla,
+Yapılan yargılama sonunda, yüklenen fiilin kanunda suç olarak tanımlanmamış olduğu gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, mahalli Cumhuriyet Savcısı'nın eksik inceleme ile beraat kararı verildiğine ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 22/05/2014 tarihinde oy birliğiyle karar verildi.
