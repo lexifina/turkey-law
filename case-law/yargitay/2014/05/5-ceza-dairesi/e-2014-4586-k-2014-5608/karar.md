@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/4586 E. , 2014/5608 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında;...1. Ağır Ceza Mahkemesiyle...1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve...1. Ağır Ceza Mahkemesi kararındaki gerekçeye ve CMK'nın 225/1. maddesine göre, yerinde görülmeyen...1. Asliye Ceza Mahkemesinin 27/05/2013 gün ve 2013/347 E. 2013/392 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/05/2014 tarihinde oybirliğiyle karar verildi.
