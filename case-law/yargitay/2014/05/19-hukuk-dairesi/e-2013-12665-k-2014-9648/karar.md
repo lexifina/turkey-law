@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2013/12665 E. , 2014/9648 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av. ... ile davalı vek. Av. ...'ün gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-KARAR-
+Davacı vekili, 01.01.2006-22.12.2008 tarihleri arasında davalı ile olan ticari ilişkide mal ve hizmet satımından, vade farkından doğan ve ayrıca keşide edilen ihtarname tarihinden takip tarihine kadar işlemiş faiz tutarından oluşan davacı alacağının tahsili için girişilen icra takibine davalının itiraz ettiğini belirterek, itirazın iptaline, takibin devamına, %40 oranında icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin davacıya borcu olmadığını, alacağı bulunduğunu, taraflar arasındaki sözleşmelere uygun olarak keşide edilen faturaları davacının hesaba almadığını bildirerek davanın reddi ile tazminata karar verilmesini istemiştir.
+Mahkemece yapılan yargılama sonunda, sözleşmeler ile taraf defterlerinin incelenmesi suretiyle düzenlenen raporlar, toplanan delillere göre davalının icra takibine itirazının kısmen iptali ile icra takibinin 270.164,00 TL asıl alacak, 124.625,00 TL vade farkı tutarı yönünden devamına, asıl alacağın %40' ı oranında icra inkar tazminatının davalıdan tahsiliyle davacıya verilmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 1.100 TL. duruşma vekalet ücretinin davalıdan alınarak davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 22.05.2014 gününde oybirliğiyle karar verildi.
