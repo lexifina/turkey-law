@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2013/34639 E. , 2014/18652 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Beraat, düşme
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında mühür bozma suçundan kurulan hükmün temyiz incelemesinde;
+6352 sayılı Kanunun geçici 2. maddesinin 2. fıkrası uyarınca iade kararı sadece elektrik enerjisi hakkında hırsızlık suçundan kurulan hükümle ilgili olup, mühür bozma suçundan kurulan ilk hüküm ve bu hükme karşı yapılan temyiz başvuruları geçerli olduğundan, iade kararından sonra mühür bozma suçu yönünden kurulan 14.02.2013 tarihli 2012/681 Esas ve 2013/141 Karar sayılı ikinci karar yok hükmünde olup katılan vekilinin, mühür bozma suçundan 14.05.2010 tarihli 2008/493 Esas ve 2010/317 Karar sayılı hükme yönelik 28.05.2010 tarihli temyiz talebinin yapılan incelemesinde,
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre katılan vekilinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+II-Sanık hakkında karşılıksız yararlanma suçundan kurulan hükmün temyiz incelemesinde;
+02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın, normal tarifeye göre vergisiz ve cezasız kaçak kullanım bedelini ödeyerek katılan kurumun zararını giderip gidermediği araştırılarak, giderilmediğinin tespiti halinde normal tarifeye göre vergisiz ve cezasız kaçak kullanım bedelini ödeyerek katılan kurumun zararını verilecek süre içinde gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik inceleme ve araştırma ile yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları ile tebliğnamedeki düşünce bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 22.05.2014 gününde oy birliğiyle karar verildi.
