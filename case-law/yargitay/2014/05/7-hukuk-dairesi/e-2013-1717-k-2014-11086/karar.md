@@ -1,0 +1,14 @@
+7. Hukuk Dairesi 2013/1717 E. , 2014/11086 K.
+
+"İçtihat Metni"Mahkemesi : Mersin 1. Sulh Hukuk Mahkemesi
+Tarihi : 05/06/2012
+Numarası : 2011/1130-2012/542
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Asıl ve birleşen davalar niteliği ve içeriği itibarıyla tacir ya da tacir sayılan taraflar arasında haksız fiilden kaynaklanan maddi tazminat alacağının tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir.
+Mahkemece, yargı yolu bakımından davaya bakmakla görevli olmadığı gerekçe gösterilerek davanın görev yönünden reddine karar verilmiş ise de, varılan sonuç davanın niteliğine ve tarafların sıfatına uygun düşmemiştir.
+Davanın açıldığı tarihte yürürlükte bulunan Türk Ticaret Kanununun 18. maddesi hükmünde, kendi kuruluş kanunları gereğince hususi hukuk hükümleri dairesinde idare edilmek veya ticari şekilde işletilmek üzere Devlet, vilayet, belediye gibi kamu tüzel kişileri tarafından kurulan teşekkül ve müesseselerin dahi tacir sayılacakları belirtilmiş, aynı kanunun 12/11. maddesi hükmünde de; su, gaz elektrik dağıtım, telefon, radyo ile haberleşme ve yayın yapma gibi işlerle uğraşan müesseselerin ticarethane sayılacakları hükme bağlanmıştır.
+Mersin Büyükşehir Belediyesinin su ve kanalizasyon hizmetlerini yürütmek ve bu amaçla gereken her türlü tesisi kurmak, kurulu olanları devralmak ve bir elden işletmek üzere, Mersin Büyükşehir Belediyesine bağlı, müstakil bütçeli, kamu tüzel kişiliğini haiz bir kuruluş olarak 2560 sayılı Kanunla kurulmuş olan davalı M.. M..nün, anılan Kanun hükümleri uyarınca özel hukuk hükümlerine göre idare edilen bir kamu kuruluşu olduğunu kabul etmek gerekir.
+Davacı tarafın ise Türk Ticaret Kanunu uyarınca anonim şirket niteliğine haiz tüzel kişi tacir olduğu izahtan varestedir.
+Az yukarıda açıklanan hükümler dikkate alındığında, tacir sayılan ve faaliyetlerini özel hukuk hükümlerine göre yürüten davalı M.. M.. aleyhine açılacak davaların adli yargı yerinde görülmesi gerektiği açıktır. Verilen hizmetin kamu hizmeti olması bu olguyu değiştirecek bir neden değildir.
+Hal böyle olunca; mahkemece az yukarıda açıklanan maddi ve hukuki olgular dikkate alınarak taraflardan delilleri sorulup saptanması, gösterecekleri delillerin toplanması, toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre asıl ve birleşen davaların esası yönünden bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması isabetsiz, davacı tarafın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre de sair yönlerin incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde davacı tarafa iadesine, 22.05.2014 gününde oybirliğiyle karar verildi.
