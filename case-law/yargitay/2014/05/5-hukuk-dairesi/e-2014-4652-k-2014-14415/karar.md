@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2014/4652 E. , 2014/14415 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 2942 sayılı Kamulaştırma Kanununun 12.maddesi uyarınca baraj inşaatı için yapılan kamulaştırma nedeniyle çevrenin sosyal, ekonomik ve yerleşme düzeninin bozulması nedeniyle taşınmazdan ekonomik ve sosyal yönden yararlanma olanağı kalmadığı iddiasına dayanan taşınmaz bedeli davasından dolayı yapılan yargılama sonunda; davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+-K A R A R-
+Mahkemece, uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davalı idare vekilince temyiz edilmiştir.
+Davalı idare vekilinin temyiz nedenleri bozma ile kesinleşen yönlere ilişkin olduğundan usul ve yasaya uygun hükmün ONANMASINA, idare harçtan bağışık olduğundan harç alınmamasına, 22.05.2014 gününde oybirliğiyle karar verildi.
