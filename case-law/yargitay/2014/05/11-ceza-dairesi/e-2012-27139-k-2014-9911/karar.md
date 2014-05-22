@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2012/27139 E. , 2014/9911 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2010/136889
+MAHKEMESİ : Antalya 1. Asliye Ceza Mahkemesi
+TARİHİ : 20/03/2009
+NUMARASI : 2006/301 (E) ve 2009/430 (K)
+SUÇ : Özel belgeyi bozma, yok etme veya gizleme
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+1- Sanığın yırttığı senedin parçaları bir araya getirilip yapıştırıldığında hak sahibinin bu senetten yararlanma olanağının bulunup bulunmadığı saptanarak sonucuna göre eylemin teşebbüs aşamasında kalıp kalmadığının karar yerinde tartışılmaması,
+2- Suça konu belgenin akıbeti hakkında herhangi bir karar verilmemesi,
+3- Sanık hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK'nun 231. maddesinde sayılan nesnel (objektif) ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın adli sicil kaydındaki ilamların, hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK'nun 231/6-a maddesinde gösterilen "kasıtlı suçtan mahkum olmama" nesnel (objektif) koşuluna aykırılık teşkil etmediği, aynı Yasanın 231/6-c maddesinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesinde esas alınacak zararın, kanaat verici basit bir araştırmayla belirlenecek maddi zarar olduğu, manevi zararın bu kapsama dahil edilmemesi gerektiği, somut olayda sanığa yüklenen suçtan dolayı herhangi bir zarar doğmadığı gözetilerek, sanık hakkında 5271 sayılı CMK'nun 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, "sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması" öznel (sübjektif) koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken "şikayetçinin zararı giderilmediği" biçimindeki yasal ve yeterli olmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına ayrıca sadece sanığın inkara yönelik davranışları gerekçe gösterilmek suretiyle TCK'nun 50, 51 ve 62. maddelerinin uygulanmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 22.05.2014 gününde oybirliğiyle karar verildi.
