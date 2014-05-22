@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2013/33034 E. , 2014/18679 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Karşılıksız yararlanma suçundan düşmesine, mühür bozma suçundan beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında mühür bozma suçundan kurulan hükmün temyiz incelemesinde,
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre katılan vekilinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II-Sanık hakkında karşılıksız yararlanma suçundan kurulan hükmün temyiz incelemesinde,
+05/07/2012 gün ve 28344 sayılı RG yayımlanarak yürürlüğe giren "Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yayın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun"un Geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde, yapılan değişiklikle amaçlananın bu Kanunun yürürlüğe girdiği tarih itibarıyla hakkında hırsızlık suçundan dolayı kovuşturma yapılan veya kesinleşmiş olup olmadığına bakılmaksızın hakkında hüküm verilen kişinin, bu Kanun yürürlüğe girdiği tarihten itibaren altı ay içinde, zararı tamamen tazmin etmesi hâlinde, hakkında cezaya hükmolunmaması ve işin esasına girilmeksizin, verilen cezanın tüm sonuçlarıyla ortadan kalkması olduğundan, katılan kurum zararını giderdiği anlaşılan sanık hakkında "6352 sayılı Yasanın Geçici 2/2 maddesi ve 5271 sayılı CMK.nun 223/4-a maddelerine göre ceza verilmesine yer olmadığı" kararı yerine yazılı şekilde "kamu davasının düşürülmesine" kararı verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları ile tebliğnamedeki düşünce bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasından "kamu davasının düşürülmesine" ibaresinin çıkartılarak, "6352 sayılı Yasanın Geçici 2/2 maddesi ve 5271 sayılı CMK’nın 223/4-a maddelerine göre ceza verilmesine yer olmadığına" olarak HÜKMÜN DÜZELTİLMEK SURETİYLE ONANMASINA, 22.05.2014 gününde oy birliğiyle karar verildi.
