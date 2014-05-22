@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/8185 E. , 2014/8045 K.
+
+"İçtihat Metni"Davacılar ... ve ... ile davalılar ... Sigorta Şirketi ve... A.Ş arasındaki dava hakkında,... 4.Asliye Hukuk Mahkemesinden verilen 05.10.2012 gün ve 2011/493-2012/395 sayılı hüküm, Dairemizin 18.12.2013 gün ve 2013/232-2013/18003 sayılı kararı ile bozulmasına karar verilmiştir. Süresi içinde davacılar vekili ile davalı ... A.Ş vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+-K A R A R-
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00'er TL para cezalarının davacılardan ve davalı ... A.Ş.'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 52,40'ar TL peşin harçlarının karar düzeltme harçlarına mahsubuna 22.5.2014 tarihinde oybirliğiyle karar verildi.
