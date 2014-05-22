@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2013/10598 E. , 2014/10708 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2013/186404
+MAHKEMESİ : Elazığ 1. Asliye Ceza Mahkemesi
+TARİHİ : 10/05/2011
+NUMARASI : 2011/140 (E) ve 2011/287 (K)
+SUÇ : 5607 sayılı kanuna muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığa ait dairemizin 2013/11291 esas sayıda incelenmesi bulunan dosyada 06.03.2011 tarihinde kaçak sigara satmak suçundan 09.03.2011 tarihli iddianameyle açılan davada sanık hakkında Elazığ 1.Asliye Ceza Mahkemesinin 10.05.2011 tarihli ve 2011/136 esas, 2011/285 karar sayılı karar ile mahkumiyet kararı verildiği görülmekle, sanığın anılan dosyadaki eylemi ile temyiz incelemesine konu mahkemenin 2011/140 esas sayılı dosyasındaki eylemi nedeniyle sanık hakkında 5237 sayılı TCK.nun 43.maddesinin uygulanıp uygulanmayacağının mahkemesince değerlendirilmesinin gerekmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 22.05.2014 günü oybirliğiyle karar verildi.
