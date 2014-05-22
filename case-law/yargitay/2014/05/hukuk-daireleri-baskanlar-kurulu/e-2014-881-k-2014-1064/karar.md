@@ -1,0 +1,8 @@
+Hukuk Daireleri Başkanlar Kurulu 2014/881 E. , 2014/1064 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Tarih ve numarası yukarıda yazılı hükmün incelenmesi sırasında Özel Daireler arasında meydana gelen görev uyuşmazlığınıng iderilmesi istenilmekle, 2797 sayılı Yasa uyarınca toplanan Başkanlar Kurulu'nca dairelerin görevsizlik kararlarıyla dava dosyası incelenerek gereği görüşüldü:
+Taraflar arasındaki uyuşmazlık işçilik alacağından kaynaklanmaktadır.
+Uyuşmazlığın bu niteliği ve dosyanın Yargıtay’a geliş tarihi itibariyle hükmün temyiz inceleme görevi Yargıtay 7.Hukuk Dairesine aittir.
+S O N U Ç : 7.Hukuk Dairesinin görevsizlik kararının KALDIRILMASINA, dosyanın bu Daireye gönderilmesine, 22.05.2014 gününde oybirliği ile karar verildi.
