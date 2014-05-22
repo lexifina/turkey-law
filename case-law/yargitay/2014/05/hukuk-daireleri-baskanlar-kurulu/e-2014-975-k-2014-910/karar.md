@@ -1,0 +1,8 @@
+Hukuk Daireleri Başkanlar Kurulu 2014/975 E. , 2014/910 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Tarih ve numarası yukarıda yazılı hükmün incelenmesi sırasında Özel Daireler arasında Meydana gelen görev uyuşmazlığının giderilmesi istenilmekle, 2797 sayılı Yasa uyarınca toplanan Başkanlar Kurulu'nca dairelerin görevsizlik kararlarıyla dava dosyası incelenerek gereği görüşüldü:
+Dava, tacirler arası hizmet sözleşmesinden kaynaklanan itirazın iptali istemine ilişkindir.
+Hukuk Daireleri Başkanlar Kurulu'nun 29.06.2012 gün 2012/1585 E., 2012/2333 K sayılı kararı ile uyuşmazlığın bu niteliği itibariyle hükmün temyiz inceleme görevi Yargıtay 19. Hukuk Dairesine ait olduğuna karar verilmesinden sonra, dosyanın ikinci kez Hukuk Daireleri Başkanlar Kurulu'na gönderilmesine karar verilmiş olması nedeniyle, Hukuk Daireleri Başkanlar Kurulu'nun 23.01.2014 gün ve 2014/36 E., 2014/202 K sayılı Kararı ile uyuşmazlığın "eser sözleşmesine dayalı itirazın iptali istemine" ilişkin olduğu kabul edilerek uyuşmazlığın bu niteliği itibariyle hükmün temyiz inceleme görevi Yargıtay 15. Hukuk Dairesine ait olduğuna karar verilmiş ise de, bu kararın maddi hataya dayalı olduğu görüldüğünden Başkanlar Kurulunda belirtilen kararımızın ve 19.Hukuk Dairesinin son kararlarının kaldırılmasına, dosyanın görevli 19.Hukuk Dairesine gönderilmesine karar verilmiştir.
+SONUÇ: Hukuk Daireler Başkanlar Kurulu'nun maddi hataya dayalı 23.01.2014 gün ve 2014/36 E., 2014/202 K. sayılı kararı ile 19. Hukuk Dairesinin görevsizlik kararının KALDIRILMASINA, dosyanın 19. Hukuk Dairesine gönderilmesine, 22.05.2014 gününde oyçokluğuyla karar verildi.
