@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2013/9954 E. , 2014/8122 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Tazminat hukukuna ilişkin davada...18. Asliye Hukuk Mahkemesi ve ...6.Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, işgöremezlik tazminatın tahsili istemine ilişkindir.
+Asliye Hukuk Mahkemesi'nce, uyuşmazlığın TTK'nin 1473 ve devamı maddeleri uyarınca sorumluluk sigortalarının Ticaret Kanunu kapsamına alındığı ve TTK'nin 4/a maddesi uyarınca bu kanundan öngörülen hususlardan doğan davaların tarafların tacir olup olmadıklarına bakılmaksızın ticari dava sayılacağı gerekçesi ile görevsizlik karan verilmiştir.
+Asliye Ticaret Mahkemesi ise, ZMMS poliçelerinin TTK'nin 1473 kapsamında değerlendirilemeyeceği gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+Bilindiği gibi asliye mahkemeleri, Asliye Hukuk ve Asliye Ticaret Mahkemeleri olarak ikiye ayrılır. Asliye Ticaret Mahkemeleri, Asliye Hukuk Mahkemesinin görevine giren ticari davaların çözümlendiği mahkemelerdir. Asliye Ticaret Mahkemesi'nin görevine giren işler dışında kalan tüm uyuşmazlıklar Asliye Hukuk Mahkemesince çözümlenir. Hangi davaların ticari dava olduğu TTK'nun 4. maddesinde sayılmıştır. Bundan başka, bir yerde ticaret mahkemesi varsa Asliye Hukuk Mahkemesinin görevi, içinde bulunan ve bu kanunun 4. maddesi hükmünce ticari sayılan davalarda hususi hükümler uyarınca ticaret mahkemesinde görülecek diğer işlere Asliye Ticaret Mahkemesinde bakılacağı düzenlenmiştir (TTK'nun 5/11).Türk Ticaret Kanunun 4.maddesinde, bu kanundan doğarı hukuk "davalarının" ticari dava sayıldığı, aynı kanunun 5. maddesinin 2.fıkrasında, bir yerde ticaret mahkemesi varsa asliye hukuk mahkemesinin vazifesi içinde bulunan ve bu kanunun 4. maddesi hükmünce ticari sayılan "davalara", ticaret mahkemesinde bakılacağı hususları düzenlenmiştir.
+Türk Ticaret Kanunun 3.maddesinde, "Bu Kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiiller ticari işlerdendir" düzenlenmiştir.
+Türk Ticaret Kanunu'nun 1401-1520. maddelerinde sigorta Hukuku'nun düzenlendiği, 5684 sayılı Sigortacılık Kanunu'nun "zorunlu sigortalar" başlıklı 13. maddesinde de sorumluluk sigortalarına ilişkin düzenleme yer aldığı görülmektedir.
+Türk Ticaret Kanunun 1483 ve devamı maddelerinde ise "zorunlu sorumluluk sigortaları" düzenlenmiştir.
+Bir hukuki işlemin veya fiilin Türk Ticaret Kanun'un kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen bu kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bir hukuki işlemin veya fiilin olması gerekir.
+Somut olayda, talebin trafik kazası sonucu maruz kalınan çalışma gücü kaybı nedeni ile maddi tazminatın sigorta şirketinden tahsili istemine ilişkin olduğu, davanın, Türk Ticaret Kanunun 1483 vd. maddelerinde sayılan hususlardan olduğu anlaşılmaktadır.Bu durumda uyuşmazlığın Asliye Ticaret Mahkemesi görevine girdiği dikkate alınarak, Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nin 21, 22 ve 23. maddeleri gereğince ...6. Asliye Ticaret MahkemesininYARGI YERİ OLARAK BELİRLENMESİNE, 22.05.2014 gününde oybirliğiyle karar yerildi.
