@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2014/817 E. , 2014/6825 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1) Dava konusu taşınmazın bulunduğu köyde 209 sayılı parselin 16.03.1999 tarihinde ve 04.04.2003 tarihinde olmak üzere imar uygulamalarına tabi tutulduğu, 255 sayılı parselin ise 12.12.2000 tarihinde imar düzenlemesine alındığı; öte yandan dahili davalı ... vekili tarafından, dava konusu alanın Bayındırlık ve İskan Bakanlığı tarafından 01.09.1994 tarihinde onaylanan 1/25000 ölçekli... Çevre Düzeni Nazım İmar Planı kapsamında kaldığının ileri sürüldüğü gözetilerek, çekişmeli taşınmazın ilk defa hangi tarihte hangi imar planı kapsamına alındığının (... Belediye Başkanlığı, ... Belediye Başkanlığı, ... ve ... ile Bayındırlık ve İskan Bakanlığı tarafından onaylı imar planları kapsamında kalıp kalmadığı araştırılarak ilk defa kapsama alındığı imar plan tarihinin) kuşkuya yer bırakmayacak biçimde belirlenerek ilgili belgelerin temini;
+2) Çekişmeli taşınmaza komşu 200 ve 201 parsel sayılı taşınmazların hükmen tescil dayanağı ilam örneğinin kesinleşme şerhli onaylı suretinin evraka eklenmesi;
+3) 28 parsel sayılı taşınmazın tedavüllü tapu kayıtlarının (geldi ve gitti kayıtları denetlenebilir biçimde kütük sayfalarının) ve dayanak belgelerin (hükmen tescil halinde kesinleşme şerhli ve onaylı ilam örneğinin) ilgili merciinden getirtilmesi; bu noksanlıklar tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 23.05.2014 gününde oybirliğiyle karar verildi.
