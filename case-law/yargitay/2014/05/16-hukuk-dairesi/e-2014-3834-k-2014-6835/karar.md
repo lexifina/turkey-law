@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2014/3834 E. , 2014/6835 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dahili davalı ...’a gerekçeli kararın ve davacı vekilinin temyiz dilekçesinin Tebligat Kanunu'nun uyarınca usulüne uygun olarak tebliğ edilmesi ve temyiz süresinin beklenilmesi;
+2- Dava konusu taşınmazın ilk tesisi olan 94 parsel sayılı taşınmazın gittisi olan 17983 kütük sayfalı tapu kaydının (beyanlar hanesi ile geldi ve gitti kayıtlarını gösterir biçimde kütük sayfasının) ve 94 sayılı parsel ile gittisi olan kayıtların dayanağı olan belgelerin (imar uygulamalarına ilişkin belediye encümen kararları, şuyulandırma cetvelleri, vs) temin edilmesi;
+3-... Belediye Başkanlığının 20.03.1986 tarih ve 334 sayılı encümen kararı ile yapılan imar düzenlemesine ilişkin 94 sayılı parselle ilgili şuyulandırma cetvelleri ile... Belediye Başkanlığının 25.01.1996 tarih ve 239 sayılı encümen kararında belirtilen şuyulandırma cetvellerinin temini;
+4- Yukarıda belirtilen belediye encümen kararlarının idari yargı yerinde iptal edilip edilmediklerinin araştırılarak, iptal edilmiş olmaları halinde kesinleşme şerhli onaylı ilam örneklerinin teminiyle evraka eklenmesi;
+5-... Belediye Başkanlığının 25.01.1996 tarih ve 239 sayılı encümen kararında davalı bakımından mülkiyet değişikliği gözetilerek şuyulandırma cetvelinin hazırlandığı belirtilmiş olmasına ve...6. İdare Mahkemesinin 19.06.2008 tarih 2008/296 Esas, 2008/1142 sayılı Kararında anılan encümen kararı ile 20.03.1986 tarih ve 334 sayılı encümen kararının ortadan kaldırıldığının vurgulanmış olmasına göre, bu hususlar açıklanarak... Belediye Başkanlığının 25.01.1996 tarih ve 239 sayılı encümen kararının sicile yansıtılıp yansıtılmadığı ile yansıtılmamış ise nedeninin yeniden araştırılarak, ilgili bilgi ve belgelerin getirtilerek evraka eklenmesi;
+6-... 6. İdare Mahkemesinin 19.06.2008 tarih 2008/296 Esas, 2008/1142 sayılı Karar sayılı ilamının kesinleşme şerhli ve onaylı suretin temini; bu noksanlıklar tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 23.05.2014 günü oybirliğiyle karar verildi.
