@@ -1,0 +1,6 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/5729 E. , 2014/6733 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Alacak
+
+Mahalli mahkemesinin 10.10.2013 günlü kararı ile 5510 Sayılı Kanun'un 81/1.maddesine dayalı olarak açılan alacak davasında 132.358,95.-TL alacağın davalıdan tahsiline karar verilmiş, hükmün davalı vekili tarafından temyiz edilmesi üzerine Yargıtay 13.Hukuk Dairesi'nin 11.02.2014 günlü 2014/4475 Esas, 2014/3340 Karar sayılı ilamı ile onanmasına karar verilmiş, işbu defa davalı vekili tarafından 11.03.2014 günlü karar düzeltme dilekçesi ile onama kararı kaldırılarak mahalli mahkemenin kararının bozulması istenmiştir. Bu durumda talep karar düzeltme istemine ilişkin bulunduğundan Yargıtay Hukuk Daireleri İş bölümü Genel Esas ve İlkelerinin Ortak Hükümlerinin 4.maddesi gereğince karar düzeltme isteminin incelenmesi görevi hükmün onanmasına karar veren Yargıtay 13.Hukuk Dairesine aittir. Ancak görevli Daire tarafından görevsizlik kararı verilerek dosya Dairemize gönderildiğinden görevli Dairenin belirlenmesinin Yargıtay Başkanlar Kurulunca yerine getirilmesi için dosyanın Yargıtay Birinci Başkanlığı'na gönderilmesine, 23.05.2014 tarihinde oybirliğiyle karar verildi.
