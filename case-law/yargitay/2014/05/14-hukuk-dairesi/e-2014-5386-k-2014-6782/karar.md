@@ -1,0 +1,11 @@
+14. Hukuk Dairesi 2014/5386 E. , 2014/6782 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+Davacı vekili tarafından, davalılar aleyhine .../.../2011 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kısmen kabulüne dair verilen .../01/2013 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece, 241 ada ... parsel sayılı taşınmaz yönünden feragat nedeniyle reddine, diğer parseller yönünden ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalı ... temyiz etmiştir.
+...-Yapılan yargılamaya, toplanan delillere, dosya kapsamına göre ve özellikle davalı ...'in yargılama esnasında muhdesat iddiasında bulunmamış olmasına göre davalı ...'in aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+...-492 Sayılı Harçlar Kanunu ve eki Tarifenin karar ve ilam harcına ilişkin hükmü uyarınca karar tarihi itibariyle gayrimenkulün satış bedeli üzerinden alınacak harcın binde ...,38 olması gerekirken hüküm sonucunda binde ...,... olarak belirtilmesi ve satış bedelinin ne şekilde dağıtılacağının hüküm sonucunda gösterilmemesi doğru görülmemiş ise de bu hususlar kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nın 438/.... maddesi uyarınca hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda .... bentte açıklanan nedenlerle davalı ...'in diğer temyiz itirazlarının reddine, .... bent uyarınca hüküm fıkrasının dört numaralı bendinde yer alan “ binde ...,... oranında belirlenecek ” ibaresinin hüküm sonucundan çıkarılarak bunun yerine “binde ...,38 oranında satış bedelinin dağıtılmasındaki oranlar esas alınmak suretiyle tahsil edilecek" ibaresinin yazılmasına, hüküm sonucuna sekiz numaralı bent olarak "satış bedelinin ... kayıtlarındaki ve mirasçılık belgesindeki paylar nazara alınarak dağıtılmasına" cümlesinin eklenmesi suretiyle hükmün HUMK'nın 438/.... maddesi gereğince DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, ....05.2014 tarihinde oybirliğiyle karar verildi.
