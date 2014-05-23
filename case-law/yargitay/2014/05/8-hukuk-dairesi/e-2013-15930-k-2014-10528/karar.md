@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2013/15930 E. , 2014/10528 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Mirastan feragat sözleşmesinin iptali
+
+Davalı ... vekili Av. ..., 30.05.2013 tarihli dilekçesinde, tarafların ve murislerinin ... 2. Noterliği'nde yaptıkları 15.08.1990 tarih ve 12521 ve yine aynı tarih ve aynı Noterlikte yapılan 12522 yevmiye numaralı düzenleme suretiyle mirastan feragat sözleşmelerine dayalı olarak karşılıklı taşınmazları devrettikleri halde sonradan sözleşmelerin iptalinin istenmesinin doğru olmadığını ileri sürdüğünden sözleşmeler gereğince yapılan taşınmazların devrinin olup olmadığı, varsa hangi ada ve parseller olduğu, yine bu sözleşmelere dayalı olarak para veya menkul niteliğinde başka bir şeyin devrinin sağlanıp sağlanmadığının taraf vekillerinden sorulmak suretiyle sözleşmelere dayalı yapılmış taşınır, taşımaz veya para niteliğinde devirler varsa bunlara ait tapu kayıtlarının ilk oluşturduğu günden itibaren müzekkere tarihine kadar yapılan intikalleri de gösterir şekilde getirtilip dosyaya eklenmesi, para ve taşınırlara ait belgelerin aynı şekilde taraf vekillerinden istenilerek dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın yerel mahkemeye GÖNDERİLMESİNE, 23.05.2014 tarihinde oybirliğiyle karar verildi.
