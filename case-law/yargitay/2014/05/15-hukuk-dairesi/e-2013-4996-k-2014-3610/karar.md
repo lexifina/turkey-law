@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2013/4996 E. , 2014/3610 K.
+
+"İçtihat Metni"Mahkemesi : İzmir 6. Asliye Hukuk Mahkemesi
+Tarihi : 19.02.2013
+Numarası : 2008/53-2013/82
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı İ.. B.. vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, davacı yüklenici ile dava dışı apartman yönetimi arasında imzalanan 12.04.2006 tarihli atıksu kanallarının yenilenmesi ve çevre düzenlemesi işinden kaynaklanan alacak istemine ilişkin olup, mahkemece davanın davalı belediye yönünden kabulüne, diğer davalılar yönünden açılan davanın feragat nedeniyle reddine dair verilen karar davalı belediye vekilince temyiz edilmiştir.
+Davacı yüklenici ile dava dışı apartman yönetimi arasında atıksu kanallarının yenilenmesi ve çevre düzenlemesi yapım işi için apartman yönetiminin 18.02.2006 tarihli genel kurulunda alınan karar doğrultusunda yönetime yetki verildiğinden 12.04.2006 tarihli “H blok tesisat ve çevre düzenlemesi” başlıklı yazılı sözleşme imzalanmıştır. Davalı belediyenin bu binada 24 adet dairesi bulunmaktadır. Davacı işi bitirip teslim ettiğini ancak iş bedelinin ödenmediğini ileri sürerek bu davayı açmıştır. Dava, kat malikleri olan davalı ve diğerlerine karşı açılmış daha sonra diğer kat maliklerin kendi paylarını ödemeleri üzerine bu davalılar yönünden davadan feragat edilmiş, davalı belediye yönünden yargılama devam ettirilerek davalı aleyhine kabul kararı verilmiştir.
+Ne var ki, anılan sözleşmede davalı belediye, taraf olmadığı gibi imzası da bulunmamaktadır. Yine sözleşmenin tarafı olan apartman yönetimi davada da hasım olarak gösterilmemiştir. Eser sözleşmelerinde kural olarak taraf talepleri sözleşmenin diğer tarafına yöneltilebilir. Yani somut olayda yüklenici alacaklı eser sözleşmesinden doğan bir alacağı olduğunu iddia ettiğinden, bunu, sözleşmenin tarafı olan iş sahibi yönetime yöneltmelidir. Bu davanın sözleşmenin tarafı olmayan ve davacı ile sözleşme ilişkisi bulunmayan davalı kat malikine karşı açılması doğru olmamıştır.
+Bu durumda husumet, sözleşmenin tarafı olmayan katmaliki Belediye'ye yöneltilemeyeceğinden mahkemece, davanın bu davalı yönünden pasif husumet yokluğu nedeniyle reddi gerekirken kabulü doğru olmamış kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün temyiz eden davalı yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalı İ.. B..'na geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 26.05.2014 gününde oybirliğiyle karar verildi.
