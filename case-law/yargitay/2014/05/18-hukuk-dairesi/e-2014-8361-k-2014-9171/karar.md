@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/8361 E. , 2014/9171 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, anataşınmaz üzerinde bulunan kat mülkiyetinin iptali istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılar vekili tarafından duruşmalı olarak temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan ve duruşma istemi pul yokluğu nedeniyle reddedildikten sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Dava konusu taşınmaz üzerinde kat mülkiyeti kurulu olmasına rağmen mahkemece verilen kararda infaz ve uygulamada çelişki oluşturabilecek şekilde kat irtifakının iptaline karar verilmiş olması doğru değil ise de bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden hüküm fıkrasının bir nolu bendinin ikinci satırında yer alan "irtifakının" sözcüğünün metinden çıkartılarak yerine gelmek üzere "mülkiyetinin" sözcüğünün yazılması suretiyle, 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 26.05.2014 gününde oybirliğiyle karar verildi.
