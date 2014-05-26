@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/8482 E. , 2014/6954 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında... Köyü çalışma alanında bulunan 120 ada 18 ve 39 parsel sayılı 14.065,36 ve 5.227,85 metrekare yüzölçümündeki taşınmazlardan 120 ada 18 sayılı parsel irsen ve taksimen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ...; 120 ada 39 sayılı parsel ise hibe, tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle ..., ... ve ... adına eşit paylarla tespit edilmiştir. Davacı Hazine; taşınmazların kaçak ve yitik kişilerden kaldığı, 1936 yılı umumi tahririnde kayıtlı bulunduğu ve devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişme konusu 120 ada 18 ve 39 sayılı parsellerin tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 26.05.2014 gününde oybirliğiyle karar verildi.
