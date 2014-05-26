@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/6457 E. , 2014/6948 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında...Köyü çalışma alanında bulunan 134 ada 62, 63 ve 64 parsel sayılı 5.288.98, 5.439.03 ve 1.3239.03 metrekare yüzölçümündeki taşınmazlar irsen ve taksimen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle 134 ada 62 sayılı parsel davalı ..., 134 ada 63 sayılı parsel ..., 134 ada 64 sayılı parsel davalı ... adına tespit edilmiştir. Davacı Hazine, taşınmazların kaçak ve yitik kişilerden kaldığı, 1936 yılı umumi tahririnde Hazine adına kayıtlı bulunduğu ve Hazineye ait yerlerden olduğu iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişme konusu 134 ada 62, 63 ve 64 sayılı parsellerin mera olarak sınırlandırılmasına ve özel siciline yazılmasına karar verilmiş; hüküm, davacı Hazine temsilcisi ve davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının davalılardan alınmasına, 26.05.2014 gününde oybirliği ile karar verildi.
