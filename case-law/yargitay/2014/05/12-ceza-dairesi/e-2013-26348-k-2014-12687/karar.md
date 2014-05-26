@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/26348 E. , 2014/12687 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Verileri Hukuka Aykırı Olarak Verme veya Ele Geçirme
+Hüküm : TCK'nın 136, 62, 50, 52/2-4 maddeleri gereğince mahkumiyet
+
+Verileri hukuka aykırı olarak verme veya ele geçirme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın verileri hukuka aykırı olarak verme veya ele geçirme suçundan TCK'nın 136/1. maddesi uyarınca cezalandırılmasının talep edildiği iddianamede; müştekinin eski erkek arkadaşı olan sanığın, müştekinin facebook ve msn adreslerine girerek şifrelerini değiştirdiği ve bir ay boyunca her iki adresi de kendisinin kullandığı, müştekinin kullanmasına engel olduğu, yine müştekiye ait facebook adresini kullandığı dönemde bu adresteki müştekinin tüm etkinliklerini ve resimlerini sildiği, müşteki adına bu adrese çeşitli resimler eklediği, 1 ay önce de her iki adresin şifrelerini müştekiye kendiliğinden iade ettiğinin iddia edilmesi karşısında, iddianamedeki anlatımın TCK'nın 243/1. maddesinde tanımlanan bilişim sistemine girme suçu ile 244/2. maddesinde tanımlanan sistemi engelleme, bozma, verileri yok etme veya değiştirme suçuna ilişkin olduğu anlaşılmakla,
+İddianamedeki sevk ve anlatıma, 2797 sayılı Yargıtay Kanununun 6110 sayılı Kanunun 8. maddesi ile değişik 14. maddesindeki; “Ceza dairelerinde: a) Daireler arasındaki işbölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir.” hükmüne göre, Yargıtay Kanununun 14. maddesi uyarınca hazırlanan 24.01.2014 gün ve 2014/1 sayılı Yargıtay Büyük Genel Kurul kararı gereğince temyize konu hükmün incelenmesi Yargıtay 8. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 26.05.2014 tarihinde oybirliğiyle karar verildi.
