@@ -1,0 +1,5 @@
+13. Ceza Dairesi 2014/21703 E. , 2014/18835 K.
+
+"İçtihat Metni"
+Sanık ... hakkında yapılan yargılama sonucunda hırsızlık suçundan mahkumiyetine ilişkin Ankara 2. Asliye Ceza Mahkemesince verilen 06.04.2011 tarih, 2009/225-2011/320 sayılı kararın sanık müdafii tarafından temyizi üzerine, Dairemizin 07.04.2014 gün ve 2013/9402-2014/12763 sayılı kararı ile hükmün onanması yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığı tarafından 08.05.2014 tarih ve 6-2011/209784 sayılı yazısı ile hükmün bozulmasına karar verilmesi yönünde itiraz talebinde bulunulması üzerine dosya Dairemize gönderilmekle okunarak gereği görüşülüp düşünüldü:
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle Yargıtay Cumhuriyet Başsavcılığı tarafından 08.05.2014 tarih ve 6-2011/209784 sayılı itiraz istemi yerinde görülmemiş olduğundan itirazın REDDİ ile 5271 sayılı CMK’nın 308/2. fıkrası uyarınca 07.04.2014 gün ve 2013/9402-2014/12763 sayılı Onama kararı ile ilgili itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 26.05.2014 gününde oybirliğiyle karar verildi.
