@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/19918 E. , 2014/9223 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın yargı yolu nedeniyle reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Mahkemece kendisini vekille temsil ettiren ihbar olunanlar davaya müdahil olmadıklarına göre yararlarına vekalet ücretine hükmedilmesi doğru değil ise de; bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden gerekçeli kararın hüküm fıkrasının (9) nolu paragrafındaki "İhbar olunanlar kendilerini vekille temsil ettirdiklerinden AAÜT gereğince ayrı ayrı 1.320,00-TL vekalet ücretlerinin ödenmesine," ifadesinin hüküm metninden çıkartılmak suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 26.05.2014 gününde oybirliğiyle karar verildi.
