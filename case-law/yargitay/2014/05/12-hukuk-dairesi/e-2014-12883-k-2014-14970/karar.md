@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2014/12883 E. , 2014/14970 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 4. İcra Hukuk Mahkemesi
+TARİHİ : 11/03/2014
+NUMARASI : 2013/1220-2014/364
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+İİK.'nun 68/son fıkrasının ilk cümlesine göre; “itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine tazminata mahkum edilir.” icra mahkemesince alacaklının itirazın kaldırılması istemi işin esası incelenerek kabul edildiğinden borçlunun tazminatla sorumlu tutulması doğru ise de; alacaklı takip konusu yabancı para alacağının takip tarihindeki Türk Lirası karşılığını belirleyerek icra takibini Türk Lirası üzerinden yapmış olduğu halde mahkemece yabancı para(euro) esas alınmak suretiyle tazminata karar verilmesi isabetsiz olup; hükmün bu nedenle bozulması gerekmekle beraber, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının kısmen kabulü ile Ankara 4. İcra Hukuk Mahkemesi'nin 11.03.2014 tarih ve 2013/ 1220 E., 2014/364 K. sayılı kararının hüküm bölümünün 3 numaralı bendinde yer alan ''Asıl alacağın % 20'si olan 11.275 Euro tazminatın davalıdan alınarak davacıya verilmesine'' ibaresinin karar metninden çıkarılmasına, yerine ''39.050,80 TL asıl alacağın %20'si oranında tazminatın borçludan alınarak alacaklıya verilmesine '' ibaresinin yazılmasına,kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26.05.2014 gününde oybirliğiyle karar verildi.
