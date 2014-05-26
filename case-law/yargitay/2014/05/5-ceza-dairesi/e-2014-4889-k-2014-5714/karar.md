@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2014/4889 E. , 2014/5714 K.
+
+"İçtihat Metni"
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;...11. (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesiyle ...2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve...11. (TMK'nın 10. maddesi ile görevli) Ağır Ceza Mahkemesi kararındaki gerekçe ile 06/03/2014 tarihli 6526 sayılı Yasanın 1. maddesi hükmüne göre Terörle Mücadele Kanununun 10. maddesi uyarınca görevlendirilen Ağır Ceza Mahkemelerinin kaldırılmış olması karşısında, yerinde görülmeyen ...2. Ağır Ceza Mahkemesinin 31/10/2013 gün ve 2011/169 Esas 2013/387 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/05/2014 tarihinde oybirliğiyle karar verildi.
