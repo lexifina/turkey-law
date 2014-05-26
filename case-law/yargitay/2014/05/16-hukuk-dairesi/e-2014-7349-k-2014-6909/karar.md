@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/7349 E. , 2014/6909 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ...Köyü çalışma alanında bulunan 101 ada 139 parsel sayılı 123.349,80 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altındaki yerlerden olduğundan söz edilerek davalı Hazine adına tespit ve tescil edilmiştir. Davacı, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazın bir bölümünün adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 101 ada 139 parsel sayılı taşınmazın 04.11.2013 havale tarihli fen bilirkişi rapor ve haritasında (A) harfi ile gösterilen 13.467,26 metrekare yüzölçümündeki bölümünün tapu kaydının iptali ile davacı...adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 26.05.2014 gününde oybirliği ile karar verildi.
