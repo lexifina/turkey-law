@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/24561 E. , 2014/10106 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sanığın her iki suçtan ayrı ayrı beraatine
+
+I- Sanık müdafiinin temyiz itirazlarına yönelik yapılan incelemede;
+Sanık müdafiinin, beraat kararını gerekçesi dışında temyiz etmesinde hukuki yararı bulunmadığı ve temyiz dilekçesinde de gerekçeye yönelik bir itirazın olmadığı anlaşıldığından, vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II- Katılan vekilinin temyiz itirazlarına yönelik yapılan incelemede;
+5237 sayılı Türk Ceza Kanunu’nun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar; “resmi belgede sahtecilik" suçu yönünden ise, yüklenen suçun yasada gerektirdiği cezasının miktarı itibariyle tabi olduğu, suç tarihinden sonra yürürlüğe giren ve lehe olan 5237 sayılı TCK'nun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihi olan 16.12.2000 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında dolandırıcılık ve resmi belgede sahtecilik suçlarından açılan kamu davalarının 765 sayılı TCK’nun 102/4, 104/2, 5237 sayılı TCK'nun 66/1-e, 67/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 26.05. 2014 gününde oybirliği ile karar verildi.
