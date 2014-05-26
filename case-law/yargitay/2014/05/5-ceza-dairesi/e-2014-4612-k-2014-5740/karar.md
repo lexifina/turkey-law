@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/4612 E. , 2014/5740 K.
+
+"İçtihat Metni"Tehdit suçundan sanıklar ... ve ...'nun yapılan yargılanmaları sırasında; ......28. Sulh Ceza Mahkemesiyle ......14. Sulh Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan ......28. Sulh Ceza Mahkemesi ile ......14. Sulh Ceza Mahkemesi arasında meydana gelen olumsuz birleştirme uyuşmazlığının çözüm yerinin CMK'nın 16/3. maddesi uyarınca ortak yüksek görevli Asliye Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/05/2014 tarihinde oybirliğiyle karar verildi.
