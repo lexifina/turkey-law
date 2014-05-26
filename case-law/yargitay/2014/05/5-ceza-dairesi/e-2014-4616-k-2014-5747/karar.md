@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/4616 E. , 2014/5747 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında... 1. Ağır Ceza Mahkemesiyle ... Nöbetçi Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre.... 1. Ağır Ceza Mahkemesinin yetkisizlik kararı ile ... Nöbetçi Ağır Ceza Mahkemesinin yetkili olduğunun belirtildiği ancak ... Nöbetçi Ağır Ceza Mahkemesi tarafından verilmiş bir karşı yetkisizlik kararı bulunmadığından ortada çözümü gereken yetki uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/05/2014 tarihinde oybirliğiyle karar verildi.
