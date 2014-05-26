@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/4892 E. , 2014/5719 K.
+
+"İçtihat Metni"Nitelikli yağma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ...Ağır Ceza Mahkemesiyle ... 17. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ...Ağır Ceza Mahkemesinin yetkisizlik kararına yapılan itirazı inceleyen ...2. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği, bu nedenle kararın kanun yararına bozma yoluyla kaldırılmadığı sürece kesin nitelikte olduğu, bu itibarla ortada çözümü gereken yetki uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/05/2014 tarihinde oybirliğiyle karar verildi.
