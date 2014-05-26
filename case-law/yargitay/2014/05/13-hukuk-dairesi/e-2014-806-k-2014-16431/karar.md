@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2014/806 E. , 2014/16431 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 3. Asliye Hukuk Mahkemesi
+TARİHİ : 27/12/2012
+NUMARASI : 2009/372-2012/377
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı ve davalı A.. Ç.. avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalılardan satın aldığı dairede eksik işler olduğunu ileri sürerek bu kapsamda 35.700 TL' nin faizi ile yüklenici olan S. N.A. ve mal sahibi olan A.. Ç..'den tahsilini istemiştir.
+Davalılar davaya cevap vermemiştir.
+Mahkemece, davanın kısmen kabulü ile, toplam 25.971,00 TL nin dava tarihinden itibaren davalı A.. Ç..'ten tahsili ile davacıya verilmesine, yüklenici S. N.A. sözleşmede taraf olmadığından hakkında açılan davanın husumetten reddine karar verilmiş; hüküm, davacı ve davalı A.. Ç.. tarafından temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi, Hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti sağlayıcı; Kamu tüzel kişileri de dahi olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye hizmet sunan gerçek veya tüzel kişileri ifade eder şeklinde tanımlanmıştır.Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Somut olayda, taraflar arasındaki uyuşmazlık, 4077 sayılı Yasa kapsamında konut amaçlı taşınmaz satımına ilişkin olup, yüklenici ile davacı tüketici arasında konut satımı olduğu, bu haliyle davaya bakmaya Tüketici Mahkemesi görevlidir. Arsa sahibi hakkındaki davanın da yükleniciye tebaen aynı mahkemede görülmesi gerekir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak da söz konusu olmaz. Bu durumda mahkemece Antalya'da ayrıca Tüketici Mahkemesi var ise görevsizlik kararı, yok ise ara kararı ile Tüketici Mahkemesi sıfatıyla bakılarak karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Temyiz edilen kararın (1) no’lu bentte açıklanan nedenlerle davacı ve davalı A.. Ç.. yararına BOZULMASINA, (2) no’lu bent gereğince tarafların diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, 26.5.2014 gününde oybirliğiyle karar verildi.
