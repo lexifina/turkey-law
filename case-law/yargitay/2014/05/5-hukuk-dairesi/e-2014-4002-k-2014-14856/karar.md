@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2014/4002 E. , 2014/14856 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 18.03.2013 gün ve 2012/26784 Esas - 2013/4544 Karar sayılı ilama karşı davacılar ile davalılardan ... Büyükşehir Belediye Başkanlığı vekilince verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin ... Belediye Başkanlığı hakkındaki davanın husumet nedeniyle reddine, ... Büyükşehir Belediye Başkanlığı aleyhine açılan davanın kabulüne dair verilen hüküm, Dairemizce onanmış, bu onama kararına karşı davalı ... Belediye Başkanlığı vekilince karar düzeltme isteminde bulunulması üzerine, Dairemizin 11.11.2013 gün 2013/14283-19206 sayılı ilamı ile düzeltilerek onanmış, davacılar vekili ile davalılardan ... Büyükşehir Belediye Başkanlığı vekili tarafından bu karara karşı karar düzeltme talebinde bulunulmuştur.
+HUMK.'nun 442. maddesindeki "Yargıtay kararı aleyhine bir defadan fazla karar düzeltme yoluna başvurulmaz." hükmü uyarınca davacılar vekili ile davalılardan ... Büyükşehir Belediye Başkanlığı vekilinin ikinci kez karar düzeltme incelemesi yapılmasına dair taleplerini içeren dilekçelerinin REDDİNE, davacılar ile davalılardan ... Büyükşehir Belediye Başkanlığından peşin alınan karar düzeltme harçlarının istenildiğinde iadesine, 26.05.2014 gününde oybirliğiyle karar verildi.
