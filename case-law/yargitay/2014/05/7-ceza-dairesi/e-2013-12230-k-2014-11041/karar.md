@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2013/12230 E. , 2014/11041 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 Sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-4733 sayılı yasanın 8/4.maddesi gereğince hapis cezasının yanında 5 gün karşılığı adli para cezası tayin edildikten sonra, takdiri indirimin bunun üzerinden yapılıp sonuç gün karşılığı adli para cezasının TCK.nın 52/2.maddesi gereğince paraya çevrilmek suretiyle hüküm kurulması gerekirken 62.maddenin tatbikinde sadece hapis cezası üzerinden uygulama yapılarak adli para cezası yönünden bir uygulama yapılmaması,
+2-Sanık hakkında hem adli para cezası hem de hapis cezası verildiği ve adli para cezaları için TCK.nun 58.maddeye göre tekerrür hükümleri uygulanamayacağı halde tekerrür hükümleri uygulanmasına karar verilirken hiçbir ayrım yapmaksızın sanığın cezasının TCK.nun 58/6.maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322.maddesi uyarınca, sanık ... hakkında kurulan hükmün 2.bendinde yer alan “1 YIL 8 AY HAPlS” ibaresinden sonra gelmek üzere “ve 4 gün karşılığı ADLİ PARA” ibaresinin eklenilmesi ve yine aynı bentten sonra gelmek üzere “sanığa verilen gün para cezasının TCK 52/2.maddesi uyarınca, bir günü 20 TL den paraya çevrilerek sonuçta 1 yıl 8 ay hapis ve 80 TL adli para cezası ile cezalandırılmasına" ifadesinin yazılması ve hükümde tekerrüre ilişkin fıkrada yer alan “sanığa verilen cezanın” ibaresi çıkartılarak yerine “sanığa verilen hapis cezasının” ibaresinin eklenmesi suretiyle sair kısımları aynen bırakılan hükmün DÜZELTİLEREK ONANMASINA, 26.05.2014 günü oybirliğiyle karar verildi.
