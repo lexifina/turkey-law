@@ -1,0 +1,11 @@
+21. Hukuk Dairesi 2014/3488 E. , 2014/11123 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+Davacılar murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davacılar ile davalılardan ... vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+K A R A R
+
+A-Davalı ... vekilinin temyizi yönünden; davalı vekili, 27/06/2013 tarihinde tefhim olunan kısa kararda belirtilmeyen vekalet ücretine yönelik olarak 11/09/2013 tarihinde temyiz etmiş olup, davalı ... vekiline gerekçeli kararın tebliğ edilmediği anlaşılmıştır. Mahkemece, davalı vekiline nispi temyiz harcını yatırması için yedi günlük kesin süre veren muhtıra, 24/10/2013 tarihinde tebliğ edilmiş, davalı vekili nispi temyiz harcını kesin süre içerisinde yatırmadığı gibi, 17/01/2014 havale tarihli dilekçesi ile öncesinde yatırdığı maktu temyiz harcı ve temyiz başvurma harcının iadesini talep etmiş olup, mahkemenin temyiz harçlarının iadesi ve süresinde nispi temyiz harcının yatırılmaması nedeniyle temyiz dilekçesinin reddi hususunda her hangibir karar vermediği tespit edilmiştir.
+Davalı ... vekilinin, tebliğ olunan muhtıraya rağmen yedi günlük kesin süre içerisinde nispi temyiz harcını yatırmaması ve sonrasında verdiği dilekçe ile yatırdığı maktu temyiz harcı ve temyiz başvurma harcının iadesini talep etmesi dikkate alındığında, temyiz talebinden vazgeçtiği anlaşılmakla, temyiz dilekçesinin temyizden vazgeçme nedeni ile REDDİNE;
+B- Davacılar vekilinin temyizine gelince; dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davacılar vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, temyiz harcının istek halinde ...'a iadesine, aşağıda yazılı temyiz harcının temyiz edenlerden davacılara yükletilmesine, 26/05/2014 gününde oybirliğiyle karar verildi.
