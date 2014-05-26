@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2013/19198 E. , 2014/12767 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Dosya kapsamına göre suça konu kredi kartının son olarak 2003 tarihinde kullanıldığının anlaşılması karşısında, sanığın mağdur ...'ye ait sahte kimlik fotokopisiyle mağdur ... Bankası A.Ş.'ye düzenlettiği kredi kartını kullanması eyleminin, suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 504/3. maddesinde öngörülen "nitelikli dolandırıcılık" ve 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK.nun 245/2. ve 245/3. maddelerinde düzenlenen "banka veya kredi kartlarının kötüye kullanılması" suçlarını oluşturduğu, buna göre de 5237 sayılı Türk Ceza Kanununun 7, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanığa yüklenen bu suçların yasa maddesinde öngörülen cezalarının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca (BOZULMASINA), ancak; yeniden yargılama yapılmasını gerektir- meyen bu hususta anılan yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve CMK.nun 223. maddeleri gözetilerek (DÜŞÜRÜLMESİNE), 26.05.2014 gününde oybirliğiyle karar verildi.
