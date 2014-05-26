@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2014/8646 E. , 2014/12698 K.
+
+"İçtihat Metni"Mahkemesi :Bursa 4. İş Mahkemesi
+Tarihi :18.02.2014
+No :2013/605-2014/60
+
+Dava, davacının 01.08.2005 tarihi itibariyle yaşlılık aylığı tahsisi ve aylıklarının faizi ile tahsili istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, tarafların vekilleri tarafından temyiz edilmesi üzerine, davalı Kurum vekilinin temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Davacı vekilinin temyiz talebi yönünden;
+Hüküm İş Mahkemesi tarafından verilmiştir. 5521 sayılı İş Mahkemeleri Kanununun 8. maddesi hükmüne göre, iş mahkemelerinden verilmiş bulunan nihai kararların 8 gün içinde temyiz olunması gerekir.
+Olayda hüküm 18.02.2014 tarihinde temyiz eden davacı vekiline yöntemince tefhim edilmiş, temyiz ise 03.03.2014 tarihinde vuku bulmuştur. Şu duruma göre davada 8 günlük temyiz süresi geçtiğinden, 01.06.1990 gün ve 1989/3 E. 1990/4 K. sayılı Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu Kararı da göz önünde tutularak davacı vekilinin temyiz dilekçesinin süre aşımı yönünden REDDİNE,
+2-Mahkemece Dairemizin bozma ilamına uyularak karar verilmiş ise de, bozma ilamının gereği tam olarak yerine getirilmemiştir. Davanın yasal dayanağı 1479 sayılı Yasanın 24, 25, 35 ve devamı maddeleri ile Geçici 10. maddesidir. Geçici 10. maddenin 2. fıkrasının (a) bendi gereğince yaşlılık aylığı tahsisi için, 25 tam yıl primi ödenmiş sigortalılık ve 44 yaş şartına tabi olup, yaşlılık aylığı tahsisi için 1479 sayılı Yasanın 35. maddesi gereği davacının “Yazılı talepte bulunması, talepte bulunduğu tarihte prim ve her türlü borçlarını ödemiş olması” gerektiği gözetilerek, İhtilaf konusu olup mahkemenin kabulüne konu olan süreler ile Kurumun kabul ettiği ve tahsiste esas alınan sigortalılık süreleri gözetilerek belirlenen 20.04.1982-31.07.1991 ve 26.08.1991-29.07.2005 (tahsis talep tarihi) tarihleri arasındaki sigortalılık sürelerine yönelik, davacının tahsis talep tarihi itibariyle prim borcunun bulunup bulunmadığı Kurumdan sorularak, prim borcunun bulunmaması halinde, şimdiki gibi, prim borcunun bulunup sonradan ödenmiş olması halinde ödeme tarihini takip eden ay başından, prim borcunun ödenmemiş olması halinde ise, usul ekonomisi gözetilerek prim borcunu davacıya ödemesi için makul süre verilerek, prim borçlarının ödendiği tarihi takip eden ay başından itibaren yaşlılık aylığı tahsisi gerektiği gözetilerek, varılacak sonuca göre karar verilmesi gerekirken, ihtilaf konusu dönemi dışlayarak prim borcunun bulunmadığını bildiren Kurum yazısı esas alınarak, eksik araştırma sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 26.05.2014 gününde oybirliğiyle karar verildi.
