@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/904 E. , 2014/9654 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 3. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 02/10/2013 tarih ve 2013/454-2013/501 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının keşidecisi olduğu çekin müvekkili bankaya ciro edildiğini, borçlular hakkında kambiyo senetlerine özgü takip yapıldığını, davalının icra mahkemesine başvurarak icranın geri bırakılması kararı aldığını, en son yapılan işlem itibariyle zamanaşımının dolmadığını ileri sürerek takibe konu çekle ilgili olarak zamanaşımının dolmadığının tespitini talep ve dava etmiştir.
+Davalı vekili, en son yapılan işlem itibariyle zamanaşımı süresinin dolduğunu, icranın geri bırakılmasına dair kararın kesinleştiğini savunarak davanın reddini istemiştir.
+Mahkemece, Dairemizin bozma ilamına uyularak yapılan yargılama sonucunda, iddia, savunma ve tüm dosya kapsamına göre, takibin dayanağı çekle ilgili yapılan takipte, icra mahkemesinin kabulünün aksine, davacının 12.05.2008 tarihli işlemden sonra, zamanaşımını kesecek nitelikte 11.11.2008 tarihinde de icra dairesine başvurarak, borçlu adına kayıtlı araç hacizlerinin yenilenmesini ve takdiyatların sorulmasını talep ettiği, hacizlerin yenilenmesi talebinin yeni bir haciz talebi niteliğinde olduğu ve 6 aylık zamanaşımı süresini kestiği gerekçesiyle .... İcra Müdürlüğü'nün 2007/7968 esas sayılı dosyasındaki takip dayanağı çekin zamanaşımına uğramadığının tespitine karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 0,90 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 26/05/2014 tarihinde oybirliğiyle karar verildi.
