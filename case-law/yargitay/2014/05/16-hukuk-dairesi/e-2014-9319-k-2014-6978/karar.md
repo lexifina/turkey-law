@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2014/9319 E. , 2014/6978 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Dava konusu, ... Köyü 102 ada 76 parsel sayılı taşınmazın hükme dayanak yapılan fen bilirkişi raporunda (B) harfi ile gösterilen bölümünün orman vasfı ile Hazine adına tesciline karar verildiği, davacının bu parselin tarım arazisi vasfında olduğu iddiasında bulunduğu, bu nedenle orman araştırması yapılması gerektiği anlaşılmakla, Yargıtay Büyük Genel Kurulunun 24.01.2014 tarih 1 sayılı Kararı ile aynen kabul edilen ve 29 Ocak 2014 tarih ve 28897 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Hukuk Dairelerine ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay 20. Hukuk Dairesine ait bulunduğundan Dairemizin 2011/4557-4839 sayılı Kararı ile 20. Hukuk Dairesine aidiyet kararı verildiği, 20. Hukuk Dairesince de 2014/3654-5505 sayılı kararı ile Dairemize aidiyet kararı verildiği anlaşılmakla, temyiz incelemesinde görevli Dairenin belirlenmesi için dosyanın Yargıtay Hukuk Daireleri Başkanlar Kurulu'na GÖNDERİLMESİNE, 26.05.2014 gününde oybirliğiyle karar verildi.
