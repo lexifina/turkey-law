@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2013/15985 E. , 2014/6321 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+Hüküm : TCK'nın 267/1, 269/3-a, 53. maddeleri uyarınca mahkumiyet ve temyiz isteminin reddi
+
+Dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında suç adının başkasına ait kimlik veya kimlik bilgilerinin kullanılması yerine iftira olarak yazılması mahallinde düzeltilebilir maddi hata kabul edilmiştir.
+14.04.2011 tarih ve 27905 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6217 sayılı Yargı Hizmetlerinin Hızlandırılması Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 13. maddesi uyarınca, Yargıtay Ceza Dairelerine yapılacak temyiz başvurularında 40 lira harç alınması hükme bağlanmış ve anılan yasa maddesi Anayasa Mahkemesinin 20.10.2011 tarih ve 2011/54 - 142 sayılı kararı ile iptal edilerek, iptal hükmünün kararın Resmi Gazetede yayımlandığı 28.12.2011 tarihinden başlayarak altı ay sonra, 29.06.2012 tarihinde yürürlüğe girmesine karar verilmiş ise de; Anayasa Mahkemesinin iptal hükmünün gerekçesini Avrupa İnsan Hakları Mahkemesi'nin Adil Yargılanma Hakkı kapsamında değerlendirildiği, mahkemeye erişim hakkının engellenmemesi bağlamında belirlediği kriterlerden birisi olan "ödeme gücü olmayanlar bakımından etkili adli yardım isteminin olması" koşulunun ülkemizde yeterince bulunmamasına dayandırıldığı gözetildiğinde, anılan hususun Anayasa Mahkemesinin iptal kararının yürürlüğe girmesi beklenmeksizin temel haklarla ilgili Uluslararası Sözleşmeleri ve Avrupa İnsan Hakları Mahkemesi içtihatları dikkate alınarak iç hukukta uygulanması gerektiği gözetildiğinde sanığın temyiz dilekçesini verdiği tarih olan 21.11.2011 tarihinde hükmü süresinde temyiz ettiği anlaşılmakla, 20.12.2011 tarihli temyiz isteminin reddine dair karar kaldırılarak yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 26.05.2014 tarihinde oybirliğiyle karar verildi.
