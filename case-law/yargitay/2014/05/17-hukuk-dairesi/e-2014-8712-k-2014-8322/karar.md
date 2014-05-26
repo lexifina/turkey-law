@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/8712 E. , 2014/8322 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ..., ..., ..., ..., ... ve ... arasındaki dava hakkında ... Asliye 1. Hukuk Mahkemesinden verilen 17/04/2012 gün ve 2008/717 E. ve 2012/379 K. sayılı hükmün Dairenin 26/12/2013 gün ve 2012/13103 Esas ve 2013/18373 Karar sayılı ilamı ile bozulmasına karar verilmişti. Süresi içinde davalı ... murisleri vekili ile davalılar ... ve ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nin geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davalı ...'tan, 228,00 TL para cezasının da davalılar ... ve ...'tan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 52,40 TL fazla alınan karar düzeltme harcının davalılar...ve ...'a geri verilmesine 26.5.2014 tarihinde oybirliğiyle karar verildi.
