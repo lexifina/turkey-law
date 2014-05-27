@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2014/9797 E. , 2014/12753 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, 2926 sayılı Kanun ile 5510 sayılı Kanunun 4/b-4 maddesi kapsamında Tarım Bağ-Kur sigortalılığının tespiti istemine ilişkindir.
+Aydın 1. İş Mahkemesince yürütülen yargılamada 24.01.2013 gün ve 61/13 sayılı karar ile; davanın kısmen kabulü ile davacının 01.05.1996-31.12.1996 tarihleri arasında Tarım Bağ-Kur sigortalılığının tespiti ile 6111 sayılı Kanundan yararlanma hakkının saklı tutulmasına karar verilmiştir.
+Hükmün; davacı ile davalı vekilleri tarafından yasal süresi içerisinde temyiz edilmesi üzerine Dairemizce yapılan inceleme sonunda, 19.11.2013 gün ve 4593/21685 numaralı ilâm ile davalı Kurum vekilinin temyiz itirazlarının reddine, davacı vekilinin temyiz itirazları kabul edilerek hükmün Düzeltilerek Onanmasına karar verildiği anlaşılmakta olup, davacı vekilince bu kez maddi hataya dayalı Dairemizin anılan kararının düzeltilmesi 21.04.2014 tarihli dilekçe ile istenilmiş bulunmakla, dosya incelendi, gereği konuşulup düşünüldü.
+Ürün tesliminin özel kuruluşa yapılması karşısında, hak ve mükellefiyetin başlangıcı bu tevkifatın Bağ-Kur'un hesabına intikal etmesi koşuluyla, tevkifat tarihini takip eden aybaşı olarak kabul edilmesi gerektiği, somut olayda, davacı adına, intikal etmiş kesintinin 1996 yılı Mart ayında gerçekleştirilmiş kesinti olduğunun anlaşılması karşısında, sigortalılığın başlangıç tarihinin 01.04.1996 tarihi olması gerekirken, Dairemizin düzelterek onama ilamında maddi yazım hatası yapılmak suretiyle, "01.4.1999" tarihinin yazıldığı anlaşılmakta olup, Dairemizin anılan kararın düzeltilmesi gerekmektedir.
+SONUÇ : Davacı ... vekilinin isteminin KABULÜ ile, Dairemizin maddi hataya dayalı 19.11.2013 gün ve 4593/21685 sayılı düzelterek onama kararının sonuç kısmında yer alan "01.4.1999" tarihinin silinerek, yerine, "01.04.1996" tarihinin yazılmasına, 27.05.2014 gününde oybirliğiyle karar verildi.
