@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2014/7467 E. , 2014/12901 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, hak sahibi konumundaki davalıya yersiz ödenen ölüm aylıklarının yasal faizi ile birlikte tahsili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, davalı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı vekilinin, sair temyiz itirazlarının reddi gerekir.
+2- Türk Borçlar Kanunu'nun 121/son maddesinin, “Temerrüt faizine, ayrıca temerrüt faizi yürütülemez.” şeklindeki emredici hükmü ile Türk Ticaret Kanunu'nun 8/2. maddesinin “Üç aydan aşağı olmamak üzere, faizin anaparaya eklenerek birlikte tekrar faiz yürütülmesi şartı, yalnız cari hesaplarla her iki taraf bakımından da ticari iş niteliğinde olan ödünç sözleşmelerinde geçerlidir.” hükmü karşısında; maddede anılan istisnalar dışında, faize faiz yürütülemeyeceği kuşkusuzdur. Hal böyle olunca, davalının, yersiz ödenen ölüm aylıkları yönünden her bir aylığın ödeme tarihinden itibaren faiz alacağı ile sorumlu tutulması gerekirken, hatalı değerlendirme sonucu, dava tarihine kadar işlemiş faiz alacağı üzerinden de yasal faiz ile sorumlu tutulması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının, birinci bendinin tamamen silinerek, yerine; “16.325,91 TL asıl alacağın ödeme tarihlerinden itibaren işleyecek yasal faiziyle birlikte ve 2.090,68 TL işlemiş yasal faiz alacağı olarak toplam 18.428,59 TL.nin davalıdan alınarak davacı Kuruma verilmesine” cümlesinin yazılmasına ve kısa kararın da bu şekilde düzeltilmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 27.05.2014 gününde oybirliğiyle karar verildi.
