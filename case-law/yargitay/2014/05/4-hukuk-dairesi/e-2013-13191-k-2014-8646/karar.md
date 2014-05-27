@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2013/13191 E. , 2014/8646 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı ... tarafından, davalılar ... vd. aleyhine 29/02/2012 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 07/12/2012 günlü kararın Yargıtay’ca incelenmesi davacı ve davalılar vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya kapsamından; yapılan yargılama sonucunda davanın kısmen kabulüne karar verildiği, yerel mahkeme tarafından temyiz kanun yoluna başvuru sırasında düzenlenen dosya gönderme formunda davacının da kararı temyiz ettiğine dair şerh düşüldüğü anlaşılmaktadır. Ancak, dosya içerisinde davacı tarafça verilmiş bir temyiz dilekçesi bulunmamakta olup mahkeme kararının davacı tarafça temyiz edilip edilmediği, temyiz edilmişse temyiz dilekçesi eklenerek, temyiz edilmemişse, gerekli araştırma ve açıklama yapılarak, dosyanın temyiz incelemesi yapılmak üzere dairemize gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 27/05/2014 gününde oybirliğiyle karar verildi.
