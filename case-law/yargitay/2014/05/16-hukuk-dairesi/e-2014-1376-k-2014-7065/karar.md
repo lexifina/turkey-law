@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/1376 E. , 2014/7065 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden taraftan gelen olmadı. Aleyhine temyiz istenilen ... vs. vekili Avukat ... geldi. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu... Köyü çalışma alanında bulunan 2364 ve 2396 parsel sayılı 10.400 ve 4.400 metrekare yüzölçümündeki taşınmazlar tapu kaydı, vergi kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle ..., ... ve ... adına tespit ve tutanakların kesinleşmesi ile 20.04.1979 tarihinde tescil edilmiştir. Çekişmeli taşınmazlar bilahare yapılan intikal ve satış işlemleri sonucunda eşit paylar ile ... ve ... adlarına tescil edilmiştir. Davacı ... 15.12.2009 tarihli dava dilekçesi ile, taşınmazların ortak muristen geldiği ve taksimen kendisine kaldığı iddiasına dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın, hak düşürücü süre geçtikten sonra açılmış olması nedeniyle reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve kadastro tespitinin kesinleştiği tarih ile dava tarihi arasında 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde yazılı 10 yıllık hak düşürücü süre geçmiş bulunduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.100,00 TL vekalet ücretinin temyiz eden davacıdan alınarak, kendisini duruşmada vekil ile temsil ettiren davalı tarafa verilmesine,
+aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına,
+27.05.2014 gününde oybirliğiyle karar verildi.
