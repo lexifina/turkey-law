@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2014/6270 E. , 2014/7012 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+Taraflar arasındaki ... iptali ve tescil kademeli olarak tazminat davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 07.....2013 gün ve 2013/10747 Esas, 2013/14305 Karar sayılı ilamiyle bozulmasına karar verilmişti. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+Mahkemece verilen karar, Dairemizce yasal ve hukuki dayanakları gösterilmek suretiyle bozulmuş olup, bozma ilamında davacının ikinci kademede talep ettiği 150.000,00 TL tazminatın 137.000,00 TL olarak yazılmasının maddi hatadan kaynaklandığının anlaşılmasına göre, karar düzeltme istemi HUMK’nun 440. maddesindeki nedenlerden hiçbirisine dayanmamaktadır. Bu nedenle yerinde olmayan istemin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan gerekçelerle, HUMK’nun 440. maddesinde gösterilen nedenlerden hiçbirisine uymayan karar düzeltme isteminin Yukarıda açıklanan gerekçelerle, HUMK’nın 440. maddesinde öngörülen hususlardan hiçbirisine uymayan karar düzeltme isteminin REDDİNE, aynı Yasanın 442/son ve 4421 sayılı Kanunun ... ve .../b-... maddeleri delaletiyle takdiren 226,00 TL para cezasının düzeltme isteyenden tahsiline, red harcı peşin alındığından yeniden alınmasına yer olmadığına, 27.05.2014 tarihinde oybirliği ile karar verildi.
