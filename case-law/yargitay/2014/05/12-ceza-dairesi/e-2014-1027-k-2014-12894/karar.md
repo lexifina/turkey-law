@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2014/1027 E. , 2014/12894 K.
+
+"İçtihat Metni"
+Tebliğname no : 12 - 2013/139596
+Mahkemesi : Bakırköy 13. Ağır Ceza Mahkemesi
+Tarihi : 13/12/2012
+Numarası : 2012/228 – 2012/561
+Dava : 466 sayılı Kanun gereğince tazminat
+
+Davacı vekilinin 12.07.2011 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek 466 sayılı Kanun gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece reddine ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, incelenen dosya kapsamına göre, davacı vekilinin sair temyiz itirazları ile davalı vekilinin kendileri lehine vekalet ücretine hükmedilmesi gerektiğine ilişkin temyiz itirazının reddine, ancak;
+Dava, 466 sayılı Kanun hükümlerine dayalı tazminat istemine ilişkin olup; Ceza Genel Kurulunun 23/03/2010 tarih ve 2009/256 esas ve 2010/57 sayılı kararında, 466 sayılı Kanunun 2. maddesindeki üç aylık sürenin başlangıcı için 21/04/1975 tarih ve 3-5 sayılı Yargıtay İçtihadı Birleştirme Kararına atıf yapılarak kesinleşen beraat kararından davacının haberdar olmasının arandığı, ancak adı geçen kararda tazminat davasının ne zamana kadar açılması gerektiğine dair bir açıklama bulunmamakla birlikte hiçbir hakkın sonsuza dek dava konusu yapılamayacağı, özel hukuk kapsamında değerlendirilmesi gereken bu talebin de makul bir süre içinde dava konusu edilmesi gerektiği, dava süresi açısından en lehe kabul ile bu itibarla Borçlar Kanununun 60. maddesindeki sürenin kabulünün gerektiği ve her koşulda davanın 10 yıllık süre içinde açılması gerektiği kabul edilmekle kanun dışı yakalanan veya tutuklananlar hakkında beraat hükmünün kesinleşmesinden itibaren 10 yıl dolduktan sonra 466 sayılı Kanuna göre tazminat istenemeyeceği bu kapsamda, incelemeye konu olan tazminat davasına dayanak teşkil eden Hakkari Ağır Ceza Mahkemesinin, 16.10.2001 tarih, 1992/105 Esas - 2001/138 Karar sayılı kararının kesinleşme şerhine göre davacı hakkındaki beraat hükmünün 23.10.2001 tarihinde kesinleştiği davanın 12.07.2011 tarihinde, 10 yıl dolmadan açıldığının anlaşılması karşısında, süresinde açılan davanın kabulü yerine reddine karar verilmesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazı bu itibarla yerinde görüldüğünden hükmün bu sebepten 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi gereğince isteme aykırı olarak BOZULMASINA. 27.05.2014 tarihinde oy birliğiyle karar verildi.
