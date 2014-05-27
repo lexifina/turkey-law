@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2014/5303 E. , 2014/6859 K.
+
+"İçtihat Metni"MAHKEMESİ : Siverek Sulh Hukuk Mahkemesi
+TARİHİ : 29/01/2013
+NUMARASI : 2011/447-2013/42
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın kaldırılması ve tahliye davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan icra takibine vaki itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece,İcra Mahkemesince verilen görevsizlik kararı üzerine yargılama yapılarak davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+İİK.nun 269 madde hükmüne göre adi kira veya hasılat kiralarına ilişkin icra takiplerinde alacaklı İİK 269/c maddesi hükmü çerçevesinde icra mahkemesinden itirazın kaldırılmasını isteyebilir. İcra mahkemesince uyuşmazlık İİK’nun 269 ve devamı maddeleri çerçevesinde değerlendirilerek davanın reddi veya kabulü yönünde bir karar verilmesi gerekir. İcra Mahkemesi adli yargı kolunda yer alan özel bir mahkemedir. Takip hukukuna yönelik şikayet, itiraz ve itirazın kaldırılmasına yönelik başvurular hakkında kabul veya red kararı verebilir. Görevsizlik kararı veremez. Usulüne uygun şekilde icra mahkemesinde açılan itirazın kaldırılması davasında mahkeme uyuşmazlığın yargılamayı gerektirdiği ve genel mahkemede çözülmesi gerektiği kanısında ise davanın reddine karar vermelidir. İcra mahkemesince usule aykırı olarak verilen ve kesinleşen görevsizlik kararı üzerine HMK 20. Maddesi uyarınca görevli olduğu bildirilen mahkemeye başvurmak suretiyle (dava harçlarını ödemeden) davaya devam edilemez. Zira icra mahkemesine yöneltilen itirazın kaldırılması ve tahliye istemi usul hukuku bakımından bir dava olarak nitelendirilemez. Hal böyle iken İcra Mahkemesince usule aykırı olarak verilen görevsizlik kararı üzerine Sulh Hukuk Mahkemesi tarafından yargılamaya devam edilmek suretiyle esasa ilişkin karar verilmesi doğru değildir.
+Hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 27/05/2014 tarihinde oybirliğiyle karar verildi.
