@@ -1,0 +1,6 @@
+9. Hukuk Dairesi 2014/8124 E. , 2014/17185 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+DAVA : Davacı-karşı davalı, icra takibine yapılan itirazın iptaline, takibin devamı ile % 40 icra inkar tazminatının ödetilmesi, davalı-karşı davacı ise fazla ödeme alacağının ödetilmesi davasının bozmaya uyularak yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hüküm süresi içinde duruşmalı olarak temyizen incelenmesi taraflar avukatlarınca istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 27.05.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı-karşı davalı adına kimse gelmedi. Karşı taraf adına Avukat...geldi. Duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek, Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi. gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın bozmaya uygun olmasına delillerin takdirinde bir isabetsizlik bulunmamasına göre, iki tarafın yerinde görülmeyen bütün temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 27.05.2014 gününde oybirliği ile karar verildi.
