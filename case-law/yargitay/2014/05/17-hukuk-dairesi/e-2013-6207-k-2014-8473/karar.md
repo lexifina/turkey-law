@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2013/6207 E. , 2014/8473 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 1. Asliye Hukuk Mahkemesi
+TARİHİ : 12/12/2012
+NUMARASI : 2011/115-2012/525
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacılar vekilince istenmiş olmakla duruşma için tayin edilen 27.05.2014 Salı günü davacılar ve davalılar tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada desteklerinin öldüğünü açıklayıp fazlaya dair haklarını saklı tutarak davacı Emrah için 40.000 TL manevi ve davacılar için 5.000 TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalılar vekilleri, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davacı Emrah'ın davalı Namık’a karşı açtığı manevi tazminat davasının kısmen kabulü ile 20.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı Namık'tan tahsiline, davacıların diğer davalılar hakkındaki davalarından feragat etmeleri nedeni ile bu konuda karar verilmesine yer olmadığına karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacılar vekilinin aşağıdaki bentlerin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat davasıdır. Mahkemece manevi tazminat isteminin kısmen kabulüne karar verilmiştir. Borçlar Kanunu’nun 47.maddesi hükmüne göre hakimin özel halleri göz önüne alarak manevi tazminat adı ile hak sahibine verilmesine karar vereceği para tutarının adalete uygun olması gerekir. Tazminatın amacı zarara uğrayanda bir huzur duygusu doğurmaktır. Somut olayda, tarafların kusur oranı, davacının yaralanma derecesi, tarafların ekonomik ve sosyal durumu, duyulan acı gibi nedenler dikkate alındığında, davacı için hükmedilen manevi tazminat miktarı, duyulan acıyı, çekilen sıkıntıyı hafifletebilecek düzeyde değildir. Hükmedilen manevi tazminat miktarı az olup daha üst düzeyde manevi tazminat takdiri gerekir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenle davacılar vekilinin sair temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, duruşmada vekille temsil olunmayan davacılar yararına vekalet ücreti takdirine yer olmadığına, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 27.5.2014 tarihinde oybirliğiyle karar verildi.
