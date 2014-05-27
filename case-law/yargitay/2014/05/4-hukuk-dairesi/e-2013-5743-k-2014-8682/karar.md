@@ -1,0 +1,16 @@
+4. Hukuk Dairesi 2013/5743 E. , 2014/8682 K.
+
+"İçtihat Metni"MAHKEMESİ : Muğla 2. Asliye Hukuk Mahkemesi
+TARİHİ : 08/02/2013
+NUMARASI : 2010/424-2013/111
+
+Davacı N.. G.. vekili Avukat... vd. tarafından, davalı N.. K.. aleyhine 13/07/2010 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 08/02/2013 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına incelenmesinde;
+Dava, kişilik haklarına saldırı nedeni ile manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, dava dışı resmi nikâhlı eşinin, davalı ile ilişkisinin olduğunu, davalının eyleminin kişilik haklarına saldırı niteliğinde olduğunu iddia ederek, uğradığı manevi zararın ödetilmesi isteminde bulunmuştur.
+Davalı, davanın reddi gerektiğini savunmuştur.
+Mahkemece, evlilik birliği devam ederken davalının dava dışı eş ile ilişki yaşaması nedeni ile davanın kısmen kabulüne karar verilmiştir.
+Kişilik hakları hukuka aykırı olarak saldırıya uğrayan kimse manevi tazminat ödetilmesini isteyebilir. Yargıç, manevi tazminatın tutarını belirlerken, saldırı oluşturan eylem ve olayın özelliği yanında tarafların kusur oranını, sıfatını, işgal ettikleri makamı ve diğer sosyal ve ekonomik durumlarını da dikkate almalıdır. Tutarın belirlenmesinde her olaya göre değişebilecek özel durum ve koşulların bulunacağı da gözetilerek takdir hakkını etkileyecek nedenleri karar yerinde nesnel (objektif) olarak göstermelidir. Çünkü yasanın takdir hakkı verdiği durumlarda yargıcın, hukuk ve adalete uygun karar vereceği Medeni Yasa'nın 4. maddesinde belirtilmiştir. Takdir edilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir işlevi (fonksiyonu) olan özgün bir nitelik taşır. Bir ceza olmadığı gibi malvarlığı hukukuna ilişkin bir zararın karşılanmasını da amaç edinmemiştir. O halde bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek tutar, var olan durumda elde edilmek istenilen doyum (tatmin) duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır.
+Davaya konu olayda, olayın gelişim süreci, tarafların sosyal ve ekonomik durumları ile yukarıda açıklanan ilkeler gözetildiğinde, davacı yararına hüküm altına alınan manevi tazminat miktarı fazladır. Daha alt düzeyde uygun bir manevi tazminata karar verilmesi gerekirken yazılı biçimde karar verilmiş olması doğru değildir. Kararın bu nedenle de bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenlerle BOZULMASINA, diğer temyiz itirazlarının (1) sayılı bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 27/05/2014 gününde oybirliğiyle karar verildi.
