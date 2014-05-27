@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2013/22071 E. , 2014/12989 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/1a-4, 52/2-4, 53/6. maddeleri gereğince mahkumiyet, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, şikayetçi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusura ilişkin temyiz itirazlarının reddine, ancak;
+1) 5237 sayılı TCK'nın 53/6. maddesine göre sürücü belgesinin geri alınması güvenlik tedbiri olup, 3 aydan az, 3 yıldan fazla olmayacak süre ile geri alınabileceği gibi güvenlik tedbiri olması nedeniyle hükmedilen süreden TCK'nın 62. maddesi ile indirim yapılamayacağının gözetilmemesi,
+2) Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanığa hükmolunan uzun süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken, uygulanan Kanun maddesinin "TCK'nın 50/4. maddesi atfıyla aynı Kanunun 50/1-a maddesi" yerine, "TCK'nın 50/1a maddesi" olarak gösterilmesi, ve sanık hakkında belirlenen tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususların aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün sürücü belgesinin geri alınması yönünden TCK'nın 62. maddesi gereğince indirim yapılmasına ilişkin 7. bendinin hükümden tamamen çıkartılmasına, hükmün 3. bendinde yer alan "TCK'nın 50/1a maddesi" ibaresinin "TCK'nın 50/4. maddesi atfıyla aynı Kanunun 50/1-a maddesi" şeklinde düzeltilmesi, aynı paragrafta yer alan "12.100 TL" ibaresinden önce "605 gün karşılığı" ibaresinin yazılması ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27/05/2014 tarihinde oybirliğiyle karar verildi
