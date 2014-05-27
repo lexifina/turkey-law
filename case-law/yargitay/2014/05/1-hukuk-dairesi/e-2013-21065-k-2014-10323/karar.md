@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2013/21065 E. , 2014/10323 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL,BEDEL,TENKİS
+
+Taraflar arasında görülen davada;
+Davacılar, miras bırakan anneleri ... ...'ın 1125, 1251, 1271ve 1376 parsel sayılı taşınmazlardaki payını 26.02.1968 tarihinde satış yoluyla, 742, 745, 746 ve 747 parsellerdeki payını ise 21.04.1967 tarihinde bağış yoluyla oğlu olan davalı ...'e temlik ettiğini, yapılan temliklerin mirasçılardan mal kaçırma amaçlı, muvazaalı olduğunu ileri sürerek, 1125, 1251, 1271ve 1376 parseller yönünden payları oranında iptal ve tescil, bağışlanan taşınmazlarda ise mirasta iade hükümleri uyarınca miras payları oranında tapu iptal ve tescil, olmazsa bedel, olmazsa tenkis isteklerinde bulunmuşlar, daha sonra 742, 1251, 1271 parseller ile 1125 parselden ifrazen oluşan 3964 ve 3968 parseller hakkında davalarından feragat etmişler, 1125 parselden ifrazen oluşan 3965 ve 3967 parsellerdende paylarını aldıklarını belirtmişlerdir.
+Davalı, davanın süresinde açılmadığını, iddiaların asılsız olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, miras bırakanın mirasçılardan mal kaçırma amacıyla muvazaalı olarak 1376 parseli davalıya satış yoluyla devrettiği, davalıya bağışlanan taşınmazların ise mirasta iadeye tabi olmadıkları, davacılardan ...'nin 742, 745, 746 ve 747 parsellerdeki payını miras bırakanla birlikte aynı resmi akitle davalıya bağışladığı, tarafların 02.12.1994 ve 14.10.1995 tarihlerinde tapuda işlemler yaptıkları böylelikle davacıların miras bırakan tarafından davalıya yapılan bağışı öğrendikleri, miras bırakanın ölüm tarihinden itibaren 1 yıl içinde tenkis davası açılmadığı, davalının da süresinde zamanaşımı itirazında bulunduğu gerekçesiyle 1376 parseldeki 128/160 payın iptal edilerek payları oranında davacılar adlarına tapuya tesciline, 745, 746 ve 747 parseller hakkındaki davanın zamanaşımı yönünden, 742, 1251, 1271 parseller ile 1125 parselden ifrazen oluşan 3964 ve 3968 parsellere ilişkin davanın feragat nedeniyle reddine, 1125 parselden ifrazen oluşan 3965 ve 3967 parsellerden davacıların paylarını aldıkları davanın konusuz kaldığı gerekçesiyle karar verilmesine yer olmadığına karar verilmiştir.
+Karar, davacılar vekili tarafından süresinde temyiz edilmiş olmakla, tetkik hakimi ...'nin raporu okundu, düşüncesi alındı .Dosya incelendi, gereği görüşülüp, düşünüldü.
+
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davacıların temyiz itirazı yerinde değildir. Reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.05.2014 tarihinde oybirliğiyle karar verildi.
