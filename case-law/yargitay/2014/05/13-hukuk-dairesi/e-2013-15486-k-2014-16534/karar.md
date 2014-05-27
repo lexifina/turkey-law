@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2013/15486 E. , 2014/16534 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı ... avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı asil ... geldi, karşı taraftan gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunan avukatın sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacılar, davalının avukatı olarak tapu iptali ve tescil davasını takip ettiklerini, o davada hükmedilen karşı taraf vekalet ücretinin kendilerine ait olduğunu, tahsil aşamasında haksız olarak azledildiklerini ve alacağın tahsili için başlattıkları icra takibine yersiz olarak itiraz edildiğini ileri sürerek itirazın iptali ile %40 icra inkar tazminatına karar verilmesini istemişlerdir.
+Davalı, ibra belgesi olduğunu, takibin haksız olduğunu savunarak davanın reddini ve %40 kötüniyet tazminatına karar verilmesini dilemiştir.
+Mahkemece, davanın reddine, davalı lehine kötüniyet tazminatınına karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre davacıların aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-İİK 67/2 maddesi takibin haksız ve kötü niyetli olması halinde alacaklı aleyhine tazminata hükmedileceğini hükme bağlamaktadır. Anılan kanun hükmü uyarınca aleyhine takip yapılan lehine tazminata hükmedilebilmesi için alacaklı
+2013/15486-2014/16534
+tarafından yapılan icra takibinin haksız olmasının yanı sıra takibin kötü niyetle yapılması da şarttır. Eldeki davada davacıların kötüniyetli olduğunun ispat edilemediği anlaşılmaktadır. Hal böyle olunca; davacıların kötü niyetinden söz edilemez ve onun aleyhine kötüniyet tazminatına hükmedilemez. Mahkemece değinilen bu yön göz ardı edilerek davacılar aleyhine kötü niyet tazminatına hükmedilmiş olması usul ve yasaya aykırı olmakla bozmayı gerektirir, ancak bu yanlışlık yeniden yargılamayı gerektirmediğinden kararın düzeltilerek onanması HUMK'un 438/7 maddesi hükmü gereğidir.
+SONUÇ: Yukarıda birinci bentte belirtilen nedenlerle davacıların sair temyiz itirazlarının reddine, ikinci bentte belirtilen nedenle temyiz olunan hükmün karar bölümünün (2) numaralı bendinde yer alan "Milas İcra ...nün 2010/4219 sayılı takip dosyasındaki asıl alacak miktarı üzerinden %20 oranında hesaplanacak icra inkar tazminatının davacılardan müştereken ve müteselsilen tahsili ile davalıya ödenmesine" kısmının hükümden çıkarılmasına, bunun yerine "davalının kötü niyet tazminatı talebinin reddine" sözlerinin yazılmasına, hükmün düzeltilmiş bu şekli ile ONANMASINA, 1100,00 TL duruşma avukatlık parasının davalıdan alınarak davacıya ödenmesine, peşin alınan 24.30 TL. temyiz harcının istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 27.5.2014 gününde oybirliğiyle karar verildi.
