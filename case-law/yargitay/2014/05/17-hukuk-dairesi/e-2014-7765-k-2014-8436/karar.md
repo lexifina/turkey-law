@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/7765 E. , 2014/8436 K.
+
+"İçtihat Metni" Davacı alacaklı ... ile davalı 3.kişi ... AŞ ile borçlu...arasındaki dava hakkında ...3.İcra Mahkemesinden verilen 20.03.2012 gün ve 2011/1648 Esas ve 2012/336 Karar sayılı hüküm, Dairemizin 03.10.2013 gün ve 2012/8331 Esas-2013/13261 sayılı kararı ile Bozulmuş, süresi içinde davalı 3.kişi vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere ve 3.kişinin istihkak iddiasına ilişkin olarak alacaklıya itrazlarını bildirmesi için bir bildirim bulunmamasına göre 6100 sayılı Hukuk Muhakemeleri Kanunu(HMK'nin)nun geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu(HUMK’nın)nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE. aynı yasanın 442.maddesi uyarınca 228,00 TL para cezasının davalı 3.kişiden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 52,40 TL peşin harcın karar düzeltme harcına mahsubuna 27.5.2014 tarihinde oybirliğiyle karar verildi.
