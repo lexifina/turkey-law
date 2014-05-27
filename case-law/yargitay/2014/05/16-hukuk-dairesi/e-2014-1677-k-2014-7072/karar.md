@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/1677 E. , 2014/7072 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “Dava konusu 1106 parsel sayılı taşınmaz yönünden davacı tarafın dayandığı tapu kaydının yöntemine uygun şekilde uygulanmadığı belirtilerek bu hususta gerekli araştırma yapılarak sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine ve çekişmeli taşınmazın tespit gibi davalı taraf adına tesciline karar verilmiş; hüküm, davacı...tarafından temyiz edilmiştir. Mahkemece; davacı...nın, yasal temyiz süresinden sonra hükmü temyiz ettiği gerekçesiyle temyiz talebinin reddine dair ek karar verilmiş; verilen ek karar, davacı...tarafından temyiz edilmiştir.
+Hükmü temyiz eden tarafa ilamın tebliğ edildiği gün ile temyiz dilekçesinin mahkemeye veriliş günü arasında yasada öngörülen temyiz süresi geçmiştir. Mahkemece bu yön saptanmak suretiyle verilen kararda bir isabetsizlik bulunmamaktadır. Bu nedenlerle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 27.05.2014 gününde oybirliği ile karar verildi.
