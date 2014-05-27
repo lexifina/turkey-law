@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2014/5896 E. , 2014/12930 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+İşkazası sonucu ölen sigortalının haksahiplerine bağlanan gelirler ile yapılan ödemelerin 506 sayılı Yasanın 26. maddesi uyarınca tazmini istemli davanın yapılan yargılaması sonunda; ilâmda yazılı nedenlerle gerçekleşen isteğin kabulüne ilişkin hükmün süresi içinde temyizen ve duruşmalı olarak incelenmesi .... Avukatınca istenilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 27/05/2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü duruşmalı temyiz eden davalı adına ve davalı ... adına Av. ... ile karşı taraf adına Av. ... geldiler. Diğer davalılar adlarına gelen olmadı. Duruşmaya başlanarak, hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosya incelendi, gereği konuşulup düşünüldü.
+
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davacı avukatı yararına takdir edilen 1.100,00 TL duruşma avukatlık parasının davalılardan ....'ye yükletilmesine, aşağıda yazılı temyiz harcının davalılardan ....'den alınmasına, 27/05/2014 gününde oybirliğiyle karar verildi.
