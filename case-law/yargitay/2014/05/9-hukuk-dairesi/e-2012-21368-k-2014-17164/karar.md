@@ -1,0 +1,7 @@
+9. Hukuk Dairesi 2012/21368 E. , 2014/17164 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+DAVA : Davacı karşı davalı, kıdem tazminatı, izin ücreti, fazla mesai ücreti, bayram ve genel tatil ücreti, proje bedeli ve ücret alacaklarının ödetilmesi, davalı karşı davacı ise kapatılmayan avans bedelinin ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle davanın ve karşı davanın kısmen kabulüne ilişkin hükmün süresi içinde temyizen incelenmesi taraflar avukatlarınca istenilmesi ve davacı karşı davalı avukatınca da duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 27.05.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı karşı davalı Asil ... ile adına Avukat ... ile karşı taraf adına Avukat... geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, iki tarafın yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, davalı ve karşı davacı yararına takdir edilen 1.100.00 TL.duruşma avukatlık parasının davacı ve karşı davalıya, aşağıda yazılı temyiz giderinin temyiz edenlere yükletilmesine, 27.05.2014 gününde oybirliğiyle karar verildi.
