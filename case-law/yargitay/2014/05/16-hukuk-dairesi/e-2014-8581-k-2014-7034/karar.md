@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/8581 E. , 2014/7034 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 230 ada 129 parsel sayılı 681.098,83 metrekare yüzölçümündeki taşınmaz, kadimden beri...köy halkı tarafından mera olarak kullanıldığı belirtilerek mera vasfı ile orta malı olarak sınırlandırılmıştır. Davacı ... Köy Tüzel Kişiliği, dava konusu taşınmazın kendi köylerine ait mera olduğunu ve kendi köy halkı tarafından kullanıldığını ileri sürerek, taşınmazın Andiçen köy halkının kullanımında olduğunun tespitine karar verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın meranın aidiyetine ilişkin olduğu gerekçesi ile mahkemenin görevsizliğine ve çekişmeli 230 ada 129 parsel sayılı taşınmazın kadastro işlemlerinin olağan usule göre tamamlanması için tutanak aslının Kadastro Müdürlüğüne iadesine karar verilmiş; hüküm, davacı ... Köy Tüzel Kişiliği vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 27.05.2014 gününde oybirliği ile karar verildi.
