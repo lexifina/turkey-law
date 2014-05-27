@@ -1,0 +1,6 @@
+13. Ceza Dairesi 2014/17421 E. , 2014/19024 K.
+
+"İçtihat Metni"
+
+Hırsızlık suçundan sanık ... hakkında yapılan duruşma sonunda; sanığın 5237 Sayılı TCK'nın 142/1-b, 62. maddeleri uyanınca cezalandırılmasına ilişkin Antalya 12. Asliye Mahkemesince verilen 08.04.2011 tarih 2011/19 Esas ve 2011/142 Karar sayılı hükmün sanık tarafından temyizi üzerine Dairemizin 11.03.2014 tarih ve 2013/11099 Esas – 2014/8434 Karar sayılı ilamı ile kararın 5237 Sayılı TCK'nın 168/4. maddesinin uygulanması gerektiğinin gözetilmemesi nedeniyle bozulması gerektiği yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığı'nın 03.04.2014 tarih ve 6-2011/212948 sayılı yazısı ile hükmün onanmasına karar verilmesi gerektiğini belirterek itiraz talebinde bulunulması üzerine dosya Dairemize gönderilmekle okunarak gereği görüşülüp düşünüldü:
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle Yargıtay Cumhuriyet Başsavcılığının 03.04.2014 tarih ve 6-2011/212948 sayılı itiraz istemi yerinde görülmemiş olduğundan itirazın REDDİ ile 5271 Sayılı CMK’nın 308/2. fıkrası uyarınca Dairemizin 11.03.2014 tarih ve 2013/11099 Esas – 2014/8434 Karar sayılı Bozma kararı ile ilgili itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kurulu'na GÖNDERİLMESİNE, 27.05.2014 gününde oy birliğiyle karar verildi.
