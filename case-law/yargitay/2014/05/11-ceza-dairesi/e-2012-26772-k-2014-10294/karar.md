@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2012/26772 E. , 2014/10294 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2010/122658
+MAHKEMESİ : Van 4. Asliye Ceza Mahkemesi
+TARİHİ : 03/11/2009
+NUMARASI : 2008/472 (E) ve 2009/419 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Van İl Milli Eğitim Müdürlüğünce gerçekleştirilen, V. ili Merkez D.. İlk Öğretim Okulu onarım işi ihalesine katılan sanık tarafından Konakuran Belediyesince düzenlenmiş gibi sahte iş deneyim belgesini ihale komisyonuna verilmesinden ibaret olayda; ihaleye katılımda yeterlilik kurallarının düzenlendiği 4734 sayılı Kamu İhale Kanunun 10. maddesinin ikinci bendindeki, (Değişik alt bent: 20/11/2008 - 5812 S.K./3. md.) istekli tarafından kamu veya özel sektöre bedel içeren bir sözleşme kapsamında taahhüt edilen ihale konusu iş veya benzer işlere ilişkin olarak; a) Son onbeş yıl içinde geçici kabulü yapılan yapım işleri ile kabul işlemleri tamamlanan yapımla ilgili hizmet işleriyle ilgili deneyimi gösteren belgeler” sunulacağına ilişkin hüküm karşısında, İhaleyi gerçeklestiren kurumca Konakuran belediyesine gönderilen 22.10.2005 tarihli yazıda” iş bitirme belgesinin 01.01.2003 tarihinden sonra yürürlüğe giren formatta düzenlenmesine rağmen belge tarihinin 25.12.2002 olması nedeniyle söz konusu belgenin Başkanlığınızca düzünlenip düzenlenmediği ve doğruluğunun teyit edilmesi amacıyla kurumumuza bilgi verilmesi... “gibi ifadelere yer verilmiş olması da dikkate alınarak, katılan idareden ihale dosyası içerisinde sunulan belgelerin gerçekliğinin kaynağından mutad olarak araştırılıp araştırılmadığı sorulup, belgede sahtecilik suçlarında, sahte olarak düzenlenen ya da üzerinde sahtecilik yapılan belgenin hukuksal sonuç doğurabilecek nitelikte ve aldatıcılık kabiliyetini haiz olması gerektiği de gözetilerek, belgeler getirtilip, incelenip sonucuna göre sanığın hukuki durumlarının takdir ve tayini gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27.05.2014 gününde oybirliğiyle karar verildi.
