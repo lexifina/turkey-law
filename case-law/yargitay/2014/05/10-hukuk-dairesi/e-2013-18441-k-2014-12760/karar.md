@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2013/18441 E. , 2014/12760 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, iş kazası sonucu sürekli iş göremez durumuna giren sigortalıya bağlanan gelirler ile yapılan ödemelerin 506 sayılı Yasanın 26. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde Milli Eğitim Bakanlığı hakkındaki davanın reddine, diğer davalılar hakkındaki davanın ise kısmen kabulüne karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanunî gerektirici sebeplere göre sair temyiz itirazlarının reddine,
+2-a)Dava iş kazasından doğan rücu tazminatı istemine ilişkin olup, 506 Sayılı Kanunun 26/1. maddesindeki “....sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarlarla sınırlı olmak üzere...” bölümünün, Anayasa Mahkemesince 23.11.2006 tarih ve 2003/10 Esas 2006/106 Karar sayılı kararı ile iptal edilmiş olması karşısında, Kurumun bu maddeden doğan rücu hakkının, “halefiyete” değil, “kanundan doğan basit rücu hakkına” dayandığının kabul edilmesi ve bu kabul çerçevesinde, Kurumun rücu alacağının, ilk peşin değerin kusura tekabül eden miktarıyla sınırlı bulunmasına ve tazminat hesabının bu şekilde yapılmasının gerekmesine, iş bu davada 286,09 TL olan ilk peşin sermaye değerli gelir miktarının 278,09 TL alınması nedeniyle eksik rücu alacağının hüküm altına alınmış olması,
+b)Açıldığı tarihteki mevzuat hükümlerine uygun olan davanın, yasal dayanağını oluşturan düzenlemenin, yargılama sürecindeki yasa değişikliğiyle ortadan kalkması nedeniyle kısmen reddinde, tarafların sorumluluğu bulunmadığı halde; her davanın açıldığı tarihteki koşullara göre değerlendirileceği yönündeki usul kuralından hareketle davacının, davada haksız çıkan taraf olarak nitelenip vekalet ücretiyle sorumluluğuna hükmedilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3. madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 1 numaralı bendinde yer alan “166,85” rakamlarının silinerek yerine “171,54” rakamlarının yazılmasına,
+Harç ile ilgili 5 numaralı bendinde yer alan “52,69” rakamlarının silinerek yerine “53,02” rakamlarının yazılmasına,
+Davalılar ... ve ... lehine vekalet ücreti takdirine ilişkin (7) numaralı bendinin silinerek hüküm fıkrasından çıkarılmasına, ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, 27.05.2014 gününde oybirliğiyle karar verildi.
