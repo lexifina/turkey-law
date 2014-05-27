@@ -1,0 +1,11 @@
+22. Hukuk Dairesi 2013/12093 E. , 2014/14699 K.
+
+"İçtihat Metni"M.. G.. adına Avukat A... H.. ile P.. Ş.. adına Avukat S... S... Öngü aralarındaki dava hakkında Bakırköy 14. İş Mahkemesinden verilen 27/03/2013 tarihli ve 2011/187 esas, karar 2013/386 sayılı hüküm süresi içinde taraflar avukatlarınca temyiz edilmesi ve davalı avukatınca da duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 27.05.2014 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü yapılan tebligata rağmen taraflar adına kimse gelmediğinden incelemenin evrak üzerinde yapılmasına karar verildikten sonra duruşmaya son verilerek Tetkik Hakimi tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-6100 sayılı Hukuk Muhakemeleri Kanunu'nun 321. maddesinin 2. fıkrasında, "Kararın tefhimi, mahkemece hükme ilişkin tüm hususların gerekçesi ile birlikte açıklanması ile gerçekleşir. Ancak zorunlu hâllerde, hâkim bu durumun sebebini de tutanağa geçirmek suretiyle, sadece hüküm özetini tutanağa yazdırarak kararı tefhim edebilir. Bu durumda gerekçeli kararın en geç bir ay içinde yazılarak tebliğe çıkartılması gerekir." hükmü düzenlenmiştir. Bu sebeplerle basit yargılamada 6100 sayılı Kanun'un 297/2. maddesindeki unsurları taşıyan hükmün, 6100 sayılı Kanun'un 321. maddesi uyarınca gerekçeli olarak açıklanması zorunludur.
+6100 sayılı Kanun'un 321. maddesindeki "hükme ilişkin tüm hususlar"dan kastedilen 6100 sayılı Kanun'un 297. maddesindeki unsurlardır. Taraflarca süre tutum dilekçesinin verilmesi gerekçeli kararın tebliğ edilmemesinden kaynaklanmaktadır. Gerekçeli karar tebliğ edildiğinde taraflar gerekçeli temyiz dilekçesi ile temyiz haklarını kullanabileceklerdir.
+Dosya içeriğine göre gerekçeli kararın davacıya tebliğ edilmediği anlaşıldığından; gerekçeli kararın anılan tarafa, temyiz dilekçesinin de karşı tarafa yöntemince tebliğ edilerek gönderilmesi için,
+2-Davalı vekilinin 16.01.2014 havale tarihli vekillikten istifa dilekçesinin davalı şirkete yöntemince tebliğ edilerek gönderilmesi için,
+Dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 27.05.2014 gününde oybirliğiyle karar verildi.
