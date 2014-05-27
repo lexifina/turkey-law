@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/6160 E. , 2014/7089 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucu... Mahallesi çalışma alanında bulunan 1294 ada 17 parsel sayılı 282,57 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı, taşınmazın bahçe olarak üzerindeki üç katlı kargir bina ile birlikte 10 yıldan beri ... oğlu ... ve ...oğlu ...'ın kullanımında olduğu şerhi verilerek Hazine adına tespit ve tescil edilmiştir. Davacı ..., beyanlar hanesindeki zilyetlik şerhinde ... olarak geçen baba isminin ... olarak düzeltilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile çekişmeli taşınmazın beyanlar hanesindeki ... olarak geçen kullanıcı baba isminin...olarak düzeltilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davanın 6100 sayılı HMK'nun 382/2-ç-1 maddesi kapsamında açılmış olmasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 27.05.2014 gününde oybirliği ile karar verildi.
