@@ -1,0 +1,13 @@
+(Kapatılan) 7. Hukuk Dairesi 2014/4245 E. , 2014/11486 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşılmakla, dosya incelendi, gereği görüşüldü:
+1- Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2- Davacı, emeklilik nedeni ile iş aktini feshettiğini ileri sürürek kıdem tazminatı ve yıllık izin ücret alacağının tahsilini istemiştir.
+Davalı,davanın reddi gerektiğini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+4857 Sayılı İş Kanunu'nun 120 nci maddesi yollamasıyla, halen yürürlükte bulunan 1475 Sayılı Yasanın 14 üncü maddesinin onbirinci fıkrası hükmüne göre, kıdem tazminatının gününde ödenmemesi durumunda mevduata uygulanan en yüksek faize karar verilmelidir. Faiz başlangıcı fesih tarihi olmalıdır. İş sözleşmesinin ölüm ya da diğer nedenlerle son bulması faiz başlangıcını değiştirmez. Ancak, yaşlılık, malüllük aylığı ya da toptan ödeme almak için işyerinden ayrılma halinde, işçinin bağlı bulunduğu kurum ya da sandığa başvurduğunu ve yaşlılık aylığı bağlandığını belgelemesi şarttır. Bu halde faiz başlangıcı da anılan belgenin işverene verildiği tarihtir. Yaşlılık aylığı bağlandığına ilişkin belge işverene bildirilmemişse, işverence kıdem tazminatı olarak ilk taksitin ödendiği tarih bakiye kıdem tazminatı için faiz başlangıcı sayılmalıdır. Böyle bir taksit ödemesi de olmadığı durumlarda faiz başlangıcı, davanın açıldığı ya da icra takibinin yapıldığı tarihtir.
+Somut olayda davacının istifa dilekçesinde emeklilik nedeni ile ayrıldığına ilişkin bir beyan ya da emekliliğe ilişkin belgenin davalıya sunulduğuna ilişkin bir delil dosya arasında bulunmamaktadır. Buna göre mahkemece, kıdem tazminatı için faizin dava tarihinden itibaren başlatılması gerekirken fesih tarihinden itibaren başlatılması hatalı olmuştur. Ancak bu yanlışlık yeniden yargılamayı gerektirmediğinden karar bozulmamalı düzelterek onanmalıdır.
+SONUÇ: Temyiz olunan kararın hüküm fıkrasının (1) numaralı bendinde yazılı olan "kıdem tazminatı alacağının 10/09/2012 fesih tarihinden itibaren" rakam ve sözcüklerinin çıkarılmasına ve yerine "kıdem tazminatı alacağının 24/09/2014 dava tarihinden itibaren" rakam ve sözcüklerinin yazılmasına, hükmün bu düzeltilmiş şekli ile ONANMASINA, yatırılan harcın istek halinde davalıya iadesine, 28/05/2014 gününde oybirliğiyle karar verildi.
