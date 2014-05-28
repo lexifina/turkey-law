@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2014/12817 E. , 2014/15338 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 7. İcra Hukuk Mahkemesi
+TARİHİ : 04/03/2014
+NUMARASI : 2013/648-2014/156
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçiler tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 134/8. maddesinde; "İhalenin feshini şikayet yolu ile talep eden ilgili, vaki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" düzenlemesi yer almaktadır.
+Somut olayda,menkullerin satış bedelinin muhammen bedelinin üzerinde olduğu anlaşılmaktadır. Yerleşik Yargıtay uygulamasına göre, satış bedelinin, muhammen bedelin yüzde yüzünün üzerinde olması halinde ihalede zarar unsurunun gerçekleşmediğinin kabulü gerekir. Bu durumda şikayetçinin ihalenin feshini istemekte hukuki yararı yoktur. Mahkemece istemin bu nedenle reddi yerine işin esasının incelenerek sonuca gidilmesi yerinde değil ise de, sonuçta istem reddedildiğinden bu husus bozma nedeni yapılmamıştır.
+Ancak İİK'nun 134. maddesinin ikinci fıkrasının son cümlesinde işin esasına girilmeden ihalenin feshi talebinin reddi halinde şikayetçi aleyhine para cezasına hükmedilemeyeceği öngörülmektedir. Yukarıda da açıklandığı üzere şikayetçilerin ihalenin feshi isteminin zarar unsuru yokluğu nedeniyle ve işin esasına girilmeden reddi gerektiğinden aleyhlerine ihale bedelinin %10’u oranında para cezasına hükmedilmesi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Şikayetçilerin temyiz itirazlarının kısmen kabulü ile İstanbul 7. İcra Hukuk Mahkemesi'nin 04.03.2014 tarih ve 2013/648 E, 2014/156 K. sayılı kararının hüküm bölümünün birinci bendinde yer alan; "davacının ihale bedelinin %10'u oranında (31.000,00 TL) para cezasına mahkumiyetine" şeklindeki cümlenin karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 28/05/2014 gününde oybirliğiyle karar verildi.Başkan
