@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2014/7140 E. , 2014/8802 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Uyuşmazlığın 6183 sayılı Yasa'dan kaynaklanmasına göre, temyiz inceleme görevi Yargıtay Yasası’nın 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 17. Hukuk Dairesine aittir.
+SONUÇ: Açıklanan nedenlerle, temyiz itirazlarının incelenmesi için dosyanın Yargıtay 17. Hukuk Dairesi Başkanlığına gönderilmesine 28/05/2014 gününde oybirliğiyle karar verildi.
