@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/1495 E. , 2014/7153 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Şubat 1291, 24.11.1969 ve 25.05.1971 tarihli tapu kayıtlarının tüm tesis ve tedavüllerinin getirtilerek mahallinde yeniden yapılacak keşifte yöntemince uygulanması, çekişmeli taşınmazların bu tapu kayıtlarının kapsamında kalıp kalmadığının belirlenmesi ve bundan sonra tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 101 ada 51 ve 139 ada 127 parsel sayılı taşınmazlarda davalı ... ... adına kayıtlı olan hissenin iptali ile ... mirasçıları adına ve miras payları oranında tesciline karar verilmiş; hüküm, davacı ... vekili ile davalı ... ... tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden ayrı ayrı alınmasına, 28.05.2014 gününde oybirliğiyle karar verildi.
