@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/5257 E. , 2014/7113 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "davanın kadastrodan önceki kazanmayı sağlayan zilyetlik, muristen intikal ve paylaşım hukuksal sebeplerine dayalı olarak TMK'nın 713/1 ve 3402 sayılı Kadastro Kanunu'nun 14. maddesi gereğince açılan mülkiyetin aktarılmasına ilişkin tapu iptali ve tescil davası olması nedeni ile olayın çözümünde 3402 sayılı Kadastro Kanunu'nun 14 ve 15. maddelerinin göz önünde bulundurulması ve davacı ile davalının aynı kök muriste birleşip birleşmediğinin saptanması, aynı kök murise ait mirasçılar ise, terekenin tüm mirasçıların katılımıyla paylaşıma tabi tutulup tutulmadığının belirlenmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 28.05.2014 gününde oybirliği ile karar verildi.
