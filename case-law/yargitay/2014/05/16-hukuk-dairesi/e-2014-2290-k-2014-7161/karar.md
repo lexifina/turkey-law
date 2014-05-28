@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/2290 E. , 2014/7161 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "davacı Hazinenin dayandığı 1968 yılında oluşturulan 31.400 m2 yüzölçümlü tapu kaydının 16.333 m2 olarak revizyon gördüğü 105 ada 3 parsel sayılı taşınmaz ile çekişmeli taşınmazları dava dışı diğer komşu parsellerle birlikte gösteren geniş kapsamlı kadastro haritası ve komşu parsel tutanaklarının tümünün dayanağı belgelerle birlikte getirtilmesi; Hazine tapusunun Kadastro Kanunu'nun 20. maddesi uyarınca uygulanıp kapsamının belirlenmesi; kayıt kapsamındaki taşınmaz kesimi yönünden 1968 tarihinden sonra sürdürülen zilyetliğin hüküm ifade etmeyeceğinin göz önünde bulundurulması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 28.05.2014 gününde oybirliği ile karar verildi.
