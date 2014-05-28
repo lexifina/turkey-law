@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2014/7233 E. , 2014/9938 K.
+
+"İçtihat Metni"Davacılar 1- ...Plastik San. ve Tic. Ltd. Şti. 2- ... İnş. ve Gıda San. Tic. Ltd. Şti. 3- .... vek. Av. ... ile Davalılar 1- ... Faktoring Finans Hiz. A.Ş. vek. Av. ... 2- ... 3- ... Bitkisel Ür. İth. İhr. Ltd. Şti. 4- ... aralarındaki dava hakkında ... 7. Asliye Ticaret Mahkemesinden verilen 20.09.2012 gün ve 2007/859 E. - 2012/197 K. sayılı hükmün bozulmasına ilişkin Dairemizin 16.12.2013 gün ve 2013/13228 E. - 2013/19899 K. sayılı ilamına karşı davacılar vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Dairemiz 16.12.2003 tarihli ve 2013/13228 E.-19899 K. sayılı bozma ilamı ile davacılar vekilinin 04.03.2014 tarihli karar düzeltme yoluna başvuru dilekçesinin davalılardan ... ile ...Ltd. Şti.ye tebliğ ettirilerek 15 günlük karar düzeltme süresinin beklenilmesinden sonra tebligat parçasının eklenerek birlikte gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 28.05.2014 gününde oybirliğiyle karar verildi.
