@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2013/14646 E. , 2014/5914 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma
+HÜKÜM : Beraet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+29/05/2013 tarihli tevdii kararımızla yargılama konusu edilen ihaleye ilişkin ihale evraklarının tamamının asıllarının ya da onaylı suretlerinin dosya arasında olmadığı belirtilerek, söz konusu belgelerin temin edilip dosya içine konulmasından sonra iade edilmek üzere dosya mahalline gönderilmiş, mahkemesince mevcut belgeler haricinde mahkemede ve adli emanette başkaca belge bulunmadığı belirtilerek dosyanın geri gönderildiği anlaşılmış ise de; söz konusu ihaleye ilişkin .... Cumhuriyet Başsavcılığınca soruşturma başlatılmadan önce ihale evraklarının... İl Sağlık Müdürlüğüne gönderildiği oradan da 29/01/2007 tarih ve 792 sayılı yazı ekinde Kars Cumhuriyet Başsavcılığına gönderildiği,... Cumhuriyet Başsavcılığının 2006/3051 sor. ve 2007/1 sayılı fezlekesi ile de...m Cumhuriyet Başsavcılığına gönderildiği ve 30/07/2007 tarih ve 2007/175 soruşturma, 2007/118 Esas ve 2007/79 sayılı iddianame ile kapatılan...m 2 nolu Ağır Ceza Mahkemesi (CMK 250. maddesi uyarınca yetkili)'ne kamu davası açıldığı anlaşılmakla;
+Öncelikle söz konusu ihale evraklarının ilgili kurumdan sorularak temin edilmesi, ayrıca...m 2 nolu Ağır Ceza Mahkemesi (CMK 250. maddesi uyarınca yetkili)'ne açılan davanın iddianamesi ve sonuçlanmış ise kesinleşmiş karar örneğinin onaylı suretleri ile iş bu dava dosyasında suça konu ... Devlet Hastanesinin 14/07/2006 tarihinde yapılan temizlik ihalesine ilişkin ihale evraklarının bulunup bulunmadığı araştırılıp varsa temin edilerek dosya içine konulmasından sonra iade edilmek üzere, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/05/2014 tarihinde oybirliğiyle karar verildi.
