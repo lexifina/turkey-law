@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2013/22477 E. , 2014/13216 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 51/1-3, 53/6. maddeleri gereğince mahkumiyet, erteleme, sürücü belgesinin geri alınması
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü :
+Sanık sürücünün, 07.08.2011 günü gece saat 21.10 sıralarında, idaresindeki kamyonet ile, meskun mahal içi, aydınlatması mevcut, görüşü açık, 8 metre genişlikte, refüjle ve üzerindeki yaya geçişini engelleyen çitle bölünmüş, tek yönlü, iniş eğimli bulvarı takiben geldiği olay mahalli olan 3 yönlü Y kavşak bitimindeki yaya geçidine gelmeden evvel, yolun sağında bulunan yaya geçidi yaklaşım levhasını dikkate alıp hızını asgari hadde düşürerek yaya geçidine yaklaşması ve sağdan sola zorunlu yaya geçidini takiben geçen yayayı fark ettiğinde durup yayanın geçişini bekleyerek yaya geçişini tamamladıktan sonra seyrini sürdürmesi gerekirken bu hususlara riayet etmeyip mevcut hızı ile mahalle yaklaşması sonucu, sağ taraftan yaya geçidini takiben sol tarafa geçmek üzere yola intikal eden ve ilk geçiş hakkına sahip olan ancak sol taraftan gelebilecek araç trafiğini gerektiği şekilde kontrol etmeden, yaklaşan vasıtaya rağmen kaplamaya giren 79 yaşındaki- yayaya, sağ kaplama kenarına 5 metre mesafede, önlemsiz şekilde çarpması neticesi yayanın ölümüne neden olması şeklindeki olayda, asli kusurlu olduğu kabul edilen sanık hakkında temel ceza tayininde altsınırdan uzaklaşılması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 29/05/2014 tarihinde oy birliğiyle karar verildi.
