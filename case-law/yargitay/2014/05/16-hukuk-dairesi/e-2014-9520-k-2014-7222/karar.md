@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2014/9520 E. , 2014/7222 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 06.02.2014 gün 2013/14196 Esas, 2014/812 Karar sayılı kararı ile, çekişmeli 196 ada 9, 12 ve 13 parsel sayılı taşınmazlara ait tapu kayıtlarının tesisinden itibaren tüm tedavüllerinin (geldi-gitti kayıtları dahil), kadastro tutanakları ile dayanak belgelerinin onaylı örnekerinin getirtilerek dosyasına konulması için dosya mahkemesine geri çevrilmesine rağmen diğer eksiklikler giderilmiş; ancak 196 ada 12 sayılı parsele ait tutanak örneği ve tapu kaydı gönderilmemiştir. Bu nedenle çekişmeli 196 ada 12 parsel sayılı taşınmaza ait tapu kaydının tesisinden itibaren tüm tedavüllerinin (geldi-gitti kayıtları dahil), kadastro tutanağı ile varsa dayanak belgelerinin onaylı örneklerinin getirtilerek dosyasına konulması, geri çevirme kararı gereğinin eksiksiz yerine getirtilip getirilmediğinin mahkeme hakimi tarafından tekrar geri çevirmeye neden olmayacak şekilde kontrol edilmesi ve ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 29.05.2014 gününde oybirliğiyle karar verildi.
