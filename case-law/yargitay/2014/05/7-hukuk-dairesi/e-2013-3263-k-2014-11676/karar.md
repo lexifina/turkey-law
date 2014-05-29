@@ -1,0 +1,12 @@
+7. Hukuk Dairesi 2013/3263 E. , 2014/11676 K.
+
+"İçtihat Metni"Mahkemesi : Erciş Asliye Hukuk Mahkemesi
+Tarihi : 02/10/2012
+Numarası : 2011/658-2012/522
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava haksız fiilden kaynaklanan maddi tazminat alacağının tahsili istemine ilişkindir.
+Hemen belirtmek gerekir ki; ancak çözümü özel veya teknik bir bilgiyi gerektiren hallerde bilirkişi oy ve görüşünün alınmasına karar verilebilir. Hakim, bilirkişi raporunu yeterli görmezse bilirkişiden ek rapor alabileceği gibi, gerçeğin ortaya çıkması için yeni bir bilirkişi incelemesi de yaptırabilir. Bilirkişi raporuna itiraz edilmesi halinde, itirazların yerinde olup olmadığının değerlendirilmesi de özel ve teknik bir bilgiyi gerektireceğinden hakim itirazı kendisi değerlendiremez ve ek rapor almadan veya yeni bir bilirkişi incelemesi yaptırmadan hüküm veremez.
+Somut olaya gelince; yargılama sırasında alınan bilirkişi raporu yeterli görülmeyerek mahkemece bilirkişiden ek rapor alındığı, davalı tarafın ek rapora itiraz ettiği, ancak hükme esas alınan bilirkişi raporunun denetime elverişli olmayıp, somut uyuşmazlığın çözümünde yetersiz olduğu, bu nedenle rapora yapılan itirazın da haklı ve yerinde olduğu anlaşılmaktadır. Ne var ki mahkemece davalı tarafın itirazları karşılanmadan açık bir anlatımla farklı bir bilirkişiden yeni bir rapor alınmadan karar verilmiştir. Deliller tümüyle toplanmadan eksik inceleme ve soruşturmayla hüküm verilemez.
+Hal böyle olunca; mahkemece az yukarıda açıklanan maddi ve hukuki olgular dikkate alınarak dosya konusunda uzman üç kişilik yeni bir bilirkişi kuruluna verilmeli, bilirkişilere kusur ve hasar miktarı yönünden inceleme yaptırılarak meydana gelen olay sebebiyle davalı tarafa yüklenebilecek kusur ile varsa davacı tarafın müterafik (yarışan) kusur miktarı ile gerçek zararı duraksamasız belirlenmeli, daha sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna uygun bir karar verilmelidir.
+Mahkemece böylesine bir araştırma ve soruşturma yapılmaksızın, eksik araştırma ve soruşturma ile yazılı şekilde hüküm kurulması isabetsiz, davalı tarafın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde davalıya iadesine, 29.05.2014 gününde oybirliğiyle karar verildi.
