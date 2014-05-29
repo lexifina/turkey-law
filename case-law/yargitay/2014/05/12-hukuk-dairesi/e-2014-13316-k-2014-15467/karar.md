@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2014/13316 E. , 2014/15467 K.
+
+"İçtihat Metni"MAHKEMESİ : Şebinkarahisar Sulh Hukuk Mahkemesi
+TARİHİ : 13/12/2013
+NUMARASI : 2013/181-2013/261
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı A.. H.. vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+HUMK'nun 434/son maddesinde; "Temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme, kararın temyiz edilmemiş sayılmasına karar verir. Bu kararın da temyiz edilmesi halinde 432.maddenin son fıkrası hükmü kıyasen uygulanır" hükmüne yer verilmiştir.
+Temyiz masraf ve harcı süresinde yatırılmadığı halde; yerel mahkemece temyiz isteminin reddine karar vermeden dosya Yargıtay'a gönderilirse, Hukuk Usulü Muhakemeleri Kanunu'nun 2494 Sayılı Kanunla değişik 434/2. maddesine göre, bu konuda bir karar verilmek üzere dosya mahalline geri çevrilmeden doğrudan doğruya Yargıtay tarafından temyiz isteminin reddine karar verilir (Yargıtay İçtihadı Birleştirme Genel Kurulu'nun 01.06.1990 Tarih ve 1989/3 Esas, 1990/4 Karar sayılı kararı).
+Diğer taraftan, HMK'nun geçici 3/1. maddesinde ise; "Bölge Adliye Mahkemeleri'nin, 26.09.2004 tarihli ve 5235 Sayılı Adli Yargı İlk Derece Mahkemeleriyle Bölge Adliye Mahkemeleri'nin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un geçici 2.maddesi uyarınca Resmi Gazetede ilan edilecek göreve başlama tarihine kadar, 1086 Sayılı Kanun'un temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur" düzenlemesi yer almaktadır.
+Somut olayda, "toplam 273,00 TL eksik gider avansını tebliğ tarihinden itibaren yedi günlük kesin süre içinde yatırması, aksi halde temyiz isteminden vazgeçmiş sayılacağına" ilişkin muhtıranın kararı temyiz eden karşı taraf vekiline 16.01.2014 tarihinde usulüne uygun olarak tebliğ edildiği, muhtırada sözü edilen giderlerin yedi günlük sürede mahkeme veznesine yatırılmadığı, süresi geçirildikten sonra 28.01.2014 tarihinde yatırıldığı anlaşıldığından temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ : Davalı A.. H.. vekilinin temyiz dilekçesinin yukarıda açıklanan nedenlerle (REDDİNE), 29/05/2014 gününde oybirliğiyle karar verildi.
+Başkan
