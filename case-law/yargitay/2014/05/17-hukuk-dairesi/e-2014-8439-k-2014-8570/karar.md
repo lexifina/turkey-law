@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2014/8439 E. , 2014/8570 K.
+
+"İçtihat Metni"Davacılar ..., ..., ..., ... ve ... ile davalılar ..., ... A.Ş, ... .A.Ş ve ... A.Ş arasındaki dava hakkında, ... 15. Asliye Hukuk Mahkemesinden verilen 26.06.2012 gün ve 2009/13-2012/259 sayılı hüküm, Dairemizin 26.11.2013 gün ve 2012/15725-2013/16572 sayılı kararı ile bozulmuştur. Süresi içinde davalı ... vekili ile davalı ... A.Ş vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 228,00 TL para cezasının davalı ... dan, 228,00 TL para cezasının da davalı ... AŞ'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 52,40 TL kalan red harcının karar düzeltme isteyen davalı ... ile ... AŞ'ye geri verilmesine 29.05.2014 tarihinde oybirliğiyle karar verildi.
