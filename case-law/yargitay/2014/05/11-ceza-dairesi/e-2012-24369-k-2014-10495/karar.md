@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2012/24369 E. , 2014/10495 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : 213 sayılı VUK.nun 359/a-2.; 5237 sayılı TCK.nun 43/1, 62, 51. maddelerii gereğince erteli 18 ay 22 gün hapis cezası.( 3 kez )
+
+I- Sanığın “2004 takvim yılında sahte fatura kullanmak” suçundan açılan kamu davası sonucunda kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "2004 takvim yılında sahte fatura kullanmak" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihi olan 21.01.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca istem gibi DÜŞÜRÜLMESİNE,
+II- Sanığın “2005 ve 2006 takvim yıllarında sahte fatura kullanmak” suçundan açılan kamu davası sonucunda kurulan hükümlere yönelik temyiz itirazlarına gelince;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+"Sahte fatura kullanmak" suçunun 213 sayılı Vergi Usul Yasasının 359/b-1 maddesinde düzenlendiği gözetilmeden oluşa aykırı şekilde aynı Yasanın 359/a-2. maddesi gereğince uygulama yapılması suretiyle hükmün karıştırılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ceza miktarı itibariyle kazanılmış hakkında saklı tutulmasına, 29.05.2014 gününde oybirliği ile karar verildi.
