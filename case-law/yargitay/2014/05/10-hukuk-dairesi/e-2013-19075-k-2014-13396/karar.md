@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2013/19075 E. , 2014/13396 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... arasındaki dava hakkında İstanbul 6. İş Mahkemesinden verilen 15.05.2013 günlü ve 2011/42-2013/452 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+... Apartmanı kat malikleri adına yönetim kurulu ya da yöneticisinin olup olmadığının tespit edilerek aleyhine hüküm kurulan ... Apartmanı kat malikleri adına yönetim kurulu ya da yöneticisine gıyabi hükmün yöntemince tebliğ edilerek, yönetim kurulu ya da yöneticisinin bulunmaması halinde ... Apartmanın kat maliklerinin tespit edilerek, kat maliklerine gıyabi hükmün yöntemince tebliğ edilerek; temyiz süresi geçtikten ve gerektiğinde Hukuk Muhakemeleri Kanununun geçici 3.maddesi gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra, gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 29.05.2014 gününde oybirliğiyle karar verildi.
