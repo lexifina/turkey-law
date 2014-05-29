@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2013/12042 E. , 2014/6526 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : İftira, kasten yaralama
+Hüküm : a-) İftira suçu için; TCK'nın 38. maddesi yollamasıyla 267/1, 62/1, 53, 58. maddeleri uyarınca mahkumiyet
+b-) Kasten yaralama suçu için; TCK'nın 58/3. maddesi yollamasıyla 86/2-3-a, 62/1, 53, 58/6. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Adli sicil kaydında bilgilerine yer verilen ve tekerrüre esas nitelikte olan Balıkesir Ağır Ceza Mahkemesinin 02.07.1999 tarih ve 1999/15 esas, 1999/187 karar sayılı ilamına konu mahkumiyeti yerine, karar tarihinde miktar itibariyle kesin olan ve bu nedenle tekerrüre esas alınamayacak Savaştepe Asliye Ceza Mahkemesinin 16.01.2008 tarih ve 2007/64 esas, 2008/2 karar sayılı ilamında belirtilen mahkumiyetine dayanılarak sanık hakkında TCK'nın 58. maddesinin uygulanması,
+Kanuna aykırı olup, hükmün bu nedenle BOZULMASINA, bu husus yeniden yargılama yapılmasını gerektirmediğinden 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, hükümlerden TCK'nın 58. maddesinin uygulanmasına ilişkin bölümlerin çıkartılarak yerine "Sanığın Balıkesir Ağır Ceza Mahkemesinin 02.07.1999 tarih ve 1999/15 esas, 1999/187 karar sayılı ilamına konu mahkumiyeti nedeniyle mükerrir olduğu anlaşıldığından TCK'nın 58/6-7. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına, 5320 sayılı Kanunun 8. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK'nın 326/son maddesi uyarınca kazanılmış hak ilkesi gözetilerek 5275 sayılı Kanunun 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın Savaştepe Asliye Ceza Mahkemesinin 16.01.2008 tarih ve 2007/64 esas, 2008/2 karar sayılı ilamına konu olan 2.000 TL adli para cezasının esas alınarak belirlenmesine " paragrafının hükme eklenmesi suretiyle, diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 29.05.2014 tarihinde oybirliğiyle karar verildi.
