@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/6757 E. , 2014/7288 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu... Köyü çalışma alanında bulunan 107 ada 11 parsel sayılı 85,40 metrekare yüzölçümündeki taşınmaz bağışlama ve tapu kaydı nedeniyle, 153 ada 4 ve 10 parsel sayılı 5.571,69 ve 2.400,63 metrekare yüzölçümündeki taşınmazlar, bağışlama, vergi kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle, 191 ada 82 parsel sayılı 8.457,89 metrekare yüzölçümündeki taşınmaz vergi kaydı, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmazların müşterek muristen intikal ettiği ve taşınmazlarda miras payının bulunduğu iddiasına dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli taşınmazların muris Sultana tarafından sağlığında kızı olan davalıya bağışlandığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 29.05.2014 gününde oybirliği ile karar verildi.
