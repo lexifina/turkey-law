@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2014/5551 E. , 2014/7055 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davalı ....Grup Tek.Paz.San.ve Tic.Ltd.Şti.'nin kuruluş ve ticaret siciline tescil tarihi ile davalı şirketin .... Tekstil Sanayi ve Tic.Ltd.Şti. Unvanlı şirket ile devir birleşme ve tescil, yine .....Tekstil San.ve Tic.Ltd.Şti.'nin, dava dışı .... Grup Tekstil San.ve Tic.Anonim Şirketi unvanlı şirket ile devir ve birleşmeye ilişkin işlemlerin, ilan ve tescillerini gösteren Ticaret Sicil Gazetelerinin, şirketlerin ticaret sicil adreslerini de gösterecek şekilde ...Ticaret Memurluğundan istenmesi, yine incelemeye gerek görülen mahalli mahkemenin 2014/381 esas 2014/404 karar sayılı şikayete ilişkin karara çıkmış dosyasının da, kesinleşme şerhini taşıyan karar örneği de eklenerek evraka eklenmesi, dosyada mevcut banka dekontlarından istifade edilerek davacı adına kira bedellerinin yatırıldığı .....Bankası İban Merkez Şubesindeki hesaba ait hesap özetlerinin, yazılı sözleşmenin başlangıcı 05/10/2010 tarihinden itibaren, kiracılar tarafından yapılan ödemeleri gösterecek şekilde ilgili banka şubesinden istenerek, tüm bilgi ve dosyaların evraka eklendikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 29/05/2014 tarihinde oybirliğiyle karar verildi.
