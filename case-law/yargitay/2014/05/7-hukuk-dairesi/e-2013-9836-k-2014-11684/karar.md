@@ -1,0 +1,9 @@
+(Kapatılan) 7. Hukuk Dairesi 2013/9836 E. , 2014/11684 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı, dosya incelendi, dosyadaki belgeler okundu.
+Davacının temyiz istemine göre dava, mülkiyeti davalıya ait 199 ada 4 parsel sayılı taşınmaz üzerinde bulunan iki katlı ahşap bina niteliğindeki muhdesatın aidiyetinin tespiti istemine ilişkindir.
+Aidiyet tespiti davaları kendine özgü davalardan olup dava sonucunda istihsal edilecek ilamın icra ve infaz kabiliyeti bulunmamaktadır. Bunun doğal sonucu olarak bu davaların uygulama alanı sınırlıdır. Taşınmaz üzerinde bulunan muhdesat yönünden derdest ortaklığın giderilmesi davası ya da kamulaştırma işlemi bulunmadığı takdirde bu dava görülemez. Kural olarak, öğretide ve yerleşik Yargıtay uygulamasında bu tür davalar yönünden eda davası açılmasının mümkün olduğu hallerde tespit davası açılmasında hukuki bir yararın bulunmadığı kabul edilmiştir.
+Bu hukuksal olguların ışığı altında duraksamasız belirtmek gerekirse hukuki yarar dava koşuludur.
+Somut olayda davacının dava konusu taşınmazda paydaş olmadığı gibi, dava konusu taşınmaz hakkında yapılan bir kamulaştırma işlemi veya açılmış bir ortaklığın giderilmesi davası da bulunmadığı gözetildiğinde, görülen davada tespit istemi yönünden hukuki yararın bulunmadığı kuşkusuzdur.
+Hal böyle olunca; mahkemece hukuki yarar bulunmadığı gerekçesiyle davanın reddine karar verilmesi gerekirken, işin esası incelenerek davanın reddine karar verilmesi isabetsiz ise de, bu yanılgı sonuca etkili olmadığından, davacının yerinde görülmeyen temyiz itirazlarının reddi ile, gerekçesi bakımından yanılgılı ancak sonucu bakımından doğru olan hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 4.00 TL. harcın davacıdan alınmasına, 29/05/2014 gününde oybirliği ile karar verildi.
