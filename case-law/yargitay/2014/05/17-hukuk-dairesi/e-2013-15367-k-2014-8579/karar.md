@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2013/15367 E. , 2014/8579 K.
+
+"İçtihat Metni" Davacılar ... ve ... ile davalı ... arasındaki dava hakkında, ... 1.Asliye Hukuk Mahkemesinden verilen 11.01.2011 gün ve 2008/401-2011/22 sayılı hüküm Dairemizin 14.03.2013 gün ve 2012/12503-2013/3319 sayılı kararı ile onanmasına karar verilmiştir. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+-K A R A R-
+6100 Sayılı HMK.nun geçici 3/2.maddesi delaletiyle, HUMK.nun 427/5, 440/III-1.maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2013 tarihinden itibaren 11.100,00 TL'sına çıkarılmıştır. Mahkemenin, davacı ... için 6.498,00 TL, diğer davacı ... için 6.310,00 TL tazminatın davalıdan tahsiline ilişkin hükmü anılan tarihten sonra incelenmekle ve davacılar arasında zorunlu dava arkadaşlığı bulunmadığından her bir davacı yararına hüküm altına alınan miktarlar ayrı ayrı nazara alındığında davalı vekilinin karar düzeltme isteminin REDDİNE, tashihi karar peşin harcın karar düzeltme isteyen davalıya geri verilmesine 29.05.2014 tarihinde oybirliğiyle karar verildi.
