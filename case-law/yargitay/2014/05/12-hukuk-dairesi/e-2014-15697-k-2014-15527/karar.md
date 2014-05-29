@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2014/15697 E. , 2014/15527 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir 6. Asliye Hukuk Mahkemesi
+TARİHİ : 22/01/2014
+NUMARASI : 2014/23-2014/59
+
+Yukarıda tarih ve numarası yazılı mahkeme kararı mahallinden Dairemize gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Dava, Hazine taraf gösterilmeden, doğrudan İcra Hukuk Hâkimine karşı Asliye Hukuk Mahkemesi'nde açılmış, mahkeme masrafının tahsili istemine ilişkin olup; mahkemece, Yargıtay 12. Hukuk Dairesinin görevli olduğundan bahisle görevsizlik kararı verilmiştir. Dairemizin ilk derece mahkemesi sıfatıyla işbu davaya bakabilmesi için, öncelikle görevsizlik kararının kesinleşmesi ve yasada öngörülen kurallar çerçevesinde, görevli mahkemeye gönderilmesinin istenilmesi gerekmektedir. Asliye Hukuk Mahkemesinin söz konusu görevsizlik kararının yerinde olup olmadığını inceleme görevi ise, Yargıtay Büyük Genel Kurulunun 24.01.2014 tarih ve 1 sayılı iş bölümü kararı gereğince, Yargıtay 4. Hukuk Dairesine aittir. Anılan işbölümü kararının 4.Hukuk Dairesinin görevleri ile ilgili bölümün 13.maddesinde hakimlerin sorumluluğundan kaynaklanıp Devlet aleyhine açılan davalar ile buna ilişkin rücu davaları sonucu verilen hüküm ve kararlar ifadesi ile bu husus açıkça belirtilmiştir. Ancak, 4. Hukuk Dairesi 16.05.2014 tarihli kararıyla görevsizlik kararı verdiğinden, Daireler arasındaki görev uyuşmazlığı giderilmek üzere, dosyanın Yargıtay Hukuk Daireleri Başkanlar Kuruluna gönderilmesine karar vermek gerekmiştir.
+SONUÇ :Yukarıda açıklanan nedenlerden ötürü dosyanın Daireler arasındaki görev uyuşmazlığının halli için Başkanlar Kurulu'na tevdi edilmek üzere Yüksek Birinci Başkanlığı'na gönderilmesine, 29.05.2014 gününde oybirliğiyle karar verildi.
