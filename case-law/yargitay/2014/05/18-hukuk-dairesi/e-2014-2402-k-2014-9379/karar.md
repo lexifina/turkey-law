@@ -1,0 +1,23 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/2402 E. , 2014/9379 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün davacı ve davalı ... vekilleri tarafından temyiz edilmesi üzerine dosya elektronik ortamda Dairemize gönderilmiştir. .
+
+Y A R G I T A Y K A R A R I
+
+Adalet Bakanlığı ... Dairesi Başkanlığı'nın 30.12.2013 tarih 9919 ve Yargıtay 1. Başkanlığının 14.01.2014 tarih, 80803665/2013/51/674 sayılı yazıları ile temyiz incelemesi için dosyaların fiziki olarak değil, dosyadaki bütün belgelerin yerel mahkemece taranarak sisteme aktarılacağı ve bu şekilde dosyanın elektronik ortamda Yargıtay'a gönderileceği, temyiz incelemesinin de elektronik ortamda yapılması gerektiği bildirilmiştir.
+Elektronik ortamdan Dairemize gönderilen temyize konu yukarıda esas numarası yazılı dava dosyasının UYAP ortamında yapılan temyiz incelemesinde;
+Dava dosyası içindeki bütün bilgi ve belgelerin elektronik ortama aktarılmadığı anlaşılmaktadır.
+Sağlıklı bir temyiz incelemesinin yapılabilmesi dosyadaki bütün belgelerin mahkemece taranarak UYAP ekranına aktarılması suretiyle mümkündür. Temyize konu dosyada bulunan bir kısım evrakın elektronik ortamda bulunmaması ve türüne uygun okunaklı şekilde taranmaması halinde temyiz incelemesinin yapılması mümkün değildir.
+İncelenmesi gereken;
+1-Dosyada, mahkemenin gerekçeli kararının ve temyiz dilekçesinin davanın taraflarına tebliğ edildiğine dair taranmış belgeye veya kayda rastlanmamıştır.
+Mahkeme kararı tebliğ edilmiş ise, belgelerinin taranmasından ve tebligat işlemi yapılmamışsa usulüne uygun tebliğ işlemi yapılarak temyiz ve cevap süresinin beklenerek ilgili evrakın,
+2- Davalı ... adına davayı takip eden Avukat ...'in vekaletnamesine dair taranmış belgeye veya kayda rastlanmamıştır. Adı geçenin ilgili avukata verdiği vekaletname varsa bu vakaletnamenin,
+3-Hükme esas alınan bilirkişi raporu elektronik ortamda bulunmasına rağmen okunaklı bir şekilde taranmadığı,
+4-Kamulaştırma (değerlendirme) tarihi olan 15.03.2012 gününden önce; dava konusu taşınmazların kesinleşmiş 1/1000 ölçekli uygulama imar planı içinde bulunup bulunmadığı, bu tarih itibariyle kesinleşmiş imar planı içinde olmadığının anlaşılması halinde, belediye veya mücavir alan sınırları içinde olmakla beraber, belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmazlar belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, altyapı hizmetlerinden yararlanma ve ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıkları vs. hususlarının belediye başkanlığından,
+5-Dava konusu ... 787 parsel sayılı taşınmazın 15.03.2012 olan değerlendirme, somut emsal alınarak incelenen ... 2882 parsel sayılı taşınmazın ise değerlendirmeye esas alınan 24.03.2010 olan satış tarihleri itibariyle imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıklarının, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranına ilişkin belediye imar ve tapu müdürlükleri yazılarının,
+6-Dava konusu ... 787 parsel sayılı taşınmaz ile somut emsal alınarak incelenen ... 2882 parsel sayılı taşınmazın bulundukları cadde ve sokak itibariyle belediyece belirlenen 2012 yılı emlak vergisine esas asgari m² değerlerine ilişkin belediye başkanlığı yazısının,
+7-Dava konusu taşınmaza emsal alınan ... 2882 parsel sayılı taşınmazın değerlendirmeye esas alınan 24.03.2010 tarihindeki alıcısını, satıcısını ve satış bedelini gösteren tapu müdürlüğünden gönderilen tapu kaydı ile akit tablosu örneğinin,
+Elektronik ortamdan gönderilen dosya içerisinde bulunmadığı anlaşılmaktadır.
+Bu nedenlerle, mahkemece dava dosyasının yapılacak dizi pusulasına göre eksiksiz ve okunaklı bir şekilde taranması, yukarıda incelenmesi gerektiği belirtilen belgelerin dosyada bulunmaması halinde ilgili yerlerden temini ile belgelerin ilgili yerlerden getirtilerek taranması ve UYAP ortamına aktarılarak yeniden gönderilmesine, dava dosyasının taranması mümkün değil ise dosyanın kül halinde fiziken temyiz incelemesi yapılmak üzere gönderilmesi için yerel mahkemesine GERİ ÇEVRİLMESİNE, 29.05.2014 gününde oybirliğiyle karar verildi.
