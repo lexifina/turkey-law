@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2014/6561 E. , 2014/13453 K.
+
+"İçtihat Metni"Mahkemesi : Nevşehir 1. İş Mahkemesi
+Tarihi : 12.12.2013
+No : 2012/236-2013/736
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kabulune karar verilmiştir.
+Hükmün, davalı kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı, 506 sayılı Yasanın 79/10. maddesi olup bu tür sigortalı hizmetlerin tespitine ilişkin davaların, kamu düzeniyle ilgili olduğu ve bu nedenle de özel bir duyarlılıkla ve özenle yürütülmesinin zorunlu ve gerekli bulunduğu açıktır. Bu çerçevede, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde, re'sen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+İncelenen dava dosyasında; mahkemece yapılan araştırma hüküm kurmaya yeterli ve elverişli değildir. M.. S.. Ö..’ün 01/09/1996 -31/12/1999 tarihler arasındaki çalışmasına ilişkin olarak dinlenen bordrolu tanıklar müteveffanın genelde akşamları çalıştığını belirttikleri anlaşılmakla, müteveffanın çalışmasının, kısmi (part-time) ya da tam gün esasına dayalı(full-time) çalışma olup olmadığı açısından gerekli araştırma yapılmalı, kanaat edinmeye yetecek kadar bordrolu tanık beyanlarına başvurulmalı, belirdiği takdirde tanık beyanları arasındaki çelişkiler giderilmeli, davacının tüm mesaisini söz konusu işyerine hasredip hasretmediği belirlenmeli, çalışmasının kısmi süreli çalışma olduğunun anlaşılması halinde; gerektiğinde uzman bilirkişi görüşü de alınmak suretiyle, hükme konu dönem içinde bir günde kaç saat çalışmış olabileceği, giderek haftalık ve aylık çalışma süreleri belirlenmeli ve yedibuçuk saat çalışma bir günlük çalışma hesabı ile kaç iş gününe karşılık olduğu hususu saptanarak, sigortalılık süresinin tespitine karar verilmelidir (Yargıtay Hukuk Genel Kurulu’nun 29.04.2011 gün, 21-130-256 sayılı kararı) Mahkemenin, yukarıda açıklanan esaslar doğrultusunda, araştırma yaparak elde edilecek sonuca göre karar vermesi gerekirken, eksik inceleme sonucu yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 29.05.2014 gününde oybirliğiyle karar verildi.
