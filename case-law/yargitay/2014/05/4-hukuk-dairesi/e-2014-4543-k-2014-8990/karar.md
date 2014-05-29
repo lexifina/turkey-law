@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2014/4543 E. , 2014/8990 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki maddi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 18/11/2013 gün ve 2013/15970-2013/17895 sayılı ilamıyla bozulmasına karar verilmiştir. Davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Tebligat Kanunu'nun 10. maddesine, 19/01/2011 tarihinde yürürlüğe giren 6099 sayılı Yasa ile eklenen 2. fıkraya göre; bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır. Yine Tebligat Kanunu'nun aynı yasa ile değişik 35/2. maddesine göre; adresini değiştiren kimse yenisini bildirmediği "ve" adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde bu maddeye göre tebligat yapılır.
+Davalılardan ...'un adres kayıt sistemindeki yerleşim adresi araştırılmamış ve doğrudan Tebligat Kanunu'nun 35. maddesine göre bilinen en son adresine tebligat yapılmıştır. Yukarıda belirtilen düzenlemeler uyarınca, adı geçenin mernis adresi tespit edilerek, Dairemiz bozma kararı ile davacının karar düzeltme dilekçesinin bu adrese usulünce tebliğ edilip, karar düzeltme süresi beklendikten sonra gönderilmesi için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE 29/05/2014 gününde oybirliğiyle karar verildi.
