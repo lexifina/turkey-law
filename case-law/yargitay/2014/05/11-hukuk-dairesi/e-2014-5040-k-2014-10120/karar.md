@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2014/5040 E. , 2014/10120 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye Ticaret Mahkemesi’nce verilen 06/04/2011 gün ve 2010/81-2011/139 sayılı kararı onayan Daire’nin 13/12/2013 gün ve 2013/13002-2013/22857 sayılı kararı aleyhinde taraf vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı şirketin kullandığı 6 adet kredi için diğer davalıların kefil olduğunu, davalıların genel kredi borcu, akreditif kredisi borcu ve teminat mektubu komisyon ücretinden oluşan asıl borç, temerrüt faizi ile BSMV tutarını ihtara rağmen ödemediklerini ileri sürerek, 8.017,00 TL kredi alacağı, 210.446,00 DM akreditif kredisi borcu ve 406,94 TL teminat mektubundan kaynaklanan alacağın temerrüt faizi ve BSMV ile birlikte davalılardan tahsilini talep ve dava etmiş, yargılama sürecinde 25.04.2007 tarihli ıslah dilekçesiyle talebini 108.255,30 DM akreditif tutarının depo edilmesi olarak ıslah etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece davanın kabulüne karar verilmiş, taraf vekillerince temyiz edilen karar, Dairemizin 13.12.2013 günlü kararında yazılı gerekçelerle onanmıştır.
+Taraf vekilleri bu kez karar düzeltme isteminde bulunmuşlardır.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, taraf vekillerinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyen davalılardan alınarak Hazine’ye gelir kaydedilmesine, karar düzeltme isteyen davacı harç ve cezadan muaf olduğundan harç ve ceza alınmasına mahal olmadığına, 30/05/2014 tarihinde oybirliğiyle karar verildi.
