@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2013/15367 E. , 2014/9110 K.
+
+"İçtihat Metni"MAHKEMESİ : KDZ.Ereğli 1. Sulh Hukuk Mahkemesi
+TARİHİ : 31/01/2012
+NUMARASI : 2011/879-2012/87
+
+Davacı T.C İçişleri Bakanlığı Emniyet Genel Müdürlüğü vekili Avukat H. V..tarafından, davalı D.. A.. aleyhine 23/11/2011 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 31/01/2012 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince; dava, haksız eylem sonucu yaralanan dava dışı kamu görevlisine 2330 sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkında Yasa gereğince ödenen nakdi tazminatın, haksız eylem sorumlusu olan davalıdan alınması istemine ilişkindir. Mahkemece istem kabul edilmiş; karar, davalı tarafından temyiz edilmiştir.
+Davalının nakdi tazminat ödemesini gerektiren haksız eylem 17/11/2005 gününde gerçekleşmiş, davacı idare ise 12/04/2007 günlü Nakdi Tazminat Komisyonu kararı ile 2330 sayılı Yasa gereğince yaralanan dava dışı görevliye nakdi tazminat ödemiştir.
+Haksız eylem nedeniyle oluşan zarar olay gününde gerçekleşmiş olduğundan, davalının sorumlu tutulacağı tazminat tutarı da olay günündeki verilere göre belirlenmelidir. 2330 sayılı Yasa'nın 3. maddesinde yaralanan görevliye ödenecek tazminatın karar günündeki en yüksek devlet memuru aylığı esas alınarak hesaplanacağı belirtilmekte ise de, buna göre hesaplanıp ödenen nakdi tazminatın tamamı davalıya rücu edilemez. Davacı idarenin, davalıdan kaynaklanmayan nedenlerle daha geç nakdi tazminat ödemesi, bu yüzden artan tazminat tutarından davalının sorumlu tutulmasını gerektirmez.
+Yerel mahkemece açıklanan olgular gözetilerek, davalının sorumluluğunun olay günündeki verilere ve bu bağlamda olay günündeki katsayılara göre belirlenmesi gerekirken, karar gününde yürürlükte bulunan katsayılara göre hesaplanan tutar üzerinden istemin kabul edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) numaralı bentte gösterilen nedenle BOZULMASINA, davalının diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddine ve davalıdan peşin alınan harcın istek halinde geri verilmesine 02/06/2014 gününde oybirliğiyle karar verildi.
