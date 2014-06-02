@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2014/13432 E. , 2014/15799 K.
+
+"İçtihat Metni"MAHKEMESİ : Küçükçekmece 1. İcra Hukuk Mahkemesi
+TARİHİ : 17/01/2014
+NUMARASI : 2014/30-2014/44
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizine ilişkin dilekçenin reddini mutazammın 17/03/2014 tarih, 2014/5794-7592 sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .. tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından genel haciz yolu ile ilamsız icra takibi başlatıldığı, borçlunun itirazı sonucu takibin durdurulduğu, alacaklının başvurusu üzerine ilgili mahkemece itirazın iptali davasının kısmen kabulüne karar verildiği, bu kararın borçlu tarafından tehiri icra talepli olarak temyiz edildiği, İİK. nun 36. maddesi uyarınca teminat karşılığında icra müdürlüğünce mehil belgesi düzenlenmesinden sonra borçlu vekilinin icra müdürlüğünden hacizlerin kaldırılması talebinde bulunduğu, talebin reddi üzerine bu kez şikayet yoluyla icra makemesine başvurduğu, mahkemece şikayetin reddine karar verildiği, kararın borçlu tarafça temyizi üzerine Dairemizce kararın temyizi kabil olmadığından bahisle temyiz talebinin reddine karar verildiği anlaşılmaktadır.
+Talebin konusunun İİK.nun 36. maddesi uyarınca yatırılan teminat nedeniyle hacizlerin kaldırılmasına ilişkin şikayet olduğu, bu haliyle kararın temyizi kabil nitelikte olduğu anlaşılmakla, Dairemizin 17.03.2014 tarih, 2014/ 5794 E., 2014/ 7592 K. sayılı temyiz dilekçesinin reddine ilişkin kararının oybirliğiyle kaldırılmasına karar verilerek, borçlunun esasa ilişkin temyiz isteminin incelemesine geçildi.
+Borçlunun temyiz isteminin incelenmesinde ;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK' nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02/06/2014 gününde oybirliğiyle karar verildi.
