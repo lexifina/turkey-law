@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2014/3414 E. , 2014/13539 K.
+
+"İçtihat Metni"Tebliğname No : 8 - 2013/192296
+MAHKEMESİ : Karacasu Asliye Ceza Mahkemesi
+TARİHİ : 22/03/2013
+NUMARASI : 2013/4 (E) ve 2013/50 (K)
+SUÇ : 6136 sayılı Yasaya aykırılık ve genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme
+
+Gereği görüşülüp düşünüldü:
+Dosyada mevcut ekspertiz raporu içeriğinde, suça konu tabancanın; namlusu içerisinde namlu emniyet sacı ve piminin bulunmadığı, saçma tanesi vb. mad- delerin geçebileceği kadar namlusunun iç kısmında açıklığın bulunduğu, bu nedenle saçma tanesi vb. maddeleri ihtiva edin özel nitelikteki fişekleri de istimal edebileceğinin belirtilmesi ve olayda tadil edilmiş fişek ele geçmemiş olması karşısında; tabancanın marka, model ve üretim yılı tespit olunup Bilim, Sanayi ve Teknoloji Bakanlığından marka, model ve üretim yılı itibariyle bu silahların mevcut haliyle üretilmesine izin verilip verilmediği sorulup, bu silahın üretim şeması getirtilip, üretim şemasının temin edilememesi halinde ise suça konu silahın gaz ayırıcı parçasını da gösteren fotoğraflar, ekspertiz raporu eklenerek suça konu tabancanın gaz ayırıcı parçasında üretim sonrası tadilat yapılıp yapılmadığı sorulup dosya kül halinde Adli Tıp Kurumu'na gönderilerek silahın üretim izni verilen orijinal haline göre bilye geçişine imkan verecek şekilde gaz ayırıcı parçasının tadil edilip edilmediğine dair alınacak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptanarak sonucuna göre söz konusu tabancanın gaz tabancası olduğunun anlaşılması halinde, ateşlenebilen bir silahın işlevine uygun ve sonuç doğurmaya elverişli bulunmayan "kuru sıkı" olarak tabir edilen tabanca ile yerleşik yerde ateş etme şeklindeki eylemin, 5326 sayılı Kabahatler Kanunu'nun 36/1. madde ve fıkrasında tanımı yapılan gürültüye neden olma kapsamında olup idari yaptırımı gerektireceği gözetilmeden, eksik araştırmayla yazılı biçimde mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. madde gereğince (BOZULMASINA), 02.06.2014 gününde oybirliğiyle karar verildi.
