@@ -1,0 +1,8 @@
+13. Hukuk Dairesi 2014/15282 E. , 2014/17149 K.
+
+"İçtihat Metni"... ile ... Ltd. Şti. aralarındaki dava hakkında ... 7. Tüketici Mahkemesinden verilen 26.12.2013 gün ve 2013/277-341 sayılı hükmün temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Adalet Bakanlığı Bilgi İşlem Dairesi Başkanlığının 30/12/2013 tarih ve 9919 sayılı yazıları İle;dosyadaki tüm belgelerin taranarak sisteme aktarılması,dosyanın elektronik ortamda Yargıtay'a gönderilmesinin sağlanması, fiziki dosyanın ise gönderilmemesi gerektiği belirtilmiştir.
+Elektronik olarak dairemize gönderilen temyize konu edilen dava dosyasının UYAP ortamında incelenmesinde; Dairemizin geri çevirme kararına rağmen temyiz dilekçesinin, fatura örneğinin ve servis belgelerinin elektronik ortama aktarılamadığı anlaşılmıştır.
+Sağlıklı bir temyiz incelemesi yapılabilmesi dosyada bulunan tüm dilekçe ve evrakların mahkemece UYAP'a taranması ve UYAP ekranına aktarılması suretiyle mümkündür. Temyize konu dosyada bulunan evrakların elektronik ortamda bulunmaması ve evrakın türüne uygun taranmaması halinde temyiz incelemesinin yapılması olanaklı değildir. Bu bağlamda, mahkemece elektronik ortama aktarılan dava dosyasının kontrolünün yapılarak UYAP'taki evrak kayıt ekranları kullanılarak dosyada bulunan evrakların türüne uygun olarak (örneğin dava dilekçesinin dava dilekçesi,cevap dilekçesinin cevap dilekçesi,delil listesinin delil listesi olarak) kaydedilmesi ve tekrar temyiz incelemesi için dairemize gönderilmesi bakımından dosyanın mahalline geri çevrilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle, dosyanın mahalline GERİ ÇEVRİLMESİNE, 02.06.2014 gününde oybirliğiyle karar Verildi.
