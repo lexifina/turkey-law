@@ -1,0 +1,16 @@
+7. Hukuk Dairesi 2014/5068 E. , 2014/12127 K.
+
+"İçtihat Metni"Mahkemesi : Bursa 2. İş Mahkemesi
+Tarihi : 26/12/2013
+Numarası : 2012/420-2013/847
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Taraflar arasında akdin ne surette feshedildiği ve bu bağlamda davacının kıdem ve ihbar tazminatlarına hak kazanıp kazanmadığı hususunda uyuşmazlık bulunmaktadır.
+Davacı vekili; davacının davalı işyerinde 26.01.2004-12.04.2012 tarihleri arasında çalıştığını, davalı işveren tarafından sebep gösterilmeksizin işine son verildiğini iddia ederek kıdem ve ihbar tazminatı ile yıllık izin, fazla mesai ücretleri ve 2012 Mart ve 2012 Nisan aylarına ait işçilik ücreti alacaklarının tahsilini talep etmiştir.
+Davalı vekili; davacının iş sözleşmesinin başka bir çalışanı taciz ve tehdit etmesi sebebiyle haklı nedenle feshedildiğini, davacının davalı işverenden herhangi bir alacağı bulunmadığını beyanla davanın reddini savunmuştur.
+Mahkemece,feshe sebep gösterilen olayla ilgili davacının yargılandığı davada Bursa 4.Sulh Ceza Mahkemesi'nin 2012/1065 Esas sayılı kararı ile davacı hakkında beraat kararı verildiği,anılan dosya kapsamında ifadelerine başvurulan tanıkların davacıya atfedilen eyleme şahit olmadıklarını beyan ettikleri, bu haliyle davalı işverence haklı nedenle feshin ispat edilemediği gerekçesiyle davacının kıdem ve ihbar tazminatlarının kabulüne karar verilmiştir.
+Davacı vekili, hiçbir sebep yokken davalı işverence feshedildiğini iddia etmiştir. Davalı ise davacının aynı işyerinde çalışan bir başka işçiyi taciz ve tehdit etmesi sebebiyle akdin haklı nedenle feshedildiğini savunmuştur.
+Dosya içerisinde işverence feshe sebep gösterilen olayla ilgili 12.4.2012 tarihinde tutulan tutanak bulunduğu,bahsi geçen tutatanakta imzası bulunan şahısların ifadelerine başvurulmadığı, Mahkemece dinlenen tanıkların ise feshe sebep teşkil ettiği iddia edilen olayla ilgili net bir bilgilerinin bulunmadığı anlaşılmaktadır.
+İlke olarak ceza mahkemesince verilen beraat kararı, kusur ve derecesi, zarar tutarı, temyiz gücü ve yükletilme yeterliği, illiyet gibi esaslar bakımından hukuk hâkimini bağlamaz.Mahkemece yapılacak iş HMK'nun 31. maddesine göre hakimin davayı aydınlatma ödevi kapsamında; işverence feshe sebep gösterilen olayla ilgili tutulmuş olan tutanakta isimleri bulunan tanıkların detaylı bir şekilde ifadelerine başvurmak bu ifedeler ile celbedilecek Bursa 4.Sulh Ceza Mahkemesi'nin 2012/1065 Esas sayılı dosyasındaki delilleri ve tanık anlatımlarını birlikte değerlendirmek ve eğer ifadelerde çelişkiler oluşursa bu çelişkileri de giderecek soruları tanıklara yönelterek feshe sebep olarak gösterilen olayı aydınlatmak olmalıdır. Eksik araştırma ile davalının haklı fesih savunmasını ispat edemediği gerekçesiyle hüküm kurulması hatalıdır.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalıya iadesine, 02.06.2014 tarihinde oybirliğiyle karar verildi.
