@@ -1,0 +1,16 @@
+7. Hukuk Dairesi 2014/6337 E. , 2014/12048 K.
+
+"İçtihat Metni"Mahkemesi : Kırıkhan 1. Asliye Hukuk Mahkemesi (İş Mahkemesi Sıfatıyla)
+Tarihi : 25/12/2012
+Numarası : 2010/197-2012/937
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay’ca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı, dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine.
+2-Davacı, davalı işyerinde, taşeron işçisi olarak çalıştığı ve iş akdini emekli olarak feshettiğinden bahisle, kıdem tazminatı ile bir kısım işçilik alacaklarının ödetilmesini istemiştir.
+Davalı, davacının kendi işçisi olmadığını ve husumetten reddi gerektiğini, tüm alacaklarının ödendiğini savunarak, davanın reddini talep etmiştir.
+Mahkemece, davacının davasının, davacı tarafından yapılan ıslah da dikkate alınarak kısmen kabulüne karar verilmiştir.
+Davacı tarafından yapılan ıslahın, süresinde olup olmadığı konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+6100 sayılı HMK'nun 176 ve devamı maddelerinde düzenlenmiş olan ıslah müessesesi, mahkemeye yöneltilmesi gereken tek taraflı ve açık bir irade beyanı ile tarafların dilekçelerinde belirttikleri vakıaları, dava konusunu veya talep sonucunu değiştirebilmesi imkânını sağlamaktadır. İki taraf da duruşmada hazır iseler ıslah sözlü olarak yapılabilir. Usule ilişkin işlemlerin tamamen ya da kısmen ıslahı mümkündür. Ancak, her iki durumda da usulüne uygun açılmış bir davanın bulunması şarttır. Başka bir anlatımla ıslah, açılmış bir davada taraflarca yapılmış usule ilişkin işlemlere yönelik olarak yapılmalıdır. Bu bağlamda, yargılaması devam eden bir dava içinde ıslah ile ikinci bir talepte bulunma olanağı bulunmamaktadır. Davacı isterse dava dilekçesini tamamen ıslah ederek dava konusunu değiştirebilirse de, yeni dava konusu önceki dava konusunun yerine geçer ve yine tek bir dava söz konusu olur. Ancak, davacının peşin harç yanında başvuru harcını da yatırarak yeni bir talep de bulunması hallerinde ise bir ek dava olarak nitelendirilme hali olayımız dışındadır.
+Somut olayda davacı vekili, bilirkişi raporunun dosyaya sunulmasında sonra 18.10.2012 tarihli celsede davasını ıslah etmek üzere mahkemeden talepte bulunmuş, mahkemece kendisine süre verilmiştir. HMK 181.maddesinde kısmi ıslah için, bir haftalık süre verileceği ve süresi içinde yapılmaması durumunda ıslah hiç yapılmamış gibi davaya devam edileceği açıkça hükme bağlanmıştır. Davacı, kendisine verilen süreden sonra, 27.11.2012 tarihinde davasını ıslah etmiş ve harcını da aynı gün yatırmış, mahkemece de ıslah edilen değerler üzerinden hüküm kurulmuştur. Mahkemece, dava ıslah edilmemiş gibi ilk dava dilekçesindeki taleplere göre karar verilmesi gerekirken, süresinde yapılmayan ıslaha değer verilerek hüküm kurulmuş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve karar bozulmalıdır.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenlerle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalıya iadesine 02.06.2014 tarihinde oybirliğiyle karar verildi.
