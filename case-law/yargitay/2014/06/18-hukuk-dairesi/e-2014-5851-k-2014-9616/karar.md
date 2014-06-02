@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/5851 E. , 2014/9616 K.
+
+"İçtihat Metni" MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, 07.08.2011 günlü kat malikleri kurulu kararı ve işletme projesinin iptali istenilmiştir. Mahkemece davanın konusuz kaldığından karar verilmesine yer olmadığına karar verilmiş, hüküm 25.05.2012 tarihinde kesinleşmiş, davalılar vekili tarafından eski hale getirme istenilmesi üzerine dosya elektronik ortamda Dairemize gönderilmiştir.
+Y A R G I T A Y K A R A R I
+Dava, bir kısım kat malikleri tarafından davalı apartman yönetimine karşı açılan kat malikleri kurulu kararının iptali davası olup, mahkemece dava konusuz kaldığından karar verilmesine yer olmadığına karar verilmiştir. Mahkemenin bu kararı karar tarihindeki yönetim vekili Avukat ...'a 16.05.2012 tarihinde bizzat tebliğ edilmiş ve karar 25.05.2012 tarihinde usulüne uygun olarak kesinleştirilmiş ise de, dava tarihi itibarıyla görevde bulunan önceki yönetimin vekili Avukat ... verdiği dilekçe ile gerekçeli kararın kendisine tebliğ edilmesi gerekirken yeni yönetimin vekiline tebliğ edilmesinin ve kararın bu şekilde kesinleştirilmesinin usulsüz olduğunu belirterek HMK.nun 95. vd. maddeleri gereğince eski hale getirme talep etmiştir. HMK.nun 95. ve devamı maddeleri uyarınca Avukat ...'ın eski hale getirme talepli dilekçesi yönünden bir karar verilmek üzere dosyanın mahkemesine İADESİNE, 02.06.2014 gününde oybirliğiyle karar verildi.
