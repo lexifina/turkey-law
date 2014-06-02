@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2014/2783 E. , 2014/15691 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 1. Asliye Hukuk Mahkemesi
+TARİHİ : 05/12/2013
+NUMARASI : 2012/201-2013/631
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın görev yönünden reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, davanın görev yönünden reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelerden; davacılara ait taşınmazın Kuzey Ankara Girişi Kentsel Dönüşüm Proje Alanında kalması nedeniyle kadastrol 3122 ada 14 parsel sayılı taşınmazdaki hissesinin, Kuzey Ankara Giriş Kentsel Dönüşüm Proje alanında yer olan imarın 70178 ada 1 parsel sayılı taşınmazına şuyulandığı, Kuzey Ankara Girişi Kentsel Dönüşüm Proje alanında kalan ve dava konusu taşınmazı da kapsayan bölgede fiilen çalışmalara başlandığı, davalı idarece bu parsel üzerindeki yapılara ve muhdesata ilişkisi tespit ve tescil davalarının açıldığı ve karar verildiği, projenin bir bütün olduğu da dikkate alınarak, aynı parselle ilgili Dairemiz kararlarında el atma olgusunun kabul edildiği, 22.11.2012 tarihli Ankara Büyükşehir Belediye Encümeni kararıyla davacıların 70178 ada 1 parseldeki şahıs hisseleri 70195 ada 2 nolu parsel olarak oluştuğu ve tapuya 28,03,2013te tescillerinin sağlandığı, dosya içindeki fen bilirkişi raporuna göre, bu parselin de protokol yolu ve Baraj caddesi kavşağı 81556/1 nolu parselasyon planıyla aynı alana isabet ettiği anlaşılmakla, davacıların paydaş olduğu 70195 ada 2 parselde el atma olgusunun gerçekleştiği kabul edilmelidir.
+Öte yandan 09.06.2011 tarihinde tapuya tescili sağlanan imar uygulaması sonucu davacının hissedar olduğu taşınmazın da, Kuzey Ankara Girişi Kentsel Dönüşüm Proje alanında kalmakla beraber, söz konusu taşınmazda davalı idarenin de hissedar olduğu anlaşılmıştır.
+30.06.2010 tarih ve 5998 sayılı Yasa ile değişik 5993 sayılı Belediye Kanununun 73. maddesinin 8. fıkrasında “Kentsel Dönüşüm ve Gelişim alanı ilan edilen yerlerdeki
+belediyelere ait gayrimenkuller ile belediyelerin anlaşma sağladığı veya kamulaştırdıkları gayrimenkuller üzerindeki inşaatların tamamı belediyeler tarafından yapılır veya yaptırılır. Belediye ile anlaşma yapmayan veya belediyece kamulaştırılmasına gerek duyulmayan gayrimenkul sahiplerinden proje alanında kendilerine 3194 sayılı Yasanın 18. maddesine göre ayrı ada ve parselde imar hakkı verilmemiş olanlar kamulaştırmasız el atma davası açabilir.” hükmü yer almakta olup, davacının hissedar olduğu taşınmazda, davalı idarenin de kamulaştırma ve birleştirme sebebiyle paydaş olması ve ayrı ada ve parselde imar hakkı verilmemiş olması nedeniyle, davacının kamulaştırmasız el atmadan kaynaklanan dava açma hakkı bulunduğu kabul edilerek taşınmazın aynına ilişkin iş bu davada adli yargının görevli olduğu da gözetilip davanın esasına girilerek hüküm kurulması gerekirken yazılı şekilde el atma olgusunun gerçekleşmediğinden bahisle davanın görev yönünden reddine karar verilmesi,
+Doğru görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 02.06.2014 gününde oybirliğiyle karar verildi.
