@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/19510 E. , 2014/9686 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Dava konusu taşınmazlara, hangi tarihte (gün, ay, yıl olarak) el atıldığının taraflardan,
+2-El atma tarihi tespit edildikten sonra dava konusu taşınmazların bu tarih itibariyle imar planı içinde kalıp kalmadığı, imar planı içinde ise ilk olarak imara alınış tarihleri, ölçeği ve türü (nazım-uygulama), belediye ve diğer altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskûn bulunup bulunmadığı, nazım imar planı içinde ise bu plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezine uzaklığı ile belediye sınırları içinde bulunup bulunmadığı, beldenin gelişme yönünde olup olmadığı hususlarının ilgili belediye başkanlığından,
+3-Dava konusu taşınmazın değerlendirme tarihi olan 06.11.2012 tarihi itibariyle ve bilirkişi kurulunca somut emsal olarak incelenen ... 6400 ada 176 parsel sayılı taşınmazın 10.09.1998 tarihi, ... Mah. 766 ada 1 parsel sayılı taşınmazın 29.03.2005 tarihi, ... Mah. 3118 ada 27 parsel sayılı taşınmazın 28.12.2011 tarihi itibariyle imar düzenlemesi sonucu oluşmuş imar parselleri olup olmadıkları, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşüldü ise ne oranda düşüldüğünün belediye başkanlığı imar ve tapu müdürlüklerinden,
+4-Bilirkişi kurulunca somut emsal olarak incelenen ... 6400 ada 176 parsel, ... Mah. 766 ada 1 parsel ve ... Mah. 3118 ada 27 parsel sayılı taşınmazların ve dava konusu taşınmazın değerlendirme tarihi olan 2012 yılındaki emlak vergisine esas asgari m² değerlerinin (belediyenin cadde, sokak itibariyle belirlediği m² değeri) belediye başkanlığından,
+5-Dava konusu taşınmaza emsal olarak alınan ... 6400 ada 176 parsel sayılı taşınmazın 10.09.1998 tarihli, ... Mah. 766 ada 1 parsel sayılı taşınmazın 29.03.2005 tarihi, ... Mah. 3118 ada 27 parsel sayılı taşınmazın 28.12.2001 tarihli satışına ilişkin (alıcı, satıcı ve satış bedelini gösteren) tapu kaydı ile resmi satış akit tablosunun onaylı bir örneğinin tapu müdürlüğünden,
+6-Dava konusu taşınmazların tedavüllü tapu kayıt örneklerinin tapu müdürlüğünden,
+Sorularak alınacak cevap yazılarının dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 02.06.2014 gününde oybirliğiyle karar verildi.
