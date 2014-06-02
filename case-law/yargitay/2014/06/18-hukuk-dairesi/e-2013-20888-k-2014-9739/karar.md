@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2013/20888 E. , 2014/9739 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Hükmedilen bedele davanın açıldığı 10.05.2010 tarihinden itibaren faize hükmedilmesi gerekirken yazılı şekilde el atma tarihinden itibaren faize hükmedilmesi ve 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinin 7. ve 13.fıkralarında “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir” ve “Bu fıkra hükmü, bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” hükmü getirilmiştir. Bu düzenlemeler karşısında davacı lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücretine hükmedilmesi gerekirken yazılı şekilde hüküm kurulması doğru değil ise de, bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden gerekçeli kararın; 1. bendinin 3. satırında yer alan "15.03.2009" ibaresinin metinden çıkartılarak yerine "10.05.2010" ibaresi, 3. bendinde yer alan "2.940TL" nin metinden çıkartılarak yerine "1.320,00TL" yazılmak suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 02.06.2014 gününde oybirliğiyle karar verildi.
