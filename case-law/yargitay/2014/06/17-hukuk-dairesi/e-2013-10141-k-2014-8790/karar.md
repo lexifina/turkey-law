@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2013/10141 E. , 2014/8790 K.
+
+"İçtihat Metni"
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+
+Davacılar vekili, davalıya trafik sigortalı aracın, müvekkillerinin desteğ sevk ve idaresinde iken tek taraflı kaza yapması sonucu desteğin yaşamını yitirdiğini belirterek ıslahla birlikte desteğin eşi 31.538,64 TL, çocuğu için 54.724,97 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, desteğin kazanın oluşumunda tam kusurlu olması nedeniyle davacıların tazminat istemeyeceklerini ileri sürerek davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kabulü ile davacı eş ... için 138.736,39 TL, davacı için 31.538,64 TL, davacı Karahan için 54.724,97 TL destekten yoksun kalma tazminatının 30/03/2012 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, davacıların ölenin salt mirasçısı sıfatıyla değil, destekten yoksun kalan üçüncü kişi sıfatıyla dava açtıklarına, ölüm nedeniyle doğrudan davacılar üzerinde doğan
+
+destekten yoksunluk zararının oluşumundaki kusurun davacılara yansıtılamayacağına; dolayısıyla araç sürücüsünün veya işletenin tam kusurlu olmaları halinde, desteğinden yoksun kalan davacıları etkilemeyeceğine; 2918 sayılı aracın zorunlu mali sorumluluk sigortacısı davalı ... şirketinin, işletenin üçüncü kişilere verdiği zararları teminat altına aldığına ve olayda işleten veya sürücü tam kusurlu olsalar bile, destekten yoksun kalan davacılar da zarar gören üçüncü kişi konumunda bulunduğundan, davalı ... şirketinin sorumlu olacağına (HGK'nun 15.6.2011 gün ve 2011/17-142 esas-411 karar, 22.2.2012 gün 2011/17-787 esas 2012/92 karar, 16.1.2013 gün ve 2012/17-1491 Esas 2013/74 Karar sayılı sayılı ilamları uyarınca) göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 11.527,75 TL kalan onama harcının temyiz eden davalıdan alınmasına 02/06/2014 gününde oybirliği ile karar verildi.
