@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2014/8273 E. , 2014/8750 K.
+
+"İçtihat Metni"
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, müvekkillerinin eşi/babası olan yaya Mustafa Yılmaz’ın, davalıların maliki, sürücüsü ve trafik sigortacısı olduğu aracın 29.08.2004 tarihinde çarpması nedeniyle vefat ettiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile 24.543,00 TL’ye yükseltmiştir. Davalı ... vekili, aracı 07.04.2004 tarihinde oto satış sözleşmesi ile isimli şahsa sattığını ancak satın alanın tescil yaptırmadığını, işletenlik sıfatının bulunmadığını savunarak davanın reddini istemiştir.
+Diğer davalılar davanın reddini istemiştir.
+Mahkemece, toplanan delillere ve bilirkişi raporuna dayanılarak, davalı sürücü ...’ün kazada tam kusurlu olduğu, davalı ...olay tarihinde trafik tescil kaydına göre aracın işleteni olduğu gerekçesiyle davacı eş 24.542,00 TL maddi tazminatın davalılardan, her bir davacı için ayrı ayrı 5.000 TL olmak üzere 15.000 TL manevi tazminatın sigorta şirketi dışındaki davalılardan olay tarihinden itibaren işleyecek yasal faizi müteselsilen tahsiline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, 2918 sayılı KTK’nun 20/d maddesine göre trafikte kayıtlı motorlu araçların noterlerce yapılmayan her çeşit satış ve devirleri geçersiz olmasına ve manevi tazminatın takdirinde B.K.nun 47.maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 2.025,81 TL kalan onama harcının temyiz eden davalı ...'dan alınmasına 2.6.2014 gününde oybirliğiyle karar verildi.
