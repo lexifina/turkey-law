@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2014/7208 E. , 2014/7331 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında... Köyü çalışma alanında bulunan 2228 parsel sayılı 4.138,28 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...'nın fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı ..., çekişmeli taşınmazın ortak miras bırakan ...'nın kullanımında olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 2228 parsel sayılı taşınmazın aynı vasıf ve yüzölçümüyle Hazine adına tapuya tesciline, tapu kaydının beyanlar hanesine, ... mirasçılarının veraset ilamındaki payları oranında fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle, yasaya uygun gerektirici nedenlere göre, davalı ... vekilinin sair temyiz itirazları yerinde değildir. Ancak, çekişmeli taşınmazın 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkartıldığı tutanağın beyanlar hanesinde yazılı olduğu halde bu şerhe ilişkin hüküm kurulmaması isabetsiz olup, bozma nedeni ise de; bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden kararın hüküm fıkrasının 2. bendinin sonunda yazılı olan ''...kullanımlarındadır'' ibaresinden sonra gelmek üzere "6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı" sözcüklerinin eklenmesine ve hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 02.06.2014 gününde oybirliğiyle karar verildi.
