@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2013/21820 E. , 2014/13504 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gündüz saatlerinde, sanığın idaresindeki otomobil ile önünde aynı istikamette sağ şeritte seyreden başka bir aracı sol şeritten geçtiği sırada geçtiği aracın önünde seyreden sürücü ...'ün idaresindeki motorsiklet ile aniden sola yönelmesi sonucu sanığın aracına sağ ön tarafına çarpması nedeni ile motorsiklet sürücünün öldüğü olayda, sanığın kusurunun bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olunduğundan mahalli Cumhuriyet savcısının eksik incelemeye ilişkin temyiz itirazlarının reddine ancak;
+Hükmün gerekçe kısmında, hükme esas alınan 16/11/2012 tarihli bilirkişi raporu gereğince sanığın kusurunun bulunmadığı kabul edilmesine rağmen, sanığın üzerine atılı suçu işlemediğinin sabit olması nedeniyle, CMK'nın 223/2-b maddesi gereğince beraatine karar verilmek suretiyle aynı Kanunun 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususun aynı Kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün gerekçesinde yer alan “sanığın üzerine atılı suçu işlemediğinin sabit olması nedeniyle, CMK'nın 223/2-b ” ibaresi çıkartılarak, yerine “ sanığın CMK'nın 223/2-c” ibaresinin yazılması ve hükmün 1. paragrafında yer alan “ sanığın üzerine atılı suçu işlemediğinin sabit olması nedeniyle, sanığın üzerine atılı suçtan CMK'nın 223/2-b maddesi gereğince BERAATİNE,” ibaresi çıkartılarak yerine “sanığın kusurunun bulunmaması nedeni ile atılı suçtan CMK'nın 223/2-c maddesi gereğince BERAATİNE,” ibaresi yazılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02/06/2014 tarihinde oybirliğiyle karar verildi.
