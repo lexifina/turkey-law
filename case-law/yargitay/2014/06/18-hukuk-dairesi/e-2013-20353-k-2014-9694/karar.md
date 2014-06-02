@@ -1,0 +1,17 @@
+18. Hukuk Dairesi 2013/20353 E. , 2014/9694 K.
+
+"İçtihat Metni"MAHKEMESİ : Hekimhan Asliye Hukuk Mahkemesi
+TARİHİ : 19/03/2013
+NUMARASI : 2011/133-2013/137
+
+Dava dilekçesinde, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava, kamulaştırmasız el atma nedenine dayalı olarak taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece hükme esas alman bilirkişi raporu hüküm kurmaya elverişli değildir.
+Şöyleki;
+1-Dava konusu taşınmazın el atma tarihinde kesinleşmiş 1/1000 ölçekli uygulama imar planı içinde bulunup bulunmadığının, bu tarih itibariyle kesinleşmiş imar planı içinde olmadığının anlaşılması halinde belediye veya mücavir alan sınırları içinde olmakla beraber belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığının, özellikle etrafının meskûn olup olmadığının, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumunun, hangi amaçla plan kapsamına alındığının, yerleşim merkezlerine uzaklığının, altyapı hizmetlerinden yararlanma ve ulaşım olanaklarının, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıklarının belediye başkanlığından araştırılarak, bu konuda taraflara delillerini ibraz etmek üzere süre verildikten sonra, mahallinde yapılacak keşif sonucunda, taşınmaz arsa vasfında ise mahkemece tarafların vereceği ya da re’sen getirtilecek uygun emsallerin 11. maddenin (d) bendinde öngörülen vergiye esas olmak üzere ilgili belediyelerce bulundukları cadde veya sokak için değerlendirme tarihindeki asgari m² değerleri getirtilip, dava konusu taşınmazın değerlendirme, emsal taşınmazların ise değerlendirmeye esas alınan satış tarihleri itibarıyla imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıkları da belediye imar müdürlüğü ve tapu müdürlüklerinden araştırılıp bu emsallere göre ve ayrıntılı olarak karşılaştırma
+yapan raporlar alınarak oluşacak duruma göre, arazi vasfında ise gelir metodu esas alınarak dava tarihindeki değerinin tespiti için alınacak bilirkişi kurulu raporuna göre hüküm kurulması gerekirken taşınmazın niteliği denetlemeye elverişli şekilde belirlenmeden arsa olarak kabul edilerek, soyut ifadelerle değer biçen rapora göre eksik inceleme sonucu karar verilmesi,
+2-11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanunu'nun değiştirilen Geçici 6. maddesinin 7 ve 13. fıkralarında getirilen “Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir.*" ve “...bu fıkra kapsamında kalan taşınmazlar hakkında açılan ve kesinleşmeyen davalarda da uygulanır.” düzenlemeleri karşısında davacılar lehine maktu vekalet ücreti yerine nispi vekalet ücretine hükmedilmiş olması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü İle hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 02.06.2014 gününde oybirliğiyle karar verildi.
