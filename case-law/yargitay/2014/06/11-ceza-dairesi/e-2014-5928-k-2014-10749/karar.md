@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2014/5928 E. , 2014/10749 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Hükmün açıklanmasının geri bırakılması
+
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların 5560 sayılı Yasa ile değişik 5271 sayılı CMK'nun 231/12. maddesi uyarınca temyizinin mümkün olmayıp, itiraz yasa yoluna tabi olduğu cihetle, Adana 15. Asliye Ceza Mahkemesinin 19.07.2013 tarih ve 2012/616 Esas, 2013/479 Karar sayılı kararı ile verilen hükmün açıklanmasının geri bırakılmasına ilişkin karara yönelik sanık müdafiinin itirazı üzerine Adana 3. Ağır Ceza Mahkemesinin 06.08.2013 tarih ve 2013/857 D.İş sayılı kararı ile kesin nitelikte olmak üzere itirazın reddine karar verildiği, sanık müdafiinin 23.07.2013 havale tarihli dilekçesinde, dosyayla ilgili olarak temyiz hakkını kullanmak istediğini belirtmesi üzerine, Adana 15. Asliye Ceza Mahkemesinin 02.10.2013 tarih ve 2012/616 Esas, 2013/479 sayılı ek kararı ile, hükmün açıklanmasının geri bırakılması kararının itiraza tabi olduğu, itiraz konusunda Adana 3. Ağır Ceza Mahkemesince karar verildiği ve hükmün kesinleştiği gerekçesiyle sanık müdafiinin temyiz isteminin reddine karar verildiği anlaşılmakla, verilen bu kararda usul ve yasaya aykırı bir yön bulunmadığından sanık müdafiinin Adana 15. Asliye Ceza Mahkemesinin 02.10.2013 tarih ve 2012/616 Esas, 2013/479 sayılı ek karara yönelen temyiz itirazlarının reddi ile ek kararın istem gibi ONANMASINA, 02.06.2014 gününde oybirliği ile karar verildi.
