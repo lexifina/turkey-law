@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/356 E. , 2014/9571 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, eğitim ve öğretim giderlerinden kaynaklanan 7.796,24 TL alacağın sarf tarihinden itibaren işleyecek yasal faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın davalı ... yönünden kısmen kabulüne, davalı ... yönünden reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Tebligat Kanunu'nun 35/2. maddesi “Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.” hükmünü içermektedir. Açıklanan yasa hükmüne göre, adres kayıt sisteminde adresi tespit edilebilen taraflara Tebligat Kanunu'nun 35. maddesine göre tebligat yapılması yerinde değildir. Gerekçeli karar ve temyiz dilekçesi davalı ...'ye Tebligat Yasasının 35. maddesine göre tebliğ edilmiş olup, tebligat 6099 Sayılı Yasanın yürürlüğe girmesinden sonra yapılmış olması nedeni ile usulsüzdür. Gerekçeli kararın ve temyiz dilekçesinin adı geçen davalının, kimlik bilgilerine göre tespit edilecek adres kayıt sistemindeki son adresine tebliğ edilmesi ile temyiz ve cevap sürelerinin beklenmesinden,
+2-Davalının eğitim gördüğü ... Okuluna ait 1994-1995 yıllarına ait gerçek harcama kalemlerini ve masraflarını gösterir maliyet broşürleri ile davalının görmüş olduğu "Jandarma Astsubay Temel Kursu"na ait maliyet çizelgesinin ve buna ilişkin tüm belgelerin davacı idareden temin edilerek dosya içerisine konulmasından,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 02.06.2014 gününde oybirliğiyle karar verildi.
