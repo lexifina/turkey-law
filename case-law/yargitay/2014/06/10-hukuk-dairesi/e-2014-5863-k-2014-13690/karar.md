@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2014/5863 E. , 2014/13690 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalılar vekillerinin sair temyiz itirazlarının reddine;
+2-Kanunda yazılı hâller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verilir (HMK m. 326/I). Davada iki taraftan her biri kısmen haklı çıkarsa, mahkeme, yargılama giderlerini tarafların haklılık oranına göre paylaştırır (HMK m. 326/2). Hukuk Muhakemeleri Kanununun 326. maddesinde tarafların kusuru değil, davada haklı çıkma oranları göz önünde tutulmuştur. Davada, haksız çıkan tarafta, birden fazla kişi varsa mahkemece yargılama harç ve giderleri, davadaki ilgilerine göre bu dava arkadaşları arasında paylaştırılmalıdır. Davalı Kurum, işveren konumundaki gerçek kişi ile birlikte haksız çıkmış olduğuna göre, yargılama giderlerinin de davalılardan teselsül hükümlerine göre tahsili gerekirken, Mahkemece, sadece davalı işverene yükletilmesi,
+3-20.05.2006 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 5502 sayılı Sosyal Güvenlik Kurumu Kanununun 36'ncı maddesi hükmüne göre; ilgili kanunlarda yer verilmemiş olsa dahi, Kurumun taraf olduğu davalar, icra kovuşturmaları ile ilamların harçlardan müstesna olduğu göz önünde bulundurulmaksızın, davalı Kurumu harçtan sorumlu tutacak şekilde hüküm tesisi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılıkların düzeltilmesi, yeniden yargılama yapılmasını gerektirmediğinden, hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi gereğince uygulanmakta olan Mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır
+SONUÇ: Hüküm fıkrasının üçüncü bendinin tamamen silinerek yerine; “Davacı tarafın yapmış olduğu harca ilişkin 34,30 TL giderin davalı ...'dan, 394,00 TL yargılama giderinin ise davalılardan müşterek ve müteselsilen alınarak davacı tarafa verilmesine,” ibaresinin yazılmasına, dördüncü bendde yer alan “davalı işverenden” sözcüklerinin silinerek, yerine; “davalılardan” sözcüğünün yazılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalılardan ...'dan alınmasına, 03.06.2014 gününde oybirliğiyle karar verildi.
