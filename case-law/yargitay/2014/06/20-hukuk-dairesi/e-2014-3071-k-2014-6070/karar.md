@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2014/3071 E. , 2014/6070 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan yargılaması sonunda kurulan 24/12/2013 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davacılar ... ve arkadaşları vekili Av. Dr. ... tarafından istenilmekle, tayin olunan 03.06.2014 tarihi için yapılan tebligat üzerine, temyiz eden davacılar ... ve arkadaşları vekili Av. ... ile diğer taraftan Hazine vekili Av. ... geldiler, başka gelen olmadı, açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten sonra, gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Daha sonra dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) 368 ada 13, 14 ve 15, 496 ada 1, 2, 3, 14 ve 6, 369 ada 1, 2, 3, 4 ve 5, 515 ada 1 ilâ 7, 510 ada 15, 16, 17, 18 ve 19 sayılı parsellere ilişkin dava açılıp açılmadığı araştırılarak, varsa dava dosyaları, karar verilmiş ise kesinleşme şerhli karar örnekleri ve onaylı tapu kayıt örneklerinin,
+2) Komisyon tarafından mera niteliğiyle sınırlandırılmasına karar verilen 143 ada 1, 2, 3, 4, 9 ve 10, 107 ada 1 ilâ 6, 10, 11, 18, 19, 21 ilâ 38, 40 ilâ 53, 181 ilâ 184, 82 ilâ 138, 169 ilâ 179 ve 156, 107 ada 7, 8, 9, 180, 39, 54, 55, 81 ve 83, 140 ada 1, 2, 3, 5 ilâ 13, 18, 20 ve 22, 141 ada 1 ilâ 11, 131 ada 104 ilâ 114, 146 ada 1 ve 2, 148 ada 1, 278 ada 9, 10, 12 ilâ 24, 142 ada 5 ilâ 10, 12 ve 13, 207 ada 1, 205 ada 8, ada 3, 110 ada 3, 120 ada 7 ilâ 10, 14 ilâ 18, 368 ada 1 ilâ 12, 16 ilâ 30, 147 ada 1 ilâ 12, 247 ada 1, 150 ada 1 ilâ 15, 501 ada 1, 332 ada 2, 341 ada 1 ve 278 ada 11 sayılı parsellerinin tamamı ile 206 ada 3 sayılı parselin 46014,83 m² bölümüne ilişkin olarak dava açılıp açılmadığı araştırılarak, davalı olanların listesi ile, karar verilmiş ise kesinleşme şerhli tapu kayıt örneklerinin,
+3) Komisyon tarafından mera olarak sınırlandırılmasına karar verilen tüm taşınmazları ve bu taşınmazları dıştan çevreleyen komşu parselleri bir arada gösterir birleşik kadastro paftasının,
+bu dosya arasında yer alması; ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 03/06/2014 günü oy birliği ile karar verildi.
