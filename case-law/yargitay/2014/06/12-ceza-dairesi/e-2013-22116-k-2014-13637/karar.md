@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2013/22116 E. , 2014/13637 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme-Trafik güvenliğini tehlikeye sokma
+Hüküm : Taksirle öldürme suçundan: TCK'nın 85/1, 22/3 62, maddeleri gereğince mahkûmiyet
+Trafik güvenliğini tehlikeye sokma suçundan: TCK'nın 179/3, 62. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme ve trafik güvenliğini tehlikeye sokma suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanık müdafinin bilinçli taksire ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-TCK'nın "Trafik Güvenliğini Tehlikeye Sokma" başlıklı 179. maddesinin 3. fıkrasında alkol ve uyuşturucu madde etkisiyle emniyetli bir şekilde araç sevk ve idare edemeyecek olan kişinin araç kullanma halinin suç olarak düzenlendiği, maddede belirtilen suçun tehlike suçu, somut olayda ise karşıdan karşıya geçmekte olan yayanın ölmüş olması sebebiyle zarar suçunun oluştuğu dikkate alındığında sanığın yalnızca taksirle öldürme suçundan cezalandırılmasına karar verilmesiyle yetinilmesi gerektiği halde, ayrıca trafik güvenliğini tehlikeye sokma suçundan hüküm verilmesine yer olmadığına karar verilmesi yerine bu suçtan mahkumiyetine karar verilmesi,
+2-TCK'nın 63. maddesi uyarınca sanığın tutuklulukta geçirdiği sürenin cezasından mahsup edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükümlerin 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden sanık hakkında trafik güvenliğini tehlikeye sokma suçu ile ilgili hükmün 2. bendinin birinci ve ikinci paragraflarının çıkartılarak yerine "Sanık hakkında trafik güvenliğini tehlikeye sokma suçundan hüküm verilmesine yer olmadığına" cümlesi ile taksirle öldürme suçuna ilişkin hüküm fıkrasına “TCK'nın 63. maddesi uyarınca sanığın tutuklulukta kaldığı sürenin cezasından mahsup edilmesine” paragrafı eklenerek hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 03.06.2014 tarihinde oybirliği ile karar verildi.
