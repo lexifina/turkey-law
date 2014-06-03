@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/4813 E. , 2014/6029 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 17. Asliye Ceza Mahkemesiyle ... 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesine ve ... 17. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 5. Ağır Ceza Mahkemesinin 05/03/2013 gün ve 2013/77 E. 2013/32 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/06/2014 tarihinde oybirliğiyle karar verildi.
