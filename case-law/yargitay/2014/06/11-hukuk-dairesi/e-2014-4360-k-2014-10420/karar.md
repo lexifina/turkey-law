@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2014/4360 E. , 2014/10420 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi’nce verilen 20/01/2012 gün ve 2010/67-2012/26 sayılı kararı bozan Daire’nin 10/12/2013 gün ve 2012/8859-2013/22537 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin ortağı bulunduğu dava dışı ... ....Lojistik A.Ş’ye ait depoların yangın, sel ve su baskını rizikolarına karşı davalı nezdinde sigorta teminatı altına alındığını, dava dışı şirkete ait ayçekirdeği küspesinin müvekkilinin işlettiği depoda muhafaza altında iken aşırı yağan yağmur nedeniyle oluşan sel sonucu depoya sızarak emtianın ıslanmasına neden olduğunu, zamanla ürünün içten içe yanarak hasarlandığını, hasar bedelinin talep edilmesine rağmen davalı tarafından ödenmediğini ileri sürerek, ıslah ile artırılmış olarak 1.228.725,07 TL’nin temerrüt faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, toplanan kanıtlara göre, davalı tarafından teminat altına alınan depoda bulunan ayçekirdeği emtiasının meydana gelen sel sonucu ıslanarak hasarlandığı ve artan nem nedeniyle kızışarak emtianın yandığı, hasarın poliçe teminatı içinde olduğu gerekçesiyle, davanın kısmen kabulüne, 1.204.150,57 TL’nin temerrüt faizi ile birlikte davalıdan tahsiline dair tesis edilen karar, davalı vekilinin temyizi üzerine, Dairemizce ilamda belirtilen nedenlerle bozulmuştur.
+Davalı vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, alınması gereken 52,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca, takdiren 228,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 03/06/2014 tarihinde oybirliğiyle karar verildi.
