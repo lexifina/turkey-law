@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2014/3261 E. , 2014/8936 K.
+
+"İçtihat Metni"
+Taraflar arasındaki davada Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeniyle yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, endüstriyel yangın sigorta poliçesinden kaynaklanan rücuen tazminat istemine ilişkindir.
+Dava dosyası merci tayini incelemesi için elektronik ortamda gönderilmiştir.
+kullanılarak Yargıtay'a elektronik ortamda gönderilen dosyaların elektronik ortamda incelenebilmesi için dosyadaki tüm evrakların "taranma" suretiyle elektronik ortama aktarılmış olması zorunludur (HUMK.md.445). Hiç kaydedilmemiş veya sisteme kaydedildiği halde taranmamış, eksik ya da hatalı taranmış veya usulüne uygun tarandığı halde doğru isimlendirilmemiş evrak barındıran dosyaların elektronik ortamda incelenebilmesi mümkün değildir. Açıklanan sebeple, fiziki imkansızlık sebebiyle taranamayan belge var ise, dosyanın elektronik ortamda değil, fiziki olarak gönderilmesi (duruşmalı dosyaların her halükarda elektronik değil, fiziki olarak gönderilmesi) gerekmektedir. Fiziki olarak gönderilen dosyalar ayrıca elektronik ortamda gönderilmemelidir.
+İncelemeye konu, Dairemize elektronik ortamda gönderilen ve sisteme kaydedilen dosyanın yapılan incelemesinde Adana 6. Asliye Ticaret Mahkemesince verilen gerekçeli kararın taranmadığı ve bu nedenle yukarıdaki esaslara uyulmadığı görülmektedir. Bu halde dosyanın elektronik ortamda incelenebilmesi mümkün değildir. Mahkemesince dosyanın yeniden kontrol edilerek açıklanan eksikliklerin gösterilen şekilde tamamlanması, fiziki imkansızlık sebebiyle bunun mümkün olmaması halinde ise elektronik ortamda değil, fiziki olarak gönderilmesi için dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE 03.06.2014 tarihinde oybirliğiyle karar verildi.
