@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2014/4194 E. , 2014/9745 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, 26.09.2010 tarihli kat malikleri kurulu kararlarının iptali istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi bir kısım davalılar vekili Av.... tarafından, incelemenin duruşmalı olarak yapılması ise davacılar vekili tarafından yasal süresi içinde verilen temyize cevap dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalılar adına gelen olmadı. Aleyhine temyiz olunan davacı vekili Av.... geldi. Gelen vekilin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+634 sayılı Kat Mülkiyeti Yasası'nın 33. maddesinde, kat malikleri kurulu kararlarının iptal edilebileceği düzenlenmiş olup, mahkemece davada istenilen kat malikleri kurulu toplantısında alınan kararların iptaliyle yetinilmesi gerekirken, başka bir hukuki kavramı ifade eden yok hükmünde sayılmasına da karar verilmiş olması doğru değil ise de, bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden gerekçeli kararın hüküm fıkrasının bir numaralı bendinin sonundaki "iptali ile yok hükmünde sayılmasına" ibaresi metinden çıkartılarak yerine "iptaline" ibaresi yazılmak suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 03.06.2014 gününde oybirliğiyle karar verildi.
