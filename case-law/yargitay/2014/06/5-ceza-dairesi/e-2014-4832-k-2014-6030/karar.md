@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/4832 E. , 2014/6030 K.
+
+"İçtihat Metni"Yaralama suçundan sanık ...'nin yapılan yargılanması sırasında; ... Sulh Ceza Mahkemesinin görevsizlik kararına karşı temyiz istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre ... Sulh Ceza Mahkemesinin görevsizlik kararına karşı sanık müdafii tarafından 05/11/2013 havale tarihli dilekçeyle temyiz edilmiş olduğu, görevsizlik kararına karşı CMK'nın 5/2. maddesine göre ancak itiraz yoluna başvurabilmesi mümkün olup, temyiz istemiyle Yargıtaya gönderilmesi isabetsiz olduğundan, gereğinin yerine getirilmesi için itiraz merciine gönderilmek üzere incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 03/06/2014 tarihinde oybirliğiyle karar verildi.
