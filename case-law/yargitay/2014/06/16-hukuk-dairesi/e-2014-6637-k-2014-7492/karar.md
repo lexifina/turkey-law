@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2014/6637 E. , 2014/7492 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 195 ada 1 parsel sayılı 1462,63 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ...oğlu İ... adına tespit ve tescil edilmiştir. Satış nedeniyle 30.04.2010 tarihinde ... oğlu davalı ...'a intikal etmiştir. Davacı Hazine vekili, 12.09.2011 tarihli dava dilekçesi ile tapu kaydına dayanarak ve çekişmeli taşınmazın kaçak ve yitik kişilerden Hazine'ye kalan yerlerden olduğu, davalı adına edinme koşullarının oluşmadığı iddiası ile tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, çekişmeli taşınmazın kaçak ve yitik kişilerden Hazine'ye kalan yerlerden olduğu ile dayanak tapu kaydının kapsamında kaldığının davacı Hazine tarafından kanıtlanamamasına göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 03.06.2014 gününde oybirliği ile karar verildi.
