@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2014/13297 E. , 2014/16013 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa 5. İcra Hukuk Mahkemesi
+TARİHİ : 10/03/2014
+NUMARASI : 2014/157-2014/170
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .. tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı, borçlular vekilinin alacağın zamanaşımına uğradığını belirterek takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, zamanaşımı itirazının kabul edilerek icranın geri bırakılmasına karar verildiği anlaşılmıştır.
+İİK'nun 168/5. maddesi hükmü gereği, borçlunun, borcu olmadığını veya borcun itfa edildiğini, mehil verildiğini, alacağın zamanaşımına uğradığını, yetki itirazını sebepleri ile birlikte beş gün içinde icra mahkemesine bildirmesi gerekir. Aynı kanunun 71/2. maddesine göre ise, takibin kesinleşmesinden sonraki dönemde gerçekleşen zamanaşımı itirazı bir süreye tabi değildir.
+Somut olayda, ödeme emrinin borçlulara tebliğ edilemediği, borçlu vekilinin zamanaşımı nedeniyle takibin iptali talebinin süresinde olduğu, itiraz tarihinde takibin henüz kesinleşmediği görülmektedir. Başvuru bu hali ile takibin kesinleşmesinden önce alacağın zamanaşımına uğradığına yönelik olup, itirazın kabulü halinde İİK'nun 169/a-5. maddesi gereğince takibin durmasına karar verilmesi gerekir.
+O halde, mahkemece, zamanaşımı itirazının İİK'nun 169/a-5. maddesine göre değerlendirilerek takibin durmasına karar verilmesi gerekirken yazılı şekilde sonuca gidilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Bursa 5. İcra Mahkemesi'nin 10/03/2014 tarih ve 2014/157 E.- 170 K. sayılı kararının hüküm bölümünün birinci bendindeki "İİK'nun 71/2 ve 33/a maddeleri uyarınca icranın geri bırakılmasına" kısmının karar metninden çıkarılmasına, yerine "İİK'nun 169/a-5. maddesi gereğince takibin durmasına" yazılarak kararın düzeltilmesine, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03/06/2014 gününde oybirliğiyle karar verildi.
