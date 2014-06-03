@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2014/16927 E. , 2014/17571 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana 2. Asliye Hukuk Mahkemesi
+TARİHİ : 04/09/2013
+NUMARASI : 2011/950-2013/474
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı Belediye, açılan ihaleler sonucunda, davalı işverenlerle hizmet sözleşmeleri yapıldığını, davalı şirketlerin çalıştırmış oldukları işçilerden Nurettin Alçın’ın, kıdem, ihbar tazminatı ve benzeri işçilik alacakları nedeniyle, iş mahkemesinde açmış olduğu davanın Belediye aleyhine sonuçlandığını, başlatılan icra takibi üzerine ödeme yapmak zorunda kaldıklarını ileri sürerek, dava dışı işçiye yapılan ödemenin, faiziyle birlikte davalılardan rücuen tahsiline karar verilmesini istemiştir.
+Davalılar, davanın reddini dilemişlerdir.
+Mahkemece, davanın kısmen kabulüne, ilamda her bir davalı yönünden ayrı ayrı belirtilen miktarların, 2.12.2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine karar verilmiş; hüküm davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekir.
+2-Dava, asıl işveren davacı Belediyenin, davalı şirketler tarafından çalıştırılan işçinin açmış olduğu dava sonrasında ödemek zorunda kaldığı miktarın rücuen tahsili istemine ilişkindir. Her ne kadar mahkemece, Belediye tarafından ödenen işçi alacaklarından, davalılardan A., A., Y., Ç. ve M.. …Limited Şirketlerinin, asıl işveren davacı Belediye ile birlikte yarı yarıya sorumlu olduklarının kabulü ile hüküm kurulmuş ise de, Dairemizce temyiz incelemesi yapılan, davacı Belediye ile adı geçen davalılar arasındaki aynı sözleşmelerden kaynaklanan uyuşmazlıklara
+ilişkin emsal davalarda; ., A., Y., Ç. ve M. …Limited Şirketleri ile Belediye arasında imzalanan hizmet sözleşmeleri ve eki olan şartnamelerde, “yüklenicinin sözleşme ile ilgili kıdem tazminatı gibi işçilik haklarından ve işçi ile arasındaki ihtilaflardan kendisinin sorumlu olacağı” şeklinde hükümlerin mevcut olduğu anlaşılmıştır. Buna göre, sözleşme ve eki olan şartnamelerde bu şekilde açık hüküm bulunan davalılar Andaç, Altay, Yıldırım, Çarı ve Miray …Limited Şirketleri yönünden tam sorumluluğa hükmedilmesi gerekirken, mahkemece adı geçen davalılarla Belediyenin yarı yarıya sorumlu olduklarının kabulü ile yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ :1. bentte açıklanan nedenlerle davacının diğer temyiz itirazlarının reddine, 2. bent gereğince temyiz edilen hükmün, davacı yararına BOZULMASINA, peşin alınan 24,30 TL harcın istek halinde iadesine, 03.06.2014 gününde oybirliğiyle karar verildi.
