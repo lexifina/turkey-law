@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/5527 E. , 2014/13744 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1- .... Adına Av. ...; 2- ... arasındaki dava hakkında ... 3. İş Mahkemesinden verilen 24.10.2013 gün ve 2012/531-2013/353 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava dosyası UYAP sistemi üzerinden gönderilmiş olup, hükme esas alınan davalı ... şirketinin sigorta poliçesinin araştırılmasına ilişkin belgelerin taranan ve UYAP sistemine aktarılan belgeler arasında bulunmadığı anlaşılmakla;
+Sağlıklı bir temyiz incelemesi yapılabilmesi dosyada bulunan tüm dilekçe ve evrakların Mahkemece UYAP'a taranması ve UYAP ekranına aktarılması suretiyle mümkündür. Temyize konu dosyada bulunan evrakların elektronik ortamda bulunmaması ve evrakın türüne uygun taranmaması halinde temyiz incelemesinin yapılması olanaklı değildir. Bu nedenle; dava dosyasının tümünün anılan belgeler dahil olmak üzere tam ve okunaklı şekilde taranması sağlandıktan ve tüm belgeler adlandırılıp dizi pusulasına bağlandıktan sonra dosya UYAP ortamında; bunun teknik ya da fiili olarak mümkün olmaması durumunda ise dava dosyası aslı söz konusu belgeler de eklenerek fiziki olarak; gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 03.06.2014 gününde oybirliğiyle karar verildi.
