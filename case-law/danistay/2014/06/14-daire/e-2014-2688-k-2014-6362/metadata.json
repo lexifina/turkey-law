@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "14. Daire",
+  "chamber_as_listed": "14. Daire",
+  "esas_no": "2014/2688",
+  "karar_no": "2014/6362",
+  "decision_date": "2014-06-03",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=94365000",
+  "source_id": "94365000",
+  "source_sha256": "4a82878d526f11896cd6792bc140c9b113922a490895c75a733b3d9ba9cf551b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:94365000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
