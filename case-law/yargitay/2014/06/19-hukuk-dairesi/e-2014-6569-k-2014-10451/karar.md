@@ -1,0 +1,9 @@
+19. Hukuk Dairesi 2014/6569 E. , 2014/10451 K.
+
+"İçtihat Metni"
+... 8. Asliye Ticaret Mahkemesinin 2013/84 Esas 2013/184 Karar numaralı dosyasında birleştirilen davacı ... vek. Av. ... ile davalılar 1) ... 2) ... Kauçuk San. Tic. Ltd. Şti. vek. Av. ... aralarındaki alacak davası hakkında ... 4. Asliye Ticaret Mahkemesinden verilen 15.04.2013 gün ve 2008/191 Esas – 2008/242 Karar sayılı dosya ile diğer birleşen davacı ... San. Tic. Ltd. Şti. vek. Av. ... ile davalı ... vek. Av. ... itirazın iptali davası hakkında ... 1. Asliye Ticaret Mahkemesinin 2008/472 Esas – 2008/645 Karar sayılı hükmün davacı birleşen davanın davalısı Ali Başakçı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu:
+
+- K A R A R -
+
+1-Birleşen alacak davasında davalı olan ... Lastik San ve Tic Ltd Şirketi'nin Av. ...'e verilmiş vekaletnamesine dosyada rastlanılmadığından,varsa vekaletin temin edilmesi, aksi halde gerekçeli karar ve temyiz başvuru dilekçesinin davalı şirkete tebliğ edilerek yasal bekleme süresinden sonra dosyanın gönderilmesi,
+2-Birleşen alacak davasının davacısı, birleşen itirazın iptali davasının davalısı ... vekili temyiz dilekçesinde, birleşen alacak davasının davalısı, birleşen itirazın iptali davasının davacısı olan ...hakkında 15/04/2013 tarihinde ... 8.Asliye Ticaret Mahkemesi tarafından şirketin tasfiyesiyle tasfiye memuru olarak ...'ın atanmasına karar verildiğini belirtmiştir. İlgili mahkemece bu hususta karar verilip verilmediğinin tespit edilerek, şirketin tasfiyesine karar verilmiş ise şirketi temsil yetkisi tasfiye memuruna geçeceğinden gerekçeli kararın ve temyiz başvuru dilekçesinin tasfiye memuruna tebliğ edilip yasal bekleme süresinden sonra gönderilmesi, aksi halde durumun tutanağa bağlanarak gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 03.06.2014 gününde oybirliğiyle karar verildi.
