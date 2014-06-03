@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2014/7128 E. , 2014/10853 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Düşme
+
+Sahte olarak düzenlendiği iddia edilen "Euro 1 Dolaşım" belgelerinin, Türk gümrük makamlarına ibraz edilerek kullanılmadığı ve kurum kayıtlarında bir sahtecilik yapılmadığı cihetle suçtan doğrudan doğruya zarar görmeyen idarenin davaya katılma hakkının bulunmadığı, müdahillik kararı verilmesi hukuken geçersiz olup, davayı temyiz etme hak ve yetkisi bahşetmeyeceğinden, şikayetçi idare adına vekilinin temyiz isteminin, 5320 sayılı kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE, 03.06.2014 gününde oybirliği ile karar verildi.
