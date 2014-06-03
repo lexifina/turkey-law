@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2013/638 E. , 2014/8892 K.
+
+"İçtihat Metni"
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ve dahili davalı borçlular ve ... vekili ile davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı ve dahili davalı borçlular...'in alacaklılarından mal kaçırmak amacıyla adlarına kayıtlı taşınmazı 29.7.2008 tarihinde davalı ...'a sattıklarını belirterek davalılar arasındaki tasarrufların iptaline karar verilmesini talep etmiştir.
+Davalı ve dahili davalı borçlular vekili, miras kalan taşınmazı borçtan önce ve 11.325,00 TL bedelle sattıklarını belirterek davanın reddini savunmuştur.
+Davalı ..., dava konusu taşınmazı iyiniyetle ve 11.325,00 TL bedelle aldığını belirterek davanın reddini istemiştir.
+Mahkemece iddia, savunma toplanan delillere göre,dava konusu taşınmazın tapudaki satış bedeli ile bilirkişi tarafından belirlenen bedeli arasında fahiş fark bulunduğu gerekçesiyle davanın kabulüne karar verilmiş; hüküm, davalı ve dahili davalı borçlular ve ... vekili ile davalı ... tarafından temyiz edilmiştir.
+Dava İİK 277 ve devamı maddeleri gereğince açılmış tasarrufun iptali istemine ilişkindir.
+
+Mahkemece bedel farkı nedeniyle dava konusu tasarrufun iptaline karar verilmiş ise de varılan sonuç dosya kapsamı ve mevcut delil durumuna uygun düşmemektedir. Bedeller arası misli farkın kabulü için tapudaki satış bedeli ile bilirkişi tarafından belirlenen bedel arasında bir misli fark bulunması gerekir. Somut olayda bilirkişi tarafından belirlenen 17.750,00 TL ile davalı 3.kişi tarafından ödendiği ispatlanan 9.325,00 TL arasında bir misli fark bulunmadığından dava konusu tasarrufun İik 278/3-2.madde gereğince iptali doğru olmamakla beraber dosya içerisindeki bilgi ve belgelerden davalı 3.kişi ...'ın borçluların durumunu ve amacının bilebilecek kişilerden olduğu anlaşıldığından dava konusu tasarrufun İiK 280/1.madde gereğince iptale tabi bulunmasına, iptali istenen tasarrufun borçtan sonra yapılmasına ve 17.6.2009 tarihli haciz tutanağının İİK 105 anlamında geçici aciz belgesi niteliğinde bulunmasına göre ve dahili davalı borçlular ve ... vekili ile davalı ...'ın yerinde görülmeyen tüm temyiz itirazlarının reddiyle sonuçu itibarıyla doğru bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 245,81 TL kalan onama harcının temyiz eden davalı ... ve dahili davalılar alınmasına 3.6.2014 gününde oybirliğiyle karar verildi.
