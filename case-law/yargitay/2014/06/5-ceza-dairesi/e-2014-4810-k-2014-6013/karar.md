@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2014/4810 E. , 2014/6013 K.
+
+"İçtihat Metni"Sahte banka veya kredi kartı kullanmak suretiyle yarar sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 32. Asliye Ceza Mahkemesiyle ... ... 2. Asliye Ceza Mahkemesi ve ... 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 32. Asliye Ceza Mahkemesiyle ... ... 2. Asliye Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen ... 7. Asliye Ceza Mahkemesinin 20/09/2012 gün ve 2012/775 E. 2012/792 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/06/2014 tarihinde oybirliğiyle karar verildi.
