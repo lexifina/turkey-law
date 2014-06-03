@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2014/9879 E. , 2014/8919 K.
+
+"İçtihat Metni"
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü
+-K A R A R-
+Davacı vekili; müvekkili şirkete ait aracın davalı şirket tarafından kasko sigorta poliçesi ile sigortalı olduğunu, aracın 08/07/2000 tarihinde meydana gelen kaza neticesinde ağır hasara uğradığını, davalının hasar bedelini ödemediğini, müvekkilin aracının 27/08/1999 tarihinde 21.300,00-TL bedelle enflasyona endeksle sigorta edildiğini, kaza tarihine kadar gerçekleşen enflasyon dikkate alındığında poliçe bedelinin 35.000,00-TL, kaza tarihinde ise aracın piyasa değerinin 30.000,00-TL olduğunu, ileri sürerek 25.000,00-TL tazminatın fazlaya ilişkin hakları saklı kalmak kaydı ile, kaza tarihinden itibaren işleyecek faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.Davacı vekili 20/06/2012 tarihli ıslah dilekçesiyle dava değerini 4.000,00-TL daha artırarak 29.000,00-TL'ye yükseltmiştir.
+Davalı vekili; araç sürücüsünün alkollü iken kaza yaptığını savunarak davanın reddini istemiştir.
+Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; sürücü sürücü belgesinin bulunduğu, aracı kullandığı, davalı sürücünün alkolün etkisi ile kaza yaptığı konusunda Karar sayılı ilamında da bir karar verilmediği, sürücünün alkollü olduğuna dair inandırıcı bir delil bulunmadığı gerekçesiyle 29.000,00-TL davacı zararının 08/07/2000 tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1.480,99 TL kalan onama harcının temyiz eden davalıdan alınmasına 03.06.2014 gününde oybirliğiyle karar verildi.
