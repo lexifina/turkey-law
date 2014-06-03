@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/7444 E. , 2014/13666 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : 2.631,28 TL maddi ve 7.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine.
+
+Davacı vekilinin 07.01.2009 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek 466 sayılı Kanun gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan Antalya 3. Ağır Ceza Mahkemesinin, 2005/278 Esas - 2005/541 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) Dolandırıcılık ve Gasp suçlarından, 11.11.2004 – 30.06.2005 tarihleri arasında tutuklu kaldığı ve yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 06.01.2006 tarihinde kesinleştiği, tazminat davasının 07.01.2009 tarihinde işlem tarihi itibariyle yürürlükte bulunan 466 sayılı Kanun gereğince öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmış, 07.01.2009 olan dava tarihinin gerekçeli karar başlığına 22.09.2010 olarak yazılması mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Bozmaya uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin tazminat miktarına, kendileri lehine vekalet ücretine hükmedilmesi gerektiğine ve eksik incelemeye, davacı vekilinin tazminat miktarına ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 03.06.2014 tarihinde oy birliğiyle karar verildi.
