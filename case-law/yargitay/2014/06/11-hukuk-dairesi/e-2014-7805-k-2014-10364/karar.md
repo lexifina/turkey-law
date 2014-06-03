@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2014/7805 E. , 2014/10364 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava, kasko sigorta poliçesinden kaynaklanmakta olup, temyiz incelemesi Yargıtay Yüksek 17. Hukuk Dairesi’ne aittir. Ancak, 12. Hukuk Dairesi'nin 23.12.2013 tarihli kararı ile, uyuşmazlığın bonodan kaynaklanan itirazın iptaline ilişkin bulunmasına göre dosyanın 19. Hukuk Dairesi'ne gönderilmesine karar verildiği, 19. Hukuk Dairesi'nin 12.02.2014 tarihli kararı ile, uyuşmazlığın kasko sigorta prim alacağından kaynaklanmasına ve senedin tanzim yeri olmadığından kambiyo senedi niteliğinde bulunmamasına göre dosyanın 11. Hukuk Dairesi'ne gönderilmesine karar verildiği, 11. Hukuk Dairesi'nin 10.03.2014 tarihli kararı ile uyuşmazlığın kasko sigorta poliçesinden kaynaklanmasına göre dosyanın 17. Hukuk Dairesi'ne gönderilmesine karar verildiği ve 17. Hukuk Dairesi'nin 31.03.2014 tarihli kararı ile de, uyuşmazlığın kasko sigorta sözleşmesi prim alacağının tahsili amacıyla yapılan icra takibine vaki itirazın iptali istemine ilişkin olduğu belirtilerek dosyanın Dairemize gönderilmesine karar verildiği anlaşılmaktadır. Buna göre, görev uyuşmazlığının çözümü için dosyanın Yargıtay Yüksek Başkanlar Kurulu’na sunulmak üzere Yüksek 1. Başkanlığa gönderilmesi gerekmiştir.
+SONUÇ: Dosyanın görev uyuşmazlığının çözümü için Başkanlar Kurulu’na sunulmak üzere Yargıtay Yüksek Birinci Başkanlığı’na GÖNDERİLMESİNE, 03.06.2014 tarihinde oybirliğiyle karar verildi.
